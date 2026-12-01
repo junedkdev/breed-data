@@ -7,76 +7,76 @@ export const west_siberian_laika: Breed = {
 
   alternateNames: [
     "Zapadnosibirskaya Laika",
+    "Zapadno-Sibirskaïa Laïka",
     "WSL"
   ],
 
-  group:
-    "Spitz and primitive types; Section 2 — Nordic Hunting Dogs (with working trial; also classified in the Northern Breed and Working groups)",
+  group: "Nordic hunting spitzes and primitive forest dogs",
 
   origin: {
     country: "Russia",
-    region: "Ural and West Siberia (Taiga forest regions)"
+    region: "Ural Mountains and West Siberia (taiga forest regions)"
   },
 
   images: [
     {
-      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Laika_zapadnosyberyjska_2009_pl.jpg",
+      url: "https://commons.wikimedia.org/wiki/Special:FilePath/West_Siberian_Laika.jpg",
       sourcePage:
-        "https://commons.wikimedia.org/wiki/File:Laika_zapadnosyberyjska_2009_pl.jpg",
-      title: "Laika zapadnosyberyjska 2009 pl.jpg",
+        "https://commons.wikimedia.org/wiki/File:West_Siberian_Laika.jpg",
+      title: "West Siberian Laika.jpg",
       description:
-        "An adult West Siberian Laika standing alert outdoors, displaying its characteristic wolf-like spitz appearance and harsh double coat.",
-      creator: "Piotr Jaworski",
-      uploader: "PioM",
-      capturedOn: "2009-02-14",
-      uploadedOn: "2009-02-17",
-      width: 2548,
-      height: 1985,
-      licenseId: "cc-by-sa-3.0",
+        "Adult male West Siberian Laika standing outdoors, displaying its wolf-like spitz head, pricked triangular ears, and dense weather-resistant double coat.",
+      creator: "PrzemekL",
+      uploader: "PrzemekL",
+      capturedOn: null,
+      uploadedOn: "2005-07-30",
+      width: 1024,
+      height: 768,
+      licenseId: "public-domain",
       attribution:
-        "Photo by Piotr Jaworski, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Laika_zapadnosyberyjska_2009_pl.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
+        "Photo by PrzemekL, Wikimedia Commons, Public Domain (released by copyright holder). Source: https://commons.wikimedia.org/wiki/File:West_Siberian_Laika.jpg.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-17"
+      metadataCheckedOn: "2026-12-01"
     },
     {
-      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Lajka_zapadnosyberyjska_212.jpg",
+      url: "https://commons.wikimedia.org/wiki/Special:FilePath/West_Siberian_Laika_in_Riga_1.JPG",
       sourcePage:
-        "https://commons.wikimedia.org/wiki/File:Lajka_zapadnosyberyjska_212.jpg",
-      title: "Lajka zapadnosyberyjska 212.jpg",
+        "https://commons.wikimedia.org/wiki/File:West_Siberian_Laika_in_Riga_1.JPG",
+      title: "West Siberian Laika in Riga 1.JPG",
       description:
-        "A West Siberian Laika shown in profile, highlighting the wedge-shaped head, erect ears, and tail curled firmly over the back.",
-      creator: "Pleple2000",
-      uploader: "Pleple2000",
-      capturedOn: "2006-07-20",
-      uploadedOn: "2006-07-20",
-      width: 600,
-      height: 438,
+        "West Siberian Laika photographed in Riga, showing its lean athletic frame, neck ruff, and alert dark almond-shaped eyes.",
+      creator: "Томасина",
+      uploader: "Томасина",
+      capturedOn: "2013-11-10",
+      uploadedOn: "2013-11-25",
+      width: 1681,
+      height: 2327,
       licenseId: "cc-by-sa-3.0",
       attribution:
-        "Photo by Pleple2000, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Lajka_zapadnosyberyjska_212.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
+        "Photo by Томасина, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:West_Siberian_Laika_in_Riga_1.JPG. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-17"
+      metadataCheckedOn: "2026-12-01"
     }
   ],
 
   overview: {
     summary:
-      "A rugged, highly versatile, and ancient hunting spitz from the Russian taiga, renowned for its wolf-like appearance, immense stamina, and specialized 'bark-pointing' hunting style.",
+      "A rugged, agile, and deeply independent Russian hunting spitz from the Ural and West Siberian taiga, prized for its harsh double coat, wolf-like build, and versatile bark-pointing hunting style.",
 
     description:
-      "The West Siberian Laika is a medium-to-large, robustly built spitz breed that projects a distinctly primitive, wolf-like appearance. Forged by the harsh conditions of the Ural and Siberian forests, the breed features a lean, muscular, and slightly rectangular silhouette optimized for tireless endurance across difficult terrain. It is protected by a harsh, straight double coat that forms a noticeable collar around the neck and heavily fringes the tail, which is traditionally carried tightly curled over the back or hip. The wedge-shaped head is topped with pricked, highly mobile ears and dark, almond-shaped eyes that radiate an intense, observant, and independent intelligence. Renowned for its unique hunting method, the dog tracks game silently before aggressively barking to hold the quarry at bay and alert the hunter. While inherently wild in its hunting instincts and highly independent, it bonds deeply with its master, exhibiting a stable, even-tempered, and highly devoted nature within the home.",
+      "The West Siberian Laika is a medium-to-slightly-larger hunting spitz shaped by centuries of survival in northern forests. Built slightly longer than tall with strong bone, lean muscle, and clearly pronounced differences between males and females, it moves effortlessly in a brisk trot alternating with a ground-covering gallop. A dense, straight, harsh outer coat layered over a thick woolly undercoat forms a distinct neck collar and cheek side-whiskers, while the tightly curled tail rests over the back or hip without feathery fringes. Its clean, wedge-shaped head carries high-set, pointed, mobile ears and deeply set, slanting dark brown eyes filled with keen focus. Outdoors, the dog locates furred or feathered game silently before holding quarry at bay or treed with steady barking; at home, it is calm, steady, and closely attached to its owner while staying alert and self-possessed around strangers.",
 
     history:
-      "The West Siberian Laika is one of the oldest aboriginal dog breeds in Russia, its roots intertwined with the indigenous Khanty and Mansi peoples of the Ural Mountains and Western Siberia. For centuries, these highly adapted, primitive hunting dogs were essential for survival in the dense taiga forests, used to hunt everything from small fur-bearing animals like sable and marten to massive, dangerous game such as wild boar, moose, and bear. Unlike specialized hounds, Laikas were bred for extreme versatility, requiring them to locate, track, and independently hold game at bay by barking (bark-pointing) until the hunter arrived. During the early twentieth century, Russian cynologists began to systematically categorize the vast, regional populations of Laikas, ultimately standardizing the West Siberian Laika from the finest Khanty and Mansi bloodlines. Today, it remains the most popular and widespread hunting dog in Russia, highly respected globally by serious outdoorsmen for its unmatched survival instincts, rugged health, and working drive.",
+      "Originating in the forest zones of the Ural Mountains and West Siberia, the West Siberian Laika was developed by indigenous Khanty (Ostyak) and Mansi (Vogul) hunters who depended on versatile dogs for both furred and feathered quarry. Early twentieth-century Russian cynologists first documented regional Khanty and Mansi Laika types separately before uniting their closely related bloodlines into a single breed classification in 1947 and approving its formal unified description in 1952. Today it is the most widespread hunting breed across Russia's forested regions from Karelia to Kamchatka, respected worldwide by outdoorsmen for its endurance, sharp senses, and primitive hardiness.",
 
     originalPurpose:
-      "Versatile, all-around hunting dog used by indigenous Siberian peoples to track, tree, and hold at bay a wide variety of game ranging from squirrel and sable to moose, boar, and bear.",
+      "All-around forest hunting dog used by indigenous Siberian hunters to locate, tree, and hold at bay game ranging from squirrel, sable, and game birds to moose, wild boar, and bear.",
 
     currentRoles: [
-      "Specialized bark-pointing hunting dog",
-      "Wilderness trekking and hiking companion",
-      "Vigilant property watchdog",
-      "Devoted household companion for highly active families"
+      "Versatile bark-pointing hunting dog for small and large game",
+      "Backcountry hiking, trekking, and skijoring companion",
+      "Alert rural property watchdog",
+      "Devoted companion for experienced, highly active households"
     ]
   },
 
@@ -98,8 +98,8 @@ export const west_siberian_laika: Breed = {
     weight: {
       unit: "kg",
       male: {
-        min: 18,
-        max: 28
+        min: 16,
+        max: 25
       },
       female: {
         min: 16,
@@ -109,55 +109,54 @@ export const west_siberian_laika: Breed = {
 
     lifespanYears: {
       min: 12,
-      max: 14
+      max: 15
     },
 
     coatType:
-      "Harsh, straight, and weather-resistant double coat. The guard hairs are stiff and stand off slightly from the dense, soft undercoat. The hair on the neck forms a distinct collar or ruff, and the tail is heavily feathered.",
+      "Dense, harsh, straight outer coat over an abundant, soft, woolly undercoat. Longer hair on the neck and shoulders forms a collar with side-whiskers on the cheeks; rear legs form trousers without feathering, protective brush-like hair grows between the toes, and the tail is thickly coated with straight harsh hair without feathering.",
 
     coatLength: "Medium",
 
     coatColors: [
       "Grey with reddish-brown",
       "Red with reddish-brown",
-      "Solid grey",
-      "Solid red",
-      "Fawn",
-      "Solid white",
-      "Parti-color (white with patches of any of the aforementioned colors)"
+      "Grey (all shades)",
+      "Red (all shades)",
+      "Fawn (all shades)",
+      "Reddish-brown (all shades)",
+      "Pure white",
+      "Parti-color (white with patches of any accepted shade)"
     ],
 
     sheddingLevel:
-      "High; sheds consistently year-round and intensely 'blows' its dense undercoat once or twice a year during seasonal changes",
+      "High; sheds steadily year-round and blows its thick woolly undercoat heavily once or twice annually during seasonal shifts.",
 
     droolingLevel:
-      "Low; tight-fitting, well-pigmented lips effectively prevent excessive drooling",
+      "Low; tight, clean-fitting lips keep drooling minimal.",
 
     distinctiveFeatures: [
-      "Lean, athletic, and slightly rectangular silhouette (body length slightly exceeds height at the withers)",
-      "Height at the withers of 55 to 62 cm for males and 51 to 58 cm for females",
-      "Working weight ranging from 18 to 28 kg for males and 16 to 23 kg for females",
-      "Distinctly primitive, wolf-like facial structure and agile, light-footed movement",
-      "Wedge-shaped head forming an elongated triangle, with a gradual stop and a straight muzzle",
-      "Complete, strong scissor bite equipped to hold large quarry",
-      "Dark brown, almond-shaped eyes set slightly obliquely, projecting an alert and penetrating gaze",
-      "Erect, V-shaped, and highly mobile ears with pointed tips",
-      "Strong, muscular neck featuring a noticeable ruff of thicker hair",
-      "Tail set high and tightly curled into a ring over the back or hip, heavily coated",
-      "Deep, broad chest and strong, muscular legs designed for immense, prolonged endurance in deep snow"
+      "Lean, muscular, slightly rectangular build with clear sexual dimorphism between males and females",
+      "Withers height of 55 to 62 cm in males and 51 to 58 cm in females",
+      "Typical working weight of 16 to 25 kg in males and 16 to 23 kg in females",
+      "Clean, wedge-shaped head resembling an equilateral triangle from above, with parallel skull-to-muzzle planes and a slight stop",
+      "Complete 42-tooth scissor bite with large, strong, uncrowded teeth",
+      "Relatively small, slanting, deep-set oval eyes in dark brown or brown conveying keen focus",
+      "High-set, V-shaped, pointed, highly mobile erect ears",
+      "Distinct neck ruff and cheek side-whiskers paired with unfeathered trousers and protective hair between oval, arched toes",
+      "Tightly curled tail carried over the back or hip, covered in dense straight hair without feathering",
+      "Deep, oval chest reaching the elbows and long, strong-boned legs built for sustained trotting and galloping in deep snow"
     ]
   },
 
   temperament: {
     traits: [
-      "Even-tempered, stable, and completely fearless in the presence of dangerous game",
-      "Intensely devoted, loyal, and affectionate with its master and immediate family",
-      "Highly independent, strong-willed, and naturally prone to making its own decisions in the field",
-      "Extremely high prey drive, hardwired to chase and tree small running animals",
-      "Highly alert and observant, functioning as an excellent, vigilant watchdog",
-      "Aloof, suspicious, and generally reserved around unfamiliar strangers, though never cowardly",
-      "Exceptionally vocal when working, utilizing a specialized, rhythmic bark to hold prey at bay",
-      "Requires clear, fair, and incredibly consistent leadership to manage its primitive instincts"
+      "Steady, even-tempered, and fearless when working dangerous forest game",
+      "Deeply loyal and closely attached to its primary handler and family",
+      "Strongly independent and self-directed, accustomed to solving problems in the field without constant direction",
+      "Exceptionally high prey drive toward squirrels, birds, rodents, and large wildlife",
+      "Vigilant, self-confident, and alert around unfamiliar visitors without timidity",
+      "Vocal when tracking or baying quarry, using persistent barking to guide its hunter",
+      "Requires calm, fair, and consistent leadership built on mutual respect"
     ],
 
     scores: {
@@ -176,7 +175,7 @@ export const west_siberian_laika: Breed = {
   care: {
     exercise: {
       level:
-        "Very high; a tireless aboriginal working breed requiring vast amounts of daily physical exertion and challenging outdoor tasks to prevent severe frustration and destructive behavior",
+        "Very high; a tireless forest hunting spitz needing extensive daily physical exertion and scent-rich outdoor exploration to stay calm indoors.",
 
       minutesPerDay: {
         min: 90,
@@ -184,10 +183,10 @@ export const west_siberian_laika: Breed = {
       },
 
       activities: [
-        "Extensive daily trail running, hiking, or wilderness trekking",
-        "Active hunting, tracking, and scent work in rural environments",
-        "Free running in a very large, highly secure, and deeply fenced enclosure",
-        "Mental enrichment focusing on natural exploration and problem-solving"
+        "Long daily trail runs, backcountry hikes, or vigorous wooded walks",
+        "Tracking, scent work, and hunting outings in rural areas",
+        "Supervised running inside a large, high, deeply secured fenced enclosure",
+        "Problem-solving enrichment and endurance conditioning such as bikejoring or skijoring"
       ]
     },
 
@@ -195,32 +194,32 @@ export const west_siberian_laika: Breed = {
       level: "Moderate",
 
       brushing:
-        "Brush thoroughly two to three times weekly using an undercoat rake and a slicker brush, increasing to daily brushing during the heavy seasonal shedding periods (blowing coat).",
+        "Brush two to three times a week with an undercoat rake and slicker brush, stepping up to daily sessions when the dense woolly undercoat blows seasonally.",
 
       bathing:
-        "Bathe rarely—only when visibly soiled—to preserve the harsh coat's natural weather-repelling and dirt-resistant oils.",
+        "Bathe sparingly—only when genuinely soiled—so the harsh coat keeps its natural dirt- and water-repelling oils.",
 
       notes: [
-        "The dense undercoat is virtually self-cleaning, shedding dirt and mud naturally as it dries.",
-        "Inspect the erect ears weekly for dirt, debris, or ticks after wilderness excursions.",
-        "Trim the strong nails every few weeks, particularly if the dog is exercised mostly on soft earth, snow, or grass.",
-        "Brush teeth several times weekly using canine enzymatic toothpaste."
+        "The thick double coat sheds dried mud easily once brushed.",
+        "Inspect the erect ears, coat, and hair between the toes weekly—and after every forest walk—for ticks, burrs, or grass seeds.",
+        "Trim nails every few weeks if most exercise takes place on snow, grass, or soft forest trails.",
+        "Brush teeth several times weekly with canine enzymatic toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Challenging; highly intelligent but fiercely independent, lacking the eager-to-please nature of herding breeds and strongly inclined to obey its own survival instincts",
+        "Challenging; sharp and observant, yet fiercely independent and far less inclined toward repetitive obedience drills than companion or herding breeds.",
 
       tips: [
-        "Use exclusively positive, reward-based training built on mutual respect; they will stubbornly ignore harsh corrections or repetitive obedience drilling.",
-        "Begin intensive recall training from early puppyhood, though they can never be fully trusted off-leash in unfenced areas due to their explosive prey drive.",
-        "Establish extremely clear boundaries regarding livestock and household pets, as their hunting instincts are exceptionally strong.",
-        "Channel their natural vocalization (bark-pointing) into controlled commands to manage excessive barking at home."
+        "Rely on respectful, reward-based training with varied, purposeful exercises; harsh corrections or monotonous drilling quickly erode cooperation.",
+        "Start recall work in early puppyhood, while keeping the dog leashed or securely fenced near roads and wildlife because intense prey drive can override verbal cues.",
+        "Establish clear management around livestock and small household pets from day one.",
+        "Teach a calm 'quiet' cue early to help manage strong natural barking instincts around the home."
       ],
 
       socialization:
-        "Extensive, continuous, and highly positive socialization is absolutely critical. Introduce the puppy early to varied people, calm dogs, and diverse environments to ensure its natural caution and aloofness do not develop into sharp, fearful defensiveness."
+        "Provide broad, positive socialization throughout puppyhood with varied people, calm dogs, and everyday sights and noises so natural reserve matures into steady, composed confidence."
     },
 
     livingEnvironment: {
@@ -228,75 +227,76 @@ export const west_siberian_laika: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Cold climates, where the incredibly dense, primitive double coat provides exceptional thermal insulation in freezing conditions",
+        "Cold and snowy climates, where the thick woolly undercoat and brush-like interdigital hair excel in freezing weather",
         "Temperate climates",
-        "Warm climates are tolerated poorly; the dog must have continuous access to cool indoor shelter, deep shade, and fresh water, with exercise strictly limited to cool early mornings"
+        "Warm climates are challenging; provide shade, cool indoor shelter, and plenty of water, keeping exercise to cool early-morning hours"
       ],
 
       aloneTimeTolerance:
-        "Low to moderate; despite their independence in the field, they are pack-oriented dogs that bond deeply with their owners and can become highly destructive or excessively vocal if left isolated and bored for long hours."
+        "Low to moderate; although independent while hunting, this pack-oriented dog bonds closely with its household and can become vocal or destructive if left isolated and under-exercised."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced dog food formulated for highly active, medium-to-large working breeds, with a preference for high-protein formulations to support lean muscle.",
+      "Complete, balanced commercial dog food formulated for active medium-to-large working breeds, with ample quality protein to maintain lean muscle.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured small meals daily until six months of age to support steady, robust growth.",
+        "Three to four measured small meals daily up to six months of age.",
       adult:
-        "Two measured meals daily to support sustained energy and digestion.",
+        "Two measured meals per day to support steady energy and digestive comfort.",
       senior:
-        "Two portion-controlled meals daily adapted for lower metabolic output."
+        "Two portion-controlled meals daily adjusted for lower activity."
     },
 
     guidelines:
-      "Measure daily rations strictly using a digital kitchen scale or standard measuring cup. These dogs are highly efficient metabolizers due to their primitive origins and do not require excessive volume to maintain condition. Divide daily food into two distinct meals, restrict vigorous exercise immediately before and after eating, and provide cool, clean drinking water continuously.",
+      "Measure every meal with a kitchen scale or measuring cup rather than free-feeding. Primitive hunting spitzes often convert food efficiently, so adjust portions to keep a lean, athletic outline without excess fat, split daily rations into two meals, and keep fresh water available continuously.",
 
     considerations: [
-      "Maintain a strictly lean, muscular body condition; excess weight severely compromises their stamina and mechanical joint health.",
-      "Working dogs in active hunting seasons or freezing winter weather require a significant increase in caloric and protein density.",
-      "Account for all training treats within the total daily caloric allowance.",
-      "Transition between diet formulas gradually over five to seven days to prevent gastrointestinal upset."
+      "Keep body weight lean to protect stamina and joint longevity.",
+      "Increase calorie and protein density during active hunting seasons or freezing winter workloads.",
+      "Include training treats within the daily calorie total.",
+      "Transition between food formulas gradually over five to seven days."
     ],
 
     note:
-      "Caloric needs fluctuate dramatically based on seasonal working activity, outdoor temperature, and age. Consult a veterinarian to establish tailored daily feeding guidelines."
+      "Calorie demands shift markedly with seasonal workload, climate, and age. Consult a veterinarian to set individualized portions."
   },
 
   health: {
     overview:
-      "The West Siberian Laika is an exceptionally hardy, primitive, and robust breed with a typical life expectancy of 12 to 14 years. Benefiting from centuries of brutal natural selection in the Siberian taiga, it possesses immense constitutional vitality and is virtually free of the severe genetic diseases that plague many highly domesticated breeds. Primary health concerns are typically related to physical injuries sustained during rigorous hunting rather than inherited conditions.",
+      "The West Siberian Laika is a notably hardy, genetically diverse aboriginal breed with a typical lifespan of 12 to 15 years. Centuries of selection for rugged forest work have kept severe breed-specific inherited disorders uncommon—for example, a 2021 genetic screen of 87 Laikas found zero carriers of the POU1F1 pituitary dwarfism variant seen in related Karelian Bear Dogs. Primary health priorities center on preventing field injuries and tick-borne infections, alongside prudent pre-breeding hip and eye checks.",
 
     commonConditions: [
-      "Traumatic outdoor injuries — cuts, sprains, torn ligaments, or thorn punctures sustained during vigorous hunting in rough terrain or encounters with dangerous game",
-      "Tick-borne diseases — infections such as Lyme disease or Anaplasmosis acquired from parasites in heavily wooded hunting environments",
-      "Hip dysplasia — developmental laxity of the hip joint, occurring very rarely in this robust breed but monitored as a general precaution for large working dogs",
-      "Cryptorchidism — occasional instances where one or both testicles fail to descend fully in male puppies"
+      "Field and hunting injuries — paw cuts, sprains, ligament strains, or brush punctures sustained during rugged outdoor work or wildlife encounters",
+      "Tick-borne infections — exposure to tick-transmitted illnesses such as Lyme disease or anaplasmosis in wooded hunting habitats",
+      "Hip dysplasia — occasional developmental hip laxity reported across medium-to-large working breeds; uncommon in this rustic breed but monitored via pre-breeding X-rays",
+      "Ocular conditions — occasional reports of hereditary eye issues such as cataracts or retinal disease, warranting periodic specialist screening",
+      "Cryptorchidism — occasional retention of one or both testicles in male puppies"
     ],
 
     preventiveCare: [
-      "Conduct thorough physical inspections of the dog's coat, skin, eyes, and foot pads immediately following every wilderness excursion or hunt to treat minor injuries early.",
-      "Administer rigorous, consistent, year-round parasite prevention against ticks, fleas, and heartworms.",
-      "Maintain a lean, athletic body condition to prevent unnecessary mechanical wear on the joints over the dog's lifetime.",
-      "Keep vaccinations fully up to date, particularly for dogs highly active in rural areas with wildlife exposure.",
-      "Schedule annual veterinary wellness examinations and routine health checks."
+      "Inspect the paws, coat, skin, ears, and eyes after every woodland outing or hunt to catch thorns, ticks, or scrapes early.",
+      "Maintain consistent year-round prevention against ticks, fleas, and heartworm.",
+      "Keep body condition lean and well-muscled throughout life to reduce joint wear.",
+      "Keep core and wildlife-relevant vaccinations current for rural and forest-active dogs.",
+      "Schedule annual veterinary wellness checkups."
     ],
 
     recommendedScreenings: [
-      "Radiographic hip dysplasia evaluation (generally recommended for breeding stock, though incidence is extremely low)",
-      "Routine ophthalmic evaluation by a veterinarian"
+      "Radiographic hip dysplasia evaluation prior to breeding as a precaution for medium-to-large working stock",
+      "Periodic ophthalmic examination by a board-certified veterinary ophthalmologist"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste. The breed has powerful jaws and a complete scissor bite designed for grasping; periodic veterinary dental assessments preserve gum health.",
+      "Brush teeth several times weekly with dog-safe enzymatic toothpaste and arrange periodic veterinary oral checks to protect the strong 42-tooth scissor bite.",
 
     earCare:
-      "Inspect the erect, pointed ears weekly for dirt, grass seeds, or tick attachments after outdoor work. Clean gently using a veterinarian-recommended ear solution.",
+      "Check the erect, pointed ears weekly—and after forest walks—for ticks, grass seeds, or debris, cleaning gently with a veterinarian-approved solution when needed.",
 
     skinCare:
-      "Part the dense, harsh double coat weekly during brushing to inspect the skin for external parasites, ticks, or burrs. The primitive coat requires minimal bathing and maintains its own healthy oils naturally."
+      "Part the dense double coat weekly while brushing to check the thick, elastic skin for ticks, burrs, or scrapes; infrequent bathing preserves natural protective oils."
   },
 
   suitability: {
@@ -307,88 +307,92 @@ export const west_siberian_laika: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Highly active individuals, hunters, and wilderness enthusiasts requiring a tireless, robust outdoor partner",
-      "Experienced dog owners who understand primitive spitz breeds, extreme prey drive, and independent decision-making",
-      "Rural households with expansive, securely fenced acreage and immediate access to woodland or trails",
-      "Owners who appreciate a highly vocal, alert watchdog and an independent, wolf-like companion"
+      "Hunters, backcountry hikers, and highly active outdoor enthusiasts seeking a tireless forest partner",
+      "Experienced owners comfortable with primitive spitz independence and intense prey drive",
+      "Rural properties with large, securely fenced space and direct access to wooded trails",
+      "Handlers who appreciate a watchful, vocal, self-reliant companion"
     ],
 
     notIdealFor: [
-      "First-time dog owners, passive handlers, or those expecting a highly obedient, eager-to-please retriever temperament",
-      "Apartment, condominium, or dense urban dwellers where unavoidable noise and lack of space will cause the dog immense stress",
-      "Households with cats, small pet rodents, or poultry, given the breed's hardwired, explosive hunting instincts",
-      "Families seeking a highly sociable dog park companion that mixes freely with unfamiliar dogs and strangers",
-      "Sedentary individuals looking for a low-energy indoor pet"
+      "First-time dog owners or handlers expecting a highly biddable, off-leash retriever style",
+      "Apartments, condominiums, or dense urban neighborhoods sensitive to barking and high exercise needs",
+      "Homes with cats, rabbits, rodents, or free-roaming poultry due to powerful hunting instincts",
+      "Sedentary households seeking a quiet, low-exercise indoor pet"
     ]
   },
 
   funFacts: [
-    "The word 'Laika' translates literally from Russian to mean 'barker', perfectly describing the breed's specialized hunting technique of 'bark-pointing', where the dog finds game, trees it, and barks continuously to guide the hunter to the location.",
-    "The West Siberian Laika is the most numerous and popular hunting breed in all of Russia, deeply embedded in the survival and culture of the indigenous Khanty and Mansi peoples.",
-    "During the Space Race in the 1950s, the Soviet space program heavily favored Laika-type dogs for their intelligence, extreme hardiness, and resilience under pressure.",
-    "The breed retains many primitive, wolf-like traits, including an exceptionally high survival instinct, a naturally self-cleaning coat, and an incredibly efficient metabolism that requires less food than similar-sized domestic breeds.",
-    "Unlike hounds that track primarily by scent on the ground, the Laika utilizes a combination of scent, exceptional hearing, and sharp vision to locate game in dense forests."
+    "The Russian word 'laika' stems from the verb meaning 'to bark', reflecting the breed's signature hunting style of locating game silently and barking steadily to hold it treed or at bay for the hunter.",
+    "The West Siberian Laika is Russia's most widespread hunting breed, working across forested regions stretching from Karelia to Kamchatka.",
+    "Early Russian cynologists first documented Khanty and Mansi forest hunting dogs separately before uniting them into a single West Siberian Laika breed in 1947.",
+    "Protective brush-like hair grows naturally between the toes, helping insulate the oval paws and improve traction across snow and frozen forest ground.",
+    "Genetic studies show historical gene flow connecting the West Siberian Laika with several Fennoscandian hunting spitz breeds."
   ],
 
   faq: [
     {
       question: "What is a West Siberian Laika?",
       answer:
-        "The West Siberian Laika is a medium-to-large, primitive spitz breed from Russia, originally developed by indigenous hunters in the taiga forests for tracking, treeing, and holding dangerous game at bay through persistent barking."
+        "The West Siberian Laika is a medium-to-large primitive hunting spitz from Russia's Ural and West Siberian forests, bred to locate, tree, and bay both small and large game."
     },
     {
       question: "How tall and heavy is a West Siberian Laika?",
       answer:
-        "Adult males stand 55 to 62 cm at the withers and weigh 18 to 28 kg, while adult females stand 51 to 58 cm and weigh 16 to 23 kg, presenting a lean, highly athletic, and wolf-like silhouette."
+        "Adult males stand 55 to 62 cm at the withers and typically weigh 16 to 25 kg, while adult females stand 51 to 58 cm and weigh 16 to 23 kg."
     },
     {
       question: "How long does a West Siberian Laika live?",
       answer:
-        "Benefiting from centuries of strict natural selection, they are an exceptionally robust and healthy breed, typically enjoying a lifespan of 12 to 14 years."
+        "With balanced nutrition, plenty of outdoor activity, and routine veterinary care, West Siberian Laikas typically live 12 to 15 years."
     },
     {
-      question: "Is the West Siberian Laika a good family dog?",
+      question: "Is the West Siberian Laika a good family pet?",
       answer:
-        "They are deeply devoted and even-tempered with their own families, but they require a highly active, experienced household. They are not recommended for novice owners or homes with small pets due to their extreme prey drive and independence."
+        "They are steady and devoted to their own household, but their fierce independence, intense prey drive, and high exercise demands make them best suited to experienced, very active owners without small pets."
     },
     {
       question: "Can a West Siberian Laika live in an apartment?",
       answer:
-        "No. They are highly active, primitive hunting dogs that require vast amounts of daily exercise, mental stimulation, and open space, making them completely unsuited for apartment living."
+        "No. Their high daily energy needs, vocal nature, and strong outdoor hunting instincts make apartment living unsuitable; they thrive in rural homes with large, securely fenced space."
     },
     {
-      question: "Do West Siberian Laikas shed a lot, and how are they groomed?",
+      question: "Do West Siberian Laikas shed much, and how are they groomed?",
       answer:
-        "They are heavy shedders. While their harsh coat naturally repels dirt and requires little bathing, they heavily 'blow' their dense undercoat seasonally and require thorough brushing several times a week to manage the loose hair."
+        "Yes, they shed heavily during seasonal coat blows. Brushing two to three times a week—and daily while shedding—manages loose woolly undercoat, while baths are needed only rarely."
     },
     {
-      question: "Are West Siberian Laikas aggressive?",
+      question: "Are West Siberian Laikas easy to train?",
       answer:
-        "They are not inherently aggressive toward people, but they are highly alert, suspicious of strangers, and act as fierce watchdogs. They can, however, be highly aggressive toward small animals due to their hunting instincts."
-    },
-    {
-      question: "Are West Siberian Laikas hard to train?",
-      answer:
-        "Yes, they are highly intelligent but fiercely independent, preferring to follow their own instincts rather than human commands. Training requires immense patience, mutual respect, and positive reinforcement."
+        "No. They are sharp and quick to learn, but their primitive independence means they resist repetitive drills or harsh corrections and need respectful, reward-based training."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
     "fci-west-siberian-laika-official-standard",
     "fci-west-siberian-laika-nomenclature",
     "akc-west-siberian-laika-breed-profile",
     "ukc-west-siberian-laika-breed-standard",
+    "pmc-finnish-spitzes-laika-2018",
+    "pmc-kyostila-2021-pou1f1-pituitary-dwarfism",
+    "the-dog-api",
     "wikimedia-laika-zapadnosyberyjska-2009-pl",
     "wikimedia-lajka-zapadnosyberyjska-212"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Scientific Name: Canis lupus familiaris (Domestic Dog)"
+        }
+      ],
+      verifiedOn: "2026-12-01",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Catalog-wide domestic-dog taxonomy verified via NatureServe Explorer; breed standards do not state binomial names."
     },
 
     alternateNames: {
@@ -397,16 +401,16 @@ export const west_siberian_laika: Breed = {
         {
           id: "fci-west-siberian-laika-official-standard",
           role: "verified",
-          locator: "Standard heading: WEST SIBERIAN LAIKA (Zapadnosibirskaya Laika)"
+          locator: "Standard heading: ZAPADNO-SIBIRSKAÏA LAÏKA (West-Siberian Laika); Zapadno-Sibirskaya Laika"
         },
         {
-          id: "akc-west-siberian-laika-breed-profile",
+          id: "the-dog-api",
           role: "verified",
-          locator: "History: WSL, Zapadnosibirskaya Laika"
+          locator: "breed.alt_names: Zapadno-Sibirskaïa Laïka"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: "Verified across FCI Standard No. 306 and AKC profile."
+      verifiedOn: "2026-12-01",
+      note: "Verified across FCI Standard No. 306 and The Dog API."
     },
 
     group: {
@@ -415,22 +419,17 @@ export const west_siberian_laika: Breed = {
         {
           id: "fci-west-siberian-laika-official-standard",
           role: "verified",
-          locator: "FCI Classification: Group 5 Spitz and primitive types; Section 2 Nordic Hunting Dogs; With working trial"
+          locator: "Group 5 Spitz and primitive types; Section 2 Nordic hunting dogs; With working trial"
         },
         {
-          id: "ukc-west-siberian-laika-breed-standard",
+          id: "the-dog-api",
           role: "verified",
-          locator: "Northern Breed Group"
-        },
-        {
-          id: "akc-west-siberian-laika-breed-profile",
-          role: "verified",
-          locator: "Foundation Stock Service (Working Group intent)"
+          locator: "breed.breed_group: Spitz and Primitive Types"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "Expressed in plain user-facing terminology without registry or show group names."
     },
 
     origin: {
@@ -439,10 +438,20 @@ export const west_siberian_laika: Breed = {
         {
           id: "fci-west-siberian-laika-official-standard",
           role: "verified",
-          locator: "ORIGIN: Russia; BRIEF HISTORICAL SUMMARY (Ural and West Siberia)"
+          locator: "ORIGIN: Russia; BRIEF HISTORICAL SUMMARY (Ural, West and East Siberia forest area; Khanty and Mansi)"
+        },
+        {
+          id: "fci-west-siberian-laika-nomenclature",
+          role: "verified",
+          locator: "Country of origin: Russia; definitive FCI acceptance 1980-06-03"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.origin: West Siberia, Russia"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note: null
     },
 
@@ -452,17 +461,17 @@ export const west_siberian_laika: Breed = {
         {
           id: "fci-west-siberian-laika-official-standard",
           role: "verified",
-          locator: "UTILIZATION, BRIEF HISTORICAL SUMMARY, GENERAL APPEARANCE, BEHAVIOUR/TEMPERAMENT"
+          locator: "UTILIZATION, BRIEF HISTORICAL SUMMARY (Khanty/Mansi, 1947 unification, 1952 standard, Karelia to Kamchatka), GENERAL APPEARANCE, BEHAVIOUR AND TEMPERAMENT"
         },
         {
-          id: "akc-west-siberian-laika-breed-profile",
-          role: "verified",
-          locator: "About the Breed, History (Khanty and Mansi peoples, bark-pointing), and Roles"
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description and breed.history"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note:
-        "Synthesized in original prose from FCI Standard No. 306 and AKC official records."
+        "Rewritten in original prose synthesizing FCI Standard No. 306 and The Dog API factual points."
     },
 
     physical: {
@@ -471,12 +480,17 @@ export const west_siberian_laika: Breed = {
         {
           id: "fci-west-siberian-laika-official-standard",
           role: "verified",
-          locator: "IMPORTANT PROPORTIONS, HEAD, BODY, TAIL, LIMBS, COAT, COLOUR, SIZE AND WEIGHT"
+          locator: "IMPORTANT PROPORTIONS, HEAD, EYES, EARS, TAIL, COAT (unfeathered trousers and tail, brush-like hair between toes), COLOUR (accepted shades; black/black-and-white severe fault; genetic brown/blue/brindle/albino disqualifying), SIZE"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "GET /breeds/{id}/colours (17 species-wide color variants)"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note:
-        "Conformation, wolf-like spitz build, harsh coat, curled tail, and distinctive features follow official standards."
+        "Corrected earlier tail-feathering error: FCI Standard No. 306 explicitly states the tail and rear-leg trousers are without feathering (pronounced feathering is a severe fault). Excluded non-standard species colors from The Dog API."
     },
 
     "physical.height": {
@@ -485,56 +499,62 @@ export const west_siberian_laika: Breed = {
         {
           id: "fci-west-siberian-laika-official-standard",
           role: "verified",
-          locator: "SIZE AND WEIGHT: Height at withers: Males: 55 – 62 cm. Females: 51 – 58 cm."
+          locator: "SIZE: Height at the withers — Males 55–62 cm; Females 51–58 cm"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.height.metric: males 53–62 cm, females 50–58 cm"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note:
-        "Preserved in published unit of centimetres (55-62 cm for males and 51-58 cm for females) exactly as specified in the official FCI Standard No. 306."
+        "Kept official FCI Standard No. 306 centimetres (55–62 cm males, 51–58 cm females). The Dog API lists slightly lower minimums (53–62 cm males, 50–58 cm females); official FCI standard retained."
     },
 
     "physical.weight": {
-      reliability: "official_standard",
+      reliability: "reliable_source",
       sources: [
         {
-          id: "fci-west-siberian-laika-official-standard",
+          id: "the-dog-api",
           role: "verified",
-          locator: "Weight: Males: 18 – 28 kg. Females: 16 – 23 kg."
+          locator: "breed.weight.metric: males 16–25 kg, females 16–23 kg"
+        },
+        {
+          id: "fci-west-siberian-laika-official-standard",
+          role: "cited",
+          locator: "SIZE section specifies height only without fixed numeric weight limits"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note:
-        "Preserved in published unit of kilograms (18-28 kg for males and 16-23 kg for females) exactly as specified in the official FCI Standard No. 306."
+        "FCI Standard No. 306 does not publish numeric weight limits (earlier draft's 18–28 kg male claim was not in FCI Standard No. 306). Stored 16–25 kg (males) and 16–23 kg (females) directly from The Dog API in published kilograms."
     },
 
     "physical.lifespanYears": {
       reliability: "reliable_source",
       sources: [
         {
-          id: "akc-west-siberian-laika-breed-profile",
+          id: "the-dog-api",
           role: "verified",
-          locator: "Life Expectancy: 12-14 years"
+          locator: "breed.life_span: 12–15 years"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: "Supported by kennel club actuarial profiles."
+      verifiedOn: "2026-12-01",
+      note:
+        "Updated from 12–14 years to 12–15 years per The Dog API, as the previously cited AKC profile URL does not exist."
     },
 
     "physical.sheddingLevel": {
-      reliability: "reliable_source",
+      reliability: "official_standard",
       sources: [
-        {
-          id: "akc-west-siberian-laika-breed-profile",
-          role: "verified",
-          locator: "Breed Traits: Shedding Level (4/5)"
-        },
         {
           id: "fci-west-siberian-laika-official-standard",
           role: "verified",
-          locator: "COAT: Hair: harsh and straight. Undercoat is well developed, thick and soft."
+          locator: "COAT: Dense, harsh, straight outer coat; well-developed, soft, abundant, woolly undercoat (natural shedding noted under Faults)"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note: null
     },
 
@@ -544,16 +564,11 @@ export const west_siberian_laika: Breed = {
         {
           id: "fci-west-siberian-laika-official-standard",
           role: "verified",
-          locator: "Lips: Tight, well pigmented."
-        },
-        {
-          id: "akc-west-siberian-laika-breed-profile",
-          role: "verified",
-          locator: "Breed Traits: Drooling Level (1/5)"
+          locator: "Lips: Tight (loose lips listed as a severe fault)"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: "Tight, well-pigmented lips prevent excessive drooling."
+      verifiedOn: "2026-12-01",
+      note: "Tight-fitting lips keep drooling minimal."
     },
 
     "temperament.traits": {
@@ -562,10 +577,15 @@ export const west_siberian_laika: Breed = {
         {
           id: "fci-west-siberian-laika-official-standard",
           role: "verified",
-          locator: "BEHAVIOUR/TEMPERAMENT: Steady, even-tempered. A vigorous, very alert dog with highly developed sense of smell... outstanding passion for hunting, as well as distinct tendency to guard his master."
+          locator: "BEHAVIOUR AND TEMPERAMENT: Steady, evenly-tempered, vigorous, keen hunting passion, self-confident and alert towards strangers"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.temperament: Alert, independent, loyal, energetic, intelligent"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note: null
     },
 
@@ -573,45 +593,45 @@ export const west_siberian_laika: Breed = {
       reliability: "estimate",
       sources: [
         {
-          id: "akc-west-siberian-laika-breed-profile",
+          id: "fci-west-siberian-laika-official-standard",
           role: "cited",
-          locator: "Breed Traits & Characteristics trait ratings"
+          locator: "Primitive hunting spitz temperament, alertness, and hunting drive"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.temperament"
         }
       ],
       verifiedOn: null,
       note:
-        "Editorial 1–5 estimates based on documented primitive hunting spitz temperament, extreme prey drive, high independence, and highly vocal bark-pointing nature."
+        "Editorial 1–5 ratings reflecting high independence, vocal bark-pointing heritage, strong prey drive, and vigorous endurance."
     },
 
     care: {
       reliability: "general_guidance",
       sources: [
         {
-          id: "akc-west-siberian-laika-breed-profile",
+          id: "fci-west-siberian-laika-official-standard",
           role: "cited",
-          locator: "Grooming, Exercise, Training, and Nutrition"
+          locator: "All-round forest hunting utility and dense woolly double coat"
         }
       ],
       verifiedOn: null,
       note:
-        "Combines active aboriginal hunting dog management with double-coat care and secure boundary protocols."
+        "General care combining extensive daily outdoor exercise, seasonal undercoat brushing, and secure containment."
     },
 
     "care.exercise.level": {
-      reliability: "reliable_source",
+      reliability: "official_standard",
       sources: [
-        {
-          id: "akc-west-siberian-laika-breed-profile",
-          role: "verified",
-          locator: "Energy Level (5/5); Exercise Needs (5/5)"
-        },
         {
           id: "fci-west-siberian-laika-official-standard",
           role: "verified",
-          locator: "UTILIZATION: Versatile hunting dog"
+          locator: "UTILIZATION: All-round hunting dog; GAIT: free, energetic trot alternating with gallop"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note: null
     },
 
@@ -619,58 +639,53 @@ export const west_siberian_laika: Breed = {
       reliability: "estimate",
       sources: [
         {
-          id: "akc-west-siberian-laika-breed-profile",
+          id: "fci-west-siberian-laika-official-standard",
           role: "cited",
-          locator: "Exercise recommendations for rigorous hunting dogs"
+          locator: "Endurance forest hunting utility"
         }
       ],
       verifiedOn: null,
       note:
-        "Estimated 90 to 120 minutes of daily activity reflects the extreme exercise demands of an athletic, tireless hunting spitz."
+        "Estimated 90–120 minutes daily reflects the stamina demands of an active northern forest hunting spitz."
     },
 
     "care.livingEnvironment.apartmentSuitable": {
       reliability: "estimate",
       sources: [
         {
-          id: "akc-west-siberian-laika-breed-profile",
+          id: "fci-west-siberian-laika-official-standard",
           role: "cited",
-          locator: "Extreme high energy, loud bark-pointing nature, and need for open movement"
+          locator: "High-energy forest hunting spitz with vocal baying instincts"
         }
       ],
       verifiedOn: null,
       note:
-        "Editorial evaluation that high physical energy, intense hunting drive, and vocal habits make apartment living highly unsuitable."
+        "Editorial evaluation that high exercise demands, independence, and barking make apartments unsuitable."
     },
 
     "care.livingEnvironment.houseWithYardSuitable": {
-      reliability: "reliable_source",
+      reliability: "estimate",
       sources: [
         {
-          id: "akc-west-siberian-laika-breed-profile",
-          role: "verified",
-          locator: "Exercise and highly secure fenced-yard recommendations"
+          id: "fci-west-siberian-laika-official-standard",
+          role: "cited",
+          locator: "Active outdoor hunting heritage"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: null
+      verifiedOn: null,
+      note: "Editorial recommendation for a rural home with a large, securely fenced yard."
     },
 
     "care.livingEnvironment.climates": {
-      reliability: "reliable_source",
+      reliability: "official_standard",
       sources: [
         {
           id: "fci-west-siberian-laika-official-standard",
           role: "verified",
-          locator: "COAT: Harsh... Undercoat is well developed, thick and soft (protecting against severe cold)."
-        },
-        {
-          id: "akc-west-siberian-laika-breed-profile",
-          role: "verified",
-          locator: "Weather adaptation: excels in cold weather; highly sensitive to extreme heat"
+          locator: "COAT: Abundant woolly undercoat and brush-like interdigital hair adapted to Siberian winters"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note: null
     },
 
@@ -678,9 +693,9 @@ export const west_siberian_laika: Breed = {
       reliability: "general_guidance",
       sources: [
         {
-          id: "fci-west-siberian-laika-official-standard",
+          id: "the-dog-api",
           role: "cited",
-          locator: "BEHAVIOUR/TEMPERAMENT: Distinct tendency to guard his master (loyal attachment)."
+          locator: "Loyal, energetic, alert hunting spitz"
         }
       ],
       verifiedOn: null,
@@ -691,82 +706,91 @@ export const west_siberian_laika: Breed = {
       reliability: "general_guidance",
       sources: [
         {
-          id: "akc-west-siberian-laika-breed-profile",
+          id: "fci-west-siberian-laika-official-standard",
           role: "cited",
-          locator: "Nutrition: High-quality food formulated for highly active large breeds"
+          locator: "Lean, muscular working build (obesity or meagreness listed as severe fault)"
         }
       ],
       verifiedOn: null,
-      note:
-        "Standard nutritional recommendations for large, highly active, and efficient primitive breeds."
+      note: "General nutrition guidance for active medium-to-large working spitz breeds."
     },
 
     "nutrition.feedingFrequency": {
       reliability: "general_guidance",
       sources: [
         {
-          id: "akc-west-siberian-laika-breed-profile",
+          id: "fci-west-siberian-laika-official-standard",
           role: "cited",
-          locator: "Life-stage feeding guidance and divided meals"
+          locator: "Active working breed conformation"
         }
       ],
       verifiedOn: null,
-      note: "Standard canine life-stage feeding schedule."
+      note: "General canine life-stage feeding schedule."
     },
 
     "health.overview": {
       reliability: "reliable_source",
       sources: [
         {
-          id: "akc-west-siberian-laika-breed-profile",
+          id: "pmc-kyostila-2021-pou1f1-pituitary-dwarfism",
           role: "verified",
-          locator: "Health overview: Extremely healthy primitive breed, natural selection eliminated most genetic issues. Monitor for hunting injuries."
+          locator: "Table 2 / Results: 87 Laikas from three varieties genotyped homozygous wild-type for the POU1F1 pituitary dwarfism variant"
+        },
+        {
+          id: "pmc-finnish-spitzes-laika-2018",
+          role: "verified",
+          locator: "Population genetics of Fennoscandian hunting spitzes and West Siberian Laika"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note:
-        "Synthesizes kennel club veterinary health data and rustic working dog priorities."
+        "Synthesizes peer-reviewed Nordic/Laika genetic screening findings with general field-dog health priorities."
     },
 
     "health.commonConditions": {
       reliability: "reliable_source",
       sources: [
         {
-          id: "akc-west-siberian-laika-breed-profile",
+          id: "fci-west-siberian-laika-official-standard",
           role: "verified",
-          locator: "Hunting injuries, tick-borne diseases, extremely low incidence of hip dysplasia"
+          locator: "N.B.: Two apparently normal testicles fully descended into the scrotum; functional and clinical health"
+        },
+        {
+          id: "pmc-kyostila-2021-pou1f1-pituitary-dwarfism",
+          role: "cited",
+          locator: "All 87 genotyped Laikas wild-type for POU1F1 variant"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note:
-        "Details documented conditions in original prose without prohibited registry terms."
+        "Distinguishes practical field/environmental hazards (trauma, tick-borne exposure) from occasional orthopedic/ocular precautions and cryptorchidism."
     },
 
     "health.preventiveCare": {
       reliability: "general_guidance",
       sources: [
         {
-          id: "akc-west-siberian-laika-breed-profile",
+          id: "fci-west-siberian-laika-official-standard",
           role: "cited",
-          locator: "Routine care, tick checks after hunting, and veterinary wellness checks"
+          locator: "Outdoor forest hunting utilization"
         }
       ],
       verifiedOn: null,
-      note: "Standard preventive care protocol tailored to primitive wilderness hunting dogs."
+      note: "General preventive care for forest-hunting spitz dogs."
     },
 
     "health.recommendedScreenings": {
-      reliability: "reliable_source",
+      reliability: "general_guidance",
       sources: [
         {
-          id: "akc-west-siberian-laika-breed-profile",
-          role: "verified",
-          locator: "General veterinary checkups, optional hip dysplasia monitoring"
+          id: "fci-west-siberian-laika-official-standard",
+          role: "cited",
+          locator: "N.B.: Only functionally and clinically healthy dogs should be used for breeding"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: null,
       note:
-        "Screenings reflect the lack of mandatory health registries for this highly robust aboriginal breed."
+        "Prudent general pre-breeding orthopedic and ophthalmic checks for medium-to-large working dogs."
     },
 
     "health.dentalCare": {
@@ -775,11 +799,11 @@ export const west_siberian_laika: Breed = {
         {
           id: "fci-west-siberian-laika-official-standard",
           role: "cited",
-          locator: "Jaws/teeth: White, large, strong... complete scissor bite."
+          locator: "Jaw/Teeth: White, large, strong, complete (42 teeth) scissor bite"
         }
       ],
       verifiedOn: null,
-      note: "Standard home dental hygiene guidelines."
+      note: "General canine dental hygiene guidance."
     },
 
     "health.earCare": {
@@ -788,11 +812,11 @@ export const west_siberian_laika: Breed = {
         {
           id: "fci-west-siberian-laika-official-standard",
           role: "cited",
-          locator: "Ears: Pricked, set on high, V-shaped, pointed at tips, mobile."
+          locator: "Ears: Pricked, set on high, V-shaped with pointed tips"
         }
       ],
       verifiedOn: null,
-      note: "Routine ear care protocol for erect ears."
+      note: "Routine ear inspection for forest-active erect-eared dogs."
     },
 
     "health.skinCare": {
@@ -801,38 +825,48 @@ export const west_siberian_laika: Breed = {
         {
           id: "fci-west-siberian-laika-official-standard",
           role: "cited",
-          locator: "Coat texture: harsh, straight, thick undercoat"
+          locator: "SKIN: Thick and elastic; COAT: Harsh straight outer coat with woolly undercoat"
         }
       ],
       verifiedOn: null,
-      note: "General skin and double-coat care guidelines."
+      note: "General skin and double-coat care guidance."
     },
 
     suitability: {
       reliability: "estimate",
       sources: [
         {
-          id: "akc-west-siberian-laika-breed-profile",
+          id: "fci-west-siberian-laika-official-standard",
           role: "cited",
-          locator: "About the breed, Temperament, and Family life ratings"
+          locator: "Vigorous forest hunting spitz with pronounced hunting passion"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "Independent, alert, energetic temperament"
         }
       ],
       verifiedOn: null,
       note:
-        "Suitability evaluations are editorial recommendations based on breed temperament, extreme independence, high prey drive, and massive exercise demands."
+        "Editorial suitability assessment based on primitive independence, intense prey drive, vocalization, and very high exercise demands."
     },
 
     funFacts: {
       reliability: "reliable_source",
       sources: [
         {
-          id: "akc-west-siberian-laika-breed-profile",
+          id: "fci-west-siberian-laika-official-standard",
           role: "verified",
-          locator: "Bark-pointing history, Khanty and Mansi indigenous roots, most popular hunting breed in Russia, Space Race involvement"
+          locator: "Khanty/Mansi origins, 1947 unification, most prevalent Russian hunting breed (Karelia to Kamchatka), brush-like interdigital hair"
+        },
+        {
+          id: "pmc-finnish-spitzes-laika-2018",
+          role: "verified",
+          locator: "TreeMix analysis documenting historical gene flow involving West Siberian Laika and Fennoscandian hunting spitzes"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: "Verified historical folklore and working heritage facts."
+      verifiedOn: "2026-12-01",
+      note: "Verified historical, anatomical, and population-genetics facts."
     },
 
     faq: {
@@ -841,19 +875,19 @@ export const west_siberian_laika: Breed = {
         {
           id: "fci-west-siberian-laika-official-standard",
           role: "verified",
-          locator: "Origin, height (55-62 cm / 51-58 cm), weight (18-28 kg / 16-23 kg), coat, and hunting utility"
+          locator: "Height (55–62 cm males, 51–58 cm females), double coat, forest hunting role"
         },
         {
-          id: "akc-west-siberian-laika-breed-profile",
+          id: "the-dog-api",
           role: "verified",
-          locator: "Lifespan (12-14 years), apartment living, family suitability, high prey drive, and grooming"
+          locator: "Weight (16–25 kg males, 16–23 kg females), lifespan (12–15 years), temperament"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note:
-        "FAQ answers synthesize verified standards and national kennel club publications without naming registries in prose."
+        "FAQ answers synthesize verified FCI and API data in original prose."
     }
   },
 
-  updatedOn: "2026-11-17"
+  updatedOn: "2026-12-01"
 };

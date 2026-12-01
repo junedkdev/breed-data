@@ -203,14 +203,14 @@
 200:french_spaniel - CG
 201:lakeland_terrier - CG
 202:portuguese_pointer - CG
+203:uruguayan_cimarron - CG
+204:west_siberian_laika - CG
+205:japanese_spitz - CG
+206:cao_da_serra_de_aires - CG
+207:shikoku_ken - CG
 
-203:uruguayan_cimarron - CR
+208:american_hairless_terrier - CR
 
-204:west_siberian_laika - C
-205:japanese_spitz - C
-206:cao_da_serra_de_aires - C
-207:shikoku_ken - C
-208:american_hairless_terrier - C
 209:fox_terrier,_wire - C
 210:polish_lowland_sheepdog - C
 211:south_russian_ovcharka - C
@@ -277,11 +277,12 @@
 272:dutch_shepherd_dog - C
 273:norwegian_lundehund - C
 274:chien_francais_blanc_et_orange - C
+275:polish_tatra_sheepdog - C
+276:german_wirehaired_pointer - C
+277:labrador_retriever - C
 
-275:polish_tatra_sheepdog
-276:german_wirehaired_pointer
-277:labrador_retriever
-278:rottweiler
+278:rottweiler - R
+
 279:porcelaine
 280:pomeranian
 281:bosnian_coarse-haired_hound

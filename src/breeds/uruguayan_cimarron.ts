@@ -10,15 +10,15 @@ export const uruguayan_cimarron: Breed = {
     "Cimarrón",
     "Perro Cimarrón",
     "Cerro Largo Dog",
-    "Uruguayan Gaucho Dog"
+    "Uruguayan Gaucho Dog",
+    "Uruguayan Bush Dog"
   ],
 
-  group:
-    "Pinscher and Schnauzer Type, Molossoid Breeds, and Swiss Mountain and Cattle Dogs; Section 2.1 — Mastiff type Molossoids (without working trial; also classified in the Working and Guardian Dog groups)",
+  group: "Large molossoid cattle-herding and estate-guarding dogs",
 
   origin: {
     country: "Uruguay",
-    region: "Cerro Largo (and rural Uruguayan countryside)"
+    region: "Cerro Largo and rural Uruguayan countryside"
   },
 
   images: [
@@ -28,7 +28,7 @@ export const uruguayan_cimarron: Breed = {
         "https://commons.wikimedia.org/wiki/File:Uruguayan_Cimarron_1.jpg",
       title: "Uruguayan Cimarron 1.jpg",
       description:
-        "A female Uruguayan Cimarron standing outdoors, displaying a fawn brindle coat and a strong, muscular build.",
+        "Standing profile of a female fawn-brindle Uruguayan Cimarron highlighting its compact muscular frame, dark mask, and smooth short coat.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2016-12-11",
@@ -39,47 +39,47 @@ export const uruguayan_cimarron: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Uruguayan_Cimarron_1.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-17"
+      metadataCheckedOn: "2026-11-26"
     },
     {
-      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Uruguayan_Cimarron_2.jpg",
+      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Helsinki_6_Dec_2015_Uruguayan_Cimarron_2.JPG",
       sourcePage:
-        "https://commons.wikimedia.org/wiki/File:Uruguayan_Cimarron_2.jpg",
-      title: "Uruguayan Cimarron 2.jpg",
+        "https://commons.wikimedia.org/wiki/File:Helsinki_6_Dec_2015_Uruguayan_Cimarron_2.JPG",
+      title: "Helsinki 6 Dec 2015 Uruguayan Cimarron 2.JPG",
       description:
-        "A female fawn brindle Uruguayan Cimarron sitting attentively, showcasing the breed's drop ears and dark facial mask.",
-      creator: "Canarian",
-      uploader: "Canarian",
-      capturedOn: "2016-12-11",
-      uploadedOn: "2016-12-11",
-      width: 600,
-      height: 549,
+        "Uruguayan Cimarron photographed in Helsinki in 2015, displaying its sturdy bone structure, broad head, and athletic stance.",
+      creator: "Томасина",
+      uploader: "Томасина",
+      capturedOn: "2015-12-06",
+      uploadedOn: "2015-12-18",
+      width: 625,
+      height: 535,
       licenseId: "cc-by-sa-4.0",
       attribution:
-        "Photo by Canarian, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Uruguayan_Cimarron_2.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
+        "Photo by Томасина, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Helsinki_6_Dec_2015_Uruguayan_Cimarron_2.JPG. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-17"
+      metadataCheckedOn: "2026-11-26"
     }
   ],
 
   overview: {
     summary:
-      "A versatile, courageous, and highly muscular working dog from Uruguay, deeply valued for its brindle or fawn coat, unmatched stamina as a cattle herder, and supreme dedication as an estate guardian.",
+      "A muscular, agile, and deeply courageous molossoid working dog from Uruguay, valued for its smooth brindle or fawn coat, tireless cattle-herding grit, and steadfast estate-guarding instincts.",
 
     description:
-      "The Uruguayan Cimarron is a medium-to-large, exceptionally robust, and compact molossoid dog that radiates agility and untiring strength. It possesses a slightly rectangular silhouette, excellent bone structure, and powerful, well-developed musculature suited for demanding rural work. The coat is short, smooth, and close to the body, typically featuring rich shades of fawn or brindle, often accented by a dark facial mask. Its head is moderately broad with a distinct stop, folding drop ears (which are traditionally cropped in its homeland, though natural drop ears are increasingly common worldwide), and almond-shaped eyes that project a highly inquisitive and confident expression. Revered for its unwavering courage and tenacity, the breed is famously utilized for herding stubborn cattle, hunting large game, and fiercely guarding estates. While incredibly loyal and docile with its immediate family, the Cimarron is inherently territorial and protective, demanding an experienced handler capable of providing calm, firm leadership.",
+      "The Uruguayan Cimarron is a medium-to-large, compact, powerfully built molossoid designed for demanding rural work. Slightly longer than tall, it combines dense bone and heavy musculature with quick, agile movement. Its short, smooth, close-lying double coat appears in shades of fawn or brindle—including bluish tones—often paired with a dark facial mask. A broad skull, moderate stop, almond-shaped brown eyes, and medium triangular drop ears give the head an alert, assured expression. Forged through generations of rugged outdoor work, the breed excels at driving stubborn cattle, hunting wild boar, and watching over estates. Devoted and calm around its own household, it remains naturally territorial and requires an experienced handler who offers steady, confident leadership.",
 
     history:
-      "The Cimarron is the only internationally recognized canine breed native to Uruguay. Its ancestors were mastiff-type dogs and sighthounds brought to South America by Spanish and Portuguese colonizers during the seventeenth century. Left behind or escaped, these dogs multiplied abundantly in the harsh Uruguayan countryside. Brutal natural selection ensured that only the strongest, smartest, and most resilient individuals survived, creating the fiercely independent feral (cimarrón) dogs. In the eighteenth century, their massive numbers were deemed a threat to livestock, leading to government-sanctioned bounties. However, rural ranchers recognized the immense potential of these hardy survivors and began domesticating the remaining dogs to guard their large estates (estancias) and herd wild cattle. Through selective breeding for temperament and working ability, the breed was refined into a remarkably loyal and versatile guardian. Today, it stands proudly as the national dog of Uruguay and the official mascot of the Uruguayan National Army.",
+      "The Uruguayan Cimarron is Uruguay's sole internationally recognized native dog breed. Its roots trace back to mastiff-type dogs and hounds brought to South America by Spanish and Portuguese colonists during the seventeenth century. Dogs that escaped or were left behind multiplied across Uruguay's open grasslands, where harsh natural selection favored only the strongest, smartest, and most resilient survivors—earning the name 'cimarrón' (feral or untamed). After eighteenth-century culling efforts aimed at protecting livestock, rural ranchers began taming and selectively breeding the hardiest individuals to guard isolated estancias and handle wild cattle. Officially recognized in Uruguay in 1989 and later internationally, the breed stands today as Uruguay's national dog and the official mascot of the Uruguayan National Army.",
 
     originalPurpose:
-      "Survival as a feral dog in the rugged Uruguayan countryside, later domesticated for guarding rural estates (estancias), herding cattle, and hunting wild boar.",
+      "Surviving independently in rural Uruguay before being domesticated to guard ranches (estancias), drive cattle, and hunt wild boar.",
 
     currentRoles: [
-      "Vigilant estate and property guardian",
-      "Livestock-herding and cattle-driving dog",
-      "Big game hunting companion (wild boar)",
-      "Devoted personal protection and household companion"
+      "Estate and rural property guardian",
+      "Cattle-driving and livestock-working dog",
+      "Big-game hunting partner (wild boar)",
+      "Loyal personal protection and family companion for experienced owners"
     ]
   },
 
@@ -112,51 +112,51 @@ export const uruguayan_cimarron: Breed = {
 
     lifespanYears: {
       min: 10,
-      max: 14
+      max: 12
     },
 
     coatType:
-      "Short, smooth, and dense outer coat lying close to the body, accompanied by a softer undercoat.",
+      "Short, smooth, close-lying outer coat paired with a dense undercoat over thick, supple skin.",
 
     coatLength: "Short",
 
     coatColors: [
-      "All shades of fawn (may have black shadings)",
-      "All shades of brindle",
-      "Bluish fawn or bluish brindle",
-      "Often features a black facial mask",
-      "Small white marks are strictly limited to the under-jaw, throat, forechest, abdomen, and the lower part of the legs (not exceeding the wrist or halfway up the metatarsus)"
+      "Brindle in all shades",
+      "Fawn in all shades (with or without black shadings)",
+      "Bluish brindle or bluish fawn",
+      "With or without a black facial mask",
+      "White markings permitted only on the under-jaw, throat, forechest, abdomen, and lower legs (not extending past the wrist or halfway up the metatarsus)"
     ],
 
     sheddingLevel:
-      "Moderate; the short double coat sheds consistently year-round and requires regular brushing to remove dead undercoat hairs",
+      "Moderate; the short double coat sheds steadily year-round and benefits from weekly brushing to lift loose undercoat.",
 
     droolingLevel:
-      "Low; the upper lip covers the lower lip neatly but is not excessively pendulous, preventing heavy drooling",
+      "Low; the upper lip covers the lower lip cleanly without hanging excessively.",
 
     distinctiveFeatures: [
-      "Compact, agile, and highly muscular molossoid frame with excellent bone density",
-      "Height at the withers of 58 to 61 cm for males and 55 to 58 cm for females, with a 2 cm tolerance allowed for both sexes",
-      "Working weight ranging from 38 to 45 kg for males and 33 to 40 kg for females",
-      "Slightly rectangular body proportions (length to height ratio of 10:11)",
-      "Broad skull with a moderate stop and a powerful, medium-width muzzle that is slightly shorter than the skull",
-      "Complete, strong scissor bite (absence of PM1 is accepted)",
-      "Medium-sized, almond-shaped eyes in shades of brown, tightly fitting and fully pigmented",
-      "Medium-sized triangular drop ears that do not hang tightly against the cheeks (traditionally cropped round in Uruguay to resemble puma ears)",
+      "Compact, agile, heavily muscled molossoid build with strong bone",
+      "Withers height of 58 to 61 cm in males and 55 to 58 cm in females (2 cm tolerance allowed)",
+      "Adult weight of 38 to 45 kg in males and 33 to 40 kg in females",
+      "Slightly rectangular body outline (height-to-length ratio of 10:11)",
+      "Broad skull, moderate stop, and strong medium-width muzzle slightly shorter than the skull",
+      "Powerful jaws with a complete scissor bite (absence of PM1 accepted)",
+      "Medium-sized, almond-shaped brown eyes with tight, well-pigmented rims",
+      "Medium triangular drop ears hanging free of the cheeks (traditionally cropped round in Uruguay, though natural ears are widely kept)",
       "Deep, broad chest reaching at least to the elbows with well-sprung ribs",
-      "Thick, medium-set tail reaching to the hock, carried horizontally or slightly upward in motion"
+      "Thick, medium-set tail reaching the hock, carried horizontally or slightly raised in motion"
     ]
   },
 
   temperament: {
     traits: [
-      "Intensely loyal, docile, and affectionate with its own family",
-      "Balanced, highly intelligent, and capable of independent problem-solving",
-      "Possesses immense courage and tenacity, originally forged by wild survival",
-      "Highly territorial and naturally protective of its home, property, and 'pack'",
-      "Inquisitive, alert, and wary of unfamiliar strangers",
-      "Can be dominant or assertive with other dogs, demanding clear socialization",
-      "Quiet and steady indoors, but powerfully explosive and driven when given a working task"
+      "Deeply loyal, steady, and affectionate toward its immediate family",
+      "Balanced, sharp, and capable of independent judgment",
+      "Remarkably courageous and tenacious, shaped by centuries of hard selection",
+      "Strongly territorial and instinctively protective of home and household",
+      "Watchful, alert, and naturally reserved around unfamiliar visitors",
+      "Can be assertive or dominant with unfamiliar dogs without structured socialization",
+      "Calm and composed indoors yet powerful and driven when given active work"
     ],
 
     scores: {
@@ -175,7 +175,7 @@ export const uruguayan_cimarron: Breed = {
   care: {
     exercise: {
       level:
-        "High; an incredibly athletic and robust working dog that demands vigorous daily physical exertion and a clear 'job' to remain mentally and behaviorally balanced",
+        "High; a powerful, athletic working breed that requires substantial daily physical activity and structured mental tasks to stay balanced.",
 
       minutesPerDay: {
         min: 60,
@@ -183,11 +183,11 @@ export const uruguayan_cimarron: Breed = {
       },
 
       activities: [
-        "Brisk, highly structured daily power-walks or trail runs on a sturdy leash",
-        "Free running in a very large, heavily fenced and reinforced rural yard",
-        "Structured working tasks such as cattle herding drills or scent tracking",
-        "Agility, obedience, and endurance conditioning",
-        "Strictly supervised boundary patrols on secure property"
+        "Brisk, structured daily walks or trail runs on a sturdy leash",
+        "Supervised running inside a large, securely reinforced fenced yard",
+        "Purposeful working drills such as herding exercises or scent tracking",
+        "Obedience, agility, and endurance conditioning",
+        "Supervised property rounds on secure rural land"
       ]
     },
 
@@ -195,33 +195,33 @@ export const uruguayan_cimarron: Breed = {
       level: "Low",
 
       brushing:
-        "Brush once or twice a week using a rubber hound mitt or firm bristle brush to remove loose undercoat hairs and keep the smooth outer coat glossy.",
+        "Brush once or twice a week with a rubber hound mitt or firm bristle brush to remove dead undercoat and keep the smooth coat gleaming.",
 
       bathing:
-        "Bathe infrequently—only when visibly soiled—using a mild canine shampoo to preserve the coat's natural protective oils.",
+        "Bathe only when muddy or soiled using a mild dog shampoo so natural skin oils stay intact.",
 
       notes: [
-        "The short coat is highly rustic and essentially self-cleaning.",
-        "Inspect the drop ears weekly for dirt, wax accumulation, or redness, cleaning gently to maintain a healthy ear canal.",
-        "Trim the strong, thick nails every two to three weeks to maintain correct, tight foot alignment and support heavy athletic movement.",
-        "Brush teeth several times weekly with canine enzymatic toothpaste."
+        "The short double coat sheds trail dust easily and needs minimal routine maintenance.",
+        "Check drop ears weekly for wax, moisture, or redness and clean gently with a veterinarian-approved cleanser.",
+        "Trim thick nails every two to three weeks to keep the paws tight and supportive.",
+        "Brush teeth several times weekly with dog-safe enzymatic toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Challenging; highly intelligent and deeply loyal, but possesses a strong, independent, and dominant survival instinct that requires an expert, unwavering handler",
+        "Challenging; smart and devoted to its handler, yet independent and assertive enough to require experienced, calm, consistent leadership.",
 
       tips: [
-        "Begin intensive obedience training in early puppyhood before the dog develops its formidable adult strength and protective instincts.",
-        "Use firm, fair, and extremely consistent positive reinforcement; the breed respects calm, unwavering authority but will safely ignore a passive handler.",
-        "Establish extremely clear boundaries regarding territory, visitors, and resource guarding.",
-        "Provide purposeful, varied training tasks; repetitive drilling will quickly cause this intelligent working dog to lose interest.",
-        "Always exercise within a securely fenced area (minimum six feet high), as their high prey drive and territorial nature make off-leash roaming dangerous in populated areas."
+        "Start structured obedience training early in puppyhood before adult size and guardian instincts fully develop.",
+        "Use calm, firm, consistent reward-based leadership; avoid harsh force while maintaining clear rules.",
+        "Establish reliable boundaries around doorways, visitors, and shared resources.",
+        "Keep training purposeful and varied so this quick-thinking working dog stays engaged.",
+        "Use high, secure fencing (at least six feet) and keep the dog leashed in public areas."
       ],
 
       socialization:
-        "Extensive, continuous, and intensive socialization is absolutely critical from the day the puppy arrives. Introduce the dog calmly to a wide variety of people, neutral vaccinated dogs, diverse environments, and household guests. Early, structured exposure ensures its powerful guardian instincts mature into calm, discerning judgment rather than dangerous, indiscriminate aggression."
+        "Thorough, ongoing socialization from early puppyhood is essential. Calmly expose the dog to diverse people, neutral dogs, varied settings, and invited guests so protective instincts develop into discerning, stable confidence."
     },
 
     livingEnvironment: {
@@ -230,78 +230,78 @@ export const uruguayan_cimarron: Breed = {
 
       climates: [
         "Temperate climates",
-        "Warm climates, reflecting its South American heritage, provided shade and fresh water are always available",
-        "Tolerates cool climates well due to its dense undercoat, though it should be housed indoors during severe freezing weather"
+        "Warm climates suited to its South American origins, with shade and fresh water always provided",
+        "Cool climates, where its dense undercoat adds insulation, though indoor shelter is needed in severe freezes"
       ],
 
       aloneTimeTolerance:
-        "Low to moderate; deeply bonded to its family and highly protective of its territory, prone to obsessive boundary guarding or destructive behavior if left entirely isolated in a yard for long hours without human interaction."
+        "Low to moderate; closely bonded to its household and strongly territorial, it may become overly vigilant or destructive if left isolated outdoors for long stretches."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced dog food formulated for large active working breeds.",
+      "Complete, balanced commercial dog food formulated for large active working breeds, matched to age and workload.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured small meals daily until six months of age to support steady, even growth.",
+        "Three to four measured small meals daily up to six months of age to support steady skeletal growth.",
       adult:
-        "Two measured meals daily to support heavy muscle mass and reduce the volume of food in the stomach at one time.",
+        "Two measured meals per day to fuel heavy musculature while limiting meal volume.",
       senior:
-        "Two portion-controlled meals daily adapted for lower metabolic output and joint support."
+        "Two portion-controlled meals per day adapted for lower calorie needs and joint support."
     },
 
     guidelines:
-      "Measure daily rations carefully using a digital kitchen scale or standard measuring cup, adjusting amounts to maintain a lean, athletic body silhouette where the heavy musculature is clearly visible and excess fat is strictly avoided. Divide daily food into two distinct meals, restrict vigorous exercise immediately before and after eating to mitigate bloat risk, and provide cool, clean drinking water continuously.",
+      "Measure every meal with a kitchen scale or measuring cup to keep a lean, muscular outline without excess fat. Divide daily intake into two meals, rest the dog before and after eating to help reduce bloat risk, and provide clean drinking water at all times.",
 
     considerations: [
-      "Maintain a lean, muscular body condition; excess weight places severe mechanical stress on large joints.",
-      "Account for training treats within the total daily caloric allowance to prevent creeping weight gain.",
-      "Rest the dog before and after meals to mitigate the risk of gastric dilatation-volvulus (bloat).",
-      "Avoid rapid puppy growth; do not use calcium supplements during growth phases unless explicitly advised by a veterinarian."
+      "Keep adult weight lean to protect large weight-bearing joints.",
+      "Count training treats within the daily calorie budget.",
+      "Avoid vigorous running right before or after meals to help lower the risk of gastric dilatation-volvulus (bloat).",
+      "Feed a large-breed puppy formula without extra calcium supplements unless directed by a veterinarian."
     ],
 
     note:
-      "Caloric needs vary significantly based on exercise intensity, working roles, and age. Consult a veterinarian to establish tailored daily feeding guidelines."
+      "Calorie needs vary with workload, age, and climate. Work with a veterinarian to set exact daily portions."
   },
 
   health: {
     overview:
-      "The Uruguayan Cimarron is a remarkably hardy, robust, and athletic working breed with a typical life expectancy of 10 to 14 years. Its historical background of brutal natural selection in the wild has forged a dog with excellent constitutional vitality and a very low incidence of severe genetic disorders. Primary health priorities focus on managing orthopedic development due to its heavy musculature and regular screening for joint dysplasia.",
+      "The Uruguayan Cimarron is generally sturdy and resilient, typically living 10 to 12 years. While its history of natural selection left it constitutionally tough, key breeding and veterinary priorities include screening for the degenerative-myelopathy-associated SOD1:c.118G>A genetic variant documented in the breed, radiographic hip and elbow evaluations, and bloat precautions common to deep-chested large dogs.",
 
     commonConditions: [
-      "Hip dysplasia — developmental laxity and malformation of the coxofemoral joints leading to osteoarthritis and severe stiffness, monitored through pre-breeding radiographic screening",
-      "Elbow dysplasia — developmental abnormalities of the elbow joints that can cause forelimb lameness and secondary arthritis",
-      "Gastric dilatation-volvulus (GDV / bloat) — an acute, life-threatening twisting and distension of the stomach, an inherent risk in deep-chested large breeds",
-      "Ocular conditions — occasional reports of minor hereditary eye issues, requiring routine veterinary monitoring",
-      "Autoimmune thyroiditis (hypothyroidism) — an immune-mediated disorder leading to an underactive thyroid, screenable via blood testing"
+      "Degenerative myelopathy genetic risk (SOD1:c.118G>A) — a 2026 peer-reviewed genetic survey of 82 Cimarrón Uruguayo dogs in Uruguay detected the SOD1:c.118G>A (E40K) risk allele at an intermediate frequency (17.7 percent), supporting pre-breeding DNA screening to manage hereditary risk",
+      "Hip dysplasia — developmental malformation of the hip joints that can progress to stiffness and osteoarthritis in large muscular breeds, monitored through pre-breeding radiographic screening",
+      "Elbow dysplasia — developmental elbow joint abnormalities that can cause forelimb lameness and secondary arthritis",
+      "Gastric dilatation-volvulus (GDV / bloat) — an acute, life-threatening stomach twisting risk inherent to deep-chested large breeds requiring emergency veterinary care",
+      "Other monitored risks — occasional reports of hypothyroidism or minor eye conditions warranting routine veterinary checks"
     ],
 
     preventiveCare: [
-      "Confirm that breeding stock has certified radiographic clearances for hips and elbows, along with veterinary eye evaluations.",
-      "Feed two smaller meals daily and avoid vigorous exercise for at least one hour before and after eating to sharply reduce the risk of bloat.",
-      "Maintain a lean, muscular body condition throughout growth and adulthood to minimize mechanical wear on joints.",
-      "Strictly limit high-impact jumping and forced running until skeletal growth plates close around 18 months of age.",
-      "Administer consistent year-round parasite prevention against fleas, ticks, and heartworms.",
-      "Schedule annual veterinary wellness examinations, vaccinations, and routine health checks."
+      "Verify that breeding parents have DNA screening for the SOD1:c.118G>A variant along with radiographic hip and elbow evaluations.",
+      "Feed two smaller daily meals and enforce quiet rest for about an hour before and after eating to reduce bloat risk.",
+      "Keep body condition lean throughout growth and adulthood to limit mechanical stress on large joints.",
+      "Avoid repetitive high-impact jumping or forced running on hard ground until growth plates close around 18 months.",
+      "Maintain year-round flea, tick, and heartworm prevention.",
+      "Schedule annual veterinary wellness exams and routine eye and thyroid checks as advised."
     ],
 
     recommendedScreenings: [
-      "Radiographic hip dysplasia evaluation through an accredited national screening program prior to breeding",
+      "DNA test for the SOD1:c.118G>A degenerative myelopathy risk variant prior to breeding",
+      "Radiographic hip dysplasia evaluation prior to breeding",
       "Radiographic elbow dysplasia evaluation prior to breeding",
-      "Annual ophthalmic examination by a board-certified veterinary ophthalmologist",
-      "Thyroid panel evaluation"
+      "Periodic ophthalmic examination by a board-certified veterinary ophthalmologist and thyroid screening as advised"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste. The breed has massively powerful jaws and a complete scissor bite; periodic veterinary dental assessments preserve long-term gum health.",
+      "Brush teeth several times weekly with canine enzymatic toothpaste and schedule regular veterinary oral exams to protect gum health around the powerful scissor bite.",
 
     earCare:
-      "Inspect the uncropped drop ears weekly for wax accumulation, moisture, or redness. Clean gently using a veterinarian-recommended ear solution, drying the leather thoroughly.",
+      "Inspect natural drop ears weekly for wax buildup, moisture, or redness, cleaning gently with a veterinarian-recommended cleanser and drying thoroughly.",
 
     skinCare:
-      "Part the short coat weekly during brushing to inspect the skin for external parasites or irritation. The rustic single coat requires minimal intervention beyond standard brushing."
+      "Part the short double coat weekly during brushing to inspect the thick, supple skin for ticks, scrapes, or irritation."
   },
 
   suitability: {
@@ -312,89 +312,92 @@ export const uruguayan_cimarron: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Highly experienced dog owners familiar with dominant, powerful guardian or mastiff breeds and firm, positive leadership",
-      "Active rural households or ranchers with extensive, securely fenced property",
-      "Owners deeply committed to extensive, lifelong socialization and rigorous daily training routines",
-      "Those seeking an uncompromising, fearless, and intensely loyal estate guardian or cattle herder",
-      "Canine sports enthusiasts involved in protection sports or weight pulling"
+      "Experienced dog owners skilled in calm, firm leadership with powerful guardian breeds",
+      "Active rural households or ranches with large, securely fenced property",
+      "Owners committed to thorough lifelong socialization and purposeful daily training",
+      "Handlers seeking a fearless, devoted estate guardian or cattle-working partner"
     ],
 
     notIdealFor: [
-      "First-time dog owners, passive handlers, or those intimidated by immense physical strength, stubbornness, and dominance",
-      "Apartment, condominium, or dense urban dwellers without access to a large, highly secure yard",
-      "Households with frequent, unannounced visitors or chaotic neighborhood environments",
-      "Owners seeking an easygoing dog park companion that mixes freely with unfamiliar dogs",
-      "Sedentary individuals looking for a low-energy indoor pet"
+      "First-time dog owners or passive handlers unprepared for a strong, independent guardian",
+      "Apartments, condos, or dense urban settings lacking secure outdoor space",
+      "Households with frequent unannounced visitors or loose perimeter security",
+      "Owners expecting an easygoing off-leash dog-park companion",
+      "Low-activity households seeking a low-exercise indoor pet"
     ]
   },
 
   funFacts: [
-    "The Uruguayan Cimarron is the only internationally recognized dog breed originating from Uruguay and serves proudly as the country's national dog.",
-    "The word 'cimarrón' in Latin America originally referred to feral, wild, or untamed animals, perfectly describing the breed's history of surviving independently in the harsh Uruguayan countryside.",
-    "Due to their incredible courage and resilience, the breed was adopted as the official mascot of the Uruguayan National Army.",
-    "Historically, to manage their feral populations in the 18th century, the Uruguayan government paid bounties for deceased cimarrones, yet the breed's intelligence and strength allowed it to survive and eventually be recognized as an invaluable rural working asset.",
-    "In its native country, it is traditional to crop the Cimarron's ears into a rounded shape resembling those of a puma, though natural drop ears are increasingly common globally."
+    "The Uruguayan Cimarron is Uruguay's only internationally recognized native dog breed and holds honored status as the country's national dog.",
+    "The Latin American term 'cimarrón' originally described feral or untamed livestock and dogs, reflecting how the breed's ancestors survived independently across rural Uruguay.",
+    "Admired for its grit and loyalty, the breed serves as the official mascot of the Uruguayan National Army.",
+    "Despite eighteenth-century culling efforts against feral packs, the smartest and toughest survivors were eventually tamed by ranchers to guard estancias and work wild cattle.",
+    "In Uruguay, ears were traditionally cropped round to resemble puma ears, though natural triangular drop ears are increasingly common worldwide."
   ],
 
   faq: [
     {
       question: "What is a Uruguayan Cimarron?",
       answer:
-        "The Uruguayan Cimarron (Cimarrón Uruguayo) is a robust, athletic, and fiercely loyal molossoid breed from Uruguay, originally surviving as a wild dog before being domesticated to herd cattle, hunt wild boar, and guard rural estates."
+        "The Uruguayan Cimarron (Cimarrón Uruguayo) is a muscular, courageous molossoid working breed from Uruguay, shaped by generations of rugged rural survival before being bred to herd cattle, hunt wild boar, and guard estates."
     },
     {
       question: "How tall and heavy is a Uruguayan Cimarron?",
       answer:
-        "Adult males stand 58 to 61 cm at the withers and weigh 38 to 45 kg. Adult females stand 55 to 58 cm and weigh 33 to 40 kg. Both sexes are permitted a 2 cm height tolerance."
+        "Adult males stand 58 to 61 cm at the withers and weigh 38 to 45 kg, while adult females stand 55 to 58 cm and weigh 33 to 40 kg, with a 2 cm height tolerance for both sexes."
     },
     {
       question: "How long does a Uruguayan Cimarron live?",
       answer:
-        "Benefiting from intense natural selection in its history, the breed is very healthy and robust, typically enjoying a lifespan of 10 to 14 years."
+        "With balanced nutrition, active exercise, and preventive veterinary care, Uruguayan Cimarrons typically live 10 to 12 years."
     },
     {
       question: "Is the Uruguayan Cimarron a good family dog?",
       answer:
-        "Yes, but only for highly experienced handlers. They are deeply affectionate, docile, and loyal to their own family, but their immense power, dominant nature, and intense protective instincts require expert leadership and lifelong socialization."
-    },
-    {
-      question: "Are Uruguayan Cimarron dogs aggressive?",
-      answer:
-        "A well-socialized Cimarron is balanced, calm, and highly intelligent. However, they are fiercely territorial, inherently suspicious of strangers, and can display dog aggression if not expertly trained and managed."
+        "Yes for experienced owners. They are deeply devoted and steady with their own household, but their strength, territorial instincts, and independence require confident leadership and lifelong socialization."
     },
     {
       question: "Can a Uruguayan Cimarron live in an apartment?",
       answer:
-        "No. Due to their immense power, strong protective instincts, and need for vigorous daily exercise and territory to patrol, they are completely unsuited to apartment living and require a home with a large, highly secure yard."
+        "No. Their size, high working energy, and strong territorial instincts make them unsuited to apartment living; they need a house with a large, securely fenced yard."
     },
     {
-      question: "Do Uruguayan Cimarron dogs shed a lot, and how are they groomed?",
+      question: "Do Uruguayan Cimarrons shed much, and how are they groomed?",
       answer:
-        "They are moderate shedders. Their short, smooth coat with an undercoat is very low-maintenance, requiring only weekly brushing with a rubber hound mitt to remove dead hair, and occasional baths."
+        "They shed moderately year-round. Their short, smooth double coat is easy to maintain with weekly brushing using a rubber hound mitt and occasional baths."
     },
     {
-      question: "What health screenings are recommended for breeding dogs?",
+      question: "What health screenings are recommended for a Uruguayan Cimarron?",
       answer:
-        "Recommended pre-breeding screenings for large molossoids include radiographic evaluations for hip and elbow dysplasia, along with veterinary eye examinations and thyroid testing."
+        "Recommended pre-breeding checks include DNA testing for the SOD1:c.118G>A degenerative myelopathy risk variant, radiographic hip and elbow dysplasia evaluations, and periodic eye exams."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
     "fci-uruguayan-cimarron-official-standard",
     "fci-uruguayan-cimarron-nomenclature",
     "ukc-cimarron-uruguayo-breed-standard",
     "akc-uruguayan-cimarron-breed-profile",
+    "pmc-cimarron-uruguayo-sod1-2026",
+    "the-dog-api",
     "wikimedia-uruguayan-cimarron-1-canarian",
     "wikimedia-uruguayan-cimarron-2-canarian"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Scientific Name: Canis lupus familiaris (Domestic Dog)"
+        }
+      ],
+      verifiedOn: "2026-11-26",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Catalog-wide domestic-dog taxonomy verified via NatureServe Explorer; breed standards do not state binomial names."
     },
 
     alternateNames: {
@@ -406,18 +409,18 @@ export const uruguayan_cimarron: Breed = {
           locator: "Standard heading: CIMARRÓN URUGUAYO"
         },
         {
-          id: "ukc-cimarron-uruguayo-breed-standard",
+          id: "the-dog-api",
           role: "verified",
-          locator: "Name: Cimarron Uruguayo (Uruguayan Cimarron, Cimarron, Perro Cimarron)"
+          locator: "breed.alt_names: Cimarrón Uruguayo, Uruguayan Cimarron, Uruguayan Bush Dog"
         },
         {
-          id: "akc-uruguayan-cimarron-breed-profile",
-          role: "verified",
-          locator: "History: Cimarrón, Cimarrón Creole, Maroon Dog, Cerro Largo Dog, Uruguayan Gaucho Dog"
+          id: "ukc-cimarron-uruguayo-breed-standard",
+          role: "cited",
+          locator: "Cimarron Uruguayo"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: "Verified across FCI Standard No. 353, UKC Standard, and AKC profile."
+      verifiedOn: "2026-11-26",
+      note: "Verified across FCI Standard No. 353 and The Dog API (added 'Uruguayan Bush Dog')."
     },
 
     group: {
@@ -426,22 +429,17 @@ export const uruguayan_cimarron: Breed = {
         {
           id: "fci-uruguayan-cimarron-official-standard",
           role: "verified",
-          locator: "FCI Classification: Group 2 Pinschers and Schnauzers, Molossoid breeds, Swiss Mountain- and Cattle dogs; Section 2.1 Molossoid, Dogue type; Without working trial"
+          locator: "Group 2 Pinschers and Schnauzers, Molossoid breeds, Swiss Mountain- and Cattle dogs; Section 2.1 Molossian type, Mastiff type; Without working trial"
         },
         {
-          id: "ukc-cimarron-uruguayo-breed-standard",
+          id: "the-dog-api",
           role: "verified",
-          locator: "Guardian Dog Group"
-        },
-        {
-          id: "akc-uruguayan-cimarron-breed-profile",
-          role: "verified",
-          locator: "Foundation Stock Service (Working Group intent)"
+          locator: "breed.breed_group: Working"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-11-26",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "Expressed in plain user-facing terminology without registry or show group names."
     },
 
     origin: {
@@ -450,10 +448,20 @@ export const uruguayan_cimarron: Breed = {
         {
           id: "fci-uruguayan-cimarron-official-standard",
           role: "verified",
-          locator: "ORIGIN: Uruguay; BRIEF HISTORICAL SUMMARY"
+          locator: "ORIGIN: Uruguay"
+        },
+        {
+          id: "fci-uruguayan-cimarron-nomenclature",
+          role: "verified",
+          locator: "Country of origin: Uruguay; definitive FCI acceptance 2017-11-07"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.origin: Uruguay"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-11-26",
       note: null
     },
 
@@ -463,17 +471,22 @@ export const uruguayan_cimarron: Breed = {
         {
           id: "fci-uruguayan-cimarron-official-standard",
           role: "verified",
-          locator: "UTILIZATION, BRIEF HISTORICAL SUMMARY, GENERAL APPEARANCE, BEHAVIOUR/TEMPERAMENT"
+          locator: "UTILIZATION, GENERAL APPEARANCE, BEHAVIOUR/TEMPERAMENT"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.description and breed.history (feral survival, Uruguay 1989 recognition, cattle herding and guarding)"
         },
         {
           id: "akc-uruguayan-cimarron-breed-profile",
-          role: "verified",
-          locator: "About the Breed, History, and Roles"
+          role: "cited",
+          locator: "Historical reference"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-11-26",
       note:
-        "Synthesized in original prose from FCI Standard No. 353 and AKC official records."
+        "Rewritten in original prose synthesizing FCI Standard No. 353 and The Dog API factual points."
     },
 
     physical: {
@@ -482,17 +495,17 @@ export const uruguayan_cimarron: Breed = {
         {
           id: "fci-uruguayan-cimarron-official-standard",
           role: "verified",
-          locator: "IMPORTANT PROPORTIONS, HEAD, BODY, TAIL, LIMBS, COAT, COLOUR, SIZE AND WEIGHT"
+          locator: "SKIN, COAT (with undercoat), COLOUR (brindle, fawn, bluish brindle/fawn, restricted white marks, chocolate disqualifying), SIZE AND WEIGHT"
         },
         {
-          id: "ukc-cimarron-uruguayo-breed-standard",
-          role: "verified",
-          locator: "General Appearance, Head, Body, Coat, Color, Height and Weight"
+          id: "the-dog-api",
+          role: "cited",
+          locator: "GET /breeds/{id}/colours (17 species-wide color variants)"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-11-26",
       note:
-        "Conformation, heavy bone, brindle/fawn short coat, black mask, drop ears, and distinctive features follow official standards."
+        "Follows FCI Standard No. 353 for coat with undercoat, permitted colors, and strict white-marking limits; excluded non-standard species colors from The Dog API."
     },
 
     "physical.height": {
@@ -501,12 +514,17 @@ export const uruguayan_cimarron: Breed = {
         {
           id: "fci-uruguayan-cimarron-official-standard",
           role: "verified",
-          locator: "SIZE AND WEIGHT: Height at the withers: Males: 58–61cm (2 cm tolerance). Females: 55–58 cm (2 cm tolerance)."
+          locator: "SIZE AND WEIGHT: Height at withers — Males 58–61 cm (2 cm tolerance); Females 55–58 cm (2 cm tolerance)"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.height.metric: males 58–61 cm, females 55–58 cm"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-11-26",
       note:
-        "Preserved in published unit of centimetres (58-61 cm for males and 55-58 cm for females) exactly as specified in the official FCI Standard No. 353."
+        "Preserved in exact published centimetres (58–61 cm males, 55–58 cm females) matching both FCI Standard No. 353 and The Dog API."
     },
 
     "physical.weight": {
@@ -515,42 +533,43 @@ export const uruguayan_cimarron: Breed = {
         {
           id: "fci-uruguayan-cimarron-official-standard",
           role: "verified",
-          locator: "Weight: Males: 38–45 kg. Females: 33–40 kg."
+          locator: "SIZE AND WEIGHT: Males 38–45 kg; Females 33–40 kg"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.weight.metric: males 38–45 kg, females 33–40 kg"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-11-26",
       note:
-        "Preserved in published unit of kilograms (38-45 kg for males and 33-40 kg for females) exactly as specified in the official FCI Standard No. 353."
+        "Preserved in exact published kilograms (38–45 kg males, 33–40 kg females) matching both FCI Standard No. 353 and The Dog API."
     },
 
     "physical.lifespanYears": {
       reliability: "reliable_source",
       sources: [
         {
-          id: "akc-uruguayan-cimarron-breed-profile",
+          id: "the-dog-api",
           role: "verified",
-          locator: "Life Expectancy: 10-14 years"
+          locator: "breed.life_span: 10–12 years"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: "Supported by kennel club actuarial profiles."
+      verifiedOn: "2026-11-26",
+      note:
+        "Updated from 10–14 years to 10–12 years per The Dog API, as the previously cited AKC profile URL could not be verified live."
     },
 
     "physical.sheddingLevel": {
-      reliability: "reliable_source",
+      reliability: "official_standard",
       sources: [
-        {
-          id: "akc-uruguayan-cimarron-breed-profile",
-          role: "verified",
-          locator: "Breed Traits: Shedding Level (3/5)"
-        },
         {
           id: "fci-uruguayan-cimarron-official-standard",
           role: "verified",
-          locator: "COAT: Hair: Short, smooth, close to the body, with undercoat."
+          locator: "COAT: Short, smooth, close to the body, with undercoat"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-11-26",
       note: null
     },
 
@@ -560,16 +579,11 @@ export const uruguayan_cimarron: Breed = {
         {
           id: "fci-uruguayan-cimarron-official-standard",
           role: "verified",
-          locator: "Lips: Upper lip covers lower lip but is not hanging."
-        },
-        {
-          id: "akc-uruguayan-cimarron-breed-profile",
-          role: "verified",
-          locator: "Breed Traits: Drooling Level (1/5)"
+          locator: "Lips: Upper lip covers lower lip; excessively pendulous corners listed as a fault"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: "Lips that are not excessively pendulous prevent heavy drooling."
+      verifiedOn: "2026-11-26",
+      note: "Cleanly fitted lips keep drooling low."
     },
 
     "temperament.traits": {
@@ -578,15 +592,15 @@ export const uruguayan_cimarron: Breed = {
         {
           id: "fci-uruguayan-cimarron-official-standard",
           role: "verified",
-          locator: "BEHAVIOUR/TEMPERAMENT: Balanced, intelligent and of great courage."
+          locator: "BEHAVIOUR/TEMPERAMENT: Balanced, intelligent, great courage"
         },
         {
-          id: "ukc-cimarron-uruguayo-breed-standard",
+          id: "the-dog-api",
           role: "verified",
-          locator: "Characteristics: The Cimarron is a balanced, intelligent dog of great courage."
+          locator: "breed.temperament: Courageous, intelligent, loyal, protective, calm, confident"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-11-26",
       note: null
     },
 
@@ -594,45 +608,45 @@ export const uruguayan_cimarron: Breed = {
       reliability: "estimate",
       sources: [
         {
-          id: "akc-uruguayan-cimarron-breed-profile",
+          id: "fci-uruguayan-cimarron-official-standard",
           role: "cited",
-          locator: "Breed Traits & Characteristics trait ratings"
+          locator: "Working guardian, herding, and courageous temperament"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.temperament"
         }
       ],
       verifiedOn: null,
       note:
-        "Editorial 1–5 estimates based on documented guardian mastiff temperament, extreme courage, high protectiveness, and intelligence."
+        "Editorial 1–5 scores reflecting strong protectiveness, high courage, independence, and active working drive."
     },
 
     care: {
       reliability: "general_guidance",
       sources: [
         {
-          id: "akc-uruguayan-cimarron-breed-profile",
+          id: "fci-uruguayan-cimarron-official-standard",
           role: "cited",
-          locator: "Grooming, Exercise, Training, and Nutrition"
+          locator: "Working utility and short double coat"
         }
       ],
       verifiedOn: null,
       note:
-        "Combines active guardian dog management with short-coat care and secure boundary protocols."
+        "General care combining large working guardian exercise, socialization, and low-maintenance short-coat upkeep."
     },
 
     "care.exercise.level": {
-      reliability: "reliable_source",
+      reliability: "official_standard",
       sources: [
-        {
-          id: "akc-uruguayan-cimarron-breed-profile",
-          role: "verified",
-          locator: "Energy Level (4/5); Exercise Needs (4/5)"
-        },
         {
           id: "fci-uruguayan-cimarron-official-standard",
           role: "verified",
-          locator: "UTILIZATION: Excellent for herding, big game hunting and guard"
+          locator: "UTILIZATION: Herding, big game hunting, and guard"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-11-26",
       note: null
     },
 
@@ -640,58 +654,53 @@ export const uruguayan_cimarron: Breed = {
       reliability: "estimate",
       sources: [
         {
-          id: "akc-uruguayan-cimarron-breed-profile",
+          id: "fci-uruguayan-cimarron-official-standard",
           role: "cited",
-          locator: "Exercise recommendations for working guardian and herding dogs"
+          locator: "Active cattle-herding and hunting utility"
         }
       ],
       verifiedOn: null,
       note:
-        "Estimated 60 to 90 minutes of daily activity reflects the exercise demands of an athletic, muscular working dog."
+        "Estimated 60–90 minutes daily reflects the stamina needs of a muscular working molossoid."
     },
 
     "care.livingEnvironment.apartmentSuitable": {
       reliability: "estimate",
       sources: [
         {
-          id: "akc-uruguayan-cimarron-breed-profile",
+          id: "fci-uruguayan-cimarron-official-standard",
           role: "cited",
-          locator: "Large size, strong guarding instincts, and need for open movement"
+          locator: "Large molossoid size (33–45 kg) and estate-guarding heritage"
         }
       ],
       verifiedOn: null,
       note:
-        "Editorial evaluation that massive size, extreme protective territorial instincts, and heavy exercise needs make apartment living unsuitable."
+        "Editorial assessment that size, territorial guarding instincts, and working energy make apartments unsuitable."
     },
 
     "care.livingEnvironment.houseWithYardSuitable": {
-      reliability: "reliable_source",
+      reliability: "estimate",
       sources: [
         {
-          id: "akc-uruguayan-cimarron-breed-profile",
-          role: "verified",
-          locator: "Exercise and secure fenced-yard recommendations (minimum six-foot fence)"
+          id: "fci-uruguayan-cimarron-official-standard",
+          role: "cited",
+          locator: "Estate-guarding and cattle-working heritage"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: null
+      verifiedOn: null,
+      note: "Editorial recommendation for a house with a securely fenced yard."
     },
 
     "care.livingEnvironment.climates": {
-      reliability: "reliable_source",
+      reliability: "official_standard",
       sources: [
         {
           id: "fci-uruguayan-cimarron-official-standard",
           role: "verified",
-          locator: "COAT: Short, smooth, close to the body, with undercoat"
-        },
-        {
-          id: "akc-uruguayan-cimarron-breed-profile",
-          role: "verified",
-          locator: "Weather adaptation: excels in varied weather due to protective undercoat"
+          locator: "COAT: Short, smooth, close to the body, with undercoat; Uruguay origin"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-11-26",
       note: null
     },
 
@@ -699,9 +708,9 @@ export const uruguayan_cimarron: Breed = {
       reliability: "general_guidance",
       sources: [
         {
-          id: "akc-uruguayan-cimarron-breed-profile",
+          id: "fci-uruguayan-cimarron-official-standard",
           role: "cited",
-          locator: "Tolerates Being Alone: Low to moderate; devoted family guardian"
+          locator: "Territorial estate guardian and loyal working dog"
         }
       ],
       verifiedOn: null,
@@ -712,82 +721,81 @@ export const uruguayan_cimarron: Breed = {
       reliability: "general_guidance",
       sources: [
         {
-          id: "akc-uruguayan-cimarron-breed-profile",
+          id: "fci-uruguayan-cimarron-official-standard",
           role: "cited",
-          locator: "Nutrition: High-quality food formulated for large active breeds"
+          locator: "Large muscular working build (33–45 kg)"
         }
       ],
       verifiedOn: null,
-      note:
-        "Standard nutritional recommendations for large, heavily muscled working breeds."
+      note: "General nutrition guidance for large, heavily muscled working breeds."
     },
 
     "nutrition.feedingFrequency": {
       reliability: "general_guidance",
       sources: [
         {
-          id: "akc-uruguayan-cimarron-breed-profile",
+          id: "fci-uruguayan-cimarron-official-standard",
           role: "cited",
-          locator: "Life-stage feeding guidance and divided meals to mitigate bloat"
+          locator: "Deep-chested large molossoid conformation"
         }
       ],
       verifiedOn: null,
-      note: "Standard canine life-stage feeding schedule for large breeds."
+      note: "General divided-meal schedule for large deep-chested breeds."
     },
 
     "health.overview": {
       reliability: "reliable_source",
       sources: [
         {
-          id: "akc-uruguayan-cimarron-breed-profile",
+          id: "pmc-cimarron-uruguayo-sod1-2026",
           role: "verified",
-          locator: "Health overview: Natural selection resulted in a very healthy breed, monitor hips, elbows, and bloat"
+          locator: "2026 genetic survey of 82 Cimarrón Uruguayo dogs in Uruguay documenting SOD1:c.118G>A allele frequency q = 0.177"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-11-26",
       note:
-        "Synthesizes kennel club veterinary health data and rustic working dog priorities."
+        "Incorporates 2026 peer-reviewed SOD1:c.118G>A genetic prevalence findings alongside standard large-molossoid orthopedic and bloat management."
     },
 
     "health.commonConditions": {
       reliability: "reliable_source",
       sources: [
         {
-          id: "akc-uruguayan-cimarron-breed-profile",
+          id: "pmc-cimarron-uruguayo-sod1-2026",
           role: "verified",
-          locator: "Hip dysplasia, elbow dysplasia, hypothyroidism"
+          locator: "SOD1:c.118G>A (E40K) degenerative myelopathy risk allele detected at q = 0.177 in 82 Cimarrón Uruguayo dogs"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-11-26",
       note:
-        "Details documented conformational conditions in original prose without prohibited registry terms."
+        "Distinguishes the peer-reviewed SOD1:c.118G>A genetic risk variant from large-molossoid orthopedic screening priorities (hip/elbow dysplasia), deep-chested bloat risk, and occasional monitored conditions."
     },
 
     "health.preventiveCare": {
       reliability: "general_guidance",
       sources: [
         {
-          id: "akc-uruguayan-cimarron-breed-profile",
+          id: "pmc-cimarron-uruguayo-sod1-2026",
           role: "cited",
-          locator: "Routine care, bloat precautions, joint protection, and veterinary wellness checks"
+          locator: "HRM/DNA genotyping for SOD1:c.118G>A in breeding selection"
         }
       ],
       verifiedOn: null,
-      note: "Standard preventive care protocol tailored to large mastiff breeds."
+      note: "General preventive care for large working molossoids."
     },
 
     "health.recommendedScreenings": {
       reliability: "reliable_source",
       sources: [
         {
-          id: "akc-uruguayan-cimarron-breed-profile",
+          id: "pmc-cimarron-uruguayo-sod1-2026",
           role: "verified",
-          locator: "Recommended evaluations: Hip and elbow evaluation, ophthalmologist evaluation"
+          locator: "Genotyping for SOD1:c.118G>A in Cimarrón Uruguayo breeding populations"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-11-26",
       note:
-        "Screenings summarize published national kennel club protocols."
+        "Combines peer-reviewed SOD1:c.118G>A DNA screening with standard large-breed orthopedic and ophthalmic evaluations."
     },
 
     "health.dentalCare": {
@@ -796,11 +804,11 @@ export const uruguayan_cimarron: Breed = {
         {
           id: "fci-uruguayan-cimarron-official-standard",
           role: "cited",
-          locator: "Jaws/Teeth: Jaws strong, powerful... Scissor bite."
+          locator: "Jaws/Teeth: Strong powerful jaws with scissor bite"
         }
       ],
       verifiedOn: null,
-      note: "Standard home dental hygiene guidelines."
+      note: "General canine dental hygiene guidance."
     },
 
     "health.earCare": {
@@ -809,11 +817,11 @@ export const uruguayan_cimarron: Breed = {
         {
           id: "fci-uruguayan-cimarron-official-standard",
           role: "cited",
-          locator: "Ears: Medium size, drooping but not close to the cheeks... Traditionally cropped in country of origin."
+          locator: "Ears: Medium triangular drop ears"
         }
       ],
       verifiedOn: null,
-      note: "Routine ear care protocol for drop ears."
+      note: "Routine ear care for uncropped drop ears."
     },
 
     "health.skinCare": {
@@ -822,30 +830,25 @@ export const uruguayan_cimarron: Breed = {
         {
           id: "fci-uruguayan-cimarron-official-standard",
           role: "cited",
-          locator: "Skin: Thick and supple. Coat short, smooth, close."
+          locator: "SKIN: Thick and supple; COAT: Short, smooth, close to body, with undercoat"
         }
       ],
       verifiedOn: null,
-      note: "General skin and short-coat care guidelines."
+      note: "Fixed earlier contradiction that called the coat a single coat; FCI Standard No. 353 specifies a short coat with undercoat."
     },
 
     suitability: {
       reliability: "estimate",
       sources: [
         {
-          id: "akc-uruguayan-cimarron-breed-profile",
+          id: "fci-uruguayan-cimarron-official-standard",
           role: "cited",
-          locator: "About the breed, Temperament, and Family life ratings"
-        },
-        {
-          id: "ukc-cimarron-uruguayo-breed-standard",
-          role: "cited",
-          locator: "Characteristics and guardian lifestyle suitability"
+          locator: "Large guardian molossoid build and courageous temperament"
         }
       ],
       verifiedOn: null,
       note:
-        "Suitability evaluations are editorial recommendations based on breed temperament, extreme courage, and guardian dominance."
+        "Editorial suitability assessment based on size, strong guardian instincts, independence, and high exercise demands."
     },
 
     funFacts: {
@@ -854,16 +857,16 @@ export const uruguayan_cimarron: Breed = {
         {
           id: "fci-uruguayan-cimarron-official-standard",
           role: "verified",
-          locator: "Brief historical summary: Natural selection, descendants of conqueror dogs"
+          locator: "Origin in Uruguay, feral survival, and ear-cropping tradition"
         },
         {
-          id: "akc-uruguayan-cimarron-breed-profile",
+          id: "the-dog-api",
           role: "verified",
-          locator: "National dog of Uruguay, mascot of the Uruguayan National Army, puma ear cropping tradition"
+          locator: "breed.history: feral descent and 1989 Uruguayan recognition"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: "Verified historical folklore and working heritage facts."
+      verifiedOn: "2026-11-26",
+      note: "Verified historical and cultural background."
     },
 
     faq: {
@@ -872,19 +875,24 @@ export const uruguayan_cimarron: Breed = {
         {
           id: "fci-uruguayan-cimarron-official-standard",
           role: "verified",
-          locator: "Origin, height (58-61 cm / 55-58 cm), weight (38-45 kg / 33-40 kg), coat, and colors"
+          locator: "Height (58–61 cm / 55–58 cm, 2 cm tolerance), weight (38–45 kg / 33–40 kg), coat with undercoat"
         },
         {
-          id: "akc-uruguayan-cimarron-breed-profile",
+          id: "the-dog-api",
           role: "verified",
-          locator: "Lifespan (10-14 years), apartment living, family life, and dog aggression"
+          locator: "Lifespan (10–12 years) and temperament"
+        },
+        {
+          id: "pmc-cimarron-uruguayo-sod1-2026",
+          role: "verified",
+          locator: "SOD1:c.118G>A DNA screening"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-11-26",
       note:
-        "FAQ answers synthesize verified standards and kennel club publications without naming registries in prose."
+        "FAQ answers synthesize verified FCI, API, and peer-reviewed genetics data in original prose."
     }
   },
 
-  updatedOn: "2026-11-17"
+  updatedOn: "2026-11-26"
 };

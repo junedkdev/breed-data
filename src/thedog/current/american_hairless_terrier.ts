@@ -1,24 +1,22 @@
 import type { Breed } from "../../schema/breed.types";
 
-export const uruguayan_cimarron: Breed = {
-  slug: "uruguayan-cimarron",
-  name: "Uruguayan Cimarron",
+export const american_hairless_terrier: Breed = {
+  slug: "american-hairless-terrier",
+  name: "American Hairless Terrier",
   scientificName: null,
   alternateNames: [
-    "Cimarrón Uruguayo",
-    "Uruguayan Cimarron",
-    "Uruguayan Bush Dog",
+    "AHT",
   ],
-  group: "Working",
+  group: "Terrier",
   origin: {
-    country: "Uruguay",
+    country: "United States",
     region: null,
   },
   images: [],
   overview: {
     summary: null,
-    description: "Large, powerful molossoid breed with robust bone structure and athletic build, known for its balanced temperament, courage, and protective instincts. This rugged working breed features a short brindle or fawn coat and strong working heritage.",
-    history: "Descended from dogs brought by Spanish and Portuguese colonizers, developed as a feral breed then shaped by natural selection in the wild. Used for herding cattle, guarding property, and hunting large game. Officially recognized in Uruguay in 1989 and recognized by the FCI.",
+    description: "Small to medium-sized, active and inquisitive terrier that comes in both hairless and coated varieties, notable for its alert expression, compact build, and friendly, intelligent nature",
+    history: "Originated in Louisiana in 1972 when a hairless puppy named Josephine was born in a litter of Rat Terriers. Developed by Edwin and Willie Scott, recognized by UKC in 1999 and AKC in 2016",
     originalPurpose: null,
     currentRoles: [],
   },
@@ -27,29 +25,26 @@ export const uruguayan_cimarron: Breed = {
     height: {
       unit: "cm",
       male: {
-        min: 58,
-        max: 61,
+        min: 30,
+        max: 41,
       },
       female: {
-        min: 55,
-        max: 58,
+        min: 30,
+        max: 41,
       },
     },
     weight: {
       unit: "kg",
       male: {
-        min: 38,
-        max: 45,
+        min: 5,
+        max: 7,
       },
       female: {
-        min: 33,
-        max: 40,
+        min: 5,
+        max: 7,
       },
     },
-    lifespanYears: {
-      min: 10,
-      max: 12,
-    },
+    lifespanYears: null,
     coatType: null,
     coatLength: null,
     coatColors: [
@@ -77,12 +72,12 @@ export const uruguayan_cimarron: Breed = {
   },
   temperament: {
     traits: [
-      "Courageous",
+      "Alert",
+      "energetic",
       "intelligent",
-      "loyal",
-      "protective",
-      "calm",
-      "confident",
+      "friendly",
+      "playful",
+      "curious",
     ],
     scores: {
       affection: null,
@@ -164,7 +159,7 @@ export const uruguayan_cimarron: Breed = {
           locator: "breed.alt_names",
         },
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-01",
       note: null,
     },
     scientificName: {
@@ -182,7 +177,7 @@ export const uruguayan_cimarron: Breed = {
           locator: "breed.breed_group",
         },
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-01",
       note: null,
     },
     "origin.country": {
@@ -194,7 +189,7 @@ export const uruguayan_cimarron: Breed = {
           locator: "breed.origin",
         },
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-01",
       note: null,
     },
     "origin.region": {
@@ -218,7 +213,7 @@ export const uruguayan_cimarron: Breed = {
           locator: "breed.description",
         },
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-01",
       note: null,
     },
     "overview.history": {
@@ -230,7 +225,7 @@ export const uruguayan_cimarron: Breed = {
           locator: "breed.history",
         },
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-01",
       note: null,
     },
     "overview.originalPurpose": {
@@ -260,8 +255,8 @@ export const uruguayan_cimarron: Breed = {
           locator: "breed.height.metric",
         },
       ],
-      verifiedOn: "2026-11-26",
-      note: null,
+      verifiedOn: "2026-12-01",
+      note: "The Dog API gave one range for the breed and did not separate males and females.",
     },
     "physical.height.female.max": {
       reliability: "reliable_source",
@@ -272,20 +267,14 @@ export const uruguayan_cimarron: Breed = {
           locator: "breed.height.metric",
         },
       ],
-      verifiedOn: "2026-11-26",
-      note: null,
+      verifiedOn: "2026-12-01",
+      note: "The Dog API gave one range for the breed and did not separate males and females.",
     },
     "physical.lifespanYears": {
-      reliability: "reliable_source",
-      sources: [
-        {
-          id: "the-dog-api",
-          role: "verified",
-          locator: "breed.life_span",
-        },
-      ],
-      verifiedOn: "2026-11-26",
-      note: null,
+      reliability: "unavailable",
+      sources: [],
+      verifiedOn: null,
+      note: "The Dog API response did not include this.",
     },
     "physical.coatType": {
       reliability: "unavailable",
@@ -308,7 +297,7 @@ export const uruguayan_cimarron: Breed = {
           locator: "GET /breeds/{id}/colours",
         },
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-01",
       note: "The colour endpoint lists variants registered for this breed, including variants applied across the species. Keep only the colours that belong to this breed.",
     },
     "physical.sheddingLevel": {
@@ -338,7 +327,7 @@ export const uruguayan_cimarron: Breed = {
           locator: "breed.temperament",
         },
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-01",
       note: null,
     },
     "temperament.scores.affection": {
@@ -626,8 +615,8 @@ export const uruguayan_cimarron: Breed = {
           locator: "breed.weight.metric",
         },
       ],
-      verifiedOn: "2026-11-26",
-      note: null,
+      verifiedOn: "2026-12-01",
+      note: "The Dog API gave one range for the breed and did not separate males and females.",
     },
     "physical.weight.female.max": {
       reliability: "reliable_source",
@@ -638,9 +627,9 @@ export const uruguayan_cimarron: Breed = {
           locator: "breed.weight.metric",
         },
       ],
-      verifiedOn: "2026-11-26",
-      note: null,
+      verifiedOn: "2026-12-01",
+      note: "The Dog API gave one range for the breed and did not separate males and females.",
     },
   },
-  updatedOn: "2026-11-26",
+  updatedOn: "2026-12-01",
 };

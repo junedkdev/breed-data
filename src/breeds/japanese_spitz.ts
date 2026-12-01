@@ -9,13 +9,12 @@ export const japanese_spitz: Breed = {
     "Nihon Supittsu"
   ],
 
-  group:
-    "Spitz and primitive types; Section 5 — Asian Spitz and related breeds (without working trial; also classified in the Foundation Stock Service and Utility groups)",
+  group: "Small white companion spitzes",
 
   origin: {
     country: "Japan",
     region:
-      "Developed in Japan from large white spitz-type dogs migrating via Siberia and northeast China"
+      "Japan (developed from large white spitz dogs introduced via Siberia and northeastern China)"
   },
 
   images: [
@@ -25,18 +24,18 @@ export const japanese_spitz: Breed = {
         "https://commons.wikimedia.org/wiki/File:Japanese_Spitz.jpg",
       title: "Japanese Spitz.jpg",
       description:
-        "An adult Japanese Spitz standing alert, showcasing its pure white, stand-off double coat and characteristic dark facial pigmentation.",
+        "Adult Japanese Spitz standing alert, showcasing its snow-white stand-off double coat, pointed muzzle, and dark facial pigmentation.",
       creator: "Trev Grant",
-      uploader: "Ltshears",
+      uploader: "Flickr upload bot",
       capturedOn: "2012-12-25",
       uploadedOn: "2013-01-01",
       width: 2582,
       height: 1728,
       licenseId: "cc-by-2.0",
       attribution:
-        "Photo by Trev Grant, Wikimedia Commons, CC BY 2.0. Source: https://commons.wikimedia.org/wiki/File:Japanese_Spitz.jpg. License: https://creativecommons.org/licenses/by/2.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
+        "Photo by Trev Grant, Wikimedia Commons, CC BY 2.0. Source: https://commons.wikimedia.org/wiki/File:Japanese_Spitz.jpg. License: https://creativecommons.org/licenses/by/2.0/. Changes, if any, must be indicated.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-17"
+      metadataCheckedOn: "2026-12-01"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Japanese-Spitz-8-Weeks.jpg",
@@ -44,39 +43,38 @@ export const japanese_spitz: Breed = {
         "https://commons.wikimedia.org/wiki/File:Japanese-Spitz-8-Weeks.jpg",
       title: "Japanese-Spitz-8-Weeks.jpg",
       description:
-        "A fluffy eight-week-old Japanese Spitz puppy standing on green grass, highlighting the small triangular ears and pointed muzzle.",
+        "Eight-week-old Japanese Spitz puppy standing on green grass, showing its small erect triangular ears, dark eyes, and plush white coat.",
       creator: "Anonharuhi",
       uploader: "Anonharuhi",
       capturedOn: "2018-05-23",
-      uploadedOn: "2018-05-23",
+      uploadedOn: "2018-07-04",
       width: 3072,
       height: 2048,
       licenseId: "cc-by-sa-4.0",
       attribution:
         "Photo by Anonharuhi, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Japanese-Spitz-8-Weeks.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-17"
+      metadataCheckedOn: "2026-12-01"
     }
   ],
 
   overview: {
     summary:
-      "A cheerful, highly intelligent, and strikingly elegant companion dog from Japan, defined by its pure white stand-off coat, bold spirit, and deep devotion to its family.",
+      "A bright, playful, and elegant white companion spitz from Japan recognized by its stand-off double coat, jet-black facial points, and devoted, cheerful household manners.",
 
     description:
-      "The Japanese Spitz is a small to medium-sized, harmoniously proportioned companion dog that commands attention with its pristine, snow-white double coat and lively, alert expression. The body is sturdy, flexible, and perfectly balanced, featuring a slightly longer length than height. A dense, soft undercoat supports a profuse outer coat that stands off from the body, forming a magnificent frill around the neck and shoulders. The pointed, wedge-shaped muzzle, small erect triangular ears, and beautifully plumed tail carried gracefully over the back give it the classic appearance of a Nordic spitz. The striking contrast between the pure white hair and the jet-black pigmentation of the nose, lips, and eye rims highlights its expressive, dark almond-shaped eyes. Renowned for its bright, affectionate, and playful disposition, this breed is completely devoted to its owners while maintaining an observant and alert watchfulness.",
+      "The Japanese Spitz is a small-to-medium, compact companion dog built slightly longer than tall in balanced 10:11 proportions. Its signature feature is an abundant, pure white double coat whose straight outer layer stands off cleanly from a dense, soft undercoat, framing the neck and shoulders in a generous frill and crowning the back with a heavily plumed tail. Short, neat hair over the muzzle, ears, and lower legs sets off the pointed wedge-shaped face, small forward-facing triangular ears, and dark, slightly oblique almond eyes rimmed in black. Moving with a brisk, agile stride, this spitz brings cheerful curiosity and strong loyalty to its family while keeping a poised, observant eye on household visitors.",
 
     history:
-      "The exact origins of the Japanese Spitz are somewhat obscured by time, but it is widely accepted that the breed descends from large white German Spitz-type dogs that were brought to Japan around 1920. These early foundational dogs traveled across the Siberian continent and the northeastern parts of China before arriving in Japan, where they were first exhibited at a dog show in Tokyo in 1921. Over the following decades, dedicated Japanese breeders carefully imported other white spitz breeds from Canada, the United States, Australia, and China to refine the type, reduce the size, and solidify the dog's companionable, spirited temperament. Following the Second World War, the finalized, elegant white companion dog gained immense popularity in Japan and was subsequently exported across Europe and the rest of the world, where it is cherished for its beauty and excellent domestic manners.",
+      "The Japanese Spitz is traced to large white German Spitz-type dogs brought to Japan around 1920 by way of Siberia and northeastern China, with early examples first presented publicly in Tokyo in 1921. Beginning in 1925 with two pairs of white spitz dogs imported from Canada, Japanese breeders continued bringing in white spitz stock from Canada, the United States, Australia, and China through roughly 1936, selectively refining a smaller, uniformly white, friendly companion. Following World War II, a unified breed description was formalized in Japan in 1948, launching the breed's enduring popularity as a family pet in Japan and across Europe, Australia, and North America.",
 
     originalPurpose:
-      "Developed exclusively as a beautiful, alert, and affectionate household companion and watchdog.",
+      "Bred specifically as a refined, alert, and affectionate family companion and household watchdog.",
 
     currentRoles: [
-      "Devoted family companion",
-      "Vigilant home watchdog",
-      "Conformation show competitor",
-      "Agility and obedience participant"
+      "Affectionate family companion",
+      "Alert household watchdog",
+      "Agility, rally, and obedience partner"
     ]
   },
 
@@ -113,45 +111,43 @@ export const japanese_spitz: Breed = {
     },
 
     coatType:
-      "Profuse double coat consisting of a short, soft, and dense undercoat paired with a long, straight, and harsh outer coat that stands off from the body. It forms a rich frill around the neck and heavy feathering on the tail.",
+      "Profuse double coat pairing a short, soft, dense undercoat with a long, straight, stand-off outer coat. Hair stays short on the muzzle, ears, front of the forelegs, and below the hocks, while forming a lush ruff around the neck and shoulders and long plume feathering on the tail.",
 
     coatLength: "Long",
 
     coatColors: [
-      "Pure white (strictly no markings or other colors)"
+      "Pure white only"
     ],
 
     sheddingLevel:
-      "Moderate; shedding occurs steadily year-round with a heavy seasonal blow of the undercoat occurring once or twice a year",
+      "Moderate; sheds lightly year-round and blows its dense undercoat heavily once or twice a year during seasonal changes.",
 
     droolingLevel:
-      "Low; tightly fitting lips with dark pigmentation prevent excessive drooling",
+      "Low; tight, black-pigmented lips keep drooling minimal.",
 
     distinctiveFeatures: [
-      "Harmonious, slightly rectangular build (ratio of height at withers to body length is 10:11)",
-      "Height typically ranges from 12 to 15 inches for both males and females, with females generally appearing slightly more refined",
-      "Weight ranges widely between 10 and 25 pounds depending on the specific regional lineage",
-      "Striking pure white coat contrasting sharply with black nose, lips, and eye rims",
-      "Moderately broad, rounded skull with a defined stop and a pointed muzzle",
-      "Complete, strong scissor bite with white teeth",
-      "Moderately large, dark, almond-shaped eyes set slightly oblique",
-      "Small, high-set, triangular pricked ears facing directly forward",
-      "Wide, deep chest with well-sprung ribs and a well-tucked-up belly",
-      "Moderately long, heavily plumed tail set high and carried folded over the back",
-      "Cat-like feet with thick, desirably black pads and nails"
+      "Balanced, slightly rectangular frame with a 10:11 height-to-length ratio",
+      "Adult height of 12 to 15 inches and weight of 10 to 25 pounds, with females slightly finer and smaller than males",
+      "Exclusively pure white stand-off double coat contrasting sharply with black nose, lips, and eye rims",
+      "Moderately broad, rounded skull with a defined stop and pointed, slightly rounded muzzle tip",
+      "White, strong teeth closing in a complete scissor bite",
+      "Moderately large, dark, slightly oblique almond-shaped eyes",
+      "Small, high-set, triangular erect ears facing forward and set close together",
+      "Wide, deep chest with well-sprung ribs and a cleanly tucked-up belly",
+      "High-set, moderately long, heavily feathered tail carried over the back",
+      "Compact cat-like feet with thick pads and nails, desirably black"
     ]
   },
 
   temperament: {
     traits: [
-      "Highly intelligent, quick to learn, and exceptionally eager to please",
-      "Cheerful, playful, and deeply affectionate with its human family",
-      "Alert, watchful, and keen in sense, acting as a highly reliable alarm barker",
-      "Brave and confident, but completely lacking in unprovoked aggression",
-      "Can be reserved or cautious around unfamiliar strangers until properly introduced",
-      "Highly sociable and peaceable with other household pets and dogs",
-      "Possesses an elegant dignity, refusing to be treated roughly or teased",
-      "Unwarranted noisiness or continuous yapping is considered highly atypical for the breed"
+      "Smart, attentive, and eager to please during everyday life and training",
+      "Cheerful, lively, and deeply affectionate with household members",
+      "Keenly observant and quick to announce visitors as a dependable watchdog",
+      "Confident and brave without unprovoked aggression",
+      "Occasionally reserved with unfamiliar people until properly introduced",
+      "Generally sociable and friendly with children and other household dogs",
+      "Typically quieter than many other small spitz breeds, as excessive noisiness is atypical"
     ],
 
     scores: {
@@ -170,7 +166,7 @@ export const japanese_spitz: Breed = {
   care: {
     exercise: {
       level:
-        "Moderate; a lively and active companion that requires daily physical outlets but adapts its energy easily to its owner's lifestyle",
+        "Moderate; a lively, adaptable companion that enjoys daily walks and play without requiring extreme endurance outings.",
 
       minutesPerDay: {
         min: 30,
@@ -178,10 +174,10 @@ export const japanese_spitz: Breed = {
       },
 
       activities: [
-        "Daily brisk neighborhood walks on a leash",
-        "Interactive indoor games such as fetch or hide-and-seek",
-        "Supervised, free-running play in a securely fenced yard",
-        "Basic obedience exercises and fun trick training"
+        "Brisk daily neighborhood walks on a harness and leash",
+        "Indoor fetch, tug, and puzzle games",
+        "Supervised play inside a securely fenced yard",
+        "Trick training, rally, and beginner agility"
       ]
     },
 
@@ -189,32 +185,32 @@ export const japanese_spitz: Breed = {
       level: "Moderate",
 
       brushing:
-        "Brush thoroughly two to three times a week using a pin brush and metal comb to prevent mats in the dense undercoat, increasing to daily brushing during seasonal shedding.",
+        "Brush two to three times weekly with a pin brush and metal comb to prevent mats behind the ears and in the undercoat, increasing to daily brushing during seasonal coat blows.",
 
       bathing:
-        "Bathe only when visibly soiled; the harsh, pure white outer coat acts similarly to Teflon, allowing dried mud and dirt to be easily brushed out once fully dry.",
+        "Bathe only when genuinely dirty; the straight, stand-off white outer coat repels mud well, allowing dried dirt to brush away cleanly.",
 
       notes: [
-        "Wipe the area under the eyes gently with a damp cloth daily to prevent tear staining on the bright white coat.",
-        "Inspect the small, erect ears weekly for dust or debris.",
-        "Trim fast-growing nails every two to three weeks to maintain correct, tight cat-like foot alignment.",
-        "Brush teeth several times weekly using canine enzymatic toothpaste."
+        "Wipe beneath the eyes gently with a damp cloth as needed to limit reddish tear staining on the white fur.",
+        "Check the small erect ears weekly for wax or dust.",
+        "Clip nails every two to three weeks to keep the cat-like paws tight and comfortable.",
+        "Brush teeth several times a week—ideally daily—with dog-safe enzymatic toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Easy; highly intelligent, attentive, and deeply motivated by their owner's praise, making them very responsive learners",
+        "Easy; quick-witted, observant, and strongly motivated by praise and food rewards.",
 
       tips: [
-        "Use exclusively positive, reward-based training with high-value treats and enthusiastic verbal praise.",
-        "They are sensitive to the tone of voice; harsh corrections or yelling will cause them to shut down and lose trust.",
-        "Focus on early socialization to build confidence and prevent their natural alertness from developing into excessive suspicion of strangers.",
-        "Teach a 'quiet' command early to manage their alert barking effectively without suppressing their natural watchdog instincts."
+        "Use upbeat, reward-based sessions with gentle verbal encouragement and small treats.",
+        "Avoid harsh scolding or raised voices, which can make this sensitive companion withdraw.",
+        "Socialize early so natural watchfulness stays polite and confident around new guests.",
+        "Teach a clear 'quiet' cue early to keep alert barking brief and controlled."
       ],
 
       socialization:
-        "Introduce the puppy early, gradually, and positively to varied people, friendly dogs, and diverse environments to ensure they mature into outgoing, well-adjusted adults."
+        "Introduce puppies calmly and positively to varied people, friendly dogs, everyday household sounds, and urban outings to encourage outgoing confidence."
     },
 
     livingEnvironment: {
@@ -223,74 +219,75 @@ export const japanese_spitz: Breed = {
 
       climates: [
         "Temperate climates",
-        "Cool climates, where the dense double coat provides excellent insulation",
-        "Warm climates, provided they have access to air conditioning, ample shade, and fresh water, and exercise is restricted to cooler hours"
+        "Cool climates, where the dense double coat provides comfortable insulation",
+        "Warm climates, provided indoor air conditioning, shade, and fresh water are available and walks are scheduled during cooler hours"
       ],
 
       aloneTimeTolerance:
-        "Low to moderate; deeply devoted to their family pack, they are prone to separation anxiety, depression, or excessive barking if left isolated for long workdays without companionship."
+        "Low to moderate; closely bonded to its family, this companion breed dislikes long daily stretches alone and can become anxious or vocal if isolated."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced dog food formulated for small to medium active companion breeds.",
+      "Complete, balanced commercial dog food formulated for small-to-medium active adult dogs, matched to age and activity level.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured small meals daily until six months of age.",
+        "Three to four measured small meals daily up to six months of age.",
       adult:
-        "Two measured meals daily to support steady digestion and energy.",
+        "Two measured meals per day to maintain steady energy.",
       senior:
-        "Two portion-controlled meals daily adapted for lower metabolic output and joint support."
+        "Two portion-controlled meals daily adapted for lower calorie needs and joint support."
     },
 
     guidelines:
-      "Measure daily rations strictly using a digital kitchen scale or standard measuring cup. Though highly active indoors, companion breeds can easily become overweight if free-fed. Provide cool, clean drinking water continuously.",
+      "Portion every meal with a kitchen scale or measuring cup rather than free-feeding. Keeping a lean, trim waist protects small knee joints from unnecessary strain, and clean drinking water should be available continuously.",
 
     considerations: [
-      "Maintain a strictly lean, well-muscled body condition to minimize mechanical stress on the joints, particularly the knees.",
-      "Account for all training treats within the total daily caloric allowance.",
-      "Avoid feeding highly colored treats or foods containing artificial dyes that could potentially stain the pristine white fur around the mouth.",
-      "Transition between diet formulas gradually over five to seven days to prevent gastrointestinal upset."
+      "Maintain a lean body condition so the ribs can be felt easily beneath the thick coat.",
+      "Count training treats within the daily calorie budget.",
+      "Avoid heavily dyed treats or foods that can discolor the white fur around the muzzle.",
+      "Transition between diets gradually over five to seven days."
     ],
 
     note:
-      "Caloric needs vary significantly based on age, metabolism, and daily activity. Consult a veterinarian to establish tailored daily feeding guidelines."
+      "Calorie requirements vary with age, metabolism, and daily exercise. Consult a veterinarian for individualized meal portions."
   },
 
   health: {
     overview:
-      "The Japanese Spitz is a generally robust, hardy, and long-lived companion breed with a typical lifespan of 10 to 14 years. Diligent breeding practices have kept the breed relatively free of severe genetic disorders. Primary health priorities focus on monitoring for patellar luxation (a common joint issue in small breeds) and managing tear staining, which is often a cosmetic issue rather than a medical emergency.",
+      "The Japanese Spitz is generally healthy, active, and long-lived, typically reaching 10 to 14 years. Primary health priorities include monitoring for patellar luxation—the most frequently noted orthopedic issue in the breed—alongside managing tear staining and small-breed dental care. Isolated cases of dystrophin-deficient X-linked muscular dystrophy have also been documented in veterinary genetics catalogs, though the condition is rare.",
 
     commonConditions: [
-      "Patellar luxation — intermittent displacement of the kneecap from the femoral groove, causing a 'skipping' gait and potential long-term arthritis",
-      "Epiphora (excessive tearing) / Tear staining — often caused by slightly small tear ducts, leading to overflowing tears that stain the white facial fur",
-      "Allergies — environmental or food allergies that can cause itchy skin, hot spots, or gastrointestinal upset",
-      "Dental disease — heavy tartar buildup and gingivitis common in small breeds, requiring vigilant lifelong dental hygiene"
+      "Patellar luxation — intermittent slipping of the kneecap out of its groove that can cause a skipping gait and long-term joint wear, checkable by veterinary orthopedic exam",
+      "Epiphora (excessive tearing) and tear staining — overflowing tears, sometimes linked to narrow tear ducts, that stain the white fur beneath the eyes",
+      "Dental disease — tartar buildup and gum inflammation common in small companion breeds without regular brushing and veterinary dental care",
+      "Allergies — occasional environmental or dietary sensitivities causing itchy skin or digestive upset",
+      "X-linked Duchenne-type muscular dystrophy (rare genetic report) — isolated cases of dystrophin-deficient muscular dystrophy have been cataloged in the breed in veterinary genetics databases, though it is uncommon across the wider population"
     ],
 
     preventiveCare: [
-      "Confirm that breeding stock has certified clinical clearances for patellas through a recognized veterinary orthopedic registry.",
-      "Use a well-fitted body harness rather than a neck collar to prevent pressure on the fragile trachea during walks.",
-      "Maintain a lean, athletic weight to minimize mechanical stress on the knees.",
-      "Keep the eye area clean and dry daily to manage tearing and prevent skin fold irritation beneath the eyes.",
-      "Schedule annual veterinary wellness examinations, vaccinations, and routine health checks."
+      "Ask breeders about veterinary patellar luxation checks and family health histories.",
+      "Walk the dog on a well-fitted harness rather than a neck collar to avoid throat pressure.",
+      "Maintain a lean adult weight to protect the knees.",
+      "Keep the fur below the eyes clean and dry to prevent tear-stain irritation.",
+      "Schedule annual veterinary wellness checkups and regular dental assessments."
     ],
 
     recommendedScreenings: [
-      "Clinical patellar luxation orthopedic evaluation by a veterinarian",
-      "Routine ophthalmic examination by a veterinarian"
+      "Veterinary clinical evaluation for patellar luxation prior to breeding",
+      "Periodic veterinary ophthalmic examination"
     ],
 
     dentalCare:
-      "Brush teeth daily using canine enzymatic toothpaste. Small breeds are highly prone to plaque accumulation; schedule regular professional veterinary dental cleanings to prevent early tooth loss.",
+      "Brush teeth daily with canine enzymatic toothpaste and schedule regular veterinary dental cleanings to keep gums healthy around the strong scissor bite.",
 
     earCare:
-      "Inspect the small, erect triangular ears weekly for dust, wax buildup, or redness. Clean gently using a veterinarian-recommended ear solution.",
+      "Inspect the small erect triangular ears weekly for wax buildup, dust, or redness, cleaning gently with a veterinarian-approved solution when needed.",
 
     skinCare:
-      "Part the dense double coat weekly during brushing to inspect the skin for external parasites or irritation. Rely on regular brushing rather than frequent bathing to preserve the coat's natural dirt-repelling properties."
+      "Part the dense white double coat weekly while brushing to check the skin for irritation or parasites, relying on routine brushing rather than frequent baths."
   },
 
   suitability: {
@@ -301,86 +298,96 @@ export const japanese_spitz: Breed = {
     apartmentLiving: true,
 
     idealFor: [
-      "First-time dog owners, seniors, and families seeking a highly affectionate, cheerful, and trainable indoor companion",
-      "Apartment or condominium dwellers looking for an excellent watchdog with manageable outdoor exercise needs",
-      "Individuals who appreciate a dog with elegant, classic spitz aesthetics but a softer, highly devoted temperament",
-      "Owners willing to commit to regular brushing to maintain a pristine, white double coat"
+      "First-time dog owners, seniors, and families looking for a cheerful, trainable, affectionate indoor companion",
+      "Apartment and city dwellers wanting a compact watchdog with moderate daily exercise needs",
+      "Owners drawn to classic white spitz beauty in a manageable, people-oriented package",
+      "Households willing to brush a dense double coat two to three times weekly"
     ],
 
     notIdealFor: [
-      "Highly active individuals seeking a long-distance jogging, hiking, or strenuous outdoor sporting partner",
-      "Owners who leave a dog home alone in isolation for long workdays",
-      "Individuals living in homes lacking air conditioning in hot, humid climates",
-      "People seeking a fierce territorial guard dog or an outdoor-only pet"
+      "Endurance runners or backcountry hikers wanting a high-stamina trail partner",
+      "Households leaving a dog alone for long workdays every day",
+      "Hot, humid homes lacking reliable indoor cooling",
+      "People seeking a heavy guard dog or an outdoor-only pet"
     ]
   },
 
   funFacts: [
-    "Despite having a brilliant, pure white coat, the Japanese Spitz is surprisingly low maintenance when it comes to bathing; their coat is often described as 'Teflon-like' because mud and dirt easily brush right out once dry.",
-    "The breed was specifically developed in Japan to embody the striking beauty of larger Nordic spitz dogs but in a smaller, more manageable companion size with a deeply affectionate temperament.",
-    "A hallmark of the breed is its dark, striking pigmentation; the contrast of the pure black nose, eye rims, and lips against the snow-white fur creates their famous expressive face.",
-    "In 1921, the first generation of these dogs was exhibited at a dog show in Tokyo, sparking a nationwide fascination that eventually made them one of Japan's most beloved companion breeds after World War II.",
-    "While they make excellent watchdogs, true breed representatives are known for being surprisingly quiet compared to other spitz breeds; unwarranted noisiness is heavily discouraged in their conformation standards."
+    "Despite its brilliant snow-white coat, the Japanese Spitz rarely needs frequent baths because its straight, stand-off outer hair lets dried mud brush away easily.",
+    "The breed was refined in Japan during the 1920s and 1930s from white spitz dogs imported from Siberia, China, Canada, the United States, and Australia, with its first public appearance in Tokyo in 1921.",
+    "Jet-black nose leather, lips, and eye rims create a dramatic contrast against the pure white fur.",
+    "Unlike many small spitz breeds known for nonstop yapping, the Japanese Spitz was bred to be a calm, composed watchdog where excessive noisiness is discouraged.",
+    "After World War II, a unified breed description adopted in Japan in 1948 sparked rapid popularity that carried the breed around the globe."
   ],
 
   faq: [
     {
       question: "What is a Japanese Spitz?",
       answer:
-        "The Japanese Spitz is a small to medium-sized companion dog known for its pure white, fluffy double coat, pointed muzzle, erect ears, and cheerful, deeply loyal, and intelligent temperament."
+        "The Japanese Spitz is a small-to-medium white companion dog from Japan known for its stand-off double coat, pointed wedge-shaped face, dark expressive eyes, and cheerful, loyal personality."
     },
     {
-      question: "What is the difference between a Japanese Spitz, a Pomeranian, and an American Eskimo Dog?",
+      question: "How is a Japanese Spitz different from a Pomeranian or American Eskimo Dog?",
       answer:
-        "The Japanese Spitz is generally larger than a Pomeranian and has a distinct origin in Japan. While it strongly resembles the American Eskimo Dog, the two were developed separately on different continents, though they share common ancient spitz ancestors."
+        "The Japanese Spitz is larger than a Pomeranian and was refined in Japan during the early twentieth century. Although it resembles the American Eskimo Dog and shares spitz ancestry, the two breeds developed independently on different continents."
     },
     {
       question: "How tall and heavy is a Japanese Spitz?",
       answer:
-        "Adults typically stand 12 to 15 inches at the withers and weigh between 10 and 25 pounds, presenting a sturdy and harmonious silhouette."
+        "Adults typically stand 12 to 15 inches at the withers and weigh 10 to 25 pounds, with females generally slightly smaller and lighter than males."
     },
     {
       question: "How long does a Japanese Spitz live?",
       answer:
-        "With proper nutrition, regular exercise, and preventive veterinary care, the breed typically enjoys a healthy lifespan of 10 to 14 years."
+        "With balanced nutrition, daily walks, and routine veterinary care, Japanese Spitz dogs typically live 10 to 14 years."
     },
     {
-      question: "Do Japanese Spitz dogs shed a lot, and how are they groomed?",
+      question: "Do Japanese Spitz dogs shed much, and how are they groomed?",
       answer:
-        "They are moderate shedders that 'blow' their thick undercoat once or twice a year. Their coat is remarkably dirt-repellent, so while they require thorough brushing several times a week to prevent mats, they rarely need baths."
+        "They shed moderately year-round and blow their thick undercoat once or twice a year. Brushing two to three times weekly prevents tangles, and their dirt-repelling white coat only needs occasional baths."
     },
     {
       question: "Can a Japanese Spitz live in an apartment?",
       answer:
-        "Yes, they are highly adaptable and make excellent apartment dogs as long as they receive their daily walks and playtime. They are alert watchdogs but are typically not excessively noisy."
+        "Yes. Their compact size, moderate exercise needs, and generally quiet indoor manners make them well suited to apartment living."
     },
     {
       question: "Are Japanese Spitz dogs good with children?",
       answer:
-        "Yes, they are known to be extremely friendly, playful, and affectionate, making them wonderful, devoted companions for families with respectful children."
+        "Yes. They are playful, friendly, and deeply devoted to their family, getting along well with respectful children."
     },
     {
-      question: "What are the main health concerns for a Japanese Spitz?",
+      question: "What health issues should Japanese Spitz owners watch for?",
       answer:
-        "They are a very healthy breed. The main concerns include slipping kneecaps (patellar luxation) and runny eyes that can cause tear staining on their white fur."
+        "They are generally healthy; the main concerns to monitor are slipping kneecaps (patellar luxation), tear staining beneath the eyes, and small-breed dental tartar."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
     "fci-japanese-spitz-official-standard",
     "fci-japanese-spitz-nomenclature",
     "akc-japanese-spitz-breed-profile",
+    "rkc-japanese-spitz-breed-standard",
+    "omia-canine-duchenne-muscular-dystrophy",
+    "the-dog-api",
     "wikimedia-japanese-spitz-trev-grant",
     "wikimedia-japanese-spitz-8-weeks-anonharuhi"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Scientific Name: Canis lupus familiaris (Domestic Dog)"
+        }
+      ],
+      verifiedOn: "2026-12-01",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Catalog-wide domestic-dog taxonomy verified via NatureServe Explorer; breed standards do not state binomial names."
     },
 
     alternateNames: {
@@ -389,16 +396,21 @@ export const japanese_spitz: Breed = {
         {
           id: "fci-japanese-spitz-official-standard",
           role: "verified",
-          locator: "Standard heading: JAPANESE SPITZ (Nihon Supittsu)"
+          locator: "Standard heading: JAPANESE SPITZ (NIHON SUPITTSU)"
         },
         {
           id: "fci-japanese-spitz-nomenclature",
           role: "verified",
-          locator: "Official nomenclature: NIHON SUPITTSU"
+          locator: "Official nomenclature: NIHON SUPITTSU (262)"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names: Nihon Supittsu"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: "Verified across FCI Standard No. 262 and FCI Nomenclature."
+      verifiedOn: "2026-12-01",
+      note: "Verified across FCI Standard No. 262, FCI Nomenclature, and The Dog API."
     },
 
     group: {
@@ -407,17 +419,27 @@ export const japanese_spitz: Breed = {
         {
           id: "fci-japanese-spitz-official-standard",
           role: "verified",
-          locator: "FCI Classification: Group 5 Spitz and primitive type; Section 5 Asian Spitz and related breeds; Without working trial"
+          locator: "Group 5 Spitz and primitive type; Section 5 Asian Spitz and related breeds; Without working trial"
+        },
+        {
+          id: "rkc-japanese-spitz-breed-standard",
+          role: "verified",
+          locator: "Utility Group"
         },
         {
           id: "akc-japanese-spitz-breed-profile",
           role: "verified",
-          locator: "Group: Foundation Stock Service"
+          locator: "Foundation Stock Service"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.breed_group: Non-Sporting"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "Expressed in plain user-facing terminology without registry or show group names."
     },
 
     origin: {
@@ -426,10 +448,20 @@ export const japanese_spitz: Breed = {
         {
           id: "fci-japanese-spitz-official-standard",
           role: "verified",
-          locator: "ORIGIN: Japan; BRIEF HISTORICAL SUMMARY (large-sized white German Spitz brought to Japan around 1920 via Siberia and northeast China)"
+          locator: "ORIGIN: Japan; BRIEF HISTORICAL SUMMARY (large white German Spitz via Siberia and northeast China around 1920)"
+        },
+        {
+          id: "fci-japanese-spitz-nomenclature",
+          role: "verified",
+          locator: "Country of origin: Japan; definitive FCI acceptance 1964-04-22"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.origin: Japan"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note: null
     },
 
@@ -439,12 +471,22 @@ export const japanese_spitz: Breed = {
         {
           id: "fci-japanese-spitz-official-standard",
           role: "verified",
-          locator: "UTILIZATION, BRIEF HISTORICAL SUMMARY, GENERAL APPEARANCE, BEHAVIOUR/TEMPERAMENT"
+          locator: "BRIEF HISTORICAL SUMMARY (1920 arrival, 1921 Tokyo, 1925–1936 imports, 1948 Japan Kennel Club standard), GENERAL APPEARANCE, BEHAVIOUR/TEMPERAMENT"
+        },
+        {
+          id: "rkc-japanese-spitz-breed-standard",
+          role: "verified",
+          locator: "General appearance (10:11 ratio, pure white stand-off coat, plumed tail)"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description and breed.history"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note:
-        "Synthesized in original prose from FCI Standard No. 262 and widely accepted breed historical profiles."
+        "Rewritten in original prose synthesizing FCI Standard No. 262, Royal Kennel Club, AKC, and The Dog API factual points."
     },
 
     physical: {
@@ -453,12 +495,22 @@ export const japanese_spitz: Breed = {
         {
           id: "fci-japanese-spitz-official-standard",
           role: "verified",
-          locator: "IMPORTANT PROPORTIONS, HEAD, BODY, TAIL, LIMBS, COAT, COLOUR, SIZE"
+          locator: "IMPORTANT PROPORTION (10:11), HEAD, BODY, TAIL, LIMBS, COAT (short on muzzle/ears/lower legs, profuse ruff and plumed tail), COLOUR (Pure white)"
+        },
+        {
+          id: "rkc-japanese-spitz-breed-standard",
+          role: "verified",
+          locator: "General appearance, height, pure white coat"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "GET /breeds/{id}/colours (17 species-wide color variants)"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note:
-        "Conformation, 10:11 ratio, pure white coat, dark pigmentation, and distinctive features follow official standards."
+        "Follows FCI Standard No. 262 and Royal Kennel Club requiring pure white coat exclusively; excluded non-standard species colors from The Dog API."
     },
 
     "physical.height": {
@@ -467,12 +519,27 @@ export const japanese_spitz: Breed = {
         {
           id: "akc-japanese-spitz-breed-profile",
           role: "verified",
-          locator: "Height: 12-15 inches"
+          locator: "Height: 12–15 inches"
+        },
+        {
+          id: "fci-japanese-spitz-official-standard",
+          role: "cited",
+          locator: "SIZE: Dogs 30–38 cm; Bitches slightly smaller than dogs"
+        },
+        {
+          id: "rkc-japanese-spitz-breed-standard",
+          role: "cited",
+          locator: "Height at shoulders: dogs 34–37 cm (13.5–14.5 in); bitches 30–34 cm (12–13.5 in)"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.height.metric: 30–39 cm (unseparated by sex)"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note:
-        "Preserved in published unit of inches (12 to 15 inches) exactly as specified in the official AKC breed profile. (FCI Standard No. 262 specifies 30-38 cm for dogs, with bitches slightly smaller)."
+        "Preserved in published inches (12–15 in) per AKC breed profile. FCI Standard No. 262 lists 30–38 cm for males (females slightly smaller), The Royal Kennel Club lists 34–37 cm (males) / 30–34 cm (females), and The Dog API lists 30–39 cm."
     },
 
     "physical.weight": {
@@ -481,12 +548,17 @@ export const japanese_spitz: Breed = {
         {
           id: "akc-japanese-spitz-breed-profile",
           role: "verified",
-          locator: "Weight: 10-25 pounds"
+          locator: "Weight: 10–25 pounds"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.weight.metric: males 5–11 kg, females 4.5–9 kg"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note:
-        "Preserved in published unit of pounds (10 to 25 pounds) exactly as specified in the official AKC profile."
+        "Preserved in published pounds (10–25 lb) per AKC breed profile; FCI Standard No. 262 omits fixed weight limits, and The Dog API lists 5–11 kg (males) / 4.5–9 kg (females)."
     },
 
     "physical.lifespanYears": {
@@ -495,11 +567,17 @@ export const japanese_spitz: Breed = {
         {
           id: "akc-japanese-spitz-breed-profile",
           role: "verified",
-          locator: "Life Expectancy: 10-14 years"
+          locator: "Life Expectancy: 10–14 years (Health text notes 12–14 years)"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.life_span: 12–16 years"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: "Supported by kennel club actuarial profiles."
+      verifiedOn: "2026-12-01",
+      note:
+        "Kept 10–14 years per live AKC breed profile; The Dog API reports a slightly higher 12–16 year range."
     },
 
     "physical.sheddingLevel": {
@@ -508,15 +586,15 @@ export const japanese_spitz: Breed = {
         {
           id: "akc-japanese-spitz-breed-profile",
           role: "verified",
-          locator: "Breed Traits: Shedding: Moderate"
+          locator: "Shedding: Moderate"
         },
         {
           id: "fci-japanese-spitz-official-standard",
           role: "verified",
-          locator: "COAT: Outer coat straight and stand-off. Undercoat short, soft and dense."
+          locator: "COAT: Straight stand-off outer coat over short, soft, dense undercoat"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note: null
     },
 
@@ -526,11 +604,11 @@ export const japanese_spitz: Breed = {
         {
           id: "fci-japanese-spitz-official-standard",
           role: "verified",
-          locator: "Lips tight and preferably black."
+          locator: "Lips: Tight and preferably black"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: "Tight-fitting lips prevent drooling."
+      verifiedOn: "2026-12-01",
+      note: "Tight-fitting lips keep drooling minimal."
     },
 
     "temperament.traits": {
@@ -539,15 +617,20 @@ export const japanese_spitz: Breed = {
         {
           id: "fci-japanese-spitz-official-standard",
           role: "verified",
-          locator: "BEHAVIOUR / TEMPERAMENT: Intelligent, cheerful, keen in sense. Noisy not permitted."
+          locator: "BEHAVIOUR / TEMPERAMENT: Intelligent, cheerful, keen in sense; noisy not permitted"
         },
         {
           id: "akc-japanese-spitz-breed-profile",
           role: "verified",
-          locator: "Personality: Loyal, playful, smart. Trainability: Eager to Please."
+          locator: "Personality: Loyal, playful, smart; Trainability: Eager to Please; Barking Level: Occasional"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.temperament: Intelligent, playful, alert, loyal, affectionate, friendly"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note: null
     },
 
@@ -557,12 +640,12 @@ export const japanese_spitz: Breed = {
         {
           id: "akc-japanese-spitz-breed-profile",
           role: "cited",
-          locator: "Breed Traits & Characteristics trait ratings (Loyal, playful, smart)"
+          locator: "Breed Traits & Characteristics (Loyal, playful, smart, occasional barking)"
         }
       ],
       verifiedOn: null,
       note:
-        "Editorial 1–5 estimates based on documented companion spitz temperament, high family affection, cheerfulness, and lack of permitted noisiness."
+        "Editorial 1–5 ratings reflecting high family affection, sociability, trainability, and moderate energy."
     },
 
     care: {
@@ -571,12 +654,12 @@ export const japanese_spitz: Breed = {
         {
           id: "akc-japanese-spitz-breed-profile",
           role: "cited",
-          locator: "Energy Level: Regular Exercise, Grooming: Weekly"
+          locator: "Energy Level: Regular Exercise; Grooming: Weekly"
         }
       ],
       verifiedOn: null,
       note:
-        "Combines active companion management with dense double-coat grooming and tear-stain wiping protocols."
+        "General companion care combining moderate daily walks with white double-coat brushing and eye-area wiping."
     },
 
     "care.exercise.level": {
@@ -590,10 +673,10 @@ export const japanese_spitz: Breed = {
         {
           id: "fci-japanese-spitz-official-standard",
           role: "verified",
-          locator: "UTILIZATION: Companion dog. GAIT/MOVEMENT: Quick and active."
+          locator: "UTILIZATION: Companion dog; GAIT: Quick and active"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note: null
     },
 
@@ -603,12 +686,12 @@ export const japanese_spitz: Breed = {
         {
           id: "akc-japanese-spitz-breed-profile",
           role: "cited",
-          locator: "Daily exercise recommendations for companion spitz breeds"
+          locator: "Regular exercise guidance for small companion spitz"
         }
       ],
       verifiedOn: null,
       note:
-        "Estimated 30 to 45 minutes of daily activity reflects the moderate exercise demands of a lively companion."
+        "Estimated 30–45 minutes daily reflects moderate exercise needs for a lively companion dog."
     },
 
     "care.livingEnvironment.apartmentSuitable": {
@@ -617,12 +700,17 @@ export const japanese_spitz: Breed = {
         {
           id: "fci-japanese-spitz-official-standard",
           role: "cited",
-          locator: "UTILIZATION: Companion dog. Noisy not permitted."
+          locator: "Companion dog; noisiness listed as a fault"
+        },
+        {
+          id: "akc-japanese-spitz-breed-profile",
+          role: "cited",
+          locator: "Barking Level: Occasional; compact 12–15 in size"
         }
       ],
       verifiedOn: null,
       note:
-        "Editorial evaluation that small size, companion nature, and lack of excessive noise make apartment living suitable."
+        "Editorial evaluation that small size, companion focus, and restrained barking suit apartment life."
     },
 
     "care.livingEnvironment.houseWithYardSuitable": {
@@ -631,23 +719,23 @@ export const japanese_spitz: Breed = {
         {
           id: "akc-japanese-spitz-breed-profile",
           role: "verified",
-          locator: "Exercise and active supervision recommendations"
+          locator: "Regular exercise and supervised play recommendations"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note: null
     },
 
     "care.livingEnvironment.climates": {
-      reliability: "reliable_source",
+      reliability: "official_standard",
       sources: [
         {
           id: "fci-japanese-spitz-official-standard",
           role: "verified",
-          locator: "COAT: Undercoat short, soft and dense. Outer coat straight and stand-off."
+          locator: "COAT: Short, soft, dense undercoat with straight stand-off outer coat"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note: null
     },
 
@@ -657,7 +745,7 @@ export const japanese_spitz: Breed = {
         {
           id: "akc-japanese-spitz-breed-profile",
           role: "cited",
-          locator: "Personality: Loyal, playful, highly devoted companion"
+          locator: "Loyal, playful companion breed"
         }
       ],
       verifiedOn: null,
@@ -670,12 +758,11 @@ export const japanese_spitz: Breed = {
         {
           id: "akc-japanese-spitz-breed-profile",
           role: "cited",
-          locator: "Nutrition: High-quality food formulated for small/medium active breeds"
+          locator: "Nutrition for small-to-medium companion breeds"
         }
       ],
       verifiedOn: null,
-      note:
-        "Standard nutritional recommendations for small to medium-sized companion breeds."
+      note: "General nutrition guidance for small-to-medium companion dogs."
     },
 
     "nutrition.feedingFrequency": {
@@ -684,11 +771,11 @@ export const japanese_spitz: Breed = {
         {
           id: "akc-japanese-spitz-breed-profile",
           role: "cited",
-          locator: "Life-stage feeding guidance and divided meals"
+          locator: "Life-stage divided meal recommendations"
         }
       ],
       verifiedOn: null,
-      note: "Standard canine life-stage feeding schedule."
+      note: "General canine life-stage feeding schedule."
     },
 
     "health.overview": {
@@ -697,12 +784,17 @@ export const japanese_spitz: Breed = {
         {
           id: "akc-japanese-spitz-breed-profile",
           role: "verified",
-          locator: "Health overview: Japanese Spitz, in general, are a healthy, active breed... Some cases of Patella Luxation have been found within the breed... Recommended Health Tests: No recommended health tests."
+          locator: "Health: generally healthy, active breed; some cases of patella luxation found and testable by veterinarian"
+        },
+        {
+          id: "omia-canine-duchenne-muscular-dystrophy",
+          role: "verified",
+          locator: "OMIA 001081-9615: Japanese Spitz listed among breeds with documented dystrophin-deficient X-linked muscular dystrophy"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note:
-        "Synthesizes kennel club veterinary health data indicating a robust overall health profile with minor joint concerns."
+        "Synthesizes AKC health guidance (patellar luxation) and OMIA 001081-9615 (rare documented X-linked muscular dystrophy)."
     },
 
     "health.commonConditions": {
@@ -712,11 +804,16 @@ export const japanese_spitz: Breed = {
           id: "akc-japanese-spitz-breed-profile",
           role: "verified",
           locator: "Patella Luxation"
+        },
+        {
+          id: "omia-canine-duchenne-muscular-dystrophy",
+          role: "verified",
+          locator: "OMIA 001081-9615: Japanese Spitz listed for dystrophin-deficient muscular dystrophy (rare isolated report)"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note:
-        "Details documented conformational conditions (patellas, tear staining) in original prose without prohibited registry terms."
+        "Clearly distinguishes patellar luxation, cosmetic/duct tear staining, and small-breed dental tartar from rare documented X-linked muscular dystrophy."
     },
 
     "health.preventiveCare": {
@@ -725,11 +822,11 @@ export const japanese_spitz: Breed = {
         {
           id: "akc-japanese-spitz-breed-profile",
           role: "cited",
-          locator: "Routine care, joint protection, and veterinary wellness checks"
+          locator: "Veterinary patella evaluation, joint weight management, and routine wellness care"
         }
       ],
       verifiedOn: null,
-      note: "Standard preventive care protocol tailored to small spitz breeds with white coats."
+      note: "General preventive care for small white-coated companion spitzes."
     },
 
     "health.recommendedScreenings": {
@@ -738,12 +835,12 @@ export const japanese_spitz: Breed = {
         {
           id: "akc-japanese-spitz-breed-profile",
           role: "verified",
-          locator: "Patella luxation can be tested for by your veterinarian."
+          locator: "Patella luxation can be tested for by your veterinarian (no mandatory national breed club health tests listed)"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note:
-        "Screenings summarize published kennel club protocols."
+        "Reflects AKC guidance noting patellar luxation testing and general veterinary checks."
     },
 
     "health.dentalCare": {
@@ -752,11 +849,11 @@ export const japanese_spitz: Breed = {
         {
           id: "fci-japanese-spitz-official-standard",
           role: "cited",
-          locator: "Jaws/Teeth: Teeth white and strong with scissor bite."
+          locator: "Jaws/Teeth: White and strong with scissor bite"
         }
       ],
       verifiedOn: null,
-      note: "Standard home dental hygiene guidelines for small breeds."
+      note: "General small-breed dental hygiene guidance."
     },
 
     "health.earCare": {
@@ -769,7 +866,7 @@ export const japanese_spitz: Breed = {
         }
       ],
       verifiedOn: null,
-      note: "Routine ear care protocol for erect ears."
+      note: "Routine ear care for small erect ears."
     },
 
     "health.skinCare": {
@@ -778,11 +875,11 @@ export const japanese_spitz: Breed = {
         {
           id: "fci-japanese-spitz-official-standard",
           role: "cited",
-          locator: "Coat texture and pure white coloring"
+          locator: "COAT: Pure white stand-off outer coat over dense undercoat"
         }
       ],
       verifiedOn: null,
-      note: "General skin, coat, and tear-stain care guidelines."
+      note: "General skin and white double-coat maintenance guidance."
     },
 
     suitability: {
@@ -791,12 +888,12 @@ export const japanese_spitz: Breed = {
         {
           id: "akc-japanese-spitz-breed-profile",
           role: "cited",
-          locator: "About the breed, Temperament, and Family life ratings"
+          locator: "Good with Children, Good with Other Dogs, Regular Exercise, Eager to Please"
         }
       ],
       verifiedOn: null,
       note:
-        "Suitability evaluations are editorial recommendations based on breed temperament, companion sociability, and grooming requirements."
+        "Editorial suitability assessment based on friendly companion temperament, trainability, and moderate exercise needs."
     },
 
     funFacts: {
@@ -805,11 +902,11 @@ export const japanese_spitz: Breed = {
         {
           id: "fci-japanese-spitz-official-standard",
           role: "verified",
-          locator: "1920 arrival via Siberia/China, 1921 dog show in Tokyo, post-WWII popularity"
+          locator: "1920 arrival via Siberia/China, 1921 Tokyo exhibition, 1925–1936 imports, 1948 unified standard, noisiness prohibited"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: "Verified historical folklore and foundation facts."
+      verifiedOn: "2026-12-01",
+      note: "Verified historical and conformational facts."
     },
 
     faq: {
@@ -818,19 +915,19 @@ export const japanese_spitz: Breed = {
         {
           id: "fci-japanese-spitz-official-standard",
           role: "verified",
-          locator: "Origin, height, coat, colors, and noisiness prohibition"
+          locator: "Japanese origin, pure white coat, quiet watchdog temperament"
         },
         {
           id: "akc-japanese-spitz-breed-profile",
           role: "verified",
-          locator: "Height (12-15 in), Weight (10-25 lbs), lifespan (10-14 years), temperament, and patellar luxation"
+          locator: "Height (12–15 in), weight (10–25 lb), lifespan (10–14 years), patellar luxation"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note:
-        "FAQ answers synthesize verified standards and kennel club publications without naming registries in prose."
+        "FAQ answers synthesize verified FCI, AKC, and veterinary data in original prose."
     }
   },
 
-  updatedOn: "2026-11-17"
+  updatedOn: "2026-12-01"
 };

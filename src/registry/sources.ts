@@ -18370,304 +18370,304 @@ export const sources = defineSources({
     note: "Photograph (1632 x 1224 px) of an 11-year-old Portuguese Pointer resting outdoors by Afonso Silva~commonswiki (captured and uploaded 2006-06-29). Licensed under CC BY-SA 3.0 / GFDL on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "fci-uruguayan-cimarron-official-standard": {
+"fci-uruguayan-cimarron-official-standard": {
     id: "fci-uruguayan-cimarron-official-standard",
     name: "FCI - Cimarrón Uruguayo Official Breed Standard No. 353",
     url: "https://www.fci.be/Nomenclature/Standards/353g02-en.pdf",
     type: "official_breed_standard",
     publishedOn: "2022-07-08",
-    accessedOn: "2026-11-17",
-    note: "Official English FCI Standard No. 353 (valid standard dated 2022-06-16, published 2022-07-08). Covers Uruguayan origin, Group 2 Pinschers and Schnauzers, Molossoid breeds, Swiss Mountain- and Cattle dogs, Section 2.1 Molossoid, Dogue type classification without working trial, robust mastiff build, short brindle or fawn coat with undercoat, withers height (males 58-61 cm, females 55-58 cm, 2 cm tolerance), and weight (males 38-45 kg, females 33-40 kg).",
+    accessedOn: "2026-11-26",
+    note: "Official English FCI Standard No. 353 (valid standard dated 2022-06-16, published 2022-07-08). Covers Uruguayan origin, Group 2 Section 2.1 Molossian/Mastiff type without working trial, short smooth coat with undercoat, brindle/fawn/bluish colors (genetic chocolate disqualifying), withers height (males 58-61 cm, females 55-58 cm, 2 cm tolerance), and weight (males 38-45 kg, females 33-40 kg).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "fci-uruguayan-cimarron-nomenclature": {
+"fci-uruguayan-cimarron-nomenclature": {
     id: "fci-uruguayan-cimarron-nomenclature",
     name: "FCI - Cimarrón Uruguayo Breed Nomenclature (No. 353)",
     url: "https://www.fci.be/en/nomenclature/CIMARRON-URUGUAYO-353.html",
     type: "official_breed_standard",
     publishedOn: "2022-07-08",
-    accessedOn: "2026-11-17",
-    note: "Official FCI breed nomenclature record confirming Uruguay as country of origin, Group 2 Section 2.1 classification without working trial, definitive recognition date (2017-11-07), and official multilingual name (Cimarrón Uruguayo).",
+    accessedOn: "2026-11-26",
+    note: "Official FCI breed nomenclature record confirming Uruguay as country of origin, Group 2 Section 2.1 classification without working trial, definitive recognition date (2017-11-07), and official name (Cimarrón Uruguayo).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "ukc-cimarron-uruguayo-breed-standard": {
+"ukc-cimarron-uruguayo-breed-standard": {
     id: "ukc-cimarron-uruguayo-breed-standard",
     name: "United Kennel Club - Cimarron Uruguayo Breed Standard",
     url: "https://www.ukcdogs.com/cimarron-uruguayo",
     type: "official_breed_standard",
     publishedOn: "2006-07-01",
-    accessedOn: "2026-11-17",
-    note: "Official UKC breed standard (Guardian Dog Group, recognized 2006) covering conformation, rectangular proportions, short brindle/fawn coat, and highly territorial guardian behavior.",
+    accessedOn: "2026-11-26",
+    note: "United Kennel Club Guardian Dog Group breed standard reference (recognized 2006; direct page fetch restricted during verification).",
     publisher: "United Kennel Club"
   },
-  "akc-uruguayan-cimarron-breed-profile": {
+"akc-uruguayan-cimarron-breed-profile": {
     id: "akc-uruguayan-cimarron-breed-profile",
     name: "American Kennel Club - Uruguayan Cimarron Dog Breed Information",
     url: "https://www.akc.org/dog-breeds/uruguayan-cimarron/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-17",
-    note: "Official AKC breed profile (Foundation Stock Service) covering Uruguayan national dog history, feral survival, lifespan (10-14 years), temperament, and grooming.",
+    accessedOn: "2026-11-26",
+    note: "Legacy AKC breed profile reference retained for catalog continuity (page could not be verified live on akc.org during 2026-11-26 audit; factual values verified via FCI Standard No. 353, PMC13577606, and The Dog API).",
     publisher: "American Kennel Club"
   },
-  "wikimedia-uruguayan-cimarron-1-canarian": {
+"wikimedia-uruguayan-cimarron-1-canarian": {
     id: "wikimedia-uruguayan-cimarron-1-canarian",
     name: "Wikimedia Commons - File:Uruguayan Cimarron 1.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Uruguayan_Cimarron_1.jpg",
     type: "other",
     publishedOn: "2016-12-11",
-    accessedOn: "2026-11-17",
-    note: "High-resolution photograph (600 x 497 px) of a female Uruguayan Cimarron standing outdoors by Canarian (captured and uploaded 2016-12-11). Licensed under CC BY-SA 4.0 on Wikimedia Commons.",
+    accessedOn: "2026-11-26",
+    note: "Photograph (600 x 497 px) of a female fawn-brindle Uruguayan Cimarron by Canarian (captured and uploaded 2016-12-11). Licensed under CC BY-SA 4.0 on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-uruguayan-cimarron-2-canarian": {
+"wikimedia-uruguayan-cimarron-2-canarian": {
     id: "wikimedia-uruguayan-cimarron-2-canarian",
-    name: "Wikimedia Commons - File:Uruguayan Cimarron 2.jpg",
-    url: "https://commons.wikimedia.org/wiki/File:Uruguayan_Cimarron_2.jpg",
+    name: "Wikimedia Commons - File:Helsinki 6 Dec 2015 Uruguayan Cimarron 2.JPG",
+    url: "https://commons.wikimedia.org/wiki/File:Helsinki_6_Dec_2015_Uruguayan_Cimarron_2.JPG",
     type: "other",
-    publishedOn: "2016-12-11",
-    accessedOn: "2026-11-17",
-    note: "Photograph (600 x 549 px) featuring a female fawn brindle Uruguayan Cimarron sitting attentively by Canarian (captured and uploaded 2016-12-11). Licensed under CC BY-SA 4.0 on Wikimedia Commons.",
+    publishedOn: "2015-12-18",
+    accessedOn: "2026-11-26",
+    note: "Verified replacement for non-existent File:Uruguayan_Cimarron_2.jpg. Photograph (625 x 535 px) of a Uruguayan Cimarron in Helsinki by Томасина (captured 2015-12-06, uploaded 2015-12-18). Licensed under CC BY-SA 4.0 on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "fci-west-siberian-laika-official-standard": {
+"fci-west-siberian-laika-official-standard": {
     id: "fci-west-siberian-laika-official-standard",
     name: "FCI - West Siberian Laika Official Breed Standard No. 306",
     url: "https://www.fci.be/Nomenclature/Standards/306g05-en.pdf",
     type: "official_breed_standard",
     publishedOn: "2011-03-02",
-    accessedOn: "2026-11-17",
-    note: "Official English FCI Standard No. 306 (valid standard dated 2010-10-13, published 2011-03-02). Covers Russian origin (Ural and West Siberia), Group 5 Spitz and primitive types, Section 2 Nordic Hunting Dogs classification with working trial, primitive wolf-like build, curled tail, bark-pointing behavior, withers height (males 55-62 cm, females 51-58 cm), and weight (males 18-28 kg, females 16-23 kg).",
+    accessedOn: "2026-12-01",
+    note: "Official English FCI Standard No. 306 (valid standard dated 2010-10-13, published 2011-03-02). Covers Russian origin (Ural and West Siberia, Khanty and Mansi dogs united 1947, standard 1952), Group 5 Section 2 Nordic hunting dogs with working trial, harsh coat with woolly undercoat and unfeathered tail/trousers, accepted colors (black/black-and-white severe fault), and withers height (males 55-62 cm, females 51-58 cm; no fixed numeric weight limits).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "fci-west-siberian-laika-nomenclature": {
+"fci-west-siberian-laika-nomenclature": {
     id: "fci-west-siberian-laika-nomenclature",
     name: "FCI - West Siberian Laika Breed Nomenclature (No. 306)",
     url: "https://www.fci.be/en/nomenclature/WEST-SIBERIAN-LAIKA-306.html",
     type: "official_breed_standard",
     publishedOn: "2011-03-02",
-    accessedOn: "2026-11-17",
-    note: "Official FCI breed nomenclature record confirming Russia as country of origin, Group 5 Section 2 classification with working trial, definitive recognition date (1980-06-03), and official multilingual name (Zapadnosibirskaya Laika).",
+    accessedOn: "2026-12-01",
+    note: "Official FCI breed nomenclature record confirming Russia as country of origin, Group 5 Section 2 classification with working trial, definitive recognition date (1980-06-03), valid standard date (2010-10-13), and official name (Zapadno-Sibirskaïa Laïka).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "akc-west-siberian-laika-breed-profile": {
+"akc-west-siberian-laika-breed-profile": {
     id: "akc-west-siberian-laika-breed-profile",
     name: "American Kennel Club - West Siberian Laika Dog Breed Information",
     url: "https://www.akc.org/dog-breeds/west-siberian-laika/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-17",
-    note: "Official AKC breed profile (Foundation Stock Service) covering indigenous Khanty and Mansi roots, bark-pointing hunting style, height (20-24 inches), weight (40-55 lbs), lifespan (12-14 years), temperament, robust primitive health, and grooming.",
+    accessedOn: "2026-12-01",
+    note: "Legacy AKC URL retained for catalog continuity (West Siberian Laika is not recognized by AKC and this URL does not resolve live; factual values verified via FCI Standard No. 306, PMC studies, and The Dog API).",
     publisher: "American Kennel Club"
   },
-  "ukc-west-siberian-laika-breed-standard": {
+"ukc-west-siberian-laika-breed-standard": {
     id: "ukc-west-siberian-laika-breed-standard",
     name: "United Kennel Club - West Siberian Laika Breed Standard",
     url: "https://www.ukcdogs.com/west-siberian-laika",
     type: "official_breed_standard",
-    publishedOn: "1998-01-01",
-    accessedOn: "2026-11-17",
-    note: "Official UKC breed standard (Northern Breed Group, recognized 1998) covering conformation, rectangular proportions, primitive spitz build, harsh coat, and highly independent hunting behavior.",
+    publishedOn: "1996-01-01",
+    accessedOn: "2026-12-01",
+    note: "United Kennel Club Northern Breed Group reference (UKC recognized 1996; direct page fetch restricted during verification).",
     publisher: "United Kennel Club"
   },
-  "wikimedia-laika-zapadnosyberyjska-2009-pl": {
+"wikimedia-laika-zapadnosyberyjska-2009-pl": {
     id: "wikimedia-laika-zapadnosyberyjska-2009-pl",
-    name: "Wikimedia Commons - File:Laika zapadnosyberyjska 2009 pl.jpg",
-    url: "https://commons.wikimedia.org/wiki/File:Laika_zapadnosyberyjska_2009_pl.jpg",
+    name: "Wikimedia Commons - File:West Siberian Laika.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:West_Siberian_Laika.jpg",
     type: "other",
-    publishedOn: "2009-02-17",
-    accessedOn: "2026-11-17",
-    note: "High-resolution photograph (2548 x 1985 px) of an adult West Siberian Laika standing alert outdoors by Piotr Jaworski (captured 2009-02-14, uploaded by PioM 2009-02-17). Licensed under CC BY-SA 3.0 on Wikimedia Commons.",
+    publishedOn: "2005-07-30",
+    accessedOn: "2026-12-01",
+    note: "Verified replacement for non-existent File:Laika_zapadnosyberyjska_2009_pl.jpg. Photograph (1024 x 768 px) of an adult male West Siberian Laika by PrzemekL (uploaded 2005-07-30). Released into the Public Domain by the copyright holder on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-lajka-zapadnosyberyjska-212": {
+"wikimedia-lajka-zapadnosyberyjska-212": {
     id: "wikimedia-lajka-zapadnosyberyjska-212",
-    name: "Wikimedia Commons - File:Lajka zapadnosyberyjska 212.jpg",
-    url: "https://commons.wikimedia.org/wiki/File:Lajka_zapadnosyberyjska_212.jpg",
+    name: "Wikimedia Commons - File:West Siberian Laika in Riga 1.JPG",
+    url: "https://commons.wikimedia.org/wiki/File:West_Siberian_Laika_in_Riga_1.JPG",
     type: "other",
-    publishedOn: "2006-07-20",
-    accessedOn: "2026-11-17",
-    note: "Photograph (600 x 438 px) featuring a West Siberian Laika in profile, showing its wedge-shaped head and curled tail by Pleple2000 (captured and uploaded 2006-07-20). Licensed under CC BY-SA 3.0 on Wikimedia Commons.",
+    publishedOn: "2013-11-25",
+    accessedOn: "2026-12-01",
+    note: "Verified replacement for non-existent File:Lajka_zapadnosyberyjska_212.jpg. Photograph (1681 x 2327 px) of a West Siberian Laika in Riga by Томасина (captured 2013-11-10, uploaded 2013-11-25). Licensed under CC BY-SA 3.0 on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "fci-japanese-spitz-official-standard": {
+"fci-japanese-spitz-official-standard": {
     id: "fci-japanese-spitz-official-standard",
     name: "FCI - Japanese Spitz (Nihon Supittsu) Official Breed Standard No. 262",
     url: "http://www.fci.be/nomenclature/Standards/262g05-en.pdf",
     type: "official_breed_standard",
     publishedOn: "1999-06-16",
-    accessedOn: "2026-11-17",
-    note: "Official English FCI Standard No. 262 (valid standard dated 1987, published 1999-06-16). Covers Japanese origin, Group 5 Spitz and primitive type, Section 5 Asian Spitz and related breeds classification without working trial, pure white coat, 10:11 proportions, noise prohibition, and withers height (males 30-38 cm).",
+    accessedOn: "2026-12-01",
+    note: "Official English FCI Standard No. 262 (valid standard dated 1987-01-01, English edition published 1999-06-16). Covers Japanese origin (1920 arrival, 1921 Tokyo exhibition, 1925-1936 imports, 1948 unified standard), Group 5 Section 5 Asian Spitz without working trial, pure white stand-off coat, 10:11 proportions, noisiness prohibition, and withers height (males 30-38 cm, females slightly smaller).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "fci-japanese-spitz-nomenclature": {
+"fci-japanese-spitz-nomenclature": {
     id: "fci-japanese-spitz-nomenclature",
     name: "FCI - Japanese Spitz Breed Nomenclature (No. 262)",
     url: "https://www.fci.be/en/nomenclature/JAPANESE-SPITZ-262.html",
     type: "official_breed_standard",
     publishedOn: "1999-06-16",
-    accessedOn: "2026-11-17",
-    note: "Official FCI breed nomenclature record confirming Japan as country of origin, Group 5 Section 5 classification without working trial, definitive recognition date (1964-04-22), and official multilingual name (Nihon Supittsu).",
+    accessedOn: "2026-12-01",
+    note: "Official FCI breed nomenclature record confirming Japan as country of origin, Group 5 Section 5 classification without working trial, definitive recognition date (1964-04-22), valid standard date (1987-01-01), and official name (Nihon Supittsu).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "akc-japanese-spitz-breed-profile": {
+"akc-japanese-spitz-breed-profile": {
     id: "akc-japanese-spitz-breed-profile",
     name: "American Kennel Club - Japanese Spitz Dog Breed Information",
     url: "https://www.akc.org/dog-breeds/japanese-spitz/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-17",
-    note: "Official AKC breed profile (Foundation Stock Service) covering companion temperament, height (12-15 inches), weight (10-25 pounds), lifespan (10-14 years), patellar luxation, and grooming.",
+    accessedOn: "2026-12-01",
+    note: "Official AKC Foundation Stock Service breed profile covering height (12-15 inches), weight (10-25 pounds), life expectancy (10-14 years), occasional barking, moderate shedding, and patellar luxation health guidance.",
     publisher: "American Kennel Club"
   },
-  "wikimedia-japanese-spitz-trev-grant": {
+"wikimedia-japanese-spitz-trev-grant": {
     id: "wikimedia-japanese-spitz-trev-grant",
     name: "Wikimedia Commons - File:Japanese Spitz.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Japanese_Spitz.jpg",
     type: "other",
     publishedOn: "2013-01-01",
-    accessedOn: "2026-11-17",
-    note: "High-resolution photograph (2582 x 1728 px) of an adult Japanese Spitz standing alert by Trev Grant (captured 2012-12-25, uploaded by Ltshears 2013-01-01). Licensed under CC BY 2.0 on Wikimedia Commons.",
+    accessedOn: "2026-12-01",
+    note: "Photograph (2582 x 1728 px) of an adult Japanese Spitz by Trev Grant (captured 2012-12-25, uploaded via Flickr upload bot on 2013-01-01). Licensed under CC BY 2.0 (attribution only, not ShareAlike) on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-japanese-spitz-8-weeks-anonharuhi": {
+"wikimedia-japanese-spitz-8-weeks-anonharuhi": {
     id: "wikimedia-japanese-spitz-8-weeks-anonharuhi",
     name: "Wikimedia Commons - File:Japanese-Spitz-8-Weeks.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Japanese-Spitz-8-Weeks.jpg",
     type: "other",
-    publishedOn: "2018-05-23",
-    accessedOn: "2026-11-17",
-    note: "Photograph (3072 x 2048 px) featuring an eight-week-old Japanese Spitz puppy standing on grass by Anonharuhi (captured and uploaded 2018-05-23). Licensed under CC BY-SA 4.0 on Wikimedia Commons.",
+    publishedOn: "2018-07-04",
+    accessedOn: "2026-12-01",
+    note: "Photograph (3072 x 2048 px) of an eight-week-old Japanese Spitz puppy by Anonharuhi (captured 2018-05-23, uploaded to Commons 2018-07-04). Licensed under CC BY-SA 4.0 on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "fci-cao-da-serra-de-aires-official-standard": {
+"fci-cao-da-serra-de-aires-official-standard": {
     id: "fci-cao-da-serra-de-aires-official-standard",
     name: "FCI - Cão da Serra de Aires Official Breed Standard No. 93",
     url: "https://www.fci.be/Nomenclature/Standards/093g01-en.pdf",
     type: "official_breed_standard",
-    publishedOn: "2008-11-04",
-    accessedOn: "2026-11-17",
-    note: "Official English FCI Standard No. 93 (valid standard dated 2008-11-04). Covers Portuguese origin (Alentejo region), Group 1 Sheepdogs and Cattledogs (except Swiss Cattledogs), Section 1 Sheepdogs classification without working trial, monkey-like facial expression, lack of undercoat, withers height (males 45-55 cm, females 42-52 cm), and weight (17-27 kg).",
+    publishedOn: "2009-03-30",
+    accessedOn: "2026-12-01",
+    note: "Official English FCI Standard No. 93 (valid standard dated 2008-11-04, English edition published 2009-03-30). Covers Portuguese origin (Alentejo), Group 1 Section 1 Sheepdogs without working trial, monkey-like expression, long goat-like single coat without undercoat, withers height (males 45-55 cm, females 42-52 cm), and weight (17-27 kg).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "fci-cao-da-serra-de-aires-nomenclature": {
+"fci-cao-da-serra-de-aires-nomenclature": {
     id: "fci-cao-da-serra-de-aires-nomenclature",
     name: "FCI - Cão da Serra de Aires Breed Nomenclature (No. 93)",
-    url: "https://www.fci.be/en/nomenclature/PORTUGUESE-SHEEPDOG-93.html",
+    url: "https://fci.be/en/nomenclature/CAO-DA-SERRA-DE-AIRES-93.html",
     type: "official_breed_standard",
-    publishedOn: "2008-11-04",
-    accessedOn: "2026-11-17",
-    note: "Official FCI breed nomenclature record confirming Portugal as country of origin, Group 1 Section 1 classification without working trial, definitive recognition date (1954-02-26), and official multilingual names (Cão da Serra de Aires, Portuguese Sheepdog).",
+    publishedOn: "2009-03-30",
+    accessedOn: "2026-12-01",
+    note: "Official FCI breed nomenclature record confirming Portugal as country of origin, Group 1 Section 1 classification without working trial, definitive recognition, English standard publication date (2009-03-30), and official names (Cão da Serra de Aires / Portuguese Sheepdog).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "cpc-cao-da-serra-de-aires-standard": {
+"cpc-cao-da-serra-de-aires-standard": {
     id: "cpc-cao-da-serra-de-aires-standard",
     name: "Clube Português de Canicultura - Estalão do Cão da Serra de Aires",
     url: "https://www.cpc.pt/racas/racas-portuguesas/cao-da-serra-de-aires/",
     type: "official_breed_standard",
     publishedOn: null,
-    accessedOn: "2026-11-17",
-    note: "Official Portuguese Kennel Club (CPC) breed standard and profile for Cão da Serra de Aires, documenting native Iberian heritage, Alentejo herding history, morphological proportions, 'monkey dog' trait, and lack of undercoat.",
+    accessedOn: "2026-12-01",
+    note: "Official Portuguese Kennel Club (CPC) breed standard reference for Cão da Serra de Aires.",
     publisher: "Clube Português de Canicultura"
   },
-  "akc-portuguese-sheepdog-breed-profile": {
+"akc-portuguese-sheepdog-breed-profile": {
     id: "akc-portuguese-sheepdog-breed-profile",
     name: "American Kennel Club - Portuguese Sheepdog Dog Breed Information",
     url: "https://www.akc.org/dog-breeds/portuguese-sheepdog/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-17",
-    note: "Official AKC breed profile (Foundation Stock Service) covering Alentejo plains history, 'Monkey Dog' nickname, lifespan (12-15 years), temperament, and grooming.",
+    accessedOn: "2026-12-01",
+    note: "Official AKC Foundation Stock Service breed profile listing height (16.5-21.5 inches), weight (37.5-59 pounds), life expectancy (12-13 years), and exceptionally intelligent, lively temperament.",
     publisher: "American Kennel Club"
   },
-  "ukc-portuguese-sheepdog-breed-standard": {
+"ukc-portuguese-sheepdog-breed-standard": {
     id: "ukc-portuguese-sheepdog-breed-standard",
     name: "United Kennel Club - Portuguese Sheepdog Breed Standard",
     url: "https://www.ukcdogs.com/portuguese-sheepdog",
     type: "official_breed_standard",
     publishedOn: "2006-07-01",
-    accessedOn: "2026-11-17",
-    note: "Official UKC breed standard (Herding Dog Group, recognized 2006) covering conformation, rectangular proportions, monkey-like facial expression, and highly intelligent herding behavior.",
+    accessedOn: "2026-12-01",
+    note: "United Kennel Club Herding Dog Group breed standard reference (recognized 2006; direct page fetch restricted during verification).",
     publisher: "United Kennel Club"
   },
-  "wikimedia-cao-da-serra-de-aires-erk": {
+"wikimedia-cao-da-serra-de-aires-erk": {
     id: "wikimedia-cao-da-serra-de-aires-erk",
-    name: "Wikimedia Commons - File:Cao da serra de aires.jpg",
-    url: "https://commons.wikimedia.org/wiki/File:Cao_da_serra_de_aires.jpg",
+    name: "Wikimedia Commons - File:Owczarek portugalski pl.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Owczarek_portugalski_pl.jpg",
     type: "other",
-    publishedOn: "2006-03-31",
-    accessedOn: "2026-11-17",
-    note: "High-resolution photograph (799 x 600 px) of an adult Cão da Serra de Aires standing outdoors by Erk (captured 2005-09-24, uploaded by Erk~commonswiki 2006-03-31). Licensed under CC BY-SA 3.0 on Wikimedia Commons.",
+    publishedOn: "2007-08-28",
+    accessedOn: "2026-12-01",
+    note: "Verified replacement for non-existent File:Cao_da_serra_de_aires.jpg. Photograph (3272 x 2016 px) of a Cão da Serra de Aires in Racibórz, Poland by Pleple2000 (captured June 2007, uploaded 2007-08-28). Licensed under CC BY-SA 3.0 / GFDL on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-cao-da-serra-de-aires-canarian": {
+"wikimedia-cao-da-serra-de-aires-canarian": {
     id: "wikimedia-cao-da-serra-de-aires-canarian",
-    name: "Wikimedia Commons - File:Cão da Serra de Aires 1.jpg",
-    url: "https://commons.wikimedia.org/wiki/File:C%C3%A3o_da_Serra_de_Aires_1.jpg",
+    name: "Wikimedia Commons - File:CA-CSA-BIS.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:CA-CSA-BIS.jpg",
     type: "other",
-    publishedOn: "2013-10-18",
-    accessedOn: "2026-11-17",
-    note: "Photograph (1774 x 1222 px) featuring a close-up of a Cão da Serra de Aires by Canarian (captured and uploaded 2013-10-18). Licensed under CC BY-SA 3.0 on Wikimedia Commons.",
+    publishedOn: "2021-04-03",
+    accessedOn: "2026-12-01",
+    note: "Verified replacement for non-existent File:Cão_da_Serra_de_Aires_1.jpg. High-resolution photograph (4185 x 3160 px) of a standing Cão da Serra de Aires by Jmanur (captured 2017-11-05, uploaded to Commons 2021-04-03). Licensed under CC BY-SA 4.0 on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "fci-shikoku-official-standard": {
+"fci-shikoku-official-standard": {
     id: "fci-shikoku-official-standard",
     name: "FCI - Shikoku Official Breed Standard No. 319",
     url: "https://www.fci.be/Nomenclature/Standards/319g05-en.pdf",
     type: "official_breed_standard",
-    publishedOn: "2017-02-09",
-    accessedOn: "2026-11-17",
-    note: "Official English FCI Standard No. 319. Covers Japanese origin, Group 5 Spitz and primitive types, Section 5 Asian Spitz and related breeds classification without working trial, sesame/red coat colors, and withers height (males 52 cm, females 49 cm, with a tolerance of +/- 3 cm).",
+    publishedOn: "2017-02-10",
+    accessedOn: "2026-12-01",
+    note: "Official English FCI Standard No. 319 (valid standard dated 2016-10-30, English edition published 2017-02-10). Covers Japanese origin (Kochi Prefecture; Awa, Hongawa, and Hata varieties; 1937 Natural Monument), Group 5 Section 5 Asian Spitz without working trial, sesame/red/black-and-tan colors (pinto fault), and withers height (males 52 cm, females 49 cm, +/- 3 cm tolerance; no fixed numeric weight limits).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "fci-shikoku-nomenclature": {
+"fci-shikoku-nomenclature": {
     id: "fci-shikoku-nomenclature",
     name: "FCI - Shikoku Breed Nomenclature (No. 319)",
     url: "https://www.fci.be/en/nomenclature/SHIKOKU-319.html",
     type: "official_breed_standard",
-    publishedOn: "2017-02-09",
-    accessedOn: "2026-11-17",
-    note: "Official FCI breed nomenclature record confirming Japan as country of origin, Group 5 Section 5 classification without working trial, definitive recognition date (1982-01-26), and official multilingual name (Shikoku).",
+    publishedOn: "2017-02-10",
+    accessedOn: "2026-12-01",
+    note: "Official FCI breed nomenclature record confirming Japan as country of origin, Group 5 Section 5 classification without working trial, definitive recognition date (1982-02-01), valid standard date (2016-10-30), and English publication date (2017-02-10).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "nippo-shikoku-breed-standard": {
+"nippo-shikoku-breed-standard": {
     id: "nippo-shikoku-breed-standard",
     name: "Nihon Ken Hozonkai (NIPPO) - Shikoku Standard and Data",
     url: "https://www.nihonken-hozonkai.or.jp/",
     type: "official_breed_standard",
     publishedOn: null,
-    accessedOn: "2026-11-17",
-    note: "Official Japanese parent club and primary registry (NIPPO) breed data detailing Kochi-ken regional history, wild boar hunting utility, and specific working weight ranges (17-23 kg for males, 15-18 kg for females).",
+    accessedOn: "2026-12-01",
+    note: "Official Japanese preservation registry portal (Nihon Ken Hozonkai / NIPPO) for native Japanese breeds including the Shikoku.",
     publisher: "Nihon Ken Hozonkai"
   },
-  "akc-shikoku-breed-profile": {
+"akc-shikoku-breed-profile": {
     id: "akc-shikoku-breed-profile",
     name: "American Kennel Club - Shikoku Dog Breed Information",
     url: "https://www.akc.org/dog-breeds/shikoku/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-17",
-    note: "Official AKC breed profile (Foundation Stock Service) covering Japanese national monument designation, primitive hunting heritage, lifespan (12-15 years typically), temperament, high prey drive, and grooming.",
+    accessedOn: "2026-12-01",
+    note: "Legacy AKC Foundation Stock Service URL retained for catalog continuity (page could not be verified live on akc.org during 2026-12-01 audit; factual values verified via FCI Standard No. 319, PMC8538799, and The Dog API).",
     publisher: "American Kennel Club"
   },
-  "wikimedia-shikoku-dog-bigsteeve": {
+"wikimedia-shikoku-dog-bigsteeve": {
     id: "wikimedia-shikoku-dog-bigsteeve",
     name: "Wikimedia Commons - File:Shikoku dog.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Shikoku_dog.jpg",
     type: "other",
     publishedOn: "2006-10-28",
-    accessedOn: "2026-11-17",
-    note: "Photograph (362 x 480 px) of an adult Shikoku dog shown in profile, with a curled tail, by Bigsteeve (uploaded by Caronna 2006-10-28). Licensed under CC BY-SA 3.0 on Wikimedia Commons.",
+    accessedOn: "2026-12-01",
+    note: "Photograph (362 x 480 px) of an adult Shikoku Ken in profile by Bigsteeve (uploaded to Commons by Caronna on 2006-10-28; capture date unstated). Licensed under CC BY-SA 3.0 / GFDL on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-shikoku-ken-1-canarian": {
+"wikimedia-shikoku-ken-1-canarian": {
     id: "wikimedia-shikoku-ken-1-canarian",
     name: "Wikimedia Commons - File:Shikoku Ken 1.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Shikoku_Ken_1.jpg",
     type: "other",
-    publishedOn: "2016-12-10",
-    accessedOn: "2026-11-17",
-    note: "Photograph (4592 x 3056 px) of a sesame Shikoku standing alert outdoors by Canarian (captured and uploaded 2016-12-10). Licensed under CC BY-SA 4.0 on Wikimedia Commons.",
+    publishedOn: "2016-12-11",
+    accessedOn: "2026-12-01",
+    note: "Photograph (570 x 600 px) of a male red-sesame Shikoku Ken by Canarian (captured 2016-12-10, uploaded 2016-12-11). Licensed under CC BY-SA 4.0 on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
   "akc-american-hairless-terrier-breed-standard": {
@@ -26231,6 +26231,428 @@ export const sources = defineSources({
     publishedOn: null,
     accessedOn: "2026-11-27",
     note: "French pedigree register (LOF) statistics for 2025, published January 2026 (day not printed). Groupe VI row FRANCAIS BLANC ET ORANGE: registrations 2024 = 4, registrations 2025 = 0, confirmations 2025 = 0. Covers LOF registrations only; many pack hounds are not registered.",
+  },
+  "pmc-cimarron-uruguayo-sod1-2026": {
+    id: "pmc-cimarron-uruguayo-sod1-2026",
+    name: "BJVM / PMC13577606 (2026) - SOD1:c.118G>A mutation in the Cimarrón Uruguayo dog: prevalence, drift dynamics, and structural effects",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13577606/",
+    type: "scientific_publication",
+    publishedOn: "2026-09-11",
+    accessedOn: "2026-11-26",
+    note: "Peer-reviewed study in Brazilian Journal of Veterinary Medicine (2026 Sep 11;48:e005526; PMID: 42746632; PMCID: PMC13577606) genotyping 82 Cimarrón Uruguayo dogs across Uruguay and reporting the degenerative-myelopathy-associated SOD1:c.118G>A (E40K) allele frequency at q = 0.177.",
+    publisher: "Brazilian Journal of Veterinary Medicine (via PubMed Central)"
+  },
+  "fci-tatra-shepherd-dog-official-standard": {
+    id: "fci-tatra-shepherd-dog-official-standard",
+    name: "FCI - Polski Owczarek Podhalański (Tatra Shepherd Dog) Official Breed Standard No. 252",
+    url: "https://www.fci.be/Nomenclature/Standards/252g01-en.pdf",
+    type: "official_breed_standard",
+    publishedOn: null,
+    accessedOn: "2026-12-01",
+    note: "Official English FCI Standard No. 252 for the Polski Owczarek Podhalański (Tatra Shepherd Dog). Covers Polish origin in the Podhale and Tatra Mountains, Group 1 Section 1 Sheepdogs classification without working trial, livestock-guardian utilization, rectangular proportions, dry proportionate head, black nose, taut dark-edged lips, scissor bite (pincer accepted), dark brown slightly slanting eyes, medium thick triangular well-furred drop ears, dewlap-free neck with abundant mane, non-curling hock-length tail, dense white double coat (cream patches undesirable), calm alert courageous temperament, and withers height (males 65-70 cm, females 60-65 cm). Omits weight.",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "fci-tatra-shepherd-dog-nomenclature": {
+    id: "fci-tatra-shepherd-dog-nomenclature",
+    name: "FCI - Polski Owczarek Podhalański (Tatra Shepherd Dog) Breed Nomenclature (No. 252)",
+    url: "https://www.fci.be/en/nomenclature/TATRA-SHEPHERD-DOG-252.html",
+    type: "official_breed_standard",
+    publishedOn: null,
+    accessedOn: "2026-12-01",
+    note: "Official FCI breed nomenclature record confirming Poland as country of origin, Group 1 Section 1 Sheepdogs classification without working trial, and official multilingual names (Polski Owczarek Podhalański, Tatra Shepherd Dog, Chien de berger des Tatras, Perro pastor de Tatra).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "pmc-finnish-spitzes-laika-2018": {
+    id: "pmc-finnish-spitzes-laika-2018",
+    name: "Pohjoismäki et al. (2018) - Origins and wanderings of the Finnish hunting spitzes",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6025854/",
+    type: "scientific_publication",
+    publishedOn: "2018-06-29",
+    accessedOn: "2026-12-01",
+    note: "Peer-reviewed PLOS ONE study (2018 Jun 29;13(6):e0199992; PMCID: PMC6025854) analyzing population genetics and TreeMix gene flow among Nordic hunting spitzes, documenting historical admixture involving the West Siberian Laika.",
+    publisher: "PLOS ONE (via PubMed Central)"
+  },
+  "wikimedia-polish-tatra-sheepdog-lilly-m-r04": {
+    id: "wikimedia-polish-tatra-sheepdog-lilly-m-r04",
+    name: "Wikimedia Commons - File:Polski Owczarek Podhalański R 04.JPG",
+    publisher: "Wikimedia Commons",
+    url: "https://commons.wikimedia.org/wiki/File:Polski_Owczarek_Podhala%C5%84ski_R_04.JPG",
+    type: "other",
+    commercialUse: "commercial_use",
+    publishedOn: null,
+    accessedOn: "2026-12-01",
+    note: "Photograph by Lilly M (own work) of a Polish Tatra Sheepdog at a dog show in Racibórz, taken 2007-06-10 per Exif data; 1814 × 2710 px. Offered under CC BY-SA 2.5, 2.0 and 1.0 Generic and GFDL 1.2+; this catalog uses CC BY-SA 2.5. Upload date not confirmed.",
+  },
+  "wikimedia-polish-tatra-sheepdog-podhale-wodka": {
+    id: "wikimedia-polish-tatra-sheepdog-podhale-wodka",
+    name: "Wikimedia Commons - File:Wodka Polski Owczarek Podhalanski.jpg",
+    publisher: "Wikimedia Commons",
+    url: "https://commons.wikimedia.org/wiki/File:Wodka_Polski_Owczarek_Podhalanski.jpg",
+    type: "other",
+    commercialUse: "commercial_use",
+    publishedOn: null,
+    accessedOn: "2026-12-01",
+    note: "Photograph by Podhale (own work) of the Polish Tatra Sheepdog Wodka, dated 2005-08-05; 600 × 450 px. The author released it into the public domain worldwide. Upload date not confirmed.",
+  },
+  "rkc-japanese-spitz-breed-standard": {
+    id: "rkc-japanese-spitz-breed-standard",
+    name: "The Royal Kennel Club - Japanese Spitz Breed Standard",
+    url: "https://www.royalkennelclub.com/breed-standards/utility/japanese-spitz/",
+    type: "official_breed_standard",
+    publishedOn: null,
+    accessedOn: "2026-12-01",
+    note: "Official Royal Kennel Club breed standard (Utility Group) specifying shoulder heights of 34-37 cm (13.5-14.5 in) for dogs and 30-34 cm (12-13.5 in) for bitches, 10:11 ratio, and pure white stand-off coat.",
+    publisher: "The Royal Kennel Club"
+  },
+  "omia-canine-duchenne-muscular-dystrophy": {
+    id: "omia-canine-duchenne-muscular-dystrophy",
+    name: "OMIA - Muscular dystrophy, Duchenne type in Canis lupus familiaris (OMIA 001081-9615)",
+    url: "https://omia.org/OMIA001081/9615/",
+    type: "scientific_publication",
+    publishedOn: null,
+    accessedOn: "2026-12-01",
+    note: "Online Mendelian Inheritance in Animals (OMIA) curated catalog entry for canine dystrophin-deficient X-linked muscular dystrophy (OMIA 001081-9615), listing Japanese Spitz among breeds with documented cases.",
+    publisher: "Online Mendelian Inheritance in Animals (University of Sydney)"
+  },
+  "pmc-portuguese-herding-mdr1-2022": {
+    id: "pmc-portuguese-herding-mdr1-2022",
+    name: "Barroso et al. (2022) - Occurrence of MDR1 1-delta mutation in herding dog breeds in Portugal",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9574212/",
+    type: "scientific_publication",
+    publishedOn: "2022-09-30",
+    accessedOn: "2026-12-01",
+    note: "Peer-reviewed Frontiers in Veterinary Science study (PMCID: PMC9574212) screening 105 dogs in Portugal for the MDR1 (ABCB1) 4-bp deletion; all 10 sampled Cão da Serra de Aires dogs were wild-type (0/10 mutant alleles), with authors recommending larger breed-wide sampling.",
+    publisher: "Frontiers in Veterinary Science (via PubMed Central)"
+  },
+  "fci-deutsch-drahthaar-official-standard": {
+    id: "fci-deutsch-drahthaar-official-standard",
+    name: "FCI - Deutsch Drahthaar (German Wirehaired Pointer) Official Breed Standard No. 98",
+    url: "https://www.fci.be/Nomenclature/Standards/098g07-en.pdf",
+    type: "official_breed_standard",
+    publishedOn: "2002-10-23",
+    accessedOn: "2026-12-01",
+    note: "Official English FCI Standard No. 98 (valid official standard dated 2000-10-25, English publication dated 2002-10-23, translated by Elke Peper). Covers German origin (Hegewald / Sigismund Freiherr von Zedlitz und Neukirch; 'by working ability to type'; Griffon Korthals, Pudelpointer, Deutsch Stichelhaar, and German Shorthaired Pointer foundation), Group 7 Section 1.1 Continental Pointing Dogs classification with working trial, body length exceeding withers height by at most 3 cm, slightly diverging head lines, slight roman nose, thick close-fitting non-overhanging lips, 42-tooth scissor bite, dewlap-free throat, docked or natural hock-length tail, harsh flat dense 2-4 cm wire outer coat with dense water-resistant undercoat, eyebrows and beard, colours (brown roan, black roan, solid brown +/- white chest patch, light roan), disqualifying faults (entropion, ectropion, missing teeth other than P1, kinky/stumpy tail), and withers height (dogs 61-68 cm, bitches 57-64 cm). Omits weight.",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "fci-deutsch-drahthaar-nomenclature": {
+    id: "fci-deutsch-drahthaar-nomenclature",
+    name: "FCI - Deutsch Drahthaar (German Wire-haired Pointing Dog) Breed Nomenclature (No. 98)",
+    url: "https://www.fci.be/EN/nomenclature/GERMAN-WIRE-HAIRED-POINTING-DOG-98.html",
+    type: "official_breed_standard",
+    publishedOn: "2002-10-23",
+    accessedOn: "2026-12-01",
+    note: "Official FCI breed nomenclature record confirming Germany as country of origin, Group 7 Section 1.1 Continental Pointing Dogs (Type Braque) classification with working trial, definitive acceptance date (1954-11-26), valid official standard date (2000-10-25), English publication date (2002-10-23), and official multilingual names (Deutsch Drahthaar, German Wire-haired Pointing Dog, Chien d'arrêt allemand à poil dur, Perro de muestra alemán de pelo duro).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "vdd-deutsch-drahthaar-zuchtordnung-2024": {
+    id: "vdd-deutsch-drahthaar-zuchtordnung-2024",
+    name: "Verein Deutsch-Drahthaar e.V. (VDD) - Zuchtordnung (Stand 1. April 2024)",
+    url: "https://www.drahthaar.de/wp-content/uploads/2025/04/Zuchtordnung-2024.pdf",
+    type: "breed_club",
+    publishedOn: "2024-04-01",
+    accessedOn: "2026-12-01",
+    note: "Official German parent breed club (Verein Deutsch-Drahthaar e.V.) breeding regulations effective 1 April 2024. Affirms the 'Über die Leistung zum Typ' versatile hunting-dog principle, abbreviation 'DD', mandatory pre-breeding blood storage/DNA, HD-free and OCD-free radiographic certification (plus ED and bleeding-disorder oversight), mandatory hunting trials (VJP, HZP/Hegewald, VGP), gun-steadiness and game-steadiness verification, and minimum/maximum breeding age limits.",
+    publisher: "Verein Deutsch-Drahthaar e.V."
+  },
+  "rkc-german-wirehaired-pointer-breed-standard": {
+    id: "rkc-german-wirehaired-pointer-breed-standard",
+    name: "The Royal Kennel Club - German Wirehaired Pointer Breed Standard",
+    url: "https://www.royalkennelclub.com/breed-standards/gundog/german-wirehaired-pointer/",
+    type: "official_breed_standard",
+    publishedOn: "2025-04-01",
+    accessedOn: "2026-12-01",
+    note: "Official Royal Kennel Club breed standard (Gundog Group, updated April 1, 2025) confirming harsh outer coat <=4 cm with dense undercoat (heavier in winter than summer), bushy eyebrows and beard, liver & white / solid liver / black & white colours (solid black and tricolour highly undesirable), ideal height (dogs 60-67 cm, bitches 56-62 cm), and published weight (dogs 25-34 kg / 55-75 lb; bitches 20.5-29 kg / 45-64 lb).",
+    publisher: "The Royal Kennel Club"
+  },
+  "rkc-german-wirehaired-pointer-breed-profile": {
+    id: "rkc-german-wirehaired-pointer-breed-profile",
+    name: "The Royal Kennel Club - German Wirehaired Pointer Breeds A to Z",
+    url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/german-wirehaired-pointer/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-01",
+    note: "Official Royal Kennel Club Breeds A to Z profile confirming large size, more than 2 hours daily exercise, large house suitability, grooming more than once a week, medium coat length, Sheds Yes, Breed Watch Category 1 status, and Best Practice tests: DNA test for von Willebrand disease Type 2 (vWD2 — mandatory for imported/overseas breeding stock), Elbow Dysplasia, Eye Scheme, and Hip Dysplasia.",
+    publisher: "The Royal Kennel Club"
+  },
+  "akc-german-wirehaired-pointer-breed-profile": {
+    id: "akc-german-wirehaired-pointer-breed-profile",
+    name: "American Kennel Club - German Wirehaired Pointer Dog Breed Information",
+    url: "https://www.akc.org/dog-breeds/german-wirehaired-pointer/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-01",
+    note: "Official AKC breed profile (Sporting Group, recognized 1959) documenting affectionate/eager/enthusiastic temperament, slightly taller and heavier build than the German Shorthaired Pointer, US height (24-26 in male, min 22 in female), US weight (50-70 pounds), life expectancy (14-16 years), abbreviation 'GWP', high outdoor running needs, and inquisitive independence that may challenge novice owners.",
+    publisher: "American Kennel Club"
+  },
+  "gwpca-health-and-chic-requirements": {
+    id: "gwpca-health-and-chic-requirements",
+    name: "German Wirehaired Pointer Club of America (GWPCA) - Health Information & CHIC Requirements",
+    url: "https://gwpca.com/health/",
+    type: "breed_club",
+    publishedOn: null,
+    accessedOn: "2026-12-01",
+    note: "Official US parent breed club health portal detailing OFA/CHIC requirements for German Wirehaired Pointers (Hip Dysplasia via OFA >=24 mo or PennHIP >=12 mo, Elbow Dysplasia >=24 mo, Autoimmune Thyroiditis >=2 yr and yearly to age 4, Yearly Boarded ACVO Ophthalmologist Eye Exam, Cardiologist Congenital/Advanced Cardiac Exam, and optional vWD DNA test) plus OFA screened-cohort statistics through December 2019 (4,927 hips: 89.9% normal / 9% abnormal; 1,208 elbows: 97.1% normal / 2.7% abnormal; 1,033 thyroid: 80.3% normal / 8.9% abnormal / 10.7% equivocal; 368 eyes: 98.9% normal; 316 cardiac: 98.7% normal; 121 vWD: 99.2% normal / 0.8% carrier).",
+    publisher: "German Wirehaired Pointer Club of America"
+  },
+  "skk-stravharig-vorsteh-profile": {
+    id: "skk-stravharig-vorsteh-profile",
+    name: "Svenska Kennelklubben (SKK) - Strävhårig vorsteh Rasprofil",
+    url: "https://www.skk.se/hundraser/stravharig-vorsteh/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-01",
+    note: "Official Swedish Kennel Club (SKK) breed profile for Strävhårig vorsteh confirming German origin (Hegewald, Griffon Korthals, Deutsch Stichelhaar, Pudelpointer, German Shorthaired Pointer), height (61-68 cm males, 57-64 cm females), body length <= height + 3 cm, twice-yearly shedding, beard/sanitary/winter paw-pad trimming, finger-stripping softer coats rather than clipping, sociable temperament with bold predator-sharpness, unsuitability solely as a companion dog, and health note confirming generally sound breed with HD occurring.",
+    publisher: "Svenska Kennelklubben"
+  },
+  "pubmed-vos-loohuis-2017-gwp-vwf-vwd2": {
+    id: "pubmed-vos-loohuis-2017-gwp-vwf-vwd2",
+    name: "A novel VWF variant associated with type 2 von Willebrand disease in German Wirehaired Pointers and German Shorthaired Pointers (Animal Genetics 2017)",
+    url: "https://pubmed.ncbi.nlm.nih.gov/28696025/",
+    type: "scientific",
+    publishedOn: "2017-08-01",
+    accessedOn: "2026-12-01",
+    note: "Peer-reviewed Utrecht University and Laboklin study (Anim Genet 2017 Aug;48(4):493-496, PMID 28696025) mapping the causal autosomal-recessive VWF missense variant (c.1657T>G; p.Trp553Gly) associated with Type 2 von Willebrand Disease (vWD2) in German Wirehaired Pointers and segregating in German Shorthaired Pointers.",
+    publisher: "Animal Genetics / PubMed"
+  },
+  "pubmed-hudak-2012-gwp-vwd2-europe": {
+    id: "pubmed-hudak-2012-gwp-vwd2-europe",
+    name: "Estimated prevalence of canine Type 2 Von Willebrand disease in the Deutsch-Drahthaar (German Wirehaired Pointer) in Europe (Res Vet Sci 2012)",
+    url: "https://pubmed.ncbi.nlm.nih.gov/22824509/",
+    type: "scientific",
+    publishedOn: "2012-12-01",
+    accessedOn: "2026-12-01",
+    note: "Peer-reviewed European prevalence study (Res Vet Sci 2012 Dec;93(3):1462-1466, PMID 22824509) estimating canine Type 2 von Willebrand Disease allele frequency in Deutsch-Drahthaar populations at almost 5% in Germany and Sweden and roughly 1% in Denmark, Finland, and Norway.",
+    publisher: "Research in Veterinary Science / PubMed"
+  },
+  "pubmed-slappendel-2001-gwp-vwf-heritability": {
+    id: "pubmed-slappendel-2001-gwp-vwf-heritability",
+    name: "Heritability of plasma von Willebrand factor antigen concentration in German Wirehaired pointers (Veterinary Quarterly 2001)",
+    url: "https://pubmed.ncbi.nlm.nih.gov/11513254/",
+    type: "scientific",
+    publishedOn: "2001-07-01",
+    accessedOn: "2026-12-01",
+    note: "Peer-reviewed genetic epidemiology study (Vet Q 2001 Jul;23(3):126-128, PMID 11513254) estimating a 0.52 heritability and major gene effect for plasma von Willebrand factor antigen concentration in German Wirehaired Pointers.",
+    publisher: "Veterinary Quarterly / PubMed"
+  },
+  "wikimedia-drahthaar-2-tomasina": {
+    id: "wikimedia-drahthaar-2-tomasina",
+    name: "Wikimedia Commons - File:Drahthaar 2.JPG",
+    url: "https://commons.wikimedia.org/wiki/File:Drahthaar_2.JPG",
+    type: "other",
+    publishedOn: "2013-10-16",
+    accessedOn: "2026-12-01",
+    note: "High-resolution photograph (2367 x 1710 px) of an adult German Wirehaired Pointer (Deutsch Drahthaar) at the Tallinn duo CACIB show by Томасина (EXIF capture date 2013-08-17 on Canon PowerShot SX50 HS, uploaded 2013-10-16). Licensed under CC BY-SA 3.0 Unported on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-german-wirehaired-pointer-nero2006": {
+    id: "wikimedia-german-wirehaired-pointer-nero2006",
+    name: "Wikimedia Commons - File:German Wirehaired Pointer.JPG",
+    url: "https://commons.wikimedia.org/wiki/File:German_Wirehaired_Pointer.JPG",
+    type: "other",
+    publishedOn: "2008-10-16",
+    accessedOn: "2026-12-01",
+    note: "High-resolution photograph (2560 x 1920 px) of an adult German Wirehaired Pointer (Deutsch Drahthaar) outdoors by Nero2006 (EXIF capture date 2007-11-14 on BenQ DC C530, uploaded 2008-10-16). Released into the public domain worldwide by the copyright holder on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "pmc-shikoku-adult-onset-ncl-2021": {
+    id: "pmc-shikoku-adult-onset-ncl-2021",
+    name: "Tamura et al. (2021) - Adult-Onset Neuronal Ceroid Lipofuscinosis in a Shikoku Inu",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8538799/",
+    type: "scientific_publication",
+    publishedOn: "2021-10-12",
+    accessedOn: "2026-12-01",
+    note: "Peer-reviewed case report in Animals (2021 Oct 12;11(10):2945; PMCID: PMC8538799) documenting the first isolated case of adult-onset neuronal ceroid lipofuscinosis (NCL) in a 2-year-11-month-old male Shikoku Inu (negative for known canine CLN12/ATP13A2 mutations).",
+    publisher: "Animals / MDPI (via PubMed Central)"
+  },
+  "fci-labrador-retriever-official-standard": {
+    id: "fci-labrador-retriever-official-standard",
+    name: "FCI - Labrador Retriever Official Breed Standard No. 122",
+    url: "https://www.fci.be/Nomenclature/Standards/122g08-en.pdf",
+    type: "official_breed_standard",
+    publishedOn: "2026-10-06",
+    accessedOn: "2026-12-01",
+    note: "Official English FCI Standard No. 122 (valid official standard dated 2026-09-08, published 2026-10-06). Covers Great Britain origin, Group 8 Section 1 Retrievers classification with working trial, strongly built short-coupled active build precluding excessive weight/substance, soft mouth, keen love of water, kindly non-aggressive temperament, broad clean-cut skull, complete regular scissor bite, brown/hazel eyes, close-hanging ears, distinctive rounded feather-free 'Otter' tail, short dense fairly hard coat with weather-resistant undercoat, wholly black / yellow (light cream to fox red) / liver-chocolate colours (small white chest/rear-pastern spot permissible), and ideal withers height (males 56-57 cm, females 54-56 cm). Omits weight.",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "fci-labrador-retriever-nomenclature": {
+    id: "fci-labrador-retriever-nomenclature",
+    name: "FCI - Labrador Retriever Breed Nomenclature (No. 122)",
+    url: "https://www.fci.be/en/nomenclature/LABRADOR-RETRIEVER-122.html",
+    type: "official_breed_standard",
+    publishedOn: "2026-10-06",
+    accessedOn: "2026-12-01",
+    note: "Official FCI breed nomenclature record confirming Great Britain as country of origin, Group 8 Section 1 Retrievers classification with working trial, definitive acceptance date (1954-12-24), valid standard date (2026-09-08), English publication date (2026-10-06), and official multilingual names (Labrador Retriever, Retriever du Labrador).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "rkc-retriever-labrador-standard": {
+    id: "rkc-retriever-labrador-standard",
+    name: "The Royal Kennel Club - Retriever (Labrador) Breed Standard",
+    url: "https://www.royalkennelclub.com/breed-standards/gundog/retriever-labrador/",
+    type: "official_breed_standard",
+    publishedOn: "2025-04-01",
+    accessedOn: "2026-12-01",
+    note: "Official country-of-origin Royal Kennel Club breed standard (Gundog Group, updated April 1, 2025) confirming Retriever (Labrador) designation, otter tail, short dense weather-resistant double coat, three accepted colours (wholly black, yellow from light cream to fox red, liver/chocolate), complete scissor bite, and ideal height at withers (dogs 56-57 cm / 22-22.5 in; bitches 55-56 cm / 21.5-22 in). Omits weight.",
+    publisher: "The Royal Kennel Club"
+  },
+  "rkc-retriever-labrador-profile": {
+    id: "rkc-retriever-labrador-profile",
+    name: "The Royal Kennel Club - Retriever (Labrador) Breeds A to Z",
+    url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/retriever-labrador/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-01",
+    note: "Official Royal Kennel Club Breeds A to Z profile confirming Earl of Malmesbury naming history, 1916 first UK breed club, large size, more than 2 hours daily exercise, large house suitability, weekly grooming, Sheds Yes, non-breed-standard dilute colours (Charcoal, Champagne, Silver), Breed Watch Category 2 status, and Good Practice / Best Practice health screenings (Hips, Elbows, Eye Scheme, CNM, EIC, MCD, prcd-PRA, SD2, STGD, HNPK, and Dilute coat DNA test).",
+    publisher: "The Royal Kennel Club"
+  },
+  "akc-labrador-retriever-official-standard": {
+    id: "akc-labrador-retriever-official-standard",
+    name: "American Kennel Club - Official Standard for the Labrador Retriever",
+    url: "https://images.akc.org/pdf/breeds/standards/LabradorRetriever.pdf",
+    type: "official_breed_standard",
+    publishedOn: "1994-03-31",
+    accessedOn: "2026-12-01",
+    note: "Official AKC breed standard (Sporting Group; approved February 12, 1994, effective March 31, 1994). Establishes working weight (dogs 65 to 80 pounds, bitches 55 to 70 pounds), US height (dogs 22.5-24.5 inches, bitches 21.5-23.5 inches), 90-degree shoulder-upper arm angle, curving non-pendulous lips, otter tail, weather-resistant undercoat, and disqualifications (height variance >1/2 in, thoroughly pink nose, unpigmented eye rims, tail docking, and non-standard colours or tan/brindle markings).",
+    publisher: "American Kennel Club"
+  },
+  "akc-labrador-retriever-breed-profile": {
+    id: "akc-labrador-retriever-breed-profile",
+    name: "American Kennel Club - Labrador Retriever Dog Breed Information",
+    url: "https://www.akc.org/dog-breeds/labrador-retriever/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-01",
+    note: "Official AKC breed profile documenting Newfoundland waterdog heritage, early 1800s English noble imports, 1917 AKC recognition, weight (65-80 lb male, 55-70 lb female), life expectancy (11-13 years), active/friendly/outgoing temperament, heavy shedding, retrieving and swimming passion, service/search-and-rescue/detection roles, and deep-chested bloat awareness.",
+    publisher: "American Kennel Club"
+  },
+  "lrc-labrador-retriever-health": {
+    id: "lrc-labrador-retriever-health",
+    name: "The Labrador Retriever Club, Inc. (LRC) - Health Issues & CHIC Clearances",
+    url: "https://thelabradorclub.com/health-issues/",
+    type: "breed_club",
+    publishedOn: null,
+    accessedOn: "2026-12-01",
+    note: "Official US parent breed club health portal detailing OFA/CHIC health testing requirements (Hips, Elbows, Boarded ACVO Ophthalmologist Eye Exam, EIC DNA test required since 2013-06-15, Dilute D-locus DNA test required since 2016-11-01, plus CNM, prcd-PRA, and Congenital/Advanced Cardiac exams including echocardiogram for stud males).",
+    publisher: "The Labrador Retriever Club, Inc."
+  },
+  "lrc-labrador-retriever-faqs": {
+    id: "lrc-labrador-retriever-faqs",
+    name: "The Labrador Retriever Club, Inc. (LRC) - FAQs for Puppy Buyers",
+    url: "https://thelabradorclub.com/faqs-for-puppy-buyers/",
+    type: "breed_club",
+    publishedOn: null,
+    accessedOn: "2026-12-01",
+    note: "Official LRC puppy-buyer FAQ clarifying accepted colours (black, yellow including fox red, chocolate; silver/charcoal/champagne excluded as dilute), show-style vs. field-style single-breed unity, CHIC health testing requirements (hips, elbows, eyes, EIC, CNM, dilute gene, prcd-PRA, cardiac), and unsuitability for long periods alone.",
+    publisher: "The Labrador Retriever Club, Inc."
+  },
+  "skk-labrador-retriever-profile": {
+    id: "skk-labrador-retriever-profile",
+    name: "Svenska Kennelklubben (SKK) - Labrador retriever Rasprofil",
+    url: "https://www.skk.se/hundraser/labrador-retriever/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-01",
+    note: "Official Swedish Kennel Club (SKK) breed profile confirming height (56-57 cm males, 55-56 cm females), easy-care dirt-repelling short double coat brushed with a rubber-bristle brush during shedding, after-shot retrieving heritage, guide/service/narcotics roles, and family-dog suitability for active homes.",
+    publisher: "Svenska Kennelklubben"
+  },
+  "pmc-raffan-2016-labrador-pomc-obesity": {
+    id: "pmc-raffan-2016-labrador-pomc-obesity",
+    name: "A Deletion in the Canine POMC Gene Is Associated with Weight and Appetite in Obesity-Prone Labrador Retriever Dogs (Cell Metabolism 2016)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4873617/",
+    type: "scientific",
+    publishedOn: "2016-05-03",
+    accessedOn: "2026-12-01",
+    note: "Landmark University of Cambridge study by Raffan, Dennis, O'Donovan, Becker, Yeo, O'Rahilly et al. (Cell Metab 2016 May 10;23(5):893-900, Epub 2016-05-03, PMID 27157046, PMC4873617) identifying a 14-bp deletion in canine POMC (~12% allele frequency in Labrador Retrievers, significantly higher in assistance-dog lines) that disrupts beta-MSH and beta-endorphin production and strongly increases body weight, adiposity, and food motivation.",
+    publisher: "Cell Metabolism / National Library of Medicine (PMC)"
+  },
+  "pmc-mcgreevy-2018-uk-labrador-epidemiology": {
+    id: "pmc-mcgreevy-2018-uk-labrador-epidemiology",
+    name: "Labrador retrievers under primary veterinary care in the UK: demography, mortality and disorders (Canine Genetics and Epidemiology 2018)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6196571/",
+    type: "scientific",
+    publishedOn: "2018-10-22",
+    accessedOn: "2026-12-01",
+    note: "Peer-reviewed VetCompass primary-care epidemiological study by McGreevy, Wilson, Mansfield, Brodbelt, Church, Dhand, Soares Magalhães, and O'Neill (Canine Genet Epidemiol 2018 Oct 22;5:8, PMID 30377534, PMC6196571) covering 33,320 UK Labrador Retrievers: overall median longevity 12.0 years (12.1 yr non-chocolate vs. 10.7 yr chocolate, P=0.028), top causes of death musculoskeletal (24.5%) and neoplasia (21.1%), top diagnoses otitis externa (10.4%; 23.4% in chocolate vs. 12.8% black and 17.0% yellow), overweight/obesity (8.8%), degenerative joint disease (5.5%), periodontal disease (4.2%), lipoma (4.1%), and pyo-traumatic dermatitis (4.0% in chocolate vs. 1.1% black and 1.6% yellow).",
+    publisher: "Canine Genetics and Epidemiology / National Library of Medicine (PMC)"
+  },
+  "pubmed-patterson-2008-labrador-dnm1-eic": {
+    id: "pubmed-patterson-2008-labrador-dnm1-eic",
+    name: "A canine DNM1 mutation is highly associated with the syndrome of exercise-induced collapse (Nature Genetics 2008)",
+    url: "https://pubmed.ncbi.nlm.nih.gov/18806795/",
+    type: "scientific",
+    publishedOn: "2008-09-21",
+    accessedOn: "2026-12-01",
+    note: "Peer-reviewed discovery study by Patterson, Minor, Tchernatynskaia, Taylor, Shelton, Ekenstedt, and Mickelson (Nat Genet 2008 Oct;40(10):1235-1239, Epub 2008-09-21, PMID 18806795) identifying the causal autosomal-recessive dynamin-1 (DNM1) mutation underlying Exercise-Induced Collapse (EIC) in Labrador Retrievers.",
+    publisher: "Nature Genetics / PubMed"
+  },
+  "pmc-maurer-2012-labrador-ptpla-cnm": {
+    id: "pmc-maurer-2012-labrador-ptpla-cnm",
+    name: "Centronuclear Myopathy in Labrador Retrievers: A Recent Founder Mutation in the PTPLA Gene Has Rapidly Disseminated Worldwide (PLOS ONE 2012)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3465307/",
+    type: "scientific",
+    publishedOn: "2012-10-05",
+    accessedOn: "2026-12-01",
+    note: "Peer-reviewed study (PLoS One 2012 Oct 5, PMC3465307) confirming the autosomal-recessive PTPLA (HACD1) SINE-insertion founder mutation as the global cause of Centronuclear Myopathy (CNM) in Labrador Retrievers and estimating a 13.9% worldwide carrier rate (245/1,757 dogs: 19% UK, 13% USA, 11.5% Canada).",
+    publisher: "PLOS ONE / National Library of Medicine (PMC)"
+  },
+  "pmc-jagannathan-2013-labrador-suv39h2-hnpk": {
+    id: "pmc-jagannathan-2013-labrador-suv39h2-hnpk",
+    name: "A Mutation in the SUV39H2 Gene in Labrador Retrievers with Hereditary Nasal Parakeratosis (HNPK) Provides Insights into the Epigenetics of Keratinocyte Differentiation (PLOS Genetics 2013)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3789836/",
+    type: "scientific",
+    publishedOn: "2013-10-03",
+    accessedOn: "2026-12-01",
+    note: "Peer-reviewed University of Bern study by Jagannathan, Bannoehr, Plattet, Drögemüller, Leeb et al. (PLoS Genet 2013 Oct 3, PMC3789836) identifying the Labrador Retriever-specific autosomal-recessive SUV39H2:c.972T>G (p.N324K) missense mutation causing Hereditary Nasal Parakeratosis (HNPK).",
+    publisher: "PLOS Genetics / National Library of Medicine (PMC)"
+  },
+  "pubmed-frischknecht-2013-labrador-col11a2-sd2": {
+    id: "pubmed-frischknecht-2013-labrador-col11a2-sd2",
+    name: "A COL11A2 mutation in Labrador retrievers with mild disproportionate dwarfism (PLOS ONE 2013)",
+    url: "https://pubmed.ncbi.nlm.nih.gov/23527306/",
+    type: "scientific",
+    publishedOn: "2013-03-20",
+    accessedOn: "2026-12-01",
+    note: "Peer-reviewed study by Frischknecht, Niehof-Oellers, Jagannathan, Lohi, Leeb et al. (PLoS One 2013;8(3):e60149, Epub 2013-03-20, PMID 23527306, PMC3603880) identifying the autosomal-recessive COL11A2:c.143G>C (p.R48P) variant causing mild disproportionate dwarfism / Skeletal Dysplasia 2 (SD2) predominantly in working-line Labrador Retrievers (~12% European carrier rate at discovery).",
+    publisher: "PLOS ONE / PubMed"
+  },
+  "pmc-makelainen-2019-labrador-abca4-stargardt": {
+    id: "pmc-makelainen-2019-labrador-abca4-stargardt",
+    name: "An ABCA4 loss-of-function mutation causes a canine form of Stargardt disease (PLOS Genetics 2019)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6424408/",
+    type: "scientific",
+    publishedOn: "2019-03-19",
+    accessedOn: "2026-12-01",
+    note: "Peer-reviewed study by Mäkeläinen et al. (PLoS Genet 2019 Mar 19, PMC6424408) identifying an autosomal-recessive ABCA4 loss-of-function insertion (c.4176insC; p.F1393Lfs*1395) causing canine Stargardt retinal degeneration (STGD) in Labrador Retrievers.",
+    publisher: "PLOS Genetics / National Library of Medicine (PMC)"
+  },
+  "pmc-cclr-dnm1-labrador-2017": {
+    id: "pmc-cclr-dnm1-labrador-2017",
+    name: "DNM1 mutation status, sex, and sterilization status of a cohort of Labrador retrievers with and without cranial cruciate ligament rupture (Canine Genetics and Epidemiology 2017)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5288950/",
+    type: "scientific",
+    publishedOn: "2017-02-02",
+    accessedOn: "2026-12-01",
+    note: "Peer-reviewed cohort study of 313 Labrador Retrievers (published February 2, 2017, PMC5288950) investigating cranial cruciate ligament rupture (CCLR) and DNM1 EIC status, finding no large EIC-CCLR link while noting significantly higher CCLR occurrence in females sterilized at <=1 year of age (OR 4.30, P=0.0021).",
+    publisher: "Canine Genetics and Epidemiology / National Library of Medicine (PMC)"
+  },
+  "wikimedia-labrador-retriever-yellow-portrait-franca": {
+    id: "wikimedia-labrador-retriever-yellow-portrait-franca",
+    name: "Wikimedia Commons - File:Labrador Retriever yellow portrait.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Labrador_Retriever_yellow_portrait.jpg",
+    type: "other",
+    publishedOn: "2007-05-07",
+    accessedOn: "2026-12-01",
+    note: "High-resolution photograph (1280 x 960 px) of a yellow Labrador Retriever ('Jespah') by Franca from Le Muids, Switzerland (EXIF capture date 2006-12-06 on Canon PowerShot S3 IS, uploaded to Wikimedia Commons by Pharaoh Hound on 2007-05-07, license confirmed by FlickreviewR on 2007-05-08). Licensed under CC BY 2.0 Generic.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-labrador-retrievers-black-chocolate-dmealiffe": {
+    id: "wikimedia-labrador-retrievers-black-chocolate-dmealiffe",
+    name: "Wikimedia Commons - File:Labrador Retrievers black and chocolate.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Labrador_Retrievers_black_and_chocolate.jpg",
+    type: "other",
+    publishedOn: "2007-03-22",
+    accessedOn: "2026-12-01",
+    note: "High-resolution photograph (1024 x 768 px) of a black Labrador Retriever and a chocolate Labrador Retriever outdoors by Flickr user dmealiffe (EXIF capture date 2006-03-05 on Nikon D50, uploaded to Wikimedia Commons by Pharaoh Hound on 2007-03-22, license confirmed by FlickreviewR on 2007-04-05). Licensed under CC BY-SA 2.0 Generic.",
+    publisher: "Wikimedia Commons"
   },
 });
 

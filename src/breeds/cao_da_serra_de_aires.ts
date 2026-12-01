@@ -8,76 +8,76 @@ export const cao_da_serra_de_aires: Breed = {
   alternateNames: [
     "Portuguese Sheepdog",
     "Cão Macaco",
-    "Monkey Dog"
+    "Monkey Dog",
+    "Serra de Aires Mountain Dog"
   ],
 
-  group:
-    "Sheepdogs and Cattledogs (except Swiss Cattle Dogs); Section 1 — Sheepdogs (without working trial; also classified in the Herding group)",
+  group: "Rustic Iberian livestock-herding sheepdogs",
 
   origin: {
     country: "Portugal",
-    region: "Alentejo (Southern Portugal)"
+    region: "Alentejo (Serra de Aires, Southern Portugal)"
   },
 
   images: [
     {
-      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Cao_da_serra_de_aires.jpg",
+      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Owczarek_portugalski_pl.jpg",
       sourcePage:
-        "https://commons.wikimedia.org/wiki/File:Cao_da_serra_de_aires.jpg",
-      title: "Cao da serra de aires.jpg",
+        "https://commons.wikimedia.org/wiki/File:Owczarek_portugalski_pl.jpg",
+      title: "Owczarek portugalski pl.jpg",
       description:
-        "An adult Cão da Serra de Aires standing outdoors, displaying its characteristic long, shaggy coat and monkey-like facial expression.",
-      creator: "Erk",
-      uploader: "Erk~commonswiki",
-      capturedOn: "2005-09-24",
-      uploadedOn: "2006-03-31",
-      width: 799,
-      height: 600,
+        "Adult Cão da Serra de Aires photographed in Racibórz, Poland, showcasing its long shaggy single coat, heavily bearded face, and agile rectangular frame.",
+      creator: "Pleple2000",
+      uploader: "Pleple2000",
+      capturedOn: null,
+      uploadedOn: "2007-08-28",
+      width: 3272,
+      height: 2016,
       licenseId: "cc-by-sa-3.0",
       attribution:
-        "Photo by Erk, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Cao_da_serra_de_aires.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
+        "Photo by Pleple2000, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Owczarek_portugalski_pl.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-17"
+      metadataCheckedOn: "2026-12-01"
     },
     {
-      url: "https://commons.wikimedia.org/wiki/Special:FilePath/C%C3%A3o_da_Serra_de_Aires_1.jpg",
+      url: "https://commons.wikimedia.org/wiki/Special:FilePath/CA-CSA-BIS.jpg",
       sourcePage:
-        "https://commons.wikimedia.org/wiki/File:C%C3%A3o_da_Serra_de_Aires_1.jpg",
-      title: "Cão da Serra de Aires 1.jpg",
+        "https://commons.wikimedia.org/wiki/File:CA-CSA-BIS.jpg",
+      title: "CA-CSA-BIS.jpg",
       description:
-        "A close-up view of the Cão da Serra de Aires, highlighting its distinctive broad head, dark nose, and long hair obscuring the eyes.",
-      creator: "Canarian",
-      uploader: "Canarian",
-      capturedOn: "2013-10-18",
-      uploadedOn: "2013-10-18",
-      width: 1774,
-      height: 1222,
-      licenseId: "cc-by-sa-3.0",
+        "Standing Cão da Serra de Aires showing its profuse goat-textured wavy coat, prominent facial furnishings, and sturdy herding posture.",
+      creator: "Jmanur",
+      uploader: "Jmanur",
+      capturedOn: "2017-11-05",
+      uploadedOn: "2021-04-03",
+      width: 4185,
+      height: 3160,
+      licenseId: "cc-by-sa-4.0",
       attribution:
-        "Photo by Canarian, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:C%C3%A3o_da_Serra_de_Aires_1.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
+        "Photo by Jmanur, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:CA-CSA-BIS.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-17"
+      metadataCheckedOn: "2026-12-01"
     }
   ],
 
   overview: {
     summary:
-      "A rustic, highly intelligent, and remarkably agile sheepdog from Portugal, instantly recognizable by its long, shaggy coat and distinct 'monkey-like' facial expression.",
+      "A lively, agile, and deeply intelligent Portuguese sheepdog distinguished by its long, goat-textured single coat without undercoat and its expressive, heavily whiskered 'monkey-like' face.",
 
     description:
-      "The Cão da Serra de Aires, widely known as the Portuguese Sheepdog, is a medium-sized, sturdy, and exceptionally agile herding dog. It possesses a slightly long, rectangular body built specifically for endurance in demanding agricultural environments. Its most defining physical trait is a long, straight, or slightly wavy single coat that completely lacks an undercoat. This shaggy hair falls heavily over the face to form distinctive moustaches, a thick beard, and heavy eyebrows that frame dark, lively eyes. In its homeland, this unique, heavily whiskered appearance earned it the affectionate nickname 'Cão Macaco' (Monkey Dog). Moving with a characteristically light and sweeping trot, the breed was perfected to herd and guard large flocks of sheep, goats, and cattle across the vast, arid plains of the Alentejo region. Beneath its rustic exterior lies an incredibly intelligent, deeply devoted, and lively companion that demands purposeful work and close partnership with its owner.",
+      "The Cão da Serra de Aires—often called the Portuguese Sheepdog—is a medium-sized, athletic herding breed built slightly longer than tall for all-day endurance across open grazing country. Unlike alpine double-coated sheepdogs, it carries a long, straight or gently wavy single coat completely lacking an undercoat, with harsh hair forming thick moustaches, a full beard, and heavy eyebrows framing dark, alert eyes. Its shaggy face and springy, lively demeanor inspired its Portuguese nickname 'Cão Macaco' (Monkey Dog). Moving in a light, ground-covering trot, this rustic shepherd excels at gathering and guarding mixed livestock while forming a close, vigilant bond with its household.",
 
     history:
-      "The Cão da Serra de Aires traces its roots to the vast, undulating plains and harsh climate of the Alentejo region in southern Portugal. Evolving alongside the local shepherds, it is believed to descend from ancient Iberian herding dogs, with possible influences from the Briard or the Pyrenean Sheepdog introduced during the early twentieth century by the Count of Castro Guimarães. The breed was specifically developed to manage and protect massive flocks of livestock—ranging from sheep and pigs to horses and cattle—across expansive, unfenced terrain, working tirelessly from sunrise to sunset. By the mid-twentieth century, shifting agricultural practices caused the breed's numbers to decline sharply, pushing it near the brink of extinction by the 1970s. However, dedicated Portuguese breeders and canine enthusiasts initiated a successful recovery program. Today, while still relatively rare outside of Portugal, the breed is highly cherished as a versatile herding champion and an affectionate, vigilant family companion.",
+      "Developed across the warm, open plains of Portugal's Alentejo region around Serra de Aires, the Cão da Serra de Aires worked alongside local herdsmen managing sheep, goats, cattle, pigs, and horses over unfenced pastureland. Breed historians link its early twentieth-century refinement to the Count of Castro Guimarães, who introduced French herding stock such as Briards alongside native Iberian sheepdogs to produce a tough, heat-tolerant worker. Changing farming practices reduced the breed's numbers sharply by the 1970s, prompting Portuguese enthusiasts to organize a successful conservation effort. Though still uncommon outside Portugal, the breed thrives today in herding trials, agility, and active family homes.",
 
     originalPurpose:
-      "Herding, driving, and guarding vast flocks of sheep, goats, pigs, and cattle across the arid Alentejo plains of Portugal.",
+      "Gathering, driving, and watching over mixed flocks of sheep, goats, pigs, cattle, and horses across the Alentejo plains of southern Portugal.",
 
     currentRoles: [
-      "Versatile livestock herding dog",
-      "Vigilant farm and property watchdog",
-      "Canine athlete in agility and obedience",
-      "Devoted, active household companion"
+      "All-around livestock herding dog",
+      "Alert rural farm and property watchdog",
+      "Agility, obedience, and rally competitor",
+      "Loyal companion for active, experienced households"
     ]
   },
 
@@ -110,11 +110,11 @@ export const cao_da_serra_de_aires: Breed = {
 
     lifespanYears: {
       min: 12,
-      max: 15
+      max: 13
     },
 
     coatType:
-      "Long, straight or slightly wavy single coat without any undercoat. The hair is of medium thickness, featuring a harsh, goat-like texture. It forms long moustaches, a beard, and thick eyebrows that do not completely cover the eyes.",
+      "Long, straight or slightly wavy single coat completely lacking an undercoat, with medium-thick hair of a harsh, goat-like texture forming a beard, moustaches, and heavy eyebrows that leave the eyes visible.",
 
     coatLength: "Long",
 
@@ -125,39 +125,39 @@ export const cao_da_serra_de_aires: Breed = {
       "Fawn",
       "Wolf-grey",
       "Black",
-      "All colors may appear with or without tan markings; small white patches on the chest are tolerated but not desired"
+      "All accepted shades may appear with or without tan markings; a small white chest mark is tolerated though not preferred"
     ],
 
     sheddingLevel:
-      "Low to moderate; because it lacks an undercoat, it sheds less profusely than many double-coated herding breeds, though regular maintenance is required to prevent matting",
+      "Low to moderate; lacking an undercoat, it sheds less heavily than double-coated sheepdogs, though regular combing is essential to prevent matting.",
 
     droolingLevel:
-      "Low; tightly fitting lips with dark pigmentation prevent excessive drooling",
+      "Low; tight, well-pigmented lips keep drooling minimal.",
 
     distinctiveFeatures: [
-      "Medium-sized, robust, and slightly rectangular silhouette (body length exceeds withers height by approximately 10%)",
-      "Height at the withers of 45 to 55 cm for males and 42 to 52 cm for females",
-      "Working weight ranging uniformly from 17 to 27 kg for both sexes",
-      "Broad head with a distinct 'monkey-like' (macaco) facial expression",
+      "Sturdy, agile, slightly rectangular frame roughly 10 percent longer than tall",
+      "Withers height of 45 to 55 cm in males and 42 to 52 cm in females",
+      "Adult working weight of 17 to 27 kg across both sexes",
+      "Broad head with lively, expressive 'monkey-like' facial furnishings",
       "Complete, strong scissor bite",
-      "Medium-sized, round, and lively dark eyes, framed by prominent bushy eyebrows",
-      "High-set, triangular drop ears that hang smoothly against the cheeks without folding",
-      "Long, harsh single coat (lacking an undercoat) that falls heavily over the face and body",
-      "Deep chest of medium width, with well-sprung ribs",
-      "High-set tail that is thick at the base and tapers toward the tip, carried low at rest and curved upwards when moving",
-      "Light, sweeping, and extended trot that covers maximum ground with minimum effort"
+      "Medium-sized, round, dark expressive eyes framed by bushy brows",
+      "High-set triangular drop ears hanging flat against the cheeks without folding",
+      "Long, harsh, goat-like single coat with no undercoat",
+      "Deep chest of moderate width with well-sprung ribs",
+      "High-set tail thick at the base and tapering cleanly, carried low at rest and curving upward in motion",
+      "Light, sweeping trot designed to cover wide pastures efficiently"
     ]
   },
 
   temperament: {
     traits: [
-      "Exceptionally intelligent, alert, and capable of rapid learning",
-      "Lively, spirited, and eager to work in partnership with its handler",
-      "Deeply devoted, affectionate, and loyal to its immediate family",
-      "Naturally reserved, observant, and cautious around unfamiliar strangers",
-      "Vigilant and watchful, making an excellent and highly vocal alarm barker",
-      "Possesses an incredibly strong herding instinct, often attempting to corral children or other pets",
-      "Requires a firm, fair, and incredibly consistent handler to manage its independent problem-solving nature"
+      "Exceptionally bright, alert, and quick to learn new tasks",
+      "Energetic, spirited, and eager to partner closely with its handler",
+      "Deeply devoted and affectionate toward its immediate household",
+      "Naturally wary and watchful around unfamiliar strangers, especially at night",
+      "Quick to alert with a clear bark when unusual movement occurs",
+      "Strong herding drive that may prompt circling or heel-nipping with running children or pets if unguided",
+      "Independent thinker that thrives under calm, consistent, engaging leadership"
     ],
 
     scores: {
@@ -176,7 +176,7 @@ export const cao_da_serra_de_aires: Breed = {
   care: {
     exercise: {
       level:
-        "Very high; an untiring, rugged sheepdog that requires immense daily physical exertion and challenging mental tasks to remain behaviorally stable",
+        "Very high; an endurance-bred sheepdog requiring vigorous daily physical activity and structured mental work to stay relaxed indoors.",
 
       minutesPerDay: {
         min: 60,
@@ -184,11 +184,11 @@ export const cao_da_serra_de_aires: Breed = {
       },
 
       activities: [
-        "Brisk daily jogging or long-distance trail hiking",
-        "Structured herding trials and livestock management tasks",
-        "Canine sports including agility, rally obedience, and tracking",
-        "Interactive fetch and retrieving games in a securely fenced yard",
-        "Advanced problem-solving cognitive puzzles"
+        "Brisk daily trail hikes or long-distance runs",
+        "Herding trials and livestock-handling practice",
+        "Dog sports such as agility, obedience, rally, and tracking",
+        "Structured fetch and scent games inside a securely fenced yard",
+        "Challenging puzzle feeders and trick-training routines"
       ]
     },
 
@@ -196,34 +196,34 @@ export const cao_da_serra_de_aires: Breed = {
       level: "Moderate to high",
 
       brushing:
-        "Brush and comb thoroughly at least two to three times a week using a pin brush and a metal comb to prevent tangles and severe matting in the long, goat-like single coat.",
+        "Brush and comb thoroughly two to three times weekly using a pin brush and metal comb so the long, goat-textured single coat stays free of knots and mats.",
 
       bathing:
-        "Bathe only occasionally—every six to eight weeks or when visibly muddy—using a harsh-coat canine shampoo to preserve the coat's rustic, dirt-repelling texture.",
+        "Bathe every six to eight weeks or when visibly muddy using a crisp-coat dog shampoo that preserves the hair's natural texture.",
 
       notes: [
-        "Pay special attention to the thick facial hair (beard and moustaches) to ensure it remains clean of food and water debris.",
-        "The hair above the eyes may be gently thinned or tied back if it completely obscures vision, though the traditional look features a heavy brow.",
-        "Inspect the drop ears weekly and gently wipe the canals to prevent moisture buildup and infection.",
-        "Trim fast-growing nails every two weeks to support athletic movement.",
-        "Brush teeth several times weekly using canine enzymatic toothpaste."
+        "Rinse and comb the beard and moustaches regularly to clear food and water debris.",
+        "Keep hair around the eyes clean and tidy without stripping away the classic brow.",
+        "Check the hanging drop ears weekly and clean gently with a veterinarian-approved solution to limit trapped moisture.",
+        "Trim nails every two weeks to support sound, agile footing.",
+        "Brush teeth several times weekly with canine enzymatic toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Moderate; highly intelligent and profoundly eager to please its handler, but requires purposeful, engaging tasks to prevent boredom",
+        "Moderate; quick-witted and eager to collaborate, yet independent enough to lose interest during monotonous drills.",
 
       tips: [
-        "Use exclusively positive, reward-based training with high-value treats and enthusiastic praise.",
-        "Keep training sessions varied, fast-paced, and mentally stimulating; they easily become bored and will stubbornly ignore repetitive drilling.",
-        "Actively redirect natural herding instincts, such as nipping at the heels of running children, into structured play or fetch.",
-        "Teach a 'quiet' command early to manage their naturally high alertness and propensity for alarm barking.",
-        "Practice solid recall training early, as their urge to chase moving objects is incredibly strong."
+        "Use upbeat, reward-based training with varied tasks, praise, and high-value treats.",
+        "Keep sessions brisk and mentally engaging to avoid boredom and stubborn pushback.",
+        "Channel natural herding behaviors—such as circling or nipping at heels—into fetch, agility, or obedience games.",
+        "Introduce a reliable 'quiet' cue early to manage alert barking.",
+        "Build dependable recall early because moving joggers, bikes, or animals can trigger chasing."
       ],
 
       socialization:
-        "Extensive, continuous socialization is crucial. Introduce the puppy safely to varied people, calm dogs, and diverse urban environments to ensure their natural reserve and suspicion of strangers does not escalate into sharp fearfulness."
+        "Begin thorough, positive socialization early in puppyhood with diverse people, calm dogs, and varied environments so natural wariness around strangers stays balanced and confident."
     },
 
     livingEnvironment: {
@@ -232,75 +232,75 @@ export const cao_da_serra_de_aires: Breed = {
 
       climates: [
         "Temperate climates",
-        "Warm climates, reflecting its Iberian heritage in the Alentejo plains, provided shade and fresh water are always available",
-        "Cool climates are tolerated well, though it lacks an undercoat; extremely freezing conditions may require an indoor lifestyle"
+        "Warm climates suited to its southern Portuguese roots, provided shade and fresh water are always available",
+        "Cool climates are handled reasonably well, though lacking an undercoat means shelter indoors is needed in severe freezes"
       ],
 
       aloneTimeTolerance:
-        "Low; deeply devoted to their human 'flock', they are prone to severe separation anxiety, excessive barking, or destructive behavior if left isolated in a yard for long workdays."
+        "Low; closely bonded to its human household, this active shepherd can become vocal, anxious, or destructive if left alone for long workdays."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced dog food formulated for highly active medium-sized working breeds.",
+      "Complete, balanced commercial dog food formulated for active medium-sized working breeds, tailored to age and workload.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured small meals daily until six months of age to support steady growth.",
+        "Three to four measured small meals daily up to six months of age.",
       adult:
-        "Two measured meals daily to support sustained energy and digestion.",
+        "Two measured meals per day to maintain steady energy.",
       senior:
-        "Two portion-controlled meals daily adapted for lower metabolic output."
+        "Two portion-controlled meals daily adjusted for lower calorie needs."
     },
 
     guidelines:
-      "Measure daily rations strictly using a digital kitchen scale or standard measuring cup, adjusting amounts to maintain a lean, athletic body silhouette beneath the shaggy coat. Divide daily food into two distinct meals, restrict vigorous running immediately before and after eating, and provide cool, clean drinking water continuously.",
+      "Portion daily meals with a kitchen scale or measuring cup and adjust intake so the ribs remain easy to feel beneath the shaggy coat. Split daily food into two meals, rest the dog around mealtimes, and provide clean drinking water continuously.",
 
     considerations: [
-      "Maintain a strictly lean body weight; excess weight places severe mechanical stress on the joints and limits their characteristic agility.",
-      "Account for all training treats within the total daily caloric allowance.",
-      "Wipe the wet, heavily bearded muzzle after drinking and eating to maintain hygiene.",
-      "Increase protein and caloric density during intense working trials, herding camps, or athletic conditioning."
+      "Keep adult weight lean to protect hip joints and preserve agility.",
+      "Include training treats in the daily calorie budget.",
+      "Wipe the bearded muzzle after meals and water breaks to keep the coat clean.",
+      "Increase calorie and protein intake moderately during intense herding or sport conditioning."
     ],
 
     note:
-      "Caloric needs vary significantly based on exercise intensity, age, and outdoor temperature. Consult a veterinarian to establish tailored daily feeding guidelines."
+      "Daily calorie needs depend on age, outdoor temperature, and activity intensity. Consult a veterinarian for individualized portions."
   },
 
   health: {
     overview:
-      "The Cão da Serra de Aires is a highly rustic, robust, and generally healthy working breed with a typical lifespan of 12 to 15 years. Benefiting from centuries of strict natural selection in an agricultural environment, the breed avoids many of the severe genetic diseases that plague highly commercialized dogs. Primary health priorities focus on orthopedic screening for hip dysplasia and routine veterinary eye examinations.",
+      "The Cão da Serra de Aires is a hardy, rustic herding breed with a typical life expectancy of 12 to 13 years and diverse maternal genetic lineages documented in Portuguese breed studies. Primary health priorities center on pre-breeding hip dysplasia screening, periodic specialist eye exams, and drop-ear hygiene. A 2022 Portuguese veterinary study testing 10 dogs of this breed found no carriers of the herding-breed MDR1 drug-sensitivity deletion, though researchers noted larger sample sizes are needed to confirm full breed status.",
 
     commonConditions: [
-      "Hip dysplasia — developmental laxity and malformation of the coxofemoral joints leading to osteoarthritis and stiffness, monitored through pre-breeding radiographic screening",
-      "Ocular conditions — including Progressive Retinal Atrophy (PRA) and cataracts, monitored through regular specialist veterinary ophthalmologist examinations",
-      "Chronic otitis externa — bacterial and yeast ear infections promoted by heavy, hairy drop ears that restrict canal ventilation and trap moisture",
-      "Skin conditions — occasional hotspots or bacterial dermatitis if the long coat is allowed to mat severely or if moisture becomes trapped near the skin",
-      "Traumatic outdoor injuries — minor cuts, sprains, or thorn punctures sustained during vigorous fieldwork in rough terrain"
+      "Hip dysplasia — developmental laxity and malformation of the hip joints that can lead to osteoarthritis, monitored through pre-breeding radiographic screening",
+      "Hereditary ocular conditions — occasional reports of progressive retinal atrophy (PRA) or cataracts, monitored through periodic veterinary ophthalmologist exams",
+      "Otitis externa — ear-canal inflammation and infections encouraged by hairy, hanging drop ears that restrict airflow and hold moisture",
+      "Skin irritation — occasional hot spots or dermatitis if the long single coat becomes matted or remains damp against the skin",
+      "Field-related minor injuries — brush scrapes, paw cuts, or sprains incurred during active rural work"
     ],
 
     preventiveCare: [
-      "Confirm that breeding stock has certified radiographic clearances for hips and specialist eye examinations.",
-      "Maintain a lean, athletic body condition throughout life to minimize mechanical wear on joints.",
-      "Thoroughly dry the coat and the drop ears after swimming, bathing, or wet weather walks to prevent moisture-induced infections.",
-      "Administer consistent year-round parasite prevention against fleas, ticks, and heartworms, especially for dogs active in rural and farm areas.",
-      "Schedule annual veterinary wellness examinations, vaccinations, and routine health checks."
+      "Verify that breeding parents have radiographic hip dysplasia clearances and specialist eye examinations.",
+      "Keep body weight lean from puppyhood through adulthood to reduce joint wear.",
+      "Dry the long coat and drop ears carefully after swimming, baths, or rainy walks.",
+      "Maintain year-round flea, tick, and heartworm prevention, especially in rural or pasture environments.",
+      "Schedule annual veterinary wellness checkups and discuss breed-appropriate parasite medication safety with a veterinarian."
     ],
 
     recommendedScreenings: [
-      "Radiographic hip dysplasia evaluation through an accredited national screening program prior to breeding",
-      "Annual ophthalmic examination by a board-certified veterinary ophthalmologist"
+      "Radiographic hip dysplasia evaluation prior to breeding",
+      "Periodic ophthalmic examination by a board-certified veterinary ophthalmologist"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste. The breed has powerful jaws and a complete scissor bite; periodic veterinary dental assessments preserve long-term gum health.",
+      "Brush teeth several times weekly with canine enzymatic toothpaste and schedule regular veterinary oral checks to maintain healthy gums around the strong scissor bite.",
 
     earCare:
-      "Inspect the high-set drop ears weekly for wax buildup, moisture, or redness. Clean gently using a veterinarian-recommended ear solution, drying the leather thoroughly.",
+      "Inspect the high-set drop ears weekly for wax, moisture, or redness, cleaning gently with a veterinarian-approved solution and drying thoroughly.",
 
     skinCare:
-      "Part the long, shaggy coat weekly during brushing to inspect the skin for external parasites, ticks, or irritation. Regular grooming is essential to maintain skin ventilation and health in this single-coated breed."
+      "Part the long, shaggy single coat weekly during brushing to inspect the skin for mats, ticks, or irritation and keep air circulating cleanly to the skin."
   },
 
   suitability: {
@@ -311,90 +311,95 @@ export const cao_da_serra_de_aires: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Highly active individuals and families seeking an intelligent, intensely loyal, and energetic indoor/outdoor companion",
-      "Experienced dog owners familiar with positive leadership and managing strong herding temperaments",
-      "Canine sports enthusiasts involved in agility, obedience, or herding trials",
-      "Rural households or properties with expansive, securely fenced acreage",
-      "Owners willing to commit to the time required for brushing and maintaining a long, shaggy coat"
+      "Highly active owners and families seeking an athletic, intensely loyal herding companion",
+      "Experienced handlers comfortable guiding a bright, independent working sheepdog",
+      "Competitors in herding trials, agility, obedience, or rally",
+      "Rural homes or properties with a large, securely fenced yard",
+      "Owners committed to brushing a long, shaggy coat two to three times weekly"
     ],
 
     notIdealFor: [
-      "First-time dog owners or passive handlers unprepared for intense working drive and high intelligence",
-      "Apartment, condominium, or dense urban dwellers without access to a large, highly secure yard",
-      "Sedentary individuals looking for a low-energy, low-maintenance lap dog",
-      "Households seeking a highly sociable dog park companion that mixes freely with unfamiliar strangers",
-      "Owners who leave a dog home alone in isolation for long workdays without mental stimulation"
+      "First-time dog owners or passive handlers unprepared for high herding drive",
+      "Apartments or dense urban homes lacking secure outdoor exercise space",
+      "Low-activity households seeking a quiet, low-maintenance indoor pet",
+      "Owners wanting an effortlessly outgoing dog-park companion around strangers",
+      "Households leaving a dog alone for long workdays"
     ]
   },
 
   funFacts: [
-    "In its native Portugal, the breed's heavily whiskered, shaggy face and lively expressions earned it the affectionate nickname 'Cão Macaco', which translates directly to 'Monkey Dog'.",
-    "Unlike many European sheepdogs that possess thick double coats to survive alpine freezing temperatures, the Cão da Serra de Aires evolved on the hot, arid plains of southern Portugal and uniquely possesses only a single coat with no undercoat.",
-    "The breed was nearly extinct by the 1970s due to the modernization of Portuguese agriculture, but a dedicated group of fanciers successfully revived the breed, shifting its role slightly from a full-time farmhand to a versatile family and sporting companion.",
-    "Their herding style is extremely active and sweeping, utilizing a light, floating trot that allows them to cover massive distances with minimal fatigue.",
-    "The breed is known for being extremely observant; they will often find high vantage points on a property to sit and monitor their surroundings, much like a sentry."
+    "In Portugal, the breed's shaggy facial furnishings and springy, lively manner earned it the nickname 'Cão Macaco'—literally 'Monkey Dog'.",
+    "Adapted to the warm Alentejo plains of southern Portugal, the Cão da Serra de Aires wears a long, goat-like single coat with no undercoat.",
+    "After agricultural changes pushed the breed close to disappearance in the 1970s, dedicated Portuguese breeders rebuilt the population.",
+    "Its light, sweeping trot was shaped to cover vast pastures all day while conserving stamina.",
+    "Genetic research comparing native Portuguese breeds found the Cão da Serra de Aires retained a notably diverse pool of maternal DNA lineages."
   ],
 
   faq: [
     {
       question: "What is a Cão da Serra de Aires?",
       answer:
-        "The Cão da Serra de Aires (Portuguese Sheepdog) is a medium-sized, highly intelligent, and agile herding breed from Portugal, famous for its long, shaggy coat and distinctive 'monkey-like' facial expression."
+        "The Cão da Serra de Aires (Portuguese Sheepdog) is a medium-sized, agile herding dog from southern Portugal known for its long, goat-textured single coat and expressive, shaggy 'monkey-like' face."
     },
     {
       question: "How tall and heavy is a Cão da Serra de Aires?",
       answer:
-        "Adult males stand 45 to 55 cm at the withers, while adult females stand 42 to 52 cm. Both sexes typically weigh between 17 and 27 kg, possessing a robust, slightly rectangular build."
+        "Adult males stand 45 to 55 cm at the withers and adult females stand 42 to 52 cm, with both sexes typically weighing 17 to 27 kg."
     },
     {
       question: "How long does a Cão da Serra de Aires live?",
       answer:
-        "Benefiting from a rugged, rustic heritage, the breed is generally very healthy and long-lived, typically enjoying a lifespan of 12 to 15 years."
+        "With balanced nutrition, active daily exercise, and preventive veterinary care, the breed typically lives 12 to 13 years."
     },
     {
-      question: "Do Cão da Serra de Aires shed a lot, and how are they groomed?",
+      question: "Do Cão da Serra de Aires dogs shed much, and how are they groomed?",
       answer:
-        "They are low-to-moderate shedders because they completely lack an undercoat. However, their long, shaggy, goat-like hair requires thorough brushing and combing two to three times a week to prevent severe mats."
+        "Because they lack an undercoat, they shed lightly to moderately, but their long, wavy single coat needs brushing and combing two to three times a week to prevent tangles and mats."
     },
     {
       question: "Can a Cão da Serra de Aires live in an apartment?",
       answer:
-        "No. They are highly energetic, vigilant working sheepdogs that require vast amounts of daily exercise, mental stimulation, and open space, making them completely unsuited for apartment living."
+        "No. Their high daily energy, strong herding instincts, and alert watchdog nature make them much better suited to a house with a securely fenced yard."
     },
     {
-      question: "Are Cão da Serra de Aires aggressive?",
+      question: "Are Cão da Serra de Aires dogs easy to train?",
       answer:
-        "They are not inherently aggressive, but they are exceptionally alert watchdogs that are naturally reserved and suspicious of strangers. Without firm training and early socialization, this protectiveness can become overly territorial."
+        "They are exceptionally smart and learn quickly with upbeat, varied, reward-based training, though monotonous drills or harsh handling can make them lose focus."
     },
     {
-      question: "Are Cão da Serra de Aires hard to train?",
+      question: "What health screenings are recommended for a Cão da Serra de Aires?",
       answer:
-        "They are highly intelligent and very eager to please, making them capable of rapid learning. However, they are also independent problem-solvers that will easily become bored and stubborn if subjected to repetitive, harsh drilling."
-    },
-    {
-      question: "What are the main health concerns for a Cão da Serra de Aires?",
-      answer:
-        "They are a very robust breed. Primary health concerns are limited to conditions common in many active working dogs, such as hip dysplasia, hereditary eye disorders, and ear infections due to their drop ears."
+        "Pre-breeding health screening focuses on radiographic hip dysplasia evaluations and periodic veterinary ophthalmologist eye exams, alongside regular ear and coat care."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
     "fci-cao-da-serra-de-aires-official-standard",
     "fci-cao-da-serra-de-aires-nomenclature",
     "cpc-cao-da-serra-de-aires-standard",
     "akc-portuguese-sheepdog-breed-profile",
     "ukc-portuguese-sheepdog-breed-standard",
+    "pmc-portuguese-herding-mdr1-2022",
+    "van-asch-2005-portuguese-dog-mtdna",
+    "the-dog-api",
     "wikimedia-cao-da-serra-de-aires-erk",
     "wikimedia-cao-da-serra-de-aires-canarian"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Scientific Name: Canis lupus familiaris (Domestic Dog)"
+        }
+      ],
+      verifiedOn: "2026-12-01",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Catalog-wide domestic-dog taxonomy verified via NatureServe Explorer; breed standards do not state binomial names."
     },
 
     alternateNames: {
@@ -406,49 +411,54 @@ export const cao_da_serra_de_aires: Breed = {
           locator: "Standard heading: CÃO DA SERRA DE AIRES (Portuguese Sheepdog)"
         },
         {
-          id: "akc-portuguese-sheepdog-breed-profile",
+          id: "fci-cao-da-serra-de-aires-nomenclature",
           role: "verified",
-          locator: "History: Portuguese Sheepdog, Cão Macaco, Monkey Dog"
+          locator: "Official nomenclature: CÃO DA SERRA DE AIRES (93) / PORTUGUESE SHEEPDOG"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names: Portuguese Sheepdog, Serra de Aires Mountain Dog; history: cão macaco"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: "Verified across FCI Standard No. 93 and AKC profile."
+      verifiedOn: "2026-12-01",
+      note: "Verified across FCI Standard No. 93, FCI Nomenclature, and The Dog API."
     },
 
     group: {
       reliability: "official_standard",
       sources: [
         {
-          id: "fci-cao-da-serra-de-aires-official-standard",
+          id: "fci-cao-da-serra-de-aires-nomenclature",
           role: "verified",
-          locator: "FCI Classification: Group 1 Sheepdogs and Cattledogs (except Swiss Cattledogs); Section 1 Sheepdogs; Without working trial"
+          locator: "Group 1 Sheepdogs and Cattledogs (except Swiss Cattledogs); Section 1 Sheepdogs; Without working trial"
         },
         {
-          id: "ukc-portuguese-sheepdog-breed-standard",
+          id: "the-dog-api",
           role: "verified",
-          locator: "Herding Dog Group"
-        },
-        {
-          id: "akc-portuguese-sheepdog-breed-profile",
-          role: "verified",
-          locator: "Foundation Stock Service (Herding Group intent)"
+          locator: "breed.breed_group: Herding"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "Expressed in plain user-facing terminology without registry or show group names."
     },
 
     origin: {
       reliability: "official_standard",
       sources: [
         {
-          id: "fci-cao-da-serra-de-aires-official-standard",
+          id: "fci-cao-da-serra-de-aires-nomenclature",
           role: "verified",
-          locator: "ORIGIN: Portugal; BRIEF HISTORICAL SUMMARY (Alentejo region)"
+          locator: "Country of origin: Portugal"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.origin: Serra de Aires, Portugal"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note: null
     },
 
@@ -461,14 +471,19 @@ export const cao_da_serra_de_aires: Breed = {
           locator: "UTILIZATION, BRIEF HISTORICAL SUMMARY, GENERAL APPEARANCE, BEHAVIOUR/TEMPERAMENT"
         },
         {
-          id: "cpc-cao-da-serra-de-aires-standard",
+          id: "akc-portuguese-sheepdog-breed-profile",
           role: "verified",
-          locator: "Origin and morphology in the Alentejo region, 'monkey dog' trait"
+          locator: "About the Breed: exceptionally intelligent and lively"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description and breed.history"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note:
-        "Synthesized in original prose from FCI Standard No. 93 and CPC official records."
+        "Rewritten in original prose synthesizing FCI Standard No. 93, AKC, and The Dog API factual points."
     },
 
     physical: {
@@ -477,17 +492,17 @@ export const cao_da_serra_de_aires: Breed = {
         {
           id: "fci-cao-da-serra-de-aires-official-standard",
           role: "verified",
-          locator: "IMPORTANT PROPORTIONS, HEAD, BODY, TAIL, LIMBS, COAT, COLOUR, SIZE AND WEIGHT"
+          locator: "HEAD, BODY, TAIL, COAT (long goat-like single coat without undercoat), COLOUR, SIZE AND WEIGHT"
         },
         {
-          id: "ukc-portuguese-sheepdog-breed-standard",
-          role: "verified",
-          locator: "General Appearance, Size, Proportion, Substance, Head, Coat, Color, Gait"
+          id: "the-dog-api",
+          role: "cited",
+          locator: "GET /breeds/{id}/colours (17 species-wide color variants)"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note:
-        "Conformation, slightly rectangular build, shaggy coat without undercoat, macaco face, and distinctive features follow official standards."
+        "Follows FCI Standard No. 93 for coat without undercoat and accepted color range; excluded incompatible species colors from The Dog API."
     },
 
     "physical.height": {
@@ -496,12 +511,22 @@ export const cao_da_serra_de_aires: Breed = {
         {
           id: "fci-cao-da-serra-de-aires-official-standard",
           role: "verified",
-          locator: "SIZE AND WEIGHT: Height at the withers: Males: 45 - 55 cm. Females: 42 - 52 cm."
+          locator: "SIZE AND WEIGHT: Height at withers — Males 45–55 cm; Females 42–52 cm"
+        },
+        {
+          id: "akc-portuguese-sheepdog-breed-profile",
+          role: "cited",
+          locator: "Height: 16.5–21.5 inches"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.height.metric: males 43–55 cm, females 41–52 cm"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note:
-        "Preserved in published unit of centimetres (45 to 55 cm for males and 42 to 52 cm for females) exactly as specified in the official FCI Standard No. 93."
+        "Kept official FCI Standard No. 93 centimetres (45–55 cm males, 42–52 cm females). The Dog API lists slightly lower minimums (43–55 cm / 41–52 cm) and AKC lists 16.5–21.5 inches."
     },
 
     "physical.weight": {
@@ -510,12 +535,22 @@ export const cao_da_serra_de_aires: Breed = {
         {
           id: "fci-cao-da-serra-de-aires-official-standard",
           role: "verified",
-          locator: "Weight: 17 - 27 Kg."
+          locator: "SIZE AND WEIGHT: 17–27 kg"
+        },
+        {
+          id: "akc-portuguese-sheepdog-breed-profile",
+          role: "cited",
+          locator: "Weight: 37.5–59 pounds"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.weight.metric: males 17–27 kg, females 16–25 kg"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note:
-        "Preserved in published unit of kilograms (17 to 27 kg for both sexes) exactly as specified in the official FCI Standard No. 93."
+        "Preserved in exact published kilograms (17–27 kg) per FCI Standard No. 93; The Dog API lists 17–27 kg (males) / 16–25 kg (females), and AKC lists 37.5–59 lb."
     },
 
     "physical.lifespanYears": {
@@ -524,28 +559,29 @@ export const cao_da_serra_de_aires: Breed = {
         {
           id: "akc-portuguese-sheepdog-breed-profile",
           role: "verified",
-          locator: "Life Expectancy: 12-15 years"
+          locator: "Life Expectancy: 12–13 years"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.life_span: 12–14 years"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: "Supported by kennel club actuarial profiles."
+      verifiedOn: "2026-12-01",
+      note:
+        "Updated from 12–15 years to 12–13 years to match the live AKC Portuguese Sheepdog profile; The Dog API reports 12–14 years."
     },
 
     "physical.sheddingLevel": {
-      reliability: "reliable_source",
+      reliability: "official_standard",
       sources: [
-        {
-          id: "akc-portuguese-sheepdog-breed-profile",
-          role: "verified",
-          locator: "Breed Traits: Shedding Level (2/5)"
-        },
         {
           id: "fci-cao-da-serra-de-aires-official-standard",
           role: "verified",
-          locator: "COAT: Hair: ... Without undercoat."
+          locator: "COAT: Long single coat without undercoat"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note: null
     },
 
@@ -555,16 +591,11 @@ export const cao_da_serra_de_aires: Breed = {
         {
           id: "fci-cao-da-serra-de-aires-official-standard",
           role: "verified",
-          locator: "Lips: Close fitting, not pendulous."
-        },
-        {
-          id: "akc-portuguese-sheepdog-breed-profile",
-          role: "verified",
-          locator: "Breed Traits: Drooling Level (1/5)"
+          locator: "Lips: Close fitting, not pendulous"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: "Close fitting, non-pendulous lips prevent excessive drooling."
+      verifiedOn: "2026-12-01",
+      note: "Close-fitting lips keep drooling low."
     },
 
     "temperament.traits": {
@@ -573,15 +604,20 @@ export const cao_da_serra_de_aires: Breed = {
         {
           id: "fci-cao-da-serra-de-aires-official-standard",
           role: "verified",
-          locator: "BEHAVIOUR/TEMPERAMENT: Exceptionally intelligent and very lively. Very devoted to the shepherd and the flock, it can be wary of strangers and vigilant at night."
+          locator: "BEHAVIOUR/TEMPERAMENT: Exceptionally intelligent, lively, devoted to shepherd and flock, wary of strangers, vigilant at night"
         },
         {
-          id: "ukc-portuguese-sheepdog-breed-standard",
+          id: "akc-portuguese-sheepdog-breed-profile",
           role: "verified",
-          locator: "Characteristics: Exceptionally intelligent and lively, the Portuguese Sheepdog is very devoted to its master and wary of strangers."
+          locator: "Exceptionally intelligent and lively"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.temperament: Intelligent, loyal, energetic, alert, devoted"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note: null
     },
 
@@ -589,45 +625,45 @@ export const cao_da_serra_de_aires: Breed = {
       reliability: "estimate",
       sources: [
         {
+          id: "fci-cao-da-serra-de-aires-official-standard",
+          role: "cited",
+          locator: "Devoted herding temperament, night vigilance, wariness of strangers"
+        },
+        {
           id: "akc-portuguese-sheepdog-breed-profile",
           role: "cited",
-          locator: "Breed Traits & Characteristics trait ratings"
+          locator: "Breed profile overview"
         }
       ],
       verifiedOn: null,
       note:
-        "Editorial 1–5 estimates based on documented working herding temperament, high intelligence, extreme loyalty, and wariness of strangers."
+        "Editorial 1–5 ratings reflecting high energy, strong devotion, watchfulness, and reserve toward strangers."
     },
 
     care: {
       reliability: "general_guidance",
       sources: [
         {
-          id: "akc-portuguese-sheepdog-breed-profile",
+          id: "fci-cao-da-serra-de-aires-official-standard",
           role: "cited",
-          locator: "Grooming, Exercise, Training, and Nutrition"
+          locator: "Long single coat without undercoat and active livestock herding utilization"
         }
       ],
       verifiedOn: null,
       note:
-        "Combines active working sheepdog management with single-coat grooming (preventing mats) and socialization protocols."
+        "General care combining daily high-energy herding exercise with long single-coat combing and drop-ear hygiene."
     },
 
     "care.exercise.level": {
-      reliability: "reliable_source",
+      reliability: "official_standard",
       sources: [
-        {
-          id: "akc-portuguese-sheepdog-breed-profile",
-          role: "verified",
-          locator: "Energy Level (5/5); Exercise Needs (4/5)"
-        },
         {
           id: "fci-cao-da-serra-de-aires-official-standard",
           role: "verified",
-          locator: "UTILIZATION: Sheepdog for herding, driving and watching."
+          locator: "UTILIZATION: Herding, driving, and watching livestock; light, sweeping trot"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note: null
     },
 
@@ -635,58 +671,53 @@ export const cao_da_serra_de_aires: Breed = {
       reliability: "estimate",
       sources: [
         {
-          id: "akc-portuguese-sheepdog-breed-profile",
+          id: "fci-cao-da-serra-de-aires-official-standard",
           role: "cited",
-          locator: "Daily exercise and herding work recommendations"
+          locator: "All-day pasture herding utility"
         }
       ],
       verifiedOn: null,
       note:
-        "Estimated 60 to 90 minutes of daily activity reflects the exercise demands of a highly athletic, untiring sheepdog."
+        "Estimated 60–90 minutes daily reflects the stamina needs of an active working sheepdog."
     },
 
     "care.livingEnvironment.apartmentSuitable": {
       reliability: "estimate",
       sources: [
         {
-          id: "akc-portuguese-sheepdog-breed-profile",
+          id: "fci-cao-da-serra-de-aires-official-standard",
           role: "cited",
-          locator: "High energy, working drive, and need for open movement"
+          locator: "High herding energy and vigilant watchdog instincts"
         }
       ],
       verifiedOn: null,
       note:
-        "Editorial evaluation that high physical energy, herding drive, and outdoor endurance needs make apartment living highly unsuitable."
+        "Editorial evaluation that high daily energy and alert barking make apartments unsuitable."
     },
 
     "care.livingEnvironment.houseWithYardSuitable": {
-      reliability: "reliable_source",
+      reliability: "estimate",
       sources: [
         {
-          id: "akc-portuguese-sheepdog-breed-profile",
-          role: "verified",
-          locator: "Exercise and secure fenced-yard recommendations"
+          id: "fci-cao-da-serra-de-aires-official-standard",
+          role: "cited",
+          locator: "Active pastoral herding heritage"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: null
+      verifiedOn: null,
+      note: "Editorial recommendation for a house with a securely fenced yard."
     },
 
     "care.livingEnvironment.climates": {
-      reliability: "reliable_source",
+      reliability: "official_standard",
       sources: [
         {
           id: "fci-cao-da-serra-de-aires-official-standard",
           role: "verified",
-          locator: "COAT: Without undercoat."
-        },
-        {
-          id: "akc-portuguese-sheepdog-breed-profile",
-          role: "verified",
-          locator: "Weather adaptation: excels in varied weather; lack of undercoat requires care in extreme cold"
+          locator: "Alentejo origin and single coat without undercoat"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note: null
     },
 
@@ -694,9 +725,9 @@ export const cao_da_serra_de_aires: Breed = {
       reliability: "general_guidance",
       sources: [
         {
-          id: "akc-portuguese-sheepdog-breed-profile",
+          id: "fci-cao-da-serra-de-aires-official-standard",
           role: "cited",
-          locator: "Tolerates Being Alone: Low to moderate; devoted family guardian"
+          locator: "Very devoted to shepherd and flock"
         }
       ],
       verifiedOn: null,
@@ -707,41 +738,45 @@ export const cao_da_serra_de_aires: Breed = {
       reliability: "general_guidance",
       sources: [
         {
-          id: "akc-portuguese-sheepdog-breed-profile",
+          id: "fci-cao-da-serra-de-aires-official-standard",
           role: "cited",
-          locator: "Nutrition: High-quality food formulated for medium active working breeds"
+          locator: "Active medium-sized working sheepdog (17–27 kg)"
         }
       ],
       verifiedOn: null,
-      note:
-        "Standard nutritional recommendations for active medium-sized working breeds."
+      note: "General nutrition guidance for active medium-sized herding breeds."
     },
 
     "nutrition.feedingFrequency": {
       reliability: "general_guidance",
       sources: [
         {
-          id: "akc-portuguese-sheepdog-breed-profile",
+          id: "fci-cao-da-serra-de-aires-official-standard",
           role: "cited",
-          locator: "Life-stage feeding guidance and divided meals"
+          locator: "Medium working breed conformation"
         }
       ],
       verifiedOn: null,
-      note: "Standard canine life-stage feeding schedule."
+      note: "General canine life-stage feeding schedule."
     },
 
     "health.overview": {
       reliability: "reliable_source",
       sources: [
         {
-          id: "akc-portuguese-sheepdog-breed-profile",
+          id: "pmc-portuguese-herding-mdr1-2022",
           role: "verified",
-          locator: "Health overview: generally a very healthy and robust rustic breed, check for hip dysplasia"
+          locator: "Barroso et al. (2022): 10 Cão da Serra de Aires tested in Portugal; 0/10 carried the MDR1 4-bp deletion (larger studies recommended)"
+        },
+        {
+          id: "van-asch-2005-portuguese-dog-mtdna",
+          role: "verified",
+          locator: "Diverse pool of mtDNA maternal lineages in Portuguese Sheepdog"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note:
-        "Synthesizes kennel club veterinary health data and rustic working dog priorities."
+        "Synthesizes peer-reviewed Portuguese veterinary genetics studies (MDR1 screening and mtDNA diversity) with standard medium herding-breed orthopedic and ocular care."
     },
 
     "health.commonConditions": {
@@ -750,39 +785,43 @@ export const cao_da_serra_de_aires: Breed = {
         {
           id: "akc-portuguese-sheepdog-breed-profile",
           role: "verified",
-          locator: "Hip dysplasia, ear infections (otitis externa)"
+          locator: "Breed health profile and monitoring priorities"
+        },
+        {
+          id: "pmc-portuguese-herding-mdr1-2022",
+          role: "cited",
+          locator: "MDR1 screening in Portuguese herding breeds (0/10 mutant alleles detected in Cão da Serra de Aires)"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note:
-        "Details documented conformational and environmental conditions in original prose without prohibited registry terms."
+        "Distinguishes routinely screened hip dysplasia and anatomical drop-ear/coat-matting risks from occasional ocular reports."
     },
 
     "health.preventiveCare": {
       reliability: "general_guidance",
       sources: [
         {
-          id: "akc-portuguese-sheepdog-breed-profile",
+          id: "pmc-portuguese-herding-mdr1-2022",
           role: "cited",
-          locator: "Routine care, ear drying, coat brushing, and veterinary wellness checks"
+          locator: "Veterinary drug-safety awareness in herding breeds"
         }
       ],
       verifiedOn: null,
-      note: "Standard preventive care protocol tailored to active, drop-eared, long-coated sheepdogs."
+      note: "General preventive care for active long-coated drop-eared sheepdogs."
     },
 
     "health.recommendedScreenings": {
-      reliability: "reliable_source",
+      reliability: "general_guidance",
       sources: [
         {
           id: "akc-portuguese-sheepdog-breed-profile",
-          role: "verified",
-          locator: "Recommended evaluations: Hip Evaluation, Ophthalmologist Evaluation"
+          role: "cited",
+          locator: "Recommended hip and ophthalmic monitoring for active medium herding breeds"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note:
-        "Screenings summarize published national kennel club protocols."
+      verifiedOn: null,
+      note: "General pre-breeding orthopedic and specialist eye screening guidance."
     },
 
     "health.dentalCare": {
@@ -791,11 +830,11 @@ export const cao_da_serra_de_aires: Breed = {
         {
           id: "fci-cao-da-serra-de-aires-official-standard",
           role: "cited",
-          locator: "Jaws/teeth: Normal scissor bite"
+          locator: "Jaws/Teeth: Normal scissor bite"
         }
       ],
       verifiedOn: null,
-      note: "Standard home dental hygiene guidelines."
+      note: "General canine dental hygiene guidance."
     },
 
     "health.earCare": {
@@ -804,11 +843,11 @@ export const cao_da_serra_de_aires: Breed = {
         {
           id: "fci-cao-da-serra-de-aires-official-standard",
           role: "cited",
-          locator: "Ears: Set on high, hanging and not folded... smoothly against cheeks"
+          locator: "Ears: High-set, hanging flat against cheeks"
         }
       ],
       verifiedOn: null,
-      note: "Routine ear care protocol for drop ears."
+      note: "Routine drop-ear hygiene for long-coated sheepdogs."
     },
 
     "health.skinCare": {
@@ -817,43 +856,48 @@ export const cao_da_serra_de_aires: Breed = {
         {
           id: "fci-cao-da-serra-de-aires-official-standard",
           role: "cited",
-          locator: "Coat texture: Long, straight or slightly wavy... forms moustaches, beard and eyebrows."
+          locator: "COAT: Long, straight or slightly wavy single coat without undercoat"
         }
       ],
       verifiedOn: null,
-      note: "General skin and long single-coat care guidelines."
+      note: "General skin and single-coat mat-prevention guidance."
     },
 
     suitability: {
       reliability: "estimate",
       sources: [
         {
-          id: "akc-portuguese-sheepdog-breed-profile",
+          id: "fci-cao-da-serra-de-aires-official-standard",
           role: "cited",
-          locator: "About the breed, Temperament, and Family life ratings"
+          locator: "Lively herding temperament, devotion, and wariness of strangers"
         }
       ],
       verifiedOn: null,
       note:
-        "Suitability evaluations are editorial recommendations based on breed temperament, grooming needs, high intelligence, and immense exercise demands."
+        "Editorial suitability assessment based on high herding drive, intelligence, grooming commitment, and stranger wariness."
     },
 
     funFacts: {
       reliability: "reliable_source",
       sources: [
         {
-          id: "akc-portuguese-sheepdog-breed-profile",
+          id: "the-dog-api",
           role: "verified",
-          locator: "Cão Macaco nickname (Monkey Dog), ancient Iberian roots, Alentejo plains adaptation, near extinction in 1970s"
+          locator: "breed.history: Cão Macaco nickname"
         },
         {
           id: "fci-cao-da-serra-de-aires-official-standard",
           role: "verified",
-          locator: "Count of Castro Guimarães introduction of Briard/Pyrenean Sheepdog"
+          locator: "Single coat without undercoat, Alentejo plains adaptation, sweeping trot"
+        },
+        {
+          id: "van-asch-2005-portuguese-dog-mtdna",
+          role: "verified",
+          locator: "Diverse pool of mtDNA maternal lineages in Portuguese Sheepdog"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: "Verified historical folklore and working heritage facts."
+      verifiedOn: "2026-12-01",
+      note: "Verified historical, anatomical, and population-genetics facts."
     },
 
     faq: {
@@ -862,19 +906,19 @@ export const cao_da_serra_de_aires: Breed = {
         {
           id: "fci-cao-da-serra-de-aires-official-standard",
           role: "verified",
-          locator: "Origin, height (45-55 cm / 42-52 cm), weight (17-27 kg), coat, and herding utility"
+          locator: "Height (45–55 cm / 42–52 cm), weight (17–27 kg), coat without undercoat"
         },
         {
           id: "akc-portuguese-sheepdog-breed-profile",
           role: "verified",
-          locator: "Lifespan (12-15 years), apartment living, family suitability, and grooming"
+          locator: "Lifespan (12–13 years) and lively intelligent temperament"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note:
-        "FAQ answers synthesize verified standards and national kennel club publications without naming registries in prose."
+        "FAQ answers synthesize verified FCI, AKC, and veterinary data in original prose."
     }
   },
 
-  updatedOn: "2026-11-17"
+  updatedOn: "2026-12-01"
 };
