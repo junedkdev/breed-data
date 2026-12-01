@@ -18817,7 +18817,7 @@ export const sources = defineSources({
     accessedOn: "2026-11-17",
     note: "Gives sex-specific weights (males Toy 8-11, Miniature 12-21, Standard 22-40 lb; females Toy 6-9, Miniature 10-19, Standard 20-35 lb) and longevity 12-14 years, which differ from the commonly quoted figures.",
   },
-  "fci-fox-terrier-wire-official-standard": {
+"fci-fox-terrier-wire-official-standard": {
     id: "fci-fox-terrier-wire-official-standard",
     name: "FCI - Fox Terrier (Wire) Official Breed Standard No. 169",
     publisher: "Fédération Cynologique Internationale",
@@ -18825,10 +18825,10 @@ export const sources = defineSources({
     type: "official_breed_standard",
     commercialUse: "reference_only",
     publishedOn: "2026-10-06",
-    accessedOn: "2026-11-17",
+    accessedOn: "2026-12-01",
     note: "English FCI Standard No. 169 (original valid standard dated 2026-09-08; document dated 2026-10-06). Origin Great Britain; Group 3, Section 1. Height at withers not exceeding 39 cm in dogs, females slightly less; ideal show weight 8,25 kg for males, females slightly less; dense, very wiry coat 2 cm on shoulder to 4 cm on withers with softer undercoat; white predominates with black, black and tan or tan markings.",
   },
-  "fci-fox-terrier-wire-nomenclature": {
+"fci-fox-terrier-wire-nomenclature": {
     id: "fci-fox-terrier-wire-nomenclature",
     name: "FCI - Fox Terrier (Wire) Breed Nomenclature (No. 169)",
     publisher: "Fédération Cynologique Internationale",
@@ -18836,10 +18836,10 @@ export const sources = defineSources({
     type: "official_breed_standard",
     commercialUse: "reference_only",
     publishedOn: "2026-09-08",
-    accessedOn: "2026-11-17",
+    accessedOn: "2026-12-01",
     note: "FCI nomenclature record: official names in English, French, German and Spanish; Group 3 Terriers, Large and medium sized Terriers; working trial only for countries that applied for it; country of origin Great Britain; accepted on a definitive basis 1955-05-13; valid standard published 2026-09-08.",
   },
-  "royal-kennel-club-fox-terrier-wire-breed-standard": {
+"royal-kennel-club-fox-terrier-wire-breed-standard": {
     id: "royal-kennel-club-fox-terrier-wire-breed-standard",
     name: "The Royal Kennel Club - Fox Terrier (Wire) Breed Standard",
     publisher: "The Royal Kennel Club",
@@ -18847,10 +18847,10 @@ export const sources = defineSources({
     type: "official_breed_standard",
     commercialUse: "reference_only",
     publishedOn: "2025-08-01",
-    accessedOn: "2026-11-17",
+    accessedOn: "2026-12-01",
     note: "UK (country of origin) breed standard, last updated 1 August 2025. Height at withers not exceeding 39 cms (15½ ins) in dogs, bitches slightly less; ideal show weight 8 kgs (18 lbs) for dogs, bitches slightly less; dense, very wiry coat; white predominating with black, tan, or black and tan markings; temperament friendly, forthcoming and fearless.",
   },
-  "royal-kennel-club-fox-terrier-wire-breed-information": {
+"royal-kennel-club-fox-terrier-wire-breed-information": {
     id: "royal-kennel-club-fox-terrier-wire-breed-information",
     name: "The Royal Kennel Club - Fox Terrier (Wire) Breed Information",
     publisher: "The Royal Kennel Club",
@@ -18858,10 +18858,10 @@ export const sources = defineSources({
     type: "kennel_club",
     commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-11-17",
+    accessedOn: "2026-12-01",
     note: "Breed page: size small; exercise up to 1 hour per day; small house; small/medium garden; grooming more than once a week; coat medium; sheds; lifespan over 12 years; not a vulnerable native breed. Pre-breeding screening: BVA/KC/ISDS eye scheme. History of separate Wire classes in the 1870s and the post-war toy on a wheeled frame.",
   },
-  "akc-wire-fox-terrier-breed-standard": {
+"akc-wire-fox-terrier-breed-standard": {
     id: "akc-wire-fox-terrier-breed-standard",
     name: "American Kennel Club - Official Standard of the Wire Fox Terrier",
     publisher: "American Kennel Club",
@@ -18869,10 +18869,10 @@ export const sources = defineSources({
     type: "official_breed_standard",
     commercialUse: "reference_only",
     publishedOn: "1991-02-09",
-    accessedOn: "2026-11-17",
+    accessedOn: "2026-12-01",
     note: "AKC standard approved February 9, 1991, effective March 27, 1991. Height should not exceed 15½ inches at the withers; 18 pounds in show condition, bitch some two pounds less with a margin of one pound either way; coat ¾ to one inch on shoulders and neck, lengthening to 1½ inches on withers, back, ribs and quarters.",
   },
-  "akc-wire-fox-terrier-health-testing": {
+"akc-wire-fox-terrier-health-testing": {
     id: "akc-wire-fox-terrier-health-testing",
     name: "American Kennel Club - Terrier Group Health Testing Requirements (Wire Fox Terrier)",
     publisher: "American Kennel Club",
@@ -18880,10 +18880,10 @@ export const sources = defineSources({
     type: "kennel_club",
     commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-11-17",
+    accessedOn: "2026-12-01",
     note: "National breed club recommended tests for the Wire Fox Terrier: Patella Evaluation and Cardiac Exam. The page covers every Terrier Group breed; this entry records the Wire Fox Terrier row only.",
   },
-  "wire-fox-terrier-breed-health-conservation-plan-2020": {
+"wire-fox-terrier-breed-health-conservation-plan-2020": {
     id: "wire-fox-terrier-breed-health-conservation-plan-2020",
     name: "Breed Health and Conservation Plan - Wire Fox Terrier (Version 1, July 2020)",
     publisher: "The Kennel Club / Wire Fox Terrier Association",
@@ -18891,10 +18891,10 @@ export const sources = defineSources({
     type: "kennel_club",
     commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-11-17",
+    accessedOn: "2026-12-01",
     note: "Kennel Club BHCP, Version 1, July 2020, hosted by the Wire Fox Terrier Association. Priorities: VDEGS and health data collection; allergic skin disease named as a concern. 2020 survey of 1,070 dogs: skin/coat/ear 30.6% (allergic skin disease 74.3% of these), tumours 17%, digestive 12.5%, eye 11.9%; average age at death 11.3 years; cancer and degenerative myelopathy leading causes of death. DNA tests for VDEGS, PLL and DM (not KC recognised). Publication day not stated.",
   },
-  "hytonen-2016-canine-rare-bone-diseases-vdegs": {
+"hytonen-2016-canine-rare-bone-diseases-vdegs": {
     id: "hytonen-2016-canine-rare-bone-diseases-vdegs",
     name: "Hytönen et al. (2016) - Canine Models of Human Rare Bone Diseases: Caffey, van den Ende-Gupta, and Raine Syndromes",
     publisher: "PLOS Genetics",
@@ -18902,10 +18902,10 @@ export const sources = defineSources({
     type: "scientific_publication",
     commercialUse: "reference_only",
     publishedOn: "2016-05-17",
-    accessedOn: "2026-11-17",
+    accessedOn: "2026-12-01",
     note: "PLoS Genet 12(5):e1006037, PMID 27187611. Describes a congenital skeletal syndrome in Wire Fox Terriers (severe underbite and severe patellar luxation) caused by a SCARF2 deletion (c.865_866delTC), a model of human van den Ende-Gupta syndrome.",
   },
-  "american-fox-terrier-club-breed-standards-history": {
+"american-fox-terrier-club-breed-standards-history": {
     id: "american-fox-terrier-club-breed-standards-history",
     name: "American Fox Terrier Club - Breed Standards and History",
     publisher: "American Fox Terrier Club",
@@ -18913,10 +18913,10 @@ export const sources = defineSources({
     type: "breed_club",
     commercialUse: "reference_only",
     publishedOn: "2024-11-30",
-    accessedOn: "2026-11-17",
+    accessedOn: "2026-12-01",
     note: "US parent club history: first AKC Fox Terrier registration (Cricket, 1885); Wire ancestry and early Smooth crosses; Caesar in King Edward VII's 1910 funeral procession; Thin Man and Asta in the 1930s; AKC separate recognition of Smooth and Wire in 1985. Its Westminster count (13) is out of date.",
   },
-  "akc-westminster-fun-facts": {
+"akc-westminster-fun-facts": {
     id: "akc-westminster-fun-facts",
     name: "American Kennel Club - Fun Facts About the Westminster Kennel Club Dog Show",
     publisher: "American Kennel Club",
@@ -18924,10 +18924,10 @@ export const sources = defineSources({
     type: "kennel_club",
     commercialUse: "reference_only",
     publishedOn: "2026-01-16",
-    accessedOn: "2026-11-17",
+    accessedOn: "2026-12-01",
     note: "Article updated 16 January 2026. States that Wire Fox Terriers have won Best in Show at Westminster 15 times, the first being Ch Matford Vic in 1915.",
   },
-  "wikimedia-fox-terrier-wire-state-farm-01": {
+"wikimedia-fox-terrier-wire-state-farm-01": {
     id: "wikimedia-fox-terrier-wire-state-farm-01",
     name: "Wikimedia Commons - File:01 Wire Fox terrier.jpg",
     publisher: "Wikimedia Commons",
@@ -18935,10 +18935,10 @@ export const sources = defineSources({
     type: "other",
     commercialUse: "commercial_use",
     publishedOn: "2014-03-08",
-    accessedOn: "2026-11-17",
+    accessedOn: "2026-12-01",
     note: "Photograph by State Farm (Flickr), taken 2013-02-23, uploaded to Commons 2014-03-08 via Flickr upload bot by Frei sein; 2307 × 1656 px; Flickr licence review confirmed CC BY 2.0.",
   },
-  "wikimedia-fox-terrier-wire-lilly-m-r01": {
+"wikimedia-fox-terrier-wire-lilly-m-r01": {
     id: "wikimedia-fox-terrier-wire-lilly-m-r01",
     name: "Wikimedia Commons - File:Fox Terrier Wire R 01.JPG",
     publisher: "Wikimedia Commons",
@@ -18946,10 +18946,10 @@ export const sources = defineSources({
     type: "other",
     commercialUse: "commercial_use",
     publishedOn: "2007-06-27",
-    accessedOn: "2026-11-17",
+    accessedOn: "2026-12-01",
     note: "Photograph by Małgorzata Miłaszewska (Lilly M) at a dog show in Racibórz, taken 2007-06-10, uploaded 2007-06-27; 2710 × 1814 px. Offered under GFDL 1.2+ and CC BY-SA 2.5 / 2.0 / 1.0; this catalog uses CC BY-SA 2.5.",
   },
-  "fci-polish-lowland-sheepdog-official-standard": {
+"fci-polish-lowland-sheepdog-official-standard": {
     id: "fci-polish-lowland-sheepdog-official-standard",
     name: "FCI - Polish Lowland Sheepdog (Polski Owczarek Nizinny) Official Breed Standard No. 251",
     publisher: "Fédération Cynologique Internationale",
@@ -18957,10 +18957,10 @@ export const sources = defineSources({
     type: "official_breed_standard",
     commercialUse: "reference_only",
     publishedOn: "1998-08-07",
-    accessedOn: "2026-11-17",
+    accessedOn: "2026-12-01",
     note: "English FCI Standard No. 251 (valid standard published 07.08.1998; translation by Mrs. Peggy Davis). Origin Poland; Group 1, Section 1 Sheepdogs, without working trial. Height males 45 - 50 cm, females 42 - 47 cm; no weight given; height to length 9 : 10; coarse, dense, thick coat with soft undercoat; all colours and patches acceptable.",
   },
-  "fci-polish-lowland-sheepdog-nomenclature": {
+"fci-polish-lowland-sheepdog-nomenclature": {
     id: "fci-polish-lowland-sheepdog-nomenclature",
     name: "FCI - Polish Lowland Sheepdog Breed Nomenclature (No. 251)",
     publisher: "Fédération Cynologique Internationale",
@@ -18968,10 +18968,10 @@ export const sources = defineSources({
     type: "official_breed_standard",
     commercialUse: "reference_only",
     publishedOn: "1998-08-07",
-    accessedOn: "2026-11-17",
+    accessedOn: "2026-12-01",
     note: "FCI nomenclature record: official names in English, French, German, Spanish and Polish; Group 1 Sheepdogs and Cattledogs, Section Sheepdogs; no working trial; country of origin Poland; accepted on a definitive basis 1963-10-05; valid standard published 1998-08-07.",
   },
-  "royal-kennel-club-polish-lowland-sheepdog-breed-standard": {
+"royal-kennel-club-polish-lowland-sheepdog-breed-standard": {
     id: "royal-kennel-club-polish-lowland-sheepdog-breed-standard",
     name: "The Royal Kennel Club - Polish Lowland Sheepdog Breed Standard",
     publisher: "The Royal Kennel Club",
@@ -18979,10 +18979,10 @@ export const sources = defineSources({
     type: "official_breed_standard",
     commercialUse: "reference_only",
     publishedOn: "2025-04-01",
-    accessedOn: "2026-11-17",
+    accessedOn: "2026-12-01",
     note: "UK breed standard, last updated 1 April 2025. Dogs 45-50 cm (17 3/4-19 3/4 in), bitches 42-47 cm (16 1/2-18 1/2 in); no weight; long, dense, shaggy coat of harsh texture with soft undercoat; trimming to alter outline not permitted; all colours other than merle; lively but self-controlled, watchful, clever, perceptive, excellent memory, easy to train.",
   },
-  "royal-kennel-club-polish-lowland-sheepdog-breed-information": {
+"royal-kennel-club-polish-lowland-sheepdog-breed-information": {
     id: "royal-kennel-club-polish-lowland-sheepdog-breed-information",
     name: "The Royal Kennel Club - Polish Lowland Sheepdog Breed Information",
     publisher: "The Royal Kennel Club",
@@ -18990,10 +18990,10 @@ export const sources = defineSources({
     type: "kennel_club",
     commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-11-17",
+    accessedOn: "2026-12-01",
     note: "Breed page: size medium; exercise more than 2 hours per day; small house; large garden; grooming every day; coat long; sheds; lifespan over 10 years. Best Practice screening: BVA/KC/ISDS eye scheme, BVA/KC hip dysplasia scheme, and PRA (rcd4) DNA test recognised May 2026 (Best Practice from December 2026). History: often born without a tail; dogs in Scotland from the 16th century.",
   },
-  "akc-polish-lowland-sheepdog-breed-standard": {
+"akc-polish-lowland-sheepdog-breed-standard": {
     id: "akc-polish-lowland-sheepdog-breed-standard",
     name: "American Kennel Club - Official Standard of the Polish Lowland Sheepdog",
     publisher: "American Kennel Club",
@@ -19001,10 +19001,10 @@ export const sources = defineSources({
     type: "official_breed_standard",
     commercialUse: "reference_only",
     publishedOn: "2009-05-12",
-    accessedOn: "2026-11-17",
+    accessedOn: "2026-12-01",
     note: "AKC standard approved May 12, 2009, effective July 1, 2009. Height 18 to 20 inches for dogs and 17 to 19 inches for bitches; no weight; double coated; all coat colors acceptable; stable and self confident.",
   },
-  "akc-polish-lowland-sheepdog-health-testing": {
+"akc-polish-lowland-sheepdog-health-testing": {
     id: "akc-polish-lowland-sheepdog-health-testing",
     name: "American Kennel Club - Herding Group Health Testing Requirements (Polish Lowland Sheepdog)",
     publisher: "American Kennel Club",
@@ -19012,10 +19012,10 @@ export const sources = defineSources({
     type: "kennel_club",
     commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-11-17",
+    accessedOn: "2026-12-01",
     note: "National breed club recommended tests for the Polish Lowland Sheepdog: Hip Evaluation and Ophthalmologist Evaluation. The page covers every Herding Group breed; this entry records the Polish Lowland Sheepdog row only.",
   },
-  "akc-polish-lowland-sheepdog-history-article": {
+"akc-polish-lowland-sheepdog-history-article": {
     id: "akc-polish-lowland-sheepdog-history-article",
     name: "American Kennel Club - Polish Lowland Sheepdog History: Rebuilding the Breed After WWII",
     publisher: "American Kennel Club",
@@ -19023,10 +19023,10 @@ export const sources = defineSources({
     type: "kennel_club",
     commercialUse: "reference_only",
     publishedOn: "2021-10-08",
-    accessedOn: "2026-11-17",
+    accessedOn: "2026-12-01",
     note: "AKC Staff article (8 October 2021): Central Asian ancestry; 1514 voyage to Scotland story; 1924 Warsaw show; Psyche legend; Polish Kennel Club formed 1948; Danuta Hryniewicz and Smok; Polish standard accepted 1959; first international show 1965 in Czechoslovakia; APONC formed 1987; AKC Herding Group recognition 2001. Its 1959 date for FCI recognition differs from the FCI nomenclature (1963).",
   },
-  "ucdavis-vgl-polish-lowland-sheepdog-genetic-diversity": {
+"ucdavis-vgl-polish-lowland-sheepdog-genetic-diversity": {
     id: "ucdavis-vgl-polish-lowland-sheepdog-genetic-diversity",
     name: "UC Davis Veterinary Genetics Laboratory - Genetic Diversity Testing for Polish Lowland Sheepdog",
     publisher: "UC Davis Veterinary Genetics Laboratory",
@@ -19034,10 +19034,10 @@ export const sources = defineSources({
     type: "scientific",
     commercialUse: "reference_only",
     publishedOn: "2024-07-24",
-    accessedOn: "2026-11-17",
+    accessedOn: "2026-12-01",
     note: "Breed genetic diversity report (generated 2024-02-28, updated 2024-07-24; 103 dogs). Smok sired the first ten litters in the 1950s; average lifespan 12 to 14 years; OFA hip dysplasia 16% (n=114); PRA rcd4 found in at least 90% of affected dogs from Sweden and the US; other conditions hypothyroidism, cataracts, NCL, PDA; genetic diversity among the lowest of breeds tested; breeding recommendations.",
   },
-  "svensson-2016-pon-progressive-retinal-atrophy": {
+"svensson-2016-pon-progressive-retinal-atrophy": {
     id: "svensson-2016-pon-progressive-retinal-atrophy",
     name: "Svensson et al. (2016) - Progressive retinal atrophy in the Polski Owczarek Nizinny dog: a clinical and genetic study",
     publisher: "Veterinary Ophthalmology / PubMed",
@@ -19045,10 +19045,10 @@ export const sources = defineSources({
     type: "scientific_publication",
     commercialUse: "reference_only",
     publishedOn: "2015-05-22",
-    accessedOn: "2026-11-17",
+    accessedOn: "2026-12-01",
     note: "Vet Ophthalmol. 2016;19(3):195-205, doi 10.1111/vop.12284 (epub 2015-05-22). Clinical study of 82 Swedish PON dogs: PRA is late-onset with slow progression, early rod loss and later cone loss; the rcd4 mutation in C2ORF71 was associated with most cases tested; other forms cannot be excluded.",
   },
-  "narfstrom-2007-pon-neuronal-ceroid-lipofuscinosis": {
+"narfstrom-2007-pon-neuronal-ceroid-lipofuscinosis": {
     id: "narfstrom-2007-pon-neuronal-ceroid-lipofuscinosis",
     name: "Narfström et al. (2007) - Neuronal ceroid lipofuscinosis: clinical and morphologic findings in nine affected Polish Owczarek Nizinny (PON) dogs",
     publisher: "Veterinary Ophthalmology / PubMed",
@@ -19056,21 +19056,21 @@ export const sources = defineSources({
     type: "scientific_publication",
     commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-11-17",
+    accessedOn: "2026-12-01",
     note: "Vet Ophthalmol 2007;10(2):111-20, PMID 17324167. Nine Swedish PON dogs with NCL showed behavioural abnormalities, motor disturbances and visual impairment or blindness; granular storage deposits in brain and retina.",
   },
-  "wikimedia-polish-lowland-sheepdog-pleple2000-rybnik": {
+"wikimedia-polish-lowland-sheepdog-pleple2000-rybnik": {
     id: "wikimedia-polish-lowland-sheepdog-pleple2000-rybnik",
     name: "Wikimedia Commons - File:Polski owczarek nizinny rybnik-kamien pl.jpg",
     publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Polski_owczarek_nizinny_rybnik-kamien_pl.jpg",
     type: "other",
     commercialUse: "commercial_use",
-    publishedOn: null,
-    accessedOn: "2026-11-17",
-    note: "Photograph by Pleple2000 of a Polish Lowland Sheepdog at a dog show in Rybnik-Kamień, Poland; 2468 × 2172 px. Offered under CC BY-SA 4.0, 3.0, 2.5, 2.0 and 1.0 and GFDL 1.2+; this catalog uses CC BY-SA 4.0. The page's date field reads '07.10.07', which is ambiguous, so no capture date is recorded.",
+    publishedOn: "2008-02-04",
+    accessedOn: "2026-12-01",
+    note: "Photograph by Pleple2000 of a Polish Lowland Sheepdog in Rybnik-Kamień, Poland; uploaded 2008-02-04 by Pleple2000; 2468 × 2172 px. Offered under CC BY-SA 4.0/3.0/2.5/2.0/1.0 and GFDL 1.2+; this catalog uses CC BY-SA 4.0. Capture date ('07.10.07') is ambiguous and left null.",
   },
-  "wikimedia-polish-lowland-sheepdog-beltapar-storalvens-dione": {
+"wikimedia-polish-lowland-sheepdog-beltapar-storalvens-dione": {
     id: "wikimedia-polish-lowland-sheepdog-beltapar-storalvens-dione",
     name: "Wikimedia Commons - File:Storalvens Dione.JPG",
     publisher: "Wikimedia Commons",
@@ -19078,8 +19078,8 @@ export const sources = defineSources({
     type: "other",
     commercialUse: "commercial_use",
     publishedOn: "2009-02-03",
-    accessedOn: "2026-11-17",
-    note: "Photograph by Beltapar of the Polish Lowland Sheepdog Storälvens Dione; uploaded 2009-02-03; 3264 × 2448 px; licensed CC BY 3.0. The page's date field is malformed ('21 November 0008'), so no capture date is recorded.",
+    accessedOn: "2026-12-01",
+    note: "Photograph by Beltapar of the Polish Lowland Sheepdog Storälvens Dione; captured 2008-11-21 (confirmed via Exif), uploaded 2009-02-03 by Beltapar~commonswiki; 3264 × 2448 px; licensed CC BY 3.0.",
   },
   "koiramuseo-finnish-spitz-history": {
     id: "koiramuseo-finnish-spitz-history",
@@ -26774,16 +26774,6 @@ export const sources = defineSources({
     note: "Peer-reviewed University of Missouri study by Mhlanga-Mutangadura, Johnson, Ashwini, Shelton, Wennogle, Kuroki, and O'Brien (J Vet Intern Med 2016;30(3):813-818, Epub 2016-03-10, PMID 26968732, PMC4913561) identifying the homozygous autosomal-recessive RAB3GAP1:c.743delC deletion in 8/8 Rottweilers with early-onset (3-4 months) laryngeal paralysis, pelvic-limb ataxia, cataracts, and neuronal vacuolation (JLPP / NVSD), with 23 heterozygous carriers found among 128 clinically unaffected Rottweilers.",
     publisher: "Journal of Veterinary Internal Medicine / National Library of Medicine (PMC)"
   },
-  "pmc-minor-2018-canine-napepld-lemp": {
-    id: "pmc-minor-2018-canine-napepld-lemp",
-    name: "Canine NAPEPLD-associated models of human myelin disorders (Scientific Reports 2018)",
-    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5895582/",
-    type: "scientific",
-    publishedOn: "2018-04-11",
-    accessedOn: "2026-12-01",
-    note: "Peer-reviewed study by Minor, Letko, Becker, Drögemüller et al. (Sci Rep 2018 Apr 11;8:5818, PMID 29643404, PMC5895582) identifying the autosomal-recessive NAPEPLD exon-3 frameshift insertion (c.345_346insC; p.Glu116ArgfsTer186) causing juvenile-to-young-adult Leukoencephalomyelopathy (LEMP) in Rottweilers (and Great Danes), enabling preventive pre-breeding DNA screening.",
-    publisher: "Scientific Reports / National Library of Medicine (PMC)"
-  },
   "pmc-canine-sas-genetics-2021": {
     id: "pmc-canine-sas-genetics-2021",
     name: "Genetics of canine subvalvular aortic stenosis (SAS) (PMC8103588, 2021)",
@@ -26813,6 +26803,61 @@ export const sources = defineSources({
     accessedOn: "2026-12-01",
     note: "High-resolution portrait photograph (3216 x 2136 px) of a Rottweiler in Sesimbra, Portugal by Pedro Simões (EXIF capture date 2006-04-08 on Nikon D2X, uploaded to Wikimedia Commons via Flickr upload bot on 2007-06-08 and reviewed by Pharaoh Hound). Licensed under CC BY 2.0 Generic.",
     publisher: "Wikimedia Commons"
+  },
+  "akc-wire-fox-terrier-breed-profile": {
+    id: "akc-wire-fox-terrier-breed-profile",
+    name: "American Kennel Club - Wire Fox Terrier Dog Breed Information",
+    publisher: "American Kennel Club",
+    url: "https://www.akc.org/dog-breeds/wire-fox-terrier/",
+    type: "kennel_club",
+    commercialUse: "reference_only",
+    publishedOn: null,
+    accessedOn: "2026-12-01",
+    note: "Official AKC breed profile publishing height (15½ inches), weight (18 pounds male; 15-17 pounds female), life expectancy (12-15 years), and low-shedding wiry coat overview.",
+  },
+  "omia-wire-fox-terrier-vdegs": {
+    id: "omia-wire-fox-terrier-vdegs",
+    name: "OMIA - Van den Ende-Gupta syndrome in Canis lupus familiaris (OMIA 002016-9615)",
+    publisher: "Online Mendelian Inheritance in Animals (University of Sydney)",
+    url: "https://omia.org/OMIA002016/9615/",
+    type: "scientific_publication",
+    commercialUse: "reference_only",
+    publishedOn: null,
+    accessedOn: "2026-12-01",
+    note: "Curated OMIA genetic entry documenting autosomal recessive van den Ende-Gupta syndrome in Wire Fox Terriers caused by the SCARF2 c.865_866delTC (p.S289Gfs*15) frameshift deletion (Hytönen et al. 2016).",
+  },
+  "ofa-degenerative-myelopathy": {
+    id: "ofa-degenerative-myelopathy",
+    name: "Orthopedic Foundation for Animals - Degenerative Myelopathy (SOD1) Testing",
+    publisher: "Orthopedic Foundation for Animals",
+    url: "https://ofa.org/degenerative-myelopathy/",
+    type: "veterinary",
+    commercialUse: "reference_only",
+    publishedOn: null,
+    accessedOn: "2026-12-01",
+    note: "Official OFA veterinary genetics guide describing late-onset (8-14 years), painless spinal cord degeneration linked to the SOD1 mutation, interpreting Normal (N/N), Carrier (A/N), and At-Risk (A/A) results, and explicitly listing the Wire Fox Terrier under breed testing.",
+  },
+  "akc-polish-lowland-sheepdog-breed-profile": {
+    id: "akc-polish-lowland-sheepdog-breed-profile",
+    name: "American Kennel Club - Polish Lowland Sheepdog Dog Breed Information",
+    publisher: "American Kennel Club",
+    url: "https://www.akc.org/dog-breeds/polish-lowland-sheepdog/",
+    type: "kennel_club",
+    commercialUse: "reference_only",
+    publishedOn: null,
+    accessedOn: "2026-12-01",
+    note: "Official AKC breed profile publishing height (18-20 inches male; 17-19 inches female), weight (30-50 pounds), life expectancy (12-14 years), and nutrition/health overview.",
+  },
+  "pmc-pon-genetic-variability-2020": {
+    id: "pmc-pon-genetic-variability-2020",
+    name: "Genetic Variability in Polish Lowland Sheepdogs Assessed by Pedigree and Genomic Data (2020)",
+    publisher: "Animals (via PubMed Central)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7552306/",
+    type: "scientific_publication",
+    commercialUse: "reference_only",
+    publishedOn: "2020-08-27",
+    accessedOn: "2026-12-01",
+    note: "Peer-reviewed study (PMCID: PMC7552306; 153 genotyped PONs) assessing pedigree and SNP-array genetic diversity and citing OFA screening rates: canine hip dysplasia 16.7% (n=634), rcd4 PRA 17.5% (n=331), and elbow dysplasia 1.6% (n=127).",
   },
 });
 

@@ -379,7 +379,7 @@ export const rottweiler: Breed = {
     "skk-rottweiler-profile",
     "pmc-oneill-2017-uk-rottweiler-epidemiology",
     "pmc-mhlanga-2016-rottweiler-rab3gap1-jlpp",
-    "pmc-minor-2018-canine-napepld-lemp",
+    "pmc-minor-2018-leonberger-napepld-lemp",
     "pmc-canine-sas-genetics-2021",
     "wikimedia-rottweiler-adrk-herrmann",
     "wikimedia-rottweiler-portrait-pedro-simoes"
@@ -789,7 +789,7 @@ export const rottweiler: Breed = {
           locator: "J Vet Intern Med 2016 (PMC4913561): Maps homozygous RAB3GAP1:c.743delC mutation in 8/8 Rottweilers with JLPP/NVSD (onset 3-4 months; 23 carriers among 128 normal Rottweilers)."
         },
         {
-          id: "pmc-minor-2018-canine-napepld-lemp",
+          id: "pmc-minor-2018-leonberger-napepld-lemp",
           role: "verified",
           locator: "Sci Rep 2018 (PMC5895582): Identifies Rottweiler autosomal-recessive NAPEPLD frameshift variant (c.345_346insC; p.Glu116ArgfsTer186) causing leukoencephalomyelopathy (LEMP)."
         },
@@ -828,7 +828,7 @@ export const rottweiler: Breed = {
           locator: "RAB3GAP1:c.743delC Juvenile Laryngeal Paralysis & Polyneuropathy (JLPP / NVSD)"
         },
         {
-          id: "pmc-minor-2018-canine-napepld-lemp",
+          id: "pmc-minor-2018-leonberger-napepld-lemp",
           role: "verified",
           locator: "NAPEPLD:c.345_346insC Leukoencephalomyelopathy (LEMP)"
         },
@@ -982,7 +982,7 @@ export const rottweiler: Breed = {
           locator: "2016 mapping of RAB3GAP1:c.743delC JLPP mutation"
         },
         {
-          id: "pmc-minor-2018-canine-napepld-lemp",
+          id: "pmc-minor-2018-leonberger-napepld-lemp",
           role: "verified",
           locator: "2018 mapping of NAPEPLD:c.345_346insC LEMP mutation"
         }
@@ -1020,7 +1020,7 @@ export const rottweiler: Breed = {
           locator: "RAB3GAP1 JLPP DNA screening"
         },
         {
-          id: "pmc-minor-2018-canine-napepld-lemp",
+          id: "pmc-minor-2018-leonberger-napepld-lemp",
           role: "verified",
           locator: "NAPEPLD LEMP DNA screening"
         }

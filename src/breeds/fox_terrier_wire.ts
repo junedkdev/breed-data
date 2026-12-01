@@ -7,12 +7,13 @@ export const fox_terrier_wire: Breed = {
 
   alternateNames: [
     "Wire Fox Terrier",
+    "Wirehaired Fox Terrier",
     "Fox-Terrier à poil dur",
     "Fox Terrier (Drahthaar)",
     "Fox Terrier de pelo alambre"
   ],
 
-  group: "Terriers (Group 3, Section 1: Large and medium-sized Terriers)",
+  group: "Terriers",
 
   origin: {
     country: "Great Britain",
@@ -24,7 +25,8 @@ export const fox_terrier_wire: Breed = {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/01_Wire_Fox_terrier.jpg",
       sourcePage: "https://commons.wikimedia.org/wiki/File:01_Wire_Fox_terrier.jpg",
       title: "01 Wire Fox terrier.jpg",
-      description: "Fox Terrier",
+      description:
+        "Portrait of a Wire Fox Terrier with a crisp white, black, and tan wire coat and neatly folded ears",
       creator: "State Farm",
       uploader: "Frei sein",
       capturedOn: "2013-02-23",
@@ -35,13 +37,14 @@ export const fox_terrier_wire: Breed = {
       attribution:
         "Photo by State Farm, via Wikimedia Commons (originally posted to Flickr), CC BY 2.0. Source: https://commons.wikimedia.org/wiki/File:01_Wire_Fox_terrier.jpg. License: https://creativecommons.org/licenses/by/2.0/. Changes, if any, must be indicated.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-17"
+      metadataCheckedOn: "2026-12-01"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Fox_Terrier_Wire_R_01.JPG",
       sourcePage: "https://commons.wikimedia.org/wiki/File:Fox_Terrier_Wire_R_01.JPG",
       title: "Fox Terrier Wire R 01.JPG",
-      description: "Fox Terrier Wire dog show Racibórz",
+      description:
+        "Adult Wire Fox Terrier standing outdoors in profile in Racibórz, showing its square build and bearded muzzle",
       creator: "Małgorzata Miłaszewska (Lilly M)",
       uploader: "Lilly M",
       capturedOn: "2007-06-10",
@@ -52,28 +55,28 @@ export const fox_terrier_wire: Breed = {
       attribution:
         "Photo by Małgorzata Miłaszewska (Lilly M), via Wikimedia Commons, CC BY-SA 2.5. Source: https://commons.wikimedia.org/wiki/File:Fox_Terrier_Wire_R_01.JPG. License: https://creativecommons.org/licenses/by-sa/2.5/. Changes, if any, must be indicated; adaptations must be shared under the same or a compatible license.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-17"
+      metadataCheckedOn: "2026-12-01"
     }
   ],
 
   overview: {
     summary:
-      "A compact, sharp-witted British terrier with a crisp, broken wire coat, a mostly white body with darker patches, and an eager, ready-for-anything attitude.",
+      "A lively, square-built British terrier wrapped in a dense, wiry, mostly white coat with dark patches, known for quick reflexes, bold curiosity, and high energy.",
 
     description:
-      "The Wire Fox Terrier is a small, square-built working terrier that packs plenty of bone and muscle into a neat frame. Seen from the side it should look short in the back and balanced, with the height at the shoulder roughly matching the length of the body. Its signature feature is the coat: a dense, harsh, twisting outer layer over a shorter, softer undercoat, longest along the back and quarters and shortest on the shoulders, with crisp hair on the muzzle that gives the face a strong, bearded look. White is the main colour, broken up by black, tan, or black-and-tan patches. Small folded ears, dark keen eyes, a nearly flat skull and a high, upright tail complete the picture. At home it is friendly, outgoing and full of energy, but it keeps the quick reactions, curiosity and courage that suited it to hunting work.",
+      "The Fox Terrier (Wire) is a small, sturdy earth-working terrier that combines solid bone and athletic power inside a compact, short-backed silhouette. In profile, its shoulder height closely matches its body length, giving it a balanced, poised stance. Its defining hallmark is a thick, twisted, harsh-textured outer jacket layered over a shorter, softer undercoat. The hair lies shortest across the shoulders and grows longer along the withers, back, ribs, and hindquarters, while stiff whiskers along the jaws frame a strong, bearded muzzle. Predominantly white, the coat carries patches of black, tan, or black and tan. Small V-shaped ears fold neatly forward toward the cheeks, framing dark, bright eyes and a nearly flat skull, while a high-set tail stands upright. Indoors, this terrier is upbeat, sociable, and playful, yet it retains the sharp alertness, nerve, and quick reactions shaped by generations of field work.",
 
     history:
-      "The breed grew out of the rough-coated working terriers used by British fox hunts, dogs expected to keep pace with the hounds and push a fox out of its earth. In the early days of dog shows, fox terriers of different coat types were exhibited together. During the 1870s wire-coated dogs were given their own classes, and breeding between the wire and smooth coats was discouraged from then on. Early breeders had sometimes used smooth-coated dogs to bring more white and a cleaner head into the wire line, but that practice ended long ago. The smooth type was established first and was the more popular of the two until around 1920, after which the Wire overtook it. In the 1930s a Wire Fox Terrier playing the dog Asta in the Thin Man films made the breed a fashionable family pet. The breed was accepted on a definitive basis by the international federation in 1955, and in the United States the Smooth and Wire were formally recognised as separate breeds in 1985. Today the Wire is best known as a companion and as a highly successful show dog, though the work involved in keeping its coat in show trim has made it less common than it once was.",
+      "The breed developed from rough-coated hunt terriers in Great Britain that ran alongside foxhounds to flush foxes from underground dens. During the earliest organized canine exhibitions, smooth-coated and wire-coated fox terriers competed together in the same rings. Separate classes for wire-coated dogs appeared in the 1870s, after which breeders stopped routinely crossing the two coat types—an earlier practice once used to introduce cleaner head lines and a greater proportion of white into wire lines. Smooth-coated fox terriers were established earlier and remained more numerous until roughly 1920, when the Wire overtook them in popularity. In the 1930s, a Wire Fox Terrier cast as Asta in the Thin Man cinema series sparked a surge of interest in the breed as a household companion. International definitive recognition arrived in 1955, and in the United States the Wire and Smooth varieties were formally separated into distinct breeds in 1985. Although the upkeep required to maintain a crisp wire jacket has made the breed rarer than in its mid-century heyday, it remains a charismatic companion and a celebrated competitor in canine events.",
 
     originalPurpose:
-      "Running with fox hunts and going to ground to bolt foxes from their earths.",
+      "Accompanying British foxhounds on hunts and entering underground dens to bolt foxes.",
 
     currentRoles: [
-      "Family companion",
-      "Show dog",
-      "Watchdog that announces visitors",
-      "Partner for dog sports such as agility and earthdog-style tunnel work"
+      "Active family companion",
+      "Alert household watchdog",
+      "Competitor in agility, rally, and earthdog-style tunnel sports",
+      "Participant in conformation events"
     ]
   },
 
@@ -100,11 +103,11 @@ export const fox_terrier_wire: Breed = {
 
     lifespanYears: {
       min: 12,
-      max: null
+      max: 15
     },
 
     coatType:
-      "Wire (broken) coat: a dense, very wiry outer coat with a shorter, softer undercoat; harsher on the back and quarters than on the sides",
+      "Dense, harsh, broken wire outer coat layered over a shorter, softer undercoat, with coarser texture along the back and hindquarters than along the flanks",
 
     coatLength: "Medium",
 
@@ -119,27 +122,29 @@ export const fox_terrier_wire: Breed = {
     droolingLevel: null,
 
     distinctiveFeatures: [
-      "Height at the withers of no more than 39 cm in males; females slightly smaller",
-      "Square, short-backed outline with height at the withers about equal to body length",
-      "Wiry coat about 2 cm long on the shoulders, lengthening to about 4 cm on the withers, back, ribs and quarters",
-      "Crisp hair on the jaws that gives the foreface a strong, bearded appearance",
-      "Nearly flat topline of the skull, narrowing gradually towards the eyes",
-      "Dark, fairly small eyes with a lively, intelligent expression",
-      "Small V-shaped ears that fold over and drop forward close to the cheeks",
-      "Strong jaws with a complete scissor bite",
-      "Tail set high and carried upright, never curled over the back",
-      "Round, compact feet with tough, well-cushioned pads"
+      "Male shoulder height does not exceed 39 cm, with females slightly smaller",
+      "Compact, short-backed, square-proportioned body with sturdy bone",
+      "Harsh wire coat measuring about 2 cm across the shoulders and lengthening to roughly 4 cm over the withers, back, ribs, and hindquarters",
+      "Crisp facial hair along the muzzle that creates a strong bearded outline",
+      "Nearly flat skull topline tapering smoothly toward the eyes",
+      "Small, dark eyes with an eager, sharp expression",
+      "Small V-shaped ears folding forward close to the cheeks",
+      "Powerful jaws closing in a complete scissor bite",
+      "High-set tail carried erect rather than curled over the back",
+      "Small, round, tightly knit feet with firm, thick pads"
     ]
   },
 
   temperament: {
     traits: [
-      "Alert and quick to react",
-      "Keen, eager expression",
-      "Always ready for action",
+      "Alert",
+      "Quick to react",
+      "Confident",
       "Friendly",
       "Outgoing",
-      "Fearless"
+      "Fearless",
+      "Playful",
+      "Energetic"
     ],
 
     scores: {
@@ -158,7 +163,7 @@ export const fox_terrier_wire: Breed = {
   care: {
     exercise: {
       level:
-        "High for its size; needs daily activity plus mental challenges to stay calm at home",
+        "High for a small dog; thrives on brisk daily outings paired with structured mental challenges",
 
       minutesPerDay: {
         min: null,
@@ -166,12 +171,12 @@ export const fox_terrier_wire: Breed = {
       },
 
       activities: [
-        "Brisk on-lead walks with time to sniff",
-        "Fetch and tug games in a securely fenced area",
-        "Agility, rally or trick training",
-        "Scent games and food puzzles",
-        "Tunnel or earthdog-style activities that use its hunting instincts",
-        "A dedicated digging spot in the garden"
+        "Brisk leashed walks with plenty of scent exploration",
+        "Fetch and tug play inside a securely fenced yard",
+        "Agility, rally obedience, or trick sessions",
+        "Nose-work searches and interactive food puzzles",
+        "Tunnel or earthdog-style games that channel hunting drive",
+        "Supervised digging in a designated garden sand pit"
       ]
     },
 
@@ -179,35 +184,35 @@ export const fox_terrier_wire: Breed = {
       level: "High",
 
       brushing:
-        "Brush and comb through the coat more than once a week, paying attention to the beard and leg hair where knots form.",
+        "Brush and comb through the coat more than once each week, paying special attention to the beard and leg furnishings where mats gather.",
 
       bathing:
-        "Bathe only when needed; frequent washing softens the harsh coat. Wipe the beard after meals to keep it clean.",
+        "Bathe only when genuinely dirty, because frequent washing softens the harsh outer hair; wipe the beard clean after meals.",
 
       notes: [
-        "The traditional wire texture is kept by hand-stripping, which pulls out dead outer hair so new harsh coat can grow.",
-        "Clipping is easier but leaves the coat softer and can change its colour and texture over time.",
-        "Many owners use a professional groomer who knows terrier stripping, especially for a show-style outline.",
-        "Trim the nails every few weeks and check the pads after outdoor play.",
-        "Check the folded ears each week for dirt, wax or redness."
+        "Hand-stripping removes dead outer hair by hand so fresh, coarse, richly colored wire hair grows back.",
+        "Clipping with shears or clippers is quicker, but it softens the coat and gradually dulls its color.",
+        "Many owners book a groomer experienced in terrier hand-stripping to maintain a crisp, neat silhouette.",
+        "Clip nails every few weeks and inspect the paw pads after active outdoor sessions.",
+        "Check inside the folded ears weekly for wax buildup, debris, or redness."
       ]
     },
 
     training: {
       difficulty:
-        "Moderate to challenging; bright and quick to learn but independent, easily distracted by movement and prone to testing boundaries",
+        "Moderate to challenging; sharp and fast to learn, yet independent, easily triggered by darting movement, and quick to test inconsistent rules",
 
       tips: [
-        "Use rewards, play and short, varied sessions rather than repetition.",
-        "Start recall training early, but keep the dog on a lead or in a fenced area near wildlife and roads.",
-        "Teach a calm 'quiet' cue to manage alert barking.",
-        "Give digging and chasing urges a legal outlet such as tunnel games or a sand pit.",
-        "Stay consistent with household rules; terriers notice and use any gaps.",
-        "Avoid harsh handling, which tends to make a terrier more stubborn, not more cooperative."
+        "Keep lessons short, upbeat, and varied using food rewards and toys instead of repetitive drills.",
+        "Build recall early, while still relying on a leash or solid fencing around roads, open parks, and wildlife.",
+        "Pair an alert-barking routine with a reliable 'quiet' cue from puppyhood.",
+        "Redirect digging and chasing instincts into approved outlets like tunnel runs or scent games.",
+        "Maintain steady household boundaries so the dog cannot exploit mixed signals.",
+        "Skip harsh corrections, which tend to provoke stubbornness rather than cooperation."
       ],
 
       socialization:
-        "Introduce the puppy to many people, calm adult dogs, everyday noises and handling from an early age. Supervised, positive meetings with other dogs help reduce the scrappy reactions some terriers show towards dogs they do not know."
+        "Expose puppies early to diverse people, calm well-mannered dogs, everyday sounds, and routine grooming touch. Structured, positive introductions to unfamiliar dogs help curb the feisty reactivity that terriers can show toward strange canines."
     },
 
     livingEnvironment: {
@@ -216,85 +221,85 @@ export const fox_terrier_wire: Breed = {
 
       climates: [
         "Temperate climates",
-        "Cold weather, with indoor living and extra protection soon after stripping or clipping",
-        "Hot weather, with shade, fresh water and exercise in the cooler hours"
+        "Cool weather, with indoor housing and a warm coat right after heavy stripping or clipping",
+        "Warm weather, with shade, fresh water, and walks timed for cooler parts of the day"
       ],
 
       aloneTimeTolerance:
-        "Moderate for a well-exercised adult; long periods alone can lead to barking, digging or chewing."
+        "Moderate once exercise needs are met; long stretches without company often trigger barking, digging, or chewing."
     }
   },
 
   nutrition: {
     dietType:
-      "Complete, balanced commercial or vet-formulated diet suited to a small, active adult dog, adjusted for age and activity.",
+      "Complete, balanced commercial or veterinarian-formulated food tailored for a small, energetic dog and adjusted by life stage.",
 
     feedingFrequency: {
       puppy:
-        "Three to four small meals a day until about six months old, then two meals a day.",
-      adult: "Two measured meals a day.",
+        "Three to four small meals daily until roughly six months of age, then transition to two meals a day.",
+      adult: "Two measured meals each day.",
       senior:
-        "Two smaller meals a day, adjusted for lower activity and body condition."
+        "Two modest daily meals tuned to slower metabolism and body condition."
     },
 
     guidelines:
-      "Weigh or measure each meal and adjust the amount to keep a lean, fit shape where the ribs are easy to feel. Count training treats as part of the daily total and keep fresh water available at all times.",
+      "Portion every meal carefully so the dog stays lean with ribs easily felt under a light covering of flesh. Count training rewards within the daily calorie allowance and provide fresh water continuously.",
 
     considerations: [
-      "Avoid fatty table scraps and sudden high-fat treats, which can trigger stomach upsets.",
-      "If itching, ear problems or loose stools come and go, ask a vet about a diet trial before changing foods repeatedly.",
-      "Change foods gradually over about a week.",
-      "Extra weight puts more strain on the knees."
+      "Skip greasy table scraps and rich treats that can upset digestion or provoke pancreatic irritation.",
+      "If chronic itching, recurring ear flare-ups, or soft stools persist, consult a veterinarian about a structured diet trial instead of rotating foods randomly.",
+      "Switch diets gradually over seven days to protect gut comfort.",
+      "Keeping body weight lean reduces mechanical stress on the knee joints."
     ],
 
     note:
-      "Daily calorie needs vary with age, neutering status and activity. A vet can set a target weight and portion size for the individual dog."
+      "Exact calorie targets depend on age, activity level, and spay or neuter status; a veterinarian can help set an ideal target weight."
   },
 
   health: {
     overview:
-      "The Wire Fox Terrier is generally a sturdy, long-lived small breed, with a typical lifespan of more than 12 years. In a large owner survey from the UK, skin, coat and ear problems were the most frequently reported issues, mostly allergic skin disease, followed by lumps and tumours, digestive problems and eye conditions. Cancer was the most common cause of death in that survey, and degenerative myelopathy, a progressive disease of the spinal cord in older dogs, was also an important cause. Breed-specific inherited conditions include van den Ende-Gupta syndrome, a skeletal disorder present from birth, and primary lens luxation. DNA tests exist for both, and for the gene variant linked to degenerative myelopathy. Kneecap problems and heart checks are also part of recommended screening for breeding dogs.",
+      "The Fox Terrier (Wire) is generally a resilient, long-lived small breed with a typical life expectancy of 12 to 15 years. Large-scale owner health surveys in Great Britain found that skin, coat, and ear disorders—chiefly allergic skin disease—were the most commonly reported concerns, followed by lumps and tumors, digestive upsets, and eye problems. Cancer was the leading reported cause of death in those surveys, alongside degenerative myelopathy, a late-onset, painless spinal cord disease linked to a testable SOD1 gene variant. Scientifically confirmed breed-specific inherited disorders include van den Ende-Gupta syndrome, a recessive congenital skeletal condition caused by a SCARF2 deletion, and primary lens luxation, an ocular disorder that can cause secondary glaucoma. Pre-breeding health checks typically include patella, cardiac, and ophthalmic evaluations together with targeted DNA screening.",
 
     commonConditions: [
-      "Allergic skin disease (atopic dermatitis): itchy, inflamed skin, often with recurring ear infections; the most reported problem in a UK breed survey",
-      "Ear inflammation (otitis externa), frequently linked with skin allergies",
-      "Lumps and tumours, including benign fatty lumps (lipomas) and cancers; cancer was the leading cause of death in the UK survey, with the bladder the most often reported tumour site",
-      "Degenerative myelopathy: a slowly progressive spinal cord disease of older dogs causing hind-limb weakness; a DNA test identifies dogs carrying the SOD1 risk variant, but not every at-risk dog develops the disease",
-      "Van den Ende-Gupta syndrome: an inherited (autosomal recessive) skeletal disorder caused by a SCARF2 mutation, seen in puppies as a severe underbite and severe kneecap displacement",
-      "Patellar luxation: the kneecap slips out of place, causing skipping or lameness",
-      "Primary lens luxation: an inherited eye condition in which the lens moves out of position and can cause painful glaucoma; reported rarely in recent testing of the breed",
-      "Digestive problems, including food intolerance and pancreatitis",
-      "Arthritis in older dogs",
-      "Dental disease"
+      "Allergic skin disease (atopic dermatitis): pruritic, inflamed skin often paired with recurrent ear flare-ups; the most frequently reported health category in UK owner surveys",
+      "Outer ear inflammation (otitis externa), commonly secondary to underlying skin allergies",
+      "Lumps and tumors, spanning benign fatty growths (lipomas) and malignant cancers; cancer ranked as the top reported cause of death in UK survey data, with the bladder the most frequently noted site",
+      "Degenerative myelopathy: a painless, late-onset (typically 8–14 years) progressive spinal cord disorder causing hind-limb incoordination and weakness; linked to the SOD1 risk variant, though not every genetically at-risk dog develops clinical signs",
+      "Van den Ende-Gupta syndrome (VDEGS): a scientifically established autosomal recessive congenital skeletal disorder caused by a 2-bp deletion in SCARF2, presenting in puppies with severe mandibular prognathia (pronounced underbite) and severe patellar luxation",
+      "Patellar luxation: slipping of the kneecap out of its normal groove, causing intermittent skipping or lameness",
+      "Primary lens luxation (PLL): an inherited eye disorder in which weakened lens fibers allow the lens to shift out of position and trigger painful glaucoma; DNA testing is available and recent screening suggests low occurrence",
+      "Digestive sensitivities, including food intolerance and pancreatitis",
+      "Age-related osteoarthritis in senior dogs",
+      "Periodontal and dental disease"
     ],
 
     preventiveCare: [
-      "Ask breeders for DNA results for van den Ende-Gupta syndrome, primary lens luxation and degenerative myelopathy, and for kneecap, heart and eye checks on the parents.",
-      "Book an urgent vet visit for a suddenly red, painful or cloudy eye, which can signal lens luxation.",
-      "Treat itching and ear problems early, and work with a vet to find allergy triggers.",
-      "Check the skin regularly for new lumps and have any new or growing lump examined.",
-      "Keep the dog lean to protect the knees and joints.",
-      "Brush the teeth regularly and schedule dental checks.",
-      "Keep up yearly health checks, vaccinations and parasite control."
+      "Request parental health clearances for kneecaps, heart, and eyes, along with DNA test results for van den Ende-Gupta syndrome, primary lens luxation, and degenerative myelopathy risk.",
+      "Seek emergency veterinary care immediately if an eye suddenly turns red, cloudy, or painful, as these can be early signs of lens dislocation.",
+      "Address persistent scratching, paw licking, or ear irritation early with a veterinarian to pinpoint allergy triggers.",
+      "Feel through the coat routinely for new skin masses and have any new or changing lump checked promptly.",
+      "Maintain a lean, muscular weight to minimize strain on the kneecaps and joints.",
+      "Brush teeth several times weekly and schedule routine veterinary dental exams.",
+      "Stay current on annual wellness checkups, vaccinations, and parasite prevention."
     ],
 
     recommendedScreenings: [
       "Patella (kneecap) evaluation",
       "Cardiac examination",
-      "Eye examination under an official eye scheme or by a veterinary ophthalmologist",
+      "Comprehensive eye examination by a veterinary ophthalmologist",
       "DNA test for van den Ende-Gupta syndrome (SCARF2)",
       "DNA test for primary lens luxation (ADAMTS17)",
       "DNA test for degenerative myelopathy risk (SOD1)"
     ],
 
     dentalCare:
-      "Brush the teeth several times a week with dog toothpaste and have the mouth checked at each vet visit. Watch for a puppy whose lower jaw is clearly longer than the upper, which should be checked by a vet.",
+      "Brush the teeth several times per week with canine toothpaste and have the mouth inspected at every routine checkup. Have a veterinarian evaluate any puppy whose lower jaw projects noticeably beyond the upper jaw.",
 
     earCare:
-      "Check the small folded ears weekly for wax, smell or redness and clean only with a vet-approved cleaner. Repeated ear infections are often a sign of an underlying skin allergy.",
+      "Inspect the folded ears weekly for excess wax, odor, or redness and clean gently with a veterinarian-approved solution only when needed. Recurring ear infections frequently point to an underlying skin allergy.",
 
     skinCare:
-      "Part the coat during grooming to look for redness, scratching marks, lumps or parasites. Ongoing itching, licking of the paws or recurring hot spots are worth discussing with a vet, as allergic skin disease is common in the breed."
+      "Part the dense wire coat during weekly brushing to check for redness, scratch marks, parasites, or lumps. Ongoing itching, paw chewing, or repeat hot spots warrant a veterinary allergy workup."
   },
 
   suitability: {
@@ -305,104 +310,114 @@ export const fox_terrier_wire: Breed = {
     apartmentLiving: null,
 
     idealFor: [
-      "Active owners who enjoy daily walks, play and training",
-      "Families with older, dog-savvy children",
-      "People prepared to pay for, or learn, regular coat stripping",
-      "Owners interested in dog sports or showing"
+      "Energetic owners who enjoy brisk daily walks, play, and active training",
+      "Families with older children who handle dogs respectfully",
+      "Owners willing to learn hand-stripping or budget for an experienced terrier groomer",
+      "People keen on canine sports such as agility, rally, or scent work"
     ],
 
     notIdealFor: [
-      "Homes with pet rodents, rabbits or other small animals",
-      "Owners who want a quiet dog that rarely barks",
-      "People who want reliable off-lead behaviour in open country",
-      "Owners looking for a low-grooming dog",
-      "Households where the dog would be alone for most of the day"
+      "Households keeping pet rodents, rabbits, or other small prey animals",
+      "People seeking a quiet dog that rarely vocalizes",
+      "Owners expecting dependable off-leash reliability in unfenced areas",
+      "Anyone wanting a wash-and-wear, minimal-grooming coat",
+      "Homes where the dog will be left alone for most of the workday"
     ]
   },
 
   funFacts: [
-    "The Wire Fox Terrier has won Best in Show at Westminster 15 times, more than any other breed; the first Wire winner was Ch. Matford Vic in 1915.",
-    "A Wire Fox Terrier named Caesar, owned by King Edward VII of Britain, walked in the king's funeral procession in 1910.",
-    "A Wire Fox Terrier played Asta in the 1930s Thin Man films, and the breed's popularity as a family pet soared as a result.",
-    "In post-war Britain, many toddlers learned to walk holding a toy Wire Fox Terrier on a wheeled frame.",
-    "In the United States, Smooth and Wire Fox Terriers were registered as one breed for a century before being recognised as separate breeds in 1985."
+    "The Wire Fox Terrier has captured top honors at Westminster 15 times—more than any other breed—starting with Ch. Matford Vic in 1915.",
+    "King Edward VII's beloved Wire Fox Terrier, Caesar, walked in the British monarch's funeral procession in 1910.",
+    "A Wire Fox Terrier portraying Asta in the 1930s Thin Man movies sparked a wave of popularity for the breed as a family pet.",
+    "In post-war Britain, wheeled wooden Wire Fox Terrier push-toys were a favorite aid for toddlers learning to walk.",
+    "In the United States, Wire and Smooth Fox Terriers were registered together as a single breed for a century before gaining separate breed status in 1985."
   ],
 
   faq: [
     {
-      question: "How big does a Wire Fox Terrier get?",
+      question: "How big does a Fox Terrier (Wire) get?",
       answer:
-        "Males should stand no more than 39 cm at the withers, with females slightly smaller. The ideal show weight for a male is 8.25 kg, and females are a little lighter."
+        "Males should not exceed 39 cm at the withers, with females slightly smaller. The ideal adult weight for a male is 8.25 kg, and females weigh slightly less."
     },
     {
-      question: "How long do Wire Fox Terriers live?",
+      question: "How long do Wire Fox Terriers usually live?",
       answer:
-        "They are a long-lived breed, typically living more than 12 years with good care."
+        "With sound preventive care and a lean weight, most live between 12 and 15 years."
     },
     {
-      question: "What is the difference between the Wire and Smooth Fox Terrier?",
+      question: "How does a Wire Fox Terrier differ from a Smooth Fox Terrier?",
       answer:
-        "They share the same build, size and character. The Wire has a harsh, broken coat with a beard and leg furnishings that needs regular stripping, while the Smooth has a short, flat coat that is much easier to care for."
+        "Both share the same compact frame, proportions, and bold terrier spirit. The key difference is the coat: the Wire carries a dense, harsh, broken jacket with facial furnishings that requires regular hand-stripping, whereas the Smooth has a flat, short coat that needs minimal upkeep."
     },
     {
-      question: "Does a Wire Fox Terrier need professional grooming?",
+      question: "Does the wire coat need professional grooming?",
       answer:
-        "The coat needs brushing more than once a week, plus stripping every so often to remove dead hair. Many owners use a groomer experienced with terriers. Clipping is simpler but softens the coat and can fade its colour."
+        "Plan to comb and brush the coat more than once a week, along with periodic hand-stripping to clear dead hair and preserve the crisp wire texture. Many owners rely on a terrier-savvy groomer; clipping is easier, though it softens the hair and can mute its colors."
     },
     {
       question: "Do Wire Fox Terriers shed?",
       answer:
-        "Yes, they do shed. Regular brushing and stripping remove dead hair before it ends up around the house."
+        "Yes, they shed, though routine brushing and hand-stripping pull out loose dead coat before it collects around the home."
     },
     {
-      question: "Are Wire Fox Terriers good with children?",
+      question: "Are Wire Fox Terriers a good match for children?",
       answer:
-        "They are friendly and playful and can be great with respectful older children. Their energy and quick reactions mean play with toddlers should always be supervised."
+        "They are upbeat, friendly companions that often thrive with considerate older children. Because they are fast-moving and high-energy, interactions with toddlers should always be supervised."
     },
     {
-      question: "Can a Wire Fox Terrier live with cats or small pets?",
+      question: "Can a Wire Fox Terrier live safely with cats or small pets?",
       answer:
-        "They were bred to hunt, so most have a strong urge to chase. Some live peacefully with a cat they were raised with, but they are not a safe match for rodents, rabbits or birds."
+        "Strong hunting instincts mean most have a keen chase drive. Some adapt to a resident cat when raised together carefully, but they are not dependable around pet rodents, rabbits, or birds."
     },
     {
-      question: "How much exercise does a Wire Fox Terrier need?",
+      question: "How much daily exercise does a Wire Fox Terrier require?",
       answer:
-        "Plan on up to about an hour of activity a day, combined with training games or puzzles to keep the mind busy."
+        "Aim for up to an hour of active daily exercise paired with mental outlets like scent games, puzzle feeders, or short training sessions."
     },
     {
-      question: "What health tests should a breeder do?",
+      question: "Which health screenings should responsible breeders perform?",
       answer:
-        "Good breeders check the kneecaps, heart and eyes of parent dogs and use DNA tests for van den Ende-Gupta syndrome, primary lens luxation and degenerative myelopathy."
+        "Look for patella, cardiac, and veterinary eye clearances on parent dogs, alongside DNA testing for van den Ende-Gupta syndrome, primary lens luxation, and degenerative myelopathy risk."
     },
     {
-      question: "What health problems are most common in the breed?",
+      question: "What health issues appear most frequently in the breed?",
       answer:
-        "Itchy, allergic skin and ear problems are the issues owners report most. Lumps and tumours, digestive upsets, eye conditions and spinal cord disease in older age also occur."
+        "Owner health surveys report itchy allergic skin disease and ear inflammation most often, followed by lumps and tumors, digestive upsets, eye disorders, and late-onset degenerative myelopathy."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
     "fci-fox-terrier-wire-official-standard",
     "fci-fox-terrier-wire-nomenclature",
     "royal-kennel-club-fox-terrier-wire-breed-standard",
     "royal-kennel-club-fox-terrier-wire-breed-information",
     "akc-wire-fox-terrier-breed-standard",
+    "akc-wire-fox-terrier-breed-profile",
     "akc-wire-fox-terrier-health-testing",
     "wire-fox-terrier-breed-health-conservation-plan-2020",
     "hytonen-2016-canine-rare-bone-diseases-vdegs",
+    "omia-wire-fox-terrier-vdegs",
+    "ofa-degenerative-myelopathy",
     "american-fox-terrier-club-breed-standards-history",
     "akc-westminster-fun-facts",
     "wikimedia-fox-terrier-wire-state-farm-01",
-    "wikimedia-fox-terrier-wire-lilly-m-r01"
+    "wikimedia-fox-terrier-wire-lilly-m-r01",
+    "the-dog-api"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
-      note:
-        "Canis lupus familiaris is the domestic-dog label used across the catalog; breed standards do not state it."
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Taxonomy: Canis lupus familiaris Linnaeus, 1758 (ITIS TSN 726821)"
+        }
+      ],
+      verifiedOn: "2026-12-01",
+      note: "Domestic dog subspecies classification verified via NatureServe Explorer / ITIS."
     },
 
     alternateNames: {
@@ -417,10 +432,15 @@ export const fox_terrier_wire: Breed = {
           id: "akc-wire-fox-terrier-breed-standard",
           role: "verified",
           locator: "Title: Official Standard of the Wire Fox Terrier"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names: Wire Fox Terrier; Wirehaired Fox Terrier"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: "Official names are written in normal title case rather than the nomenclature page's capitals."
+      verifiedOn: "2026-12-01",
+      note: "FCI official names rendered in standard title case; Wirehaired Fox Terrier cross-checked via The Dog API."
     },
 
     group: {
@@ -435,10 +455,15 @@ export const fox_terrier_wire: Breed = {
           id: "fci-fox-terrier-wire-nomenclature",
           role: "verified",
           locator: "Group n°3 Terriers; Section: Large and medium sized Terriers"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.breed_group: Terrier"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: "FCI lists a working trial only for countries that have applied for one."
+      verifiedOn: "2026-12-01",
+      note: "FCI Group 3, Section 1 (working trial only for countries that have applied for it); displayed simply as Terriers."
     },
 
     "origin.country": {
@@ -453,10 +478,15 @@ export const fox_terrier_wire: Breed = {
           id: "fci-fox-terrier-wire-nomenclature",
           role: "verified",
           locator: "Country of origin: Great Britain"
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.origin: England"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: null
+      verifiedOn: "2026-12-01",
+      note: "Retained Great Britain per FCI Standard No. 169; The Dog API lists England."
     },
 
     "origin.region": {
@@ -464,7 +494,7 @@ export const fox_terrier_wire: Breed = {
       sources: [],
       verifiedOn: null,
       note:
-        "No standard names a region. The parent club says ancestors were likely rough-coated terriers from Wales, Derbyshire and Durham, but presents this as probable, not established."
+        "No official standard specifies a single region of origin; historical parent-club accounts cite Wales, Derbyshire, and Durham as probable ancestral sources rather than established fact."
     },
 
     "overview.summary": {
@@ -481,7 +511,7 @@ export const fox_terrier_wire: Breed = {
           locator: "Characteristics; Temperament; Coat; Colour"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note: null
     },
 
@@ -502,10 +532,15 @@ export const fox_terrier_wire: Breed = {
           id: "akc-wire-fox-terrier-breed-standard",
           role: "cited",
           locator: "Coat; Temperament"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: "Written in original wording from the standards' descriptions."
+      verifiedOn: "2026-12-01",
+      note: "Freshly written in original prose grounded in official breed standards."
     },
 
     "overview.history": {
@@ -514,20 +549,25 @@ export const fox_terrier_wire: Breed = {
         {
           id: "royal-kennel-club-fox-terrier-wire-breed-information",
           role: "verified",
-          locator: "History: early classes shown together; separate Wire classes in the 1870s; Smooth more popular until 1920; trimming demands"
+          locator: "About this breed: early mixed classes; separate Wire classes in 1870s; Smooth more popular until 1920; trimming demands"
         },
         {
           id: "american-fox-terrier-club-breed-standards-history",
           role: "verified",
-          locator: "History: Smooth crosses for white and cleaner head; Thin Man and Asta in the 1930s; separate AKC recognition in 1985"
+          locator: "History: early Smooth crosses; Thin Man / Asta in 1930s; separate AKC recognition in 1985"
         },
         {
           id: "fci-fox-terrier-wire-nomenclature",
           role: "verified",
-          locator: "Date of acceptance on a definitive basis by the FCI: 1955"
+          locator: "Date of acceptance on a definitive basis by the FCI: 1955-05-13"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.history"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note: null
     },
 
@@ -537,15 +577,15 @@ export const fox_terrier_wire: Breed = {
         {
           id: "royal-kennel-club-fox-terrier-wire-breed-information",
           role: "verified",
-          locator: "History: hunt terrier ancestry"
+          locator: "About this breed: hunt terrier ancestry"
         },
         {
           id: "american-fox-terrier-club-breed-standards-history",
           role: "verified",
-          locator: "History: work with foxhound packs"
+          locator: "History: bolting foxes alongside foxhounds"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note: null
     },
 
@@ -555,16 +595,16 @@ export const fox_terrier_wire: Breed = {
         {
           id: "royal-kennel-club-fox-terrier-wire-breed-information",
           role: "cited",
-          locator: "History: companion and show presentation"
+          locator: "About this breed: companion and exhibition history"
         },
         {
           id: "akc-westminster-fun-facts",
           role: "cited",
-          locator: "Wire Fox Terrier Best in Show record"
+          locator: "Wire Fox Terrier Westminster Best in Show record"
         }
       ],
       verifiedOn: null,
-      note: "Editorial summary of the breed's present-day uses."
+      note: "Editorial summary of modern companion and sport roles."
     },
 
     "physical.sizeCategory": {
@@ -576,7 +616,7 @@ export const fox_terrier_wire: Breed = {
           locator: "Breed characteristics: Size: Small"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note: null
     },
 
@@ -597,17 +637,22 @@ export const fox_terrier_wire: Breed = {
           id: "akc-wire-fox-terrier-breed-standard",
           role: "cited",
           locator: "Size, Proportion, Substance: should not exceed 15½ inches at the withers"
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.height.metric: 38–39 cm (male), 36–39 cm (female)"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: "Male maximum stored in centimetres as published by the FCI. No standard sets a minimum height."
+      verifiedOn: "2026-12-01",
+      note: "Retained exact FCI male maximum (39 cm) without a minimum; The Dog API gives 38–39 cm for males and 36–39 cm for females."
     },
 
     "physical.height.female.max": {
       reliability: "unavailable",
       sources: [],
       verifiedOn: null,
-      note: "The standards say only that females are slightly less than 39 cm; no number is published."
+      note: "FCI and Royal Kennel Club standards state only that females are slightly smaller than 39 cm; no official numeric limit is published."
     },
 
     "physical.weight": {
@@ -624,38 +669,53 @@ export const fox_terrier_wire: Breed = {
           locator: "Size: Ideal weight in show condition 8 kgs (18 lbs) for dogs, bitches slightly less"
         },
         {
-          id: "akc-wire-fox-terrier-breed-standard",
+          id: "akc-wire-fox-terrier-breed-profile",
           role: "cited",
-          locator: "Size, Proportion, Substance: 18 pounds in show condition; bitch some two pounds less, with a margin of one pound either way"
+          locator: "Weight: 18 pounds (male); 15-17 (female)"
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.weight.metric: 7.7–8.6 kg (male), 6.8–7.7 kg (female)"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: "A single ideal show weight for males (8.25 kg) is stored as both min and max. The Royal Kennel Club standard gives 8 kg instead."
+      verifiedOn: "2026-12-01",
+      note: "Retained exact FCI male ideal weight (8.25 kg as both min and max); RKC publishes 8 kg, AKC publishes 18 lb (male) and 15–17 lb (female), and The Dog API gives 7.7–8.6 kg (male) and 6.8–7.7 kg (female)."
     },
 
     "physical.weight.female.max": {
       reliability: "unavailable",
       sources: [],
       verifiedOn: null,
-      note: "The FCI and Royal Kennel Club standards say only that females are slightly lighter; no kilogram value is published."
+      note: "FCI and Royal Kennel Club standards state only that females are slightly lighter than males without publishing a kilogram value."
     },
 
     "physical.lifespanYears": {
       reliability: "reliable_source",
       sources: [
         {
+          id: "akc-wire-fox-terrier-breed-profile",
+          role: "verified",
+          locator: "Life Expectancy: 12-15 years"
+        },
+        {
           id: "royal-kennel-club-fox-terrier-wire-breed-information",
           role: "verified",
           locator: "Breed characteristics: Lifespan: Over 12 years"
         },
         {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span: 12-15 years"
+        },
+        {
           id: "wire-fox-terrier-breed-health-conservation-plan-2020",
           role: "cited",
-          locator: "2020 survey: average age at death 11.3 years (range 2–18); 2004 survey (both Fox Terrier breeds): median 13 years 2 months"
+          locator: "2020 survey average age at death 11.3 years (range 2–18); 2004 survey median 13 years 2 months"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: "Stored as a lower bound only; no reliable upper value was found."
+      verifiedOn: "2026-12-01",
+      note: "Updated upper bound to 15 years per AKC breed profile and The Dog API, consistent with RKC ('Over 12 years')."
     },
 
     "physical.coatType": {
@@ -672,7 +732,7 @@ export const fox_terrier_wire: Breed = {
           locator: "Coat"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note: null
     },
 
@@ -685,7 +745,7 @@ export const fox_terrier_wire: Breed = {
           locator: "Breed characteristics: Coat length: Medium"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note: null
     },
 
@@ -695,16 +755,21 @@ export const fox_terrier_wire: Breed = {
         {
           id: "fci-fox-terrier-wire-official-standard",
           role: "verified",
-          locator: "COLOUR: White predominates with black, black and tan or tan markings"
+          locator: "COLOUR: White predominates with black, black and tan or tan markings; brindle, red, liver or slate-blue undesirable"
         },
         {
           id: "royal-kennel-club-fox-terrier-wire-breed-standard",
           role: "verified",
           locator: "Colour: White predominates with black, tan, or black and tan markings"
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "GET /breeds/{id}/colours (includes non-standard species-wide variants such as merle, blue, liver, cream)"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: "Brindle, red, liver or slate-blue markings are undesirable under both standards."
+      verifiedOn: "2026-12-01",
+      note: "Retained only official breed colors; non-standard species-wide colors from The Dog API excluded."
     },
 
     "physical.sheddingLevel": {
@@ -714,17 +779,22 @@ export const fox_terrier_wire: Breed = {
           id: "royal-kennel-club-fox-terrier-wire-breed-information",
           role: "verified",
           locator: "Breed characteristics: Sheds: Yes"
+        },
+        {
+          id: "akc-wire-fox-terrier-breed-profile",
+          role: "cited",
+          locator: "About the Breed: described as low-shedding"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: "The source states only that the breed sheds; no level is graded."
+      verifiedOn: "2026-12-01",
+      note: "RKC notes that the breed sheds; AKC describes the coat as low-shedding."
     },
 
     "physical.droolingLevel": {
       reliability: "unavailable",
       sources: [],
       verifiedOn: null,
-      note: "No standard or kennel-club source checked rates drooling for this breed."
+      note: "No official standard or kennel-club profile checked publishes a drooling rating for this breed."
     },
 
     "physical.distinctiveFeatures": {
@@ -741,7 +811,7 @@ export const fox_terrier_wire: Breed = {
           locator: "Ears; Tail; Coat; Size"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note: null
     },
 
@@ -762,10 +832,15 @@ export const fox_terrier_wire: Breed = {
           id: "akc-wire-fox-terrier-breed-standard",
           role: "verified",
           locator: "Temperament"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.temperament: Alert, confident, energetic, intelligent, playful"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: "Traits paraphrased from the standards' temperament wording."
+      verifiedOn: "2026-12-01",
+      note: "Paraphrased in original wording from official standards and cross-checked with The Dog API."
     },
 
     "temperament.scores": {
@@ -783,7 +858,7 @@ export const fox_terrier_wire: Breed = {
         }
       ],
       verifiedOn: null,
-      note: "Editorial 1–5 estimates. No published trait ratings were checked for this record."
+      note: "Editorial 1–5 estimates derived from documented breed temperament and energy descriptions."
     },
 
     "care.exercise.level": {
@@ -796,7 +871,7 @@ export const fox_terrier_wire: Breed = {
         }
       ],
       verifiedOn: null,
-      note: "Editorial description of exercise needs."
+      note: "Editorial summary of daily exercise requirements."
     },
 
     "care.exercise.minutesPerDay": {
@@ -808,15 +883,15 @@ export const fox_terrier_wire: Breed = {
           locator: "Breed characteristics: Exercise: Up to 1 hour per day"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: "Stored as an upper bound of 60 minutes; the source gives no minimum."
+      verifiedOn: "2026-12-01",
+      note: "Recorded as a 60-minute upper bound matching RKC; no lower bound is published."
     },
 
     "care.exercise.activities": {
       reliability: "general_guidance",
       sources: [],
       verifiedOn: null,
-      note: "General activity ideas for an energetic small terrier."
+      note: "Practical activity ideas suited to an energetic small hunting terrier."
     },
 
     "care.grooming.level": {
@@ -828,8 +903,8 @@ export const fox_terrier_wire: Breed = {
           locator: "Breed characteristics: Grooming: More than once a week"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: "Rated High because grooming is needed more than once a week plus coat stripping."
+      verifiedOn: "2026-12-01",
+      note: "Rated High due to multiple weekly brushings plus periodic hand-stripping."
     },
 
     "care.grooming.brushing": {
@@ -849,7 +924,7 @@ export const fox_terrier_wire: Breed = {
       reliability: "general_guidance",
       sources: [],
       verifiedOn: null,
-      note: "General care advice for harsh wire coats."
+      note: "General bathing guidance for harsh wire coats."
     },
 
     "care.grooming.notes": {
@@ -858,11 +933,11 @@ export const fox_terrier_wire: Breed = {
         {
           id: "royal-kennel-club-fox-terrier-wire-breed-information",
           role: "cited",
-          locator: "History: demands of trimming and presentation"
+          locator: "About this breed: demands of trimming and presentation"
         }
       ],
       verifiedOn: null,
-      note: "Hand-stripping versus clipping is general wire-coat grooming practice."
+      note: "Standard wire-coat grooming practice contrasting hand-stripping with clipping."
     },
 
     "care.training": {
@@ -875,21 +950,21 @@ export const fox_terrier_wire: Breed = {
         }
       ],
       verifiedOn: null,
-      note: "Training guidance for an alert, independent hunting terrier."
+      note: "General positive-reinforcement training guidance for an independent hunting terrier."
     },
 
     "care.training.difficulty": {
       reliability: "estimate",
       sources: [],
       verifiedOn: null,
-      note: "Editorial judgement."
+      note: "Editorial assessment."
     },
 
     "care.livingEnvironment.apartmentSuitable": {
       reliability: "unavailable",
       sources: [],
       verifiedOn: null,
-      note: "No source checked rates flat or apartment living. The Royal Kennel Club lists the smallest suitable home as a small house."
+      note: "No verified kennel-club source explicitly rates apartment suitability; RKC lists a small house as the minimum home size."
     },
 
     "care.livingEnvironment.houseWithYardSuitable": {
@@ -901,7 +976,7 @@ export const fox_terrier_wire: Breed = {
           locator: "Breed characteristics: Size of home: Small house; Size of garden: Small/medium garden"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note: null
     },
 
@@ -909,21 +984,21 @@ export const fox_terrier_wire: Breed = {
       reliability: "general_guidance",
       sources: [],
       verifiedOn: null,
-      note: "General weather advice for a small, wire-coated dog."
+      note: "General seasonal care guidance for a small, wire-coated dog."
     },
 
     "care.livingEnvironment.aloneTimeTolerance": {
       reliability: "estimate",
       sources: [],
       verifiedOn: null,
-      note: "Editorial judgement."
+      note: "Editorial assessment."
     },
 
     nutrition: {
       reliability: "general_guidance",
       sources: [],
       verifiedOn: null,
-      note: "General feeding advice for small, active adult dogs."
+      note: "General nutrition guidance for small, active dogs."
     },
 
     "nutrition.considerations": {
@@ -932,7 +1007,7 @@ export const fox_terrier_wire: Breed = {
         {
           id: "wire-fox-terrier-breed-health-conservation-plan-2020",
           role: "cited",
-          locator: "2020 survey: digestive conditions (food intolerance, pancreatitis); musculoskeletal (luxating patella)"
+          locator: "2020 survey: digestive conditions (food intolerance, pancreatitis) and musculoskeletal (patellar luxation)"
         }
       ],
       verifiedOn: null,
@@ -945,17 +1020,27 @@ export const fox_terrier_wire: Breed = {
         {
           id: "wire-fox-terrier-breed-health-conservation-plan-2020",
           role: "verified",
-          locator: "Breed-specific health survey 2020: condition categories, causes of death; DNA tests listed"
+          locator: "2020 breed health survey (1,070 dogs): condition categories, causes of death, and available DNA tests"
         },
         {
-          id: "royal-kennel-club-fox-terrier-wire-breed-information",
+          id: "akc-wire-fox-terrier-breed-profile",
           role: "verified",
-          locator: "Breed characteristics: Lifespan: Over 12 years"
+          locator: "Life Expectancy: 12-15 years"
         },
         {
           id: "hytonen-2016-canine-rare-bone-diseases-vdegs",
           role: "verified",
-          locator: "Van den Ende-Gupta syndrome in Wire Fox Terriers (SCARF2)"
+          locator: "SCARF2 2-bp deletion causing van den Ende-Gupta syndrome in Wire Fox Terriers"
+        },
+        {
+          id: "omia-wire-fox-terrier-vdegs",
+          role: "verified",
+          locator: "OMIA:002016-9615 Van den Ende-Gupta syndrome in Wire Fox Terrier (c.865_866delTC)"
+        },
+        {
+          id: "ofa-degenerative-myelopathy",
+          role: "verified",
+          locator: "Breed Testing list includes Wire Fox Terrier; SOD1 risk variant and late onset (8–14 years)"
         },
         {
           id: "akc-wire-fox-terrier-health-testing",
@@ -963,7 +1048,7 @@ export const fox_terrier_wire: Breed = {
           locator: "Wire Fox Terrier: Patella Evaluation; Cardiac Exam"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note: null
     },
 
@@ -973,16 +1058,26 @@ export const fox_terrier_wire: Breed = {
         {
           id: "wire-fox-terrier-breed-health-conservation-plan-2020",
           role: "verified",
-          locator: "2020 survey (1,070 dogs) and 2014 survey results; causes of death; MyDogDNA results for VDEGS, DM and PLL"
+          locator: "2020 survey (1,070 dogs) and 2014 survey findings; causes of death; DNA testing data for VDEGS, DM, and PLL"
         },
         {
           id: "hytonen-2016-canine-rare-bone-diseases-vdegs",
           role: "verified",
-          locator: "Wire Fox Terrier skeletal syndrome: SCARF2 deletion, severe underbite and patellar luxation"
+          locator: "SCARF2 deletion c.865_866delTC; severe mandibular prognathia and patellar luxation; 22% carrier frequency in 45 controls"
+        },
+        {
+          id: "omia-wire-fox-terrier-vdegs",
+          role: "verified",
+          locator: "OMIA:002016-9615 molecular basis (c.865_866delTC, p.S289Gfs*15)"
+        },
+        {
+          id: "ofa-degenerative-myelopathy",
+          role: "verified",
+          locator: "Degenerative Myelopathy clinical course (8–14 years), SOD1 testing, Wire Fox Terrier listed"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: "Survey data are owner-reported and come from UK dogs. The list name follows the schema; it does not mean every condition is common."
+      verifiedOn: "2026-12-01",
+      note: "UK survey figures are owner-reported; inherited single-gene disorders (VDEGS, PLL) are distinguished from survey-reported conditions and risk-factor diseases (DM)."
     },
 
     "health.preventiveCare": {
@@ -991,7 +1086,12 @@ export const fox_terrier_wire: Breed = {
         {
           id: "wire-fox-terrier-breed-health-conservation-plan-2020",
           role: "cited",
-          locator: "Health priorities and DNA tests"
+          locator: "Health priorities and DNA testing"
+        },
+        {
+          id: "ofa-degenerative-myelopathy",
+          role: "cited",
+          locator: "SOD1 breeding guidance"
         }
       ],
       verifiedOn: null,
@@ -1009,16 +1109,21 @@ export const fox_terrier_wire: Breed = {
         {
           id: "royal-kennel-club-fox-terrier-wire-breed-information",
           role: "verified",
-          locator: "Pre-breeding health screening: Eye testing using the BVA/KC/ISDS Eye Scheme"
+          locator: "Pre-breeding health screening: BVA/KC/ISDS Eye Scheme"
         },
         {
           id: "wire-fox-terrier-breed-health-conservation-plan-2020",
           role: "verified",
-          locator: "DNA tests available: VDEGS, PLL, DM (none Kennel Club recognised)"
+          locator: "Available DNA tests: VDEGS (SCARF2), PLL (ADAMTS17), DM (SOD1)"
+        },
+        {
+          id: "ofa-degenerative-myelopathy",
+          role: "verified",
+          locator: "Wire Fox Terrier listed for SOD1 DNA testing"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: "The three DNA tests are available from commercial laboratories but are not Kennel Club recognised tests."
+      verifiedOn: "2026-12-01",
+      note: "Patella and cardiac checks are recommended by the US parent club; eye testing by RKC; VDEGS, PLL, and DM DNA tests are available through veterinary genetics laboratories."
     },
 
     "health.dentalCare": {
@@ -1027,7 +1132,7 @@ export const fox_terrier_wire: Breed = {
         {
           id: "hytonen-2016-canine-rare-bone-diseases-vdegs",
           role: "cited",
-          locator: "Severe underbite as an early sign of van den Ende-Gupta syndrome"
+          locator: "Pronounced underbite (mandibular prognathia) as an early congenital feature of VDEGS"
         }
       ],
       verifiedOn: null,
@@ -1040,7 +1145,7 @@ export const fox_terrier_wire: Breed = {
         {
           id: "wire-fox-terrier-breed-health-conservation-plan-2020",
           role: "cited",
-          locator: "2014 survey: otitis externa; allergic skin disease"
+          locator: "Survey findings linking otitis externa and allergic skin disease"
         }
       ],
       verifiedOn: null,
@@ -1053,7 +1158,7 @@ export const fox_terrier_wire: Breed = {
         {
           id: "wire-fox-terrier-breed-health-conservation-plan-2020",
           role: "cited",
-          locator: "Allergic skin disease as a breed health concern"
+          locator: "Allergic skin disease as top reported concern"
         }
       ],
       verifiedOn: null,
@@ -1075,21 +1180,21 @@ export const fox_terrier_wire: Breed = {
         }
       ],
       verifiedOn: null,
-      note: "Editorial suitability judgements."
+      note: "Editorial suitability assessment."
     },
 
     "suitability.seniorOwners": {
       reliability: "unavailable",
       sources: [],
       verifiedOn: null,
-      note: "Depends heavily on the individual owner; no source checked gives a rating."
+      note: "Suitability depends on the individual owner's activity level; no kennel-club rating checked."
     },
 
     "suitability.apartmentLiving": {
       reliability: "unavailable",
       sources: [],
       verifiedOn: null,
-      note: "No source checked rates flat or apartment living for this breed."
+      note: "No kennel-club source checked publishes an apartment suitability rating."
     },
 
     funFacts: {
@@ -1098,21 +1203,21 @@ export const fox_terrier_wire: Breed = {
         {
           id: "akc-westminster-fun-facts",
           role: "verified",
-          locator: "Wire Fox Terriers have won Best In Show at Westminster 15 times; first winner Ch Matford Vic, 1915"
+          locator: "Wire Fox Terriers have won Best in Show at Westminster 15 times; first winner Ch. Matford Vic (1915)"
         },
         {
           id: "american-fox-terrier-club-breed-standards-history",
           role: "verified",
-          locator: "History: Caesar and King Edward VII's 1910 funeral; Thin Man and Asta; 1885 first registration; 1985 separate recognition"
+          locator: "Caesar in King Edward VII's 1910 funeral procession; Thin Man / Asta (1930s); 1885 first registration; 1985 separate recognition"
         },
         {
           id: "royal-kennel-club-fox-terrier-wire-breed-information",
           role: "verified",
-          locator: "Post-war toy Wire Fox Terrier on a wheeled frame"
+          locator: "Post-war Britain wheeled Wire Fox Terrier toddler walking toy"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: "The breed club history page gives 13 Westminster wins; the more recently updated kennel-club article gives 15, which is used here."
+      verifiedOn: "2026-12-01",
+      note: "AKC's 2026 Westminster article confirms 15 wins (superseding AFTC's older count of 13)."
     },
 
     faq: {
@@ -1124,9 +1229,14 @@ export const fox_terrier_wire: Breed = {
           locator: "SIZE AND WEIGHT; HAIR"
         },
         {
+          id: "akc-wire-fox-terrier-breed-profile",
+          role: "verified",
+          locator: "Life Expectancy: 12-15 years"
+        },
+        {
           id: "royal-kennel-club-fox-terrier-wire-breed-information",
           role: "verified",
-          locator: "Breed characteristics: lifespan, exercise, grooming, sheds"
+          locator: "Breed characteristics: exercise, grooming, sheds"
         },
         {
           id: "akc-wire-fox-terrier-health-testing",
@@ -1137,12 +1247,17 @@ export const fox_terrier_wire: Breed = {
           id: "wire-fox-terrier-breed-health-conservation-plan-2020",
           role: "verified",
           locator: "Survey findings and DNA tests"
+        },
+        {
+          id: "ofa-degenerative-myelopathy",
+          role: "verified",
+          locator: "Degenerative Myelopathy testing for Wire Fox Terrier"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: "Grooming method and child or small-pet answers include general guidance alongside verified facts."
+      verifiedOn: "2026-12-01",
+      note: "Practical care answers pair verified breed facts with general terrier management guidance."
     }
   },
 
-  updatedOn: "2026-11-17"
+  updatedOn: "2026-12-01"
 };
