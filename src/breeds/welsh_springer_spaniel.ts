@@ -14,8 +14,7 @@ export const welsh_springer_spaniel: Breed = {
     "Welsh Starter"
   ],
 
-  group:
-    "Retrievers, Flushing Dogs, and Water Dogs; Section 2 — Flushing Dogs (with working trial; also classified in the Sporting and Gun Dog groups)",
+  group: "Flushing spaniels and sporting gundogs",
 
   origin: {
     country: "Great Britain",
@@ -29,7 +28,7 @@ export const welsh_springer_spaniel: Breed = {
         "https://commons.wikimedia.org/wiki/File:Welsh_Springer_Spaniel_1.jpg",
       title: "Welsh Springer Spaniel 1.jpg",
       description:
-        "An adult male Welsh Springer Spaniel standing outdoors, showcasing its distinct red and white coat.",
+        "Full-body outdoor view of an adult male Welsh Springer Spaniel showing its compact athletic build and rich red-and-white flat coat.",
       creator: "Udo Tjalsma",
       uploader: "Udotjalsma",
       capturedOn: "2009-09-12",
@@ -40,7 +39,7 @@ export const welsh_springer_spaniel: Breed = {
       attribution:
         "Photo by Udo Tjalsma, Wikimedia Commons, CC0 1.0 Universal Public Domain Dedication. Source: https://commons.wikimedia.org/wiki/File:Welsh_Springer_Spaniel_1.jpg. License: https://creativecommons.org/publicdomain/zero/1.0/.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-17"
+      metadataCheckedOn: "2026-11-26"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Welsh_Springer_Spaniel.jpg",
@@ -48,39 +47,39 @@ export const welsh_springer_spaniel: Breed = {
         "https://commons.wikimedia.org/wiki/File:Welsh_Springer_Spaniel.jpg",
       title: "Welsh Springer Spaniel.jpg",
       description:
-        "A profile view of a Welsh Springer Spaniel standing on the grass.",
+        "Side profile of a Welsh Springer Spaniel standing on grass, displaying its feathered legs, drop ears, and red-and-white markings.",
       creator: "Lokal_Profil",
       uploader: "Lokal_Profil",
       capturedOn: "2006-05-22",
-      uploadedOn: "2006-05-22",
+      uploadedOn: "2006-05-25",
       width: 1230,
       height: 667,
       licenseId: "cc-by-sa-3.0",
       attribution:
         "Photo by Lokal_Profil, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Welsh_Springer_Spaniel.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-17"
+      metadataCheckedOn: "2026-11-26"
     }
   ],
 
   overview: {
     summary:
-      "A vigorous, medium-sized, and highly affectionate sporting dog of Welsh origin, prized for its distinctive rich red and white coat, excellent flushing abilities, and profound devotion to its family.",
+      "An energetic, medium-sized Welsh gundog recognized by its exclusively rich red-and-white flat coat, high field stamina, and deep attachment to its household.",
 
     description:
-      "The Welsh Springer Spaniel is a vigorous, medium-sized sporting dog built for hard work and endurance. Noted for its compact, symmetrical frame, the breed is neither leggy nor overly heavily boned, presenting an image of agile strength. Its signature feature is a rich, striking red and white flat coat that is dense and weatherproof, specifically developed to shed cold water and thorny brush. The moderately domed head features hazel or dark almond-shaped eyes that express a kind, merry intelligence, accompanied by uniquely shaped drop ears resembling a vine leaf. A true working gundog, the breed moves with a quick, powerful, and active stride. At home, it transforms into an incredibly devoted and sensitive family companion, famously bonding so tightly to its owners that it is often affectionately dubbed a 'Velcro dog'.",
+      "The Welsh Springer Spaniel is a sturdy, well-proportioned flushing dog bred for sustained work across rugged, wet ground. Its balanced, moderately compact frame combines agility with endurance, avoiding both spindly lightness and heavy bulk. A defining visual trait is its dense, silky, flat-lying coat that appears exclusively in rich red and white, shielding the dog from cold water and dense brambles. The slightly domed skull tapers cleanly beneath hazel or dark eyes that carry a warm, lively look, framed by comparatively small drop ears narrowed toward the tips like vine leaves. Outdoors, this spaniel covers ground with a brisk, ground-eating gait and persistent nose; indoors, it settles into a gentle, deeply people-oriented companion that prefers staying close beside its family.",
 
     history:
-      "The Welsh Springer Spaniel traces its lineage back to the red and white spaniels kept by South Wales landowners in the late eighteenth century. These ancient hunting companions were initially used to flush or 'spring' game for falconers before the advent of the shotgun, making them one of the oldest sporting breeds in Britain. Also known historically in the Welsh language as the 'Tarfgi' (a dog that disperses game), the breed developed in relative isolation in the Welsh countryside. Although it shares common ancestors with the English Springer Spaniel, the Welsh dog was cultivated as a completely distinct breed, characterized by its slightly smaller size, unique head shape, and exclusively red and white coat. It gained recognition from official registries in the early twentieth century and continues to be highly prized globally as a versatile gundog, capable athlete, and loving companion.",
+      "Red-and-white hunting spaniels have worked in Wales for centuries, with historical accounts linking them to South Wales estates by the late 1700s. Earlier generations were bred to spring upland birds for falconers and netters before firearms became common, earning the Welsh name 'Tarfgi', meaning a dog that drives or disperses game. Raised for generations in rural Welsh valleys and uplands, the population stayed distinct from the English Springer Spaniel in both outline and color, keeping a slightly trimmer frame, its own head proportions, and a strictly red-and-white coat. Formal recognition as an independent breed arrived in the early 1900s, and today the Welsh Springer Spaniel serves around the world as a versatile field partner, dog-sport competitor, and devoted family pet.",
 
     originalPurpose:
-      "Flushing or 'springing' game for falconers and later for hunters with guns in the rough, wet terrain of Wales.",
+      "Flushing upland game birds out of dense cover for falconers and hunters across the wet, rugged countryside of Wales.",
 
     currentRoles: [
-      "Versatile gundog and water retriever",
-      "Canine athlete in agility, obedience, and tracking",
-      "Devoted household companion",
-      "Vigilant home alarm dog"
+      "All-around flushing gundog and water retriever",
+      "Competitor in agility, obedience, rally, and tracking",
+      "Close-knit family companion",
+      "Alert household watchdog"
     ]
   },
 
@@ -103,7 +102,7 @@ export const welsh_springer_spaniel: Breed = {
       unit: "lb",
       male: {
         min: 40,
-        max: 50
+        max: 55
       },
       female: {
         min: 35,
@@ -117,45 +116,44 @@ export const welsh_springer_spaniel: Breed = {
     },
 
     coatType:
-      "Naturally straight and flat double coat that is soft to the touch, yet dense enough to be highly weatherproof and thorn-resistant. It features moderate feathering on the forelegs, hind legs above the hocks, chest, and underside, with lighter feathering on the ears and tail.",
+      "Straight, flat, silky-textured double coat that lies dense enough to repel water and protect against thorns. Moderate feathering grows along the chest, underside, forelegs, and upper hind legs, while the ears and tail carry lighter fringes.",
 
     coatLength: "Medium",
 
     coatColors: [
-      "Rich red and white only (any pattern is acceptable, and red ticking within the white areas is permitted)"
+      "Rich red and white only (any distribution of markings is accepted, and white areas may show red ticking)"
     ],
 
     sheddingLevel:
-      "Moderate; the dense, self-cleaning coat sheds steadily and requires regular combing to remove dead hair and prevent tumbleweeds around the home",
+      "Moderate; the dense weather-resistant coat sheds steadily throughout the year and benefits from regular combing to lift loose hair.",
 
     droolingLevel:
-      "Low; clean, appropriately fitted lips prevent excessive drooling",
+      "Low; well-fitted lips keep saliva minimal.",
 
     distinctiveFeatures: [
-      "Symmetrical, compact, and sturdily built silhouette designed for stamina and hard work",
-      "Height at the withers of 18 to 19 inches for males and 17 to 18 inches for females",
-      "Working weight ranging from 40 to 50 pounds for males and 35 to 50 pounds for females",
-      "Striking, rich red and white flat coat that is never wiry, wavy, or curly",
-      "Proportionate, slightly domed skull that is well-chiseled below the eyes",
-      "Vine-leaf shaped, relatively small drop ears set moderately low and hanging close to the cheeks",
-      "Medium-sized, hazel or dark eyes conveying a gentle, merry expression without showing haw",
-      "Strong jaws featuring a complete, regular scissor bite",
-      "Muscular, slightly arched loin and a deep brisket with well-sprung ribs",
-      "Firm, round, cat-like feet with thick pads and webbed toes ideal for swimming",
-      "Tail set low, never carried above the level of the back, acting lively when in motion"
+      "Compact, balanced, muscular build suited to long hours of field work",
+      "Adult withers height of 18 to 19 inches in males and 17 to 18 inches in females",
+      "Typical adult weight of 40 to 55 pounds in males and 35 to 50 pounds in females",
+      "Exclusively rich red-and-white flat silky coat that is never wiry, wavy, or curly",
+      "Slightly domed skull cleanly chiseled beneath medium-sized hazel or dark eyes",
+      "Relatively small, moderately low-set drop ears tapering toward the tip in a vine-leaf shape",
+      "Black or brown nose paired with strong jaws and a complete scissor bite",
+      "Deep chest, well-sprung ribs, and a muscular, slightly arched loin",
+      "Tight, round, cat-like paws with thick pads suited to rough terrain and swimming",
+      "Low-set tail carried at or below back level with lively movement when working"
     ]
   },
 
   temperament: {
     traits: [
-      "Extremely affectionate and deeply bonded to its family, earning a reputation as a 'Velcro dog'",
-      "Merry, active, and eager to please in familiar environments",
-      "Reserved and observant with strangers, but never timid, shy, or aggressive",
-      "Highly energetic and driven in the field with a keen nose for scent",
-      "Sensitive in nature, requiring gentle handling and positive reinforcement",
-      "Alert and watchful, serving as a reliable alarm barker when visitors arrive",
-      "Highly sociable with other household pets when raised together",
-      "Prone to separation anxiety if isolated for long periods without human contact"
+      "Deeply loyal and affectionate toward family members, often shadowing owners from room to room",
+      "Cheerful, lively, and cooperative with familiar people",
+      "Naturally reserved around unfamiliar visitors without showing shyness, timidity, or hostility",
+      "High-stamina field worker with strong scenting and flushing instincts",
+      "Emotionally sensitive and responsive to calm, encouraging guidance",
+      "Watchful and quick to announce arrivals with an alert bark",
+      "Generally friendly with other dogs and household pets when properly introduced",
+      "Poorly suited to long stretches alone, as isolation can trigger separation distress"
     ],
 
     scores: {
@@ -174,7 +172,7 @@ export const welsh_springer_spaniel: Breed = {
   care: {
     exercise: {
       level:
-        "High; an active and vigorous sporting dog that requires varied physical and mental exercise to remain calm indoors",
+        "High; an athletic flushing spaniel that needs sustained daily physical and scent-based activity to stay relaxed indoors.",
 
       minutesPerDay: {
         min: 60,
@@ -182,11 +180,11 @@ export const welsh_springer_spaniel: Breed = {
       },
 
       activities: [
-        "Brisk daily trail hikes or long-distance walking",
-        "Scent work, retrieving drills, and simulated hunting games",
-        "Swimming, which is a natural and highly enjoyed outlet for the breed",
-        "Canine sports such as agility and rally obedience",
-        "Free running in a securely fenced yard or paddock"
+        "Brisk trail hikes and long daily walks",
+        "Retrieving drills, scent tracking, and upland flushing games",
+        "Swimming in safe ponds, lakes, or streams",
+        "Dog sports including agility, obedience, and rally",
+        "Off-leash running inside a securely fenced area"
       ]
     },
 
@@ -194,32 +192,32 @@ export const welsh_springer_spaniel: Breed = {
       level: "Moderate",
 
       brushing:
-        "Comb and brush thoroughly two to three times a week using a slicker brush and a metal comb to prevent tangles in the feathering and remove dead hair.",
+        "Brush and comb two to three times weekly with a slicker brush and metal comb to clear shed hair and keep leg, chest, and ear feathering free of mats.",
 
       bathing:
-        "Bathe occasionally—every six to eight weeks or when muddy—taking advantage of the coat's natural dirt-repelling properties.",
+        "Bathe every six to eight weeks or after muddy outings; the dense flat coat naturally sheds dried dirt once brushed.",
 
       notes: [
-        "The dense hair between the foot pads must be trimmed regularly to prevent mud impaction and ensure solid traction.",
-        "Inspect the hanging drop ears weekly, wiping the canals gently with a veterinary-approved solution to prevent moisture buildup and otitis externa.",
-        "Trim fast-growing nails every two to three weeks.",
-        "Brush teeth several times weekly with canine enzymatic toothpaste."
+        "Trim excess fur between the paw pads regularly to prevent mud buildup and slipping on smooth floors.",
+        "Check and dry the drop ears weekly—and after every swim—using a veterinarian-approved cleanser to limit trapped moisture.",
+        "Clip nails every two to three weeks so the paws stay tight and comfortable.",
+        "Brush teeth several times a week using a dog-safe enzymatic toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Moderate; highly intelligent and cooperative, but possesses a deeply sensitive streak that makes them completely intolerant of harsh corrections",
+        "Moderate; quick to learn and eager to work alongside an owner, yet sensitive enough to shut down under harsh corrections.",
 
       tips: [
-        "Use positive, reward-based training with a gentle, patient tone; they will quickly shut down if shouted at or handled roughly.",
-        "Manage their 'Velcro' attachment from early puppyhood by gradually practicing safe, independent alone time to prevent severe separation anxiety.",
-        "Channel their immense energy and strong nose into structured retrieving or tracking games to keep their minds engaged.",
-        "Practice solid recall training early, as their urge to flush birds or track scents can lead them to wander off if unmanaged."
+        "Rely on upbeat, reward-based sessions with a steady, gentle voice rather than loud reprimands.",
+        "Build comfortable alone-time habits early in puppyhood through short, gradual departures to reduce separation distress.",
+        "Use scent games, retrieving tasks, and structured obedience to satisfy both mental focus and working drive.",
+        "Reinforce a reliable recall early, since bird scents and moving wildlife can easily draw this spaniel off course."
       ],
 
       socialization:
-        "Introduce the puppy early, gradually, and positively to varied people, friendly dogs, and novel environments. Because they are naturally reserved with strangers, proper socialization prevents this reserve from developing into fear or excessive shyness."
+        "Expose puppies early and calmly to varied people, friendly dogs, everyday noises, and new places. Positive early meetings help ensure their natural reserve around strangers stays polite and confident rather than turning into wariness."
     },
 
     livingEnvironment: {
@@ -228,78 +226,79 @@ export const welsh_springer_spaniel: Breed = {
 
       climates: [
         "Temperate climates",
-        "Cool and wet climates, where the dense, weatherproof flat coat provides excellent insulation and sheds water easily",
-        "Warm climates, provided shade, cool indoor shelter, and ample fresh water are continuously available"
+        "Cool, damp, and wet climates, where the dense flat coat repels water and insulates well",
+        "Warm climates, provided shade, indoor cooling, and fresh drinking water are always available"
       ],
 
       aloneTimeTolerance:
-        "Low; deeply devoted to their owners, they make poor kennel dogs and are highly susceptible to separation distress if left alone in an empty house for long workdays."
+        "Low; this closely bonded spaniel thrives on regular human company and can become anxious or vocal when left alone for full workdays."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced dog food formulated for active medium-sized sporting breeds.",
+      "Complete, balanced commercial diet formulated for active medium-sized adult dogs, adjusted for age and workload.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured small meals daily until six months of age.",
+        "Three to four measured meals per day up to six months of age.",
       adult:
-        "Two measured meals daily to support steady energy and digestion.",
+        "Two measured meals per day to maintain steady energy.",
       senior:
-        "Two portion-controlled meals daily adapted for lower metabolic output and joint support."
+        "Two portion-controlled meals per day tailored to reduced activity and healthy joint weight."
     },
 
     guidelines:
-      "Measure daily rations strictly using a digital kitchen scale or standard measuring cup. Adjust amounts to maintain a lean, athletic body condition, as carrying excess weight can stress the joints and reduce their characteristic stamina. Divide daily food into two distinct meals, and provide cool, clean drinking water continuously.",
+      "Portion daily food with a kitchen scale or measuring cup and adjust intake to keep a lean, muscular outline. Extra body weight places avoidable strain on the hips and elbows and dulls field endurance. Split the daily ration into two meals and keep clean drinking water available at all times.",
 
     considerations: [
-      "Maintain a strictly lean, well-muscled body; you should easily feel the ribs beneath the coat without pressing hard.",
-      "Account for training treats within the total daily caloric allowance.",
-      "Increase caloric and protein density during active hunting seasons or intense agility training periods.",
-      "Transition between diet formulas gradually over five to seven days to prevent gastrointestinal upset."
+      "Keep body condition lean so the ribs are easy to feel beneath a light cover of tissue.",
+      "Count training treats toward the daily calorie total to prevent gradual weight gain.",
+      "Increase calories and protein moderately during heavy field seasons or intensive sport conditioning.",
+      "Switch foods gradually over five to seven days to avoid digestive upset."
     ],
 
     note:
-      "Caloric needs vary significantly based on exercise intensity, age, and outdoor temperature. Consult a veterinarian to establish tailored daily feeding guidelines."
+      "Daily calorie needs shift with exercise intensity, age, and weather. Work with a veterinarian to set exact meal portions."
   },
 
   health: {
     overview:
-      "The Welsh Springer Spaniel is a generally healthy, robust, and athletic sporting breed with a typical lifespan of 12 to 15 years. Health priorities established by parent clubs focus on maintaining strong orthopedic health, monitoring thyroid function, and protecting against hereditary eye conditions. Conscientious breeding and mandatory health screenings have helped minimize these risks within the population.",
+      "The Welsh Springer Spaniel is generally hardy and athletic, typically living 12 to 15 years. Breed health priorities center on orthopedic soundness of the hips and elbows, autoimmune thyroiditis, and inherited eye disorders—including a documented predisposition to primary angle-closure glaucoma linked to pectinate ligament dysplasia. Careful breeding selection backed by periodic veterinary screening helps reduce these risks.",
 
     commonConditions: [
-      "Hip dysplasia — developmental laxity and malformation of the coxofemoral joints leading to osteoarthritis and stiffness, monitored through pre-breeding radiographic screening",
-      "Elbow dysplasia — developmental abnormalities of the elbow joints that can cause forelimb lameness and secondary arthritis",
-      "Autoimmune thyroiditis (Hypothyroidism) — an immune-mediated disorder leading to an underactive thyroid, weight gain, and lethargy, screenable via blood panel",
-      "Ocular conditions — including cataracts, glaucoma, and progressive retinal atrophy (PRA), monitored through annual certified veterinary ophthalmologist examinations",
-      "Chronic otitis externa — bacterial and yeast ear infections promoted by heavy drop ears that restrict canal ventilation and trap moisture",
-      "Epilepsy — occasional reports of inherited neurological seizures requiring veterinary management"
+      "Hip dysplasia — developmental malformation of the hip joint that can progress to pain and osteoarthritis, monitored through pre-breeding X-ray screening",
+      "Elbow dysplasia — developmental joint abnormality of the elbows that may cause forelimb lameness and secondary arthritis",
+      "Autoimmune thyroiditis (hypothyroidism) — immune-mediated decline in thyroid function that can lead to lethargy, weight gain, and coat changes, monitored through periodic blood testing",
+      "Primary angle-closure glaucoma and pectinate ligament dysplasia (goniodysgenesis) — peer-reviewed veterinary surveys identify the breed as predisposed to primary closed-angle glaucoma associated with abnormal eye drainage angles, though only a fraction of dogs with pectinate ligament dysplasia develop clinical glaucoma",
+      "Other hereditary ocular conditions — including cataracts and progressive retinal atrophy, screened through periodic specialist eye examinations",
+      "Otitis externa — recurring ear-canal inflammation promoted by pendulous, closely hanging drop ears that limit airflow and hold moisture after water work",
+      "Idiopathic epilepsy — reported in some lines as recurring seizures that require veterinary diagnosis and ongoing management"
     ],
 
     preventiveCare: [
-      "Confirm that breeding stock has certified radiographic clearances for hips and elbows, thyroid evaluations, and specialist eye examinations.",
-      "Thoroughly dry the drop ears after swimming, bathing, or wet weather walks to prevent moisture-induced ear infections.",
-      "Maintain a lean, athletic body condition throughout growth and adulthood to minimize mechanical wear on joints.",
-      "Administer consistent year-round parasite prevention against fleas, ticks, and heartworms, especially for dogs active in rural and woodland areas.",
-      "Schedule annual veterinary wellness examinations, vaccinations, and routine health checks."
+      "Verify that breeding parents have completed hip and elbow X-ray evaluations, thyroid panels, and veterinary ophthalmologist examinations.",
+      "Dry the ears carefully after swimming, bathing, or wet trail walks to prevent moisture-related ear infections.",
+      "Maintain a lean, fit body weight from puppyhood through senior years to protect hips and elbows.",
+      "Keep up year-round parasite protection against ticks, fleas, and heartworm, especially when working in brush or wetlands.",
+      "Arrange annual veterinary wellness checkups and prompt eye evaluation if squinting, redness, cloudiness, or sudden vision changes appear."
     ],
 
     recommendedScreenings: [
-      "Radiographic hip dysplasia evaluation through an accredited national screening program prior to breeding",
-      "Radiographic elbow dysplasia evaluation prior to breeding",
-      "Autoimmune thyroiditis panel evaluation (e.g., TgAA)",
-      "Annual ophthalmic examination by a board-certified veterinary ophthalmologist (CAER)"
+      "Hip joint radiographic evaluation prior to breeding",
+      "Elbow joint radiographic evaluation prior to breeding",
+      "Autoimmune thyroiditis blood panel through an approved laboratory, recommended at ages 2, 3, 5, and 7 years",
+      "Ophthalmic examination by a board-certified veterinary ophthalmologist, recommended at ages 2, 3, 5, and 7 years (including gonioscopy where advised for glaucoma risk)"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste. The breed has strong jaws with a perfect, regular scissor bite; periodic veterinary dental assessments preserve gum health.",
+      "Brush teeth several times each week with canine enzymatic toothpaste and schedule periodic veterinary oral exams to keep gums healthy around the strong scissor bite.",
 
     earCare:
-      "Inspect the vine-leaf shaped drop ears weekly for wax buildup, moisture, or redness. Clean gently using a veterinarian-recommended ear solution, drying the leather thoroughly.",
+      "Inspect the vine-leaf shaped drop ears weekly for odor, redness, or wax buildup, cleaning gently with a veterinarian-recommended solution and drying thoroughly.",
 
     skinCare:
-      "Part the flat, dense coat weekly during brushing to inspect the skin for external parasites, ticks, or brush scratches. The weatherproof coat is largely self-cleaning, so bathing should be kept to a minimum."
+      "Part the dense coat weekly while brushing to check for burrs, ticks, or brush scrapes, keeping baths infrequent so natural protective oils stay intact."
   },
 
   suitability: {
@@ -310,95 +309,105 @@ export const welsh_springer_spaniel: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Active individuals and families seeking a highly affectionate, energetic, and intelligent sporting companion",
-      "Homes where someone is present for most of the day, accommodating the breed's 'Velcro' attachment",
-      "Canine sports enthusiasts involved in agility, obedience, retrieving, or scent work",
-      "Properties with a securely fenced yard providing ample space for supervised running",
-      "Hunters or outdoor enthusiasts looking for a dedicated flushing and retrieving partner"
+      "Active households wanting an affectionate, athletic, and trainable sporting partner",
+      "Families where people are home regularly to meet the breed's strong need for companionship",
+      "Handlers interested in agility, obedience, rally, tracking, or upland field work",
+      "Homes with a securely fenced yard for safe outdoor exercise",
+      "Outdoor enthusiasts who enjoy hiking and water activities in varied weather"
     ],
 
     notIdealFor: [
-      "Sedentary individuals looking for a low-maintenance, independent indoor lap dog",
-      "Apartment dwellers without access to extensive outdoor running space",
-      "Owners who leave a dog home alone in isolation for long workdays, risking severe separation anxiety",
-      "Handlers who rely on harsh training methods or heavy-handed corrections",
-      "Those looking for a fierce territorial guard dog"
+      "Low-activity households seeking a quiet, low-exercise indoor companion",
+      "Small apartments without reliable daily access to open exercise areas",
+      "Owners who leave a dog alone for long workdays, which can trigger separation distress",
+      "Trainers who use stern, punitive, or heavy-handed correction methods",
+      "People seeking an aloof or territorial guard dog"
     ]
   },
 
   funFacts: [
-    "The Welsh Springer Spaniel is one of Britain's oldest sporting breeds, with historical texts noting that South Wales landowners kept red and white spaniels as far back as the late eighteenth century.",
-    "The breed's ears are uniquely described in official standards as being shaped somewhat like a vine leaf.",
-    "Enthusiasts lovingly refer to the breed as a 'Velcro dog' because of their intense desire to stay physically close to their owners at all times, following them from room to room.",
-    "Unlike many other spaniel breeds that come in a wide variety of colors, the Welsh Springer Spaniel is permitted in only one striking color combination: rich red and white.",
-    "The Welsh name for the breed, 'Tarfgi', literally translates to a dog that disperses or springs game toward the hunters."
+    "Historical records tie red-and-white Welsh flushing spaniels to South Wales estates as early as the late eighteenth century, making the breed one of Britain's oldest sporting spaniels.",
+    "The breed's relatively small, tapering drop ears are famously likened to the shape of a vine leaf.",
+    "Owners frequently nickname this spaniel a 'Velcro dog' because of its habit of staying right beside its favorite people from room to room.",
+    "Unlike spaniel breeds seen in many color patterns, the Welsh Springer Spaniel occurs in only one accepted color combination: rich red and white.",
+    "Its traditional Welsh name, 'Tarfgi', translates loosely to a dog that scatters or springs game into the air for hunters."
   ],
 
   faq: [
     {
       question: "What is a Welsh Springer Spaniel?",
       answer:
-        "The Welsh Springer Spaniel is an ancient, medium-sized British sporting dog famous for its rich red and white coat, excellent bird-flushing abilities, and deeply affectionate, 'Velcro-like' attachment to its family."
+        "The Welsh Springer Spaniel is a centuries-old, medium-sized flushing dog from Wales known for its exclusively rich red-and-white coat, high field endurance, and deeply devoted family temperament."
     },
     {
-      question: "What is the difference between a Welsh Springer Spaniel and an English Springer Spaniel?",
+      question: "How is a Welsh Springer Spaniel different from an English Springer Spaniel?",
       answer:
-        "The Welsh Springer is slightly smaller, has uniquely vine-leaf shaped ears, and comes exclusively in a rich red and white coat. It is an entirely distinct and older breed from the English Springer."
+        "The Welsh Springer Spaniel is a separate breed with a slightly smaller build, smaller vine-leaf shaped ears, and a coat that appears exclusively in rich red and white."
     },
     {
-      question: "How tall and heavy is a Welsh Springer Spaniel?",
+      question: "How big do Welsh Springer Spaniels get?",
       answer:
-        "Adult males stand 18 to 19 inches at the withers and weigh 40 to 50 pounds. Adult females stand 17 to 18 inches and weigh 35 to 50 pounds."
+        "Adult males typically stand 18 to 19 inches tall at the withers and weigh 40 to 55 pounds, while adult females stand 17 to 18 inches tall and weigh 35 to 50 pounds."
     },
     {
-      question: "How long does a Welsh Springer Spaniel live?",
+      question: "How long do Welsh Springer Spaniels live?",
       answer:
-        "With proper nutrition, regular exercise, and preventive veterinary care, the breed typically enjoys a healthy lifespan of 12 to 15 years."
+        "With balanced nutrition, consistent daily activity, and routine veterinary care, Welsh Springer Spaniels commonly live 12 to 15 years."
     },
     {
-      question: "Do Welsh Springer Spaniels shed a lot, and how are they groomed?",
+      question: "Do Welsh Springer Spaniels shed much, and what grooming do they need?",
       answer:
-        "They are moderate shedders. Their flat, weatherproof coat requires combing a few times a week to remove dead hair and prevent tangles in the feathering, along with regular ear cleaning and paw trimming."
+        "They shed moderately year-round. Combing two to three times a week keeps their flat coat and feathering tangle-free, alongside weekly ear checks and regular paw-pad trimming."
     },
     {
-      question: "Can a Welsh Springer Spaniel live in an apartment?",
+      question: "Are Welsh Springer Spaniels suited to apartment living?",
       answer:
-        "Generally no. Due to their high energy levels, need for vigorous daily exercise, and tendency to alert bark, they thrive best in a house with a securely fenced yard."
+        "Usually not. Their high energy, scent-driven outdoor enthusiasm, and alert barking fit much better in a house with a securely fenced yard."
     },
     {
-      question: "Are Welsh Springer Spaniels good family pets and good with children?",
+      question: "Are Welsh Springer Spaniels good family dogs?",
       answer:
-        "Yes, they are outstanding family pets. They are gentle, merry, and intensely devoted, making them excellent companions for respectful children, provided they receive enough exercise."
+        "Yes. They are merry, gentle, and strongly bonded with their household, getting along well with respectful children when given adequate daily exercise."
     },
     {
-      question: "How much exercise does a Welsh Springer Spaniel need each day?",
+      question: "How much daily exercise does a Welsh Springer Spaniel need?",
       answer:
-        "The breed requires 60 to 90 minutes of vigorous daily physical activity, including brisk trail walks, swimming, fetching, or free running in a safe area."
+        "Plan for 60 to 90 minutes of active daily movement, combining brisk walks or hikes with swimming, retrieving, scent games, or dog sports."
     },
     {
-      question: "What health screenings are recommended for breeding dogs?",
+      question: "What health tests are recommended for Welsh Springer Spaniels?",
       answer:
-        "Recommended pre-breeding screenings include radiographic evaluations for hip and elbow dysplasia, thyroid panel evaluations, and annual veterinary ophthalmologist eye exams."
+        "Pre-breeding screening focuses on radiographic hip and elbow evaluations, autoimmune thyroiditis blood panels, and veterinary ophthalmologist eye exams—with thyroid and eye checks recommended at ages 2, 3, 5, and 7 years."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
     "fci-welsh-springer-spaniel-official-standard",
     "fci-welsh-springer-spaniel-nomenclature",
     "akc-welsh-springer-spaniel-breed-standard",
     "akc-welsh-springer-spaniel-breed-profile",
     "ofa-welsh-springer-spaniel-chic-requirements",
+    "wssca-health-statement",
+    "pmc-canine-primary-glaucoma-2016",
+    "the-dog-api",
     "wikimedia-welsh-springer-spaniel-1",
     "wikimedia-welsh-springer-spaniel-lokal-profil"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Scientific Name: Canis lupus familiaris (Domestic Dog)"
+        }
+      ],
+      verifiedOn: "2026-11-26",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Catalog-wide taxonomic label verified via NatureServe Explorer; breed standards do not state binomial taxonomy."
     },
 
     alternateNames: {
@@ -413,10 +422,16 @@ export const welsh_springer_spaniel: Breed = {
           id: "akc-welsh-springer-spaniel-breed-profile",
           role: "verified",
           locator: "History: Welshie, Tarfgi, Welsh Spaniel, Welsh Cocker, Welsh Starter"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names: Welsh Springer"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: "Verified across FCI Standard No. 126 and AKC profile history sections."
+      verifiedOn: "2026-11-26",
+      note:
+        "Verified across FCI Standard No. 126, AKC breed profile history, and The Dog API ('Welsh Springer')."
     },
 
     group: {
@@ -425,17 +440,22 @@ export const welsh_springer_spaniel: Breed = {
         {
           id: "fci-welsh-springer-spaniel-official-standard",
           role: "verified",
-          locator: "FCI Classification: Group 8 Retrievers-Flushing Dogs-Water Dogs; Section 2 Flushing Dogs; With working trial"
+          locator: "FCI Classification: Group 8 Retrievers - Flushing Dogs - Water Dogs; Section 2 Flushing Dogs; With working trial"
         },
         {
           id: "akc-welsh-springer-spaniel-breed-standard",
           role: "verified",
           locator: "Sporting Group"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.breed_group: Sporting"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-11-26",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "Summarized in plain user-facing language without registry or show group labels."
     },
 
     origin: {
@@ -447,13 +467,24 @@ export const welsh_springer_spaniel: Breed = {
           locator: "ORIGIN: Great Britain"
         },
         {
+          id: "fci-welsh-springer-spaniel-nomenclature",
+          role: "verified",
+          locator: "Country of origin: Great Britain; definitive acceptance 1954-12-30"
+        },
+        {
           id: "akc-welsh-springer-spaniel-breed-profile",
           role: "verified",
-          locator: "History: South Wales landowners... Welsh countryside"
+          locator: "History: South Wales landowners and Welsh countryside"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.origin: Wales"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: null
+      verifiedOn: "2026-11-26",
+      note:
+        "FCI Standard No. 126 lists Great Britain as country of origin, while AKC history and The Dog API specify Wales; represented as country 'Great Britain' and region 'Wales'."
     },
 
     overview: {
@@ -468,11 +499,16 @@ export const welsh_springer_spaniel: Breed = {
           id: "akc-welsh-springer-spaniel-breed-profile",
           role: "verified",
           locator: "About the Breed, History, and Roles"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description and breed.history"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-11-26",
       note:
-        "Synthesized in original prose from FCI Standard No. 126 and AKC official records."
+        "Rewritten in original prose synthesizing FCI Standard No. 126, AKC breed profile, and The Dog API factual points; unverified early dates omitted from user-facing history."
     },
 
     physical: {
@@ -487,11 +523,16 @@ export const welsh_springer_spaniel: Breed = {
           id: "akc-welsh-springer-spaniel-breed-standard",
           role: "verified",
           locator: "General Appearance, Size, Proportion, Substance, Head, Coat, Color, Gait"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "GET /breeds/{id}/colours (17 species-wide color variants)"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-11-26",
       note:
-        "Conformation, red and white coat requirement, vine-leaf ears, and distinctive features follow official standards."
+        "Conformation, vine-leaf ears, and exclusively rich red-and-white coat follow FCI Standard No. 126 and the AKC standard; The Dog API's 16 other species-wide color entries were excluded as incompatible with official breed standards."
     },
 
     "physical.height": {
@@ -500,26 +541,46 @@ export const welsh_springer_spaniel: Breed = {
         {
           id: "akc-welsh-springer-spaniel-breed-standard",
           role: "verified",
-          locator: "Size, Proportion, Substance: Males 18 to 19 inches at the withers. Females 17 to 18 inches at the withers."
+          locator: "Size, Proportion, Substance: Males 18 to 19 inches at the withers; Females 17 to 18 inches at the withers"
+        },
+        {
+          id: "fci-welsh-springer-spaniel-official-standard",
+          role: "cited",
+          locator: "SIZE AND WEIGHT: Approximate height at withers: Dogs 48 cm, Bitches 46 cm"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.height.metric: males 46–48 cm, females 43–46 cm"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-11-26",
       note:
-        "Preserved in published unit of inches (18 to 19 inches for males, 17 to 18 inches for females) exactly as specified in the official AKC standard. (FCI Standard No. 126 provides approximate single-value cm ideals rather than definitive ranges)."
+        "Preserved in exact published inches from the AKC official standard (18 to 19 in males, 17 to 18 in females). FCI Standard No. 126 lists approximate single-value ideals (48 cm / 46 cm), and The Dog API reports metric conversions (46–48 cm / 43–46 cm)."
     },
 
     "physical.weight": {
-      reliability: "official_standard",
+      reliability: "reliable_source",
       sources: [
         {
-          id: "akc-welsh-springer-spaniel-breed-standard",
+          id: "akc-welsh-springer-spaniel-breed-profile",
           role: "verified",
-          locator: "Size, Proportion, Substance: Weight should be in proportion to height... Males 40 to 50 pounds. Females 35 to 50 pounds."
+          locator: "Weight: 40-55 pounds (male), 35-50 pounds (female)"
+        },
+        {
+          id: "akc-welsh-springer-spaniel-breed-standard",
+          role: "cited",
+          locator: "Size, Proportion, Substance: Weight in proportion to height (no fixed numeric range published)"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.weight.metric: males 18–25 kg, females 16–23 kg"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-11-26",
       note:
-        "Preserved in published unit of pounds (40 to 50 pounds for males, 35 to 50 pounds for females) exactly as specified in the official AKC standard."
+        "Updated male weight range from 40–50 lb to 40–55 lb to match the live AKC breed profile (females 35–50 lb); preserved in published pounds without unit conversion. Both the AKC standard PDF and FCI Standard No. 126 omit fixed numeric weight ranges; The Dog API lists converted metric equivalents (18–25 kg males, 16–23 kg females)."
     },
 
     "physical.lifespanYears": {
@@ -529,10 +590,15 @@ export const welsh_springer_spaniel: Breed = {
           id: "akc-welsh-springer-spaniel-breed-profile",
           role: "verified",
           locator: "Life Expectancy: 12-15 years"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span: 12-15 years"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: "Supported by kennel club actuarial profiles."
+      verifiedOn: "2026-11-26",
+      note: "Consistent 12–15 year range across AKC breed profile and The Dog API."
     },
 
     "physical.sheddingLevel": {
@@ -546,10 +612,10 @@ export const welsh_springer_spaniel: Breed = {
         {
           id: "fci-welsh-springer-spaniel-official-standard",
           role: "verified",
-          locator: "COAT: Hair: Straight or flat, silky texture, dense, never wiry or wavy."
+          locator: "COAT: Straight or flat, silky texture, dense, never wiry or wavy"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-11-26",
       note: null
     },
 
@@ -559,7 +625,7 @@ export const welsh_springer_spaniel: Breed = {
         {
           id: "fci-welsh-springer-spaniel-official-standard",
           role: "verified",
-          locator: "Muzzle: Of medium length, straight, fairly square."
+          locator: "Muzzle: Of medium length, straight, fairly square"
         },
         {
           id: "akc-welsh-springer-spaniel-breed-profile",
@@ -567,8 +633,8 @@ export const welsh_springer_spaniel: Breed = {
           locator: "Breed Traits: Drooling Level (1/5)"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: "Cleanly fitted, non-pendulous lips prevent excessive drooling."
+      verifiedOn: "2026-11-26",
+      note: "Clean, well-fitted lips keep drooling minimal."
     },
 
     "temperament.traits": {
@@ -577,15 +643,20 @@ export const welsh_springer_spaniel: Breed = {
         {
           id: "fci-welsh-springer-spaniel-official-standard",
           role: "verified",
-          locator: "BEHAVIOUR / TEMPERAMENT: Very ancient and distinct breed of pure origin. Strong, merry and very active. Kindly disposition. Never nervous. Showing aggression unacceptable."
+          locator: "BEHAVIOUR / TEMPERAMENT: Strong, merry and very active; kindly disposition; never nervous; aggression unacceptable"
         },
         {
           id: "akc-welsh-springer-spaniel-breed-standard",
           role: "verified",
-          locator: "Temperament: The Welsh Springer Spaniel is an active dog displaying a loyal and affectionate disposition... reserved with strangers but is not timid, shy nor unfriendly."
+          locator: "Temperament: Active, loyal, affectionate; reserved with strangers but not timid, shy, or unfriendly"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.temperament: Friendly, loyal, energetic, intelligent, affectionate, eager to please"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-11-26",
       note: null
     },
 
@@ -595,12 +666,12 @@ export const welsh_springer_spaniel: Breed = {
         {
           id: "akc-welsh-springer-spaniel-breed-profile",
           role: "cited",
-          locator: "Breed Traits & Characteristics trait ratings"
+          locator: "Breed Traits & Characteristics ratings"
         }
       ],
       verifiedOn: null,
       note:
-        "Editorial 1–5 estimates based on documented sporting spaniel temperament, high family affection ('Velcro dog'), and energetic flushing behavior."
+        "Editorial 1–5 scores reflecting strong family devotion, reserve with strangers, and high sporting energy."
     },
 
     care: {
@@ -609,12 +680,12 @@ export const welsh_springer_spaniel: Breed = {
         {
           id: "akc-welsh-springer-spaniel-breed-profile",
           role: "cited",
-          locator: "Grooming, Exercise, Training, and Nutrition"
+          locator: "Grooming, Exercise, Training, and Care sections"
         }
       ],
       verifiedOn: null,
       note:
-        "Combines active sporting dog management with feathering/coat grooming and drop-ear care protocols."
+        "Practical daily care combining active gundog exercise with feathered coat and drop-ear maintenance."
     },
 
     "care.exercise.level": {
@@ -628,10 +699,10 @@ export const welsh_springer_spaniel: Breed = {
         {
           id: "fci-welsh-springer-spaniel-official-standard",
           role: "verified",
-          locator: "GENERAL APPEARANCE: obviously built for endurance and hard work. Quick and active mover..."
+          locator: "GENERAL APPEARANCE: Built for endurance and hard work; quick and active mover"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-11-26",
       note: null
     },
 
@@ -641,12 +712,12 @@ export const welsh_springer_spaniel: Breed = {
         {
           id: "akc-welsh-springer-spaniel-breed-profile",
           role: "cited",
-          locator: "Daily exercise and canine sports recommendations"
+          locator: "Daily exercise and sporting activity recommendations"
         }
       ],
       verifiedOn: null,
       note:
-        "Estimated 60 to 90 minutes of daily activity reflects the exercise demands of an athletic, tireless flushing spaniel."
+        "Estimated 60–90 minutes per day reflects the sustained activity needs of an endurance flushing spaniel."
     },
 
     "care.livingEnvironment.apartmentSuitable": {
@@ -655,12 +726,12 @@ export const welsh_springer_spaniel: Breed = {
         {
           id: "akc-welsh-springer-spaniel-breed-profile",
           role: "cited",
-          locator: "Vigorous bird dog, active nature, alerting barks"
+          locator: "High energy, sporting drive, and alert barking"
         }
       ],
       verifiedOn: null,
       note:
-        "Editorial evaluation that high energy, field working drives, and alert barking make apartment living generally unsuitable without extensive outdoor commitments."
+        "Editorial assessment that high daily exercise needs and alert vocalization make apartments generally unsuitable."
     },
 
     "care.livingEnvironment.houseWithYardSuitable": {
@@ -669,10 +740,10 @@ export const welsh_springer_spaniel: Breed = {
         {
           id: "akc-welsh-springer-spaniel-breed-profile",
           role: "verified",
-          locator: "Exercise and secure fenced-yard recommendations"
+          locator: "Exercise and fenced-yard recommendations"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-11-26",
       note: null
     },
 
@@ -687,10 +758,10 @@ export const welsh_springer_spaniel: Breed = {
         {
           id: "akc-welsh-springer-spaniel-breed-profile",
           role: "verified",
-          locator: "Weather adaptation: excels in varied weather and water retrieving"
+          locator: "Weather-resistant flat coat suited to wet field conditions"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-11-26",
       note: null
     },
 
@@ -700,7 +771,7 @@ export const welsh_springer_spaniel: Breed = {
         {
           id: "akc-welsh-springer-spaniel-breed-profile",
           role: "cited",
-          locator: "Tolerates Being Alone: Low; deeply bonded 'Velcro dog' prone to separation anxiety"
+          locator: "Close-bonding companion prone to separation distress if isolated"
         }
       ],
       verifiedOn: null,
@@ -713,12 +784,12 @@ export const welsh_springer_spaniel: Breed = {
         {
           id: "akc-welsh-springer-spaniel-breed-profile",
           role: "cited",
-          locator: "Nutrition: High-quality food formulated for medium active breeds, portion control"
+          locator: "Nutrition: Complete diet for active medium breeds with portion control"
         }
       ],
       verifiedOn: null,
       note:
-        "Standard nutritional recommendations for active medium-sized sporting breeds."
+        "General feeding guidance for active medium-sized sporting dogs."
     },
 
     "nutrition.feedingFrequency": {
@@ -727,11 +798,11 @@ export const welsh_springer_spaniel: Breed = {
         {
           id: "akc-welsh-springer-spaniel-breed-profile",
           role: "cited",
-          locator: "Life-stage feeding guidance and divided meals"
+          locator: "Life-stage divided meal recommendations"
         }
       ],
       verifiedOn: null,
-      note: "Standard canine life-stage feeding schedule."
+      note: "General canine life-stage feeding schedule."
     },
 
     "health.overview": {
@@ -740,17 +811,22 @@ export const welsh_springer_spaniel: Breed = {
         {
           id: "ofa-welsh-springer-spaniel-chic-requirements",
           role: "verified",
-          locator: "CHIC Program requirements: Hip Dysplasia, Elbow Dysplasia, Autoimmune Thyroiditis, Eye Examination"
+          locator: "CHIC required evaluations: Hips, Elbows, Autoimmune Thyroiditis, Eye Examination"
         },
         {
-          id: "akc-welsh-springer-spaniel-breed-profile",
+          id: "wssca-health-statement",
           role: "verified",
-          locator: "Health overview: Hip dysplasia, elbow dysplasia, thyroid, and eyes"
+          locator: "Parent club health testing protocol: hip, elbow, ophthalmic exam (ages 2, 3, 5, 7), autoimmune thyroiditis (ages 2, 3, 5, 7)"
+        },
+        {
+          id: "pmc-canine-primary-glaucoma-2016",
+          role: "verified",
+          locator: "Clinical Signs of Primary Angle Closure Glaucoma: Welsh springer spaniel listed among predisposed breeds"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-11-26",
       note:
-        "Synthesizes national health registry screening protocols and kennel club veterinary profiles."
+        "Synthesizes OFA CHIC requirements, the WSSCA official health statement, and peer-reviewed primary angle-closure glaucoma literature."
     },
 
     "health.commonConditions": {
@@ -759,30 +835,45 @@ export const welsh_springer_spaniel: Breed = {
         {
           id: "ofa-welsh-springer-spaniel-chic-requirements",
           role: "verified",
-          locator: "Hip dysplasia, elbow dysplasia, autoimmune thyroiditis, eye conditions"
+          locator: "Hip dysplasia, elbow dysplasia, autoimmune thyroiditis, ocular disease"
+        },
+        {
+          id: "wssca-health-statement",
+          role: "verified",
+          locator: "Recommended screenings for hips, elbows, eyes, and autoimmune thyroiditis"
+        },
+        {
+          id: "pmc-canine-primary-glaucoma-2016",
+          role: "verified",
+          locator: "Primary angle closure glaucoma (PACG) and pectinate ligament dysplasia (PLD) predisposition in Welsh Springer Spaniels"
         },
         {
           id: "akc-welsh-springer-spaniel-breed-profile",
           role: "verified",
-          locator: "Epilepsy, chronic ear infections (otitis externa)"
+          locator: "Health section: epilepsy and drop-ear infections"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-11-26",
       note:
-        "Details documented genetic and conformational conditions in original prose without prohibited registry terms."
+        "Distinguishes parent-club screened conditions, peer-reviewed PACG/PLD predisposition (noting that only a fraction of dogs with PLD develop clinical glaucoma), anatomical drop-ear risk, and reported epilepsy."
     },
 
     "health.preventiveCare": {
       reliability: "general_guidance",
       sources: [
         {
+          id: "wssca-health-statement",
+          role: "cited",
+          locator: "Pre-breeding health clearances for hips, elbows, thyroid, and eyes"
+        },
+        {
           id: "akc-welsh-springer-spaniel-breed-profile",
           role: "cited",
-          locator: "Routine care, ear drying after water work, joint protection, and veterinary wellness checks"
+          locator: "Ear drying after swimming, lean weight maintenance, and routine veterinary care"
         }
       ],
       verifiedOn: null,
-      note: "Standard preventive care protocol tailored to active water-retrieving spaniels."
+      note: "Preventive care tailored to active water-retrieving spaniels."
     },
 
     "health.recommendedScreenings": {
@@ -791,12 +882,22 @@ export const welsh_springer_spaniel: Breed = {
         {
           id: "ofa-welsh-springer-spaniel-chic-requirements",
           role: "verified",
-          locator: "CHIC Program required screenings: Radiographic Hip Dysplasia evaluation, Radiographic Elbow Dysplasia evaluation, Autoimmune Thyroiditis evaluation, CAER Eye examination"
+          locator: "CHIC requirements: Hip Dysplasia, Elbow Dysplasia, Autoimmune Thyroiditis, Eye Examination"
+        },
+        {
+          id: "wssca-health-statement",
+          role: "verified",
+          locator: "Hip (OFA/PennHIP), Elbow (OFA), Ophthalmic Exam (ACVO at ages 2, 3, 5, 7), Autoimmune Thyroiditis (OFA approved lab at ages 2, 3, 5, 7)"
+        },
+        {
+          id: "pmc-canine-primary-glaucoma-2016",
+          role: "cited",
+          locator: "Gonioscopy and tonometry for evaluating primary angle closure glaucoma risk"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-11-26",
       note:
-        "Screenings summarize published parent club and health registry protocols."
+        "Incorporates exact parent-club re-testing ages (2, 3, 5, and 7 years) for ophthalmic and autoimmune thyroiditis screenings without naming registries in user-facing text."
     },
 
     "health.dentalCare": {
@@ -805,11 +906,11 @@ export const welsh_springer_spaniel: Breed = {
         {
           id: "fci-welsh-springer-spaniel-official-standard",
           role: "cited",
-          locator: "Jaws/Teeth: Jaws strong with a perfect, regular and complete scissor bite"
+          locator: "Jaws/Teeth: Strong jaws with a perfect, regular and complete scissor bite"
         }
       ],
       verifiedOn: null,
-      note: "Standard home dental hygiene guidelines."
+      note: "General canine dental hygiene guidance."
     },
 
     "health.earCare": {
@@ -818,16 +919,16 @@ export const welsh_springer_spaniel: Breed = {
         {
           id: "fci-welsh-springer-spaniel-official-standard",
           role: "cited",
-          locator: "Ears: Set moderately low and hanging close to cheeks. Shaped somewhat like a vine leaf."
+          locator: "Ears: Set moderately low and hanging close to cheeks; shaped somewhat like a vine leaf"
         },
         {
           id: "akc-welsh-springer-spaniel-breed-profile",
           role: "cited",
-          locator: "Ear hygiene and weekly inspection"
+          locator: "Weekly drop-ear inspection and drying"
         }
       ],
       verifiedOn: null,
-      note: "Routine ear care protocol for drop ears."
+      note: "Routine ear care for closely hanging drop ears."
     },
 
     "health.skinCare": {
@@ -836,11 +937,11 @@ export const welsh_springer_spaniel: Breed = {
         {
           id: "fci-welsh-springer-spaniel-official-standard",
           role: "cited",
-          locator: "Coat texture: straight or flat, silky, dense, weatherproof"
+          locator: "COAT: Straight or flat, silky, dense, weatherproof"
         }
       ],
       verifiedOn: null,
-      note: "General skin and weatherproof coat care guidelines."
+      note: "General coat and skin inspection guidance."
     },
 
     suitability: {
@@ -849,25 +950,30 @@ export const welsh_springer_spaniel: Breed = {
         {
           id: "akc-welsh-springer-spaniel-breed-profile",
           role: "cited",
-          locator: "About the breed, Temperament, and Family life ratings"
+          locator: "About the breed, Temperament, and Family Life traits"
         }
       ],
       verifiedOn: null,
       note:
-        "Suitability evaluations are editorial recommendations based on breed temperament, high sociability, extreme family attachment, and energetic sporting drives."
+        "Editorial suitability assessment based on affectionate bonding, energetic flushing instincts, and low tolerance for long isolation."
     },
 
     funFacts: {
       reliability: "reliable_source",
       sources: [
         {
+          id: "fci-welsh-springer-spaniel-official-standard",
+          role: "verified",
+          locator: "Vine-leaf ear description and rich red-and-white only color"
+        },
+        {
           id: "akc-welsh-springer-spaniel-breed-profile",
           role: "verified",
-          locator: "Ancient British sporting breed, 'Velcro dog', exclusively red and white, Tarfgi translation, vine leaf ears"
+          locator: "South Wales history, Tarfgi name, and close-bonding companion reputation"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: "Verified historical folklore, foundation facts, and unique conformational descriptors."
+      verifiedOn: "2026-11-26",
+      note: "Verified breed traits and historical background."
     },
 
     faq: {
@@ -876,24 +982,24 @@ export const welsh_springer_spaniel: Breed = {
         {
           id: "akc-welsh-springer-spaniel-breed-standard",
           role: "verified",
-          locator: "Origin, height (18-19 in / 17-18 in), weight (40-50 lbs / 35-50 lbs), coat, and color (red and white)"
+          locator: "Height (18–19 in males, 17–18 in females) and rich red-and-white coat"
         },
         {
           id: "akc-welsh-springer-spaniel-breed-profile",
           role: "verified",
-          locator: "Lifespan (12-15 years), apartment living, child suitability, differences from English Springer, and grooming"
+          locator: "Weight (40–55 lb males, 35–50 lb females), lifespan (12–15 years), family life, and grooming"
         },
         {
-          id: "ofa-welsh-springer-spaniel-chic-requirements",
+          id: "wssca-health-statement",
           role: "verified",
-          locator: "Main health concerns (Hips, Elbows, Thyroid, Eyes) and recommended health screening panel"
+          locator: "Recommended screenings including age 2, 3, 5, and 7 intervals for eyes and thyroid"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-11-26",
       note:
-        "FAQ answers synthesize verified standards, kennel club publications, and veterinary data without naming registries in prose."
+        "Synthesizes verified measurements, lifespan, care, and screening intervals in original user-facing prose."
     }
   },
 
-  updatedOn: "2026-11-17"
+  updatedOn: "2026-11-26"
 };

@@ -278,6 +278,7 @@ import { american_foxhound } from "./american_foxhound";
 import { chesapeake_bay_retriever } from "./chesapeake_bay_retriever";
 import { dutch_shepherd_dog } from "./dutch_shepherd_dog";
 import { norwegian_lundehund } from "./norwegian_lundehund";
+import { chien_francais_blanc_et_orange } from "./chien_francais_blanc_et_orange";
 
 
 export const breedData: readonly Breed[] = [
@@ -555,4 +556,5 @@ export const breedData: readonly Breed[] = [
   chesapeake_bay_retriever,
   dutch_shepherd_dog,
   norwegian_lundehund,
+  chien_francais_blanc_et_orange,
 ];

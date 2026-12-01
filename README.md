@@ -7,6 +7,7 @@ these TypeScript files. It reads `data.json` at the project root.
 src/schema/breed.types.ts     catalog schema
 src/registry/sources.ts       shared sources
 src/registry/licenses.ts      shared image licenses
+src/registry/breeds-without-images.ts  breeds allowed to have no image
 src/breeds/<name>.ts          one breed
 src/breeds/data.ts            list of every breed
 src/validate/rules.ts         integrity rules

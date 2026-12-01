@@ -1,22 +1,24 @@
 import type { Breed } from "../../schema/breed.types";
 
-export const welsh_springer_spaniel: Breed = {
-  slug: "welsh-springer-spaniel",
-  name: "Welsh Springer Spaniel",
+export const uruguayan_cimarron: Breed = {
+  slug: "uruguayan-cimarron",
+  name: "Uruguayan Cimarron",
   scientificName: null,
   alternateNames: [
-    "Welsh Springer",
+    "Cimarrón Uruguayo",
+    "Uruguayan Cimarron",
+    "Uruguayan Bush Dog",
   ],
-  group: "Sporting",
+  group: "Working",
   origin: {
-    country: "Wales",
+    country: "Uruguay",
     region: null,
   },
   images: [],
   overview: {
     summary: null,
-    description: "Medium-sized, compact gundog with a distinctive red and white coat and straight, silky feathering. Known for its happy disposition, boundless energy, and versatility in the field as a sporting spaniel built for endurance.",
-    history: "Ancient Welsh breed developed as a versatile gundog to flush and retrieve game birds, mentioned in Welsh laws dating to 300 AD. Officially recognized as distinct from other land spaniels by The Kennel Club in 1902 and AKC in 1906.",
+    description: "Large, powerful molossoid breed with robust bone structure and athletic build, known for its balanced temperament, courage, and protective instincts. This rugged working breed features a short brindle or fawn coat and strong working heritage.",
+    history: "Descended from dogs brought by Spanish and Portuguese colonizers, developed as a feral breed then shaped by natural selection in the wild. Used for herding cattle, guarding property, and hunting large game. Officially recognized in Uruguay in 1989 and recognized by the FCI.",
     originalPurpose: null,
     currentRoles: [],
   },
@@ -25,28 +27,28 @@ export const welsh_springer_spaniel: Breed = {
     height: {
       unit: "cm",
       male: {
-        min: 46,
-        max: 48,
+        min: 58,
+        max: 61,
       },
       female: {
-        min: 43,
-        max: 46,
+        min: 55,
+        max: 58,
       },
     },
     weight: {
       unit: "kg",
       male: {
-        min: 18,
-        max: 25,
+        min: 38,
+        max: 45,
       },
       female: {
-        min: 16,
-        max: 23,
+        min: 33,
+        max: 40,
       },
     },
     lifespanYears: {
-      min: 12,
-      max: 15,
+      min: 10,
+      max: 12,
     },
     coatType: null,
     coatLength: null,
@@ -75,12 +77,12 @@ export const welsh_springer_spaniel: Breed = {
   },
   temperament: {
     traits: [
-      "Friendly",
-      "loyal",
-      "energetic",
+      "Courageous",
       "intelligent",
-      "affectionate",
-      "eager to please",
+      "loyal",
+      "protective",
+      "calm",
+      "confident",
     ],
     scores: {
       affection: null,

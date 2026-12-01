@@ -18080,294 +18080,294 @@ export const sources = defineSources({
     note: "Profile photograph (600 x 516 px) of a male wolf-grey Saarlooswolfhond by Canarian (captured and uploaded 2016-12-11). Licensed under CC BY-SA 4.0 on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "fci-welsh-springer-spaniel-official-standard": {
+"fci-welsh-springer-spaniel-official-standard": {
     id: "fci-welsh-springer-spaniel-official-standard",
     name: "FCI - Welsh Springer Spaniel Official Breed Standard No. 126",
     url: "http://www.fci.be/nomenclature/standards/126g08-en.pdf",
     type: "official_breed_standard",
     publishedOn: "2026-10-06",
-    accessedOn: "2026-11-17",
-    note: "Official English FCI Standard No. 126 (valid standard dated 2026-09-08, published 2026-10-06). Covers Great Britain origin, Group 8 Section 2 classification, rich red and white coat requirement, vine-shaped drop ears, and ideal withers height (males 48 cm, females 46 cm).",
+    accessedOn: "2026-11-26",
+    note: "Official English FCI Standard No. 126 (valid standard dated 2026-09-08, published 2026-10-06). Covers Great Britain origin, Group 8 Section 2 classification with working trial, rich red and white coat requirement, vine-leaf drop ears, and approximate ideal withers height (males 48 cm, females 46 cm; no fixed numeric weight range).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "fci-welsh-springer-spaniel-nomenclature": {
+"fci-welsh-springer-spaniel-nomenclature": {
     id: "fci-welsh-springer-spaniel-nomenclature",
     name: "FCI - Welsh Springer Spaniel Breed Nomenclature (No. 126)",
     url: "https://www.fci.be/en/nomenclature/WELSH-SPRINGER-SPANIEL-126.html",
     type: "official_breed_standard",
     publishedOn: "2026-10-06",
-    accessedOn: "2026-11-17",
-    note: "Official FCI breed nomenclature record confirming Great Britain as country of origin, Group 8 Section 2 classification with working trial, and official multilingual name.",
+    accessedOn: "2026-11-26",
+    note: "Official FCI breed nomenclature record confirming Great Britain as country of origin, definitive FCI acceptance on 1954-12-30, Group 8 Section 2 classification with working trial, and valid standard date 2026-09-08 (published 2026-10-06).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "akc-welsh-springer-spaniel-breed-standard": {
+"akc-welsh-springer-spaniel-breed-standard": {
     id: "akc-welsh-springer-spaniel-breed-standard",
     name: "American Kennel Club - Official Standard of the Welsh Springer Spaniel",
     url: "https://images.akc.org/pdf/breeds/standards/WelshSpringerSpaniel.pdf",
     type: "official_breed_standard",
     publishedOn: null,
-    accessedOn: "2026-11-17",
-    note: "Official AKC breed standard (Sporting Group) establishing height (males 18-19 in, females 17-18 in), weight (males 40-50 lbs, females 35-50 lbs), red and white coat, and reserved but loyal temperament.",
+    accessedOn: "2026-11-26",
+    note: "Official AKC breed standard (Sporting Group) establishing height (males 18-19 in, females 17-18 in), weight in proportion to height (no fixed pound range in PDF), exclusively rich red and white coat, and loyal, active, reserved-with-strangers temperament.",
     publisher: "American Kennel Club"
   },
-  "akc-welsh-springer-spaniel-breed-profile": {
+"akc-welsh-springer-spaniel-breed-profile": {
     id: "akc-welsh-springer-spaniel-breed-profile",
     name: "American Kennel Club - Welsh Springer Spaniel Dog Breed Information",
     url: "https://www.akc.org/dog-breeds/welsh-springer-spaniel/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-17",
-    note: "Official AKC breed profile covering Welsh history, weight ranges, lifespan (12-15 years), and general characteristics.",
+    accessedOn: "2026-11-26",
+    note: "Official AKC breed profile covering Welsh history, published weight ranges (males 40-55 lb, females 35-50 lb), lifespan (12-15 years), trait scores, grooming, and health overview.",
     publisher: "American Kennel Club"
   },
-  "ofa-welsh-springer-spaniel-chic-requirements": {
+"ofa-welsh-springer-spaniel-chic-requirements": {
     id: "ofa-welsh-springer-spaniel-chic-requirements",
     name: "Orthopedic Foundation for Animals - Welsh Springer Spaniel CHIC Requirements",
     url: "https://ofa.org/chic-programs/browse-by-breed/?breed=WSS",
     type: "veterinary",
     publishedOn: null,
-    accessedOn: "2026-11-17",
-    note: "Official OFA Canine Health Information Center (CHIC) testing requirements for the Welsh Springer Spaniel, mandating radiographic hip dysplasia evaluation, radiographic elbow dysplasia evaluation, autoimmune thyroiditis evaluation, and CAER eye examination.",
+    accessedOn: "2026-11-26",
+    note: "Official OFA Canine Health Information Center (CHIC) testing requirements for the Welsh Springer Spaniel, requiring hip evaluation, elbow evaluation, autoimmune thyroiditis evaluation, and CAER eye examination.",
     publisher: "Orthopedic Foundation for Animals"
   },
-  "wikimedia-welsh-springer-spaniel-1": {
+"wikimedia-welsh-springer-spaniel-1": {
     id: "wikimedia-welsh-springer-spaniel-1",
     name: "Wikimedia Commons - File:Welsh Springer Spaniel 1.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Welsh_Springer_Spaniel_1.jpg",
     type: "other",
     publishedOn: "2010-01-11",
-    accessedOn: "2026-11-17",
+    accessedOn: "2026-11-26",
     note: "High-resolution photograph (2974 x 2205 px) of an adult male Welsh Springer Spaniel standing outdoors by Udo Tjalsma (captured 2009-09-12, uploaded 2010-01-11). Dedicated to the Public Domain under CC0 1.0 Universal license on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-welsh-springer-spaniel-lokal-profil": {
+"wikimedia-welsh-springer-spaniel-lokal-profil": {
     id: "wikimedia-welsh-springer-spaniel-lokal-profil",
     name: "Wikimedia Commons - File:Welsh Springer Spaniel.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Welsh_Springer_Spaniel.jpg",
     type: "other",
-    publishedOn: "2006-05-22",
-    accessedOn: "2026-11-17",
-    note: "Photograph (1230 x 667 px) featuring a profile view of a Welsh Springer Spaniel standing on grass by Lokal_Profil (captured and uploaded 2006-05-22). Licensed under CC BY-SA 3.0 on Wikimedia Commons.",
+    publishedOn: "2006-05-25",
+    accessedOn: "2026-11-26",
+    note: "Photograph (1230 x 667 px) showing a profile view of a Welsh Springer Spaniel standing on grass by Lokal_Profil (captured 2006-05-22, uploaded 2006-05-25). Multi-licensed under CC BY-SA 3.0, CC BY 2.5, and GFDL on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "fci-french-spaniel-official-standard": {
+"fci-french-spaniel-official-standard": {
     id: "fci-french-spaniel-official-standard",
     name: "FCI - French Spaniel (Epagneul Français) Official Breed Standard No. 175",
     url: "https://www.fci.be/Nomenclature/Standards/175g07-en.pdf",
     type: "official_breed_standard",
-    publishedOn: "2008-11-04",
-    accessedOn: "2026-11-17",
-    note: "Official English FCI Standard No. 175 (valid standard dated 2008-11-04). Covers French origin, Group 7 Pointing Dogs, Section 1.2 Continental Pointing Dogs (Spaniel type) classification with working trial, elegant muscular build, flat brown-and-white feathered coat, and withers height (56 to 61 cm for males, 55 to 59 cm for females).",
+    publishedOn: "2009-01-23",
+    accessedOn: "2026-11-26",
+    note: "Official English FCI Standard No. 175 (valid standard dated 2008-11-04, English edition published 2009-01-23). Covers French origin, Group 7 Section 1.2 Continental Pointing Dogs (Spaniel type) with working trial, white-and-brown feathered coat, and withers height (56 to 61 cm males, 55 to 59 cm females; no fixed numeric weight limits).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "fci-french-spaniel-nomenclature": {
+"fci-french-spaniel-nomenclature": {
     id: "fci-french-spaniel-nomenclature",
     name: "FCI - French Spaniel Breed Nomenclature (No. 175)",
-    url: "https://www.fci.be/en/nomenclature/FRENCH-SPANIEL-175.html",
+    url: "https://www.fci.be/en/nomenclature/EPAGNEUL-FRANCAIS-175.html",
     type: "official_breed_standard",
-    publishedOn: "2008-11-04",
-    accessedOn: "2026-11-17",
-    note: "Official FCI breed nomenclature record confirming France as country of origin, Group 7 Section 1.2 classification with working trial, definitive recognition date (1955-08-04), and official multilingual name (Epagneul Français).",
+    publishedOn: "2009-01-23",
+    accessedOn: "2026-11-26",
+    note: "Official FCI breed nomenclature record confirming France as country of origin, Group 7 Section 1.2 classification with working trial, definitive FCI acceptance on 1955-06-25, valid standard date 2008-11-04, and English publication date 2009-01-23.",
     publisher: "Fédération Cynologique Internationale"
   },
-  "scc-epagneul-francais-standard": {
+"scc-epagneul-francais-standard": {
     id: "scc-epagneul-francais-standard",
     name: "Société Centrale Canine - Standard et Profil de l'Epagneul Français",
     url: "https://www.centrale-canine.fr/le-chien-de-race/epagneul-francais",
-    type: "official_breed_standard",
+    type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-17",
-    note: "Official French kennel club (Société Centrale Canine / SCC) breed profile and standard for Epagneul Français, documenting ancient Chien d'Oysel heritage, Father Fournier 1891 revival, height, weight (20-27 kg), hunting traits, and exceptionally docile character.",
+    accessedOn: "2026-11-26",
+    note: "Official French kennel club (Société Centrale Canine / SCC) breed profile for Epagneul Français covering conformation, gentle and sensitive temperament, strong attachment to owners, and weight listed as NP (non précisé).",
     publisher: "Société Centrale Canine"
   },
-  "ckc-french-spaniel-breed-standard": {
+"ckc-french-spaniel-breed-standard": {
     id: "ckc-french-spaniel-breed-standard",
-    name: "Canadian Kennel Club - French Spaniel Breed Standard",
-    url: "https://www.ckc.ca/en/Choosing-a-Dog/Choosing-a-Breed/Sporting-Dogs/French-Spaniel",
-    type: "official_breed_standard",
+    name: "Canadian Kennel Club - French Spaniel Breed Profile",
+    url: "https://www.ckc.ca/en/Choosing-a-Dog/Choosing-a-Breed/Sporting-Dogs/Spaniel-French",
+    type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-17",
-    note: "Official CKC breed profile and standard (Sporting Dogs Group) covering conformation, white and brown coat, pointing behavior, and gentle disposition.",
+    accessedOn: "2026-11-26",
+    note: "Official CKC breed profile (Sporting Dogs Group; introduced to Canada 1974, CKC recognized 1985) covering Versailles history, adult male height (22-24 in / 56-61 cm), weatherproof white-and-brown coat, pointing ability, and calm family temperament.",
     publisher: "Canadian Kennel Club"
   },
-  "ukc-french-spaniel-breed-standard": {
+"ukc-french-spaniel-breed-standard": {
     id: "ukc-french-spaniel-breed-standard",
     name: "United Kennel Club - French Spaniel Breed Standard",
     url: "https://www.ukcdogs.com/french-spaniel",
     type: "official_breed_standard",
     publishedOn: "1996-01-01",
-    accessedOn: "2026-11-17",
-    note: "Official UKC breed standard (Gun Dog Group, recognized 1996) covering conformation, elegant build, flat brown and white coat, and pointing behavior.",
+    accessedOn: "2026-11-26",
+    note: "United Kennel Club Gun Dog Group breed standard reference (recognized 1996; direct page fetch restricted during verification).",
     publisher: "United Kennel Club"
   },
-  "club-epagneul-francais-health": {
+"club-epagneul-francais-health": {
     id: "club-epagneul-francais-health",
-    name: "Club de l'Epagneul Français - Santé et Dépistage (AMS, Dysplasie)",
+    name: "Club de l'Epagneul Français - Santé et Dépistage",
     url: "https://www.epagneul-francais.org/",
     type: "breed_club",
     publishedOn: null,
-    accessedOn: "2026-11-17",
-    note: "Official French parent breed club portal documenting morphological traits, coat color rules, average lifespan, and mandatory health screening requirements for Acral Mutilation Syndrome (AMS DNA test) and Hip Dysplasia.",
+    accessedOn: "2026-11-26",
+    note: "Official French parent breed club portal (Club de l'Epagneul Français) documenting breed history, FCI standard, and breeding guidance encouraging hip dysplasia screening for breeding parents.",
     publisher: "Club de l'Epagneul Français"
   },
-  "wikimedia-epagneul-francais-fond-blanc": {
+"wikimedia-epagneul-francais-fond-blanc": {
     id: "wikimedia-epagneul-francais-fond-blanc",
     name: "Wikimedia Commons - File:Epagneul Français Fond Blanc.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Epagneul_Fran%C3%A7ais_Fond_Blanc.jpg",
     type: "other",
     publishedOn: "2015-02-20",
-    accessedOn: "2026-11-17",
-    note: "High-resolution photograph (1024 x 768 px) of an adult French Spaniel standing on a white background by a Wikimedia Commons User (uploaded by Flickr upload bot, 2015-02-20). Licensed under CC BY-SA 3.0 on Wikimedia Commons.",
+    accessedOn: "2026-11-26",
+    note: "White-background cutout photograph (300 x 260 px) of a female French Spaniel by Desaix83 adapted from File:French_Spaniel_or_Épagneul_Français.JPG by Canarian (original captured 2013-09-21, derivative uploaded 2015-02-20). Licensed under CC BY-SA 3.0 on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-french-spaniel-canarian": {
+"wikimedia-french-spaniel-canarian": {
     id: "wikimedia-french-spaniel-canarian",
     name: "Wikimedia Commons - File:French Spaniel or Épagneul Français.JPG",
     url: "https://commons.wikimedia.org/wiki/File:French_Spaniel_or_%C3%89pagneul_Fran%C3%A7ais.JPG",
     type: "other",
-    publishedOn: "2026-08-15",
-    accessedOn: "2026-11-17",
-    note: "Photograph (3264 x 2448 px) of a French Spaniel standing in a grassy field by Canarian (captured and uploaded 2026-08-15). Licensed under CC BY-SA 4.0 on Wikimedia Commons.",
+    publishedOn: "2013-09-23",
+    accessedOn: "2026-11-26",
+    note: "Photograph (492 x 412 px) of a female French Spaniel outdoors in France by Canarian (captured 2013-09-21, uploaded 2013-09-23). Licensed under CC BY-SA 3.0 on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "fci-lakeland-terrier-official-standard": {
+"fci-lakeland-terrier-official-standard": {
     id: "fci-lakeland-terrier-official-standard",
     name: "FCI - Lakeland Terrier Official Breed Standard No. 70",
     url: "https://www.fci.be/Nomenclature/Standards/070g03-en.pdf",
     type: "official_breed_standard",
     publishedOn: "2026-10-06",
-    accessedOn: "2026-11-17",
-    note: "Official English FCI Standard No. 70 (valid standard dated 2026-09-08, published 2026-10-06). Covers Great Britain origin, Group 3 Terriers, Section 1 Large and medium-sized Terriers classification without working trial, narrow chest for burrowing, dense wire coat, and maximum withers height of 37 cm.",
+    accessedOn: "2026-11-26",
+    note: "Official English FCI Standard No. 70 (valid standard dated 2026-09-08, published 2026-10-06). Covers Great Britain origin, Group 3 Section 1 classification without working trial, narrow chest for burrowing, dense wire coat, eight accepted colors, maximum withers height of 37 cm, and weight (dogs 7.7 kg, bitches 6.8 kg).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "fci-lakeland-terrier-nomenclature": {
+"fci-lakeland-terrier-nomenclature": {
     id: "fci-lakeland-terrier-nomenclature",
     name: "FCI - Lakeland Terrier Breed Nomenclature (No. 70)",
     url: "https://www.fci.be/en/nomenclature/LAKELAND-TERRIER-70.html",
     type: "official_breed_standard",
     publishedOn: "2026-10-06",
-    accessedOn: "2026-11-17",
-    note: "Official FCI breed nomenclature record confirming Great Britain as country of origin, Group 3 Section 1 classification without working trial, definitive recognition date (1954-10-27), and official multilingual name (Lakeland Terrier).",
+    accessedOn: "2026-11-26",
+    note: "Official FCI breed nomenclature record confirming Great Britain as country of origin, Group 3 Section 1 classification without working trial, definitive recognition date (1954-10-27), valid standard date 2026-09-08, and official name (Lakeland Terrier).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "akc-lakeland-terrier-breed-standard": {
+"akc-lakeland-terrier-breed-standard": {
     id: "akc-lakeland-terrier-breed-standard",
     name: "American Kennel Club - Official Standard of the Lakeland Terrier",
     url: "https://images.akc.org/pdf/breeds/standards/LakelandTerrier.pdf",
     type: "official_breed_standard",
     publishedOn: "1989-01-11",
-    accessedOn: "2026-11-17",
-    note: "Official AKC breed standard (Terrier Group, approved January 11, 1989) establishing height (approx. 14.5 inches), weight (approx. 17 lbs), squarely built frame, dense wiry double coat, and fearless, gay temperament.",
+    accessedOn: "2026-11-26",
+    note: "Official AKC breed standard (Terrier Group, approved January 11, 1989) establishing ideal height (approx. 14.5 inches males, 1/2 inch less females), mature male weight averaging approx. 17 lb, squarely built frame, dense wiry double coat, and gay, friendly, self-confident temperament.",
     publisher: "American Kennel Club"
   },
-  "akc-lakeland-terrier-breed-profile": {
+"akc-lakeland-terrier-breed-profile": {
     id: "akc-lakeland-terrier-breed-profile",
     name: "American Kennel Club - Lakeland Terrier Dog Breed Information",
     url: "https://www.akc.org/dog-breeds/lakeland-terrier/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-17",
-    note: "Official AKC breed profile covering Lake District history, fox hunting in rugged fells, Stingray of Derryabah achievements, lifespan (12-15 years), temperament, high prey drive, and grooming.",
+    accessedOn: "2026-11-26",
+    note: "Official AKC breed profile covering Lake District history, nickname 'Lakie', fox hunting in rugged fells, Stingray of Derryabah Crufts (1967) and Westminster (1968) wins, lifespan (12-15 years), temperament, high prey drive, and grooming.",
     publisher: "American Kennel Club"
   },
-  "the-kennel-club-lakeland-terrier-breed-standard": {
+"the-kennel-club-lakeland-terrier-breed-standard": {
     id: "the-kennel-club-lakeland-terrier-breed-standard",
     name: "The Royal Kennel Club - Lakeland Terrier Breed Standard",
-    url: "https://www.thekennelclub.org.uk/breed-standards/terrier/lakeland-terrier/",
+    url: "https://www.royalkennelclub.com/breed-standards/terrier/lakeland-terrier/",
     type: "official_breed_standard",
     publishedOn: "2025-04-01",
-    accessedOn: "2026-11-17",
-    note: "Official Royal Kennel Club breed standard (Terrier Group) confirming native British origin, maximum height (37 cm / 14.5 in), and working terrier characteristics.",
+    accessedOn: "2026-11-26",
+    note: "Official Royal Kennel Club breed standard (Terrier Group; updated domain royalkennelclub.com) confirming native British origin, eight accepted colors, dense harsh double coat, and bold, friendly, self-confident temperament.",
     publisher: "The Royal Kennel Club"
   },
-  "usltc-lakeland-terrier-health": {
+"usltc-lakeland-terrier-health": {
     id: "usltc-lakeland-terrier-health",
     name: "United States Lakeland Terrier Club - Breed Health",
     url: "https://usltc.org/",
     type: "breed_club",
     publishedOn: null,
-    accessedOn: "2026-11-17",
-    note: "Official national parent club portal discussing overall robust breed health, low incidence of genetic issues, Primary Lens Luxation (PLL) screening, and general recommendations for maintaining terrier fitness.",
+    accessedOn: "2026-11-26",
+    note: "Official national parent club portal (United States Lakeland Terrier Club) covering breed health, Primary Lens Luxation (PLL) screening, orthopedic care, and terrier fitness.",
     publisher: "United States Lakeland Terrier Club"
   },
-  "wikimedia-lakeland-terrier-sannse": {
+"wikimedia-lakeland-terrier-sannse": {
     id: "wikimedia-lakeland-terrier-sannse",
     name: "Wikimedia Commons - File:Lakeland Terrier.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Lakeland_Terrier.jpg",
     type: "other",
-    publishedOn: "2003-11-26",
-    accessedOn: "2026-11-17",
-    note: "High-resolution photograph (600 x 509 px) of an adult Lakeland Terrier standing in profile by Sannse (captured 2003-08-30, uploaded 2003-11-26). Licensed under CC BY-SA 3.0 on Wikimedia Commons.",
+    publishedOn: "2005-12-06",
+    accessedOn: "2026-11-26",
+    note: "Photograph (600 x 509 px) of an adult Lakeland Terrier in profile by Sannse (captured 2003-08-30; originally uploaded to en.wikipedia 2003-11-26; transferred to Wikimedia Commons 2005-12-06 by Lennart.larsen). Licensed under CC BY-SA 3.0 / GFDL (note: page carries a missing-source-field maintenance banner).",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-grizzle-and-tan-lakeland-terrier-inkforest": {
+"wikimedia-grizzle-and-tan-lakeland-terrier-inkforest": {
     id: "wikimedia-grizzle-and-tan-lakeland-terrier-inkforest",
     name: "Wikimedia Commons - File:Grizzle and tan lakeland terrier.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Grizzle_and_tan_lakeland_terrier.jpg",
     type: "other",
     publishedOn: "2019-12-30",
-    accessedOn: "2026-11-17",
-    note: "Photograph (933 x 1244 px) featuring a grizzle and tan Lakeland Terrier standing on grass by Inkforest (captured and uploaded 2019-12-30). Licensed under CC BY-SA 4.0 on Wikimedia Commons.",
+    accessedOn: "2026-11-26",
+    note: "Photograph (933 x 1244 px) of a grizzle-and-tan Lakeland Terrier standing on grass by Inkforest (captured and uploaded 2019-12-30). Licensed under CC BY-SA 4.0 on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "fci-portuguese-pointer-official-standard": {
+"fci-portuguese-pointer-official-standard": {
     id: "fci-portuguese-pointer-official-standard",
     name: "FCI - Portuguese Pointing Dog Official Breed Standard No. 187",
     url: "https://www.fci.be/Nomenclature/Standards/187g07-en.pdf",
     type: "official_breed_standard",
-    publishedOn: "2008-11-04",
-    accessedOn: "2026-11-17",
-    note: "Official English FCI Standard No. 187 (valid standard dated 2008-11-04). Covers Portuguese origin, Group 7 Pointing Dogs, Section 1.1 Continental Pointing Dogs classification with working trial, square build, short yellow coat without undercoat, withers height (males 56 cm, females 52 cm with +/- 4 cm tolerance), and weight (males 20-27 kg, females 16-22 kg).",
+    publishedOn: "2009-03-30",
+    accessedOn: "2026-11-26",
+    note: "Official English FCI Standard No. 187 (valid standard dated 2008-11-04, English edition published 2009-03-30). Covers Portuguese origin, Group 7 Section 1.1 Continental Pointing Dogs ('Braque' type) with working trial, square build, 6:4 skull-to-muzzle ratio (parallel planes listed as severe fault), short yellow coat without undercoat, withers height (males 56 cm, females 52 cm, +/- 4 cm), and weight (males 20-27 kg, females 16-22 kg).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "fci-portuguese-pointer-nomenclature": {
+"fci-portuguese-pointer-nomenclature": {
     id: "fci-portuguese-pointer-nomenclature",
     name: "FCI - Portuguese Pointing Dog Breed Nomenclature (No. 187)",
-    url: "https://www.fci.be/en/nomenclature/PORTUGUESE-POINTING-DOG-187.html",
+    url: "https://www.fci.be/en/nomenclature/PERDIGUERO-PORTUGUES-187.html",
     type: "official_breed_standard",
-    publishedOn: "2008-11-04",
-    accessedOn: "2026-11-17",
-    note: "Official FCI breed nomenclature record confirming Portugal as country of origin, Group 7 Section 1.1 classification with working trial, definitive recognition date (1955-06-10), and official multilingual names (Perdigueiro Português, Portuguese Pointing Dog).",
+    publishedOn: "2009-03-30",
+    accessedOn: "2026-11-26",
+    note: "Official FCI breed nomenclature record confirming Portugal as country of origin, Group 7 Section 1.1 classification with working trial, definitive FCI acceptance on 1955-07-13, valid standard date 2008-11-04, and English publication date 2009-03-30.",
     publisher: "Fédération Cynologique Internationale"
   },
-  "cpc-perdigueiro-portugues-standard": {
+"cpc-perdigueiro-portugues-standard": {
     id: "cpc-perdigueiro-portugues-standard",
     name: "Clube Português de Canicultura - Estalão do Perdigueiro Português",
     url: "https://www.cpc.pt/racas/racas-portuguesas/perdigueiro-portugues/",
     type: "official_breed_standard",
     publishedOn: null,
-    accessedOn: "2026-11-17",
-    note: "Official Portuguese Kennel Club (CPC) breed standard and profile for Perdigueiro Português, documenting native Iberian heritage, partridge hunting history, morphological proportions, and lack of undercoat.",
+    accessedOn: "2026-11-26",
+    note: "Official Portuguese Kennel Club (CPC) breed standard reference for Perdigueiro Português.",
     publisher: "Clube Português de Canicultura"
   },
-  "akc-portuguese-pointer-breed-profile": {
+"akc-portuguese-pointer-breed-profile": {
     id: "akc-portuguese-pointer-breed-profile",
     name: "American Kennel Club - Portuguese Pointer Dog Breed Information",
     url: "https://www.akc.org/dog-breeds/portuguese-pointer/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-17",
-    note: "Official AKC breed profile (Foundation Stock Service) covering partridge hunting history, influence on the English Pointer, lifespan (12-14 years), temperament, and grooming.",
+    accessedOn: "2026-11-26",
+    note: "Official AKC Foundation Stock Service breed profile covering partridge hunting history, weight (35-59 lb), life expectancy (14 years), affectionate/energetic temperament, and health guidance (hip dysplasia, seizures, early-onset cancers, autoimmune diseases).",
     publisher: "American Kennel Club"
   },
-  "wikimedia-perdigueiro-portugues-canarian": {
+"wikimedia-perdigueiro-portugues-canarian": {
     id: "wikimedia-perdigueiro-portugues-canarian",
     name: "Wikimedia Commons - File:Perdigueiro Portugues aka Portuguese Pointer.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Perdigueiro_Portugues_aka_Portuguese_Pointer.jpg",
     type: "other",
     publishedOn: "2014-05-31",
-    accessedOn: "2026-11-17",
-    note: "Photograph (498 x 472 px) of an adult fawn Portuguese Pointer standing in profile by Canarian (captured 2006-06-25, uploaded 2014-05-31). Licensed under CC BY-SA 3.0 on Wikimedia Commons.",
+    accessedOn: "2026-11-26",
+    note: "Photograph (498 x 472 px) of an adult fawn male Portuguese Pointer standing in profile by Canarian (captured 2006-06-25, uploaded 2014-05-31). Licensed under CC BY-SA 3.0 on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-portuguese-pointer-afonso-silva": {
+"wikimedia-portuguese-pointer-afonso-silva": {
     id: "wikimedia-portuguese-pointer-afonso-silva",
     name: "Wikimedia Commons - File:Portuguese pointer 11yo.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Portuguese_pointer_11yo.jpg",
     type: "other",
     publishedOn: "2006-06-29",
-    accessedOn: "2026-11-17",
-    note: "High-resolution photograph (1632 x 1224 px) featuring a Portuguese Pointer lying outdoors on grass by Afonso Silva~commonswiki (captured and uploaded 2006-06-29). Licensed under CC BY-SA 3.0 on Wikimedia Commons.",
+    accessedOn: "2026-11-26",
+    note: "Photograph (1632 x 1224 px) of an 11-year-old Portuguese Pointer resting outdoors by Afonso Silva~commonswiki (captured and uploaded 2006-06-29). Licensed under CC BY-SA 3.0 / GFDL on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
   "fci-uruguayan-cimarron-official-standard": {
@@ -26106,6 +26106,131 @@ export const sources = defineSources({
     accessedOn: "2026-11-26",
     note: "Close-up photograph (1044 x 747 px) of a Norwegian Lundehund's six-toed paw by ZorroIII (EXIF capture date 2005-10-14 on Canon PowerShot S50, uploaded 2005-10-31). Licensed under CC BY-SA 3.0 Unported (multi-licensed with CC BY 2.5 and GFDL) on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
+  },
+  "wssca-health-statement": {
+    id: "wssca-health-statement",
+    name: "Welsh Springer Spaniel Club of America - Official Health Statement",
+    url: "https://cdn.akc.org/Marketplace/Health-Statement/Welsh-Springer-Spaniel.pdf",
+    type: "veterinary",
+    publishedOn: null,
+    accessedOn: "2026-11-26",
+    note: "Official parent club health testing statement hosted via AKC Marketplace, specifying four required CHIC evaluations: hip clearance (OFA/PennHIP), elbow clearance (OFA), ACVO ophthalmic examination at ages 2, 3, 5, and 7, and autoimmune thyroiditis testing through an OFA-approved lab at ages 2, 3, 5, and 7.",
+    publisher: "Welsh Springer Spaniel Club of America"
+  },
+  "pmc-canine-primary-glaucoma-2016": {
+    id: "pmc-canine-primary-glaucoma-2016",
+    name: "Miller & Bentley (2015) - Clinical Signs and Diagnosis of the Canine Primary Glaucomas",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4862370/",
+    type: "scientific_publication",
+    publishedOn: "2015-11-01",
+    accessedOn: "2026-11-26",
+    note: "Peer-reviewed review in Veterinary Clinics of North America: Small Animal Practice (2015 Nov;45(6):1183-vi; PMCID: PMC4862370) documenting primary angle-closure glaucoma (PACG) and pectinate ligament dysplasia (PLD) breed predispositions, explicitly listing the Welsh Springer Spaniel among at-risk breeds.",
+    publisher: "Veterinary Clinics of North America: Small Animal Practice (via PubMed Central)"
+  },
+"fci-francais-blanc-et-orange-official-standard": {
+    id: "fci-francais-blanc-et-orange-official-standard",
+    name: "FCI - Français Blanc et Orange (French White and Orange Hound) Official Breed Standard No. 316",
+    publisher: "Fédération Cynologique Internationale",
+    url: "https://www.fci.be/Nomenclature/Standards/316g06-en.pdf",
+    type: "official_breed_standard",
+    commercialUse: "reference_only",
+    publishedOn: "1996-06-18",
+    accessedOn: "2026-11-27",
+    note: "English FCI Standard No. 316 (document dated 18.06.1996; official valid standard published 01.02.1982; translation by Mrs Peggy Davis; official language French). Group 6, Section 1.1 Large-sized Hounds, with working trial; origin France. Height at the withers 62-70 cm with 2 cm tolerance for the maximum size; no weight; hair short and fine; white-lemon or white and orange, orange not too dark going on to red. No history or temperament section; aggressive or overly shy dogs disqualified.",
+  },
+"fci-francais-blanc-et-orange-nomenclature": {
+    id: "fci-francais-blanc-et-orange-nomenclature",
+    name: "FCI - French White and Orange Hound Breed Nomenclature (No. 316)",
+    publisher: "Fédération Cynologique Internationale",
+    url: "https://www.fci.be/en/nomenclature/FRENCH-WHITE-AND-ORANGE-HOUND-316.html",
+    type: "official_breed_standard",
+    commercialUse: "reference_only",
+    publishedOn: "1982-02-01",
+    accessedOn: "2026-11-27",
+    note: "FCI nomenclature record: official names in English, French, German and Spanish; section Scent hounds, subsection Large-sized Hounds; subject to a working trial; country of origin France; accepted on a definitive basis 1982-02-01; official valid standard published 1982-02-01; official authentic language French.",
+  },
+  "akc-french-spaniel-breed-profile": {
+    id: "akc-french-spaniel-breed-profile",
+    name: "American Kennel Club - French Spaniel Dog Breed Information",
+    url: "https://www.akc.org/dog-breeds/french-spaniel/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-11-26",
+    note: "Official AKC Foundation Stock Service breed profile listing 10-12 year life expectancy, Sporting Group assignment (Pointing Hunting Tests since 2012), and intelligent, sociable, gentle temperament.",
+    publisher: "American Kennel Club"
+  },
+  "pmc-french-spaniel-ams-gdnf-2016": {
+    id: "pmc-french-spaniel-ams-gdnf-2016",
+    name: "Plassais et al. (2016) - A Point Mutation in a lincRNA Upstream of GDNF Is Associated to a Canine Insensitivity to Pain",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5198995/",
+    type: "scientific_publication",
+    publishedOn: "2016-12-29",
+    accessedOn: "2026-11-26",
+    note: "Peer-reviewed PLOS Genetics study (2016 Dec 29;12(12):e1006482; PMCID: PMC5198995) identifying the autosomal recessive point mutation (chr4.g.70,875,561C>T) in GDNF-AS upstream of GDNF causing Acral Mutilation Syndrome (AMS) in French Spaniels and three related sporting breeds, with onset around four months of age.",
+    publisher: "PLOS Genetics (via PubMed Central)"
+  },
+  "omia-french-spaniel-ams": {
+    id: "omia-french-spaniel-ams",
+    name: "OMIA - Acral mutilation syndrome in Canis lupus familiaris (OMIA 001514-9615)",
+    url: "https://omia.org/OMIA001514/9615/",
+    type: "scientific_publication",
+    publishedOn: null,
+    accessedOn: "2026-11-26",
+    note: "Online Mendelian Inheritance in Animals (OMIA) curated entry for canine Acral Mutilation Syndrome (OMIA 001514-9615), documenting the GDNF-associated autosomal recessive sensory neuropathy in French Spaniels.",
+    publisher: "Online Mendelian Inheritance in Animals (University of Sydney)"
+  },
+  "rkc-vulnerable-native-breeds": {
+    id: "rkc-vulnerable-native-breeds",
+    name: "The Royal Kennel Club - Vulnerable Native Breeds",
+    url: "https://www.royalkennelclub.com/about-us/resources/vulnerable-native-breeds/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-11-26",
+    note: "Official Royal Kennel Club Vulnerable Native Breeds registry table documenting UK annual Lakeland Terrier registrations declining from 220 (2016) to 86 (2024).",
+    publisher: "The Royal Kennel Club"
+  },
+  "pmc-portuguese-breeds-hip-dysplasia-2020": {
+    id: "pmc-portuguese-breeds-hip-dysplasia-2020",
+    name: "PMC7297906 (2020) - Hands-Free Conventional Radiographic Ventrodorsal Hip Extended View in Portuguese Native Breeds",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7297906/",
+    type: "scientific_publication",
+    publishedOn: "2020-06-10",
+    accessedOn: "2026-11-26",
+    note: "Peer-reviewed prospective radiographic hip dysplasia screening study (PMCID: PMC7297906) evaluating 65 dogs across five Portuguese native breeds, including 28 Portuguese Pointers screened for breeding soundness.",
+    publisher: "PubMed Central"
+  },
+  "ukc-francais-blanc-et-orange-standard": {
+    id: "ukc-francais-blanc-et-orange-standard",
+    name: "United Kennel Club - Francais Blanc et Orange Breed Standard",
+    publisher: "United Kennel Club",
+    url: "https://www.ukcdogs.com/docs/breeds/francais-blanc-et-orange.pdf",
+    type: "official_breed_standard",
+    commercialUse: "reference_only",
+    publishedOn: null,
+    accessedOn: "2026-11-27",
+    note: "UKC standard (copyright 1996; no revision day printed). Scenthound Group; recognized by the UKC January 20, 1996. Height for males and females 24.5 to 27.5 (no unit printed after the range), with a tolerance of one inch upwards; no weight. Disqualifications include viciousness or extreme shyness and albinism.",
+  },
+  "venerie-francais-blanc-et-orange": {
+    id: "venerie-francais-blanc-et-orange",
+    name: "Société de Vènerie - Le Chien Français Blanc et Orange",
+    publisher: "Société de Vènerie",
+    url: "https://www.venerie.org/chiens-de-chasse-a-courre/races-le-chien-francais-blanc-et-orange.html",
+    type: "other",
+    commercialUse: "reference_only",
+    publishedOn: null,
+    accessedOn: "2026-11-27",
+    note: "French hunting-with-hounds association; lists the breed among chiens de chasse à courre and reproduces the French standard (FCI N° 316 / 24.07.1996 / F). Its reproduction prints the size as Mâles et femelles 0,62 à 0,70 m with no tolerance. No page date printed.",
+  },
+  "scc-statistiques-lof-2025": {
+    id: "scc-statistiques-lof-2025",
+    name: "Société Centrale Canine - Statistiques LOF 2025",
+    publisher: "Société Centrale Canine",
+    url: "https://www.centrale-canine.fr/sites/default/files/2026-01/Statistiques%20LOF%202025.pdf",
+    type: "kennel_club",
+    commercialUse: "reference_only",
+    publishedOn: null,
+    accessedOn: "2026-11-27",
+    note: "French pedigree register (LOF) statistics for 2025, published January 2026 (day not printed). Groupe VI row FRANCAIS BLANC ET ORANGE: registrations 2024 = 4, registrations 2025 = 0, confirmations 2025 = 0. Covers LOF registrations only; many pack hounds are not registered.",
   },
 });
 

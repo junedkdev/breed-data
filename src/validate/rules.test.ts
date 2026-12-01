@@ -43,22 +43,9 @@ function errorsFor(breed: Breed): string[] {
   );
 }
 
-/**
- * pyrenean-mastiff has no photograph yet. The editor will add one whose
- * license clearly allows commercial use. Until then, that single gap is the
- * only catalog error the suite allows.
- */
-const PENDING_PHOTO = new Set(["pyrenean-mastiff"]);
-
-function catalogErrors(errors: { breed: string | null; path: string }[]) {
-  return errors.filter(
-    (issue) => !(issue.path === "images" && issue.breed !== null && PENDING_PHOTO.has(issue.breed)),
-  );
-}
-
 test("the committed catalog has no errors", () => {
   const result = validateCatalog({ breeds: breedData, sources, licenses }, TODAY);
-  assert.deepEqual(catalogErrors(result.errors), []);
+  assert.deepEqual(result.errors, []);
 });
 
 test("data.json matches the TypeScript catalog", () => {
@@ -81,13 +68,13 @@ test("data.json matches the TypeScript catalog", () => {
     },
     TODAY,
   );
-  assert.deepEqual(catalogErrors(result.errors), []);
+  assert.deepEqual(result.errors, []);
 });
 
 test("every leaf fact path resolves to a claim in every breed", () => {
   for (const breed of breedData) {
     const result = validateCatalog({ breeds: [breed], sources, licenses }, TODAY);
-    assert.deepEqual(catalogErrors(result.errors), [], breed.slug);
+    assert.deepEqual(result.errors, [], breed.slug);
   }
   assert.ok(LEAF_FACT_PATHS.length > 50);
 });
@@ -228,10 +215,32 @@ test("a photograph without a license is rejected", () => {
   assert.ok(errorsFor(breed).some((error) => error.includes("No license recorded")));
 });
 
+function imageErrors(breed: Breed, breedsWithoutImages: readonly string[]) {
+  return validateCatalog(
+    { breeds: [breed], sources, licenses, breedsWithoutImages },
+    TODAY,
+  ).errors.filter((issue) => issue.path.startsWith("images"));
+}
+
 test("a breed needs at least one photograph", () => {
   const breed = unverified();
   breed.images = [];
   assert.ok(errorsFor(breed).some((error) => error.includes("At least one photograph")));
+  assert.equal(imageErrors(breed, ["some-other-breed"]).length, 1);
+});
+
+test("a breed listed as having no images may leave them empty", () => {
+  const breed = unverified();
+  breed.images = [];
+  assert.deepEqual(imageErrors(breed, [breed.slug]), []);
+});
+
+test("images on a listed breed are still checked", () => {
+  const breed = unverified();
+  breed.images[0]!.licenseId = null;
+  assert.ok(
+    imageErrors(breed, [breed.slug]).some((issue) => issue.message.includes("No license recorded")),
+  );
 });
 
 test("a photograph is rejected when commercial use is not clearly allowed", () => {

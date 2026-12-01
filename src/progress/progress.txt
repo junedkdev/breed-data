@@ -199,13 +199,13 @@
 196:standard_schnauzer - CG
 197:boston_terrier - CG
 198:saarlooswolfhond - CG
+199:welsh_springer_spaniel - CG
+200:french_spaniel - CG
+201:lakeland_terrier - CG
+202:portuguese_pointer - CG
 
-199:welsh_springer_spaniel - CR
+203:uruguayan_cimarron - CR
 
-200:french_spaniel - C
-201:lakeland_terrier - C
-202:portuguese_pointer - C
-203:uruguayan_cimarron - C
 204:west_siberian_laika - C
 205:japanese_spitz - C
 206:cao_da_serra_de_aires - C
@@ -276,8 +276,7 @@
 271:chesapeake_bay_retriever - C
 272:dutch_shepherd_dog - C
 273:norwegian_lundehund - C
-
-274:chien_francais_blanc_et_orange - R
+274:chien_francais_blanc_et_orange - C
 
 275:polish_tatra_sheepdog
 276:german_wirehaired_pointer

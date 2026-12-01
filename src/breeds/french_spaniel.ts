@@ -10,13 +10,12 @@ export const french_spaniel: Breed = {
     "Épagneul Français"
   ],
 
-  group:
-    "Pointing Dogs; Section 1.2 — Continental Pointing Dogs, Spaniel type (with working trial; also classified in the Sporting and Gun Dog groups)",
+  group: "Continental pointing spaniels and versatile gundogs",
 
   origin: {
     country: "France",
     region:
-      "French countryside (developed from ancient Chien d'Oysel bird dogs)"
+      "Rural France (descended from medieval European bird-hunting spaniels)"
   },
 
   images: [
@@ -26,18 +25,18 @@ export const french_spaniel: Breed = {
         "https://commons.wikimedia.org/wiki/File:Epagneul_Fran%C3%A7ais_Fond_Blanc.jpg",
       title: "Epagneul Français Fond Blanc.jpg",
       description:
-        "An adult French Spaniel standing on a white background, demonstrating the elegant, muscular build and brown-and-white feathered coat.",
-      creator: "Wikimedia Commons User",
-      uploader: "Flickr upload bot",
-      capturedOn: "2015-02-20",
+        "Cutout profile of a female French Spaniel set against a plain white background, highlighting its brown-and-white feathered coat and balanced outline.",
+      creator: "Desaix83 (after Canarian)",
+      uploader: "Desaix83",
+      capturedOn: "2013-09-21",
       uploadedOn: "2015-02-20",
-      width: 1024,
-      height: 768,
+      width: 300,
+      height: 260,
       licenseId: "cc-by-sa-3.0",
       attribution:
-        "Photo by Wikimedia Commons User, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Epagneul_Fran%C3%A7ais_Fond_Blanc.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/.",
+        "Image by Desaix83, adapted from work by Canarian, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Epagneul_Fran%C3%A7ais_Fond_Blanc.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-17"
+      metadataCheckedOn: "2026-11-26"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/French_Spaniel_or_%C3%89pagneul_Fran%C3%A7ais.JPG",
@@ -45,39 +44,39 @@ export const french_spaniel: Breed = {
         "https://commons.wikimedia.org/wiki/File:French_Spaniel_or_%C3%89pagneul_Fran%C3%A7ais.JPG",
       title: "French Spaniel or Épagneul Français.JPG",
       description:
-        "A French Spaniel standing in a grassy field, displaying its intelligent expression, drop ears, and flat, silky coat.",
+        "Female French Spaniel photographed outdoors in France, showing its long wavy-fringed drop ears, brown markings, and athletic stance.",
       creator: "Canarian",
       uploader: "Canarian",
-      capturedOn: "2026-08-15",
-      uploadedOn: "2026-08-15",
-      width: 3264,
-      height: 2448,
-      licenseId: "cc-by-sa-4.0",
+      capturedOn: "2013-09-21",
+      uploadedOn: "2013-09-23",
+      width: 492,
+      height: 412,
+      licenseId: "cc-by-sa-3.0",
       attribution:
-        "Photo by Canarian, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:French_Spaniel_or_%C3%89pagneul_Fran%C3%A7ais.JPG. License: https://creativecommons.org/licenses/by-sa/4.0/.",
+        "Photo by Canarian, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:French_Spaniel_or_%C3%89pagneul_Fran%C3%A7ais.JPG. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-17"
+      metadataCheckedOn: "2026-11-26"
     }
   ],
 
   overview: {
     summary:
-      "An elegant, muscular, and exceptionally calm French pointing dog known for its beautiful brown-and-white feathered coat, steadfast hunting ability, and gentle, affectionate devotion to its family.",
+      "A graceful, muscular pointing spaniel from France prized for its silky brown-and-white feathered coat, steady upland hunting instinct, and remarkably calm, gentle nature indoors.",
 
     description:
-      "The French Spaniel is a medium-sized, harmoniously built continental pointing dog that radiates both noble elegance and robust athleticism. Sporting a slightly rectangular silhouette, it is covered by a dense, flat, and silky coat of white and brown (liver), characterized by distinct patches and moderate feathering on the ears, legs, and tail. The head features a sculpted, noble profile with dark amber eyes that express profound gentleness and intelligence. Well-developed drop ears frame the face, lying close to the cheeks. In the field, it is a persistent, close-working hunter that points staunchly and retrieves gracefully from both land and water. In the home, however, it transforms into an incredibly docile, calm, and sociable companion that bonds intensely with its owners. Uncomplicated and deeply sensitive, the French Spaniel strikes a perfect balance between an untiring gundog and a peaceful domestic pet.",
+      "The French Spaniel is a medium-to-large pointing dog combining refined lines with solid working muscle. Slightly longer than tall, it wears a dense, flat, silky white coat patterned with irregular brown markings ranging from cinnamon to deep liver, set off by long feathering along the ears, legs, and tail. Its well-proportioned head carries large dark-amber eyes with a soft, attentive gaze and supple drop ears resting close to the cheeks. Outdoors in woods, fields, or marshes, this dog hunts methodically, freezes cleanly on point, and retrieves reliably from land and water. Indoors, it shifts readily into a quiet, mild-mannered companion that forms close, trusting bonds with everyone in the household.",
 
     history:
-      "The Epagneul Français boasts a truly ancient lineage, descending directly from the 'Chien d'Oysel', the venerable bird dogs used in the Middle Ages for netting and falconry across Europe. During the seventeenth century, these dogs were highly favored by the French royal court in Versailles for their exceptional scenting abilities and elegant appearance. As English pointing breeds surged in popularity during the nineteenth century, the traditional French Spaniel faced a sharp decline and near extinction. Fortunately, dedicated French breeders in the late nineteenth and early twentieth centuries led a meticulous revival, rescuing the authentic working bloodlines and standardizing the breed. Father Fournier, a prominent French priest and cynologist, was instrumental in this recovery, helping establish the first formal guidelines for the breed in 1891. While it remains somewhat rare outside of France and Canada, it is deeply cherished today by hunters and families who value its rustic endurance, beautiful coat, and exceptionally sweet nature.",
+      "One of Europe's oldest pointing spaniels, the French Spaniel descends from the medieval 'Chien d'Oysel' bird dogs described by Gaston Fébus in the fourteenth century and used alongside falconers and netters. By the seventeenth century, these spaniels were prized hunters at the royal estates around Versailles for locating partridge and pheasant. Competition from imported British pointers and setters during the nineteenth century pushed the breed close to disappearance. Dedicated French enthusiasts intervened near the turn of the twentieth century—following the first formal breed description drafted in 1891—and rebuilt pure working lines. Introduced to Canada in 1974 and still uncommon in many regions, the breed remains valued by upland hunters and active families alike for its field endurance and gentle home manners.",
 
     originalPurpose:
-      "Pointing and retrieving game birds across diverse terrain, often working in tandem with falconers or net hunters.",
+      "Locating, pointing, and retrieving feathered and furred game across woods, open plains, and marshes, originally for net hunters and falconers.",
 
     currentRoles: [
-      "Versatile pointing and retrieving gundog",
-      "Canine athlete in field trials and tracking",
-      "Devoted household companion",
-      "Therapy dog (due to its gentle and calm disposition)"
+      "Versatile pointing and retrieving hunting dog",
+      "Participant in field trials, hunt tests, and tracking",
+      "Calm, affectionate family companion",
+      "Therapy and visiting dog suited by its mild, steady temperament"
     ]
   },
 
@@ -104,58 +103,58 @@ export const french_spaniel: Breed = {
       },
       female: {
         min: 20,
-        max: 25
+        max: 27
       }
     },
 
     lifespanYears: {
       min: 10,
-      max: 13
+      max: 12
     },
 
     coatType:
-      "Dense, flat, and silky single coat with substantial feathering on the ears, back of the legs, and tail. A slight waviness is permissible, particularly on the ears and tail.",
+      "Dense, flat, silky coat with generous wavy feathering along the ears, backs of the legs, chest, underside, and tail; hair stays short and fine on the head.",
 
     coatLength: "Medium",
 
     coatColors: [
-      "White and brown (ranging from cinnamon to dark liver)",
-      "Features irregular brown patches and varying degrees of brown roaning or ticking",
-      "A white blaze on the forehead is highly desirable"
+      "White and brown (brown shades range from cinnamon to dark liver)",
+      "Irregular brown patches with light to moderate flecking or roaning",
+      "A narrow white blaze on the forehead is favored, though an all-brown head is also accepted"
     ],
 
     sheddingLevel:
-      "Moderate; sheds consistently year-round, requiring regular brushing to manage loose hairs in the feathering",
+      "Moderate; sheds steadily throughout the year and needs routine brushing to lift dead hair from the feathering.",
 
     droolingLevel:
-      "Low to moderate; cleanly fitted lips prevent excessive drooling, though panting during vigorous work may cause slight moisture",
+      "Low to moderate; well-joined upper lips limit everyday drooling, though heavy exercise can cause minor moisture.",
 
     distinctiveFeatures: [
-      "Elegant, muscular, and slightly rectangular silhouette (body length slightly exceeds height at the withers)",
-      "Height at the withers of 56 to 61 cm for males and 55 to 59 cm for females, with a tolerance of 2 cm above and 1 cm below these limits",
-      "Working weight typically ranging from 23 to 27 kg for males and 20 to 25 kg for females",
-      "Dense, silky white-and-brown coat featuring beautiful, long feathering",
-      "Noble, sculpted head with a moderately pronounced stop and a slightly convex muzzle profile",
-      "Complete, regular scissor bite (a pincer bite is tolerated)",
-      "Large, oval-shaped amber or dark amber eyes expressing profound gentleness and intelligence",
-      "Long, supple drop ears set at eye level, heavily fringed with wavy hair and hanging close to the cheeks",
-      "Deep, broad chest reaching down to the elbows with well-sprung ribs",
-      "Tail set slightly below the topline, tapering at the tip, carried horizontally or slightly curved in action, heavily feathered",
-      "Strong, well-boned limbs ending in oval, tight-knit toes with thick, dark pads"
+      "Balanced, muscular, slightly rectangular build suited to sustained field work",
+      "Withers height of 56 to 61 cm in males and 55 to 59 cm in females, allowing 2 cm above or 1 cm below",
+      "Typical adult weight of 23 to 27 kg in males and 20 to 27 kg in females",
+      "Exclusively white-and-brown silky coat with long feathering and brown-pigmented nose, lips, and eye rims",
+      "Proudly carried head with a moderate stop and slightly curved nasal bridge",
+      "Complete scissor bite (a level pincer bite is also tolerated)",
+      "Large, oval dark-amber eyes conveying warmth and alertness",
+      "Long, supple, well-set-back drop ears fringed with wavy hair lying close to the cheeks",
+      "Deep chest reaching the elbows with well-rounded ribs and strong bone",
+      "Feathered tail set slightly below the backline, tapering toward the tip and carried horizontally or gently curved in motion",
+      "Compact oval feet with tight toes and sturdy dark pads"
     ]
   },
 
   temperament: {
     traits: [
-      "Exceptionally gentle, docile, and affectionate with its family",
-      "Calm, composed, and quiet in domestic environments",
-      "Intelligent, eager to please, and highly cooperative during training",
-      "Sociable and polite with unfamiliar strangers, never aggressive or shy",
-      "Patient and sweet-natured with children",
-      "Enthusiastic, persistent, and focused when working outdoors in the field or water",
-      "Very peaceable with other dogs and household pets",
-      "Highly sensitive to harsh corrections or negative tone of voice",
-      "Deeply bonded to its primary handlers, often requiring close physical proximity"
+      "Mild-mannered, affectionate, and deeply loyal to household members",
+      "Remarkably calm and quiet inside the home once exercised",
+      "Quick to learn, attentive, and eager to cooperate with its handler",
+      "Friendly and poised with unfamiliar guests, showing neither shyness nor aggression",
+      "Patient, gentle, and playful around children",
+      "Driven, methodical, and persistent when hunting across land or water",
+      "Peaceable and sociable alongside other dogs",
+      "Sensitive to harsh handling or raised voices, thriving on calm encouragement",
+      "Strongly attached to its people and unhappy when left isolated for long stretches"
     ],
 
     scores: {
@@ -174,7 +173,7 @@ export const french_spaniel: Breed = {
   care: {
     exercise: {
       level:
-        "High; an athletic pointing breed requiring daily vigorous physical activity and mental stimulation, though it settles very calmly indoors afterward",
+        "High; an endurance-built pointing dog that needs substantial daily outdoor exercise and scent work before relaxing indoors.",
 
       minutesPerDay: {
         min: 60,
@@ -182,11 +181,11 @@ export const french_spaniel: Breed = {
       },
 
       activities: [
-        "Daily brisk leashed walks or long trail hikes",
-        "Free running in a securely fenced, open field",
-        "Water retrieving and swimming in safe environments",
-        "Scent tracking, hunt tests, and interactive fetch games",
-        "Canine sports including agility and rally obedience"
+        "Long daily trail hikes or brisk walks",
+        "Supervised off-leash running in a securely fenced field",
+        "Swimming and water retrieving sessions",
+        "Scent tracking, pointing drills, and structured fetch",
+        "Dog sports such as agility, obedience, and rally"
       ]
     },
 
@@ -194,33 +193,33 @@ export const french_spaniel: Breed = {
       level: "Moderate",
 
       brushing:
-        "Brush thoroughly two to three times a week using a pin brush and metal comb to detangle the long, silky feathering on the ears, legs, and tail.",
+        "Brush two to three times weekly with a pin brush and metal comb to prevent knots in the long ear, leg, chest, and tail feathering.",
 
       bathing:
-        "Bathe occasionally—every six to eight weeks or when visibly muddy—using a mild, moisturizing canine shampoo.",
+        "Bathe every six to eight weeks or after muddy field outings using a gentle, moisturizing dog shampoo.",
 
       notes: [
-        "The fine feathering is prone to collecting burrs and twigs; inspect and brush the coat immediately after woodland walks.",
-        "Inspect the long, heavily feathered drop ears weekly, wiping the canals gently with a veterinary-approved cleanser to prevent trapped moisture and infections.",
-        "Trim the hair between the foot pads regularly to prevent mud impaction and ensure solid traction.",
-        "Trim fast-growing nails every two to three weeks.",
-        "Brush teeth several times weekly with canine enzymatic toothpaste."
+        "Check and comb out the feathering right after brush or woodland walks to clear burrs, seeds, and twigs.",
+        "Inspect and dry the heavily feathered drop ears weekly—and after swimming—using a veterinarian-approved ear cleanser.",
+        "Trim stray fur between the paw pads regularly to prevent mud buildup and improve traction.",
+        "Clip nails every two to three weeks.",
+        "Brush teeth several times a week with dog-safe enzymatic toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Easy; highly intelligent, naturally cooperative, and eager to please, making them highly responsive to positive reinforcement",
+        "Easy; naturally biddable, intelligent, and keen to work closely with its handler when taught gently.",
 
       tips: [
-        "Use exclusively positive, reward-based training; they are exceptionally sensitive and will shut down completely if yelled at or treated harshly.",
-        "Begin basic obedience and leash training early to build confidence and establish a strong communicative bond.",
-        "Channel their natural pointing and retrieving instincts into structured play to keep their minds engaged.",
-        "Although they are generally reliable, practice recall relentlessly to manage their hunting drive in unfenced areas."
+        "Use calm, reward-based training exclusively; harsh corrections or shouting can make this sensitive breed withdraw.",
+        "Introduce leash manners and basic cues early to channel enthusiasm into attentive teamwork.",
+        "Tap into natural pointing and retrieving instincts through structured scent and fetch exercises.",
+        "Build a dependable recall early so strong bird and wildlife scents do not pull the dog out of range."
       ],
 
       socialization:
-        "Introduce the puppy early, gradually, and positively to diverse people, friendly dogs, and novel environments. Their naturally sweet and gentle disposition blossoms with proper early exposure, ensuring a confident adult."
+        "Give puppies steady, positive exposure to varied people, friendly dogs, everyday sounds, and new places. Early experiences reinforce their naturally poised, sociable temperament."
     },
 
     livingEnvironment: {
@@ -229,78 +228,78 @@ export const french_spaniel: Breed = {
 
       climates: [
         "Temperate climates",
-        "Cool climates, where the dense, silky coat provides adequate insulation",
-        "Warm climates, provided shade, cool indoor shelter, and fresh water are available, with exercise restricted to cooler hours"
+        "Cool and damp climates, where the dense, weather-resistant coat offers reliable protection",
+        "Warm climates, provided shade, indoor cooling, and fresh water are always available and vigorous outings are scheduled during cooler hours"
       ],
 
       aloneTimeTolerance:
-        "Low to moderate; they form deep, sensitive bonds with their human family and are prone to separation anxiety or depression if left isolated for long workdays without companionship."
+        "Low to moderate; strongly people-oriented, this breed struggles with long daily stretches alone and can develop separation distress without regular companionship."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced dog food formulated for active medium-to-large sporting breeds.",
+      "Complete, balanced commercial dog food formulated for active medium-to-large adult breeds, matched to life stage and workload.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured small meals daily until six months of age.",
+        "Three to four measured meals per day up to six months of age.",
       adult:
-        "Two measured meals daily to support steady energy and digestion.",
+        "Two measured meals per day to sustain energy and support digestive safety.",
       senior:
-        "Two portion-controlled meals daily adapted for lower metabolic output and joint support."
+        "Two portion-controlled meals per day adjusted for lower activity and healthy joint weight."
     },
 
     guidelines:
-      "Measure daily rations strictly using a digital kitchen scale or standard measuring cup, adjusting amounts to maintain a lean, athletic body silhouette where the ribs are easily felt. Divide daily food into two distinct meals, restrict vigorous running immediately before and after eating to mitigate bloat risk, and provide cool, clean drinking water continuously.",
+      "Portion daily meals using a digital kitchen scale or measuring cup and adjust amounts so the ribs remain easy to feel under a lean, muscular coat. Split daily intake into two meals, avoid intense running right before or after eating to help reduce bloat risk, and keep fresh water available at all times.",
 
     considerations: [
-      "Maintain a strictly lean, well-muscled body condition to minimize mechanical stress on the joints.",
-      "Account for training treats within the total daily caloric allowance to prevent obesity.",
-      "Rest the dog before and after meals to mitigate the risk of gastric dilatation-volvulus (bloat).",
-      "Increase protein and caloric density during active autumn hunting seasons."
+      "Maintain a lean, athletic weight to protect the hips and joints during active field work.",
+      "Include training treats in the daily calorie budget to prevent excess weight gain.",
+      "Schedule quiet rest periods around mealtimes because deep-chested sporting dogs carry a risk of gastric dilatation-volvulus (bloat).",
+      "Increase calorie and protein intake moderately during peak hunting seasons."
     ],
 
     note:
-      "Caloric needs vary significantly based on exercise intensity, age, and outdoor temperature. Consult a veterinarian to establish tailored daily feeding guidelines."
+      "Exact calorie requirements depend on age, metabolism, weather, and daily workload. Consult a veterinarian for individualized feeding amounts."
   },
 
   health: {
     overview:
-      "The French Spaniel is a generally healthy, robust, and athletic sporting breed with a typical life expectancy of 10 to 13 years. Health priorities focus on maintaining orthopedic soundness and screening for a breed-specific genetic neurological disorder known as Acral Mutilation Syndrome (AMS). Strict breeding protocols utilizing DNA and radiographic screening have helped minimize these conditions.",
+      "The French Spaniel is generally sturdy and active, with a typical life expectancy of 10 to 12 years. Key breed health priorities center on DNA screening for an established inherited sensory neuropathy called Acral Mutilation Syndrome (AMS) and radiographic evaluation for hip dysplasia, alongside routine ear care for its heavily feathered drop ears.",
 
     commonConditions: [
-      "Acral Mutilation Syndrome (AMS) — a rare but severe inherited sensory neuropathy causing insensitivity to pain in the paws, leading to self-mutilation; completely preventable through DNA testing",
-      "Hip dysplasia — developmental laxity and malformation of the coxofemoral joints leading to osteoarthritis and stiffness, monitored through pre-breeding radiographic screening",
-      "Chronic otitis externa — bacterial and yeast ear infections promoted by heavy, feathered drop ears that restrict canal ventilation and trap moisture",
-      "Ocular conditions — occasional reports of entropion (inward rolling eyelids) or ectropion (outward sagging eyelids), requiring veterinary monitoring",
-      "Gastric dilatation-volvulus (GDV / bloat) — an acute, life-threatening twisting of the stomach, requiring emergency veterinary care",
-      "Traumatic outdoor injuries — minor cuts, sprains, or thorn punctures sustained during vigorous fieldwork"
+      "Acral Mutilation Syndrome (AMS) — an established autosomal recessive sensory neuropathy linked to a point mutation upstream of the GDNF gene (GDNF-AS); affected puppies typically develop loss of pain sensation in the paws around four months of age, often leading to licking, biting, or self-injury of the toes, while motor function and reflexes stay normal; preventable through parent DNA testing",
+      "Hip dysplasia — developmental malformation of the hip joint that can lead to stiffness and osteoarthritis, managed through pre-breeding radiographic screening",
+      "Otitis externa — ear-canal inflammation and infections promoted by long, heavily feathered drop ears that limit airflow and retain moisture after water work",
+      "Eyelid conformation issues — occasional reports of entropion (inward-rolling eyelids) or ectropion (outward-sagging eyelids) that may require veterinary evaluation",
+      "Gastric dilatation-volvulus (GDV / bloat) — a sudden, life-threatening stomach twisting risk shared by deep-chested sporting breeds that requires emergency veterinary care",
+      "Field-related minor injuries — brush scrapes, paw cuts, or thorn punctures incurred during active hunting"
     ],
 
     preventiveCare: [
-      "Confirm that breeding stock has certified DNA clearances for Acral Mutilation Syndrome (AMS), radiographic hip clearances, and specialist eye examinations.",
-      "Thoroughly dry the heavily feathered drop ears after swimming, bathing, or wet weather walks to prevent moisture-induced ear infections.",
-      "Maintain a lean, athletic body condition throughout life to minimize mechanical wear on joints.",
-      "Feed two smaller meals daily and avoid vigorous running immediately before or after eating to mitigate bloat risk.",
-      "Administer consistent year-round parasite prevention against fleas, ticks, and heartworms, especially for dogs active in rural woodlands.",
-      "Schedule annual veterinary wellness examinations, vaccinations, and routine health checks."
+      "Confirm that breeding parents have verified DNA test results for Acral Mutilation Syndrome (AMS) and radiographic hip clearances.",
+      "Check and dry the feathered drop ears thoroughly after swimming, baths, or damp outings.",
+      "Keep body weight lean from puppyhood onward to limit joint strain.",
+      "Feed two smaller daily meals and rest the dog before and after eating to help reduce bloat risk.",
+      "Maintain year-round tick, flea, and heartworm prevention, particularly when working in woods or wetlands.",
+      "Schedule annual veterinary wellness exams and routine dental and eye checks."
     ],
 
     recommendedScreenings: [
-      "DNA marker test for Acral Mutilation Syndrome (AMS)",
-      "Radiographic hip dysplasia evaluation through an accredited national screening program prior to breeding",
-      "Annual ophthalmic examination by a board-certified veterinary ophthalmologist"
+      "DNA test for the GDNF-associated Acral Mutilation Syndrome (AMS) variant prior to breeding",
+      "Radiographic hip dysplasia evaluation prior to breeding",
+      "Periodic ophthalmic examination by a board-certified veterinary ophthalmologist"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste. The breed has strong jaws with a complete 42-tooth scissor bite; periodic veterinary dental assessments preserve gum health.",
+      "Brush teeth several times weekly with canine enzymatic toothpaste and schedule regular veterinary dental checks to keep gums healthy around the complete scissor bite.",
 
     earCare:
-      "Inspect the long, heavily feathered drop ears weekly for wax buildup, moisture, or redness. Clean gently using a veterinarian-recommended ear solution, drying the leather thoroughly.",
+      "Inspect the long, wavy-fringed drop ears weekly for moisture, odor, or redness, cleaning gently with a veterinarian-recommended cleanser and drying carefully.",
 
     skinCare:
-      "Part the flat, silky coat weekly during brushing to inspect the skin for external parasites, ticks, or brush scratches. The coat is largely self-cleaning, but regular brushing prevents mats in the feathering."
+      "Part the silky coat weekly while brushing to check for ticks, burrs, or skin scrapes from brush work, keeping feathering detangled so the skin breathes cleanly."
   },
 
   suitability: {
@@ -311,91 +310,102 @@ export const french_spaniel: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Active individuals and families seeking an exceptionally calm, gentle, and highly affectionate sporting companion",
-      "First-time dog owners willing to provide consistent daily exercise to a highly biddable, eager-to-please breed",
-      "Hunters or outdoor enthusiasts looking for a dedicated pointing and retrieving partner",
-      "Homes with a securely fenced yard providing ample space for supervised running",
-      "Households looking for a peaceable dog that integrates very well with children and other pets"
+      "Active families and individuals wanting a gentle, calm, and deeply affectionate sporting companion",
+      "Committed first-time dog owners ready to meet daily exercise needs with a highly cooperative breed",
+      "Upland hunters and outdoor enthusiasts seeking a versatile pointing and retrieving partner",
+      "Homes with a securely fenced yard or regular access to safe open trails",
+      "Multi-pet households looking for a sociable, even-tempered dog around children and other dogs"
     ],
 
     notIdealFor: [
-      "Sedentary individuals looking for a low-maintenance, low-energy indoor lap dog",
-      "Apartment dwellers without access to extensive outdoor running space",
-      "Owners who leave a dog home alone in isolation for long workdays, risking separation anxiety",
-      "Handlers who rely on harsh training methods or heavy-handed corrections",
-      "People seeking a fierce territorial guard dog"
+      "Low-activity households seeking a minimal-exercise indoor companion",
+      "Apartments without reliable daily access to outdoor running and scent-work space",
+      "Owners frequently away for long workdays, as prolonged isolation can trigger separation distress",
+      "Handlers who use loud, stern, or punitive training methods",
+      "People seeking an aloof or territorial guard dog"
     ]
   },
 
   funFacts: [
-    "The French Spaniel is one of the direct descendants of the ancient 'Chien d'Oysel', making it one of the oldest pointing spaniel breeds in Europe.",
-    "During the seventeenth century, the breed was a favorite of French royalty and was extensively used at the court of Versailles for falconry and net hunting.",
-    "The breed is renowned for its remarkable 'on/off switch'—it is a tireless, passionate worker in the field, but immediately transforms into an incredibly calm, docile, and unobtrusive companion indoors.",
-    "Unlike many other spaniels that are strictly flushing dogs, the French Spaniel is a true pointing breed, known for freezing and indicating the location of game before retrieving it.",
-    "In the late nineteenth century, Father Fournier, a French priest, spearheaded the effort to save the breed from extinction by gathering the remaining purebred specimens and helping to draft the first formal guidelines."
+    "Tracing back to medieval European 'Chien d'Oysel' bird dogs mentioned in fourteenth-century hunting writings, the French Spaniel is among the oldest pointing spaniels in Europe.",
+    "During the seventeenth century, French royalty kept these spaniels at Versailles to hunt pheasants and partridges.",
+    "Owners prize the breed's clear 'on/off switch'—a tireless, focused hunter in open country that turns remarkably quiet and relaxed inside the house.",
+    "Unlike flushing spaniels that drive game immediately into flight, the French Spaniel freezes on point to mark birds before retrieving.",
+    "Standing up to 61 cm at the shoulder, the French Spaniel ranks alongside the Irish Water Spaniel as one of the tallest spaniel breeds."
   ],
 
   faq: [
     {
       question: "What is a French Spaniel?",
       answer:
-        "The French Spaniel (Epagneul Français) is an elegant, medium-to-large pointing and retrieving gundog from France, celebrated for its beautiful brown-and-white feathered coat, steadfast working ability, and exceptionally calm, affectionate nature."
+        "The French Spaniel (Épagneul Français) is an ancient, medium-to-large pointing and retrieving gundog from France recognized by its silky brown-and-white feathered coat, steady field ability, and calm, affectionate household manners."
     },
     {
       question: "How tall and heavy is a French Spaniel?",
       answer:
-        "Adult males stand 56 to 61 cm at the withers and typically weigh 23 to 27 kg, while adult females stand 55 to 59 cm and weigh 20 to 25 kg, presenting a robust yet elegant silhouette."
+        "Adult males stand 56 to 61 cm at the withers and typically weigh 23 to 27 kg, while adult females stand 55 to 59 cm and weigh 20 to 27 kg."
     },
     {
       question: "How long does a French Spaniel live?",
       answer:
-        "With proper nutrition, regular rigorous exercise, and preventive veterinary care, the breed typically enjoys a healthy lifespan of 10 to 13 years."
+        "With balanced nutrition, consistent daily exercise, and preventive veterinary care, French Spaniels typically live 10 to 12 years."
     },
     {
-      question: "Do French Spaniels shed a lot, and how are they groomed?",
+      question: "Do French Spaniels shed much, and how should they be groomed?",
       answer:
-        "They are moderate shedders. Their dense, flat, and silky coat requires brushing two to three times a week to prevent tangles in the feathering on the ears, legs, and tail, along with regular ear cleaning."
+        "They shed moderately year-round. Brushing two to three times a week keeps their flat coat and long ear, leg, and tail feathering tangle-free, alongside weekly drop-ear checks."
     },
     {
       question: "Can a French Spaniel live in an apartment?",
       answer:
-        "Generally no. While they are famously calm and quiet indoors, their high physical energy and need for vigorous daily exercise make them better suited to a house with a securely fenced yard."
+        "Usually not. Even though they settle quietly indoors, their high outdoor energy and endurance fit much better in a home with a securely fenced yard and ample daily exercise."
     },
     {
-      question: "Are French Spaniels hard to train?",
+      question: "Are French Spaniels easy to train?",
       answer:
-        "No, they are highly intelligent, cooperative, and very eager to please, making them easy to train. However, they are deeply sensitive and require gentle, positive reinforcement, as harsh corrections will severely damage their trust."
+        "Yes. They are intelligent, attentive, and eager to cooperate, responding quickly to calm, reward-based training—though harsh corrections can easily undermine their confidence."
     },
     {
-      question: "Are French Spaniels good family pets and good with children?",
+      question: "Are French Spaniels good with children and other pets?",
       answer:
-        "Yes, they are outstanding family pets. They are exceptionally docile, sweet-natured, and patient, making them wonderful, peaceable companions for children and other household pets."
+        "Yes. Their patient, gentle, and sociable temperament makes them dependable companions for children and peaceable housemates for other dogs."
     },
     {
-      question: "What are the main health concerns for a French Spaniel?",
+      question: "What health screenings are recommended for a French Spaniel?",
       answer:
-        "Primary health concerns include a rare genetic neurological condition called Acral Mutilation Syndrome (AMS) which can be prevented with DNA testing, as well as hip dysplasia and ear infections due to their heavy drop ears."
+        "Pre-breeding health screening centers on DNA testing for Acral Mutilation Syndrome (AMS) and radiographic hip dysplasia evaluations, along with periodic specialist eye exams."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
     "fci-french-spaniel-official-standard",
     "fci-french-spaniel-nomenclature",
     "scc-epagneul-francais-standard",
     "ckc-french-spaniel-breed-standard",
     "ukc-french-spaniel-breed-standard",
+    "akc-french-spaniel-breed-profile",
     "club-epagneul-francais-health",
+    "pmc-french-spaniel-ams-gdnf-2016",
+    "omia-french-spaniel-ams",
+    "the-dog-api",
     "wikimedia-epagneul-francais-fond-blanc",
     "wikimedia-french-spaniel-canarian"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Scientific Name: Canis lupus familiaris (Domestic Dog)"
+        }
+      ],
+      verifiedOn: "2026-11-26",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Catalog-wide domestic-dog taxonomy verified via NatureServe Explorer; breed standards do not state binomial names."
     },
 
     alternateNames: {
@@ -404,16 +414,21 @@ export const french_spaniel: Breed = {
         {
           id: "fci-french-spaniel-official-standard",
           role: "verified",
-          locator: "Standard heading: EPAGNEUL FRANÇAIS (French Spaniel)"
+          locator: "Standard heading: FRENCH SPANIEL (Epagneul français)"
         },
         {
           id: "fci-french-spaniel-nomenclature",
           role: "verified",
-          locator: "Official nomenclature: FRENCH SPANIEL (175)"
+          locator: "Official nomenclature: EPAGNEUL FRANÇAIS (175)"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names: Épagneul Français"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: "Verified across FCI Standard No. 175 and FCI Nomenclature."
+      verifiedOn: "2026-11-26",
+      note: "Verified across FCI Standard No. 175, FCI Nomenclature, and The Dog API."
     },
 
     group: {
@@ -422,22 +437,27 @@ export const french_spaniel: Breed = {
         {
           id: "fci-french-spaniel-official-standard",
           role: "verified",
-          locator: "FCI Classification: Group 7 Pointing Dogs; Section 1.2 Continental Pointing Dogs, Spaniel type; With working trial"
-        },
-        {
-          id: "ukc-french-spaniel-breed-standard",
-          role: "verified",
-          locator: "Gun Dog Group"
+          locator: "Group 7 Pointing Dogs; Section 1.2 Continental Pointing Dogs, Spaniel type; With working trial"
         },
         {
           id: "ckc-french-spaniel-breed-standard",
           role: "verified",
-          locator: "Group 1 - Sporting Dogs"
+          locator: "Sporting Dogs"
+        },
+        {
+          id: "ukc-french-spaniel-breed-standard",
+          role: "cited",
+          locator: "Gun Dog Group"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.breed_group: Sporting"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-11-26",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "Expressed in plain user-facing terminology without registry or show group names."
     },
 
     origin: {
@@ -446,10 +466,20 @@ export const french_spaniel: Breed = {
         {
           id: "fci-french-spaniel-official-standard",
           role: "verified",
-          locator: "ORIGIN: France; BRIEF HISTORICAL SUMMARY"
+          locator: "ORIGIN: France"
+        },
+        {
+          id: "fci-french-spaniel-nomenclature",
+          role: "verified",
+          locator: "Country of origin: France; definitive FCI acceptance 1955-06-25"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.origin: France"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-11-26",
       note: null
     },
 
@@ -464,12 +494,22 @@ export const french_spaniel: Breed = {
         {
           id: "scc-epagneul-francais-standard",
           role: "verified",
-          locator: "Historique, utilisation et caractère (Chien d'Oysel, Father Fournier)"
+          locator: "Description générale, Historique, Comportement"
+        },
+        {
+          id: "ckc-french-spaniel-breed-standard",
+          role: "verified",
+          locator: "Origin (Versailles, Canada 1974, CKC 1985), Temperament, Activity Level"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description and breed.history (Gaston Fébus 14th century, 19th-century standardization)"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-11-26",
       note:
-        "Synthesized in original prose from FCI Standard No. 175 and SCC official records."
+        "Rewritten in original prose synthesizing FCI Standard No. 175, SCC, CKC, and The Dog API factual points; corrected earlier conflation of the 1891 standard and early 20th-century club revival."
     },
 
     physical: {
@@ -478,22 +518,27 @@ export const french_spaniel: Breed = {
         {
           id: "fci-french-spaniel-official-standard",
           role: "verified",
-          locator: "HEAD, BODY, TAIL, LIMBS, COAT, COLOUR, SIZE"
+          locator: "HEAD, BODY, TAIL, LIMBS, COAT, COLOUR (White and brown only), SIZE"
         },
         {
           id: "scc-epagneul-francais-standard",
           role: "verified",
-          locator: "Morphologie, robe blanc et marron, taille"
+          locator: "Description générale, Poil plat et soyeux"
         },
         {
           id: "ckc-french-spaniel-breed-standard",
           role: "verified",
-          locator: "General Appearance, Size, Coat and Colour"
+          locator: "Coat, Colour (white with brown markings)"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "GET /breeds/{id}/colours (17 species-wide color variants)"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-11-26",
       note:
-        "Conformation, elegant pointing spaniel build, brown and white feathered coat, and distinctive features follow official standards."
+        "Follows FCI Standard No. 175 and CKC requiring white-and-brown coat exclusively (brown from cinnamon to dark liver); excluded non-breed species colors from The Dog API."
     },
 
     "physical.height": {
@@ -502,61 +547,82 @@ export const french_spaniel: Breed = {
         {
           id: "fci-french-spaniel-official-standard",
           role: "verified",
-          locator: "SIZE: Height at the withers: Males: 56 to 61 cm. Females: 55 to 59 cm. Tolerance: 2 cm above, 1 cm below."
+          locator: "SIZE: Height at withers — Males 56 to 61 cm; Females 55 to 59 cm (tolerance +2 cm / -1 cm)"
+        },
+        {
+          id: "ckc-french-spaniel-breed-standard",
+          role: "verified",
+          locator: "Height/Weight: Adult male 22–24 in (56–61 cm) at shoulder"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.height.metric: males 56–61 cm, females 53–58 cm"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-11-26",
       note:
-        "Preserved in published unit of centimetres (56 to 61 cm for males, 55 to 59 cm for females) exactly as specified in the official FCI Standard No. 175."
+        "Kept official FCI Standard No. 175 centimetres (56–61 cm males, 55–59 cm females). The Dog API lists 53–58 cm for females; official FCI standard retained."
     },
 
     "physical.weight": {
       reliability: "reliable_source",
       sources: [
         {
-          id: "scc-epagneul-francais-standard",
+          id: "the-dog-api",
           role: "verified",
-          locator: "Poids indicatif: Males approx 23 to 27 kg, Females approx 20 to 25 kg (implied from typical French pointing spaniel profiles)"
+          locator: "breed.weight.metric: males 23–27 kg, females 20–27 kg"
         },
         {
-          id: "ckc-french-spaniel-breed-standard",
-          role: "verified",
-          locator: "Weight: Proportional to the size (typically 50-60 lbs in standard references)"
+          id: "scc-epagneul-francais-standard",
+          role: "cited",
+          locator: "Poids: NP (non précisé)"
+        },
+        {
+          id: "fci-french-spaniel-official-standard",
+          role: "cited",
+          locator: "SIZE section specifies height only without fixed numeric weight limits"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-11-26",
       note:
-        "FCI Standard No. 175 specifies height without fixing numerical weight limits. The stored 23 to 27 kg for males and 20 to 25 kg for females represent canonical figures published by SCC and international kennel clubs, preserved in kilograms."
+        "Neither FCI Standard No. 175 nor the live SCC profile ('Poids: NP') publishes fixed numeric weight ranges. Stored 23–27 kg (males) and 20–27 kg (females) directly from The Dog API in published kilograms without unit conversion."
     },
 
     "physical.lifespanYears": {
       reliability: "reliable_source",
       sources: [
         {
-          id: "scc-epagneul-francais-standard",
+          id: "akc-french-spaniel-breed-profile",
           role: "verified",
-          locator: "Longévité moyenne: 10 à 12 ans (sometimes 10-13 years)"
+          locator: "Life Expectancy: 10-12 years"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span: 10-12 years"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: "Supported by French kennel club actuarial profiles."
+      verifiedOn: "2026-11-26",
+      note:
+        "Updated from 10–13 years to 10–12 years to match both the live AKC breed profile and The Dog API."
     },
 
     "physical.sheddingLevel": {
       reliability: "reliable_source",
       sources: [
         {
-          id: "scc-epagneul-francais-standard",
-          role: "verified",
-          locator: "Entretien: Brossage régulier"
-        },
-        {
           id: "fci-french-spaniel-official-standard",
           role: "verified",
-          locator: "COAT: Hair: Close and silky, with feathering."
+          locator: "COAT: Close and silky with feathering"
+        },
+        {
+          id: "ckc-french-spaniel-breed-standard",
+          role: "verified",
+          locator: "Coat and Grooming sections"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-11-26",
       note: null
     },
 
@@ -566,11 +632,11 @@ export const french_spaniel: Breed = {
         {
           id: "fci-french-spaniel-official-standard",
           role: "verified",
-          locator: "Lips: The upper lip is well joined... Not excessively pendulous."
+          locator: "Lips: Well-joined, not overly pendulous"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: "Well-joined, non-pendulous lips prevent excessive drooling."
+      verifiedOn: "2026-11-26",
+      note: "Well-fitted lips keep drooling minimal."
     },
 
     "temperament.traits": {
@@ -579,15 +645,25 @@ export const french_spaniel: Breed = {
         {
           id: "fci-french-spaniel-official-standard",
           role: "verified",
-          locator: "BEHAVIOUR/TEMPERAMENT: Balanced, frank, gentle, calm and docile. Eager hunter... highly sociable."
+          locator: "BEHAVIOUR/TEMPERAMENT: Balanced, frank, gentle, calm, docile, eager hunter, sociable"
         },
         {
           id: "scc-epagneul-francais-standard",
           role: "verified",
-          locator: "Comportement: Doux, calme, docile, très attaché à son maître."
+          locator: "Comportement: Doux, débonnaire, intelligent, supporte mal les brutalités, très attaché à son maître"
+        },
+        {
+          id: "akc-french-spaniel-breed-profile",
+          role: "verified",
+          locator: "Breed tagline: intelligent, sociable, gentle"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.temperament: Gentle, intelligent, calm, adaptable, eager to please"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-11-26",
       note: null
     },
 
@@ -597,12 +673,17 @@ export const french_spaniel: Breed = {
         {
           id: "scc-epagneul-francais-standard",
           role: "cited",
-          locator: "Profil comportemental et aptitude familiale"
+          locator: "Comportement et vie de famille"
+        },
+        {
+          id: "ckc-french-spaniel-breed-standard",
+          role: "cited",
+          locator: "Temperament and Activity Level"
         }
       ],
       verifiedOn: null,
       note:
-        "Editorial 1–5 estimates based on documented continental pointing spaniel temperament, high family docility, and gentle affection."
+        "Editorial 1–5 ratings based on documented calm household docility, high sociability, and energetic hunting drive."
     },
 
     care: {
@@ -611,12 +692,17 @@ export const french_spaniel: Breed = {
         {
           id: "scc-epagneul-francais-standard",
           role: "cited",
-          locator: "Entretien, activité physique et besoins"
+          locator: "Vivre en ville, Alimentation & Santé"
+        },
+        {
+          id: "ckc-french-spaniel-breed-standard",
+          role: "cited",
+          locator: "Activity Level and Grooming"
         }
       ],
       verifiedOn: null,
       note:
-        "Combines active pointing gundog management with spaniel feathering grooming and drop-ear care protocols."
+        "General care combining daily pointing-dog exercise with feathered coat and drop-ear maintenance."
     },
 
     "care.exercise.level": {
@@ -628,12 +714,12 @@ export const french_spaniel: Breed = {
           locator: "UTILIZATION: Pointing dog"
         },
         {
-          id: "scc-epagneul-francais-standard",
+          id: "ckc-french-spaniel-breed-standard",
           role: "verified",
-          locator: "Besoins d'exercice élevés comme chien de chasse"
+          locator: "Activity Level: Hardy breed that likes to cover ground and requires substantial outdoor exercise"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-11-26",
       note: null
     },
 
@@ -641,14 +727,14 @@ export const french_spaniel: Breed = {
       reliability: "estimate",
       sources: [
         {
-          id: "scc-epagneul-francais-standard",
+          id: "ckc-french-spaniel-breed-standard",
           role: "cited",
-          locator: "Sorties quotidiennes et activités sportives recommandées"
+          locator: "Activity Level"
         }
       ],
       verifiedOn: null,
       note:
-        "Estimated 60 to 90 minutes of daily activity reflects the exercise demands of an athletic pointing spaniel."
+        "Estimated 60–90 minutes daily reflects the exercise demands of an endurance continental pointing spaniel."
     },
 
     "care.livingEnvironment.apartmentSuitable": {
@@ -657,12 +743,12 @@ export const french_spaniel: Breed = {
         {
           id: "scc-epagneul-francais-standard",
           role: "cited",
-          locator: "Préfère la vie à la campagne ou avec un grand jardin"
+          locator: "Vivre en ville: adapts if exercised very regularly, but primary vocation is hunting and dislikes solitude"
         }
       ],
       verifiedOn: null,
       note:
-        "Editorial evaluation that high physical energy, hunting drive, and outdoor endurance needs make apartment living generally unsuitable."
+        "Editorial evaluation that high daily outdoor exercise needs make a house with a yard generally better suited than an apartment."
     },
 
     "care.livingEnvironment.houseWithYardSuitable": {
@@ -671,10 +757,10 @@ export const french_spaniel: Breed = {
         {
           id: "scc-epagneul-francais-standard",
           role: "verified",
-          locator: "Jardin clôturé conseillé"
+          locator: "Vivre en ville: hunting vocation and regular outdoor exercise requirements"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-11-26",
       note: null
     },
 
@@ -682,12 +768,17 @@ export const french_spaniel: Breed = {
       reliability: "reliable_source",
       sources: [
         {
+          id: "ckc-french-spaniel-breed-standard",
+          role: "verified",
+          locator: "Coat: Medium-length weatherproof coat"
+        },
+        {
           id: "fci-french-spaniel-official-standard",
           role: "verified",
-          locator: "COAT: Close and silky, protecting against weather."
+          locator: "COAT: Dense, flat, silky coat"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-11-26",
       note: null
     },
 
@@ -697,7 +788,7 @@ export const french_spaniel: Breed = {
         {
           id: "scc-epagneul-francais-standard",
           role: "cited",
-          locator: "Très attaché à son maître, supporte mal la solitude"
+          locator: "Vivre en ville: Très attaché à son maître, l'Epagneul Français supporte mal la solitude"
         }
       ],
       verifiedOn: null,
@@ -710,12 +801,11 @@ export const french_spaniel: Breed = {
         {
           id: "scc-epagneul-francais-standard",
           role: "cited",
-          locator: "Alimentation adaptée à l'activité de chasse"
+          locator: "Alimentation & Santé: diet adapted to lifestyle and activity"
         }
       ],
       verifiedOn: null,
-      note:
-        "Standard nutritional recommendations for active medium-to-large sporting breeds."
+      note: "General nutrition guidance for active medium-to-large sporting breeds."
     },
 
     "nutrition.feedingFrequency": {
@@ -724,49 +814,59 @@ export const french_spaniel: Breed = {
         {
           id: "scc-epagneul-francais-standard",
           role: "cited",
-          locator: "Fractionnement des repas pour éviter la torsion gastrique"
+          locator: "Alimentation & Santé"
         }
       ],
       verifiedOn: null,
-      note: "Standard canine life-stage feeding schedule for deep-chested sporting dogs."
+      note: "General divided-meal feeding schedule for deep-chested sporting dogs."
     },
 
     "health.overview": {
       reliability: "reliable_source",
       sources: [
         {
-          id: "club-epagneul-francais-health",
+          id: "pmc-french-spaniel-ams-gdnf-2016",
           role: "verified",
-          locator: "Santé robuste, dépistage de l'Acral Mutilation Syndrome (AMS), suivi de la dysplasie de la hanche"
+          locator: "Plassais et al. (2016, PLOS Genetics): Autosomal recessive GDNF-AS point mutation causing Acral Mutilation Syndrome in French Spaniels"
         },
         {
-          id: "scc-epagneul-francais-standard",
+          id: "omia-french-spaniel-ams",
           role: "verified",
-          locator: "Santé et maladies fréquentes"
+          locator: "OMIA 001514-9615: Acral mutilation syndrome in French Spaniel"
+        },
+        {
+          id: "club-epagneul-francais-health",
+          role: "verified",
+          locator: "Hip dysplasia screening encouragement for breeding parents"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-11-26",
       note:
-        "Synthesizes French parent club veterinary health data and genetic mandates (AMS)."
+        "Combines peer-reviewed genetic confirmation of AMS (GDNF-AS variant) with French parent club hip dysplasia screening guidance."
     },
 
     "health.commonConditions": {
       reliability: "reliable_source",
       sources: [
         {
-          id: "club-epagneul-francais-health",
+          id: "pmc-french-spaniel-ams-gdnf-2016",
           role: "verified",
-          locator: "Acral Mutilation Syndrome (AMS), Dysplasie de la hanche, otites"
+          locator: "Clinical onset (~4 months), acral analgesia, paw self-mutilation, normal motor/proprioception, autosomal recessive chr4.g.70,875,561C>T GDNF-AS mutation"
         },
         {
-          id: "scc-epagneul-francais-standard",
+          id: "omia-french-spaniel-ams",
           role: "verified",
-          locator: "Torsion de l'estomac (risque chez les chiens à poitrine profonde)"
+          locator: "OMIA 001514-9615: French Spaniel listed among affected sporting breeds"
+        },
+        {
+          id: "club-epagneul-francais-health",
+          role: "verified",
+          locator: "Dysplasie des hanches (hip dysplasia) screening"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-11-26",
       note:
-        "Details documented genetic and conformational conditions in original prose without prohibited registry terms."
+        "Distinguishes genetically established AMS (Plassais et al. 2016 / OMIA), parent-club screened hip dysplasia, anatomical drop-ear infection risk, occasional eyelid reports, and deep-chested GDV risk."
     },
 
     "health.preventiveCare": {
@@ -775,25 +875,35 @@ export const french_spaniel: Breed = {
         {
           id: "club-epagneul-francais-health",
           role: "cited",
-          locator: "Soins préventifs: nettoyage des oreilles après la chasse ou la baignade, tests ADN"
+          locator: "Parent hip dysplasia screening recommendations"
+        },
+        {
+          id: "pmc-french-spaniel-ams-gdnf-2016",
+          role: "cited",
+          locator: "DNA screening for recessive GDNF-AS AMS variant"
         }
       ],
       verifiedOn: null,
-      note: "Standard preventive care protocol tailored to active sporting spaniels and AMS genetic screening."
+      note: "General preventive health routine tailored to sporting spaniels."
     },
 
     "health.recommendedScreenings": {
       reliability: "reliable_source",
       sources: [
         {
+          id: "pmc-french-spaniel-ams-gdnf-2016",
+          role: "verified",
+          locator: "Validated GDNF-AS point mutation test for Acral Mutilation Syndrome"
+        },
+        {
           id: "club-epagneul-francais-health",
           role: "verified",
-          locator: "Dépistages recommandés: Test ADN pour AMS, radiographie des hanches"
+          locator: "Dépistage de la dysplasie des hanches (hip dysplasia screening)"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-11-26",
       note:
-        "Screenings summarize published parent club protocols."
+        "Reflects peer-reviewed AMS DNA testing and French parent club hip dysplasia screening recommendations."
     },
 
     "health.dentalCare": {
@@ -802,11 +912,11 @@ export const french_spaniel: Breed = {
         {
           id: "fci-french-spaniel-official-standard",
           role: "cited",
-          locator: "Jaws/teeth: scissor bite"
+          locator: "Jaws/Teeth: Complete scissor bite"
         }
       ],
       verifiedOn: null,
-      note: "Standard home dental hygiene guidelines."
+      note: "General canine dental care guidance."
     },
 
     "health.earCare": {
@@ -815,16 +925,11 @@ export const french_spaniel: Breed = {
         {
           id: "fci-french-spaniel-official-standard",
           role: "cited",
-          locator: "Ears: set well back, lying close to the cheeks, fringed with wavy hair"
-        },
-        {
-          id: "scc-epagneul-francais-standard",
-          role: "cited",
-          locator: "Inspection et nettoyage régulier des oreilles"
+          locator: "Ears: Set well back, lying close to cheeks, fringed with wavy hair"
         }
       ],
       verifiedOn: null,
-      note: "Routine ear care protocol for drop ears."
+      note: "Routine drop-ear hygiene for feathered gundog ears."
     },
 
     "health.skinCare": {
@@ -833,11 +938,11 @@ export const french_spaniel: Breed = {
         {
           id: "fci-french-spaniel-official-standard",
           role: "cited",
-          locator: "Coat texture and feathering"
+          locator: "COAT: Dense, flat, silky coat with feathering"
         }
       ],
       verifiedOn: null,
-      note: "General skin and feathering care guidelines."
+      note: "General coat and skin inspection guidance."
     },
 
     suitability: {
@@ -846,30 +951,40 @@ export const french_spaniel: Breed = {
         {
           id: "scc-epagneul-francais-standard",
           role: "cited",
-          locator: "Profil d'adoptant idéal et aptitude familiale"
+          locator: "Comportement, Vivre en ville"
+        },
+        {
+          id: "ckc-french-spaniel-breed-standard",
+          role: "cited",
+          locator: "Temperament and Activity Level"
         }
       ],
       verifiedOn: null,
       note:
-        "Suitability evaluations are editorial recommendations based on breed temperament, grooming needs, high trainability, and exercise demands."
+        "Editorial suitability assessment based on calm indoor manners, high trainability, strong social attachment, and daily exercise needs."
     },
 
     funFacts: {
       reliability: "reliable_source",
       sources: [
         {
-          id: "scc-epagneul-francais-standard",
+          id: "ckc-french-spaniel-breed-standard",
           role: "verified",
-          locator: "Chien d'Oysel heritage, Versailles royal courts, Father Fournier 1891 standard"
+          locator: "Origin: Versailles 17th-century engravings; shares largest-spaniel distinction with Irish Water Spaniel"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.history: Gaston Fébus 14th-century writings"
         },
         {
           id: "fci-french-spaniel-official-standard",
           role: "verified",
-          locator: "Brief historical summary: descendants of the dogs of the Middle Ages"
+          locator: "Pointing utility and height up to 61 cm"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: "Verified historical folklore and working heritage facts."
+      verifiedOn: "2026-11-26",
+      note: "Verified historical and conformational facts."
     },
 
     faq: {
@@ -878,24 +993,29 @@ export const french_spaniel: Breed = {
         {
           id: "fci-french-spaniel-official-standard",
           role: "verified",
-          locator: "Origin, height (56-61 cm), coat, and pointing utility"
+          locator: "Height (56–61 cm males, 55–59 cm females), white-and-brown coat, pointing role"
         },
         {
-          id: "scc-epagneul-francais-standard",
+          id: "akc-french-spaniel-breed-profile",
           role: "verified",
-          locator: "Weight (20-27 kg), lifespan (10-13 years), apartment living, family suitability, and exercise"
+          locator: "Lifespan (10–12 years) and temperament"
         },
         {
-          id: "club-epagneul-francais-health",
+          id: "the-dog-api",
           role: "verified",
-          locator: "Recommended health screenings (AMS, hips) and grooming"
+          locator: "Weight (23–27 kg males, 20–27 kg females) and lifespan (10–12 years)"
+        },
+        {
+          id: "pmc-french-spaniel-ams-gdnf-2016",
+          role: "verified",
+          locator: "AMS DNA screening"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-11-26",
       note:
-        "FAQ answers synthesize verified standards and national kennel club publications without naming registries in prose."
+        "FAQ answers synthesize verified kennel club, API, and peer-reviewed veterinary facts in original prose."
     }
   },
 
-  updatedOn: "2026-11-17"
+  updatedOn: "2026-11-26"
 };

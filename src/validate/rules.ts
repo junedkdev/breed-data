@@ -5,9 +5,11 @@
  * here exists to stop a specific kind of dishonest data: a placeholder
  * instead of `null`, a "verified" claim with no source, a verification date
  * in the future, a null value presented as a fact, or a photograph that is
- * missing or lacks a license that clearly allows commercial use.
+ * missing or lacks a license that clearly allows commercial use. Breeds in
+ * `src/registry/breeds-without-images.ts` may have no photograph.
  */
 
+import { breedsWithoutImages } from "../registry/breeds-without-images";
 import {
   EVIDENCE_ROLES,
   FACT_PATHS,
@@ -31,6 +33,8 @@ export interface CatalogInput {
   breeds: readonly Breed[];
   sources: Readonly<Record<string, Source>>;
   licenses: Readonly<Record<string, License>>;
+  /** Slugs allowed to have no photograph. Defaults to the registry list. */
+  breedsWithoutImages?: readonly string[];
 }
 
 export interface Issue {
@@ -248,7 +252,14 @@ function validateBreed(
     requireText(faq.answer, slug, `faq[${index}].answer`, error);
   });
 
-  validateImages(breed, slug, input.licenses, today, error);
+  validateImages(
+    breed,
+    slug,
+    input.licenses,
+    input.breedsWithoutImages ?? breedsWithoutImages,
+    today,
+    error,
+  );
   validateReferences(breed, slug, input.sources, usedSources, error);
   validateEvidence(breed, slug, input.sources, today, error);
   validateCoverage(breed, slug, error);
@@ -258,14 +269,16 @@ function validateImages(
   breed: Breed,
   slug: string,
   licenses: Readonly<Record<string, License>>,
+  allowedWithoutImages: readonly string[],
   today: string,
   error: Report,
 ): void {
-  if (breed.images.length === 0) {
+  if (breed.images.length === 0 && !allowedWithoutImages.includes(slug)) {
     error(
       slug,
       "images",
-      "At least one photograph is required, and its license must clearly allow commercial use.",
+      "At least one photograph is required, and its license must clearly allow commercial use. " +
+        "If none can be found, add the slug to src/registry/breeds-without-images.ts.",
     );
   }
   const urls = new Set<string>();
