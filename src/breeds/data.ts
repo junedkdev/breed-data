@@ -283,6 +283,7 @@ import { polish_tatra_sheepdog } from "./polish_tatra_sheepdog";
 import { german_wirehaired_pointer } from "./german_wirehaired_pointer";
 import { labrador_retriever } from "./labrador_retriever";
 import { rottweiler } from "./rottweiler";
+import { porcelaine } from "./porcelaine";
 
 
 export const breedData: readonly Breed[] = [
@@ -565,4 +566,5 @@ export const breedData: readonly Breed[] = [
   german_wirehaired_pointer,
   labrador_retriever,
   rottweiler,
+  porcelaine,
 ];

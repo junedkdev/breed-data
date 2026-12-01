@@ -26859,6 +26859,96 @@ export const sources = defineSources({
     accessedOn: "2026-12-01",
     note: "Peer-reviewed study (PMCID: PMC7552306; 153 genotyped PONs) assessing pedigree and SNP-array genetic diversity and citing OFA screening rates: canine hip dysplasia 16.7% (n=634), rcd4 PRA 17.5% (n=331), and elbow dysplasia 1.6% (n=127).",
   },
+  "fci-porcelaine-official-standard": {
+    id: "fci-porcelaine-official-standard",
+    name: "FCI - Porcelaine Official Breed Standard No. 30",
+    url: "https://www.fci.be/Nomenclature/Standards/030g06-en.pdf",
+    type: "official_breed_standard",
+    publishedOn: "1997-04-22",
+    accessedOn: "2026-12-01",
+    note: "Official English FCI Standard No. 30 (valid official standard dated 1964-10-19, English publication dated 1997-04-22, updated by Dr. Paschoud). Covers French origin, Group 6 Section 1.2 Medium-sized Hounds classification with working trial, distinguished small-game hunting build, lean finely sculptured long head, wide flat skull, rounded occiput, jet-black nose, black mucous membranes, non-droopy lips, dark eyes, thin inward-curling pointed drop ears set narrowly at or below eye line, slight lean tense neck dewlap, smooth tapering tail without coarse off-standing 'ears of grain' hairs, galloping shoulders, elongated tight-toed French hound feet, fine supple black-marbled skin, smooth thin shining coat, very white coat with roundish orange spots (no mantle) and characteristic orange ear ticking, disqualifications, and withers height (dogs 55-58 cm / 22-23.5 in, exception up to 60 cm for stud males; bitches 53-56 cm / 21.5-22.5 in). Omits weight.",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "fci-porcelaine-nomenclature": {
+    id: "fci-porcelaine-nomenclature",
+    name: "FCI - Porcelaine Breed Nomenclature (No. 30)",
+    url: "https://www.fci.be/en/nomenclature/Porcelaine-30.html",
+    type: "official_breed_standard",
+    publishedOn: "1997-04-22",
+    accessedOn: "2026-12-01",
+    note: "Official FCI breed nomenclature record confirming France as country of origin, Group 6 Section 1.2 Medium-sized Hounds classification with working trial, definitive acceptance date (1964-10-26), valid official standard date (1964-10-19), English publication date (1997-04-22), and official multilingual name (Porcelaine).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "scc-porcelaine-profile": {
+    id: "scc-porcelaine-profile",
+    name: "Société Centrale Canine (SCC) - Porcelaine",
+    url: "https://www.centrale-canine.fr/le-chien-de-race/porcelaine",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-01",
+    note: "Official country-of-origin French Kennel Club (SCC) breed profile confirming Franche-Comté origin, 1844 'Briquets Francs comtois' / 'de Luneville' names, pre-Revolution Luxeuil and Cluny abbey heritage, 'Blancs du Roy' / Grands St Hubert Blancs de Lorraine descent, mid-19th-century Marquis de Foudras naming, height (53-58 cm), unspecified weight (NP), smooth glossy thin coat, very docile trainable character, pack-kennel roots, and high exercise needs.",
+    publisher: "Société Centrale Canine"
+  },
+  "club-du-porcelaine-history": {
+    id: "club-du-porcelaine-history",
+    name: "Club du Porcelaine (SCC) - Histoire, Utilisation et Expression du Porcelaine",
+    url: "https://www.centrale-canine.fr/club-du-porcelaine/articles/histoire-du-porcelaine",
+    type: "breed_club",
+    publishedOn: "2022-11-09",
+    accessedOn: "2026-12-01",
+    note: "Official French parent breed club (Club du Porcelaine, affiliated with Société Centrale Canine) historical and breed-type article (published 9 November 2022) documenting Choiseul family ownership, Somerset Harrier / Gascon-Saintongeois / Billy crosses, Marquis de Foudras naming, porcelain-glaze optical effect over black skin spots (unrelated to fragility), pear-shaped head and 'papillotées' ears, steep rocky terrain stamina, mountain visibility of white coat, and hare, roe-deer, and wild-boar hunting versatility.",
+    publisher: "Club du Porcelaine"
+  },
+  "akc-porcelaine-breed-profile": {
+    id: "akc-porcelaine-breed-profile",
+    name: "American Kennel Club - Porcelaine Dog Breed Information",
+    url: "https://www.akc.org/dog-breeds/porcelaine/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-01",
+    note: "Official AKC breed profile (Foundation Stock Service since April 2017, Hound Group designation) documenting Chien de Franche-Comté alternate name, affectionate family/child friendliness, quiet indoor manners paired with melodious baying call, therapy/medical-alert/search-and-rescue aptitude, easy crate-training and housebreaking, fenced-yard and leash/GPS safety, unsuitability for apartments, weekly grooming, ear/nail/dental care, and general hardiness with hip dysplasia noted as a medium-to-large dog consideration.",
+    publisher: "American Kennel Club"
+  },
+  "akc-porcelaine-marketplace": {
+    id: "akc-porcelaine-marketplace",
+    name: "American Kennel Club Marketplace - Porcelaine Breed Traits & Health Summary",
+    url: "https://marketplace.akc.org/puppies/porcelaine",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-01",
+    note: "Official AKC Marketplace breed-traits record publishing Porcelaine weight (55-62 pounds), life expectancy (12-13 years), US height (22-23 inches), moderate shedding, eager-to-please trainability, barking level 2, and confirming no national breed club recommended health tests are currently listed.",
+    publisher: "American Kennel Club"
+  },
+  "skk-porcelaine-profile": {
+    id: "skk-porcelaine-profile",
+    name: "Svenska Kennelklubben (SKK) - Porcelaine Rasprofil",
+    url: "https://www.skk.se/hundraser/porcelaine/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-01",
+    note: "Official Swedish Kennel Club (SKK) breed profile confirming French origin, post-Revolution and post-WWII near-extinction and revival, 2012 first Swedish registration, height (55-58 cm males, 53-56 cm females), thin undercoat-free single coat with translucent hairs creating the porcelain sheen, need for a warm winter coat in cold climates, nosework/game-tracking aptitude, difficulty off-leash due to hunting drive, affectionate social family character, and note that very few Swedish dogs preclude statistical national health assessment.",
+    publisher: "Svenska Kennelklubben"
+  },
+  "wikimedia-porcelaine-hound-canarian": {
+    id: "wikimedia-porcelaine-hound-canarian",
+    name: "Wikimedia Commons - File:Porcelaine Hound.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Porcelaine_Hound.jpg",
+    type: "other",
+    publishedOn: "2018-01-27",
+    accessedOn: "2026-12-01",
+    note: "High-resolution photograph (2357 x 2272 px) of an adult female Porcelaine outdoors by Canarian (EXIF capture date 2017-12-09 on Sony DSLR-A350, uploaded 2018-01-27). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-porcelaine-2009-pl2-pleple2000": {
+    id: "wikimedia-porcelaine-2009-pl2-pleple2000",
+    name: "Wikimedia Commons - File:Porcelaine 2009 pl2.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Porcelaine_2009_pl2.jpg",
+    type: "other",
+    publishedOn: "2009-04-03",
+    accessedOn: "2026-12-01",
+    note: "High-resolution photograph (2740 x 1944 px) of a Porcelaine at the international dog show in Katowice, Poland by Pleple2000 (captured 2009-03-20, uploaded 2009-04-03). Licensed under CC BY-SA 4.0 International (and multi-licensed under CC BY-SA 3.0/2.5/2.0/1.0 and GFDL) on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
 });
 
 export type SourceId = keyof typeof sources;

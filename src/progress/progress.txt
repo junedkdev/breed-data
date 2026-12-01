@@ -281,10 +281,10 @@
 276:german_wirehaired_pointer - C
 277:labrador_retriever - C
 278:rottweiler - C
+279:porcelaine - C
 
-279:porcelaine - R
+280:pomeranian - R
 
-280:pomeranian
 281:bosnian_coarse-haired_hound
 282:american_pit_bull_terrier
 283:hanover_hound
