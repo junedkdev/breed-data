@@ -9,12 +9,11 @@ export const american_hairless_terrier: Breed = {
     "AHT"
   ],
 
-  group:
-    "Terriers (classified in the Terrier group by major national registries)",
+  group: "Small hairless and coated ratting terriers",
 
   origin: {
     country: "United States",
-    region: "Louisiana"
+    region: "Trout, Louisiana"
   },
 
   images: [
@@ -24,18 +23,18 @@ export const american_hairless_terrier: Breed = {
         "https://commons.wikimedia.org/wiki/File:American_Hairless_Terrier_in_Finland.jpg",
       title: "American Hairless Terrier in Finland.jpg",
       description:
-        "A male American Hairless Terrier standing outdoors, displaying the breed's distinct lack of coat, spotted skin pigmentation, and alert expression.",
+        "Male American Hairless Terrier standing outdoors, showing its smooth hairless spotted skin, wedge-shaped head, and alert expression.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2016-10-29",
-      uploadedOn: "2016-10-29",
+      uploadedOn: "2016-11-07",
       width: 600,
       height: 526,
       licenseId: "cc-by-sa-4.0",
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:American_Hairless_Terrier_in_Finland.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-17"
+      metadataCheckedOn: "2026-12-01"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/American_Hairless_Terrier_Adelor.jpg",
@@ -43,39 +42,39 @@ export const american_hairless_terrier: Breed = {
         "https://commons.wikimedia.org/wiki/File:American_Hairless_Terrier_Adelor.jpg",
       title: "American Hairless Terrier Adelor.jpg",
       description:
-        "An adult American Hairless Terrier standing on a rocky surface, showcasing its smooth, muscular build, wedge-shaped head, and V-shaped ears.",
+        "Adult American Hairless Terrier standing on rock, highlighting its smooth muscular build, erect V-shaped ears, and clean terrier outline.",
       creator: "Nyaah",
-      uploader: "Nyaah",
+      uploader: "Nyaah~commonswiki",
       capturedOn: "2009-07-23",
-      uploadedOn: "2009-07-23",
+      uploadedOn: "2009-11-16",
       width: 1536,
       height: 2304,
       licenseId: "cc-by-sa-3.0",
       attribution:
         "Photo by Nyaah, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:American_Hairless_Terrier_Adelor.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-17"
+      metadataCheckedOn: "2026-12-01"
     }
   ],
 
   overview: {
     summary:
-      "A lively, highly affectionate, and inquisitive small terrier from Louisiana, famously known for its completely hairless variety, robust structural health, and spirited yet adaptable nature.",
+      "An alert, affectionate, and agile small terrier from Louisiana best known for its completely hairless variety, full strong dentition, and playful, people-oriented personality.",
 
     description:
-      "The American Hairless Terrier is a small-to-medium, smoothly muscled, and active dog exhibiting typical terrier curiosity and grit. Uniquely, the breed exists in two distinct varieties: the Coated, which sports a short, dense, and glossy coat, and the Hairless, which is born with a fine fuzz that sheds completely by early puppyhood, leaving smooth, warm skin. Both varieties feature a broad, slightly domed, wedge-shaped head, highly mobile V-shaped ears that can be erect, tipped, or button, and expressive, round eyes. Despite its lack of a protective coat in the hairless variety, the dog is surprisingly sturdy, exhibiting a strong back, deep chest, and an agile, ground-covering trot. Unlike many other hairless dogs, it boasts full and regular dentition. It is deeply devoted to its human family, remarkably playful with children, and generally less inherently scrappy than older terrier breeds, making it a highly engaging and affectionate indoor companion for allergy sufferers.",
+      "The American Hairless Terrier is a small-to-medium, smoothly muscled terrier combining brisk athleticism with bright curiosity. The breed comes in two varieties: the Coated variety, carrying a short, smooth, dense coat, and the Hairless variety, whose puppies are born with sparse soft hair that sheds away within their first few weeks to leave warm, smooth skin. Both varieties share a broad, slightly domed wedge-shaped head, expressive round eyes, and mobile V-shaped ears carried erect, tipped, or button. Because its hairlessness arises from a recessive mutation rather than the dominant gene seen in older hairless breeds, the American Hairless Terrier keeps a complete set of strong teeth. Lively outdoors yet eager to curl under blankets indoors, it makes an engaging, attentive household companion.",
 
     history:
-      "Developed in the early 1970s in Louisiana, this modern breed traces its lineage back to a single spontaneous mutation in a litter of purebred working terriers. A completely hairless female puppy, later named Josephine, was born and subsequently acquired by Edwin and Willie Scott. Fascinated by her unique appearance, clean skin, and charming personality, the Scotts embarked on a meticulous, decades-long breeding program to establish a new, distinct breed. By carefully breeding Josephine and her descendants, they successfully fixed the recessive hairless gene. Because the trait is recessive rather than dominant-lethal (as seen in some other ancient hairless breeds), the dogs maintain full, strong dentition and lack the missing premolars often associated with hairlessness. The breed rapidly gained a passionate following, particularly among dog lovers with severe allergies, and transitioned from a regional curiosity to a fully recognized and cherished national breed in the early twenty-first century.",
+      "The American Hairless Terrier began in 1972 in Trout, Louisiana, when a single spontaneously hairless female puppy—named Josephine—was born in a litter of midsize Rat Terriers owned by Edwin and Willie Scott. Intrigued by her smooth skin and charming temperament, the Scotts bred Josephine and later paired her hairless offspring (including Gypsy, Jemima, and Snoopy) to establish a true-breeding recessive hairless line. Over the following decades, breeders preserved the terrier's athletic build and complete dentition while refining its friendly companion temperament, leading to broad national recognition in the late 1990s and 2016.",
 
     originalPurpose:
-      "Developed originally from ratting terriers, but explicitly refined to serve as an affectionate, allergy-friendly household companion and watchdog.",
+      "Descended from ratting terriers and selectively refined as a lively, low-shedding household companion and alert watchdog.",
 
     currentRoles: [
-      "Devoted household companion",
-      "Vigilant home alarm dog",
-      "Agility, obedience, and earthdog competitor",
-      "Allergy-friendly indoor pet"
+      "Affectionate indoor family companion",
+      "Alert home watchdog",
+      "Competitor in agility, obedience, rally, and earthdog trials",
+      "Low-shedding companion favored by many allergy-sensitive households"
     ]
   },
 
@@ -98,11 +97,11 @@ export const american_hairless_terrier: Breed = {
       unit: "lb",
       male: {
         min: 12,
-        max: 16
+        max: 28
       },
       female: {
         min: 12,
-        max: 16
+        max: 28
       }
     },
 
@@ -112,46 +111,45 @@ export const american_hairless_terrier: Breed = {
     },
 
     coatType:
-      "Exists in two varieties. The Hairless variety is completely devoid of hair except for whiskers and eyebrows, feeling warm and smooth to the touch. The Coated variety has a short, smooth, and dense coat.",
+      "Occurs in two varieties: the Hairless variety is smooth-skinned except for whiskers and eyebrows (losing its sparse birth fuzz within the first few weeks), while the Coated variety wears a short, dense, glossy coat.",
 
     coatLength: "Hairless",
 
     coatColors: [
-      "Any color or pattern is acceptable, except albino or merle",
-      "Common patterns feature a white base with spots or patches of black, blue, pink, brown, sable, red, or apricot",
-      "Skin color in the hairless variety deepens significantly with sun exposure"
+      "Any color or pattern except albino or merle",
+      "Commonly white with spots or patches of black, blue, chocolate, brown, red, sable, apricot, or pink-tinted skin",
+      "Exposed skin in the hairless variety tans and deepens with sun exposure"
     ],
 
     sheddingLevel:
-      "None; the hairless variety sheds absolutely nothing, while the coated variety sheds minimally, making them highly suitable for allergy sufferers",
+      "None in the hairless variety and minimal in the coated variety, making the breed notably tidy indoors.",
 
     droolingLevel:
-      "Low; tight-fitting, clean lips prevent any excessive drooling",
+      "Low; tight, clean-fitting lips keep drooling minimal.",
 
     distinctiveFeatures: [
-      "Completely hairless, smooth, and warm skin in the hairless variety, which acts as a canvas for striking pigmented spots",
-      "Height typically ranges tightly between 12 and 16 inches for both sexes",
-      "Weight is proportionate to height, generally ranging from 12 to 16 pounds",
-      "Wedge-shaped, slightly domed skull with a distinct but moderate stop",
-      "Strong jaw with full, regular dentition (lacking the severe dental issues of other hairless breeds due to its recessive gene)",
-      "Round, expressive eyes that correspond in color to the dog's pigmentation",
-      "V-shaped ears set at the outside edges of the skull, highly mobile and expressive",
-      "Strong, deep chest and a slightly rectangular body proportion (length slightly exceeds height)",
-      "Thick, tapering tail carried in a slight upward curve when alert",
-      "Compact, oval-shaped feet"
+      "Smooth, warm hairless skin in the hairless variety that deepens in pigment with sunlight",
+      "Adult height of 12 to 16 inches and weight of 12 to 28 pounds across both sexes",
+      "Slightly domed, wedge-shaped head with a moderate stop",
+      "Full, regular scissor-bite dentition without the missing teeth typical of dominant-gene hairless breeds",
+      "Round, expressive eyes matching the dog's skin or coat pigmentation",
+      "High-set, mobile V-shaped ears carried erect, tipped, or button",
+      "Deep chest and slightly rectangular, smoothly muscled body outline",
+      "Thick, tapering tail carried in a gentle upward curve when alert",
+      "Compact oval feet"
     ]
   },
 
   temperament: {
     traits: [
-      "Highly intelligent, inquisitive, and eager to please",
-      "Deeply affectionate, playful, and tolerant with its family and familiar children",
-      "Alert, vigilant, and highly observant, making a reliable alarm watchdog",
-      "Possesses a strong terrier prey drive toward small rodents and insects",
-      "Generally more peaceable and sociable with other dogs than traditional working terriers",
-      "Spirited and energetic outdoors, but happy to burrow under blankets indoors",
-      "Can be initially cautious or reserved with unfamiliar strangers",
-      "Sensitive to cold and extreme sun, requiring an indoor lifestyle and close human contact"
+      "Bright, curious, and eager to please during daily routines and training",
+      "Playful, affectionate, and gentle with family members and familiar children",
+      "Watchful and quick to announce visitors as an attentive alarm dog",
+      "Strong terrier prey drive toward rodents, squirrels, and small wildlife",
+      "Often more easygoing with other dogs than older working terriers, though introductions still benefit from supervision",
+      "Active and athletic outdoors, yet loves burrowing under warm blankets indoors",
+      "Can be briefly cautious around unfamiliar guests until introduced",
+      "Highly sensitive to cold drafts and direct sunlight in the hairless variety"
     ],
 
     scores: {
@@ -170,7 +168,7 @@ export const american_hairless_terrier: Breed = {
   care: {
     exercise: {
       level:
-        "Moderate; a spirited and energetic small terrier that requires daily physical outlets but tires relatively quickly due to its small size and lack of environmental protection",
+        "Moderate; a lively, energetic terrier that enjoys daily walks and interactive games while needing weather protection outdoors.",
 
       minutesPerDay: {
         min: 30,
@@ -178,10 +176,10 @@ export const american_hairless_terrier: Breed = {
       },
 
       activities: [
-        "Daily brisk neighborhood walks on a leash",
-        "Interactive indoor games such as fetch, hide-and-seek, or puzzle toys",
-        "Canine sports including agility, rally obedience, and earthdog trials",
-        "Supervised exploration in a securely fenced yard, provided the dog is wearing appropriate sun or cold protection"
+        "Brisk daily neighborhood walks on a well-fitted harness",
+        "Indoor fetch, tug, hide-and-seek, and puzzle toys",
+        "Dog sports such as agility, rally, obedience, and earthdog trials",
+        "Supervised yard play with appropriate sun or cold protection"
       ]
     },
 
@@ -189,34 +187,33 @@ export const american_hairless_terrier: Breed = {
       level: "Moderate",
 
       brushing:
-        "No brushing is required for the hairless variety. Coated dogs require a quick weekly brush with a soft bristle brush or hound glove.",
+        "Hairless dogs need no brushing; coated dogs stay neat with a quick weekly pass using a soft bristle brush or hound mitt.",
 
       bathing:
-        "Bathe the hairless variety every few weeks using a mild, hypoallergenic canine shampoo to prevent blackheads, clogged pores, and acne.",
+        "Bathe hairless dogs every few weeks with a gentle, unscented canine cleanser to clear skin oils and prevent clogged pores or blackheads.",
 
       notes: [
-        "The application of canine-safe sunscreen is absolutely mandatory before any significant outdoor sun exposure for the hairless variety.",
-        "Lotions are generally unnecessary unless the skin is exceptionally dry, as heavy creams can clog their pores.",
-        "Inspect the V-shaped ears weekly, cleaning gently to remove any trapped dirt or wax.",
-        "Trim fast-growing nails every two to three weeks.",
-        "Brush teeth several times weekly using canine enzymatic toothpaste."
+        "Apply pet-safe, non-toxic sunscreen or fit a lightweight UPF sunshirt before prolonged sunny outings.",
+        "Skip heavy lotions unless skin is noticeably dry, as thick creams can clog pores.",
+        "Check and gently clean the V-shaped ears weekly.",
+        "Trim nails every two to three weeks.",
+        "Brush teeth several times weekly—ideally daily—with canine enzymatic toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Easy to moderate; highly intelligent and eager to learn, but retains a touch of terrier independence",
+        "Easy to moderate; sharp and cooperative with positive guidance, while keeping a playful streak of terrier independence.",
 
       tips: [
-        "Use exclusively positive, reward-based training with high-value treats and enthusiastic praise.",
-        "They are sensitive to the tone of voice; harsh verbal reprimands will cause them to shut down.",
-        "Begin impulse-control training early to manage their high prey drive toward squirrels, birds, and insects.",
-        "Housebreaking can sometimes be challenging during cold or wet weather; provide indoor potty pads or clear a sheltered, warm spot outside.",
-        "Use a well-fitted body harness rather than a neck collar to protect the delicate throat."
+        "Use upbeat, reward-based training with small treats and warm praise; harsh scolding can undermine confidence.",
+        "Practice impulse control and leash manners early to manage strong prey drive around small wildlife.",
+        "In cold or rainy weather, expect extra patience with housebreaking and offer a sheltered potty spot or warm sweater.",
+        "Walk the dog on a supportive body harness rather than a neck collar."
       ],
 
       socialization:
-        "Introduce the puppy early, gradually, and positively to varied people, friendly dogs, and novel environments. Proper exposure prevents their natural alertness from developing into nervous reactivity."
+        "Expose puppies early and calmly to varied people, friendly dogs, everyday noises, and clothing routines so they grow into confident, adaptable adults."
     },
 
     livingEnvironment: {
@@ -225,80 +222,79 @@ export const american_hairless_terrier: Breed = {
 
       climates: [
         "Temperate climates",
-        "Highly sensitive to cold climates; absolutely requires protective winter clothing (sweaters, coats, pajamas) and must live entirely indoors",
-        "Highly sensitive to intense sun in warm climates; requires canine sunscreen, access to deep shade, and air conditioning"
+        "Cold climates require indoor living plus warm sweaters, coats, or fleece pajamas for every outdoor trip",
+        "Sunny or hot climates require pet-safe sunscreen or UPF sunshirts, shade, and indoor air conditioning"
       ],
 
       aloneTimeTolerance:
-        "Low to moderate; they bond intensely with their human family and thrive on physical contact (burrowing under blankets together). They can experience separation anxiety if left isolated for excessive periods."
+        "Low to moderate; deeply people-oriented and fond of close physical warmth, this terrier can become anxious if left alone for long workdays."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced dog food formulated for small, active breeds.",
+      "Complete, balanced commercial dog food formulated for small active adult dogs, adjusted for age and activity level.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured small meals daily until six months of age to prevent hypoglycemia.",
+        "Three to four measured small meals daily up to six months of age.",
       adult:
-        "Two measured meals daily to support steady digestion and energy.",
+        "Two measured meals per day to sustain steady energy.",
       senior:
-        "Two portion-controlled meals daily adapted for lower metabolic output."
+        "Two portion-controlled meals daily adapted for lower calorie needs."
     },
 
     guidelines:
-      "Measure daily rations strictly using a digital kitchen scale or standard measuring cup. Because they lack hair to hide their body shape, weight changes are immediately visible. Keep them strictly lean to protect their small joints. Provide cool, clean drinking water continuously.",
+      "Measure every meal with a kitchen scale or measuring cup rather than free-feeding. With no fur concealing body shape, extra weight shows quickly and strains small knees and hips; keep a lean athletic waist and provide clean drinking water continuously.",
 
     considerations: [
-      "Maintain a strictly lean, well-muscled body condition; excess weight severely compromises their stamina and mechanical joint health.",
-      "Account for all training treats within the total daily caloric allowance.",
-      "Some individuals may have minor food sensitivities; monitor their skin closely for rashes or hives when introducing new proteins.",
-      "Transition between diet formulas gradually over five to seven days to prevent gastrointestinal upset."
+      "Maintain a lean, muscular body weight to protect patellas and hips.",
+      "Count training treats within the daily calorie budget.",
+      "Watch exposed skin for rashes or hives when introducing new proteins or treats.",
+      "Transition between food formulas gradually over five to seven days."
     ],
 
     note:
-      "Caloric needs vary based on age, metabolism, and indoor activity. Consult a veterinarian to establish tailored daily feeding guidelines."
+      "Calorie requirements vary with age, metabolism, and room temperature (hairless dogs burn extra energy staying warm). Consult a veterinarian for individualized portions."
   },
 
   health: {
     overview:
-      "The American Hairless Terrier is a remarkably robust and healthy breed with a typical lifespan of 14 to 16 years. Because its hairlessness stems from a recessive gene mutation, it entirely avoids the missing teeth and structural frailties often seen in dominant-gene hairless breeds. Health priorities focus primarily on protecting the exposed skin from environmental hazards, alongside routine orthopedic and ophthalmic screenings common to small terriers.",
+      "The American Hairless Terrier is generally hardy and long-lived, typically reaching 14 to 16 years. Because its hairlessness is caused by a recessive 4-base-pair deletion in exon 4 of the SGK3 gene rather than the dominant FOXI3 mutation of older hairless breeds, it avoids missing premolars and severe ectodermal defects. Health priorities focus on protecting bare skin from sunburn and cold, alongside pre-breeding screening for patellar luxation, hip dysplasia, Legg-Calvé-Perthes disease, cardiac health, and inherited eye conditions including Primary Lens Luxation (PLL).",
 
     commonConditions: [
-      "Sunburn and skin irritations — the exposed skin is highly susceptible to severe sunburn, rashes, cuts, and cold weather chapping",
-      "Primary Lens Luxation (PLL) — an inherited eye condition where the lens becomes displaced, potentially causing secondary glaucoma; completely screenable via DNA testing",
-      "Patellar luxation — intermittent displacement of the kneecap from the femoral groove, causing a 'skipping' gait and potential long-term arthritis",
-      "Legg-Calvé-Perthes disease — spontaneous degeneration of the femoral head in the hip joint of young small breeds, requiring surgical intervention",
-      "Cardiac anomalies — occasional reports of murmurs or structural heart issues, monitored through veterinary exams",
-      "Progressive Retinal Atrophy (PRA-prcd) — an inherited retinal disease leading to vision loss, screenable via DNA testing"
+      "Sunburn and environmental skin irritation — bare skin burns easily in direct sunlight and is vulnerable to chapping, scratches, and clogged pores without sun protection and gentle cleansing",
+      "Primary Lens Luxation (PLL) — a heritable eye disorder affecting terrier breeds in which weakened zonular fibers allow the lens to dislocate (typically around 4 to 8 years in two-copy dogs, with a smaller 5 to 10 percent risk in single-copy carriers); screenable via DNA testing",
+      "Patellar luxation — intermittent slipping of the kneecap out of its groove, causing a skipping gait and potential joint wear, checkable via veterinary orthopedic exam",
+      "Hip dysplasia and Legg-Calvé-Perthes disease — developmental hip joint disorders monitored through pre-breeding radiographic evaluations",
+      "Cardiac conditions — occasional heart murmurs or structural anomalies monitored through veterinary cardiac exams",
+      "Progressive retinal atrophy (PRA-prcd) — inherited retinal degeneration leading to progressive vision loss, screenable via DNA testing"
     ],
 
     preventiveCare: [
-      "Apply canine-safe, unscented sunscreen strictly before any outdoor exposure during sunny daylight hours.",
-      "Provide high-quality dog sweaters, coats, or fleece pajamas when the dog is exposed to cold or breezy weather.",
-      "Confirm that breeding stock has certified DNA clearances for PLL and PRA-prcd, alongside clinical clearances for patellas and cardiac health.",
-      "Maintain a lean, athletic weight to minimize mechanical stress on the knees.",
-      "Bathe the dog regularly with a gentle cleanser to prevent acne and clogged pores, but avoid heavy human lotions that can cause breakouts.",
-      "Schedule annual veterinary wellness examinations, vaccinations, and routine health checks."
+      "Use pet-safe sunscreen or a lightweight UPF 50+ sunshirt before sunny outdoor exposure.",
+      "Dress hairless dogs in fitted sweaters or coats whenever temperatures turn cool or breezy.",
+      "Verify that breeding parents have clearances for patellas, hips, cardiac health, and DNA tests for PLL and PRA-prcd.",
+      "Keep adult body weight lean to reduce stress on knees and hips.",
+      "Bathe gently as needed without heavy pore-clogging creams, and schedule annual veterinary wellness checkups."
     ],
 
     recommendedScreenings: [
-      "Clinical patellar luxation orthopedic evaluation by a veterinarian",
-      "DNA marker test for Primary Lens Luxation (PLL)",
-      "DNA marker test for Progressive Retinal Atrophy (PRA-prcd)",
-      "Basic cardiac evaluation (auscultation or echocardiogram)",
-      "Radiographic Legg-Calve-Perthes evaluation"
+      "Veterinary clinical evaluation for patellar luxation prior to breeding",
+      "Radiographic hip evaluation (including Legg-Calvé-Perthes assessment) prior to breeding",
+      "Veterinary cardiac examination prior to breeding",
+      "DNA test for Primary Lens Luxation (PLL) and Progressive Retinal Atrophy (PRA-prcd)",
+      "Periodic ophthalmic examination by a board-certified veterinary ophthalmologist"
     ],
 
     dentalCare:
-      "Brush teeth daily using canine enzymatic toothpaste. Unlike other hairless breeds, they have strong, complete dentition, but as a small breed, they are still prone to plaque accumulation; schedule regular professional veterinary dental cleanings.",
+      "Brush teeth daily with canine enzymatic toothpaste and schedule regular veterinary dental cleanings; although the breed keeps full, strong dentition, small terriers still build plaque readily.",
 
     earCare:
-      "Inspect the V-shaped, mobile ears weekly for dirt, wax buildup, or redness. Clean gently using a veterinarian-recommended ear solution.",
+      "Check the mobile V-shaped ears weekly for wax buildup, dust, or redness, cleaning gently with a veterinarian-approved solution.",
 
     skinCare:
-      "Skin care is the absolute priority. The skin must be protected from the sun, extreme cold, and harsh abrasive surfaces. Bathe with mild, hypoallergenic soap when dirty or oily. Avoid over-moisturizing, which can cause skin issues."
+      "Shield bare skin from UV rays, cold drafts, and rough brush; wash periodically with mild hypoallergenic cleanser and avoid heavy lotions that clog pores."
   },
 
   suitability: {
@@ -309,103 +305,113 @@ export const american_hairless_terrier: Breed = {
     apartmentLiving: true,
 
     idealFor: [
-      "Allergy sufferers seeking a truly hairless, dander-free, and clean indoor companion",
-      "First-time dog owners, seniors, and families looking for a highly affectionate, playful, and portable pet",
-      "Apartment or condominium dwellers looking for an excellent, alert watchdog with manageable exercise needs",
-      "Individuals who enjoy dressing their dog in protective clothing and managing specific skin care needs",
-      "Canine sports enthusiasts interested in agility or earthdog trials"
+      "Allergy-sensitive households looking for a non-shedding, clean indoor terrier",
+      "First-time dog owners, seniors, and families wanting a playful, affectionate, portable companion",
+      "Apartment dwellers seeking a bright watchdog with moderate daily exercise needs",
+      "Owners happy to manage sunshirts, sweaters, and gentle skin care routines",
+      "Handlers interested in agility, rally, or earthdog sports"
     ],
 
     notIdealFor: [
-      "Highly active individuals seeking a long-distance jogging, hiking, or strenuous outdoor sporting partner",
-      "Owners who leave a dog home alone in isolation for long workdays or want an 'outdoor' dog",
-      "Individuals living in un-air-conditioned homes in extremely hot, humid climates",
-      "Those looking for a rugged, low-maintenance breed that requires no clothing or skin protection",
-      "People seeking a fierce territorial guard dog"
+      "Endurance runners or rugged backcountry hikers needing a weather-hardy trail partner",
+      "Owners seeking an outdoor kennel dog or leaving a pet alone for long workdays",
+      "Un-air-conditioned homes in extreme heat or owners unwilling to use sun and cold protection",
+      "Households keeping small pet rodents given terrier prey drive"
     ]
   },
 
   funFacts: [
-    "The breed's hairlessness is caused by a unique recessive mutation in the SGK3 gene, distinguishing it scientifically from ancient hairless breeds like the Chinese Crested or Xoloitzcuintli, which possess a dominant-lethal mutation.",
-    "Because the hairless gene is recessive, they do not suffer from the missing premolars or fragile skin issues that plague other hairless dogs; they boast full, strong teeth.",
-    "Hairless puppies are actually born covered in a soft, fuzzy 'birth coat' that gradually falls out, leaving them completely bald by the time they are six to eight weeks old.",
-    "Like human skin, an American Hairless Terrier's skin will tan and deepen in color significantly when exposed to the summer sun, highlighting their spots.",
-    "The entire breed traces its origins back to a single spontaneous mutation—a hairless female puppy named Josephine, born in a litter of Rat Terriers in Louisiana in 1972."
+    "Hairlessness in the American Hairless Terrier is caused by an autosomal recessive 4-base-pair deletion in the SGK3 gene—genetically distinct from the dominant FOXI3 mutation in Chinese Cresteds and Xoloitzcuintlis.",
+    "Because the SGK3 hairless trait is recessive, American Hairless Terriers retain full, strong dentition rather than suffering the missing premolars common in dominant-gene hairless breeds.",
+    "Hairless puppies arrive with a sparse, soft birth coat that sheds completely within their first few weeks of life.",
+    "Like human skin, a hairless American Hairless Terrier's skin tans and darkens in summer sunlight, making pet-safe sunscreen or UPF sunshirts essential.",
+    "The entire breed descends from a single spontaneously hairless female Rat Terrier puppy named Josephine, born in Trout, Louisiana, in 1972."
   ],
 
   faq: [
     {
       question: "What is an American Hairless Terrier?",
       answer:
-        "The American Hairless Terrier is a small, lively, and highly affectionate companion breed from Louisiana, famously known for being completely hairless (though a coated variety exists) and retaining full, strong dentition."
+        "The American Hairless Terrier is a small, energetic, affectionate terrier developed in Louisiana, famous for its smooth hairless variety (alongside a short-coated variety) and complete, strong dentition."
     },
     {
       question: "How tall and heavy is an American Hairless Terrier?",
       answer:
-        "Adults typically stand 12 to 16 inches at the withers and weigh proportionately between 12 and 16 pounds, possessing a surprisingly sturdy, muscular build."
+        "Adults typically stand 12 to 16 inches at the withers and weigh between 12 and 28 pounds, with a compact, smoothly muscled build."
     },
     {
       question: "How long does an American Hairless Terrier live?",
       answer:
-        "With proper skin protection, nutrition, and preventive veterinary care, the breed is very healthy and typically enjoys a lifespan of 14 to 16 years."
+        "With good skin protection, balanced nutrition, and routine veterinary care, American Hairless Terriers typically live 14 to 16 years."
     },
     {
-      question: "Do American Hairless Terriers shed a lot, and how are they groomed?",
+      question: "Do American Hairless Terriers shed, and how are they groomed?",
       answer:
-        "The hairless variety sheds absolutely nothing, making them fantastic for allergy sufferers. Grooming involves regular, gentle bathing to prevent blackheads and strictly applying canine sunscreen before going outdoors."
+        "The hairless variety does not shed at all. Care focuses on occasional gentle bathing to keep pores clear, applying pet-safe sunscreen or sunshirts outdoors, and regular nail and ear upkeep."
     },
     {
       question: "Can an American Hairless Terrier live in an apartment?",
       answer:
-        "Yes, they make exceptional apartment dogs. Their compact size, indoor nature, and moderate exercise needs make them perfectly suited for urban living, provided they receive daily walks."
+        "Yes. Their compact size, indoor-loving nature, and moderate daily exercise needs make them well suited to apartment living."
     },
     {
-      question: "Are American Hairless Terriers good with children?",
+      question: "Do American Hairless Terriers need clothes?",
       answer:
-        "Yes, they are exceptionally playful, affectionate, and good-natured, making them wonderful family companions for respectful children."
+        "Yes. Without fur for insulation or UV shielding, hairless dogs need warm sweaters or coats in cool weather and lightweight UPF sunshirts or pet-safe sunscreen in bright sun."
     },
     {
-      question: "Do American Hairless Terriers need to wear clothes?",
+      question: "What health screenings are recommended for an American Hairless Terrier?",
       answer:
-        "Yes. Because they have no protective fur, they absolutely require sweaters, coats, or pajamas in cold or breezy weather, and they need protection (sunscreen or shirts) from the sun."
-    },
-    {
-      question: "What are the main health concerns for an American Hairless Terrier?",
-      answer:
-        "Primary health concerns involve skin protection (sunburn and cold). Genetically, they are very healthy but should be screened for slipping kneecaps (patellar luxation) and an inherited eye condition called Primary Lens Luxation (PLL)."
+        "Recommended pre-breeding checks include veterinary patella, hip, and cardiac evaluations, periodic specialist eye exams, and DNA tests for Primary Lens Luxation (PLL) and Progressive Retinal Atrophy (PRA-prcd)."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
     "akc-american-hairless-terrier-breed-standard",
     "akc-american-hairless-terrier-breed-profile",
     "ukc-american-hairless-terrier-breed-standard",
     "ahtca-american-hairless-terrier-health",
     "ofa-american-hairless-terrier-chic-requirements",
+    "ofa-primary-lens-luxation",
+    "omia-aht-sgk3-hypotrichosis",
+    "pmc-sgk3-recessive-hairlessness-2019",
+    "the-dog-api",
     "wikimedia-american-hairless-terrier-in-finland",
     "wikimedia-american-hairless-terrier-adelor"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Scientific Name: Canis lupus familiaris (Domestic Dog)"
+        }
+      ],
+      verifiedOn: "2026-12-01",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Catalog-wide domestic-dog taxonomy verified via NatureServe Explorer; breed standards do not state binomial names."
     },
 
     alternateNames: {
-      reliability: "official_standard",
+      reliability: "reliable_source",
       sources: [
         {
-          id: "ukc-american-hairless-terrier-breed-standard",
+          id: "the-dog-api",
           role: "verified",
-          locator: "Name: American Hairless Terrier (AHT)"
+          locator: "breed.alt_names: AHT"
+        },
+        {
+          id: "ukc-american-hairless-terrier-breed-standard",
+          role: "cited",
+          locator: "American Hairless Terrier (AHT)"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: "Verified across UKC Standard."
+      verifiedOn: "2026-12-01",
+      note: "Verified across The Dog API and parent club / registry usage."
     },
 
     group: {
@@ -417,26 +423,31 @@ export const american_hairless_terrier: Breed = {
           locator: "Terrier Group"
         },
         {
-          id: "ukc-american-hairless-terrier-breed-standard",
+          id: "the-dog-api",
           role: "verified",
-          locator: "Terrier Group"
+          locator: "breed.breed_group: Terrier"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "Expressed in plain user-facing terminology without registry or show group names."
     },
 
-origin: {
+    origin: {
       reliability: "reliable_source",
       sources: [
         {
           id: "akc-american-hairless-terrier-breed-profile",
           role: "verified",
-          locator: "History: Developed in Louisiana, USA (Edwin and Willie Scott)"
+          locator: "History: Edwin and Willie Scott of Trout, Louisiana (1972)"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.origin: United States; history: Louisiana 1972"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note: null
     },
 
@@ -446,17 +457,22 @@ origin: {
         {
           id: "akc-american-hairless-terrier-breed-standard",
           role: "verified",
-          locator: "General Appearance, Head, Body, Coat"
+          locator: "General Appearance, Head, Body, Coat (Hairless and Coated varieties)"
         },
         {
           id: "akc-american-hairless-terrier-breed-profile",
           role: "verified",
-          locator: "About the Breed, History (Josephine, 1972 Rat Terrier litter), and Roles"
+          locator: "History (Josephine, Gypsy, Jemima, Snoopy; AKC January 2016) and Personality"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description and breed.history"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note:
-        "Synthesized in original prose from AKC and UKC official records."
+        "Rewritten in original prose synthesizing AKC, AHTCA, peer-reviewed SGK3 genetics, and The Dog API factual points."
     },
 
     physical: {
@@ -465,17 +481,22 @@ origin: {
         {
           id: "akc-american-hairless-terrier-breed-standard",
           role: "verified",
-          locator: "General Appearance, Size, Proportion, Substance, Head, Coat, Color, Gait"
+          locator: "Size, Proportion, Head, Dentition, Coat (Hairless/Coated), Color"
         },
         {
-          id: "ukc-american-hairless-terrier-breed-standard",
+          id: "pmc-sgk3-recessive-hairlessness-2019",
           role: "verified",
-          locator: "Physical characteristics, hairless and coated varieties, lack of dental issues"
+          locator: "Puppies born with sparse hair permanently lost within weeks; autosomal recessive 4-bp exon 4 deletion in SGK3"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "GET /breeds/{id}/colours (17 species-wide color variants)"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note:
-        "Conformation, wedge-shaped head, complete dentition, and hairless/coated varieties follow official standards."
+        "Follows AKC official standard excluding albino and merle; excluded merle from The Dog API's species-wide color list."
     },
 
     "physical.height": {
@@ -484,31 +505,46 @@ origin: {
         {
           id: "akc-american-hairless-terrier-breed-standard",
           role: "verified",
-          locator: "Size, Proportion, Substance: Ideal height is from 12 to 16 inches at the withers."
-        }
-      ],
-      verifiedOn: "2026-11-17",
-      note:
-        "Preserved in published unit of inches (12 to 16 inches) exactly as specified in the official AKC standard."
-    },
-
-    "physical.weight": {
-      reliability: "official_standard",
-      sources: [
-        {
-          id: "akc-american-hairless-terrier-breed-standard",
-          role: "verified",
-          locator: "Size, Proportion, Substance: Weight is proportionate to height."
+          locator: "Size, Proportion, Substance: Ideal height 12 to 16 inches at the withers"
         },
         {
           id: "akc-american-hairless-terrier-breed-profile",
           role: "verified",
-          locator: "Weight: 12-16 pounds"
+          locator: "Height: 12–16 inches"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.height.metric: 30–41 cm"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note:
-        "Preserved in published unit of pounds (12 to 16 pounds) exactly as specified in the official AKC profile to reflect the standard's proportionate requirement."
+        "Preserved in exact published inches (12–16 in) per AKC official standard and profile; The Dog API lists converted metric equivalents (30–41 cm)."
+    },
+
+    "physical.weight": {
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "akc-american-hairless-terrier-breed-profile",
+          role: "verified",
+          locator: "Weight: 12–28 pounds"
+        },
+        {
+          id: "akc-american-hairless-terrier-breed-standard",
+          role: "cited",
+          locator: "Weight proportionate to height (no fixed pound limits in PDF)"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.weight.metric: 5–7 kg"
+        }
+      ],
+      verifiedOn: "2026-12-01",
+      note:
+        "Corrected from 12–16 lb to 12–28 lb to match the live AKC breed profile in exact published pounds; The Dog API reports a narrower 5–7 kg range."
     },
 
     "physical.lifespanYears": {
@@ -517,11 +553,11 @@ origin: {
         {
           id: "akc-american-hairless-terrier-breed-profile",
           role: "verified",
-          locator: "Life Expectancy: 14-16 years"
+          locator: "Life Expectancy: 14–16 years"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: "Supported by kennel club actuarial profiles."
+      verifiedOn: "2026-12-01",
+      note: "Verified from live AKC breed profile (The Dog API omitted lifespan)."
     },
 
     "physical.sheddingLevel": {
@@ -530,15 +566,15 @@ origin: {
         {
           id: "akc-american-hairless-terrier-breed-profile",
           role: "verified",
-          locator: "Breed Traits: Shedding Level (1/5)"
+          locator: "Shedding: No Shedding"
         },
         {
           id: "akc-american-hairless-terrier-breed-standard",
           role: "verified",
-          locator: "Coat: Hairless Variety - hairless except for whiskers and guard hairs on the eyebrows."
+          locator: "Hairless variety devoid of body hair; Coated variety short and dense"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note: null
     },
 
@@ -548,16 +584,11 @@ origin: {
         {
           id: "akc-american-hairless-terrier-breed-standard",
           role: "verified",
-          locator: "Lips: tight and darkly pigmented."
-        },
-        {
-          id: "akc-american-hairless-terrier-breed-profile",
-          role: "verified",
-          locator: "Breed Traits: Drooling Level (1/5)"
+          locator: "Lips: Tight and clean"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: "Tight-fitting lips prevent drooling."
+      verifiedOn: "2026-12-01",
+      note: "Tight-fitting lips keep drooling minimal."
     },
 
     "temperament.traits": {
@@ -566,15 +597,20 @@ origin: {
         {
           id: "akc-american-hairless-terrier-breed-standard",
           role: "verified",
-          locator: "Temperament: Energetic, alert, curious, and intelligent. Playful and affectionate."
+          locator: "Temperament: Energetic, alert, curious, intelligent, playful, affectionate"
         },
         {
-          id: "ukc-american-hairless-terrier-breed-standard",
+          id: "akc-american-hairless-terrier-breed-profile",
           role: "verified",
-          locator: "Characteristics: Active terrier, great companions, eager to please."
+          locator: "Personality: Energetic, alert, curious; Good with Children; Good with Other Dogs: With Supervision"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.temperament: Alert, energetic, intelligent, friendly, playful, curious"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note: null
     },
 
@@ -584,12 +620,12 @@ origin: {
         {
           id: "akc-american-hairless-terrier-breed-profile",
           role: "cited",
-          locator: "Breed Traits & Characteristics trait ratings"
+          locator: "Breed Traits & Characteristics (Good with Children, With Supervision with other dogs, Occasional barking, Eager to Please)"
         }
       ],
       verifiedOn: null,
       note:
-        "Editorial 1–5 estimates based on documented companion terrier temperament, high family affection, high playfulness, and low independence."
+        "Editorial 1–5 ratings reflecting affectionate indoor devotion, playfulness, trainability, and terrier alertness."
     },
 
     care: {
@@ -598,12 +634,17 @@ origin: {
         {
           id: "akc-american-hairless-terrier-breed-profile",
           role: "cited",
-          locator: "Grooming, Exercise, Training, and Nutrition"
+          locator: "Regular Exercise, Monthly Grooming, Eager to Please"
+        },
+        {
+          id: "ahtca-american-hairless-terrier-health",
+          role: "cited",
+          locator: "Sun protection (pet-safe sunscreen, UPF 50+ sunshirts) and winter clothing guidance"
         }
       ],
       verifiedOn: null,
       note:
-        "Combines active small terrier management with intense hairless skin protection (sunscreen, winter coats) protocols."
+        "Combines small-terrier exercise with essential bare-skin sun and cold protection."
     },
 
     "care.exercise.level": {
@@ -612,10 +653,10 @@ origin: {
         {
           id: "akc-american-hairless-terrier-breed-profile",
           role: "verified",
-          locator: "Energy Level (4/5); Exercise Needs (3/5)"
+          locator: "Energy Level: Regular Exercise"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note: null
     },
 
@@ -625,12 +666,12 @@ origin: {
         {
           id: "akc-american-hairless-terrier-breed-profile",
           role: "cited",
-          locator: "Daily exercise recommendations for spirited companions"
+          locator: "Regular daily exercise guidance for small companion terrier"
         }
       ],
       verifiedOn: null,
       note:
-        "Estimated 30 to 45 minutes of daily activity reflects the moderate exercise demands of a small, lightly built companion."
+        "Estimated 30–45 minutes daily reflects moderate exercise needs for an agile small terrier."
     },
 
     "care.livingEnvironment.apartmentSuitable": {
@@ -639,10 +680,10 @@ origin: {
         {
           id: "akc-american-hairless-terrier-breed-profile",
           role: "verified",
-          locator: "Adaptability: Adapts Well to Apartment Living (5/5); highly suited for indoor life"
+          locator: "Compact indoor companion size (12–16 in) with occasional barking"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note: null
     },
 
@@ -652,10 +693,10 @@ origin: {
         {
           id: "akc-american-hairless-terrier-breed-profile",
           role: "verified",
-          locator: "Exercise and secure fenced-yard recommendations (requires sun/cold protection)"
+          locator: "Supervised outdoor play with weather protection"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note: null
     },
 
@@ -663,17 +704,17 @@ origin: {
       reliability: "reliable_source",
       sources: [
         {
-          id: "akc-american-hairless-terrier-breed-standard",
+          id: "ahtca-american-hairless-terrier-health",
           role: "verified",
-          locator: "Coat: Hairless Variety... lack of coat makes them sensitive to the sun and cold."
+          locator: "Summer & Sun Protection (sunburn risk, pet-safe sunscreen, UPF 50+ sunshirts) and cold-weather clothing"
         },
         {
-          id: "akc-american-hairless-terrier-breed-profile",
+          id: "akc-american-hairless-terrier-breed-standard",
           role: "verified",
-          locator: "Weather adaptation: extremely sensitive to cold (requires clothes) and sensitive to intense sun (requires sunscreen)."
+          locator: "Hairless variety lacks protective coat"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note: null
     },
 
@@ -683,7 +724,7 @@ origin: {
         {
           id: "akc-american-hairless-terrier-breed-profile",
           role: "cited",
-          locator: "Tolerates Being Alone: Low to moderate; deeply affectionate indoor companion"
+          locator: "Affectionate indoor companion temperament"
         }
       ],
       verifiedOn: null,
@@ -696,12 +737,11 @@ origin: {
         {
           id: "akc-american-hairless-terrier-breed-profile",
           role: "cited",
-          locator: "Nutrition: High-quality food formulated for small active breeds, strict portion control"
+          locator: "Nutrition for small active terrier breeds"
         }
       ],
       verifiedOn: null,
-      note:
-        "Standard nutritional recommendations for small terriers highly prone to joint stress if overweight."
+      note: "General nutrition guidance for small active terriers."
     },
 
     "nutrition.feedingFrequency": {
@@ -710,49 +750,59 @@ origin: {
         {
           id: "akc-american-hairless-terrier-breed-profile",
           role: "cited",
-          locator: "Life-stage feeding guidance and divided meals"
+          locator: "Life-stage divided meal recommendations"
         }
       ],
       verifiedOn: null,
-      note: "Standard canine life-stage feeding schedule for small breeds."
+      note: "General canine life-stage feeding schedule."
     },
 
     "health.overview": {
       reliability: "reliable_source",
       sources: [
         {
-          id: "ofa-american-hairless-terrier-chic-requirements",
+          id: "akc-american-hairless-terrier-breed-profile",
           role: "verified",
-          locator: "CHIC Program requirements: Eye Examination, Patellar Luxation, Cardiac, Legg-Calve-Perthes, PLL, PRA-prcd"
+          locator: "Health: cardiac disease, hip dysplasia, patellar luxation, Legg-Calvé-Perthes; Recommended Health Tests: Patella, Hip, Cardiac"
         },
         {
-          id: "ahtca-american-hairless-terrier-health",
+          id: "ofa-american-hairless-terrier-chic-requirements",
           role: "verified",
-          locator: "Best Practices: Full dentition maintenance, skin protection, PLL and PRA genetic testing"
+          locator: "CHIC screening panel including PLL, PRA-prcd, Patella, Cardiac, Eyes, Legg-Calvé-Perthes"
+        },
+        {
+          id: "pmc-sgk3-recessive-hairlessness-2019",
+          role: "verified",
+          locator: "Autosomal recessive 4-bp exon 4 deletion in SGK3 (Parker et al. 2017) preserving normal dentition"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note:
-        "Synthesizes parent club veterinary health records, genetic mandates (PLL/PRA), and national health registry screening protocols."
+        "Synthesizes AKC/AHTCA/OFA CHIC health screening protocols with peer-reviewed SGK3 genetics."
     },
 
     "health.commonConditions": {
       reliability: "reliable_source",
       sources: [
         {
-          id: "ahtca-american-hairless-terrier-health",
-          role: "verified",
-          locator: "Primary Lens Luxation (PLL), Patellar Luxation, Legg-Calve-Perthes, Cardiac anomalies, PRA-prcd"
-        },
-        {
           id: "akc-american-hairless-terrier-breed-profile",
           role: "verified",
-          locator: "Sunburn, cold sensitivity, skin irritations"
+          locator: "Cardiac disease, hip dysplasia, patellar luxation, Legg-Calvé-Perthes"
+        },
+        {
+          id: "ofa-primary-lens-luxation",
+          role: "verified",
+          locator: "American Hairless Terrier listed for Primary Lens Luxation (PLL): carrier 5–10% risk, affected onset 4–8 years"
+        },
+        {
+          id: "ahtca-american-hairless-terrier-health",
+          role: "verified",
+          locator: "Sunburn, skin care, and CHIC genetic screening"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note:
-        "Details documented genetic and environmental conditions in original prose without prohibited registry terms."
+        "Distinguishes bare-skin environmental vulnerability, DNA-screenable PLL/PRA-prcd, orthopedic conditions, and occasional cardiac anomalies."
     },
 
     "health.preventiveCare": {
@@ -761,30 +811,35 @@ origin: {
         {
           id: "ahtca-american-hairless-terrier-health",
           role: "cited",
-          locator: "Routine care, mandatory genetic PLL testing, joint protection, sunscreen application"
-        },
-        {
-          id: "akc-american-hairless-terrier-breed-profile",
-          role: "cited",
-          locator: "Skin bathing, ear hygiene, and clothing for cold weather"
+          locator: "Pet-safe sunscreen, UPF 50+ sunshirts, winter clothing, and pre-breeding clearances"
         }
       ],
       verifiedOn: null,
-      note: "Standard preventive care protocol tailored to hairless breeds."
+      note: "General preventive care tailored to hairless terriers."
     },
 
     "health.recommendedScreenings": {
       reliability: "reliable_source",
       sources: [
         {
+          id: "akc-american-hairless-terrier-breed-profile",
+          role: "verified",
+          locator: "Recommended Health Tests from National Breed Club: Patella Evaluation, Hip Evaluation, Cardiac Exam"
+        },
+        {
           id: "ofa-american-hairless-terrier-chic-requirements",
           role: "verified",
-          locator: "CHIC Program required screenings: CAER Eye examination, Clinical Patellar Luxation, Basic Cardiac, Legg-Calve-Perthes, PLL DNA, PRA-prcd DNA"
+          locator: "OFA CHIC requirements including PLL DNA, PRA-prcd DNA, Patellar Luxation, Cardiac, Legg-Calvé-Perthes, and Ophthalmic exam"
+        },
+        {
+          id: "ofa-primary-lens-luxation",
+          role: "verified",
+          locator: "DNA screening for Primary Lens Luxation in American Hairless Terriers"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note:
-        "Screenings summarize published parent club and health registry protocols."
+        "Combines National Breed Club recommendations and OFA CHIC testing protocols without naming registries in user-facing text."
     },
 
     "health.dentalCare": {
@@ -793,11 +848,11 @@ origin: {
         {
           id: "akc-american-hairless-terrier-breed-standard",
           role: "cited",
-          locator: "Jaws/teeth: Full complement of good sized teeth. Scissor bite."
+          locator: "Full complement of good-sized teeth with scissor bite"
         }
       ],
       verifiedOn: null,
-      note: "Standard home dental hygiene guidelines. Re-emphasizes that recessive gene allows full dentition."
+      note: "General small-terrier dental hygiene guidance."
     },
 
     "health.earCare": {
@@ -806,29 +861,24 @@ origin: {
         {
           id: "akc-american-hairless-terrier-breed-standard",
           role: "cited",
-          locator: "Ears: V-shaped, set at the outside edges of the skull... erect, tipped or button."
-        },
-        {
-          id: "akc-american-hairless-terrier-breed-profile",
-          role: "cited",
-          locator: "Ear hygiene and weekly inspection"
+          locator: "V-shaped ears carried erect, tipped, or button"
         }
       ],
       verifiedOn: null,
-      note: "Routine ear care protocol."
+      note: "Routine ear care guidance."
     },
 
     "health.skinCare": {
       reliability: "general_guidance",
       sources: [
         {
-          id: "akc-american-hairless-terrier-breed-profile",
+          id: "ahtca-american-hairless-terrier-health",
           role: "cited",
-          locator: "Skin washing, sunscreen application, avoiding heavy lotions"
+          locator: "Sun protection, UPF sunshirts, gentle cleansing, and avoiding pore-clogging creams"
         }
       ],
       verifiedOn: null,
-      note: "General skin protection and hygiene guidelines for hairless breeds."
+      note: "Skin protection and hygiene guidance for hairless dogs."
     },
 
     suitability: {
@@ -837,25 +887,35 @@ origin: {
         {
           id: "akc-american-hairless-terrier-breed-profile",
           role: "cited",
-          locator: "About the breed, Temperament, and Family life ratings"
+          locator: "No Shedding, Good with Children, Regular Exercise, Eager to Please"
         }
       ],
       verifiedOn: null,
       note:
-        "Suitability evaluations are editorial recommendations based on breed temperament, extreme lack of hair, indoor requirements, and low allergy impact."
+        "Editorial suitability assessment based on non-shedding skin, indoor warmth requirements, compact size, and playful companion temperament."
     },
 
     funFacts: {
       reliability: "reliable_source",
       sources: [
         {
+          id: "pmc-sgk3-recessive-hairlessness-2019",
+          role: "verified",
+          locator: "Autosomal recessive 4-bp exon 4 deletion in SGK3 (distinct from FOXI3); sparse birth hair lost within weeks"
+        },
+        {
+          id: "omia-aht-sgk3-hypotrichosis",
+          role: "verified",
+          locator: "OMIA 001279-9615: recessive hypotrichosis in American Hairless Terrier (SGK3)"
+        },
+        {
           id: "akc-american-hairless-terrier-breed-profile",
           role: "verified",
-          locator: "Louisiana origins, Josephine the foundation dog (1972 Rat Terrier litter), SGK3 recessive mutation, full dentition vs dominant lethal hairless breeds"
+          locator: "1972 Trout, Louisiana origin from Rat Terrier puppy Josephine"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: "Verified historical folklore and genetic foundation facts."
+      verifiedOn: "2026-12-01",
+      note: "Verified genetic and historical facts."
     },
 
     faq: {
@@ -864,24 +924,24 @@ origin: {
         {
           id: "akc-american-hairless-terrier-breed-standard",
           role: "verified",
-          locator: "Origin, height (12-16 in), weight (12-16 lbs), coat, and colors"
+          locator: "Height (12–16 in), hairless and coated varieties, full dentition"
         },
         {
           id: "akc-american-hairless-terrier-breed-profile",
           role: "verified",
-          locator: "Lifespan (14-16 years), apartment living, child suitability, clothing needs, and grooming"
+          locator: "Weight (12–28 lb), lifespan (14–16 years), non-shedding, patella/hip/cardiac screening"
         },
         {
-          id: "ahtca-american-hairless-terrier-health",
+          id: "ofa-primary-lens-luxation",
           role: "verified",
-          locator: "Main health concerns (Skin, PLL, Patellas) and recommended health screening panel"
+          locator: "PLL DNA screening"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note:
-        "FAQ answers synthesize verified standards, kennel club publications, and veterinary data without naming registries in prose."
+        "FAQ answers synthesize verified kennel club, parent club, and genetic data in original prose."
     }
   },
 
-  updatedOn: "2026-11-17"
+  updatedOn: "2026-12-01"
 };

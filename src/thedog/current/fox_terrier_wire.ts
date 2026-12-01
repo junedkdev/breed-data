@@ -1,22 +1,23 @@
 import type { Breed } from "../../schema/breed.types";
 
-export const american_hairless_terrier: Breed = {
-  slug: "american-hairless-terrier",
-  name: "American Hairless Terrier",
+export const fox_terrier_wire: Breed = {
+  slug: "fox-terrier-wire",
+  name: "Fox Terrier (Wire)",
   scientificName: null,
   alternateNames: [
-    "AHT",
+    "Wire Fox Terrier",
+    "Wirehaired Fox Terrier",
   ],
   group: "Terrier",
   origin: {
-    country: "United States",
+    country: "England",
     region: null,
   },
   images: [],
   overview: {
     summary: null,
-    description: "Small to medium-sized, active and inquisitive terrier that comes in both hairless and coated varieties, notable for its alert expression, compact build, and friendly, intelligent nature",
-    history: "Originated in Louisiana in 1972 when a hairless puppy named Josephine was born in a litter of Rat Terriers. Developed by Edwin and Willie Scott, recognized by UKC in 1999 and AKC in 2016",
+    description: "Small, compact terrier with distinctive dense wiry coat, beard, and alert expression. This bold, energetic breed was developed for fox hunting and combines confidence with an independent spirit.",
+    history: "Developed in England in the 18th-19th century for fox hunting, working to bolt foxes above and below ground alongside hounds. One of the oldest terrier breeds recognized by major kennel clubs.",
     originalPurpose: null,
     currentRoles: [],
   },
@@ -25,26 +26,29 @@ export const american_hairless_terrier: Breed = {
     height: {
       unit: "cm",
       male: {
-        min: 30,
-        max: 41,
+        min: 38,
+        max: 39,
       },
       female: {
-        min: 30,
-        max: 41,
+        min: 36,
+        max: 39,
       },
     },
     weight: {
       unit: "kg",
       male: {
-        min: 5,
-        max: 7,
+        min: 7.7,
+        max: 8.6,
       },
       female: {
-        min: 5,
-        max: 7,
+        min: 6.8,
+        max: 7.7,
       },
     },
-    lifespanYears: null,
+    lifespanYears: {
+      min: 12,
+      max: 15,
+    },
     coatType: null,
     coatLength: null,
     coatColors: [
@@ -73,11 +77,10 @@ export const american_hairless_terrier: Breed = {
   temperament: {
     traits: [
       "Alert",
+      "confident",
       "energetic",
       "intelligent",
-      "friendly",
       "playful",
-      "curious",
     ],
     scores: {
       affection: null,
@@ -256,7 +259,7 @@ export const american_hairless_terrier: Breed = {
         },
       ],
       verifiedOn: "2026-12-01",
-      note: "The Dog API gave one range for the breed and did not separate males and females.",
+      note: null,
     },
     "physical.height.female.max": {
       reliability: "reliable_source",
@@ -268,13 +271,19 @@ export const american_hairless_terrier: Breed = {
         },
       ],
       verifiedOn: "2026-12-01",
-      note: "The Dog API gave one range for the breed and did not separate males and females.",
+      note: null,
     },
     "physical.lifespanYears": {
-      reliability: "unavailable",
-      sources: [],
-      verifiedOn: null,
-      note: "The Dog API response did not include this.",
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span",
+        },
+      ],
+      verifiedOn: "2026-12-01",
+      note: null,
     },
     "physical.coatType": {
       reliability: "unavailable",
@@ -616,7 +625,7 @@ export const american_hairless_terrier: Breed = {
         },
       ],
       verifiedOn: "2026-12-01",
-      note: "The Dog API gave one range for the breed and did not separate males and females.",
+      note: null,
     },
     "physical.weight.female.max": {
       reliability: "reliable_source",
@@ -628,7 +637,7 @@ export const american_hairless_terrier: Breed = {
         },
       ],
       verifiedOn: "2026-12-01",
-      note: "The Dog API gave one range for the breed and did not separate males and females.",
+      note: null,
     },
   },
   updatedOn: "2026-12-01",

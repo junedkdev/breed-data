@@ -18670,74 +18670,74 @@ export const sources = defineSources({
     note: "Photograph (570 x 600 px) of a male red-sesame Shikoku Ken by Canarian (captured 2016-12-10, uploaded 2016-12-11). Licensed under CC BY-SA 4.0 on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "akc-american-hairless-terrier-breed-standard": {
+"akc-american-hairless-terrier-breed-standard": {
     id: "akc-american-hairless-terrier-breed-standard",
     name: "American Kennel Club - Official Standard of the American Hairless Terrier",
     url: "https://images.akc.org/pdf/breeds/standards/AmericanHairlessTerrier.pdf",
     type: "official_breed_standard",
     publishedOn: "2016-01-01",
-    accessedOn: "2026-11-17",
-    note: "Official AKC breed standard (Terrier Group, approved 2015, effective 2016) establishing height (12 to 16 inches), proportionate weight, hairless and coated varieties, complete dentition, and energetic terrier temperament.",
+    accessedOn: "2026-12-01",
+    note: "Official AKC breed standard (Terrier Group, effective January 2016) establishing ideal height (12 to 16 inches), proportionate weight, hairless and coated varieties, complete scissor-bite dentition, and energetic terrier temperament.",
     publisher: "American Kennel Club"
   },
-  "akc-american-hairless-terrier-breed-profile": {
+"akc-american-hairless-terrier-breed-profile": {
     id: "akc-american-hairless-terrier-breed-profile",
     name: "American Kennel Club - American Hairless Terrier Dog Breed Information",
     url: "https://www.akc.org/dog-breeds/american-hairless-terrier/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-17",
-    note: "Official AKC breed profile covering Louisiana history, Josephine foundation, recessive SGK3 mutation, weight (12-16 pounds), lifespan (14-16 years), apartment adaptability, temperament, and skin care.",
+    accessedOn: "2026-12-01",
+    note: "Official AKC breed profile covering Trout, Louisiana history (Josephine, 1972), height (12-16 inches), weight (12-28 pounds), life expectancy (14-16 years), non-shedding coat, and recommended health tests (patella, hip, cardiac).",
     publisher: "American Kennel Club"
   },
-  "ukc-american-hairless-terrier-breed-standard": {
+"ukc-american-hairless-terrier-breed-standard": {
     id: "ukc-american-hairless-terrier-breed-standard",
     name: "United Kennel Club - American Hairless Terrier Breed Standard",
     url: "https://www.ukcdogs.com/american-hairless-terrier",
     type: "official_breed_standard",
     publishedOn: "2004-01-01",
-    accessedOn: "2026-11-17",
-    note: "Official UKC breed standard (Terrier Group, recognized 2004) covering conformation, rectangular proportions, skin colors, lack of dominant lethal dental issues, and highly affectionate companion behavior.",
+    accessedOn: "2026-12-01",
+    note: "United Kennel Club Terrier Group breed standard reference (direct page fetch restricted during verification).",
     publisher: "United Kennel Club"
   },
-  "ahtca-american-hairless-terrier-health": {
+"ahtca-american-hairless-terrier-health": {
     id: "ahtca-american-hairless-terrier-health",
-    name: "American Hairless Terrier Club of America - Health and Disease Testing",
-    url: "https://ahtca.info/",
+    name: "American Hairless Terrier Club of America - Health & Genetic Profiling Guidelines",
+    url: "https://www.ahtca.info/health",
     type: "breed_club",
     publishedOn: null,
-    accessedOn: "2026-11-17",
-    note: "Official national parent club health portal documenting structural health risks and mandatory pre-breeding health testing, explicitly requiring Primary Lens Luxation (PLL), PRA-prcd, Cardiac, and Patellar Luxation screenings.",
+    accessedOn: "2026-12-01",
+    note: "Official national parent club health page detailing recessive hairless genetics, CHIC testing recommendations, and bare-skin sun/cold protection (pet-safe sunscreen and UPF 50+ sunshirts).",
     publisher: "American Hairless Terrier Club of America"
   },
-  "ofa-american-hairless-terrier-chic-requirements": {
+"ofa-american-hairless-terrier-chic-requirements": {
     id: "ofa-american-hairless-terrier-chic-requirements",
     name: "Orthopedic Foundation for Animals - American Hairless Terrier CHIC Requirements",
     url: "https://ofa.org/chic-programs/browse-by-breed/?breed=AHT",
     type: "veterinary",
     publishedOn: null,
-    accessedOn: "2026-11-17",
-    note: "Official OFA Canine Health Information Center (CHIC) testing requirements for the American Hairless Terrier, mandating CAER Eye examination, Clinical Patellar Luxation, Legg-Calve-Perthes, Cardiac, and DNA tests for PLL and PRA-prcd.",
+    accessedOn: "2026-12-01",
+    note: "Official OFA Canine Health Information Center (CHIC) testing requirements for the American Hairless Terrier, covering eye examination, patellar luxation, Legg-Calvé-Perthes, cardiac evaluation, and DNA tests for PLL and PRA-prcd.",
     publisher: "Orthopedic Foundation for Animals"
   },
-  "wikimedia-american-hairless-terrier-in-finland": {
+"wikimedia-american-hairless-terrier-in-finland": {
     id: "wikimedia-american-hairless-terrier-in-finland",
     name: "Wikimedia Commons - File:American Hairless Terrier in Finland.jpg",
     url: "https://commons.wikimedia.org/wiki/File:American_Hairless_Terrier_in_Finland.jpg",
     type: "other",
-    publishedOn: "2016-10-29",
-    accessedOn: "2026-11-17",
-    note: "High-resolution photograph (600 x 526 px) of a male American Hairless Terrier standing outdoors by Canarian (captured and uploaded 2016-10-29). Licensed under CC BY-SA 4.0 on Wikimedia Commons.",
+    publishedOn: "2016-11-07",
+    accessedOn: "2026-12-01",
+    note: "Photograph (600 x 526 px) of a male American Hairless Terrier standing outdoors by Canarian (captured 2016-10-29, uploaded 2016-11-07). Licensed under CC BY-SA 4.0 on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-american-hairless-terrier-adelor": {
+"wikimedia-american-hairless-terrier-adelor": {
     id: "wikimedia-american-hairless-terrier-adelor",
     name: "Wikimedia Commons - File:American Hairless Terrier Adelor.jpg",
     url: "https://commons.wikimedia.org/wiki/File:American_Hairless_Terrier_Adelor.jpg",
     type: "other",
-    publishedOn: "2009-07-23",
-    accessedOn: "2026-11-17",
-    note: "Photograph (1536 x 2304 px) featuring an adult American Hairless Terrier standing on a rocky surface by Nyaah (captured and uploaded 2009-07-23). Licensed under CC BY-SA 3.0 on Wikimedia Commons.",
+    publishedOn: "2009-11-16",
+    accessedOn: "2026-12-01",
+    note: "Photograph (1536 x 2304 px) of an adult American Hairless Terrier ('Adelor') standing on rock by Nyaah (captured 2009-07-23, uploaded by Nyaah~commonswiki on 2009-11-16). Licensed under CC BY-SA 3.0 / GFDL on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
   "van-asch-2005-portuguese-dog-mtdna": {
@@ -26652,6 +26652,166 @@ export const sources = defineSources({
     publishedOn: "2007-03-22",
     accessedOn: "2026-12-01",
     note: "High-resolution photograph (1024 x 768 px) of a black Labrador Retriever and a chocolate Labrador Retriever outdoors by Flickr user dmealiffe (EXIF capture date 2006-03-05 on Nikon D50, uploaded to Wikimedia Commons by Pharaoh Hound on 2007-03-22, license confirmed by FlickreviewR on 2007-04-05). Licensed under CC BY-SA 2.0 Generic.",
+    publisher: "Wikimedia Commons"
+  },
+  "omia-aht-sgk3-hypotrichosis": {
+    id: "omia-aht-sgk3-hypotrichosis",
+    name: "OMIA - Hypotrichosis, recessive in Canis lupus familiaris (OMIA 001279-9615)",
+    url: "https://omia.org/OMIA001279/9615/",
+    type: "scientific_publication",
+    publishedOn: null,
+    accessedOn: "2026-12-01",
+    note: "Online Mendelian Inheritance in Animals (OMIA) curated entry for autosomal recessive hypotrichosis in American Hairless Terriers caused by a 4-bp deletion in SGK3.",
+    publisher: "Online Mendelian Inheritance in Animals (University of Sydney)"
+  },
+  "pmc-sgk3-recessive-hairlessness-2019": {
+    id: "pmc-sgk3-recessive-hairlessness-2019",
+    name: "Hytönen & Lohi (2019) - A frameshift insertion in SGK3 leads to recessive hairlessness in Scottish Deerhounds (reviewing AHT SGK3 deletion)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6536473/",
+    type: "scientific_publication",
+    publishedOn: "2019-03-29",
+    accessedOn: "2026-12-01",
+    note: "Peer-reviewed Human Genetics paper (2019;138:535-539; PMCID: PMC6536473) detailing the American Hairless Terrier's autosomal recessive 4-bp exon 4 deletion in SGK3 (Parker et al. 2017) and early postnatal loss of sparse birth hair without dominant-gene dental defects.",
+    publisher: "Human Genetics (via PubMed Central)"
+  },
+  "fci-rottweiler-official-standard": {
+    id: "fci-rottweiler-official-standard",
+    name: "FCI - Rottweiler Official Breed Standard No. 147",
+    url: "https://www.fci.be/Nomenclature/Standards/147g02-en.pdf",
+    type: "official_breed_standard",
+    publishedOn: "2018-07-24",
+    accessedOn: "2026-12-01",
+    note: "Official English FCI Standard No. 147 (valid official standard dated 2018-06-15, English publication dated 2018-07-24, translated by Mrs. Chris Seidler, revised by Peter Friedrich). Covers German origin in Rottweil (Roman legion drover dogs, 'Rottweil butcher's dog' cattle-driving and carting heritage, 1910 police-dog recognition), Group 2 Section 2.1 Molossian/Mastiff type classification with working trial, body length <= height + 15%, chest depth ~50% height, 1:1.5 muzzle-to-skull ratio, tight black lips, dark gums, complete 42-tooth scissor bite, dark brown almond eyes, high wide triangular drop ears, natural hock-length tail, 45° shoulder slope, coarse flat medium black-and-tan double coat with hidden undercoat, disqualifications (missing any tooth, entropion/ectropion, yellow eyes, long/wavy coat, white markings, natural bobtail), withers height (males 61-68 cm, correct 65-66 cm; females 56-63 cm, correct 60-61 cm), and weight (males 50 kg, females approx. 42 kg).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "fci-rottweiler-nomenclature": {
+    id: "fci-rottweiler-nomenclature",
+    name: "FCI - Rottweiler Breed Nomenclature (No. 147)",
+    url: "https://www.fci.be/en/nomenclature/Rottweiler-147.html",
+    type: "official_breed_standard",
+    publishedOn: "2018-07-24",
+    accessedOn: "2026-12-01",
+    note: "Official FCI breed nomenclature record confirming Germany as country of origin, Group 2 Section 2.1 Molossian/Mastiff type classification with working trial, definitive acceptance date (1955-01-01), valid official standard date (2018-06-15), English standard publication date (2018-07-24), and official multilingual name (Rottweiler).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "adrk-rottweiler-zuchtordnung-2026": {
+    id: "adrk-rottweiler-zuchtordnung-2026",
+    name: "Allgemeiner Deutscher Rottweiler-Klub e.V. (ADRK) - Zuchtordnung (Stand 01.07.2026)",
+    url: "https://adrk.de/attachments/article/87/Zuchtordnung_0726.pdf",
+    type: "breed_club",
+    publishedOn: "2026-07-01",
+    accessedOn: "2026-12-01",
+    note: "Official country-of-origin German parent breed club (ADRK) breeding regulations edition dated 1 July 2026. Mandates pre-breeding radiographic hip dysplasia (HD) and elbow dysplasia (ED, required concurrently with HD since 1996) evaluations, passed BH companion-dog test, passed ZTP breeding suitability and temperament evaluation, litter protection intervals, and breeding-exclusion registry oversight.",
+    publisher: "Allgemeiner Deutscher Rottweiler-Klub e.V."
+  },
+  "rkc-rottweiler-breed-standard": {
+    id: "rkc-rottweiler-breed-standard",
+    name: "The Royal Kennel Club - Rottweiler Breed Standard",
+    url: "https://www.royalkennelclub.com/breed-standards/working/rottweiler/",
+    type: "official_breed_standard",
+    publishedOn: "2025-04-01",
+    accessedOn: "2026-12-01",
+    note: "Official Royal Kennel Club breed standard (Working Group, updated April 1, 2025) confirming stalwart compact powerful build, good-natured courageous biddable temperament, 50% brisket depth, 9:10 height-to-body-length ratio, 2:3 muzzle-to-skull ratio, complete scissor bite, dark brown almond eyes, natural horizontal/sabre undocked tail carriage, and coarse flat double coat with undercoat essential on neck and thighs.",
+    publisher: "The Royal Kennel Club"
+  },
+  "rkc-rottweiler-breed-profile": {
+    id: "rkc-rottweiler-breed-profile",
+    name: "The Royal Kennel Club - Rottweiler Breeds A to Z",
+    url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/rottweiler/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-01",
+    note: "Official Royal Kennel Club Breeds A to Z profile confirming large size, more than 2 hours daily exercise, large house suitability, weekly grooming, Sheds Yes, Black & Tan as sole standard colour, Breed Watch Category 2 status, Good Practice pre-breeding tests (JLPP DNA test, BVA/KC Elbow Dysplasia Scheme, BVA/KC Hip Dysplasia Scheme), and Best Practice tests (LEMP-2 DNA test and BVA/KC/ISDS Eye Scheme).",
+    publisher: "The Royal Kennel Club"
+  },
+  "akc-rottweiler-breed-profile": {
+    id: "akc-rottweiler-breed-profile",
+    name: "American Kennel Club - Rottweiler Dog Breed Information",
+    url: "https://www.akc.org/dog-breeds/rottweiler/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-01",
+    note: "Official AKC breed profile (Working Group, recognized 1931; 1901 German club, 1971 US parent club) documenting US height (24-27 in male, 22-25 in female), US weight (95-135 lb male, 80-100 lb female), life expectancy (9-10 years), loyal/loving/confident guardian character, nickname 'Rottie', moderate shedding with heavier spring/fall blows, weekly brushing/toothbrushing/nail grinding, swimming/carting/herding/tracking aptitude, no-roughhousing training guidance, and national club recommended health tests (Hips, Elbows, Cardiac, Ophthalmologist, JLPP DNA).",
+    publisher: "American Kennel Club"
+  },
+  "arc-rottweiler-mandatory-practices": {
+    id: "arc-rottweiler-mandatory-practices",
+    name: "American Rottweiler Club (ARC) - Mandatory Practices & CHIC Health Requirements",
+    url: "https://www.amrottclub.org/wp-content/uploads/2019/10/Mandatory-Practices-eff-2019-10-15.pdf",
+    type: "breed_club",
+    publishedOn: "2019-10-15",
+    accessedOn: "2026-12-01",
+    note: "Official US parent breed club (American Rottweiler Club) Mandatory Practices effective October 15, 2019 detailing CHIC requirements for breeding stock: OFA Hip Certification (>=24 months), OFA Elbow radiographs (>=24 months), Cardiac Normal evaluation (>=24 months, board-certified cardiologist echocardiogram strongly recommended), Ophthalmologist Eye exam (>=24 months), and mandatory avoidance of producing puppies affected by Juvenile Laryngeal Paralysis & Polyneuropathy (JLPP).",
+    publisher: "American Rottweiler Club"
+  },
+  "skk-rottweiler-profile": {
+    id: "skk-rottweiler-profile",
+    name: "Svenska Kennelklubben (SKK) - Rottweiler Rasprofil",
+    url: "https://www.skk.se/hundraser/rottweiler/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-01",
+    note: "Official Swedish Kennel Club (SKK) breed profile confirming German Rottweil origin ('Rottweiler Metzgerhund'), height (61-68 cm males, 56-63 cm females), easy-care short double coat, friendly stable working nature paired with drive/integrity/some dominance requiring training from 8 weeks of age plus puppy and obedience classes, and breed health highlights noting hip dysplasia (HD), elbow dysplasia (ED), and JLPP.",
+    publisher: "Svenska Kennelklubben"
+  },
+  "pmc-oneill-2017-uk-rottweiler-epidemiology": {
+    id: "pmc-oneill-2017-uk-rottweiler-epidemiology",
+    name: "Rottweilers under primary veterinary care in the UK: demography, mortality and disorders (Canine Genetics and Epidemiology 2017)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5698930/",
+    type: "scientific",
+    publishedOn: "2017-11-22",
+    accessedOn: "2026-12-01",
+    note: "Peer-reviewed VetCompass primary-care epidemiological study by O'Neill, Seah, Church, and Brodbelt (Canine Genet Epidemiol 2017 Nov 22;4:13, PMID 29201384, PMC5698930) covering 5,321 UK Rottweilers: median adult weight 48.5 kg (males) and 41.5 kg (females); median longevity 9.0 years overall (9.5 yr females vs. 8.7 yr males, P=0.002); top causes of death neoplasia (33.0%), inability to stand (16.0%), and mass-associated disorder (7.1%); most prevalent specific disorders aggression (7.46%), overweight/obesity (7.06%), otitis externa (6.14%), and degenerative joint disease (4.69%); male predisposition to pyotraumatic dermatitis (4.05% vs. 1.76%).",
+    publisher: "Canine Genetics and Epidemiology / National Library of Medicine (PMC)"
+  },
+  "pmc-mhlanga-2016-rottweiler-rab3gap1-jlpp": {
+    id: "pmc-mhlanga-2016-rottweiler-rab3gap1-jlpp",
+    name: "A Homozygous RAB3GAP1:c.743delC Mutation in Rottweilers with Neuronal Vacuolation and Spinocerebellar Degeneration (JVIM 2016)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4913561/",
+    type: "scientific",
+    publishedOn: "2016-03-10",
+    accessedOn: "2026-12-01",
+    note: "Peer-reviewed University of Missouri study by Mhlanga-Mutangadura, Johnson, Ashwini, Shelton, Wennogle, Kuroki, and O'Brien (J Vet Intern Med 2016;30(3):813-818, Epub 2016-03-10, PMID 26968732, PMC4913561) identifying the homozygous autosomal-recessive RAB3GAP1:c.743delC deletion in 8/8 Rottweilers with early-onset (3-4 months) laryngeal paralysis, pelvic-limb ataxia, cataracts, and neuronal vacuolation (JLPP / NVSD), with 23 heterozygous carriers found among 128 clinically unaffected Rottweilers.",
+    publisher: "Journal of Veterinary Internal Medicine / National Library of Medicine (PMC)"
+  },
+  "pmc-minor-2018-canine-napepld-lemp": {
+    id: "pmc-minor-2018-canine-napepld-lemp",
+    name: "Canine NAPEPLD-associated models of human myelin disorders (Scientific Reports 2018)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5895582/",
+    type: "scientific",
+    publishedOn: "2018-04-11",
+    accessedOn: "2026-12-01",
+    note: "Peer-reviewed study by Minor, Letko, Becker, Drögemüller et al. (Sci Rep 2018 Apr 11;8:5818, PMID 29643404, PMC5895582) identifying the autosomal-recessive NAPEPLD exon-3 frameshift insertion (c.345_346insC; p.Glu116ArgfsTer186) causing juvenile-to-young-adult Leukoencephalomyelopathy (LEMP) in Rottweilers (and Great Danes), enabling preventive pre-breeding DNA screening.",
+    publisher: "Scientific Reports / National Library of Medicine (PMC)"
+  },
+  "pmc-canine-sas-genetics-2021": {
+    id: "pmc-canine-sas-genetics-2021",
+    name: "Genetics of canine subvalvular aortic stenosis (SAS) (PMC8103588, 2021)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8103588/",
+    type: "scientific",
+    publishedOn: "2021-05-07",
+    accessedOn: "2026-12-01",
+    note: "Peer-reviewed veterinary cardiology genetics review (published May 7, 2021, PMC8103588) examining congenital subvalvular aortic stenosis (SAS) predisposition and breeding screening in high-risk large breeds including the Rottweiler, Newfoundland, Boxer, Golden Retriever, and German Shepherd.",
+    publisher: "National Library of Medicine (PMC)"
+  },
+  "wikimedia-rottweiler-adrk-herrmann": {
+    id: "wikimedia-rottweiler-adrk-herrmann",
+    name: "Wikimedia Commons - File:Rottweiler.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Rottweiler.jpg",
+    type: "other",
+    publishedOn: "2005-06-20",
+    accessedOn: "2026-12-01",
+    note: "Photograph (1000 x 760 px) of an adult male Rottweiler with natural undocked tail donated by Dr. Manfred Herrmann (Allgemeiner Deutscher Rottweiler-Klub e.V., ADRK) and uploaded to Wikimedia Commons by Caronna on 2005-06-20. Licensed under CC BY-SA 3.0 Unported (and GFDL).",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-rottweiler-portrait-pedro-simoes": {
+    id: "wikimedia-rottweiler-portrait-pedro-simoes",
+    name: "Wikimedia Commons - File:Rottweiler portrait.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Rottweiler_portrait.jpg",
+    type: "other",
+    publishedOn: "2007-06-08",
+    accessedOn: "2026-12-01",
+    note: "High-resolution portrait photograph (3216 x 2136 px) of a Rottweiler in Sesimbra, Portugal by Pedro Simões (EXIF capture date 2006-04-08 on Nikon D2X, uploaded to Wikimedia Commons via Flickr upload bot on 2007-06-08 and reviewed by Pharaoh Hound). Licensed under CC BY 2.0 Generic.",
     publisher: "Wikimedia Commons"
   },
 });
