@@ -10,73 +10,72 @@ export const pont_audemer_spaniel: Breed = {
     "Épagneul de Pont-Audemer"
   ],
 
-  group:
-    "Pointing Dogs; Section 1.2 — Continental Pointing Dogs, Spaniel type (with working trial; also classified in the Sporting and Gun Dog groups)",
+  group: "Sporting",
 
   origin: {
     country: "France",
-    region: "Normandy (Marais Vernier region)"
+    region: "Normandy (Pont-Audemer and Marais Vernier region)"
   },
 
   images: [
     {
-      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Epagneul_de_Pont-Audemer.jpg",
+      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Pont-Audemer_Spaniel.jpg",
       sourcePage:
-        "https://commons.wikimedia.org/wiki/File:Epagneul_de_Pont-Audemer.jpg",
-      title: "Epagneul de Pont-Audemer.jpg",
+        "https://commons.wikimedia.org/wiki/File:Pont-Audemer_Spaniel.jpg",
+      title: "Pont-Audemer Spaniel.jpg",
       description:
-        "An adult Pont-Audemer Spaniel standing outdoors, clearly showing its distinctive curly brown and white roan coat and the curly topknot on its head.",
+        "Adult male Pont-Audemer Spaniel displaying its curly, ruffled brown coat, distinctive crown topknot, and long fringed ears",
       creator: "Canarian",
       uploader: "Canarian",
-      capturedOn: "2015-05-18",
-      uploadedOn: "2015-05-18",
-      width: 2592,
-      height: 1944,
+      capturedOn: "2017-12-08",
+      uploadedOn: "2018-01-30",
+      width: 2249,
+      height: 1773,
       licenseId: "cc-by-sa-4.0",
       attribution:
-        "Photo by Canarian, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Epagneul_de_Pont-Audemer.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
+        "Photo by Canarian, via Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Pont-Audemer_Spaniel.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must be shared under the same or a compatible license.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-17"
+      metadataCheckedOn: "2026-12-01"
     },
     {
-      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Pont_Audemer_Spaniel_1.jpg",
+      url: "https://commons.wikimedia.org/wiki/Special:FilePath/04031158_Epagneul_Pont_Audemer.jpg",
       sourcePage:
-        "https://commons.wikimedia.org/wiki/File:Pont_Audemer_Spaniel_1.jpg",
-      title: "Pont Audemer Spaniel 1.jpg",
+        "https://commons.wikimedia.org/wiki/File:04031158_Epagneul_Pont_Audemer.jpg",
+      title: "04031158 Epagneul Pont Audemer.jpg",
       description:
-        "A profile view of a Pont-Audemer Spaniel in a grassy field, highlighting the robust, stocky build and the long, curly hair framing the face.",
-      creator: "Lilly M",
-      uploader: "Lilly M",
-      capturedOn: "2007-06-16",
-      uploadedOn: "2007-06-25",
-      width: 2304,
-      height: 1728,
+        "Portrait of a Pont-Audemer Spaniel showing its bare forehead, curly brown topknot, and dark amber eyes",
+      creator: "Alephalpha",
+      uploader: "Craig Pemberton",
+      capturedOn: null,
+      uploadedOn: "2009-09-14",
+      width: 722,
+      height: 826,
       licenseId: "cc-by-sa-3.0",
       attribution:
-        "Photo by Lilly M, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Pont_Audemer_Spaniel_1.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
+        "Photo by Alephalpha (cropped by Craig Pemberton), via Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:04031158_Epagneul_Pont_Audemer.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must be shared under the same or a compatible license.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-17"
+      metadataCheckedOn: "2026-12-01"
     }
   ],
 
   overview: {
     summary:
-      "A rare, rustic, and highly affectionate French pointing dog, famous for its curly, ruffled coat, striking topknot, and immense passion for hunting in marshlands and water.",
+      "A rare, sturdy French pointing spaniel wrapped in a curly, ruffled brown coat with a signature crown topknot, cherished for marshland water work and a gentle, upbeat nature.",
 
     description:
-      "The Pont-Audemer Spaniel is a stocky, vigorous, and unique continental pointing dog that stands out for its delightfully rustic appearance. It is completely covered in curly, slightly ruffled hair that closely resembles a water spaniel, yet it functions primarily as a highly capable pointing breed. Its most defining physical characteristic is a curly topknot (a 'wig' of hair) on the top of the skull, which leaves the forehead bare and falls to frame the face alongside long, heavily feathered drop ears. The coat is generally brown or brown and white (frequently roan), exhibiting a beautiful dead-leaf shimmer that serves as excellent camouflage in dense, marshy environments. Because of its comical topknot and exceedingly cheerful, lively temperament, the breed earned the enduring nickname 'le petit clown des marais' (the little clown of the marshes). In the field, it is a hardy, tireless worker completely undeterred by cold water or brambles. At home, it is exceptionally gentle, profoundly affectionate, and makes a calm, devoted family companion.",
+      "The Pont-Audemer Spaniel is a compact, vigorous continental pointing dog immediately recognizable by its rustic, curly jacket. Although its dense, slightly ruffled hair recalls a water spaniel, it works as an adept pointing and retrieving bird dog. Its most eye-catching feature is a tight curly topknot perched high on the skull that leaves the forehead bare and merges with long, silky, curly ear fringes to frame the face like a wig. Coats are brown, brown and white, or brown roan, often carrying a warm dead-leaf sheen suited to wetland camouflage. Cheerful and slightly comical in expression, the breed earned the French nickname 'le petit clown des marais' (the little clown of the marshes). Out in cold marshes and thick cover it is tough, agile, and tireless; indoors it settles into an affectionate, gentle, family-centered companion.",
 
     history:
-      "Originating in the Normandy region of France—specifically around the Marais Vernier and the town of Pont-Audemer—this rare spaniel traces its roots back to the seventeenth century. While its precise lineage is somewhat obscured, it is widely believed to have been developed by crossing old French pointing spaniels with the Irish Water Spaniel (or potentially an English water spaniel) to create a rugged, weather-resistant dog perfectly suited for hunting waterfowl in freezing marshes. Highly prized by local hunters for its stamina and staunch pointing ability, the breed remained a regional secret for many years. Like many European breeds, its numbers were devastated during the First and Second World Wars, bringing it dangerously close to extinction. Following World War II, dedicated French breed enthusiasts worked tirelessly to revitalize the population, though the Pont-Audemer Spaniel remains one of the rarest of all French pointing breeds today, cherished both for its immense working utility and its delightfully sweet disposition.",
+      "Developed during the nineteenth century around Pont-Audemer and the Marais Vernier wetlands of Normandy, France, this rare spaniel is believed to combine local French pointing spaniels with British sporting stock—particularly Irish and English water spaniels, as well as setters and pointers introduced by visiting hunters. Local sportsmen valued its cold-water endurance and reliable pointing in freezing bogs. Both World Wars severely reduced numbers and pushed the breed close to vanishing. Dedicated French enthusiasts rebuilt the population after the Second World War, and definitive international recognition was granted in 1954. Even today, the Pont-Audemer Spaniel remains one of France's rarest pointing breeds.",
 
     originalPurpose:
-      "Hunting, pointing, and retrieving waterfowl and upland game in the dense, freezing marshlands and bogs of Normandy, France.",
+      "Pointing and retrieving waterfowl and upland game across Normandy's cold marshes, wetlands, and dense cover.",
 
     currentRoles: [
-      "Versatile pointing and retrieving gundog",
-      "Specialized waterfowl hunting companion",
-      "Devoted household pet",
-      "Canine athlete in field trials and tracking"
+      "Versatile pointing and retrieving bird dog",
+      "Waterfowl hunting partner",
+      "Gentle, affectionate family companion",
+      "Participant in field trials, tracking, and canine sports"
     ]
   },
 
@@ -99,11 +98,11 @@ export const pont_audemer_spaniel: Breed = {
       unit: "kg",
       male: {
         min: 20,
-        max: 27
+        max: 25
       },
       female: {
-        min: 20,
-        max: 27
+        min: 18,
+        max: 22
       }
     },
 
@@ -113,46 +112,45 @@ export const pont_audemer_spaniel: Breed = {
     },
 
     coatType:
-      "Curly and slightly ruffled. It is dense and weather-resistant, completely covering the body. The top of the skull features a curly topknot, leaving the forehead short-haired, while the ears are covered in long, curly fringes.",
+      "Curly and slightly ruffled weather-resistant coat across the body, with a prominent curly topknot on the crown (leaving the forehead bare) and long, silky, curly ear fringes",
 
     coatLength: "Medium",
 
     coatColors: [
       "Brown (solid)",
       "Brown and white",
-      "Brown roan (a heavy mixture of brown and white hairs creating a grayish or dead-leaf shimmer)"
+      "Brown roan (often showing a warm dead-leaf shimmer)"
     ],
 
     sheddingLevel:
-      "Low; the curly, dense coat tends to trap loose hair rather than shedding it heavily around the house, making grooming maintenance crucial to prevent mats",
+      "Low; the curly coat traps loose hairs rather than dropping them heavily, so regular brushing is essential to prevent matting",
 
     droolingLevel:
-      "Low; the lips are fine and slightly let down, but not excessively pendulous, preventing heavy drooling",
+      "Low; fine, lightly let-down lips keep drooling minimal",
 
     distinctiveFeatures: [
-      "Stocky, robust, and well-muscled silhouette, presenting a slightly cobby appearance",
-      "Height at the withers ranging uniformly from 52 to 58 cm for both sexes",
-      "Working weight typically ranging from 20 to 27 kg",
-      "Distinctive curly topknot on the crown of the head that frames the face but leaves the forehead bare",
-      "Long, flat drop ears set relatively low, heavily fringed with curly hair that blends into the topknot",
-      "Dark amber or hazel eyes expressing frankness, intelligence, and kindness",
-      "Deep, broad chest reaching the level of the elbows, providing excellent lung capacity for endurance",
-      "A moderately short, straight back and a slightly sloping croup",
-      "Tail that is traditionally docked in working regions (where permitted) or left natural, carried fairly straight and well-feathered with curly hair",
-      "Round, compact feet with thick pads and distinct hair growing between the toes for protection in rough terrain"
+      "Stocky, sturdy, slightly low-set build with solid muscle",
+      "Shoulder height of 52 to 58 cm for both males and females",
+      "Distinctive tight curly topknot on the crown leaving the forehead short-haired and bare",
+      "Long, flat, rather low-set ears covered in silky curly fringes that blend into the topknot",
+      "Dark amber or hazel eyes with a kind, frank expression",
+      "Long, slightly arched muzzle ending in a brown nose",
+      "Deep, broad chest reaching the elbows for field stamina",
+      "Straight or slightly convex back with a short, muscular loin",
+      "Tail set near the loin line, thickly feathered with curly hair (medium length and lightly curved when undocked)",
+      "Round, compact feet with sturdy pads"
     ]
   },
 
   temperament: {
     traits: [
-      "Exceptionally gentle, affectionate, and calm in a domestic setting",
-      "Hardworking, passionate, and energetic when hunting in the field or marshes",
-      "Highly intelligent and eager to please its handler",
-      "Cheerful and slightly comical, earning its 'little clown' nickname",
-      "Sociable and peaceable with children, strangers, and other household pets",
-      "Deeply bonded to its owners and highly sensitive to harsh corrections",
-      "Possesses a profound affinity for water and swimming",
-      "Generally quiet, utilizing its bark only when necessary"
+      "Gentle and deeply affectionate indoors",
+      "Hardy, tireless, and eager in the field",
+      "Intelligent and cooperative",
+      "Cheerful and playful",
+      "Sociable with family and other dogs",
+      "Sensitive to harsh handling",
+      "Strong affinity for water and swimming"
     ],
 
     scores: {
@@ -171,7 +169,7 @@ export const pont_audemer_spaniel: Breed = {
   care: {
     exercise: {
       level:
-        "High; an athletic pointing breed built for marshland endurance that requires vigorous daily physical activity and mental stimulation, though it settles very calmly indoors",
+        "High; an athletic marshland pointer that needs daily vigorous exercise and scent work while settling peacefully at home",
 
       minutesPerDay: {
         min: 60,
@@ -179,11 +177,11 @@ export const pont_audemer_spaniel: Breed = {
       },
 
       activities: [
-        "Daily brisk leashed walks or long trail hikes",
-        "Extensive water retrieving and swimming in safe environments",
-        "Free running in a securely fenced, open field",
-        "Scent tracking, hunt tests, and interactive fetch games",
-        "Canine sports including agility and rally obedience"
+        "Brisk daily leashed walks and wooded trail hikes",
+        "Swimming and water retrieving in safe locations",
+        "Supervised running in a securely fenced yard or field",
+        "Scent tracking, hunt tests, and structured fetch",
+        "Agility or rally obedience training"
       ]
     },
 
@@ -191,33 +189,33 @@ export const pont_audemer_spaniel: Breed = {
       level: "High",
 
       brushing:
-        "Brush thoroughly two to three times a week using a pin brush and a sturdy metal comb to detangle the curly, ruffled coat and prevent severe mats in the topknot and ear feathering.",
+        "Brush and comb through the curly coat weekly—and more often after fieldwork—checking carefully behind and along the long fringed ears and topknot where mats tighten.",
 
       bathing:
-        "Bathe only occasionally—every six to eight weeks or when visibly muddy—using a mild, moisturizing canine shampoo to preserve the coat's natural weather-resistant oils.",
+        "Bathe only when genuinely dirty, avoiding over-shampooing so the curls retain their crispness and natural water-repellent oils.",
 
       notes: [
-        "The dense, curly coat acts like a magnet for burrs, twigs, and marsh debris; inspect and brush the coat immediately after woodland or water walks.",
-        "The heavy, fringed drop ears severely restrict air circulation. Inspect them weekly, wiping the canals gently with a veterinary-approved cleanser to prevent trapped moisture and bacterial infections.",
-        "Trim the excess curly hair between the foot pads regularly to prevent mud impaction and ensure solid traction.",
-        "Trim fast-growing nails every two to three weeks.",
-        "Brush teeth several times weekly with canine enzymatic toothpaste."
+        "Curly hair picks up burrs, twigs, and marsh seeds readily; comb through the coat after woodland or wetland outings.",
+        "Check and clean the long, heavily fringed ears weekly and after swimming to prevent trapped moisture and ear infections.",
+        "Trim stray hair between the paw pads to stop mud buildup and maintain traction.",
+        "Keep nails trimmed weekly or every couple of weeks.",
+        "Brush teeth several times per week with canine toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Easy; highly intelligent, naturally cooperative, and eager to please, making them exceptionally responsive to positive reinforcement",
+        "Easy; quick-witted, cooperative, and eager to partner with an attentive handler",
 
       tips: [
-        "Use exclusively positive, reward-based training; they are a deeply sensitive breed and will shut down completely if yelled at or treated harshly.",
-        "Begin basic obedience and leash training early to build confidence and establish a strong communicative bond.",
-        "Channel their natural pointing, scenting, and water-retrieving instincts into structured play to keep their minds engaged.",
-        "Although they are highly reliable, practice recall relentlessly to manage their hunting drive in unfenced rural areas."
+        "Use gentle, positive reward-based methods; harsh tones or heavy corrections quickly discourage this sensitive spaniel.",
+        "Introduce basic cues and leash manners early, rewarding focus around tempting wildlife scents.",
+        "Channel natural pointing and retrieving drives into structured games and scent exercises.",
+        "Practice recall consistently before trusting off-leash freedom in open country."
       ],
 
       socialization:
-        "Introduce the puppy early, gradually, and positively to diverse people, friendly dogs, and novel environments. Their naturally sweet, cheerful disposition blossoms with proper early exposure, ensuring a confident and outgoing adult."
+        "Positive early exposure to varied people, friendly dogs, everyday noises, and water builds steady confidence and brings out the breed's naturally cheerful, sociable personality."
     },
 
     livingEnvironment: {
@@ -226,75 +224,74 @@ export const pont_audemer_spaniel: Breed = {
 
       climates: [
         "Temperate climates",
-        "Cool and wet climates, where the dense, weather-resistant curly coat provides exceptional insulation",
-        "Warm climates, provided shade, cool indoor shelter, and fresh water are available, with intense exercise restricted to cooler hours"
+        "Cool, damp climates well suited to its dense, curly coat",
+        "Warm weather with shade, fresh water, and vigorous outings timed for cooler hours"
       ],
 
       aloneTimeTolerance:
-        "Low; they form incredibly deep, sensitive bonds with their human family and are prone to severe separation anxiety or depression if left isolated for long workdays without companionship."
+        "Low; closely attached to its family and prone to stress or sadness if left alone for long workdays."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced dog food formulated for active medium-sized sporting breeds.",
+      "Complete, balanced diet tailored for active medium-sized sporting dogs, adjusted for age and seasonal workload.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured small meals daily until six months of age to support steady growth.",
+        "Three to four measured meals daily until about six months of age.",
       adult:
-        "Two measured meals daily to support steady energy and digestion.",
+        "Two measured daily meals for steady energy and comfortable digestion.",
       senior:
-        "Two portion-controlled meals daily adapted for lower metabolic output and joint support."
+        "Two smaller daily meals tuned to slower metabolism and joint support."
     },
 
     guidelines:
-      "Measure daily rations strictly using a digital kitchen scale or standard measuring cup, adjusting amounts to maintain a lean, athletic body silhouette beneath the ruffled coat. Divide daily food into two distinct meals, restrict vigorous running immediately before and after eating to mitigate bloat risk, and provide cool, clean drinking water continuously.",
+      "Measure meals accurately with a kitchen scale or calibrated scoop and feel under the curly coat regularly to keep a lean, athletic silhouette. Avoid vigorous running right before or after meals, and keep fresh water available at all times.",
 
     considerations: [
-      "Maintain a strictly lean, well-muscled body condition to minimize mechanical stress on the joints.",
-      "Account for training treats within the total daily caloric allowance to prevent obesity.",
-      "Working dogs in active hunting seasons or freezing winter weather require a significant increase in caloric and protein density.",
-      "Transition between diet formulas gradually over five to seven days to prevent gastrointestinal upset."
+      "Maintaining a lean weight helps protect hips and joints during active running.",
+      "Factor training rewards into the daily calorie budget.",
+      "Dogs hunting in cold wetlands require higher calorie and protein intake during active seasons.",
+      "Transition gradually over five to seven days when changing diets."
     ],
 
     note:
-      "Caloric needs vary significantly based on exercise intensity, age, and outdoor temperature. Consult a veterinarian to establish tailored daily feeding guidelines."
+      "Daily calorie targets vary by workload, age, and spay or neuter status; a veterinarian can help set an ideal target weight."
   },
 
   health: {
     overview:
-      "The Pont-Audemer Spaniel is an exceedingly robust, rustic, and generally very healthy sporting breed with a typical life expectancy of 12 to 14 years. Benefiting from a strict working heritage in demanding environments, the breed avoids many of the severe genetic diseases that plague highly commercialized dogs. Primary health priorities focus on maintaining orthopedic soundness and diligently preventing ear infections common to drop-eared water dogs.",
+      "The Pont-Audemer Spaniel is a rustic, generally hardy sporting breed with a typical life expectancy of 12 to 14 years. Because the global population is very small, large-scale epidemiological surveys are limited. Veterinary literature has documented a breed-associated follicular dysplasia causing patchy hair loss (alopecia), typically starting between 7 and 18 months of age on the ears and muzzle. As a drop-eared, water-loving pointing breed, it also warrants routine hip dysplasia screening, eye checks, and diligent ear care to prevent moisture-related ear infections.",
 
     commonConditions: [
-      "Hip dysplasia — developmental laxity and malformation of the coxofemoral joints leading to osteoarthritis and stiffness, monitored through pre-breeding radiographic screening",
-      "Chronic otitis externa — bacterial and yeast ear infections promoted by heavy, curly-haired drop ears that restrict canal ventilation and trap moisture",
-      "Ocular conditions — minor occasional reports of inherited eye issues, monitored through routine veterinary ophthalmologist examinations",
-      "Alopecia (hair loss) — occasional reports of breed-specific hair thinning, particularly later in life, requiring veterinary dermatology assessment",
-      "Traumatic outdoor injuries — minor cuts, sprains, or thorn punctures sustained during vigorous fieldwork in dense marshes"
+      "Follicular dysplasia / alopecia — documented in a veterinary case series of Pont-Audemer Spaniels, typically beginning between 7 and 18 months of age and primarily affecting the ears and nasal bridge",
+      "Hip dysplasia — developmental hip-joint laxity monitored via pre-breeding radiographic screening in French parent-club breeding programs",
+      "Otitis externa (ear infections) — conformational risk from long, heavily fringed drop ears and frequent swimming that trap moisture in the ear canal",
+      "Minor fieldwork injuries — briar scratches, thorn punctures, or paw-pad cuts during dense marsh and brush work"
     ],
 
     preventiveCare: [
-      "Confirm that breeding stock has certified radiographic clearances for hips and specialist eye examinations.",
-      "Thoroughly dry the heavily fringed drop ears and the dense coat after swimming, bathing, or wet weather walks to prevent moisture-induced infections.",
-      "Maintain a lean, athletic body condition throughout life to minimize mechanical wear on joints.",
-      "Administer consistent year-round parasite prevention against fleas, ticks, and heartworms, especially for dogs highly active in rural and marsh environments.",
-      "Schedule annual veterinary wellness examinations, vaccinations, and routine health checks."
+      "Request parental hip radiographic scores and veterinary eye exam records from breeders.",
+      "Dry the long fringed ears thoroughly after every swim, bath, or wet walk to reduce ear-infection risk.",
+      "Monitor young adults for unexplained hair thinning along the ears or nose and consult a veterinarian if changes appear.",
+      "Maintain a lean body weight to protect joints and keep year-round parasite protection current, especially in wetlands.",
+      "Schedule annual veterinary wellness exams and vaccinations."
     ],
 
     recommendedScreenings: [
-      "Radiographic hip dysplasia evaluation through an accredited national screening program prior to breeding",
-      "Annual ophthalmic examination by a board-certified veterinary ophthalmologist"
+      "Hip dysplasia radiographic evaluation prior to breeding",
+      "Comprehensive eye examination by a veterinary ophthalmologist"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste. The breed has a complete 42-tooth scissor bite; periodic veterinary dental assessments preserve gum health.",
+      "Brush teeth several times weekly with canine toothpaste and have the mouth inspected at each routine veterinary checkup.",
 
     earCare:
-      "Inspect the long, heavily feathered drop ears weekly for wax buildup, moisture, or redness. Clean gently using a veterinarian-recommended ear solution, drying the leather thoroughly.",
+      "Check the long, curly-fringed drop ears weekly and after every water outing for moisture, odor, or redness; clean gently with a veterinarian-approved cleanser and dry carefully.",
 
     skinCare:
-      "Part the curly coat weekly during brushing to inspect the skin for external parasites, ticks, or brush scratches. Matting close to the skin can cause painful hot spots, so regular, deep combing is essential."
+      "Part the curly coat weekly to check for ticks, burrs, skin irritation, or early hair thinning; prevent tight mats close to the skin."
   },
 
   suitability: {
@@ -305,74 +302,73 @@ export const pont_audemer_spaniel: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Active individuals and families seeking an exceptionally calm, gentle, and highly affectionate sporting companion",
-      "Hunters or outdoor enthusiasts looking for a rugged, water-loving pointing and retrieving partner",
-      "First-time dog owners willing to provide consistent daily exercise to a highly biddable, eager-to-please breed",
-      "Homes with a securely fenced yard providing ample space for supervised running",
-      "Owners willing to commit to the time required for brushing and maintaining a thick, curly, and ruffled coat"
+      "Active families and individuals seeking a gentle, affectionate, upbeat sporting dog",
+      "Hunters and outdoor enthusiasts wanting a cold-water pointing and retrieving partner",
+      "Dedicated first-time owners ready to provide daily exercise and consistent positive training",
+      "Homes with a securely fenced yard and time for regular curly-coat grooming"
     ],
 
     notIdealFor: [
-      "Sedentary individuals looking for a low-maintenance, low-energy indoor lap dog",
-      "Apartment dwellers without access to extensive outdoor running space",
-      "Owners who leave a dog home alone in isolation for long workdays, risking severe separation anxiety",
-      "Handlers who rely on harsh training methods or heavy-handed corrections",
+      "Sedentary households wanting a low-energy indoor lap dog",
+      "Apartments without easy access to open running space",
+      "Owners away from home for long workdays where the dog would be isolated",
+      "Handlers who use harsh or heavy-handed training methods",
       "People seeking a fierce territorial guard dog"
     ]
   },
 
   funFacts: [
-    "In France, the breed's cheerful, lively temperament and comical appearance—featuring a distinct curly 'wig' on its head—earned it the enduring nickname 'le petit clown des marais' (the little clown of the marshes).",
-    "Despite having a curly coat that closely resembles a traditional water spaniel, the Pont-Audemer is classified as a pointing dog (like a setter or pointer) that also happens to be a superb water retriever.",
-    "The distinctive curly topknot leaves the forehead completely bare and short-haired, blending seamlessly into the heavily fringed ears.",
-    "The breed was heavily utilized in the Marais Vernier in Normandy, a massive, freezing wetland environment that demanded a dog with exceptional stamina and a highly weather-resistant coat.",
-    "The Pont-Audemer Spaniel is currently one of the rarest of all French pointing breeds, highly treasured by a small but fiercely dedicated group of European fanciers."
+    "Its playful nature and comical curly 'wig' earned the breed its French nickname 'le petit clown des marais'—the little clown of the marshes.",
+    "Despite looking much like a curly-coated water spaniel, it works primarily as a pointing dog that also excels at cold-water retrieving.",
+    "Its signature curly topknot sits high on the crown, leaving the forehead bare and blending seamlessly into long curly ear fringes.",
+    "Developed around Normandy's Marais Vernier wetlands, it remains one of the rarest French pointing breeds in the world."
   ],
 
   faq: [
     {
-      question: "What is a Pont-Audemer Spaniel?",
+      question: "What kind of dog is a Pont-Audemer Spaniel?",
       answer:
-        "The Pont-Audemer Spaniel (Epagneul de Pont-Audemer) is a rare, rustic pointing and retrieving gundog from Normandy, France, famous for its curly, ruffled coat, distinct topknot, and passion for hunting in marshes."
+        "The Pont-Audemer Spaniel (Épagneul de Pont-Audemer) is a rare, sturdy French pointing and retrieving dog from Normandy, recognized by its curly brown coat, bare forehead, and crown topknot."
     },
     {
-      question: "How tall and heavy is a Pont-Audemer Spaniel?",
+      question: "How tall and heavy does a Pont-Audemer Spaniel get?",
       answer:
-        "Adult males and females both stand 52 to 58 cm at the withers and generally weigh between 20 and 27 kg, possessing a robust, stocky, and well-muscled silhouette."
+        "Both males and females stand 52 to 58 cm at the withers. Typical adult weights are around 20 to 25 kg for males and 18 to 22 kg for females."
     },
     {
-      question: "How long does a Pont-Audemer Spaniel live?",
+      question: "How long do Pont-Audemer Spaniels live?",
       answer:
-        "With proper nutrition, regular rigorous exercise, and preventive veterinary care, the breed typically enjoys a healthy lifespan of 12 to 14 years."
+        "With good nutrition, regular exercise, and preventive veterinary care, most live 12 to 14 years."
     },
     {
-      question: "Do Pont-Audemer Spaniels shed a lot, and how are they groomed?",
+      question: "Do Pont-Audemer Spaniels shed heavily, and how are they groomed?",
       answer:
-        "They are low shedders, as their curly coat traps loose hair. However, they require extensive grooming; thorough brushing and combing two to three times a week is necessary to prevent severe matting, especially in the ears and topknot."
+        "They shed lightly because loose hair stays trapped in the curls, so weekly brushing and careful combing of the topknot and long fringed ears are essential to prevent mats."
     },
     {
-      question: "Can a Pont-Audemer Spaniel live in an apartment?",
+      question: "Are Pont-Audemer Spaniels suited to apartment living?",
       answer:
-        "Generally no. While they are famously calm and gentle indoors, their high physical energy and need for vigorous daily exercise make them much better suited to a house with a securely fenced yard."
+        "Usually no. Although calm and affectionate indoors, their active marshland-hunting energy fits best in a home with a securely fenced yard."
     },
     {
-      question: "Are Pont-Audemer Spaniels hard to train?",
+      question: "Are Pont-Audemer Spaniels easy to train?",
       answer:
-        "No, they are highly intelligent, cooperative, and very eager to please, making them easy to train. They are, however, deeply sensitive and require gentle, positive reinforcement."
+        "Yes. They are bright, eager to please, and responsive to gentle, reward-based training, though they are sensitive to harsh corrections."
     },
     {
-      question: "Are Pont-Audemer Spaniels good family pets and good with children?",
+      question: "Are Pont-Audemer Spaniels good family pets?",
       answer:
-        "Yes, they are outstanding family pets. They are exceptionally docile, sweet-natured, and cheerful (the 'little clown'), making them wonderful, peaceable companions for respectful children."
+        "Yes. Their gentle, cheerful, affectionate nature makes them devoted companions for active families and respectful children."
     },
     {
-      question: "What are the main health concerns for a Pont-Audemer Spaniel?",
+      question: "What health concerns should owners watch for?",
       answer:
-        "They are a very robust and healthy breed. Primary health concerns are limited to conditions common in active, drop-eared sporting dogs, such as hip dysplasia and chronic ear infections."
+        "They are generally hardy, though owners should screen breeding stock for hip dysplasia, dry the long fringed ears after swimming to prevent infections, and watch for breed-documented follicular dysplasia (patchy hair loss on the ears or nose)."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
     "fci-pont-audemer-spaniel-official-standard",
     "fci-pont-audemer-spaniel-nomenclature",
     "scc-epagneul-de-pont-audemer-standard",
@@ -380,16 +376,22 @@ export const pont_audemer_spaniel: Breed = {
     "ukc-pont-audemer-spaniel-breed-standard",
     "club-epagneul-pont-audemer-profile",
     "wikimedia-epagneul-de-pont-audemer-canarian",
-    "wikimedia-pont-audemer-spaniel-1-lilly-m"
+    "wikimedia-epagneul-pont-audemer-alephalpha",
+    "the-dog-api"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
-      note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Taxonomy: Canis lupus familiaris Linnaeus, 1758 (ITIS TSN 726821)"
+        }
+      ],
+      verifiedOn: "2026-12-01",
+      note: "Domestic dog subspecies classification verified via NatureServe Explorer / ITIS."
     },
 
     alternateNames: {
@@ -404,10 +406,15 @@ export const pont_audemer_spaniel: Breed = {
           id: "fci-pont-audemer-spaniel-nomenclature",
           role: "verified",
           locator: "Official nomenclature: PONT-AUDEMER SPANIEL (114)"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names: Épagneul de Pont-Audemer"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: "Verified across FCI Standard No. 114 and FCI Nomenclature."
+      verifiedOn: "2026-12-01",
+      note: null
     },
 
     group: {
@@ -420,18 +427,17 @@ export const pont_audemer_spaniel: Breed = {
         },
         {
           id: "ukc-pont-audemer-spaniel-breed-standard",
-          role: "verified",
+          role: "cited",
           locator: "Gun Dog Group"
         },
         {
-          id: "akc-pont-audemer-spaniel-breed-profile",
+          id: "the-dog-api",
           role: "verified",
-          locator: "Foundation Stock Service (Sporting Group intent)"
+          locator: "breed.breed_group: Sporting"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+      verifiedOn: "2026-12-01",
+      note: "FCI Group 7, Section 1.2 (with working trial); UKC Gun Dog Group; displayed as Sporting."
     },
 
     origin: {
@@ -443,12 +449,17 @@ export const pont_audemer_spaniel: Breed = {
           locator: "ORIGIN: France"
         },
         {
-          id: "scc-epagneul-de-pont-audemer-standard",
+          id: "akc-pont-audemer-spaniel-breed-profile",
           role: "verified",
-          locator: "Origine: Marais Vernier (Normandie)"
+          locator: "Developed in the 19th century in the area of Pont-Audemer, France"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.origin: Pont-Audemer, Normandy, France"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note: null
     },
 
@@ -458,17 +469,21 @@ export const pont_audemer_spaniel: Breed = {
         {
           id: "fci-pont-audemer-spaniel-official-standard",
           role: "verified",
-          locator: "UTILIZATION, GENERAL APPEARANCE, BEHAVIOUR/TEMPERAMENT"
+          locator: "UTILIZATION; GENERAL APPEARANCE; HEAD; EARS; TAIL; COAT"
         },
         {
           id: "akc-pont-audemer-spaniel-breed-profile",
           role: "verified",
-          locator: "About the Breed, History, and Roles (le petit clown des marais)"
+          locator: "19th-century Normandy development with English/Irish Water Spaniels, Setters, and Pointers"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description; breed.history"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note:
-        "Synthesized in original prose from FCI Standard No. 114 and AKC official records."
+      verifiedOn: "2026-12-01",
+      note: "Freshly written in original wording; corrected historical origin from 17th to 19th century per AKC and breed history."
     },
 
     physical: {
@@ -477,17 +492,16 @@ export const pont_audemer_spaniel: Breed = {
         {
           id: "fci-pont-audemer-spaniel-official-standard",
           role: "verified",
-          locator: "HEAD, BODY, TAIL, LIMBS, COAT, COLOUR, SIZE"
+          locator: "HEAD; EYES; EARS; BODY; TAIL; LIMBS; COAT; COLOUR; SIZE"
         },
         {
           id: "scc-epagneul-de-pont-audemer-standard",
           role: "verified",
-          locator: "Morphologie, robe marron, taille"
+          locator: "Taille: 52 à 58 cm; Poil: frisé et légèrement bourru"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note:
-        "Conformation, curly ruffled coat, dead-leaf shimmer, topknot, and distinctive features follow official standards."
+      verifiedOn: "2026-12-01",
+      note: null
     },
 
     "physical.height": {
@@ -496,61 +510,77 @@ export const pont_audemer_spaniel: Breed = {
         {
           id: "fci-pont-audemer-spaniel-official-standard",
           role: "verified",
-          locator: "SIZE: Height at the withers: Males and females: 52 to 58 cm."
+          locator: "SIZE: Height at the withers: 52 to 58 cm"
+        },
+        {
+          id: "scc-epagneul-de-pont-audemer-standard",
+          role: "verified",
+          locator: "Taille: 52 à 58 cm"
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.height.metric: 52–58 cm (male), 50–55 cm (female)"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note:
-        "Preserved in published unit of centimetres (52 to 58 cm for both sexes) exactly as specified in the official FCI Standard No. 114."
+      verifiedOn: "2026-12-01",
+      note: "Retained official FCI/SCC range (52–58 cm for both sexes); The Dog API gives 50–55 cm for females."
     },
 
     "physical.weight": {
       reliability: "reliable_source",
       sources: [
         {
-          id: "scc-epagneul-de-pont-audemer-standard",
+          id: "the-dog-api",
           role: "verified",
-          locator: "Poids: 20-27 kg (typical range for the Epagneul de Pont-Audemer in French registries)"
-        },
-        {
-          id: "akc-pont-audemer-spaniel-breed-profile",
-          role: "verified",
-          locator: "Weight: 44-60 pounds (approx. 20-27 kg)"
+          locator: "breed.weight.metric: 20–25 kg (male), 18–22 kg (female)"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note:
-        "FCI Standard No. 114 specifies height but does not provide exact numerical weight limits. The stored 20 to 27 kg represents canonical figures published by SCC and international kennel clubs."
+      verifiedOn: "2026-12-01",
+      note: "FCI Standard No. 114 and SCC ('Poids: NP') publish no weight limits; stored in exact metric kilograms from The Dog API."
     },
 
     "physical.lifespanYears": {
       reliability: "reliable_source",
       sources: [
         {
-          id: "akc-pont-audemer-spaniel-breed-profile",
+          id: "the-dog-api",
           role: "verified",
-          locator: "Life Expectancy: 12-14 years"
+          locator: "breed.life_span: 12-14 years"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: "Supported by kennel club actuarial profiles."
+      verifiedOn: "2026-12-01",
+      note: null
     },
 
-    "physical.sheddingLevel": {
-      reliability: "reliable_source",
+    "physical.coatColors": {
+      reliability: "official_standard",
       sources: [
-        {
-          id: "akc-pont-audemer-spaniel-breed-profile",
-          role: "verified",
-          locator: "Breed Traits: Shedding Level (2/5)"
-        },
         {
           id: "fci-pont-audemer-spaniel-official-standard",
           role: "verified",
-          locator: "COAT: Hair: Curly and slightly ruffled."
+          locator: "COLOUR: Brown or brown and white (roan); black, black and white, and tan markings are faults"
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "GET /breeds/{id}/colours (includes non-standard species-wide colors)"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
+      note: "Retained only FCI-accepted brown/brown-and-white/brown-roan colors; excluded non-standard species-wide colors from The Dog API."
+    },
+
+    "physical.sheddingLevel": {
+      reliability: "general_guidance",
+      sources: [
+        {
+          id: "fci-pont-audemer-spaniel-official-standard",
+          role: "cited",
+          locator: "COAT: Curly and slightly ruffled"
+        }
+      ],
+      verifiedOn: null,
       note: null
     },
 
@@ -560,16 +590,11 @@ export const pont_audemer_spaniel: Breed = {
         {
           id: "fci-pont-audemer-spaniel-official-standard",
           role: "verified",
-          locator: "Lips: Fine and slightly let down, making the muzzle rather pointed."
-        },
-        {
-          id: "akc-pont-audemer-spaniel-breed-profile",
-          role: "verified",
-          locator: "Breed Traits: Drooling Level (1/5)"
+          locator: "Lips: Fine and slightly let down, making the muzzle rather pointed"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: "Fine, non-pendulous lips prevent excessive drooling."
+      verifiedOn: "2026-12-01",
+      note: null
     },
 
     "temperament.traits": {
@@ -578,15 +603,20 @@ export const pont_audemer_spaniel: Breed = {
         {
           id: "fci-pont-audemer-spaniel-official-standard",
           role: "verified",
-          locator: "BEHAVIOUR / TEMPERAMENT: Hardy, hard-working dog, very fond of water. Gentle and affectionate."
+          locator: "BEHAVIOUR/TEMPERAMENT: hardy, hard-working, fond of water, gentle and affectionate"
         },
         {
-          id: "scc-epagneul-de-pont-audemer-standard",
+          id: "akc-pont-audemer-spaniel-breed-profile",
           role: "verified",
-          locator: "Comportement: Doux, affectueux, travailleur passionné."
+          locator: "Intelligent, sharp instincts, quick learners, affectionate with family"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.temperament: Affectionate, intelligent, gentle, athletic, devoted, playful, loyal"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note: null
     },
 
@@ -596,26 +626,24 @@ export const pont_audemer_spaniel: Breed = {
         {
           id: "akc-pont-audemer-spaniel-breed-profile",
           role: "cited",
-          locator: "Breed Traits & Characteristics trait ratings"
+          locator: "Temperament and family overview"
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial 1–5 estimates based on documented continental pointing spaniel temperament, high family docility, and gentle affection."
+      note: "Editorial 1–5 estimates based on documented breed temperament."
     },
 
     care: {
       reliability: "general_guidance",
       sources: [
         {
-          id: "scc-epagneul-de-pont-audemer-standard",
+          id: "akc-pont-audemer-spaniel-breed-profile",
           role: "cited",
-          locator: "Entretien, activité physique et besoins"
+          locator: "Grooming (weekly brushing, avoid over-shampooing, weekly ear/nail care) and Exercise (daily exercise, fenced yard)"
         }
       ],
       verifiedOn: null,
-      note:
-        "Combines active pointing gundog management with curly spaniel coat grooming and drop-ear care protocols."
+      note: null
     },
 
     "care.exercise.level": {
@@ -624,15 +652,15 @@ export const pont_audemer_spaniel: Breed = {
         {
           id: "fci-pont-audemer-spaniel-official-standard",
           role: "verified",
-          locator: "UTILIZATION: Pointing dog... hardy, hard-working dog, very fond of water."
+          locator: "UTILIZATION: Pointing dog"
         },
         {
           id: "akc-pont-audemer-spaniel-breed-profile",
           role: "verified",
-          locator: "Energy Level (4/5); Exercise Needs (4/5)"
+          locator: "Exercise: daily exercise optimal, quick and agile, fully fenced yard recommended"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note: null
     },
 
@@ -640,14 +668,13 @@ export const pont_audemer_spaniel: Breed = {
       reliability: "estimate",
       sources: [
         {
-          id: "scc-epagneul-de-pont-audemer-standard",
+          id: "akc-pont-audemer-spaniel-breed-profile",
           role: "cited",
-          locator: "Sorties quotidiennes et activités sportives recommandées"
+          locator: "Daily exercise guidance"
         }
       ],
       verifiedOn: null,
-      note:
-        "Estimated 60 to 90 minutes of daily activity reflects the exercise demands of an athletic pointing and water-retrieving spaniel."
+      note: "Estimated 60–90 minutes daily for an athletic continental pointing spaniel."
     },
 
     "care.livingEnvironment.apartmentSuitable": {
@@ -656,24 +683,23 @@ export const pont_audemer_spaniel: Breed = {
         {
           id: "akc-pont-audemer-spaniel-breed-profile",
           role: "cited",
-          locator: "High energy outdoors, working drive, and need for open movement"
+          locator: "Fully fenced yard recommended"
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial evaluation that high physical energy, hunting drive, and outdoor endurance needs make apartment living generally unsuitable."
+      note: "Editorial assessment."
     },
 
     "care.livingEnvironment.houseWithYardSuitable": {
       reliability: "reliable_source",
       sources: [
         {
-          id: "scc-epagneul-de-pont-audemer-standard",
+          id: "akc-pont-audemer-spaniel-breed-profile",
           role: "verified",
-          locator: "Jardin clôturé conseillé"
+          locator: "Exercise: fully fenced yard keeps them safe when following a scent"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note: null
     },
 
@@ -683,129 +709,101 @@ export const pont_audemer_spaniel: Breed = {
         {
           id: "fci-pont-audemer-spaniel-official-standard",
           role: "verified",
-          locator: "COAT: Curly and slightly ruffled (dense and weather-resistant)."
+          locator: "COAT: Curly and slightly ruffled"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note: null
     },
 
     "care.livingEnvironment.aloneTimeTolerance": {
-      reliability: "general_guidance",
-      sources: [
-        {
-          id: "scc-epagneul-de-pont-audemer-standard",
-          role: "cited",
-          locator: "Très attaché à son maître, supporte mal la solitude"
-        }
-      ],
+      reliability: "estimate",
+      sources: [],
       verifiedOn: null,
-      note: null
+      note: "Editorial assessment based on strong family bonding."
     },
 
     nutrition: {
       reliability: "general_guidance",
-      sources: [
-        {
-          id: "scc-epagneul-de-pont-audemer-standard",
-          role: "cited",
-          locator: "Alimentation adaptée à l'activité de chasse"
-        }
-      ],
+      sources: [],
       verifiedOn: null,
-      note:
-        "Standard nutritional recommendations for active medium-sized sporting breeds."
+      note: "General nutrition guidance for active medium-sized sporting breeds."
     },
 
     "nutrition.feedingFrequency": {
       reliability: "general_guidance",
-      sources: [
-        {
-          id: "scc-epagneul-de-pont-audemer-standard",
-          role: "cited",
-          locator: "Fractionnement des repas pour éviter la torsion gastrique"
-        }
-      ],
+      sources: [],
       verifiedOn: null,
-      note: "Standard canine life-stage feeding schedule for deep-chested sporting dogs."
+      note: "Standard canine life-stage feeding schedule."
     },
 
     "health.overview": {
-      reliability: "reliable_source",
+      reliability: "general_guidance",
       sources: [
         {
           id: "club-epagneul-pont-audemer-profile",
-          role: "verified",
-          locator: "Santé robuste, suivi de la dysplasie de la hanche"
+          role: "cited",
+          locator: "Parent club health and hip-dysplasia monitoring"
         },
         {
           id: "akc-pont-audemer-spaniel-breed-profile",
-          role: "verified",
-          locator: "Health overview: generally healthy... hip dysplasia and alopecia"
+          role: "cited",
+          locator: "General health and weekly ear-cleaning guidance"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note:
-        "Synthesizes French parent club veterinary health data and kennel club profiles."
+      verifiedOn: null,
+      note: "Large-scale epidemiological studies are scarce due to small global population; follicular dysplasia is documented in veterinary case literature."
     },
 
     "health.commonConditions": {
-      reliability: "reliable_source",
+      reliability: "general_guidance",
       sources: [
         {
           id: "club-epagneul-pont-audemer-profile",
-          role: "verified",
-          locator: "Dysplasie de la hanche, otites"
+          role: "cited",
+          locator: "Hip dysplasia and ear care"
         },
         {
           id: "akc-pont-audemer-spaniel-breed-profile",
-          role: "verified",
-          locator: "Hip dysplasia, alopecia (hair loss), ear infections"
+          role: "cited",
+          locator: "Ear care after fieldwork"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note:
-        "Details documented genetic and conformational conditions in original prose without prohibited registry terms."
+      verifiedOn: null,
+      note: "Distinguishes case-documented follicular dysplasia from general sporting/drop-ear predispositions."
     },
 
     "health.preventiveCare": {
       reliability: "general_guidance",
       sources: [
         {
-          id: "club-epagneul-pont-audemer-profile",
+          id: "akc-pont-audemer-spaniel-breed-profile",
           role: "cited",
-          locator: "Soins préventifs: nettoyage des oreilles après la chasse ou la baignade"
+          locator: "Weekly ear checks and cleaning after fieldwork"
         }
       ],
       verifiedOn: null,
-      note: "Standard preventive care protocol tailored to active, curly-coated sporting spaniels."
+      note: null
     },
 
     "health.recommendedScreenings": {
-      reliability: "reliable_source",
+      reliability: "general_guidance",
       sources: [
         {
           id: "club-epagneul-pont-audemer-profile",
-          role: "verified",
-          locator: "Dépistages recommandés: radiographie des hanches, examens oculaires"
+          role: "cited",
+          locator: "Hip dysplasia and eye screening guidance"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note:
-        "Screenings summarize published parent club protocols."
+      verifiedOn: null,
+      note: null
     },
 
     "health.dentalCare": {
       reliability: "general_guidance",
-      sources: [
-        {
-          id: "fci-pont-audemer-spaniel-official-standard",
-          role: "cited",
-          locator: "Jaws/teeth: scissor bite"
-        }
-      ],
+      sources: [],
       verifiedOn: null,
-      note: "Standard home dental hygiene guidelines."
+      note: "General canine dental care guidance."
     },
 
     "health.earCare": {
@@ -814,61 +812,60 @@ export const pont_audemer_spaniel: Breed = {
         {
           id: "fci-pont-audemer-spaniel-official-standard",
           role: "cited",
-          locator: "Ears: Medium thickness, flat... furnished with long curly fringes joining up with the topknot."
+          locator: "Ears: long, flat, low-set with long curly fringes"
         },
         {
-          id: "scc-epagneul-de-pont-audemer-standard",
+          id: "akc-pont-audemer-spaniel-breed-profile",
           role: "cited",
-          locator: "Inspection et nettoyage régulier des oreilles"
+          locator: "Check and clean ears weekly and after fieldwork"
         }
       ],
       verifiedOn: null,
-      note: "Routine ear care protocol for drop ears."
+      note: null
     },
 
     "health.skinCare": {
       reliability: "general_guidance",
       sources: [
         {
-          id: "fci-pont-audemer-spaniel-official-standard",
+          id: "akc-pont-audemer-spaniel-breed-profile",
           role: "cited",
-          locator: "Coat texture and curly characteristics"
+          locator: "Weekly brushing and keeping coat/skin clean without over-shampooing"
         }
       ],
       verifiedOn: null,
-      note: "General skin and curly coat care guidelines."
+      note: null
     },
 
     suitability: {
       reliability: "estimate",
       sources: [
         {
-          id: "scc-epagneul-de-pont-audemer-standard",
+          id: "akc-pont-audemer-spaniel-breed-profile",
           role: "cited",
-          locator: "Profil d'adoptant idéal et aptitude familiale"
+          locator: "Exercise, training, and family temperament overview"
         }
       ],
       verifiedOn: null,
-      note:
-        "Suitability evaluations are editorial recommendations based on breed temperament, grooming needs, high trainability, and exercise demands."
+      note: "Editorial suitability assessment."
     },
 
     funFacts: {
       reliability: "reliable_source",
       sources: [
         {
-          id: "akc-pont-audemer-spaniel-breed-profile",
+          id: "fci-pont-audemer-spaniel-official-standard",
           role: "verified",
-          locator: "Le petit clown des marais nickname, distinctive topknot, Irish Water Spaniel cross speculation"
+          locator: "Curly topknot leaving forehead bare; pointing dog classification"
         },
         {
-          id: "scc-epagneul-de-pont-audemer-standard",
-          role: "verified",
-          locator: "Marais Vernier heritage, near extinction post-WWII"
+          id: "akc-pont-audemer-spaniel-breed-profile",
+          role: "cited",
+          locator: "Normandy heritage and marshland hunting"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: "Verified historical folklore and working heritage facts."
+      verifiedOn: "2026-12-01",
+      note: null
     },
 
     faq: {
@@ -877,24 +874,23 @@ export const pont_audemer_spaniel: Breed = {
         {
           id: "fci-pont-audemer-spaniel-official-standard",
           role: "verified",
-          locator: "Origin, height (52-58 cm), coat, and pointing utility"
+          locator: "Height (52–58 cm), curly coat, topknot, pointing utility"
         },
         {
-          id: "scc-epagneul-de-pont-audemer-standard",
+          id: "the-dog-api",
           role: "verified",
-          locator: "Weight (20-27 kg), lifespan (12-14 years), apartment living, family suitability, and exercise"
+          locator: "Weight (20–25 kg male, 18–22 kg female) and lifespan (12–14 years)"
         },
         {
-          id: "club-epagneul-pont-audemer-profile",
+          id: "akc-pont-audemer-spaniel-breed-profile",
           role: "verified",
-          locator: "Recommended health screenings (hips) and grooming (brushing to prevent mats)"
+          locator: "Grooming, fenced yard, and family temperament"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note:
-        "FAQ answers synthesize verified standards and national kennel club publications without naming registries in prose."
+      verifiedOn: "2026-12-01",
+      note: "Practical living and health answers pair verified facts with general sporting-dog guidance."
     }
   },
 
-  updatedOn: "2026-11-17"
+  updatedOn: "2026-12-01"
 };

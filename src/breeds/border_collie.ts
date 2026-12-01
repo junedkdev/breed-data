@@ -7,11 +7,11 @@ export const border_collie: Breed = {
 
   alternateNames: [
     "Scottish Sheepdog",
-    "Working Collie"
+    "Working Collie",
+    "Farm Collie"
   ],
 
-  group:
-    "Sheepdogs and Cattledogs (except Swiss Cattle Dogs); Section 1 — Sheepdogs (with working trial; also classified in the Herding group)",
+  group: "Herding",
 
   origin: {
     country: "Great Britain",
@@ -20,63 +20,63 @@ export const border_collie: Breed = {
 
   images: [
     {
-      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Border_Collie_portrait.jpg",
+      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Border-Collie-tri-colour-face-1.jpg",
       sourcePage:
-        "https://commons.wikimedia.org/wiki/File:Border_Collie_portrait.jpg",
-      title: "Border Collie portrait.jpg",
+        "https://commons.wikimedia.org/wiki/File:Border-Collie-tri-colour-face-1.jpg",
+      title: "Border-Collie-tri-colour-face-1.jpg",
       description:
-        "A classic black and white Border Collie in an outdoor setting, displaying the breed's keen, intelligent expression and semi-erect ears.",
-      creator: "Canarian",
-      uploader: "Canarian",
-      capturedOn: "2018-05-14",
-      uploadedOn: "2018-05-14",
-      width: 2500,
-      height: 1667,
-      licenseId: "cc-by-sa-4.0",
-      attribution:
-        "Photo by Canarian, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Border_Collie_portrait.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
-      restrictions: null,
-      metadataCheckedOn: "2026-11-17"
-    },
-    {
-      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Border_Collie_working.jpg",
-      sourcePage:
-        "https://commons.wikimedia.org/wiki/File:Border_Collie_working.jpg",
-      title: "Border Collie working.jpg",
-      description:
-        "An agile Border Collie in a low, crouching stance, intensely focused while working in a grassy field.",
-      creator: "Sannse",
-      uploader: "Sannse",
-      capturedOn: "2004-10-12",
-      uploadedOn: "2004-10-12",
-      width: 800,
-      height: 600,
+        "Close-up portrait of a seven-year-old tri-colored male Border Collie outdoors, showing its alert gaze and semi-erect ears",
+      creator: "Kreuzschnabel",
+      uploader: "Kreuzschnabel",
+      capturedOn: "2013-04-16",
+      uploadedOn: "2013-04-16",
+      width: 4632,
+      height: 3464,
       licenseId: "cc-by-sa-3.0",
       attribution:
-        "Photo by Sannse, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Border_Collie_working.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
+        "Photo: Kreuzschnabel/Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Border-Collie-tri-colour-face-1.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must be shared under the same or a compatible license.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-17"
+      metadataCheckedOn: "2026-12-01"
+    },
+    {
+      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Border_Collie_(purebred)_female.jpg",
+      sourcePage:
+        "https://commons.wikimedia.org/wiki/File:Border_Collie_(purebred)_female.jpg",
+      title: "Border Collie (purebred) female.jpg",
+      description:
+        "Outdoor portrait of a blue merle female Border Collie displaying its double coat and keen expression",
+      creator: "Atlawhorne",
+      uploader: "Atlawhorne",
+      capturedOn: "2021-11-13",
+      uploadedOn: "2022-10-13",
+      width: 2172,
+      height: 2308,
+      licenseId: "cc-by-sa-4.0",
+      attribution:
+        "Photo by Atlawhorne, via Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Border_Collie_(purebred)_female.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must be shared under the same or a compatible license.",
+      restrictions: null,
+      metadataCheckedOn: "2026-12-01"
     }
   ],
 
   overview: {
     summary:
-      "A highly energetic, athletic, and fiercely intelligent sheepdog famous for its intense, hypnotic stare used to control livestock, making it a premier working dog and canine sports champion.",
+      "A nimble, intensely driven British sheepdog famous for controlling flocks with a crouched, hypnotic stare, prized worldwide for unmatched herding skill and canine-sport agility.",
 
     description:
-      "The Border Collie is a well-balanced, medium-sized working dog that radiates grace, agility, and immense stamina. Built specifically for tireless activity, it possesses a lithe, muscular frame capable of sudden bursts of speed and remarkable changes of direction. The breed is most famous for its 'intense eye'—a deeply focused, hypnotic stare it uses while crouching low to the ground to silently command and move flocks of sheep. It comes in two distinct coat varieties (rough and smooth), both featuring a dense, weather-resisting undercoat. While black and white is the most iconic coloration, they appear in a wide array of patterns and colors. Renowned worldwide as perhaps the most intelligent and trainable of all canine breeds, the Border Collie is a workaholic that absolutely demands a purposeful 'job' to remain mentally and physically stable. It is an affectionate and incredibly observant companion, but its explosive energy and deeply hardwired herding instincts require a highly active, dedicated handler.",
+      "The Border Collie is a finely balanced, medium-sized herder built for speed, sharp pivots, and all-day endurance. Lean and athletic without appearing frail or heavy, it moves in a smooth, low-lifting stride that conveys stealth and sudden burst power. Its signature working trait is an intense, unwavering gaze—known as 'the eye'—paired with a low crouch to gather and steer sheep quietly across open hills. Two weather-resistant double-coat types exist: a moderately long rough coat with mane, breeches, and tail plume, and a short, sleek smooth coat. While black and white is the classic look, a wide spectrum of colors and merle or tricolor patterns occurs, provided white never dominates. Deeply observant, quick-thinking, and eager to partner with its handler, the breed thrives when given meaningful daily work and struggles if left idle.",
 
     history:
-      "The Border Collie was forged in the rugged, hilly landscape along the border of Scotland and England, an environment that demanded an exceptionally resilient and intelligent sheepdog. For centuries, local shepherds relied on agile, medium-sized collies to gather and manage large flocks over vast, unfenced moorlands. The modern breed's lineage is often traced back to a single legendary progenitor named Old Hemp, a quiet, intensely focused working dog born in 1893 who perfectly demonstrated the breed's signature 'eye' and stealthy, crouching herding style. Recognizing their unparalleled utility, shepherds favored performance and working ability above all else, ensuring the breed remained largely unchanged by the cosmetic exaggerations of the conformation show ring for many decades. Today, the Border Collie remains the world's premier sheep-herding breed and dominates high-level canine sports such as agility, obedience, and flyball across the globe.",
+      "The Border Collie took shape in the rugged hill country straddling Scotland and England, where shepherds needed tireless, sharp-witted dogs capable of gathering flocks across vast, unfenced moorlands. Working performance guided selection for generations, keeping the dog focused on speed, stamina, and responsiveness rather than cosmetic fads. Modern working lines frequently trace back to Old Hemp, a quiet, intensely focused Northumberland dog born in 1893 whose crouching, eye-driven herding style transformed sheepdog work. Definitive international recognition followed in 1977 and US recognition in 1995. Today, the Border Collie continues to work livestock globally while standing out in agility, obedience, flyball, rally, and detection roles.",
 
     originalPurpose:
-      "Gathering, controlling, and moving flocks of sheep over rugged terrain using a specialized crouching stance and an intense, hypnotic stare.",
+      "Gathering, steering, and moving flocks of sheep across rugged hill terrain using stealthy movement and an intense controlling gaze.",
 
     currentRoles: [
-      "Premier livestock herding dog",
-      "Elite canine sports competitor (agility, flyball, obedience)",
-      "Search and rescue dog",
-      "Highly active household companion"
+      "Working livestock herder",
+      "Competitor in agility, flyball, herding trials, rally, and obedience",
+      "Search, rescue, and scent-detection partner",
+      "Companion for highly active households"
     ]
   },
 
@@ -113,7 +113,7 @@ export const border_collie: Breed = {
     },
 
     coatType:
-      "Exists in two varieties: Rough (medium length and flat) and Smooth (short). Both feature a dense, weather-resisting undercoat and a close-fitting outer coat. Rough coats feature a noticeable mane, breeches, and a plumed tail.",
+      "Two double-coated varieties: Rough (moderately long with mane, leg feathering, breeches, and brush tail) and Smooth (short and sleek), both backed by a soft, dense, weather-resistant undercoat",
 
     coatLength: "Varies",
 
@@ -123,40 +123,39 @@ export const border_collie: Breed = {
       "Blue merle",
       "Red merle",
       "Sable",
-      "Tri-color (black, white, and tan points)",
-      "Any color is acceptable, but white should never be the predominant color"
+      "Tricolor (black, white, and tan)",
+      "Wide variety of solid, bicolor, tricolor, and merle patterns (white should never predominate)"
     ],
 
     sheddingLevel:
-      "Moderate to high; the dense double coat sheds steadily year-round and requires regular brushing to manage the heavier seasonal 'blow' of the undercoat",
+      "Moderate; the dense double coat sheds steadily year-round with heavier seasonal undercoat blowouts",
 
     droolingLevel:
-      "Low; tightly fitting lips prevent excessive drooling",
+      "Low; tight-fitting lips keep drooling minimal",
 
     distinctiveFeatures: [
-      "Athletic, slightly rectangular build (the body is slightly longer than the height at the withers)",
-      "Height typically ranges from 19 to 22 inches for males and 18 to 21 inches for females",
-      "Weight generally falls between 30 and 55 pounds, kept in lean, hard working condition",
-      "Broad, flat skull with a distinct stop and a strong, moderately short muzzle",
-      "Complete, powerful scissor bite",
-      "Medium-sized, oval eyes set wide apart, projecting a highly intense, intelligent, and piercing expression (often blue in merle dogs)",
-      "Medium-sized, highly mobile ears carried erect or semi-erect (tipped over)",
-      "Deep chest reaching the elbows, accommodating massive lung capacity for endurance",
-      "Low-set, moderately long tail featuring an upward swirl at the tip, never carried tightly over the back",
-      "Smooth, effortless, and highly stealthy gait with minimum lifting of the feet"
+      "Slightly rectangular, athletic frame whose length exceeds height at the withers",
+      "Male height ranges from 19 to 22 inches and female height from 18 to 21 inches",
+      "Lean working weight typically falls between 30 and 55 pounds",
+      "Fairly broad skull with a distinct stop and strong, tapering muzzle",
+      "Strong jaws closing in a complete, regular scissor bite",
+      "Wide-set, oval, moderate-sized eyes (brown, or blue/part-blue in merles) with a keen, alert gaze",
+      "Medium-sized, expressive ears carried erect or semi-erect",
+      "Deep, well-sprung chest providing lung room for sustained stamina",
+      "Low-set, moderately long tail curving upward at the tip and never carried over the back",
+      "Free, smooth, low-lifting stride built for stealth and quick acceleration"
     ]
   },
 
   temperament: {
     traits: [
-      "Incredibly intelligent, highly focused, and intensely driven to work",
-      "Eager to learn and remarkably responsive to complex commands",
-      "Extremely energetic and athletic, possessing virtually limitless stamina",
-      "Deeply loyal and affectionate with its immediate family",
-      "Can be reserved, aloof, or cautious with strangers, making an alert watchdog",
-      "Possesses a profound, hardwired herding instinct, often attempting to corral children, pets, or even moving vehicles",
-      "Highly sensitive to sound, motion, and its handler's body language",
-      "Prone to obsessive-compulsive behaviors (like staring at lights or shadows) if chronically bored or under-exercised"
+      "Intensely intelligent and work-driven",
+      "Alert and highly responsive",
+      "Energetic with remarkable stamina",
+      "Affectionate and loyal with family",
+      "Sensibly reserved with strangers",
+      "Strong innate herding instinct",
+      "Highly tuned to motion, sound, and handler cues"
     ],
 
     scores: {
@@ -167,7 +166,7 @@ export const border_collie: Breed = {
       protectiveness: 3,
       independence: 3,
       trainability: 5,
-      barking: 3,
+      barking: 4,
       energy: 5
     }
   },
@@ -175,7 +174,7 @@ export const border_collie: Breed = {
   care: {
     exercise: {
       level:
-        "Very high; a true workaholic that requires massive amounts of vigorous physical exertion and complex mental challenges to remain sane and balanced",
+        "Very high; a driven working herder that needs vigorous daily physical exercise paired with structured mental challenges",
 
       minutesPerDay: {
         min: 90,
@@ -183,11 +182,11 @@ export const border_collie: Breed = {
       },
 
       activities: [
-        "Long-distance trail running, intense hiking, or biking alongside a handler",
-        "Advanced canine sports training (agility, flyball, competitive obedience)",
-        "Herding clinics and livestock management tasks",
-        "Interactive fetch and frisbee sessions in large open spaces",
-        "Complex problem-solving puzzles and continuous trick training"
+        "Trail running, brisk hikes, or structured endurance outings",
+        "Agility, flyball, rally, or competitive obedience training",
+        "Herding lessons and livestock trials",
+        "Flying-disc and structured fetch games in a secure open space",
+        "Scent tracking, puzzle feeders, and advanced trick chains"
       ]
     },
 
@@ -195,32 +194,32 @@ export const border_collie: Breed = {
       level: "Moderate",
 
       brushing:
-        "Brush two to three times a week using a slicker brush and metal comb to remove dead undercoat, prevent tangles in the feathering (for rough coats), and distribute healthy skin oils.",
+        "Brush two to three times weekly with a slicker brush and metal comb—and more often during seasonal sheds—to clear dead undercoat and prevent tangles in rough-coat feathering.",
 
       bathing:
-        "Bathe only when visibly dirty; the weather-resistant coat naturally repels mud and dirt once it dries.",
+        "Bathe only when soiled; the weather-resistant coat sheds dried mud readily after brushing.",
 
       notes: [
-        "Pay special attention to the feathering on the legs, belly, and tail to prevent painful matting.",
-        "Inspect the ears weekly for dirt, debris, or wax buildup.",
-        "Trim fast-growing nails every two weeks to support their agile, quick-turning movements.",
-        "Brush teeth several times weekly with canine enzymatic toothpaste."
+        "Comb carefully behind the ears, along the leg feathering, belly, and tail plume on rough-coated dogs to stop mats from tightening.",
+        "Inspect the ears weekly for debris, wax, or redness.",
+        "Trim nails every couple of weeks so quick pivots and landings stay comfortable.",
+        "Brush teeth several times per week with dog-safe toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Moderate to challenging; while they are exceptionally quick learners, their intense intelligence means they also learn bad habits instantly and require an expert, active handler to provide constant direction",
+        "Moderate to challenging; absorbs complex cues rapidly, yet learns unintended habits just as fast and needs an engaged, consistent handler",
 
       tips: [
-        "Provide a concrete 'job' every single day; without purposeful work, they will invent their own (often destructive or obsessive) jobs.",
-        "Use positive, reward-based training with high-value toys or fetch as the primary motivator.",
-        "Actively manage their extreme herding instinct; they must be taught from puppyhood that chasing cars, bicycles, or children is strictly forbidden.",
-        "Incorporate advanced trick training and obedience to thoroughly exhaust their highly active minds."
+        "Assign a structured daily 'job'—such as obedience drills, agility, or scent searches—to keep boredom and repetitive habits at bay.",
+        "Use upbeat, reward-based training with toys, play, or food.",
+        "Teach strong impulse control early so motion does not trigger chasing bicycles, cars, or running children.",
+        "Build a reliable 'settle' cue indoors so the dog learns to switch off after active work."
       ],
 
       socialization:
-        "Extensive, continuous socialization is absolutely mandatory. Because they are hyper-aware of environmental changes and movement, early positive exposure to diverse sounds, people, and objects is necessary to prevent them from becoming sound-sensitive or neurotically reactive."
+        "Early, ongoing positive exposure to diverse people, calm dogs, traffic, and household noises helps prevent sound sensitivity, shyness, or motion-triggered reactivity."
     },
 
     livingEnvironment: {
@@ -229,80 +228,82 @@ export const border_collie: Breed = {
 
       climates: [
         "Temperate climates",
-        "Cool climates, where the dense double coat provides excellent insulation",
-        "Warm climates are tolerated, but intense exercise must be strictly limited to cooler morning or evening hours to prevent heat exhaustion"
+        "Cool weather, well insulated by the dense double coat",
+        "Warm climates, with shade, cool water, and vigorous work scheduled for early morning or evening"
       ],
 
       aloneTimeTolerance:
-        "Low; they are deeply devoted to their handlers and require nearly constant physical and mental engagement. Leaving a Border Collie isolated and bored in a backyard is a recipe for severe behavioral problems."
+        "Low; closely bonded to its handler and mentally driven, so long stretches alone without stimulation often lead to barking, chewing, or obsessive habits."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced dog food formulated for highly active, medium-sized working breeds.",
+      "Complete, balanced diet formulated for active medium-sized working dogs, matched to age and daily workload.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured small meals daily until six months of age.",
+        "Three to four measured meals daily until about six months of age.",
       adult:
-        "Two measured meals daily to support steady digestion and fuel intense activity.",
+        "Two measured daily meals to fuel steady energy and comfortable digestion.",
       senior:
-        "Two portion-controlled meals daily adapted for lower metabolic output and joint support."
+        "Two portion-controlled daily meals adjusted for lower activity and joint health."
     },
 
     guidelines:
-      "Measure daily rations strictly using a digital kitchen scale or standard measuring cup. Adjust amounts based on their daily work output; active competing athletes require significantly higher caloric and protein density than a standard household pet. Provide cool, clean drinking water continuously.",
+      "Measure daily rations with a kitchen scale or calibrated scoop and adjust intake to match workload—high-output working or sport dogs need noticeably more calories than typical household companions. Keep fresh water available at all times.",
 
     considerations: [
-      "Maintain a strictly lean, athletic body condition to minimize mechanical stress on joints during high-speed turns and jumping.",
-      "Account for all training treats within the total daily caloric allowance.",
-      "Performance dogs may benefit from diets specifically enriched with omega-3 fatty acids for coat health and joint lubrication.",
-      "Avoid feeding a large meal immediately before strenuous exercise to mitigate the risk of gastric issues."
+      "Preserve a lean, muscular frame to reduce joint wear during tight turns and jumping.",
+      "Count training treats within the daily calorie allowance.",
+      "Active sport dogs may benefit from diets rich in omega-3 fatty acids for coat and joint support.",
+      "Avoid feeding a heavy meal right before intense running."
     ],
 
     note:
-      "Caloric needs fluctuate dramatically based on exercise intensity, age, and training schedule. Consult a veterinarian to establish tailored daily feeding guidelines."
+      "Calorie needs shift significantly with training volume, age, and spay or neuter status; a veterinarian can help tailor daily portions."
   },
 
   health: {
     overview:
-      "The Border Collie is a robust and highly athletic breed with a typical lifespan of 12 to 15 years. However, they are predisposed to several inherited genetic conditions, particularly concerning their eyes and neurological systems. Dedicated breeding programs utilize extensive DNA testing and orthopedic screening to minimize the prevalence of these diseases.",
+      "The Border Collie is an athletic, generally long-lived medium breed with a typical life expectancy of 12 to 15 years. Scientifically established inherited conditions in the breed include Collie Eye Anomaly (a congenital NHEJ1 deletion affecting ocular development), Trapped Neutrophil Syndrome (an autosomal recessive VPS13B deletion causing severe immune dysfunction), Multidrug Resistance 1 (ABCB1-1Δ) drug sensitivity, and hip dysplasia. Idiopathic epilepsy, congenital deafness (especially in heavily white or merle lines), goniodysgenesis/glaucoma, neuronal ceroid lipofuscinosis, and Imerslund-Gräsbeck syndrome are also documented in breeding lines and targeted by modern screening panels.",
 
     commonConditions: [
-      "Collie Eye Anomaly (CEA) — an inherited, congenital condition causing defects in the formation of the eye, ranging from mild to severe vision loss; completely screenable via DNA testing",
-      "Hip dysplasia — developmental laxity and malformation of the coxofemoral joints leading to osteoarthritis, monitored through pre-breeding radiographic screening",
-      "Trapped Neutrophil Syndrome (TNS) — a fatal hereditary disease where the bone marrow cannot release white blood cells into the bloodstream, impairing the immune system; screenable via DNA testing",
-      "Multidrug Resistance 1 (MDR1) mutation — a genetic sensitivity to certain common veterinary medications (like ivermectin), requiring DNA testing to prevent toxic reactions",
-      "Epilepsy — inherited neurological seizure disorders that typically manifest in early adulthood and require lifelong veterinary management",
-      "Congenital deafness — occasionally associated with the merle or excessive white coat patterns, verifiable through BAER testing"
+      "Collie Eye Anomaly (CEA) — a scientifically established congenital eye disorder caused by an NHEJ1 deletion leading to choroidal hypoplasia and, in severe cases, retinal detachment or vision loss; screenable by DNA test and puppy ophthalmic exam at 6–8 weeks",
+      "Hip dysplasia — developmental malformation of the hip joint that can lead to osteoarthritis; monitored via pre-breeding hip radiography",
+      "Trapped Neutrophil Syndrome (TNS) — a serious autosomal recessive disorder caused by a 4-bp VPS13B deletion in which bone marrow fails to release neutrophils into the bloodstream, leaving puppies vulnerable to severe infections; preventable via DNA testing",
+      "Multidrug Resistance 1 (MDR1 / ABCB1-1Δ) sensitivity — an inherited P-glycoprotein defect that causes severe neurotoxicity with certain common veterinary drugs (such as ivermectin and specific chemotherapy or antidiarrheal agents); identifiable via DNA test",
+      "Idiopathic epilepsy — recurrent seizures without an identifiable structural brain lesion, reported at elevated rates in the breed and requiring veterinary management",
+      "Congenital deafness and early-onset adult deafness — congenital sensorineural deafness occurs occasionally (especially with excessive white or merle markings) and is evaluated via BAER hearing tests",
+      "Other testable inherited conditions documented in breeding lines: goniodysgenesis/glaucoma, neuronal ceroid lipofuscinosis (NCL), Imerslund-Gräsbeck syndrome (cobalamin malabsorption), sensory neuropathy, and elbow dysplasia"
     ],
 
     preventiveCare: [
-      "Confirm that breeding stock has certified DNA clearances for CEA, TNS, and MDR1, along with clinical clearances for hips and eyes.",
-      "If the dog's MDR1 status is unknown or affected, strictly avoid certain anti-parasitic medications and anesthetics as advised by a veterinarian.",
-      "Maintain a lean, well-muscled body condition to minimize mechanical wear on the hips and elbows during high-impact sports.",
-      "Administer consistent year-round parasite prevention against fleas, ticks, and heartworms.",
-      "Schedule annual veterinary wellness examinations, vaccinations, and routine health checks."
+      "Verify parental hip and veterinary eye clearances alongside DNA results for CEA, TNS, and MDR1 (and other relevant panel tests such as NCL, IGS, and glaucoma risk).",
+      "Share your dog's MDR1 DNA status with your veterinarian before administering antiparasitic drugs, sedatives, or other P-glycoprotein substrate medications.",
+      "Keep body weight lean to protect hips and elbows during agility, herding, and high-speed turns.",
+      "Maintain year-round parasite prevention, vaccinations, and annual veterinary checkups.",
+      "Monitor for sudden eye redness, seizures, or exercise-induced wobbliness and seek veterinary evaluation promptly."
     ],
 
     recommendedScreenings: [
-      "DNA marker test for Collie Eye Anomaly (CEA)",
-      "DNA marker test for Trapped Neutrophil Syndrome (TNS)",
-      "DNA marker test for MDR1 medication sensitivity",
-      "Radiographic hip dysplasia evaluation through an accredited national screening program prior to breeding",
-      "Annual ophthalmic examination by a board-certified veterinary ophthalmologist (CAER)",
-      "Brainstem Auditory Evoked Response (BAER) hearing evaluation for puppies"
+      "Radiographic hip dysplasia evaluation prior to breeding",
+      "Annual ophthalmic examination by a board-certified veterinary ophthalmologist (plus puppy eye exam at 6–8 weeks)",
+      "DNA test for Collie Eye Anomaly (CEA / NHEJ1)",
+      "DNA test for Trapped Neutrophil Syndrome (TNS / VPS13B)",
+      "DNA test for MDR1 (ABCB1) drug sensitivity",
+      "BAER hearing evaluation (especially for puppies and merle/heavily white lines)",
+      "Additional breed-panel DNA tests where relevant (goniodysgenesis/glaucoma, NCL, IGS, early-onset adult deafness) and elbow evaluation"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste. The breed has powerful jaws and a complete scissor bite; periodic veterinary dental assessments preserve long-term gum health.",
+      "Brush teeth several times a week with canine toothpaste and schedule routine veterinary oral checks to protect the strong jaws and scissor bite.",
 
     earCare:
-      "Inspect the highly mobile ears weekly for dirt, wax buildup, or redness. Clean gently using a veterinarian-recommended ear solution.",
+      "Check the erect or semi-erect ears weekly for wax, dirt, or redness, cleaning gently with a veterinarian-approved ear cleanser when needed.",
 
     skinCare:
-      "Part the dense double coat weekly during brushing to inspect the skin for external parasites, ticks, or burrs sustained during outdoor work."
+      "Part the dense double coat weekly during brushing to inspect for ticks, burrs, skin irritation, or hidden mats after outdoor work."
   },
 
   suitability: {
@@ -313,102 +314,119 @@ export const border_collie: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Highly active individuals, runners, and hikers willing to commit massive amounts of time to daily exercise",
-      "Experienced dog owners familiar with managing extreme working drive, high intelligence, and obsessive behaviors",
-      "Canine sports enthusiasts heavily involved in agility, flyball, herding, or competitive obedience",
-      "Rural households, ranches, or farms with expansive, securely fenced acreage and actual livestock to manage"
+      "Highly active runners, hikers, and outdoorsy handlers ready for daily vigorous exercise",
+      "Experienced owners comfortable channeling intense drive and sharp problem-solving skills",
+      "Canine-sport enthusiasts participating in agility, herding, flyball, rally, or obedience",
+      "Rural homes, farms, or properties with spacious, securely fenced grounds"
     ],
 
     notIdealFor: [
-      "First-time dog owners or passive handlers unequipped to manage extreme intelligence and boundless energy",
-      "Apartment, condominium, or dense urban dwellers where unavoidable noise and lack of space will cause the dog immense stress",
-      "Households looking for a calm, low-energy indoor pet or a highly submissive lap dog",
-      "Families with toddlers or young children who may be frightened by the dog's hardwired instinct to nip at heels and herd them"
+      "First-time dog owners or laid-back handlers seeking an easygoing house pet",
+      "Apartments or tight urban spaces with limited room for daily vigorous running",
+      "Households looking for a calm, low-energy indoor companion",
+      "Families with toddlers who may be startled by instinctive herding chases or heel-nipping"
     ]
   },
 
   funFacts: [
-    "The Border Collie is widely considered by canine behavioral scientists and experts to be the most intelligent dog breed in the world, capable of learning hundreds of distinct words and commands.",
-    "A famous Border Collie named Chaser achieved global recognition for successfully learning and identifying the names of over 1,000 different toys.",
-    "Unlike other herding breeds that nip and bark to move livestock, the Border Collie uses a unique predatory crouch and a hypnotic, intense stare known as 'the eye' to silently intimidate and control sheep.",
-    "The modern breed traces almost its entire lineage back to a single dog named Old Hemp, born in Northumberland in 1893, who possessed a brilliant, quiet herding style that revolutionized the working sheepdog.",
-    "Because they are so intensely driven by motion, a bored Border Collie will often try to 'herd' moving objects like bicycles, cars, or even shadows, which can lead to dangerous situations if unmanaged."
+    "In a peer-reviewed 2011 study, a Border Collie named Chaser learned and retained the proper-noun names of 1,022 distinct objects over three years of training.",
+    "Rather than barking and lunging at sheep, the Border Collie uses a crouched stalk and a fixed, silent stare called 'the eye' to steer livestock.",
+    "Most modern working Border Collies trace back to Old Hemp, a Northumberland sheepdog born in 1893 whose quiet, intense herding style reshaped the breed.",
+    "Because their herding reflex is strongly triggered by motion, under-exercised Border Collies may try to round up bicycles, joggers, or passing shadows.",
+    "Border Collies come in two distinct coat lengths—rough and smooth—and appear in dozens of colors, though white should never be the dominant shade."
   ],
 
   faq: [
     {
-      question: "What is a Border Collie?",
+      question: "What kind of dog is a Border Collie?",
       answer:
-        "The Border Collie is a medium-sized, highly athletic working sheepdog from the Anglo-Scottish border, globally recognized as the most intelligent and energetic breed, famous for its intense herding stare."
+        "The Border Collie is a medium-sized, deeply athletic sheepdog from the Anglo-Scottish border, prized for its razor-sharp intelligence, boundless stamina, and intense herding gaze."
     },
     {
-      question: "How tall and heavy is a Border Collie?",
+      question: "How tall and heavy does a Border Collie get?",
       answer:
-        "Adult males stand 19 to 22 inches at the withers, while females stand 18 to 21 inches. Both sexes are kept in lean, athletic condition and typically weigh between 30 and 55 pounds."
+        "Adult males stand 19 to 22 inches at the withers and females stand 18 to 21 inches, with lean working weights generally between 30 and 55 pounds."
     },
     {
-      question: "How long does a Border Collie live?",
+      question: "How long do Border Collies typically live?",
       answer:
-        "With proper nutrition, extensive daily exercise, and preventive veterinary care, the breed typically enjoys a healthy lifespan of 12 to 15 years."
+        "With balanced nutrition, plenty of daily activity, and preventive veterinary care, most live 12 to 15 years."
     },
     {
-      question: "Do Border Collies shed a lot, and how are they groomed?",
+      question: "Do Border Collies shed heavily, and what grooming do they need?",
       answer:
-        "They are moderate to high shedders. Their dense, weather-resistant double coat requires brushing two to three times a week to prevent matting in the longer feathering and to manage seasonal shedding."
+        "They shed moderately year-round with heavier seasonal undercoat sheds. Brushing two to three times a week keeps the dense double coat healthy and prevents tangles in rough-coat feathering."
     },
     {
-      question: "Can a Border Collie live in an apartment?",
+      question: "Are Border Collies suited to apartment life?",
       answer:
-        "Absolutely not. They are hyper-active workaholics that require vast amounts of open space, vigorous running, and constant mental stimulation; they will become highly destructive and neurotic in a small apartment."
+        "Generally no. Their high energy, sensitivity to noise and motion, and need for daily vigorous running make small apartments a poor fit without extraordinary daily exercise commitments."
     },
     {
       question: "Are Border Collies good with children?",
       answer:
-        "They can be, provided the children are older and respectful. However, their intense hardwired herding instinct often drives them to chase and nip at the heels of running toddlers, making them less suited for families with very young children."
+        "They can bond closely with respectful older children, but their strong herding instincts often prompt chasing or heel-nipping around fast-moving toddlers, so young children require careful supervision."
     },
     {
-      question: "Are Border Collies hard to train?",
+      question: "Are Border Collies easy to train?",
       answer:
-        "They are exceptionally easy to train for complex tasks because of their brilliance, but they are difficult to live with if you are inexperienced. Because they learn so quickly, they also learn bad habits instantly and require an expert, deeply engaged handler."
+        "They master complex tasks and commands remarkably fast, but their sharp minds also pick up unwanted habits quickly, making consistent, active handling essential."
     },
     {
-      question: "What are the main health concerns for a Border Collie?",
+      question: "What are the main health concerns in Border Collies?",
       answer:
-        "Primary health concerns include genetic eye disorders like Collie Eye Anomaly (CEA), medication sensitivity (MDR1 mutation), Trapped Neutrophil Syndrome (TNS), epilepsy, and hip dysplasia."
+        "Key documented concerns include Collie Eye Anomaly (CEA), Trapped Neutrophil Syndrome (TNS), MDR1 drug sensitivity, hip dysplasia, idiopathic epilepsy, and congenital or early-onset deafness."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
     "fci-border-collie-official-standard",
     "fci-border-collie-nomenclature",
+    "royal-kennel-club-border-collie-breed-information",
     "akc-border-collie-breed-standard",
     "akc-border-collie-breed-profile",
     "ofa-border-collie-chic-requirements",
+    "ofa-collie-eye-anomaly",
     "bcsa-border-collie-health",
-    "wikimedia-border-collie-portrait-canarian",
-    "wikimedia-border-collie-working-sannse"
+    "pmc-border-collie-tns-vps13b-2023",
+    "pmc-mealey-2023-pglycoprotein-abcb1",
+    "pubmed-pilley-reid-2011-chaser",
+    "wikimedia-border-collie-tri-colour-kreuzschnabel",
+    "wikimedia-border-collie-blue-merle-atlawhorne",
+    "the-dog-api"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
-      note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Taxonomy: Canis lupus familiaris Linnaeus, 1758 (ITIS TSN 726821)"
+        }
+      ],
+      verifiedOn: "2026-12-01",
+      note: "Domestic dog subspecies classification verified via NatureServe Explorer / ITIS."
     },
 
-alternateNames: {
+    alternateNames: {
       reliability: "reliable_source",
       sources: [
         {
           id: "akc-border-collie-breed-profile",
           role: "verified",
           locator: "History: Scottish Sheepdog, Working Collie"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names: Scottish Sheepdog; Working Collie; Farm Collie"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: "Historical names verified via AKC profile history sections."
+      verifiedOn: "2026-12-01",
+      note: "Excluded 'Welsh Sheepdog' from The Dog API list because it refers to a distinct herding breed."
     },
 
     group: {
@@ -417,17 +435,21 @@ alternateNames: {
         {
           id: "fci-border-collie-official-standard",
           role: "verified",
-          locator: "FCI Classification: Group 1 Sheepdogs and Cattledogs (except Swiss Cattle Dogs); Section 1 Sheepdogs; With working trial"
+          locator: "FCI Classification: Group 1 Sheepdogs and Cattle Dogs (except Swiss Cattle Dogs); Section 1 Sheepdogs; With working trial"
         },
         {
           id: "akc-border-collie-breed-standard",
           role: "verified",
           locator: "Herding Group"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.breed_group: Herding"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+      verifiedOn: "2026-12-01",
+      note: "FCI Group 1, Section 1 (with working trial); AKC Herding Group; RKC Pastoral Group; displayed as Herding."
     },
 
     origin: {
@@ -442,9 +464,14 @@ alternateNames: {
           id: "akc-border-collie-breed-profile",
           role: "verified",
           locator: "History: Anglo-Scottish border"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.origin: Anglo-Scottish border region"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note: null
     },
 
@@ -454,17 +481,26 @@ alternateNames: {
         {
           id: "fci-border-collie-official-standard",
           role: "verified",
-          locator: "UTILIZATION, GENERAL APPEARANCE, BEHAVIOUR/TEMPERAMENT"
+          locator: "UTILIZATION; GENERAL APPEARANCE; BEHAVIOUR/TEMPERAMENT; COAT; COLOUR"
+        },
+        {
+          id: "fci-border-collie-nomenclature",
+          role: "verified",
+          locator: "Date of acceptance on a definitive basis: 1977-09-28"
         },
         {
           id: "akc-border-collie-breed-profile",
           role: "verified",
-          locator: "About the Breed, History (Old Hemp), and Roles (Agility, Herding)"
+          locator: "About the Breed; History (Old Hemp 1893); Roles"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description; breed.history"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note:
-        "Synthesized in original prose from FCI Standard No. 297 and AKC official records."
+      verifiedOn: "2026-12-01",
+      note: "Freshly written in original prose grounded in FCI Standard No. 297 and AKC breed records."
     },
 
     physical: {
@@ -473,17 +509,16 @@ alternateNames: {
         {
           id: "fci-border-collie-official-standard",
           role: "verified",
-          locator: "IMPORTANT PROPORTIONS, HEAD, BODY, TAIL, LIMBS, COAT, COLOUR, SIZE AND WEIGHT"
+          locator: "IMPORTANT PROPORTIONS; HEAD; BODY; TAIL; LIMBS; COAT; COLOUR; SIZE AND WEIGHT"
         },
         {
           id: "akc-border-collie-breed-standard",
           role: "verified",
-          locator: "General Appearance, Size, Proportion, Substance, Head, Coat, Color, Gait"
+          locator: "General Appearance; Size, Proportion, Substance; Head; Coat; Color; Gait"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note:
-        "Conformation, athletic build, 'intense eye', two coat varieties, and diverse colors follow official standards."
+      verifiedOn: "2026-12-01",
+      note: null
     },
 
     "physical.height": {
@@ -492,12 +527,21 @@ alternateNames: {
         {
           id: "akc-border-collie-breed-standard",
           role: "verified",
-          locator: "Size, Proportion, Substance: The height at the withers varies from 19 to 22 inches for males, 18 to 21 inches for females."
+          locator: "Size, Proportion, Substance: 19 to 22 inches for males, 18 to 21 inches for females"
+        },
+        {
+          id: "fci-border-collie-official-standard",
+          role: "cited",
+          locator: "SIZE AND WEIGHT: Ideal height at withers: Males 53 cm (21 ins), Females slightly less"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.height.metric: 48–56 cm (male), 46–53 cm (female)"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note:
-        "Preserved in published unit of inches (19 to 22 inches for males, 18 to 21 inches for females) exactly as specified in the official AKC standard. (FCI Standard No. 297 lists an ideal height of 53 cm for males, with females slightly less)."
+      verifiedOn: "2026-12-01",
+      note: "Preserved exact AKC published inches (19–22 in males; 18–21 in females); FCI lists an ideal male height of 53 cm (females slightly less), and The Dog API gives 48–56 cm / 46–53 cm."
     },
 
     "physical.weight": {
@@ -507,11 +551,15 @@ alternateNames: {
           id: "akc-border-collie-breed-profile",
           role: "verified",
           locator: "Weight: 30-55 pounds"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.weight.metric: 14–25 kg (male and female combined)"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note:
-        "Preserved in published unit of pounds (30 to 55 pounds) exactly as specified in the official AKC breed profile. The standard mandates weight proportionate to height."
+      verifiedOn: "2026-12-01",
+      note: "Preserved exact AKC published pounds (30–55 lb); consistent with The Dog API (14–25 kg)."
     },
 
     "physical.lifespanYears": {
@@ -521,10 +569,15 @@ alternateNames: {
           id: "akc-border-collie-breed-profile",
           role: "verified",
           locator: "Life Expectancy: 12-15 years"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span: 12-15 years"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: "Supported by kennel club actuarial profiles."
+      verifiedOn: "2026-12-01",
+      note: null
     },
 
     "physical.sheddingLevel": {
@@ -533,15 +586,15 @@ alternateNames: {
         {
           id: "akc-border-collie-breed-profile",
           role: "verified",
-          locator: "Breed Traits: Shedding Level (3/5)"
+          locator: "Shedding: Moderate"
         },
         {
           id: "fci-border-collie-official-standard",
           role: "verified",
-          locator: "COAT: Two varieties... both have a soft, dense and weather-resisting undercoat."
+          locator: "COAT: soft, dense and weather-resisting undercoat"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note: null
     },
 
@@ -551,16 +604,16 @@ alternateNames: {
         {
           id: "fci-border-collie-official-standard",
           role: "verified",
-          locator: "Lips: Tight, fitting, with dark pigmentation."
+          locator: "Lips: Tight, fitting, with dark pigmentation"
         },
         {
           id: "akc-border-collie-breed-profile",
           role: "verified",
-          locator: "Breed Traits: Drooling Level (1/5)"
+          locator: "Breed Traits: Low drooling"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: "Tight-fitting lips prevent excessive drooling."
+      verifiedOn: "2026-12-01",
+      note: null
     },
 
     "temperament.traits": {
@@ -574,10 +627,15 @@ alternateNames: {
         {
           id: "akc-border-collie-breed-standard",
           role: "verified",
-          locator: "Temperament: Intelligent, alert, and highly responsive. An intense worker... affectionate towards friends but may be sensibly reserved towards strangers."
+          locator: "Temperament: Intelligent, alert, and highly responsive; affectionate towards friends, sensibly reserved towards strangers"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.temperament: Intelligent, energetic, alert, work-focused, loyal, eager to please"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note: null
     },
 
@@ -587,12 +645,11 @@ alternateNames: {
         {
           id: "akc-border-collie-breed-profile",
           role: "cited",
-          locator: "Breed Traits & Characteristics trait ratings"
+          locator: "Breed Traits & Characteristics ratings (including Barking Level 4)"
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial 1–5 estimates based on documented working herding temperament, supreme trainability, hyper-alert energy, and strong herding instincts."
+      note: "Editorial 1–5 estimates informed by kennel-club temperament ratings."
     },
 
     care: {
@@ -601,12 +658,11 @@ alternateNames: {
         {
           id: "akc-border-collie-breed-profile",
           role: "cited",
-          locator: "Grooming, Exercise, Training, and Nutrition"
+          locator: "Exercise, Grooming, Training, and Nutrition sections"
         }
       ],
       verifiedOn: null,
-      note:
-        "Combines extremely active sheepdog management with moderate double-coat grooming protocols."
+      note: null
     },
 
     "care.exercise.level": {
@@ -615,15 +671,15 @@ alternateNames: {
         {
           id: "akc-border-collie-breed-profile",
           role: "verified",
-          locator: "Energy Level (5/5); Exercise Needs (5/5)"
+          locator: "Energy Level: Needs Lots of Activity; vigorous daily exercise required"
         },
         {
           id: "fci-border-collie-official-standard",
           role: "verified",
-          locator: "UTILIZATION: Sheepdog... highly active."
+          locator: "UTILIZATION: Sheepdog"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note: null
     },
 
@@ -633,12 +689,11 @@ alternateNames: {
         {
           id: "akc-border-collie-breed-profile",
           role: "cited",
-          locator: "Daily exercise and canine sports recommendations"
+          locator: "Vigorous daily exercise and working-job recommendations"
         }
       ],
       verifiedOn: null,
-      note:
-        "Estimated 90 to 120 minutes of daily activity reflects the extreme exercise demands of a highly athletic, workaholic sheepdog."
+      note: "Estimated 90–120 minutes daily reflecting high-drive working sheepdog activity needs."
     },
 
     "care.livingEnvironment.apartmentSuitable": {
@@ -647,12 +702,11 @@ alternateNames: {
         {
           id: "akc-border-collie-breed-profile",
           role: "cited",
-          locator: "Adaptability: Adapts Well to Apartment Living (2/5); extreme high energy and working drive"
+          locator: "High energy, space to run, and vigorous daily exercise needs"
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial evaluation that massive energy, intense herding drive, and need for open movement make apartment living highly unsuitable."
+      note: "Editorial suitability assessment."
     },
 
     "care.livingEnvironment.houseWithYardSuitable": {
@@ -661,10 +715,10 @@ alternateNames: {
         {
           id: "akc-border-collie-breed-profile",
           role: "verified",
-          locator: "Exercise and secure fenced-yard recommendations"
+          locator: "Space to run and active outdoor exercise guidance"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note: null
     },
 
@@ -677,7 +731,7 @@ alternateNames: {
           locator: "COAT: weather-resisting undercoat"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-01",
       note: null
     },
 
@@ -687,7 +741,7 @@ alternateNames: {
         {
           id: "akc-border-collie-breed-profile",
           role: "cited",
-          locator: "Tolerates Being Alone: Low; deeply devoted and requires intense mental engagement"
+          locator: "Not suited for owners away from home frequently"
         }
       ],
       verifiedOn: null,
@@ -700,23 +754,16 @@ alternateNames: {
         {
           id: "akc-border-collie-breed-profile",
           role: "cited",
-          locator: "Nutrition: High-quality food formulated for active medium breeds, adjusted for work output"
+          locator: "Active medium-breed nutrition guidance"
         }
       ],
       verifiedOn: null,
-      note:
-        "Standard nutritional recommendations for highly active working breeds."
+      note: "General nutrition guidance for highly active working breeds."
     },
 
     "nutrition.feedingFrequency": {
       reliability: "general_guidance",
-      sources: [
-        {
-          id: "akc-border-collie-breed-profile",
-          role: "cited",
-          locator: "Life-stage feeding guidance and divided meals"
-        }
-      ],
+      sources: [],
       verifiedOn: null,
       note: "Standard canine life-stage feeding schedule."
     },
@@ -727,31 +774,69 @@ alternateNames: {
         {
           id: "ofa-border-collie-chic-requirements",
           role: "verified",
-          locator: "CHIC Program requirements: Hips, Eyes, CEA DNA test."
+          locator: "CHIC requirements: Hips, Eyes, CEA DNA test"
+        },
+        {
+          id: "ofa-collie-eye-anomaly",
+          role: "verified",
+          locator: "Border Collie listed; NHEJ1 7.8-kb deletion; choroidal hypoplasia; 6–8 week puppy exam"
         },
         {
           id: "bcsa-border-collie-health",
           role: "verified",
-          locator: "Health Guidelines: Collie Eye Anomaly (CEA), Trapped Neutrophil Syndrome (TNS), MDR1, Epilepsy, Deafness."
+          locator: "DNA testable diseases: CEA, TNS, BCG/Glaucoma, EOAD, MDR1"
+        },
+        {
+          id: "royal-kennel-club-border-collie-breed-information",
+          role: "verified",
+          locator: "Best Practice tests: CEA/CH, CL, IGS, MDR1, TNS, SN, GGD, Raine's syndrome, hips, elbows, BAER"
+        },
+        {
+          id: "pmc-border-collie-tns-vps13b-2023",
+          role: "verified",
+          locator: "TNS caused by 4-bp VPS13B deletion in Border Collies (4% carrier rate in 100 tested)"
+        },
+        {
+          id: "pmc-mealey-2023-pglycoprotein-abcb1",
+          role: "verified",
+          locator: "ABCB1-1Δ (MDR1) P-glycoprotein drug sensitivity review"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note:
-        "Synthesizes parent club veterinary health records, national health registry screening protocols, and genetic mandates (CEA, TNS, MDR1)."
+      verifiedOn: "2026-12-01",
+      note: null
     },
 
     "health.commonConditions": {
       reliability: "reliable_source",
       sources: [
         {
+          id: "ofa-collie-eye-anomaly",
+          role: "verified",
+          locator: "CEA clinical signs, NHEJ1 deletion, Border Collie affected"
+        },
+        {
           id: "bcsa-border-collie-health",
           role: "verified",
-          locator: "Collie Eye Anomaly (CEA), Trapped Neutrophil Syndrome (TNS), MDR1 sensitivity, Hip Dysplasia, Epilepsy, Deafness"
+          locator: "CEA, TNS, BCG/Glaucoma, EOAD, MDR1"
+        },
+        {
+          id: "royal-kennel-club-border-collie-breed-information",
+          role: "verified",
+          locator: "Best Practice schemes: CEA/CH, CL, IGS, MDR1, TNS, SN, GGD, hips, elbows, BAER"
+        },
+        {
+          id: "pmc-border-collie-tns-vps13b-2023",
+          role: "verified",
+          locator: "Autosomal recessive TNS (4-bp VPS13B deletion) in Border Collies"
+        },
+        {
+          id: "pmc-mealey-2023-pglycoprotein-abcb1",
+          role: "verified",
+          locator: "MDR1 (ABCB1) P-glycoprotein drug sensitivity"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note:
-        "Details documented genetic and conformational conditions in original prose without prohibited registry terms."
+      verifiedOn: "2026-12-01",
+      note: "Distinguishes scientifically established single-gene disorders (CEA, TNS, MDR1) from orthopedic/neurological predispositions and broader breed-panel risks."
     },
 
     "health.preventiveCare": {
@@ -760,11 +845,16 @@ alternateNames: {
         {
           id: "bcsa-border-collie-health",
           role: "cited",
-          locator: "MDR1 medication precautions, DNA screening, joint protection"
+          locator: "DNA screening and health management"
+        },
+        {
+          id: "pmc-mealey-2023-pglycoprotein-abcb1",
+          role: "cited",
+          locator: "MDR1 drug-safety precautions"
         }
       ],
       verifiedOn: null,
-      note: "Standard preventive care protocol tailored to highly active working dogs and medication sensitivities."
+      note: null
     },
 
     "health.recommendedScreenings": {
@@ -773,17 +863,21 @@ alternateNames: {
         {
           id: "ofa-border-collie-chic-requirements",
           role: "verified",
-          locator: "CHIC Program required screenings: Radiographic Hip Dysplasia evaluation, CAER Eye examination, Collie Eye Anomaly (CEA) DNA test."
+          locator: "CHIC requirements: Hip Dysplasia evaluation, Eye examination, CEA DNA test"
         },
         {
           id: "bcsa-border-collie-health",
           role: "verified",
-          locator: "Parent club recommends DNA tests for TNS, MDR1, and BAER testing for deafness."
+          locator: "DNA testable diseases: CEA, TNS, BCG/Glaucoma, EOAD, MDR1"
+        },
+        {
+          id: "royal-kennel-club-border-collie-breed-information",
+          role: "verified",
+          locator: "Best Practice schemes: CEA/CH, CL, IGS, MDR1, TNS, SN, GGD, Raine's syndrome, hips, elbows, BAER"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note:
-        "Screenings summarize published parent club and health registry protocols."
+      verifiedOn: "2026-12-01",
+      note: null
     },
 
     "health.dentalCare": {
@@ -792,11 +886,11 @@ alternateNames: {
         {
           id: "fci-border-collie-official-standard",
           role: "cited",
-          locator: "Jaws/teeth: Teeth and jaws strong with a perfect, regular and complete scissor bite."
+          locator: "Jaws/teeth: strong jaws with complete scissor bite"
         }
       ],
       verifiedOn: null,
-      note: "Standard home dental hygiene guidelines."
+      note: null
     },
 
     "health.earCare": {
@@ -805,11 +899,11 @@ alternateNames: {
         {
           id: "fci-border-collie-official-standard",
           role: "cited",
-          locator: "Ears: Medium size... carried erect or semi-erect and sensitive in use."
+          locator: "Ears: medium size, carried erect or semi-erect"
         }
       ],
       verifiedOn: null,
-      note: "Routine ear care protocol for highly mobile ears."
+      note: null
     },
 
     "health.skinCare": {
@@ -818,11 +912,11 @@ alternateNames: {
         {
           id: "fci-border-collie-official-standard",
           role: "cited",
-          locator: "Coat texture: Weather-resisting undercoat, outer coat dense."
+          locator: "Coat: dense, weather-resisting undercoat"
         }
       ],
       verifiedOn: null,
-      note: "General skin and double-coat care guidelines."
+      note: null
     },
 
     suitability: {
@@ -831,25 +925,34 @@ alternateNames: {
         {
           id: "akc-border-collie-breed-profile",
           role: "cited",
-          locator: "About the breed, Temperament, and Family life ratings"
+          locator: "About the Breed; Exercise; Good with Children (With Supervision)"
         }
       ],
       verifiedOn: null,
-      note:
-        "Suitability evaluations are editorial recommendations based on breed temperament, extreme intelligence, massive exercise demands, and hardwired herding instincts."
+      note: "Editorial suitability assessment."
     },
 
     funFacts: {
       reliability: "reliable_source",
       sources: [
         {
+          id: "pubmed-pilley-reid-2011-chaser",
+          role: "verified",
+          locator: "Experiment 1: Chaser learned and retained proper-noun names of 1,022 objects over 3 years"
+        },
+        {
           id: "akc-border-collie-breed-profile",
           role: "verified",
-          locator: "Old Hemp foundation sire, Chaser the dog (1,000 words), intense eye herding style, smartest breed reputation"
+          locator: "Old Hemp (1893), herding eye, rough and smooth coats"
+        },
+        {
+          id: "fci-border-collie-official-standard",
+          role: "verified",
+          locator: "Two coat varieties; white should never predominate"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: "Verified historical folklore and working heritage facts."
+      verifiedOn: "2026-12-01",
+      note: null
     },
 
     faq: {
@@ -858,24 +961,28 @@ alternateNames: {
         {
           id: "akc-border-collie-breed-standard",
           role: "verified",
-          locator: "Origin, height (19-22 in / 18-21 in), coat, and colors"
+          locator: "Height (19–22 in males; 18–21 in females)"
         },
         {
           id: "akc-border-collie-breed-profile",
           role: "verified",
-          locator: "Weight (30-55 lbs), lifespan (12-15 years), apartment living, child suitability, and grooming"
+          locator: "Weight (30–55 lb), lifespan (12–15 years), moderate shedding, exercise"
         },
         {
           id: "bcsa-border-collie-health",
           role: "verified",
-          locator: "Main health concerns (CEA, TNS, MDR1, Epilepsy) and recommended health screening panel"
+          locator: "CEA, TNS, MDR1, EOAD, BCG"
+        },
+        {
+          id: "royal-kennel-club-border-collie-breed-information",
+          role: "verified",
+          locator: "Best Practice health tests"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note:
-        "FAQ answers synthesize verified standards and parent club publications without naming registries in prose."
+      verifiedOn: "2026-12-01",
+      note: "Practical living and training answers pair verified breed facts with general herding-dog guidance."
     }
   },
 
-  updatedOn: "2026-11-17"
+  updatedOn: "2026-12-01"
 };

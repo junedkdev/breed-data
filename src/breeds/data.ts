@@ -284,6 +284,8 @@ import { german_wirehaired_pointer } from "./german_wirehaired_pointer";
 import { labrador_retriever } from "./labrador_retriever";
 import { rottweiler } from "./rottweiler";
 import { porcelaine } from "./porcelaine";
+import { pomeranian } from "./pomeranian";
+import { bosnian_coarse_haired_hound } from "./bosnian_coarse_haired_hound";
 
 
 export const breedData: readonly Breed[] = [
@@ -567,4 +569,6 @@ export const breedData: readonly Breed[] = [
   labrador_retriever,
   rottweiler,
   porcelaine,
+  pomeranian,
+  bosnian_coarse_haired_hound,
 ];
