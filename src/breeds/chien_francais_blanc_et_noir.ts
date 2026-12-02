@@ -10,8 +10,7 @@ export const chien_francais_blanc_et_noir: Breed = {
     "Français Blanc et Noir"
   ],
 
-  group:
-    "Scenthounds and related breeds; Section 1.1 — Large-sized Hounds (with working trial; also classified in the Scenthound group)",
+  group: "Scenthounds",
 
   origin: {
     country: "France",
@@ -25,7 +24,7 @@ export const chien_francais_blanc_et_noir: Breed = {
         "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ais_noir_et_blanc.JPG",
       title: "Français noir et blanc.JPG",
       description:
-        "A Chien Français Blanc et Noir standing in a pack setting, showcasing its large, distinguished build and classic black and white mantle.",
+        "A Chien Français Blanc et Noir standing in a pack yard, showing its tall, balanced build, long folded ears, and white-and-black coat.",
       creator: "Abujoy",
       uploader: "Abujoy",
       capturedOn: "2016-04-30",
@@ -36,27 +35,27 @@ export const chien_francais_blanc_et_noir: Breed = {
       attribution:
         "Photo by Abujoy, Wikimedia Commons, CC BY 4.0. Source: https://commons.wikimedia.org/wiki/File:Fran%C3%A7ais_noir_et_blanc.JPG. License: https://creativecommons.org/licenses/by/4.0/. Changes, if any, must be indicated.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-18"
+      metadataCheckedOn: "2026-12-02"
     }
   ],
 
   overview: {
     summary:
-      "A large, elegant, and powerful pack hound from France, known for its immense perseverance, sonorous voice, and striking white and black coat used primarily for tracking deer.",
+      "A tall, noble French pack scenthound bred for pursuing deer across forests and fields, prized for its endurance, fine nose, carrying voice, and friendly, easy-to-manage kennel temperament.",
 
     description:
-      "The Chien Français Blanc et Noir is a distinguished, well-balanced, and large scenthound built specifically for formidable stamina and endurance. Originating from the grand French hunting packs, this breed possesses a relatively large, elongated head with a slightly domed skull, dark eyes that convey a confident, highly intelligent expression, and long, beautifully curled drop ears that reach all the way to the nose. Its body is substantial and robust, featuring a broad, deep chest and a long, thick tail carried elegantly high. The short, dense coat is predominantly white and black, frequently forming a large black mantle or spots over the body, often accompanied by black or bluish speckling (roaning) and characteristic pale tan markings on the cheeks and legs. A friendly, docile, and exceptionally dedicated pack dog, it is highly valued by huntsmen for its incredibly fine nose, serious application in the field, and a deep, sonorous bay that carries beautifully across vast woodland distances.",
+      "The Chien Français Blanc et Noir is a large, stately, and solidly balanced pack hound built to maintain a brisk pace for hours on end. Its fairly long, expressive head has a slightly domed, moderately narrow skull, a gently arched nasal bridge, dark eyes with an intelligent, trusting look, and supple ears set at eye level that curl slightly inward toward the base of the nose. The body combines a deep chest—deeper than it is wide, reaching at least to the elbow—with a well-supported back, muscular thighs, dry elongated feet, and a long tail carried high. Its short, firm, dense coat is white and black with a mantle or patches, often accented by black or bluish ticking, pale tan markings around the eyes, cheeks, ears, and tail base, and frequently a characteristic fawn roebuck patch on the thigh. Amiable with people and naturally cooperative in packs, it remains a dedicated large-game hunter with a rich, far-carrying bay.",
 
     history:
-      "Tracing its legendary ancestry to the old Hound of Saintonge, the Chien Français Blanc et Noir evolved primarily during the second half of the nineteenth century. While it does not share direct lineage with the St. Hubert Hound, it is widely believed to descend from the famous white 'Greffier' hounds utilized by French royalty in the sixteenth century. The modern breed was heavily influenced and refined by crosses with the Gascon-Saintongeois and the Poitevin, establishing its current powerful, distinguished type. Bred strictly as a working pack hound for tracking large game—particularly roe deer and red deer—across sprawling French forests, the breed was formally recognized and provided with its own official standard in 1957. Today, while highly treasured in France by dedicated huntsmen who manage vast packs (équipages), the breed remains exceedingly rare outside its native country, preserving its authentic, unspoiled working heritage.",
+      "This hound descends from the old Saintonge Hound, whose earliest roots remain uncertain; while unrelated to the St. Hubert Hound, historians trace a distant link to the celebrated white royal 'Greffier' hounds of sixteenth-century France. The modern breed took shape during the second half of the nineteenth century and was subsequently refreshed with Poitevin and Gascon-Saintongeois bloodlines to strengthen substance, nose, and staying power. It received its first formal breed description in 1957. Today roughly 2,000 dogs exist—producing around 300 to 400 puppies annually—almost all maintained in French hunting packs (équipages) pursuing roe deer and red deer, making the breed very rare outside France.",
 
     originalPurpose:
-      "Hunting and tracking large game, particularly red deer and roe deer, in large packs using scent across vast rural landscapes.",
+      "Hunting and trailing large game—especially roe deer and red deer—in organized packs across French woodlands and open countryside.",
 
     currentRoles: [
-      "Large-game pack hunting dog",
-      "Scenthound",
-      "Active rural companion (rarely kept solely as a pet)"
+      "Large-game pack scenthound in French hunting équipages",
+      "Scent-trailing and hunting dog",
+      "Active rural companion for experienced countryside owners (uncommon as a purely indoor pet)"
     ]
   },
 
@@ -78,60 +77,59 @@ export const chien_francais_blanc_et_noir: Breed = {
     weight: {
       unit: "kg",
       male: {
-        min: 28,
-        max: 32
+        min: 30,
+        max: 35
       },
       female: {
         min: 28,
-        max: 32
+        max: 33
       }
     },
 
     lifespanYears: {
-      min: 12,
-      max: 15
+      min: 10,
+      max: 12
     },
 
     coatType:
-      "Short, rather strong, and extremely dense, providing excellent protection against brambles and harsh woodland environments.",
+      "Short, fairly strong, and tightly packed single coat that resists thorns, wet brush, and woodland weather.",
 
     coatLength: "Short",
 
     coatColors: [
-      "White and black (often featuring a large black mantle or black patches)",
-      "Black or bluish speckling or roaning (mouchetures) on the white base",
-      "Pale tan markings are common on the cheeks, under the eyes, beneath the ears, and at the base of the tail",
-      "Frequently features pale tan dots above the eyes, traditionally referred to as 'roebuck' markings (quatreoeillé)"
+      "White and black with a black mantle or black patches of varying size",
+      "Black or bluish speckling (mouchetures) on the white areas, with small tan flecks permitted only on the legs",
+      "Pale tan markings above each eye, on the cheeks, below the eyes, beneath the ears, and at the base of the tail",
+      "Characteristic tan roebuck marking (marque de chevreuil) often present on the thigh"
     ],
 
     sheddingLevel:
-      "Moderate; requires basic brushing to manage the seasonal shedding of the short, dense working coat",
+      "Moderate; the short, dense working coat sheds steadily and needs simple weekly brushing",
 
     droolingLevel:
-      "Low to moderate; typical hound lips with a slight squareness at the muzzle that may drool mildly after intense exertion, but not excessively",
+      "Low to moderate; the upper lip covers the lower cleanly without excessive pendulous flews, so drooling is usually light",
 
     distinctiveFeatures: [
-      "Large, well-balanced scenthound build with a deep, broad chest reaching at least to the point of the elbow",
-      "Height at the withers ranging from 65 to 72 cm for males, and 62 to 68 cm for females",
-      "Working weight averaging approximately 30 kg",
-      "Elongated, slightly domed skull with a prominent occipital protuberance and a distinct but not exaggerated stop",
-      "Dark brown eyes giving an intelligent, trusting, and deeply serious expression",
-      "Long, flexible drop ears set at eye level, curled slightly inwards and reaching the end of the nose",
-      "Long, relatively thick tail carried elegantly and rather high",
-      "Pale tan 'roebuck' markings (quatreoeillé) above the eyes, highly characteristic of the breed",
-      "Muscular limbs and strong bone structure suitable for long, grueling chases"
+      "Tall, balanced large-pack scenthound build with a chest deeper than it is wide, reaching at least to the elbow",
+      "Shoulder height of 65 to 72 cm in males and 62 to 68 cm in females",
+      "Adult weight of roughly 30 to 35 kg in males and 28 to 33 kg in females (averaging around 30 kg)",
+      "Fairly long, expressive head with a slightly domed, rather narrow skull and a gently arched muzzle profile",
+      "Dark eyes expressing calm intelligence and trust",
+      "Supple, slightly curled ears set at eye level, ideally reaching the base of the nose (and at least within two fingers' breadth of it)",
+      "White-and-black coat with pale tan facial points and often a fawn roebuck patch on the thigh",
+      "Long, thick-rooted tail carried high and elegantly",
+      "Dry, somewhat elongated, tough feet built for hours of steady pursuit"
     ]
   },
 
   temperament: {
     traits: [
-      "Friendly, docile, and highly manageable by humans, unlike some more stubborn pack hounds",
-      "Driven, serious, and deeply persevering when locked onto a scent trail",
-      "Highly pack-oriented, thriving completely in the company of other dogs",
-      "Expressive and highly vocal when hunting, possessing a deep, resonant bay",
-      "Obedient and immediately responsive to its master's authority as the pack leader",
-      "Calm and easygoing in the kennel, provided its massive exercise needs are fully met",
-      "Possesses an incredibly strong, hardwired prey drive toward wild game"
+      "Friendly, close to people, and notably easy to handle in a kennel",
+      "Hardy, bold, and methodical when following a scent line",
+      "Naturally sociable with other dogs and quick to pack together",
+      "Resonant, far-carrying voice while trailing game",
+      "Responsive to a calm, authoritative handler accepted as pack leader",
+      "Built for multi-hour endurance runs with a strong instinct to pursue deer and wild game"
     ],
 
     scores: {
@@ -150,7 +148,7 @@ export const chien_francais_blanc_et_noir: Breed = {
   care: {
     exercise: {
       level:
-        "Very high; an elite endurance pack hound bred to sustain several hours of running at a steady, rhythmic pace, requiring vast amounts of daily exercise",
+        "Very high; bred to sustain hours of steady trailing at a brisk pace, requiring extensive daily outdoor exercise and scent work",
 
       minutesPerDay: {
         min: 90,
@@ -158,10 +156,10 @@ export const chien_francais_blanc_et_noir: Breed = {
       },
 
       activities: [
-        "Extensive pack running in securely supervised rural areas",
-        "Vigorous, long-distance hiking or trail running",
-        "Scent tracking, trailing, and field trials",
-        "Free-running in a massively large, securely fenced property"
+        "Long rural trail hikes or endurance runs",
+        "Structured scent trailing, tracking, and field work",
+        "Pack exercise on large, securely enclosed countryside grounds",
+        "Mental enrichment games built around sniffing and search tasks"
       ]
     },
 
@@ -169,32 +167,32 @@ export const chien_francais_blanc_et_noir: Breed = {
       level: "Low",
 
       brushing:
-        "Brush weekly using a rubber hound glove or a firm bristle brush to remove loose, dead hair and keep the skin stimulated and healthy.",
+        "Run a rubber grooming glove or firm bristle brush over the coat once a week to lift dead hair and keep the skin clean.",
 
       bathing:
-        "Infrequent; bathe only when the dog becomes heavily soiled, muddy, or smelly from rigorous fieldwork.",
+        "Bathe only when heavily muddy or smelly from outdoor work, using a gentle canine shampoo.",
 
       notes: [
-        "The long, hanging drop ears restrict air circulation; inspect them weekly for dirt, moisture, or signs of bacterial infection, cleaning gently with a veterinarian-approved solution.",
-        "Keep nails trimmed short if they are not naturally worn down by constant outdoor running.",
-        "Check the thick paw pads regularly for cuts, cracks, or embedded thorns after hunting.",
-        "Brush teeth several times weekly with canine enzymatic toothpaste."
+        "Inspect and dry the long, hanging ears weekly—especially after damp woodland outings—to help prevent ear infections.",
+        "Check paw pads and between toes for thorns, burrs, or cuts after field exercise.",
+        "Trim nails regularly if outdoor surfaces do not wear them down naturally.",
+        "Brush teeth several times a week with canine enzymatic toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Moderate; they are exceptionally intelligent and highly obedient for a scenthound, but they possess an overriding, primitive prey drive and tracking instinct",
+        "Moderate; more cooperative and handler-oriented than many pack hounds, yet an intense scenting drive makes reliable off-leash recall difficult",
 
       tips: [
-        "Establish clear, confident leadership early, as they implicitly expect a defined pack structure and must respect their handler as the pack leader.",
-        "Use positive reinforcement and focus heavily on intensive recall training from puppyhood.",
-        "Never trust them off-leash in unsecured or unfenced urban areas; if they catch a scent, they will track it relentlessly for miles.",
-        "Because they are bred to bay (howl) while working, teach a 'quiet' command to manage vocalizations when housed in residential settings."
+        "Provide calm, firm, consistent leadership—this breed expects a clear pack leader rather than harsh discipline.",
+        "Use positive rewards and scent-based games to build focus and reliable leash manners.",
+        "Keep the dog on a long line or inside tall, sturdy fencing outside hunting grounds, because a fresh wildlife scent can draw it miles away.",
+        "Teach a calm 'quiet' cue early to help manage its loud, carrying hound voice around neighbors."
       ],
 
       socialization:
-        "Early socialization with people and diverse environments is beneficial, although they are naturally quite friendly, confident, and inherently sociable with other dogs."
+        "Naturally amiable with people and dogs, though early exposure to everyday household routines, traffic, and calm indoor settling helps if kept as a rural companion."
     },
 
     livingEnvironment: {
@@ -202,75 +200,74 @@ export const chien_francais_blanc_et_noir: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Temperate climates",
-        "Cool climates, well adapted to varied, damp outdoor hunting conditions typical of French forests",
-        "Tolerates heat reasonably well, provided ample shade, rest, and continuous fresh water are available"
+        "Well suited to temperate and cool European forest climates",
+        "Handles damp outdoor conditions well while active, provided dry, draft-free shelter is available afterward",
+        "Needs shade, rest, and plenty of water during hot summer weather"
       ],
 
       aloneTimeTolerance:
-        "Low; they are highly social, pack-driven dogs that suffer immensely from isolation or boredom. They belong in the company of humans or other dogs and can become highly destructive or excessively vocal if left alone for long periods."
+        "Low; as a true pack hound, it strongly prefers canine or human company and can grow vocal or destructive when left isolated."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality, energy-dense complete and balanced working dog food formulated for large, highly active scenthounds.",
+      "Complete, balanced diet formulated for large, high-endurance working hounds.",
 
     feedingFrequency: {
       puppy:
-        "Three measured meals daily until six months of age to support robust skeletal growth.",
+        "Three measured meals a day until about six months of age to support steady large-breed bone growth.",
       adult:
-        "Two measured meals daily to support energy levels and strictly mitigate the risk of bloat.",
+        "Two measured meals daily to sustain stamina and help lower bloat risk.",
       senior:
-        "Two portion-controlled meals daily adapted for lower metabolic output."
+        "Two portion-controlled meals daily adjusted for slower metabolism."
     },
 
     guidelines:
-      "Active hunting hounds burn massive amounts of calories and require performance diets during the intense hunting season. During the off-season, strictly monitor and reduce rations to prevent creeping obesity. Provide cool, clean drinking water continuously.",
+      "Working pack hounds burn substantial energy during active hunting months and need calorie-dense rations, while off-season or companion dogs require carefully scaled-back portions to stay lean. Always keep cool, fresh water available.",
 
     considerations: [
-      "Maintain a strictly lean, well-muscled body condition to minimize mechanical stress on their large joints.",
-      "Because they are a deep-chested large breed, strictly avoid intense exercise for at least one hour before and after eating to sharply reduce the risk of gastric dilatation-volvulus (bloat).",
-      "Account for all training treats within the total daily caloric allowance."
+      "Keep body weight trim and muscular to protect large hips and joints over long runs.",
+      "Because deep-chested large hounds face bloat risk, avoid strenuous running for at least an hour before and after meals.",
+      "Count training treats within the daily calorie budget and change diets gradually over five to seven days."
     ],
 
     note:
-      "Caloric needs fluctuate dramatically based on seasonal working activity, outdoor temperature, and pack duties. Consult a veterinarian to establish tailored daily feeding guidelines."
+      "Daily calorie needs shift considerably between active hunting seasons and quieter months; consult a veterinarian for tailored portions."
   },
 
   health: {
     overview:
-      "The Chien Français Blanc et Noir is a remarkably robust, hardy working breed forged by rigorous physical demands in the field. They are generally very healthy, boasting a typical lifespan of 12 to 15 years. Health concerns are primarily related to their active working lifestyle and their physical conformation as large, deep-chested, drop-eared hounds.",
+      "A hardy, resilient working hound with a typical lifespan of about 10 to 12 years. No peer-reviewed breed-specific hereditary disease or mandatory DNA screening panel is established in veterinary literature for this rare breed. Practical health management focuses on general risks shared by large, deep-chested, long-eared hunting hounds—such as gastric dilatation-volvulus (bloat), hip dysplasia, ear infections, and minor field injuries.",
 
     commonConditions: [
-      "Gastric dilatation-volvulus (GDV / bloat) — an acute, life-threatening twisting and distension of the stomach, an inherent risk in deep-chested large breeds",
-      "Hip dysplasia — developmental laxity and malformation of the coxofemoral joints leading to osteoarthritis, monitored through pre-breeding radiographic screening",
-      "Chronic otitis externa — bacterial and yeast ear infections promoted by long, hanging ears that restrict canal ventilation and trap moisture",
-      "Hunting trauma — field injuries including sprains, lacerations, or muscle strains sustained during vigorous, multi-hour chases through rough forests"
+      "Gastric dilatation-volvulus (GDV / bloat) — a general life-threatening risk in deep-chested large breeds rather than a uniquely documented breed-specific defect",
+      "Hip dysplasia — a general developmental joint precaution monitored in large working hounds",
+      "Otitis externa (ear infections) — a conformational risk associated with long, folded drop ears that limit airflow and hold moisture after wet outings",
+      "Field and woodland injuries — minor cuts, thorn punctures, or muscle strains from prolonged brush and forest running"
     ],
 
     preventiveCare: [
-      "Strictly feed two smaller meals daily and enforce a period of calm rest around meal times to drastically reduce the risk of bloat.",
-      "Maintain a lean, athletic body condition throughout life to minimize mechanical wear on the hips and elbows.",
-      "Thoroughly dry the long drop ears after swimming, bathing, or wet weather hunting to prevent moisture-induced infections.",
-      "Administer rigorous, consistent year-round parasite prevention against fleas, ticks, and heartworms, crucial for dogs spending extensive time in rural, wooded environments.",
-      "Schedule annual veterinary wellness examinations, vaccinations, and routine health checks."
+      "Divide daily food into two meals and enforce calm rest before and after eating to reduce bloat risk.",
+      "Keep the hound lean and well-conditioned to reduce wear on hips and joints.",
+      "Check and thoroughly dry the long drop ears after rain, streams, or bathing.",
+      "Maintain strict year-round flea, tick, and heartworm prevention for dogs active in forests and meadows.",
+      "Schedule annual veterinary wellness exams, core vaccinations, and routine health checks."
     ],
 
     recommendedScreenings: [
-      "Radiographic hip dysplasia evaluation through an accredited screening program prior to breeding",
-      "Routine ophthalmic evaluation by a veterinarian",
-      "Basic cardiac evaluation"
+      "Pre-breeding radiographic hip evaluation as a general large-breed orthopedic precaution",
+      "Routine veterinary ear, eye, and heart checks during annual wellness visits"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste. The breed has powerful jaws and a complete scissor bite; periodic veterinary dental assessments preserve long-term gum health.",
+      "Brush teeth several times weekly with canine enzymatic toothpaste and have the scissor bite and gums checked at routine vet visits.",
 
     earCare:
-      "Inspect the long, hanging ears weekly for wax buildup, dirt, or redness. Clean gently using a veterinarian-recommended ear solution, paying close attention after woodland hunts.",
+      "Inspect the long, curled drop ears weekly for moisture, wax, or redness, cleaning gently with a veterinarian-approved ear cleanser as needed.",
 
     skinCare:
-      "Part the short, dense coat weekly during brushing to inspect the skin for external parasites, ticks, or brush scratches sustained during outdoor work."
+      "Check the short, dense coat weekly for ticks, thorns, or brush scratches picked up outdoors."
   },
 
   suitability: {
@@ -281,68 +278,68 @@ export const chien_francais_blanc_et_noir: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Dedicated hunters, tracking enthusiasts, and extremely active rural owners",
-      "Families with vast, securely fenced acreage who thoroughly understand scenthound behaviors and exercise needs",
-      "Individuals who appreciate a highly sociable, pack-oriented dog that forms deep bonds with its handler",
-      "Owners who require a reliable, focused tracking dog with an exceptional nose and a sonorous voice"
+      "Hunters, pack masters, and countryside owners experienced with large scenthounds",
+      "Highly active rural households with spacious, securely fenced land",
+      "Multi-dog homes that appreciate a sociable, pack-minded hound",
+      "Handlers seeking a tireless tracking partner with a deep, carrying voice"
     ],
 
     notIdealFor: [
-      "Apartment dwellers, condominium residents, or those in dense urban environments",
-      "Sedentary owners or those unprepared for a highly vocal hound with immense, untiring exercise needs",
-      "First-time dog owners unequipped to manage intense, hardwired hunting and tracking instincts",
-      "Homes that require off-leash reliability in open, unfenced suburban areas"
+      "Apartments, city homes, or small suburban yards",
+      "First-time dog owners unprepared for intense scent drive and loud baying",
+      "Sedentary households or owners unable to provide lengthy daily outdoor exercise",
+      "Anyone expecting casual off-leash reliability in unfenced areas"
     ]
   },
 
   funFacts: [
-    "The Chien Français Blanc et Noir is one of three closely related, distinct French hound breeds, officially standing alongside the Chien Français Tricolore and the Chien Français Blanc et Orange.",
-    "The breed's striking facial markings often include pale tan dots directly above the eyes, traditionally referred to in French as 'quatreoeillé' (four-eyed) or roebuck markings.",
-    "Unlike many independent, stubborn scenthounds that can be exceptionally difficult to handle, this breed is highly prized in France for being particularly friendly, docile, and remarkably easy to manage in the kennel.",
-    "Their baying—the deep, resonant howl used while tracking a scent—is highly sonorous and is considered a critical, specialized attribute for communicating with the hunter across long distances.",
-    "Currently, the total global population is estimated to be only a few thousand dogs, almost exclusively maintained in large, prestigious hunting packs (équipages) within France."
+    "It belongs to a trio of closely related French large-game pack hounds alongside the Chien Français Tricolore and the Chien Français Blanc et Orange.",
+    "Many dogs carry a distinctive pale tan patch on the thigh called the 'roebuck marking' (marque de chevreuil), in addition to pale tan spots above each eye.",
+    "Even among the three French pack hounds, it is the best known, yet its worldwide population remains around 2,000 dogs—with only roughly 300 to 400 puppies born each year.",
+    "Unlike many aloof or stubborn scenthounds, this breed is prized in France for being notably friendly with people and calm and easy to manage in kennels.",
+    "Its deep, resonant bay was bred to carry across dense forests so mounted huntsmen could track the pack's progress from afar."
   ],
 
   faq: [
     {
       question: "What is a Chien Français Blanc et Noir?",
       answer:
-        "The Chien Français Blanc et Noir (French White and Black Hound) is a large, powerful scenthound bred in France for pack hunting, featuring a striking white and black coat and known for its extreme stamina and deep voice."
+        "Also called the French White and Black Hound, it is a tall, hardy French pack scenthound bred to trail roe deer and red deer over long distances with a fine nose and carrying voice."
     },
     {
-      question: "How tall and heavy is a Chien Français Blanc et Noir?",
+      question: "How tall and heavy does a Chien Français Blanc et Noir get?",
       answer:
-        "Adult males stand 65 to 72 cm at the withers, and females stand 62 to 68 cm. They generally weigh around 30 kg (typically ranging between 28 and 32 kg), maintaining a lean, athletic build."
+        "Males stand 65 to 72 cm at the shoulder and weigh roughly 30 to 35 kg, while females stand 62 to 68 cm and weigh about 28 to 33 kg (averaging around 30 kg)."
     },
     {
       question: "How long does a Chien Français Blanc et Noir live?",
       answer:
-        "With proper nutrition, extensive daily exercise, and preventive veterinary care, the breed typically enjoys a healthy lifespan of 12 to 15 years."
+        "Typical lifespan for this large working hound is around 10 to 12 years with good nutrition, exercise, and preventive veterinary care."
     },
     {
-      question: "Are they good family pets?",
+      question: "Are they suited to typical indoor family life?",
       answer:
-        "While they are exceptionally friendly, docile, and good-natured, they are primarily bred as outdoor pack hounds. They require immense, vigorous exercise and vast space, making them highly challenging for standard indoor family life."
+        "Although they are friendly, gentle, and easy to handle, they are true outdoor pack hounds with massive exercise needs and a loud voice, making typical indoor family living very demanding."
     },
     {
-      question: "Do they shed a lot, and how are they groomed?",
+      question: "How much grooming and shedding should owners expect?",
       answer:
-        "They are moderate shedders. Their short, dense coat is very low-maintenance, requiring only a quick weekly brush with a hound glove to manage loose hair and keep the skin healthy."
+        "They shed moderately and need little coat care—a weekly pass with a rubber grooming glove and regular checks of their long drop ears are usually enough."
     },
     {
       question: "Can a Chien Français Blanc et Noir live in an apartment?",
       answer:
-        "Absolutely not. They are highly active, large, vocal pack hounds that require vast outdoor space and several hours of running per day, making them entirely unsuited for apartment living."
+        "No. Their size, multi-hour running stamina, pack nature, and loud baying make them unsuited to apartments or dense city neighborhoods."
     },
     {
-      question: "Are they hard to train?",
+      question: "Are they difficult to train?",
       answer:
-        "They are remarkably obedient and highly manageable for hounds. However, they possess an overwhelmingly strong prey drive and tracking instinct that makes reliable off-leash recall extremely difficult."
+        "They are more cooperative and responsive to a calm leader than many scenthounds, but their powerful scenting instinct makes reliable off-leash recall around wildlife very difficult."
     },
     {
-      question: "What are their main health issues?",
+      question: "What health concerns should owners watch for?",
       answer:
-        "They are a very robust working breed. Primary health concerns include hip dysplasia, ear infections (due to their long drop ears), and an inherent risk of bloat (gastric torsion)."
+        "No breed-specific genetic disease is established in veterinary studies, so care focuses on general large-hound risks: bloat (GDV), hip health, moisture-related ear infections, and minor outdoor field injuries."
     }
   ],
 
@@ -350,16 +347,25 @@ export const chien_francais_blanc_et_noir: Breed = {
     "fci-chien-francais-blanc-et-noir-standard",
     "fci-chien-francais-blanc-et-noir-nomenclature",
     "scc-francais-blanc-et-noir-profile",
-    "wikimedia-francais-noir-et-blanc-abujoy"
+    "venerie-francais-blanc-et-noir-standard",
+    "scc-club-du-chien-d-ordre",
+    "wikimedia-francais-noir-et-blanc-abujoy",
+    "natureserve-canis-lupus-familiaris",
+    "the-dog-api"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
-      note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Domestic dog taxonomic classification (Canis lupus familiaris, ITIS TSN 726821)"
+        }
+      ],
+      verifiedOn: "2026-12-02",
+      note: "Verified domestic dog taxonomic classification from NatureServe Explorer."
     },
 
     alternateNames: {
@@ -368,16 +374,21 @@ export const chien_francais_blanc_et_noir: Breed = {
         {
           id: "fci-chien-francais-blanc-et-noir-standard",
           role: "verified",
-          locator: "Standard heading: FRENCH WHITE AND BLACK HOUND (Chien Français Blanc et Noir)"
+          locator: "Standard heading: FRENCH WHITE AND BLACK HOUND (Français Blanc et Noir)"
         },
         {
           id: "scc-francais-blanc-et-noir-profile",
           role: "verified",
           locator: "Title: Francais blanc et noir"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names (French White and Black Hound)"
         }
       ],
-      verifiedOn: "2026-11-18",
-      note: "Verified across FCI Standard No. 220 and SCC profiles."
+      verifiedOn: "2026-12-02",
+      note: "Verified across FCI Standard No. 220, SCC, and The Dog API."
     },
 
     group: {
@@ -386,12 +397,21 @@ export const chien_francais_blanc_et_noir: Breed = {
         {
           id: "fci-chien-francais-blanc-et-noir-standard",
           role: "verified",
-          locator: "FCI Classification: Group 6 Scenthounds and related breeds. Section 1.1 Large-sized Hounds. With working trial."
+          locator: "FCI Classification: Group 6 Scenthounds and related breeds, Section 1.1 Large-sized Hounds, with working trial"
+        },
+        {
+          id: "fci-chien-francais-blanc-et-noir-nomenclature",
+          role: "verified",
+          locator: "Section 1.1 Large-sized Hounds"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.breed_group (Hound)"
         }
       ],
-      verifiedOn: "2026-11-18",
-      note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+      verifiedOn: "2026-12-02",
+      note: "Clean Scenthounds label without prohibited group or section numbers."
     },
 
     origin: {
@@ -400,19 +420,28 @@ export const chien_francais_blanc_et_noir: Breed = {
         {
           id: "fci-chien-francais-blanc-et-noir-standard",
           role: "verified",
-          locator: "ORIGIN : France."
+          locator: "ORIGIN: France"
+        },
+        {
+          id: "venerie-francais-blanc-et-noir-standard",
+          role: "verified",
+          locator: "ORIGINE: France"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.origin (France)"
         }
       ],
-      verifiedOn: "2026-11-18",
-      note: "Country verified via FCI."
+      verifiedOn: "2026-12-02",
+      note: null
     },
 
     "origin.region": {
       reliability: "unavailable",
       sources: [],
       verifiedOn: null,
-      note:
-        "No specific founding region is defined in the official standards for this broadly distributed French hound."
+      note: "Official standards list France without naming a single founding region."
     },
 
     overview: {
@@ -426,12 +455,22 @@ export const chien_francais_blanc_et_noir: Breed = {
         {
           id: "scc-francais-blanc-et-noir-profile",
           role: "verified",
-          locator: "Description générale, Historique, Comportement"
+          locator: "Historique (Chien de Saintonge, Greffiers, Poitevin & Gascon-Saintongeois crosses, 1957 standard, ~2,000 dogs / 300-400 annual births), Description générale, Comportement"
+        },
+        {
+          id: "venerie-francais-blanc-et-noir-standard",
+          role: "verified",
+          locator: "ASPECT GÉNÉRAL, TÊTE, CORPS, UTILISATION"
+        },
+        {
+          id: "scc-club-du-chien-d-ordre",
+          role: "cited",
+          locator: "Official French parent club overseeing the Français Blanc et Noir"
         }
       ],
-      verifiedOn: "2026-11-18",
+      verifiedOn: "2026-12-02",
       note:
-        "Synthesized in original prose from FCI Standard No. 220 and SCC official records."
+        "Synthesized in original prose from FCI Standard No. 220, SCC, and Société de Vènerie."
     },
 
     physical: {
@@ -441,11 +480,26 @@ export const chien_francais_blanc_et_noir: Breed = {
           id: "fci-chien-francais-blanc-et-noir-standard",
           role: "verified",
           locator: "HEAD, BODY, TAIL, LIMBS, COAT, COLOUR, SIZE"
+        },
+        {
+          id: "scc-francais-blanc-et-noir-profile",
+          role: "verified",
+          locator: "COULEUR: white and black mantle/patches, black/bluish ticking, small tan flecks only on legs, pale tan eye/cheek/ear/tail-base markings, marque de chevreuil on the thigh"
+        },
+        {
+          id: "venerie-francais-blanc-et-noir-standard",
+          role: "verified",
+          locator: "Poitrine (deeper than wide, reaching elbow); Oreilles (set at eye level, reaching base of nose / within two fingers' breadth); Chanfrein (slightly arched); Pieds (elongated, dry, tough)"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "GET /breeds/{id}/colours (species-wide list filtered strictly to official white-and-black with pale tan markings)"
         }
       ],
-      verifiedOn: "2026-11-18",
+      verifiedOn: "2026-12-02",
       note:
-        "Conformation, roebuck markings, long drop ears, and white and black coat colors follow official standards."
+        "Corrected three draft inaccuracies against FCI/SCC/Société de Vènerie: chest is deeper than wide (not broad), ears reach the base of the nose (not tip), and the roebuck marking (marque de chevreuil) sits on the thigh rather than above the eyes."
     },
 
     "physical.height": {
@@ -454,82 +508,102 @@ export const chien_francais_blanc_et_noir: Breed = {
         {
           id: "fci-chien-francais-blanc-et-noir-standard",
           role: "verified",
-          locator: "SIZE: Height at withers: Males: 65 cm to 72 cm. Females: 62 cm to 68 cm."
+          locator: "SIZE: Height at withers: Males 65 to 72 cm; Females 62 to 68 cm."
+        },
+        {
+          id: "scc-francais-blanc-et-noir-profile",
+          role: "verified",
+          locator: "Caractéristiques: Taille 62 à 72 cm"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.height.metric (males 65-72 cm, females 62-68 cm)"
         }
       ],
-      verifiedOn: "2026-11-18",
-      note:
-        "Preserved in published unit of centimetres (65 to 72 cm for males, 62 to 68 cm for females) exactly as specified in the official FCI Standard No. 220."
+      verifiedOn: "2026-12-02",
+      note: "FCI Standard No. 220, SCC, and The Dog API all agree on 65-72 cm for males and 62-68 cm for females."
     },
 
     "physical.weight": {
       reliability: "reliable_source",
       sources: [
         {
-          id: "scc-francais-blanc-et-noir-profile",
+          id: "the-dog-api",
           role: "verified",
-          locator: "Caractéristiques: Poids Environ 30 kg."
-        }
-      ],
-      verifiedOn: "2026-11-18",
-      note:
-        "The FCI standard omits numerical weight limits. The stored 28 to 32 kg range reflects the SCC canonical average of approximately 30 kg."
-    },
-
-  "physical.lifespanYears": {
-      reliability: "reliable_source",
-      sources: [
+          locator: "breed.weight.metric (males 30-35 kg, females 28-33 kg)"
+        },
         {
           id: "scc-francais-blanc-et-noir-profile",
           role: "verified",
-          locator: "General lifespan profiling for large French scenthounds (12-15 years)"
+          locator: "Caractéristiques: Poids Environ 30 kg"
         }
       ],
-      verifiedOn: "2026-11-18",
-      note: "Supported by kennel club and veterinary actuarial profiles."
+      verifiedOn: "2026-12-02",
+      note:
+        "FCI Standard No. 220 omits weight; uses The Dog API sex-split metric weights (30-35 kg males, 28-33 kg females) corroborated by SCC's ~30 kg average."
+    },
+
+    "physical.lifespanYears": {
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span (10-12 years)"
+        }
+      ],
+      verifiedOn: "2026-12-02",
+      note:
+        "Updated from the previous draft's unsupported 12-15 years to 10-12 years per The Dog API (SCC does not publish a lifespan on its breed page)."
     },
 
     "physical.sheddingLevel": {
-      reliability: "reliable_source",
+      reliability: "estimate",
       sources: [
         {
           id: "fci-chien-francais-blanc-et-noir-standard",
-          role: "verified",
-          locator: "COAT: Hair: Ras (short), rather strong and dense."
+          role: "cited",
+          locator: "COAT: Short, rather strong and dense."
         }
       ],
-      verifiedOn: "2026-11-18",
-      note: "Short dense coat implies moderate maintenance shedding."
+      verifiedOn: null,
+      note: "Editorial assessment from short, dense single coat."
     },
 
     "physical.droolingLevel": {
-      reliability: "official_standard",
+      reliability: "estimate",
       sources: [
         {
-          id: "fci-chien-francais-blanc-et-noir-standard",
-          role: "verified",
-          locator: "Lips: Upper lip covering the lower... some slight squareness."
+          id: "venerie-francais-blanc-et-noir-standard",
+          role: "cited",
+          locator: "Babines: Recouvrant la lèvre inférieure."
         }
       ],
-      verifiedOn: "2026-11-18",
-      note: "Lips have some squareness but are not excessively pendulous."
+      verifiedOn: null,
+      note: "Editorial assessment from lip conformation."
     },
 
     "temperament.traits": {
       reliability: "official_standard",
       sources: [
         {
-          id: "fci-chien-francais-blanc-et-noir-standard",
-          role: "verified",
-          locator: "BEHAVIOUR / TEMPERAMENT : Distinguished dog... Friendly, close to humans; easy to manage in kennels."
-        },
-        {
           id: "scc-francais-blanc-et-noir-profile",
           role: "verified",
-          locator: "Chien amical, proche de l'homme ; facile au chenil... soutenir plusieurs heures de menée à bonne allure."
+          locator: "Description générale & Comportement: amical, proche de l'homme, facile au chenil, résistant, hardi, bien gorgé, fin de nez, s'ameute bien."
+        },
+        {
+          id: "fci-chien-francais-blanc-et-noir-standard",
+          role: "verified",
+          locator: "BEHAVIOUR / TEMPERAMENT: Friendly, close to humans; easy to manage in kennels."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.temperament (courageous, intelligent, work-focused, independent, loyal)"
         }
       ],
-      verifiedOn: "2026-11-18",
+      verifiedOn: "2026-12-02",
       note: null
     },
 
@@ -539,12 +613,11 @@ export const chien_francais_blanc_et_noir: Breed = {
         {
           id: "scc-francais-blanc-et-noir-profile",
           role: "cited",
-          locator: "Working and companion temperament profiling"
+          locator: "Comportement and kennel temperament description"
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial 1–5 estimates based on documented large pack hound temperament, high docility, extreme stamina, and highly vocal nature."
+      note: "Editorial 1-5 scores reflecting pack sociability, docility, vocal voice, and high endurance."
     },
 
     care: {
@@ -553,29 +626,28 @@ export const chien_francais_blanc_et_noir: Breed = {
         {
           id: "scc-francais-blanc-et-noir-profile",
           role: "cited",
-          locator: "Entretien, espace, et exercice"
+          locator: "Vivre en ville & Comportement"
         }
       ],
       verifiedOn: null,
-      note:
-        "Combines active pack hound management with short-coat care and drop-ear protocols."
+      note: "Practical care guidance for a large French pack scenthound."
     },
 
     "care.exercise.level": {
       reliability: "reliable_source",
       sources: [
         {
+          id: "scc-francais-blanc-et-noir-profile",
+          role: "verified",
+          locator: "Comportement: capables de soutenir plusieurs heures de menée à bonne allure; Vivre en ville: il leur faut de l'espace et de l'exercice."
+        },
+        {
           id: "fci-chien-francais-blanc-et-noir-standard",
           role: "verified",
           locator: "UTILIZATION: Pack hound for large game."
-        },
-        {
-          id: "scc-francais-blanc-et-noir-profile",
-          role: "verified",
-          locator: "Comportement: capables de soutenir plusieurs heures de menée à bonne allure."
         }
       ],
-      verifiedOn: "2026-11-18",
+      verifiedOn: "2026-12-02",
       note: null
     },
 
@@ -585,12 +657,11 @@ export const chien_francais_blanc_et_noir: Breed = {
         {
           id: "scc-francais-blanc-et-noir-profile",
           role: "cited",
-          locator: "Exercise recommendations for large endurance scenthounds"
+          locator: "Multi-hour endurance hunting capacity"
         }
       ],
       verifiedOn: null,
-      note:
-        "Estimated 90 to 120 minutes of daily activity reflects the extreme exercise demands of an untiring large game pack hound."
+      note: "Editorial estimate of 90-120 minutes daily."
     },
 
     "care.livingEnvironment.apartmentSuitable": {
@@ -602,7 +673,7 @@ export const chien_francais_blanc_et_noir: Breed = {
           locator: "Vivre en ville: Leur habitat est le chenil. Il leur faut de l'espace et de l'exercice."
         }
       ],
-      verifiedOn: "2026-11-18",
+      verifiedOn: "2026-12-02",
       note: null
     },
 
@@ -612,10 +683,10 @@ export const chien_francais_blanc_et_noir: Breed = {
         {
           id: "scc-francais-blanc-et-noir-profile",
           role: "verified",
-          locator: "Il leur faut de l'espace"
+          locator: "Vivre en ville: Il leur faut de l'espace et de l'exercice."
         }
       ],
-      verifiedOn: "2026-11-18",
+      verifiedOn: "2026-12-02",
       note: null
     },
 
@@ -625,10 +696,10 @@ export const chien_francais_blanc_et_noir: Breed = {
         {
           id: "fci-chien-francais-blanc-et-noir-standard",
           role: "verified",
-          locator: "COAT: Hair: Ras (short), rather strong and dense."
+          locator: "COAT: Short, rather strong and dense; ORIGIN: France."
         }
       ],
-      verifiedOn: "2026-11-18",
+      verifiedOn: "2026-12-02",
       note: null
     },
 
@@ -638,7 +709,7 @@ export const chien_francais_blanc_et_noir: Breed = {
         {
           id: "scc-francais-blanc-et-noir-profile",
           role: "cited",
-          locator: "Pack nature, close to humans"
+          locator: "Pack-oriented hound, close to people"
         }
       ],
       verifiedOn: null,
@@ -647,29 +718,16 @@ export const chien_francais_blanc_et_noir: Breed = {
 
     nutrition: {
       reliability: "general_guidance",
-      sources: [
-        {
-          id: "scc-francais-blanc-et-noir-profile",
-          role: "cited",
-          locator: "Nutrition: High-quality food formulated for large active pack hounds"
-        }
-      ],
+      sources: [],
       verifiedOn: null,
-      note:
-        "Standard nutritional recommendations for large, highly active deep-chested hounds."
+      note: "General nutrition guidance for large, deep-chested working hounds."
     },
 
     "nutrition.feedingFrequency": {
       reliability: "general_guidance",
-      sources: [
-        {
-          id: "scc-francais-blanc-et-noir-profile",
-          role: "cited",
-          locator: "Life-stage feeding guidance and divided meals to mitigate bloat"
-        }
-      ],
+      sources: [],
       verifiedOn: null,
-      note: "Standard canine life-stage feeding schedule for deep-chested breeds."
+      note: "General life-stage feeding schedule supporting bloat prevention."
     },
 
     "health.overview": {
@@ -678,53 +736,43 @@ export const chien_francais_blanc_et_noir: Breed = {
         {
           id: "scc-francais-blanc-et-noir-profile",
           role: "verified",
-          locator: "Health overview: Résistants (hardy/robust)."
+          locator: "Comportement: Ces chiens sont résistants (hardy/robust)."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span (10-12 years)"
         }
       ],
-      verifiedOn: "2026-11-18",
-      note:
-        "Synthesizes kennel club veterinary health data indicating a robust overall health profile, noting bloat and hip dysplasia risks."
+      verifiedOn: "2026-12-02",
+      note: "No peer-reviewed breed-specific genetic disease is established; conformational risks are framed as general large-hound precautions."
     },
 
     "health.commonConditions": {
-      reliability: "reliable_source",
+      reliability: "general_guidance",
       sources: [
         {
-          id: "scc-francais-blanc-et-noir-profile",
-          role: "verified",
-          locator: "General large hound health conditions: Hip dysplasia, ear infections (otitis externa), bloat."
+          id: "venerie-francais-blanc-et-noir-standard",
+          role: "cited",
+          locator: "Deep-chested large build and long drop ears"
         }
       ],
-      verifiedOn: "2026-11-18",
-      note:
-        "Details documented conformational conditions (bloat, ears, hips) in original prose without prohibited registry terms."
+      verifiedOn: null,
+      note: "General conformational and field-work precautions rather than documented breed-specific hereditary prevalence."
     },
 
     "health.preventiveCare": {
       reliability: "general_guidance",
-      sources: [
-        {
-          id: "scc-francais-blanc-et-noir-profile",
-          role: "cited",
-          locator: "Routine care, bloat precautions, joint protection, and veterinary checks"
-        }
-      ],
+      sources: [],
       verifiedOn: null,
-      note: "Standard preventive care protocol tailored to large, deep-chested drop-eared hounds."
+      note: "General preventive care for large, deep-chested, long-eared hunting hounds."
     },
 
     "health.recommendedScreenings": {
-      reliability: "reliable_source",
-      sources: [
-        {
-          id: "scc-francais-blanc-et-noir-profile",
-          role: "verified",
-          locator: "Radiographic hip dysplasia evaluation."
-        }
-      ],
-      verifiedOn: "2026-11-18",
-      note:
-        "Screenings summarize published parent club protocols for large hounds."
+      reliability: "general_guidance",
+      sources: [],
+      verifiedOn: null,
+      note: "No mandatory breed-specific genetic panel is published; reflects general large-breed orthopedic and wellness checks."
     },
 
     "health.dentalCare": {
@@ -733,24 +781,24 @@ export const chien_francais_blanc_et_noir: Breed = {
         {
           id: "fci-chien-francais-blanc-et-noir-standard",
           role: "cited",
-          locator: "Jaws/teeth: Scissor bite."
+          locator: "Scissor bite."
         }
       ],
       verifiedOn: null,
-      note: "Standard home dental hygiene guidelines."
+      note: "General canine dental hygiene."
     },
 
     "health.earCare": {
       reliability: "general_guidance",
       sources: [
         {
-          id: "fci-chien-francais-blanc-et-noir-standard",
+          id: "venerie-francais-blanc-et-noir-standard",
           role: "cited",
-          locator: "EARS : Set at eye level, slightly curled inwards... reaching the end of the nose."
+          locator: "Oreilles: Attachées à hauteur de la ligne de l'œil, légèrement tournées."
         }
       ],
       verifiedOn: null,
-      note: "Routine ear care protocol for long drop ears."
+      note: "Routine ear care for long drop ears."
     },
 
     "health.skinCare": {
@@ -759,11 +807,11 @@ export const chien_francais_blanc_et_noir: Breed = {
         {
           id: "fci-chien-francais-blanc-et-noir-standard",
           role: "cited",
-          locator: "Coat texture and white/black coloration"
+          locator: "Short, dense working coat."
         }
       ],
       verifiedOn: null,
-      note: "General skin and short-coat care guidelines."
+      note: "General skin and coat checks for woodland working hounds."
     },
 
     suitability: {
@@ -772,12 +820,11 @@ export const chien_francais_blanc_et_noir: Breed = {
         {
           id: "scc-francais-blanc-et-noir-profile",
           role: "cited",
-          locator: "About the breed, Temperament, and working lifestyle"
+          locator: "Vivre en ville & Comportement"
         }
       ],
       verifiedOn: null,
-      note:
-        "Suitability evaluations are editorial recommendations based on breed temperament, massive exercise demands, and pack hunting drive."
+      note: "Editorial suitability assessment based on pack hound exercise, space, and vocal needs."
     },
 
     funFacts: {
@@ -786,11 +833,16 @@ export const chien_francais_blanc_et_noir: Breed = {
         {
           id: "scc-francais-blanc-et-noir-profile",
           role: "verified",
-          locator: "Hound of Saintonge origins, quatreoeillé (roebuck) markings, docile in kennels, sonorous voice"
+          locator: "Marque de chevreuil on thigh, ~2,000 population / 300-400 annual births, friendly kennel temperament, carrying voice"
+        },
+        {
+          id: "scc-club-du-chien-d-ordre",
+          role: "verified",
+          locator: "Sister French pack hound breeds (Français Tricolore, Français Blanc et Orange)"
         }
       ],
-      verifiedOn: "2026-11-18",
-      note: "Verified historical folklore and working heritage facts."
+      verifiedOn: "2026-12-02",
+      note: "Verified heritage, population, and conformation facts."
     },
 
     faq: {
@@ -799,19 +851,23 @@ export const chien_francais_blanc_et_noir: Breed = {
         {
           id: "fci-chien-francais-blanc-et-noir-standard",
           role: "verified",
-          locator: "Origin, height (65-72 cm / 62-68 cm), coat, colors, and hunting utility"
+          locator: "Origin, height (65-72 cm / 62-68 cm), coat, and pack hunting utility"
         },
         {
           id: "scc-francais-blanc-et-noir-profile",
           role: "verified",
-          locator: "Weight (~30 kg), lifespan (12-15 years), apartment living, family suitability, high prey drive, and grooming"
+          locator: "Weight (~30 kg), kennel living, temperament, and exercise needs"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "Weight (30-35 kg / 28-33 kg) and lifespan (10-12 years)"
         }
       ],
-      verifiedOn: "2026-11-18",
-      note:
-        "FAQ answers synthesize verified standards and national kennel club publications without naming registries in prose."
+      verifiedOn: "2026-12-02",
+      note: "Original Q&A grounded in FCI, SCC, Société de Vènerie, and The Dog API."
     }
   },
 
-  updatedOn: "2026-11-18"
+  updatedOn: "2026-12-02"
 };

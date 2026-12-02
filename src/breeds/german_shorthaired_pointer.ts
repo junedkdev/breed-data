@@ -7,12 +7,12 @@ export const german_shorthaired_pointer: Breed = {
 
   alternateNames: [
     "Deutsch Kurzhaar",
+    "Deutscher Kurzhaariger Vorstehhund",
     "GSP",
     "Kurzhaar"
   ],
 
-  group:
-    "Pointing Dogs; Section 1.1 — Continental Pointing Dogs, type 'Braque' (with working trial; also classified in the Sporting and Gun Dog groups)",
+  group: "Sporting",
 
   origin: {
     country: "Germany",
@@ -26,7 +26,7 @@ export const german_shorthaired_pointer: Breed = {
         "https://commons.wikimedia.org/wiki/File:German_Shorthaired_Pointer_(Deutsch_Kurzhaar)_in_field.jpg",
       title: "German Shorthaired Pointer (Deutsch Kurzhaar) in field.jpg",
       description:
-        "A liver and white ticked German Shorthaired Pointer standing alert in a grassy field, displaying its athletic, well-muscled build and broad drop ears.",
+        "A liver-and-white ticked German Shorthaired Pointer standing attentively in a grassy meadow, highlighting its lean, athletic frame and broad drop ears.",
       creator: "~riley",
       uploader: "~riley",
       capturedOn: "2014-09-09",
@@ -37,28 +37,28 @@ export const german_shorthaired_pointer: Breed = {
       attribution:
         "Photo by ~riley, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:German_Shorthaired_Pointer_(Deutsch_Kurzhaar)_in_field.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-18"
+      metadataCheckedOn: "2026-12-02"
     }
   ],
 
   overview: {
     summary:
-      "A supremely versatile, high-energy sporting dog from Germany, beloved for its sleek liver-and-white coat, tireless athleticism, and eager-to-please, affectionate nature.",
+      "An energetic, all-purpose sporting dog from Germany prized for its sleek, weather-resistant coat, tireless field stamina, and affectionate, people-focused temperament.",
 
     description:
-      "The German Shorthaired Pointer is a medium-to-large, remarkably athletic utility dog built for endurance and speed. Characterized by a sleek, aerodynamic silhouette, the breed boasts a short, tough, and highly water-resistant coat that is traditionally solid liver (brown) or a striking combination of liver and white ticking, patching, or roaning. The head is clean-cut and noble, featuring dark, almond-shaped eyes that express a friendly, highly intelligent, and willing attitude, framed by broad drop ears that hang close to the head. Underneath its elegant exterior lies a rugged, all-terrain hunting machine equipped with webbed feet for swimming and powerful hindquarters for explosive running. Renowned as the ultimate versatile gundog, it excels at pointing, tracking, and retrieving feathered and furred game on both land and water. Within the home, the breed is famously affectionate, goofy, and deeply attached to its human family, but its explosive energy and brilliant mind require massive amounts of daily exercise and mental stimulation to prevent severe boredom and destructive behavior.",
+      "The German Shorthaired Pointer is a lean, powerful, medium-to-large sporting breed shaped for speed, agility, and long days outdoors. Its short, dense coat lies flat against muscular contours in solid liver, liver-and-white patterns, solid black, or black-and-white ticking and roaning. A cleanly sculpted head with dark almond eyes and broad, flat-lying drop ears gives the breed an alert, approachable look. Built to transition seamlessly from upland fields to cold water, it combines deep lung capacity, springy stride, and compact, webbed feet for strong swimming. At home, this bright, affectionate dog bonds closely with its family and loves staying near its people, though its intense drive and high energy demand substantial daily exercise and purposeful mental work.",
 
     history:
-      "The development of the modern German Shorthaired Pointer began in the mid-to-late nineteenth century in Germany, driven by the desire to create a single, highly versatile 'utility' dog capable of performing all hunting tasks seamlessly. Prior to this, German hunters often kept separate breeds for tracking hounds, water retrievers, and pointing dogs. By systematically crossing early Spanish pointers, indigenous German tracking hounds, and various versatile local bird dogs (and eventually incorporating English Pointers for added speed and elegance), visionary breeders achieved a masterpiece of canine engineering. Prince Albrecht zu Solms-Braunfels, an aristocratic German sportsman, was highly influential in standardizing the breed, famously championing the philosophy that 'form must follow function.' His rigorous performance tests ensured the breed prioritized flawless working ability, stamina, and intelligence over mere cosmetic appeal. The resulting dog quickly gained international acclaim, cementing its reputation globally as one of the most capable and popular sporting breeds in existence.",
+      "During the mid-to-late nineteenth century, German sportsmen set out to develop a single multi-purpose hunting partner rather than maintaining separate specialists for trailing, pointing, and retrieving. Breeders combined old Spanish pointers, local German tracking hounds, and versatile regional bird dogs—later introducing English Pointers to refine speed, scenting reach, and elegance. Aristocratic sportsman Prince Albrecht zu Solms-Braunfels played a pivotal role in shaping the breed's direction, emphasizing practical hunting performance and functional structure over ornament. The resulting all-terrain gundog spread rapidly across Europe and North America, earning lasting popularity both in the field and in active family homes.",
 
     originalPurpose:
-      "A versatile, all-around utility gundog developed to point, track, and retrieve both birds and mammalian game across rough terrain and deep water.",
+      "All-purpose hunting dog bred to locate, point, track, and retrieve feathered and furred game across land and water.",
 
     currentRoles: [
-      "Premier versatile hunting dog",
-      "Elite canine sports competitor (agility, dock diving, field trials)",
-      "Search and rescue dog",
-      "Devoted household companion for highly active families"
+      "Versatile upland and waterfowl hunting dog",
+      "Competitor in field trials, agility, dock diving, and scent work",
+      "Search-and-rescue and detection partner",
+      "Energetic companion for outdoor-oriented households"
     ]
   },
 
@@ -95,45 +95,46 @@ export const german_shorthaired_pointer: Breed = {
     },
 
     coatType:
-      "Short, thick, and tough to the hand, lying perfectly flat against the body. The hair is slightly longer on the underside of the tail and the back edges of the haunches, and noticeably softer and thinner on the ears and head.",
+      "Short, dense, flat-lying single coat that feels firm and protective to the touch, with slightly longer hair along the underside of the tail and back of the thighs and finer, softer hair on the head and ears.",
 
     coatLength: "Short",
 
     coatColors: [
       "Solid liver (brown)",
-      "Liver and white (patched, ticked, or roaned)",
-      "Solid black or black and white (recognized strictly in European standards, though penalized or disqualified in some American registries)"
+      "Liver and white (patched, ticked, or roan)",
+      "Solid black",
+      "Black and white (patched, ticked, or roan)"
     ],
 
     sheddingLevel:
-      "Moderate to high; despite having very short hair, the breed sheds consistently year-round and the stiff hairs can weave themselves stubbornly into fabrics and upholstery",
+      "Moderate; the short, stiff hairs shed steadily year-round and can cling stubbornly to fabrics and car upholstery",
 
     droolingLevel:
-      "Low; the lips fall gracefully away from the nose without forming heavy, pendulous flews, preventing excessive drooling",
+      "Low; taut, well-pigmented lips without heavy flews keep drooling minimal",
 
     distinctiveFeatures: [
-      "Sleek, athletic, and symmetrical frame presenting an outline of power and agile grace",
-      "Height at the withers strictly maintained between 23 and 25 inches for males, and 21 and 23 inches for females",
-      "Working weight ranging robustly from 55 to 70 pounds for males and 45 to 60 pounds for females",
-      "Clean-cut head featuring a gradual stop, a relatively long, broad muzzle, and a large brown nose",
-      "Dark brown, almond-shaped eyes expressing profound intelligence and good humor",
-      "Broad, high-set drop ears that hang flat and close to the head, reaching approximately to the corner of the mouth",
-      "Deep chest reaching down to the elbows, supporting massive lung capacity for untiring field endurance",
-      "Webbed feet equipped with hard, tough pads, making them exceptionally powerful swimmers",
-      "Tail set high and thick at the base, traditionally docked (where legally permitted) to roughly 40 percent of its original length, carried horizontally when active"
+      "Balanced, athletic silhouette built for effortless ground-covering movement and stamina",
+      "Shoulder height of 23 to 25 inches for males and 21 to 23 inches for females",
+      "Working weight of 55 to 70 pounds for males and 45 to 60 pounds for females",
+      "Clean-cut head with a gradual stop, strong muzzle, and well-pigmented nose",
+      "Medium-sized, dark brown almond eyes with an eager, intelligent expression",
+      "Broad, fairly high-set drop ears hanging flat and close to the cheeks",
+      "Deep chest extending to the elbows to support strong cardiovascular endurance",
+      "Compact, close-knit, webbed feet with tough pads suited to rough terrain and swimming",
+      "High-set tail thick at the root, carried horizontally when active (left natural or traditionally docked where permitted by law)"
     ]
   },
 
   temperament: {
     traits: [
-      "Supremely energetic, possessing seemingly boundless stamina and drive",
-      "Highly intelligent, intensely eager to please, and highly trainable",
-      "Affectionate, goofy, and profoundly attached to its human family, often acting like a 'velcro dog'",
-      "Friendly and outgoing, though alert enough to serve as a reliable alarm watchdog",
-      "Possesses a very intense, hardwired prey drive toward birds, squirrels, and small running animals",
-      "Thrives on having a concrete 'job' or participating in rigorous, structured activities",
-      "Can become highly destructive, anxious, or neurotic if chronically under-exercised or bored",
-      "Generally excellent and playful with children, though their boisterous energy can accidentally knock over toddlers"
+      "Remarkably energetic with high stamina and enthusiasm for outdoor work",
+      "Quick-minded, responsive, and eager to cooperate with an engaged handler",
+      "Warm, affectionate, and people-oriented, often shadowing family members from room to room",
+      "Sociable and outgoing with invited visitors while remaining alert enough to announce arrivals",
+      "Strong instinctive drive to locate and pursue birds and small running wildlife",
+      "Happiest when given structured daily tasks, sports, or scent-based challenges",
+      "Prone to restlessness, chewing, or nuisance habits if under-exercised or left idle",
+      "Playful and friendly with children, though exuberant juveniles can easily bump small toddlers"
     ],
 
     scores: {
@@ -152,7 +153,7 @@ export const german_shorthaired_pointer: Breed = {
   care: {
     exercise: {
       level:
-        "Very high; an elite, tireless canine athlete that requires massive amounts of vigorous physical exertion and engaging mental challenges every single day to remain sane and well-behaved",
+        "Very high; an athletic working gundog that needs vigorous daily physical output paired with mental engagement to settle calmly indoors",
 
       minutesPerDay: {
         min: 90,
@@ -160,11 +161,11 @@ export const german_shorthaired_pointer: Breed = {
       },
 
       activities: [
-        "Long-distance trail running, intense hiking, or biking alongside a handler",
-        "Active field hunting, pointing drills, and scent tracking",
-        "Extensive water retrieving and dock diving",
-        "Canine sports including agility, flyball, and rally obedience",
-        "Free running in a highly secure, large fenced enclosure"
+        "Trail running, brisk hikes, or bikejoring with a conditioned adult dog",
+        "Pointing, upland fieldwork, and structured scent-tracking games",
+        "Swimming, water retrieves, and dock diving",
+        "Organized sports such as agility, rally obedience, and flyball",
+        "Supervised off-leash sprinting in a large, securely fenced area"
       ]
     },
 
@@ -172,32 +173,32 @@ export const german_shorthaired_pointer: Breed = {
       level: "Low",
 
       brushing:
-        "Brush once or twice a week using a firm bristle brush or a rubber hound glove to remove dead hairs and distribute healthy skin oils, which helps manage their consistent shedding.",
+        "Go over the coat once or twice weekly with a rubber grooming mitt or firm bristle brush to lift loose hair and keep skin oils evenly distributed.",
 
       bathing:
-        "Bathe only occasionally—every few months or when the dog has rolled in something highly pungent—using a mild canine shampoo to preserve the coat's natural weather-resistant oils.",
+        "Bathe only when visibly dirty or muddy using a mild canine shampoo so the coat's natural weather resistance stays intact.",
 
       notes: [
-        "The short, tough coat dries extremely quickly and is largely self-cleaning once mud dries and flakes off.",
-        "Inspect the broad drop ears weekly, wiping the canals gently with a veterinary-approved cleanser to prevent trapped moisture and yeast infections.",
-        "Trim the strong, fast-growing nails every two weeks to support their explosive running and sharp turns.",
-        "Brush teeth several times weekly using canine enzymatic toothpaste."
+        "Dried mud brushes out easily from the short, dense coat.",
+        "Check and dry the broad drop ears weekly—and after every swim—to help prevent moisture-related ear infections.",
+        "Keep sturdy nails trimmed every couple of weeks to protect toes during fast running and turns.",
+        "Brush teeth several times a week with veterinary enzymatic toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Moderate; they are exceptionally brilliant and eager to learn, but their massive energy levels and intense prey drive require an expert, active handler to keep them focused",
+        "Moderate; bright and eager to learn, yet young dogs especially can be distractible and boisterous without consistent, active guidance",
 
       tips: [
-        "Use exclusively positive, reward-based training with high-value treats and enthusiastic fetch rewards; they are sensitive and will shut down if handled harshly.",
-        "Begin intensive impulse-control and recall training from early puppyhood to manage their hardwired urge to chase wildlife.",
-        "Provide a concrete 'job' every day; obedience drilling alone is not enough, they need complex tasks that challenge both their brain and body.",
-        "Crate training is highly recommended to give this hyper-vigilant breed a quiet place to physically settle down and rest."
+        "Use upbeat, reward-based methods with food, toys, or retrieve games; harsh handling can make sensitive dogs anxious.",
+        "Start recall, leash manners, and impulse-control drills early to channel intense wildlife chasing safely.",
+        "Expect a demanding adolescent phase from roughly six months to three years of age, and keep training sessions varied and purposeful.",
+        "Introduce crate training positively so this high-drive breed learns to unwind and rest calmly indoors."
       ],
 
       socialization:
-        "Introduce the puppy early, gradually, and positively to varied people, friendly dogs, and diverse environments. Proper exposure channels their boundless enthusiasm into polite, confident behavior rather than overwhelming hyperactivity."
+        "Begin gentle, varied socialization early with new people, well-mannered dogs, urban noises, and outdoor settings so boundless curiosity matures into steady, polite confidence."
     },
 
     livingEnvironment: {
@@ -205,80 +206,80 @@ export const german_shorthaired_pointer: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Temperate climates",
-        "Warm climates, provided they have access to air conditioning, ample shade, and fresh water, and intense running is restricted to cooler hours",
-        "Cool climates are tolerated well during active movement, though the short coat requires a dog jacket during prolonged exposure to freezing, sedentary conditions"
+        "Well suited to temperate climates year-round",
+        "Handles warm weather when provided shade, fresh water, and cooler morning or evening exercise windows",
+        "Tolerates cool conditions while actively moving, but needs a warm dog coat and indoor shelter during prolonged freezing or sedentary cold"
       ],
 
       aloneTimeTolerance:
-        "Low; they are deeply devoted 'velcro dogs' that crave constant human companionship. Leaving them isolated and bored in a backyard for long workdays inevitably results in severe behavioral problems, excessive barking, or destructive digging."
+        "Low; this closely bonded companion dislikes long stretches of isolation and may bark, dig, or chew destructively if left alone without adequate exercise."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced dog food formulated for highly active, large sporting breeds.",
+      "Complete, balanced dog food formulated for large, high-activity sporting breeds.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured small meals daily until six months of age to support steady, robust growth.",
+        "Three to four measured meals a day until about six months of age to support steady skeletal development.",
       adult:
-        "Two measured meals daily to support sustained digestion and fuel intense field activity.",
+        "Two measured meals daily—morning and evening—to fuel activity and help reduce bloat risk.",
       senior:
-        "Two portion-controlled meals daily adapted for lower metabolic output and joint support."
+        "Two portion-controlled meals daily adjusted for slower metabolism and joint maintenance."
     },
 
     guidelines:
-      "Measure daily rations strictly using a digital kitchen scale or standard measuring cup. Adjust amounts heavily based on their daily work output; an active hunting dog requires significantly higher caloric and protein density than a standard household pet. Provide cool, clean drinking water continuously.",
+      "Measure every meal with a kitchen scale or calibrated measuring cup, scaling portions up during heavy hunting or sport seasons and back during quieter weeks compared with a typical household pet. Keep cool, fresh water available at all times.",
 
     considerations: [
-      "Maintain a strictly lean, athletic body condition to minimize mechanical stress on the joints during high-speed running and jumping.",
-      "Because the breed features a deep chest, they are at a heightened risk for bloat (GDV); never feed a large meal immediately before or after strenuous exercise.",
-      "Account for all training treats within the total daily caloric allowance.",
-      "Transition between diet formulas gradually over five to seven days to prevent gastrointestinal upset."
+      "Keep the dog lean and athletic so extra weight does not overload hips, elbows, or cruciate ligaments.",
+      "Because deep-chested dogs are vulnerable to gastric dilatation-volvulus (bloat), avoid feeding right after vigorous exercise and enforce at least an hour of calm rest after meals.",
+      "Count training treats within the daily calorie allowance.",
+      "Switch food formulas gradually over five to seven days to avoid digestive upset."
     ],
 
     note:
-      "Caloric needs fluctuate dramatically based on seasonal working activity, outdoor temperature, and age. Consult a veterinarian to establish tailored daily feeding guidelines."
+      "Calorie needs vary widely between active field dogs and companion pets; consult a veterinarian to set exact daily portions."
   },
 
   health: {
     overview:
-      "The German Shorthaired Pointer is a robust and highly athletic sporting breed with a typical lifespan of 10 to 12 years. Diligent breeding programs utilizing extensive DNA testing and orthopedic screening have kept the breed remarkably sound. However, like many large, deep-chested active dogs, they are predisposed to joint dysplasia, certain inherited eye conditions, and a critical vulnerability to gastric dilatation-volvulus (bloat).",
+      "A generally hardy, energetic sporting breed with a typical lifespan of 10 to 12 years. Deep-chested anatomy brings an acute risk of gastric dilatation-volvulus (bloat), while responsible breeding programs routinely screen for hip and elbow dysplasia, inherited eye disorders, and cardiac anomalies. Two scientifically established autosomal recessive genetic conditions with dedicated DNA tests occur in the breed: cone degeneration (day blindness) and the rare autoimmune skin disease exfoliative cutaneous lupus erythematosus (lupoid dermatosis).",
 
     commonConditions: [
-      "Gastric dilatation-volvulus (GDV / bloat) — an acute, life-threatening twisting and distension of the stomach, an inherent risk in deep-chested large breeds",
-      "Hip dysplasia — developmental laxity and malformation of the coxofemoral joints leading to osteoarthritis and severe stiffness, monitored through pre-breeding radiographic screening",
-      "Elbow dysplasia — developmental abnormalities of the elbow joints that can cause forelimb lameness and secondary arthritis",
-      "Cone Degeneration (CD) — a breed-specific, inherited genetic disorder causing 'day blindness' (loss of vision in bright light); completely screenable via DNA testing",
-      "Cardiac conditions — occasional reports of aortic stenosis or other structural heart anomalies, monitored through veterinary cardiology exams",
-      "Lupoid Dermatosis — a rare, inherited skin condition specific to the breed that causes severe scaling and crusting of the skin"
+      "Gastric dilatation-volvulus (GDV / bloat) — a life-threatening emergency in which the stomach fills with gas and twists, a recognized anatomical risk in deep-chested large breeds",
+      "Hip dysplasia and elbow dysplasia — developmental joint conditions that can lead to lameness and arthritis, monitored through pre-breeding radiographic screening",
+      "Cone degeneration (day blindness / achromatopsia) — a scientifically established autosomal recessive retinal disorder (CNGB3 mutation) that impairs daylight vision while sparing night vision; preventable via DNA testing of breeding stock",
+      "Exfoliative cutaneous lupus erythematosus (lupoid dermatosis) — a rare, scientifically established autosomal recessive autoimmune skin disorder (UNC93B1 mutation) causing progressive scaling, crusting, and potential joint or systemic involvement in young dogs; detectable via DNA testing",
+      "Inherited eye conditions — including progressive retinal atrophy and other ocular abnormalities monitored via periodic specialist eye exams",
+      "Cardiac conditions — structural heart disorders evaluated through routine pre-breeding veterinary cardiac exams"
     ],
 
     preventiveCare: [
-      "Strictly feed two smaller meals daily and enforce a period of calm rest for at least one hour before and after eating to drastically reduce the risk of bloat.",
-      "Confirm that breeding stock has certified DNA clearances for Cone Degeneration (CD), along with clinical clearances for hips, elbows, eyes, and heart.",
-      "Maintain a lean, well-muscled body condition to minimize mechanical wear on the hips and elbows during high-impact sports.",
-      "Administer rigorous, consistent year-round parasite prevention against fleas, ticks, and heartworms, especially for dogs active in rural woodlands.",
-      "Schedule annual veterinary wellness examinations, vaccinations, and routine health checks."
+      "Split daily rations into two meals and keep the dog calm for at least an hour before and after vigorous exercise to lower bloat risk, while learning emergency bloat warning signs.",
+      "Verify pre-breeding orthopedic, eye, cardiac, and cone degeneration DNA clearances (plus lupoid dermatosis DNA status where relevant) before choosing a puppy.",
+      "Keep adult weight lean and muscular to reduce joint strain during high-impact running and jumping.",
+      "Maintain year-round flea, tick, and heartworm prevention, especially for dogs working in brush, tall grass, and wetlands.",
+      "Schedule annual veterinary wellness exams, core vaccinations, and age-appropriate bloodwork."
     ],
 
     recommendedScreenings: [
-      "Radiographic hip dysplasia evaluation through an accredited national screening program prior to breeding",
-      "Radiographic elbow dysplasia evaluation prior to breeding",
-      "DNA marker test for Cone Degeneration (CD)",
-      "Annual ophthalmic examination by a board-certified veterinary ophthalmologist (CAER)",
-      "Basic cardiac evaluation (auscultation or echocardiogram)"
+      "Radiographic hip evaluation prior to breeding",
+      "Radiographic elbow evaluation prior to breeding",
+      "Periodic eye examination by a board-certified veterinary ophthalmologist",
+      "Veterinary cardiac examination prior to breeding",
+      "DNA test for Cone Degeneration (CD), with optional DNA testing for Exfoliative Cutaneous Lupus Erythematosus (ECLE) in breeding programs"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste. The breed has powerful jaws and a complete scissor bite designed for retrieving game; periodic veterinary dental assessments preserve gum health.",
+      "Brush teeth several times a week with canine enzymatic toothpaste and schedule regular veterinary dental checks to maintain healthy gums and the strong scissor bite.",
 
     earCare:
-      "Inspect the broad drop ears weekly for dirt, wax buildup, or redness. Clean gently using a veterinarian-recommended ear solution, paying close attention after the dog has been swimming.",
+      "Inspect the broad drop ears weekly and dry them thoroughly after swimming or bathing, cleaning gently with a vet-approved ear solution when wax or debris appears.",
 
     skinCare:
-      "Part the short, dense coat weekly during brushing to inspect the skin for external parasites, ticks, or brush scratches sustained during outdoor work."
+      "Check the short coat and skin during weekly brushing for ticks, burrs, thorns, or brush scrapes collected during outdoor runs."
   },
 
   suitability: {
@@ -289,68 +290,68 @@ export const german_shorthaired_pointer: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Highly active individuals, marathon runners, and hikers willing to commit massive amounts of time to daily, vigorous exercise",
-      "Hunters and outdoor enthusiasts requiring a tireless, highly biddable, and versatile field companion",
-      "Canine sports enthusiasts heavily involved in agility, dock diving, or competitive tracking",
-      "Rural households or properties with expansive, securely fenced acreage"
+      "Runners, hikers, and outdoorsy households ready to provide vigorous daily physical and mental exercise",
+      "Hunters seeking a biddable, all-terrain pointing and retrieving partner on land and water",
+      "Canine sport enthusiasts interested in agility, dock diving, field events, or scent tracking",
+      "Homes with a spacious, securely fenced yard and active family involvement"
     ],
 
     notIdealFor: [
-      "First-time dog owners or passive handlers unequipped to manage extreme physical energy and high intelligence",
-      "Apartment, condominium, or dense urban dwellers where unavoidable lack of space will cause the dog immense stress",
-      "Households looking for a calm, low-energy indoor pet or a highly submissive lap dog",
-      "Sedentary individuals or owners who leave a dog home alone in isolation for long workdays without mental stimulation"
+      "First-time dog owners or laid-back handlers unprepared for intense stamina and a lively adolescent stage",
+      "Apartments or small urban residences without convenient, safe outlets for daily off-leash running",
+      "Households looking for a low-energy indoor companion",
+      "Busy schedules that leave a dog alone for long hours without company or structured activity"
     ]
   },
 
   funFacts: [
-    "The German Shorthaired Pointer is equipped with remarkably webbed feet, making them exceptionally powerful, efficient swimmers when retrieving waterfowl.",
-    "Prince Albrecht zu Solms-Braunfels, a key figure in the breed's development in the late 19th century, famously championed the breeding philosophy that 'form must follow function', prioritizing raw hunting performance over cosmetic beauty.",
-    "A German Shorthaired Pointer named CJ achieved global fame in 2016 by winning the highly coveted Best in Show title at the prestigious Westminster Kennel Club Dog Show.",
-    "Despite having a very short, sleek coat, their hair is surprisingly tough and stiff, allowing it to easily penetrate and weave itself stubbornly into car seats, carpets, and clothing.",
-    "They are widely considered one of the most versatile gundogs in the world, capable of pointing game birds, tracking wounded mammals, and retrieving from deep water all in the same day."
+    "Compact, webbed feet help make the German Shorthaired Pointer a strong, efficient swimmer when retrieving waterfowl from lakes and rivers.",
+    "Nineteenth-century German sportsman Prince Albrecht zu Solms-Braunfels helped shape the breed around the principle that functional hunting ability must guide physical form.",
+    "At faster speeds, the breed's stride naturally converges toward a single line beneath the body—a smooth, energy-saving gait suited to covering miles of rough terrain.",
+    "Although the coat looks sleek and effortless to maintain, its stiff short hairs shed steadily and tend to weave tightly into car upholstery and wool clothing.",
+    "Few sporting breeds match its versatility: a single well-trained dog can locate and point upland birds, trail wounded game through brush, and retrieve ducks from cold water."
   ],
 
   faq: [
     {
-      question: "What is a German Shorthaired Pointer?",
+      question: "What kind of dog is a German Shorthaired Pointer?",
       answer:
-        "The German Shorthaired Pointer is a large, incredibly athletic, and highly intelligent sporting dog from Germany, famous for its versatile hunting skills, sleek liver-and-white coat, and boundless energy."
+        "It is a large, athletic, and people-friendly sporting breed developed in Germany to handle pointing, tracking, and retrieving across both land and water."
     },
     {
-      question: "How tall and heavy is a German Shorthaired Pointer?",
+      question: "How tall and heavy do German Shorthaired Pointers get?",
       answer:
-        "Adult males stand 23 to 25 inches at the withers and weigh 55 to 70 pounds. Females stand 21 to 23 inches and typically weigh 45 to 60 pounds, possessing a lean, powerful silhouette."
+        "Adult males typically stand 23 to 25 inches at the shoulder and weigh 55 to 70 pounds, while females stand 21 to 23 inches and weigh 45 to 60 pounds."
     },
     {
-      question: "How long does a German Shorthaired Pointer live?",
+      question: "How long do German Shorthaired Pointers live?",
       answer:
-        "With proper nutrition, extensive daily exercise, and preventive veterinary care, the breed typically enjoys a healthy lifespan of 10 to 12 years."
+        "With good nutrition, regular exercise, and preventive veterinary care, the breed typically lives 10 to 12 years."
     },
     {
-      question: "Do German Shorthaired Pointers shed a lot, and how are they groomed?",
+      question: "Do German Shorthaired Pointers shed, and how much grooming do they need?",
       answer:
-        "Yes, they are moderate to high shedders. Despite having short hair, they shed stiff hairs consistently year-round. Grooming is easy, requiring only a quick weekly brush with a hound glove to manage the shedding."
+        "They shed moderately throughout the year—their short, stiff hairs can stick to fabrics—but grooming itself is easy, needing only a weekly pass with a rubber grooming mitt and occasional baths."
     },
     {
-      question: "Can a German Shorthaired Pointer live in an apartment?",
+      question: "Are German Shorthaired Pointers suited to apartment life?",
       answer:
-        "No. They are elite canine athletes with massive energy levels and an intense working drive. They require a large, securely fenced yard and vast amounts of outdoor running, making apartment living highly unsuitable."
+        "Usually no. Their high stamina, athleticism, and strong hunting drive fit far better in a home with a securely fenced yard and extensive daily outdoor exercise."
     },
     {
-      question: "Are German Shorthaired Pointers good with children?",
+      question: "Are German Shorthaired Pointers good family dogs with kids?",
       answer:
-        "Yes, they are highly affectionate, goofy, and playful, making them great companions for older children. However, their boisterous, bounding energy can accidentally knock over small toddlers."
+        "Yes, they are affectionate, playful, and eager to be part of family life. Supervision is still important around toddlers because energetic young dogs can easily bump smaller children."
     },
     {
-      question: "Are German Shorthaired Pointers hard to train?",
+      question: "How difficult are German Shorthaired Pointers to train?",
       answer:
-        "They are exceptionally intelligent and eager to please, making them quick learners. However, their intense energy and prey drive mean they easily lose focus, requiring an expert, highly active handler to provide constant direction."
+        "They are smart and eager to please, so they pick up cues quickly with positive reinforcement. The main challenge is channeling their high energy and wildlife-chasing drive consistently, especially during adolescence."
     },
     {
-      question: "What are the main health concerns for a German Shorthaired Pointer?",
+      question: "What are the main health concerns in German Shorthaired Pointers?",
       answer:
-        "The most critical immediate health risk is bloat (gastric torsion). They are also screened for hip and elbow dysplasia, heart conditions, and a breed-specific genetic eye disease called Cone Degeneration (CD)."
+        "Key concerns include bloat (gastric dilatation-volvulus) due to their deep chest, hip and elbow dysplasia, heart and eye conditions, and inherited cone degeneration (day blindness), plus a rare recessive skin disorder called exfoliative cutaneous lupus erythematosus."
     }
   ],
 
@@ -360,16 +361,25 @@ export const german_shorthaired_pointer: Breed = {
     "akc-german-shorthaired-pointer-breed-standard",
     "akc-german-shorthaired-pointer-breed-profile",
     "ofa-german-shorthaired-pointer-chic-requirements",
-    "wikimedia-german-shorthaired-pointer-riley"
+    "wikimedia-german-shorthaired-pointer-riley",
+    "natureserve-canis-lupus-familiaris",
+    "alaskan-malamute-cone-degeneration-cngb3-study-2006",
+    "canine-ecle-unc93b1-study",
+    "the-dog-api"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
-      note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Domestic dog taxonomic classification (Canis lupus familiaris, ITIS TSN 726821)"
+        }
+      ],
+      verifiedOn: "2026-12-02",
+      note: "Verified domestic dog taxonomic classification from NatureServe Explorer."
     },
 
     alternateNames: {
@@ -378,35 +388,50 @@ export const german_shorthaired_pointer: Breed = {
         {
           id: "fci-german-shorthaired-pointer-official-standard",
           role: "verified",
-          locator: "Standard heading: DEUTSCH KURZHAAR (German Shorthaired Pointer)"
+          locator: "Standard heading: DEUTSCH KURZHAAR (German Shorthaired Pointing Dog)"
         },
         {
           id: "akc-german-shorthaired-pointer-breed-profile",
           role: "verified",
-          locator: "Also commonly abbreviated globally as GSP or Kurzhaar."
+          locator: "Common abbreviation GSP and Kurzhaar"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names (GSP, Deutscher Kurzhaariger Vorstehhund)"
         }
       ],
-      verifiedOn: "2026-11-18",
-      note: "Verified across FCI Standard No. 119 and AKC profiles."
+      verifiedOn: "2026-12-02",
+      note: "Verified across FCI Standard No. 119, AKC profile, and The Dog API."
     },
 
     group: {
       reliability: "official_standard",
       sources: [
         {
+          id: "akc-german-shorthaired-pointer-breed-standard",
+          role: "verified",
+          locator: "Sporting Group"
+        },
+        {
           id: "fci-german-shorthaired-pointer-official-standard",
           role: "verified",
           locator: "FCI Classification: Group 7 Pointing Dogs; Section 1.1 Continental Pointing Dogs, type Braque; With working trial"
         },
         {
-          id: "akc-german-shorthaired-pointer-breed-standard",
+          id: "fci-german-shorthaired-pointer-nomenclature",
           role: "verified",
-          locator: "Sporting Group"
+          locator: "Group 7 Section 1.1 Pointing Dogs"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.breed_group (Sporting)"
         }
       ],
-      verifiedOn: "2026-11-18",
+      verifiedOn: "2026-12-02",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "Uses clean Sporting group label without prohibited registry or section numbers."
     },
 
     origin: {
@@ -416,17 +441,27 @@ export const german_shorthaired_pointer: Breed = {
           id: "fci-german-shorthaired-pointer-official-standard",
           role: "verified",
           locator: "ORIGIN: Germany"
+        },
+        {
+          id: "fci-german-shorthaired-pointer-nomenclature",
+          role: "verified",
+          locator: "Country of origin: Germany"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.origin (Germany)"
         }
       ],
-      verifiedOn: "2026-11-18",
-      note: "Country verified via FCI."
+      verifiedOn: "2026-12-02",
+      note: "Country of origin verified across FCI and The Dog API."
     },
 
     "origin.region": {
       reliability: "unavailable",
       sources: [],
       verifiedOn: null,
-      note: "No specific founding region is defined in the official standards for this broadly distributed breed."
+      note: "No single founding region within Germany is specified in official standards."
     },
 
     overview: {
@@ -440,31 +475,41 @@ export const german_shorthaired_pointer: Breed = {
         {
           id: "akc-german-shorthaired-pointer-breed-profile",
           role: "verified",
-          locator: "About the Breed, History (Prince Albrecht zu Solms-Braunfels, form follows function), and Roles"
+          locator: "About the Breed, History (Prince Albrecht zu Solms-Braunfels), and Roles"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description and breed.history (cross-checked)"
         }
       ],
-      verifiedOn: "2026-11-18",
+      verifiedOn: "2026-12-02",
       note:
-        "Synthesized in original prose from FCI Standard No. 119 and AKC official records."
+        "Rewritten in original prose synthesizing FCI Standard No. 119, AKC records, and The Dog API."
     },
 
     physical: {
       reliability: "official_standard",
       sources: [
         {
+          id: "akc-german-shorthaired-pointer-breed-standard",
+          role: "verified",
+          locator: "Size, Proportion, Substance, Head, Coat, Color (solid liver, liver & white, solid black, black & white; disqualifications for red, orange, lemon, tan, or solid white), Gait (single tracking)"
+        },
+        {
           id: "fci-german-shorthaired-pointer-official-standard",
           role: "verified",
           locator: "IMPORTANT PROPORTIONS, HEAD, BODY, TAIL, LIMBS, COAT, COLOUR, SIZE"
         },
         {
-          id: "akc-german-shorthaired-pointer-breed-standard",
-          role: "verified",
-          locator: "General Appearance, Size, Proportion, Substance, Head, Coat, Color, Gait"
+          id: "the-dog-api",
+          role: "cited",
+          locator: "GET /breeds/{id}/colours (species-wide color list filtered strictly to verified liver and black variants)"
         }
       ],
-      verifiedOn: "2026-11-18",
+      verifiedOn: "2026-12-02",
       note:
-        "Conformation, webbed feet, docked tail, short harsh coat, liver and white coloration, and distinctive features follow official standards."
+        "Corrected coatColors to reflect that both AKC and FCI standards permit solid black and black-and-white alongside solid liver and liver-and-white; non-standard colors from The Dog API were excluded."
     },
 
     "physical.height": {
@@ -473,12 +518,22 @@ export const german_shorthaired_pointer: Breed = {
         {
           id: "akc-german-shorthaired-pointer-breed-standard",
           role: "verified",
-          locator: "Size, Proportion, Substance: height of dogs, measured at the withers, is 23 to 25 inches. Height of bitches, measured at the withers, is 21 to 23 inches."
+          locator: "Size, Proportion, Substance: height of dogs, measured at the withers, 23 to 25 inches; height of bitches, 21 to 23 inches."
+        },
+        {
+          id: "fci-german-shorthaired-pointer-official-standard",
+          role: "cited",
+          locator: "SIZE: Height at the withers: Dogs 62 to 66 cm, Bitches 58 to 63 cm."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.height.metric (males 58-64 cm, females 53-58 cm)"
         }
       ],
-      verifiedOn: "2026-11-18",
+      verifiedOn: "2026-12-02",
       note:
-        "Preserved in published unit of inches (23 to 25 inches for males, 21 to 23 inches for females) exactly as specified in the official AKC standard. (FCI Standard No. 119 specifies 62-66 cm for males and 58-63 cm for females)."
+        "Kept in inches (23-25 in males, 21-23 in females) as published in the official AKC standard. Note: FCI Standard No. 119 specifies 62-66 cm for males and 58-63 cm for females, while The Dog API lists 58-64 cm for males and 53-58 cm for females."
     },
 
     "physical.weight": {
@@ -487,12 +542,17 @@ export const german_shorthaired_pointer: Breed = {
         {
           id: "akc-german-shorthaired-pointer-breed-standard",
           role: "verified",
-          locator: "Size, Proportion, Substance: Weight of dogs in working condition is 55 to 70 pounds. Weight of bitches in working condition is 45 to 60 pounds."
+          locator: "Size, Proportion, Substance: Weight of dogs 55 to 70 pounds; weight of bitches 45 to 60 pounds."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.weight.metric (males 25-32 kg, females 20-27 kg)"
         }
       ],
-      verifiedOn: "2026-11-18",
+      verifiedOn: "2026-12-02",
       note:
-        "Preserved in published unit of pounds (55 to 70 pounds for males, 45 to 60 pounds for females) exactly as specified in the official AKC standard."
+        "Kept in pounds (55-70 lb males, 45-60 lb females) as published in the official AKC standard (FCI Standard No. 119 omits numerical weight limits; The Dog API lists 25-32 kg males and 20-27 kg females)."
     },
 
     "physical.lifespanYears": {
@@ -502,10 +562,15 @@ export const german_shorthaired_pointer: Breed = {
           id: "akc-german-shorthaired-pointer-breed-profile",
           role: "verified",
           locator: "Life Expectancy: 10-12 years"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span (10-12 years)"
         }
       ],
-      verifiedOn: "2026-11-18",
-      note: "Supported by kennel club actuarial profiles."
+      verifiedOn: "2026-12-02",
+      note: "AKC breed profile and The Dog API agree on 10-12 years."
     },
 
     "physical.sheddingLevel": {
@@ -514,15 +579,15 @@ export const german_shorthaired_pointer: Breed = {
         {
           id: "akc-german-shorthaired-pointer-breed-profile",
           role: "verified",
-          locator: "Breed Traits: Shedding Level (3/5)"
+          locator: "Breed Traits: Shedding Level (moderate)"
         },
         {
           id: "akc-german-shorthaired-pointer-breed-standard",
           role: "verified",
-          locator: "Coat: Short and thick and feels tough to the hand."
+          locator: "Coat: The hair is short and thick and feels tough to the hand."
         }
       ],
-      verifiedOn: "2026-11-18",
+      verifiedOn: "2026-12-02",
       note: null
     },
 
@@ -537,28 +602,33 @@ export const german_shorthaired_pointer: Breed = {
         {
           id: "akc-german-shorthaired-pointer-breed-profile",
           role: "verified",
-          locator: "Breed Traits: Drooling Level (1/5)"
+          locator: "Breed Traits: Drooling Level (low)"
         }
       ],
-      verifiedOn: "2026-11-18",
-      note: "Taut, non-pendulous lips prevent excessive drooling."
+      verifiedOn: "2026-12-02",
+      note: "Taut lips limit drooling."
     },
 
     "temperament.traits": {
       reliability: "official_standard",
       sources: [
         {
+          id: "akc-german-shorthaired-pointer-breed-standard",
+          role: "verified",
+          locator: "Temperament: friendly, intelligent, and willing to please; keen enthusiasm for work without nervous or flighty character."
+        },
+        {
           id: "fci-german-shorthaired-pointer-official-standard",
           role: "verified",
           locator: "BEHAVIOUR/TEMPERAMENT: Firm, balanced, reliable, restrained temperament, neither nervous nor shy or aggressive."
         },
         {
-          id: "akc-german-shorthaired-pointer-breed-standard",
+          id: "the-dog-api",
           role: "verified",
-          locator: "Temperament: The German Shorthaired Pointer is friendly, intelligent, and willing to please... neither doggish nor shy."
+          locator: "breed.temperament (friendly, intelligent, energetic, eager to please, athletic)"
         }
       ],
-      verifiedOn: "2026-11-18",
+      verifiedOn: "2026-12-02",
       note: null
     },
 
@@ -568,12 +638,12 @@ export const german_shorthaired_pointer: Breed = {
         {
           id: "akc-german-shorthaired-pointer-breed-profile",
           role: "cited",
-          locator: "Breed Traits & Characteristics trait ratings"
+          locator: "Breed Traits & Characteristics ratings"
         }
       ],
       verifiedOn: null,
       note:
-        "Editorial 1–5 estimates based on documented working pointing dog temperament, supreme trainability, hyper-alert energy, and high affection."
+        "Editorial 1-5 scores reflecting high energy, trainability, affection, and low independence."
     },
 
     care: {
@@ -582,12 +652,12 @@ export const german_shorthaired_pointer: Breed = {
         {
           id: "akc-german-shorthaired-pointer-breed-profile",
           role: "cited",
-          locator: "Grooming, Exercise, Training, and Nutrition"
+          locator: "Exercise, Training, Grooming, and Nutrition sections (including challenging 6-month to 3-year adolescence)"
         }
       ],
       verifiedOn: null,
       note:
-        "Combines extremely active utility dog management with very low-maintenance short-coat grooming protocols."
+        "Practical daily care guidance tailored to an athletic, short-coated gundog."
     },
 
     "care.exercise.level": {
@@ -596,7 +666,7 @@ export const german_shorthaired_pointer: Breed = {
         {
           id: "akc-german-shorthaired-pointer-breed-profile",
           role: "verified",
-          locator: "Energy Level (5/5); Exercise Needs (5/5)"
+          locator: "Exercise section and Energy Level rating (high energy, twice-daily vigorous activity)"
         },
         {
           id: "fci-german-shorthaired-pointer-official-standard",
@@ -604,7 +674,7 @@ export const german_shorthaired_pointer: Breed = {
           locator: "UTILIZATION: Versatile pointing dog."
         }
       ],
-      verifiedOn: "2026-11-18",
+      verifiedOn: "2026-12-02",
       note: null
     },
 
@@ -619,7 +689,7 @@ export const german_shorthaired_pointer: Breed = {
       ],
       verifiedOn: null,
       note:
-        "Estimated 90 to 120 minutes of daily activity reflects the extreme exercise demands of a highly athletic, tireless gundog."
+        "Editorial estimate of 90-120 minutes daily for an athletic sporting dog."
     },
 
     "care.livingEnvironment.apartmentSuitable": {
@@ -628,12 +698,12 @@ export const german_shorthaired_pointer: Breed = {
         {
           id: "akc-german-shorthaired-pointer-breed-profile",
           role: "cited",
-          locator: "Adaptability: Adapts Well to Apartment Living (1/5); extreme high energy and working drive"
+          locator: "High energy and vigorous outdoor exercise needs"
         }
       ],
       verifiedOn: null,
       note:
-        "Editorial evaluation that massive energy, intense hunting drive, and need for open movement make apartment living highly unsuitable."
+        "Editorial assessment that high stamina and running needs make apartment living generally unsuitable."
     },
 
     "care.livingEnvironment.houseWithYardSuitable": {
@@ -642,10 +712,10 @@ export const german_shorthaired_pointer: Breed = {
         {
           id: "akc-german-shorthaired-pointer-breed-profile",
           role: "verified",
-          locator: "Exercise and secure fenced-yard recommendations"
+          locator: "Exercise section (running and playing in a securely fenced area)"
         }
       ],
-      verifiedOn: "2026-11-18",
+      verifiedOn: "2026-12-02",
       note: null
     },
 
@@ -656,15 +726,10 @@ export const german_shorthaired_pointer: Breed = {
           id: "fci-german-shorthaired-pointer-official-standard",
           role: "verified",
           locator: "COAT: Short and dense, feels rough and hard to the touch."
-        },
-        {
-          id: "akc-german-shorthaired-pointer-breed-profile",
-          role: "verified",
-          locator: "Weather adaptation: extremely hardy outdoors but lacks a thick winter undercoat for sedentary freezing exposure."
         }
       ],
-      verifiedOn: "2026-11-18",
-      note: null
+      verifiedOn: "2026-12-02",
+      note: "Short single coat offers modest cold insulation during sedentary freezing weather."
     },
 
     "care.livingEnvironment.aloneTimeTolerance": {
@@ -673,7 +738,7 @@ export const german_shorthaired_pointer: Breed = {
         {
           id: "akc-german-shorthaired-pointer-breed-profile",
           role: "cited",
-          locator: "Tolerates Being Alone: Low; deeply devoted 'velcro dog' requiring intense mental engagement"
+          locator: "Close family bonding and risk of destructive behavior when under-stimulated"
         }
       ],
       verifiedOn: null,
@@ -686,12 +751,12 @@ export const german_shorthaired_pointer: Breed = {
         {
           id: "akc-german-shorthaired-pointer-breed-profile",
           role: "cited",
-          locator: "Nutrition: High-quality food formulated for large active breeds, adjusted for work output"
+          locator: "Nutrition section (age- and activity-appropriate food, bloat feeding precautions)"
         }
       ],
       verifiedOn: null,
       note:
-        "Standard nutritional recommendations for highly active large working breeds prone to bloat."
+        "General nutritional guidance emphasizing portion control and bloat-safe meal timing."
     },
 
     "nutrition.feedingFrequency": {
@@ -700,30 +765,40 @@ export const german_shorthaired_pointer: Breed = {
         {
           id: "akc-german-shorthaired-pointer-breed-profile",
           role: "cited",
-          locator: "Life-stage feeding guidance and divided meals to mitigate bloat (GDV) risk"
+          locator: "Nutrition section (more than twice daily under 6 months; morning and evening meals for adults; 1-hour rest around meals)"
         }
       ],
       verifiedOn: null,
-      note: "Standard canine life-stage feeding schedule emphasizing bloat prevention."
+      note: "Life-stage feeding schedule supporting bloat risk reduction."
     },
 
     "health.overview": {
       reliability: "reliable_source",
       sources: [
         {
-          id: "ofa-german-shorthaired-pointer-chic-requirements",
-          role: "verified",
-          locator: "CHIC Program requirements: Hips, Elbows, Eyes, Cardiac, Cone Degeneration DNA test."
-        },
-        {
           id: "akc-german-shorthaired-pointer-breed-profile",
           role: "verified",
-          locator: "Health overview: Gastric dilatation-volvulus (bloat), Hip and elbow dysplasia, Eye conditions, Cardiac."
+          locator: "Health section (hip dysplasia, eye conditions including PRA, heart disease, bloat, recommended tests)"
+        },
+        {
+          id: "ofa-german-shorthaired-pointer-chic-requirements",
+          role: "verified",
+          locator: "CHIC screening panel: Hip, Elbow, Eye, Cardiac, Cone Degeneration DNA test"
+        },
+        {
+          id: "alaskan-malamute-cone-degeneration-cngb3-study-2006",
+          role: "verified",
+          locator: "Sidjanin et al. (2002, PMID 12140185): autosomal recessive CNGB3 missense mutation causing cone degeneration in German Shorthaired Pointers"
+        },
+        {
+          id: "canine-ecle-unc93b1-study",
+          role: "verified",
+          locator: "Leeb et al. (2020, PMID 32028618): autosomal recessive UNC93B1 missense variant (c.1438C>A; p.Pro480Thr) causing ECLE in German Shorthaired Pointers"
         }
       ],
-      verifiedOn: "2026-11-18",
+      verifiedOn: "2026-12-02",
       note:
-        "Synthesizes national health registry screening protocols and kennel club veterinary profiles regarding bloat and CD."
+        "Distinguishes peer-reviewed autosomal recessive genetic disorders (CD, ECLE) from conformational bloat risk and orthopedic/ocular/cardiac screening targets."
     },
 
     "health.commonConditions": {
@@ -732,12 +807,22 @@ export const german_shorthaired_pointer: Breed = {
         {
           id: "akc-german-shorthaired-pointer-breed-profile",
           role: "verified",
-          locator: "Gastric dilatation-volvulus (bloat), Hip dysplasia, Elbow dysplasia, Cone Degeneration, Lupoid Dermatosis"
+          locator: "Health section (bloat/GDV, hip dysplasia, eye conditions, heart disease)"
+        },
+        {
+          id: "alaskan-malamute-cone-degeneration-cngb3-study-2006",
+          role: "verified",
+          locator: "CNGB3-related cone degeneration (day blindness) in German Shorthaired Pointers"
+        },
+        {
+          id: "canine-ecle-unc93b1-study",
+          role: "verified",
+          locator: "UNC93B1-related exfoliative cutaneous lupus erythematosus (lupoid dermatosis) in German Shorthaired Pointers"
         }
       ],
-      verifiedOn: "2026-11-18",
+      verifiedOn: "2026-12-02",
       note:
-        "Details documented genetic and conformational conditions in original prose without prohibited registry terms."
+        "Clearly marks ECLE as rare and scientifically established, CD as scientifically established and DNA-screenable, and GDV/dysplasia/eye/cardiac issues as key breed health concerns."
     },
 
     "health.preventiveCare": {
@@ -746,11 +831,11 @@ export const german_shorthaired_pointer: Breed = {
         {
           id: "akc-german-shorthaired-pointer-breed-profile",
           role: "cited",
-          locator: "Bloat precautions (divided meals, rest), DNA screening, joint protection"
+          locator: "Bloat feeding/rest precautions and pre-breeding health screening guidance"
         }
       ],
       verifiedOn: null,
-      note: "Standard preventive care protocol tailored to deep-chested active working dogs."
+      note: "Preventive care tailored to deep-chested, active sporting dogs."
     },
 
     "health.recommendedScreenings": {
@@ -759,12 +844,22 @@ export const german_shorthaired_pointer: Breed = {
         {
           id: "ofa-german-shorthaired-pointer-chic-requirements",
           role: "verified",
-          locator: "CHIC Program required screenings: Radiographic Hip and Elbow Dysplasia evaluation, CAER Eye examination, Basic Cardiac, Cone Degeneration (CD) DNA test."
+          locator: "CHIC required tests: Hip Evaluation, Elbow Evaluation, Cardiac Exam, Ophthalmologist Evaluation, Cone Degeneration (CD) DNA test"
+        },
+        {
+          id: "akc-german-shorthaired-pointer-breed-profile",
+          role: "verified",
+          locator: "Recommended Health Tests From the National Breed Club"
+        },
+        {
+          id: "canine-ecle-unc93b1-study",
+          role: "cited",
+          locator: "Optional UNC93B1 DNA screening for ECLE in breeding programs"
         }
       ],
-      verifiedOn: "2026-11-18",
+      verifiedOn: "2026-12-02",
       note:
-        "Screenings summarize published parent club and health registry protocols."
+        "Summarizes national breed club and health registry screening protocols without naming registries in user-facing text."
     },
 
     "health.dentalCare": {
@@ -773,11 +868,11 @@ export const german_shorthaired_pointer: Breed = {
         {
           id: "akc-german-shorthaired-pointer-breed-standard",
           role: "cited",
-          locator: "Teeth: strong and healthy... True scissors bite."
+          locator: "Teeth: strong and healthy; true scissors bite."
         }
       ],
       verifiedOn: null,
-      note: "Standard home dental hygiene guidelines."
+      note: "General canine dental hygiene guidance."
     },
 
     "health.earCare": {
@@ -790,7 +885,7 @@ export const german_shorthaired_pointer: Breed = {
         }
       ],
       verifiedOn: null,
-      note: "Routine ear care protocol for drop ears."
+      note: "Routine ear care for drop-eared swimming breeds."
     },
 
     "health.skinCare": {
@@ -799,11 +894,11 @@ export const german_shorthaired_pointer: Breed = {
         {
           id: "akc-german-shorthaired-pointer-breed-standard",
           role: "cited",
-          locator: "Coat texture: Short and thick and feels tough to the hand."
+          locator: "Coat: short and thick and feels tough to the hand."
         }
       ],
       verifiedOn: null,
-      note: "General skin and short-coat care guidelines."
+      note: "Routine skin and coat checks for field-active dogs."
     },
 
     suitability: {
@@ -812,25 +907,30 @@ export const german_shorthaired_pointer: Breed = {
         {
           id: "akc-german-shorthaired-pointer-breed-profile",
           role: "cited",
-          locator: "About the breed, Temperament, and Family life ratings"
+          locator: "About the Breed, Temperament, Exercise, and Training sections"
         }
       ],
       verifiedOn: null,
       note:
-        "Suitability evaluations are editorial recommendations based on breed temperament, massive exercise demands, high intelligence, and strong prey drive."
+        "Editorial suitability assessment based on high energy, strong prey drive, and need for close human engagement."
     },
 
     funFacts: {
       reliability: "reliable_source",
       sources: [
         {
+          id: "akc-german-shorthaired-pointer-breed-standard",
+          role: "verified",
+          locator: "Single-tracking gait, coat texture, and versatile field structure"
+        },
+        {
           id: "akc-german-shorthaired-pointer-breed-profile",
           role: "verified",
-          locator: "Webbed feet, Prince Albrecht zu Solms-Braunfels form follows function motto, CJ Westminster winner 2016"
+          locator: "Webbed feet, Prince Albrecht zu Solms-Braunfels history, and land-and-water versatility"
         }
       ],
-      verifiedOn: "2026-11-18",
-      note: "Verified historical folklore and working heritage facts."
+      verifiedOn: "2026-12-02",
+      note: "Verified heritage, gait, and anatomical facts (removed dog-show reference per Rule 5)."
     },
 
     faq: {
@@ -839,24 +939,29 @@ export const german_shorthaired_pointer: Breed = {
         {
           id: "akc-german-shorthaired-pointer-breed-standard",
           role: "verified",
-          locator: "Origin, height (23-25 in / 21-23 in), weight (55-70 lbs / 45-60 lbs), coat, and colors"
+          locator: "Height (23-25 in / 21-23 in), weight (55-70 lb / 45-60 lb), coat, and colors"
         },
         {
           id: "akc-german-shorthaired-pointer-breed-profile",
           role: "verified",
-          locator: "Lifespan (10-12 years), apartment living, child suitability, and grooming"
+          locator: "Lifespan (10-12 years), exercise, family suitability, training, and health"
         },
         {
-          id: "ofa-german-shorthaired-pointer-chic-requirements",
+          id: "alaskan-malamute-cone-degeneration-cngb3-study-2006",
           role: "verified",
-          locator: "Main health concerns (Bloat, Hips, Cone Degeneration) and recommended health screening panel"
+          locator: "Inherited cone degeneration (day blindness)"
+        },
+        {
+          id: "canine-ecle-unc93b1-study",
+          role: "verified",
+          locator: "Rare recessive exfoliative cutaneous lupus erythematosus (ECLE)"
         }
       ],
-      verifiedOn: "2026-11-18",
+      verifiedOn: "2026-12-02",
       note:
-        "FAQ answers synthesize verified standards and national kennel club publications without naming registries in prose."
+        "Original Q&A grounded in official breed standards, kennel club profiles, and peer-reviewed genetics studies."
     }
   },
 
-  updatedOn: "2026-11-18"
+  updatedOn: "2026-12-02"
 };

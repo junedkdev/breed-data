@@ -217,16 +217,16 @@
 214:jamthund - CG
 215:bedlington_terrier - CG
 216:thai_ridgeback - CG
+217:german_shorthaired_pointer - CG
+218:galgo_espanol - CG
+219:chien_francais_blanc_et_noir - CG
+220:poitevin - CG
+221:miniature_schnauzer - CG
+222:pyrenean_sheepdog,_longhaired - CG
+223:polish_hunting_dog - CG
 
-217:german_shorthaired_pointer - CR
+224:volpino_italiano - CR
 
-218:galgo_espanol - C
-219:chien_francais_blanc_et_noir - C
-220:poitevin - C
-221:miniature_schnauzer - C
-222:pyrenean_sheepdog,_longhaired - C
-223:polish_hunting_dog - C
-224:volpino_italiano - C
 225:wetterhoun - C
 226:labradoodle - C
 227:komondor - C
@@ -286,15 +286,15 @@
 281:bosnian_coarse-haired_hound - C
 282:american_pit_bull_terrier - C
 283:hanover_hound - C
+284:irish_setter - C
+285:brazilian_terrier - C
+286:hygenhund - C
+287:australian_shepherd - C
+288:czechoslovak_wolfdog - C
+289:cesky_terrier - C
 
-284:irish_setter - R
+290:otterhound - R
 
-285:brazilian_terrier
-286:hygenhund
-287:australian_shepherd
-288:czechoslovak_wolfdog
-289:cesky_terrier
-290:otterhound
 291:russo-european_laika
 292:border_terrier
 293:redbone_coonhound

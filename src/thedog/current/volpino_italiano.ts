@@ -1,23 +1,24 @@
 import type { Breed } from "../../schema/breed.types";
 
-export const german_shorthaired_pointer: Breed = {
-  slug: "german-shorthaired-pointer",
-  name: "German Shorthaired Pointer",
+export const volpino_italiano: Breed = {
+  slug: "volpino-italiano",
+  name: "Volpino Italiano",
   scientificName: null,
   alternateNames: [
-    "GSP",
-    "Deutscher Kurzhaariger Vorstehhund",
+    "Cane del Quirinale",
+    "Florentine Spitz",
+    "Italian Spitz",
   ],
-  group: "Sporting",
+  group: "Non-Sporting",
   origin: {
-    country: "Germany",
+    country: "Italy",
     region: null,
   },
   images: [],
   overview: {
     summary: null,
-    description: "A versatile, athletic, and noble all-purpose hunting dog with a distinctive short, dense liver and white coat, known for its intelligence, energy, and friendly disposition",
-    history: "Developed in 19th-century Germany by crossing Spanish Pointers, Bloodhound, and local German hunting dogs to create a versatile pointer-retriever capable of working on land and water. Recognized by AKC in 1930.",
+    description: "Small, compact spitz-type dog with a dense, long white double coat, fox-like expression, and lively, bold temperament. An ancient Italian breed traditionally kept as companion and excellent watchdog.",
+    history: "Ancient Italian spitz-type breed dating back to Roman times, descended from the same stock as German Spitz. Favored by Italian royalty and nobility as palace companions and watchdogs. Faced near extinction before being revived by dedicated enthusiasts in the 1980s.",
     originalPurpose: null,
     currentRoles: [],
   },
@@ -26,29 +27,26 @@ export const german_shorthaired_pointer: Breed = {
     height: {
       unit: "cm",
       male: {
-        min: 58,
-        max: 64,
+        min: 27,
+        max: 30,
       },
       female: {
-        min: 53,
-        max: 58,
+        min: 24,
+        max: 28,
       },
     },
     weight: {
       unit: "kg",
       male: {
-        min: 25,
-        max: 32,
+        min: 4,
+        max: 5.5,
       },
       female: {
-        min: 20,
-        max: 27,
+        min: 4,
+        max: 5.5,
       },
     },
-    lifespanYears: {
-      min: 10,
-      max: 12,
-    },
+    lifespanYears: null,
     coatType: null,
     coatLength: null,
     coatColors: [
@@ -76,11 +74,12 @@ export const german_shorthaired_pointer: Breed = {
   },
   temperament: {
     traits: [
-      "Friendly",
+      "Alert",
+      "playful",
+      "loyal",
       "intelligent",
+      "confident",
       "energetic",
-      "eager to please",
-      "athletic",
     ],
     scores: {
       affection: null,
@@ -274,16 +273,10 @@ export const german_shorthaired_pointer: Breed = {
       note: null,
     },
     "physical.lifespanYears": {
-      reliability: "reliable_source",
-      sources: [
-        {
-          id: "the-dog-api",
-          role: "verified",
-          locator: "breed.life_span",
-        },
-      ],
-      verifiedOn: "2026-12-02",
-      note: null,
+      reliability: "unavailable",
+      sources: [],
+      verifiedOn: null,
+      note: "The Dog API response did not include this.",
     },
     "physical.coatType": {
       reliability: "unavailable",
@@ -625,7 +618,7 @@ export const german_shorthaired_pointer: Breed = {
         },
       ],
       verifiedOn: "2026-12-02",
-      note: null,
+      note: "The Dog API gave one range for the breed and did not separate males and females.",
     },
     "physical.weight.female.max": {
       reliability: "reliable_source",
@@ -637,7 +630,7 @@ export const german_shorthaired_pointer: Breed = {
         },
       ],
       verifiedOn: "2026-12-02",
-      note: null,
+      note: "The Dog API gave one range for the breed and did not separate males and females.",
     },
   },
   updatedOn: "2026-12-02",

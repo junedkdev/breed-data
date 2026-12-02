@@ -7,12 +7,12 @@ export const poitevin: Breed = {
 
   alternateNames: [
     "Chien du Haut-Poitou",
+    "Chien de Poitou",
     "Haut-Poitou",
     "Sabueso Poitevin"
   ],
 
-  group:
-    "Scenthounds and related breeds; Section 1.1 — Large-sized Hounds (with working trial; also classified in the Scenthound group)",
+  group: "Scenthounds",
 
   origin: {
     country: "France",
@@ -26,7 +26,7 @@ export const poitevin: Breed = {
         "https://commons.wikimedia.org/wiki/File:Poitevin_Hound.jpg",
       title: "Poitevin Hound.jpg",
       description:
-        "An adult tricolour Poitevin standing outdoors, displaying its refined, athletic build, long slender neck, and glossy short coat.",
+        "An adult tricolour Poitevin standing outdoors, highlighting its lean, athletic silhouette, slim neck, and glossy short coat.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2017-12-09",
@@ -37,7 +37,7 @@ export const poitevin: Breed = {
       attribution:
         "Photo by Canarian (edited by GodeNehler), Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Poitevin_Hound.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-18"
+      metadataCheckedOn: "2026-12-02"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Poitevin_Hound_4.jpg",
@@ -45,7 +45,7 @@ export const poitevin: Breed = {
         "https://commons.wikimedia.org/wiki/File:Poitevin_Hound_4.jpg",
       title: "Poitevin Hound 4.jpg",
       description:
-        "A Poitevin viewed from the side, highlighting its deep brisket, straight muscular forequarters, low-set inward-turning ears, and tapered tail.",
+        "Side view of a Poitevin showing its deep brisket, straight muscular legs, inward-turning drop ears, and fine tapered tail.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2017-12-09",
@@ -56,27 +56,27 @@ export const poitevin: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Poitevin_Hound_4.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-18"
+      metadataCheckedOn: "2026-12-02"
     }
   ],
 
   overview: {
     summary:
-      "A refined, remarkably fast, and high-endurance French pack scenthound originally developed in Poitou for wolf hunting, combining exceptional lightness and speed with relentless stamina.",
+      "A tall, swift, and tireless French pack scenthound from Poitou, originally developed for wolf hunting and renowned for combining sighthound-like lightness with multi-hour trailing stamina.",
 
     description:
-      "The Poitevin is a tall, distinguished large scenthound that blends structural strength with a lean, almost sighthound-like elegance. Its elongated, narrow head slopes gently from a rather flat skull into a slightly convex, tapering muzzle, paired with large, round dark-rimmed eyes and fine, medium-length drop ears that turn slightly inward. A long, slim neck completely free of dewlap leads into a very deep brisket, long ribs, and a well-muscled back and loin engineered for hours of sustained galloping. Moving with a free, lightly bounding stride that slips easily through dense undergrowth, it stands on lean, straight limbs and long, tough 'wolf feet.' Its short, glossy coat is typically tricolour with a black saddle or large black patches—and occasionally white and orange—frequently showing wolf-coloured hairs. Bred exclusively to operate in coordinated hunting packs, the Poitevin is courageous, independent, and deeply vocal in the field, thriving best in rural pack environments rather than conventional city households.",
+      "The Poitevin is a distinguished large scenthound that pairs muscular strength with sleek, agile grace. Its long, narrow head slopes cleanly from a flat skull into a gently arched, tapering muzzle topped by a prominent black nose, with expressive brown eyes rimmed in black and fine, medium-length drop ears that curl lightly inward. A slender, dewlap-free neck flows into a notably deep brisket, long ribs, and a firm back built for sustained galloping across open country and brush. Supported by straight, flat-boned legs and tough, elongated 'wolf feet,' it moves with a buoyant, effortless stride. The short, glossy coat is usually tricolour with a black saddle or large black patches—and occasionally white and orange—often interspersed with wolf-coloured hairs. Bred strictly for coordinated pack hunting, this courageous, independent hound has a keen nose and a carrying bay, thriving in rural multi-dog packs rather than urban pet homes.",
 
     history:
-      "Created in the historical province of Poitou in west-central France, the Poitevin traces its foundation to 1692, when the Marquis François de Larrye crossed twelve Foxhounds with local French hunting lines to produce a fast, tenacious wolfhound. Known for centuries as the Chien du Haut-Poitou, the breed suffered near-total devastation during the French Revolution and was struck again by a severe rabies epidemic in 1842. Dedicated regional hunters, including the de la Besge de Montmorillon family, painstakingly rebuilt the bloodlines using surviving stock alongside related regional hounds such as the Ceris and Montemboeuf, and later introduced carefully selected English Foxhound outcrosses to restore genetic vitality after both World Wars. The name Poitevin became widely adopted in 1957, and the breed played a pivotal foundational role in shaping modern French pack hounds such as the Grand Anglo-Français Tricolore and the Chien Français Tricolore. Today, it remains a rare specialist working hound maintained primarily in French hunting packs.",
+      "Originating in the historic province of Poitou in west-central France, the breed dates to 1692, when Marquis François de Larrye crossed English Foxhounds with regional French hunting stock to create a fast, determined wolfhound. Long called the Chien du Haut-Poitou, the breed drew on now-vanished regional hounds—such as the Ceris and Montemboeuf, themselves linked to sixteenth-century royal white Greffier hounds. Nearly wiped out during the French Revolution and struck again by an 1842 rabies outbreak, surviving bloodlines were carefully restored by regional hunting families including the de la Besge de Montmorillon family, with measured English Foxhound infusions helping rebuild vigor after both World Wars. The name Poitevin became widely used in 1957, and the breed helped shape modern French pack hounds including the Grand Anglo-Français Tricolore and Chien Français Tricolore. Today it remains a rare working specialist maintained mainly in French hunting packs.",
 
     originalPurpose:
-      "Pursuing wolves—and later deer and other large game—over long distances in coordinated mounted hunting packs across rural France.",
+      "Pursuing wolves—and later red deer and roe deer—over long distances in mounted hunting packs across rural France.",
 
     currentRoles: [
-      "Large-game pack scenthound (primarily deer and roe deer)",
-      "Specialized scent-tracking working dog",
-      "Active rural working companion (rarely kept solely as a household pet)"
+      "Large-game pack scenthound in French hunting packs (deer and roe deer)",
+      "Specialized scent-tracking working hound",
+      "Active countryside working companion (rarely kept solely as an indoor pet)"
     ]
   },
 
@@ -96,15 +96,24 @@ export const poitevin: Breed = {
     },
 
     weight: {
-      unit: null,
-      male: null,
-      female: null
+      unit: "kg",
+      male: {
+        min: 30,
+        max: 35
+      },
+      female: {
+        min: 25,
+        max: 30
+      }
     },
 
-    lifespanYears: null,
+    lifespanYears: {
+      min: 10,
+      max: 13
+    },
 
     coatType:
-      "Short, smooth, and glossy single working coat that lies close to the skin and offers streamlined movement through dense brush.",
+      "Short, smooth, glossy single coat lying close to the body for streamlined movement through brush and fields.",
 
     coatLength: "Short",
 
@@ -112,38 +121,38 @@ export const poitevin: Breed = {
       "Tricolour with a black saddle",
       "Tricolour with large black patches",
       "White and orange (bicolour)",
-      "Wolf-coloured hair is quite frequent within accepted coats (solid black-and-white is not accepted)"
+      "Wolf-coloured hairs occur frequently within accepted coats (solid black-and-white coats are not accepted)"
     ],
 
     sheddingLevel:
-      "Low to moderate; the short, glossy coat sheds light hair steadily year-round and increases mildly during seasonal transitions",
+      "Low to moderate; the short, glossy coat sheds lightly year-round with modest seasonal increases",
 
     droolingLevel:
-      "Low; a tapering muzzle with the upper lip covering the lower and a completely dry, dewlap-free neck keep drooling minimal",
+      "Low; a tapering muzzle, close-fitting lips, and a completely dry, dewlap-free neck keep slobbering minimal",
 
     distinctiveFeatures: [
-      "Tall, lean, and elegant scenthound build combining power with sighthound-like lightness",
-      "Height at the withers of 62 to 72 cm for males and 60 to 70 cm for females",
-      "Long, narrow head with prominent bone structure, a slight occipital protuberance, and a gently sloping, flat skull",
-      "Strong, wide, prominent black nose over a slightly convex, tapering muzzle",
-      "Large, round eyes ringed in black, conveying a calm and noble expression",
-      "Fine-leathered, medium-width, medium-length drop ears set somewhat low and turning slightly inward",
-      "Long, slim neck completely devoid of dewlap",
-      "Very deep brisket (proportionately deeper than wide) with long ribs and a slight flank tuck-up",
-      "Medium-length, fine, smooth tail free of coarse brush hair, carried elegantly in a slight curve",
-      "Long, exceptionally tough 'wolf feet' on straight, flat-boned, muscular limbs designed for prolonged galloping"
+      "Tall, sleek, athletic scenthound frame combining power with sighthound-like lightness",
+      "Shoulder height of 62 to 72 cm in males and 60 to 70 cm in females",
+      "Adult weight of roughly 30 to 35 kg in males and 25 to 30 kg in females (averaging around 30 kg)",
+      "Long, narrow head with a flat skull, gentle stop, prominent black nose, and slightly convex tapering muzzle",
+      "Large, expressive brown eyes rimmed in black",
+      "Medium-length, fine drop ears set somewhat low and turning slightly inward",
+      "Long, slender neck completely free of dewlap",
+      "Very deep brisket (deeper than wide) with long ribs supporting multi-hour galloping endurance",
+      "Fine, smooth medium-length tail carried in a graceful curve",
+      "Long, tough 'wolf feet' on straight, flat-boned, muscular limbs"
     ]
   },
 
   temperament: {
     traits: [
-      "Courageous, tireless, and intensely focused when working on a scent trail",
-      "Strongly pack-oriented, thriving in the company of other hounds and struggling in solitary confinement",
-      "More reserved and aloof than many domestic hound breeds, though neither aggressive nor overly shy",
-      "Independent thinker accustomed to making rapid decisions at a distance from the handler",
-      "Highly vocal during pursuit, prized for a distinctive, varied crying voice known as 'hurleur'",
-      "Possesses an extraordinarily strong, hardwired prey drive toward wild game",
-      "Affectionate and steady with familiar handlers who provide clear structure and ample fieldwork"
+      "Bold, tireless, and single-minded when following a scent trail",
+      "Deeply pack-oriented, thriving alongside other hounds and struggling with solitary living",
+      "More aloof and reserved than many companion hounds, though neither aggressive nor overly shy",
+      "Independent problem-solver accustomed to hunting at a distance from handlers",
+      "Highly vocal on the trail, known for a resonant crying voice called 'hurleur'",
+      "Intense instinctive drive to pursue deer and wild game",
+      "Steady and loyal with familiar handlers who provide firm structure and regular fieldwork"
     ],
 
     scores: {
@@ -162,7 +171,7 @@ export const poitevin: Breed = {
   care: {
     exercise: {
       level:
-        "Very high; an elite endurance pack hound capable of sustained multi-hour chases that requires extensive daily vigorous exercise and scent work",
+        "Very high; a long-distance pack hound capable of multi-hour chases that requires extensive daily vigorous exercise and scent work",
 
       minutesPerDay: {
         min: 90,
@@ -170,10 +179,10 @@ export const poitevin: Breed = {
       },
 
       activities: [
-        "Organized scent tracking, trailing, and structured hunting work in rural terrain",
-        "Long-distance trail running, canicross, or vigorous countryside hiking on a secure long line",
-        "Free galloping inside a very large, heavily secured rural enclosure",
-        "Interactive scent-detection games that engage its powerful olfactory drive"
+        "Structured scent tracking, trailing, and rural hunting work",
+        "Long countryside hikes, trail running, or canicross on a secure line",
+        "Free galloping inside a very large, escape-proof rural enclosure",
+        "Nosework and search games that channel its keen olfactory drive"
       ]
     },
 
@@ -181,32 +190,32 @@ export const poitevin: Breed = {
       level: "Low",
 
       brushing:
-        "Brush once or twice weekly with a rubber grooming mitt or soft bristle brush to clear dead hair and preserve the coat's natural sheen.",
+        "Go over the coat once or twice weekly with a rubber grooming mitt or soft brush to remove loose hair and maintain its natural sheen.",
 
       bathing:
-        "Bathe infrequently—only when heavily soiled or coated in mud after rural fieldwork—using a mild canine shampoo.",
+        "Bathe only occasionally when heavily muddy or soiled from fieldwork, using a mild canine shampoo.",
 
       notes: [
-        "Inspect the low-set, inward-turning drop ears every week—and after every wet outdoor outing—to keep the ear canals dry and free of debris.",
-        "Check the long, tough wolf feet and paw pads after woodland runs for thorns, cuts, or abrasions.",
-        "Trim nails regularly if they do not wear down naturally through daily outdoor exercise.",
-        "Brush teeth several times weekly using canine enzymatic toothpaste."
+        "Check and dry the low-set, inward-turning drop ears every week—and after wet outings—to keep ear canals clean.",
+        "Inspect the long 'wolf feet' and pads after rural runs for thorns, cracks, or scrapes.",
+        "Keep nails trimmed if natural outdoor wear is insufficient.",
+        "Brush teeth several times a week with canine enzymatic toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Challenging; intelligent and specialized for pack work, but strongly independent with an overwhelming scent drive that resists routine urban obedience",
+        "Challenging; bright and skilled in pack work, yet strongly independent with a powerful scent drive that makes routine off-leash obedience difficult",
 
       tips: [
-        "Build training around positive reinforcement, consistency, and high-value scent or food rewards; harsh handling causes the dog to shut down.",
-        "Begin recall and loose-leash training early using a sturdy harness and a long training line, as a fresh scent trail can easily override voice commands.",
-        "Never rely on off-leash recall in unfenced suburban or roadside environments due to its speed and relentless hunting drive.",
-        "Provide structured scent tasks and mental outlets daily to curb frustration, howling, and escape attempts."
+        "Use calm, consistent, reward-based training with scent or food motivation; harsh methods cause sensitive hounds to withdraw.",
+        "In traditional fieldwork, train early to stay focused on the original quarry rather than switching onto fresh cross-trails.",
+        "Use a secure harness and long line in unfenced areas, because a fresh wildlife scent can quickly override recall.",
+        "Provide daily physical and scent outlets to prevent howling, restlessness, and fence-escaping."
       ],
 
       socialization:
-        "Early, broad, and calm exposure to unfamiliar people, everyday urban sounds, traffic, and household routines is essential if the dog is kept outside a traditional working kennel, helping balance its naturally reserved disposition."
+        "If raised outside a working kennel, start gentle, wide-ranging socialization early with varied people, vehicles, and household sounds to balance its naturally reserved nature."
     },
 
     livingEnvironment: {
@@ -214,76 +223,76 @@ export const poitevin: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Temperate climates, matching the mild-to-cool conditions of western France",
-        "Cool climates are handled well during active work, though the short single coat requires warm, draft-free shelter during freezing rest periods",
-        "Hot or humid climates require careful heat management—limit exercise to dawn or dusk and provide constant shade, ventilation, and cool water"
+        "Well adapted to mild temperate climates typical of west-central France",
+        "Handles cool weather while running, but needs warm, dry, draft-free shelter during freezing rest",
+        "Sensitive to high heat and humidity; exercise during cool early-morning or evening hours with constant shade and water"
       ],
 
       aloneTimeTolerance:
-        "Low; as a deeply pack-oriented hound, being left isolated alone frequently triggers distress, persistent howling, or destructive escape behavior."
+        "Low; bred to live and work in packs, it tolerates solitude poorly and often responds to isolation with persistent howling or escape attempts."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced dog food formulated for large, highly active working dogs, with adequate protein and fat density to sustain endurance.",
+      "Complete, balanced diet formulated for large, high-endurance working hounds with sufficient protein and energy density.",
 
     feedingFrequency: {
       puppy:
-        "Three measured meals daily until roughly six months of age, following a controlled large-breed growth formula to protect developing joints.",
+        "Three measured meals a day until about six months of age on a controlled large-breed growth formula.",
       adult:
-        "Two measured meals daily to sustain energy and help reduce stomach distension.",
+        "Two measured meals daily to sustain stamina and help reduce stomach distension.",
       senior:
-        "Two portion-controlled meals daily adjusted for reduced activity and joint maintenance."
+        "Two portion-controlled meals daily adjusted for lower activity and joint support."
     },
 
     guidelines:
-      "Weigh or measure daily portions carefully to preserve a lean, athletic silhouette with visible waist definition and strong musculature. Working hounds in active hunting seasons require substantially higher energy intake than resting dogs. Always divide daily rations into at least two meals, enforce calm rest before and after eating, and provide continuous fresh water.",
+      "Measure every meal carefully to maintain a lean, muscled frame with a clear waist. Working hounds in active hunting seasons burn far more calories than off-season dogs, so adjust portions seasonally, split food into at least two meals, and keep fresh water available continuously.",
 
     considerations: [
-      "Because of its very deep chest and large frame, avoid vigorous running or galloping for at least an hour before and after meals to lower the risk of acute gastric dilatation-volvulus (bloat).",
-      "Feed puppies a large-breed-appropriate diet with controlled calcium and energy levels to support steady, healthy skeletal development.",
-      "Adjust daily calories promptly between active working periods and quieter off-season months to prevent unnecessary weight gain.",
-      "Transition gradually between foods over five to seven days to avoid digestive upset."
+      "With a very deep chest and large build, avoid vigorous running for at least an hour before and after meals to lower bloat (GDV) risk.",
+      "Feed puppies a large-breed diet with balanced calcium and calories to protect growing joints.",
+      "Adjust calories promptly between hunting months and quieter periods to avoid excess weight.",
+      "Switch diets gradually over five to seven days to avoid digestive upset."
     ],
 
     note:
-      "Daily caloric needs vary markedly between active pack-working dogs and companion-kept individuals. Consult a veterinarian to tailor feeding plans."
+      "Calorie needs differ sharply between pack-working hounds and companion dogs; consult a veterinarian for tailored portions."
   },
 
   health: {
     overview:
-      "The Poitevin is a hardy, purpose-bred working hound selected primarily for functional soundness and field endurance. Because the global population is small and concentrated in working packs, formal veterinary epidemiological studies and verified breed-wide lifespan statistics are limited. Practical health management focuses on precautions typical of large, deep-chested, drop-eared working hounds, including bloat prevention, joint protection, ear hygiene, and field-injury monitoring.",
+      "A hardy, functional working hound with a typical lifespan of about 10 to 13 years. Because the global population is small and centered in French working packs, formal breed-wide epidemiological surveys and mandatory genetic test panels are not established. Health care focuses on precautions typical of large, deep-chested, drop-eared running hounds: bloat prevention, joint protection, ear hygiene, and prompt checks for field injuries.",
 
     commonConditions: [
-      "Gastric dilatation-volvulus (GDV / bloat) — a general life-threatening emergency risk associated with large, very deep-chested dog breeds rather than a uniquely documented genetic mutation",
-      "Hip and elbow dysplasia — general developmental joint precautions common across large, fast-growing athletic breeds",
-      "Otitis externa (ear infections) — a conformation-linked risk associated with medium-length, low-set drop ears that can retain moisture and field debris",
-      "Field and hunting trauma — cuts, thorn punctures, paw injuries, and musculoskeletal sprains resulting from high-speed running through dense undergrowth"
+      "Gastric dilatation-volvulus (GDV / bloat) — a general life-threatening risk associated with large, very deep-chested breeds rather than a documented breed-specific mutation",
+      "Hip and elbow dysplasia — general developmental joint precautions monitored across large, athletic breeds",
+      "Otitis externa (ear infections) — a conformational risk tied to low-set, inward-turning drop ears that trap moisture and field debris",
+      "Field and brush injuries — cuts, thorn punctures, pad abrasions, and muscle sprains from fast running over rough terrain"
     ],
 
     preventiveCare: [
-      "Feed two smaller meals daily and restrict strenuous exercise before and after eating to help reduce bloat risk.",
-      "Inspect paws, limbs, skin, and ears thoroughly after every woodland outing to catch minor cuts, ticks, or trapped debris early.",
-      "Keep the dog lean and well-conditioned throughout life to reduce mechanical load on hips, elbows, and hocks.",
-      "Maintain consistent year-round protection against ticks, fleas, heartworm, and internal parasites, especially in rural hunting territories.",
-      "Schedule regular annual veterinary wellness examinations and keep core and lifestyle vaccinations current."
+      "Split daily food into two meals and enforce calm rest before and after eating to help reduce bloat risk.",
+      "Inspect paws, legs, coat, and ears after every woodland outing to catch ticks, thorns, or cuts early.",
+      "Keep the hound lean and well-conditioned to reduce stress on hips, elbows, and hocks.",
+      "Maintain year-round flea, tick, heartworm, and internal parasite prevention, especially in rural hunting country.",
+      "Keep up with annual veterinary wellness visits and core vaccinations."
     ],
 
     recommendedScreenings: [
-      "Radiographic hip dysplasia evaluation prior to breeding (general precaution for large working breeds)",
-      "Radiographic elbow dysplasia evaluation prior to breeding (general large-breed orthopedic precaution)",
-      "Routine veterinary cardiac auscultation and ophthalmic checks during annual wellness visits"
+      "Pre-breeding radiographic hip evaluation as a general large-breed orthopedic precaution",
+      "Pre-breeding radiographic elbow evaluation as a general large-breed precaution",
+      "Routine veterinary cardiac and eye checks during annual wellness exams"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental evaluations to keep teeth and gums healthy.",
+      "Brush teeth several times weekly with canine enzymatic toothpaste and schedule regular veterinary oral exams.",
 
     earCare:
-      "Check the low-set, slightly inward-turning drop ears weekly for wax, moisture, odour, or redness, and clean gently with a veterinarian-recommended ear cleanser.",
+      "Inspect the low-set, inward-turning drop ears weekly for moisture, wax, odor, or redness, cleaning gently with a vet-approved solution when needed.",
 
     skinCare:
-      "Run hands over the short, glossy coat after every outdoor excursion to detect ticks, burrs, scratches, or skin irritation early."
+      "Run hands over the short, glossy coat after every outdoor outing to spot ticks, burrs, or brush scrapes early."
   },
 
   suitability: {
@@ -294,87 +303,96 @@ export const poitevin: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Dedicated pack hunters and rural sportsmen operating in expansive countryside terrain",
-      "Experienced hound handlers who understand independent scent-driven working breeds and pack dynamics",
-      "Multi-dog rural households with very large, escape-proof fenced grounds and daily endurance exercise routines",
-      "Owners seeking a low-grooming, high-stamina tracking athlete rather than a conventional suburban pet"
+      "Pack hunters and rural sportsmen operating across wide countryside terrain",
+      "Experienced hound handlers comfortable with independent scent-driven pack breeds",
+      "Multi-dog countryside homes with expansive, escape-proof fencing and vigorous daily exercise",
+      "Active owners wanting a low-grooming, high-endurance tracking athlete"
     ],
 
     notIdealFor: [
-      "Apartment, townhouse, or dense urban dwellers where space and noise restrictions conflict with the breed's nature",
-      "First-time dog owners or anyone expecting off-leash reliability and eager-to-please obedience",
-      "Households where the dog would be kept as a solitary pet left alone during long workdays",
-      "Homes with free-roaming small pets or livestock, given its intense hunting drive"
+      "Apartments, city homes, or small suburban yards",
+      "First-time dog owners or anyone expecting effortless off-leash obedience",
+      "Solitary pet homes where the dog is left alone during long workdays",
+      "Households with free-roaming small pets or livestock"
     ]
   },
 
   funFacts: [
-    "Because of its lean build and blistering galloping speed across open ground, the Poitevin earned the historical nickname 'the Greyhound among the French hounds.'",
-    "Before the name Poitevin became widely adopted in 1957, the breed was known for centuries as the Chien du Haut-Poitou, named after the historic Poitou province whose name derives from the ancient Gallic Pictones tribe.",
-    "The breed was originally developed in 1692 by the Marquis François de Larrye specifically to pursue wolves, and hunting records describe packs chasing quarry for up to seven hours.",
-    "Its distinctive vocalization while trailing—a resonant, multi-pitched crying bay—is traditionally known in French hunting terminology as 'hurleur.'",
-    "Despite nearly disappearing after the French Revolution, an 1842 rabies outbreak, and both World Wars, the Poitevin survived and went on to serve as a key ancestor of the Grand Anglo-Français Tricolore and the Chien Français Tricolore."
+    "Its sleek silhouette and fast galloping stride earned it the traditional nickname 'the Greyhound among the French hounds.'",
+    "For centuries before the name Poitevin became widespread in 1957, it was known as the Chien du Haut-Poitou after the Poitou province, named for the ancient Gallic Pictones tribe.",
+    "Marquis François de Larrye founded the breed in 1692 to pursue wolves, and historical hunting logs describe Poitevin packs staying on a trail for up to seven hours.",
+    "Its distinctive, multi-pitched trailing bay is traditionally known in French hunting lore as 'hurleur.'",
+    "After surviving near-extinction during the French Revolution, an 1842 rabies outbreak, and both World Wars, the Poitevin became a key ancestor of the Grand Anglo-Français Tricolore and Chien Français Tricolore."
   ],
 
   faq: [
     {
       question: "What is a Poitevin?",
       answer:
-        "The Poitevin is a tall, fast, and slender French pack scenthound originally bred in the Poitou region in 1692 to hunt wolves and later used to pursue deer in large packs."
+        "The Poitevin is a tall, swift, slender French pack scenthound founded in the Poitou region in 1692 to pursue wolves and later prized for hunting deer in large packs."
     },
     {
-      question: "How tall and heavy is a Poitevin?",
+      question: "How tall and heavy does a Poitevin get?",
       answer:
-        "Males stand 62 to 72 cm at the withers and females stand 60 to 70 cm. No single official weight range is published, as healthy working hounds vary with frame and bone structure while staying lean and muscular."
+        "Males stand 62 to 72 cm at the shoulder and weigh roughly 30 to 35 kg, while females stand 60 to 70 cm and weigh about 25 to 30 kg (averaging around 30 kg)."
     },
     {
       question: "How long does a Poitevin live?",
       answer:
-        "Formal breed-specific actuarial lifespan data is not reliably published for this rare working pack hound, though it is generally regarded as a hardy, athletic large breed when given proper preventive veterinary care."
+        "Typical lifespan is around 10 to 13 years when supported by lean weight management, parasite control, and routine veterinary care."
     },
     {
       question: "Can a Poitevin live in an apartment or city?",
       answer:
-        "No. It is a large, vocal, high-endurance pack hound bred for hours of rural pursuit and adapts poorly to city flats or solitary indoor living."
+        "No. It is a large, vocal, high-stamina pack hound that does poorly in city flats or solitary indoor settings and needs countryside space and canine company."
     },
     {
-      question: "Is the Poitevin a good family pet?",
+      question: "Is the Poitevin suited to a typical family home?",
       answer:
-        "It is generally best suited to experienced rural working homes rather than typical family pet settings. While not aggressive, it is more reserved than many hounds, strongly pack-dependent, and has intense exercise and scent-tracking needs."
+        "Usually not. While not aggressive, it is more reserved than many hounds, strongly pack-dependent, and requires far more exercise and scent work than most suburban households can offer."
     },
     {
-      question: "How much grooming does a Poitevin need?",
+      question: "How much grooming does a Poitevin require?",
       answer:
-        "Coat care is minimal—weekly brushing with a rubber mitt or soft brush keeps the short, glossy coat clean. Regular ear inspections and paw checks after outdoor exercise are the main grooming priorities."
+        "Very little coat work—a weekly pass with a rubber grooming mitt keeps the short, glossy coat neat, while regular ear and paw checks after outdoor runs are the main priorities."
     },
     {
       question: "Are Poitevins easy to train?",
       answer:
-        "No. They are specialized, independent pack hounds bred to follow a scent trail over long distances without close handler direction, making reliable off-leash recall very difficult."
+        "No. They are independent pack hounds bred to follow a scent line over long distances on their own, making reliable off-leash recall around wildlife very challenging."
     },
     {
       question: "What health precautions matter most for a Poitevin?",
       answer:
-        "Although no breed-specific inherited disease surveys are established, owners should follow large deep-chested hound precautions: prevent bloat through divided meals and post-meal rest, protect developing joints, keep drop ears dry, and inspect for fieldwork injuries."
+        "Because no breed-specific genetic disease panel is established, care focuses on large, deep-chested hound precautions: dividing meals to lower bloat risk, protecting joints, keeping drop ears dry, and checking for field injuries."
     }
   ],
 
   references: [
     "fci-poitevin-official-standard",
     "fci-poitevin-nomenclature",
+    "scc-poitevin-profile",
+    "venerie-poitevin-standard",
     "club-du-chien-d-ordre-poitevin",
     "ria-horter-poitevin-monograph",
     "wikimedia-poitevin-hound-canarian",
-    "wikimedia-poitevin-hound-4-canarian"
+    "wikimedia-poitevin-hound-4-canarian",
+    "natureserve-canis-lupus-familiaris",
+    "the-dog-api"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
-      note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Domestic dog taxonomic classification (Canis lupus familiaris, ITIS TSN 726821)"
+        }
+      ],
+      verifiedOn: "2026-12-02",
+      note: "Verified domestic dog taxonomic classification from NatureServe Explorer."
     },
 
     alternateNames: {
@@ -383,16 +401,21 @@ export const poitevin: Breed = {
         {
           id: "ria-horter-poitevin-monograph",
           role: "verified",
-          locator: "Title and History (p. 226): 'Chien du Haut-Poitou', name Poitevin generally accepted since 1957"
+          locator: "Title and History (p. 226): Chien du Haut-Poitou, name Poitevin generally accepted since 1957"
         },
         {
           id: "fci-poitevin-nomenclature",
           role: "verified",
           locator: "Multilingual nomenclature listing: POITEVIN, SABUESO POITEVIN"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names (Chien de Poitou)"
         }
       ],
-      verifiedOn: "2026-11-18",
-      note: "Verified across FCI Nomenclature No. 24 and Ria Hörter's breed monograph."
+      verifiedOn: "2026-12-02",
+      note: "Verified across FCI Nomenclature No. 24, Ria Hörter's monograph, and The Dog API."
     },
 
     group: {
@@ -406,17 +429,16 @@ export const poitevin: Breed = {
         {
           id: "fci-poitevin-nomenclature",
           role: "verified",
-          locator: "Group n°6 - Scent hounds and related breeds; Section Scent hounds; Subsection Large-sized Hounds"
+          locator: "Group 6 Section 1.1 Large-sized Hounds"
         },
         {
-          id: "ria-horter-poitevin-monograph",
+          id: "the-dog-api",
           role: "cited",
-          locator: "Notes recognition by United Kennel Club in 1996 (Scenthound Group)"
+          locator: "breed.breed_group (Hound)"
         }
       ],
-      verifiedOn: "2026-11-18",
-      note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+      verifiedOn: "2026-12-02",
+      note: "Clean Scenthounds label without prohibited group or section numbers."
     },
 
     origin: {
@@ -431,23 +453,38 @@ export const poitevin: Breed = {
           id: "fci-poitevin-nomenclature",
           role: "verified",
           locator: "Country of origin: France; definitive acceptance 1963-09-30"
+        },
+        {
+          id: "venerie-poitevin-standard",
+          role: "verified",
+          locator: "ORIGINE: France"
         }
       ],
-      verifiedOn: "2026-11-18",
-      note: "Country verified from FCI Standard No. 24 and FCI Nomenclature."
+      verifiedOn: "2026-12-02",
+      note: null
     },
 
     "origin.region": {
       reliability: "reliable_source",
       sources: [
         {
+          id: "scc-poitevin-profile",
+          role: "verified",
+          locator: "Historique: wolf hunters of Poitou (chasseurs de loups du Poitou)"
+        },
+        {
           id: "ria-horter-poitevin-monograph",
           role: "verified",
-          locator: "History (p. 226): historical province of Poitou on the western coast of France (Chien du Haut-Poitou)"
+          locator: "History (p. 226): historical province of Poitou on the western coast of France"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.origin (Poitou region, France)"
         }
       ],
-      verifiedOn: "2026-11-18",
-      note: "FCI Standard No. 24 omits a historical summary; Poitou regional origin is documented in breed historical literature."
+      verifiedOn: "2026-12-02",
+      note: "Confirmed across SCC, Ria Hörter's monograph, and The Dog API."
     },
 
     overview: {
@@ -459,19 +496,23 @@ export const poitevin: Breed = {
           locator: "UTILIZATION, GENERAL APPEARANCE, HEAD, BODY, GAIT/MOVEMENT, COAT"
         },
         {
+          id: "scc-poitevin-profile",
+          role: "verified",
+          locator: "Description générale, Historique (Ceris, Montemboeuf, royal Greffiers), Comportement"
+        },
+        {
           id: "ria-horter-poitevin-monograph",
           role: "verified",
-          locator: "History (pp. 226-229): Poitou origins, 1692 Marquis François de Larrye, Ceris/Montemboeuf, Grande Vénerie / Chasse à Courre, post-WWII English Foxhound outcrosses"
+          locator: "History (pp. 226-229): 1692 Marquis François de Larrye, 1842 rabies outbreak, post-WWII Foxhound outcrosses"
         },
         {
           id: "club-du-chien-d-ordre-poitevin",
           role: "verified",
-          locator: "Official French parent club portal listing Le Poitevin among Chiens d'Ordre bred for vénerie"
+          locator: "Official French parent club portal listing Le Poitevin"
         }
       ],
-      verifiedOn: "2026-11-18",
-      note:
-        "Synthesized in original prose from FCI Standard No. 24, French parent club records, and published breed history."
+      verifiedOn: "2026-12-02",
+      note: "Synthesized in original prose from FCI Standard No. 24, SCC, Société de Vènerie, and breed history."
     },
 
     physical: {
@@ -481,11 +522,26 @@ export const poitevin: Breed = {
           id: "fci-poitevin-official-standard",
           role: "verified",
           locator: "GENERAL APPEARANCE, HEAD, EYES, EARS, NECK, BODY, TAIL, LIMBS, GAIT/MOVEMENT, COAT, SIZE, DISQUALIFYING FAULTS"
+        },
+        {
+          id: "scc-poitevin-profile",
+          role: "verified",
+          locator: "Description générale: brown eyes ringed in black (grands yeux bruns cerclés de noir), short glossy coat, average weight ~30 kg"
+        },
+        {
+          id: "venerie-poitevin-standard",
+          role: "verified",
+          locator: "Authentic French FCI No. 24 text (17.11.1978): black-and-white coat and dewlap faults"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "GET /breeds/{id}/colours (species-wide list filtered strictly to FCI-accepted tricolour and white-and-orange)"
         }
       ],
-      verifiedOn: "2026-11-18",
+      verifiedOn: "2026-12-02",
       note:
-        "Conformation, wolf-foot structure, dewlap prohibition, short glossy coat, tricolour/bicolour/wolf-hair coat colours, and black-and-white disqualification follow FCI Standard No. 24."
+        "Follows the authentic French eye requirement (brown eyes ringed in black, per SCC/French FCI 24) rather than the English FCI translation error that printed 'round'."
     },
 
     "physical.height": {
@@ -495,33 +551,47 @@ export const poitevin: Breed = {
           id: "fci-poitevin-official-standard",
           role: "verified",
           locator: "SIZE: Dogs 62 to 72 cm, bitches 60 to 70 cm."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.height.metric (males 62-72 cm, females 60-70 cm)"
         }
       ],
-      verifiedOn: "2026-11-18",
-      note:
-        "Preserved in published unit of centimetres (62 to 72 cm for males, 60 to 70 cm for females) verbatim from FCI Standard No. 24."
+      verifiedOn: "2026-12-02",
+      note: "FCI Standard No. 24 and The Dog API agree exactly on 62-72 cm (males) and 60-70 cm (females)."
     },
 
     "physical.weight": {
-      reliability: "unavailable",
+      reliability: "reliable_source",
       sources: [
         {
-          id: "fci-poitevin-official-standard",
-          role: "cited",
-          locator: "SIZE section specifies withers height only and omits weight"
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.weight.metric (males 30-35 kg, females 25-30 kg)"
+        },
+        {
+          id: "scc-poitevin-profile",
+          role: "verified",
+          locator: "Description générale: poids moyen de 30 kg (~30 kg average)"
         }
       ],
-      verifiedOn: null,
+      verifiedOn: "2026-12-02",
       note:
-        "FCI Standard No. 24 does not publish a weight range, and secondary sources report conflicting estimates without an authoritative kennel-club weight specification."
+        "FCI Standard No. 24 omits weight; populated in kg from The Dog API (30-35 kg males, 25-30 kg females) and corroborated by SCC's ~30 kg average."
     },
 
     "physical.lifespanYears": {
-      reliability: "unavailable",
-      sources: [],
-      verifiedOn: null,
-      note:
-        "No official breed standard or peer-reviewed actuarial lifespan survey publishes a verified lifespan range for the Poitevin."
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span (10-13 years)"
+        }
+      ],
+      verifiedOn: "2026-12-02",
+      note: "Populated from The Dog API because FCI Standard No. 24 and SCC do not publish a breed lifespan."
     },
 
     "physical.sheddingLevel": {
@@ -534,8 +604,7 @@ export const poitevin: Breed = {
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial estimate inferred from the short, glossy single coat specified in FCI Standard No. 24."
+      note: "Editorial estimate from short, glossy single coat."
     },
 
     "physical.droolingLevel": {
@@ -544,12 +613,11 @@ export const poitevin: Breed = {
         {
           id: "fci-poitevin-official-standard",
           role: "cited",
-          locator: "Lips: Upper lip covering the lower, muzzle tapering; NECK: Long, slim, without dewlap."
+          locator: "Tapering muzzle, upper lip covering lower, slim dewlap-free neck."
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial estimate inferred from the tapering muzzle, close lips, and dewlap-free neck specified in FCI Standard No. 24."
+      note: "Editorial estimate from dry muzzle and neck structure."
     },
 
     "temperament.traits": {
@@ -561,14 +629,23 @@ export const poitevin: Breed = {
           locator: "DISQUALIFYING FAULTS: Aggressive or overly shy; UTILIZATION: Hound"
         },
         {
+          id: "scc-poitevin-profile",
+          role: "verified",
+          locator: "Comportement & Vivre en ville: tireless hunting drive, pack preference, poor tolerance of solitude"
+        },
+        {
           id: "ria-horter-poitevin-monograph",
           role: "verified",
-          locator: "pp. 226-229: somewhat reserved, 'hurleur' crying voice, pack hound requiring group living, chases quarry over 7 hours"
+          locator: "pp. 226-229: somewhat reserved, 'hurleur' crying voice, pack-dependent, 7-hour chases"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.temperament (intelligent, courageous, independent, gentle, devoted)"
         }
       ],
-      verifiedOn: "2026-11-18",
-      note:
-        "FCI Standard No. 24 contains no dedicated temperament section beyond disqualifying aggression or excessive shyness; working pack traits are documented in breed literature."
+      verifiedOn: "2026-12-02",
+      note: null
     },
 
     "temperament.scores": {
@@ -581,22 +658,20 @@ export const poitevin: Breed = {
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial 1–5 estimates reflecting a specialized Grande Vénerie pack scenthound with high energy, vocal drive, and independence."
+      note: "Editorial 1-5 estimates for a specialized large pack scenthound."
     },
 
     care: {
       reliability: "general_guidance",
       sources: [
         {
-          id: "ria-horter-poitevin-monograph",
+          id: "scc-poitevin-profile",
           role: "cited",
-          locator: "Pack management, rural space, and working hound needs"
+          locator: "Comportement, Vivre en ville, Alimentation"
         }
       ],
       verifiedOn: null,
-      note:
-        "General care and management guidance tailored to large, short-coated working pack scenthounds."
+      note: "Practical care guidance for a large, short-coated working pack scenthound."
     },
 
     "care.exercise.level": {
@@ -608,12 +683,17 @@ export const poitevin: Breed = {
           locator: "GAIT/MOVEMENT: Free mover; gallops easily, bounding lightly and passing well through undergrowth."
         },
         {
+          id: "scc-poitevin-profile",
+          role: "verified",
+          locator: "Description générale & Comportement: deep chest for multi-hour galloping; long walks needed when not hunting"
+        },
+        {
           id: "ria-horter-poitevin-monograph",
           role: "verified",
-          locator: "p. 228: Vicomte de Brissac ('La Vénerie', 1966) recording chases lasting more than 7 hours"
+          locator: "p. 228: chases lasting up to 7 hours"
         }
       ],
-      verifiedOn: "2026-11-18",
+      verifiedOn: "2026-12-02",
       note: null
     },
 
@@ -623,39 +703,42 @@ export const poitevin: Breed = {
         {
           id: "ria-horter-poitevin-monograph",
           role: "cited",
-          locator: "High-endurance Grande Vénerie pack hound working output"
+          locator: "High-endurance pack hound working output"
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial daily exercise range (90 to 120 minutes minimum) reflecting the demands of a large, high-endurance pack hound."
+      note: "Editorial daily exercise estimate of 90-120 minutes."
     },
 
     "care.livingEnvironment.apartmentSuitable": {
       reliability: "reliable_source",
       sources: [
         {
+          id: "scc-poitevin-profile",
+          role: "verified",
+          locator: "Vivre en ville: Ce n'est pas un citadin ; le Poitevin ne peut s'épanouir en appartement"
+        },
+        {
           id: "ria-horter-poitevin-monograph",
           role: "verified",
-          locator: "p. 228: 'The Poitevin is not suitable as a city dog... This is a pack hound that needs to be in a group to feel at ease.'"
+          locator: "p. 228: not suitable as a city dog; needs pack environment"
         }
       ],
-      verifiedOn: "2026-11-18",
+      verifiedOn: "2026-12-02",
       note: null
     },
 
     "care.livingEnvironment.houseWithYardSuitable": {
-      reliability: "estimate",
+      reliability: "reliable_source",
       sources: [
         {
-          id: "ria-horter-poitevin-monograph",
-          role: "cited",
-          locator: "Requires rural space and secure containment rather than urban living"
+          id: "scc-poitevin-profile",
+          role: "verified",
+          locator: "Vivre en ville: Il est heureux à la campagne et aime tout particulièrement vivre en meute."
         }
       ],
-      verifiedOn: null,
-      note:
-        "Editorial assessment that a rural house with a very large, escape-proof fenced yard is the minimum practical non-kennel setup."
+      verifiedOn: "2026-12-02",
+      note: null
     },
 
     "care.livingEnvironment.climates": {
@@ -668,36 +751,45 @@ export const poitevin: Breed = {
         }
       ],
       verifiedOn: null,
-      note: "General climate guidance based on western French origin and a short, smooth single coat."
+      note: "General climate guidance for a short-coated western French hound."
     },
 
     "care.livingEnvironment.aloneTimeTolerance": {
       reliability: "reliable_source",
       sources: [
         {
+          id: "scc-poitevin-profile",
+          role: "verified",
+          locator: "Vivre en ville: supporte mal la solitude"
+        },
+        {
           id: "ria-horter-poitevin-monograph",
           role: "verified",
-          locator: "p. 228: 'leaving him alone is often a problem. This is a pack hound that needs to be in a group to feel at ease.'"
+          locator: "p. 228: leaving him alone is often a problem; pack hound needing group company"
         }
       ],
-      verifiedOn: "2026-11-18",
+      verifiedOn: "2026-12-02",
       note: null
     },
 
     nutrition: {
       reliability: "general_guidance",
-      sources: [],
+      sources: [
+        {
+          id: "scc-poitevin-profile",
+          role: "cited",
+          locator: "Alimentation & Santé: tolerates complete commercial diets well"
+        }
+      ],
       verifiedOn: null,
-      note:
-        "General veterinary nutrition principles for large, deep-chested, high-endurance working hounds."
+      note: "General nutrition principles for large, deep-chested working hounds."
     },
 
     "nutrition.feedingFrequency": {
       reliability: "general_guidance",
       sources: [],
       verifiedOn: null,
-      note:
-        "Standard canine life-stage feeding schedule incorporating divided adult meals as a general bloat precaution."
+      note: "General life-stage feeding schedule supporting bloat prevention."
     },
 
     "health.overview": {
@@ -706,49 +798,50 @@ export const poitevin: Breed = {
         {
           id: "fci-poitevin-official-standard",
           role: "cited",
-          locator: "Very deep brisket, large height (60-72 cm), low-set drop ears, and functional clinical health breeding note"
+          locator: "Deep brisket, large height (60-72 cm), low-set drop ears"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.life_span (10-13 years)"
         }
       ],
       verifiedOn: null,
-      note:
-        "No formal breed-specific genetic health registry dataset is published for the Poitevin; guidance reflects general large deep-chested drop-eared hound health management."
+      note: "No breed-specific genetic health survey or mandatory DNA panel is established; guidance reflects general large deep-chested hound care."
     },
 
     "health.commonConditions": {
       reliability: "general_guidance",
       sources: [],
       verifiedOn: null,
-      note:
-        "Lists general large-breed, deep-chested, drop-eared, and field-working precautions rather than confirmed breed-specific genetic prevalence rates."
+      note: "General conformational and field-work precautions rather than documented breed-specific hereditary prevalence."
     },
 
     "health.preventiveCare": {
       reliability: "general_guidance",
       sources: [],
       verifiedOn: null,
-      note:
-        "General preventive veterinary care protocol suited to large working scenthounds."
+      note: "General preventive veterinary care for large working scenthounds."
     },
 
     "health.recommendedScreenings": {
       reliability: "general_guidance",
       sources: [],
       verifiedOn: null,
-      note:
-        "General large-breed orthopedic and wellness screening precautions; no mandatory breed-specific DNA test panel is established."
+      note: "General large-breed orthopedic and wellness screening precautions."
     },
 
     "health.dentalCare": {
       reliability: "general_guidance",
       sources: [
         {
-          id: "fci-poitevin-official-standard",
+          id: "venerie-poitevin-standard",
           role: "cited",
-          locator: "DISQUALIFYING FAULTS: notes preference for a correct jaw"
+          locator: "Normal jaw preferred over slightly overshot bite"
         }
       ],
       verifiedOn: null,
-      note: "Standard home and veterinary dental care guidance."
+      note: "General home and veterinary dental care."
     },
 
     "health.earCare": {
@@ -757,11 +850,11 @@ export const poitevin: Breed = {
         {
           id: "fci-poitevin-official-standard",
           role: "cited",
-          locator: "EARS: Leathers of medium width, fine leather, set on a little low, medium length and slightly turned inwards."
+          locator: "EARS: Fine leather, set on a little low, medium length and slightly turned inwards."
         }
       ],
       verifiedOn: null,
-      note: "Routine drop-ear inspection and drying protocol."
+      note: "Routine drop-ear care."
     },
 
     "health.skinCare": {
@@ -774,21 +867,20 @@ export const poitevin: Breed = {
         }
       ],
       verifiedOn: null,
-      note: "General short-coat and fieldwork skin inspection guidance."
+      note: "General fieldwork skin and coat checks."
     },
 
     suitability: {
       reliability: "estimate",
       sources: [
         {
-          id: "ria-horter-poitevin-monograph",
+          id: "scc-poitevin-profile",
           role: "cited",
-          locator: "Pack hound nature, unsuitability for city living, and strong hunting specialization"
+          locator: "Rural pack specialization and unsuitability for city or solitary living"
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial suitability evaluations based on documented pack dependence, high endurance needs, and strong scent drive."
+      note: "Editorial suitability judgements based on pack dependence and high endurance."
     },
 
     funFacts: {
@@ -797,16 +889,16 @@ export const poitevin: Breed = {
         {
           id: "ria-horter-poitevin-monograph",
           role: "verified",
-          locator: "pp. 226-229: 'Greyhound among the French hounds', 1957 name adoption, Pictones etymology, 'hurleur' voice, 7-hour chases, post-war revival"
+          locator: "pp. 226-229: Greyhound nickname, 1957 name adoption, Pictones etymology, hurleur voice, 7-hour chases, post-war revival"
         },
         {
           id: "fci-poitevin-official-standard",
           role: "verified",
-          locator: "Standard No. 24: 'wolf-foot', tricolour/wolf-coloured hair"
+          locator: "Wolf-foot structure and wolf-coloured hair"
         }
       ],
-      verifiedOn: "2026-11-18",
-      note: "Verified historical and working heritage facts."
+      verifiedOn: "2026-12-02",
+      note: "Verified heritage and working facts."
     },
 
     faq: {
@@ -815,19 +907,28 @@ export const poitevin: Breed = {
         {
           id: "fci-poitevin-official-standard",
           role: "verified",
-          locator: "Origin (France), height (62-72 cm males / 60-70 cm females), short glossy coat, absence of published weight"
+          locator: "Origin (France), height (62-72 cm / 60-70 cm), short glossy coat"
+        },
+        {
+          id: "scc-poitevin-profile",
+          role: "verified",
+          locator: "Average weight (~30 kg), unsuitability for apartments/solitude, rural pack needs"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "Weight (30-35 kg / 25-30 kg) and lifespan (10-13 years)"
         },
         {
           id: "ria-horter-poitevin-monograph",
           role: "verified",
-          locator: "Poitou 1692 origins, unsuitability for city living, pack dependence, and working specialization"
+          locator: "1692 Poitou origins and pack working specialization"
         }
       ],
-      verifiedOn: "2026-11-18",
-      note:
-        "FAQ answers synthesize FCI Standard No. 24, published breed history, and transparent notes where weight or lifespan data is unavailable, without naming registries in prose."
+      verifiedOn: "2026-12-02",
+      note: "Original Q&A combining FCI, SCC, Ria Hörter's monograph, and The Dog API."
     }
   },
 
-  updatedOn: "2026-11-18"
+  updatedOn: "2026-12-02"
 };

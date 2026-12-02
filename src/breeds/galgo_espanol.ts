@@ -12,7 +12,7 @@ export const galgo_espanol: Breed = {
     "Spanischer Windhund"
   ],
 
-  group: "Sighthounds (Group 10, Section 3: Short-haired Sighthounds)",
+  group: "Sighthounds",
 
   origin: {
     country: "Spain",
@@ -24,7 +24,8 @@ export const galgo_espanol: Breed = {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Galgo_espa%C3%B1ol_running.jpg",
       sourcePage: "https://commons.wikimedia.org/wiki/File:Galgo_espa%C3%B1ol_running.jpg",
       title: "Galgo español running.jpg",
-      description: "Galgo Español",
+      description:
+        "A lean Galgo Español in full stride outdoors, illustrating the breed's long legs, deep chest, and athletic galloping form.",
       creator: "Netspy",
       uploader: "Netspy",
       capturedOn: "2011-04-20",
@@ -35,13 +36,14 @@ export const galgo_espanol: Breed = {
       attribution:
         "Photo by Netspy, via Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Galgo_espa%C3%B1ol_running.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must be shared under the same or a compatible license.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-18"
+      metadataCheckedOn: "2026-12-02"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Galgo_espagnol_004.jpg",
       sourcePage: "https://commons.wikimedia.org/wiki/File:Galgo_espagnol_004.jpg",
       title: "Galgo espagnol 004.jpg",
-      description: "Brindle male Galgo Español",
+      description:
+        "A brindle male Galgo Español standing in profile, showing the narrow head, folded triangular ears, and tucked-up waistline.",
       creator: "Tux-Man",
       uploader: "Tux-Man",
       capturedOn: "2009-03-22",
@@ -52,13 +54,14 @@ export const galgo_espanol: Breed = {
       attribution:
         "Photo by Tux-Man, via Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Galgo_espagnol_004.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must be shared under the same or a compatible license.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-18"
+      metadataCheckedOn: "2026-12-02"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Galgo_Spanish_male_brindle.jpg",
       sourcePage: "https://commons.wikimedia.org/wiki/File:Galgo_Spanish_male_brindle.jpg",
       title: "Galgo Spanish male brindle.jpg",
-      description: "Lévrier Galgo Espagnol, mâle, de robe bringée",
+      description:
+        "Portrait of a smooth-coated brindle male Galgo Español displaying the breed's fine, lean head and dark almond-shaped eyes.",
       creator: "Tux-Man",
       uploader: "Tux-Man",
       capturedOn: "2009-01-21",
@@ -69,28 +72,27 @@ export const galgo_espanol: Breed = {
       attribution:
         "Photo by Tux-Man, via Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Galgo_Spanish_male_brindle.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must be shared under the same or a compatible license.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-18"
+      metadataCheckedOn: "2026-12-02"
     }
   ],
 
   overview: {
     summary:
-      "An ancient Spanish sighthound built for chasing hares across open country: lean, long-legged and fast, with a very long hooked tail and a calm, reserved manner at rest.",
+      "A traditional Spanish sighthound bred for pursuing hares across open plains—slender, long-limbed, and swift, with an unmistakably long hooked tail and a quiet, dignified bearing indoors.",
 
     description:
-      "The Galgo Español is a good-sized sighthound with a long, narrow head, a deep chest, a strongly tucked-up belly and a flexible, slightly longer-than-tall body. One of its most recognisable features is the tail: very long, low-set and sickle-shaped, ending in a marked hook that almost reaches the ground when held between the legs. The loin is arched and can stand higher than the withers, and the croup slopes steeply, giving the breed a different outline from the English Greyhound. There are two coat types: a fine, short, dense smooth coat, and a harder, semi-long rough coat that often forms a beard, moustache and eyebrows. Any colour is allowed, with brindles and fawns among the most typical. Its natural fast gait is the gallop. In temperament it is serious and somewhat reserved, quiet and gentle at home, yet keen and energetic when it sights quarry.",
+      "The Galgo Español is a tall, streamlined sighthound with a narrow, finely chiseled head, deep ribcage, dramatic abdominal tuck-up, and a supple body slightly longer than it is tall. Its signature tail sits low and runs exceptionally long, curving into a pronounced hook that nearly brushes the ground when tucked between the hind legs. Compared with the English Greyhound, the Galgo has a distinct silhouette shaped by an arched loin that can rise higher than the shoulders and a steeply angled croup. The breed occurs in two coat varieties: a very fine, short, close-lying smooth coat and a coarser, semi-long rough coat that often develops furnishings on the muzzle and brows. Every coat color is permitted, with fawn and brindle shades especially familiar. Built for sustained galloping, the breed is composed and somewhat reserved in everyday life, calm around the house, and intensely focused once moving quarry appears.",
 
     history:
-      "Sighthounds of this type have been part of Spanish life for many centuries; the breed was known in Roman times and is traditionally thought to descend from ancient sighthounds of Asian origin, although its earliest beginnings cannot be traced with certainty. Medieval Spanish literature already describes the galgo catching hares. Between the 16th and 18th centuries large numbers were taken to England and Ireland, and the breed is regarded as one of the ancestors of the English Greyhound. Hare coursing on open land has always been its main job, though it was once also used on rabbits, foxes and wild boar. The breed received definitive international recognition in 1971, and in the United States it was recognised by one registry in 2006 but remains too rare there for national breed club status. Many galgos in Spain are still kept for hunting. The end of the hunting season is among the main reasons dogs enter Spanish shelters, and Spain's 2023 national animal welfare law excludes hunting dogs from its scope, which has kept their treatment a subject of public debate.",
+      "Sighthounds of this type have accompanied hunters on the Iberian Peninsula for centuries; accounts from Roman antiquity already note Spanish coursing hounds, and tradition links their deep ancestry to ancient Asian sighthounds, though exact early roots remain uncertain. By the Middle Ages, Spanish writers were describing the galgo running down hares in open country. Between the sixteenth and eighteenth centuries, substantial numbers were exported to Britain and Ireland, contributing to the development of the modern English Greyhound. While hare coursing on wide plains remained its core role, the breed also worked on rabbits, foxes, and wild boar. International recognition became definitive in 1971, while in the United States the breed gained recognition from one kennel registry in 2006 but remains rare. In Spain, many galgos are still kept for seasonal hunting; shelter surveys list the close of the hunting season among major drivers of hunting-dog intake, and Spain's 2023 national animal welfare statute excludes hunting dogs from its scope, keeping their welfare an ongoing public issue.",
 
     originalPurpose:
-      "Coursing hares by sight across open country.",
+      "Sight-hunting and coursing hares across open Spanish countryside.",
 
     currentRoles: [
-      "Hunting and hare coursing in Spain",
-      "Companion, including many dogs adopted from Spain",
-      "Show dog",
-      "Lure coursing and other sighthound sports"
+      "Hare coursing and rural hunting in Spain",
+      "Gentle household companion, including many adopted dogs",
+      "Lure coursing and amateur sighthound running sports"
     ]
   },
 
@@ -110,15 +112,24 @@ export const galgo_espanol: Breed = {
     },
 
     weight: {
-      unit: null,
-      male: null,
-      female: null
+      unit: "kg",
+      male: {
+        min: 23,
+        max: 30
+      },
+      female: {
+        min: 20,
+        max: 27
+      }
     },
 
-    lifespanYears: null,
+    lifespanYears: {
+      min: 12,
+      max: 15
+    },
 
     coatType:
-      "Two varieties: smooth (very fine, short, dense and close-lying) or rough (harder, semi-long coat that can form a beard, moustache and eyebrows)",
+      "Two coat varieties: smooth (very fine, short, dense, and close-fitting) or rough (harsher, semi-long hair that often forms a beard, moustache, and expressive eyebrows).",
 
     coatLength: "Short (smooth variety) or semi-long (rough variety)",
 
@@ -140,24 +151,24 @@ export const galgo_espanol: Breed = {
     droolingLevel: null,
 
     distinctiveFeatures: [
-      "Height at the withers of 62–70 cm in males and 60–68 cm in females, with 2 cm more allowed in perfectly proportioned dogs",
-      "Very long, low-set tail ending in a pronounced hook that nearly touches the ground when carried between the legs",
-      "Arched loin that may stand higher than the withers, with a steeply sloping croup",
-      "Long, lean head with small, oblique, almond-shaped eyes",
-      "Broad-based triangular ears folded back at rest and semi-raised when alert",
-      "Deep chest and very tucked-up belly",
-      "Smooth or rough coat; the rough coat often forms a beard and eyebrows",
-      "Natural gait is the gallop"
+      "Shoulder height of 62 to 70 cm in males and 60 to 68 cm in females, with up to 2 cm above allowed in ideally proportioned dogs",
+      "Typical adult weight of roughly 23 to 30 kg for males and 20 to 27 kg for females",
+      "Exceptionally long, low-set sickle tail ending in a distinct hook that almost reaches the ground between the hind legs",
+      "Arched loin that may rise higher than the shoulders, paired with a steeply sloping croup",
+      "Long, lean head with small, obliquely set, dark almond-shaped eyes",
+      "Broad-based triangular ears folded back in repose and half-lifted when attentive",
+      "Deep chest and sharply tucked-up waist supporting an efficient, ground-covering gallop",
+      "Occurs in both smooth and rough coat varieties, with facial furnishings common in rough-coated dogs"
     ]
   },
 
   temperament: {
     traits: [
-      "Serious",
-      "Reserved",
-      "Calm and gentle at rest",
-      "Energetic and lively when hunting",
-      "Sight-driven chaser"
+      "Serious and dignified",
+      "Reserved around unfamiliar people",
+      "Quiet, gentle, and restful indoors",
+      "Keen, swift, and energetic when pursuing quarry",
+      "Driven by strong visual chase instincts"
     ],
 
     scores: {
@@ -176,15 +187,15 @@ export const galgo_espanol: Breed = {
   care: {
     exercise: {
       level:
-        "Moderate overall: needs daily walks plus regular chances to sprint safely, then is usually happy to rest for long periods",
+        "Moderate overall; enjoys regular daily walks and periodic safe sprints in an enclosed area, then settles happily for long naps indoors",
 
       minutesPerDay: null,
 
       activities: [
-        "Daily on-lead walks",
-        "Free running in a fully fenced field or enclosed paddock",
-        "Lure coursing",
-        "Gentle games and scent work at home"
+        "Daily leash walks at a steady pace",
+        "Supervised sprinting in a large, fully fenced paddock or field",
+        "Lure coursing and sighthound running events",
+        "Low-pressure indoor enrichment and scent games"
       ]
     },
 
@@ -192,33 +203,33 @@ export const galgo_espanol: Breed = {
       level: "Low (smooth coat) to moderate (rough coat)",
 
       brushing:
-        "Smooth coats need only a weekly brush or rub with a grooming mitt. Rough coats need brushing once or twice a week, with extra care for the beard and leg hair.",
+        "Smooth coats stay neat with a weekly wipe using a rubber grooming mitt or soft brush; rough coats benefit from brushing once or twice weekly, paying attention to facial hair and legs.",
 
       bathing:
-        "Bathe only when needed. Dry thoroughly and keep the dog warm afterwards, because the smooth coat gives little insulation.",
+        "Bathe only when muddy or soiled, then dry thoroughly and keep the dog warm, since smooth-coated dogs lose heat quickly.",
 
       notes: [
-        "Check the thin skin regularly for cuts and scrapes, especially after running.",
-        "Trim the nails regularly; long nails can affect the feet of a fast-running dog.",
-        "Soft bedding helps prevent pressure sores on the bony elbows and hips.",
-        "Smooth-coated dogs often need a coat or jumper in cold or wet weather."
+        "Inspect the thin skin after runs for minor nicks or brush tears.",
+        "Keep nails trimmed regularly so toes stay healthy during high-speed turns.",
+        "Provide cushioned, supportive beds to protect bony elbows and hips from calluses.",
+        "Dress smooth-coated dogs in a fitted coat or sweater during cold, windy, or rainy weather."
       ]
     },
 
     training: {
       difficulty:
-        "Moderate to challenging; gentle and sensitive but independent, and the urge to chase moving animals can override commands",
+        "Moderate to challenging; sensitive and polite, yet independent enough that sudden movement from wildlife can easily override recall",
 
       tips: [
-        "Use gentle, reward-based training; harsh handling makes sensitive sighthounds shut down.",
-        "Keep sessions short and pleasant.",
-        "Assume recall will fail if the dog sees prey; let it run free only in fully fenced areas.",
-        "Use a well-fitting martingale or harness, as the narrow head can slip out of a flat collar.",
-        "Give dogs from shelters or hunting backgrounds time to learn house routines, stairs and household noises."
+        "Rely strictly on gentle, reward-based training; stern corrections can cause sensitive sighthounds to withdraw.",
+        "Keep practice sessions brief, calm, and upbeat.",
+        "Never count on off-leash recall in unfenced areas—limit free running to securely enclosed spaces.",
+        "Use a snug martingale collar or escape-proof harness so the narrow head cannot slip free.",
+        "Give former hunting or shelter dogs patient time to adjust to stairs, slippery floors, and household sounds."
       ],
 
       socialization:
-        "Introduce the dog calmly to people, other dogs and everyday situations. Any introduction to cats or small pets should be slow, muzzled at first and closely supervised, as many galgos have a strong chase instinct."
+        "Build confidence steadily through calm exposure to people, friendly dogs, and everyday settings. Introduce cats or small pets slowly with a basket muzzle and close supervision, as strong visual prey drive is common."
     },
 
     livingEnvironment: {
@@ -226,73 +237,73 @@ export const galgo_espanol: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Warm and temperate climates",
-        "Cold or wet weather only with a coat and warm, soft bedding indoors"
+        "Well adapted to warm and mild temperate climates",
+        "Needs a warm dog coat outdoors and soft, draft-free bedding indoors during chilly or wet seasons"
       ],
 
       aloneTimeTolerance:
-        "Moderate for a settled adult; newly adopted dogs may need gradual practice at being left alone."
+        "Moderate once settled into a predictable routine; newly adopted dogs often need gradual alone-time training."
     }
   },
 
   nutrition: {
     dietType:
-      "Complete, balanced diet suited to a large, lean, active dog, adjusted for age and workload.",
+      "Complete, balanced diet formulated for a large, lean sighthound, matched to age and daily activity.",
 
     feedingFrequency: {
       puppy:
-        "Three to four meals a day until about six months old, then two meals a day.",
-      adult: "Two measured meals a day.",
+        "Three to four measured meals daily until roughly six months of age, transitioning to two meals a day.",
+      adult: "Two measured meals per day.",
       senior:
-        "Two smaller meals a day, adjusted for activity and body condition."
+        "Two moderate meals daily, adjusted for lower activity and healthy lean muscle mass."
     },
 
     guidelines:
-      "Sighthounds are naturally lean: hip bones and a few ribs may be faintly visible in a fit dog. Weigh the dog regularly and adjust portions to keep that athletic shape. Keep fresh water available at all times.",
+      "A fit sighthound naturally looks trim, with hip points and the last couple of ribs lightly visible. Weigh the dog periodically and adjust meal sizes to maintain athletic condition, keeping fresh drinking water available at all times.",
 
     considerations: [
-      "Underweight newly adopted dogs should regain weight gradually under veterinary guidance.",
-      "Avoid strenuous running just before and after meals.",
-      "Raised bowls are not needed for most dogs; ask a vet if your dog eats awkwardly.",
-      "Change foods gradually over about a week."
+      "Underweight rescue or newly adopted dogs should gain weight gradually under veterinary supervision.",
+      "Avoid vigorous sprinting immediately before or after eating.",
+      "Transition to any new food gradually over roughly seven days to protect digestion.",
+      "Discuss bowl height and feeding pace with a veterinarian if the dog gulps food or eats uncomfortably."
     ],
 
     note:
-      "Calorie needs vary with age, activity and neutering status. A vet can advise on a healthy target weight for the individual dog."
+      "Daily calorie needs depend on age, activity, and neuter status; ask a veterinarian to set an ideal target weight."
   },
 
   health: {
     overview:
-      "Breed-specific health research on the Galgo Español is limited, and no breed health survey or official screening scheme was found. Studies show that healthy galgos normally have higher red blood cell counts, haemoglobin and packed cell volume, and lower platelet counts, than most other breeds; these results are normal for the breed and should not be mistaken for illness. Like other sighthounds, they may also have naturally lower thyroid hormone values and can process some anaesthetic drugs more slowly, so it helps to choose a vet familiar with sighthounds. Dogs that lived in Spain may have been exposed to diseases spread by sandflies and ticks: a 2026 study of 160 galgos in central Spain found antibodies to Leishmania in 13.1%, Anaplasma in 10% and Ehrlichia in 3.1%.",
+      "Dedicated genetic health surveys and formal breed screening programs are limited for the Galgo Español. Veterinary studies confirm that healthy galgos naturally show higher red blood cell counts, haemoglobin, packed cell volume (haematocrit), and blood pH alongside lower platelet counts than most non-sighthound breeds—normal breed physiology that should not be misread as disease. General sighthound research also indicates lower baseline thyroid hormone (T4) values and slower recovery from certain intravenous anaesthetics, making sighthound-aware veterinary care valuable. Dogs that have lived in Spain may carry exposure to sandfly- and tick-borne pathogens: a regional study of 160 galgos in central Spain detected antibodies to Leishmania infantum in 13.1%, Anaplasma phagocytophilum in 10%, and Ehrlichia canis in 3.1% (antibody presence reflects exposure rather than necessarily active illness).",
 
     commonConditions: [
-      "Leishmaniosis (exposure to Leishmania infantum, spread by sandflies): antibodies found in 13.1% of galgos tested in central Spain; can cause skin, kidney and other disease",
-      "Anaplasmosis (tick-borne Anaplasma phagocytophilum): antibodies found in 10% of galgos tested in central Spain",
-      "Ehrlichiosis (tick-borne Ehrlichia canis): antibodies found in 3.1% of galgos tested in central Spain"
+      "Leishmaniosis (exposure to sandfly-borne Leishmania infantum) — regional central Spain survey found antibodies in 13.1% of tested galgos; clinical infection can affect skin, kidneys, and other organs",
+      "Anaplasmosis (tick-borne Anaplasma phagocytophilum) — antibodies detected in 10% of galgos tested in central Spain",
+      "Ehrlichiosis (tick-borne Ehrlichia canis) — antibodies detected in 3.1% of galgos tested in central Spain"
     ],
 
     preventiveCare: [
-      "Tell every vet that your dog is a sighthound, so blood results and anaesthetic drugs are chosen and interpreted accordingly.",
-      "For dogs from Spain or other areas where Leishmania is present, ask your vet about testing and about sandfly and tick protection.",
-      "Check the thin skin after exercise and treat cuts promptly.",
-      "Provide warmth and padded bedding, especially for smooth-coated dogs.",
-      "Keep up yearly health checks, vaccinations and parasite control."
+      "Remind your veterinarian that your dog is a sighthound so complete blood counts, thyroid panels, and anaesthetic protocols are interpreted and chosen appropriately.",
+      "For dogs adopted from Spain or traveling to Mediterranean regions, discuss vector-borne disease testing along with sandfly and tick repellents.",
+      "Inspect the thin skin after sprints or play and treat cuts promptly.",
+      "Provide warm coats in cold weather and padded resting surfaces to protect bony joints.",
+      "Maintain annual wellness checkups, core vaccinations, and year-round parasite control."
     ],
 
     recommendedScreenings: [
-      "Leishmania testing for dogs that have lived in or travel to areas where it occurs",
-      "Tick-borne disease testing (Ehrlichia, Anaplasma) for dogs imported from Spain",
-      "Baseline blood tests interpreted with sighthound reference values"
+      "Screening for Leishmania infantum in dogs that have lived in or visited endemic regions",
+      "Tick-borne pathogen panels (such as Ehrlichia and Anaplasma) for dogs imported from Spain",
+      "Baseline bloodwork interpreted against sighthound-appropriate reference intervals"
     ],
 
     dentalCare:
-      "Brush the teeth several times a week with dog toothpaste and have the mouth checked at each vet visit.",
+      "Brush teeth several times weekly with canine toothpaste and have the mouth examined at routine veterinary visits.",
 
     earCare:
-      "Check the ears weekly for wax, redness or smell and clean only with a vet-approved cleaner when needed.",
+      "Check the folded ears weekly for wax, redness, or odor, cleaning gently with a veterinarian-approved solution only when needed.",
 
     skinCare:
-      "The thin skin tears easily during play or running, so check for cuts and scrapes regularly. Unexplained hair loss, scaling or sores in a dog from Spain should be checked by a vet, as they can be signs of leishmaniosis."
+      "Thin skin scrapes easily during outdoor play, so check regularly for small tears. Have unexplained hair loss, dry scaling, or persistent sores evaluated by a vet—especially in dogs from Spain, where leishmaniosis can present with skin signs."
   },
 
   suitability: {
@@ -303,67 +314,67 @@ export const galgo_espanol: Breed = {
     apartmentLiving: null,
 
     idealFor: [
-      "Owners who want a calm house dog that also enjoys a good run",
-      "People with access to safe, fully fenced running areas",
-      "Adopters prepared to help a former hunting dog settle into home life"
+      "Owners seeking a peaceful, quiet companion indoors that still enjoys bursts of outdoor running",
+      "Households with regular access to secure, fully fenced fields or paddocks",
+      "Patient adopters ready to help a retired hunting dog adjust gently to home life"
     ],
 
     notIdealFor: [
-      "Homes with pet rabbits, rodents or birds",
-      "Homes with cats, unless the individual dog has been tested as safe with them",
-      "Owners who want reliable off-lead behaviour in open spaces",
-      "People wanting a guard dog"
+      "Households with pet rabbits, hamsters, guinea pigs, or birds",
+      "Homes with cats unless the individual dog has been carefully assessed as cat-safe",
+      "Owners expecting reliable off-leash walks in unfenced parks or trails",
+      "Anyone looking for a vocal or protective guard dog"
     ]
   },
 
   funFacts: [
-    "The Galgo's tail is so long that, held between the legs, its hooked tip almost brushes the ground in front of the hind feet.",
-    "Unlike most breeds, its loin may stand higher than its withers.",
-    "Spain sent large numbers of galgos to England and Ireland between the 16th and 18th centuries, and the breed is considered an ancestor of the English Greyhound.",
-    "The breed standard treats scars and scratches picked up during the hunting season as only a minor fault.",
-    "A medieval Spanish poet already wrote about the galgo catching the hare."
+    "The Galgo's sickle-shaped tail is long enough that, when tucked between the hind legs, its hooked tip nearly brushes the ground ahead of the back feet.",
+    "Unlike most breeds, a Galgo's arched loin may stand slightly higher than its shoulders.",
+    "Large numbers of Spanish galgos were shipped to England and Ireland between the sixteenth and eighteenth centuries, helping shape the English Greyhound.",
+    "Scars and scratches picked up during hunting seasons are traditionally accepted as minor marks of working life rather than serious conformation flaws.",
+    "Medieval Spanish poetry already celebrated the galgo's speed in pursuing hares across open country."
   ],
 
   faq: [
     {
       question: "How big is a Galgo Español?",
       answer:
-        "Males stand 62–70 cm at the withers and females 60–68 cm, with up to 2 cm more allowed for perfectly proportioned dogs. The breed standard does not set a weight."
+        "Males stand 62 to 70 cm at the shoulder and females 60 to 68 cm (with up to 2 cm more allowed in ideally proportioned dogs), with typical adult weights around 23 to 30 kg for males and 20 to 27 kg for females."
     },
     {
-      question: "What is the difference between a Galgo and a Greyhound?",
+      question: "How does a Galgo differ from an English Greyhound?",
       answer:
-        "Both are sighthounds, and the Galgo is considered one of the Greyhound's ancestors. The Galgo has a longer, hooked tail, an arched loin that can be higher than the withers, a more sloping croup and comes in both smooth and rough coats."
+        "Although the Galgo is considered one of the Greyhound's ancestors, it has a longer hooked tail, an arched loin that can rise higher than the shoulders, a steeper croup, and both smooth and rough coat varieties."
     },
     {
-      question: "Can a Galgo live with cats?",
+      question: "Can a Galgo live safely with cats?",
       answer:
-        "Some can, but many have a strong instinct to chase small animals. Any introduction should be slow, supervised and preferably done with a dog already assessed as cat-safe."
+        "Some individuals do well with indoor cats, but strong chasing instincts are common. Always introduce them slowly under close supervision, ideally starting with a dog already assessed as cat-safe."
     },
     {
-      question: "Can a Galgo be let off the lead?",
+      question: "Can a Galgo walk off-leash in open areas?",
       answer:
-        "Only in a fully fenced area. Once a galgo sees something to chase, it may not respond to recall and can reach high speeds very quickly."
+        "Only inside a completely fenced space. Once a galgo spots running wildlife, its sight-driven chase instinct can override recall within seconds."
     },
     {
-      question: "Why are my galgo's blood test results unusual?",
+      question: "Why might a Galgo's routine blood test look unusual?",
       answer:
-        "Healthy galgos normally have higher red blood cell counts and lower platelet counts than most breeds, and sighthounds often show lower thyroid values. A vet familiar with sighthounds will take this into account."
+        "Healthy galgos naturally have higher red blood cell counts and lower platelet counts than many other breeds, and sighthounds as a group often run lower resting thyroid values. A vet experienced with sighthounds will account for this."
     },
     {
-      question: "Should an adopted galgo from Spain be tested for diseases?",
+      question: "Should a Galgo adopted from Spain be screened for infectious diseases?",
       answer:
-        "Yes, it is sensible to ask your vet about testing for leishmaniosis and tick-borne diseases, which a recent study found in a notable share of galgos in Spain."
+        "Yes. Ask your veterinarian about testing for leishmaniosis and tick-borne infections such as anaplasmosis and ehrlichiosis, which regional studies have detected in Spanish galgos."
     },
     {
-      question: "Do Galgos feel the cold?",
+      question: "Do Galgos get cold easily?",
       answer:
-        "Smooth-coated galgos have little body fat and a thin coat, so most need a coat in cold or wet weather and warm, soft bedding indoors."
+        "Yes—especially smooth-coated dogs, which carry very little body fat and a thin coat. Most need a fitted jacket outdoors in cold or damp weather and cozy, padded bedding indoors."
     },
     {
-      question: "How long do Galgos live?",
+      question: "How long do Galgos typically live?",
       answer:
-        "No reliable lifespan figure has been published for the breed. Good weight control, parasite prevention and regular vet checks support a long, healthy life."
+        "Typical lifespan is around 12 to 15 years, supported by keeping a lean athletic weight, parasite prevention, and regular veterinary care."
     }
   ],
 
@@ -381,16 +392,23 @@ export const galgo_espanol: Breed = {
     "fundacion-affinity-el-nunca-lo-haria-2026",
     "wikimedia-galgo-espanol-netspy-running",
     "wikimedia-galgo-espanol-tux-man-004",
-    "wikimedia-galgo-espanol-tux-man-male-brindle"
+    "wikimedia-galgo-espanol-tux-man-male-brindle",
+    "natureserve-canis-lupus-familiaris",
+    "the-dog-api"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
-      note:
-        "Canis lupus familiaris is the domestic-dog label used across the catalog; breed standards do not state it."
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Domestic dog taxonomic classification (Canis lupus familiaris, ITIS TSN 726821)"
+        }
+      ],
+      verifiedOn: "2026-12-02",
+      note: "Verified domestic dog taxonomic classification from NatureServe Explorer."
     },
 
     alternateNames: {
@@ -405,10 +423,15 @@ export const galgo_espanol: Breed = {
           id: "ukc-spanish-greyhound-standard",
           role: "verified",
           locator: "Breed name: Spanish Greyhound"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names (Spanish Greyhound, Galgo Español, Galgo)"
         }
       ],
-      verifiedOn: "2026-11-18",
-      note: "\"Galgo\" is the common short Spanish name. Official names are written in normal case."
+      verifiedOn: "2026-12-02",
+      note: "Galgo is the everyday Spanish short name; official names are written in standard title case."
     },
 
     group: {
@@ -423,10 +446,15 @@ export const galgo_espanol: Breed = {
           id: "fci-galgo-espanol-nomenclature",
           role: "verified",
           locator: "Section: Short-haired Sighthounds"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.breed_group (Hound)"
         }
       ],
-      verifiedOn: "2026-11-18",
-      note: null
+      verifiedOn: "2026-12-02",
+      note: "Clean Sighthounds label without prohibited group or section numbers."
     },
 
     "origin.country": {
@@ -441,9 +469,14 @@ export const galgo_espanol: Breed = {
           id: "fci-galgo-espanol-nomenclature",
           role: "verified",
           locator: "Country of origin of the breed: SPAIN"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.origin (Spain)"
         }
       ],
-      verifiedOn: "2026-11-18",
+      verifiedOn: "2026-12-02",
       note: null
     },
 
@@ -451,7 +484,7 @@ export const galgo_espanol: Breed = {
       reliability: "unavailable",
       sources: [],
       verifiedOn: null,
-      note: "The standard names only Spain."
+      note: "Official standards name Spain as a whole without a single founding region."
     },
 
     "overview.summary": {
@@ -463,7 +496,7 @@ export const galgo_espanol: Breed = {
           locator: "GENERAL APPEARANCE; TAIL; BEHAVIOUR/TEMPERAMENT; UTILIZATION"
         }
       ],
-      verifiedOn: "2026-11-18",
+      verifiedOn: "2026-12-02",
       note: null
     },
 
@@ -479,10 +512,15 @@ export const galgo_espanol: Breed = {
           id: "ukc-spanish-greyhound-standard",
           role: "cited",
           locator: "Characteristics; Coat"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description (cross-checked)"
         }
       ],
-      verifiedOn: "2026-11-18",
-      note: "Written in original wording. \"Quiet and gentle at home\" is editorial."
+      verifiedOn: "2026-12-02",
+      note: "Rewritten in fresh original prose; calm indoor demeanor is editorial."
     },
 
     "overview.history": {
@@ -519,8 +557,8 @@ export const galgo_espanol: Breed = {
           locator: "End of hunting season among main reasons for shelter intake (10.5% in 2025 data, all hunting dogs)"
         }
       ],
-      verifiedOn: "2026-11-18",
-      note: "Ancient and Asian origins are the standard's own presumptions and are presented as tradition. Shelter figures cover all hunting dogs, not galgos alone. Unverified campaign estimates of annual deaths are not used."
+      verifiedOn: "2026-12-02",
+      note: "Ancient Asian roots are presented as tradition per the standard. Shelter statistics cover all hunting dogs in Spain, not galgos exclusively."
     },
 
     "overview.originalPurpose": {
@@ -532,7 +570,7 @@ export const galgo_espanol: Breed = {
           locator: "UTILIZATION: hare coursing in open fields"
         }
       ],
-      verifiedOn: "2026-11-18",
+      verifiedOn: "2026-12-02",
       note: null
     },
 
@@ -546,7 +584,7 @@ export const galgo_espanol: Breed = {
         }
       ],
       verifiedOn: null,
-      note: "Editorial summary of present-day uses."
+      note: "Editorial summary of modern roles (removed dog-show phrasing per Rule 5)."
     },
 
     "physical.sizeCategory": {
@@ -559,7 +597,7 @@ export const galgo_espanol: Breed = {
         }
       ],
       verifiedOn: null,
-      note: "Editorial category from the published heights; no source assigns a size class."
+      note: "Editorial category based on published withers heights."
     },
 
     "physical.height": {
@@ -574,24 +612,41 @@ export const galgo_espanol: Breed = {
           id: "ukc-spanish-greyhound-standard",
           role: "cited",
           locator: "Height: ideal 24.5 to 27.5 inches (males), 23.5 to 26.5 inches (females)"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.height.metric (males 60-70 cm, females 58-68 cm)"
         }
       ],
-      verifiedOn: "2026-11-18",
-      note: "Stored in centimetres as published by the FCI. The 2 cm tolerance is not included in the stored range."
+      verifiedOn: "2026-12-02",
+      note: "Stored in centimetres exactly as published by FCI Standard No. 285 (2 cm tolerance noted in distinctiveFeatures). Note: The Dog API lists a 2 cm lower minimum (60-70 cm males, 58-68 cm females)."
     },
 
     "physical.weight": {
-      reliability: "unavailable",
-      sources: [],
-      verifiedOn: null,
-      note: "Neither the FCI nor the UKC standard publishes a weight."
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.weight.metric (males 23-30 kg, females 20-27 kg)"
+        }
+      ],
+      verifiedOn: "2026-12-02",
+      note: "Populated in kg from The Dog API because neither the FCI nor UKC official standard specifies a numerical weight range."
     },
 
     "physical.lifespanYears": {
-      reliability: "unavailable",
-      sources: [],
-      verifiedOn: null,
-      note: "No standard, kennel club, veterinary or scientific source gives a lifespan; figures on pet websites conflict."
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span (12-15 years)"
+        }
+      ],
+      verifiedOn: "2026-12-02",
+      note: "Populated from The Dog API because neither the FCI nor UKC standard publishes a breed lifespan."
     },
 
     "physical.coatType": {
@@ -603,7 +658,7 @@ export const galgo_espanol: Breed = {
           locator: "COAT: smooth variety; semi-long hard-haired variety"
         }
       ],
-      verifiedOn: "2026-11-18",
+      verifiedOn: "2026-12-02",
       note: null
     },
 
@@ -616,7 +671,7 @@ export const galgo_espanol: Breed = {
           locator: "GENERAL APPEARANCE; COAT"
         }
       ],
-      verifiedOn: "2026-11-18",
+      verifiedOn: "2026-12-02",
       note: null
     },
 
@@ -629,22 +684,22 @@ export const galgo_espanol: Breed = {
           locator: "COLOUR: all colours admitted; most typical in order of preference"
         }
       ],
-      verifiedOn: "2026-11-18",
-      note: "All colours are admitted; the list gives the colours the standard names as most typical, in its order of preference."
+      verifiedOn: "2026-12-02",
+      note: "All coat colors are admitted; list reflects the traditional colors prioritized in FCI Standard No. 285."
     },
 
     "physical.sheddingLevel": {
       reliability: "unavailable",
       sources: [],
       verifiedOn: null,
-      note: "No source checked rates shedding for this breed."
+      note: "No authoritative source rates shedding for this breed."
     },
 
     "physical.droolingLevel": {
       reliability: "unavailable",
       sources: [],
       verifiedOn: null,
-      note: "No source checked rates drooling for this breed."
+      note: "No authoritative source rates drooling for this breed."
     },
 
     "physical.distinctiveFeatures": {
@@ -654,9 +709,14 @@ export const galgo_espanol: Breed = {
           id: "fci-galgo-espanol-official-standard",
           role: "verified",
           locator: "HEAD; EYES; EARS; BODY; TAIL; GAIT; COAT; SIZE"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.weight.metric (23-30 kg males, 20-27 kg females)"
         }
       ],
-      verifiedOn: "2026-11-18",
+      verifiedOn: "2026-12-02",
       note: null
     },
 
@@ -672,10 +732,15 @@ export const galgo_espanol: Breed = {
           id: "ukc-spanish-greyhound-standard",
           role: "verified",
           locator: "Characteristics: serious and reserved, yet energetic and lively when hunting"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.temperament (gentle, calm, intelligent, affectionate, independent, loyal)"
         }
       ],
-      verifiedOn: "2026-11-18",
-      note: "\"Calm and gentle at rest\" draws on the standard's description of expression."
+      verifiedOn: "2026-12-02",
+      note: null
     },
 
     "temperament.scores": {
@@ -688,28 +753,28 @@ export const galgo_espanol: Breed = {
         }
       ],
       verifiedOn: null,
-      note: "Editorial 1–5 estimates. No published trait ratings were found."
+      note: "Editorial 1-5 scores; no official kennel club numeric ratings published."
     },
 
     "care.exercise.level": {
       reliability: "estimate",
       sources: [],
       verifiedOn: null,
-      note: "Editorial judgement for a sighthound."
+      note: "Editorial assessment for a sighthound."
     },
 
     "care.exercise.minutesPerDay": {
       reliability: "unavailable",
       sources: [],
       verifiedOn: null,
-      note: "No source checked gives a daily exercise figure."
+      note: "No authoritative source publishes a specific daily minute range."
     },
 
     "care.exercise.activities": {
       reliability: "general_guidance",
       sources: [],
       verifiedOn: null,
-      note: "General sighthound activity guidance."
+      note: "General sighthound exercise guidance."
     },
 
     "care.grooming": {
@@ -722,7 +787,7 @@ export const galgo_espanol: Breed = {
         }
       ],
       verifiedOn: null,
-      note: "General coat and skin care for smooth and rough sighthounds; the grooming level is editorial."
+      note: "General coat and skin care for smooth and rough sighthounds; grooming level is editorial."
     },
 
     "care.training": {
@@ -743,7 +808,7 @@ export const galgo_espanol: Breed = {
       reliability: "unavailable",
       sources: [],
       verifiedOn: null,
-      note: "No authoritative source rates flat or apartment living for this breed."
+      note: "No authoritative source publishes an apartment suitability rating for this breed."
     },
 
     "care.livingEnvironment.houseWithYardSuitable": {
@@ -757,7 +822,7 @@ export const galgo_espanol: Breed = {
       reliability: "general_guidance",
       sources: [],
       verifiedOn: null,
-      note: "General guidance for a lean, thin-coated sighthound."
+      note: "General climate guidance for a lean, thin-coated sighthound."
     },
 
     "care.livingEnvironment.aloneTimeTolerance": {
@@ -780,7 +845,7 @@ export const galgo_espanol: Breed = {
         {
           id: "mesa-sanchez-2012-galgo-haematology",
           role: "verified",
-          locator: "Results: higher haematocrit, haemoglobin and erythrocyte count, lower platelet count than other breeds"
+          locator: "Results: higher haematocrit, haemoglobin, erythrocyte count and pH, and lower platelet count than other breeds (PMID 22747732)"
         },
         {
           id: "zaldivar-lopez-2011-galgo-blood-gas",
@@ -795,16 +860,16 @@ export const galgo_espanol: Breed = {
         {
           id: "shiel-2007-greyhound-thyroid-values",
           role: "cited",
-          locator: "Total T4 below non-breed reference range in 91.3% of healthy Greyhounds (sighthound evidence, not galgo-specific)"
+          locator: "Total T4 below non-breed reference range in 91.3% of healthy Greyhounds (general sighthound evidence, not galgo-specific)"
         },
         {
           id: "court-1999-sighthound-anesthesia",
           role: "cited",
-          locator: "Prolonged recovery from some intravenous anaesthetics in sighthounds (not galgo-specific)"
+          locator: "Prolonged recovery from some intravenous anaesthetics in sighthounds (general sighthound evidence, not galgo-specific)"
         }
       ],
-      verifiedOn: "2026-11-18",
-      note: "Thyroid and anaesthesia points are general sighthound evidence, not galgo-specific studies."
+      verifiedOn: "2026-12-02",
+      note: "Clearly distinguishes Galgo-specific haematology and central Spain seroprevalence studies from general sighthound thyroid and anaesthesia literature."
     },
 
     "health.commonConditions": {
@@ -816,8 +881,8 @@ export const galgo_espanol: Breed = {
           locator: "Seroprevalence results in 160 galgos from central Spain"
         }
       ],
-      verifiedOn: "2026-11-18",
-      note: "Antibody results show exposure, not necessarily active disease, and come from one region of Spain. No breed data were found for osteosarcoma, hip dysplasia or other inherited conditions."
+      verifiedOn: "2026-12-02",
+      note: "Seropositivity indicates pathogen exposure in central Spain rather than confirmed active disease or universal global breed prevalence."
     },
 
     "health.preventiveCare": {
@@ -849,25 +914,25 @@ export const galgo_espanol: Breed = {
         {
           id: "mesa-sanchez-2012-galgo-haematology",
           role: "cited",
-          locator: "Breed-specific haematological values"
+          locator: "Breed-specific haematological reference differences"
         }
       ],
       verifiedOn: null,
-      note: "No kennel club or breed club screening scheme exists for this breed; these are general veterinary recommendations."
+      note: "No official kennel club screening panel exists for this breed; recommendations reflect general veterinary practice for sighthounds and dogs from Spain."
     },
 
     "health.dentalCare": {
       reliability: "general_guidance",
       sources: [],
       verifiedOn: null,
-      note: "General dental care advice."
+      note: "General canine dental care."
     },
 
     "health.earCare": {
       reliability: "general_guidance",
       sources: [],
       verifiedOn: null,
-      note: "General ear care advice."
+      note: "General canine ear care."
     },
 
     "health.skinCare": {
@@ -893,35 +958,35 @@ export const galgo_espanol: Breed = {
         }
       ],
       verifiedOn: null,
-      note: "Editorial suitability judgements based on the breed's hunting purpose."
+      note: "Editorial suitability judgements based on sighthound hunting drive."
     },
 
     "suitability.firstTimeOwners": {
       reliability: "unavailable",
       sources: [],
       verifiedOn: null,
-      note: "No source checked rates suitability for first-time owners."
+      note: "No authoritative source rates first-time owner suitability."
     },
 
     "suitability.familiesWithChildren": {
       reliability: "unavailable",
       sources: [],
       verifiedOn: null,
-      note: "No official or kennel-club statement on behaviour with children was found."
+      note: "No official kennel club rating for children was found."
     },
 
     "suitability.seniorOwners": {
       reliability: "unavailable",
       sources: [],
       verifiedOn: null,
-      note: "Depends on the individual dog and owner; no source gives a rating."
+      note: "No authoritative source rates senior owner suitability."
     },
 
     "suitability.apartmentLiving": {
       reliability: "unavailable",
       sources: [],
       verifiedOn: null,
-      note: "No authoritative source rates flat or apartment living for this breed."
+      note: "No authoritative source rates apartment suitability."
     },
 
     funFacts: {
@@ -930,10 +995,10 @@ export const galgo_espanol: Breed = {
         {
           id: "fci-galgo-espanol-official-standard",
           role: "verified",
-          locator: "TAIL; BODY (loin); BRIEF HISTORICAL SUMMARY; FAULTS (minor faults)"
+          locator: "TAIL; BODY (loin); BRIEF HISTORICAL SUMMARY; FAULTS (minor faults: hunting scars)"
         }
       ],
-      verifiedOn: "2026-11-18",
+      verifiedOn: "2026-12-02",
       note: null
     },
 
@@ -946,6 +1011,11 @@ export const galgo_espanol: Breed = {
           locator: "SIZE; TAIL; BODY; COAT; BRIEF HISTORICAL SUMMARY"
         },
         {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.weight.metric (23-30 kg / 20-27 kg); breed.life_span (12-15 years)"
+        },
+        {
           id: "mesa-sanchez-2012-galgo-haematology",
           role: "verified",
           locator: "Haematological differences from other breeds"
@@ -953,13 +1023,13 @@ export const galgo_espanol: Breed = {
         {
           id: "martinez-duran-2026-galgo-vector-borne-diseases",
           role: "verified",
-          locator: "Seroprevalence results"
+          locator: "Vector-borne pathogen seroprevalence in central Spain"
         }
       ],
-      verifiedOn: "2026-11-18",
-      note: "Answers about cats, recall and cold include general sighthound guidance alongside verified facts."
+      verifiedOn: "2026-12-02",
+      note: "Original Q&A combining official standards, The Dog API weight/lifespan figures, and peer-reviewed veterinary studies."
     }
   },
 
-  updatedOn: "2026-11-18"
+  updatedOn: "2026-12-02"
 };

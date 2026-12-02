@@ -288,6 +288,12 @@ import { pomeranian } from "./pomeranian";
 import { bosnian_coarse_haired_hound } from "./bosnian_coarse_haired_hound";
 import { american_pit_bull_terrier } from "./american_pit_bull_terrier";
 import { hanover_hound } from "./hanover_hound";
+import { irish_setter } from "./irish_setter";
+import { brazilian_terrier } from "./brazilian_terrier";
+import { hygenhund } from "./hygenhund";
+import { australian_shepherd } from "./australian_shepherd";
+import { czechoslovak_wolfdog } from "./czechoslovak_wolfdog";
+import { cesky_terrier } from "./cesky_terrier";
 
 
 export const breedData: readonly Breed[] = [
@@ -575,4 +581,10 @@ export const breedData: readonly Breed[] = [
   bosnian_coarse_haired_hound,
   american_pit_bull_terrier,
   hanover_hound,
+  irish_setter,
+  brazilian_terrier,
+  hygenhund,
+  australian_shepherd,
+  czechoslovak_wolfdog,
+  cesky_terrier,
 ];
