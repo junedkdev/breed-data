@@ -214,11 +214,12 @@
 211:south_russian_ovcharka - CG
 212:border_collie - CG
 213:pont-audemer_spaniel - CG
+214:jamthund - CG
+215:bedlington_terrier - CG
+216:thai_ridgeback - CG
 
-214:jamthund - C
-215:bedlington_terrier - C
-216:thai_ridgeback - C
-217:german_shorthaired_pointer - C
+217:german_shorthaired_pointer - CR
+
 218:galgo_espanol - C
 219:chien_francais_blanc_et_noir - C
 220:poitevin - C
@@ -283,10 +284,11 @@
 279:porcelaine - C
 280:pomeranian - C
 281:bosnian_coarse-haired_hound - C
+282:american_pit_bull_terrier - C
+283:hanover_hound - C
 
-282:american_pit_bull_terrier
-283:hanover_hound
-284:irish_setter
+284:irish_setter - R
+
 285:brazilian_terrier
 286:hygenhund
 287:australian_shepherd

@@ -286,6 +286,8 @@ import { rottweiler } from "./rottweiler";
 import { porcelaine } from "./porcelaine";
 import { pomeranian } from "./pomeranian";
 import { bosnian_coarse_haired_hound } from "./bosnian_coarse_haired_hound";
+import { american_pit_bull_terrier } from "./american_pit_bull_terrier";
+import { hanover_hound } from "./hanover_hound";
 
 
 export const breedData: readonly Breed[] = [
@@ -571,4 +573,6 @@ export const breedData: readonly Breed[] = [
   porcelaine,
   pomeranian,
   bosnian_coarse_haired_hound,
+  american_pit_bull_terrier,
+  hanover_hound,
 ];

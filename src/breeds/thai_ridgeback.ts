@@ -10,8 +10,7 @@ export const thai_ridgeback: Breed = {
     "TRD"
   ],
 
-  group:
-    "Spitz and primitive types; Section 7 — Primitive type - Hunting Dogs (without working trial; also classified in the Foundation Stock Service)",
+  group: "Spitz and Primitive",
 
   origin: {
     country: "Thailand",
@@ -25,39 +24,39 @@ export const thai_ridgeback: Breed = {
         "https://commons.wikimedia.org/wiki/File:Thai_Ridgeback_Dog.jpg",
       title: "Thai Ridgeback Dog.jpg",
       description:
-        "A female blue Thai Ridgeback standing outdoors, displaying the breed's sleek, muscular build and wedge-shaped head.",
+        "A blue-coated female Thai Ridgeback standing outdoors, showing the breed's taut musculature, upright triangular ears, and wedge-shaped head.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2016-09-03",
-      uploadedOn: "2016-09-03",
+      uploadedOn: "2016-11-07",
       width: 590,
       height: 600,
       licenseId: "cc-by-sa-4.0",
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Thai_Ridgeback_Dog.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-18"
+      metadataCheckedOn: "2026-12-02"
     }
   ],
 
   overview: {
     summary:
-      "An ancient, highly athletic, and fiercely loyal primitive hunting dog from Thailand, famously characterized by a distinct ridge of hair growing along its back.",
+      "An ancient, agile primitive hunting and guard dog from eastern Thailand, set apart by a backward-growing stripe of hair along its spine and remarkable jumping power.",
 
     description:
-      "The Thai Ridgeback is a medium-sized, muscular, and incredibly agile primitive breed that projects an image of raw athleticism and tough endurance. Its most defining physical characteristic is a distinct ridge of hair running along the spine, formed by hair growing in the opposite direction to the rest of the short, smooth coat. The breed features a wedge-shaped head, a flat skull, highly mobile triangular pricked ears, and almond-shaped eyes that gleam with acute intelligence and alertness. The body is slightly longer than it is tall, supported by well-developed muscles and a deep chest built for excellent jumping ability and swift movement. In addition to the ridge, many individuals possess spotted tongues, adding to their unique exotic appearance. Deeply loyal and fiercely protective of its human family, this independent thinker is a formidable watchdog and a tireless outdoor companion, requiring firm, positive leadership to channel its potent primitive instincts.",
+      "The Thai Ridgeback is a lean, sinewy, medium-sized dog built for speed, stamina, and explosive leaps. Its signature trait is a symmetrical strip of hair running along the back in the reverse direction from the rest of its short, smooth coat. The head forms a clean wedge with a flat skull that creases across the forehead whenever the dog focuses on something new, framed by firmly upright, forward-tilted triangular ears and almond-shaped eyes. Slightly longer in body than tall at the shoulder, the breed carries a deep chest, firm muscles, and a tapered tail held upright or in a gentle curve. Dark pigmentation on the tongue is common and valued. Deeply attached to its household yet guarded with outsiders, this independent primitive dog thrives with confident, fair guidance and plenty of room to move.",
 
     history:
-      "The Thai Ridgeback is an ancient landrace dog whose origins in Thailand can be traced back in archaeological and written documents over 360 years. For centuries, these highly resilient dogs were utilized in the dense, tropical eastern regions of Thailand to hunt dangerous game such as wild boars, tapirs, and birds, as well as to escort and protect farmers' carts from predators and thieves. Because the eastern part of Thailand was geographically isolated with exceptionally poor transportation networks, the breed remained extremely pure, avoiding the crossbreeding that altered many other Asian dog populations. Natural selection forged an animal with immense survival instincts, profound jumping ability, and robust health. Today, it is revered as a national treasure in Thailand and is slowly gaining recognition globally among fanciers who appreciate unspoiled, primitive working breeds.",
+      "Written and archaeological records from Thailand point to ridgebacked dogs living in the region roughly 360 years ago. In the eastern provinces, where rough terrain and limited roads kept villages isolated, local farmers relied on these hardy dogs to hunt game, accompany wooden carts along rural trails, and watch over homes and livestock. Geographic isolation shielded the population from outside crossbreeding for generations, preserving both its physical uniformity and its sharp survival instincts. Today the breed remains an emblem of Thai canine heritage and has gained a modest international following among experienced owners drawn to unspoiled primitive working dogs.",
 
     originalPurpose:
-      "Hunting large and small game, escorting carts, and guarding properties in the isolated eastern regions of Thailand.",
+      "Hunting game, escorting rural carts, and guarding homesteads in eastern Thailand.",
 
     currentRoles: [
-      "Vigilant property watchdog",
-      "Devoted household companion for highly active owners",
-      "Canine athlete in agility and lure coursing",
-      "Hunting companion"
+      "Alert home and property watchdog",
+      "Active companion for experienced owners",
+      "Participant in lure coursing, agility, and scent sports",
+      "Rural hunting partner"
     ]
   },
 
@@ -94,7 +93,7 @@ export const thai_ridgeback: Breed = {
     },
 
     coatType:
-      "Short, smooth, and tight-fitting single coat. The signature ridge on the top region is formed by hair growing in the opposite direction to the rest of the coat, which must be clearly defined and symmetrical across the backbone.",
+      "Short, smooth, close-lying single coat featuring a clearly outlined, symmetrical dorsal ridge formed by hair growing opposite to the surrounding coat.",
 
     coatLength: "Short",
 
@@ -106,34 +105,34 @@ export const thai_ridgeback: Breed = {
     ],
 
     sheddingLevel:
-      "Low; the short, smooth single coat sheds minimally and requires very little grooming maintenance",
+      "Low; the sleek, short single coat sheds lightly and needs minimal day-to-day upkeep",
 
     droolingLevel:
-      "Low; tight-fitting, well-pigmented lips prevent any excessive drooling",
+      "Low; tight, well-pigmented lips keep slobbering to a minimum",
 
     distinctiveFeatures: [
-      "Pronounced ridge of hair along the spine growing in the opposite direction of the coat",
-      "Height at the withers typically ranges from 22 to 24 inches for males and 20 to 22 inches for females, with a 1-inch tolerance",
-      "Weight ranges widely between 35 and 75 pounds depending on height and bone structure",
-      "Wedge-shaped head featuring a flat skull that wrinkles distinctly when the dog is attentive",
-      "Complete, strong scissor bite, often accompanied by black spotting on the tongue",
-      "Medium-sized, almond-shaped eyes that are dark brown (or amber in blue-coated dogs)",
-      "Medium-sized, triangular ears set on the sides of the skull, firmly pricked and inclining forward",
-      "Deep chest and a well-tucked-up belly, reflecting its immense agility and jumping capability",
-      "Thick tail at the base that tapers toward the tip, carried vertically or in a slight curve"
+      "Symmetrical ridge of backward-growing hair along the back, often starting with paired hair whorls called crowns",
+      "Shoulder height typically 22 to 24 inches in males and 20 to 22 inches in females, with a 1-inch allowance above or below",
+      "Adult weight spans roughly 35 to 75 pounds depending on frame, sex, and muscular development",
+      "Wedge-shaped head with a flat skull that forms visible forehead wrinkles when attentive",
+      "Strong scissor bite frequently paired with black markings on the tongue",
+      "Almond-shaped eyes in dark brown, or amber in blue-coated dogs, with a bluish nose permitted in blues",
+      "Firmly erect, medium-sized triangular ears set on the sides of the skull and angled forward",
+      "Deep chest, well-tucked abdomen, and powerful hindquarters engineered for high vertical leaps",
+      "Tail thick at the root and tapering smoothly toward the tip, carried upright or gently curved"
     ]
   },
 
   temperament: {
     traits: [
-      "Intensely loyal and deeply devoted to its immediate family",
-      "Tough, active, and remarkably agile, possessing a strong survival instinct",
-      "Highly alert and observant, functioning as a formidable and vigilant watchdog",
-      "Naturally aloof, cautious, and reserved with unfamiliar strangers",
-      "Highly intelligent and capable of independent problem-solving",
-      "Possesses a very high prey drive toward small running animals",
-      "Can be assertive or dominant with other dogs without strict, early socialization",
-      "Thrives on firm, fair, and consistent leadership to manage its primitive independence"
+      "Fiercely devoted and loyal to its immediate household",
+      "Tough, energetic, and athletic with standout jumping ability",
+      "Keenly observant and quick to alert as a watchdog",
+      "Naturally reserved and cautious around unfamiliar people",
+      "Resourceful, sharp-minded, and prone to independent decision-making",
+      "Driven by strong predatory instincts toward fleeing small animals",
+      "Can be assertive toward unfamiliar dogs without early, structured socialization",
+      "Responds best to calm, consistent leadership rather than heavy-handed correction"
     ],
 
     scores: {
@@ -152,7 +151,7 @@ export const thai_ridgeback: Breed = {
   care: {
     exercise: {
       level:
-        "High; an athletic, primitive hunting dog that requires vigorous daily physical exertion and challenging outdoor tasks to remain calm and well-adjusted indoors",
+        "High; an athletic primitive hunter that needs vigorous daily movement and purposeful mental work to settle calmly indoors",
 
       minutesPerDay: {
         min: 60,
@@ -160,10 +159,10 @@ export const thai_ridgeback: Breed = {
       },
 
       activities: [
-        "Brisk daily neighborhood power walks on a highly secure leash",
-        "Free running in a very large, extremely secure, and high-fenced enclosure (they are notoriously excellent jumpers)",
-        "Canine sports including agility, lure coursing, and scent work",
-        "Mental enrichment focusing on natural exploration and problem-solving"
+        "Brisk daily walks or runs on a sturdy, secure leash",
+        "Off-leash sprinting only inside a tall, escape-proof fenced yard built to contain skilled jumpers",
+        "Structured canine sports such as lure coursing, agility, and scent tracking",
+        "Puzzle feeding and exploration games that channel natural problem-solving drive"
       ]
     },
 
@@ -171,32 +170,32 @@ export const thai_ridgeback: Breed = {
       level: "Low",
 
       brushing:
-        "Brush once a week using a soft bristle brush or a rubber hound glove to remove dead hairs and stimulate the skin's natural oils.",
+        "Go over the coat once a week with a rubber grooming mitt or soft bristle brush to lift loose hair and keep the skin healthy.",
 
       bathing:
-        "Bathe only occasionally when visibly soiled, using a mild canine shampoo; the tight, short coat naturally repels most dirt and odors.",
+        "Bathe only when muddy or noticeably dirty with a gentle dog shampoo, as the short coat stays clean easily on its own.",
 
       notes: [
-        "Pay special attention to the skin along the ridge, ensuring it remains clean and free of irritation.",
-        "Inspect the pricked ears weekly for dust or debris.",
-        "Trim fast-growing nails every two to three weeks, particularly if the dog exercises on soft grass.",
-        "Brush teeth several times weekly using canine enzymatic toothpaste."
+        "Check the skin along the back ridge regularly for scrapes, bumps, or irritation.",
+        "Look inside the upright ears weekly for dust or wax buildup.",
+        "Trim nails every two to three weeks if natural wear on pavement is not enough.",
+        "Brush teeth several times a week with veterinary enzymatic toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Challenging; highly intelligent but heavily influenced by primitive, independent survival instincts, meaning they will not obey blindly just to please a handler",
+        "Challenging; bright and quick to learn, yet strongly independent and unlikely to repeat drills solely to please a handler",
 
       tips: [
-        "Use exclusively positive, reward-based training built on mutual respect and absolute consistency.",
-        "Establish firm, calm leadership from day one; they are highly attuned to pack dynamics and will assert dominance over a passive owner.",
-        "Never trust them off-leash in an unfenced area; their explosive prey drive toward wildlife cannot be reliably overridden by recall commands.",
-        "Provide immense, structured socialization with other dogs in early puppyhood to manage their natural dominance and prevent dog aggression."
+        "Keep lessons short, engaging, and reward-based, building cooperation through trust and clear boundaries.",
+        "Set consistent household rules from puppyhood so an assertive dog does not test limits.",
+        "Avoid off-leash outings in unfenced spaces, because sudden wildlife chases can override recall.",
+        "Pair obedience work with calm exposure to other dogs early in life to curb same-sex or stranger-dog tension."
       ],
 
       socialization:
-        "Extensive, continuous, and highly positive socialization is absolutely mandatory. Introduce the puppy early to varied people, calm dogs, and diverse environments to ensure its natural aloofness and caution do not escalate into fear or sharp defensiveness."
+        "Early, steady, and positive socialization is essential. Gradually introduce puppies to varied people, balanced dogs, everyday street noises, and new places so natural wariness stays calm and controlled rather than turning defensive."
     },
 
     livingEnvironment: {
@@ -204,75 +203,75 @@ export const thai_ridgeback: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Warm climates, reflecting its tropical Southeast Asian heritage, provided shade and fresh water are available",
-        "Temperate climates",
-        "Highly sensitive to cold climates; absolutely requires protective winter clothing (sweaters, coats) and must be kept primarily indoors during freezing weather"
+        "Well suited to warm tropical and subtropical weather when shade and fresh water are always on hand",
+        "Comfortable in mild temperate seasons",
+        "Sensitive to cold winters; the thin single coat offers little insulation, so cold-weather walks require a fitted dog jacket and indoor warmth"
       ],
 
       aloneTimeTolerance:
-        "Moderate; they are independent thinkers but bond deeply with their owners, preferring to guard their territory while knowing their family is nearby. They should not be isolated outdoors for long periods."
+        "Moderate; independent by nature yet closely bonded to its people, doing best when kept as an indoor family companion rather than left isolated in a yard for long stretches."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced dog food formulated for medium-to-large active breeds.",
+      "Complete, balanced commercial diet formulated for active medium-to-large dogs.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured small meals daily until six months of age to support steady growth.",
+        "Three to four measured meals a day until around six months of age to support steady skeletal growth.",
       adult:
-        "Two measured meals daily to support sustained energy and digestion.",
+        "Two measured meals per day to sustain energy without overloading digestion.",
       senior:
-        "Two portion-controlled meals daily adapted for lower metabolic output."
+        "Two portion-controlled meals daily adjusted for slower metabolism and lower activity."
     },
 
     guidelines:
-      "Measure daily rations strictly using a digital kitchen scale or standard measuring cup. Primitive breeds are highly efficient metabolizers; keep them strictly lean to protect their joints and preserve their natural athletic tuck-up. Provide cool, clean drinking water continuously.",
+      "Portion daily food accurately with a kitchen scale or calibrated measuring cup. Keep the dog lean with a visible waist and trim tuck-up so extra body weight does not strain joints during running and jumping, and keep fresh water available at all times.",
 
     considerations: [
-      "Maintain a strictly lean, muscular body condition; excess weight severely compromises their remarkable jumping agility and joint health.",
-      "Account for all training treats within the total daily caloric allowance.",
-      "Some individuals may have minor food sensitivities; monitor their skin and coat closely when introducing new proteins.",
-      "Transition between diet formulas gradually over five to seven days to prevent gastrointestinal upset."
+      "Monitor body condition closely; excess weight dulls agility and increases stress on hips and knees.",
+      "Count training rewards toward the daily calorie total.",
+      "Watch coat and skin quality when switching proteins in case of mild food sensitivities.",
+      "Introduce any diet change gradually over five to seven days to avoid digestive upset."
     ],
 
     note:
-      "Caloric needs vary significantly based on exercise intensity, age, and indoor activity. Consult a veterinarian to establish tailored daily feeding guidelines."
+      "Daily calorie requirements shift with age, neuter status, and workload; work with a veterinarian to set exact portions."
   },
 
   health: {
     overview:
-      "The Thai Ridgeback is an exceptionally hardy and robust breed with a typical lifespan of 14 to 15 years. Thanks to centuries of strict natural selection in an isolated environment, it is free from many of the genetic diseases that plague commercialized breeds. The primary health concern specific to the breed is Dermoid Sinus, a congenital neural tube defect genetically linked to the ridge trait, which requires vigilant screening at birth.",
+      "Generally a sturdy, long-lived primitive breed with an average lifespan of 14 to 15 years. Its most clearly documented breed-specific hereditary risk is dermoid sinus, a congenital neural-tube skin defect tied directly to the same dominant genetic duplication that produces the dorsal hair ridge. Like other medium-to-large athletic dogs, individuals may also be evaluated for orthopedic issues such as hip dysplasia and patellar luxation, though broad breed-wide clinical prevalence rates for those joint conditions are not firmly established.",
 
     commonConditions: [
-      "Dermoid Sinus — a congenital skin defect (a tube-like opening in the skin) occurring along the spine, genetically linked to the ridge trait; requires surgical removal if present",
-      "Hip dysplasia — developmental laxity and malformation of the coxofemoral joints leading to osteoarthritis, monitored through pre-breeding radiographic screening",
-      "Patellar luxation — intermittent displacement of the kneecap from the femoral groove, causing a 'skipping' gait and potential long-term arthritis"
+      "Dermoid sinus — a scientifically established congenital tubular skin defect along the dorsal midline caused by incomplete embryonic separation of skin and neural tube, genetically linked to the ridge duplication (higher risk in dogs carrying two copies of the ridge allele); requires prompt veterinary assessment and surgical excision if present",
+      "Hip dysplasia — an orthopedic joint malformation monitored as a general precaution in medium-to-large active breeds rather than a uniquely high-prevalence breed defect",
+      "Patellar luxation — intermittent slipping of the kneecap that may be checked during routine orthopedic exams in athletic dogs"
     ],
 
     preventiveCare: [
-      "Ensure puppies are thoroughly examined by an experienced veterinarian specifically for Dermoid Sinus shortly after birth and before adoption.",
-      "Maintain a lean, athletic weight to minimize mechanical stress on the knees and hips, particularly given the breed's extraordinary jumping ability.",
-      "Provide a warm dog coat during cold or breezy winter walks, as the short single coat offers almost zero insulation against freezing temperatures.",
-      "Administer consistent year-round parasite prevention against fleas, ticks, and heartworms.",
-      "Schedule annual veterinary wellness examinations, vaccinations, and routine health checks."
+      "Have every newborn puppy carefully palpated along the full length of the neck, back, and tail base by a knowledgeable veterinarian to detect dermoid sinus early.",
+      "Keep the dog lean and well-conditioned to reduce impact on hips and knees during high-energy leaps.",
+      "Use a warm coat in chilly or windy weather to protect the thin single coat from cold stress.",
+      "Maintain year-round flea, tick, and heartworm prevention tailored to your local climate.",
+      "Keep up with annual wellness exams, core vaccinations, and routine bloodwork as the dog ages."
     ],
 
     recommendedScreenings: [
-      "Neonatal physical examination specifically screening for Dermoid Sinus along the spine",
-      "Radiographic hip dysplasia evaluation through an accredited national screening program prior to breeding",
-      "Clinical patellar luxation orthopedic evaluation by a veterinarian"
+      "Thorough neonatal and puppy physical palpation along the dorsal midline specifically for dermoid sinus",
+      "DNA copy-number testing for the dorsal ridge duplication in breeding dogs to identify homozygotes at elevated risk of producing dermoid sinus",
+      "Veterinary hip and patella orthopedic evaluations prior to breeding as general precautionary screening"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste. The breed has powerful jaws and a complete scissor bite; periodic veterinary dental assessments preserve long-term gum health.",
+      "Brush teeth several times weekly with canine enzymatic toothpaste and schedule regular veterinary oral checks to keep the strong scissor bite and gums healthy.",
 
     earCare:
-      "Inspect the erect, triangular ears weekly for dirt, wax buildup, or redness. Clean gently using a veterinarian-recommended ear solution.",
+      "Check the erect triangular ears weekly for debris, odor, or redness, wiping gently with a vet-approved cleanser when needed.",
 
     skinCare:
-      "Part the short coat weekly during brushing to inspect the skin for external parasites, scratches, or irritation. The rustic single coat requires minimal bathing and maintains its own healthy oils naturally."
+      "Inspect the fine skin and short coat during weekly brushing for scratches, parasites, or bumps along the ridge, avoiding frequent harsh bathing that strips natural oils."
   },
 
   suitability: {
@@ -283,68 +282,68 @@ export const thai_ridgeback: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Highly experienced dog owners familiar with primitive canine behavior, strong independence, and positive leadership",
-      "Active individuals and families seeking a tireless outdoor companion for running, hiking, or canine sports",
-      "Households with extremely secure, high-fenced yards (capable of containing a dog with immense jumping ability)",
-      "Owners who appreciate an imposing, vigilant watchdog that requires minimal coat grooming"
+      "Experienced handlers comfortable guiding an independent, primitive breed with calm, positive consistency",
+      "Energetic owners who enjoy daily running, hiking, or canine sports like lure coursing and agility",
+      "Homes with a tall, solidly secured yard built to prevent high jumping escapes",
+      "People who want a devoted, low-grooming watchdog with minimal shedding"
     ],
 
     notIdealFor: [
-      "First-time dog owners, passive handlers, or those expecting a highly obedient, eager-to-please retriever temperament",
-      "Apartment or condominium dwellers where lack of running space will cause the dog immense stress",
-      "Households with cats, small pet rodents, or poultry, given the breed's hardwired, explosive hunting instincts",
-      "Families seeking a highly sociable dog park companion that mixes freely with unfamiliar dogs and strangers"
+      "First-time dog owners or anyone expecting effortless, eager-to-please obedience",
+      "Apartments or cramped urban homes without safe daily outlets for vigorous exercise",
+      "Households with cats, pet birds, rabbits, or other small animals vulnerable to strong hunting instincts",
+      "Owners hoping for an outgoing dog-park regular that greets unfamiliar dogs and strangers warmly"
     ]
   },
 
   funFacts: [
-    "The Thai Ridgeback is one of only three internationally recognized dog breeds in the world to feature a natural ridge of hair along its back (the others being the Rhodesian Ridgeback and the Phu Quoc Ridgeback).",
-    "Many Thai Ridgebacks have spotted or entirely black tongues, a unique trait shared with a few other Asian breeds like the Chow Chow and the Shar-Pei.",
-    "Because they developed in isolation without fences, they evolved an extraordinary jumping ability, capable of clearing surprisingly high obstacles from a standstill.",
-    "The breed was historically used to escort and protect farmers' carts in eastern Thailand, acting as a fierce deterrent against thieves and dangerous wildlife.",
-    "The ridge on their back can take many different symmetrical shapes, including 'needles', 'saddles', 'lutes', or 'bowling pins', and often features circular hair whorls called 'crowns'."
+    "Only three internationally recognized dog breeds carry a natural dorsal hair ridge: the Thai Ridgeback, the Rhodesian Ridgeback, and the Phu Quoc Ridgeback.",
+    "Many individuals display dark blue-black spots or markings on the tongue, a trait shared with a handful of other ancient Asian breeds.",
+    "Centuries of rural life without fences shaped an extraordinary natural jumper capable of clearing tall barriers with ease.",
+    "Early Thai villagers valued these dogs not only for hunting game, but also for trotting alongside wooden carts to guard travelers and goods.",
+    "The backward-growing back ridge varies in outline from dog to dog—often compared to needles, saddles, lutes, or violins—and may feature small circular hair whorls called crowns near the shoulders."
   ],
 
   faq: [
     {
-      question: "What is a Thai Ridgeback?",
+      question: "What makes a Thai Ridgeback unique?",
       answer:
-        "The Thai Ridgeback is an ancient, medium-sized primitive hunting breed from Thailand, famously known for the unique ridge of hair running backward along its spine, its exceptional jumping ability, and its extreme loyalty."
+        "It is an ancient, athletic primitive dog from eastern Thailand best known for the symmetrical ridge of backward-growing hair along its spine, its striking jumping ability, and its fierce loyalty to its household."
     },
     {
-      question: "How tall and heavy is a Thai Ridgeback?",
+      question: "How big does a Thai Ridgeback get?",
       answer:
-        "Adult males typically stand 22 to 24 inches at the withers, while females stand 20 to 22 inches. Depending on their height and bone structure, they generally weigh between 35 and 75 pounds."
+        "Males generally stand 22 to 24 inches tall at the shoulder and females 20 to 22 inches, with adult weights ranging from about 35 to 75 pounds depending on frame and build."
     },
     {
-      question: "How long does a Thai Ridgeback live?",
+      question: "What is the typical lifespan of a Thai Ridgeback?",
       answer:
-        "Benefiting from centuries of strict natural selection in isolation, they are an exceptionally robust and healthy breed, typically enjoying a lifespan of 14 to 15 years."
+        "As a hardy primitive breed shaped by generations of natural selection, it commonly lives 14 to 15 years."
     },
     {
-      question: "Do Thai Ridgebacks shed a lot, and how are they groomed?",
+      question: "How much grooming and shedding should owners expect?",
       answer:
-        "They are low shedders. Their short, smooth single coat requires very little maintenance—usually just a quick weekly brush with a hound glove and occasional baths."
+        "Shedding is light and grooming is simple: a quick weekly pass with a rubber grooming glove and occasional baths keep the short, smooth single coat clean."
     },
     {
-      question: "Can a Thai Ridgeback live in an apartment?",
+      question: "Are Thai Ridgebacks suited to apartment living?",
       answer:
-        "No. They are highly active, primitive hunting dogs with an immense jumping ability and a need for vigorous daily outdoor exercise, making them unsuited for apartment living."
+        "Generally no. Their high energy, alertness, and athletic jumping ability fit much better in a house with a tall, securely fenced yard and daily vigorous exercise."
     },
     {
-      question: "Are Thai Ridgebacks aggressive?",
+      question: "How do Thai Ridgebacks behave with strangers and other pets?",
       answer:
-        "They are intensely loyal to their families but are naturally aloof and highly suspicious of strangers, making them fierce watchdogs. They can display aggression toward other dogs or small animals if not strictly socialized and trained."
+        "They are deeply loyal to their own family but naturally guarded with strangers, and their strong hunting drive makes them risky around small pets. Careful early socialization is important for managing assertiveness around unfamiliar dogs."
     },
     {
-      question: "Are Thai Ridgebacks hard to train?",
+      question: "Is a Thai Ridgeback easy to train?",
       answer:
-        "Yes, they are highly intelligent but fiercely independent and dominant. They do not obey blindly and require an expert, confident handler who uses extremely consistent, positive reinforcement."
+        "No—while very intelligent, the breed is independent and selective about obedience. It responds best to an experienced handler using fair, consistent, reward-based training."
     },
     {
-      question: "What are the main health concerns for a Thai Ridgeback?",
+      question: "What health issue should prospective owners watch for most closely?",
       answer:
-        "They are generally very healthy, but the breed is susceptible to Dermoid Sinus, a congenital skin defect along the spine related to the ridge trait, which must be screened for at birth."
+        "Dermoid sinus is the main breed-specific concern. Because it is genetically linked to the dorsal hair ridge, puppies should be carefully examined along the spine by a veterinarian early in life."
     }
   ],
 
@@ -352,16 +351,25 @@ export const thai_ridgeback: Breed = {
     "fci-thai-ridgeback-official-standard",
     "fci-thai-ridgeback-nomenclature",
     "akc-thai-ridgeback-breed-profile",
-    "wikimedia-thai-ridgeback-dog-canarian"
+    "wikimedia-thai-ridgeback-dog-canarian",
+    "natureserve-canis-lupus-familiaris",
+    "rhodesian-ridgeback-dermoid-sinus-study-2007",
+    "omia-ridgeback-dermoid-sinus",
+    "the-dog-api"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
-      note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Domestic dog taxonomic classification (Canis lupus familiaris, ITIS TSN 726821)"
+        }
+      ],
+      verifiedOn: "2026-12-02",
+      note: "Verified domestic dog binomial/trinomial taxonomy from NatureServe Explorer."
     },
 
     alternateNames: {
@@ -370,11 +378,16 @@ export const thai_ridgeback: Breed = {
         {
           id: "akc-thai-ridgeback-breed-profile",
           role: "verified",
-          locator: "General breed history and club references commonly refer to TRD or Mah Thai Lang Ahn."
+          locator: "Breed profile and historical Thai naming references (Mah Thai Lang Ahn, TRD)"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names (TRD, Mah Thai Lang Ahn)"
         }
       ],
-      verifiedOn: "2026-11-18",
-      note: "Historical names and acronyms widely accepted in global kennel club profiles."
+      verifiedOn: "2026-12-02",
+      note: "Both alternate names corroborated across kennel club references and The Dog API."
     },
 
     group: {
@@ -386,14 +399,24 @@ export const thai_ridgeback: Breed = {
           locator: "FCI'S CLASSIFICATION: Group 5 Spitz and primitive types. Section 7 Primitive Type-Hunting Dogs. Without working trial."
         },
         {
-          id: "akc-thai-ridgeback-breed-profile",
+          id: "fci-thai-ridgeback-nomenclature",
           role: "verified",
-          locator: "Foundation Stock Service (Hound Group intent typically applied, but FSS is official)"
+          locator: "Group 5 Spitz and primitive types, Section 7 Primitive Type - Hunting Dogs"
+        },
+        {
+          id: "akc-thai-ridgeback-breed-profile",
+          role: "cited",
+          locator: "Foundation Stock Service listing"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.breed_group (Hound)"
         }
       ],
-      verifiedOn: "2026-11-18",
+      verifiedOn: "2026-12-02",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "Follows FCI Group 5 Spitz and primitive types classification (phrased cleanly without registry or group-number labels); The Dog API lists Hound, while AKC currently places the breed in Foundation Stock Service."
     },
 
     origin: {
@@ -403,9 +426,19 @@ export const thai_ridgeback: Breed = {
           id: "fci-thai-ridgeback-official-standard",
           role: "verified",
           locator: "ORIGIN: Thailand; BRIEF HISTORICAL SUMMARY (eastern part of Thailand)"
+        },
+        {
+          id: "fci-thai-ridgeback-nomenclature",
+          role: "verified",
+          locator: "Country of origin: Thailand"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.origin (Thailand); breed.history (eastern Thailand)"
         }
       ],
-      verifiedOn: "2026-11-18",
+      verifiedOn: "2026-12-02",
       note: null
     },
 
@@ -415,17 +448,22 @@ export const thai_ridgeback: Breed = {
         {
           id: "fci-thai-ridgeback-official-standard",
           role: "verified",
-          locator: "UTILIZATION, BRIEF HISTORICAL SUMMARY, GENERAL APPEARANCE, BEHAVIOUR / TEMPERAMENT"
+          locator: "UTILIZATION, BRIEF HISTORICAL SUMMARY (~360 years ago archaeological documents, eastern Thailand cart escorting and hunting), GENERAL APPEARANCE, BEHAVIOUR / TEMPERAMENT"
         },
         {
           id: "akc-thai-ridgeback-breed-profile",
           role: "verified",
-          locator: "About the Breed, History, and Roles"
+          locator: "About the Breed and History sections"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description and breed.history (cross-checked)"
         }
       ],
-      verifiedOn: "2026-11-18",
+      verifiedOn: "2026-12-02",
       note:
-        "Synthesized in original prose from FCI Standard No. 338 and AKC official records."
+        "Rewritten in original prose synthesizing FCI Standard No. 338 and AKC breed profile, cross-checked against The Dog API."
     },
 
     physical: {
@@ -434,12 +472,17 @@ export const thai_ridgeback: Breed = {
         {
           id: "fci-thai-ridgeback-official-standard",
           role: "verified",
-          locator: "IMPORTANT PROPORTIONS, HEAD, BODY, TAIL, LIMBS, COAT, COLOUR, SIZE"
+          locator: "IMPORTANT PROPORTIONS, HEAD, BODY, TAIL, LIMBS, COAT (short and smooth; dorsal ridge with crowns/whirls), COLOUR (red with preferred black mask, black, blue, very light fawn/isabella), SIZE"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "GET /breeds/{id}/colours (species-wide color list filtered strictly to the 4 official FCI solid colors)"
         }
       ],
-      verifiedOn: "2026-11-18",
+      verifiedOn: "2026-12-02",
       note:
-        "Conformation, ridge definition, wedge-shaped head, spotted tongue, and distinctive features follow official standards."
+        "Conformation, ridge requirements, wedge-shaped head, forehead wrinkles, black tongue markings, eye/nose colors, and the four solid coat colors follow FCI Standard No. 338; non-standard colors from The Dog API were excluded."
     },
 
     "physical.height": {
@@ -448,12 +491,22 @@ export const thai_ridgeback: Breed = {
         {
           id: "fci-thai-ridgeback-official-standard",
           role: "verified",
-          locator: "SIZE: Ideal height at the withers: Dogs 22-24 inches (56-61 cm) Bitches 20-22 inches (51-56 cm). There is a tolerance of plus or minus one inch (2.5 cm)."
+          locator: "SIZE: Ideal height at the withers: Dogs 22-24 inches (56-61 cm), Bitches 20-22 inches (51-56 cm); tolerance ±1 inch (2.5 cm)."
+        },
+        {
+          id: "akc-thai-ridgeback-breed-profile",
+          role: "verified",
+          locator: "Height: 20-24 inches"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.height.metric (males 56-61 cm, females 51-56 cm)"
         }
       ],
-      verifiedOn: "2026-11-18",
+      verifiedOn: "2026-12-02",
       note:
-        "Preserved in published unit of inches (22 to 24 inches for males, 20 to 22 inches for females, utilizing the 1 inch tolerance) exactly as specified first in the official English FCI Standard No. 338."
+        "Kept in inches (22-24 in males, 20-22 in females; ±1 in tolerance) as printed first in the English FCI Standard No. 338; matches The Dog API metric figures (56-61 cm males, 51-56 cm females) and AKC overall range (20-24 in)."
     },
 
     "physical.weight": {
@@ -463,11 +516,16 @@ export const thai_ridgeback: Breed = {
           id: "akc-thai-ridgeback-breed-profile",
           role: "verified",
           locator: "Weight: 35-75 pounds"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.weight.metric (males 23-34 kg, females 16-25 kg)"
         }
       ],
-      verifiedOn: "2026-11-18",
+      verifiedOn: "2026-12-02",
       note:
-        "Preserved in published unit of pounds (35 to 75 pounds) exactly as specified in the official AKC profile, as the FCI standard omits numerical weight limits."
+        "Kept in pounds (35-75 lb) as published in the live AKC profile (FCI Standard No. 338 omits weight limits). Note: The Dog API reports sex-split metric weights of 23-34 kg for males and 16-25 kg for females."
     },
 
     "physical.lifespanYears": {
@@ -477,10 +535,16 @@ export const thai_ridgeback: Breed = {
           id: "akc-thai-ridgeback-breed-profile",
           role: "verified",
           locator: "Life Expectancy: 14-15 years"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.life_span (12-13 years)"
         }
       ],
-      verifiedOn: "2026-11-18",
-      note: "Supported by kennel club actuarial profiles."
+      verifiedOn: "2026-12-02",
+      note:
+        "Uses the live AKC breed profile range of 14-15 years; The Dog API lists a shorter 12-13 year estimate."
     },
 
     "physical.sheddingLevel": {
@@ -490,10 +554,15 @@ export const thai_ridgeback: Breed = {
           id: "fci-thai-ridgeback-official-standard",
           role: "verified",
           locator: "COAT. Hair: Short and smooth."
+        },
+        {
+          id: "akc-thai-ridgeback-breed-profile",
+          role: "verified",
+          locator: "Grooming section (minimal coat maintenance)"
         }
       ],
-      verifiedOn: "2026-11-18",
-      note: "Short single coat implies low maintenance shedding."
+      verifiedOn: "2026-12-02",
+      note: "Short, smooth single coat produces light shedding."
     },
 
     "physical.droolingLevel": {
@@ -505,8 +574,8 @@ export const thai_ridgeback: Breed = {
           locator: "Lips: Tight with good pigmentation."
         }
       ],
-      verifiedOn: "2026-11-18",
-      note: "Tight-fitting lips prevent excessive drooling."
+      verifiedOn: "2026-12-02",
+      note: "Tight-fitting lips limit drooling."
     },
 
     "temperament.traits": {
@@ -516,9 +585,19 @@ export const thai_ridgeback: Breed = {
           id: "fci-thai-ridgeback-official-standard",
           role: "verified",
           locator: "BEHAVIOUR / TEMPERAMENT: Tough and active with excellent jumping ability. A loyal family dog."
+        },
+        {
+          id: "akc-thai-ridgeback-breed-profile",
+          role: "verified",
+          locator: "Temperament and About the Breed sections (loyal, protective, independent, agile)"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.temperament (intelligent, loyal, independent, protective, athletic, alert)"
         }
       ],
-      verifiedOn: "2026-11-18",
+      verifiedOn: "2026-12-02",
       note: null
     },
 
@@ -527,7 +606,7 @@ export const thai_ridgeback: Breed = {
       sources: [],
       verifiedOn: null,
       note:
-        "Editorial 1–5 estimates based on documented primitive hunting dog temperament, extreme agility, high independence, and devotion to master."
+        "Editorial 1-5 scores reflecting documented primitive hunting instincts, loyalty to family, reserve with strangers, independence, and high athleticism."
     },
 
     care: {
@@ -535,7 +614,7 @@ export const thai_ridgeback: Breed = {
       sources: [],
       verifiedOn: null,
       note:
-        "Combines active aboriginal hunting dog management with single-coat care and highly secure boundary protocols."
+        "Practical daily care guidance tailored to an athletic, short-coated primitive hunting breed requiring tall, secure fencing."
     },
 
     "care.exercise.level": {
@@ -544,10 +623,10 @@ export const thai_ridgeback: Breed = {
         {
           id: "fci-thai-ridgeback-official-standard",
           role: "verified",
-          locator: "UTILIZATION: Hunting and companion dog... Tough and active with excellent jumping ability."
+          locator: "UTILIZATION: Hunting and companion dog; BEHAVIOUR / TEMPERAMENT: Tough and active with excellent jumping ability."
         }
       ],
-      verifiedOn: "2026-11-18",
+      verifiedOn: "2026-12-02",
       note: null
     },
 
@@ -556,7 +635,7 @@ export const thai_ridgeback: Breed = {
       sources: [],
       verifiedOn: null,
       note:
-        "Estimated 60 to 90 minutes of daily activity reflects the extreme exercise demands of an athletic primitive hunter."
+        "Editorial estimate of 60-90 minutes daily for a high-energy, athletic primitive breed."
     },
 
     "care.livingEnvironment.apartmentSuitable": {
@@ -564,10 +643,10 @@ export const thai_ridgeback: Breed = {
       sources: [],
       verifiedOn: null,
       note:
-        "Editorial evaluation that high physical energy, intense hunting drive, and jumping ability make apartment living highly unsuitable."
+        "Editorial assessment that strong hunting drive, alertness, and jumping athleticism make apartment living generally unsuitable."
     },
 
-"care.livingEnvironment.houseWithYardSuitable": {
+    "care.livingEnvironment.houseWithYardSuitable": {
       reliability: "reliable_source",
       sources: [
         {
@@ -576,8 +655,8 @@ export const thai_ridgeback: Breed = {
           locator: "BEHAVIOUR / TEMPERAMENT: excellent jumping ability."
         }
       ],
-      verifiedOn: "2026-11-18",
-      note: "Requires robust containment due to jumping."
+      verifiedOn: "2026-12-02",
+      note: "Yard containment must account for exceptional jumping power."
     },
 
     "care.livingEnvironment.climates": {
@@ -586,11 +665,11 @@ export const thai_ridgeback: Breed = {
         {
           id: "fci-thai-ridgeback-official-standard",
           role: "verified",
-          locator: "COAT. Hair: Short and smooth. ORIGIN: Thailand"
+          locator: "ORIGIN: Thailand; COAT. Hair: Short and smooth."
         }
       ],
-      verifiedOn: "2026-11-18",
-      note: "Tropical origin and short coat dictate severe cold intolerance."
+      verifiedOn: "2026-12-02",
+      note: "Tropical origin and short single coat result in low cold tolerance."
     },
 
     "care.livingEnvironment.aloneTimeTolerance": {
@@ -611,63 +690,94 @@ export const thai_ridgeback: Breed = {
       sources: [],
       verifiedOn: null,
       note:
-        "Standard nutritional recommendations for highly active and efficient primitive breeds."
+        "General canine nutrition guidance adapted for lean, active medium-to-large primitive breeds."
     },
 
     "nutrition.feedingFrequency": {
       reliability: "general_guidance",
       sources: [],
       verifiedOn: null,
-      note: "Standard canine life-stage feeding schedule."
+      note: "General life-stage feeding frequency."
     },
 
     "health.overview": {
       reliability: "reliable_source",
       sources: [
         {
+          id: "rhodesian-ridgeback-dermoid-sinus-study-2007",
+          role: "verified",
+          locator: "Abstract: 133-kb duplication of FGF3, FGF4, FGF19, and ORAOV1 on chromosome 18 causes the dorsal hair ridge and predisposes Rhodesian and Thai Ridgeback dogs to congenital dermoid sinus."
+        },
+        {
+          id: "omia-ridgeback-dermoid-sinus",
+          role: "verified",
+          locator: "OMIA:000272-9615 summary: neural tube defect caused by failed separation of neural tube and skin ectoderm; homozygotes for the Ridge allele are more likely to have a dermoid sinus."
+        },
+        {
           id: "akc-thai-ridgeback-breed-profile",
           role: "verified",
-          locator: "Health: Thai Ridgebacks are generally a healthy breed... Recommended Health Tests: No recommended health tests."
+          locator: "Health and Life Expectancy (14-15 years)"
         }
       ],
-      verifiedOn: "2026-11-18",
+      verifiedOn: "2026-12-02",
       note:
-        "Synthesizes kennel club veterinary health data and rustic working dog priorities, incorporating widely known veterinary data on ridge-linked Dermoid Sinus."
+        "Distinguishes peer-reviewed, genetically established dermoid sinus predisposition from general orthopedic precautions."
     },
 
     "health.commonConditions": {
       reliability: "reliable_source",
       sources: [
         {
-          id: "akc-thai-ridgeback-breed-profile",
+          id: "rhodesian-ridgeback-dermoid-sinus-study-2007",
           role: "verified",
-          locator: "General awareness of health challenges in purebreds"
+          locator: "Nature Genetics 2007 (PMID 17906623): 133-kb duplication involving FGF3, FGF4, FGF19, and ORAOV1 predisposes Thai and Rhodesian Ridgeback dogs to dermoid sinus."
+        },
+        {
+          id: "omia-ridgeback-dermoid-sinus",
+          role: "verified",
+          locator: "OMIA:000272-9615: autosomal dominant ridge duplication with elevated dermoid sinus risk in homozygotes."
+        },
+        {
+          id: "akc-thai-ridgeback-breed-profile",
+          role: "cited",
+          locator: "General breed health overview"
         }
       ],
-      verifiedOn: "2026-11-18",
+      verifiedOn: "2026-12-02",
       note:
-        "Details documented conditions (Dermoid Sinus, Hips) in original prose without prohibited registry terms."
+        "Dermoid sinus is scientifically established in Thai Ridgebacks; hip dysplasia and patellar luxation are framed strictly as general medium-to-large breed orthopedic precautions."
     },
 
     "health.preventiveCare": {
       reliability: "general_guidance",
-      sources: [],
+      sources: [
+        {
+          id: "omia-ridgeback-dermoid-sinus",
+          role: "cited",
+          locator: "Congenital dorsal midline presentation of dermoid sinus"
+        }
+      ],
       verifiedOn: null,
-      note: "Standard preventive care protocol tailored to primitive hunting dogs."
+      note: "General preventive care combined with neonatal spinal palpation for dermoid sinus."
     },
 
     "health.recommendedScreenings": {
       reliability: "reliable_source",
       sources: [
         {
+          id: "omia-ridgeback-dermoid-sinus",
+          role: "verified",
+          locator: "Genetic testing section: diagnostic DNA test for the ridge duplication (Waldo & Diaz 2015) and elevated risk in Ridge homozygotes (Salmon Hillbertz et al. 2007)."
+        },
+        {
           id: "akc-thai-ridgeback-breed-profile",
           role: "verified",
-          locator: "No recommended health tests from National Breed Club, though standard clearances apply."
+          locator: "Health section (no mandatory national breed club test panel published in FSS profile)"
         }
       ],
-      verifiedOn: "2026-11-18",
+      verifiedOn: "2026-12-02",
       note:
-        "Screenings reflect the lack of mandatory health registries for this highly robust aboriginal breed, while incorporating universal ridgeback screening protocols (Dermoid Sinus)."
+        "Combines neonatal dermoid sinus palpation and Ridge duplication copy-number DNA testing with precautionary hip/patella orthopedic checks."
     },
 
     "health.dentalCare": {
@@ -680,7 +790,7 @@ export const thai_ridgeback: Breed = {
         }
       ],
       verifiedOn: null,
-      note: "Standard home dental hygiene guidelines."
+      note: "General home and veterinary dental hygiene guidance."
     },
 
     "health.earCare": {
@@ -693,7 +803,7 @@ export const thai_ridgeback: Breed = {
         }
       ],
       verifiedOn: null,
-      note: "Routine ear care protocol for erect ears."
+      note: "Routine ear care for erect ears."
     },
 
     "health.skinCare": {
@@ -706,7 +816,7 @@ export const thai_ridgeback: Breed = {
         }
       ],
       verifiedOn: null,
-      note: "General skin and single-coat care guidelines."
+      note: "General skin and short single-coat care."
     },
 
     suitability: {
@@ -714,7 +824,7 @@ export const thai_ridgeback: Breed = {
       sources: [],
       verifiedOn: null,
       note:
-        "Suitability evaluations are editorial recommendations based on breed temperament, extreme independence, high prey drive, and massive jumping ability."
+        "Editorial suitability assessment based on primitive independence, prey drive, stranger reserve, and jumping ability."
     },
 
     funFacts: {
@@ -723,11 +833,16 @@ export const thai_ridgeback: Breed = {
         {
           id: "fci-thai-ridgeback-official-standard",
           role: "verified",
-          locator: "360 years ago archaeological documents, cart escorting, ridge shapes"
+          locator: "Archaeological documents ~360 years old, cart escorting, dorsal ridge shapes/crowns, black tongue markings, jumping ability"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.history (one of only three breeds with a natural dorsal hair ridge)"
         }
       ],
-      verifiedOn: "2026-11-18",
-      note: "Verified historical folklore and working heritage facts."
+      verifiedOn: "2026-12-02",
+      note: "Verified heritage and physical trait facts."
     },
 
     faq: {
@@ -736,19 +851,24 @@ export const thai_ridgeback: Breed = {
         {
           id: "fci-thai-ridgeback-official-standard",
           role: "verified",
-          locator: "Origin, height (22-24 in / 20-22 in), coat, ridge, and hunting utility"
+          locator: "Origin, height (22-24 in / 20-22 in), coat, dorsal ridge, and temperament"
         },
         {
           id: "akc-thai-ridgeback-breed-profile",
           role: "verified",
-          locator: "Weight (35-75 lbs), lifespan (14-15 years), apartment living, family suitability, high prey drive, and grooming"
+          locator: "Weight (35-75 lb), lifespan (14-15 years), grooming, and living needs"
+        },
+        {
+          id: "rhodesian-ridgeback-dermoid-sinus-study-2007",
+          role: "verified",
+          locator: "Genetic link between the dorsal hair ridge and congenital dermoid sinus"
         }
       ],
-      verifiedOn: "2026-11-18",
+      verifiedOn: "2026-12-02",
       note:
-        "FAQ answers synthesize verified standards and national kennel club publications without naming registries in prose."
+        "Original Q&A summarizing verified measurements, temperament, care, and ridge-linked dermoid sinus genetics."
     }
   },
 
-  updatedOn: "2026-11-18"
+  updatedOn: "2026-12-02"
 };

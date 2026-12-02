@@ -7,11 +7,14 @@ export const jamthund: Breed = {
 
   alternateNames: [
     "Swedish Elkhound",
-    "Moosehound"
+    "Moosehound",
+    "Chien d'élan suédois",
+    "Schwedischer Elchhund",
+    "Perro cazador de alces sueco",
+    "Jämtlanninpystykorva"
   ],
 
-  group:
-    "Spitz and primitive types; Section 2 — Nordic Hunting Dogs (with working trial; also classified in the Northern Breed and Working groups)",
+  group: "Spitz and Primitive",
 
   origin: {
     country: "Sweden",
@@ -25,18 +28,18 @@ export const jamthund: Breed = {
         "https://commons.wikimedia.org/wiki/File:J%C3%A4mthund_(Swedish_Elkhound)_in_the_woods-_2_years_old_male-_2013-07-06_13-55.jpg",
       title: "Jämthund (Swedish Elkhound) in the woods- 2 years old male- 2013-07-06 13-55.jpg",
       description:
-        "A two-year-old male Jämthund standing in a forest, showcasing its wolf-like grey coat, cream facial markings, and erect ears.",
-      creator: "Wikimedia Commons User",
-      uploader: "Aanvändare",
+        "Two-year-old male Jämthund standing in a wooded clearing, showing its grey double coat, pale cream facial markings, and pointed erect ears",
+      creator: "Arto Pääkkönen",
+      uploader: "Arto Pääkkönen",
       capturedOn: "2013-07-06",
       uploadedOn: "2013-07-06",
       width: 2048,
       height: 1536,
       licenseId: "cc-by-sa-3.0",
       attribution:
-        "Photo by Wikimedia Commons User, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:J%C3%A4mthund_(Swedish_Elkhound)_in_the_woods-_2_years_old_male-_2013-07-06_13-55.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
+        "Photo by Arto Pääkkönen, via Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:J%C3%A4mthund_(Swedish_Elkhound)_in_the_woods-_2_years_old_male-_2013-07-06_13-55.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must be shared under the same or a compatible license.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-17"
+      metadataCheckedOn: "2026-12-02"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/J%C3%A4mthund_drvd.png",
@@ -44,7 +47,7 @@ export const jamthund: Breed = {
         "https://commons.wikimedia.org/wiki/File:J%C3%A4mthund_drvd.png",
       title: "Jämthund drvd.png",
       description:
-        "A profile view of a Jämthund displaying the characteristic loosely curled tail and powerful, rectangular body proportions.",
+        "Side profile of a Jämthund highlighting its strong rectangular frame, dense grey coat, and loosely curled tail",
       creator: "Anka Friedrich (derivative of Jörgen Blom)",
       uploader: "Anka Friedrich",
       capturedOn: "2005-06-03",
@@ -53,30 +56,30 @@ export const jamthund: Breed = {
       height: 1178,
       licenseId: "cc-by-sa-3.0",
       attribution:
-        "Photo by Anka Friedrich (derivative of Jörgen Blom), Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:J%C3%A4mthund_drvd.png. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
+        "Photo by Jörgen Blom, retouched derivative by Anka Friedrich, via Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:J%C3%A4mthund_drvd.png. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must be shared under the same or a compatible license.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-17"
+      metadataCheckedOn: "2026-12-02"
     }
   ],
 
   overview: {
     summary:
-      "A large, powerful, and fiercely courageous hunting spitz from Sweden, bearing a striking resemblance to the wolf and renowned for its extraordinary ability to track and hold moose at bay.",
+      "A large, wolf-like Swedish hunting spitz prized for quiet endurance, courage, and the ability to locate and hold moose at bay across rugged northern forests.",
 
     description:
-      "The Jämthund, widely known in English as the Swedish Elkhound, is a substantial, rectangularly built spitz breed that projects incredible stamina, raw power, and an imposing wolf-like appearance. It is the largest of the Nordic hunting spitz dogs, distinguished by a clean-cut, elongated head, highly mobile erect ears, and a dense, weather-defying double coat in varying shades of grey. A defining visual hallmark of the breed is its distinct cream or light grey 'wolf markings' on the muzzle, cheeks, throat, chest, belly, and legs. Developed in the frigid, heavily forested regions of central Sweden, the breed is built for endurance rather than sprinting; its strong bone structure and deeply angled joints allow for a tirelessly efficient, ground-covering trot through deep snow. In the field, it is an independent, bold, and extremely vocal hunter, bred to track large game (primarily moose, but historically bear and lynx) and corner it while barking rhythmically to alert the hunter. Within the home, however, this formidable hunter transforms into a stoically calm, devoted, and affectionate family companion.",
+      "The Jämthund—known in English as the Swedish Elkhound—is a large, strongly built, rectangular spitz that combines quiet composure with remarkable forest stamina. Larger and longer-bodied than the Norwegian Elkhound, it carries a clean, wedge-shaped head, high-set pointed ears, and a thick, weatherproof double coat in lighter or darker shades of grey. Signature pale grey or cream markings trace the sides of the muzzle, cheeks, throat, chest, belly, legs, and underside of the tail, creating a distinctly wolf-like appearance. Engineered for steady, ground-covering endurance through deep snow and taiga, the Jämthund works independently to track moose—and historically bear or lynx—before holding quarry in place with a rhythmic baying bark until the hunter arrives. Away from the forest, it is calm, steady, and deeply loyal to its household, though it remains a true working hunter rather than a casual pet.",
 
     history:
-      "The roots of the Jämthund stretch back into antiquity, originating with the aboriginal hunter-gatherer populations that first colonized the taiga forests of northern and central Sweden. Named after the province of Jämtland, these large, wolf-like dogs were indispensable to human survival, utilized not only for tracking massive and dangerous game but also as versatile farm guardians and sled-pullers. For decades in the early twentieth century, the Jämthund and the smaller, stockier Norwegian Elkhound were incorrectly classified and judged as a single breed by early cynologists. It became increasingly clear to Swedish breeders, led largely by Aksel Lindström in the 1940s, that the taller, differently marked, and uniquely proportioned Jämthund was an entirely distinct entity. It finally achieved independent recognition in Sweden in 1946. Today, it remains highly esteemed throughout Scandinavia as a premier big-game hunter and a steadfast working companion, though it is still relatively rare outside of its native region.",
+      "Large hunting spitzes have accompanied people across northern Sweden's boreal forests for thousands of years, becoming closely tied to the central province of Jämtland where they tracked moose, bear, and lynx and assisted with guarding and hauling. For decades, the taller Jämthund and the smaller Norwegian Elkhound were judged together as a single breed despite clear differences in height, proportions, and facial markings. Following vigorous national debate in Sweden during the 1930s and sustained advocacy by Swedish breeders—including Aksel Lindström—the Jämthund received separate national recognition in Sweden in 1946, with definitive international recognition following in 1954. Today it ranks among Sweden's most valued big-game hunting breeds while staying uncommon outside Scandinavia.",
 
     originalPurpose:
-      "Tracking, trailing, and holding large, dangerous game (specifically moose, bear, and lynx) at bay in the freezing forests of central Sweden.",
+      "Tracking, locating, and holding large game—chiefly moose, and historically bear and lynx—at bay in Sweden's northern forests.",
 
     currentRoles: [
-      "Specialized big-game hunting dog (moose)",
-      "Devoted, active household companion",
-      "Sledding and skijoring partner",
-      "Vigilant property watchdog"
+      "Big-game hunting dog (moose)",
+      "Active rural companion for hunting households",
+      "Winter sledding and skijoring partner",
+      "Watchful rural property dog"
     ]
   },
 
@@ -99,59 +102,56 @@ export const jamthund: Breed = {
       unit: "kg",
       male: {
         min: 30,
-        max: 35
+        max: 40
       },
       female: {
         min: 25,
-        max: 30
+        max: 35
       }
     },
 
     lifespanYears: {
       min: 12,
-      max: 14
+      max: 13
     },
 
     coatType:
-      "Dense, harsh, and weather-resisting double coat. The topcoat lies rather close but is not flat, covering a short, soft, and light-colored (preferably cream) undercoat. The hair is noticeably longer on the neck, chest, tail, and the backs of the legs.",
+      "Weather-resistant double coat with a rather close-lying, harsh outer layer (longer on neck, chest, tail, and backs of legs) over a short, soft, light-colored (preferably cream) undercoat",
 
     coatLength: "Medium",
 
     coatColors: [
-      "Lighter and darker shades of grey",
-      "Must feature characteristic light grey or cream-colored markings on the sides of the muzzle, cheeks, throat, chest, belly, legs, and under the tail (wolf markings)"
+      "Lighter to darker grey with characteristic light grey or cream markings on the sides of the muzzle, cheeks, throat, chest, belly, legs, and underside of the tail"
     ],
 
     sheddingLevel:
-      "High; sheds steadily year-round and intensely 'blows' its extremely dense undercoat in large clumps once or twice a year",
+      "High; sheds steadily year-round and drops its thick undercoat heavily during seasonal coat blows",
 
     droolingLevel:
-      "Low; tight-fitting, clean lips prevent excessive drooling",
+      "Low; tight-fitting lips keep drooling minimal",
 
     distinctiveFeatures: [
-      "Large, clean-cut, and rectangular spitz build (body is slightly longer than the height at the withers)",
-      "Height at the withers of 57 to 65 cm for males (ideal 61 cm) and 52 to 60 cm for females (ideal 56 cm)",
-      "Working weight robustly ranging from 30 to 35 kg for males and 25 to 30 kg for females",
-      "Wedge-shaped, elongated head with a slightly arched skull and a distinct but gradual stop",
-      "Characteristic cream-colored facial 'wolf markings', distinguishing it from the black-masked Norwegian Elkhound",
-      "Dark brown, slightly oval eyes with a keen, stoic, and calm expression",
-      "High-set, perfectly erect, pointed ears that are highly mobile",
-      "Deep chest with well-sprung ribs, accommodating exceptional lung capacity",
-      "High-set tail of even thickness, carried loosely curled over the back or resting on the hip (not tightly twisted)",
-      "Strongly boned limbs ending in slightly oval, tightly knit feet pointing straight forward"
+      "Large, clean-cut, rectangular spitz outline slightly longer than tall",
+      "Shoulder height of 57–65 cm in males (ideal 61 cm) and 52–60 cm in females (ideal 56 cm)",
+      "Elongated, clean-cut head broad between the ears with a distinct yet moderate stop",
+      "Pale grey or cream facial 'wolf markings' on muzzle sides and cheeks, contrasting with the black mask of the Norwegian Elkhound",
+      "Slightly oval dark brown eyes with a calm, keen expression",
+      "High-set, sharply pointed, highly mobile erect ears",
+      "Deep chest with well-sprung ribs built for long-distance endurance",
+      "High-set, medium-length tail of even thickness carried in a loose open curl over the back or hip rather than tightly twisted",
+      "Strong bone and tight, slightly oval feet pointing straight ahead"
     ]
   },
 
   temperament: {
     traits: [
-      "Courageous, bold, and unflinching when confronting massive, dangerous game",
-      "Stoically calm, stable, and surprisingly gentle within the home",
-      "Deeply loyal, affectionate, and protective of its immediate family",
-      "Fiercely independent and strong-willed, bred to make its own decisions far from the hunter",
-      "Highly alert and watchful, functioning as a vocal and reliable alarm barker",
-      "Can be highly dominant, assertive, or reactive toward other dogs, especially of the same sex",
-      "Possesses an extreme prey drive toward cats, rodents, and other small running animals",
-      "Intelligent but easily bored by repetitive, meaningless obedience tasks"
+      "Courageous and energetic in the field",
+      "Calm, composed, and steady at home",
+      "Independent decision-maker",
+      "Devoted and loyal to family",
+      "Alert and vocal when baying game or announcing visitors",
+      "Strong hunting and prey drive",
+      "Can be assertive with unfamiliar dogs"
     ],
 
     scores: {
@@ -170,7 +170,7 @@ export const jamthund: Breed = {
   care: {
     exercise: {
       level:
-        "Very high; an elite, tireless Nordic hunter that requires massive amounts of daily physical exertion and vast open spaces to remain sane and balanced",
+        "Very high; a dedicated working hunter that needs extensive daily endurance exercise and purposeful scent or tracking outlets—not suited to life purely as a low-activity house pet",
 
       minutesPerDay: {
         min: 90,
@@ -178,10 +178,10 @@ export const jamthund: Breed = {
       },
 
       activities: [
-        "Long-distance trail running, wilderness hiking, or mountain trekking",
-        "Active hunting, tracking, and scent work in rural environments",
-        "Sled pulling or skijoring during winter months",
-        "Free running in a very large, highly secure, and deeply fenced enclosure"
+        "Long trail hikes, wilderness trekking, or endurance runs",
+        "Big-game tracking, scent work, and hunting trials",
+        "Winter skijoring or sled pulling",
+        "Supervised free running inside a large, securely fenced property"
       ]
     },
 
@@ -189,33 +189,32 @@ export const jamthund: Breed = {
       level: "Moderate",
 
       brushing:
-        "Brush thoroughly two to three times a week using a slicker brush and a heavy-duty undercoat rake, increasing to daily brushing during the heavy seasonal coat blow.",
+        "Brush two to three times per week with a slicker brush and undercoat rake, stepping up to daily combing during heavy seasonal undercoat sheds.",
 
       bathing:
-        "Bathe rarely—only when visibly heavily soiled—to preserve the coat's natural weather-repelling and insulating oils.",
+        "Bathe only when genuinely dirty so the harsh, dirt-shedding outer coat keeps its natural weather-repelling oils.",
 
       notes: [
-        "The dense, harsh topcoat is highly dirt-resistant and practically self-cleaning once mud dries.",
-        "Inspect the erect, hairy ears weekly for ticks, dirt, or debris after wilderness excursions.",
-        "Trim the strong nails every few weeks, especially if the dog runs predominantly on soft earth or snow.",
-        "Brush teeth several times weekly using canine enzymatic toothpaste."
+        "The dense outer coat sheds dried mud readily once brushed.",
+        "Inspect the erect, well-furred ears weekly for ticks or forest debris after woodland outings.",
+        "Trim nails every few weeks if most exercise takes place on soft forest trails or snow.",
+        "Brush teeth several times weekly with canine toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Challenging; highly intelligent but bred to operate completely independently from humans in the forest, making them stubborn and resistant to blind obedience",
+        "Challenging; bright and cooperative with a trusted partner, yet fiercely independent in the field and uninterested in monotonous drill",
 
       tips: [
-        "Establish firm, calm, and incredibly consistent pack leadership from day one; they will quickly dominate a passive handler.",
-        "Use exclusively positive, reward-based training built on mutual respect, avoiding harsh physical corrections.",
-        "Begin intensive recall training early, but understand that they can rarely be trusted off-leash in unfenced areas due to their explosive drive to chase wildlife.",
-        "Provide immense socialization with other dogs in puppyhood to manage their natural dominance and prevent severe dog aggression.",
-        "Channel their natural vocalization into controlled commands, as they are bred to bark loudly and persistently when they find game."
+        "Provide calm, fair, consistent leadership from puppyhood using reward-based training rather than harsh force.",
+        "Practice recall early and often, while recognizing that strong wildlife drive makes off-leash freedom risky in unfenced areas.",
+        "Socialize thoroughly with calm dogs early to manage assertive or same-sex reactivity.",
+        "Teach a reliable 'quiet' cue early to channel its natural baying bark."
       ],
 
       socialization:
-        "Extensive, continuous, and highly positive socialization is absolutely critical. Introduce the puppy early to varied people, calm dogs, and diverse environments to ensure its immense courage matures into stable confidence rather than sharp reactivity."
+        "Consistent, positive early exposure to diverse people, calm dogs, and everyday sights helps balance its bold hunting confidence with steady household manners."
     },
 
     livingEnvironment: {
@@ -223,77 +222,76 @@ export const jamthund: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Cold climates, where the incredibly thick double coat provides exceptional insulation in sub-zero snow and ice",
+        "Cold northern climates, where the thick double coat insulates well in snow and freezing temperatures",
         "Temperate climates",
-        "Warm climates are tolerated extremely poorly; the dog must have continuous access to air-conditioned indoor shelter, deep shade, and fresh water, with all exercise restricted to the cool early morning"
+        "Warm climates are poorly tolerated; provide cool indoor shelter, deep shade, fresh water, and exercise only during cool early hours"
       ],
 
       aloneTimeTolerance:
-        "Low to moderate; despite their independence in the field, they are pack-oriented dogs that bond deeply with their owners and can become highly destructive or excessively vocal if left isolated and bored in a yard."
+        "Low to moderate; despite forest independence, it bonds closely with its people and can bark heavily or dig if left isolated without work."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced dog food formulated for highly active, large working breeds, with a preference for high-protein, meat-based formulations.",
+      "Complete, balanced diet formulated for large, high-endurance working dogs, adjusted by age and hunting season.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured small meals daily until six months of age to support steady, robust growth.",
-      adult:
-        "Two measured meals daily to support sustained energy and digestion.",
+        "Three to four measured meals daily until about six months old to support steady large-breed growth.",
+      adult: "Two measured meals each day.",
       senior:
-        "Two portion-controlled meals daily adapted for lower metabolic output and joint support."
+        "Two lighter meals daily scaled to reduced activity and joint health."
     },
 
     guidelines:
-      "Measure daily rations strictly using a digital kitchen scale or standard measuring cup. Large, robust breeds must be kept lean to protect their heavily boned joints. Divide daily food into two distinct meals, restrict vigorous exercise immediately before and after eating, and provide cool, clean drinking water continuously.",
+      "Measure every meal with a kitchen scale or calibrated scoop and keep a lean, hard working body condition beneath the dense coat. Avoid strenuous running immediately before or after eating, and provide fresh water continuously.",
 
     considerations: [
-      "Maintain a strictly lean, muscular body condition; excess weight severely compromises their stamina and mechanical joint health.",
-      "Working dogs in active hunting seasons or freezing winter weather require a significant increase in caloric and protein density.",
-      "Account for all training treats within the total daily caloric allowance.",
-      "Transition between diet formulas gradually over five to seven days to prevent gastrointestinal upset."
+      "Preventing excess weight protects hip and elbow joints over a long working life.",
+      "Increase calorie and protein intake during cold-weather hunting or sledding seasons.",
+      "Count training treats within the daily calorie total.",
+      "Transition gradually over five to seven days when changing foods."
     ],
 
     note:
-      "Caloric needs fluctuate dramatically based on seasonal working activity, outdoor temperature, and age. Consult a veterinarian to establish tailored daily feeding guidelines."
+      "Calorie requirements vary markedly between off-season rest and active hunting; a veterinarian can help set an ideal target weight."
   },
 
   health: {
     overview:
-      "The Jämthund is an exceptionally hardy, primitive, and robust breed with a typical life expectancy of 12 to 14 years. Benefiting from a long history of strict natural selection in harsh Nordic environments, it avoids many frailties of modern breeding. Primary health priorities focus on maintaining orthopedic soundness, as large active breeds are prone to joint dysplasia, alongside monitoring for skin allergies and rare eye conditions.",
+      "The Jämthund is generally a hardy, resilient Nordic breed with a typical lifespan of 12 to 13 years. Officially documented breed health priorities include hip dysplasia and epilepsy, alongside a scientifically established predisposition in intact females to progesterone-related diabetes mellitus during diestrus (linked to elevated mammary growth hormone and insulin resistance). Progressive retinal atrophy (PRA)—unrelated to the prcd mutation—has also been documented in a Swedish case series, and elbow screening is recommended for large working dogs.",
 
     commonConditions: [
-      "Hip dysplasia — developmental laxity and malformation of the coxofemoral joints leading to osteoarthritis, monitored closely through mandatory pre-breeding radiographic screening in Scandinavian countries",
-      "Elbow dysplasia — developmental abnormalities of the elbow joints that can cause forelimb lameness and secondary arthritis",
-      "Skin allergies — environmental sensitivities leading to itchy skin, hot spots, or bacterial infections if the dense undercoat is not properly maintained and dried",
-      "Progressive Retinal Atrophy (PRA) — an inherited retinal disease leading to vision loss, monitored through veterinary ophthalmologist examinations",
-      "Epilepsy — occasional reports of inherited neurological seizure disorders requiring veterinary management"
+      "Hip dysplasia — documented in national breed health monitoring; screened via pre-breeding hip radiography",
+      "Epilepsy — documented by national breed health records as an occurring neurological concern requiring veterinary management",
+      "Progesterone-related diabetes mellitus (in intact females) — scientifically established predisposition in older intact female Swedish Elkhounds during diestrus, associated with growth-hormone-driven insulin resistance",
+      "Progressive retinal atrophy (PRA, non-prcd) — bilateral generalized retinal degeneration causing dim-light vision loss documented in a Swedish veterinary study of nine Jämthunds (prcd mutation excluded)",
+      "Elbow dysplasia and environmental skin irritation — general large-breed orthopedic and dense-undercoat moisture risks"
     ],
 
     preventiveCare: [
-      "Strictly confirm that breeding stock has certified radiographic clearances for hips and elbows.",
-      "Maintain a lean, athletic body condition to prevent unnecessary mechanical wear on the large joints over the dog's lifetime.",
-      "Thoroughly dry the dense double coat after bathing, swimming, or heavy snow work to prevent moisture from becoming trapped near the skin, which causes hotspots.",
-      "Administer rigorous, consistent year-round parasite prevention against ticks, fleas, and heartworms, especially for dogs active in rural woodlands.",
-      "Schedule annual veterinary wellness examinations, vaccinations, and routine health checks."
+      "Confirm parental hip radiographic clearances (and elbow/eye checks where available) before choosing a puppy.",
+      "For intact females over four years old, monitor closely for increased thirst or urination after heat cycles and discuss spaying or veterinary glucose screening with a veterinarian.",
+      "Keep body weight lean throughout life to reduce mechanical stress on large joints.",
+      "Dry the dense double coat thoroughly after swimming or wet snow work to avoid trapped moisture and skin irritation.",
+      "Maintain year-round tick and parasite prevention and annual veterinary checkups."
     ],
 
     recommendedScreenings: [
-      "Radiographic hip dysplasia evaluation through an accredited national screening program prior to breeding",
-      "Radiographic elbow dysplasia evaluation prior to breeding",
-      "Routine ophthalmic evaluation by a board-certified veterinary ophthalmologist"
+      "Hip dysplasia radiographic evaluation prior to breeding",
+      "Elbow dysplasia radiographic evaluation prior to breeding",
+      "Veterinary ophthalmologist eye examination (for PRA monitoring)"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste. The breed has massively powerful jaws and a complete scissor bite; periodic veterinary dental assessments preserve gum health.",
+      "Brush teeth several times per week with dog-safe toothpaste and have the mouth inspected at each routine veterinary visit.",
 
     earCare:
-      "Inspect the erect, pointed ears weekly for dirt, grass seeds, or tick attachments after outdoor work. Clean gently using a veterinarian-recommended ear solution.",
+      "Check the erect, fur-lined ears weekly for ticks, grass seeds, wax, or redness after forest outings, cleaning gently with a vet-approved solution when needed.",
 
     skinCare:
-      "Part the dense, harsh double coat weekly during brushing to inspect the skin for external parasites, ticks, or burrs. The primitive coat requires minimal bathing and maintains its own healthy oils naturally."
+      "Part the thick double coat weekly while brushing to check for ticks, burrs, or dampness close to the skin."
   },
 
   suitability: {
@@ -304,88 +302,100 @@ export const jamthund: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Highly active individuals, hunters, and wilderness enthusiasts requiring a tireless, robust outdoor partner",
-      "Experienced dog owners who understand primitive spitz breeds, extreme independence, and dominant canine behaviors",
-      "Rural households with expansive, securely fenced acreage and immediate access to woodland trails or snow",
-      "Owners who appreciate a highly vocal, alert watchdog and an imposing, wolf-like companion"
+      "Active hunters and outdoorspeople seeking a tireless big-game tracking partner",
+      "Experienced owners familiar with independent Nordic spitz breeds",
+      "Rural homes with spacious, securely fenced grounds and woodland trail access",
+      "Handlers who appreciate a stoic, loyal, and vocal working watchdog"
     ],
 
     notIdealFor: [
-      "First-time dog owners, passive handlers, or those expecting a highly obedient, eager-to-please retriever temperament",
-      "Apartment, condominium, or dense urban dwellers where unavoidable noise and lack of space will cause the dog immense stress",
-      "Households with cats, small pet rodents, or toy dog breeds, given the breed's hardwired, explosive hunting instincts",
-      "Families seeking a highly sociable dog park companion that mixes freely with unfamiliar, dominant dogs",
-      "Sedentary individuals looking for a low-energy indoor pet"
+      "First-time dog owners or households wanting a purely casual companion pet",
+      "Apartments or dense urban areas where booming barks and confined space cause friction",
+      "Homes with pet cats, rabbits, or small rodents due to strong hunting drive",
+      "Owners expecting easy off-leash dog-park mingling with unfamiliar dogs",
+      "Sedentary households or hot climates without cool indoor refuge"
     ]
   },
 
   funFacts: [
-    "Despite its intimidating, wolf-like appearance and fearless nature when facing down a massive moose or bear, the Jämthund is famous in Sweden for being incredibly gentle, patient, and sweet with its own human family.",
-    "For many years, the breed was lumped together in dog shows with the Norwegian Elkhound. It wasn't until 1946 that Swedish enthusiasts successfully argued that the taller, differently marked, and distinctively built Jämthund was a separate breed.",
-    "The breed's distinctive cream-colored facial markings are officially referred to in the standard as 'wolf markings', visually setting them apart from the black-masked Norwegian Elkhound.",
-    "They are specifically bred to track game silently, but once they corner a moose, they use a rhythmic, commanding bark to hold the animal in place and guide the hunter through the dense forest.",
-    "Because of their immense strength and cold-weather endurance, Jämthunds have historically been utilized to pull sleds and serve as military guard dogs in addition to their hunting duties."
+    "Although fearless enough to hold a full-grown moose—and historically even a bear—at bay, the Jämthund is prized in Sweden for its calm, gentle steadiness with its own family.",
+    "For decades the Jämthund and the smaller Norwegian Elkhound were judged as one breed at early canine exhibitions until Sweden granted the Jämthund separate breed status in 1946.",
+    "Its pale grey or cream muzzle and cheek markings—traditionally called 'wolf markings'—help distinguish it from the black-masked Norwegian Elkhound.",
+    "Genetic studies show that roughly three-quarters of investigated Jämthund maternal lineages carry a rare Scandinavian mitochondrial DNA subclade (d1) linked to ancient local wolf-dog admixture.",
+    "Beyond moose hunting, the breed's strength and winter stamina led to historical work pulling sleds and serving as a hardy rural guard dog."
   ],
 
   faq: [
     {
-      question: "What is a Jämthund?",
+      question: "What kind of dog is a Jämthund?",
       answer:
-        "The Jämthund, or Swedish Elkhound, is a large, powerful, and ancient spitz breed from Sweden, prized for its wolf-like appearance, immense stamina, and exceptional ability to track and hold moose at bay."
+        "The Jämthund (Swedish Elkhound) is a large, wolf-like Swedish hunting spitz bred for stamina, courage, and tracking and baying moose across northern forests."
     },
     {
-      question: "What is the difference between a Jämthund and a Norwegian Elkhound?",
+      question: "How does a Jämthund differ from a Norwegian Elkhound?",
       answer:
-        "The Jämthund is significantly larger, taller, and has a more rectangular body. Additionally, the Jämthund has cream or light grey 'wolf markings' on its face, whereas the Norwegian Elkhound typically has a black facial mask."
+        "The Jämthund is taller, heavier, and more rectangular in build, with pale cream or light grey facial markings rather than the Norwegian Elkhound's dark facial mask."
     },
     {
-      question: "How tall and heavy is a Jämthund?",
+      question: "How tall and heavy does a Jämthund get?",
       answer:
-        "Adult males stand 57 to 65 cm at the withers and typically weigh 30 to 35 kg, while females stand 52 to 60 cm and weigh 25 to 30 kg, presenting a robust, muscular silhouette."
+        "Males stand 57 to 65 cm at the withers (ideal 61 cm) and typically weigh 30 to 40 kg; females stand 52 to 60 cm (ideal 56 cm) and typically weigh 25 to 35 kg."
     },
     {
-      question: "How long does a Jämthund live?",
+      question: "How long do Jämthunds live?",
       answer:
-        "Benefiting from strict natural selection in harsh environments, they are a robust and healthy breed, typically enjoying a lifespan of 12 to 14 years."
+        "With good nutrition, regular exercise, and preventive veterinary care, most live 12 to 13 years."
     },
     {
-      question: "Is the Jämthund a good family dog?",
+      question: "Is the Jämthund a good family pet?",
       answer:
-        "Yes, they are deeply devoted, stoically calm, and affectionate with their own families. However, they require a highly active, experienced household and can be dominant around other dogs."
+        "It is calm, steady, and loyal with its own household, but it is a dedicated hunting breed that does not thrive purely as a sedentary companion and needs an experienced, very active owner."
     },
     {
       question: "Can a Jämthund live in an apartment?",
       answer:
-        "No. They are highly active, massive hunting dogs that require vast amounts of daily exercise, mental stimulation, and open space. Their loud, booming bark also makes them unsuited for close neighbors."
+        "No. Its large size, high endurance needs, and powerful baying bark make apartments a poor match."
     },
     {
-      question: "Do Jämthunds shed a lot, and how are they groomed?",
+      question: "Do Jämthunds shed heavily, and how are they groomed?",
       answer:
-        "They are heavy shedders. While their harsh coat naturally repels dirt, they 'blow' their thick undercoat in massive clumps seasonally and require thorough brushing several times a week."
+        "Yes. While the harsh outer coat resists dirt, the dense undercoat sheds heavily during seasonal blowouts and needs thorough brushing several times a week (daily while shedding)."
     },
     {
-      question: "Are Jämthunds hard to train?",
+      question: "What health concerns are documented in Jämthunds?",
       answer:
-        "Yes, they are highly intelligent but fiercely independent, bred to make their own decisions miles away from a hunter. Training requires immense patience, firm leadership, and positive reinforcement."
+        "Documented concerns include hip dysplasia, epilepsy, progesterone-related diabetes mellitus in older intact females, and a non-prcd form of progressive retinal atrophy."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
     "fci-jamthund-official-standard",
     "fci-jamthund-nomenclature",
     "skk-jamthund-breed-standard",
+    "skk-jamthund-breed-profile",
+    "skk-jamthund-english-profile",
     "ukc-jamthund-breed-standard",
+    "pmc-strage-2016-swedish-elkhound-diabetes",
+    "pubmed-20447030-jamthund-pra",
+    "pmc-klutsch-2011-scandinavian-mtdna-d1",
     "wikimedia-jamthund-woods-aanvandare",
-    "wikimedia-jamthund-drvd-anka-friedrich"
+    "wikimedia-jamthund-drvd-anka-friedrich",
+    "the-dog-api"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
-      note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Taxonomy: Canis lupus familiaris Linnaeus, 1758 (ITIS TSN 726821)"
+        }
+      ],
+      verifiedOn: "2026-12-02",
+      note: "Domestic dog subspecies classification verified via NatureServe Explorer / ITIS."
     },
 
     alternateNames: {
@@ -397,13 +407,18 @@ export const jamthund: Breed = {
           locator: "Standard heading: JÄMTHUND (Swedish Elkhound)"
         },
         {
-          id: "ukc-jamthund-breed-standard",
+          id: "skk-jamthund-english-profile",
           role: "verified",
-          locator: "Also heavily referenced globally as the Swedish Elkhound or Moosehound"
+          locator: "Also known as: Swedish Elkhound; Chien d'élan suédois; Swedischer Elchhund; Perro cazador de alces sueco; Jämtlanninpystykorva"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names: Swedish Elkhound"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: "Verified across FCI Standard No. 42 and UKC profiles."
+      verifiedOn: "2026-12-02",
+      note: null
     },
 
     group: {
@@ -416,13 +431,17 @@ export const jamthund: Breed = {
         },
         {
           id: "ukc-jamthund-breed-standard",
-          role: "verified",
+          role: "cited",
           locator: "Northern Breed Group"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.breed_group: Hound"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+      verifiedOn: "2026-12-02",
+      note: "FCI Group 5, Section 2 (with working trial); displayed as Spitz and Primitive."
     },
 
     origin: {
@@ -432,9 +451,19 @@ export const jamthund: Breed = {
           id: "fci-jamthund-official-standard",
           role: "verified",
           locator: "ORIGIN: Sweden"
+        },
+        {
+          id: "skk-jamthund-english-profile",
+          role: "verified",
+          locator: "County of Jämtland, Sweden"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.origin: Jämtland, Sweden"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-02",
       note: null
     },
 
@@ -444,17 +473,26 @@ export const jamthund: Breed = {
         {
           id: "fci-jamthund-official-standard",
           role: "verified",
-          locator: "UTILIZATION, BRIEF HISTORICAL SUMMARY, GENERAL APPEARANCE, BEHAVIOUR / TEMPERAMENT"
+          locator: "UTILIZATION; BRIEF HISTORICAL SUMMARY; GENERAL APPEARANCE; BEHAVIOUR/TEMPERAMENT"
         },
         {
-          id: "skk-jamthund-breed-standard",
+          id: "skk-jamthund-english-profile",
           role: "verified",
-          locator: "Brief history, 1946 recognition, Aksel Lindström efforts, moose hunting utility"
+          locator: "History: 1877 Norwegian Elkhound naming; 1930s debate; 1946 SKK recognition; moose/bear hunting"
+        },
+        {
+          id: "skk-jamthund-breed-profile",
+          role: "verified",
+          locator: "Dedicated hunting dog; moose, bear, lynx, forest birds"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description; breed.history"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note:
-        "Synthesized in original prose from FCI Standard No. 42 and Swedish Kennel Club historical records."
+      verifiedOn: "2026-12-02",
+      note: "Freshly written in original prose grounded in FCI Standard No. 42 and SKK breed profiles."
     },
 
     physical: {
@@ -463,17 +501,16 @@ export const jamthund: Breed = {
         {
           id: "fci-jamthund-official-standard",
           role: "verified",
-          locator: "IMPORTANT PROPORTIONS, HEAD, BODY, TAIL, LIMBS, COAT, COLOUR, HEIGHT"
+          locator: "IMPORTANT PROPORTIONS; HEAD; BODY; TAIL; LIMBS; COAT; COLOUR; HEIGHT"
         },
         {
-          id: "skk-jamthund-breed-standard",
+          id: "skk-jamthund-breed-profile",
           role: "verified",
-          locator: "Morphology, rectangular spitz build, wolf markings, loosely curled tail"
+          locator: "Large rectangular spitz; 57–65 cm males, 52–60 cm females; grey double coat"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note:
-        "Conformation, wolf-like grey coat, cream facial markings, and distinctive features follow official standards."
+      verifiedOn: "2026-12-02",
+      note: null
     },
 
     "physical.height": {
@@ -482,52 +519,83 @@ export const jamthund: Breed = {
         {
           id: "fci-jamthund-official-standard",
           role: "verified",
-          locator: "HEIGHT : Height at withers : Size for dogs : 57-65 cm. Ideal 61 cm. Size for bitches : 52-60 cm. Ideal 56 cm."
+          locator: "HEIGHT: Males 57–65 cm (ideal 61 cm); Females 52–60 cm (ideal 56 cm)"
+        },
+        {
+          id: "skk-jamthund-breed-profile",
+          role: "verified",
+          locator: "Mankhöjd: hanar 57–65 cm, tikar 52–60 cm"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.height.metric: 57–65 cm (male), 52–60 cm (female)"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note:
-        "Preserved in published unit of centimetres (57-65 cm for males and 52-60 cm for females) exactly as specified in the official FCI Standard No. 42."
+      verifiedOn: "2026-12-02",
+      note: "Exact published FCI/SKK centimetres matching The Dog API."
     },
 
     "physical.weight": {
       reliability: "reliable_source",
       sources: [
         {
-          id: "ukc-jamthund-breed-standard",
+          id: "the-dog-api",
           role: "verified",
-          locator: "General working weight references commonly accepted for the breed: males 30-35 kg (66-77 lbs), females 25-30 kg (55-66 lbs)"
+          locator: "breed.weight.metric: 30–40 kg (male), 25–35 kg (female)"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note:
-        "FCI Standard No. 42 specifies height but does not provide exact numerical weight limits. The stored 30-35 kg for males and 25-30 kg for females represent canonical working figures utilized in Swedish and UKC databases."
+      verifiedOn: "2026-12-02",
+      note: "FCI Standard No. 42 and SKK publish no weight limits; stored in exact metric kilograms from The Dog API."
     },
 
     "physical.lifespanYears": {
       reliability: "reliable_source",
       sources: [
         {
-          id: "skk-jamthund-breed-standard",
+          id: "the-dog-api",
           role: "verified",
-          locator: "General lifespan profiles for Nordic hunting dogs (12-14 years)"
+          locator: "breed.life_span: 12-13 years"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: "Supported by kennel club and veterinary actuarial profiles."
+      verifiedOn: "2026-12-02",
+      note: "SKK does not publish a numeric lifespan; stored per The Dog API (12–13 years)."
+    },
+
+    "physical.coatColors": {
+      reliability: "official_standard",
+      sources: [
+        {
+          id: "fci-jamthund-official-standard",
+          role: "verified",
+          locator: "COLOUR: Lighter and darker grey with characteristic light grey or cream markings on muzzle sides, cheeks, throat, chest, belly, legs, and under tail"
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "GET /breeds/{id}/colours (includes non-standard species-wide colors)"
+        }
+      ],
+      verifiedOn: "2026-12-02",
+      note: "Retained only official FCI grey coat with light grey/cream markings; non-standard species-wide colors from The Dog API excluded."
     },
 
     "physical.sheddingLevel": {
       reliability: "reliable_source",
       sources: [
         {
+          id: "skk-jamthund-breed-profile",
+          role: "verified",
+          locator: "Skötsel: double coat with soft undercoat; brush during shedding"
+        },
+        {
           id: "fci-jamthund-official-standard",
           role: "verified",
-          locator: "COAT: HAIR : Topcoat rather close lying... Undercoat short, soft, light, preferably cream coloured."
+          locator: "COAT: dense topcoat with short, soft undercoat"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: "Heavy shedding implied by dense Nordic double coat."
+      verifiedOn: "2026-12-02",
+      note: null
     },
 
     "physical.droolingLevel": {
@@ -536,11 +604,11 @@ export const jamthund: Breed = {
         {
           id: "fci-jamthund-official-standard",
           role: "verified",
-          locator: "Lips : Tight fitting."
+          locator: "Lips: Tight fitting"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: "Tight-fitting lips prevent excessive drooling."
+      verifiedOn: "2026-12-02",
+      note: null
     },
 
     "temperament.traits": {
@@ -549,15 +617,20 @@ export const jamthund: Breed = {
         {
           id: "fci-jamthund-official-standard",
           role: "verified",
-          locator: "BEHAVIOUR / TEMPERAMENT : Courageous and energetic but also stoically calm."
+          locator: "BEHAVIOUR/TEMPERAMENT: Courageous and energetic but also stoically calm"
         },
         {
-          id: "skk-jamthund-breed-standard",
+          id: "skk-jamthund-breed-profile",
           role: "verified",
-          locator: "Loyal to family, dominant with other dogs, high hunting drive."
+          locator: "Egenskaper och mentalitet: stable, courageous, strong hunting drive, independent yet cooperative, marks game by barking"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.temperament: Courageous, intelligent, calm, independent, alert, loyal, devoted"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-02",
       note: null
     },
 
@@ -565,40 +638,43 @@ export const jamthund: Breed = {
       reliability: "estimate",
       sources: [
         {
-          id: "skk-jamthund-breed-standard",
+          id: "skk-jamthund-breed-profile",
           role: "cited",
-          locator: "Working and companion temperament profiling"
+          locator: "Temperament, hunting drive, and baying behavior"
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial 1–5 estimates based on documented Nordic hunting spitz temperament, extreme prey drive, high independence, and highly vocal bark-pointing nature."
+      note: "Editorial 1–5 estimates informed by FCI and SKK breed descriptions."
     },
 
     care: {
       reliability: "general_guidance",
       sources: [
         {
-          id: "skk-jamthund-breed-standard",
+          id: "skk-jamthund-breed-profile",
           role: "cited",
-          locator: "Grooming, Exercise, Training, and Nutrition profiles for Swedish Elkhounds"
+          locator: "Dedicated hunting dog needing active outlet; easy-care double coat brushed during shedding"
         }
       ],
       verifiedOn: null,
-      note:
-        "Combines active aboriginal hunting dog management with double-coat care and secure boundary protocols."
+      note: null
     },
 
     "care.exercise.level": {
       reliability: "reliable_source",
       sources: [
         {
+          id: "skk-jamthund-breed-profile",
+          role: "verified",
+          locator: "Active, physically enduring hunting dog that does not thrive purely as a companion"
+        },
+        {
           id: "fci-jamthund-official-standard",
           role: "verified",
-          locator: "UTILIZATION : Hunting dog... Hence it has to be very strong and of great endurance."
+          locator: "UTILIZATION: Hunting dog requiring great strength and endurance"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-02",
       note: null
     },
 
@@ -606,41 +682,39 @@ export const jamthund: Breed = {
       reliability: "estimate",
       sources: [
         {
-          id: "skk-jamthund-breed-standard",
+          id: "skk-jamthund-breed-profile",
           role: "cited",
-          locator: "Exercise recommendations for rigorous large hunting dogs"
+          locator: "High endurance and active hunting needs"
         }
       ],
       verifiedOn: null,
-      note:
-        "Estimated 90 to 120 minutes of daily activity reflects the extreme exercise demands of an athletic, tireless big-game hunting spitz."
+      note: "Estimated 90–120 minutes daily reflecting large Nordic hunting spitz endurance."
     },
 
     "care.livingEnvironment.apartmentSuitable": {
       reliability: "estimate",
       sources: [
         {
-          id: "skk-jamthund-breed-standard",
+          id: "skk-jamthund-breed-profile",
           role: "cited",
-          locator: "Extreme high energy, loud hunting bark, and need for open movement"
+          locator: "Dedicated hunting dog not thriving solely as a companion"
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial evaluation that massive size, high physical energy, intense hunting drive, and vocal habits make apartment living highly unsuitable."
+      note: "Editorial suitability assessment."
     },
 
     "care.livingEnvironment.houseWithYardSuitable": {
-      reliability: "reliable_source",
+      reliability: "estimate",
       sources: [
         {
-          id: "skk-jamthund-breed-standard",
-          role: "verified",
-          locator: "Exercise and highly secure fenced-yard recommendations"
+          id: "skk-jamthund-breed-profile",
+          role: "cited",
+          locator: "Active outdoor hunting lifestyle"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: null
+      verifiedOn: null,
+      note: "Editorial suitability assessment."
     },
 
     "care.livingEnvironment.climates": {
@@ -649,49 +723,30 @@ export const jamthund: Breed = {
         {
           id: "fci-jamthund-official-standard",
           role: "verified",
-          locator: "COAT: HAIR : Topcoat rather close lying... Undercoat short, soft (protecting against severe cold)."
+          locator: "COAT: dense weatherproof Nordic double coat"
         }
       ],
-      verifiedOn: "2026-11-17",
+      verifiedOn: "2026-12-02",
       note: null
     },
 
     "care.livingEnvironment.aloneTimeTolerance": {
-      reliability: "general_guidance",
-      sources: [
-        {
-          id: "skk-jamthund-breed-standard",
-          role: "cited",
-          locator: "Social nature with family, pack-oriented"
-        }
-      ],
+      reliability: "estimate",
+      sources: [],
       verifiedOn: null,
-      note: null
+      note: "Editorial assessment."
     },
 
     nutrition: {
       reliability: "general_guidance",
-      sources: [
-        {
-          id: "skk-jamthund-breed-standard",
-          role: "cited",
-          locator: "Nutrition: High-quality food formulated for highly active large working breeds"
-        }
-      ],
+      sources: [],
       verifiedOn: null,
-      note:
-        "Standard nutritional recommendations for large, highly active, and efficient primitive breeds."
+      note: "General large working-breed nutrition guidance."
     },
 
     "nutrition.feedingFrequency": {
       reliability: "general_guidance",
-      sources: [
-        {
-          id: "skk-jamthund-breed-standard",
-          role: "cited",
-          locator: "Life-stage feeding guidance and divided meals"
-        }
-      ],
+      sources: [],
       verifiedOn: null,
       note: "Standard canine life-stage feeding schedule."
     },
@@ -700,55 +755,82 @@ export const jamthund: Breed = {
       reliability: "reliable_source",
       sources: [
         {
-          id: "skk-jamthund-breed-standard",
+          id: "skk-jamthund-breed-profile",
           role: "verified",
-          locator: "Health overview: Extremely healthy primitive breed, natural selection eliminated most genetic issues. Monitor for hip dysplasia and skin allergies."
+          locator: "Hälsa: generally healthy, though epilepsy and hip dysplasia (HD) occur"
+        },
+        {
+          id: "pmc-strage-2016-swedish-elkhound-diabetes",
+          role: "verified",
+          locator: "Swedish Elkhounds predisposed to progesterone-related diabetes mellitus during diestrus (n=84 intact females >4 yr)"
+        },
+        {
+          id: "pubmed-20447030-jamthund-pra",
+          role: "verified",
+          locator: "Bilateral generalized retinal degeneration (PRA) documented in nine Swedish Jämthunds; prcd mutation excluded"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note:
-        "Synthesizes kennel club veterinary health data and rustic working dog priorities."
+      verifiedOn: "2026-12-02",
+      note: null
     },
 
     "health.commonConditions": {
       reliability: "reliable_source",
       sources: [
         {
-          id: "skk-jamthund-breed-standard",
+          id: "skk-jamthund-breed-profile",
           role: "verified",
-          locator: "Hip dysplasia, elbow dysplasia, skin allergies, Progressive Retinal Atrophy (PRA)"
+          locator: "Hälsa: epilepsy and hip dysplasia (HD) occur"
+        },
+        {
+          id: "pmc-strage-2016-swedish-elkhound-diabetes",
+          role: "verified",
+          locator: "Progesterone-related diabetes mellitus and GH-linked insulin resistance in intact female Swedish Elkhounds"
+        },
+        {
+          id: "pubmed-20447030-jamthund-pra",
+          role: "verified",
+          locator: "Non-prcd PRA in nine Swedish Jämthund dogs"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note:
-        "Details documented conditions in original prose without prohibited registry terms."
+      verifiedOn: "2026-12-02",
+      note: "Distinguishes SKK-documented HD/epilepsy and peer-reviewed diestrous diabetes and PRA case series from general large-breed risks."
     },
 
     "health.preventiveCare": {
       reliability: "general_guidance",
       sources: [
         {
-          id: "skk-jamthund-breed-standard",
+          id: "skk-jamthund-breed-profile",
           role: "cited",
-          locator: "Routine care, joint monitoring, coat drying, and veterinary wellness checks"
+          locator: "Check parental health status before buying a puppy"
+        },
+        {
+          id: "pmc-strage-2016-swedish-elkhound-diabetes",
+          role: "cited",
+          locator: "Diestrus insulin-resistance monitoring in older intact females"
         }
       ],
       verifiedOn: null,
-      note: "Standard preventive care protocol tailored to large wilderness hunting dogs."
+      note: null
     },
 
     "health.recommendedScreenings": {
       reliability: "reliable_source",
       sources: [
         {
-          id: "skk-jamthund-breed-standard",
+          id: "skk-jamthund-breed-profile",
           role: "verified",
-          locator: "Mandatory/Recommended health programs in Sweden: Radiographic hip and elbow dysplasia screening."
+          locator: "Parental health checks including hip dysplasia (HD)"
+        },
+        {
+          id: "pubmed-20447030-jamthund-pra",
+          role: "cited",
+          locator: "Ophthalmic evaluation for non-prcd PRA"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note:
-        "Screenings reflect the breeding health programs in Scandinavian registries."
+      verifiedOn: "2026-12-02",
+      note: null
     },
 
     "health.dentalCare": {
@@ -757,11 +839,11 @@ export const jamthund: Breed = {
         {
           id: "fci-jamthund-official-standard",
           role: "cited",
-          locator: "Jaws/Teeth : Scissors bite."
+          locator: "Jaws/Teeth: Scissors bite"
         }
       ],
       verifiedOn: null,
-      note: "Standard home dental hygiene guidelines."
+      note: null
     },
 
     "health.earCare": {
@@ -770,51 +852,60 @@ export const jamthund: Breed = {
         {
           id: "fci-jamthund-official-standard",
           role: "cited",
-          locator: "Ear : High set, perfectly erect, pointed and sensitive in use... Inside of ears well covered with hair."
+          locator: "Ears: High-set, erect, pointed, well covered with hair inside"
         }
       ],
       verifiedOn: null,
-      note: "Routine ear care protocol for erect ears."
+      note: null
     },
 
     "health.skinCare": {
       reliability: "general_guidance",
       sources: [
         {
-          id: "fci-jamthund-official-standard",
+          id: "skk-jamthund-breed-profile",
           role: "cited",
-          locator: "Coat texture: Topcoat rather close lying... Undercoat short, soft"
+          locator: "Double coat with soft undercoat"
         }
       ],
       verifiedOn: null,
-      note: "General skin and double-coat care guidelines."
+      note: null
     },
 
     suitability: {
       reliability: "estimate",
       sources: [
         {
-          id: "skk-jamthund-breed-standard",
+          id: "skk-jamthund-breed-profile",
           role: "cited",
-          locator: "About the breed, Temperament, and working lifestyle"
+          locator: "Dedicated hunting dog that does not thrive purely as a companion"
         }
       ],
       verifiedOn: null,
-      note:
-        "Suitability evaluations are editorial recommendations based on breed temperament, extreme independence, high prey drive, and massive exercise demands."
+      note: "Editorial suitability assessment."
     },
 
     funFacts: {
       reliability: "reliable_source",
       sources: [
         {
-          id: "skk-jamthund-breed-standard",
+          id: "skk-jamthund-english-profile",
           role: "verified",
-          locator: "Aksel Lindström 1946 recognition, distinction from Norwegian Elkhound, 'wolf markings', moose hunting bark, sledding history"
+          locator: "1946 separate recognition from Norwegian Elkhound; moose and bear hunting"
+        },
+        {
+          id: "fci-jamthund-official-standard",
+          role: "verified",
+          locator: "Light grey or cream markings on muzzle and cheeks"
+        },
+        {
+          id: "pmc-klutsch-2011-scandinavian-mtdna-d1",
+          role: "verified",
+          locator: "74% of investigated Jämthund lineages carry Scandinavian mtDNA subclade d1"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note: "Verified historical folklore and working heritage facts."
+      verifiedOn: "2026-12-02",
+      note: null
     },
 
     faq: {
@@ -823,19 +914,28 @@ export const jamthund: Breed = {
         {
           id: "fci-jamthund-official-standard",
           role: "verified",
-          locator: "Origin, height (57-65 cm / 52-60 cm), coat, colors, distinction from Norwegian Elkhound, and hunting utility"
+          locator: "Height (57–65 cm / 52–60 cm), coat, wolf markings"
         },
         {
-          id: "skk-jamthund-breed-standard",
+          id: "skk-jamthund-breed-profile",
           role: "verified",
-          locator: "Weight (30-35 kg / 25-30 kg), lifespan (12-14 years), apartment living, family suitability, high prey drive, and grooming"
+          locator: "Hunting focus, epilepsy, hip dysplasia, double-coat care"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "Weight (30–40 kg / 25–35 kg) and lifespan (12–13 years)"
+        },
+        {
+          id: "pmc-strage-2016-swedish-elkhound-diabetes",
+          role: "verified",
+          locator: "Progesterone-related diabetes mellitus in intact females"
         }
       ],
-      verifiedOn: "2026-11-17",
-      note:
-        "FAQ answers synthesize verified standards and national kennel club publications without naming registries in prose."
+      verifiedOn: "2026-12-02",
+      note: "Living and training answers pair verified breed facts with general Nordic hunting-spitz guidance."
     }
   },
 
-  updatedOn: "2026-11-17"
+  updatedOn: "2026-12-02"
 };
