@@ -1,22 +1,24 @@
 import type { Breed } from "../../schema/breed.types";
 
-export const plott_hound: Breed = {
-  slug: "plott-hound",
-  name: "Plott Hound",
+export const sarplaninac: Breed = {
+  slug: "sarplaninac",
+  name: "Šarplaninac",
   scientificName: null,
   alternateNames: [
-    "Plott",
+    "Yugoslavian Shepherd Dog Šarplanina",
+    "Illyrian Sheepdog",
+    "Sar Mountain Dog",
   ],
-  group: "Hound",
+  group: "Working",
   origin: {
-    country: "North Carolina, United States",
+    country: "Šar Mountains region (Serbia, North Macedonia, Kosovo, Albania)",
     region: null,
   },
   images: [],
   overview: {
     summary: null,
-    description: "Athletic, streamlined, and powerful scent hound with distinctive brindle coat, known for its intelligence, courage, and exceptional tracking ability. Originally bred for big-game hunting including bear and boar.",
-    history: "Developed in the mountains of North Carolina by German immigrant Johannes Georg Plott from German Hanoverian Schweisshunds brought in the 1750s. Perfected over generations for big-game hunting in the Appalachian Mountains. The only coonhound breed not descended from foxhounds and official state dog of North Carolina.",
+    description: "Large, robust livestock guardian dog from the Balkan region with a dense, weather-resistant double coat and calm, independent protective nature. This ancient molossoid-type breed is known for its powerful build and natural guardian instincts.",
+    history: "Ancient molossoid-type livestock guardian breed developed in the Šar Mountains region, used for centuries to protect sheep from wolves and bears. First standardized by the Yugoslavian Kennel Club in 1939 and recognized by the FCI in 1957 as the Yugoslav Shepherd Dog—Sharplanina.",
     originalPurpose: null,
     currentRoles: [],
   },
@@ -25,28 +27,28 @@ export const plott_hound: Breed = {
     height: {
       unit: "cm",
       male: {
-        min: 51,
-        max: 64,
+        min: 61,
+        max: 70,
       },
       female: {
-        min: 51,
-        max: 58,
+        min: 56,
+        max: 66,
       },
     },
     weight: {
       unit: "kg",
       male: {
-        min: 23,
-        max: 27,
+        min: 35,
+        max: 55,
       },
       female: {
-        min: 18,
-        max: 25,
+        min: 30,
+        max: 50,
       },
     },
     lifespanYears: {
-      min: 12,
-      max: 14,
+      min: 11,
+      max: 13,
     },
     coatType: null,
     coatLength: null,
@@ -75,11 +77,12 @@ export const plott_hound: Breed = {
   },
   temperament: {
     traits: [
-      "Loyal",
-      "alert",
+      "Independent",
+      "protective",
+      "loyal",
+      "calm",
       "courageous",
-      "intelligent",
-      "devoted",
+      "confident",
     ],
     scores: {
       affection: null,

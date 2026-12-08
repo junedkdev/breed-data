@@ -299,6 +299,8 @@ import { russo_european_laika } from "./russo_european_laika";
 import { border_terrier } from "./border_terrier";
 import { redbone_coonhound } from "./redbone_coonhound";
 import { anglo_francais_de_petite_venerie } from "./anglo_francais_de_petite_venerie";
+import { korean_jindo } from "./korean_jindo";
+import { welsh_corgi_pembroke } from "./welsh_corgi_pembroke";
 
 
 export const breedData: readonly Breed[] = [
@@ -597,4 +599,6 @@ export const breedData: readonly Breed[] = [
   border_terrier,
   redbone_coonhound,
   anglo_francais_de_petite_venerie,
+  korean_jindo,
+  welsh_corgi_pembroke,
 ];

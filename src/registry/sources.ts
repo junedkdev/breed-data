@@ -8089,7 +8089,7 @@ export const sources = defineSources({
     accessedOn: "2026-10-25",
     note: "Austrian breed profile reporting an average lifespan of 12–14 years ('Durchschnittliche Lebenserwartung: 12-14 Jahre'), low grooming needs, watchful nature, and requirement for outdoor space.",
   },
-  "pubmed-tyrolean-hound-inbreeding-2009": {
+"pubmed-tyrolean-hound-inbreeding-2009": {
     id: "pubmed-tyrolean-hound-inbreeding-2009",
     name: "Voges & Distl (2009) — Inbreeding trends and pedigree analysis of Bavarian mountain hounds, Hanoverian hounds and Tyrolean hounds",
     publisher: "Journal of Animal Breeding and Genetics / PubMed (PMID: 19765162)",
@@ -8097,7 +8097,7 @@ export const sources = defineSources({
     type: "scientific",
     commercialUse: "reference_only",
     publishedOn: "2009-10-01",
-    accessedOn: "2026-10-25",
+    accessedOn: "2026-12-08",
     note: "Peer-reviewed pedigree analysis of 1,167 Tyrolean Hounds registered between 1992 and 2004 (with pedigree records from the 1960s onward), reporting a 5.0-year generation interval, 9.5% mean inbreeding coefficient, 4.3 effective founder genomes, effective population size Ne = 26.5, and 77.9% genetic contribution from the top 10 ancestors.",
   },
   "fci-bernese-mountain-dog-nomenclature": {
@@ -21052,153 +21052,153 @@ export const sources = defineSources({
     note: "Peer-reviewed retrospective study in Journal of Veterinary Internal Medicine (2008 Nov-Dec;22(6):1296-1300, PMID 18976285) finding Nordic Spitz breeds overrepresented (11 of 13 cases) among middle-aged pregnant bitches diagnosed with gestational diabetes mellitus (GDM).",
     publisher: "Journal of Veterinary Internal Medicine (PubMed / NIH)"
   },
-  "akc-plott-breed-standard": {
+"akc-plott-breed-standard": {
     id: "akc-plott-breed-standard",
     name: "American Kennel Club - Official Standard of the Plott",
     url: "https://images.akc.org/pdf/breeds/standards/Plott.pdf",
     type: "official_breed_standard",
     publishedOn: "1998-10-01",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official AKC breed standard (Hound Group; approved June 1998, effective October 1, 1998). Establishes height at withers (males 20-25 inches, females 20-23 inches), weight in hunting condition (males 50-60 pounds, females 40-55 pounds), ear spread (18-20 in males, 17-19 in females), smooth glossy coat with rare double coats, brindle/solid black/saddle/buckskin colours, rump identification-mark allowance, disqualifications (bloodhound-like ears extending past nose; splayed feet), and bold, loyal temperament.",
     publisher: "American Kennel Club"
   },
-  "akc-plott-hound-breed-profile": {
+"akc-plott-hound-breed-profile": {
     id: "akc-plott-hound-breed-profile",
     name: "American Kennel Club - Plott Hound Dog Breed Information",
     url: "https://www.akc.org/dog-breeds/plott-hound/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official AKC breed profile covering 1750 Johannes Plott and Henry Plott North Carolina history, Hanoverian Hound ancestry, 2006 AKC recognition, height (20-25 in male, 20-23 in female), weight (50-60 lb male, 40-55 lb female), life expectancy (12-14 years), low-to-moderate shedding, high barking/energy traits, hip dysplasia screening, and pendant ear-infection care.",
     publisher: "American Kennel Club"
   },
-  "ukc-plott-hound-breed-standard": {
+"ukc-plott-hound-breed-standard": {
     id: "ukc-plott-hound-breed-standard",
     name: "United Kennel Club - Plott Hound Breed Standard",
     url: "https://www.ukcdogs.com/plott-hound",
     type: "official_breed_standard",
     publishedOn: null,
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official UKC breed standard (Scenthound Group, first recognized by UKC in 1946) confirming Plott Hound breed designation, conformation, brindle preference with solid black and limited chest/feet white allowance, and rugged working hound temperament.",
     publisher: "United Kennel Club"
   },
-  "nc-history-plott-hound-state-dog": {
+"nc-history-plott-hound-state-dog": {
     id: "nc-history-plott-hound-state-dog",
     name: "North Carolina History Project - Plott Hound: The State Dog",
     url: "https://northcarolinahistory.org/encyclopedia/plott-hound-the-state-dog/",
     type: "other",
     publishedOn: null,
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Historical encyclopedia entry by Jessica Lee Thompson documenting the Plott Hound's North Carolina heritage, 1989 designation by the North Carolina General Assembly as Official State Dog, and the 2009 North Carolina Highway Historical Marker in Waynesville.",
     publisher: "North Carolina History Project"
   },
-  "pubmed-spellacy-1983-plott-hound-mps1": {
+"pubmed-spellacy-1983-plott-hound-mps1": {
     id: "pubmed-spellacy-1983-plott-hound-mps1",
     name: "A canine model of human alpha-L-iduronidase deficiency (PNAS 1983)",
     url: "https://pubmed.ncbi.nlm.nih.gov/6412235/",
     type: "scientific",
     publishedOn: "1983-10-01",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Peer-reviewed landmark study by Spellacy et al. (Proc Natl Acad Sci U S A 1983 Oct;80(19):6091-6095, PMID 6412235) describing autosomal-recessive alpha-L-iduronidase deficiency (Mucopolysaccharidosis Type I / MPS I, resembling human Hurler-Scheie syndrome) discovered in three Plott Hound littermates.",
     publisher: "Proceedings of the National Academy of Sciences / PubMed"
   },
-  "pubmed-menon-1992-canine-idua-mps1": {
+"pubmed-menon-1992-canine-idua-mps1": {
     id: "pubmed-menon-1992-canine-idua-mps1",
     name: "Architecture of the canine IDUA gene and mutation underlying canine mucopolysaccharidosis I (Genomics 1992)",
     url: "https://pubmed.ncbi.nlm.nih.gov/1339393/",
     type: "scientific",
     publishedOn: "1992-11-01",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Peer-reviewed molecular genetics study by Menon, Tieu, and Neufeld (Genomics 1992 Nov;14(3):763-768, PMID 1339393) identifying the canine IDUA splice-site mutation causing retention of intron 1 and a premature termination codon underlying canine Mucopolysaccharidosis I (MPS I) in the Plott Hound lineage.",
     publisher: "Genomics / PubMed"
   },
-  "wikimedia-plott-hound-emery": {
+"wikimedia-plott-hound-emery": {
     id: "wikimedia-plott-hound-emery",
     name: "Wikimedia Commons - File:Plott Hound.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Plott_Hound.jpg",
     type: "other",
     publishedOn: "2012-07-18",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "High-resolution photograph (2658 x 1771 px) of an adult brindle Plott Hound by James Emery (captured 2008-12-26 on Canon PowerShot A630, originally published on Flickr ID 3154571815, uploaded to Wikimedia Commons by Ltshears via Flickr upload bot on 2012-07-18). Licensed under CC BY 2.0 Generic.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-plotthound-brindle1-canarian": {
+"wikimedia-plotthound-brindle1-canarian": {
     id: "wikimedia-plotthound-brindle1-canarian",
     name: "Wikimedia Commons - File:Plotthound-brindle1.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Plotthound-brindle1.jpg",
     type: "other",
     publishedOn: "2022-12-08",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "High-resolution profile photograph (1973 x 1664 px) of a brindle Plott Hound by Canarian (EXIF capture date 2022-12-02, uploaded 2022-12-08). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "fci-bavarian-mountain-scent-hound-official-standard": {
+"fci-bavarian-mountain-scent-hound-official-standard": {
     id: "fci-bavarian-mountain-scent-hound-official-standard",
     name: "FCI - Bavarian Mountain Scent Hound (Bayerischer Gebirgsschweisshund) Official Breed Standard No. 217",
     url: "https://www.fci.be/Nomenclature/Standards/217g06-en.pdf",
     type: "official_breed_standard",
     publishedOn: "2017-09-22",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official English FCI Standard No. 217 (valid standard dated 2017-08-22, English publication dated 2017-09-22). Covers German origin in Bavaria (post-1870 Baron Karg-Bebenburg cross of Hanoverian and red Mountain Scenthounds, 1912 Munich club), Group 6 Section 2 Leash (scent) Hounds classification with working trial, 1:1.15-1:1.25 body proportions, spoon-shaped feet, 'Bracken Star' chest patch, dense moderately harsh red/fawn/deer-grey coat, strict withers height (males 47-52 cm, females 44-48 cm, no departure permitted), and ideal weight (males 20-30 kg, females 17-25 kg).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "fci-bavarian-mountain-scent-hound-nomenclature": {
+"fci-bavarian-mountain-scent-hound-nomenclature": {
     id: "fci-bavarian-mountain-scent-hound-nomenclature",
     name: "FCI - Bayerischer Gebirgsschweisshund Breed Nomenclature (No. 217)",
     url: "https://www.fci.be/en/nomenclature/BAYERISCHER-GEBIRGSSCHWEISSHUND-217.html",
     type: "official_breed_standard",
     publishedOn: "2017-09-22",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official FCI breed nomenclature record confirming Germany as country of origin, Group 6 Section 2 Leash (scent) Hounds classification subject to a working trial, definitive recognition date (1959-11-14), and official multilingual names (Bayerischer Gebirgsschweisshund, Bavarian Mountain Scent Hound, Chien de Rouge de Bavière).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "akc-bavarian-mountain-scent-hound-breed-profile": {
+"akc-bavarian-mountain-scent-hound-breed-profile": {
     id: "akc-bavarian-mountain-scent-hound-breed-profile",
     name: "American Kennel Club - Bavarian Mountain Scent Hound Dog Breed Information",
     url: "https://www.akc.org/dog-breeds/bavarian-mountain-scent-hound/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official AKC breed profile (Foundation Stock Service) documenting German origin, height (17-20.5 inches), weight (37-66 pounds), life expectancy (12-15 years), moderate shedding, low grooming (2/5), trainability (4/5), quiet barking level (2/5), and loyal, reserved-with-strangers temperament.",
     publisher: "American Kennel Club"
   },
-  "bmhs-gb-hip-dysplasia": {
+"bmhs-gb-hip-dysplasia": {
     id: "bmhs-gb-hip-dysplasia",
     name: "Bavarian Mountain Hound Society of Great Britain - Hip Dysplasia",
     url: "http://www.bmhs.org.uk/hip-dysplasia.html",
     type: "breed_club",
     publishedOn: null,
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official UK breed society health resource explaining BVA/KC radiographic hip scoring for Bavarian Mountain Hounds aged one year or older, reporting a breed mean score of approximately 10 (range 4-20+) and advising breeding from hounds scoring below the breed mean.",
     publisher: "Bavarian Mountain Hound Society of Great Britain"
   },
-  "bmhs-gb-epilepsy": {
+"bmhs-gb-epilepsy": {
     id: "bmhs-gb-epilepsy",
     name: "Bavarian Mountain Hound Society of Great Britain - Epilepsy",
     url: "http://www.bmhs.org.uk/epilepsy.html",
     type: "breed_club",
     publishedOn: null,
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official UK breed society health page documenting inherited idiopathic epilepsy in Bavarian Mountain Hound bloodlines (typically emerging between 1 and 5 years of age), pedigree-based prevention, and participation in canine epilepsy genetics research.",
     publisher: "Bavarian Mountain Hound Society of Great Britain"
   },
-  "wikimedia-bavarian-mountain-scenthound-canarian": {
+"wikimedia-bavarian-mountain-scenthound-canarian": {
     id: "wikimedia-bavarian-mountain-scenthound-canarian",
     name: "Wikimedia Commons - File:Bavarian Mountain Scenthound.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Bavarian_Mountain_Scenthound.jpg",
     type: "other",
     publishedOn: "2018-01-27",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "High-resolution photograph (1709 x 1415 px) of an adult Bavarian Mountain Scenthound in profile by Canarian (EXIF capture date 2017-12-09, uploaded 2018-01-27). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-deer-red-bavarian-mountain-hound-antham1616": {
+"wikimedia-deer-red-bavarian-mountain-hound-antham1616": {
     id: "wikimedia-deer-red-bavarian-mountain-hound-antham1616",
     name: "Wikimedia Commons - File:Deer Red Bavarian Mountain Hound.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Deer_Red_Bavarian_Mountain_Hound.jpg",
     type: "other",
     publishedOn: "2019-08-22",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "High-resolution photograph (3264 x 2448 px) of a two-year-old deer-red female Bavarian Mountain Hound by Antham1616 (EXIF capture date 2019-08-22, uploaded 2019-08-22). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
@@ -28889,6 +28889,326 @@ export const sources = defineSources({
     accessedOn: "2026-12-08",
     note: "Curated veterinary genetics database record (OMIA:002084-9615, Variant ID 109, Chr 1) documenting the pathogenic PIGN missense variant (c.398C>T; p.T133I) causing paroxysmal dyskinesia in the Soft Coated Wheaten Terrier (VBO_0201260, Kolicheski et al. 2016/2017).",
     publisher: "Online Mendelian Inheritance in Animals (OMIA) / University of Sydney"
+  },
+  "ncleg-1989-plott-hound-state-dog": {
+    id: "ncleg-1989-plott-hound-state-dog",
+    name: "North Carolina General Assembly - Session Law 1989-773 (Official State Dog)",
+    url: "https://www.ncleg.net/EnactedLegislation/SessionLaws/HTML/1989-1990/SL1989-773.html",
+    type: "other",
+    publishedOn: "1989-08-12",
+    accessedOn: "2026-12-08",
+    note: "Primary legislative text of North Carolina General Assembly 1989 Session Law Chapter 773 (Senate Bill 832, N.C. Gen. Stat. § 145-13) officially adopting the Plott Hound as the State Dog of North Carolina.",
+    publisher: "North Carolina General Assembly"
+  },
+  "omia-000664-9615-mps1-idua": {
+    id: "omia-000664-9615-mps1-idua",
+    name: "OMIA 000664-9615: Mucopolysaccharidosis I (IDUA) in Canis lupus familiaris",
+    url: "https://omia.org/OMIA000664/9615/",
+    type: "scientific",
+    publishedOn: "2026-10-21",
+    accessedOn: "2026-12-08",
+    note: "Curated veterinary genetics database record (OMIA:000664-9615) documenting autosomal-recessive Mucopolysaccharidosis I (MPS I) in the Plott Hound lineage, first recognized in three affected littermates in 1982 and caused by a G>A transition in the donor splice site of intron 1 of the IDUA gene (Menon et al. 1992).",
+    publisher: "Online Mendelian Inheritance in Animals (OMIA) / University of Sydney"
+  },
+  "fci-korea-jindo-dog-official-standard": {
+    id: "fci-korea-jindo-dog-official-standard",
+    name: "FCI - Korea Jindo Dog Official Breed Standard No. 334",
+    url: "https://www.fci.be/Nomenclature/Standards/334g05-en.pdf",
+    type: "official_breed_standard",
+    publishedOn: "2005-07-13",
+    accessedOn: "2026-12-08",
+    note: "Official English FCI Standard No. 334 (valid official standard dated 2004-11-09, published 2005-07-13). Covers Korean origin on Jindo Island (native names Jindo-kae / Jindo-kyon), Group 5 Section 5 Asian Spitz and related breeds classification without working trial, 10:10.5 height-to-length ratio, blunt-triangle head, tight thin black lips, strong scissor bite, small oblique dark brown almond eyes, forward-angled thick triangular erect ears, dewlap-free muscular neck, high-set profusely feathered sickle or rolled tail, cat feet, stiff stand-off double coat with soft dense light undercoat, six colours (red fawn, white, black, black and tan, wolf grey, brindle), withers height (males 50-55 cm, ideal 53-54 cm; bitches 45-50 cm, ideal 48-49 cm), weight (males 18-23 kg, bitches 15-19 kg), and faithful, clean, sparing-eating, hunting temperament.",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "fci-korea-jindo-dog-nomenclature": {
+    id: "fci-korea-jindo-dog-nomenclature",
+    name: "FCI - Korea Jindo Dog Breed Nomenclature (No. 334)",
+    url: "https://www.fci.be/en/nomenclature/KOREA-JINDO-DOG-334.html",
+    type: "official_breed_standard",
+    publishedOn: "2005-07-13",
+    accessedOn: "2026-12-08",
+    note: "Official FCI breed nomenclature record confirming Republic of Korea as country of origin, Group 5 Section 5 Asian Spitz and related breeds classification without working trial, provisional acceptance date (1995-03-10), definitive acceptance date (2005-07-06), valid official standard date (2004-11-09), English publication date (2005-07-13), and official multilingual names (Korea Jindo Dog, Jindo Coréen, Koreanischer Jindo).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "rkc-korean-jindo-breed-standard": {
+    id: "rkc-korean-jindo-breed-standard",
+    name: "The Royal Kennel Club - Korean Jindo (Imp) Breed Standard",
+    url: "https://www.royalkennelclub.com/breed-standards/utility/korean-jindo-imp/",
+    type: "official_breed_standard",
+    publishedOn: "2025-04-01",
+    accessedOn: "2026-12-08",
+    note: "Official Royal Kennel Club Imported Breed Register standard (Utility Group, updated April 2025) confirming blunt-triangle wrinkle-free head with 2:3 nose-to-stop vs. stop-to-occiput ratio, almond dark brown eyes, forward-inclined triangular erect ears, scissor bite, stiff stand-off double coat, six accepted colour varieties with detailed tan-point placement, and UK imported height range (dogs 48-53 cm, bitches 46-51 cm).",
+    publisher: "The Royal Kennel Club"
+  },
+  "rkc-korean-jindo-breed-profile": {
+    id: "rkc-korean-jindo-breed-profile",
+    name: "The Royal Kennel Club - Korean Jindo (Imp) Breeds A to Z",
+    url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/korean-jindo-imp/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-08",
+    note: "Official Royal Kennel Club Breeds A to Z profile confirming Korean national breed status, Jindo Island isolation until 1984, 1938 National Treasure declaration sparing the breed in WWII, specialist-owner requirement, dominance toward other dogs, medium size, small house and small/medium garden suitability, up to 1 hour daily exercise baseline, Sheds Yes, lifespan over 10 years, Breed Watch Category 1, and Good Practice priority for genetic diversity.",
+    publisher: "The Royal Kennel Club"
+  },
+  "akc-korean-jindo-dog-breed-profile": {
+    id: "akc-korean-jindo-dog-breed-profile",
+    name: "American Kennel Club - Korean Jindo Dog Breed Information",
+    url: "https://www.akc.org/dog-breeds/korean-jindo-dog/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-08",
+    note: "Official AKC breed profile (Foundation Stock Service since January 2008, Non-Sporting Group designation) documenting 1988 Seoul Olympic Opening Ceremonies appearance, life expectancy (14-15 years; often 14+ years), US measurements (19-22 in / 40-50 lb males, 17-20 in / 30-40 lb females), dirt-repelling odourless double coat with twice-yearly month-long undercoat blows, early natural housebreaking, sparing/light eating habits, escape-artist crate and yard ingenuity, stranger restraint aversion, same-sex dog aggression, lure coursing/agility/sled dog athleticism, and health overview highlighting hypothyroidism and discoid lupus.",
+    publisher: "American Kennel Club"
+  },
+  "skk-korea-jindo-dog-profile": {
+    id: "skk-korea-jindo-dog-profile",
+    name: "Svenska Kennelklubben (SKK) - Korea jindo dog Rasprofil",
+    url: "https://www.skk.se/hundraser/korea-jindo-dog/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-08",
+    note: "Official Swedish Kennel Club (SKK) breed profile confirming South Korean origin, FCI Group 5 classification, height (50-55 cm males, 45-50 cm females), weight (18-23 kg males, 15-19 kg females), easy-care double coat, high activity rating, strong primitive hunting instincts requiring an experienced dog owner, and scarce Swedish population.",
+    publisher: "Svenska Kennelklubben"
+  },
+  "kjdaa-korean-jindo-health": {
+    id: "kjdaa-korean-jindo-health",
+    name: "Korean Jindo Dog Association of America (KJDAA) - Breed Health",
+    url: "http://www.jindos.org/health.html",
+    type: "breed_club",
+    publishedOn: null,
+    accessedOn: "2026-12-08",
+    note: "Official US parent breed club (KJDAA) health page identifying Discoid Lupus Erythematosus (DLE, exacerbated by UV sunlight) and Hypothyroidism (noted to manifest with aggression, thinned coat, and darkened skin) as present in the breed, logging sporadic cases in pedigreed Jindos (senior cataracts, corneal dystrophy, Grade 1 patellar luxation, cystinuria, pemphigus erythematosus/foliaceus, seizures, spondylosis, suspected Cushing's), and noting unvalidated Embark carrier flags for cmr1 (BEST1) and DM (SOD1) with no affected pedigreed dogs.",
+    publisher: "Korean Jindo Dog Association of America"
+  },
+  "kjdaa-korean-jindo-code-of-ethics-2024": {
+    id: "kjdaa-korean-jindo-code-of-ethics-2024",
+    name: "Korean Jindo Dog Association of America (KJDAA) - Code of Ethics & Health Screening Schedule",
+    url: "http://www.jindos.org/code-of-ethics.html",
+    type: "breed_club",
+    publishedOn: "2024-02-11",
+    accessedOn: "2026-12-08",
+    note: "Official KJDAA Code of Ethics (updated February 11, 2024) requiring breeders to participate in official pre-breeding health screening for hip dysplasia, eyes, patellar luxation, cardiac health, and thyroid function prior to breeding.",
+    publisher: "Korean Jindo Dog Association of America"
+  },
+  "pmc-kim-2012-jindo-genome": {
+    id: "pmc-kim-2012-jindo-genome",
+    name: "Genome Analysis of the Domestic Dog (Korean Jindo) by Massively Parallel Sequencing (DNA Research 2012)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3372376/",
+    type: "scientific",
+    publishedOn: "2012-04-03",
+    accessedOn: "2026-12-08",
+    note: "Peer-reviewed KRIBB whole-genome sequencing study by Kim, Kim, Choi, Yoon, Park et al. (DNA Res 2012 Jun;19(3):275-288, Epub 2012-04-03, PMID 22474061, PMC3372376) generating a 45-fold Korean Jindo genome, identifying 2 unique olfactory receptor genes and 236 olfactory receptor genes with non-synonymous homozygous SNPs, TCOF1 craniofacial variations, and noting UKC (1 January 1998) and FCI (2005) recognition.",
+    publisher: "DNA Research / National Library of Medicine (PMC)"
+  },
+  "pmc-ahn-2023-korean-native-dogs-wgs": {
+    id: "pmc-ahn-2023-korean-native-dogs-wgs",
+    name: "Origin and population structure of native dog breeds in the Korean peninsula and East Asia (iScience 2023)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10291505/",
+    type: "scientific",
+    publishedOn: "2023-05-28",
+    accessedOn: "2026-12-08",
+    note: "Peer-reviewed Konkuk University whole-genome study of 205 canids by Ahn, Kang, Jeon, Kim, Jiang, Ha, and Park (iScience 2023 May 28;26(6):106982, PMID 37378348, PMC10291505) demonstrating that Korean Jindos and Donggyeongi cluster with Southeast and East Asian ancestral lineages (Shiba, Southern Chinese, and Vietnamese indigenous dogs) diverging approximately 2,000 to 11,000 years ago, and noting Korean Natural Monument status.",
+    publisher: "iScience / National Library of Medicine (PMC)"
+  },
+  "pubmed-bhang-2008-jindo-pemphigus-erythematosus": {
+    id: "pubmed-bhang-2008-jindo-pemphigus-erythematosus",
+    name: "Topical 0.03% tacrolimus for treatment of pemphigus erythematosus in a Korea Jindo dog (JVMS 2008)",
+    url: "https://pubmed.ncbi.nlm.nih.gov/18460840/",
+    type: "scientific",
+    publishedOn: "2008-04-01",
+    accessedOn: "2026-12-08",
+    note: "Peer-reviewed Seoul National University veterinary internal medicine case report by Bhang et al. (J Vet Med Sci. 2008 Apr;70(4):415-417, PMID 18460840) documenting pemphigus erythematosus (nasal crusting, erosion, and ear-margin alopecia) in a 6-year-old female Korea Jindo Dog managed with topical 0.03% tacrolimus.",
+    publisher: "Journal of Veterinary Medical Science / PubMed"
+  },
+  "wikimedia-white-korea-jindo-dog-canarian": {
+    id: "wikimedia-white-korea-jindo-dog-canarian",
+    name: "Wikimedia Commons - File:White Korea Jindo Dog.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:White_Korea_Jindo_Dog.jpg",
+    type: "other",
+    publishedOn: "2018-01-30",
+    accessedOn: "2026-12-08",
+    note: "High-resolution photograph (2143 x 1540 px) of an adult white Korea Jindo Dog female outdoors by Canarian (EXIF capture date 2017-12-08 on Sony DSLR-A350, uploaded 2018-01-30). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-korean-jindo-dog-bein-korean": {
+    id: "wikimedia-korean-jindo-dog-bein-korean",
+    name: "Wikimedia Commons - File:Korean Jindo dog.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Korean_Jindo_dog.jpg",
+    type: "other",
+    publishedOn: "2012-07-18",
+    accessedOn: "2026-12-08",
+    note: "High-resolution photograph (3264 x 2448 px) of an adult red-fawn Korean Jindo Dog outdoors by bein_korean (EXIF capture date 2010-10-17 on Kodak Z812 IS, uploaded to Wikimedia Commons from Flickr on 2012-07-18 by Ltshears via Flickr upload bot with CC BY 2.0 license verification). Licensed under CC BY 2.0 Generic.",
+    publisher: "Wikimedia Commons"
+  },
+  "rkc-bavarian-mountain-hound-breed-standard": {
+    id: "rkc-bavarian-mountain-hound-breed-standard",
+    name: "The Royal Kennel Club - Bavarian Mountain Hound Breed Standard",
+    url: "https://www.royalkennelclub.com/breed-standards/hound/bavarian-mountain-hound/",
+    type: "official_breed_standard",
+    publishedOn: "2025-01-01",
+    accessedOn: "2026-12-08",
+    note: "Official UK Royal Kennel Club Hound Group breed standard (updated 2025-01-01; UK recognized 1990) confirming strict height limits (males 47-52 cm, females 44-48 cm, no departure permitted), complete scissor bite, light springy ground-covering gait, dense moderately harsh red/fawn/brindle coat, calm biddable temperament, and BVA/KC hip dysplasia screening.",
+    publisher: "The Royal Kennel Club"
+  },
+  "fci-welsh-corgi-pembroke-official-standard": {
+    id: "fci-welsh-corgi-pembroke-official-standard",
+    name: "FCI - Welsh Corgi (Pembroke) Official Breed Standard No. 39",
+    url: "https://fci.be/Nomenclature/Standards/039g01-en.pdf",
+    type: "official_breed_standard",
+    publishedOn: "2026-10-06",
+    accessedOn: "2026-12-08",
+    note: "Official English FCI Standard No. 39 (valid official standard dated 2026-09-08, published 2026-10-06). Covers Great Britain origin, Group 1 Section 2 Cattledogs classification without working trial, low-set sturdy build with substance and stamina in a small space, 3:5 foreface-to-skull ratio, foxy head, black nose, complete regular scissor bite, round medium brown eyes, pricked medium slightly rounded ears, level topline, broad deep chest, undocked/natural bobtail/previously docked tail rules, 90° shoulder angulation, oval tight feet, medium straight double coat, four self colours (red, sable, fawn, black and tan with or without white markings), height at withers (approx. 25-30 cm), and weight (males 10-12 kg, females 9-11 kg).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "fci-welsh-corgi-pembroke-nomenclature": {
+    id: "fci-welsh-corgi-pembroke-nomenclature",
+    name: "FCI - Welsh Corgi (Pembroke) Breed Nomenclature (No. 39)",
+    url: "https://www.fci.be/en/nomenclature/WELSH-CORGI-PEMBROKE-39.html",
+    type: "official_breed_standard",
+    publishedOn: "2026-10-06",
+    accessedOn: "2026-12-08",
+    note: "Official FCI breed nomenclature record confirming Great Britain as country of origin, Group 1 Section 2 Cattledogs (except Swiss Cattledogs) classification without working trial, definitive acceptance date (1963-11-13), valid official standard date (2026-09-08), English publication date (2026-10-06), and official name (Welsh Corgi (Pembroke)).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "rkc-welsh-corgi-pembroke-breed-standard": {
+    id: "rkc-welsh-corgi-pembroke-breed-standard",
+    name: "The Royal Kennel Club - Welsh Corgi (Pembroke) Breed Standard",
+    url: "https://www.royalkennelclub.com/breed-standards/pastoral/welsh-corgi-pembroke/",
+    type: "official_breed_standard",
+    publishedOn: "2025-04-01",
+    accessedOn: "2026-12-08",
+    note: "Official country-of-origin Royal Kennel Club breed standard (Pastoral Group, updated April 1, 2025) establishing height (approx. 25-30 cm / 10-12 in), weight (dogs 10-12 kg / 22-26 lb; bitches 9-11 kg / 20-24 lb), 3:5 foreface-to-skull ratio, foxy head, undocked and natural bobtail carriage, straight medium double coat, four self colours, and bold outgoing friendly temperament.",
+    publisher: "The Royal Kennel Club"
+  },
+  "rkc-welsh-corgi-pembroke-breed-profile": {
+    id: "rkc-welsh-corgi-pembroke-breed-profile",
+    name: "The Royal Kennel Club - Welsh Corgi (Pembroke) Breeds A to Z",
+    url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/welsh-corgi-pembroke/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-08",
+    note: "Official Royal Kennel Club Breeds A to Z profile confirming traditional Welsh droving heritage, royal patronage from King George VI and Queen Elizabeth II, small size, up to 1 hour daily exercise, small house and small/medium garden suitability, grooming more than once a week, Sheds Yes, lifespan over 12 years, Colour Watch Category 0, Breed Watch Category 1, natural bobtail veterinary certification recording, and Best Practice BVA/KC Hip Dysplasia Scheme.",
+    publisher: "The Royal Kennel Club"
+  },
+  "akc-pembroke-welsh-corgi-official-standard": {
+    id: "akc-pembroke-welsh-corgi-official-standard",
+    name: "American Kennel Club - Official Standard of the Pembroke Welsh Corgi",
+    url: "https://images.akc.org/pdf/breeds/standards/PembrokeWelshCorgi.pdf",
+    type: "official_breed_standard",
+    publishedOn: "1993-01-28",
+    accessedOn: "2026-12-08",
+    note: "Official AKC breed standard (Herding Group; approved June 13, 1972, reformatted January 28, 1993). Details 10-12 in US height, up to 30 lb (dogs) and 28 lb (bitches) weight limits, ~40% longer body-length-to-height proportion, 3:5 foreface-to-skull ratio, equilateral triangle ear geometry, tight black lips, shedding double coat, and very serious faults for fluffies, whitelies, bluies, mismarks, and non-erect ears.",
+    publisher: "American Kennel Club"
+  },
+  "akc-pembroke-welsh-corgi-breed-profile": {
+    id: "akc-pembroke-welsh-corgi-breed-profile",
+    name: "American Kennel Club - Pembroke Welsh Corgi Dog Breed Information",
+    url: "https://www.akc.org/dog-breeds/pembroke-welsh-corgi/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-08",
+    note: "Official AKC breed profile (Herding Group, recognized 1934; PWCCA founded 1936) documenting 1107 AD Flemish weaver ancestry under Henry I, alert/affectionate/smart housedog character, resonant 'big dog' watchdog bark, US height (10-12 in), weight (up to 30 lb male / 28 lb female), life expectancy (12-13 years), double-coat shedding/bathing/raking care, agility/herding/obedience/tracking versatility, and positive reward-based training.",
+    publisher: "American Kennel Club"
+  },
+  "akc-pembroke-welsh-corgi-fun-facts-2025": {
+    id: "akc-pembroke-welsh-corgi-fun-facts-2025",
+    name: "American Kennel Club - Facts About the Pembroke Welsh Corgi That You May Not Know (2025)",
+    url: "https://www.akc.org/expert-advice/lifestyle/fun-facts-pembroke-welsh-corgi/",
+    type: "kennel_club",
+    publishedOn: "2025-04-02",
+    accessedOn: "2026-12-08",
+    note: "Published AKC breed-facts article (updated April 2, 2025) documenting Pembrokeshire origin, Swedish Vallhund/Viking and Flemish weaver theories, Welsh 'cor'+'gi' etymology, and Queen Elizabeth II's lifelong devotion to >30 Pembroke Welsh Corgis starting with her 18th-birthday gift 'Susan' from King George VI.",
+    publisher: "American Kennel Club"
+  },
+  "pwcca-pembroke-welsh-corgi-health": {
+    id: "pwcca-pembroke-welsh-corgi-health",
+    name: "Pembroke Welsh Corgi Club of America (PWCCA) - Health and Genetics",
+    url: "https://pwcca.org/Genetics-and-Health",
+    type: "breed_club",
+    publishedOn: null,
+    accessedOn: "2026-12-08",
+    note: "Official AKC parent breed club (PWCCA) Health and Genetics portal confirming true chondrodysplastic dwarf conformation, typical 12-15 year lifespan, Code of Ethics hip (OFA/PennHIP) and veterinary ophthalmologist eye clearances, widespread von Willebrand disease (vWD) testing, optional elbow/cardiac/degenerative myelopathy testing, and Tufts geneticist Dr. Jerold Bell's guidance balancing DM screening with breed genetic diversity.",
+    publisher: "Pembroke Welsh Corgi Club of America, Inc."
+  },
+  "skk-welsh-corgi-pembroke-profile": {
+    id: "skk-welsh-corgi-pembroke-profile",
+    name: "Svenska Kennelklubben (SKK) - Welsh corgi pembroke Rasprofil",
+    url: "https://www.skk.se/hundraser/welsh-corgi-pembroke/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-08",
+    note: "Official Swedish Kennel Club (SKK) breed profile confirming Welsh origin, height (25-30 cm), weight (10-12 kg males, 9-11 kg females), twice-yearly shedding double coat, cattle-droving 'heeler' hock-nipping instinct to redirect from puppyhood, barking/guarding management, and mandatory official parental hip dysplasia (HD) status for Swedish registration effective January 2025.",
+    publisher: "Svenska Kennelklubben"
+  },
+  "skk-welsh-corgi-pembroke-ras-2025": {
+    id: "skk-welsh-corgi-pembroke-ras-2025",
+    name: "Svenska Welsh Corgi Klubben / SKK - Rasspecifik Avelsstrategi (RAS) Welsh Corgi Pembroke 2025–2029",
+    url: "https://www.skk.se/contentassets/f966c114e9924bbeaf096654ba26f2f4/ras-welsh-corgi-pembroke.pdf?timestamp=20251020075312",
+    type: "breed_club",
+    publishedOn: "2025-10-20",
+    accessedOn: "2026-12-08",
+    note: "Official Swedish Welsh Corgi Club / SKK 2025–2029 Breed-Specific Breeding Strategy (RAS) documenting 1934 separation from Cardigan Welsh Corgi, common 12-14 year lifespans, mandatory parental hip dysplasia status, 'short ulna' premature ulnar closure elbow incongruity, and lethal homozygous natural bobtail (SHT/NBT) genetics.",
+    publisher: "Svenska Welsh Corgi Klubben / Svenska Kennelklubben"
+  },
+  "pubmed-chang-2013-pwc-sod1-japan": {
+    id: "pubmed-chang-2013-pwc-sod1-japan",
+    name: "Genotyping assays for the canine degenerative myelopathy-associated c.118G>A (p.E40K) mutation of the SOD1 gene: a high prevalence in the Pembroke Welsh Corgi breed in Japan (JVMS 2013)",
+    url: "https://pubmed.ncbi.nlm.nih.gov/23328634/",
+    type: "scientific",
+    publishedOn: "2013-06-01",
+    accessedOn: "2026-12-08",
+    note: "Peer-reviewed Japanese survey (J Vet Med Sci. 2013;75(6):795-798, PMID 23328634) reporting 9.0% G/G wild-type, 42.6% G/A heterozygote, and 48.4% A/A homozygote frequencies (69.7% mutant A allele frequency) for SOD1:c.118G>A in Pembroke Welsh Corgis in Japan.",
+    publisher: "Journal of Veterinary Medical Science / PubMed"
+  },
+  "pmc-ivansson-2016-pwc-sp110-dm": {
+    id: "pmc-ivansson-2016-pwc-sp110-dm",
+    name: "Variants within the SP110 nuclear body protein modify risk of canine degenerative myelopathy (PNAS 2016)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4896683/",
+    type: "scientific",
+    publishedOn: "2016-05-16",
+    accessedOn: "2026-12-08",
+    note: "Peer-reviewed Uppsala University / Broad Institute / University of Missouri genome-wide association study by Ivansson, Megquier, Kozyrev, Zeng, Coates, Lindblad-Toh et al. (Proc Natl Acad Sci U S A 2016 May 31;113(22):E3091-E3100, Epub 2016-05-16, PMID 27185954, PMC4896683) identifying a chromosome-25 SP110 nuclear body protein modifier haplotype in SOD1-homozygous Pembroke Welsh Corgis (40% of DM-affected vs. 4% of unaffected dogs), raising probability of clinical DM by age 11 from 18% to 77%.",
+    publisher: "Proceedings of the National Academy of Sciences / National Library of Medicine (PMC)"
+  },
+  "pmc-batcher-2019-fgf4-ivdd": {
+    id: "pmc-batcher-2019-fgf4-ivdd",
+    name: "Phenotypic Effects of FGF4 Retrogenes on Intervertebral Disc Disease in Dogs (Genes 2019)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6627552/",
+    type: "scientific",
+    publishedOn: "2019-06-07",
+    accessedOn: "2026-12-08",
+    note: "Peer-reviewed UC Davis / University of Bern / Animal Health Trust study by Batcher, Dickinson, Giuffrida, Sturges, Vernau, Drögemüller, Leeb, Mellersh, and Bannasch (Genes (Basel) 2019 Jun 7;10(6):435, PMID 31181696, PMC6627552) analyzing 569 surgical IVDD cases and establishing that breeds carrying both 12-FGF4RG (chondrodystrophy) and 18-FGF4RG (chondrodysplasia) retrogenes—such as Corgis, Dachshunds, and Basset Hounds—show severe disproportionate dwarfism and dominant elevated Hansen Type I IVDD risk driven by 12-FGF4RG.",
+    publisher: "Genes / National Library of Medicine (PMC)"
+  },
+  "pubmed-haworth-2001-corgi-t-box-bobtail": {
+    id: "pubmed-haworth-2001-corgi-t-box-bobtail",
+    name: "Canine homolog of the T-box transcription factor T; failure of the protein to bind to its DNA target leads to a short-tail phenotype (Mammalian Genome 2001)",
+    url: "https://pubmed.ncbi.nlm.nih.gov/11252170/",
+    type: "scientific",
+    publishedOn: "2001-03-01",
+    accessedOn: "2026-12-08",
+    note: "Peer-reviewed University College London / Animal Health Trust / Norwegian School of Veterinary Science study by Haworth, Putt, Cattanach, Breen, Binns, Lingaas, and Edwards (Mamm Genome 2001 Mar;12(3):212-218, PMID 11252170) mapping the canine T-box transcription factor (T / TBXT) mutation responsible for the natural bobtail phenotype in Pembroke Welsh Corgis and establishing that the homozygous genotype is embryonic lethal.",
+    publisher: "Mammalian Genome / PubMed"
+  },
+  "wikimedia-pembroke-welsh-corgi-marsiyanka": {
+    id: "wikimedia-pembroke-welsh-corgi-marsiyanka",
+    name: "Wikimedia Commons - File:Pembroke Welsh Corgi.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Pembroke_Welsh_Corgi.jpg",
+    type: "other",
+    publishedOn: "2013-09-03",
+    accessedOn: "2026-12-08",
+    note: "High-resolution photograph (2360 x 1517 px) of an adult red-and-white Pembroke Welsh Corgi outdoors by Marsiyanka (EXIF capture date 2012-04-15 on Canon EOS 40D, uploaded to Wikimedia Commons on 2013-09-03). Licensed under CC BY-SA 3.0 Unported.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-pembroke-welsh-corgi-agility-armstrong": {
+    id: "wikimedia-pembroke-welsh-corgi-agility-armstrong",
+    name: "Wikimedia Commons - File:Pembroke Welsh Corgi agility.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Pembroke_Welsh_Corgi_agility.jpg",
+    type: "other",
+    publishedOn: "2007-04-30",
+    accessedOn: "2026-12-08",
+    note: "High-resolution photograph (2048 x 1371 px) of a red-and-white Pembroke Welsh Corgi competing at the HMKC Spring 2007 Agility Trial by Ron Armstrong (EXIF capture date 2007-04-29 on Nikon D80, uploaded to Wikimedia Commons by Pharaoh Hound on 2007-04-30, CC BY 2.0 license verified by FlickreviewR on 2007-05-02). Licensed under CC BY 2.0 Generic.",
+    publisher: "Wikimedia Commons"
   },
 });
 

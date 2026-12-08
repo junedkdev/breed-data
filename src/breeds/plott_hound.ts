@@ -10,8 +10,7 @@ export const plott_hound: Breed = {
     "Plott's Hound"
   ],
 
-  group:
-    "Hound and Scenthound group (big-game and coonhound tracking dog)",
+  group: "Hound",
 
   origin: {
     country: "United States",
@@ -25,7 +24,7 @@ export const plott_hound: Breed = {
         "https://commons.wikimedia.org/wiki/File:Plott_Hound.jpg",
       title: "Plott Hound.jpg",
       description:
-        "An adult brindle Plott Hound photographed outdoors, displaying its muscular athletic frame, smooth glossy coat, and soft medium-length drop ears.",
+        "An adult brindle Plott Hound outdoors, highlighting its lean muscular frame, smooth glossy coat, and soft medium-length drop ears.",
       creator: "James Emery",
       uploader: "Ltshears",
       capturedOn: "2008-12-26",
@@ -36,7 +35,7 @@ export const plott_hound: Breed = {
       attribution:
         "Photo by James Emery, Wikimedia Commons, CC BY 2.0. Source: https://commons.wikimedia.org/wiki/File:Plott_Hound.jpg. License: https://creativecommons.org/licenses/by/2.0/. Changes, if any, must be indicated.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-21"
+      metadataCheckedOn: "2026-12-08"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Plotthound-brindle1.jpg",
@@ -44,7 +43,7 @@ export const plott_hound: Breed = {
         "https://commons.wikimedia.org/wiki/File:Plotthound-brindle1.jpg",
       title: "Plotthound-brindle1.jpg",
       description:
-        "A brindle Plott Hound viewed in profile, showing its clean muscular neck, deep chest, level back, forward-rolling drop ears, and long tapered tail.",
+        "Side profile of a brindle Plott Hound showing its clean muscular neck, deep chest, level back, forward-rolling drop ears, and long tapered tail.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2022-12-02",
@@ -55,28 +54,28 @@ export const plott_hound: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Plotthound-brindle1.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-21"
+      metadataCheckedOn: "2026-12-08"
     }
   ],
 
   overview: {
     summary:
-      "A bold, athletic, and fiercely determined American big-game scenthound developed in the mountains of North Carolina, celebrated for its glossy brindle coat, relentless stamina, and loyal, affectionate home demeanour.",
+      "A bold, streamlined, and tireless American big-game scenthound bred in the mountains of North Carolina, known for its glossy brindle coat, ringing voice, fearless stamina, and loyal affection at home.",
 
     description:
-      "The Plott Hound is a powerfully muscled, moderately boned scenthound built for speed, agility, and gruelling endurance across rough mountain terrain. Unlike heavier, looser-skinned hounds, it carries tight, clean skin free of ponderous folds or heavy dewlap, presenting a streamlined silhouette with a gently sloping topline, deep well-sprung chest, and strong hindquarters that converge smoothly to a single track at speed. Its moderately flat skull and squarish muzzle are accented by black nose and lip pigmentation, prominent brown or hazel eyes with a confident, inquisitive expression, and soft, medium-length drop ears that roll forward gracefully toward the muzzle without dragging like a Bloodhound's. Wrapped in a smooth, fine, glossy coat most famously seen in rich shades of brindle, the Plott transforms in the field into a fearless, hard-driving hunter with a ringing chop or bawl voice. At home with an active, structured family, it settles into an intelligent, eager-to-please, and deeply loyal companion.",
+      "The Plott Hound is a muscular, moderately boned scenthound built for speed, nimbleness, and long-distance endurance across steep mountain terrain. Unlike heavier, loose-skinned hounds, it wears tight, clean skin without heavy folds or bulky dewlap, showing a trim athletic outline with a gently sloping topline, deep well-sprung chest, and strong hindquarters that converge cleanly into a single track at speed. Its moderately flat skull and squarish muzzle feature black nose and lip pigment, prominent brown or hazel eyes full of alert confidence, and soft, medium-length drop ears rolling gracefully forward toward the muzzle. Clad in a smooth, fine, glossy coat best known in rich shades of brindle, the Plott becomes a fearless, hard-driving hunter outdoors with a carrying chop or bawl voice, yet relaxes indoors with an active household into a bright, eager-to-please, deeply devoted companion.",
 
     history:
-      "Unique among America's traditional coonhound breeds, the Plott Hound traces its ancestry to German boar-hunting scenthounds—specifically Hanoverian Hounds—rather than English Foxhounds. In 1750, German immigrant Johannes 'George' Plott arrived in colonial North Carolina accompanied by five prized Hanoverian boarhounds bred for courage and stamina. His son, Henry Plott, settled in the rugged western mountains of Haywood County around the turn of the nineteenth century and selectively bred the family pack with carefully chosen local working stock, shaping a fearless bear and wild-boar hunter known successively as Plott's Hound and the Plott Hound. Kept closely guarded within the Plott family and neighbouring mountain packs for generations, the breed earned legendary status across the Appalachians for its cold-trailing nose and grit against big game. Formal national recognition began in 1946, North Carolina's General Assembly named the Plott Hound the official State Dog in 1989, and broader national hound-group recognition followed in 2006. Today, it remains a premier bear, boar, and raccoon hunter while serving active rural households as a devoted companion.",
+      "Standing apart from other American coonhounds, the Plott Hound descends from German boar-hunting scenthounds—Hanoverian Hounds—rather than English Foxhounds. In 1750, German immigrant Johannes 'George' Plott brought five prized Hanoverian boarhounds to colonial North Carolina. Around 1800, his son Henry Plott settled in the rugged mountains of western North Carolina (modern Haywood County) and carefully bred the family pack for generations, shaping a fearless bear and wild-boar hunter known first as Plott's Hound and later the Plott Hound. Guarded closely by the Plott family and neighboring mountain hunters, the breed earned lasting fame across the Appalachians for cold-trailing stamina and big-game grit. Formal recognition began in 1946, the North Carolina General Assembly named it the official State Dog in 1989, and broader national hound recognition followed in 2006. Today it remains a premier bear, boar, and raccoon hunter as well as a dedicated companion for active rural owners.",
 
     originalPurpose:
-      "Trailing, baying, and treeing big game such as black bears and wild boars—as well as raccoons and mountain lions—across rugged Appalachian mountain terrain.",
+      "Trailing, baying, and treeing big game such as black bears and wild boars—along with raccoons and mountain lions—across rugged Appalachian terrain.",
 
     currentRoles: [
       "Big-game and coonhound hunting dog (bear, wild boar, and raccoon)",
       "Scent-tracking, trailing, and law-enforcement K9 tracking partner",
-      "Watchful rural companion for active, experienced owners",
-      "Canine-sports competitor in scent work, tracking, and field trials"
+      "Alert rural companion for active, experienced households",
+      "Dog-sport competitor in scent work, tracking, and field trials"
     ]
   },
 
@@ -113,7 +112,7 @@ export const plott_hound: Breed = {
     },
 
     coatType:
-      "Smooth, fine, glossy single coat that is thick enough to shield the skin from wind, cold water, and dense brush. Rare individuals possess a double coat featuring a short, soft, thick undercoat hidden beneath a longer, smoother, stiffer outer coat.",
+      "Smooth, fine, glossy single coat thick enough to shield the skin from wind, cold water, and dense brush. Rare individuals have a double coat pairing a short, soft, dense undercoat beneath a longer, smoother, stiffer outer coat.",
 
     coatLength: "Short",
 
@@ -121,39 +120,39 @@ export const plott_hound: Breed = {
       "Any shade of brindle (preferred): yellow, buckskin, tan, brown, chocolate, liver, orange, red, light or dark grey, blue/Maltese, dilute black, or black brindle",
       "Any shade of brindle with a black saddle",
       "Solid black",
-      "Buckskin (ranging from red fawn through sandy red, light cream, yellow ochre, dark fawn, or golden tan)",
-      "Limited white on the chest and feet is permissible, as is a natural greying effect around the jaws and muzzle"
+      "Buckskin (from red fawn through sandy red, light cream, yellow ochre, dark fawn, or golden tan)",
+      "Limited white on the chest and feet is permitted, along with natural greying around the jaws and muzzle"
     ],
 
     sheddingLevel:
-      "Low to moderate; the short, smooth, fine coat sheds lightly year-round with mild seasonal increases",
+      "Low to moderate; the short, smooth, fine coat sheds lightly year-round with modest seasonal increases",
 
     droolingLevel:
-      "Low; black flews lend a squarish muzzle outline without hanging pendulously, and the clean, muscular neck is free of heavy dewlap",
+      "Low; black lips give a squarish muzzle without hanging loosely, and the clean muscular neck lacks heavy dewlap",
 
     distinctiveFeatures: [
-      "Strong, moderately boned, agile scenthound build displaying clear capacity for speed and mountain endurance without excess weight",
+      "Athletic, moderately boned, muscular scenthound build showing speed and mountain stamina without excess bulk",
       "Height at the withers of 20 to 25 inches for males and 20 to 23 inches for females",
       "Working hunting-condition weight of 50 to 60 pounds for males and 40 to 55 pounds for females",
-      "Head carried well up with moderately tight skin free of heavy folds, paired with a confident, inquisitive, determined expression",
-      "Prominent brown or hazel eyes with black eye rims, black nose, black lips, and a complete scissor bite",
-      "Medium-length, soft-textured, fairly broad drop ears set moderately high and rolling forward toward the muzzle (ear spread 18 to 20 inches in males and 17 to 19 inches in females; attentive dogs often lift them slightly to form a crown-level crease)",
-      "Clean, muscular neck free of ponderous dewlap, deep chest, level muscular back, slightly arched loin, and gently sloping topline",
-      "Rather long, moderately heavy, strongly tapered tail set slightly below the topline and carried free and high in a sabre curve, sometimes with a slight brush",
-      "Firm, tight, well-padded, well-knuckled feet with strong toes supporting a graceful, rhythmic gait that single-tracks at speed",
-      "Working dogs may carry a traditional hunter's identification mark on the rump"
+      "Head held proudly with moderately tight skin free of heavy wrinkles, paired with a confident, inquisitive expression",
+      "Prominent brown or hazel eyes with black rims, black nose, black lips, and a complete scissor bite",
+      "Medium-length, soft, fairly broad drop ears set moderately high and rolling forward toward the muzzle (ear spread 18 to 20 inches in males and 17 to 19 inches in females)",
+      "Clean, muscular neck free of heavy dewlap, deep chest, level back, slightly arched loin, and gently sloping topline",
+      "Long, moderately heavy, tapering tail set slightly below the topline and carried high in a free sabre curve",
+      "Tight, firm, well-padded, well-knuckled paws supporting a smooth, rhythmic stride that single-tracks at speed",
+      "Working hounds may carry a traditional hunter's identification mark on the rump"
     ]
   },
 
   temperament: {
     traits: [
-      "Loyal, alert, intelligent, and genuinely eager to please its owner",
-      "Bold, fearless, and intensely driven when trailing or baying game outdoors",
-      "Generally even-tempered and affectionate at home, though intensity varies somewhat between big-game and coonhound working lines",
-      "Highly vocal when excited or on a scent trail, possessing a loud, ringing chop bark and lingering bay",
-      "Independent thinker with a stubborn scenthound streak that challenges inconsistent handling",
+      "Loyal, alert, bright, and genuinely eager to please its owner",
+      "Fearless, bold, and intensely driven when trailing or baying game outdoors",
+      "Generally even-tempered and affectionate at home, though drive varies somewhat between big-game and coonhound working lines",
+      "Strongly vocal when excited or on a scent, with a loud, carrying chop bark and lingering bay",
+      "Independent thinker with a stubborn hound streak that tests inconsistent handling",
       "Playful and devoted with respectful family children under adult supervision",
-      "Possesses an extraordinarily strong, hardwired prey drive toward wildlife and small running animals"
+      "Carries a powerful, hardwired prey drive toward wildlife and small running animals"
     ],
 
     scores: {
@@ -172,7 +171,7 @@ export const plott_hound: Breed = {
   care: {
     exercise: {
       level:
-        "High; a tireless, all-terrain mountain hunting hound that requires generous vigorous daily exercise and scent-based mental stimulation to prevent boredom, restlessness, and escape attempts",
+        "High; a tireless mountain hunting hound that needs generous daily vigorous exercise and scent-based mental challenges to prevent boredom, restlessness, and fence-testing",
 
       minutesPerDay: {
         min: 60,
@@ -182,8 +181,8 @@ export const plott_hound: Breed = {
       activities: [
         "Brisk daily trail hikes, countryside runs, or long structured leashed walks",
         "Scent tracking, mantrailing, nosework, and organized field or coonhound trials",
-        "Supervised vigorous running inside a spacious, high, dig-proof fenced yard",
-        "Interactive outdoor exploration and swimming in safe rural waterways"
+        "Supervised vigorous running inside a spacious, tall, dig-proof fenced yard",
+        "Outdoor woodland exploration and swimming in safe rural waterways"
       ]
     },
 
@@ -191,32 +190,32 @@ export const plott_hound: Breed = {
       level: "Low",
 
       brushing:
-        "Brush once a week with a rubber curry mitt or soft bristle brush to clear loose hairs and keep the fine brindle coat gleaming.",
+        "Brush once weekly with a rubber grooming mitt or soft bristle brush to clear loose hair and keep the fine brindle coat gleaming.",
 
       bathing:
-        "Bathe only occasionally when muddy or strongly scented after outdoor adventures, using a mild canine shampoo.",
+        "Bathe only when muddy or strongly scented after outdoor adventures, using mild canine shampoo.",
 
       notes: [
-        "Because pendant drop ears trap moisture and woodland debris easily, inspect the ears weekly for wax buildup, odour, or redness and clean gently with soft gauze and a veterinarian-approved solution.",
-        "Check paw pads, toes, and skin thoroughly after forest hikes for ticks, burrs, thorns, or minor scrapes.",
-        "Trim nails regularly whenever rough outdoor terrain does not wear them down naturally.",
-        "Brush teeth several times weekly using canine enzymatic toothpaste."
+        "Because soft pendant ears trap moisture and forest debris easily, check them weekly for wax, odor, or redness and clean gently with soft gauze and a veterinarian-approved solution.",
+        "Inspect paws, toes, and skin thoroughly after woodland outings for ticks, thorns, burrs, or scrapes.",
+        "Trim nails regularly when rough outdoor ground does not wear them down naturally.",
+        "Brush teeth several times a week with canine enzymatic toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Moderate; smart and willing to learn, yet guided by an overwhelming scent drive and independent hound persistence that demand patient, confident leadership",
+        "Moderate; smart and responsive to fair leadership, yet steered by an intense scent drive and stubborn hound persistence that call for patient consistency",
 
       tips: [
-        "Start obedience, loose-leash walking, and impulse-control training early using upbeat positive reinforcement, food rewards, and short, engaging sessions—avoid harsh physical force.",
-        "Never trust off-leash recall in unfenced suburban or roadside areas; once a Plott locks onto a fresh scent trail, hunting instinct readily overrides verbal commands.",
-        "Teach a dependable 'quiet' cue early in puppyhood to help manage its loud, carrying bay.",
-        "Secure fences carefully both above and below ground, as curious Plotts can be agile climbers and determined diggers when bored."
+        "Start obedience, loose-leash walking, and impulse control early using upbeat positive reinforcement, food rewards, and brief, varied lessons—avoid harsh force.",
+        "Never rely on off-leash recall in unfenced suburban or roadside spaces; once a Plott locks onto a fresh trail, hunting instinct easily overrides a call.",
+        "Teach a clear 'quiet' cue from puppyhood to help manage its ringing, carrying bay.",
+        "Check fences carefully above and below ground, since bored Plotts can climb or dig out."
       ],
 
       socialization:
-        "Early, broad, and positive exposure to unfamiliar visitors, friendly dogs, children, and everyday noises ensures this bold working hunter matures into a steady, confident family companion."
+        "Early, broad, positive exposure to guests, friendly dogs, children, and everyday noises helps this bold hunting dog mature into a steady, confident family companion."
     },
 
     livingEnvironment: {
@@ -224,76 +223,76 @@ export const plott_hound: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Temperate four-season climates, mirroring its Appalachian mountain heritage",
-        "Warm climates are well tolerated with shade, ventilation, and continuous cool water, keeping strenuous exercise to cooler morning and evening hours",
-        "Cold climates are handled comfortably during active movement thanks to its protective coat, though short-coated individuals need warm indoor shelter during freezing rest periods"
+        "Temperate four-season climates mirroring its Appalachian mountain roots",
+        "Warm climates are well tolerated with shade, airflow, and constant cool water, keeping strenuous outings to cooler morning and evening hours",
+        "Cold climates are handled well during active work thanks to its protective coat, though short-coated dogs need warm indoor shelter when resting in freezing weather"
       ],
 
       aloneTimeTolerance:
-        "Low to moderate; bred to work closely with packs and hunters, a bored Plott Hound left alone for long hours without exercise will readily resort to loud baying, chewing, or digging out of the yard."
+        "Low to moderate; bred to work closely with hunters and packs, a bored Plott Hound left alone for long stretches without exercise readily turns to loud baying, chewing, or digging."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced dog food formulated for medium-to-large, highly active sporting and hunting breeds.",
+      "Complete, balanced commercial dog food formulated for active medium-to-large sporting and hunting breeds.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured small meals daily until roughly six months of age to support steady musculoskeletal development.",
+        "Three to four measured meals a day until about six months of age to support steady musculoskeletal growth.",
       adult:
-        "Two measured meals daily to sustain field endurance and help reduce stomach distension.",
+        "Two measured meals a day to sustain field endurance and avoid heavy stomach loading.",
       senior:
-        "Two portion-controlled meals daily tailored for lower caloric needs and joint maintenance."
+        "Two portion-controlled meals a day adjusted for lower calorie needs and joint support."
     },
 
     guidelines:
-      "Measure daily rations carefully using a scale or measuring cup to preserve a lean, athletic hunting silhouette—carrying excess weight dulls speed and stresses developing and adult joints. Active hunting hounds require higher energy and protein density during autumn and winter seasons than companion dogs in lighter routines. Divide adult food into two meals, enforce calm rest before and after eating, and keep clean fresh water available continuously.",
+      "Measure every ration accurately to maintain a lean, athletic hunting build—excess weight slows movement and stresses joints. Active hunting hounds need higher energy and protein density during autumn and winter seasons than companion dogs in lighter routines. Split adult food into two meals, rest before and after eating, and provide fresh water at all times.",
 
     considerations: [
-      "Because the breed features a deep chest, avoid vigorous running or rough play for at least an hour before and after large meals as a standard precaution against gastric dilatation-volvulus (bloat).",
-      "Count all training treats inside the daily calorie allowance to prevent excess weight.",
-      "Transition gradually between diet formulas over five to seven days to avoid gastrointestinal upset."
+      "Because this breed has a deep chest, avoid vigorous running or rough play for at least an hour before and after full meals as a general precaution against gastric dilatation-volvulus (bloat).",
+      "Count training treats within the daily calorie budget to prevent weight gain.",
+      "Switch diets gradually over five to seven days to avoid stomach upset."
     ],
 
     note:
-      "Caloric needs differ significantly between active hunting hounds and household pets. Consult a veterinarian to establish individualized feeding plans."
+      "Daily calorie needs differ sharply between hard-working hunting hounds and household companions; consult a veterinarian for exact portions."
   },
 
   health: {
     overview:
-      "The Plott Hound is generally a rugged, resilient, and healthy working breed with a typical life expectancy of 12 to 14 years. Primary routine health considerations include developmental hip dysplasia, outer ear infections (otitis externa) linked to pendant drop ears and outdoor water/brush exposure, and deep-chested large-breed precautions against gastric dilatation-volvulus (bloat). Veterinary genetics research has also documented a rare autosomal-recessive lysosomal storage disease—Mucopolysaccharidosis Type I (MPS I), caused by a splice-site mutation in the IDUA gene—first characterized in Plott Hound littermates and preventable through DNA screening.",
+      "The Plott Hound is generally a hardy, resilient working breed with a typical life expectancy of 12 to 14 years. Routine health priorities include developmental hip dysplasia, outer ear infections (otitis externa) linked to pendant ears and woodland moisture, and deep-chested precautions against gastric dilatation-volvulus (bloat). Veterinary genetics research also documented a rare autosomal-recessive lysosomal storage disease—Mucopolysaccharidosis Type I (MPS I), caused by an intron 1 donor splice-site transition in the IDUA gene—first identified in Plott Hound littermates and preventable via DNA testing.",
 
     commonConditions: [
-      "Hip dysplasia — developmental laxity and malformation of the hip joints that can progress to osteoarthritis, monitored through pre-breeding radiographic screening",
-      "Otitis externa (outer ear infections) — conformation-linked risk associated with soft, medium-length pendant ears that can trap moisture, wax, and woodland debris",
-      "Gastric dilatation-volvulus (GDV / bloat) — an acute, life-threatening distension and twisting of the stomach representing a standard emergency risk in deep-chested, medium-to-large hunting hounds",
-      "Mucopolysaccharidosis Type I (MPS I, IDUA-related) — a rare autosomal-recessive lysosomal storage disorder caused by a donor splice-site mutation in the alpha-L-iduronidase (IDUA) gene leading to intron 1 retention, progressive skeletal and joint deformities, corneal clouding, and cardiac/organ involvement; first described in Plott Hound littermates and screenable via DNA testing",
-      "Hereditary ocular concerns — occasional eye abnormalities reported in the breed, warranting routine veterinary ophthalmic checks"
+      "Hip dysplasia — developmental hip-joint laxity and malformation that can lead to osteoarthritis, monitored via pre-breeding radiographic screening",
+      "Otitis externa (outer ear infections) — conformation-linked risk in soft, medium-length pendant ears that can trap moisture, wax, and woodland debris",
+      "Gastric dilatation-volvulus (GDV / bloat) — acute, life-threatening stomach distension and twisting representing a general emergency risk in deep-chested medium-to-large hunting hounds",
+      "Mucopolysaccharidosis Type I (MPS I, IDUA-related) — a rare autosomal-recessive lysosomal storage disorder caused by a G>A donor splice-site mutation in intron 1 of the IDUA gene causing intron 1 retention, growth retardation, progressive skeletal and joint deformities, lameness, corneal clouding, and organ involvement; first recognized in three Plott Hound littermates in 1982 and screenable via DNA testing",
+      "Hereditary ocular concerns — occasional eye conditions reported in the breed, warranting routine veterinary eye checks"
     ],
 
     preventiveCare: [
-      "Ask breeders for documented parental hip evaluations and discuss optional DNA screening for IDUA-related Mucopolysaccharidosis I (MPS I) and routine eye checks.",
-      "Inspect and dry the soft drop ears weekly—and after every wet outdoor outing—to prevent moisture-related ear infections.",
-      "Feed two measured adult meals daily and restrict vigorous exercise before and after eating to help reduce bloat risk, while knowing emergency bloat warning signs.",
-      "Keep the dog lean and well-conditioned to minimise mechanical stress on the hips and joints.",
-      "Maintain consistent year-round protection against ticks, fleas, heartworm, and internal parasites—especially critical for dogs hiking or hunting in wooded regions—alongside annual veterinary wellness exams."
+      "Ask breeders for documented parental hip evaluations and discuss DNA testing for IDUA-related Mucopolysaccharidosis I (MPS I) plus routine eye checks.",
+      "Inspect and dry the soft pendant ears weekly and after wet outdoor outings to help prevent ear infections.",
+      "Feed two measured adult meals daily, rest around mealtimes, and learn emergency signs of bloat.",
+      "Maintain a lean, athletic body weight to reduce stress on hips and joints.",
+      "Keep up with year-round tick, flea, heartworm, and parasite prevention—especially vital for wooded hikes and hunts—alongside yearly veterinary exams."
     ],
 
     recommendedScreenings: [
-      "Radiographic hip dysplasia evaluation prior to breeding",
-      "DNA test for Mucopolysaccharidosis Type I (MPS I / IDUA splice-site mutation)",
-      "Routine veterinary ophthalmic examination"
+      "Pre-breeding radiographic hip dysplasia evaluation",
+      "DNA test for Mucopolysaccharidosis Type I (MPS I / IDUA intron 1 splice-site mutation)",
+      "Routine veterinary eye examination"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental checks to maintain the strong scissor bite and healthy gums.",
+      "Brush teeth several times a week with canine enzymatic toothpaste and schedule regular veterinary dental checks to keep its strong scissor bite and gums healthy.",
 
     earCare:
-      "Inspect the soft, forward-rolling drop ears weekly for dirt, excess wax, odour, or redness, cleaning gently with soft gauze and a veterinarian-recommended ear solution.",
+      "Check the soft, forward-rolling drop ears weekly for dirt, wax, odor, or redness, cleaning gently with soft gauze and a veterinarian-recommended cleanser.",
 
     skinCare:
-      "Run hands over the short, smooth, glossy coat after every wooded hike or hunt to catch ticks, burrs, scratches, or skin irritation early."
+      "Run hands over the short, smooth, glossy coat after wooded hikes or hunts to catch ticks, burrs, scratches, or skin irritation early."
   },
 
   suitability: {
@@ -304,38 +303,38 @@ export const plott_hound: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Hunters, trackers, and dedicated outdoor enthusiasts seeking a fearless, high-stamina big-game or scent-trailing partner",
+      "Hunters, trackers, and dedicated outdoor enthusiasts wanting a fearless, high-stamina big-game or scent-trailing partner",
       "Active rural or suburban families with a large, robustly fenced yard who enjoy daily hiking, trail running, or nosework",
-      "Experienced dog owners comfortable managing a vocal, scent-driven hound with patient, consistent positive leadership",
-      "Handlers looking for a loyal, low-grooming, hardy working dog"
+      "Experienced dog owners comfortable guiding a vocal, scent-driven hound with patient, positive consistency",
+      "Handlers seeking a loyal, low-grooming, hardy working dog"
     ],
 
     notIdealFor: [
-      "Apartment, townhouse, or dense urban dwellers where a loud, ringing hound bay and high exercise drive create daily conflict",
-      "First-time dog owners or passive handlers expecting effortless off-leash recall",
-      "Homes with free-roaming small pets such as rabbits, hamsters, or outdoor poultry, given the breed's intense hunting drive",
-      "Sedentary households unable to provide vigorous daily outdoor activity"
+      "Apartments, townhouses, or dense urban neighborhoods where a loud hound bay and high exercise drive cause friction",
+      "First-time dog owners or passive handlers expecting easy off-leash recall",
+      "Homes with loose small pets such as rabbits, hamsters, or backyard poultry given its intense hunting drive",
+      "Sedentary households unable to provide vigorous daily outdoor exercise"
     ]
   },
 
   funFacts: [
-    "In 1989, the North Carolina General Assembly designated the Plott Hound as the official State Dog of North Carolina—the only dog breed native to the state.",
-    "Among America's traditional coonhound breeds, the Plott Hound is the only one that does not trace its roots to English Foxhounds, descending instead from five German Hanoverian boarhounds brought to North Carolina by Johannes Plott in 1750.",
-    "The Plott Balsams mountain range in western North Carolina bears the same Plott family name as the breed.",
-    "Because working hunters traditionally marked their hounds on the rump to identify individual dogs from a distance in dense woods, a rump identification mark is explicitly accepted without penalty in show evaluation.",
-    "In 1983, veterinary researchers first characterized canine Mucopolysaccharidosis Type I (MPS I / alpha-L-iduronidase deficiency) in three Plott Hound littermates, establishing a foundational genetic model that later helped advance therapies for human Hurler-Scheie syndrome."
+    "On August 12, 1989, the North Carolina General Assembly named the Plott Hound the official State Dog of North Carolina—the only dog breed native to the state.",
+    "Among traditional American coonhounds, the Plott Hound is the only breed not descended from English Foxhounds, tracing instead to five German Hanoverian boarhounds brought to North Carolina by Johannes Plott in 1750.",
+    "Western North Carolina's Plott Balsams mountain range carries the same Plott family name as the breed.",
+    "Working hunters traditionally marked their hounds on the rump to identify individual dogs from a distance in dense woods—a working mark still recognized as part of the breed's heritage.",
+    "Canine Mucopolysaccharidosis Type I (MPS I / alpha-L-iduronidase deficiency) was first recognized in three Plott Hound littermates in 1982 and became a landmark research model that helped advance therapies for human Hurler-Scheie syndrome."
   ],
 
   faq: [
     {
       question: "What is a Plott Hound?",
       answer:
-        "The Plott Hound is a bold, athletic American scenthound developed in North Carolina from German Hanoverian boarhounds brought in 1750, famous for its glossy brindle coat, relentless hunting stamina, and status as North Carolina's official State Dog."
+        "The Plott Hound is a bold, athletic American scenthound developed in North Carolina from German Hanoverian boarhounds brought in 1750, renowned for its glossy brindle coat, relentless hunting stamina, and status as North Carolina's official State Dog."
     },
     {
       question: "How tall and heavy is a Plott Hound?",
       answer:
-        "Adult males stand 20 to 25 inches at the withers and weigh 50 to 60 pounds in hunting condition, while adult females stand 20 to 23 inches and weigh 40 to 55 pounds."
+        "Adult males measure 20 to 25 inches at the withers and weigh 50 to 60 pounds in hunting condition, while adult females measure 20 to 23 inches and weigh 40 to 55 pounds."
     },
     {
       question: "How long does a Plott Hound live?",
@@ -345,27 +344,27 @@ export const plott_hound: Breed = {
     {
       question: "Do Plott Hounds shed a lot, and how are they groomed?",
       answer:
-        "They are low-to-moderate shedders with a very easy-care short, smooth, glossy coat. Weekly brushing with a rubber mitt, occasional baths, regular nail trims, and weekly drop-ear checks cover their grooming needs."
+        "They shed lightly to moderately and have a very easy-care short, smooth, glossy coat. Weekly brushing with a rubber mitt, occasional baths, regular nail trims, and weekly drop-ear checks cover their grooming needs."
     },
     {
       question: "Can a Plott Hound live in an apartment?",
       answer:
-        "No. Their high daily exercise needs, intense scent-tracking energy, and loud, carrying bay make apartment or dense city living unsuitable; they thrive best in a house with a spacious, securely fenced yard."
+        "No. Their high daily exercise needs, intense scent-tracking energy, and loud, carrying bay make apartment or dense city living unsuitable; they belong in a house with a spacious, securely fenced yard."
     },
     {
       question: "Are Plott Hounds good family dogs?",
       answer:
-        "Yes, for active, experienced households. They are loyal, intelligent, affectionate, and generally good with respectful children under supervision, provided their daily exercise and mental stimulation needs are consistently met."
+        "Yes, for active, experienced households. They are loyal, bright, affectionate, and generally good with respectful children under supervision once their daily exercise and mental needs are met."
     },
     {
       question: "Are Plott Hounds easy to train?",
       answer:
-        "They are smart and eager to please when guided with patient, positive training, but their stubborn hound independence and overwhelming urge to follow scents mean they require an experienced handler and should not be trusted off-leash in unfenced areas."
+        "They are smart and eager to please with patient, positive training, but their stubborn hound independence and powerful scent drive require an experienced handler and reliable fencing rather than off-leash freedom."
     },
     {
       question: "What are the main health concerns for a Plott Hound?",
       answer:
-        "They are generally a hardy, healthy breed. Key concerns include hip dysplasia, outer ear infections (otitis externa), deep-chested precautions against bloat (GDV), occasional eye issues, and a rare inherited IDUA-related metabolic disorder called Mucopolysaccharidosis Type I (MPS I), which can be screened via DNA testing."
+        "They are generally a hardy breed. Main concerns include hip dysplasia, outer ear infections (otitis externa), deep-chested precautions against bloat (GDV), occasional eye issues, and a rare inherited IDUA-related metabolic disorder called Mucopolysaccharidosis Type I (MPS I), which is screenable via DNA testing."
     }
   ],
 
@@ -374,19 +373,29 @@ export const plott_hound: Breed = {
     "akc-plott-hound-breed-profile",
     "ukc-plott-hound-breed-standard",
     "nc-history-plott-hound-state-dog",
+    "ncleg-1989-plott-hound-state-dog",
     "pubmed-spellacy-1983-plott-hound-mps1",
     "pubmed-menon-1992-canine-idua-mps1",
+    "omia-000664-9615-mps1-idua",
     "wikimedia-plott-hound-emery",
-    "wikimedia-plotthound-brindle1-canarian"
+    "wikimedia-plotthound-brindle1-canarian",
+    "natureserve-canis-lupus-familiaris",
+    "the-dog-api"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Canis lupus familiaris Linnaeus, 1758 (ITIS TSN 726821)"
+        }
+      ],
+      verifiedOn: "2026-12-08",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Domestic dog taxonomic classification verified via NatureServe Explorer (ITIS TSN 726821)."
     },
 
     alternateNames: {
@@ -405,11 +414,18 @@ export const plott_hound: Breed = {
         {
           id: "akc-plott-hound-breed-profile",
           role: "verified",
-          locator: "History: Known historically as Plott's hound, Plott Hound, and Plott"
+          locator:
+            "History: Known historically as Plott's hound, Plott Hound, and Plott"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.alt_names: Plott"
         }
       ],
-      verifiedOn: "2026-11-21",
-      note: "Verified across AKC Official Standard, AKC breed profile, and UKC breed standard."
+      verifiedOn: "2026-12-08",
+      note:
+        "Verified across AKC Official Standard, AKC breed profile, UKC breed standard, and The Dog API."
     },
 
     group: {
@@ -424,11 +440,16 @@ export const plott_hound: Breed = {
           id: "ukc-plott-hound-breed-standard",
           role: "verified",
           locator: "UKC Scenthound Group classification (recognized 1946)"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.breed_group: Hound"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group label follows AKC Hound Group and The Dog API without prohibited registry names per Rule 5."
     },
 
     origin: {
@@ -437,16 +458,29 @@ export const plott_hound: Breed = {
         {
           id: "akc-plott-hound-breed-profile",
           role: "verified",
-          locator: "History & Job: Origin United States; Johannes Plott arrived in North Carolina in 1750 with five Hanover hounds; developed in western North Carolina mountains"
+          locator:
+            "History & Job: Origin United States; Johannes Plott arrived in North Carolina in 1750 with five Hanover hounds; developed in western North Carolina mountains"
+        },
+        {
+          id: "ncleg-1989-plott-hound-state-dog",
+          role: "verified",
+          locator:
+            "N.C. Session Law 1989-773: Originated in the mountains of North Carolina in 1750; adopted as official State Dog"
         },
         {
           id: "nc-history-plott-hound-state-dog",
           role: "verified",
-          locator: "Bred in North Carolina; designated Official State Dog of North Carolina by the General Assembly in 1989"
+          locator: "Bred in North Carolina; Haywood County mountain development"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.origin: North Carolina, United States"
         }
       ],
-      verifiedOn: "2026-11-21",
-      note: "United States / North Carolina regional origin verified via AKC breed profile and North Carolina History Project."
+      verifiedOn: "2026-12-08",
+      note:
+        "United States / North Carolina regional origin verified via AKC, North Carolina General Assembly Session Law 1989-773, North Carolina History Project, and The Dog API."
     },
 
     overview: {
@@ -455,22 +489,35 @@ export const plott_hound: Breed = {
         {
           id: "akc-plott-breed-standard",
           role: "verified",
-          locator: "Size/Proportion/Substance, Head, Ears, Coat, Color, Gait, Temperament, Rump identification mark"
+          locator:
+            "Size/Proportion/Substance, Head, Ears, Coat, Color, Gait, Temperament, Rump identification mark"
         },
         {
           id: "akc-plott-hound-breed-profile",
           role: "verified",
-          locator: "About the Breed & History: 1750 Johannes Plott, five Hanover hounds, Henry Plott, unique non-foxhound coonhound ancestry, 2006 AKC recognition"
+          locator:
+            "About the Breed & History: 1750 Johannes Plott, five Hanover hounds, Henry Plott, unique non-foxhound coonhound ancestry, 2006 AKC recognition"
+        },
+        {
+          id: "ncleg-1989-plott-hound-state-dog",
+          role: "verified",
+          locator:
+            "August 12, 1989 legislative adoption as North Carolina Official State Dog"
         },
         {
           id: "nc-history-plott-hound-state-dog",
           role: "verified",
-          locator: "1989 designation as North Carolina official State Dog"
+          locator: "North Carolina heritage and Waynesville historical marker"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description and breed.history"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
-        "Synthesized in original prose from AKC Official Standard, AKC breed profile, and North Carolina historical archives."
+        "Written in original prose from AKC Official Standard, AKC breed profile, NC Session Law 1989-773, NC History Project, and The Dog API."
     },
 
     physical: {
@@ -479,12 +526,13 @@ export const plott_hound: Breed = {
         {
           id: "akc-plott-breed-standard",
           role: "verified",
-          locator: "Size/Proportion/Substance, Head, Eyes, Ears (18-20 in male / 17-19 in female ear spread; disqualification if extending past nose), Bite (scissors), Neck/Topline/Body, Tail, Forequarters, Hindquarters, Feet (splayed feet disqualification), Coat (smooth glossy, rare double coat), Color (brindle preferred, solid black, saddle, buckskin, limited white), Gait"
+          locator:
+            "Size/Proportion/Substance, Head, Eyes, Ears (18-20 in male / 17-19 in female ear spread; disqualification if extending past nose), Bite (scissors), Neck/Topline/Body, Tail, Forequarters, Hindquarters, Feet (splayed feet disqualification), Coat (smooth glossy, rare double coat), Color (brindle preferred, solid black, saddle, buckskin, limited white), Gait"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
-        "All anatomical proportions, ear spread, coat types, colour varieties, rump-mark clause, and disqualifications follow the AKC Official Standard."
+        "All anatomical proportions, ear spread, coat types, colour varieties, rump-mark clause, and disqualifications follow the AKC Official Standard; The Dog API's generic species-wide colour list is excluded."
     },
 
     "physical.height": {
@@ -493,12 +541,18 @@ export const plott_hound: Breed = {
         {
           id: "akc-plott-breed-standard",
           role: "verified",
-          locator: "Size, Proportion, Substance: Height - Males 20 to 25 inches at the withers. Females 20 to 23 inches at the withers."
+          locator:
+            "Size, Proportion, Substance: Height - Males 20 to 25 inches at the withers. Females 20 to 23 inches at the withers."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.height.metric: Males 51-64 cm, Females 51-58 cm"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
-        "Preserved verbatim in published unit of inches (20 to 25 in males, 20 to 23 in females) from the AKC Official Standard."
+        "Preserved verbatim in published inches (20 to 25 in males, 20 to 23 in females) from the AKC Official Standard; The Dog API lists equivalent metric figures (51-64 cm males, 51-58 cm females)."
     },
 
     "physical.weight": {
@@ -507,12 +561,18 @@ export const plott_hound: Breed = {
         {
           id: "akc-plott-breed-standard",
           role: "verified",
-          locator: "Size, Proportion, Substance: Weight-(in hunting condition) Males 50 to 60 pounds. Females 40 to 55 pounds."
+          locator:
+            "Size, Proportion, Substance: Weight-(in hunting condition) Males 50 to 60 pounds. Females 40 to 55 pounds."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.weight.metric: Males 23-27 kg, Females 18-25 kg"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
-        "Preserved verbatim in published unit of pounds (50 to 60 lb males, 40 to 55 lb females) from the AKC Official Standard."
+        "Preserved verbatim in published pounds (50 to 60 lb males, 40 to 55 lb females) from the AKC Official Standard; The Dog API lists equivalent metric figures (23-27 kg males, 18-25 kg females)."
     },
 
     "physical.lifespanYears": {
@@ -522,10 +582,15 @@ export const plott_hound: Breed = {
           id: "akc-plott-hound-breed-profile",
           role: "verified",
           locator: "Life Expectancy: 12-14 years"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.life_span: 12-14 years"
         }
       ],
-      verifiedOn: "2026-11-21",
-      note: "Verified from AKC breed profile."
+      verifiedOn: "2026-12-08",
+      note: "Verified across AKC breed profile and The Dog API (12-14 years)."
     },
 
     "physical.sheddingLevel": {
@@ -542,7 +607,7 @@ export const plott_hound: Breed = {
           locator: "Coat: Smooth, fine, glossy; rare specimens are double coated."
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note: null
     },
 
@@ -552,10 +617,11 @@ export const plott_hound: Breed = {
         {
           id: "akc-plott-breed-standard",
           role: "verified",
-          locator: "Head: Skin fitting moderately tight; Flews: Fault - Pendulous flews; Neck: Clean and free of ponderous dewlap."
+          locator:
+            "Head: Skin fitting moderately tight; Flews: Fault - Pendulous flews; Neck: Clean and free of ponderous dewlap."
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note: "Non-pendulous flews and clean, dewlap-free neck keep drooling low."
     },
 
@@ -565,15 +631,22 @@ export const plott_hound: Breed = {
         {
           id: "akc-plott-breed-standard",
           role: "verified",
-          locator: "Temperament: Eager to please, loyal, intelligent, alert. Aggressive, bold, and fearless hunter. Disposition generally even, varying among strains (big game vs. coonhound)."
+          locator:
+            "Temperament: Eager to please, loyal, intelligent, alert. Aggressive, bold, and fearless hunter. Disposition generally even, varying among strains (big game vs. coonhound)."
         },
         {
           id: "akc-plott-hound-breed-profile",
           role: "verified",
-          locator: "Loyal, gentle and sweet with experienced owners; powerful hunting instincts; Barking Level 4/5; Good with children with supervision."
+          locator:
+            "Loyal, gentle and sweet with experienced owners; powerful hunting instincts; Barking Level 4/5; Good with children with supervision."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.temperament: Loyal, alert, courageous, intelligent, devoted"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note: null
     },
 
@@ -583,12 +656,13 @@ export const plott_hound: Breed = {
         {
           id: "akc-plott-hound-breed-profile",
           role: "cited",
-          locator: "Breed Traits: Trainability (4/5), Barking Level (4/5), Good with Children (With Supervision), Good with Other Dogs"
+          locator:
+            "Breed Traits: Trainability (4/5), Barking Level (4/5), Good with Children (With Supervision), Good with Other Dogs"
         }
       ],
       verifiedOn: null,
       note:
-        "Editorial 1–5 estimates reflecting documented loyal home demeanour, high hunting energy, loud baying voice, and strong scent-driven independence."
+        "Editorial 1-5 estimates reflecting documented loyal home demeanour, high hunting energy, loud baying voice, and strong scent-driven independence."
     },
 
     care: {
@@ -597,7 +671,8 @@ export const plott_hound: Breed = {
         {
           id: "akc-plott-hound-breed-profile",
           role: "cited",
-          locator: "Grooming (minimal brushing, regular ear inspection with soft gauze and cleanser, nail trims, tooth brushing), daily exercise, and positive training guidance"
+          locator:
+            "Grooming (minimal brushing, regular ear inspection with soft gauze and cleanser, nail trims, tooth brushing), daily exercise, and positive training guidance"
         }
       ],
       verifiedOn: null,
@@ -611,15 +686,17 @@ export const plott_hound: Breed = {
         {
           id: "akc-plott-breed-standard",
           role: "verified",
-          locator: "Substance & Gait: Strong, yet quick and agile... easily traverses various terrains with agility and speed."
+          locator:
+            "Substance & Gait: Strong, yet quick and agile... easily traverses various terrains with agility and speed."
         },
         {
           id: "akc-plott-hound-breed-profile",
           role: "verified",
-          locator: "Athletic hunter requiring daily vigorous exercise and mental stimulation to avoid boredom."
+          locator:
+            "Athletic hunter requiring daily vigorous exercise and mental stimulation to avoid boredom."
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note: null
     },
 
@@ -637,7 +714,8 @@ export const plott_hound: Breed = {
         {
           id: "akc-plott-hound-breed-profile",
           role: "cited",
-          locator: "High athletic hunting drive and frequent vocal baying (Barking Level 4/5)"
+          locator:
+            "High athletic hunting drive and frequent vocal baying (Barking Level 4/5)"
         }
       ],
       verifiedOn: null,
@@ -665,11 +743,13 @@ export const plott_hound: Breed = {
         {
           id: "akc-plott-breed-standard",
           role: "cited",
-          locator: "Coat: Smooth, fine, glossy, thick enough to protect from wind and water (rare double coats)."
+          locator:
+            "Coat: Smooth, fine, glossy, thick enough to protect from wind and water (rare double coats)."
         }
       ],
       verifiedOn: null,
-      note: "General climate guidance inferred from Appalachian mountain heritage and protective smooth coat."
+      note:
+        "General climate guidance inferred from Appalachian mountain heritage and protective smooth coat."
     },
 
     "care.livingEnvironment.aloneTimeTolerance": {
@@ -691,7 +771,8 @@ export const plott_hound: Breed = {
         {
           id: "akc-plott-hound-breed-profile",
           role: "cited",
-          locator: "Nutrition: Weight monitoring, limiting training treats to prevent obesity, continuous clean water"
+          locator:
+            "Nutrition: Weight monitoring, limiting training treats to prevent obesity, continuous clean water"
         }
       ],
       verifiedOn: null,
@@ -703,7 +784,8 @@ export const plott_hound: Breed = {
       reliability: "general_guidance",
       sources: [],
       verifiedOn: null,
-      note: "Standard canine life-stage feeding schedule dividing adult rations into two daily meals as a general bloat precaution."
+      note:
+        "Standard canine life-stage feeding schedule dividing adult rations into two daily meals as a general bloat precaution."
     },
 
     "health.overview": {
@@ -712,22 +794,31 @@ export const plott_hound: Breed = {
         {
           id: "akc-plott-hound-breed-profile",
           role: "verified",
-          locator: "Health: Generally healthy; hip dysplasia screening, pendant ear infection awareness, occasional eye disease."
+          locator:
+            "Health: Generally healthy; hip dysplasia screening, pendant ear infection awareness, occasional eye disease."
         },
         {
           id: "pubmed-spellacy-1983-plott-hound-mps1",
           role: "verified",
-          locator: "PNAS 1983;80(19):6091-6095 (PMID 6412235): Autosomal-recessive alpha-L-iduronidase deficiency (MPS I) discovered in three Plott Hound littermates."
+          locator:
+            "PNAS 1983;80(19):6091-6095 (PMID 6412235): Autosomal-recessive alpha-L-iduronidase deficiency (MPS I) discovered in three Plott Hound littermates."
         },
         {
           id: "pubmed-menon-1992-canine-idua-mps1",
           role: "verified",
-          locator: "Genomics 1992;14(3):763-768 (PMID 1339393): Canine IDUA splice-site mutation causing intron 1 retention and premature stop codon underlying MPS I."
+          locator:
+            "Genomics 1992;14(3):763-768 (PMID 1339393): Canine IDUA splice-site mutation causing intron 1 retention and premature stop codon underlying MPS I."
+        },
+        {
+          id: "omia-000664-9615-mps1-idua",
+          role: "verified",
+          locator:
+            "OMIA:000664-9615: MPS I in Plott Hound lineage (recognized 1982; IDUA intron 1 donor splice-site G>A transition)"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
-        "Synthesizes AKC breed health records and peer-reviewed molecular genetics publications without naming registries in user-facing prose."
+        "Cross-checked across AKC breed health records, peer-reviewed molecular genetics publications, and OMIA without naming registries in user-facing text."
     },
 
     "health.commonConditions": {
@@ -741,15 +832,23 @@ export const plott_hound: Breed = {
         {
           id: "pubmed-spellacy-1983-plott-hound-mps1",
           role: "verified",
-          locator: "Autosomal-recessive canine Mucopolysaccharidosis I (MPS I) in Plott Hounds"
+          locator:
+            "Autosomal-recessive canine Mucopolysaccharidosis I (MPS I) in Plott Hounds"
         },
         {
           id: "pubmed-menon-1992-canine-idua-mps1",
           role: "verified",
-          locator: "Molecular characterization of canine IDUA intron 1 splice-site mutation for MPS I"
+          locator:
+            "Molecular characterization of canine IDUA intron 1 splice-site mutation for MPS I"
+        },
+        {
+          id: "omia-000664-9615-mps1-idua",
+          role: "verified",
+          locator:
+            "OMIA:000664-9615 clinical features (growth retardation, joint problems, progressive lameness, corneal clouding)"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
         "Distinguishes documented orthopedic/ear/eye monitoring and rare molecularly characterized IDUA MPS I from general deep-chested bloat precautions."
     },
@@ -760,11 +859,13 @@ export const plott_hound: Breed = {
         {
           id: "akc-plott-hound-breed-profile",
           role: "cited",
-          locator: "Parental hip screening, regular drop-ear checks, dental brushing, veterinary checkups, and parasite control"
+          locator:
+            "Parental hip screening, regular drop-ear checks, dental brushing, veterinary checkups, and parasite control"
         }
       ],
       verifiedOn: null,
-      note: "General preventive veterinary care protocol tailored to active hunting scenthounds."
+      note:
+        "General preventive veterinary care protocol tailored to active hunting scenthounds."
     },
 
     "health.recommendedScreenings": {
@@ -773,15 +874,22 @@ export const plott_hound: Breed = {
         {
           id: "akc-plott-hound-breed-profile",
           role: "verified",
-          locator: "Health: Responsible breeders screen parents for hip dysplasia (notes no mandatory national club CHIC panel yet)."
+          locator:
+            "Health: Responsible breeders screen parents for hip dysplasia."
         },
         {
           id: "pubmed-menon-1992-canine-idua-mps1",
           role: "verified",
-          locator: "Molecular basis enabling DNA screening for the canine IDUA MPS I mutation"
+          locator:
+            "Molecular basis enabling DNA screening for the canine IDUA MPS I mutation"
+        },
+        {
+          id: "omia-000664-9615-mps1-idua",
+          role: "verified",
+          locator: "OMIA:000664-9615 known causal IDUA variant in Plott Hounds"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
         "Summarizes recommended hip evaluations, optional IDUA MPS I DNA testing, and routine ophthalmic checks without naming registries in user-facing text."
     },
@@ -810,12 +918,14 @@ export const plott_hound: Breed = {
         {
           id: "akc-plott-hound-breed-profile",
           role: "cited",
-          locator: "Health & Grooming: Pendant ears are prone to infection; inspect regularly for debris/excess wax and clean with soft gauze and veterinary ear cleanser."
+          locator:
+            "Health & Grooming: Pendant ears are prone to infection; inspect regularly for debris/excess wax and clean with soft gauze and veterinary ear cleanser."
         },
         {
           id: "akc-plott-breed-standard",
           role: "cited",
-          locator: "Ears: Medium length, soft textured, fairly broad, hanging gracefully."
+          locator:
+            "Ears: Medium length, soft textured, fairly broad, hanging gracefully."
         }
       ],
       verifiedOn: null,
@@ -832,7 +942,8 @@ export const plott_hound: Breed = {
         }
       ],
       verifiedOn: null,
-      note: "General skin and woodland-tick inspection guidance after outdoor outings."
+      note:
+        "General skin and woodland-tick inspection guidance after outdoor outings."
     },
 
     suitability: {
@@ -841,7 +952,8 @@ export const plott_hound: Breed = {
         {
           id: "akc-plott-hound-breed-profile",
           role: "cited",
-          locator: "Needs experienced owners, daily exercise, child supervision, and management of strong hunting instincts and barking"
+          locator:
+            "Needs experienced owners, daily exercise, child supervision, and management of strong hunting instincts and barking"
         }
       ],
       verifiedOn: null,
@@ -853,28 +965,37 @@ export const plott_hound: Breed = {
       reliability: "reliable_source",
       sources: [
         {
+          id: "ncleg-1989-plott-hound-state-dog",
+          role: "verified",
+          locator:
+            "August 12, 1989 adoption by the North Carolina General Assembly as Official State Dog"
+        },
+        {
           id: "nc-history-plott-hound-state-dog",
           role: "verified",
-          locator: "1989 designation by the North Carolina General Assembly as Official State Dog"
+          locator: "North Carolina State Dog heritage"
         },
         {
           id: "akc-plott-hound-breed-profile",
           role: "verified",
-          locator: "Only coonhound breed descended from German Hanoverian hounds (Johannes Plott, 1750) rather than English Foxhounds"
+          locator:
+            "Only coonhound breed descended from German Hanoverian hounds (Johannes Plott, 1750) rather than English Foxhounds"
         },
         {
           id: "akc-plott-breed-standard",
           role: "verified",
-          locator: "Hunting identification mark on the rump explicitly permitted without penalty"
+          locator: "Hunting identification mark on the rump explicitly permitted"
         },
         {
-          id: "pubmed-spellacy-1983-plott-hound-mps1",
+          id: "omia-000664-9615-mps1-idua",
           role: "verified",
-          locator: "1983 discovery of canine MPS I in three Plott Hound littermates as a model for human Hurler-Scheie syndrome"
+          locator:
+            "1982 recognition of canine MPS I in three Plott Hound littermates establishing a foundational research model for human MPS I"
         }
       ],
-      verifiedOn: "2026-11-21",
-      note: "Verified historical, geographic, conformation, and veterinary-research facts."
+      verifiedOn: "2026-12-08",
+      note:
+        "Verified legislative, historical, geographic, conformation, and veterinary-research facts."
     },
 
     faq: {
@@ -883,24 +1004,31 @@ export const plott_hound: Breed = {
         {
           id: "akc-plott-breed-standard",
           role: "verified",
-          locator: "Height (20-25 in males / 20-23 in females), weight (50-60 lb males / 40-55 lb females), coat, temperament"
+          locator:
+            "Height (20-25 in males / 20-23 in females), weight (50-60 lb males / 40-55 lb females), coat, temperament"
         },
         {
           id: "akc-plott-hound-breed-profile",
           role: "verified",
-          locator: "North Carolina / 1750 origin, lifespan (12-14 years), grooming, family suitability, hip and ear health"
+          locator:
+            "North Carolina / 1750 origin, lifespan (12-14 years), grooming, family suitability, hip and ear health"
         },
         {
           id: "pubmed-menon-1992-canine-idua-mps1",
           role: "verified",
           locator: "IDUA-related Mucopolysaccharidosis Type I (MPS I)"
+        },
+        {
+          id: "omia-000664-9615-mps1-idua",
+          role: "verified",
+          locator: "OMIA:000664-9615 MPS I in Plott Hounds"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
-        "FAQ answers synthesize AKC Official Standard, AKC breed profile, and peer-reviewed genetics research without naming clubs or registries in user-facing prose."
+        "FAQ answers synthesize AKC Official Standard, AKC breed profile, OMIA, and peer-reviewed genetics research without naming clubs or registries in user-facing text."
     }
   },
 
-  updatedOn: "2026-11-21"
+  updatedOn: "2026-12-08"
 };

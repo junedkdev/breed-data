@@ -231,11 +231,11 @@
 228:cao_fila_de_sao_miguel - CG
 229:anatolian_shepherd_dog - CG
 230:soft-coated_wheaten_terrier - CG
+231:plott_hound - CG
+232:bavarian_mountain_hound - CG
 
-231:plott_hound - CR
+233:sarplaninac - CR
 
-232:bavarian_mountain_hound - C
-233:sarplaninac - C
 234:catalan_sheepdog - C
 235:serbian_hound - C
 236:styrian_coarse-haired_hound - C
@@ -297,10 +297,9 @@
 292:border_terrier - C
 293:redbone_coonhound - C
 294:anglo-francais_de_petite_venerie - C
+295:korean_jindo - C
+296:welsh_corgi,_pembroke - C
 
-295:korean_jindo - R
-
-296:welsh_corgi,_pembroke
 297:bluetick_coonhound
 298:havanese
 299:bergamasco_shepherd
