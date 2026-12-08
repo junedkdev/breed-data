@@ -1,24 +1,22 @@
 import type { Breed } from "../../schema/breed.types";
 
-export const cao_fila_de_sao_miguel: Breed = {
-  slug: "cao-fila-de-sao-miguel",
-  name: "Cão Fila de São Miguel",
+export const plott_hound: Breed = {
+  slug: "plott-hound",
+  name: "Plott Hound",
   scientificName: null,
   alternateNames: [
-    "Saint Miguel Cattle Dog",
-    "Cão Fila de São Miguel",
-    "Azores Cattle Dog",
+    "Plott",
   ],
-  group: "Herding",
+  group: "Hound",
   origin: {
-    country: "São Miguel Island, Azores, Portugal",
+    country: "North Carolina, United States",
     region: null,
   },
   images: [],
   overview: {
     summary: null,
-    description: "Medium-sized, robust Portuguese cattle herding dog with distinctive brindle coat, known for intelligence, strong work ethic, and guarding instincts. Native to the Azores islands.",
-    history: "Developed on São Miguel Island in the Azores, Portugal. Origins linked to extinct Terceira Dog and molosser types brought by early settlers. Served for centuries as exceptional cattle herding and farm guardian dog, with first written standard appearing in 1984. Also known as Cão Fila de São Miguel.",
+    description: "Athletic, streamlined, and powerful scent hound with distinctive brindle coat, known for its intelligence, courage, and exceptional tracking ability. Originally bred for big-game hunting including bear and boar.",
+    history: "Developed in the mountains of North Carolina by German immigrant Johannes Georg Plott from German Hanoverian Schweisshunds brought in the 1750s. Perfected over generations for big-game hunting in the Appalachian Mountains. The only coonhound breed not descended from foxhounds and official state dog of North Carolina.",
     originalPurpose: null,
     currentRoles: [],
   },
@@ -27,11 +25,11 @@ export const cao_fila_de_sao_miguel: Breed = {
     height: {
       unit: "cm",
       male: {
-        min: 48,
-        max: 60,
+        min: 51,
+        max: 64,
       },
       female: {
-        min: 46,
+        min: 51,
         max: 58,
       },
     },
@@ -39,15 +37,15 @@ export const cao_fila_de_sao_miguel: Breed = {
       unit: "kg",
       male: {
         min: 23,
-        max: 32,
+        max: 27,
       },
       female: {
         min: 18,
-        max: 27,
+        max: 25,
       },
     },
     lifespanYears: {
-      min: 11,
+      min: 12,
       max: 14,
     },
     coatType: null,
@@ -78,11 +76,10 @@ export const cao_fila_de_sao_miguel: Breed = {
   temperament: {
     traits: [
       "Loyal",
-      "intelligent",
-      "protective",
-      "work-focused",
-      "courageous",
       "alert",
+      "courageous",
+      "intelligent",
+      "devoted",
     ],
     scores: {
       affection: null,
@@ -164,7 +161,7 @@ export const cao_fila_de_sao_miguel: Breed = {
           locator: "breed.alt_names",
         },
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-08",
       note: null,
     },
     scientificName: {
@@ -182,7 +179,7 @@ export const cao_fila_de_sao_miguel: Breed = {
           locator: "breed.breed_group",
         },
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-08",
       note: null,
     },
     "origin.country": {
@@ -194,7 +191,7 @@ export const cao_fila_de_sao_miguel: Breed = {
           locator: "breed.origin",
         },
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-08",
       note: null,
     },
     "origin.region": {
@@ -218,7 +215,7 @@ export const cao_fila_de_sao_miguel: Breed = {
           locator: "breed.description",
         },
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-08",
       note: null,
     },
     "overview.history": {
@@ -230,7 +227,7 @@ export const cao_fila_de_sao_miguel: Breed = {
           locator: "breed.history",
         },
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-08",
       note: null,
     },
     "overview.originalPurpose": {
@@ -260,7 +257,7 @@ export const cao_fila_de_sao_miguel: Breed = {
           locator: "breed.height.metric",
         },
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-08",
       note: null,
     },
     "physical.height.female.max": {
@@ -272,7 +269,7 @@ export const cao_fila_de_sao_miguel: Breed = {
           locator: "breed.height.metric",
         },
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-08",
       note: null,
     },
     "physical.lifespanYears": {
@@ -284,7 +281,7 @@ export const cao_fila_de_sao_miguel: Breed = {
           locator: "breed.life_span",
         },
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-08",
       note: null,
     },
     "physical.coatType": {
@@ -308,7 +305,7 @@ export const cao_fila_de_sao_miguel: Breed = {
           locator: "GET /breeds/{id}/colours",
         },
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-08",
       note: "The colour endpoint lists variants registered for this breed, including variants applied across the species. Keep only the colours that belong to this breed.",
     },
     "physical.sheddingLevel": {
@@ -338,7 +335,7 @@ export const cao_fila_de_sao_miguel: Breed = {
           locator: "breed.temperament",
         },
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-08",
       note: null,
     },
     "temperament.scores.affection": {
@@ -626,7 +623,7 @@ export const cao_fila_de_sao_miguel: Breed = {
           locator: "breed.weight.metric",
         },
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-08",
       note: null,
     },
     "physical.weight.female.max": {
@@ -638,9 +635,9 @@ export const cao_fila_de_sao_miguel: Breed = {
           locator: "breed.weight.metric",
         },
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-08",
       note: null,
     },
   },
-  updatedOn: "2026-12-02",
+  updatedOn: "2026-12-08",
 };

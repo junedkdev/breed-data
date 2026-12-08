@@ -296,6 +296,9 @@ import { czechoslovak_wolfdog } from "./czechoslovak_wolfdog";
 import { cesky_terrier } from "./cesky_terrier";
 import { otterhound } from "./otterhound";
 import { russo_european_laika } from "./russo_european_laika";
+import { border_terrier } from "./border_terrier";
+import { redbone_coonhound } from "./redbone_coonhound";
+import { anglo_francais_de_petite_venerie } from "./anglo_francais_de_petite_venerie";
 
 
 export const breedData: readonly Breed[] = [
@@ -591,4 +594,7 @@ export const breedData: readonly Breed[] = [
   cesky_terrier,
   otterhound,
   russo_european_laika,
+  border_terrier,
+  redbone_coonhound,
+  anglo_francais_de_petite_venerie,
 ];

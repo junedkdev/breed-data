@@ -228,12 +228,12 @@
 225:wetterhoun - CG
 226:labradoodle - CG
 227:komondor - CG
+228:cao_fila_de_sao_miguel - CG
+229:anatolian_shepherd_dog - CG
+230:soft-coated_wheaten_terrier - CG
 
-228:cao_fila_de_sao_miguel - CR
+231:plott_hound - CR
 
-229:anatolian_shepherd_dog - C
-230:soft-coated_wheaten_terrier - C
-231:plott_hound - C
 232:bavarian_mountain_hound - C
 233:sarplaninac - C
 234:catalan_sheepdog - C
@@ -294,12 +294,12 @@
 289:cesky_terrier - C
 290:otterhound - C
 291:russo-european_laika - C
+292:border_terrier - C
+293:redbone_coonhound - C
+294:anglo-francais_de_petite_venerie - C
 
-292:border_terrier - R
+295:korean_jindo - R
 
-293:redbone_coonhound
-294:anglo-francais_de_petite_venerie
-295:korean_jindo
 296:welsh_corgi,_pembroke
 297:bluetick_coonhound
 298:havanese

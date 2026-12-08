@@ -13,8 +13,7 @@ export const cao_fila_de_sao_miguel: Breed = {
     "Cow Dog"
   ],
 
-  group:
-    "Pinscher and Schnauzer Type, Molossoid Breeds, and Swiss Mountain and Cattle Dogs; Section 2.1 — Molossoid, Dogue Type (without working trial)",
+  group: "Pinscher and Schnauzer Type, Molossoid Breeds, and Swiss Mountain and Cattle Dogs",
 
   origin: {
     country: "Portugal",
@@ -28,7 +27,7 @@ export const cao_fila_de_sao_miguel: Breed = {
         "https://commons.wikimedia.org/wiki/File:Fila_de_S%C3%A3o_Miguel_5_-_Helsinki_6_Dec_2015.JPG",
       title: "Fila de São Miguel 5 - Helsinki 6 Dec 2015.JPG",
       description:
-        "An adult brindle Cão Fila de São Miguel standing in profile, showcasing its muscular rectangular frame, harsh short coat, natural triangular drop ears, and high-set tail.",
+        "Side profile of an adult brindle Cão Fila de São Miguel standing alertly, showing its muscular rectangular frame, short harsh coat, natural triangular drop ears, and high-set tail.",
       creator: "Yulia Petrova (Томасина)",
       uploader: "Томасина",
       capturedOn: "2015-12-06",
@@ -39,7 +38,7 @@ export const cao_fila_de_sao_miguel: Breed = {
       attribution:
         "Photo by Yulia Petrova (Томасина), Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Fila_de_S%C3%A3o_Miguel_5_-_Helsinki_6_Dec_2015.JPG. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-20"
+      metadataCheckedOn: "2026-12-02"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Rzesz%C3%B3w_C%C3%A3o_Fila_de_S%C3%A3o_Miguel_3pl.jpg",
@@ -47,7 +46,7 @@ export const cao_fila_de_sao_miguel: Breed = {
         "https://commons.wikimedia.org/wiki/File:Rzesz%C3%B3w_C%C3%A3o_Fila_de_S%C3%A3o_Miguel_3pl.jpg",
       title: "Rzeszów Cão Fila de São Miguel 3pl.jpg",
       description:
-        "A mature brindle Cão Fila de São Miguel at a show, highlighting its broad square skull, pronounced stop, powerful jaws, and deep forechest.",
+        "Front-angled view of a mature brindle Cão Fila de São Miguel showing its broad square skull, marked stop, strong jaws, and wide muscular forechest.",
       creator: "Pleple2000",
       uploader: "Pleple2000",
       capturedOn: "2011-02-19",
@@ -58,28 +57,28 @@ export const cao_fila_de_sao_miguel: Breed = {
       attribution:
         "Photo by Pleple2000, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Rzesz%C3%B3w_C%C3%A3o_Fila_de_S%C3%A3o_Miguel_3pl.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-20"
+      metadataCheckedOn: "2026-12-02"
     }
   ],
 
   overview: {
     summary:
-      "A robust, rustic, and fiercely determined molossoid cattle dog from São Miguel Island in the Portuguese Azores, prized for its agile livestock-driving instincts, always-brindled harsh coat, and steadfast loyalty to its handler.",
+      "A tough, rustic, and resolute molossoid cattle dog native to São Miguel Island in Portugal's Azores, known for its agile livestock-driving instincts, always-brindled harsh short coat, and steady devotion to its owner.",
 
     description:
-      "The Cão Fila de São Miguel is a medium-to-large, powerfully muscled working dog built with rustic strength and athletic endurance rather than exaggerated bulk. Slightly longer than tall, it carries a broad, square skull with a pronounced stop, wide black nose, powerful jaws, and expressive, slightly sunken dark brown oval eyes. Uncropped ears are medium-sized and triangular, hanging cleanly away from the cheeks, while a strong, straight neck completely free of dewlap leads into a broad chest, straight back, and a croup set slightly higher than the withers. Moving freely with a distinctive light rolling action in the hindquarters, the breed wears a dense, harsh, short coat that is always brindled in fawn, black-overlaid pale fawn, or grey tones, with light fringing along the thighs and tail. In the pasture, it is an astute, fearless drover famous for nipping low when moving dairy cows so it does not injure their udders. At home, it is intelligent, receptive, and docile with its own owner, yet resolutely protective and deeply guarded around strangers.",
+      "The Cão Fila de São Miguel is a medium-to-large, solidly muscled working dog built for stamina and agility on volcanic island pastures rather than heavy bulk. Slightly longer in body than tall, it has a broad, square skull with parallel planes, a well-marked stop, a wide black nose, powerful jaws, and slightly sunken dark brown oval eyes. Uncropped ears are medium-sized and triangular, hanging cleanly away from the cheeks, while a straight, dewlap-free neck flows into a wide chest, straight back, and a croup set slightly higher than the withers. Moving easily with a light rolling action in the hindquarters, the breed carries a dense, harsh short coat that is always brindled in fawn, black-overlaid pale fawn, or grey shades, with light fringing along the thighs and tail. On the pasture, it drives dairy cattle skillfully by nipping low to avoid injuring udders; at home, it is intelligent, receptive, and docile with its owner while remaining intensely protective and wary around strangers.",
 
     history:
-      "Originating on São Miguel—the largest island in Portugal's mid-Atlantic Azores archipelago—the Cão Fila de São Miguel has been documented since the early nineteenth century and has long been known locally as the 'Cow Dog' (Cão de Vacas). Its lineage is closely tied to that of the now-extinct Terceira Dog from neighbouring Terceira Island, shaped over generations by island dairy farmers who needed a tough, weather-hardy dog capable of driving and catching semi-feral cattle across steep volcanic pastures and guarding isolated rural estates. Formal documentation of the breed's modern conformation began in 1984, followed by the establishment of dedicated island preservation efforts in 1991 and a landmark gathering of seventy dogs in Ponta Delgada in 1992. Provisional international recognition arrived in March 1995, culminating in full definitive recognition in May 2007. Today, the breed remains a cherished working cattle dog across São Miguel while staying rare outside Portugal.",
+      "Native to São Miguel—the largest island in Portugal's Azores archipelago—the Cão Fila de São Miguel has been recorded since the early nineteenth century and is known locally as the 'Cow Dog' (Cão de Vacas). Sharing roots with the now-extinct Terceira Dog from neighboring Terceira Island, it was shaped by Azorean dairy farmers who depended on a hardy, weather-resistant dog to herd and hold semi-wild cattle across steep pastures and guard remote farms. A formal population survey began in 1978, followed by national recognition in Portugal in 1983, initial written conformation documentation in 1984, dedicated island preservation efforts in 1991, and a gathering of seventy dogs in Ponta Delgada in 1992. Provisional international recognition followed in March 1995, with full recognition granted in May 2007. A 2025 census of Portuguese native breeds estimated roughly 1,742 individuals, most still living in Portugal where the breed works with cattle as well as in security and police roles.",
 
     originalPurpose:
-      "Driving, catching, and managing dairy and free-ranging cattle on steep Azorean pastures while guarding rural farms and people.",
+      "Driving, catching, and managing dairy and free-ranging cattle on steep Azorean pastures while protecting rural farms and people.",
 
     currentRoles: [
       "Working cattle-droving and livestock-handling dog",
       "Vigilant rural property and estate guardian",
-      "Devoted working companion for experienced handlers",
-      "Obedience, tracking, and herding-trial competitor"
+      "Police and security working dog in Portugal",
+      "Obedience, tracking, and herding-trial partner for experienced handlers"
     ]
   },
 
@@ -110,10 +109,13 @@ export const cao_fila_de_sao_miguel: Breed = {
       }
     },
 
-    lifespanYears: null,
+    lifespanYears: {
+      min: 11,
+      max: 14
+    },
 
     coatType:
-      "Short, smooth, dense, and harsh-textured coat lying closely over thick, pigmented skin, with light fringing along the tail, anal area, and the backs of the thighs.",
+      "Short, smooth, thick, and harsh-textured coat fitting closely over thick, pigmented skin, with light fringing along the tail, anal area, and backs of the thighs.",
 
     coatLength: "Short",
 
@@ -125,35 +127,35 @@ export const cao_fila_de_sao_miguel: Breed = {
     ],
 
     sheddingLevel:
-      "Moderate; the short, dense, harsh coat sheds lightly year-round with heavier shedding during seasonal transitions",
+      "Moderate; the short, dense, harsh coat sheds lightly throughout the year with heavier shedding during seasonal coat changes",
 
     droolingLevel:
-      "Low; well-pigmented, firm, overlapping lips and a neck completely free of dewlap keep drooling minimal",
+      "Low; firm, overlapping, well-pigmented lips and a dewlap-free neck keep drooling minimal",
 
     distinctiveFeatures: [
-      "Robust, rustic, well-muscled molossoid build slightly longer than tall",
+      "Robust, hardy, well-muscled molossoid frame slightly longer in body than tall at the withers",
       "Height at the withers of 50 to 60 cm for males and 48 to 58 cm for females",
       "Working weight of 25 to 35 kg for males and 20 to 30 kg for females",
-      "Broad, square-shaped head with parallel skull and muzzle planes, a pronounced stop, and a muzzle slightly shorter than the skull",
-      "Wide black nose, powerful wide jaws, firm overlapping lips, and complete dentition with a scissor or pincer bite",
-      "Medium-sized, oval, dark brown eyes set slightly sunken and horizontal",
-      "Ears set above eye level; natural triangular drop ears hang without touching the cheeks (traditionally cropped with rounded tips where legally permitted)",
-      "Straight, strong, dewlap-free neck, broad deep chest, straight back, and a croup positioned slightly higher than the withers",
-      "High-set, thick, medium-length, slightly curved tail (traditionally docked at the 2nd or 3rd vertebra where legally permitted)",
-      "Free, easy gait marked by a characteristic slight rolling motion in the hindquarters",
-      "Short, harsh coat that is always brindled, with light fringing on the thighs and tail"
+      "Broad, square-shaped skull with parallel skull-to-muzzle planes, a pronounced stop, and a muzzle slightly shorter than the skull",
+      "Wide black nose, strong broad jaws, firm overlapping lips, and complete dentition with a scissor or pincer bite",
+      "Medium-sized, dark brown, oval eyes set horizontally and slightly sunken",
+      "Ears set above eye level; natural uncropped ears are medium-sized and triangular, hanging without touching the cheeks (traditionally cropped with rounded tips where legal)",
+      "Straight, muscular neck completely free of dewlap, wide deep chest, straight back, and a croup slightly higher than the withers",
+      "High-set, thick, medium-length, slightly curved tail (traditionally docked at the 2nd or 3rd vertebra where legal)",
+      "Free, easy stride featuring a characteristic slight rolling movement in the hindquarters",
+      "Short, harsh coat that is always brindled, with light fringing on the tail and backs of the thighs"
     ]
   },
 
   temperament: {
     traits: [
-      "Fiercely determined, assertive, and watchful toward unfamiliar strangers",
-      "Docile, attentive, and deeply devoted to its owner and immediate household",
-      "Highly intelligent, quick to learn, and notably receptive to clear, confident guidance",
-      "Bold, rustic, and tireless when driving or holding livestock",
-      "Instinctively guards property, livestock, and family members without needing encouragement",
-      "Demonstrates remarkable tactical precision when working dairy cattle, nipping low to protect udders and higher only when stopping stray cattle",
-      "Can be dominant or intolerant around unfamiliar dogs without structured early socialization"
+      "Very determined, bold, and protective around unfamiliar strangers",
+      "Docile, attentive, and deeply bonded to its owner and immediate household",
+      "Sharp, observant, and quick to learn from a calm, confident handler",
+      "Hardy, fearless, and tireless when moving or holding livestock",
+      "Instinctively guards property, livestock, and people without needing encouragement",
+      "Works dairy cows with notable control—nipping low around the hocks to protect udders and biting higher only when turning stray cattle",
+      "Can be assertive or intolerant toward unfamiliar dogs unless thoroughly socialized early"
     ],
 
     scores: {
@@ -172,7 +174,7 @@ export const cao_fila_de_sao_miguel: Breed = {
   care: {
     exercise: {
       level:
-        "High; an athletic, hard-driving island cattle dog that requires substantial daily vigorous exercise, structured obedience, and purposeful work to stay calm and balanced",
+        "High; a hard-working island cattle dog that needs vigorous daily physical exercise, structured training, and purposeful mental work to stay settled",
 
       minutesPerDay: {
         min: 60,
@@ -181,9 +183,9 @@ export const cao_fila_de_sao_miguel: Breed = {
 
       activities: [
         "Brisk daily trail hikes, countryside runs, or structured leashed power walks",
-        "Cattle herding, farm work, or organized herding tests",
+        "Cattle herding, farm tasks, or organized herding trials",
         "Advanced obedience, tracking, and scent-detection work",
-        "Supervised vigorous play and movement inside a large, robustly fenced rural yard"
+        "Supervised active movement inside a spacious, securely fenced rural yard"
       ]
     },
 
@@ -191,32 +193,32 @@ export const cao_fila_de_sao_miguel: Breed = {
       level: "Low",
 
       brushing:
-        "Brush once weekly with a rubber hound mitt or firm bristle brush to remove dead hair and keep the harsh short coat glossy, increasing slightly during seasonal moults.",
+        "Brush once a week with a rubber grooming mitt or firm bristle brush to remove loose hair and keep the harsh short coat clean, brushing slightly more often during seasonal shedding.",
 
       bathing:
-        "Bathe infrequently—only when visibly muddy or soiled—using a mild canine shampoo to preserve natural skin oils.",
+        "Bathe only when genuinely dirty using a gentle canine shampoo so natural skin oils remain intact.",
 
       notes: [
-        "Inspect natural uncropped drop ears weekly for moisture, wax, or debris to prevent ear infections.",
-        "Check oval feet, strong toes, and pads after rugged outdoor work for thorns, cracks, or abrasions.",
-        "Trim strong nails every few weeks if they do not wear down naturally on firm ground.",
-        "Brush teeth several times weekly using canine enzymatic toothpaste."
+        "Check natural uncropped drop ears weekly for moisture, wax, or field debris to help prevent ear infections.",
+        "Inspect oval feet, strong toes, and pads after rugged outings for thorns, mud, or cuts.",
+        "Trim strong nails every few weeks if outdoor walking does not keep them worn down.",
+        "Brush teeth several times weekly with canine enzymatic toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Challenging; very intelligent and receptive to its owner, yet powerfully protective, territorial, and assertive—demanding an experienced, calm, and consistent handler",
+        "Challenging; highly intelligent and receptive to its owner, yet powerfully protective, territorial, and assertive—suited only to experienced, calm, consistent handlers",
 
       tips: [
-        "Start structured obedience and impulse-control training early in puppyhood, establishing clear, fair boundaries before the dog reaches full muscular adult strength.",
-        "Use reward-based, firm, respectful leadership; harsh or erratic handling erodes trust and escalates defensive behaviour.",
-        "Teach dependable doorway manners, recall, and calm neutrality around invited guests and passing dogs.",
-        "Never leave a dog of this powerful guarding temperament unsupervised around unfamiliar visitors or off-leash in crowded public dog parks."
+        "Begin structured obedience and impulse-control training early in puppyhood, building clear, fair boundaries well before full muscular maturity.",
+        "Lead with calm, reward-based consistency; harsh or erratic handling erodes trust and increases defensive reactivity.",
+        "Establish reliable doorway manners, recall, and calm neutrality around invited visitors and passing dogs.",
+        "Avoid unsupervised contact with unfamiliar guests and skip crowded off-leash dog parks."
       ],
 
       socialization:
-        "Extensive, calm, and controlled socialization from early puppyhood is critical. Positive exposure to varied people, everyday sounds, and well-mannered dogs helps prevent its natural wariness of strangers from hardening into excessive suspicion or reactivity."
+        "Thorough, positive, controlled socialization from puppyhood is essential so the breed's natural reserve toward strangers develops into steady judgment rather than excessive suspicion or reactivity."
     },
 
     livingEnvironment: {
@@ -224,76 +226,76 @@ export const cao_fila_de_sao_miguel: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Temperate maritime climates, mirroring the mild, humid, breezy weather of the Azores Islands",
-        "Cool climates are handled well during active work, provided warm dry shelter is available during freezing rest periods",
-        "Hot climates require limiting intense exercise to cooler dawn or dusk hours and supplying constant shade and fresh drinking water"
+        "Temperate maritime climates resembling the mild, breezy, humid weather of the Azores",
+        "Cool climates are handled comfortably during active work when warm, dry indoor shelter is provided for rest",
+        "Warm climates call for shifting vigorous exercise to cooler morning or evening hours and keeping shade and cool water available"
       ],
 
       aloneTimeTolerance:
-        "Moderate; capable of watching over a securely fenced rural property independently, though this owner-devoted dog needs daily structured engagement and deteriorates if left isolated and under-stimulated."
+        "Moderate; able to watch over a securely fenced rural property on its own for periods, yet this owner-focused working dog needs daily structured interaction and suffers if left isolated and under-stimulated."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced dog food formulated for medium-to-large, active working breeds.",
+      "Complete, balanced dog food formulated for active medium-to-large working breeds.",
 
     feedingFrequency: {
       puppy:
-        "Three measured small meals daily until roughly six months of age on a controlled large-breed growth formula to support healthy joint development.",
+        "Three measured meals a day until about six months of age on a controlled large-breed growth formula to support healthy joint development.",
       adult:
-        "Two measured meals daily to sustain working energy and reduce stomach distension.",
+        "Two measured meals a day to sustain working stamina and avoid heavy stomach loading.",
       senior:
-        "Two portion-controlled meals daily tailored for lower caloric needs and joint maintenance."
+        "Two portion-controlled meals a day adapted for lower calorie needs and joint support."
     },
 
     guidelines:
-      "Weigh or measure daily portions accurately so the dog maintains a lean, well-muscled athletic condition—excess weight puts avoidable strain on open-angled limbs and joints. Active ranch or herding dogs burn significantly more calories than companion-kept adults. Always divide adult rations into two meals, enforce calm rest before and after eating, and provide cool, clean drinking water continuously.",
+      "Measure daily rations carefully to maintain a lean, muscular working frame without extra weight stressing the joints. Working ranch or herding dogs need more calories than companion-kept adults. Divide daily food into two meals, allow calm rest before and after eating, and keep fresh water available at all times.",
 
     considerations: [
-      "Feed growing puppies a balanced, controlled-calcium growth diet to support steady skeletal maturity rather than rapid weight gain.",
-      "Avoid strenuous running or rough play for at least an hour before and after large meals as a general deep-chested molossoid precaution against bloat.",
-      "Count all training treats inside the daily calorie budget.",
-      "Transition gradually between diet formulas over five to seven days to avoid digestive upset."
+      "Support gradual puppy growth with a balanced, controlled-calcium growth diet rather than rapid weight gain.",
+      "Avoid vigorous running or rough play for at least an hour before and after full meals as a general deep-chested molossoid precaution against bloat.",
+      "Include training treats in the daily calorie total.",
+      "Transition gradually between diet formulas over five to seven days."
     ],
 
     note:
-      "Caloric needs differ significantly between active cattle-working dogs and household companions. Consult a veterinarian for individualized feeding quantities."
+      "Caloric needs differ significantly between active cattle-working dogs and household companions; consult a veterinarian to set exact portions."
   },
 
   health: {
     overview:
-      "The Cão Fila de São Miguel is widely regarded as a rustic, hardy working breed shaped by demanding island cattle work, and no peer-reviewed breed-specific disease prevalence studies or verified actuarial lifespan datasets have been published to date. Practical health care therefore focuses on general medium-to-large, deep-chested molossoid precautions—monitoring orthopedic joint health (hips and elbows), preventing gastric dilatation-volvulus (bloat) particularly in heavier or oversized lines, maintaining drop-ear hygiene, and checking for fieldwork injuries.",
+      "The Cão Fila de São Miguel is widely viewed as a tough, rustic working breed shaped by demanding island livestock work, with a typical lifespan of around 11 to 14 years. Because its global population is small (estimated at roughly 1,742 dogs in 2025) and no breed-specific clinical disease prevalence studies have been published, preventive health care relies on general medium-to-large, deep-chested molossoid precautions: pre-breeding hip and elbow radiography, avoiding excessive size, preventing gastric dilatation-volvulus (bloat), keeping uncropped drop ears clean and dry, and checking for pasture injuries.",
 
     commonConditions: [
-      "Hip and elbow dysplasia — general developmental orthopedic precautions common across muscular medium-to-large working molossoid breeds",
-      "Gastric dilatation-volvulus (GDV / bloat) — general life-threatening emergency risk for deep-chested, medium-to-large dogs, particularly if bred heavier or larger than typical island working size",
-      "Otitis externa (ear infections) — general conformation-linked precaution for uncropped drop ears that can trap moisture or field debris",
-      "Working and pasture trauma — cuts, bruising, or musculoskeletal sprains sustained during intense cattle-driving or rugged outdoor activity"
+      "Hip and elbow dysplasia — general developmental orthopedic precautions relevant to muscular medium-to-large working molossoid breeds",
+      "Gastric dilatation-volvulus (GDV / bloat) — general life-threatening emergency risk for deep-chested medium-to-large dogs, especially in heavier or oversized individuals",
+      "Otitis externa (ear infections) — general conformation-linked precaution for natural drop ears that can retain moisture or pasture debris",
+      "Working and pasture injuries — minor cuts, abrasions, or joint strains from active cattle-driving or rugged outdoor terrain"
     ],
 
     preventiveCare: [
-      "Ask breeders for documented orthopedic clearances (hip and elbow radiographs) and general veterinary health records for both parents.",
-      "Maintain a lean, athletic working weight throughout life to protect hips, elbows, and stifles.",
-      "Divide daily adult food into two meals and avoid vigorous exercise right before or after eating as a general bloat precaution.",
-      "Inspect uncropped ears, paws, and thick skin regularly after countryside outings for ticks, burrs, moisture, or minor cuts.",
-      "Schedule annual veterinary wellness check-ups and maintain consistent year-round parasite prevention and vaccinations."
+      "Request documented parental orthopedic clearances (hip and elbow radiographs), behavioral assessments where available, and veterinary health records.",
+      "Keep the dog lean and fit throughout life to protect hips, elbows, and stifles.",
+      "Split daily adult food into two meals and enforce quiet rest around mealtimes as a general bloat precaution.",
+      "Check uncropped ears, paws, and thick skin regularly after outdoor work for ticks, burrs, moisture, or scratches.",
+      "Maintain yearly veterinary wellness exams, core vaccinations, and year-round parasite prevention."
     ],
 
     recommendedScreenings: [
-      "Radiographic hip dysplasia evaluation prior to breeding (general medium-to-large working-breed precaution)",
-      "Radiographic elbow dysplasia evaluation prior to breeding (general medium-to-large working-breed precaution)",
-      "Routine veterinary ophthalmic and cardiac checks during annual wellness visits"
+      "Pre-breeding radiographic hip dysplasia evaluation (general medium-to-large working-breed precaution)",
+      "Pre-breeding radiographic elbow dysplasia evaluation (general medium-to-large working-breed precaution)",
+      "Routine veterinary eye and cardiac checks during annual wellness visits"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental evaluations to keep the powerful jaws and complete scissor or pincer bite healthy.",
+      "Brush teeth several times a week with canine enzymatic toothpaste and schedule regular veterinary dental exams to keep the strong jaws and complete scissor or pincer bite healthy.",
 
     earCare:
-      "Inspect natural uncropped drop ears weekly for wax buildup, moisture, odour, or redness, cleaning gently with a veterinarian-approved ear cleanser when needed.",
+      "Inspect natural uncropped drop ears weekly for wax, dampness, odor, or redness, cleaning gently with a veterinarian-approved ear cleanser when needed.",
 
     skinCare:
-      "Run hands over the dense, harsh short coat and thick pigmented skin after outdoor work to spot ticks, scratches, or skin irritation early."
+      "Check over the short, dense, harsh coat and thick pigmented skin after countryside outings to catch ticks, scratches, or irritation early."
   },
 
   suitability: {
@@ -304,33 +306,33 @@ export const cao_fila_de_sao_miguel: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Experienced, confident dog handlers familiar with protective molossoid or working cattle-driving breeds",
-      "Livestock farmers, ranchers, and rural property owners with robustly fenced acreage",
+      "Experienced, calm, confident handlers familiar with protective molossoid or cattle-driving working breeds",
+      "Livestock farmers, ranchers, and rural landowners with robustly fenced acreage",
       "Active owners committed to early socialization, structured daily obedience, and vigorous outdoor exercise",
-      "Handlers seeking a loyal, low-grooming, highly vigilant estate guardian"
+      "Handlers wanting a loyal, low-grooming, highly vigilant property guardian"
     ],
 
     notIdealFor: [
-      "First-time dog owners or passive handlers unprepared for a strong, assertive, territorial guardian",
-      "Apartments, townhouses, or dense urban neighbourhoods with heavy foot traffic and close neighbours",
-      "Households with frequent unsupervised visitors, young children, or unfamiliar visiting dogs",
+      "First-time dog owners or passive handlers unprepared for an assertive, strongly territorial guardian",
+      "Apartments, townhouses, or dense urban areas with close neighbors and heavy foot traffic",
+      "Homes with frequent unannounced visitors, unsupervised young children, or unfamiliar visiting dogs",
       "Sedentary owners unable to provide daily vigorous physical and mental work"
     ]
   },
 
   funFacts: [
-    "When driving dairy cows on São Miguel Island, the Cão Fila de São Miguel instinctively nips low around the lower legs so it never injures the cows' valuable udders—reserving higher grips only for stubborn or stray cattle.",
-    "Because of its relentless skill with island dairy herds, the breed has been nicknamed the 'Cow Dog' (Cão de Vacas) in the Azores for generations.",
-    "Every purebred Cão Fila de São Miguel must have a brindled coat—whether fawn, black-overlaid pale fawn, or grey—and its slightly higher croup gives it a characteristic rolling motion in the hindquarters when moving.",
-    "Its ancestry is closely linked to the now-extinct Terceira Dog from the neighbouring Azorean island of Terceira, and seventy dogs gathered for a landmark breed showcase in Ponta Delgada in 1992.",
-    "In some regions outside Portugal, the breed is subject to local guarding-breed regulations or temperament assessments, making it essential for prospective owners to check municipal rules beforehand."
+    "When moving dairy cows on São Miguel Island, the Cão Fila de São Miguel instinctively nips low around the hocks so it does not injure the cows' udders, reserving higher grips only for stray or stubborn cattle.",
+    "Generations of Azorean farmers have called it the 'Cow Dog' (Cão de Vacas) for its fearless skill with island dairy herds.",
+    "Every Cão Fila de São Miguel wears a brindled coat—fawn, pale fawn with black overlay, or grey—and its slightly higher croup creates a distinctive light rolling motion in the rear when moving.",
+    "It shares ancestry with the extinct Terceira Dog from neighboring Terceira Island, and a 2025 census of native Portuguese breeds estimated its population at roughly 1,742 dogs.",
+    "Because some jurisdictions outside Portugal apply guarding-breed rules or temperament assessments to the breed, prospective owners should check local regulations beforehand."
   ],
 
   faq: [
     {
       question: "What is a Cão Fila de São Miguel?",
       answer:
-        "The Cão Fila de São Miguel (Saint Miguel Cattle Dog or Azores Cattle Dog) is a robust, rustic molossoid cattle-driving and guarding breed native to São Miguel Island in Portugal's Azores archipelago."
+        "The Cão Fila de São Miguel (Saint Miguel Cattle Dog or Azores Cattle Dog) is a tough, rustic molossoid cattle-driving and guarding breed native to São Miguel Island in Portugal's Azores archipelago."
     },
     {
       question: "How tall and heavy is a Cão Fila de São Miguel?",
@@ -340,32 +342,32 @@ export const cao_fila_de_sao_miguel: Breed = {
     {
       question: "How long does a Cão Fila de São Miguel live?",
       answer:
-        "No formal breed-wide actuarial lifespan survey has been published for this rare Azorean breed, though healthy, lean working individuals are generally regarded as hardy and resilient with routine veterinary care."
+        "Typical lifespan is around 11 to 14 years, though no formal breed-wide actuarial longevity study has yet been published for this rare island breed."
     },
     {
       question: "What coat colours do Cão Fila de São Miguels come in?",
       answer:
-        "Their short, dense, harsh coat is always brindled—occurring in light to dark shades of fawn, pale fawn with black overlay, or grey—with optional limited white markings on the forehead, chin-to-chest, and feet."
+        "Their short, dense, harsh coat is always brindled—in light to dark shades of fawn, pale fawn with black overlay, or grey—with optional limited white markings on the forehead, chin-to-chest, and feet."
     },
     {
       question: "Is the Cão Fila de São Miguel suitable for first-time dog owners or apartment living?",
       answer:
-        "No. Its strong territorial guarding instinct, assertive behaviour toward strangers, and high working-dog energy require an experienced handler and a securely fenced rural or spacious suburban home."
+        "No. Its strong guarding instincts, assertiveness around strangers, and high working-dog energy require an experienced handler and a securely fenced rural or spacious suburban home."
     },
     {
       question: "How much grooming does a Cão Fila de São Miguel need?",
       answer:
-        "Coat care is very simple: weekly brushing with a rubber mitt or bristle brush handles light year-round shedding, paired with occasional baths and routine ear and nail checks."
+        "Grooming is minimal: a weekly brushing with a rubber mitt or bristle brush handles light year-round shedding, paired with occasional baths and routine ear and nail care."
     },
     {
       question: "Are Cão Fila de São Miguels easy to train?",
       answer:
-        "They are highly intelligent, receptive, and docile with a confident owner, so they learn quickly—but their strong protective drive demands early, structured obedience and extensive socialization from an experienced handler."
+        "They are smart, observant, and docile with a confident owner, so they learn quickly—but their strong protective drive demands early, structured obedience and thorough socialization from an experienced handler."
     },
     {
       question: "What health precautions should Cão Fila de São Miguel owners keep in mind?",
       answer:
-        "Because no breed-specific genetic disease prevalence studies exist yet, owners should follow general medium-to-large working molossoid precautions: seek parents with hip and elbow clearances, guard against bloat with divided meals and post-meal rest, and keep uncropped drop ears clean and dry."
+        "Because no breed-specific clinical disease prevalence studies exist yet, owners should follow general medium-to-large working molossoid precautions: verify parental hip and elbow radiographs, guard against bloat with divided meals and post-meal rest, and keep uncropped drop ears clean and dry."
     }
   ],
 
@@ -374,17 +376,27 @@ export const cao_fila_de_sao_miguel: Breed = {
     "fci-cao-fila-de-sao-miguel-nomenclature",
     "azores-agriculture-cao-fila-de-sao-miguel",
     "ria-horter-cao-fila-de-sao-miguel-2013",
+    "skk-cao-fila-de-sao-miguel-profile",
+    "pmc-portuguese-native-dog-breeds-genomics",
     "wikimedia-fila-de-sao-miguel-5-helsinki-petrova",
-    "wikimedia-rzeszow-cao-fila-de-sao-miguel-3pl-pleple2000"
+    "wikimedia-rzeszow-cao-fila-de-sao-miguel-3pl-pleple2000",
+    "natureserve-canis-lupus-familiaris",
+    "the-dog-api"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Canis lupus familiaris Linnaeus, 1758 (ITIS TSN 726821)"
+        }
+      ],
+      verifiedOn: "2026-12-02",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Domestic dog taxonomic classification verified via NatureServe Explorer (ITIS TSN 726821)."
     },
 
     alternateNames: {
@@ -393,12 +405,14 @@ export const cao_fila_de_sao_miguel: Breed = {
         {
           id: "fci-cao-fila-de-sao-miguel-official-standard",
           role: "verified",
-          locator: "Standard heading: CÃO FILA DE SÃO MIGUEL (Saint Miguel Cattle Dog); Brief Historical Summary: 'Cow Dog'"
+          locator:
+            "Standard heading: CÃO FILA DE SÃO MIGUEL (Saint Miguel Cattle Dog); Brief Historical Summary: 'Cow Dog'"
         },
         {
           id: "fci-cao-fila-de-sao-miguel-nomenclature",
           role: "verified",
-          locator: "Official names: SAINT MIGUEL CATTLE DOG (EN), FILA DE SAINT MIGUEL (FR)"
+          locator:
+            "Official names: SAINT MIGUEL CATTLE DOG (EN), FILA DE SAINT MIGUEL (FR)"
         },
         {
           id: "azores-agriculture-cao-fila-de-sao-miguel",
@@ -409,10 +423,17 @@ export const cao_fila_de_sao_miguel: Breed = {
           id: "ria-horter-cao-fila-de-sao-miguel-2013",
           role: "verified",
           locator: "Also known in English as Azores Cattle Dog"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator:
+            "breed.alt_names: Saint Miguel Cattle Dog, Cão Fila de São Miguel, Azores Cattle Dog"
         }
       ],
-      verifiedOn: "2026-11-20",
-      note: "Verified across FCI Standard No. 340, FCI Nomenclature, Azores Regional Agriculture portal, and breed literature."
+      verifiedOn: "2026-12-02",
+      note:
+        "Verified across FCI Standard No. 340, FCI Nomenclature, Azores Regional Agriculture portal, breed literature, and The Dog API."
     },
 
     group: {
@@ -421,17 +442,24 @@ export const cao_fila_de_sao_miguel: Breed = {
         {
           id: "fci-cao-fila-de-sao-miguel-official-standard",
           role: "verified",
-          locator: "FCI-CLASSIFICATION: Group 2 Pinschers and Schnauzers, Molossoid breeds, Swiss Mountain and Cattle dogs. Section 2.1 Molossoid, Dogue type. Without working trial."
+          locator:
+            "FCI-CLASSIFICATION: Group 2 Pinschers and Schnauzers, Molossoid breeds, Swiss Mountain and Cattle dogs. Section 2.1 Molossoid, Dogue type. Without working trial."
         },
         {
           id: "fci-cao-fila-de-sao-miguel-nomenclature",
           role: "verified",
-          locator: "Group 2, Section 2.1 Molossoid / Mastiff-Dogue type, without working trial"
+          locator:
+            "Group 2, Section 2.1 Molossoid / Mastiff-Dogue type, without working trial"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.breed_group: Herding"
         }
       ],
-      verifiedOn: "2026-11-20",
+      verifiedOn: "2026-12-02",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group label follows FCI Group 2 without prohibited registry/section/working-trial phrasing; The Dog API classifies the group as Herding."
     },
 
     origin: {
@@ -440,11 +468,18 @@ export const cao_fila_de_sao_miguel: Breed = {
         {
           id: "fci-cao-fila-de-sao-miguel-official-standard",
           role: "verified",
-          locator: "ORIGIN: Portugal; BRIEF HISTORICAL SUMMARY: originating in the island of Saint Miguel in the Azores"
+          locator:
+            "ORIGIN: Portugal; BRIEF HISTORICAL SUMMARY: originating in the island of Saint Miguel in the Azores"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.origin: São Miguel Island, Azores, Portugal"
         }
       ],
-      verifiedOn: "2026-11-20",
-      note: "Both country (Portugal) and region (São Miguel Island, Azores) are explicitly stated in FCI Standard No. 340."
+      verifiedOn: "2026-12-02",
+      note:
+        "Country (Portugal) and region (São Miguel Island, Azores) verified in FCI Standard No. 340 and The Dog API."
     },
 
     overview: {
@@ -453,27 +488,48 @@ export const cao_fila_de_sao_miguel: Breed = {
         {
           id: "fci-cao-fila-de-sao-miguel-official-standard",
           role: "verified",
-          locator: "UTILIZATION, BRIEF HISTORICAL SUMMARY (São Miguel Island, Cow Dog, Terceira Dog link, early 19th-century documentation), GENERAL APPEARANCE, BEHAVIOUR/TEMPERAMENT"
+          locator:
+            "UTILIZATION, BRIEF HISTORICAL SUMMARY (São Miguel Island, Cow Dog, Terceira Dog link, early 19th-century documentation), GENERAL APPEARANCE, BEHAVIOUR/TEMPERAMENT"
         },
         {
           id: "fci-cao-fila-de-sao-miguel-nomenclature",
           role: "verified",
-          locator: "Provisional FCI acceptance 1995-03-10; definitive FCI acceptance 2007-05-21"
+          locator:
+            "Provisional FCI acceptance 1995-03-10; definitive FCI acceptance 2007-05-21"
+        },
+        {
+          id: "skk-cao-fila-de-sao-miguel-profile",
+          role: "verified",
+          locator:
+            "1978 inventory, 1983 CPC recognition, 1995 FCI recognition, police and security working roles in Portugal"
+        },
+        {
+          id: "pmc-portuguese-native-dog-breeds-genomics",
+          role: "verified",
+          locator:
+            "Table 1: Saint Miguel Cattle Dog (SMCD), approximate 2025 census size 1,742"
         },
         {
           id: "ria-horter-cao-fila-de-sao-miguel-2013",
           role: "verified",
-          locator: "1991 founding of Clube do Cão de Fila de São Miguel and 1992 Ponta Delgada breed show with 70 Filas"
+          locator:
+            "1991 founding of Clube do Cão de Fila de São Miguel and 1992 Ponta Delgada gathering with 70 Filas"
         },
         {
           id: "azores-agriculture-cao-fila-de-sao-miguel",
           role: "verified",
-          locator: "Azorean livestock genetic-resource conservation context on São Miguel Island"
+          locator:
+            "Azorean livestock genetic-resource conservation context on São Miguel Island"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description and breed.history (first written standard 1984)"
         }
       ],
-      verifiedOn: "2026-11-20",
+      verifiedOn: "2026-12-02",
       note:
-        "Synthesized in original prose from FCI Standard No. 340, FCI Nomenclature, Azores regional government portal, and published breed history."
+        "Written in original prose from FCI Standard No. 340, SKK, Portuguese native-breeds genomic study, Azores portal, breed history, and The Dog API."
     },
 
     physical: {
@@ -482,12 +538,13 @@ export const cao_fila_de_sao_miguel: Breed = {
         {
           id: "fci-cao-fila-de-sao-miguel-official-standard",
           role: "verified",
-          locator: "GENERAL APPEARANCE, IMPORTANT PROPORTIONS, HEAD, EYES, EARS, NECK, BODY, TAIL, LIMBS, GAIT/MOVEMENT, SKIN, COAT, COLOUR, SIZE AND WEIGHT"
+          locator:
+            "GENERAL APPEARANCE, IMPORTANT PROPORTIONS, HEAD, EYES, EARS, NECK, BODY, TAIL, LIMBS, GAIT/MOVEMENT, SKIN, COAT, COLOUR, SIZE AND WEIGHT"
         }
       ],
-      verifiedOn: "2026-11-20",
+      verifiedOn: "2026-12-02",
       note:
-        "Conformation, slightly higher croup, slight rear roll in gait, short harsh lightly fringed coat, mandatory brindle pattern, and ear/tail notes follow FCI Standard No. 340."
+        "Conformation, slightly higher croup, slight rear roll in gait, short harsh lightly fringed coat, mandatory brindle pattern, and ear/tail notes follow FCI Standard No. 340; The Dog API's generic species-wide colour list is excluded."
     },
 
     "physical.height": {
@@ -496,12 +553,19 @@ export const cao_fila_de_sao_miguel: Breed = {
         {
           id: "fci-cao-fila-de-sao-miguel-official-standard",
           role: "verified",
-          locator: "SIZE AND WEIGHT: Height at the withers: Males: 50 - 60 cm. Females: 48 - 58 cm."
+          locator:
+            "SIZE AND WEIGHT: Height at the withers: Males: 50 - 60 cm. Females: 48 - 58 cm."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator:
+            "breed.height.metric: Males 48-60 cm, Females 46-58 cm"
         }
       ],
-      verifiedOn: "2026-11-20",
+      verifiedOn: "2026-12-02",
       note:
-        "Preserved verbatim in published unit of centimetres (50 to 60 cm males, 48 to 58 cm females) from FCI Standard No. 340."
+        "Preserved verbatim in published centimetres (50 to 60 cm males, 48 to 58 cm females) from FCI Standard No. 340, taking precedence over The Dog API's slightly lower minimums (48 cm males, 46 cm females)."
     },
 
     "physical.weight": {
@@ -511,19 +575,31 @@ export const cao_fila_de_sao_miguel: Breed = {
           id: "fci-cao-fila-de-sao-miguel-official-standard",
           role: "verified",
           locator: "Weight: Males: 25 - 35 kg. Females: 20 - 30 kg."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator:
+            "breed.weight.metric: Males 23-32 kg, Females 18-27 kg"
         }
       ],
-      verifiedOn: "2026-11-20",
+      verifiedOn: "2026-12-02",
       note:
-        "Preserved verbatim in published unit of kilograms (25 to 35 kg males, 20 to 30 kg females) from FCI Standard No. 340."
+        "Preserved verbatim in published kilograms (25 to 35 kg males, 20 to 30 kg females) from FCI Standard No. 340, taking precedence over The Dog API (23-32 kg males, 18-27 kg females)."
     },
 
     "physical.lifespanYears": {
-      reliability: "unavailable",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span: 11-14 years"
+        }
+      ],
+      verifiedOn: "2026-12-02",
       note:
-        "FCI Standard No. 340 does not publish a lifespan, no peer-reviewed actuarial lifespan survey exists for the breed, and secondary sources report conflicting ranges (10-12 vs. 12-15 vs. 13-14 years)."
+        "Populated from The Dog API (11-14 years); FCI Standard No. 340 does not publish a lifespan and no peer-reviewed breed-specific actuarial study exists yet."
     },
 
     "physical.sheddingLevel": {
@@ -546,7 +622,8 @@ export const cao_fila_de_sao_miguel: Breed = {
         {
           id: "fci-cao-fila-de-sao-miguel-official-standard",
           role: "cited",
-          locator: "Lips: Well-pigmented, overlapping and firm; NECK: No dewlap."
+          locator:
+            "Lips: Well-pigmented, overlapping and firm; NECK: No dewlap."
         }
       ],
       verifiedOn: null,
@@ -560,10 +637,23 @@ export const cao_fila_de_sao_miguel: Breed = {
         {
           id: "fci-cao-fila-de-sao-miguel-official-standard",
           role: "verified",
-          locator: "BEHAVIOUR/TEMPERAMENT: Cattle dog par excellence, good guard dog for properties and people; very determined character towards strangers but docile with its owner; very intelligent and very receptive; bites low with dairy herds to avoid harming udders, may bite higher with stray cattle."
+          locator:
+            "BEHAVIOUR/TEMPERAMENT: Cattle dog par excellence, good guard dog for properties and people; very determined character towards strangers but docile with its owner; very intelligent and very receptive; bites low with dairy herds to avoid harming udders, may bite higher with stray cattle."
+        },
+        {
+          id: "skk-cao-fila-de-sao-miguel-profile",
+          role: "verified",
+          locator:
+            "Attentive, teachable working guard dog requiring experienced owner and meaningful activity."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator:
+            "breed.temperament: Loyal, intelligent, protective, work-focused, courageous, alert"
         }
       ],
-      verifiedOn: "2026-11-20",
+      verifiedOn: "2026-12-02",
       note: null
     },
 
@@ -578,7 +668,7 @@ export const cao_fila_de_sao_miguel: Breed = {
       ],
       verifiedOn: null,
       note:
-        "Editorial 1–5 estimates reflecting documented strong guarding determination toward strangers, owner docility, high intelligence, and vigorous cattle-working drive."
+        "Editorial 1-5 estimates reflecting documented strong guarding determination toward strangers, owner docility, high intelligence, and vigorous cattle-working drive."
     },
 
     care: {
@@ -587,7 +677,14 @@ export const cao_fila_de_sao_miguel: Breed = {
         {
           id: "fci-cao-fila-de-sao-miguel-official-standard",
           role: "cited",
-          locator: "UTILIZATION (cattle driving and guarding), COAT (short, dense, harsh), and EARS (medium-sized triangular drop ears when uncropped)"
+          locator:
+            "UTILIZATION (cattle driving and guarding), COAT (short, dense, harsh), and EARS (medium-sized triangular drop ears when uncropped)"
+        },
+        {
+          id: "skk-cao-fila-de-sao-miguel-profile",
+          role: "cited",
+          locator:
+            "Easy-care short coat, high mental/physical activity needs, not suitable for first-time owners"
         }
       ],
       verifiedOn: null,
@@ -601,10 +698,17 @@ export const cao_fila_de_sao_miguel: Breed = {
         {
           id: "fci-cao-fila-de-sao-miguel-official-standard",
           role: "verified",
-          locator: "UTILIZATION: Cattle dog; GENERAL APPEARANCE: Robust and hardy; GAIT: Free and easy."
+          locator:
+            "UTILIZATION: Cattle dog; GENERAL APPEARANCE: Robust and hardy; GAIT: Free and easy."
+        },
+        {
+          id: "skk-cao-fila-de-sao-miguel-profile",
+          role: "verified",
+          locator:
+            "Working guard breed requiring daily exercise, activation, and meaningful tasks."
         }
       ],
-      verifiedOn: "2026-11-20",
+      verifiedOn: "2026-12-02",
       note: null
     },
 
@@ -622,7 +726,8 @@ export const cao_fila_de_sao_miguel: Breed = {
         {
           id: "fci-cao-fila-de-sao-miguel-official-standard",
           role: "cited",
-          locator: "Very determined guarding character toward strangers and active cattle-driving utilization"
+          locator:
+            "Very determined guarding character toward strangers and active cattle-driving utilization"
         }
       ],
       verifiedOn: null,
@@ -650,18 +755,21 @@ export const cao_fila_de_sao_miguel: Breed = {
         {
           id: "fci-cao-fila-de-sao-miguel-official-standard",
           role: "cited",
-          locator: "São Miguel Island (Azores) maritime origin and short, dense, harsh coat"
+          locator:
+            "São Miguel Island (Azores) maritime origin and short, dense, harsh coat"
         }
       ],
       verifiedOn: null,
-      note: "General climate guidance inferred from Azorean maritime climate origin and short dense coat."
+      note:
+        "General climate guidance inferred from Azorean maritime climate origin and short dense coat."
     },
 
     "care.livingEnvironment.aloneTimeTolerance": {
       reliability: "general_guidance",
       sources: [],
       verifiedOn: null,
-      note: "General behavioural guidance for owner-bonded working guardian breeds."
+      note:
+        "General behavioural guidance for owner-bonded working guardian breeds."
     },
 
     nutrition: {
@@ -676,7 +784,8 @@ export const cao_fila_de_sao_miguel: Breed = {
       reliability: "general_guidance",
       sources: [],
       verifiedOn: null,
-      note: "Standard canine life-stage feeding schedule incorporating divided adult meals as a general bloat precaution."
+      note:
+        "Standard canine life-stage feeding schedule incorporating divided adult meals as a general bloat precaution."
     },
 
     "health.overview": {
@@ -685,12 +794,30 @@ export const cao_fila_de_sao_miguel: Breed = {
         {
           id: "fci-cao-fila-de-sao-miguel-official-standard",
           role: "cited",
-          locator: "Robust working build, broad deep chest, medium-to-large weight (20-35 kg), natural drop ears, and functional clinical breeding note"
+          locator:
+            "Robust working build, broad deep chest, medium-to-large weight (20-35 kg), natural drop ears, and functional clinical breeding note"
+        },
+        {
+          id: "skk-cao-fila-de-sao-miguel-profile",
+          role: "cited",
+          locator:
+            "Notes small population precludes definitive national health statistics; encourages hip/elbow radiography and avoiding excessive size"
+        },
+        {
+          id: "pmc-portuguese-native-dog-breeds-genomics",
+          role: "cited",
+          locator:
+            "Table 1: Approximate 2025 census size of 1,742 Saint Miguel Cattle Dogs"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.life_span: 11-14 years"
         }
       ],
       verifiedOn: null,
       note:
-        "No peer-reviewed breed-specific disease prevalence studies or official genetic testing panels are established for the Cão Fila de São Miguel; guidance transparently reflects general medium-to-large working molossoid precautions."
+        "No peer-reviewed breed-specific clinical disease prevalence studies or official DNA panels are established; guidance transparently reflects general medium-to-large working molossoid precautions."
     },
 
     "health.commonConditions": {
@@ -703,14 +830,29 @@ export const cao_fila_de_sao_miguel: Breed = {
 
     "health.preventiveCare": {
       reliability: "general_guidance",
-      sources: [],
+      sources: [
+        {
+          id: "skk-cao-fila-de-sao-miguel-profile",
+          role: "cited",
+          locator:
+            "Recommends reviewing parents' everyday temperament, behavioral descriptions, and orthopedic health records"
+        }
+      ],
       verifiedOn: null,
-      note: "General preventive veterinary care protocol tailored to medium-to-large working molossoids."
+      note:
+        "General preventive veterinary care protocol tailored to medium-to-large working molossoids."
     },
 
     "health.recommendedScreenings": {
       reliability: "general_guidance",
-      sources: [],
+      sources: [
+        {
+          id: "skk-cao-fila-de-sao-miguel-profile",
+          role: "cited",
+          locator:
+            "Linked breeding strategy encourages hip and elbow radiography"
+        }
+      ],
       verifiedOn: null,
       note:
         "General medium-to-large working-breed orthopedic and routine wellness screening precautions; no mandatory breed-specific DNA test panel is established."
@@ -722,7 +864,8 @@ export const cao_fila_de_sao_miguel: Breed = {
         {
           id: "fci-cao-fila-de-sao-miguel-official-standard",
           role: "cited",
-          locator: "Jaws/Teeth: Very powerful and well-developed; complete dentition with scissor or pincer bite."
+          locator:
+            "Jaws/Teeth: Very powerful and well-developed; complete dentition with scissor or pincer bite."
         }
       ],
       verifiedOn: null,
@@ -735,7 +878,8 @@ export const cao_fila_de_sao_miguel: Breed = {
         {
           id: "fci-cao-fila-de-sao-miguel-official-standard",
           role: "cited",
-          locator: "EARS: Set above the level of the eyes; when not cropped, medium size, triangular and dropping without touching the cheeks."
+          locator:
+            "EARS: Set above the level of the eyes; when not cropped, medium size, triangular and dropping without touching the cheeks."
         }
       ],
       verifiedOn: null,
@@ -748,11 +892,13 @@ export const cao_fila_de_sao_miguel: Breed = {
         {
           id: "fci-cao-fila-de-sao-miguel-official-standard",
           role: "cited",
-          locator: "SKIN: Thick and pigmented; COAT: Short, smooth, dense, harsh texture."
+          locator:
+            "SKIN: Thick and pigmented; COAT: Short, smooth, dense, harsh texture."
         }
       ],
       verifiedOn: null,
-      note: "General skin and tick/scratch inspection guidance after outdoor fieldwork."
+      note:
+        "General skin and tick/scratch inspection guidance after outdoor fieldwork."
     },
 
     suitability: {
@@ -761,7 +907,14 @@ export const cao_fila_de_sao_miguel: Breed = {
         {
           id: "fci-cao-fila-de-sao-miguel-official-standard",
           role: "cited",
-          locator: "Very determined guarding character toward strangers, docile with owner, and cattle-working drive"
+          locator:
+            "Very determined guarding character toward strangers, docile with owner, and cattle-working drive"
+        },
+        {
+          id: "skk-cao-fila-de-sao-miguel-profile",
+          role: "cited",
+          locator:
+            "Explicitly not suitable for first-time dog owners; requires experienced, responsible handler"
         }
       ],
       verifiedOn: null,
@@ -775,16 +928,18 @@ export const cao_fila_de_sao_miguel: Breed = {
         {
           id: "fci-cao-fila-de-sao-miguel-official-standard",
           role: "verified",
-          locator: "Low-biting dairy-cow technique protecting udders, 'Cow Dog' nickname, mandatory brindle coat, higher croup with slight rear roll, Terceira Dog historical link"
+          locator:
+            "Low-biting dairy-cow technique protecting udders, 'Cow Dog' nickname, mandatory brindle coat, higher croup with slight rear roll, Terceira Dog historical link"
         },
         {
-          id: "ria-horter-cao-fila-de-sao-miguel-2013",
+          id: "pmc-portuguese-native-dog-breeds-genomics",
           role: "verified",
-          locator: "1992 Ponta Delgada breed show gathering 70 Filas"
+          locator:
+            "Table 1: Approximate 2025 census size of 1,742 dogs"
         }
       ],
-      verifiedOn: "2026-11-20",
-      note: "Verified working-behaviour, morphological, and historical facts."
+      verifiedOn: "2026-12-02",
+      note: "Verified working-behaviour, morphological, census, and historical facts."
     },
 
     faq: {
@@ -793,19 +948,26 @@ export const cao_fila_de_sao_miguel: Breed = {
         {
           id: "fci-cao-fila-de-sao-miguel-official-standard",
           role: "verified",
-          locator: "Origin (São Miguel Island, Azores, Portugal), height (50-60 cm males / 48-58 cm females), weight (25-35 kg males / 20-30 kg females), mandatory brindle colours, temperament, trainability"
+          locator:
+            "Origin (São Miguel Island, Azores, Portugal), height (50-60 cm males / 48-58 cm females), weight (25-35 kg males / 20-30 kg females), mandatory brindle colours, temperament, trainability"
         },
         {
-          id: "ria-horter-cao-fila-de-sao-miguel-2013",
+          id: "skk-cao-fila-de-sao-miguel-profile",
           role: "verified",
-          locator: "Azores Cattle Dog heritage and working specialization"
+          locator:
+            "Not suitable for first-time owners, easy-care short coat, small-population health note"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.life_span: 11-14 years"
         }
       ],
-      verifiedOn: "2026-11-20",
+      verifiedOn: "2026-12-02",
       note:
-        "FAQ answers synthesize FCI Standard No. 340 and published breed history, transparently noting unavailable lifespan data and general health precautions without naming registries in prose."
+        "FAQ answers synthesize FCI Standard No. 340, SKK, and The Dog API without naming registries in user-facing text."
     }
   },
 
-  updatedOn: "2026-11-20"
+  updatedOn: "2026-12-02"
 };
