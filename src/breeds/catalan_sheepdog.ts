@@ -13,8 +13,7 @@ export const catalan_sheepdog: Breed = {
     "Gos d'Atura"
   ],
 
-  group:
-    "Sheepdogs and Cattledogs (except Swiss Cattledogs); Section 1 — Sheepdogs (without working trial; also classified in the Pastoral group)",
+  group: "Sheepdogs and Cattledogs",
 
   origin: {
     country: "Spain",
@@ -28,7 +27,7 @@ export const catalan_sheepdog: Breed = {
         "https://commons.wikimedia.org/wiki/File:Katalansk_gjeterhund.jpg",
       title: "Katalansk gjeterhund.jpg",
       description:
-        "An adult Catalan Sheepdog photographed outdoors, displaying its long slightly wavy shaggy coat, expressive dark amber eyes beneath eyebrows, and fringed facial furnishings.",
+        "An adult Catalan Sheepdog outdoors, showing its long gently waving shaggy coat, bright dark amber eyes under expressive brows, and bearded facial furnishings.",
       creator: "Elinandreassen",
       uploader: "Elinandreassen",
       capturedOn: "2012-02-26",
@@ -39,7 +38,7 @@ export const catalan_sheepdog: Breed = {
       attribution:
         "Photo by Elinandreassen, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Katalansk_gjeterhund.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-21"
+      metadataCheckedOn: "2026-12-08"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Gos-d%27Atura-Catala.jpg",
@@ -47,7 +46,7 @@ export const catalan_sheepdog: Breed = {
         "https://commons.wikimedia.org/wiki/File:Gos-d%27Atura-Catala.jpg",
       title: "Gos-d'Atura-Catala.jpg",
       description:
-        "A mature Catalan Sheepdog standing outdoors in profile, highlighting its balanced rectangular 9:8 frame, dense shaggy double coat, and low-set feathered tail.",
+        "Side profile of a mature Catalan Sheepdog outdoors, showing its balanced rectangular 9:8 build, thick shaggy double coat, and low-set feathered tail.",
       creator: "Caronna",
       uploader: "Caronna",
       capturedOn: "2005-04-24",
@@ -58,28 +57,28 @@ export const catalan_sheepdog: Breed = {
       attribution:
         "Photo by Caronna, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Gos-d%27Atura-Catala.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-21"
+      metadataCheckedOn: "2026-12-08"
     }
   ],
 
   overview: {
     summary:
-      "A hardy, well-balanced, and resourceful medium-sized sheepdog from the Catalan Pyrenees of northeastern Spain, celebrated for its shaggy weatherproof double coat, double hind dewclaws, and loyal, adaptable temperament.",
+      "A hardy, agile, and resourceful medium-sized sheepdog from the Catalan Pyrenees of northeastern Spain, recognized by its shaggy blended double coat, hind double dewclaws, and loyal, adaptable nature.",
 
     description:
-      "The Catalan Sheepdog—known in its homeland as the Gos d'Atura Català—is a sturdy, harmoniously built pastoral herder cloaked in a long, rough, flat or gently waving double coat. Slightly longer than tall in an approximate 9:8 ratio, it pairs a strong, well-proportioned head and blunt pyramid-shaped muzzle with a black nose, close-fitting black lips and palate, expressive dark amber eyes, and high-set triangular drop ears tipped with mobile hair fringes. Facial furnishings form a charming moustache, beard, and eyebrows that leave the eyes clearly visible, while its blended coat hairs look solid from afar yet reveal a rich mosaic of fawn, sable, chestnut, grey, or frosty-black shades up close. A hallmark anatomical trait is the pair of low-set, bony double dewclaws joined by skin on each hind foot, accompanied by a low-set tail that may be long, naturally short, or absent. Brave, vigilant, and remarkably resistant to heat, cold, and sparse rations, this clever sheepdog excels at herding independently on mountain pastures and transitions smoothly into an affectionate, versatile family companion and dog-sport athlete.",
+      "Known in its native Catalonia as the Gos d'Atura Català, the Catalan Sheepdog is a sturdy, well-proportioned pastoral herder wrapped in a long, rough, flat or softly waving double coat. Slightly longer than tall in an approximate 9:8 ratio, it carries a strong head with a blunt pyramid-shaped muzzle, black nose, tight black lips and roof of the mouth, round dark amber eyes, and high-set triangular drop ears tipped with mobile fringes. Facial hair forms a moustache, beard, and eyebrows that never hide the eyes, while closely mixed hair tones look solid from a distance yet reveal rich blends of fawn, sable, chestnut, grey, or frosty black up close. A defining trait is the pair of low-set bony double dewclaws joined by skin on each hind foot, paired with a low-set tail that may be long, naturally short, or absent. Courageous, watchful, and remarkably tolerant of heat, cold, and modest rations, this clever sheepdog herds independently on mountain pastures and adapts readily as a devoted family companion and versatile dog-sport athlete.",
 
     history:
-      "Developing across the valleys and alpine foothills of the Catalan Pyrenees in northeastern Spain, the Catalan Sheepdog served shepherds for centuries as both an agile flock herder and a courageous livestock guardian, spreading gradually across Catalonia's pastoral regions. First exhibited in Barcelona in 1924, it received its initial written description in 1929 and achieved definitive international recognition in November 1954. During the Spanish Civil War, the breed was also enlisted as a sentry and messenger dog, and the conflict combined with mid-twentieth-century rural depopulation severely reduced its numbers—leaving the historic short-haired variety nearly extinct and making the breed scarce through the 1950s and 1960s. Dedicated Catalan preservation efforts during the 1970s and 1980s revived the long-haired working lines, leading to a revised modern description in 1982. Today, the Catalan Sheepdog remains active on farms in northeastern Spain while earning a devoted international following in companion homes and canine sports across Europe.",
+      "Evolving in the valleys and alpine foothills of the Catalan Pyrenees in northeastern Spain, the Catalan Sheepdog worked alongside shepherds for centuries as both a nimble flock herder and a bold livestock guardian across Catalonia's pastoral regions. First exhibited in Barcelona in 1924, it received its initial written description in 1929 and gained full international recognition in November 1954. During the Spanish Civil War, the breed also served as a sentry and messenger dog; wartime losses and rural depopulation later drove numbers sharply down, leaving the historic short-haired variety nearly extinct through the 1950s and 1960s. Dedicated Catalan recovery work in the 1970s and 1980s rebuilt the long-haired working lines, followed by a revised modern description in 1982. Today it still herds on farms in northeastern Spain while thriving across Europe as an active family companion and canine-sports competitor.",
 
     originalPurpose:
-      "Herding, driving, and guarding flocks of sheep independently across the rugged, changeable climate of the Catalan Pyrenees.",
+      "Herding, driving, and guarding sheep and goat flocks independently across the rugged, changeable climate of the Catalan Pyrenees.",
 
     currentRoles: [
       "Working sheep-herding and flock-guarding dog",
-      "Versatile canine-sports competitor (agility, obedience, rally, tracking, and freestyle)",
-      "Devoted, active family companion",
-      "Alert household watchdog"
+      "Versatile dog-sport competitor (agility, obedience, rally, tracking, and freestyle)",
+      "Active, devoted family companion",
+      "Watchful home guardian"
     ]
   },
 
@@ -99,55 +98,65 @@ export const catalan_sheepdog: Breed = {
     },
 
     weight: {
-      unit: null,
-      male: null,
-      female: null
+      unit: "kg",
+      male: {
+        min: 20,
+        max: 28
+      },
+      female: {
+        min: 17,
+        max: 21
+      }
     },
 
-    lifespanYears: null,
+    lifespanYears: {
+      min: 12,
+      max: 14
+    },
 
     coatType:
-      "Long, flat or very slightly wavy, rough-textured outer coat backed by an abundant, fine, dense undercoat—especially thick over the rear third of the body. Facial hair forms a beard, moustache, and eyebrows that do not obscure the eyes. Moulting characteristically occurs in two distinct stages: first on the front half of the body, then on the hindquarters.",
+      "Long, flat or softly waving, rough-textured outer coat over an abundant, fine, dense undercoat—especially thick across the rear third of the body. Facial hair forms a moustache, beard, and eyebrows without blocking vision. Seasonal moulting happens in two stages: first on the front half of the body, then on the hindquarters.",
 
     coatLength: "Long",
 
     coatColors: [
-      "Fawn (light, medium, or dark tones)",
-      "Sable (blended chestnut, fawn, white, and black hairs in light, medium, or dark tones)",
+      "Fawn (light, medium, or dark shades)",
+      "Sable (blended chestnut, fawn, white, and black hairs in light, medium, or dark shades)",
       "Grey (blended white, grey, and black hairs from silver-grey to dark grey, or frosty black)",
-      "Black with fawn, reddish-sable, or grey shadings at the extremities (giving a black-and-tan impression)",
-      "Appears unicolour from a distance due to closely mixed hair tones; distinct white or black patches are not admitted, though a tiny white chest star or white hair on upper toes without white nails is tolerated"
+      "Black with fawn, reddish-sable, or grey shadings on the extremities (creating a black-and-tan effect)",
+      "Appears solid-coloured from afar due to closely blended hairs; distinct white or black patches are not accepted, though a tiny white chest star or white hairs on upper toes without white nails are tolerated"
     ],
 
     sheddingLevel:
-      "Low to moderate; the shaggy double coat traps much loose hair until combed out and undergoes a distinctive two-stage seasonal moult (front half first, then hindquarters)",
+      "Low to moderate; the shaggy double coat holds most loose hair until combed out and undergoes a distinctive two-stage seasonal moult (front half first, then hindquarters)",
 
     droolingLevel:
-      "Low; strong, short, close-fitting black-pigmented lips with a non-pendulous lower lip keep drooling minimal",
+      "Low; strong, short, close-fitting black lips with a non-pendulous lower lip keep drooling minimal",
 
     distinctiveFeatures: [
-      "Well-balanced, hardy, slightly rectangular medium frame in an approximate length-to-height ratio of 9:8",
+      "Balanced, hardy, slightly rectangular medium frame in an approximate length-to-height ratio of 9:8",
       "Height at the withers of 47 to 55 cm for males and 45 to 53 cm for females",
-      "Strong head with a skull-to-muzzle ratio of 4:3, a marked furrow along the front third of the skull, a black nose, black close-fitting lips, black roof of the mouth, and a complete scissor bite",
-      "Wide-open, round, dark amber to chestnut eyes rimmed in black with an alert, intelligent expression",
-      "High-set, fine, pointed triangular drop ears (width-to-length ratio 8:10) hanging close to the head and covered in long hair ending in mobile fringes",
-      "Abundant double coat especially dense over the rear third, which can make the croup appear slightly higher at first glance",
-      "Signature two-stage seasonal moult that refreshes the front half of the coat before the hind half",
-      "Low-set, well-feathered tail that may be long (reaching below the hock with a hooked or sabre curve), naturally short (under 10 cm), or naturally absent (never curled over the back)",
-      "Mandatory low-set double bony dewclaws on both hind feet, joined to one another and to the first toe by a skin membrane",
-      "Oval feet with hard black pads, hair-covered interdigital membranes, and strong black nails supporting a supple, vigorous short trot (elbow-to-withers equals elbow-to-ground)"
+      "Typical adult weight of 20 to 28 kg for males and 17 to 21 kg for females",
+      "Strong head with a 4:3 skull-to-muzzle ratio, marked furrow along the front third of the skull, black nose, black close-fitting lips, black palate, and complete scissor bite",
+      "Wide-open, round, dark amber to chestnut eyes rimmed in black with an alert, noble gaze",
+      "High-set, fine, pointed triangular drop ears (8:10 width-to-length ratio) hanging close to the cheeks with long hair ending in mobile fringes",
+      "Dense double coat thickest over the rear third, which can make the croup appear slightly higher at first glance",
+      "Signature two-stage seasonal moult refreshing the front half of the body before the hind half",
+      "Low-set, well-feathered tail that may be long (reaching below the hock with a hook or sabre curve), naturally short (under 10 cm), or naturally absent (never curled over the back)",
+      "Mandatory low-set double bony dewclaws on both hind feet joined to each other and to the first toe by skin",
+      "Oval paws with tough black pads, hair-covered webbing, and black nails supporting a smooth, vigorous short trot (elbow-to-withers equals elbow-to-ground)"
     ]
   },
 
   temperament: {
     traits: [
-      "Balanced, sedate, active, and notably intelligent with a noble expression",
-      "Cheerful, lively, and deeply loyal to its master and immediate family",
-      "Courageous and naturally vigilant, carrying lingering guarding instincts that make it a dependable watchdog",
-      "Initially reserved or wary around unfamiliar strangers without being shy or aggressively reactive",
-      "Biddable and quick to learn, yet independent enough to take initiative when solving problems",
-      "Generally affectionate and gentle with respectful children when raised with early socialization",
-      "Highly adaptable to harsh weather and varied active lifestyles once physical and mental outlets are met"
+      "Balanced, composed, active, and notably bright with a noble expression",
+      "Cheerful, lively, and deeply loyal to its owner and immediate household",
+      "Brave and naturally vigilant, carrying lingering guarding instincts that make it a reliable watchdog",
+      "Initially reserved or cautious with strangers without being shy or snappy",
+      "Quick to learn and eager to collaborate, yet independent enough to take initiative when solving problems",
+      "Affectionate and gentle with respectful children when raised with early socialization",
+      "Hardy and adaptable across harsh weather and varied active lifestyles once daily exercise and mental work are met"
     ],
 
     scores: {
@@ -166,7 +175,7 @@ export const catalan_sheepdog: Breed = {
   care: {
     exercise: {
       level:
-        "High; an athletic mountain sheepdog that will not settle for sofa-bound routines and thrives on brisk daily walks combined with active training, herding, or canine sports",
+        "High; an athletic mountain herder that will not stay happy on a sofa-only routine and thrives on brisk daily walks paired with training, herding, or dog sports",
 
       minutesPerDay: {
         min: 60,
@@ -174,9 +183,9 @@ export const catalan_sheepdog: Breed = {
       },
 
       activities: [
-        "Brisk daily countryside walks, trail hikes, or varied off-leash exploration in safe areas",
-        "Canine sports including agility, obedience, rally obedience, herding, tracking, and freestyle",
-        "Interactive scent puzzles, retrieve games, and trick training",
+        "Brisk daily countryside walks, trail hikes, or varied off-leash outings in safe areas",
+        "Dog sports such as agility, obedience, rally, herding, tracking, and freestyle",
+        "Scent puzzles, retrieve games, and trick training",
         "Supervised active play in a securely fenced garden"
       ]
     },
@@ -185,32 +194,32 @@ export const catalan_sheepdog: Breed = {
       level: "Moderate",
 
       brushing:
-        "Comb thoroughly right down to the skin at least once a week—more often during the puppy coat change and two-stage seasonal moults—to remove trapped dead undercoat, twigs, and burrs and prevent matting behind the ears, elbows, and hindquarters.",
+        "Comb thoroughly down to the skin at least once a week—more often during the puppy coat transition and two-stage seasonal moults—to clear trapped undercoat, twigs, and burrs and prevent mats behind the ears, elbows, and hindquarters.",
 
       bathing:
-        "Bathe occasionally when visibly muddy or odorous using a mild canine shampoo; always comb out every tangle before bathing so moisture does not tighten mats.",
+        "Bathe only when genuinely dirty or smelly with mild canine shampoo; always comb out every tangle before bathing so water does not tighten mats.",
 
       notes: [
-        "The rustic double coat requires no clipping or sculpted trimming; leave its natural shaggy outline intact, tidying only between the foot pads if necessary.",
-        "Pay special attention to the mandatory double dewclaws on the hind legs, checking and trimming their nails regularly so they never curl into the skin.",
-        "Inspect the hair-fringed drop ears weekly for trapped burrs, wax, or moisture.",
-        "Wipe the facial beard after wet meals and brush teeth several times weekly using canine enzymatic toothpaste."
+        "Leave the rustic double coat natural without clipping or sculpted trimming, tidying only between the paw pads if needed.",
+        "Check and trim the nails on the mandatory hind double dewclaws regularly so they never snag or curl into the skin.",
+        "Inspect the hair-fringed drop ears weekly for burrs, wax, or trapped moisture.",
+        "Wipe the facial beard after wet meals and brush teeth several times a week with canine enzymatic toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Easy to moderate; exceptionally bright, eager to cooperate, and quick to master complex skills, yet independent-minded enough to require engaging, consistent leadership",
+        "Easy to moderate; exceptionally bright, eager to work, and quick to pick up complex tasks, yet independent enough to need engaging, consistent leadership",
 
       tips: [
-        "Use upbeat, reward-based training with praise, play, and treats; keep sessions varied so this sharp problem-solver does not grow bored.",
-        "Channel its natural herding and guarding instincts into structured jobs such as agility, rally, or scent work.",
-        "Establish polite greeting habits and a dependable 'quiet' cue early to balance its watchful nature.",
-        "Handle firmly yet gently; heavy-handed corrections undermine trust in a sensitive sheepdog."
+        "Use upbeat, reward-based training with praise, play, and treats, keeping lessons varied so this clever problem-solver stays engaged.",
+        "Direct its herding and guarding instincts into structured outlets like agility, rally, or scent work.",
+        "Teach polite greeting habits and a reliable 'quiet' cue early to manage its watchful nature.",
+        "Stay firm yet gentle; harsh corrections break trust in a sensitive sheepdog."
       ],
 
       socialization:
-        "Early, calm, and continuous exposure to unfamiliar visitors, children, friendly dogs, and busy environments helps moderate its natural stranger wariness and builds a poised, confident companion."
+        "Early, calm, steady exposure to unfamiliar guests, children, friendly dogs, and busy settings softens natural stranger reserve into confident composure."
     },
 
     livingEnvironment: {
@@ -218,71 +227,71 @@ export const catalan_sheepdog: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "All-weather mountain and temperate climates—bred to resist both scorching summer heat and freezing Pyrenean cold",
-        "Cold and snowy climates, where its dense hindquarters undercoat and rough outer coat provide excellent natural insulation",
-        "Warm climates are handled well provided shade, ventilation, and cool drinking water are available during midday heat"
+        "All-weather mountain and temperate climates—built to withstand both hot summers and freezing Pyrenean cold",
+        "Cold and snowy climates, where its thick hindquarters undercoat and rough outer coat insulate well",
+        "Warm climates are handled comfortably when shade, ventilation, and cool drinking water are available during midday heat"
       ],
 
       aloneTimeTolerance:
-        "Low to moderate; deeply attached to its family and bred to collaborate with its shepherd, it settles calmly indoors after proper exercise yet dislikes prolonged daily solitude without mental stimulation."
+        "Low to moderate; deeply bonded to its household and bred to work alongside a shepherd, it relaxes indoors after proper exercise yet dislikes long daily isolation without mental work."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced dog food formulated for medium-sized, active herding breeds.",
+      "Complete, balanced commercial dog food formulated for active medium-sized herding breeds.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured small meals daily until roughly six months of age to support steady musculoskeletal development.",
+        "Three to four measured meals a day until roughly six months of age to support steady musculoskeletal development.",
       adult:
-        "Two measured meals daily to sustain athletic stamina and steady digestion.",
+        "Two measured meals a day to sustain athletic stamina and steady digestion.",
       senior:
-        "Two portion-controlled meals daily tailored for lower metabolic demands and joint support."
+        "Two portion-controlled meals a day adjusted for lower calorie needs and joint support."
     },
 
     guidelines:
-      "Measure every meal accurately—historically renowned as a frugal, efficient eater capable of working hard on modest rations, the Catalan Sheepdog can gain hidden weight beneath its thick shaggy coat if overfed. Feel the ribs weekly by hand to maintain a lean, athletic silhouette, and provide cool, fresh drinking water continuously.",
+      "Measure every ration accurately—historically famous as a frugal, efficient eater able to work hard on modest portions, the Catalan Sheepdog can easily hide extra weight beneath its shaggy coat if overfed. Feel the ribs by hand each week to maintain a lean athletic build, and keep fresh water available at all times.",
 
     considerations: [
-      "Count all training treats inside the daily calorie budget during intensive agility or obedience training.",
-      "Keep growing puppies lean on a balanced medium-breed growth formula to minimise stress on developing hip joints.",
-      "Transition gradually between diet formulas over five to seven days to avoid digestive upset."
+      "Include training treats in the daily calorie budget during active agility or obedience work.",
+      "Keep growing puppies lean on a balanced medium-breed growth diet to reduce stress on developing hips.",
+      "Switch diets gradually over five to seven days to avoid stomach upset."
     ],
 
     note:
-      "Caloric requirements vary substantially between active working or agility dogs and quieter companion adults. Consult a veterinarian for individualized feeding advice."
+      "Caloric needs differ noticeably between active herding or agility dogs and quieter companion adults; consult a veterinarian for exact portions."
   },
 
   health: {
     overview:
-      "The Catalan Sheepdog is generally regarded as a hardy, resilient pastoral breed, though small registered populations outside Spain limit large-scale epidemiological surveys and no formal actuarial lifespan range is published by major registries. Breeding health programmes focus primarily on two proactive screening priorities: developmental hip dysplasia—monitored via radiographic hip scoring, with UK 15-year screened cohorts showing a median score of 11—and routine specialist eye examinations to detect hereditary ocular conditions such as Progressive Retinal Atrophy (PRA).",
+      "The Catalan Sheepdog is generally a hardy, resilient pastoral breed with a typical lifespan of around 12 to 14 years, though small registered populations outside Spain limit large-scale epidemiological surveys. Pre-breeding health programs focus mainly on two proactive priorities: developmental hip dysplasia—monitored via radiographic hip scoring, with UK 15-year screened cohorts showing a median score of 11—and routine specialist eye exams to check for hereditary eye disorders such as Progressive Retinal Atrophy (PRA).",
 
     commonConditions: [
-      "Hip dysplasia — developmental laxity and malformation of the hip joints that can progress to osteoarthritis; actively monitored through pre-breeding radiographic hip scoring (UK 15-year screened cohort median score is 11 as of December 2024)",
-      "Hereditary eye disorders (including Progressive Retinal Atrophy / PRA) — monitored through routine specialist veterinary ophthalmologist eye examinations prior to breeding",
-      "Otitis externa (ear infections) — general conformation-linked precaution associated with hair-fringed drop ears that can retain moisture or meadow debris",
-      "Double-dewclaw nail snagging or overgrowth — conformation-linked practical risk on the hind legs if the double bony dewclaw nails are not kept neatly trimmed"
+      "Hip dysplasia — developmental hip-joint laxity and malformation that can lead to osteoarthritis; monitored via pre-breeding radiographic hip scoring (UK 15-year screened cohort median score is 11 as of December 2024)",
+      "Hereditary eye disorders (including Progressive Retinal Atrophy / PRA) — monitored via routine pre-breeding specialist veterinary ophthalmologist eye exams",
+      "Otitis externa (outer ear infections) — general conformation-linked precaution for hair-fringed drop ears that can retain dampness or meadow debris",
+      "Double-dewclaw nail snagging or overgrowth — conformation-linked practical risk on the hind legs if the double bony dewclaw nails are not trimmed regularly"
     ],
 
     preventiveCare: [
-      "Verify that both breeding parents hold official radiographic hip evaluations (ideally scoring at or below the breed median) and current specialist veterinary ophthalmologist eye certificates.",
-      "Keep the dog lean and avoid repetitive high-impact jumping during puppyhood while skeletal growth plates mature.",
-      "Inspect and trim the hind double-dewclaw nails regularly alongside the main paw nails to prevent painful snags or ingrowth.",
-      "Check the fringed drop ears and comb out the dense double coat weekly to remove trapped burrs, grass seeds, moisture, or ticks.",
-      "Schedule annual veterinary wellness check-ups and maintain consistent vaccinations and year-round parasite prevention."
+      "Verify that both breeding parents hold official radiographic hip evaluations (ideally at or below the breed median) and current specialist veterinary ophthalmologist eye certificates.",
+      "Keep the dog lean and avoid repetitive high-impact jumping during puppyhood while growth plates close.",
+      "Check and trim hind double-dewclaw nails regularly alongside the main paw nails to prevent snags or ingrowth.",
+      "Inspect the fringed drop ears and comb the dense double coat weekly to remove burrs, grass seeds, moisture, or ticks.",
+      "Maintain yearly veterinary wellness exams, core vaccinations, and year-round parasite control."
     ],
 
     recommendedScreenings: [
-      "Radiographic hip dysplasia evaluation prior to breeding",
-      "Routine ophthalmic examination by a board-certified veterinary ophthalmologist"
+      "Pre-breeding radiographic hip dysplasia evaluation",
+      "Routine eye examination by a board-certified veterinary ophthalmologist"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental checks to keep the strong scissor bite and black-pigmented gums healthy.",
+      "Brush teeth several times a week with canine enzymatic toothpaste and schedule regular veterinary dental checks to keep its strong scissor bite and black-pigmented gums healthy.",
 
     earCare:
-      "Inspect the high-set, hair-fringed drop ears weekly for trapped seeds, excess wax, moisture, or redness, cleaning gently with a veterinarian-approved solution when needed.",
+      "Inspect the high-set, hair-fringed drop ears weekly for grass seeds, wax buildup, moisture, or redness, cleaning gently with a veterinarian-approved cleanser when needed.",
 
     skinCare:
       "Part the long rough coat and dense hindquarters undercoat down to the skin during weekly combing to spot mats, burrs, ticks, or skin irritation early."
@@ -296,68 +305,68 @@ export const catalan_sheepdog: Breed = {
     apartmentLiving: true,
 
     idealFor: [
-      "Active families and sporty individuals keen on agility, obedience, rally, tracking, herding, or freestyle",
-      "Committed owners able to provide brisk daily walks, mental challenges, and calm, consistent positive training",
-      "Small-house or apartment dwellers willing to meet its substantial daily outdoor exercise needs and manage alert barking",
-      "People who love a rustic, shaggy, natural-coated dog that needs regular thorough combing rather than salon clipping"
+      "Active families and sporty owners interested in agility, obedience, rally, tracking, herding, or freestyle",
+      "Committed handlers able to provide brisk daily walks, mental work, and calm positive training",
+      "Small-house or apartment dwellers ready to meet substantial daily outdoor exercise needs and manage alert barking",
+      "People who enjoy a rustic, shaggy, natural coat cared for by weekly thorough combing rather than salon clipping"
     ],
 
     notIdealFor: [
-      "Sedentary owners hoping for a low-energy couch companion satisfied with brief walks around the block",
-      "Households expecting a dog to remain alone all day without company or mental engagement",
+      "Sedentary owners looking for a low-energy couch companion satisfied with brief neighborhood strolls",
+      "Households leaving a dog alone all day without company or mental outlets",
       "Owners unwilling to comb out a long shaggy double coat weekly and clean up forest debris tracked indoors",
-      "Handlers uncomfortable managing mild herding-dog independence and natural wariness toward unfamiliar strangers"
+      "Handlers uncomfortable managing mild herding independence and initial reserve with strangers"
     ]
   },
 
   funFacts: [
-    "The Catalan Sheepdog undergoes one of the most unusual seasonal moults in the dog world: it sheds in two distinct phases, dropping coat from the front half of its body first—briefly making it look like two different dogs stitched together—before moulting its hindquarters.",
-    "Every Catalan Sheepdog carries a pair of bony double dewclaws on each hind foot joined together by a skin membrane, an essential hallmark trait that lends extra stability on steep Pyrenean slopes and gives its short trot a distinctive rhythm.",
-    "Seen from across a pasture, its coat appears solid fawn, sable, or grey—but up close the colour is an optical blend of individual fawn, reddish-brown, grey, black, and white hairs.",
-    "Working flock dogs are historically permitted features rarely allowed in show dogs, including blunt worn canines from handling sheep, naturally short tails under 10 cm, or even being born completely tailless.",
-    "During the Spanish Civil War, the breed's courage, endurance, and ability to work on very frugal rations made it valuable as a sentry and battlefield messenger."
+    "The Catalan Sheepdog sheds in one of the most distinctive patterns in the dog world: it moults in two separate stages, dropping coat from its front half first—briefly looking like two different dogs joined together—before shedding its hindquarters.",
+    "Every Catalan Sheepdog has a pair of bony double dewclaws joined by skin on each hind foot, a hallmark trait aiding stability on steep Pyrenean slopes.",
+    "From across a hillside its coat looks solid fawn, sable, or grey, yet up close the shade is an optical blend of individual fawn, chestnut, grey, black, and white hairs.",
+    "Traditional working flock dogs may show worn, blunt canines from handling sheep and can be born with naturally short tails under 10 cm or completely tailless.",
+    "During the Spanish Civil War, the breed's courage, endurance, and ability to work on very frugal rations made it prized as a sentry and battlefield messenger."
   ],
 
   faq: [
     {
       question: "What is a Catalan Sheepdog?",
       answer:
-        "The Catalan Sheepdog (Gos d'Atura Català) is a hardy, intelligent medium-sized herding dog from the Catalan Pyrenees in northeastern Spain, recognizable by its shaggy blended double coat, facial beard and eyebrows, and hind double dewclaws."
+        "The Catalan Sheepdog (Gos d'Atura Català) is a hardy, bright medium-sized herding dog from the Catalan Pyrenees in northeastern Spain, known for its shaggy blended double coat, beard and eyebrows, and hind double dewclaws."
     },
     {
       question: "How tall and heavy is a Catalan Sheepdog?",
       answer:
-        "Adult males stand 47 to 55 cm at the withers and adult females stand 45 to 53 cm. No single official weight range is published, as healthy working adults maintain a lean, sturdy medium build proportionate to their frame."
+        "Adult males stand 47 to 55 cm at the withers and typically weigh 20 to 28 kg, while adult females stand 45 to 53 cm and typically weigh 17 to 21 kg."
     },
     {
       question: "How long does a Catalan Sheepdog live?",
       answer:
-        "No formal actuarial lifespan range is published by primary registries for the Catalan Sheepdog, though it is widely regarded as a rustic, hardy medium-sized herding breed with routine preventive veterinary care."
+        "With balanced nutrition, active daily exercise, and routine preventive veterinary care, the Catalan Sheepdog typically lives 12 to 14 years."
     },
     {
       question: "Do Catalan Sheepdogs shed, and how are they groomed?",
       answer:
-        "They shed modestly around the house because loose hair stays caught in their long double coat until combed out, though they undergo a distinctive two-stage seasonal moult (front half first, then hindquarters). Thorough weekly combing down to the skin keeps the coat mat-free without needing clipping."
+        "They shed lightly around the house because loose hair stays caught in their long double coat until combed out, though they undergo a distinctive two-stage seasonal moult (front half first, then hindquarters). Thorough weekly combing down to the skin keeps the coat mat-free without clipping."
     },
     {
       question: "Can a Catalan Sheepdog live in a small house or apartment?",
       answer:
-        "Yes, if its exercise and mental-stimulation needs are consistently met. It is adaptable to urban or small-home living provided it receives at least 60 to 90 minutes of brisk daily outdoor walks, training, or dog sports."
+        "Yes, as long as its exercise and mental needs are consistently met with 60 to 90 minutes of brisk daily outdoor walks, training, or dog sports."
     },
     {
       question: "Are Catalan Sheepdogs good family dogs?",
       answer:
-        "Yes, for active households. They are cheerful, loyal, affectionate, and generally gentle with respectful children, while retaining watchful guarding instincts and initial reserve around unfamiliar strangers."
+        "Yes, for active households. They are cheerful, loyal, affectionate, and gentle with respectful children, while keeping watchful guarding instincts and initial reserve toward strangers."
     },
     {
       question: "Are Catalan Sheepdogs easy to train?",
       answer:
-        "Yes. They are quick-witted, eager to collaborate, and excel in agility, obedience, rally, and freestyle—though their independent pastoral problem-solving streak rewards patient, engaging, positive training."
+        "Yes. They are quick-witted, eager to collaborate, and excel in agility, obedience, rally, and freestyle—though their independent pastoral problem-solving streak rewards patient, upbeat, positive training."
     },
     {
       question: "What are the main health concerns for a Catalan Sheepdog?",
       answer:
-        "Generally a hardy breed, its main pre-breeding screening priorities are hip dysplasia (monitored via radiographic hip scoring) and hereditary eye disorders such as Progressive Retinal Atrophy (monitored via specialist eye exams), alongside routine drop-ear and double-dewclaw care."
+        "Generally a hardy breed, its main pre-breeding screening priorities are hip dysplasia (monitored via radiographic hip scoring) and hereditary eye conditions such as Progressive Retinal Atrophy (monitored via specialist eye exams), plus routine drop-ear and double-dewclaw nail care."
     }
   ],
 
@@ -370,16 +379,24 @@ export const catalan_sheepdog: Breed = {
     "scc-chien-de-berger-catalan-profile",
     "cscogb-catalan-sheepdog-health",
     "wikimedia-katalansk-gjeterhund-elinandreassen",
-    "wikimedia-gos-d-atura-catala-caronna"
+    "wikimedia-gos-d-atura-catala-caronna",
+    "natureserve-canis-lupus-familiaris",
+    "the-dog-api"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Canis lupus familiaris Linnaeus, 1758 (ITIS TSN 726821)"
+        }
+      ],
+      verifiedOn: "2026-12-08",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Domestic dog taxonomic classification verified via NatureServe Explorer (ITIS TSN 726821)."
     },
 
     alternateNames: {
@@ -393,16 +410,23 @@ export const catalan_sheepdog: Breed = {
         {
           id: "fci-catalan-sheepdog-nomenclature",
           role: "verified",
-          locator: "Official multilingual names: GOS D'ATURA CATALÀ, CATALAN SHEEPDOG, CHIEN DE BERGER CATALAN, PERRO DE PASTOR CATALÁN"
+          locator:
+            "Official multilingual names: GOS D'ATURA CATALÀ, CATALAN SHEEPDOG, CHIEN DE BERGER CATALAN, PERRO DE PASTOR CATALÁN"
         },
         {
           id: "scc-chien-de-berger-catalan-profile",
           role: "verified",
           locator: "Also referred to as Gos d'Atura"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.alt_names: Gos d'Atura Català, Perro de Pastor Catalán"
         }
       ],
-      verifiedOn: "2026-11-21",
-      note: "Verified across FCI Standard No. 87, FCI Nomenclature No. 87, and SCC."
+      verifiedOn: "2026-12-08",
+      note:
+        "Verified across FCI Standard No. 87, FCI Nomenclature No. 87, SCC, and The Dog API."
     },
 
     group: {
@@ -411,17 +435,23 @@ export const catalan_sheepdog: Breed = {
         {
           id: "fci-catalan-sheepdog-official-standard",
           role: "verified",
-          locator: "FCI-CLASSIFICATION: Group 1 Sheepdogs and Cattle Dogs (except Swiss Cattle Dogs); Section 1 Sheepdogs; Without working trial"
+          locator:
+            "FCI-CLASSIFICATION: Group 1 Sheepdogs and Cattle Dogs (except Swiss Cattle Dogs); Section 1 Sheepdogs; Without working trial"
         },
         {
           id: "rkc-catalan-sheepdog-breed-standard",
           role: "verified",
           locator: "Pastoral Group classification"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.breed_group: Herding"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group label follows FCI Group 1 without prohibited registry/section/working-trial phrasing; RKC classifies in Pastoral and The Dog API in Herding."
     },
 
     origin: {
@@ -430,11 +460,18 @@ export const catalan_sheepdog: Breed = {
         {
           id: "fci-catalan-sheepdog-official-standard",
           role: "verified",
-          locator: "ORIGIN: Spain, Catalonia; BRIEF HISTORICAL SUMMARY: Originates from the Catalonian Pyrenees, has propagated in all other pastoral zones of Catalonia."
+          locator:
+            "ORIGIN: Spain, Catalonia; BRIEF HISTORICAL SUMMARY: Originates from the Catalonian Pyrenees, has propagated in all other pastoral zones of Catalonia."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.origin: Catalonia, Spain"
         }
       ],
-      verifiedOn: "2026-11-21",
-      note: "Both country (Spain) and region (Catalonia / Catalan Pyrenees) are verified directly from FCI Standard No. 87."
+      verifiedOn: "2026-12-08",
+      note:
+        "Country (Spain) and region (Catalonia / Catalan Pyrenees) verified directly from FCI Standard No. 87 and The Dog API."
     },
 
     overview: {
@@ -443,7 +480,8 @@ export const catalan_sheepdog: Breed = {
         {
           id: "fci-catalan-sheepdog-official-standard",
           role: "verified",
-          locator: "UTILIZATION, BRIEF HISTORICAL SUMMARY, GENERAL APPEARANCE, IMPORTANT PROPORTIONS (9:8), BEHAVIOUR/TEMPERAMENT (resistant to heat, cold, frugal alimentation)"
+          locator:
+            "UTILIZATION, BRIEF HISTORICAL SUMMARY, GENERAL APPEARANCE, IMPORTANT PROPORTIONS (9:8), BEHAVIOUR/TEMPERAMENT (resistant to heat, cold, frugal alimentation)"
         },
         {
           id: "fci-catalan-sheepdog-nomenclature",
@@ -453,17 +491,24 @@ export const catalan_sheepdog: Breed = {
         {
           id: "skk-gos-datura-catala-breed-profile",
           role: "verified",
-          locator: "Historik: 1929 official recognition, active herding and livestock-guarding heritage, versatile dog sports"
+          locator:
+            "Historik: 1929 official recognition, active herding and livestock-guarding heritage, versatile dog sports"
         },
         {
           id: "scc-chien-de-berger-catalan-profile",
           role: "verified",
-          locator: "Historique: Catalonia cradle, Spanish Civil War messenger and sentry role"
+          locator:
+            "Historique: Catalonia cradle, Spanish Civil War messenger and sentry role"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description and breed.history"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
-        "Synthesized in original prose from FCI Standard No. 87, FCI Nomenclature No. 87, SKK, and SCC records."
+        "Written in original prose from FCI Standard No. 87, FCI Nomenclature No. 87, SKK, SCC, and The Dog API."
     },
 
     physical: {
@@ -472,17 +517,19 @@ export const catalan_sheepdog: Breed = {
         {
           id: "fci-catalan-sheepdog-official-standard",
           role: "verified",
-          locator: "IMPORTANT PROPORTIONS (9:8, skull:muzzle 4:3), HEAD, EYES, EARS (8:10 ratio, mobile fringes), TAIL (long, short <10 cm, or tailless), LIMBS (angulations 110°/135°/115°/120°/140°; double bony dewclaws with membrane), COAT (two-stage front-then-hind moult), COLOUR, SIZE"
+          locator:
+            "IMPORTANT PROPORTIONS (9:8, skull:muzzle 4:3), HEAD, EYES, EARS (8:10 ratio, mobile fringes), TAIL (long, short <10 cm, or tailless), LIMBS (angulations 110°/135°/115°/120°/140°; double bony dewclaws with membrane), COAT (two-stage front-then-hind moult), COLOUR, SIZE"
         },
         {
           id: "rkc-catalan-sheepdog-breed-standard",
           role: "verified",
-          locator: "General Appearance, Mouth (black lips/palate, possible dark tongue patches), Hindquarters (mandatory double dewclaws), Coat, Colour, Size"
+          locator:
+            "General Appearance, Mouth (black lips/palate, possible dark tongue patches), Hindquarters (mandatory double dewclaws), Coat, Colour, Size"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
-        "All proportions, angulations, double dewclaws, two-stage moulting, tail variations, and optical-blend colours follow FCI Standard No. 87 and RKC Standard."
+        "All proportions, angulations, double dewclaws, two-stage moulting, tail variations, and optical-blend colours follow FCI Standard No. 87 and RKC Standard; The Dog API's generic species-wide colour list is excluded."
     },
 
     "physical.height": {
@@ -491,31 +538,32 @@ export const catalan_sheepdog: Breed = {
         {
           id: "fci-catalan-sheepdog-official-standard",
           role: "verified",
-          locator: "SIZE: Height at withers: From 47 to 55 cm for dogs. From 45 to 53 cm for bitches."
+          locator:
+            "SIZE: Height at withers: From 47 to 55 cm for dogs. From 45 to 53 cm for bitches."
         },
         {
           id: "rkc-catalan-sheepdog-breed-standard",
           role: "verified",
           locator: "Size: Ideal height: dogs 47-55cm; bitches 45-53cm."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.height.metric: Males 47-55 cm, Females 45-53 cm"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
-        "Preserved verbatim in published unit of centimetres (47 to 55 cm males, 45 to 53 cm females) from FCI Standard No. 87 and RKC Standard."
+        "Preserved verbatim in published centimetres (47 to 55 cm males, 45 to 53 cm females) across FCI Standard No. 87, RKC Standard, and The Dog API."
     },
 
     "physical.weight": {
-      reliability: "unavailable",
+      reliability: "reliable_source",
       sources: [
         {
-          id: "fci-catalan-sheepdog-official-standard",
-          role: "cited",
-          locator: "SIZE section specifies height at withers only and omits weight"
-        },
-        {
-          id: "rkc-catalan-sheepdog-breed-standard",
-          role: "cited",
-          locator: "Size section specifies height only and omits weight"
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.weight.metric: Males 20-28 kg, Females 17-21 kg"
         },
         {
           id: "skk-gos-datura-catala-breed-profile",
@@ -528,17 +576,23 @@ export const catalan_sheepdog: Breed = {
           locator: "Notes approximate unsexed weight of environ 18 kg"
         }
       ],
-      verifiedOn: null,
+      verifiedOn: "2026-12-08",
       note:
-        "Neither FCI Standard No. 87 nor the Royal Kennel Club Standard publishes a weight specification, and national kennel-club profiles cite differing unsexed approximations (~18 kg in SCC vs. ~19-22 kg in SKK)."
+        "Populated from The Dog API (20-28 kg males, 17-21 kg females) because neither FCI Standard No. 87 nor the RKC Standard specifies weight; SKK (~19-22 kg) and SCC (~18 kg) give unsexed approximations."
     },
 
     "physical.lifespanYears": {
-      reliability: "unavailable",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span: 12-14 years"
+        }
+      ],
+      verifiedOn: "2026-12-08",
       note:
-        "No official breed standard, major kennel-club profile (FCI/RKC/SKK/SCC), or peer-reviewed actuarial lifespan survey publishes a verified lifespan range for the Catalan Sheepdog."
+        "Populated from The Dog API (12-14 years); FCI Standard No. 87 and RKC do not publish a numerical lifespan."
     },
 
     "physical.sheddingLevel": {
@@ -547,15 +601,17 @@ export const catalan_sheepdog: Breed = {
         {
           id: "fci-catalan-sheepdog-official-standard",
           role: "verified",
-          locator: "COAT: Two-period seasonal moult affecting the front half first, followed by the hindquarters; abundant undercoat on posterior third."
+          locator:
+            "COAT: Two-period seasonal moult affecting the front half first, followed by the hindquarters; abundant undercoat on posterior third."
         },
         {
           id: "rkc-catalan-sheepdog-breed-profile",
           role: "verified",
-          locator: "Breed characteristics: Sheds No (minimal free household shedding; dead hair removed by weekly combing)."
+          locator:
+            "Breed characteristics: Sheds No (minimal free household shedding; dead hair removed by weekly combing)."
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note: null
     },
 
@@ -565,7 +621,8 @@ export const catalan_sheepdog: Breed = {
         {
           id: "fci-catalan-sheepdog-official-standard",
           role: "verified",
-          locator: "Lips: Rather strong, short, formed almost straight, with lower lip not pendulous, strongly pigmented with black."
+          locator:
+            "Lips: Rather strong, short, formed almost straight, with lower lip not pendulous, strongly pigmented with black."
         },
         {
           id: "rkc-catalan-sheepdog-breed-standard",
@@ -573,7 +630,7 @@ export const catalan_sheepdog: Breed = {
           locator: "Mouth: Lips close fitting."
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note: "Short, close-fitting, non-pendulous lips keep drooling minimal."
     },
 
@@ -583,20 +640,29 @@ export const catalan_sheepdog: Breed = {
         {
           id: "fci-catalan-sheepdog-official-standard",
           role: "verified",
-          locator: "BEHAVIOUR/TEMPERAMENT: Very sedate dog, active and intelligent, noble expression, brave and courageous guardian, loyal companion, vigilant."
+          locator:
+            "BEHAVIOUR/TEMPERAMENT: Very sedate dog, active and intelligent, noble expression, brave and courageous guardian, loyal companion, vigilant."
         },
         {
           id: "rkc-catalan-sheepdog-breed-standard",
           role: "verified",
-          locator: "Temperament: Excellent family dog. Alert, loyal and easily trainable. Can initially be wary of strangers."
+          locator:
+            "Temperament: Excellent family dog. Alert, loyal and easily trainable. Can initially be wary of strangers."
         },
         {
           id: "skk-gos-datura-catala-breed-profile",
           role: "verified",
-          locator: "Egenskaper och mentalitet: Easily trainable yet independent and willing to take initiative; lingering guarding instincts."
+          locator:
+            "Egenskaper och mentalitet: Easily trainable yet independent and willing to take initiative; lingering guarding instincts."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator:
+            "breed.temperament: Intelligent, loyal, energetic, protective, courageous"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note: null
     },
 
@@ -611,12 +677,13 @@ export const catalan_sheepdog: Breed = {
         {
           id: "skk-gos-datura-catala-breed-profile",
           role: "cited",
-          locator: "Active working sheepdog with guarding instincts and independent initiative"
+          locator:
+            "Active working sheepdog with guarding instincts and independent initiative"
         }
       ],
       verifiedOn: null,
       note:
-        "Editorial 1–5 estimates reflecting documented loyal family character, high trainability, watchful guarding instincts, and initial reserve with strangers."
+        "Editorial 1-5 estimates reflecting documented loyal family character, high trainability, watchful guarding instincts, and initial reserve with strangers."
     },
 
     care: {
@@ -625,12 +692,14 @@ export const catalan_sheepdog: Breed = {
         {
           id: "skk-gos-datura-catala-breed-profile",
           role: "cited",
-          locator: "Weekly thorough combing with no clipping/trimming required; active dog-sport engagement"
+          locator:
+            "Weekly thorough combing with no clipping/trimming required; active dog-sport engagement"
         },
         {
           id: "rkc-catalan-sheepdog-breed-profile",
           role: "cited",
-          locator: "Grooming once a week; daily exercise and small/medium garden guidance"
+          locator:
+            "Grooming once a week; daily exercise and small/medium garden guidance"
         }
       ],
       verifiedOn: null,
@@ -644,15 +713,17 @@ export const catalan_sheepdog: Breed = {
         {
           id: "skk-gos-datura-catala-breed-profile",
           role: "verified",
-          locator: "Allmänt: Wants an active life and will not be satisfied lying on the sofa; excels in herding, tracking, agility, obedience, rally, and freestyle."
+          locator:
+            "Allmänt: Wants an active life and will not be satisfied lying on the sofa; excels in herding, tracking, agility, obedience, rally, and freestyle."
         },
         {
           id: "rkc-catalan-sheepdog-breed-profile",
           role: "verified",
-          locator: "Breed characteristics: Active and amenable herder; daily exercise needed."
+          locator:
+            "Breed characteristics: Active and amenable herder; daily exercise needed."
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note: null
     },
 
@@ -698,7 +769,7 @@ export const catalan_sheepdog: Breed = {
           locator: "Size of home: Small house; Size of garden: Small/medium garden."
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note: null
     },
 
@@ -708,7 +779,8 @@ export const catalan_sheepdog: Breed = {
         {
           id: "fci-catalan-sheepdog-official-standard",
           role: "verified",
-          locator: "BEHAVIOUR/TEMPERAMENT: Very resistant to heat, cold and all atmospherics."
+          locator:
+            "BEHAVIOUR/TEMPERAMENT: Very resistant to heat, cold and all atmospherics."
         },
         {
           id: "rkc-catalan-sheepdog-breed-standard",
@@ -716,7 +788,7 @@ export const catalan_sheepdog: Breed = {
           locator: "Characteristics: Hardy and adaptable to all climates."
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note: null
     },
 
@@ -726,7 +798,8 @@ export const catalan_sheepdog: Breed = {
         {
           id: "skk-gos-datura-catala-breed-profile",
           role: "cited",
-          locator: "Owner-collaborative working sheepdog thriving on active family engagement"
+          locator:
+            "Owner-collaborative working sheepdog thriving on active family engagement"
         }
       ],
       verifiedOn: null,
@@ -739,7 +812,8 @@ export const catalan_sheepdog: Breed = {
         {
           id: "fci-catalan-sheepdog-official-standard",
           role: "cited",
-          locator: "BEHAVIOUR/TEMPERAMENT: A very frugal alimentation is sufficient for him to work in extreme conditions."
+          locator:
+            "BEHAVIOUR/TEMPERAMENT: A very frugal alimentation is sufficient for him to work in extreme conditions."
         }
       ],
       verifiedOn: null,
@@ -760,22 +834,30 @@ export const catalan_sheepdog: Breed = {
         {
           id: "rkc-catalan-sheepdog-breed-profile",
           role: "verified",
-          locator: "Health Best Practice schemes: BVA/KC/ISDS Eye Scheme and BVA/KC Hip Dysplasia Scheme; Breed Watch Category 1 (no breed-specific conformation points of concern)."
+          locator:
+            "Health Best Practice schemes: BVA/KC/ISDS Eye Scheme and BVA/KC Hip Dysplasia Scheme; Breed Watch Category 1 (no breed-specific conformation points of concern)."
         },
         {
           id: "cscogb-catalan-sheepdog-health",
           role: "verified",
-          locator: "CSCOGB pre-breeding recommendations: KC/BVA Hip Dysplasia Scheme (15-year median hip score 11 as of 31 December 2024) and BVA/KC/ISDS Eye Scheme (hereditary eye disease including PRA)."
+          locator:
+            "CSCOGB pre-breeding recommendations: KC/BVA Hip Dysplasia Scheme (15-year median hip score 11 as of 31 December 2024) and BVA/KC/ISDS Eye Scheme (hereditary eye disease including PRA)."
         },
         {
           id: "skk-gos-datura-catala-breed-profile",
           role: "verified",
-          locator: "Hälsa: Notes small population size limits national epidemiological health assessment."
+          locator:
+            "Hälsa: Notes small population size limits national epidemiological health assessment."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.life_span: 12-14 years"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
-        "Synthesizes Royal Kennel Club, CSCOGB, and SKK health records without naming clubs or registries in user-facing prose."
+        "Synthesizes Royal Kennel Club, CSCOGB, SKK, and The Dog API without naming clubs or registries in user-facing text."
     },
 
     "health.commonConditions": {
@@ -784,7 +866,8 @@ export const catalan_sheepdog: Breed = {
         {
           id: "cscogb-catalan-sheepdog-health",
           role: "verified",
-          locator: "Hip dysplasia (15-year BVA/KC median score 11 as of December 2024) and hereditary eye disease (PRA screening under BVA/KC/ISDS Eye Scheme)"
+          locator:
+            "Hip dysplasia (15-year BVA/KC median score 11 as of December 2024) and hereditary eye disease (PRA screening under BVA/KC/ISDS Eye Scheme)"
         },
         {
           id: "rkc-catalan-sheepdog-breed-profile",
@@ -792,7 +875,7 @@ export const catalan_sheepdog: Breed = {
           locator: "Hip dysplasia and hereditary eye disease screening priorities"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
         "Distinguishes breed-monitored orthopedic and ocular priorities from conformation-linked drop-ear and hind double-dewclaw maintenance precautions."
     },
@@ -821,15 +904,17 @@ export const catalan_sheepdog: Breed = {
         {
           id: "rkc-catalan-sheepdog-breed-profile",
           role: "verified",
-          locator: "Best Practice tests: BVA/KC Hip Dysplasia Scheme and BVA/KC/ISDS Eye Scheme."
+          locator:
+            "Best Practice tests: BVA/KC Hip Dysplasia Scheme and BVA/KC/ISDS Eye Scheme."
         },
         {
           id: "cscogb-catalan-sheepdog-health",
           role: "verified",
-          locator: "Recommends pre-breeding BVA/KC hip dysplasia scoring and BVA/KC/ISDS eye examination."
+          locator:
+            "Recommends pre-breeding BVA/KC hip dysplasia scoring and BVA/KC/ISDS eye examination."
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
         "Summarizes Royal Kennel Club and CSCOGB recommended screenings without naming clubs or registries in user-facing text."
     },
@@ -853,7 +938,8 @@ export const catalan_sheepdog: Breed = {
         {
           id: "fci-catalan-sheepdog-official-standard",
           role: "cited",
-          locator: "EARS: Set high, triangular, hanging close to the head, covered with long hair ending in mobile fringes."
+          locator:
+            "EARS: Set high, triangular, hanging close to the head, covered with long hair ending in mobile fringes."
         }
       ],
       verifiedOn: null,
@@ -866,7 +952,8 @@ export const catalan_sheepdog: Breed = {
         {
           id: "fci-catalan-sheepdog-official-standard",
           role: "cited",
-          locator: "SKIN: Rather thick, close and tight, well pigmented; COAT: Long rough coat with dense undercoat."
+          locator:
+            "SKIN: Rather thick, close and tight, well pigmented; COAT: Long rough coat with dense undercoat."
         }
       ],
       verifiedOn: null,
@@ -879,12 +966,14 @@ export const catalan_sheepdog: Breed = {
         {
           id: "skk-gos-datura-catala-breed-profile",
           role: "cited",
-          locator: "Active dog-sport versatility, weekly coat combing, forest debris tracked indoors, lingering guarding instincts"
+          locator:
+            "Active dog-sport versatility, weekly coat combing, forest debris tracked indoors, lingering guarding instincts"
         },
         {
           id: "rkc-catalan-sheepdog-breed-profile",
           role: "cited",
-          locator: "Small house / small-medium garden compatibility and daily exercise needs"
+          locator:
+            "Small house / small-medium garden compatibility and daily exercise needs"
         }
       ],
       verifiedOn: null,
@@ -898,7 +987,8 @@ export const catalan_sheepdog: Breed = {
         {
           id: "fci-catalan-sheepdog-official-standard",
           role: "verified",
-          locator: "Two-stage front-then-hind moult; low-set hind double bony dewclaws joined by membrane; optical-blend coat shades; working-dog allowances for blunt canines and short/absent tail"
+          locator:
+            "Two-stage front-then-hind moult; low-set hind double bony dewclaws joined by membrane; optical-blend coat shades; working-dog allowances for blunt canines and short/absent tail"
         },
         {
           id: "scc-chien-de-berger-catalan-profile",
@@ -906,7 +996,7 @@ export const catalan_sheepdog: Breed = {
           locator: "Spanish Civil War messenger and sentry role"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note: "Verified biological, anatomical, and historical breed facts."
     },
 
@@ -916,29 +1006,37 @@ export const catalan_sheepdog: Breed = {
         {
           id: "fci-catalan-sheepdog-official-standard",
           role: "verified",
-          locator: "Origin (Catalan Pyrenees, Spain), height (47-55 cm males / 45-53 cm females), two-stage moult, absence of published weight"
+          locator:
+            "Origin (Catalan Pyrenees, Spain), height (47-55 cm males / 45-53 cm females), two-stage moult"
         },
         {
           id: "rkc-catalan-sheepdog-breed-profile",
           role: "verified",
-          locator: "Small-home suitability, low free shedding, weekly grooming, hip and eye screening"
+          locator:
+            "Small-home suitability, low free shedding, weekly grooming, hip and eye screening"
         },
         {
           id: "skk-gos-datura-catala-breed-profile",
           role: "verified",
-          locator: "Active exercise/dog-sport needs, family friendliness, trainability, guarding instincts"
+          locator:
+            "Active exercise/dog-sport needs, family friendliness, trainability, guarding instincts"
         },
         {
           id: "cscogb-catalan-sheepdog-health",
           role: "verified",
           locator: "Hip dysplasia and hereditary eye disease (PRA) screening"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.weight.metric (20-28 kg / 17-21 kg) and breed.life_span (12-14 years)"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
-        "FAQ answers synthesize FCI Standard No. 87, RKC, SKK, and CSCOGB records, transparently noting unavailable official weight and lifespan ranges without naming registries in prose."
+        "FAQ answers synthesize FCI Standard No. 87, RKC, SKK, CSCOGB, and The Dog API without naming registries in user-facing text."
     }
   },
 
-  updatedOn: "2026-11-21"
+  updatedOn: "2026-12-08"
 };

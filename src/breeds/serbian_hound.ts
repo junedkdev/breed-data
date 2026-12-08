@@ -10,11 +10,12 @@ export const serbian_hound: Breed = {
     "Srpski Gonic",
     "Balkan Hound",
     "Balkanski gonič",
-    "Chien Courant Serbe"
+    "Chien Courant Serbe",
+    "Serbischer Laufhund",
+    "Sabueso Serbio"
   ],
 
-  group:
-    "Scenthounds and related breeds; Section 1.2 — Medium-sized Hounds (with working trial)",
+  group: "Scenthounds and related breeds",
 
   origin: {
     country: "Serbia",
@@ -28,7 +29,7 @@ export const serbian_hound: Breed = {
         "https://commons.wikimedia.org/wiki/File:Serbian_hound_1.jpg",
       title: "Serbian hound 1.jpg",
       description:
-        "An adult Serbian Hound standing alert in a field, showcasing its fox-red coat with a black saddle, high-set oval-tipped drop ears, and strong rectangular build.",
+        "A mature Serbian Hound standing attentively outdoors, displaying its bright fox-red coat with a black saddle, high-set drop ears, and balanced rectangular build.",
       creator: "Firkingreat",
       uploader: "Firkingreat",
       capturedOn: "2025-03-09",
@@ -39,7 +40,7 @@ export const serbian_hound: Breed = {
       attribution:
         "Photo by Firkingreat, Wikimedia Commons, CC0 1.0 Public Domain Dedication. Source: https://commons.wikimedia.org/wiki/File:Serbian_hound_1.jpg. License: https://creativecommons.org/publicdomain/zero/1.0/.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-21"
+      metadataCheckedOn: "2026-12-08"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Serbian_hound_dog_running.jpg",
@@ -47,7 +48,7 @@ export const serbian_hound: Breed = {
         "https://commons.wikimedia.org/wiki/File:Serbian_hound_dog_running.jpg",
       title: "Serbian hound dog running.jpg",
       description:
-        "A Serbian Hound running briskly across open terrain, highlighting its elastic ground-covering gait, muscular limbs, and low-carried tapered tail.",
+        "A Serbian Hound striding briskly across open ground, showing its agile reach, muscular hindquarters, and tapered tail carried below back level.",
       creator: "Firkingreat",
       uploader: "Firkingreat",
       capturedOn: "2025-03-13",
@@ -58,27 +59,27 @@ export const serbian_hound: Breed = {
       attribution:
         "Photo by Firkingreat, Wikimedia Commons, CC BY 4.0. Source: https://commons.wikimedia.org/wiki/File:Serbian_hound_dog_running.jpg. License: https://creativecommons.org/licenses/by/4.0/. Changes, if any, must be indicated.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-21"
+      metadataCheckedOn: "2026-12-08"
     }
   ],
 
   overview: {
     summary:
-      "A robust, lively, and remarkably tenacious medium-sized scenthound from Serbia, instantly recognizable by its glossy fox-red coat with a black saddle and prized for tireless endurance across rugged Balkan hunting terrain.",
+      "A hardy, energetic, and deeply persistent medium-sized scenthound from Serbia, distinguished by its sleek fox-red coat with a black saddle and prized for tireless stamina across rugged forest and mountain country.",
 
     description:
-      "The Serbian Hound is a sturdy, athletically proportioned medium scenthound built for relentless stamina over hilly, brush-choked countryside. Slightly rectangular—with body length exceeding height at the withers by roughly 10 percent—it balances solid bone and deep lung capacity with agile, effortless movement. Its long, narrow head features divergent skull and muzzle planes, a subtle stop, a well-developed black nose, firm black-rimmed lips, dark slightly slanting oval eyes, and high-set, thin, medium-length drop ears lying neatly against the cheeks. Wrapped in a short, abundant, glossy coat backed by a protective undercoat, the breed wears a striking fox-red colour overlaid with a black mantle or saddle reaching up to black marks on the temples. In the field, it is energetic, confident, and fiercely persistent on a trail, moving in a free, elastic trot and sounding a clear, carrying hunting voice. At home with an active handler, it is friendly, kind, and dependable, though its powerful hunting drive means it thrives best when given genuine outdoor fieldwork rather than sedentary urban life.",
+      "Built for long hours of trailing over steep woodland and dense brush, the Serbian Hound combines sturdy bone and deep chest capacity with crisp, agile movement. Its frame is slightly longer than tall—roughly 10 percent longer than its height at the withers—giving it an athletic, well-balanced outline. The elongated, narrow head shows slightly diverging skull and muzzle lines, a faint stop, an always-black nose, firm dark-edged lips, dark oval eyes set slightly obliquely, and thin, high-set drop ears resting neatly along the cheeks. A dense, glossy short outer coat over a protective undercoat shields the dog in rough cover, colored a vivid fox red topped with a black mantle or saddle that extends forward to dark marks on the temples. Out on a scent line, this hound is bold, tireless, and vocal, covering ground in a supple, springy trot. Indoors with an active owner, it is warm, loyal, and steady, though its strong hunting instinct makes it happiest when given genuine fieldwork or regular scenting challenges rather than quiet city living.",
 
     history:
-      "The Serbian Hound belongs to the ancient family of scenthounds distributed across the Balkan Peninsula, widely thought to have been shaped in part by early hunting hounds introduced from Asia Minor. First formally described in 1905 by Franz Laska under the name 'Balkan Hound' (Balkanski gonič), the breed received its initial written description in 1924, followed by international recognition in the mid-twentieth century. Because the breed was most widely kept and carefully bred across Serbia, regional breeding authorities managed its studbook and eventually proposed updating its international name—leading to the official change from Balkan Hound to Serbian Hound in November 1996. Today, it remains a prized working hunting hound across Serbia and neighbouring Balkan countries, while staying rare in Western Europe and North America.",
+      "The Serbian Hound belongs to the longstanding lineage of Balkan scenthounds, widely thought to reflect early hunting dogs brought into southeastern Europe from Asia Minor. Austrian cynologist Franz Laska published the earliest formal description of the breed in 1905 under the name Balkan Hound (Balkanski gonič). The first written breed profile appeared in 1924, followed by formal adoption in Bled in 1940 and wider international recognition in 1955. Because the largest breeding population and studbook stewardship were concentrated in Serbia, the breed's international name was officially updated from Balkan Hound to Serbian Hound on November 12, 1996. It continues to be valued across Serbia and neighboring Balkan nations as a dedicated working hound, while remaining uncommon elsewhere in Europe and North America.",
 
     originalPurpose:
-      "Trailing and driving small and large game—such as hare, fox, and wild boar—across rugged forests and hills throughout the Balkans.",
+      "Tracking and driving both small and big game—especially hare, fox, and wild boar—through hilly forests and rocky Balkan terrain.",
 
     currentRoles: [
-      "Working forest and countryside scenthound",
-      "Scent-tracking and trailing specialist",
-      "Active rural companion for hunting and outdoor-focused owners"
+      "Working woodland and mountain scenthound",
+      "Game-trailing and scent-tracking specialist",
+      "Energetic countryside companion for outdoors-focused handlers"
     ]
   },
 
@@ -98,52 +99,61 @@ export const serbian_hound: Breed = {
     },
 
     weight: {
-      unit: null,
-      male: null,
-      female: null
+      unit: "kg",
+      male: {
+        min: 20,
+        max: 25
+      },
+      female: {
+        min: 18,
+        max: 22
+      }
     },
 
-    lifespanYears: null,
+    lifespanYears: {
+      min: 12,
+      max: 14
+    },
 
     coatType:
-      "Short, abundant, glossy, rather thick outer coat lying smoothly across the entire body over a well-developed undercoat, growing slightly longer along the back edge of the thighs and the underside of the tail.",
+      "Short, dense, glossy, fairly thick outer hair lying close over the body above a well-developed undercoat, with slightly longer hair along the rear thighs and underside of the tail.",
 
     coatLength: "Short",
 
     coatColors: [
-      "Fox red (ranging from yellowish-red to deep rust) with a black mantle or saddle extending up to the head and forming black marks on both temples",
-      "A small round white chest mark not exceeding 2 cm in diameter is permitted (larger white chest markings or white anywhere else on the body are not accepted)"
+      "Fox red (spanning yellowish-red to rich rust) overlaid with a black saddle or mantle that reaches toward the head and forms black markings on each temple",
+      "A single small round white chest spot up to 2 cm wide is permitted; larger white patches or white markings anywhere else are excluded"
     ],
 
     sheddingLevel:
-      "Moderate; the short, dense double coat sheds lightly year-round and increases during seasonal undercoat moults",
+      "Moderate; the dense short double coat sheds lightly throughout the year and more noticeably during seasonal undercoat changes",
 
     droolingLevel:
-      "Low; moderately thick, well-fitting black-rimmed lips with firm, unexaggerated corners and tight body skin keep drooling minimal",
+      "Low; tight, moderately thick lips with firm corners and close-fitting skin keep slobbering to a minimum",
 
     distinctiveFeatures: [
-      "Robust, well-muscled, slightly rectangular medium frame in which body length exceeds height at the withers by 10 percent",
-      "Height at the withers of 46 to 56 cm for males (ideal 51 to 52 cm) and 44 to 54 cm for females (ideal 48 to 49 cm)",
-      "Deep chest measuring 50 percent of height at the withers with chest girth exceeding withers height by 20 percent; distance from elbow to ground equals 50 percent of withers height",
-      "Elongated, narrow head measuring 45 percent of height at the withers, with divergent skull and muzzle toplines, a pronounced frontal furrow, marked brow arches, and an almost imperceptible stop",
-      "Wedge-shaped muzzle slightly shorter than the skull (ideal 9:10 ratio) with a straight nasal bridge, always-black nose, firm black-rimmed lips, and complete scissor bite (pincer bite allowed)",
-      "Medium-sized, slightly slanting oval eyes as dark as possible, framed by dark (preferably black) eyelid rims",
-      "High-set, medium-length and medium-width thin drop ears hanging flat against the cheeks with slightly oval tips",
-      "Strong, slightly arched neck roughly equal to head length set at 45 to 50 degrees, straight muscular back, and a croup sloping 20 to 25 degrees",
-      "Tapered, well-coated tail reaching the hock, slightly curved upward and carried below the level of the back",
-      "Well-angulated limbs (45–50° shoulder blade, ~120° stifle, 135–140° hock) with compact feet, tight arched toes, elastic pads, and black nails supporting a free, elastic trot"
+      "Solidly muscled, slightly rectangular medium build whose body length is about 10 percent greater than height at the withers",
+      "Height at the withers of 46 to 56 cm in males (ideal 51 to 52 cm) and 44 to 54 cm in females (ideal 48 to 49 cm)",
+      "Deep ribcage measuring half of withers height with chest girth 20 percent larger than height; elbow-to-ground height equals 50 percent of height at the withers",
+      "Long, narrow head equal to 45 percent of withers height, showing diverging skull and muzzle planes, a clear frontal furrow, defined brow ridges, and a very slight stop",
+      "Wedge-shaped muzzle slightly shorter than the skull (9:10 ratio) with a straight bridge, black nose, tight black-edged lips, and full scissor bite (pincer bite tolerated)",
+      "Medium oval eyes, set slightly on a slant and as dark as possible, bordered by dark or black rims",
+      "High-set, thin, medium-length drop ears with softly rounded tips lying close against the cheeks",
+      "Strong, gently arched neck matching head length at a 45 to 50 degree angle, firm level back, and a croup sloping 20 to 25 degrees",
+      "Well-furred, tapering tail reaching the hock, curving gently upward and carried below the topline",
+      "Well-angled legs (45 to 50 degree shoulder, roughly 120 degree stifle, 135 to 140 degree hock) over tight cat-like feet, resilient pads, and black nails built for an effortless, springy trot"
     ]
   },
 
   temperament: {
     traits: [
-      "Friendly, kind, and lively in everyday interactions with its household",
-      "Self-confident, dependable, and remarkably tenacious when working a scent trail",
-      "Highly energetic and eager to work in forests and open countryside",
-      "Driven by an intense, hardwired hunting and scent-trailing instinct",
-      "Generally sociable with other hounds when raised and socialized properly",
-      "Sensitive and responsive to patient encouragement despite its fiery outdoor drive",
-      "Vocal during pursuit, using a resonant, carrying hunting bay"
+      "Warm, affectionate, and lively around familiar household members",
+      "Bold, steady, and remarkably determined once locked onto a scent",
+      "High-spirited and eager for sustained outdoor work in woods and hills",
+      "Guided by a deep, instinctual drive to trail and pursue game",
+      "Usually amicable with other hounds when raised and socialized together",
+      "Responsive and willing to cooperate with calm, fair handling",
+      "Expressive on the trail, using a resonant bay that carries over distance"
     ],
 
     scores: {
@@ -162,7 +172,7 @@ export const serbian_hound: Breed = {
   care: {
     exercise: {
       level:
-        "Very high; a tireless driving scenthound bred to cover rugged woodland terrain that needs extensive daily vigorous exercise and regular scent-tracking outlets to stay content",
+        "Very high; bred as a tireless driving hound for steep woodland country, it needs demanding daily physical activity paired with regular scenting work",
 
       minutesPerDay: {
         min: 60,
@@ -170,10 +180,10 @@ export const serbian_hound: Breed = {
       },
 
       activities: [
-        "Structured hunting, forest trailing, and scent-tracking fieldwork",
-        "Long, vigorous daily countryside hikes or trail runs on a secure long line",
-        "Mantrailing, nosework puzzles, and organized scent trials",
-        "Supervised free running inside a spacious, securely fenced rural yard"
+        "Field hunting, woodland trailing, and structured tracking work",
+        "Extended daily trail hikes or brisk runs on a durable long line",
+        "Mantrailing, scent-discrimination games, and nosework courses",
+        "Supervised sprinting inside a large, escape-proof rural enclosure"
       ]
     },
 
@@ -181,32 +191,32 @@ export const serbian_hound: Breed = {
       level: "Low",
 
       brushing:
-        "Brush once a week with a rubber hound mitt or firm bristle brush to clear loose hair and maintain the coat's natural sheen, increasing frequency slightly during seasonal undercoat shedding.",
+        "Go over the coat once weekly with a rubber grooming mitt or firm bristle brush to lift loose hair and preserve its natural gloss, adding extra sessions during seasonal shedding.",
 
       bathing:
-        "Bathe infrequently—only when heavily muddy or strongly scented after fieldwork—using a mild canine shampoo.",
+        "Bathe only when genuinely dirty or heavily scented after field outings, using a gentle dog shampoo.",
 
       notes: [
-        "Because the high-set pendulous ears lie closely against the cheeks, inspect them weekly—and after every wet forest outing—for moisture, wax, grass seeds, or redness.",
-        "Check paw pads, tight toes, and skin thoroughly after woodland runs for ticks, thorns, burrs, or minor cuts.",
-        "Trim black nails regularly if outdoor terrain does not wear them down naturally.",
-        "Brush teeth several times weekly using canine enzymatic toothpaste."
+        "Check the close-hanging drop ears every week—and after wet woodland walks—for trapped moisture, wax, grass awns, or irritation.",
+        "Inspect paws, interdigital spaces, and skin after brush runs for ticks, thorns, burrs, or scrapes.",
+        "Keep the black nails neatly trimmed if rough ground does not wear them down.",
+        "Brush the teeth several times per week with dog-safe enzymatic toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Moderate to challenging; intelligent and willing to cooperate with a patient handler, yet guided by an overwhelming scent drive that makes off-leash recall difficult around wildlife",
+        "Moderate to challenging; smart and cooperative with an encouraging handler, yet strongly ruled by its nose, making off-leash recall tough near wildlife",
 
       tips: [
-        "Use calm, consistent, reward-based training built on food or scent rewards and encouragement; harsh handling undermines confidence in a sensitive hound.",
-        "Begin recall and loose-leash training early on a sturdy long training line before wildlife scents become its sole focus.",
-        "Never trust off-leash reliability near roads or unfenced wildlife-rich woods unless recall has been extensively proofed.",
-        "Provide regular structured nosework or tracking tasks so its intense hunting drive has a constructive outlet."
+        "Rely on steady, reward-based training using food or scent-work incentives; heavy-handed corrections can dampen confidence in this sensitive hound.",
+        "Start leash manners and recall drills early on a secure long line before wild scents capture full attention.",
+        "Keep the dog leashed near roads or unfenced game country unless recall has been thoroughly proofed under distraction.",
+        "Give the dog regular nosework or tracking jobs so its powerful hunting urge has a productive outlet."
       ],
 
       socialization:
-        "Early, positive exposure to varied people, unfamiliar dogs, traffic, and household routines helps channel its lively hunting energy into steady, confident everyday manners."
+        "Early, upbeat introductions to diverse people, calm dogs, vehicles, and everyday household sights help channel its lively outdoor drive into relaxed home behavior."
     },
 
     livingEnvironment: {
@@ -214,73 +224,73 @@ export const serbian_hound: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Temperate four-season climates, matching the hilly forests and valleys of Serbia",
-        "Cool climates are handled comfortably during active outdoor work thanks to its thick undercoat, with warm dry indoor shelter needed in freezing rest periods",
-        "Warm summer conditions require shifting heavy runs to cool early-morning or evening hours with constant shade and fresh water"
+        "Four-season temperate regions similar to Serbia's forested hills and valleys",
+        "Cool weather suits active fieldwork well thanks to its insulating undercoat, though warm dry indoor quarters are needed for resting in freezing conditions",
+        "Hot summer days call for shifting strenuous outings to cool dawn or dusk hours with shade and plenty of water"
       ],
 
       aloneTimeTolerance:
-        "Low to moderate; thrives on active work and company—leaving a high-energy driving hound isolated and under-exercised frequently triggers persistent baying, restlessness, or escape attempts."
+        "Low to moderate; an under-exercised driving hound left isolated for long stretches may resort to loud baying, pacing, or trying to escape."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced dog food formulated for medium-sized, highly active sporting and hunting breeds.",
+      "Complete, balanced commercial dog food tailored for medium-sized, high-energy working and hunting breeds.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured small meals daily until roughly six months of age to support steady musculoskeletal development.",
+        "Three to four measured portions per day until around six months old to support steady bone and muscle growth.",
       adult:
-        "Two measured meals daily to sustain field stamina and steady digestion.",
+        "Two measured meals per day to sustain stamina and comfortable digestion.",
       senior:
-        "Two portion-controlled meals daily adjusted for lower activity and joint maintenance."
+        "Two carefully portioned meals per day tuned to lower energy output and joint support."
     },
 
     guidelines:
-      "Measure daily rations carefully to maintain a lean, muscular, athletic working build—ribs should remain easily palpable beneath the dense coat without excess fat. Active hunting dogs require higher energy and protein density during intense autumn and winter seasons than dogs in lighter routines. Divide adult food into two meals, rest before and after eating, and provide cool, fresh drinking water continuously.",
+      "Weigh or measure each meal so the dog stays lean, firm, and athletic, with ribs easy to feel under the dense coat. Hounds working long autumn and winter days in the woods burn markedly more calories and need richer protein and fat than those in lighter exercise routines. Split adult food into two servings, allow quiet rest around mealtimes, and keep fresh water available at all times.",
 
     considerations: [
-      "Count all training and tracking treats within the daily calorie budget.",
-      "Avoid vigorous sprinting immediately before or after large meals as a general deep-chested hound precaution.",
-      "Transition gradually between diet formulas over five to seven days to avoid digestive upset."
+      "Factor training and tracking rewards into the daily calorie allowance.",
+      "Avoid hard running right before or immediately after a full meal as a general precaution for deep-chested hounds.",
+      "Switch food brands or formulas gradually across five to seven days to protect gut stability."
     ],
 
     note:
-      "Caloric needs differ significantly between active forest-hunting hounds and companion dogs. Consult a veterinarian to establish individual feeding portions."
+      "Daily calorie requirements vary sharply between active hunting hounds and companion dogs. Work with a veterinarian to set exact portions for your dog."
   },
 
   health: {
     overview:
-      "The Serbian Hound is generally regarded as a robust, hardy working scenthound, though small registered numbers outside the Balkans mean no large-scale breed-wide veterinary epidemiological surveys or verified actuarial lifespan statistics have been published. No breed-specific hereditary disease mutations are currently established in major veterinary genetic databases; practical care therefore centres on general precautions for active, medium-sized, drop-eared hunting hounds—including orthopedic joint monitoring, ear hygiene, parasite protection, and fieldwork injury checks.",
+      "The Serbian Hound is widely viewed as a tough, resilient working hound, though small numbers outside the Balkans mean no broad epidemiological disease surveys have been published for the breed. Major veterinary genetics catalogs do not currently document breed-specific inherited mutations; routine care therefore focuses on practical safeguards common to active, medium-sized, drop-eared hunting dogs—including ear hygiene, joint monitoring, parasite control, and checking for field injuries.",
 
     commonConditions: [
-      "Otitis externa (outer ear infections) — general conformation-linked risk for close-hanging pendulous ears that restrict airflow and can trap woodland moisture or debris",
-      "Hip dysplasia — general developmental orthopedic precaution recommended for active medium-sized working scenthounds",
-      "Fieldwork trauma and tick-borne exposure — cuts, thorn punctures, paw abrasions, and tick bites encountered during dense forest and brush hunting"
+      "Otitis externa (outer ear inflammation) — general anatomical vulnerability linked to close-lying pendulous ears that limit airflow and hold moisture or woodland debris",
+      "Hip dysplasia — general orthopedic precaution advised for active medium-sized working hounds",
+      "Fieldwork injuries and tick-borne infections — brush scratches, thorn punctures, sore pads, and tick exposure picked up during dense woodland runs"
     ],
 
     preventiveCare: [
-      "Ask breeders for documented parental veterinary health records and general orthopedic evaluations (such as hip radiographs).",
-      "Inspect and dry the close-hanging drop ears weekly—and after every wet woodland outing—to prevent ear infections.",
-      "Keep the dog lean and well-conditioned throughout life to protect joints during rugged terrain work.",
-      "Maintain strict year-round protection against ticks, fleas, heartworm, and internal parasites—especially critical for forest-hunting dogs.",
-      "Schedule annual veterinary wellness examinations and keep core and lifestyle vaccinations current."
+      "Request documented parental veterinary records and general orthopedic checks, such as hip radiographs, from prospective breeders.",
+      "Inspect and dry the drop ears weekly—and after every rainy or brushy outing—to discourage ear infections.",
+      "Maintain a lean, athletic body weight throughout life to reduce wear on working joints.",
+      "Keep year-round tick, flea, heartworm, and internal parasite prevention up to date, especially for dogs working in forests.",
+      "Book annual veterinary wellness exams and keep core and lifestyle vaccines current."
     ],
 
     recommendedScreenings: [
-      "Radiographic hip dysplasia evaluation prior to breeding (general active medium-breed precaution)",
-      "Routine veterinary ophthalmic and cardiac evaluations during annual wellness visits"
+      "Hip dysplasia radiographic screening before breeding (general active medium-breed safeguard)",
+      "Routine eye and heart checks during yearly veterinary physicals"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental checks to keep the strong scissor bite and gums healthy.",
+      "Brush teeth several times a week with canine enzymatic toothpaste and arrange periodic veterinary dental evaluations to keep the strong scissor bite and gums in good shape.",
 
     earCare:
-      "Inspect the high-set, thin, close-hanging drop ears weekly for wax buildup, moisture, grass seeds, or redness, cleaning gently with a veterinarian-approved solution when needed.",
+      "Check the thin, high-set drop ears weekly for wax, moisture, seeds, or redness, wiping gently with a vet-approved ear cleanser whenever necessary.",
 
     skinCare:
-      "Run hands over the short, glossy double coat after every forest outing to catch ticks, burrs, scratches, or skin irritation early."
+      "Run your hands across the short double coat after every woodland outing to spot ticks, burrs, small cuts, or skin irritation early."
   },
 
   suitability: {
@@ -291,89 +301,97 @@ export const serbian_hound: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Hunters and rural sportsmen with access to forest hunting grounds seeking a tireless, tenacious scenthound",
-      "Very active countryside owners interested in mantrailing, scent tracking, and long daily woodland hikes",
-      "Active rural families with spacious, escape-proof fenced yards who can channel its strong hunting drive constructively",
-      "Handlers who appreciate an easy-care short double coat and friendly, lively home character"
+      "Hunters and rural sportspeople with woodland access looking for a tireless, persistent scenthound",
+      "Highly active countryside owners who enjoy mantrailing, tracking work, and long daily trail hikes",
+      "Outdoorsy rural families with a large, securely fenced yard who can give its hunting drive a healthy outlet",
+      "Owners who want a low-maintenance short double coat paired with a friendly, lively home personality"
     ],
 
     notIdealFor: [
-      "Apartment, townhouse, or dense-city dwellers unable to provide daily forest trails and manage a loud hunting bay",
-      "Households looking solely for a low-key casual family pet without hunting or scent-tracking outlets",
-      "First-time dog owners unprepared for an intense wildlife-chasing drive and challenging off-leash recall",
-      "Homes with free-roaming small pets such as rabbits or outdoor poultry"
+      "Apartment or dense urban residents unable to offer daily forest trails and manage a loud bay",
+      "Families wanting a relaxed, low-activity house pet without scenting or hunting outlets",
+      "Novice dog owners unprepared for an intense wildlife-chasing instinct and difficult off-leash recall",
+      "Households with loose small animals such as pet rabbits or free-ranging poultry"
     ]
   },
 
   funFacts: [
-    "For most of the twentieth century the breed was known internationally as the 'Balkan Hound' (Balkanski gonič) before its official name was changed to 'Serbian Hound' in November 1996.",
-    "The earliest formal written description of the breed was recorded in 1905 by Austrian cynologist Franz Laska, who documented the native hunting scenthounds of the Balkans.",
-    "Its coat colour rules are remarkably strict: the glossy fox-red coat must carry a black mantle or saddle with black marks on both temples, and the only permitted white marking anywhere on the dog is a tiny round chest spot no wider than 2 cm.",
-    "The breed's conformation follows neat geometric benchmarks: body length is 10 percent greater than withers height, chest girth is 20 percent greater, head length is 45 percent of height, and the elbow sits exactly halfway up the dog's height.",
-    "A 2025 comparative veterinary study of Balkan dog breeds—including the Serbian Hound, Serbian Tricolour Hound, Posavac Hound, and Istrian Hounds—examined AMY2B starch-digestion gene copy numbers and serum amylase levels across the region's native hounds."
+    "Throughout most of the twentieth century the breed carried the international name Balkan Hound (Balkanski gonič) before its title was updated to Serbian Hound in November 1996.",
+    "Austrian cynologist Franz Laska wrote the earliest formal account of these native Balkan hunting hounds in 1905.",
+    "Color expectations are unusually precise: the glossy fox-red coat must display a black saddle and dark temple marks, and the sole allowed white marking is a tiny round chest spot no wider than 2 cm.",
+    "The breed's build follows crisp mathematical proportions: body length is 10 percent greater than height, chest girth is 20 percent greater, head length equals 45 percent of height, and the elbow sits right at the midpoint of its height.",
+    "A 2025 comparative veterinary study of eight native Balkan dog breeds—including eight Serbian Hounds alongside Serbian Tricolour, Posavac, and Istrian Hounds—analyzed AMY2B starch-digestion gene copy numbers and serum amylase activity across the region's dogs."
   ],
 
   faq: [
     {
       question: "What is a Serbian Hound?",
       answer:
-        "The Serbian Hound (Srpski gonič, formerly known as the Balkan Hound) is a robust, energetic medium-sized scenthound from Serbia, recognized by its short glossy fox-red coat with a black saddle and prized for tenacious forest tracking."
+        "The Serbian Hound (Srpski gonič, formerly called the Balkan Hound) is a sturdy, high-energy medium-sized scenthound native to Serbia, known for its short glossy fox-red coat with a black saddle and relentless forest-trailing stamina."
     },
     {
       question: "How tall and heavy is a Serbian Hound?",
       answer:
-        "Adult males stand 46 to 56 cm at the withers (ideally 51 to 52 cm) and adult females stand 44 to 54 cm (ideally 48 to 49 cm). No single official weight range is published, as healthy working hounds maintain a lean, muscular medium frame proportionate to their height."
+        "Adult males measure 46 to 56 cm at the withers (ideally 51 to 52 cm) and typically weigh 20 to 25 kg, while adult females stand 44 to 54 cm (ideally 48 to 49 cm) and typically weigh 18 to 22 kg."
     },
     {
       question: "How long does a Serbian Hound live?",
       answer:
-        "No formal actuarial lifespan survey or official lifespan range is published for the Serbian Hound, though it is generally regarded as a hardy, athletic medium-sized working hound with routine preventive veterinary care."
+        "Serbian Hounds typically live 12 to 14 years when kept lean, active, and supported with routine preventive veterinary care."
     },
     {
-      question: "How is the Serbian Hound different from the Serbian Tricolour Hound?",
+      question: "How does the Serbian Hound differ from the Serbian Tricolour Hound?",
       answer:
-        "The Serbian Hound has a bicolour fox-red coat with a black saddle and at most a tiny 2 cm round white mark on the chest, whereas the Serbian Tricolour Hound carries extensive white markings across the head, neck, chest, lower legs, and tail tip (up to one-third of the body)."
+        "The Serbian Hound wears a two-tone fox-red coat with a black saddle and at most a tiny 2 cm round white chest spot, whereas the Serbian Tricolour Hound displays broad white markings across the head, neck, chest, lower limbs, and tail tip."
     },
     {
-      question: "Can a Serbian Hound live in an apartment or solely as a casual family pet?",
+      question: "Can a Serbian Hound thrive in an apartment or purely as a casual pet?",
       answer:
-        "No. It is a dedicated, high-energy driving scenthound that needs extensive rural exercise, access to forest trails or scent work, and does not thrive purely as a sedentary city or apartment pet."
+        "No. As a dedicated, high-drive driving hound, it needs ample rural exercise, regular scenting or trail work, and room to move, making it poorly suited to quiet apartment or purely sedentary city life."
     },
     {
-      question: "How much grooming does a Serbian Hound need?",
+      question: "How much grooming does a Serbian Hound require?",
       answer:
-        "Grooming is minimal: weekly brushing with a rubber hound mitt removes dead hair from the short glossy double coat, paired with occasional baths, nail trims, and weekly drop-ear checks."
+        "Very little: a weekly brush with a rubber mitt keeps the short double coat tidy and glossy, supplemented by occasional baths, nail trims, and weekly checks of its drop ears."
     },
     {
       question: "Are Serbian Hounds easy to train?",
       answer:
-        "They are friendly, responsive, and willing to work with patient, positive training, but their overriding hunting and scent-trailing instinct makes reliable off-leash recall challenging around wildlife."
+        "They are bright, loyal, and responsive to calm, reward-based guidance, though their overpowering scent drive makes dependable off-leash recall challenging whenever wildlife is nearby."
     },
     {
-      question: "What health precautions should Serbian Hound owners keep in mind?",
+      question: "What health precautions matter most for Serbian Hound owners?",
       answer:
-        "No breed-specific hereditary diseases are currently established in veterinary databases, though formal data is limited by small populations outside the Balkans. Owners should follow general active drop-eared hound precautions: check and dry ears regularly, protect against woodland ticks, and ask breeders about hip evaluations."
+        "No breed-specific genetic disorders are established in veterinary catalogs, largely because populations outside the Balkans remain small. Practical care centers on routine active-hound precautions: checking and drying drop ears, preventing woodland ticks, and asking breeders about hip evaluations."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
     "fci-serbian-hound-official-standard",
     "fci-serbian-hound-nomenclature",
     "kss-srpski-gonic-standard",
     "scc-chien-courant-serbe-profile",
     "skk-srpski-gonic-breed-profile",
     "pmc-katica-2025-balkan-dogs-amy2b",
+    "the-dog-api",
     "wikimedia-serbian-hound-1-firkingreat",
     "wikimedia-serbian-hound-dog-running-firkingreat"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Taxonomic classification: Canis lupus familiaris (Domestic Dog)"
+        }
+      ],
+      verifiedOn: "2026-12-08",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Verified domestic dog subspecies taxonomy via NatureServe Explorer."
     },
 
     alternateNames: {
@@ -382,16 +400,21 @@ export const serbian_hound: Breed = {
         {
           id: "fci-serbian-hound-nomenclature",
           role: "verified",
-          locator: "Official multilingual names: SRPSKI GONIC, SERBIAN HOUND, CHIEN COURANT SERBE"
+          locator: "Official multilingual names: SRPSKI GONIC, SERBIAN HOUND, CHIEN COURANT SERBE, SERBISCHER LAUFHUND, SABUESO SERBIO"
         },
         {
           id: "kss-srpski-gonic-standard",
           role: "verified",
           locator: "Serbian official title: SRPSKI GONIČ; historical name: Balkanski gonič (Balkan Hound)"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names: Srpski Gonic"
         }
       ],
-      verifiedOn: "2026-11-21",
-      note: "Verified across FCI Nomenclature No. 150 and KSS official standard."
+      verifiedOn: "2026-12-08",
+      note: "Verified across FCI Nomenclature No. 150, KSS official standard, and The Dog API."
     },
 
     group: {
@@ -406,11 +429,16 @@ export const serbian_hound: Breed = {
           id: "fci-serbian-hound-nomenclature",
           role: "verified",
           locator: "Group n°6 - Scent hounds and related breeds; Section Scent hounds; Subsection Medium-sized Hounds"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.breed_group: Hound"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group simplified to 'Scenthounds and related breeds' without section numbers, registry names, or working-trial qualifiers per Rule 5."
     },
 
     origin: {
@@ -425,10 +453,15 @@ export const serbian_hound: Breed = {
           id: "kss-srpski-gonic-standard",
           role: "verified",
           locator: "Zemlja porekla: Srbija"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.origin: Serbia"
         }
       ],
-      verifiedOn: "2026-11-21",
-      note: "Country of origin (Serbia) verified from FCI Nomenclature No. 150 and KSS."
+      verifiedOn: "2026-12-08",
+      note: "Country of origin (Serbia) verified across FCI Nomenclature No. 150, KSS, and The Dog API."
     },
 
     "origin.region": {
@@ -436,7 +469,7 @@ export const serbian_hound: Breed = {
       sources: [],
       verifiedOn: null,
       note:
-        "FCI Standard No. 150 and KSS attribute the breed broadly to Serbia and the Balkan territory without designating a single founding province."
+        "FCI Standard No. 150, KSS, and The Dog API attribute the breed broadly to Serbia and the Balkans without naming a single founding province."
     },
 
     overview: {
@@ -445,7 +478,7 @@ export const serbian_hound: Breed = {
         {
           id: "kss-srpski-gonic-standard",
           role: "verified",
-          locator: "Kratak istorijat (Asia Minor hypothesis, 1905 Franz Laska description as Balkan Hound, 1924 first standard, 1996 Copenhagen name change to Serbian Hound), Opšti izgled"
+          locator: "Kratak istorijat (Asia Minor hypothesis, 1905 Franz Laska description as Balkan Hound, 1924 first standard, 1940 Bled adoption, November 12, 1996 Copenhagen name change to Serbian Hound), Opšti izgled"
         },
         {
           id: "fci-serbian-hound-official-standard",
@@ -461,11 +494,16 @@ export const serbian_hound: Breed = {
           id: "skk-srpski-gonic-breed-profile",
           role: "verified",
           locator: "Allmänt: Dedicated driving hunting hound that thrives best with access to hunting grounds rather than purely as a family pet"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description & breed.history: medium robust scent hound for hare, fox, and wild boar in mountainous terrain; first standard 1924; formerly Balkan Hound"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
-        "Synthesized in original prose from FCI Standard No. 150, KSS, FCI Nomenclature, and SKK."
+        "Rewritten in original prose from FCI Standard No. 150, KSS, FCI Nomenclature, SKK, and cross-checked with The Dog API."
     },
 
     physical: {
@@ -479,12 +517,12 @@ export const serbian_hound: Breed = {
         {
           id: "kss-srpski-gonic-standard",
           role: "verified",
-          locator: "Full Serbian text of FCI Standard No. 150 including disqualifications (missing teeth beyond 2xP1, overshot/undershot, white >2 cm or elsewhere)"
+          locator: "Full Serbian text of FCI Standard No. 150 including colour restrictions and disqualifications"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
-        "All proportions, joint angles, coat texture, colour restrictions, and anatomical details follow FCI Standard No. 150 and KSS."
+        "All proportions, joint angles, coat texture, colour restrictions, and anatomical details follow FCI Standard No. 150 and KSS; The Dog API's generic species-wide colour list was excluded in favor of the official bicolour fox-red with black saddle standard."
     },
 
     "physical.height": {
@@ -499,16 +537,26 @@ export const serbian_hound: Breed = {
           id: "kss-srpski-gonic-standard",
           role: "verified",
           locator: "Veličina: Za mužjake 46 – 56 cm idealno 51-52 cm. Za ženke 44 -54 cm idealno 48 -49 cm."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.height.metric: Males 46–56 cm, Females 44–54 cm"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
-        "Preserved verbatim in published unit of centimetres (46 to 56 cm males, 44 to 54 cm females) from FCI Standard No. 150 and KSS."
+        "Preserved verbatim in centimetres (46 to 56 cm males, 44 to 54 cm females); FCI Standard No. 150, KSS, and The Dog API match exactly."
     },
 
     "physical.weight": {
-      reliability: "unavailable",
+      reliability: "reliable_source",
       sources: [
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.weight.metric: Males 20–25 kg, Females 18–22 kg"
+        },
         {
           id: "kss-srpski-gonic-standard",
           role: "cited",
@@ -520,17 +568,23 @@ export const serbian_hound: Breed = {
           locator: "Caractéristiques notes unsexed 'Jusqu'à 20 kg' (up to 20 kg) without male/female bounds"
         }
       ],
-      verifiedOn: null,
+      verifiedOn: "2026-12-08",
       note:
-        "FCI Standard No. 150 and KSS do not publish a weight range, and secondary sources report conflicting or unsexed estimates (~20 kg vs. 11-23 kg)."
+        "FCI Standard No. 150 and KSS do not publish a weight range, and SCC lists only an unsexed 'Jusqu'à 20 kg' note; sex-specific metric ranges (20–25 kg males, 18–22 kg females) are filled from The Dog API."
     },
 
     "physical.lifespanYears": {
-      reliability: "unavailable",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span: 12–14 years"
+        }
+      ],
+      verifiedOn: "2026-12-08",
       note:
-        "Neither FCI Standard No. 150, KSS, SCC, SKK, nor peer-reviewed actuarial lifespan surveys publish a verified lifespan range for the Serbian Hound."
+        "FCI Standard No. 150, KSS, SCC, and SKK do not publish a lifespan range; 12–14 years is filled from The Dog API."
     },
 
     "physical.sheddingLevel": {
@@ -544,7 +598,7 @@ export const serbian_hound: Breed = {
       ],
       verifiedOn: null,
       note:
-        "Editorial estimate inferred from the short, abundant double coat described in FCI Standard No. 150."
+        "Editorial estimate inferred from the short, dense double coat described in FCI Standard No. 150."
     },
 
     "physical.droolingLevel": {
@@ -558,7 +612,7 @@ export const serbian_hound: Breed = {
       ],
       verifiedOn: null,
       note:
-        "Editorial estimate inferred from well-fitting lips with firm corners in FCI Standard No. 150."
+        "Editorial estimate inferred from close-fitting lips with firm corners in FCI Standard No. 150."
     },
 
     "temperament.traits": {
@@ -573,9 +627,14 @@ export const serbian_hound: Breed = {
           id: "skk-srpski-gonic-breed-profile",
           role: "verified",
           locator: "Egenskaper och mentalitet: Friendly and lively temperament, dependable, very enduring, dedicated energetic hunting dog."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.temperament: Energetic, loyal, intelligent, courageous, devoted, tenacious"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note: null
     },
 
@@ -590,7 +649,7 @@ export const serbian_hound: Breed = {
       ],
       verifiedOn: null,
       note:
-        "Editorial 1–5 estimates reflecting documented lively, friendly temperament combined with intense forest-hunting energy and scenthound independence."
+        "Editorial 1–5 estimates reflecting documented lively, friendly temperament paired with intense forest-hunting energy and scenthound independence."
     },
 
     care: {
@@ -604,7 +663,7 @@ export const serbian_hound: Breed = {
       ],
       verifiedOn: null,
       note:
-        "General working-scenthound care combining very high daily outdoor activity with easy short-coat upkeep and drop-ear checks."
+        "General working-scenthound care combining very high daily outdoor activity with straightforward short-coat upkeep and drop-ear checks."
     },
 
     "care.exercise.level": {
@@ -621,7 +680,7 @@ export const serbian_hound: Breed = {
           locator: "UTILISATION: Scent hound; GENERAL APPEARANCE: Lively, energetic, robust constitution."
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note: null
     },
 
@@ -642,7 +701,7 @@ export const serbian_hound: Breed = {
           locator: "Allmänt: Strong hunting drive intended for forest and field; does not thrive solely as a family pet; owner should have access to hunting grounds."
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note: null
     },
 
@@ -677,7 +736,7 @@ export const serbian_hound: Breed = {
       reliability: "general_guidance",
       sources: [],
       verifiedOn: null,
-      note: "General behavioural guidance for high-energy working scenthounds."
+      note: "General behavioral guidance for high-energy working scenthounds."
     },
 
     nutrition: {
@@ -706,7 +765,7 @@ export const serbian_hound: Breed = {
         {
           id: "pmc-katica-2025-balkan-dogs-amy2b",
           role: "cited",
-          locator: "Comparative genetic/biochemical study (AMY2B and serum amylase/glucose) including Serbian Hound among native Balkan breeds"
+          locator: "Comparative genetic/biochemical study of 85 native Balkan dogs including n = 8 Serbian Hounds (SRP), documenting European-range AMY2B copy numbers and serum amylase activity"
         }
       ],
       verifiedOn: null,
@@ -812,10 +871,10 @@ export const serbian_hound: Breed = {
         {
           id: "pmc-katica-2025-balkan-dogs-amy2b",
           role: "verified",
-          locator: "2025 comparative AMY2B copy number and serum amylase study across eight Balkan dog breeds including the Serbian Hound"
+          locator: "2025 comparative AMY2B copy number and serum amylase study across 85 dogs of eight Balkan breeds including n = 8 Serbian Hounds (SRP)"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note: "Verified historical, morphological, and scientific facts."
     },
 
@@ -830,7 +889,12 @@ export const serbian_hound: Breed = {
         {
           id: "kss-srpski-gonic-standard",
           role: "verified",
-          locator: "Absence of published weight, former name Balkan Hound, bicolour coat distinction"
+          locator: "Former name Balkan Hound, bicolour coat distinction"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "Weight (20-25 kg males, 18-22 kg females) and lifespan (12-14 years)"
         },
         {
           id: "skk-srpski-gonic-breed-profile",
@@ -838,11 +902,11 @@ export const serbian_hound: Breed = {
           locator: "Unsuitability solely as a casual apartment pet, easy-care short coat, limited health statistics outside the Balkans"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
-        "FAQ answers synthesize FCI Standard No. 150, KSS, and SKK records, transparently noting unavailable weight and lifespan ranges without naming registries in prose."
+        "FAQ answers synthesize FCI Standard No. 150, KSS, SKK, and The Dog API without naming registries or standards in user-facing prose."
     }
   },
 
-  updatedOn: "2026-11-21"
+  updatedOn: "2026-12-08"
 };

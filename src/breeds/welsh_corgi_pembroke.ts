@@ -386,7 +386,7 @@ export const welsh_corgi_pembroke: Breed = {
     "pmc-zeng-2014-sod1-dm-breeds",
     "pubmed-chang-2013-pwc-sod1-japan",
     "pmc-ivansson-2016-pwc-sp110-dm",
-    "pmc-batcher-2019-fgf4-ivdd",
+    "canine-fgf4-ivdd-batcher-2019",
     "pubmed-haworth-2001-corgi-t-box-bobtail",
     "wikimedia-pembroke-welsh-corgi-marsiyanka",
     "wikimedia-pembroke-welsh-corgi-agility-armstrong"
@@ -791,7 +791,7 @@ export const welsh_corgi_pembroke: Breed = {
       reliability: "general_guidance",
       sources: [
         {
-          id: "pmc-batcher-2019-fgf4-ivdd",
+          id: "canine-fgf4-ivdd-batcher-2019",
           role: "cited",
           locator: "Dual FGF4 retrogenes and chondrodystrophic IVDD risk underscore strict lean weight maintenance."
         }
@@ -817,7 +817,7 @@ export const welsh_corgi_pembroke: Breed = {
           locator: "True dwarf (chondrodysplastic) breed; Code of Ethics requires normal hips and eyes; common testing covers hip dysplasia, eye disorders, and von Willebrand disease (vWD), plus optional elbow, cardiac, and DM testing; Dr. Jerold Bell guidance cautioning against extreme SOD1 bottlenecks."
         },
         {
-          id: "pmc-batcher-2019-fgf4-ivdd",
+          id: "canine-fgf4-ivdd-batcher-2019",
           role: "verified",
           locator: "Genes 2019 (PMC6627552, PMID 31181696): Corgis carry both 12-FGF4RG (chondrodystrophy / dominant IVDD risk and disc calcification) and 18-FGF4RG (chondrodysplasia) retrogenes."
         },
@@ -861,7 +861,7 @@ export const welsh_corgi_pembroke: Breed = {
       reliability: "reliable_source",
       sources: [
         {
-          id: "pmc-batcher-2019-fgf4-ivdd",
+          id: "canine-fgf4-ivdd-batcher-2019",
           role: "verified",
           locator: "12-FGF4RG and 18-FGF4RG retrogenes driving chondrodystrophy and Hansen Type I IVDD"
         },
@@ -910,7 +910,7 @@ export const welsh_corgi_pembroke: Breed = {
           locator: "Pre-breeding hip, eye, vWD, and thoughtful DM testing"
         },
         {
-          id: "pmc-batcher-2019-fgf4-ivdd",
+          id: "canine-fgf4-ivdd-batcher-2019",
           role: "cited",
           locator: "Lean weight and spinal-impact protection for chondrodystrophic backs"
         }
@@ -1063,7 +1063,7 @@ export const welsh_corgi_pembroke: Breed = {
           locator: "1934 separation from Cardigan Welsh Corgi, short ulna, and bobtail genetics"
         },
         {
-          id: "pmc-batcher-2019-fgf4-ivdd",
+          id: "canine-fgf4-ivdd-batcher-2019",
           role: "verified",
           locator: "Dual FGF4 retrogenes and IVDD risk"
         },

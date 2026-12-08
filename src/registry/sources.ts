@@ -21232,183 +21232,183 @@ export const sources = defineSources({
     note: "Peer-reviewed GWAS study in PLoS One (2022 Apr 6;17(4):e0264365, PMID 35385474) identifying an autosomal recessive 12-bp in-frame deletion in EPS8L2 strongly associated with Early Onset Adult Deafness (EOAD) in Rhodesian Ridgebacks.",
     publisher: "PLoS One (PubMed / NIH)"
   },
-  "fci-sarplaninac-official-standard": {
+"fci-sarplaninac-official-standard": {
     id: "fci-sarplaninac-official-standard",
     name: "FCI - Yugoslavian Shepherd Dog - Sharplanina (Jugoslovenski Ovčarski Pas - Šarplaninac) Official Breed Standard No. 41",
     url: "https://www.fci.be/Nomenclature/Standards/041g02-en.pdf",
     type: "official_breed_standard",
     publishedOn: "1980-10-03",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official English FCI Standard No. 41 (original valid standard 1970-11-24; English publication dated 1980-10-03 / PDF header 1980-10-31). Covers Šar Mountains origin, Group 2 Section 2.2 Mountain-type Molossoids classification without working trial, 1939 Ilirski Ovčar registration and 1957 renaming, average height (males 62 cm, females 58 cm; breeding minimums 56 cm males, 54 cm females), weight (males 35-45 kg, females 30-40 kg), body proportions, tight dewlap-free skin, 10-12 cm withers coat, solid colours (iron grey / dark grey preferred), and incorruptible guardian character.",
     publisher: "Fédération Cynologique Internationale"
   },
-  "fci-sarplaninac-nomenclature": {
+"fci-sarplaninac-nomenclature": {
     id: "fci-sarplaninac-nomenclature",
     name: "FCI - Jugoslovenski Ovčarski Pas - Šarplaninac Breed Nomenclature (No. 41)",
     url: "https://www.fci.be/en/nomenclature/YUGOSLAVIAN-SHEPHERD-DOG-SHARPLANINA-41.html",
     type: "official_breed_standard",
     publishedOn: "1980-10-03",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official FCI breed nomenclature record confirming North Macedonia and Serbia as countries of origin, Group 2 Section 2.2 classification without working trial, definitive recognition date (1957-07-24), and official multilingual names (Yugoslavian Shepherd Dog - Sharplanina, Chien de Berger Yougoslave de Charplanina).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "ukc-sarplaninac-breed-standard": {
+"ukc-sarplaninac-breed-standard": {
     id: "ukc-sarplaninac-breed-standard",
     name: "United Kennel Club - Sarplaninac Breed Standard",
     url: "https://www.ukcdogs.com/sarplaninac",
     type: "official_breed_standard",
     publishedOn: null,
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official UKC breed standard (Guardian Dog Group, recognized 1995) confirming Sarplaninac breed designation, mountain livestock-guardian build, and independent, calm, fearless temperament.",
     publisher: "United Kennel Club"
   },
-  "skk-sarplaninac-breed-profile": {
+"skk-sarplaninac-breed-profile": {
     id: "skk-sarplaninac-breed-profile",
     name: "Svenska Kennelklubben (SKK) - Sarplaninac Rasprofil",
     url: "https://www.skk.se/hundraser/sarplaninac/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official Swedish Kennel Club (SKK) breed profile for Sarplaninac confirming North Macedonia and Serbia origin, sharp attentive guarding with loud persistent barking, experienced-owner responsibility warning, relatively easy-care double coat brushed during shedding, and documentation that hip dysplasia (HD) occurs while Swedish numbers remain too small for full national statistics.",
     publisher: "Svenska Kennelklubben"
   },
-  "scc-sarplaninac-breed-profile": {
+"scc-sarplaninac-breed-profile": {
     id: "scc-sarplaninac-breed-profile",
     name: "Société Centrale Canine (SCC) - Chien de berger yougoslave de Charplanina",
     url: "https://www.centrale-canine.fr/le-chien-de-race/chien-de-berger-yougoslave-de-charplanina",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official French Kennel Club (SCC) breed profile detailing calm discreet home demeanour, stranger suspicion, respectful 'iron hand in a velvet glove' training philosophy, unsuitability for sedentary city life, modest adult food intake, and balanced puppy-growth nutrition.",
     publisher: "Société Centrale Canine"
   },
-  "pubmed-ceh-dovc-2014-western-balkan-lgd-genetics": {
+"pubmed-ceh-dovc-2014-western-balkan-lgd-genetics": {
     id: "pubmed-ceh-dovc-2014-western-balkan-lgd-genetics",
     name: "Population structure and genetic differentiation of livestock guard dog breeds from the Western Balkans (J Anim Breed Genet 2014)",
     url: "https://pubmed.ncbi.nlm.nih.gov/24397417/",
     type: "scientific",
     publishedOn: "2014-01-08",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Peer-reviewed molecular population-genetics study by Ceh and Dovc (University of Ljubljana; J Anim Breed Genet 2014 Aug;131(4):313-325, Epub 2014-01-08, PMID 24397417) analyzing nuclear microsatellites and mtDNA across Sarplaninac (n = 109), Karst Shepherd, and Tornjak, documenting high nuclear genetic diversity (H = 0.770), highest mtDNA haplotype diversity including a unique haplotype, and low inbreeding in the Sarplaninac.",
     publisher: "Journal of Animal Breeding and Genetics / PubMed"
   },
-  "pmc-katz-2017-canine-ncl-review": {
+"pmc-katz-2017-canine-ncl-review": {
     id: "pmc-katz-2017-canine-ncl-review",
     name: "Canine neuronal ceroid lipofuscinoses: Promising models for preclinical testing of therapeutic interventions (Neurobiol Dis / PMC5675811)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5675811/",
     type: "scientific",
     publishedOn: "2017-12-01",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Peer-reviewed comparative review (PMID 28860089, PMC5675811) noting an isolated historical case report of neuronal ceroid lipofuscinosis in a Yugoslavian Shepherd Dog without established breed-wide prevalence or an identified causal mutation.",
     publisher: "National Library of Medicine (PMC)"
   },
-  "wikimedia-sarplaninac-muri-emir-sakal33": {
+"wikimedia-sarplaninac-muri-emir-sakal33": {
     id: "wikimedia-sarplaninac-muri-emir-sakal33",
     name: "Wikimedia Commons - File:Sarplaninac male dog Muri-Emír 2 years old.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Sarplaninac_male_dog_Muri-Em%C3%ADr_2_years_old.jpg",
     type: "other",
     publishedOn: "2020-04-14",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "High-resolution photograph (5184 x 3456 px) of a two-year-old iron-grey male Šarplaninac by Sakal33 (EXIF capture date 2020-04-13, uploaded 2020-04-14). Licensed under CC BY-SA 3.0 Unported on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-sarplaninac-ruma-serbia-orjen": {
+"wikimedia-sarplaninac-ruma-serbia-orjen": {
     id: "wikimedia-sarplaninac-ruma-serbia-orjen",
     name: "Wikimedia Commons - File:Šarplaninac in Ruma Serbia.jpg",
     url: "https://commons.wikimedia.org/wiki/File:%C5%A0arplaninac_in_Ruma_Serbia.jpg",
     type: "other",
     publishedOn: "2019-03-22",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "High-resolution photograph (4032 x 3024 px) of an adult Šarplaninac in Ruma, Serbia, by Orjen (EXIF capture date 2015-04-11, uploaded 2019-03-22). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "fci-catalan-sheepdog-official-standard": {
+"fci-catalan-sheepdog-official-standard": {
     id: "fci-catalan-sheepdog-official-standard",
     name: "FCI - Catalan Sheepdog (Gos d'Atura Català) Official Breed Standard No. 87",
     url: "https://www.fci.be/Nomenclature/Standards/087g01-en.pdf",
     type: "official_breed_standard",
     publishedOn: "2004-09-13",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official English FCI Standard No. 87 (valid standard dated 1982-05-26, English publication dated 2004-09-13). Covers Spanish origin in the Catalan Pyrenees, Group 1 Section 1 Sheepdogs classification without working trial, 9:8 body ratio, 4:3 skull-to-muzzle ratio, black lips and palate, 8:10 ear ratio, long/short (<10 cm)/tailless tail variations, hind double bony dewclaws joined by membrane, two-stage front-then-hind moult, blended coat colours (fawn, sable, grey, frosty black), all-weather resistance, frugal diet, and withers height (males 47-55 cm, females 45-53 cm). Omits weight.",
     publisher: "Fédération Cynologique Internationale"
   },
-  "fci-catalan-sheepdog-nomenclature": {
+"fci-catalan-sheepdog-nomenclature": {
     id: "fci-catalan-sheepdog-nomenclature",
     name: "FCI - Gos d'Atura Català (Catalan Sheepdog) Breed Nomenclature (No. 87)",
     url: "https://www.fci.be/en/nomenclature/GOS-D-ATURA-CATALA-87.html",
     type: "official_breed_standard",
     publishedOn: "2004-09-13",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official FCI breed nomenclature record confirming Spain as country of origin, Group 1 Section 1 Sheepdogs classification without working trial, definitive acceptance date (1954-11-30), and official multilingual names (Gos d'Atura Català, Catalan Sheepdog, Chien de Berger Catalan, Perro de Pastor Catalán).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "rkc-catalan-sheepdog-breed-standard": {
+"rkc-catalan-sheepdog-breed-standard": {
     id: "rkc-catalan-sheepdog-breed-standard",
     name: "The Royal Kennel Club - Catalan Sheepdog Breed Standard",
     url: "https://www.royalkennelclub.com/breed-standards/pastoral/catalan-sheepdog/",
     type: "official_breed_standard",
     publishedOn: "2025-04-01",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official Royal Kennel Club breed standard (Pastoral Group, published 2025-04-01) confirming 9:8 body proportions, 4:3 skull-to-muzzle ratio, close-fitting black lips and palate, dark tongue patches allowance, mandatory hind double dewclaws, ideal height (dogs 47-55 cm, bitches 45-53 cm), coat colours, and alert, loyal, trainable family temperament.",
     publisher: "The Royal Kennel Club"
   },
-  "rkc-catalan-sheepdog-breed-profile": {
+"rkc-catalan-sheepdog-breed-profile": {
     id: "rkc-catalan-sheepdog-breed-profile",
     name: "The Royal Kennel Club - Catalan Sheepdog Breed Information",
     url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/catalan-sheepdog/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official Royal Kennel Club Breeds A to Z profile for Catalan Sheepdog documenting northeastern Spanish Pyrenees origin, medium size, small-house and small/medium-garden suitability, weekly grooming, low free shedding, Breed Watch Category 1 status, and Best Practice health screenings (BVA/KC/ISDS Eye Scheme and BVA/KC Hip Dysplasia Scheme).",
     publisher: "The Royal Kennel Club"
   },
-  "skk-gos-datura-catala-breed-profile": {
+"skk-gos-datura-catala-breed-profile": {
     id: "skk-gos-datura-catala-breed-profile",
     name: "Svenska Kennelklubben (SKK) - Gos d'atura catalá Rasprofil",
     url: "https://www.skk.se/hundraser/gos-datura-catala/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official Swedish Kennel Club (SKK) breed profile for Gos d'atura catalá documenting 1929 official recognition, Catalan Pyrenees origin, height (47-55 cm males, 45-53 cm females), approximate weight (ca 19-22 kg), weekly combing with no clipping required, active dog-sport versatility, lingering guarding instincts, and small-population health data limitations.",
     publisher: "Svenska Kennelklubben"
   },
-  "scc-chien-de-berger-catalan-profile": {
+"scc-chien-de-berger-catalan-profile": {
     id: "scc-chien-de-berger-catalan-profile",
     name: "Société Centrale Canine (SCC) - Chien de berger catalan",
     url: "https://www.centrale-canine.fr/le-chien-de-race/chien-de-berger-catalan",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official French Kennel Club (SCC) breed profile for Chien de berger catalan (Gos d'atura / Perro de pastor catalán) documenting Catalonian heritage, Spanish Civil War messenger and sentry role, height (45-55 cm), approximate weight (environ 18 kg), and coat colour varieties.",
     publisher: "Société Centrale Canine"
   },
-  "cscogb-catalan-sheepdog-health": {
+"cscogb-catalan-sheepdog-health": {
     id: "cscogb-catalan-sheepdog-health",
     name: "The Catalan Sheepdog Club of Great Britain - Health & Welfare",
     url: "https://catalansheepdogclub.co.uk/catalan-sheepdog-welfare/",
     type: "breed_club",
     publishedOn: "2026-02-01",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official UK parent breed club health page (updated February 2026) recommending pre-breeding BVA/KC Hip Dysplasia scoring (reporting a 15-year median hip score of 11 as of 31 December 2024) and BVA/KC/ISDS specialist eye testing for hereditary eye diseases including Progressive Retinal Atrophy (PRA).",
     publisher: "The Catalan Sheepdog Club of Great Britain"
   },
-  "wikimedia-katalansk-gjeterhund-elinandreassen": {
+"wikimedia-katalansk-gjeterhund-elinandreassen": {
     id: "wikimedia-katalansk-gjeterhund-elinandreassen",
     name: "Wikimedia Commons - File:Katalansk gjeterhund.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Katalansk_gjeterhund.jpg",
     type: "other",
     publishedOn: "2013-04-30",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "High-resolution photograph (5184 x 3456 px) of an adult Catalan Sheepdog by Elinandreassen (EXIF capture date 2012-02-26 on Canon EOS 7D, uploaded 2013-04-30). Licensed under CC BY-SA 3.0 Unported on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-gos-d-atura-catala-caronna": {
+"wikimedia-gos-d-atura-catala-caronna": {
     id: "wikimedia-gos-d-atura-catala-caronna",
     name: "Wikimedia Commons - File:Gos-d'Atura-Catala.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Gos-d%27Atura-Catala.jpg",
     type: "other",
     publishedOn: "2005-04-24",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Photograph (1189 x 966 px) of an adult Catalan Sheepdog standing outdoors in profile by Caronna (EXIF capture date 2005-04-24, uploaded 2005-04-24). Licensed under CC BY-SA 3.0 Unported (and GFDL) on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
@@ -21432,53 +21432,53 @@ export const sources = defineSources({
     note: "Peer-reviewed genome-wide association study (Stern et al., PLoS One 2015;10(10):e0141234, PMID 26509595) in 138 Whippets identifying a genome-wide significant locus on canine chromosome 15 (near FSTL5) associated with mitral valve degeneration severity.",
     publisher: "PLoS One / PubMed"
   },
-  "fci-serbian-hound-official-standard": {
+"fci-serbian-hound-official-standard": {
     id: "fci-serbian-hound-official-standard",
     name: "FCI - Serbian Hound (Srpski gonič) Official Breed Standard No. 150",
     url: "https://www.fci.be/Nomenclature/Standards/150g06-en.pdf",
     type: "official_breed_standard",
     publishedOn: "2003-05-05",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official English FCI Standard No. 150 (valid standard dated 2003-03-25, English publication dated 2003-05-05). Covers Serbian origin, Group 6 Section 1.2 Medium-sized Hounds classification with working trial, proportions (body +10%, chest girth +20%, head 45%, muzzle:skull 9:10), short glossy fox-red coat with black saddle/mantle and temple marks (max 2 cm round white chest spot), kind/lively/tenacious temperament, and withers height (males 46-56 cm, ideal 51-52 cm; females 44-54 cm, ideal 48-49 cm). Omits weight.",
     publisher: "Fédération Cynologique Internationale"
   },
-  "fci-serbian-hound-nomenclature": {
+"fci-serbian-hound-nomenclature": {
     id: "fci-serbian-hound-nomenclature",
     name: "FCI - Srpski Gonič (Serbian Hound) Breed Nomenclature (No. 150)",
     url: "https://www.fci.be/en/nomenclature/SERBIAN-HOUND-150.html",
     type: "official_breed_standard",
     publishedOn: "2003-05-05",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official FCI breed nomenclature record confirming Serbia as country of origin, Group 6 Section 1.2 Medium-sized Hounds classification with working trial, definitive acceptance date (1955-03-30), and official multilingual names (Srpski gonič, Serbian Hound, Chien Courant Serbe).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "kss-srpski-gonic-standard": {
+"kss-srpski-gonic-standard": {
     id: "kss-srpski-gonic-standard",
     name: "Kinološki savez Republike Srbije (KSS) - Standard za Srpskog goniča (FCI 150)",
     url: "https://ksrs.rs/fci-standardi/srpski-gonic/",
     type: "official_breed_standard",
     publishedOn: "2003-03-25",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official Kennel Club of the Republic of Serbia (KSS) publication of FCI Standard No. 150 for Srpski gonič documenting Serbian origin, 1905 Franz Laska description as Balkanski gonič, 1924 first standard, November 12, 1996 Copenhagen name change to Serbian Hound, complete conformation, disqualifying faults, and height specifications without a numerical weight range.",
     publisher: "Kinološki savez Republike Srbije"
   },
-  "scc-chien-courant-serbe-profile": {
+"scc-chien-courant-serbe-profile": {
     id: "scc-chien-courant-serbe-profile",
     name: "Société Centrale Canine (SCC) - Chien courant serbe",
     url: "https://www.centrale-canine.fr/le-chien-de-race/chien-courant-serbe",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official French Kennel Club (SCC) breed profile for Chien courant serbe (Balkanski gonič / Srpski gonič) confirming height (males 46-56 cm, females 44-54 cm), unsexed approximate weight note ('Jusqu'à 20 kg'), historical summary (1905 Franz Laska, 1924 standard, 1940 Bled adoption, 1996 renaming), and short dense glossy coat.",
     publisher: "Société Centrale Canine"
   },
-  "skk-srpski-gonic-breed-profile": {
+"skk-srpski-gonic-breed-profile": {
     id: "skk-srpski-gonic-breed-profile",
     name: "Svenska Kennelklubben (SKK) - Srpski gonič Rasprofil",
     url: "https://www.skk.se/hundraser/srpski-gonic/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official Swedish Kennel Club (SKK) breed profile for Srpski gonič documenting Serbian origin, height (46-56 cm males, 44-54 cm females), easy-care short glossy coat, friendly lively enduring hunting temperament, need for hunting/field outlets rather than purely family-pet life, and note that small registered numbers in Sweden preclude reliable breed-wide health assessment.",
     publisher: "Svenska Kennelklubben"
   },
@@ -21488,27 +21488,27 @@ export const sources = defineSources({
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12047765/",
     type: "scientific",
     publishedOn: "2025-05-02",
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-08",
     note: "Peer-reviewed University of Sarajevo Veterinary Faculty study by Katica, Goletić, Kavazović, Varatanović, and Crnkić (PLoS One 2025 May 2;20(5):e0322775, PMID 40315231, PMC12047765) examining 85 dogs across 8 native Balkan breeds including 14 Bosnian Broken-Haired Hounds - Barak, documenting European-range AMY2B starch-digestion gene copy numbers and finding that the Barak exhibited the highest serum amylase activity among all eight studied Balkan breeds (p = 0.004).",
     publisher: "PLOS ONE / National Library of Medicine (PMC)"
   },
-  "wikimedia-serbian-hound-1-firkingreat": {
+"wikimedia-serbian-hound-1-firkingreat": {
     id: "wikimedia-serbian-hound-1-firkingreat",
     name: "Wikimedia Commons - File:Serbian hound 1.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Serbian_hound_1.jpg",
     type: "other",
     publishedOn: "2025-03-09",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Photograph (662 x 580 px) of a Serbian Hound standing in a field by Firkingreat (captured and uploaded 2025-03-09). Dedicated to the public domain under CC0 1.0 on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-serbian-hound-dog-running-firkingreat": {
+"wikimedia-serbian-hound-dog-running-firkingreat": {
     id: "wikimedia-serbian-hound-dog-running-firkingreat",
     name: "Wikimedia Commons - File:Serbian hound dog running.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Serbian_hound_dog_running.jpg",
     type: "other",
     publishedOn: "2025-03-13",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "High-resolution action photograph (1080 x 720 px) of a Serbian Hound running outdoors by Firkingreat (captured and uploaded 2025-03-13). Licensed under CC BY 4.0 International on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
@@ -29170,16 +29170,6 @@ export const sources = defineSources({
     note: "Peer-reviewed Uppsala University / Broad Institute / University of Missouri genome-wide association study by Ivansson, Megquier, Kozyrev, Zeng, Coates, Lindblad-Toh et al. (Proc Natl Acad Sci U S A 2016 May 31;113(22):E3091-E3100, Epub 2016-05-16, PMID 27185954, PMC4896683) identifying a chromosome-25 SP110 nuclear body protein modifier haplotype in SOD1-homozygous Pembroke Welsh Corgis (40% of DM-affected vs. 4% of unaffected dogs), raising probability of clinical DM by age 11 from 18% to 77%.",
     publisher: "Proceedings of the National Academy of Sciences / National Library of Medicine (PMC)"
   },
-  "pmc-batcher-2019-fgf4-ivdd": {
-    id: "pmc-batcher-2019-fgf4-ivdd",
-    name: "Phenotypic Effects of FGF4 Retrogenes on Intervertebral Disc Disease in Dogs (Genes 2019)",
-    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6627552/",
-    type: "scientific",
-    publishedOn: "2019-06-07",
-    accessedOn: "2026-12-08",
-    note: "Peer-reviewed UC Davis / University of Bern / Animal Health Trust study by Batcher, Dickinson, Giuffrida, Sturges, Vernau, Drögemüller, Leeb, Mellersh, and Bannasch (Genes (Basel) 2019 Jun 7;10(6):435, PMID 31181696, PMC6627552) analyzing 569 surgical IVDD cases and establishing that breeds carrying both 12-FGF4RG (chondrodystrophy) and 18-FGF4RG (chondrodysplasia) retrogenes—such as Corgis, Dachshunds, and Basset Hounds—show severe disproportionate dwarfism and dominant elevated Hansen Type I IVDD risk driven by 12-FGF4RG.",
-    publisher: "Genes / National Library of Medicine (PMC)"
-  },
   "pubmed-haworth-2001-corgi-t-box-bobtail": {
     id: "pubmed-haworth-2001-corgi-t-box-bobtail",
     name: "Canine homolog of the T-box transcription factor T; failure of the protein to bind to its DNA target leads to a short-tail phenotype (Mammalian Genome 2001)",
@@ -29208,6 +29198,126 @@ export const sources = defineSources({
     publishedOn: "2007-04-30",
     accessedOn: "2026-12-08",
     note: "High-resolution photograph (2048 x 1371 px) of a red-and-white Pembroke Welsh Corgi competing at the HMKC Spring 2007 Agility Trial by Ron Armstrong (EXIF capture date 2007-04-29 on Nikon D80, uploaded to Wikimedia Commons by Pharaoh Hound on 2007-04-30, CC BY 2.0 license verified by FlickreviewR on 2007-05-02). Licensed under CC BY 2.0 Generic.",
+    publisher: "Wikimedia Commons"
+  },
+  "mdpi-janes-2021-balkan-lgd-genomics": {
+    id: "mdpi-janes-2021-balkan-lgd-genomics",
+    name: "Genomic Characterization of the Three Balkan Livestock Guardian Dogs (Sustainability 2021)",
+    url: "https://www.mdpi.com/2071-1050/13/4/2289",
+    type: "scientific",
+    publishedOn: "2021-02-20",
+    accessedOn: "2026-12-08",
+    note: "Peer-reviewed genome-wide SNP study by Janeš et al. (Sustainability 2021;13(4):2289, DOI: 10.3390/su13042289) analyzing 107,403 autosomal SNPs across Sharplanina Dog (Šarplaninac), Tornjak, and Karst Shepherd, confirming high genomic diversity and very low genomic inbreeding in the Sharplanina Dog (Ho = 0.315, He = 0.315, FROH>2Mb = 0.020).",
+    publisher: "MDPI Sustainability"
+  },
+  "akc-bluetick-coonhound-official-standard": {
+    id: "akc-bluetick-coonhound-official-standard",
+    name: "American Kennel Club - Official Standard for the Bluetick Coonhound",
+    url: "https://images.akc.org/pdf/breeds/standards/BluetickCoonhound.pdf",
+    type: "official_breed_standard",
+    publishedOn: "2008-07-01",
+    accessedOn: "2026-12-08",
+    note: "Official AKC breed standard (Hound Group; approved November 2007, effective July 1, 2008). Establishes adult height at withers (males 22 to 27 inches, females 21 to 25 inches; heights outside these bounds disqualifying in adults), weight (males 55 to 80 pounds, females 45 to 65 pounds), square or slightly longer-than-tall proportion, head length (9-10 in males, 8-9 in females), foreface depth (3-4.5 in), chest girth (26-34 in males, 23-30 in females), scissors bite preferred (even acceptable; over-/undershot disqualifying), round dark brown pleading eyes, low-set thin rolled pendulous ears, flag-free forward half-moon tail, medium-coarse glossy coat, dark blue thickly mottled colour with black patches and optional tan/red ticking (other colours and albinism disqualifying), and free-tonguing medium bawl/bugle changing to steady coarse treeing chop.",
+    publisher: "American Kennel Club"
+  },
+  "akc-bluetick-coonhound-breed-profile": {
+    id: "akc-bluetick-coonhound-breed-profile",
+    name: "American Kennel Club - Bluetick Coonhound Dog Breed Information",
+    url: "https://www.akc.org/dog-breeds/bluetick-coonhound/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-08",
+    note: "Official AKC breed profile (162nd breed; Miscellaneous Class July 1, 2008; registration December 30, 2009; Hound Group January 1, 2010; National Bluetick Coonhound Association official parent club since 2018) documenting devoted/smart/tenacious character, tremendous prey drive, loud baying if underemployed, moderate shedding with weekly brushing, occasional baths, regular nail trims, daily checks of low-hanging ears, regular toothbrushing, deep-chested bloat (GDV) awareness, overweight caution, and confirmation of no mandatory national parent-club recommended health tests.",
+    publisher: "American Kennel Club"
+  },
+  "akc-bluetick-coonhound-judges-guide": {
+    id: "akc-bluetick-coonhound-judges-guide",
+    name: "National Bluetick Coonhound Association / AKC - Bluetick Coonhound: A Guide to the Conformation Standard",
+    url: "https://images.akc.org/pdf/judges/bluetick_coonhound.pdf",
+    type: "breed_club",
+    publishedOn: "2019-03-21",
+    accessedOn: "2026-12-08",
+    note: "Official National Bluetick Coonhound Association (NBCA) / AKC Judges' Education Guide (compiled by Cynthia Grooms, Kacie Davis, Jim Daly, Steve Fielder, and Dr. Susan Lloyd, DVM). Details colonial English foxhound and French hound ancestry (Grand Bleu de Gascogne and Grand Gascon Saintongeois entering via Louisiana and Florida; Lafayette's 1785 gift to George Washington), 1924 first field-trial winner 'Blue Bones', 1945 split from hot-nosed English Coonhounds and 1946 separate UKC recognition, cold-nosed vs. hot-nosed hunting traits, and complete illustrated conformation commentary.",
+    publisher: "National Bluetick Coonhound Association / American Kennel Club"
+  },
+  "akc-bluetick-coonhound-marketplace-stats": {
+    id: "akc-bluetick-coonhound-marketplace-stats",
+    name: "American Kennel Club Marketplace - Bluetick Coonhound Breed Overview & Vital Statistics",
+    url: "https://marketplace.akc.org/puppies/bluetick-coonhound",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-08",
+    note: "Official AKC breed overview table listing United States origin, 2009 recognition, height (22-27 in male, 21-25 in female), weight (55-80 lb male, 45-65 lb female), life expectancy (11-12 years), moderate shedding, cold-nosed tracking traits, and confirmation of no mandatory national breed-club recommended health tests.",
+    publisher: "American Kennel Club"
+  },
+  "nbca-bluetick-coonhound-club": {
+    id: "nbca-bluetick-coonhound-club",
+    name: "National Bluetick Coonhound Association (NBCA) - Official Parent Club Portal",
+    url: "https://nationalblueticks.com/",
+    type: "breed_club",
+    publishedOn: null,
+    accessedOn: "2026-12-08",
+    note: "Official AKC parent breed club portal (recognized by AKC as parent club in 2018) supporting Bluetick Coonhound breeders, working events, Code of Ethics, and breed preservation.",
+    publisher: "National Bluetick Coonhound Association"
+  },
+  "vca-bluetick-coonhound-profile": {
+    id: "vca-bluetick-coonhound-profile",
+    name: "VCA Animal Hospitals - Bluetick Coonhound Breed Profile",
+    url: "https://vcahospitals.com/know-your-pet/bluetick-coonhound",
+    type: "veterinary",
+    publishedOn: "2014-05-27",
+    accessedOn: "2026-12-08",
+    note: "Veterinary clinical breed profile (LifeLearn / VCA Animal Hospitals) confirming 1945 split from English Coonhounds, lovable/goofy/devoted yet scent-distracted temperament, mild houndy odour, unsuitability for apartment living, boredom mischief when left alone, 12-14 year veterinary lifespan estimate, and health concerns covering cataracts, hip dysplasia, and deep-chested bloat.",
+    publisher: "VCA Animal Hospitals"
+  },
+  "ut-smokey-bluetick-tennessee-state-dog": {
+    id: "ut-smokey-bluetick-tennessee-state-dog",
+    name: "University of Tennessee Athletics - Smokey X & Official State Dog of Tennessee",
+    url: "https://utsports.com/sports/spirit/roster/smokey-x/18427",
+    type: "other",
+    publishedOn: null,
+    accessedOn: "2026-12-08",
+    note: "Official University of Tennessee athletics profile confirming the Bluetick Coonhound mascot Smokey tradition and the 2019 designation of the Bluetick Coonhound as the official state dog of Tennessee.",
+    publisher: "University of Tennessee Athletics"
+  },
+  "pmc-boysen-1974-bluetick-gcl": {
+    id: "pmc-boysen-1974-bluetick-gcl",
+    name: "Globoid cell leukodystrophy in the bluetick hound dog. I. Clinical manifestations (Canadian Veterinary Journal 1974)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC1696713/",
+    type: "scientific",
+    publishedOn: "1974-11-01",
+    accessedOn: "2026-12-08",
+    note: "Peer-reviewed veterinary neurology report by Boysen, Tryphonas, and Harries (Can Vet J. 1974 Nov;15(11):303-308, PMID 4434308, PMC1696713) documenting clinical manifestations of autosomal-recessive globoid cell leukodystrophy (Krabbe disease) in the Bluetick hound dog.",
+    publisher: "The Canadian Veterinary Journal / National Library of Medicine (PMC)"
+  },
+  "pmc-jimenez-castro-2025-hookworm-us": {
+    id: "pmc-jimenez-castro-2025-hookworm-us",
+    name: "Investigation of risk factors associated with Ancylostoma spp. infection and the benzimidazole F167Y resistance marker polymorphism in dogs from the United States (IJP:DDR 2025)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11847747/",
+    type: "scientific",
+    publishedOn: "2025-01-31",
+    accessedOn: "2026-12-08",
+    note: "Peer-reviewed U.S. molecular parasitology surveillance study by Jimenez Castro, Willcox, Rochani, Richmond, Martinez, Lozoya, Savard, and Leutenegger (Int J Parasitol Drugs Drug Resist 2025 Apr;27:100584, Epub 2025-01-31, PMID 39919355, PMC11847747) analyzing 885,424 canine fecal qPCR samples and identifying Greyhounds, Bluetick Coonhounds, and Boerboels as having the highest breed relative risks for Ancylostoma spp. hookworm infection in the United States.",
+    publisher: "International Journal for Parasitology: Drugs and Drug Resistance / National Library of Medicine (PMC)"
+  },
+  "wikimedia-bluetick-coonhound2-bark": {
+    id: "wikimedia-bluetick-coonhound2-bark",
+    name: "Wikimedia Commons - File:BluetickCoonhound2.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:BluetickCoonhound2.jpg",
+    type: "other",
+    publishedOn: "2012-09-10",
+    accessedOn: "2026-12-08",
+    note: "High-resolution photograph (3606 x 2580 px) of an adult Bluetick Coonhound ('Harold') by bark (EXIF capture date 2008-09-26 on Nikon D60, uploaded from Flickr to Wikimedia Commons on 2012-09-10 by Ltshears via Flickr upload bot with CC BY 2.0 license verification). Licensed under CC BY 2.0 Generic.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-bluetick-coonhound-juno-riordan": {
+    id: "wikimedia-bluetick-coonhound-juno-riordan",
+    name: "Wikimedia Commons - File:BluetickCoonhound.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:BluetickCoonhound.jpg",
+    type: "other",
+    publishedOn: "2006-04-15",
+    accessedOn: "2026-12-08",
+    note: "Photograph (731 x 599 px) of an adult female Bluetick Coonhound ('Juno') standing outdoors in profile by Mark Riordan (transferred to Wikimedia Commons by Caronna on 2006-04-15). Released into the public domain worldwide by the copyright holder.",
     publisher: "Wikimedia Commons"
   },
 });

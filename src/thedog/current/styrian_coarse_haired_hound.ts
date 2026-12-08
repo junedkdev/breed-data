@@ -1,24 +1,23 @@
 import type { Breed } from "../../schema/breed.types";
 
-export const sarplaninac: Breed = {
-  slug: "sarplaninac",
-  name: "Šarplaninac",
+export const styrian_coarse_haired_hound: Breed = {
+  slug: "styrian-coarse-haired-hound",
+  name: "Styrian Coarse-haired Hound",
   scientificName: null,
   alternateNames: [
-    "Yugoslavian Shepherd Dog Šarplanina",
-    "Illyrian Sheepdog",
-    "Sar Mountain Dog",
+    "Steirische Rauhhaarbracke",
+    "Styrian Rough-haired Hound",
   ],
-  group: "Working",
+  group: "Hound",
   origin: {
-    country: "Šar Mountains region (Serbia, North Macedonia, Kosovo, Albania)",
+    country: "Styria, Austria",
     region: null,
   },
   images: [],
   overview: {
     summary: null,
-    description: "Large, robust livestock guardian dog from the Balkan region with a dense, weather-resistant double coat and calm, independent protective nature. This ancient molossoid-type breed is known for its powerful build and natural guardian instincts.",
-    history: "Ancient molossoid-type livestock guardian breed developed in the Šar Mountains region, used for centuries to protect sheep from wolves and bears. First standardized by the Yugoslavian Kennel Club in 1939 and recognized by the FCI in 1957 as the Yugoslav Shepherd Dog—Sharplanina.",
+    description: "Medium-sized, rugged Austrian scent hound with a distinctive coarse, wiry red coat, known for its perseverance and stamina as a hunter in mountainous terrain. Bred specifically for tracking wounded game over difficult, high-altitude terrain.",
+    history: "Developed in the 1870s in the Austrian province of Styria by Carl Peintinger by crossing a Hanoverian Scenthound with an Istrian Coarse-haired Hound to create a resilient hound capable of tracking boar and deer in high-altitude, rugged mountainous terrain",
     originalPurpose: null,
     currentRoles: [],
   },
@@ -27,28 +26,28 @@ export const sarplaninac: Breed = {
     height: {
       unit: "cm",
       male: {
-        min: 61,
-        max: 70,
+        min: 47,
+        max: 53,
       },
       female: {
-        min: 56,
-        max: 66,
+        min: 45,
+        max: 51,
       },
     },
     weight: {
       unit: "kg",
       male: {
-        min: 35,
-        max: 55,
+        min: 15,
+        max: 18,
       },
       female: {
-        min: 30,
-        max: 50,
+        min: 15,
+        max: 17,
       },
     },
     lifespanYears: {
-      min: 11,
-      max: 13,
+      min: 12,
+      max: 14,
     },
     coatType: null,
     coatLength: null,
@@ -77,12 +76,11 @@ export const sarplaninac: Breed = {
   },
   temperament: {
     traits: [
-      "Independent",
-      "protective",
+      "Work-focused",
       "loyal",
-      "calm",
       "courageous",
-      "confident",
+      "independent",
+      "alert",
     ],
     scores: {
       affection: null,

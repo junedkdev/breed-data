@@ -301,6 +301,7 @@ import { redbone_coonhound } from "./redbone_coonhound";
 import { anglo_francais_de_petite_venerie } from "./anglo_francais_de_petite_venerie";
 import { korean_jindo } from "./korean_jindo";
 import { welsh_corgi_pembroke } from "./welsh_corgi_pembroke";
+import { bluetick_coonhound } from "./bluetick_coonhound";
 
 
 export const breedData: readonly Breed[] = [
@@ -601,4 +602,5 @@ export const breedData: readonly Breed[] = [
   anglo_francais_de_petite_venerie,
   korean_jindo,
   welsh_corgi_pembroke,
+  bluetick_coonhound,
 ];
