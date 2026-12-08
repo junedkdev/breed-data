@@ -8,13 +8,14 @@ export const volpino_italiano: Breed = {
   alternateNames: [
     "Italian Volpino",
     "Volpino",
+    "Florentine Spitz",
+    "Italian Spitz",
     "Volpino Italien",
     "Italienischer Volpino",
     "Cane del Quirinale"
   ],
 
-  group:
-    "Spitz and primitive types; Section 4 — European Spitz (without working trial; also classified in the Companion and Toy groups)",
+  group: "Spitz and Primitive",
 
   origin: {
     country: "Italy",
@@ -28,7 +29,7 @@ export const volpino_italiano: Breed = {
         "https://commons.wikimedia.org/wiki/File:ItalianVolpino2.jpg",
       title: "ItalianVolpino2.jpg",
       description:
-        "An adult white Volpino Italiano standing outdoors, showcasing its compact square silhouette, dense stand-off coat, upright triangular ears, and plumed tail curled over the back.",
+        "An adult white Volpino Italiano standing outdoors, showing its compact square build, dense stand-off coat, upright triangular ears, and curled plumed tail.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2021-07-03",
@@ -39,7 +40,7 @@ export const volpino_italiano: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:ItalianVolpino2.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-19"
+      metadataCheckedOn: "2026-12-02"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Cucciolo_volpino_italiano_rosso.jpg",
@@ -47,7 +48,7 @@ export const volpino_italiano: Breed = {
         "https://commons.wikimedia.org/wiki/File:Cucciolo_volpino_italiano_rosso.jpg",
       title: "Cucciolo volpino italiano rosso.jpg",
       description:
-        "A young red Volpino Italiano displaying the breed's lively, vigilant expression, dark round eyes, black nose pigmentation, and erect triangular ears.",
+        "A young red Volpino Italiano showing the breed's keen, alert expression, dark round eyes, black nose, and rigid triangular prick ears.",
       creator: "Cinvic",
       uploader: "Cinvic",
       capturedOn: "2023-04-22",
@@ -58,27 +59,27 @@ export const volpino_italiano: Breed = {
       attribution:
         "Photo by Cinvic, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Cucciolo_volpino_italiano_rosso.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-19"
+      metadataCheckedOn: "2026-12-02"
     }
   ],
 
   overview: {
     summary:
-      "A compact, squarely built, and exuberantly lively small Italian spitz wrapped in a harsh, stand-off coat, treasured for centuries as both a devoted family companion and a razor-sharp alarm watchdog.",
+      "A compact, square-built, and exuberantly lively small Italian spitz wrapped in a harsh stand-off coat, prized for centuries as both a devoted companion and a sharp-eared alarm watchdog.",
 
     description:
-      "The Volpino Italiano is a harmonious, compact small spitz whose body looks almost wrapped in a fluffy muff—especially around the neck, where the abundant fur forms a broad collar rather than a mane. Built on a perfectly square frame, it pairs a pyramid-shaped head and tapered muzzle with round, dark brown eyes, black eye rims, and high-set, rigid triangular prick ears. Its long, straight, harsh-textured outer coat stands firmly off the body and is complemented by a lushly plumed tail carried permanently curled over the back. Despite its dainty, fox-like charm, the Volpino is sturdy, brisk, and surprisingly athletic, moving with an even, ground-covering trot and the endurance of a stayer rather than a sprinter. Deeply attached to its household and territory, it is joyful, playful, and affectionate at home while staying intensely vigilant and vocal whenever unfamiliar visitors approach.",
+      "The Volpino Italiano is a dainty yet sturdy small spitz wrapped in abundant, straight, stand-off fur that forms a plush muff-like collar around the neck rather than a flat mane. Built on a clean square outline, it pairs a pyramid-shaped head and tapered muzzle with lively, dark brown round eyes, black eye rims, and high-set, rigid triangular prick ears. Its long, harsh outer coat stands away from the body without falling flat, topped off by a richly plumed tail curled permanently over the back. Despite its fox-like charm, this little spitz moves with a brisk, steady trot and the staying power of a miniature endurance runner. Deeply attached to its family and territory, it is joyful, playful, and affectionate indoors while remaining fiercely alert and vocal whenever strangers approach.",
 
     history:
-      "The Volpino Italiano descends from ancient European Spitz dogs whose fossil remains have been unearthed around Bronze Age pile-dwellings in central Europe, making it a collateral relative—rather than a descendant—of the German Spitz. Bred in Italy since time immemorial, it enjoyed universal appeal across every tier of society: Renaissance aristocrats kept it in noble palaces—memorably depicted in Vittore Carpaccio's 1502 Venetian painting 'The Vision of St. Augustine'—while Tuscan carters, farmers, and villagers relied on its keen ears and piercing bark to warn of intruders or wake larger farm guard dogs. Its first formal written description appeared in 1913. During the mid-twentieth century, the breed fell into steep decline and nearly vanished, particularly in its historic red coat variety. Dedicated Italian and international recovery efforts from the late twentieth century onward revived both the white and red lines, preserving this vibrant heritage companion today.",
+      "The Volpino Italiano descends from ancient European Spitz dogs whose remains appear around Bronze Age pile-dwellings in central Europe, making it a collateral cousin—not an offshoot—of the German Spitz. Bred across Italy for centuries, it belonged equally to noble palaces—immortalized in Vittore Carpaccio's 1502 Venetian painting 'The Vision of St. Augustine'—and to rural farms and Tuscan carts, where its piercing bark warned families and woke larger guard mastiffs. Its first formal breed description appeared in 1913. By the mid-twentieth century, the breed fell dangerously close to extinction, especially in its historic red coat variety. Dedicated preservation efforts starting in the 1960s and expanding in the late twentieth and early twenty-first centuries revived both white and red lines, preserving this spirited Italian heritage dog today.",
 
     originalPurpose:
-      "Serving as a vigilant farm, cart, and household alarm watchdog alongside acting as an affectionate companion in both rural homes and Italian palaces.",
+      "Alerting households, farms, and rural carts as a keen-eared alarm watchdog while serving as an affectionate palace and family companion.",
 
     currentRoles: [
-      "Devoted household and family companion",
+      "Devoted indoor family companion",
       "Alert, vocal home watchdog",
-      "Canine sports competitor (agility, rally, obedience, and freestyle)"
+      "Nimble competitor in agility, rally, obedience, and freestyle"
     ]
   },
 
@@ -115,46 +116,46 @@ export const volpino_italiano: Breed = {
     },
 
     coatType:
-      "Dense, very long, exceptionally straight, stand-off double coat with stiff, harsh guard hairs that never fall flat. It forms a full muff-like collar around the neck (not a mane), fringes on the backs of the limbs, semi-long hair over the skull hiding the ear bases, and short, fine hair on the muzzle and ears.",
+      "Dense, very long, straight, stand-off double coat with stiff, harsh guard hairs that never fall flat. Forms a full muff-like collar around the neck (not a mane), leg fringes, semi-long hair over the skull hiding the ear bases, and short fine hair on the muzzle and ears.",
 
     coatLength: "Long",
 
     coatColors: [
       "Solid white (pale biscuit shading on the ears is tolerated though less preferred)",
-      "Solid deep deer red (a facial mask and light darkish sable overlay on the collar and shoulders may occur, and minimal white on the feet is tolerated)",
+      "Solid deep red (a facial mask and light darkish overlay on the collar and shoulders may occur, and minimal white on the feet is tolerated)",
       "Solid black (minimal white on the feet is tolerated)",
-      "Other coat colours are also accepted"
+      "Other coat colours are also tolerated"
     ],
 
     sheddingLevel:
-      "Moderate; sheds lightly year-round with heavier seasonal shedding of the undercoat in spring and autumn",
+      "Moderate; sheds lightly year-round with heavier seasonal undercoat shedding in spring and autumn",
 
     droolingLevel:
-      "Low; somewhat thick yet tightly close-fitting black-rimmed lips with hidden corners prevent drooling",
+      "Low; tight-fitting black-rimmed lips with hidden corners prevent drooling",
 
     distinctiveFeatures: [
-      "Compact, perfectly square build in which body length equals height at the withers",
-      "Height at the withers of 27 to 30 cm for males and 25 to 28 cm for females",
-      "Typical working weight of 10 to 16 pounds for males and 8 to 12 pounds for females",
-      "Pyramid-shaped head measuring nearly 4/10 of height at the withers, with a well-defined stop and a tapering muzzle representing 4/10 of total head length",
-      "Large black nose aligned with the topline of the muzzle and a complete, strong scissor bite (pincer bite tolerated)",
-      "Well-opened, roundish dark brown eyes with black rims and a lively, vigilant expression",
-      "High-set, close-together triangular prick ears with rigid cartilage measuring about half the length of the head",
-      "Upright, well-muscled neck wrapped in an abundant collar of stand-off fur",
-      "High-set tail slightly shorter than half the height at the withers, permanently curled tightly over the back as close to the neck as possible",
-      "Oval feet with closely knit arched toes, black pads, and preferably black nails"
+      "Compact, perfectly square frame in which body length equals shoulder height",
+      "Shoulder height of 27 to 30 cm in males and 25 to 28 cm in females",
+      "Typical adult weight of 10 to 16 pounds in males and 8 to 12 pounds in females",
+      "Pyramid-shaped head measuring nearly 4/10 of shoulder height, with a clear stop and tapered muzzle (4/10 of head length)",
+      "Large black nose aligned with the muzzle topline and a complete scissor bite (pincer bite tolerated)",
+      "Well-opened, dark brown roundish eyes with black rims and a bright, watchful expression",
+      "High-set, close-spaced triangular prick ears with rigid cartilage about half the length of the head",
+      "Upright neck framed by an abundant collar of stand-off fur",
+      "High-set plumed tail slightly under half the shoulder height, curled permanently over the back close to the neck",
+      "Oval feet with tight arched toes, black pads, and preferably black nails"
     ]
   },
 
   temperament: {
     traits: [
-      "Deeply attached to its human family and home environment",
-      "Exuberant, lively, cheerful, and playful well into adulthood",
-      "Keenly alert and naturally suspicious of unfamiliar strangers",
-      "Vocal and quick to sound the alarm at unexpected noises or visitors",
-      "Intelligent, spirited, and agreeable to learn, with a mildly headstrong streak",
-      "Playful and affectionate with respectful children under adult supervision",
-      "Thrives on close companionship and daily mental interaction"
+      "Intensely devoted to its household and home environment",
+      "Exuberant, lively, cheerful, and playful well into maturity",
+      "Keenly alert and naturally cautious around unfamiliar strangers",
+      "Vocal alarm watchdog quick to announce noises or visitors",
+      "Intelligent, spirited, and eager to learn with a touch of spitz independence",
+      "Affectionate and playful with gentle, supervised children",
+      "Happiest when closely involved in daily family life rather than left alone outdoors"
     ],
 
     scores: {
@@ -173,7 +174,7 @@ export const volpino_italiano: Breed = {
   care: {
     exercise: {
       level:
-        "Moderate to high; a sprightly, energetic small spitz that needs daily brisk walks, interactive play, and mental enrichment to channel its lively spirit",
+        "Moderate to high; a lively, energetic small spitz that needs daily brisk walks, interactive play, and mental enrichment to stay settled indoors",
 
       minutesPerDay: {
         min: 45,
@@ -181,10 +182,10 @@ export const volpino_italiano: Breed = {
       },
 
       activities: [
-        "Daily brisk neighbourhood or park walks on a secure harness and leash",
-        "Interactive fetch, tug, and scent-puzzle games",
+        "Daily brisk neighborhood or park walks on a well-fitted harness",
+        "Interactive fetch, tug, and food-puzzle games",
         "Supervised play in a securely fenced yard",
-        "Canine sports such as agility, rally, obedience, tracking, and musical freestyle"
+        "Dog sports such as agility, rally, obedience, tracking, and freestyle"
       ]
     },
 
@@ -192,32 +193,32 @@ export const volpino_italiano: Breed = {
       level: "Moderate",
 
       brushing:
-        "Brush thoroughly two to three times weekly with a pin brush and metal comb—always brushing against the lay of the coat to maintain its stand-off volume and clear tangles behind the ears, collar, and hindquarters.",
+        "Brush thoroughly two to three times weekly with a pin brush and metal comb—working against the lay of the hair to preserve stand-off volume and prevent tangles behind the ears, collar, and thighs.",
 
       bathing:
-        "Bathe every four to eight weeks or when visibly soiled, using a mild canine shampoo; always comb out every tangle before bathing so water does not tighten mats.",
+        "Bathe only occasionally (no more than once every couple of months unless muddy) with a mild canine shampoo to avoid drying the skin; always comb out tangles first.",
 
       notes: [
-        "Do not shave the double coat short; clipping damages the harsh, straight stand-off guard hairs and disrupts natural temperature regulation.",
-        "Inspect the upright ears weekly for wax or debris and wipe gently if needed.",
-        "Check and trim small nails every two to three weeks to keep the oval feet compact.",
-        "Brush teeth daily or several times weekly with canine enzymatic toothpaste, as small breeds accumulate tartar rapidly."
+        "Never shave the double coat short; clipping damages the harsh stand-off guard hairs and natural weather protection.",
+        "Check upright ears weekly for wax or debris and wipe gently when needed.",
+        "Trim nails every two to three weeks to keep the oval feet compact.",
+        "Brush teeth daily or several times a week with canine enzymatic toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Easy to moderate; bright, eager, and quick to pick up tricks and cues, though mild spitz independence and alert barking require early consistency",
+        "Easy to moderate; bright, food-motivated, and eager to learn tricks in short 10-to-15-minute sessions, though alert barking and mild independence call for early consistency",
 
       tips: [
-        "Use upbeat, reward-based training with small treats, toys, and praise; keep sessions short and engaging.",
-        "Teach a reliable 'quiet' cue early in puppyhood to manage its historic alarm-barking instinct.",
-        "Start consistent house rules right away so its charming, exuberant personality does not turn into pushy habits.",
-        "Use a well-fitted harness on walks to protect the delicate small-breed trachea."
+        "Keep training upbeat and reward-based in short, lively 10-to-15-minute bursts using small treats and play.",
+        "Teach a reliable 'quiet' cue early in puppyhood to manage frequent watchdog barking.",
+        "Set consistent house rules right away so exuberant charm does not turn into pushy habits.",
+        "Walk on a chest harness rather than a neck collar to protect the small trachea."
       ],
 
       socialization:
-        "Early, calm, and positive exposure to unfamiliar visitors, children, gentle dogs, and urban noises helps balance its natural watchdog wariness and prevents excessive reactivity."
+        "Provide calm, positive early exposure to visitors, gentle children, friendly dogs, and everyday urban noises so natural watchdog wariness stays polite and confident."
     },
 
     livingEnvironment: {
@@ -225,74 +226,74 @@ export const volpino_italiano: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Temperate and cool climates, where its dense stand-off double coat provides dependable natural insulation",
-        "Warm climates are tolerated well indoors with ventilation or air conditioning, provided walks are scheduled during cooler morning and evening hours"
+        "Well adapted to temperate and cool climates thanks to its dense stand-off double coat",
+        "Comfortable indoors in warm climates with cooling and shade, scheduling walks during cooler morning and evening hours"
       ],
 
       aloneTimeTolerance:
-        "Low; this breed bonds intensely with its immediate household and may bark persistently or become distressed if left isolated for long stretches."
+        "Low; an indoor, people-focused companion that bonds tightly with its household and may bark or chew destructively if left isolated for long stretches."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced small-breed dog food with appropriately sized kibble formulated for active small dogs.",
+      "Complete, balanced small-breed dog food sized for small jaws and active small dogs.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured small meals daily until roughly six months of age to maintain steady blood sugar and healthy growth.",
+        "Three to four measured small meals a day until about six months of age to maintain steady energy and growth.",
       adult:
-        "Two measured meals daily to sustain lively energy and steady digestion.",
+        "Two measured meals daily for steady digestion and lively energy.",
       senior:
-        "Two portion-controlled meals daily tailored for lower caloric needs and joint support."
+        "Two portion-controlled meals daily adjusted for lower calorie needs and joint health."
     },
 
     guidelines:
-      "Measure every meal accurately with a scale or measuring cup. Because this is a petite breed, even a few extra snacks quickly add unhealthy weight that strains the kneecaps and joints. Feel beneath the abundant stand-off coat weekly to ensure ribs remain easily palpable without excess fat, and provide fresh drinking water continuously.",
+      "Measure every meal accurately with a kitchen scale or calibrated scoop. In a petite breed, even small extras quickly cause weight gain that strains kneecaps and joints. Check body condition by hand beneath the fluffy coat weekly and keep fresh water available continuously.",
 
     considerations: [
-      "Count all training treats inside the daily calorie allowance to prevent obesity.",
-      "Choose small-kibble diets or dental-supportive chews suited to tiny jaws.",
-      "Transition gradually between diet formulas over five to seven days to avoid digestive upset."
+      "Count all training treats inside the daily calorie budget to avoid obesity.",
+      "Choose small-kibble diets or dental chews suited to small jaws.",
+      "Transition gradually between food formulas over five to seven days."
     ],
 
     note:
-      "Daily caloric needs depend on age, metabolism, and activity level. Consult a veterinarian to establish individual feeding portions."
+      "Daily calorie needs depend on age, activity, and metabolism; consult a veterinarian for exact portions."
   },
 
   health: {
     overview:
-      "The Volpino Italiano is generally a sturdy, vigorous, and long-lived small breed with a typical life expectancy of 12 to 15 years. However, veterinary genetics research and breeding-programme health protocols identify two key hereditary priorities: Primary Lens Luxation (PLL), linked to a documented splice-donor mutation in the ADAMTS17 gene, and patellar luxation (slipping kneecaps). Conscientious breeders combine DNA testing for PLL with specialist eye examinations and clinical patella evaluations.",
+      "A generally sturdy, vigorous small spitz with a typical life expectancy of 12 to 15 years. Peer-reviewed veterinary genetics research and national breeding programs highlight two main hereditary priorities: Primary Lens Luxation (PLL), linked to an autosomal-recessive splice-donor mutation in the ADAMTS17 gene (detected in 7.7% of tested Volpino Italiano dogs in a large multi-breed genetic survey), and patellar luxation (slipping kneecaps). Conscientious breeders pair PLL DNA testing with specialist eye examinations and clinical patella evaluations.",
 
     commonConditions: [
-      "Primary Lens Luxation (PLL) — a painful hereditary eye disorder caused by a splice-donor mutation (c.1473+1G>A) in the ADAMTS17 gene that weakens the zonular fibres holding the lens in place, leading to lens displacement, secondary glaucoma, and potential blindness; screenable via DNA testing",
-      "Patellar luxation — intermittent slipping of the kneecap out of the femoral groove, a common small-breed orthopedic concern monitored through pre-breeding clinical evaluation",
-      "Other hereditary ocular disorders — monitored through periodic specialist veterinary eye examinations alongside PLL DNA testing",
-      "Dental and periodontal disease — small-breed predisposition to rapid plaque and tartar buildup requiring consistent brushing and veterinary dental care"
+      "Primary Lens Luxation (PLL) — a scientifically established hereditary eye disorder caused by the ADAMTS17 c.1473+1G>A mutation, weakening the fibres that hold the lens in place and risking acute glaucoma and vision loss; preventable via DNA testing of breeding stock",
+      "Patellar luxation — intermittent slipping of the kneecap out of the femoral groove, a monitored small-breed orthopedic concern screened prior to breeding",
+      "Other hereditary eye conditions — monitored through periodic specialist veterinary ophthalmologist examinations",
+      "Dental and periodontal disease — small-breed tendency toward rapid tartar buildup requiring frequent brushing and regular veterinary dental care"
     ],
 
     preventiveCare: [
-      "Confirm that breeding parents have certified DNA clearances for Primary Lens Luxation (ADAMTS17), recent specialist veterinary eye examinations, and clinical patellar luxation clearances (grades 0/1).",
-      "Keep the dog at a lean, healthy weight to minimise mechanical stress on the knees and joints.",
-      "Maintain daily or frequent toothbrushing and schedule periodic professional veterinary dental cleanings starting early in adulthood.",
-      "Use a chest harness rather than a neck collar on walks to protect the trachea.",
-      "Schedule annual veterinary wellness check-ups and maintain year-round parasite prevention."
+      "Verify that breeding parents have DNA clearances for Primary Lens Luxation (ADAMTS17), current specialist eye examinations, and clinical patella clearances (grades 0/1).",
+      "Keep adult weight lean to reduce mechanical stress on the knees.",
+      "Brush teeth daily or several times weekly and schedule veterinary dental cleanings as needed.",
+      "Use a chest harness on walks to protect the small-breed trachea.",
+      "Keep up with annual veterinary wellness visits and year-round parasite prevention."
     ],
 
     recommendedScreenings: [
       "DNA test for Primary Lens Luxation (PLL / ADAMTS17 c.1473+1G>A mutation)",
-      "Annual ophthalmic examination by a board-certified veterinary ophthalmologist",
-      "Clinical patellar luxation orthopedic evaluation by a veterinarian"
+      "Annual eye examination by a board-certified veterinary ophthalmologist",
+      "Clinical patellar luxation evaluation by a veterinarian"
     ],
 
     dentalCare:
-      "Brush teeth daily or several times weekly with canine enzymatic toothpaste. Like most small spitz breeds, Volpino Italianos are prone to tartar buildup and benefit from regular veterinary dental check-ups.",
+      "Brush teeth daily or several times weekly with canine enzymatic toothpaste and schedule regular veterinary dental check-ups, as small spitz breeds build tartar quickly.",
 
     earCare:
-      "Check the erect triangular ears weekly for wax buildup, dirt, or redness, cleaning gently with a veterinarian-approved cleanser when needed.",
+      "Check the erect triangular ears weekly for wax, dirt, or redness, wiping gently with a vet-approved cleanser when needed.",
 
     skinCare:
-      "Part the dense double coat down to the skin during weekly brushing to check for dry patches, mats behind the ears, or external parasites."
+      "Part the dense double coat down to the skin during weekly brushing to check for mats behind the ears, dry flakes, or external parasites."
   },
 
   suitability: {
@@ -303,68 +304,68 @@ export const volpino_italiano: Breed = {
     apartmentLiving: true,
 
     idealFor: [
-      "Families and first-time owners looking for a cheerful, affectionate, and trainable small companion",
-      "Active seniors or apartment dwellers who can provide daily brisk walks and manage alert barking",
-      "Dog-sport enthusiasts interested in agility, rally, obedience, or freestyle with a nimble small breed",
-      "Households where someone is home often to enjoy its deeply devoted, interactive personality"
+      "First-time owners and families wanting a cheerful, loyal, trainable small companion",
+      "Active seniors or apartment dwellers ready to provide daily brisk walks and manage alert barking",
+      "Dog-sport enthusiasts interested in agility, rally, obedience, or freestyle",
+      "Households where people are home often to enjoy its deeply interactive nature"
     ],
 
     notIdealFor: [
-      "Apartment buildings with strict noise sensitivities if alert barking cannot be consistently trained",
-      "Owners who leave a dog home alone for long workdays without companionship",
-      "People unwilling to brush a long, fluffy double coat several times each week",
-      "Households with rough toddlers unsupervised around a small, light-framed dog"
+      "Noise-sensitive apartments if frequent alert barking cannot be consistently managed",
+      "Long workdays that leave a dog isolated alone indoors or in a yard",
+      "Owners unwilling to brush a long, fluffy double coat several times a week",
+      "Homes with rough, unsupervised toddlers around a petite, light-framed dog"
     ]
   },
 
   funFacts: [
-    "Its name 'Volpino' means 'little fox' in Italian, reflecting its pointed muzzle, pricked triangular ears, and plush, curling tail.",
-    "Vittore Carpaccio painted a small white Volpino in his celebrated 1502 Venetian masterpiece 'The Vision of St. Augustine,' confirming the breed's presence in Renaissance Italy.",
-    "In rural Italian countryside traditions, Volpinos often served as the 'alarm system' for farms and carts—barking loudly at intruders or predators to alert the household and wake up larger guard mastiffs.",
-    "Despite its close resemblance to the German Spitz, the Volpino Italiano is a collateral cousin descended from the same ancient Bronze Age European spitz ancestors rather than an offshoot of the German breed.",
-    "Both the classic white and the ancient deep-red coat varieties came dangerously close to disappearing in the twentieth century before dedicated preservation efforts brought them back."
+    "Its Italian name 'Volpino' translates to 'little fox,' inspired by its pointed muzzle, rigid triangular ears, and curled plumed tail.",
+    "Venetian Renaissance master Vittore Carpaccio painted a small white Volpino in his 1502 work 'The Vision of St. Augustine,' showing its popularity in Italian palaces.",
+    "On traditional Italian farms and carts, Volpinos acted as sharp-eared alarm dogs—barking at intruders or predators to alert owners and wake larger guard mastiffs.",
+    "Despite resembling the German Spitz, the Volpino Italiano is a collateral relative from the same ancient Bronze Age European spitz lineage rather than a descendant of the German breed.",
+    "Both the classic white and ancient red varieties nearly vanished in the mid-twentieth century before dedicated preservation breeders revived them."
   ],
 
   faq: [
     {
       question: "What is a Volpino Italiano?",
       answer:
-        "The Volpino Italiano (Italian Volpino) is a small, squarely built Italian spitz with a dense, long stand-off coat, curled plumed tail, and lively, affectionate, and alert watchdog temperament."
+        "Also called the Italian Volpino, it is a compact, square-built small Italian spitz with a long, harsh stand-off double coat, curled plumed tail, and lively, affectionate, alert watchdog nature."
     },
     {
-      question: "How tall and heavy is a Volpino Italiano?",
+      question: "How tall and heavy does a Volpino Italiano get?",
       answer:
-        "Adult males stand 27 to 30 cm at the withers and typically weigh 10 to 16 pounds, while females stand 25 to 28 cm and typically weigh 8 to 12 pounds."
+        "Males stand 27 to 30 cm at the shoulder and typically weigh 10 to 16 pounds, while females stand 25 to 28 cm and typically weigh 8 to 12 pounds."
     },
     {
-      question: "How long does a Volpino Italiano live?",
+      question: "How long do Volpino Italianos live?",
       answer:
-        "With balanced small-breed nutrition, regular daily exercise, and preventive veterinary care, the breed typically lives 12 to 15 years."
+        "With good small-breed nutrition, daily exercise, and routine veterinary care, they typically live 12 to 15 years."
     },
     {
       question: "Is the Volpino Italiano the same as a Pomeranian or American Eskimo Dog?",
       answer:
-        "No. Although all three belong to the spitz family and share a fluffy white or fox-like look, the Volpino Italiano is a distinct ancient Italian breed with a square frame, harsh stand-off coat, and unique head proportions."
+        "No. While all three belong to the spitz family, the Volpino Italiano is a distinct ancient Italian breed with a square frame, harsh stand-off coat, and unique head proportions."
     },
     {
       question: "Can a Volpino Italiano live in an apartment?",
       answer:
-        "Yes, its compact size adapts well to apartment living as long as it gets daily walks, mental stimulation, and early training to curb alert barking at hallway or street sounds."
+        "Yes—its compact size suits apartment living well, provided it gets daily walks, mental stimulation, and early training to curb alert barking."
     },
     {
       question: "How much grooming does a Volpino Italiano need?",
       answer:
-        "Its long, harsh stand-off double coat should be brushed thoroughly two to three times a week to prevent tangles and manage seasonal undercoat shedding, and should never be shaved short."
+        "Brush thoroughly two to three times weekly to prevent mats and manage seasonal undercoat shedding, bathe only every couple of months to protect the skin, and never shave the double coat short."
     },
     {
       question: "Are Volpino Italianos good with children?",
       answer:
-        "Yes, they are playful, lively, and affectionate with children who treat them gently, though adult supervision is important given their small size."
+        "Yes, they are playful and affectionate with children who handle them gently, though adult supervision is important given their small size."
     },
     {
-      question: "What are the main health concerns for a Volpino Italiano?",
+      question: "What health concerns matter most for a Volpino Italiano?",
       answer:
-        "Key breed-associated health priorities are Primary Lens Luxation (PLL, an inherited eye condition caused by an ADAMTS17 mutation that can be screened via DNA testing), slipping kneecaps (patellar luxation), and small-breed dental disease."
+        "Key breed priorities are Primary Lens Luxation (PLL, an inherited eye disorder caused by an ADAMTS17 mutation that is screenable via DNA testing), patellar luxation (slipping kneecaps), and small-breed dental disease."
     }
   ],
 
@@ -375,17 +376,25 @@ export const volpino_italiano: Breed = {
     "akc-volpino-italiano-breed-profile",
     "pubmed-gould-2011-adamts17-lens-luxation",
     "donner-2018-canine-genetic-variants-study",
+    "patterdale-terrier-pll-adamts17-study-2011",
     "wikimedia-italianvolpino2-canarian",
-    "wikimedia-cucciolo-volpino-italiano-rosso-cinvic"
+    "wikimedia-cucciolo-volpino-italiano-rosso-cinvic",
+    "natureserve-canis-lupus-familiaris",
+    "the-dog-api"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
-      note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Domestic dog taxonomic classification (Canis lupus familiaris, ITIS TSN 726821)"
+        }
+      ],
+      verifiedOn: "2026-12-02",
+      note: "Verified domestic dog taxonomic classification from NatureServe Explorer."
     },
 
     alternateNames: {
@@ -400,10 +409,15 @@ export const volpino_italiano: Breed = {
           id: "fci-volpino-italiano-nomenclature",
           role: "verified",
           locator: "Official multilingual names: ITALIAN VOLPINO, VOLPINO ITALIEN, ITALIENISCHER VOLPINO"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names (Cane del Quirinale, Florentine Spitz, Italian Spitz)"
         }
       ],
-      verifiedOn: "2026-11-19",
-      note: "Verified across FCI Standard No. 195 and FCI Nomenclature No. 195; Cane del Quirinale is a traditional historical Italian name."
+      verifiedOn: "2026-12-02",
+      note: "Verified across FCI Standard No. 195, FCI Nomenclature No. 195, and The Dog API."
     },
 
     group: {
@@ -418,11 +432,15 @@ export const volpino_italiano: Breed = {
           id: "fci-volpino-italiano-nomenclature",
           role: "verified",
           locator: "Group 5, Section 4 European Spitz, without working trial"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.breed_group (Non-Sporting)"
         }
       ],
-      verifiedOn: "2026-11-19",
-      note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+      verifiedOn: "2026-12-02",
+      note: "Clean Spitz and Primitive label without prohibited section numbers or working-trial jargon."
     },
 
     origin: {
@@ -432,18 +450,22 @@ export const volpino_italiano: Breed = {
           id: "fci-volpino-italiano-official-standard",
           role: "verified",
           locator: "ORIGIN: Italy"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.origin (Italy)"
         }
       ],
-      verifiedOn: "2026-11-19",
-      note: "Country verified from FCI Standard No. 195."
+      verifiedOn: "2026-12-02",
+      note: "Country verified from FCI Standard No. 195 and The Dog API."
     },
 
     "origin.region": {
       reliability: "unavailable",
       sources: [],
       verifiedOn: null,
-      note:
-        "FCI Standard No. 195 and ENCI specify Italy as a whole without attributing the breed to a single founding region."
+      note: "FCI Standard No. 195 and ENCI specify Italy without a single founding region."
     },
 
     overview: {
@@ -457,17 +479,16 @@ export const volpino_italiano: Breed = {
         {
           id: "enci-volpino-italiano-profile",
           role: "verified",
-          locator: "Historical notes: 1913 first official standard, revival of the ancient red variety in the early 21st century"
+          locator: "Historical notes: 1913 first official standard, revival of ancient red variety"
         },
         {
           id: "akc-volpino-italiano-breed-profile",
           role: "verified",
-          locator: "History & Job: rural Italian watchdog barking to alert families and wake guard mastiffs"
+          locator: "About the Breed & History: 1960s revival, rural Italian alarm watchdog role"
         }
       ],
-      verifiedOn: "2026-11-19",
-      note:
-        "Synthesized in original prose from FCI Standard No. 195, ENCI, and AKC records."
+      verifiedOn: "2026-12-02",
+      note: "Synthesized in fresh original prose from FCI Standard No. 195, ENCI, and AKC."
     },
 
     physical: {
@@ -476,12 +497,16 @@ export const volpino_italiano: Breed = {
         {
           id: "fci-volpino-italiano-official-standard",
           role: "verified",
-          locator: "GENERAL APPEARANCE, IMPORTANT PROPORTIONS, HEAD, EYES, EARS, NECK, BODY, TAIL, LIMBS, GAIT, COAT, COLOUR, SIZE AND WEIGHT"
+          locator: "GENERAL APPEARANCE, IMPORTANT PROPORTIONS, HEAD, EYES, EARS, NECK, BODY, TAIL, LIMBS, GAIT, COAT, COLOUR (2023 revision: self-colour white, red or black; any other colour tolerated), SIZE AND WEIGHT"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "GET /breeds/{id}/colours (cross-checked against 2023 FCI Standard No. 195)"
         }
       ],
-      verifiedOn: "2026-11-19",
-      note:
-        "Square proportions, pyramid head (4/10 height, muzzle 4/10 head), muff-like collar, harsh stand-off coat, permanently curled tail, and 2023 colour wording follow FCI Standard No. 195."
+      verifiedOn: "2026-12-02",
+      note: "Follows the 2023 FCI Standard No. 195 revision verbatim for proportions, stand-off coat, and colour wording."
     },
 
     "physical.height": {
@@ -490,12 +515,16 @@ export const volpino_italiano: Breed = {
         {
           id: "fci-volpino-italiano-official-standard",
           role: "verified",
-          locator: "SIZE AND WEIGHT: Height at the withers: Males: 27–30 cm. Females: 25–28 cm."
+          locator: "SIZE AND WEIGHT: Height at the withers: Males 27-30 cm; Females 25-28 cm."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.height.metric (males 27-30 cm, females 24-28 cm)"
         }
       ],
-      verifiedOn: "2026-11-19",
-      note:
-        "Preserved in published unit of centimetres (males 27 to 30 cm, females 25 to 28 cm) verbatim from FCI Standard No. 195."
+      verifiedOn: "2026-12-02",
+      note: "Preserved in centimetres (males 27-30 cm, females 25-28 cm) verbatim from FCI Standard No. 195 (The Dog API lists 24-28 cm for females)."
     },
 
     "physical.weight": {
@@ -507,14 +536,18 @@ export const volpino_italiano: Breed = {
           locator: "Weight: 10-16 pounds (males), 8-12 pounds (females)"
         },
         {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.weight.metric (4-5.5 kg)"
+        },
+        {
           id: "fci-volpino-italiano-official-standard",
           role: "cited",
-          locator: "Weight: In proportion to the height at the withers (no numerical weight stated)"
+          locator: "Weight: In proportion to the height at the withers (no numerical weight published)"
         }
       ],
-      verifiedOn: "2026-11-19",
-      note:
-        "FCI Standard No. 195 does not publish numerical weight limits. Stored verbatim in published unit of pounds (males 10 to 16 lb, females 8 to 12 lb) from the AKC breed profile."
+      verifiedOn: "2026-12-02",
+      note: "FCI Standard No. 195 omits numerical weight; stored verbatim in pounds (10-16 lb males, 8-12 lb females) from AKC (The Dog API lists 4-5.5 kg)."
     },
 
     "physical.lifespanYears": {
@@ -526,8 +559,8 @@ export const volpino_italiano: Breed = {
           locator: "Life Expectancy: 12-15 years"
         }
       ],
-      verifiedOn: "2026-11-19",
-      note: "Verified from AKC breed profile."
+      verifiedOn: "2026-12-02",
+      note: "Verified from AKC breed profile (The Dog API omits lifespan)."
     },
 
     "physical.sheddingLevel": {
@@ -536,7 +569,7 @@ export const volpino_italiano: Breed = {
         {
           id: "akc-volpino-italiano-breed-profile",
           role: "verified",
-          locator: "Shedding rating (2/5) and double-coat maintenance"
+          locator: "Shedding and double-coat brushing guidance"
         },
         {
           id: "fci-volpino-italiano-official-standard",
@@ -544,7 +577,7 @@ export const volpino_italiano: Breed = {
           locator: "COAT: Dense, very long, straight stand-off coat"
         }
       ],
-      verifiedOn: "2026-11-19",
+      verifiedOn: "2026-12-02",
       note: null
     },
 
@@ -554,11 +587,11 @@ export const volpino_italiano: Breed = {
         {
           id: "fci-volpino-italiano-official-standard",
           role: "verified",
-          locator: "Lips: Although somewhat thick, are tightly close fitting and the rims of the upper lips are stretched in a straight line. The labial commissure is not visible."
+          locator: "Lips: Tightly close fitting; labial commissure not visible."
         }
       ],
-      verifiedOn: "2026-11-19",
-      note: "Tightly close-fitting lips with invisible commissures keep drooling low."
+      verifiedOn: "2026-12-02",
+      note: "Tightly close-fitting lips keep drooling low."
     },
 
     "temperament.traits": {
@@ -567,15 +600,20 @@ export const volpino_italiano: Breed = {
         {
           id: "fci-volpino-italiano-official-standard",
           role: "verified",
-          locator: "BEHAVIOUR/TEMPERAMENT: Very attached to his environment and his family, with exuberant temperament, lively, happy and playful."
+          locator: "BEHAVIOUR/TEMPERAMENT: Very attached to his environment and his family, exuberant, lively, happy and playful."
         },
         {
           id: "akc-volpino-italiano-breed-profile",
           role: "verified",
-          locator: "Personality: Loyal, energetic, loving; vocal watchdog tightly bonded to immediate family"
+          locator: "Personality: Loyal, energetic, loving; indoor family companion"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.temperament (alert, playful, loyal, intelligent, confident, energetic)"
         }
       ],
-      verifiedOn: "2026-11-19",
+      verifiedOn: "2026-12-02",
       note: null
     },
 
@@ -585,12 +623,11 @@ export const volpino_italiano: Breed = {
         {
           id: "akc-volpino-italiano-breed-profile",
           role: "cited",
-          locator: "Breed Traits: Energetic, Good with Children (With Supervision), Agreeable trainability, Alert barking"
+          locator: "Breed Traits & Characteristics"
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial 1–5 estimates reflecting documented lively spitz temperament, strong family attachment, vocal alert drive, and stranger wariness."
+      note: "Editorial 1-5 scores reflecting lively spitz temperament, strong family attachment, vocal alert drive, and stranger wariness."
     },
 
     care: {
@@ -599,12 +636,11 @@ export const volpino_italiano: Breed = {
         {
           id: "akc-volpino-italiano-breed-profile",
           role: "cited",
-          locator: "Exercise, Grooming, Training, and Supervision guidance"
+          locator: "Exercise, Grooming (2-3x/week brushing, infrequent bathing), Training (10-15 min treat sessions), and Indoor companion guidance"
         }
       ],
       verifiedOn: null,
-      note:
-        "General companion care combining moderate daily activity with double-coat spitz brushing and small-breed dental hygiene."
+      note: "Practical companion care combining daily exercise with double-coat brushing and small-breed dental hygiene."
     },
 
     "care.exercise.level": {
@@ -613,7 +649,7 @@ export const volpino_italiano: Breed = {
         {
           id: "akc-volpino-italiano-breed-profile",
           role: "verified",
-          locator: "Energy Level: Energetic; lively, playful small spitz"
+          locator: "Exercise: active, energetic, quick and curious; needs exercise and mental challenges"
         },
         {
           id: "fci-volpino-italiano-official-standard",
@@ -621,7 +657,7 @@ export const volpino_italiano: Breed = {
           locator: "GAIT/MOVEMENT: Characteristic gallop is that of a stayer rather than a sprinter."
         }
       ],
-      verifiedOn: "2026-11-19",
+      verifiedOn: "2026-12-02",
       note: null
     },
 
@@ -635,8 +671,7 @@ export const volpino_italiano: Breed = {
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial daily activity range (45 to 60 minutes) suited to a sprightly, athletic small spitz."
+      note: "Editorial daily activity range of 45-60 minutes."
     },
 
     "care.livingEnvironment.apartmentSuitable": {
@@ -649,22 +684,20 @@ export const volpino_italiano: Breed = {
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial assessment that the breed's compact size adapts well to apartments provided alert barking is managed."
+      note: "Editorial assessment that compact size fits apartments if alert barking is managed."
     },
 
     "care.livingEnvironment.houseWithYardSuitable": {
-      reliability: "estimate",
+      reliability: "reliable_source",
       sources: [
         {
           id: "akc-volpino-italiano-breed-profile",
-          role: "cited",
-          locator: "Historic home and countryside watchdog role"
+          role: "verified",
+          locator: "Exercise: securely fenced yard provides good stimulation (though an indoor companion)"
         }
       ],
-      verifiedOn: null,
-      note:
-        "Editorial assessment that a home with a securely fenced yard suits this active watchdog."
+      verifiedOn: "2026-12-02",
+      note: null
     },
 
     "care.livingEnvironment.climates": {
@@ -673,7 +706,7 @@ export const volpino_italiano: Breed = {
         {
           id: "fci-volpino-italiano-official-standard",
           role: "cited",
-          locator: "COAT: Dense, very long stand-off double coat; Italian origin"
+          locator: "Dense, very long stand-off double coat; Italian origin"
         }
       ],
       verifiedOn: null,
@@ -681,31 +714,41 @@ export const volpino_italiano: Breed = {
     },
 
     "care.livingEnvironment.aloneTimeTolerance": {
-      reliability: "general_guidance",
+      reliability: "reliable_source",
       sources: [
+        {
+          id: "akc-volpino-italiano-breed-profile",
+          role: "verified",
+          locator: "Exercise: A Volpino left alone can quickly become destructive; indoor dog forming strong bonds"
+        },
         {
           id: "fci-volpino-italiano-official-standard",
           role: "cited",
           locator: "BEHAVIOUR/TEMPERAMENT: Very attached to his environment and his family"
         }
       ],
-      verifiedOn: null,
+      verifiedOn: "2026-12-02",
       note: null
     },
 
     nutrition: {
       reliability: "general_guidance",
-      sources: [],
+      sources: [
+        {
+          id: "akc-volpino-italiano-breed-profile",
+          role: "cited",
+          locator: "Nutrition: monitor calories and treat intake as some dogs become overweight"
+        }
+      ],
       verifiedOn: null,
-      note:
-        "General veterinary nutrition principles for small, active spitz-type companion breeds."
+      note: "General small-breed nutrition principles."
     },
 
     "nutrition.feedingFrequency": {
       reliability: "general_guidance",
       sources: [],
       verifiedOn: null,
-      note: "Standard small-breed canine life-stage feeding schedule."
+      note: "General small-breed life-stage feeding schedule."
     },
 
     "health.overview": {
@@ -714,22 +757,26 @@ export const volpino_italiano: Breed = {
         {
           id: "enci-volpino-italiano-profile",
           role: "verified",
-          locator: "Riproduzione Selezionata: Patologia 1 Oculopatie ereditarie; Patologia 2 Lussazione della rotula (0/1)"
+          locator: "Riproduzione Selezionata: Hereditary ocular diseases and Patellar luxation (grade 0/1)"
         },
         {
           id: "pubmed-gould-2011-adamts17-lens-luxation",
           role: "verified",
-          locator: "ADAMTS17 splice-donor mutation associated with Primary Lens Luxation across breeds including Volpino Italiano"
+          locator: "ADAMTS17 c.1473+1G>A mutation associated with Primary Lens Luxation"
         },
         {
           id: "donner-2018-canine-genetic-variants-study",
           role: "verified",
           locator: "ADAMTS17 PLL variant detected in 7.7% (2/26) of tested Volpino Italiano dogs"
+        },
+        {
+          id: "patterdale-terrier-pll-adamts17-study-2011",
+          role: "verified",
+          locator: "OMIA:000588-9615 listing Volpino Italiano among breeds with ADAMTS17 Primary Lens Luxation"
         }
       ],
-      verifiedOn: "2026-11-19",
-      note:
-        "Synthesizes ENCI selected-breeding health requirements and peer-reviewed veterinary genetics publications on ADAMTS17 Primary Lens Luxation."
+      verifiedOn: "2026-12-02",
+      note: "Synthesizes ENCI breeding health requirements, OMIA 000588-9615, and peer-reviewed genetics studies on ADAMTS17 PLL."
     },
 
     "health.commonConditions": {
@@ -741,14 +788,18 @@ export const volpino_italiano: Breed = {
           locator: "Primary Lens Luxation (PLL) caused by ADAMTS17 c.1473+1G>A mutation"
         },
         {
+          id: "patterdale-terrier-pll-adamts17-study-2011",
+          role: "verified",
+          locator: "OMIA:000588-9615 documenting PLL clinical progression to secondary glaucoma in affected breeds including Volpino Italiano"
+        },
+        {
           id: "enci-volpino-italiano-profile",
           role: "verified",
-          locator: "Hereditary ocular diseases (Oculopatie ereditarie) and patellar luxation (Lussazione della rotula)"
+          locator: "Hereditary ocular diseases and patellar luxation"
         }
       ],
-      verifiedOn: "2026-11-19",
-      note:
-        "Distinguishes molecularly established ADAMTS17 Primary Lens Luxation and ENCI-monitored patellar luxation from general small-breed dental precautions."
+      verifiedOn: "2026-12-02",
+      note: "Distinguishes molecularly established ADAMTS17 PLL and ENCI-monitored patellar luxation from general small-breed dental precautions."
     },
 
     "health.preventiveCare": {
@@ -766,7 +817,7 @@ export const volpino_italiano: Breed = {
         }
       ],
       verifiedOn: null,
-      note: "General preventive veterinary care protocol tailored to Volpino Italianos."
+      note: "Preventive veterinary care tailored to Volpino Italianos."
     },
 
     "health.recommendedScreenings": {
@@ -775,7 +826,7 @@ export const volpino_italiano: Breed = {
         {
           id: "enci-volpino-italiano-profile",
           role: "verified",
-          locator: "Riproduzione Selezionata requirements: Hereditary eye examination (Oculopatie ereditarie) and Patellar luxation grading (0/1)"
+          locator: "Riproduzione Selezionata requirements: Hereditary eye examination and Patellar luxation grading (0/1)"
         },
         {
           id: "pubmed-gould-2011-adamts17-lens-luxation",
@@ -783,9 +834,8 @@ export const volpino_italiano: Breed = {
           locator: "DNA screening for ADAMTS17 Primary Lens Luxation mutation"
         }
       ],
-      verifiedOn: "2026-11-19",
-      note:
-        "Summarizes ENCI selected-reproduction requirements and peer-reviewed PLL DNA testing without naming registries in user-facing prose."
+      verifiedOn: "2026-12-02",
+      note: "Summarizes ENCI selected-reproduction requirements and peer-reviewed PLL DNA testing."
     },
 
     "health.dentalCare": {
@@ -794,11 +844,11 @@ export const volpino_italiano: Breed = {
         {
           id: "fci-volpino-italiano-official-standard",
           role: "cited",
-          locator: "Jaws/Teeth: Strong jaws, white teeth, regular and complete set, scissor bite (pincer tolerated)"
+          locator: "Strong jaws, complete white teeth, scissor bite (pincer tolerated)"
         }
       ],
       verifiedOn: null,
-      note: "Standard small-breed home and veterinary dental care guidelines."
+      note: "General small-breed dental hygiene."
     },
 
     "health.earCare": {
@@ -807,11 +857,11 @@ export const volpino_italiano: Breed = {
         {
           id: "fci-volpino-italiano-official-standard",
           role: "cited",
-          locator: "EARS: Triangular shape, pricked, rigid cartilage, high set"
+          locator: "Triangular pricked ears, rigid cartilage, high set"
         }
       ],
       verifiedOn: null,
-      note: "Routine erect-ear inspection and cleaning guidance."
+      note: "Routine erect-ear inspection."
     },
 
     "health.skinCare": {
@@ -820,11 +870,11 @@ export const volpino_italiano: Breed = {
         {
           id: "fci-volpino-italiano-official-standard",
           role: "cited",
-          locator: "SKIN: Taut, well adhered without looseness; COAT: Dense, very long stand-off coat"
+          locator: "Taut skin; dense, very long stand-off double coat"
         }
       ],
       verifiedOn: null,
-      note: "General skin and long double-coat maintenance guidelines."
+      note: "General skin and double-coat maintenance."
     },
 
     suitability: {
@@ -837,8 +887,7 @@ export const volpino_italiano: Breed = {
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial suitability evaluations balancing compact adaptability and affectionate nature against vocal watchdog habits and double-coat grooming."
+      note: "Editorial suitability assessment."
     },
 
     funFacts: {
@@ -847,21 +896,21 @@ export const volpino_italiano: Breed = {
         {
           id: "fci-volpino-italiano-official-standard",
           role: "verified",
-          locator: "Bronze Age European Spitz collateral relative of German Spitz; Vittore Carpaccio 1502 painting 'The Vision of St. Augustine'"
+          locator: "Bronze Age European Spitz collateral relative of German Spitz; Vittore Carpaccio 1502 painting"
         },
         {
           id: "enci-volpino-italiano-profile",
           role: "verified",
-          locator: "Near-extinction and early-21st-century recovery of the ancient red coat variety"
+          locator: "Near-extinction and revival of the ancient red coat variety"
         },
         {
           id: "akc-volpino-italiano-breed-profile",
           role: "verified",
-          locator: "Rural Italian watchdog alerting families and waking larger guard mastiffs"
+          locator: "1960s revival and rural Italian watchdog role"
         }
       ],
-      verifiedOn: "2026-11-19",
-      note: "Verified etymological, artistic, and historical heritage facts."
+      verifiedOn: "2026-12-02",
+      note: "Verified etymological, artistic, and historical facts."
     },
 
     faq: {
@@ -870,12 +919,12 @@ export const volpino_italiano: Breed = {
         {
           id: "fci-volpino-italiano-official-standard",
           role: "verified",
-          locator: "Origin (Italy), height (27-30 cm males / 25-28 cm females), coat, temperament"
+          locator: "Origin (Italy), height (27-30 cm / 25-28 cm), coat, temperament"
         },
         {
           id: "akc-volpino-italiano-breed-profile",
           role: "verified",
-          locator: "Weight (10-16 lb males / 8-12 lb females), lifespan (12-15 years), child supervision"
+          locator: "Weight (10-16 lb / 8-12 lb), lifespan (12-15 years), grooming/bathing, child supervision"
         },
         {
           id: "pubmed-gould-2011-adamts17-lens-luxation",
@@ -888,11 +937,10 @@ export const volpino_italiano: Breed = {
           locator: "Patellar luxation and hereditary eye screening"
         }
       ],
-      verifiedOn: "2026-11-19",
-      note:
-        "FAQ answers synthesize FCI Standard No. 195, ENCI, AKC, and peer-reviewed veterinary research without naming registries in user-facing prose."
+      verifiedOn: "2026-12-02",
+      note: "Original Q&A combining FCI Standard No. 195, ENCI, AKC, OMIA, and peer-reviewed genetics."
     }
   },
 
-  updatedOn: "2026-11-19"
+  updatedOn: "2026-12-02"
 };

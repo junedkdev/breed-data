@@ -7,11 +7,11 @@ export const komondor: Breed = {
 
   alternateNames: [
     "Komondorok",
-    "Hungarian Sheepdog"
+    "Hungarian Sheepdog",
+    "Mop Dog"
   ],
 
-  group:
-    "Sheepdogs and Cattledogs (except Swiss Cattledogs); Section 1 — Sheepdogs (without working trial; also classified in the Working and Pastoral groups)",
+  group: "Sheepdogs and Cattledogs",
 
   origin: {
     country: "Hungary",
@@ -25,7 +25,7 @@ export const komondor: Breed = {
         "https://commons.wikimedia.org/wiki/File:Komondor_IMG_0329.JPG",
       title: "Komondor IMG 0329.JPG",
       description:
-        "An adult Komondor outdoors in profile, showcasing its massive build and heavy, full-length ivory-white corded coat reaching toward the ground.",
+        "Side profile of a mature Komondor outdoors, showing its large muscular frame and dense, ground-skimming ivory-white corded coat.",
       creator: "Kari Kuosa",
       uploader: "Kari Kuosa",
       capturedOn: "2007-05-05",
@@ -36,7 +36,7 @@ export const komondor: Breed = {
       attribution:
         "Photo by Kari Kuosa, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Komondor_IMG_0329.JPG. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-20"
+      metadataCheckedOn: "2026-12-02"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Komondor.jpg",
@@ -44,7 +44,7 @@ export const komondor: Breed = {
         "https://commons.wikimedia.org/wiki/File:Komondor.jpg",
       title: "Komondor.jpg",
       description:
-        "A mature Komondor standing on grass, displaying its dense mop-like white cords draping evenly across the head, body, and limbs.",
+        "An adult Komondor standing on grass, highlighting the thick mop-like ivory-white cords covering its head, torso, and legs.",
       creator: "Katri Laitinen (Hvitaharen)",
       uploader: "Nironen",
       capturedOn: "2005-08-13",
@@ -55,27 +55,27 @@ export const komondor: Breed = {
       attribution:
         "Photo by Katri Laitinen (Hvitaharen), Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Komondor.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-20"
+      metadataCheckedOn: "2026-12-02"
     }
   ],
 
   overview: {
     summary:
-      "A giant, powerfully muscled Hungarian livestock guardian wrapped head to tail in a dense, heavy ivory-white corded coat, renowned for its fearless nocturnal vigilance, independence, and steadfast devotion to its charges.",
+      "A giant, heavily muscled Hungarian livestock guardian draped from head to paw in dense ivory-white cords, prized for fearless nocturnal watchfulness, independent judgment, and steadfast loyalty to its household.",
 
     description:
-      "The Komondor is one of the largest and most immediately recognizable working dogs in the world, projecting imposing strength, quiet dignity, and effortless athletic power beneath its heavy coat of ivory-white cords. Beneath the thick, felt-like tassels lies a slightly rectangular, heavily boned, deeply chested frame built to confront wolves and bears across open plains. A broad head carries a wide, truncated muzzle with tight black lips, dark almond-shaped eyes shaded by heavy cords, and medium-set, elongated triangular drop ears. Despite its colossal stature, the Komondor moves with a light, balanced, surprisingly agile stride and can explode into rapid motion in an instant if danger threatens its territory. Calm, steady, and affectionate with its own household during quiet times, it remains intensely territorial, independent, and deeply distrustful of unannounced strangers—demanding an experienced handler, secure fencing, and committed lifelong coat management.",
+      "Among the largest and most unmistakable working dogs in the world, the Komondor projects calm authority, raw strength, and surprising agility beneath its heavy armor of ivory-white cords. Under the felt-like coat lies a slightly rectangular, big-boned, deep-chested body built to stand down wolves and bears on open pastures. Its broad head carries a wide, blunt muzzle with tight black lips, dark brown eyes shaded by hanging cords, and medium-set pendant ears. Despite its imposing mass, the Komondor moves with a light, long-striding gait and can accelerate instantaneously when defending its charges. Quiet, dignified, and affectionate with its own household during peaceful hours, it stays deeply territorial, self-directed, and suspicious of uninvited strangers—requiring an experienced owner, solid fencing, and ongoing hands-on coat care.",
 
     history:
-      "The Komondor is an ancient Hungarian flock guardian closely linked to the nomadic Turkic-speaking Cumans, who migrated westward from the Asian steppes and were granted asylum in Hungary during the thirteenth century. Its very name is widely traced to 'Koman-dor' ('dog of the Cumans'), distinguishing these formidable white-corded guardians from other pastoral dogs of the Carpathian Basin. The earliest surviving written record of the breed's name appears in 1544 in Péter Kákonyi's Hungarian work 'History of King Astiagis,' followed by seventeenth-century references by John Amos Comenius. For centuries, shepherds across the Hungarian plains relied on the Komondor's thick white cords both as camouflage within sheep flocks and as natural armour against predator bites. World War II devastated the population, as fiercely loyal dogs were routinely killed defending farms during invasions, nearly wiping the breed out. Dedicated post-war conservation efforts restored the population, and Hungary later designated the Komondor a protected national treasure. Today, it serves both as a working livestock guardian and as a devoted rural estate protector.",
+      "The Komondor is an ancient Hungarian flock guardian of Asiatic steppe heritage, closely tied to nomadic pastoral peoples—historically linked to the Magyars and Cumans—who settled in the Carpathian Basin. Its name is often traced to 'Koman-dor' ('dog of the Cumans'), and the earliest surviving written mention appears in 1544 in Péter Kákonyi's Hungarian text 'History of King Astiagis,' followed by seventeenth-century references from John Amos Comenius. For generations, Hungarian shepherds depended on the Komondor's thick white cords both to blend quietly among sheep flocks and to cushion predator bites in freezing winds. World War II nearly erased the breed, leaving only a few dozen dogs in Europe after loyal guardians were killed defending homesteads during wartime invasions. Careful post-war rebuilding restored the breed in Hungary and abroad, where it continues to work as a livestock guardian and devoted rural property protector.",
 
     originalPurpose:
-      "Independently guarding flocks of sheep and rural homesteads across the Hungarian plains against wolves, bears, and human intruders.",
+      "Autonomously guarding sheep flocks and rural homesteads on the Hungarian plains against wolves, bears, and human trespassers.",
 
     currentRoles: [
       "Working livestock guardian dog",
-      "Rural estate and homestead protector",
-      "Devoted companion for experienced large-breed owners"
+      "Rural estate and homestead guardian",
+      "Loyal companion for experienced large-breed handlers"
     ]
   },
 
@@ -112,44 +112,43 @@ export const komondor: Breed = {
     },
 
     coatType:
-      "Profuse, dense, protective double coat consisting of a coarser wavy or curly outer coat and a soft, woolly undercoat that naturally interlock into permanent, heavy, felt-like cords by around two years of age. The puppy coat begins soft and fluffy before clumping into cords around nine to ten months.",
+      "Abundant, protective double coat combining a coarser wavy or curly outer coat with a soft, woolly undercoat that naturally felts into permanent heavy cords by about two years of age. Puppies start with a soft, fluffy coat that begins clumping into cords around nine to ten months.",
 
     coatLength: "Long",
 
     coatColors: [
-      "Ivory white (always white, though rarely the bright snow-white of a brushed coat; small amounts of cream or buff shading may appear in puppies and fade with maturity; slate-grey skin is preferred)"
+      "Ivory white (always white, though rarely a bright brushed snow-white; light cream or buff shading in puppies fades with age; slate-grey pigmented skin is preferred)"
     ],
 
     sheddingLevel:
-      "Low; once the cords mature around two years of age, loose undercoat hair becomes locked inside the cords rather than shedding freely around the home (puppies shed noticeably before cording completes)",
+      "Low; once mature cords form around age two, dead undercoat hair locks inside the cords rather than shedding loosely around the house, though an adult may occasionally drop a whole cord (puppies shed noticeably before cording finishes)",
 
     droolingLevel:
-      "Low; tight-fitting black lips keep drooling minimal, though the long cords around the muzzle absorb water heavily after drinking",
+      "Low; tight black lips keep saliva minimal, although long muzzle cords soak up water heavily when drinking",
 
     distinctiveFeatures: [
-      "Giant, heavily boned, powerfully muscled rectangular frame slightly longer than tall",
-      "Minimum height at the withers of 70 cm for males and 65 cm for females (with no formal upper height limit)",
+      "Giant, heavily boned, muscular rectangular build slightly longer in body than tall at the withers",
+      "Minimum height at the withers of 70 cm for males and 65 cm for females, with no upper height limit",
       "Adult weight of 50 to 60 kg for males and 40 to 50 kg for females",
-      "Profuse ivory-white corded double coat covering head, body, limbs, and tail, providing weather insulation and bite protection",
-      "Broad head measuring approximately two-fifths of withers height, with a wide truncated muzzle, straight parallel planes, and tight black lips",
-      "Wide black nose with open nostrils and a complete scissor bite (level bite acceptable)",
-      "Dark brown almond-shaped eyes with grey or black eyelid rims",
-      "Medium-set, hanging elongated triangular drop ears with slightly rounded tips",
-      "Deep, broad, muscular chest with a slight abdominal tuck-up and wide, gently sloping rump",
-      "Low-set hanging tail reaching to the hocks with a slight upward or sideways curl at the tip, never raised higher than the back even in excitement",
-      "Large, strong feet with close arched toes and hard, elastic black or grey pads supporting an agile, light-footed stride"
+      "Heavy ivory-white corded double coat covering the whole body, longest over the croup, loin, and rear thighs (20 to 27 cm) and shortest on the lips and lower limbs (9 to 11 cm)",
+      "Broad head with a domed skull, wide blunt muzzle, black nose, tight black lips, and a complete scissor bite",
+      "Dark brown horizontally set eyes with tight dark grey or black eyelid rims",
+      "Medium-set hanging V- or U-shaped drop ears that stay pendant even when alert",
+      "Broad, deep, muscular chest and strong, moderately arched neck free of dewlap",
+      "Low-set pendant tail reaching the hocks with a slight upward bend at the tip, not carried above the back level even in motion",
+      "Large, strong paws with well-knit toes and thick slate-grey or black pads supporting a light, long-striding gait"
     ]
   },
 
   temperament: {
     traits: [
-      "Calm, steady, and dignified when surroundings are peaceful",
-      "Fiercely protective, courageous, and willing to leap instantly into defence of its family, livestock, or territory",
-      "Deeply independent thinker bred to assess threats and act without waiting for human commands",
-      "Naturally wary and suspicious of unfamiliar strangers, accepting invited guests once clearly introduced by its owner",
-      "Affectionate, gentle, and steadfastly loyal toward its immediate household",
-      "Slow to mature, often not reaching full emotional and behavioural adulthood until around three years of age",
-      "Can become overly territorial, noisy, or aggressive toward unfamiliar people and dogs without early socialization and structured obedience"
+      "Calm, poised, and quiet during the day while watching its territory from a resting vantage point, becoming keenly alert at night",
+      "Fearless, decisive protector that defends its family, livestock, or property silently and without hesitation",
+      "Strongly independent decision-maker bred to evaluate threats on its own rather than waiting for direction",
+      "Suspicious and reserved around unannounced strangers, yet willing to accept invited guests once clearly introduced by its owner",
+      "Devoted, gentle, and happiest when given family members, livestock, or household pets to watch over",
+      "Slow to mature emotionally, often not reaching full adult temperament until about three years of age",
+      "Can become overly territorial or reactive toward unfamiliar people and dogs without thorough early socialization and steady leadership"
     ],
 
     scores: {
@@ -168,7 +167,7 @@ export const komondor: Breed = {
   care: {
     exercise: {
       level:
-        "Moderate; despite its imposing size and explosive agility, adult Komondors do not demand frantic endurance running—they stay fit through steady daily walks, yard patrolling, and active engagement with their owner",
+        "Moderate; despite its great size and sudden burst of speed, a mature Komondor does not crave frantic endurance runs and stays conditioned through regular daily walks, yard patrolling, and mental engagement",
 
       minutesPerDay: {
         min: 45,
@@ -176,10 +175,10 @@ export const komondor: Breed = {
       },
 
       activities: [
-        "Structured daily leashed walks (two to three times daily if without a large fenced yard)",
-        "Free movement and patrolling inside a large, robustly fenced rural yard or acreage",
-        "Working livestock-guardian duties on farms or pastures",
-        "Obedience exercises and mental enrichment games that engage its sharp problem-solving mind"
+        "Structured daily leashed walks (two to three outings a day if without large fenced grounds)",
+        "Patrolling and free movement inside a spacious, securely fenced rural yard or pasture",
+        "Working livestock-guardian duties on farms or ranches",
+        "Short, varied obedience and problem-solving sessions that challenge its independent mind"
       ]
     },
 
@@ -187,32 +186,32 @@ export const komondor: Breed = {
       level: "High",
 
       brushing:
-        "Never brush a mature corded Komondor coat. Instead, as the puppy coat begins to clump into plates around nine to ten months of age, separate the mats by hand down to the skin into quarter-sized sections, and spend time every week splitting new root growth so individual cords stay neat and clean.",
+        "Never brush a corded Komondor coat. When the puppy coat starts clumping around nine to ten months of age, gently hand-split mats down to the skin into even sections, then spend time each week separating new growth at the roots so cords stay distinct and clean.",
 
       bathing:
-        "Bathe periodically using heavily diluted shampoo squeezed gently through the cords rather than rubbed vigorously; rinse thoroughly and dry with towels, high-velocity fans, or dryers, as thick cords can take two to three days to dry completely.",
+        "Wash periodically with well-diluted shampoo squeezed gently through the cords rather than scrubbed, rinse thoroughly, and dry using towels plus high-velocity dryers or floor fans—thick adult cords can take two to three days to dry completely.",
 
       notes: [
-        "Inspect down to the skin regularly during weekly cord separation, because fleas, ticks, burrs, and skin irritation hide easily beneath heavy cords.",
-        "Trim excess hair neatly between the foot pads and around the mouth and sanitary areas to keep the coat hygienic.",
-        "Check the hanging drop ears weekly for trapped moisture, wax, or debris, keeping the ear canals clean and dry to prevent ear infections.",
-        "Trim strong nails every few weeks and brush teeth several times weekly using canine enzymatic toothpaste."
+        "Check down to the skin weekly while splitting new cord growth, since fleas, ticks, burrs, and moist skin irritation hide easily beneath thick cords; spot-test topical dips or collars because some products can stain white hair.",
+        "Trim thick hair growing between the paw pads to prevent burrs, mats, and irritation, and keep hair neat around the mouth and sanitary zones.",
+        "Inspect the hanging drop ears weekly for trapped moisture, hair buildup, wax, or odor to help prevent ear infections.",
+        "Clip strong nails every few weeks and brush teeth several times weekly using canine enzymatic toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Challenging; highly intelligent and capable of reliable obedience, yet strongly independent, protective, and quick to turn obstinate if lessons feel dull or heavy-handed",
+        "Challenging; smart and quick to grasp new lessons, yet independent, easily bored by repetition, and protective enough to require firm, fair leadership",
 
       tips: [
-        "Begin formal obedience training early (around four to eight months of age) so the dog reliably follows commands well before reaching full giant size by one year.",
-        "Keep training sessions short, upbeat, varied, and built on genuine praise and fair, consistent boundaries—boredom triggers stubborn refusal.",
-        "Teach strict doorway manners and controlled greeting protocols so invited guests can enter safely under owner direction.",
-        "Avoid off-leash dog parks, as strong territorial and guarding instincts frequently clash with unfamiliar dogs."
+        "Start structured obedience early (around four to eight months of age) so reliable manners are established before the dog reaches giant adult size.",
+        "Keep training upbeat, creative, and brief with generous praise and fair, consistent boundaries—repetitive drills quickly trigger stubbornness.",
+        "Establish clear doorway and visitor routines early so invited guests can enter safely under owner control.",
+        "Skip crowded off-leash dog parks, where strong territorial and guardian instincts often clash with unfamiliar dogs."
       ],
 
       socialization:
-        "Extensive, positive socialization throughout puppyhood and adolescence is essential. Exposing the young dog calmly to varied people, novel places, and controlled interactions helps it distinguish genuine threats from ordinary visitors and prevents fearful or excessive reactivity."
+        "Extensive, calm, positive socialization across puppyhood and adolescence is vital—introducing varied people, places, and veterinary handling helps the growing guardian tell true threats apart from everyday visitors."
     },
 
     livingEnvironment: {
@@ -220,77 +219,77 @@ export const komondor: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Cool and cold continental climates, where the thick double-layered corded coat provides extraordinary natural weather insulation",
+        "Cool and cold continental climates, where the thick corded double coat gives exceptional insulation against harsh weather",
         "Temperate four-season climates",
-        "Hot or humid climates require air-conditioned indoor shelter, abundant shade, and cool drinking water, as the dense corded coat retains heat"
+        "Warm or humid climates require air-conditioned indoor rest, shade, moving air (many Komondors enjoy lying in front of a floor fan), and constant cool water"
       ],
 
       aloneTimeTolerance:
-        "Moderate to high; bred to patrol pastures autonomously overnight, mature adults handle independent time calmly, though they must live inside securely fenced territory and remain connected to their household."
+        "Moderate to high; bred to watch over flocks autonomously overnight, mature adults cope calmly with independent stretches as long as they are safely fenced and bonded with their household."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced large- or giant-breed dog food, using a controlled-growth giant-breed puppy formula during development.",
+      "Complete, balanced large- or giant-breed dog food, using a controlled-growth giant-breed puppy formula during skeletal development.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured small meals daily on a consistent schedule during early growth, transitioning carefully to protect developing giant-breed joints.",
+        "Three to four measured meals a day on a regular schedule during early growth to support steady giant-breed bone and joint development.",
       adult:
-        "Two measured meals daily (morning and evening) to support digestion and help reduce bloat risk.",
+        "Two measured meals a day (morning and evening) to aid digestion and help lower bloat risk.",
       senior:
-        "Two portion-controlled meals daily tailored for slower metabolism and joint maintenance."
+        "Two portion-controlled meals a day adjusted for slower metabolism and joint care."
     },
 
     guidelines:
-      "Measure every meal accurately—surprisingly for its colossal appearance, an adult Komondor is often a relatively modest, efficient eater compared with heavier giant breeds. Feed puppies a balanced giant-breed diet with controlled calcium and caloric density so bone growth proceeds steadily rather than too rapidly. Always divide adult rations into two smaller meals, enforce calm rest before and after eating, and provide fresh cool water continuously.",
+      "Measure every ration carefully—for its massive look, an adult Komondor is often a surprisingly moderate eater compared with heavier giant breeds. Feed puppies a balanced giant-breed formula with controlled calcium and energy so bones grow gradually rather than too fast. Split adult food into two smaller meals, enforce quiet rest before and after eating, and keep fresh water available at all times.",
 
     considerations: [
-      "Because this giant, deep-chested breed is vulnerable to gastric dilatation-volvulus (bloat), avoid single giant meals and restrict vigorous running for at least an hour before and after eating.",
-      "Keep the dog lean and well-muscled beneath the thick cords—feel the ribs weekly with your hands so gradual weight gain does not go unnoticed.",
-      "Avoid fatty table scraps and cooked bones, which risk gastrointestinal upset or pancreatitis.",
-      "Transition gradually between food formulas over five to seven days."
+      "As a giant, deep-chested breed prone to gastric dilatation-volvulus (bloat), avoid single large meals and skip vigorous running for at least an hour before and after feeding.",
+      "Check body condition with your hands beneath the heavy cords every week so excess weight does not hide under the coat.",
+      "Avoid fatty scraps and cooked bones that risk digestive upset or pancreatitis.",
+      "Switch diets gradually over five to seven days."
     ],
 
     note:
-      "Daily caloric needs vary significantly between active outdoor livestock guardians and lower-activity home companions. Consult a veterinarian to tailor feeding plans."
+      "Caloric requirements differ widely between outdoor working livestock guardians and calmer home companions; consult a veterinarian to set exact portions."
   },
 
   health: {
     overview:
-      "The Komondor is generally a sturdy, relatively healthy giant breed with a typical life expectancy of 10 to 12 years. Primary health priorities include giant-breed orthopedic and gastric risks—specifically hip dysplasia and life-threatening gastric dilatation-volvulus (bloat)—alongside ocular conditions such as entropion and cataracts. Molecular veterinary research has also identified an autosomal-recessive CUBN splice-site mutation causing inherited selective cobalamin (vitamin B12) malabsorption (Imerslund-Gräsbeck syndrome) in Komondors, which is preventable through pre-breeding DNA screening. Owners and veterinarians should also note that, like many livestock guardian breeds, Komondorok can show heightened sensitivity to anesthetics.",
+      "The Komondor is generally a resilient giant breed with a typical lifespan of 10 to 12 years. Key health priorities include giant-breed orthopedic and gastric risks—notably hip dysplasia and life-threatening gastric dilatation-volvulus (bloat)—alongside eye conditions such as entropion and cataracts. Molecular genetics research has also established an autosomal-recessive CUBN splice-site variant causing inherited selective cobalamin (vitamin B12) malabsorption (Imerslund-Gräsbeck syndrome) in Komondors, which is preventable through pre-breeding DNA screening. Veterinarians and owners should also remember that Komondors, like other livestock guardians, are often markedly sensitive to anesthetics.",
 
     commonConditions: [
-      "Inherited selective cobalamin (vitamin B12) malabsorption (Imerslund-Gräsbeck syndrome, CUBN-related) — a scientifically established autosomal-recessive metabolic disorder caused by a CUBN intron 55 splice-donor variant (c.8746+1G>A), producing juvenile failure to thrive, inappetence, vomiting or diarrhoea, weakness, megaloblastic anaemia, methylmalonic aciduria, and proteinuria; detected at mutant allele frequencies of 8.3% in North American and 4.5% in Hungarian Komondors, reversible with regular vitamin B12 injections and preventable via DNA testing",
-      "Gastric dilatation-volvulus (GDV / bloat) — a sudden, life-threatening distension and twisting of the stomach requiring emergency veterinary intervention, an inherent risk in giant, deep-chested breeds",
-      "Hip dysplasia — developmental laxity and malformation of the hip joints leading to osteoarthritis, monitored through mandatory pre-breeding radiographic screening",
-      "Entropion and other ocular disorders — inward rolling of the eyelids that irritates the cornea (correctable surgically) as well as cataracts, monitored through veterinary ophthalmologist examinations",
-      "Otitis externa (ear infections) and hidden external parasites — conformation-linked risks promoted by hanging drop ears and heavy cords that trap moisture, fleas, and ticks near the skin"
+      "Inherited selective cobalamin (vitamin B12) malabsorption (Imerslund-Gräsbeck syndrome, CUBN-related) — a scientifically established autosomal-recessive metabolic disorder caused by a CUBN intron 55 splice-donor variant (c.8746+1G>A), with signs typically appearing around 6 to 12 weeks of age once postnatal stores deplete (failure to thrive, chronic poor appetite, vomiting or diarrhea, weakness, non-regenerative megaloblastic anemia, methylmalonic aciduria, and proteinuria); found at mutant allele frequencies of 8.3% in North American and 4.5% in Hungarian Komondors, treatable with vitamin B12 injections and preventable via DNA testing",
+      "Gastric dilatation-volvulus (GDV / bloat) — a sudden, life-threatening stomach distension and rotation requiring immediate emergency surgery, a recognized risk in giant, deep-chested breeds",
+      "Hip dysplasia — developmental laxity and malformation of the hip joints that can lead to arthritis, actively monitored via pre-breeding radiographic evaluation",
+      "Entropion and other ocular disorders — inward-rolling eyelids that irritate the eye as well as cataracts, screened through veterinary ophthalmologist examinations",
+      "Otitis externa (ear infections) and hidden external parasites — conformation-linked risks promoted by hanging drop ears and dense cords that trap moisture, fleas, and ticks close to the skin"
     ],
 
     preventiveCare: [
-      "Confirm that breeding parents hold certified radiographic hip evaluations, current veterinary ophthalmologist eye clearances, and DNA testing for the CUBN c.8746+1G>A cobalamin malabsorption variant.",
-      "Feed two smaller adult meals daily, avoid vigorous exercise around mealtimes, and know the emergency signs of bloat (unproductive retching, restlessness, swollen abdomen).",
-      "Remind your veterinarian of livestock-guardian anesthetic sensitivity prior to any surgical procedure so anesthetics are carefully dosed to effect rather than strictly by body weight.",
-      "Maintain aggressive, consistent parasite prevention and part the cords regularly to inspect the skin for fleas, ticks, or moist hotspots.",
-      "Keep the hanging ears clean and thoroughly dry after bathing or wet weather, and schedule annual veterinary wellness exams."
+      "Verify that both breeding parents hold certified hip dysplasia radiographs (final evaluation at two years or older), current veterinary ophthalmologist eye exams, and DNA clearances for the CUBN c.8746+1G>A cobalamin malabsorption variant.",
+      "Divide adult food into two daily meals, avoid hard exercise around mealtimes, and learn emergency bloat signs (unproductive retching, restlessness, distended abdomen).",
+      "Alert your veterinarian to livestock-guardian anesthetic sensitivity before any procedure so anesthetics are carefully dosed to effect rather than strictly by body weight.",
+      "Maintain reliable year-round flea and tick prevention and part the cords weekly to inspect the skin for parasites or damp irritation.",
+      "Keep the hanging ears clean and dry after baths or wet weather, and schedule yearly veterinary wellness visits."
     ],
 
     recommendedScreenings: [
-      "Radiographic hip dysplasia evaluation prior to breeding (final evaluation at two years of age or older)",
-      "Ophthalmic examination by a board-certified veterinary ophthalmologist",
+      "Pre-breeding radiographic hip dysplasia evaluation (final evaluation at two years of age or older)",
+      "Eye examination by a board-certified veterinary ophthalmologist",
       "DNA test for inherited selective cobalamin malabsorption (CUBN c.8746+1G>A variant)"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental checks to keep the strong scissor bite and gums healthy.",
+      "Brush teeth several times weekly with dog-safe enzymatic toothpaste and schedule regular veterinary dental checks to keep its powerful scissor bite and gums healthy.",
 
     earCare:
-      "Inspect the medium-set hanging drop ears weekly for odour, moisture, wax, or redness, keeping the ear canals dry and clean with a veterinarian-approved solution.",
+      "Check the medium-set pendant drop ears every week for moisture, wax, odor, or redness, keeping the canals clean and dry with a veterinarian-approved cleaner.",
 
     skinCare:
-      "Inspect down to the skin weekly while separating new cord growth to catch fleas, ticks, trapped dirt, or damp hotspots early; always dry cords completely to the roots after bathing."
+      "Part the cords down to the skin weekly during root separation to catch fleas, ticks, burrs, or damp hotspots early, and always dry cords completely to the roots after bathing."
   },
 
   suitability: {
@@ -301,68 +300,68 @@ export const komondor: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Experienced large-breed or livestock-guardian handlers confident in calm, firm leadership and early obedience training",
-      "Farms, ranches, and rural estates with robust, secure fencing where the breed's protective guardian instincts are genuinely valued",
-      "Owners prepared to invest weekly hands-on time separating cords and managing lengthy bath-drying routines",
-      "Quiet households seeking a calm, fiercely loyal, intimidating estate protector rather than a social dog-park pet"
+      "Experienced large-breed or livestock-guardian owners confident in calm, consistent leadership and early obedience",
+      "Farms, ranches, and rural estates with sturdy fencing where strong territorial guarding instincts are valued",
+      "Owners willing to spend weekly hands-on time separating cords and managing multi-day bath drying",
+      "Quiet households looking for a calm, deeply loyal, imposing property guardian rather than a social dog-park companion"
     ],
 
     notIdealFor: [
-      "First-time dog owners or passive handlers unaccustomed to independent, dominant guardian dogs",
-      "Apartments, dense urban neighbourhoods, or busy homes with constant unannounced visitors and unsupervised children",
-      "Owners unwilling to learn corded-coat maintenance or pay for specialized grooming care",
-      "People expecting an outgoing dog that mixes freely with unfamiliar dogs at public dog parks"
+      "First-time dog owners or passive handlers unfamiliar with independent, powerful guardian breeds",
+      "Apartments, dense city neighborhoods, or busy homes with frequent unannounced guests and unsupervised visiting children",
+      "Owners unwilling to maintain a corded coat weekly or invest in specialized grooming care",
+      "People expecting a carefree dog that mingles with unfamiliar dogs at public dog parks"
     ]
   },
 
   funFacts: [
-    "In Hungarian, the plural of Komondor is 'Komondorok'—and its name is widely traced to 'Koman-dor,' meaning 'dog of the Cumans,' the nomadic steppe people who settled in Hungary in the thirteenth century.",
-    "The earliest known written mention of the Komondor appears in 1544 in Péter Kákonyi's Hungarian historical poem 'History of King Astiagis.'",
-    "The breed's massive ivory-white corded coat served a dual battlefield purpose on Hungarian sheep pastures: it camouflaged the giant guardian seamlessly among the flock and acted as thick, felt-like armour against wolf bites.",
-    "A mature Komondor's dense cords hold so much water that bathing and thoroughly drying a full adult coat with fans and dryers can take two to three days.",
-    "In 2018, veterinary geneticists identified a Komondor-specific splice-site mutation in the CUBN gene causing inherited vitamin B12 malabsorption, enabling simple DNA testing to protect future litters."
+    "In Hungarian, the plural of Komondor is 'Komondorok,' and the name is widely linked to 'Koman-dor,' meaning 'dog of the Cumans.'",
+    "The oldest known written record of the breed's name appears in 1544 in Péter Kákonyi's Hungarian historical poem 'History of King Astiagis.'",
+    "On Hungarian pastures, the giant ivory-white corded coat served two jobs at once: helping the dog blend seamlessly among sheep while shielding its neck and body from wolf bites.",
+    "Full adult cords hold so much water that washing and thoroughly drying a mature Komondor with towels, fans, and dryers can take two to three days—and many Komondors love lying upside-down in front of a floor fan.",
+    "In 2018, veterinary geneticists pinpointed a Komondor-specific splice-site variant in the CUBN gene behind inherited vitamin B12 malabsorption, allowing simple DNA screening to protect future litters."
   ],
 
   faq: [
     {
       question: "What is a Komondor?",
       answer:
-        "The Komondor is a giant, muscular Hungarian livestock guardian dog famous for its dense, full-length ivory-white corded coat, fearless protective instincts, and calm, steadfast devotion to its family and territory."
+        "The Komondor is a giant, muscular Hungarian livestock guardian dog famous for its dense, full-length ivory-white corded coat, fearless protective instincts, and calm devotion to its family and territory."
     },
     {
       question: "How tall and heavy is a Komondor?",
       answer:
-        "Adult males stand at least 70 cm at the withers and weigh 50 to 60 kg, while adult females stand at least 65 cm and weigh 40 to 50 kg, with no upper height limit."
+        "Adult males measure at least 70 cm at the withers and weigh 50 to 60 kg, while adult females measure at least 65 cm and weigh 40 to 50 kg, with no upper height limit."
     },
     {
       question: "How long does a Komondor live?",
       answer:
-        "With proper large-breed nutrition, preventive veterinary care, and bloat precautions, the Komondor typically lives 10 to 12 years."
+        "With balanced large-breed nutrition, preventive veterinary care, and bloat awareness, a Komondor typically lives 10 to 12 years."
     },
     {
       question: "Do Komondors shed, and how do you care for the corded coat?",
       answer:
-        "Once the cords mature around two years of age, loose undercoat hair stays locked inside the cords rather than shedding freely. You never brush a corded Komondor; instead, you hand-separate new root growth weekly and wash with diluted shampoo, allowing two to three days for full drying."
+        "Once mature cords form around age two, loose undercoat hair locks inside the cords rather than shedding freely, though an adult may occasionally drop a single cord. Never brush a corded Komondor; hand-separate new root growth weekly, bathe with diluted shampoo, and allow two to three days for complete drying."
     },
     {
       question: "Can a Komondor live in an apartment?",
       answer:
-        "No. Its giant size, powerful territorial guarding instincts, and potential for alert barking in high-traffic corridors make apartment or dense city living unsuitable; it belongs in a securely fenced rural or suburban property."
+        "No. Its giant size, strong territorial vigilance, and likelihood of alert barking in busy hallways make apartments unsuitable; it needs a securely fenced rural or spacious suburban property."
     },
     {
       question: "Is a Komondor good for first-time dog owners or families with young children?",
       answer:
-        "Not generally. Although gentle and loyal with their own families, Komondorok are independent, fiercely protective guardians that require experienced handling, strict early obedience training, and careful supervision around visiting children and strangers."
+        "Generally no. While gentle and devoted with their own household, Komondorok are independent, powerful guardians that demand experienced handling, early obedience training, and careful supervision around visiting children and strangers."
     },
     {
       question: "Are Komondors easy to train?",
       answer:
-        "They are highly intelligent and capable of reliable obedience when started early with upbeat, consistent positive training, but they were bred to make independent guarding decisions and quickly become stubborn if bored or handled harshly."
+        "They are smart and capable of solid obedience when started early with upbeat, varied, reward-based training, but they were bred to think independently and quickly grow stubborn if bored or handled harshly."
     },
     {
       question: "What are the main health concerns for a Komondor?",
       answer:
-        "Key health priorities include bloat (gastric dilatation-volvulus), hip dysplasia, eye conditions such as entropion and cataracts, ear infections, and an inherited CUBN-related vitamin B12 (cobalamin) malabsorption disorder preventable through DNA testing."
+        "Primary health concerns include bloat (gastric dilatation-volvulus), hip dysplasia, eye conditions such as entropion and cataracts, ear infections, anesthetic sensitivity, and an inherited CUBN-related vitamin B12 (cobalamin) malabsorption disorder preventable via DNA testing."
     }
   ],
 
@@ -371,20 +370,30 @@ export const komondor: Breed = {
     "fci-komondor-nomenclature",
     "akc-komondor-breed-standard",
     "akc-komondor-breed-profile",
+    "rkc-komondor-breed-standard",
     "kca-about-the-komondor",
     "kca-komondor-faq",
     "pubmed-fyfe-2018-komondor-cubn-cobalamin",
+    "omia-001786-9615-cobalamin-cubn",
     "wikimedia-komondor-img-0329-kuosa",
-    "wikimedia-komondor-laitinen"
+    "wikimedia-komondor-laitinen",
+    "natureserve-canis-lupus-familiaris",
+    "the-dog-api"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Canis lupus familiaris Linnaeus, 1758 (ITIS TSN 726821)"
+        }
+      ],
+      verifiedOn: "2026-12-02",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Domestic dog taxonomic classification verified via NatureServe Explorer (ITIS TSN 726821)."
     },
 
     alternateNames: {
@@ -394,10 +403,16 @@ export const komondor: Breed = {
           id: "akc-komondor-breed-profile",
           role: "verified",
           locator: "About the Breed: Notes Hungarian plural 'Komondorok'"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.alt_names: Hungarian Sheepdog, Mop Dog"
         }
       ],
-      verifiedOn: "2026-11-20",
-      note: "Komondorok is the Hungarian plural confirmed by AKC; Hungarian Sheepdog is a common historical English descriptor."
+      verifiedOn: "2026-12-02",
+      note:
+        "Komondorok confirmed by AKC; Hungarian Sheepdog and Mop Dog cross-checked with The Dog API."
     },
 
     group: {
@@ -406,17 +421,28 @@ export const komondor: Breed = {
         {
           id: "fci-komondor-official-standard",
           role: "verified",
-          locator: "FCI Classification: Group 1 Sheepdogs and Cattledogs (except Swiss Cattledogs); Section 1 Sheepdogs; Without working trial"
+          locator:
+            "FCI Classification: Group 1 Sheepdogs and Cattledogs (except Swiss Cattledogs); Section 1 Sheepdogs; Without working trial"
         },
         {
           id: "akc-komondor-breed-standard",
           role: "verified",
           locator: "AKC Working Group classification"
+        },
+        {
+          id: "rkc-komondor-breed-standard",
+          role: "verified",
+          locator: "Royal Kennel Club Pastoral Group classification"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.breed_group: Working"
         }
       ],
-      verifiedOn: "2026-11-20",
+      verifiedOn: "2026-12-02",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group label follows FCI Group 1 without prohibited registry/section/working-trial phrasing; AKC and The Dog API classify in Working, and RKC in Pastoral."
     },
 
     origin: {
@@ -431,10 +457,15 @@ export const komondor: Breed = {
           id: "fci-komondor-nomenclature",
           role: "verified",
           locator: "Country of origin: Hungary"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.origin: Hungary"
         }
       ],
-      verifiedOn: "2026-11-20",
-      note: "Country of origin verified from FCI Standard No. 53."
+      verifiedOn: "2026-12-02",
+      note: "Country of origin verified from FCI Standard No. 53 and The Dog API."
     },
 
     "origin.region": {
@@ -442,7 +473,7 @@ export const komondor: Breed = {
       sources: [],
       verifiedOn: null,
       note:
-        "FCI Standard No. 53 and AKC specify Hungary as a whole without limiting the breed to a single modern founding province."
+        "FCI Standard No. 53, AKC, and RKC specify Hungary as a whole without narrowing origin to a single modern province."
     },
 
     overview: {
@@ -451,22 +482,36 @@ export const komondor: Breed = {
         {
           id: "fci-komondor-official-standard",
           role: "verified",
-          locator: "GENERAL APPEARANCE, UTILIZATION, BEHAVIOUR/TEMPERAMENT, COAT, COLOUR"
+          locator:
+            "GENERAL APPEARANCE, UTILIZATION, BRIEF HISTORICAL SUMMARY, BEHAVIOUR/TEMPERAMENT, COAT, COLOUR"
         },
         {
           id: "akc-komondor-breed-profile",
           role: "verified",
-          locator: "About the Breed & History: Hungarian flock guardian, corded white coat, agile light-footed gait"
+          locator:
+            "About the Breed & History: Hungarian flock guardian, corded white coat, agile light-footed gait"
+        },
+        {
+          id: "rkc-komondor-breed-standard",
+          role: "verified",
+          locator:
+            "General appearance, characteristics, light long-striding movement"
         },
         {
           id: "kca-about-the-komondor",
           role: "verified",
-          locator: "Temperament, agility, late maturity (3 years), livestock-guardian instincts"
+          locator:
+            "History (16th-century records, WWII near-extinction), temperament, agility, late maturity (3 years), livestock-guardian instincts"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description and breed.history"
         }
       ],
-      verifiedOn: "2026-11-20",
+      verifiedOn: "2026-12-02",
       note:
-        "Synthesized in original prose from FCI Standard No. 53, AKC, and Komondor Club of America resources."
+        "Written in original prose from FCI Standard No. 53, AKC, RKC, KCA, and The Dog API."
     },
 
     physical: {
@@ -475,17 +520,25 @@ export const komondor: Breed = {
         {
           id: "fci-komondor-official-standard",
           role: "verified",
-          locator: "GENERAL APPEARANCE, HEAD, BODY, TAIL, LIMBS, COAT, COLOUR (ivory white), SIZE AND WEIGHT"
+          locator:
+            "GENERAL APPEARANCE, HEAD, BODY, TAIL, LIMBS, COAT (length gradient 20-27 cm croup/loin/thighs to 9-11 cm lips/lower limbs), COLOUR (ivory white), SIZE AND WEIGHT"
         },
         {
           id: "akc-komondor-breed-standard",
           role: "verified",
-          locator: "Head (2/5 height), Muzzle (2/5 head), Tight black lips, Eyes, Ears, Tail, Feet, Corded coat, White colour, Grey skin, Disqualifications"
+          locator:
+            "Head, Muzzle, Tight black lips, Eyes, Ears, Tail, Feet, Corded coat, White colour, Grey skin"
+        },
+        {
+          id: "rkc-komondor-breed-standard",
+          role: "verified",
+          locator:
+            "Always white coat, grey skin preferred (pink permissible), dark closely fitting eye rims, U-shaped hanging ears, neck without dewlap, light long-striding gait"
         }
       ],
-      verifiedOn: "2026-11-20",
+      verifiedOn: "2026-12-02",
       note:
-        "Conformation, corded coat development by age two, ivory-white coloration, tight black lips, and low-set tail carriage follow FCI Standard No. 53 and AKC Standard."
+        "Conformation, corded coat lengths, ivory-white coloration, tight black lips, and low-set tail carriage follow FCI Standard No. 53, AKC, and RKC. The Dog API's generic species-wide colour list is excluded; only ivory white is accepted."
     },
 
     "physical.height": {
@@ -494,12 +547,19 @@ export const komondor: Breed = {
         {
           id: "fci-komondor-official-standard",
           role: "verified",
-          locator: "SIZE AND WEIGHT: HEIGHT AT WITHERS: Dogs: Minimum 70 cm. Bitches: Minimum 65 cm."
+          locator:
+            "SIZE AND WEIGHT: HEIGHT AT WITHERS: Dogs: Minimum 70 cm. Bitches: Minimum 65 cm."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator:
+            "breed.height.metric: Males 70-80 cm, Females 65-70 cm"
         }
       ],
-      verifiedOn: "2026-11-20",
+      verifiedOn: "2026-12-02",
       note:
-        "Minimum heights preserved verbatim in centimetres (70 cm males, 65 cm females) from FCI Standard No. 53. (AKC separately publishes minimum 27.5 inches for males and 25.5 inches for females, also without an upper limit)."
+        "Minimum heights preserved verbatim in centimetres (70 cm males, 65 cm females; no upper limit) from FCI Standard No. 53, taking precedence over The Dog API upper bounds (80 cm males, 70 cm females). AKC separately publishes minimum 27.5 inches (males) and 25.5 inches (females)."
     },
 
     "physical.height.male.max": {
@@ -513,7 +573,7 @@ export const komondor: Breed = {
       ],
       verifiedOn: null,
       note:
-        "Neither FCI Standard No. 53 nor the AKC Official Standard specifies an upper height limit for males."
+        "Neither FCI Standard No. 53 nor the AKC Official Standard sets an upper height limit for males (The Dog API lists an informal 80 cm upper figure)."
     },
 
     "physical.height.female.max": {
@@ -527,7 +587,7 @@ export const komondor: Breed = {
       ],
       verifiedOn: null,
       note:
-        "Neither FCI Standard No. 53 nor the AKC Official Standard specifies an upper height limit for females."
+        "Neither FCI Standard No. 53 nor the AKC Official Standard sets an upper height limit for females (The Dog API lists an informal 70 cm upper figure)."
     },
 
     "physical.weight": {
@@ -536,12 +596,18 @@ export const komondor: Breed = {
         {
           id: "fci-komondor-official-standard",
           role: "verified",
-          locator: "WEIGHT: Dogs: 50 – 60 kg. Bitches: 40 – 50 kg."
+          locator: "WEIGHT: Dogs: 50 - 60 kg. Bitches: 40 - 50 kg."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator:
+            "breed.weight.metric: Males 45-59 kg, Females 36-50 kg"
         }
       ],
-      verifiedOn: "2026-11-20",
+      verifiedOn: "2026-12-02",
       note:
-        "Preserved verbatim in published unit of kilograms (50 to 60 kg males, 40 to 50 kg females) from FCI Standard No. 53. (AKC separately publishes 100 pounds or more for males and 80 pounds or more for females)."
+        "Preserved verbatim in published kilograms (50 to 60 kg males, 40 to 50 kg females) from FCI Standard No. 53, taking precedence over The Dog API (45-59 kg males, 36-50 kg females). AKC separately publishes 100 pounds or more (males) and 80 pounds or more (females)."
     },
 
     "physical.lifespanYears": {
@@ -551,10 +617,15 @@ export const komondor: Breed = {
           id: "akc-komondor-breed-profile",
           role: "verified",
           locator: "Life Expectancy: 10-12 years"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.life_span: 10-12 years"
         }
       ],
-      verifiedOn: "2026-11-20",
-      note: "Verified from AKC breed profile."
+      verifiedOn: "2026-12-02",
+      note: "Verified across AKC breed profile and The Dog API (10-12 years)."
     },
 
     "physical.sheddingLevel": {
@@ -563,10 +634,17 @@ export const komondor: Breed = {
         {
           id: "akc-komondor-breed-profile",
           role: "verified",
-          locator: "Shedding Level & Coat Grooming: mature corded coat locks loose hair into cords rather than shedding freely"
+          locator:
+            "Shedding Level & Coat Grooming: mature corded coat locks loose hair into cords rather than shedding freely"
+        },
+        {
+          id: "kca-about-the-komondor",
+          role: "verified",
+          locator:
+            "Adult Komondors do not shed in the usual sense, though they may occasionally lose an entire cord"
         }
       ],
-      verifiedOn: "2026-11-20",
+      verifiedOn: "2026-12-02",
       note: null
     },
 
@@ -577,10 +655,15 @@ export const komondor: Breed = {
           id: "akc-komondor-breed-standard",
           role: "verified",
           locator: "Muzzle: Lips are tight and are black in color."
+        },
+        {
+          id: "fci-komondor-official-standard",
+          role: "verified",
+          locator: "Lips: Black, tightly fitting to mouth and jaw bones."
         }
       ],
-      verifiedOn: "2026-11-20",
-      note: "Tight-fitting black lips prevent heavy drooling."
+      verifiedOn: "2026-12-02",
+      note: "Tight-fitting black lips keep drooling low."
     },
 
     "temperament.traits": {
@@ -589,20 +672,29 @@ export const komondor: Breed = {
         {
           id: "fci-komondor-official-standard",
           role: "verified",
-          locator: "BEHAVIOUR/TEMPERAMENT: Courageous flock guardian, independent, suspicious of strangers, devoted to master"
+          locator:
+            "BEHAVIOUR/TEMPERAMENT: Courageous flock guardian, defends silently, suspicious of strangers, rests watching area by day and alert at night, devoted to master"
         },
         {
-          id: "akc-komondor-breed-standard",
+          id: "rkc-komondor-breed-standard",
           role: "verified",
-          locator: "General Appearance & Temperament: Dignity, courageous demeanor, independent livestock guardian"
+          locator:
+            "Characteristics & Temperament: Excellent guard, wary of strangers, faithful and devoted, strong sharp guard dog"
         },
         {
           id: "kca-about-the-komondor",
           role: "verified",
-          locator: "TEMPERAMENT: Calm and steady when normal, leaps to defend charges, independent thinker, wary of strangers yet accepts welcome guests, late maturity (~3 years)"
+          locator:
+            "Calm and steady when normal, thrives on responsibility for charges, leaps to defend, independent thinker, wary of strangers yet accepts welcome guests, late maturity (~3 years)"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator:
+            "breed.temperament: Loyal, protective, independent, courageous, calm"
         }
       ],
-      verifiedOn: "2026-11-20",
+      verifiedOn: "2026-12-02",
       note: null
     },
 
@@ -612,12 +704,13 @@ export const komondor: Breed = {
         {
           id: "akc-komondor-breed-profile",
           role: "cited",
-          locator: "Breed Traits: Independent, protective, reserved with strangers, self-willed trainability"
+          locator:
+            "Breed Traits: Independent, protective, reserved with strangers, self-willed trainability"
         }
       ],
       verifiedOn: null,
       note:
-        "Editorial 1–5 estimates reflecting documented livestock-guardian protectiveness, high independence, stranger reserve, and moderate daily energy."
+        "Editorial 1-5 estimates reflecting documented livestock-guardian protectiveness, high independence, stranger reserve, and moderate daily energy."
     },
 
     care: {
@@ -626,12 +719,14 @@ export const komondor: Breed = {
         {
           id: "akc-komondor-breed-profile",
           role: "cited",
-          locator: "Cord separation at 9-10 months, dilute shampoo bathing, early obedience before age one, avoiding dog parks"
+          locator:
+            "Cord separation at 9-10 months, dilute shampoo bathing, early obedience before age one, avoiding dog parks"
         },
         {
           id: "kca-about-the-komondor",
           role: "cited",
-          locator: "Weekly cord separation, early training (4-8 months), socialization, parasite checks"
+          locator:
+            "Weekly cord separation, early training (4-8 months), paw-pad hair trimming, spot-testing flea products, floor fan drying, socialization"
         }
       ],
       verifiedOn: null,
@@ -645,15 +740,17 @@ export const komondor: Breed = {
         {
           id: "akc-komondor-breed-profile",
           role: "verified",
-          locator: "Exercise: Free-running in a large securely fenced yard, walks, and playing; dog parks often unsuitable"
+          locator:
+            "Exercise: Free-running in a large securely fenced yard, walks, and playing; dog parks often unsuitable"
         },
         {
           id: "kca-komondor-faq",
           role: "verified",
-          locator: "Exercise: Adults often exercise by accompanying owners around property or 2-3 daily walks if without a fenced yard"
+          locator:
+            "Exercise: Adults often exercise by accompanying owners around property or 2-3 daily walks if without a fenced yard"
         }
       ],
-      verifiedOn: "2026-11-20",
+      verifiedOn: "2026-12-02",
       note: null
     },
 
@@ -671,7 +768,8 @@ export const komondor: Breed = {
         {
           id: "kca-komondor-faq",
           role: "cited",
-          locator: "Giant size, protective vigilance, and risk of excessive barking if constantly perceiving corridor threats"
+          locator:
+            "Giant size, protective vigilance, and risk of excessive barking if constantly perceiving corridor threats"
         }
       ],
       verifiedOn: null,
@@ -693,7 +791,7 @@ export const komondor: Breed = {
           locator: "Notes fenced yard or large run suitability"
         }
       ],
-      verifiedOn: "2026-11-20",
+      verifiedOn: "2026-12-02",
       note: null
     },
 
@@ -703,11 +801,19 @@ export const komondor: Breed = {
         {
           id: "akc-komondor-breed-standard",
           role: "cited",
-          locator: "Dense, heavy protective double corded coat; Hungarian continental origin"
+          locator:
+            "Dense, heavy protective double corded coat; Hungarian continental origin"
+        },
+        {
+          id: "kca-about-the-komondor",
+          role: "cited",
+          locator:
+            "Cords insulate and allow air movement; Komondors enjoy moving air such as lying in front of a floor fan"
         }
       ],
       verifiedOn: null,
-      note: "General climate guidance based on Hungarian plains origin and heavy heat-retaining corded double coat."
+      note:
+        "General climate guidance based on Hungarian plains origin and heavy corded double coat."
     },
 
     "care.livingEnvironment.aloneTimeTolerance": {
@@ -716,7 +822,8 @@ export const komondor: Breed = {
         {
           id: "kca-about-the-komondor",
           role: "cited",
-          locator: "Bred to guard flocks independently without constant human direction"
+          locator:
+            "Bred to guard flocks independently without constant human direction"
         }
       ],
       verifiedOn: null,
@@ -741,7 +848,8 @@ export const komondor: Breed = {
       reliability: "general_guidance",
       sources: [],
       verifiedOn: null,
-      note: "Standard giant-breed life-stage feeding schedule dividing adult rations into two daily meals."
+      note:
+        "Standard giant-breed life-stage feeding schedule dividing adult rations into two daily meals."
     },
 
     "health.overview": {
@@ -750,22 +858,31 @@ export const komondor: Breed = {
         {
           id: "akc-komondor-breed-profile",
           role: "verified",
-          locator: "Health: Generally healthy; OFA hip dysplasia certification, KCA eye health certifications, and bloat (GDV) awareness."
+          locator:
+            "Health: Generally healthy; OFA hip dysplasia certification, KCA eye health certifications, and bloat (GDV) awareness."
         },
         {
           id: "kca-about-the-komondor",
           role: "verified",
-          locator: "External parasites under heavy coat, anesthetic sensitivity (dose to effect, never strictly by weight), and surgical management of entropion/orthopedic care."
+          locator:
+            "External parasites under heavy coat, anesthetic sensitivity (dose to effect, never strictly by weight), and surgical management of entropion/orthopedic care."
         },
         {
           id: "pubmed-fyfe-2018-komondor-cubn-cobalamin",
           role: "verified",
-          locator: "BMC Vet Res 2018;14(1):418 (PMID 30591068): Autosomal-recessive CUBN intron 55 splice-donor variant (c.8746+1G>A) causing inherited selective cobalamin malabsorption in Komondors (allele frequencies 8.3% North America, 4.5% Hungary)."
+          locator:
+            "BMC Vet Res 2018;14(1):418 (PMID 30591068): Autosomal-recessive CUBN intron 55 splice-donor variant (c.8746+1G>A) causing inherited selective cobalamin malabsorption in Komondors (allele frequencies 8.3% North America, 4.5% Hungary)."
+        },
+        {
+          id: "omia-001786-9615-cobalamin-cubn",
+          role: "verified",
+          locator:
+            "OMIA:001786-9615 (Variant ID 1036): CUBN-related intestinal cobalamin malabsorption in Komondor (VBO_0200779); signs begin around 6-12 weeks of age."
         }
       ],
-      verifiedOn: "2026-11-20",
+      verifiedOn: "2026-12-02",
       note:
-        "Combines peer-reviewed molecular genetics research with AKC and KCA health guidance without naming registries or clubs in user-facing text."
+        "Combines peer-reviewed molecular genetics research and OMIA with AKC and KCA health guidance without naming registries or clubs in user-facing text."
     },
 
     "health.commonConditions": {
@@ -774,12 +891,20 @@ export const komondor: Breed = {
         {
           id: "pubmed-fyfe-2018-komondor-cubn-cobalamin",
           role: "verified",
-          locator: "Inherited selective cobalamin malabsorption (CUBN c.8746+1G>A; Imerslund-Gräsbeck syndrome)"
+          locator:
+            "Inherited selective cobalamin malabsorption (CUBN c.8746+1G>A; Imerslund-Gräsbeck syndrome)"
+        },
+        {
+          id: "omia-001786-9615-cobalamin-cubn",
+          role: "verified",
+          locator:
+            "OMIA:001786-9615 (Variant ID 1036): clinical onset 6-12 weeks, failure to thrive, chronic inappetence, nonregenerative anemia"
         },
         {
           id: "akc-komondor-breed-profile",
           role: "verified",
-          locator: "Hip dysplasia, eye conditions, and gastric dilatation-volvulus (bloat)"
+          locator:
+            "Hip dysplasia, eye conditions, and gastric dilatation-volvulus (bloat)"
         },
         {
           id: "kca-about-the-komondor",
@@ -787,7 +912,7 @@ export const komondor: Breed = {
           locator: "External parasites hidden in dense cords and anesthetic sensitivity"
         }
       ],
-      verifiedOn: "2026-11-20",
+      verifiedOn: "2026-12-02",
       note:
         "Distinguishes molecularly established CUBN cobalamin malabsorption from giant-breed orthopedic/gastric risks and conformation-linked ear/parasite precautions."
     },
@@ -798,7 +923,8 @@ export const komondor: Breed = {
         {
           id: "kca-about-the-komondor",
           role: "cited",
-          locator: "Anesthetic dosing to effect, rigorous flea/tick skin checks beneath cords"
+          locator:
+            "Anesthetic dosing to effect, rigorous flea/tick skin checks beneath cords"
         },
         {
           id: "kca-komondor-faq",
@@ -821,7 +947,8 @@ export const komondor: Breed = {
         {
           id: "akc-komondor-breed-profile",
           role: "verified",
-          locator: "OFA hip dysplasia certification and parent-club eye health certifications"
+          locator:
+            "OFA hip dysplasia certification and parent-club eye health certifications"
         },
         {
           id: "kca-komondor-faq",
@@ -831,12 +958,19 @@ export const komondor: Breed = {
         {
           id: "pubmed-fyfe-2018-komondor-cubn-cobalamin",
           role: "verified",
-          locator: "Conclusion: Recommends DNA testing Komondors intended for breeding for the CUBN c.8746+1G>A variant."
+          locator:
+            "Conclusion: Recommends DNA testing Komondors intended for breeding for the CUBN c.8746+1G>A variant."
+        },
+        {
+          id: "omia-001786-9615-cobalamin-cubn",
+          role: "verified",
+          locator:
+            "Recommends genetic testing for breeding animals to avoid mating two carriers"
         }
       ],
-      verifiedOn: "2026-11-20",
+      verifiedOn: "2026-12-02",
       note:
-        "Summarizes KCA/AKC clinical screening guidelines and peer-reviewed CUBN DNA test recommendations without naming clubs or registries in user-facing text."
+        "Summarizes KCA/AKC clinical screening guidelines and peer-reviewed/OMIA CUBN DNA test recommendations without naming clubs or registries in user-facing text."
     },
 
     "health.dentalCare": {
@@ -845,7 +979,8 @@ export const komondor: Breed = {
         {
           id: "akc-komondor-breed-standard",
           role: "cited",
-          locator: "Bite: Scissors (level acceptable); three or more missing teeth is a disqualification."
+          locator:
+            "Bite: Scissors (level acceptable); three or more missing teeth is a disqualification."
         }
       ],
       verifiedOn: null,
@@ -859,6 +994,11 @@ export const komondor: Breed = {
           id: "akc-komondor-breed-standard",
           role: "cited",
           locator: "Ears: Elongated triangle, medium-set and hanging."
+        },
+        {
+          id: "kca-about-the-komondor",
+          role: "cited",
+          locator: "Hanging ears restrict air circulation and need routine cleaning."
         }
       ],
       verifiedOn: null,
@@ -871,7 +1011,8 @@ export const komondor: Breed = {
         {
           id: "kca-about-the-komondor",
           role: "cited",
-          locator: "Regular skin checks beneath heavy cords for fleas, ticks, and trapped dirt."
+          locator:
+            "Regular skin checks beneath heavy cords for fleas, ticks, and trapped dirt."
         }
       ],
       verifiedOn: null,
@@ -884,7 +1025,8 @@ export const komondor: Breed = {
         {
           id: "kca-about-the-komondor",
           role: "cited",
-          locator: "Independent livestock guardian instincts, high coat maintenance, strict socialization needs"
+          locator:
+            "Independent livestock guardian instincts, high coat maintenance, strict socialization needs"
         },
         {
           id: "akc-komondor-breed-profile",
@@ -903,21 +1045,25 @@ export const komondor: Breed = {
         {
           id: "akc-komondor-breed-profile",
           role: "verified",
-          locator: "Hungarian plural 'Komondorok'; thick white cords protecting against wolves"
+          locator:
+            "Hungarian plural 'Komondorok'; thick white cords protecting against wolves"
         },
         {
           id: "kca-about-the-komondor",
           role: "verified",
-          locator: "Heavy corded coat camouflage and drying/care demands"
+          locator:
+            "Heavy corded coat camouflage, drying demands, and enjoying lying in front of a floor fan"
         },
         {
           id: "pubmed-fyfe-2018-komondor-cubn-cobalamin",
           role: "verified",
-          locator: "2018 discovery of Komondor-specific CUBN splice-site mutation for vitamin B12 malabsorption"
+          locator:
+            "2018 discovery of Komondor-specific CUBN splice-site mutation for vitamin B12 malabsorption"
         }
       ],
-      verifiedOn: "2026-11-20",
-      note: "Verified linguistic, historical, coat-function, and veterinary genetics facts."
+      verifiedOn: "2026-12-02",
+      note:
+        "Verified linguistic, historical, coat-function, and veterinary genetics facts."
     },
 
     faq: {
@@ -926,7 +1072,8 @@ export const komondor: Breed = {
         {
           id: "fci-komondor-official-standard",
           role: "verified",
-          locator: "Origin (Hungary), minimum height (70 cm males / 65 cm females), weight (50-60 kg males / 40-50 kg females)"
+          locator:
+            "Origin (Hungary), minimum height (70 cm males / 65 cm females), weight (50-60 kg males / 40-50 kg females)"
         },
         {
           id: "akc-komondor-breed-profile",
@@ -936,19 +1083,25 @@ export const komondor: Breed = {
         {
           id: "kca-about-the-komondor",
           role: "verified",
-          locator: "Independent guardian temperament, early training, and rural suitability"
+          locator:
+            "Independent guardian temperament, anesthetic sensitivity, early training, and rural suitability"
         },
         {
           id: "pubmed-fyfe-2018-komondor-cubn-cobalamin",
           role: "verified",
           locator: "CUBN-related inherited selective cobalamin malabsorption"
+        },
+        {
+          id: "omia-001786-9615-cobalamin-cubn",
+          role: "verified",
+          locator: "OMIA:001786-9615 CUBN cobalamin malabsorption in Komondor"
         }
       ],
-      verifiedOn: "2026-11-20",
+      verifiedOn: "2026-12-02",
       note:
-        "FAQ answers synthesize FCI Standard No. 53, AKC, KCA, and peer-reviewed genetics research without naming registries in user-facing prose."
+        "FAQ answers synthesize FCI Standard No. 53, AKC, KCA, Fyfe et al. (2018), and OMIA without naming registries in user-facing text."
     }
   },
 
-  updatedOn: "2026-11-20"
+  updatedOn: "2026-12-02"
 };

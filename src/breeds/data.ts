@@ -294,6 +294,8 @@ import { hygenhund } from "./hygenhund";
 import { australian_shepherd } from "./australian_shepherd";
 import { czechoslovak_wolfdog } from "./czechoslovak_wolfdog";
 import { cesky_terrier } from "./cesky_terrier";
+import { otterhound } from "./otterhound";
+import { russo_european_laika } from "./russo_european_laika";
 
 
 export const breedData: readonly Breed[] = [
@@ -587,4 +589,6 @@ export const breedData: readonly Breed[] = [
   australian_shepherd,
   czechoslovak_wolfdog,
   cesky_terrier,
+  otterhound,
+  russo_european_laika,
 ];

@@ -8,12 +8,13 @@ export const wetterhoun: Breed = {
   alternateNames: [
     "Frisian Water Dog",
     "Otterhoun",
+    "Dutch Spaniel",
     "Chien d'Eau Frison",
-    "Friesischer Wasserhund"
+    "Friesischer Wasserhund",
+    "Perro de Agua Frisón"
   ],
 
-  group:
-    "Retrievers, Flushing Dogs, and Water Dogs; Section 3 — Water Dogs (with working trial)",
+  group: "Retrievers, Flushing Dogs, and Water Dogs",
 
   origin: {
     country: "The Netherlands",
@@ -27,7 +28,7 @@ export const wetterhoun: Breed = {
         "https://commons.wikimedia.org/wiki/File:Wetterhoun0002.jpg",
       title: "Wetterhoun0002.jpg",
       description:
-        "An adult black Wetterhoun standing outdoors, clearly showing its dense, tight curly coat, short-haired head and legs, and moderately low-set trowel-shaped ears.",
+        "An adult black Wetterhoun standing outside, showing its tightly packed body curls, short smooth hair across the face and legs, and flat-lying, trowel-shaped ears.",
       creator: "23dingenvoormusea",
       uploader: "23dingenvoormusea",
       capturedOn: "2010-09-29",
@@ -38,7 +39,7 @@ export const wetterhoun: Breed = {
       attribution:
         "Photo by 23dingenvoormusea, Wikimedia Commons, CC BY 3.0. Source: https://commons.wikimedia.org/wiki/File:Wetterhoun0002.jpg. License: https://creativecommons.org/licenses/by/3.0/. Changes, if any, must be indicated.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-20"
+      metadataCheckedOn: "2026-12-02"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Wetterhoun_aka_Frisian_Waterdog.JPG",
@@ -46,7 +47,7 @@ export const wetterhoun: Breed = {
         "https://commons.wikimedia.org/wiki/File:Wetterhoun_aka_Frisian_Waterdog.JPG",
       title: "Wetterhoun aka Frisian Waterdog.JPG",
       description:
-        "A brown-and-white female Wetterhoun viewed in profile, highlighting its compact square build, tightly curled water-resistant body coat, and spiral tail carried over the croup.",
+        "Side view of a brown-and-white female Wetterhoun showing its square frame, dense curly water-repellent body hair, and tightly curled tail resting over the rump.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2013-12-14",
@@ -57,27 +58,27 @@ export const wetterhoun: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Wetterhoun_aka_Frisian_Waterdog.JPG. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-20"
+      metadataCheckedOn: "2026-12-02"
     }
   ],
 
   overview: {
     summary:
-      "A sturdy, square-built, and fiercely determined water dog from Friesland in the Netherlands, distinguished by its tight, greasy curly coat, spiral tail, and watchful yet affectionate household nature.",
+      "A rugged, square-framed Dutch water dog from the lakes of Friesland, recognized by its firm, oily body curls, tightly spiraled tail, independent grit outdoors, and calm devotion at home.",
 
     description:
-      "The Wetterhoun—widely known in English as the Frisian Water Dog—is a powerful, squarely proportioned working dog built for demanding, icy aquatic hunts without appearing clumsy. Except on the head and legs, which carry short smooth hair, the entire body is cloaked in dense, firm bundles of coarse, naturally greasy curls that insulate the dog in freezing canals and marshlands. Its robust head pairs a broad, slightly arched skull and parallel muzzle with slightly oblique oval eyes that give a serious, almost grim look, framed by smooth-hanging, mason's-trowel-shaped drop ears whose curls shorten toward the tips. A signature ornament of the breed is its long tail rolled tightly into a spiral over or beside the croup. At work, the Wetterhoun is persistent, self-willed, and eager to dispatch vermin. At home, however, it is remarkably calm, gentle, humorous, and deeply loyal—tolerant with family members while staying naturally reserved and quietly vigilant around strangers.",
+      "Often called the Frisian Water Dog in English, the Wetterhoun is a solidly muscled, squarely proportioned working dog built for cold-water fieldwork without looking heavy or awkward. Short, flat hair covers the head and limbs, while the rest of the body wears dense bundles of coarse, naturally oily curls that shed icy water and protect against reeds and brambles. Its strong head features a gently rounded skull, a straight muzzle, and slightly slanted oval eyes that lend a serious expression, flanked by close-fitting drop ears shaped like a mason's trowel whose curls taper to short hair over the lower third. A long tail coiled in a firm spiral over or beside the rump finishes the silhouette. Outdoors, this breed is determined, nose-driven, and relentless on a trail; indoors, it settles quietly, showing gentle affection and playful humor toward its household while remaining naturally cautious around unfamiliar visitors.",
 
     history:
-      "Native to the northern Dutch province of Friesland, the Wetterhoun is believed to have descended from water-hunting dogs brought to the Low Countries by travellers or sailors from regions bordering the Baltic Sea. Throughout the nineteenth and twentieth centuries, Frisian farmers and hunters prized these rugged dogs for pursuing otters and small predators in frigid waterways, catching farm vermin, guarding rural homesteads, and even pulling small dog carts. Because the Wetterhoun and the neighbouring Stabyhoun were occasionally crossbred in the early twentieth century, dedicated Dutch enthusiasts stepped in to preserve both breeds separately. Today, the Wetterhoun remains a rare heritage breed found predominantly in the Netherlands, where carefully managed breeding and controlled outcross programmes work to safeguard its genetic health and traditional working resilience.",
+      "Originating in the lake-filled northern Dutch province of Friesland, the Wetterhoun is thought to trace back to water-hunting dogs brought to the region from lands around the Baltic Sea. Across the nineteenth and twentieth centuries, Frisian farmers and hunters relied on these hardy dogs to pursue otters and polecats in frigid canals, clear moles and farm vermin, guard rural yards, and pull small utility carts. Early crossbreeding with the neighboring Stabyhoun prompted Dutch breed stewards to separate and protect both lines. Though populations shrank sharply during the twentieth century, dedicated breeding and carefully planned outcross initiatives continue to preserve the Wetterhoun's genetic diversity and traditional working character.",
 
     originalPurpose:
-      "Hunting otters and small predators in cold Frisian waterways, catching farm vermin, guarding homesteads, and pulling small carts.",
+      "Hunting otters, polecats, and small predators in cold Frisian waters, catching moles and farm vermin, guarding rural yards, and pulling light utility carts.",
 
     currentRoles: [
-      "Versatile water-hunting and vermin-catching dog",
-      "Calm, loyal rural and family companion",
-      "Quiet, dependable property watchdog"
+      "Cold-water hunting and vermin-catching working dog",
+      "Steady, affectionate rural and family companion",
+      "Quiet, observant homestead guardian"
     ]
   },
 
@@ -114,7 +115,7 @@ export const wetterhoun: Breed = {
     },
 
     coatType:
-      "Dense, solid, firm bundles of coarse, weatherproof curls covering the entire body except the head and legs, which have short hair. The coat feels naturally greasy to repel cold water, and the ear leather carries curls that grow progressively shorter until the lower third is short-haired.",
+      "Thick, tight bundles of coarse, slightly greasy curls covering the entire torso and neck, paired with short, smooth hair on the head and legs. On the ears, longer curls near the base shorten steadily until the lower third is short-haired.",
 
     coatLength: "Medium",
 
@@ -126,34 +127,35 @@ export const wetterhoun: Breed = {
     ],
 
     sheddingLevel:
-      "Moderate; the curly coat sheds primarily during two seasonal moulting periods each year, and excessive brushing outside moults can actually stimulate extra shedding",
+      "Moderate; sheds mainly during two seasonal moults each year, and combing too often between moults can trigger extra hair loss",
 
     droolingLevel:
-      "Low; tightly fitting lips and firm, dry facial skin without throatiness keep drooling minimal",
+      "Low; tight, close-fitting lips and firm, dry skin without loose throat folds keep saliva minimal",
 
     distinctiveFeatures: [
-      "Square, muscular, powerful build with an exact 1:1 ratio between height at the withers and body length from prosternum to buttock",
-      "Ideal height at the withers of 59 cm for males and 55 cm for females",
-      "Typical working weight of approximately 34 kg for males and 28 kg for females",
-      "Distance from the withers to the elbow equals the distance from the elbow to the ground",
-      "Broad, rather wide chest showing more width than depth, placing the straight muscular forelegs fairly wide apart",
-      "Dense, astrakhan-like coat of firm, coarse, greasy curls over the body paired with short, smooth hair on the head and legs",
-      "Slightly oblique, medium-sized oval eyes (dark brown in black-based dogs, brown in brown-based dogs) creating a distinctive serious expression",
-      "Moderately low-set drop ears shaped like a mason's trowel, worn smoothly against the head with curls tapering into short hair over the lower third",
-      "Long tail tightly rolled into a characteristic spiral carried over or alongside the croup",
-      "Powerful, round, closed feet with well-arched toes and tough pads"
+      "Square, muscular proportions with an equal 1:1 ratio between height at the withers and body length from chest point to rump",
+      "Ideal withers height of 59 cm for males and 55 cm for females",
+      "Approximate working weight of 34 kg for males and 28 kg for females",
+      "Equal vertical distance from the withers to the elbow and from the elbow to the ground",
+      "Broad chest that is wider than it is deep, giving straight, strong forelegs a fairly wide stance",
+      "Dense, astrakhan-like coat of firm, coarse, greasy curls across the body contrasted with short hair on the face and legs",
+      "Slightly slanted oval eyes (dark brown on black-coated dogs, brown on brown-coated dogs) producing a stern, watchful expression",
+      "Moderately low-set drop ears shaped like a mason's trowel, lying close to the cheeks with curls tapering to short hair on the lower third",
+      "Long tail carried in a tight spiral over or beside the croup",
+      "Powerful, slightly wide-moving stride with head held just above the topline; occasional pacing occurs, though a regular trot is preferred",
+      "Strong, round, compact paws with well-arched toes and tough pads"
     ]
   },
 
   temperament: {
     traits: [
-      "Self-willed, independent, and remarkably persistent once focused on a task",
-      "Calm, gentle, humorous, and deeply affectionate with its immediate family indoors",
-      "Watchful and reliable as a homestead guardian without being an excessively noisy barker",
-      "Initially reserved and cautious around unfamiliar strangers, though never fearful or sharply aggressive",
-      "Keenly driven to hunt and catch rats, rodents, and other small vermin around the property",
-      "Tolerant and patient with children, though its heavy, sturdy build can make rough play somewhat clumsy",
-      "Responds to firm, respectful patience rather than blind, robotic obedience"
+      "Determined and persistent—once focused on a scent, game, or job, it prefers to see the task through",
+      "Quiet, relaxed, affectionate, and good-humored inside the family home",
+      "Naturally watchful over its household and property without barking unnecessarily",
+      "Reserved and cautious when meeting strangers, yet steady rather than shy or sharp",
+      "Strong instinct to track and dispatch rodents, moles, and other small vermin",
+      "Deeply bonded to its owner and sensitive to harsh tones or angry reprimands",
+      "Very patient and tolerant with children, though its solid build can make energetic play somewhat clumsy"
     ],
 
     scores: {
@@ -172,7 +174,7 @@ export const wetterhoun: Breed = {
   care: {
     exercise: {
       level:
-        "High; a sturdy, persistent water dog that relaxes calmly inside the home once given generous daily outdoor space, long walks, and swimming or scent-based mental work",
+        "High; settles peacefully indoors once given ample outdoor time, long daily walks, and opportunities to swim or follow scents",
 
       minutesPerDay: {
         min: 60,
@@ -180,10 +182,10 @@ export const wetterhoun: Breed = {
       },
 
       activities: [
-        "Long daily countryside walks, woodland hikes, or vigorous trail outings",
-        "Swimming and water retrieving in safe lakes, streams, or rivers",
-        "Structured tracking, scent detection, and purposeful field tasks",
-        "Free outdoor time in a spacious, securely fenced rural yard"
+        "Daily long countryside walks, forest hikes, or off-leash outings in safe areas",
+        "Swimming and water retrieving in clean lakes, ponds, or calm streams",
+        "Scent tracking, search games, and purposeful field tasks",
+        "Supervised outdoor time with family in a securely fenced rural yard"
       ]
     },
 
@@ -191,33 +193,33 @@ export const wetterhoun: Breed = {
       level: "Low",
 
       brushing:
-        "Minimal routine brushing is required—comb thoroughly during the two seasonal moults each year to remove dead hair, while avoiding frequent unnecessary combing between moults because over-brushing can stimulate excess shedding.",
+        "Very little routine grooming is needed. Comb thoroughly during the two seasonal moults each year to clear loose coat, and skip frequent brushing between moults so you do not stimulate unnecessary shedding.",
 
       bathing:
-        "Avoid washing with shampoo as much as possible—especially for working water dogs—because detergents strip the coat's protective greasy oil layer and prevent the dog from drying quickly after swimming. Rinse with plain lukewarm water when muddy.",
+        "Avoid shampoo whenever possible, especially for dogs that swim or work outdoors. Detergents remove the natural oily layer in the undercoat, causing the dog to dry slowly after getting wet; rinse mud off with plain lukewarm water instead.",
 
       notes: [
-        "Never clip or shave the dense curly coat; its natural oily texture is designed to shed cold water and protect the skin.",
-        "Inspect the smooth-lying, trowel-shaped drop ears weekly and dry them carefully after every swim to prevent moisture buildup and ear infections.",
-        "Check the round, strong feet and pads after wetland or woodland outings for thorns, mud plugs, or abrasions.",
-        "Trim strong nails every few weeks if they do not wear down naturally outdoors.",
-        "Brush teeth several times weekly using canine enzymatic toothpaste."
+        "Never shave or clip the curly coat, as its coarse, oily structure shields the skin from icy water and rough brush.",
+        "Check the flat-lying drop ears weekly and dry them well after swimming to reduce moisture buildup and ear irritation.",
+        "Inspect the compact paws and tough pads after marsh or woodland walks for burrs, mud, or cuts.",
+        "Trim thick nails every few weeks if outdoor walking does not wear them down.",
+        "Brush teeth several times a week with dog-safe enzymatic toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Challenging; intelligent and fully capable of learning obedience, yet strongly self-willed and prone to testing a handler's patience if commands feel repetitive or unfair",
+        "Challenging; bright and capable of solid obedience, yet independent and persistent enough to test an impatient handler",
 
       tips: [
-        "Use calm, consistent, reward-based leadership built on mutual respect; heavy-handed corrections quickly provoke stubborn shutdown.",
-        "Keep training sessions brief, varied, and purposeful—this independent thinker obeys willingly when motivated, not like an automatic servant.",
-        "Start recall and impulse-control exercises early, particularly around small animals and waterways, to manage its strong vermin-hunting and aquatic instincts.",
-        "Stay patient and consistent through adolescence, when the breed's self-willed streak peaks."
+        "Build training on calm consistency, humor, and reward-based teamwork—raised voices or harsh corrections quickly discourage this sensitive breed.",
+        "Keep lessons short, varied, and meaningful so the dog stays engaged rather than tuning out repetitive drills.",
+        "Practice reliable recall and impulse control early around waterways and small wildlife, since strong sniffing and vermin-hunting urges can briefly override a call.",
+        "Maintain steady, patient boundaries during adolescence while its independent streak matures."
       ],
 
       socialization:
-        "Early, calm, and positive exposure to unfamiliar visitors, friendly dogs, urban noises, and everyday household sights helps balance its natural reserve toward strangers without dampening its steady watchdog instincts."
+        "Early, unhurried positive introductions to guests, friendly dogs, traffic, and everyday environments help channel its natural reserve around strangers into calm, confident watchfulness."
     },
 
     livingEnvironment: {
@@ -225,76 +227,76 @@ export const wetterhoun: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Cool, damp, and temperate maritime climates, where the thick, naturally greasy curly coat provides outstanding insulation even in cold water",
-        "Moderate four-season climates",
-        "Warm or hot climates require keeping vigorous walks to cool morning and evening hours while offering shade, ventilation, and cool drinking water"
+        "Cool, wet, and maritime climates where its thick, oily curly coat insulates effectively even in cold water",
+        "Temperate four-season climates",
+        "In warm weather, schedule longer outings for early morning or evening and provide shade, airflow, and cool water"
       ],
 
       aloneTimeTolerance:
-        "Moderate; calm and unhurried indoors once properly exercised, though it prefers spending time outdoors with its owner or keeping watch around a familiar family yard rather than enduring prolonged boredom."
+        "Moderate; calm indoors when exercised, but it bonds closely with its people, dislikes being isolated in an outdoor kennel away from family life, and thrives best when included in daily indoor and yard routines."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced dog food formulated for medium-to-large, active working breeds.",
+      "Complete, balanced commercial dog food formulated for active medium-to-large working dogs.",
 
     feedingFrequency: {
       puppy:
-        "Three measured small meals daily until roughly six months of age on a controlled large-breed growth diet to support healthy hip and elbow development.",
+        "Three measured meals per day until about six months of age on a controlled medium-to-large-breed growth diet to support steady joint development.",
       adult:
-        "Two measured meals daily to sustain field stamina and steady digestion.",
+        "Two measured meals per day to maintain stamina and comfortable digestion.",
       senior:
-        "Two portion-controlled meals daily adapted for lower metabolic needs and joint support."
+        "Two portion-controlled meals per day adjusted for lower activity and joint health."
     },
 
     guidelines:
-      "Measure every meal carefully to maintain a solid, muscular working condition without carrying extra fat over the broad chest and joints. Adjust rations upward during heavy outdoor hunting or winter swimming seasons and dial them back during quieter stretches. Divide daily food into two meals, rest before and after eating, and provide cool, fresh drinking water at all times.",
+      "Measure daily portions rather than free-feeding so the dog stays solidly muscled without carrying excess weight over its broad chest and joints. Increase calories modestly during cold-water hunting or heavy winter exercise, and trim portions during quieter periods. Rest before and after meals and keep fresh water available at all times.",
 
     considerations: [
-      "Keep puppies growing at a steady, moderate rate using a balanced medium-to-large-breed puppy formula to help lower developmental hip and elbow stress.",
-      "Count all training treats inside the daily calorie allowance to prevent excess weight.",
-      "Avoid intense running or swimming immediately before and after large meals.",
-      "Transition gradually between diet formulas over five to seven days to avoid digestive upset."
+      "Support gradual, steady puppy growth with a balanced large-breed puppy formula to reduce strain on developing hips and elbows.",
+      "Include training rewards in the daily calorie total to prevent gradual weight gain.",
+      "Avoid vigorous swimming or running right before and after full meals.",
+      "Switch foods slowly over five to seven days to prevent stomach upset."
     ],
 
     note:
-      "Caloric needs differ noticeably between working water dogs and companion-kept adults. Consult a veterinarian to establish tailored portions."
+      "Energy demands vary widely between working water dogs and family companions; ask a veterinarian to tailor daily portions."
   },
 
   health: {
     overview:
-      "The Wetterhoun is a rugged working breed with an average lifespan of approximately 13 years, though its small global population creates heightened attention to genetic diversity and targeted health screening. Scientifically established hereditary priorities include an autosomal-recessive form of Severe Combined Immunodeficiency (SCID) caused by a nonsense mutation in the RAG1 gene—fully preventable through mandatory pre-breeding DNA screening—alongside orthopedic screening for hip dysplasia and elbow dysplasia. Controlled outcross programmes are also employed to broaden the gene pool and strengthen long-term breed health.",
+      "The Wetterhoun is generally a hardy working breed with an average lifespan of about 13 years, though its small worldwide population makes genetic diversity and pre-breeding screening essential. The primary scientifically established hereditary disorder is an autosomal-recessive form of Severe Combined Immunodeficiency (SCID) caused by a RAG1 gene mutation, which can be prevented reliably through parental DNA testing. Breeding programs also monitor hip dysplasia and elbow dysplasia radiographically and use managed outcross initiatives to widen the gene pool.",
 
     commonConditions: [
-      "Severe Combined Immunodeficiency (SCID, RAG1-related) — a fatal autosomal-recessive immunodeficiency caused by a nonsense mutation (c.2893G>T; p.Glu965*) in the RAG1 gene, resulting in a lack of functional B- and T-lymphocytes and high puppy mortality at 8 to 12 weeks of age; completely preventable via pre-breeding DNA testing",
-      "Hip dysplasia — developmental laxity and malformation of the hip joints that can lead to osteoarthritis and hind-limb lameness, monitored through mandatory pre-breeding radiographic screening",
-      "Elbow dysplasia — developmental abnormalities of the elbow joints that can cause forelimb lameness, monitored through radiographic screening prior to breeding",
-      "Otitis externa (ear infections) — conformation- and lifestyle-linked risk in swimming water dogs with smooth-hanging drop ears if moisture remains trapped in the ear canal"
+      "Severe Combined Immunodeficiency (SCID, RAG1-related) — a scientifically established, fatal autosomal-recessive immune disorder caused by a nonsense variant (c.2893G>T; p.Glu965*) in the RAG1 gene on chromosome 18, leaving puppies without functional B- and T-lymphocytes and causing death from infection around 8 to 12 weeks of age; preventable via pre-breeding DNA screening",
+      "Hip dysplasia — a developmental malformation of the hip joint that can lead to arthritis and hind-limb lameness, actively screened via pre-breeding radiographs",
+      "Elbow dysplasia — a developmental joint abnormality of the elbows that can cause forelimb lameness, monitored through pre-breeding radiographic evaluation",
+      "Otitis externa (outer ear infections) — a conformation- and water-lifestyle risk in swimming dogs with close-lying drop ears when moisture stays trapped in the ear canal"
     ],
 
     preventiveCare: [
-      "Confirm that both breeding parents have certified DNA clearances for RAG1-related Severe Combined Immunodeficiency (SCID) so no affected puppies are produced.",
-      "Verify that breeding stock holds certified radiographic clearances for hip dysplasia and elbow dysplasia.",
-      "Keep the dog lean and avoid excessive high-impact jumping during puppyhood to protect developing hips and elbows.",
-      "Dry the drop ears thoroughly after every swim or wet-weather outing, and avoid stripping the natural protective coat oils with frequent shampooing.",
-      "Maintain annual veterinary wellness examinations, core vaccinations, and year-round parasite prevention."
+      "Verify certified parental DNA clearances for RAG1-related Severe Combined Immunodeficiency (SCID) before breeding or choosing a puppy.",
+      "Confirm certified hip dysplasia and elbow dysplasia radiographic evaluations for both parents.",
+      "Maintain a lean body weight and avoid repetitive high-impact jumping during puppyhood to protect growing hips and elbows.",
+      "Dry the drop ears thoroughly after swimming or rain, and preserve the coat's protective oils by avoiding routine shampoo baths.",
+      "Keep up with annual veterinary checkups, core vaccinations, and year-round parasite control."
     ],
 
     recommendedScreenings: [
-      "DNA test for Severe Combined Immunodeficiency (SCID / RAG1 c.2893G>T mutation)",
-      "Radiographic hip dysplasia evaluation prior to breeding",
-      "Radiographic elbow dysplasia evaluation prior to breeding"
+      "DNA test for RAG1-related Severe Combined Immunodeficiency (SCID, c.2893G>T variant)",
+      "Pre-breeding radiographic hip dysplasia evaluation",
+      "Pre-breeding radiographic elbow dysplasia evaluation"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste. The breed has a powerful, complete scissor bite; periodic veterinary dental evaluations help keep gums and teeth sound.",
+      "Brush teeth several times weekly with canine enzymatic toothpaste. Regular veterinary oral checks help keep its strong scissor bite and gums healthy.",
 
     earCare:
-      "Check the moderately low-set, trowel-shaped drop ears weekly and after every swimming session for trapped water, wax, or redness, drying gently and using a veterinarian-approved cleanser when needed.",
+      "Inspect the close-lying, trowel-shaped drop ears each week and after every swim for dampness, wax, or redness, drying gently and using a veterinarian-recommended ear cleaner if needed.",
 
     skinCare:
-      "Preserve the coat's natural slightly greasy protective layer by avoiding frequent shampoo baths and over-brushing outside seasonal moults; part the curls periodically to check for ticks or skin irritation."
+      "Protect the coat's slightly greasy natural barrier by skipping frequent shampoo washes and over-brushing between moults; part the tight curls periodically to check for ticks or skin irritation."
   },
 
   suitability: {
@@ -305,68 +307,69 @@ export const wetterhoun: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Active rural or suburban households with ample fenced yard space and immediate access to trails or water",
-      "Experienced, patient dog owners who appreciate an independent, humorous, self-willed working dog",
-      "Families with older children seeking a calm, tolerant indoor companion and quiet, watchful guardian",
-      "Hunters and outdoor enthusiasts wanting a low-grooming, weatherproof water dog"
+      "Active rural or suburban homes with a securely fenced yard and easy access to trails or water",
+      "Patient, experienced owners who value an independent, humorous, and deeply loyal working dog",
+      "Families with older children looking for a calm indoor companion and quiet, steady watchdog",
+      "Outdoor enthusiasts and hunters wanting a weatherproof, low-grooming water dog"
     ],
 
     notIdealFor: [
-      "Apartment or dense-city dwellers lacking generous outdoor space and daily countryside exercise",
-      "First-time owners or handlers expecting fast, eager-to-please, automatic obedience",
-      "Households with free-roaming small pets such as rabbits, ferrets, or rodents, given its keen vermin-catching drive",
-      "People who prefer heavily groomed dogs that are frequently shampooed or clipped"
+      "Apartment or dense-city households without generous outdoor space and daily countryside walks",
+      "First-time dog owners or handlers expecting fast, automatic obedience",
+      "Homes with loose small pets such as rabbits, ferrets, or rodents due to its keen vermin-catching drive",
+      "Owners who want a dog that can be left isolated in an outdoor kennel or bathed and clipped frequently"
     ]
   },
 
   funFacts: [
-    "In the West Frisian language, 'Wetterhoun' literally translates to 'Water Dog,' reflecting its centuries-old specialization in swimming through the icy canals and lakes of Friesland to hunt otters.",
-    "Its coat is meant to feel slightly greasy—washing a Wetterhoun with shampoo strips away the natural oil layer that keeps the dog waterproof and allows it to dry quickly after swimming.",
-    "The breed's drop ears are traditionally described as having the distinctive outline of a mason's trowel, covered in long curls near the base that shorten abruptly into smooth short hair over the lower third.",
-    "Historically, the Wetterhoun was not only a marsh hunter and homestead watchdog—in the nineteenth and twentieth centuries it was also harnessed to pull small utility dog carts.",
-    "In 2011, veterinary geneticists pinpointed the exact RAG1 gene nonsense mutation responsible for Severe Combined Immunodeficiency (SCID) in Frisian Water Dogs, enabling breeders to prevent fatal puppy losses with a simple DNA test."
+    "In West Frisian, 'Wetterhoun' literally means 'Water Dog,' honoring its traditional work swimming through icy Frisian lakes and canals to hunt otters.",
+    "Its curls are supposed to feel slightly oily—shampooing strips away the natural waterproofing layer and makes the coat take far longer to dry after a swim.",
+    "The drop ears have the distinctive outline of a mason's trowel, carrying longer curls near the base that give way to short, smooth hair over the bottom third.",
+    "Beyond marsh hunting and guarding rural farmyards, nineteenth- and twentieth-century Wetterhouns were also harnessed to haul small utility carts.",
+    "Even though Wetterhouns rarely wander far from their owners, secure fencing is strongly advised because they do not instinctively recognize danger from passing cars.",
+    "In 2011, veterinary geneticists identified the exact RAG1 gene mutation behind Severe Combined Immunodeficiency (SCID) in Frisian Water Dogs, allowing DNA screening to prevent affected litters."
   ],
 
   faq: [
     {
       question: "What is a Wetterhoun?",
       answer:
-        "The Wetterhoun (Frisian Water Dog) is a rare, sturdy, square-built Dutch water dog from Friesland, known for its tight greasy curly coat, spiral tail, keen vermin-hunting drive, and calm, watchful loyalty."
+        "The Wetterhoun, also known as the Frisian Water Dog, is a rare, sturdy, square-built Dutch water dog from Friesland, prized for its greasy curly coat, spiral tail, keen vermin-hunting drive, and calm family loyalty."
     },
     {
       question: "How tall and heavy is a Wetterhoun?",
       answer:
-        "The ideal height at the withers is 59 cm for males and 55 cm for females, with typical working weights of approximately 34 kg for males and 28 kg for females."
+        "Ideal height at the withers is 59 cm for males and 55 cm for females, with an approximate working weight of 34 kg for males and 28 kg for females."
     },
     {
       question: "How long does a Wetterhoun live?",
       answer:
-        "With balanced nutrition, generous daily outdoor exercise, and preventive veterinary care, the breed has an average life expectancy of around 13 years."
+        "With balanced nutrition, daily outdoor activity, and routine veterinary care, the breed averages around 13 years."
     },
     {
-      question: "How do you groom a Wetterhoun's curly coat?",
+      question: "How do you care for a Wetterhoun's curly coat?",
       answer:
-        "Grooming is deliberately minimal. Comb out dead hair during the two annual moulting seasons, avoid frequent combing in between, and avoid shampooing whenever possible so you do not strip the natural greasy waterproofing oils."
+        "Keep coat care simple: comb out dead hair during the two yearly moults, avoid frequent brushing in between, and skip shampoo whenever possible so the coat keeps its natural water-repelling oils."
     },
     {
       question: "Can a Wetterhoun live in an apartment?",
       answer:
-        "No. Although remarkably calm inside the house, the Wetterhoun is a sturdy outdoor yard and water dog that strongly prefers generous rural space, fresh air, and long daily walks."
+        "No. Even though it is quiet and calm inside, this sturdy outdoor and water dog needs generous yard space, fresh air, and long daily countryside walks."
     },
     {
       question: "Are Wetterhouns good with children?",
       answer:
-        "Yes. They are gentle, affectionate, and highly tolerant with children in their family, though their solid, heavy frame can make them a bit clumsy during excited play around toddlers."
+        "Yes. They are gentle, affectionate, and very tolerant with family children, though their heavy, solid build can make rough play clumsy around small toddlers; always supervise and provide a quiet spot where the dog can rest."
     },
     {
       question: "Are Wetterhouns easy to train?",
       answer:
-        "Not for beginners. They are smart and capable of learning solid obedience, but their deeply self-willed nature tests an owner's patience and demands calm, respectful, unwavering consistency."
+        "They are better suited to experienced owners. While intelligent and eager to keep their owner happy, their independent, persevering streak requires calm, respectful consistency without harsh voices."
     },
     {
-      question: "What are the main health concerns for a Wetterhoun?",
+      question: "What are the main health concerns in a Wetterhoun?",
       answer:
-        "The primary hereditary concerns screened in breeding dogs are RAG1-related Severe Combined Immunodeficiency (SCID, preventable through DNA testing), hip dysplasia, and elbow dysplasia, alongside routine ear care after swimming."
+        "Key hereditary priorities are RAG1-related Severe Combined Immunodeficiency (SCID, preventable with parental DNA testing), hip dysplasia, and elbow dysplasia, alongside routine ear drying after swimming."
     }
   ],
 
@@ -377,17 +380,26 @@ export const wetterhoun: Breed = {
     "nvsw-wetterhoun-profile",
     "akc-wetterhoun-breed-profile",
     "pubmed-verfuurden-2011-rag1-scid-frisian-water-dog",
+    "omia-001574-9615-scid-rag1",
     "wikimedia-wetterhoun0002-23dingenvoormusea",
-    "wikimedia-wetterhoun-aka-frisian-waterdog-canarian"
+    "wikimedia-wetterhoun-aka-frisian-waterdog-canarian",
+    "natureserve-canis-lupus-familiaris",
+    "the-dog-api"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Canis lupus familiaris Linnaeus, 1758 (ITIS TSN 726821)"
+        }
+      ],
+      verifiedOn: "2026-12-02",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Domestic dog taxonomic classification verified via NatureServe Explorer (ITIS TSN 726821)."
     },
 
     alternateNames: {
@@ -396,16 +408,28 @@ export const wetterhoun: Breed = {
         {
           id: "fci-wetterhoun-nomenclature",
           role: "verified",
-          locator: "Official multilingual names: WETTERHOUN, CHIEN D'EAU FRISON, FRIESISCHER WASSERHUND"
+          locator:
+            "Official multilingual names: WETTERHOUN, CHIEN D'EAU FRISON, FRIESISCHER WASSERHUND, PERRO DE AGUA FRISON"
+        },
+        {
+          id: "raad-van-beheer-wetterhoun-profile",
+          role: "verified",
+          locator: "Traditional name Otterhoun"
         },
         {
           id: "nvsw-wetterhoun-profile",
           role: "verified",
-          locator: "English name: Frisian Water Dog (Wetterhoun); traditional name Otterhoun"
+          locator: "English name: Frisian Water Dog (Wetterhoun)"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.alt_names: Dutch Spaniel, Frisian Water Dog"
         }
       ],
-      verifiedOn: "2026-11-20",
-      note: "Verified across FCI Nomenclature No. 221 and NVSW."
+      verifiedOn: "2026-12-02",
+      note:
+        "Verified across FCI Nomenclature No. 221, Raad van Beheer, NVSW, and The Dog API."
     },
 
     group: {
@@ -414,17 +438,24 @@ export const wetterhoun: Breed = {
         {
           id: "fci-wetterhoun-official-standard",
           role: "verified",
-          locator: "FCI-CLASSIFICATION: Group 8 Retrievers, Flushing Dogs, Water Dogs. Section 3 Water Dogs. With working trial."
+          locator:
+            "FCI-CLASSIFICATION: Group 8 Retrievers, Flushing Dogs, Water Dogs. Section 3 Water Dogs. With working trial."
         },
         {
           id: "fci-wetterhoun-nomenclature",
           role: "verified",
-          locator: "Group 8 - Retrievers - Flushing Dogs - Water Dogs; subject to a working trial"
+          locator:
+            "Group 8 - Retrievers - Flushing Dogs - Water Dogs; subject to a working trial"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.breed_group: Sporting"
         }
       ],
-      verifiedOn: "2026-11-20",
+      verifiedOn: "2026-12-02",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group label follows FCI Group 8 without prohibited registry/section/working-trial phrasing; The Dog API lists Sporting."
     },
 
     origin: {
@@ -436,7 +467,7 @@ export const wetterhoun: Breed = {
           locator: "ORIGIN: The Netherlands"
         }
       ],
-      verifiedOn: "2026-11-20",
+      verifiedOn: "2026-12-02",
       note: "Country of origin verified from FCI Standard No. 221."
     },
 
@@ -449,13 +480,23 @@ export const wetterhoun: Breed = {
           locator: "Native to Friesland, Netherlands"
         },
         {
+          id: "raad-van-beheer-wetterhoun-profile",
+          role: "verified",
+          locator: "Lake district of Friesland"
+        },
+        {
           id: "nvsw-wetterhoun-profile",
           role: "verified",
           locator: "Frisian Water Dog (Wetterhoun) heritage in Friesland"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.origin: Friesland, Netherlands"
         }
       ],
-      verifiedOn: "2026-11-20",
-      note: "Friesland provincial origin verified via AKC and NVSW."
+      verifiedOn: "2026-12-02",
+      note: "Friesland provincial origin verified via Raad van Beheer, NVSW, AKC, and The Dog API."
     },
 
     overview: {
@@ -464,22 +505,30 @@ export const wetterhoun: Breed = {
         {
           id: "fci-wetterhoun-official-standard",
           role: "verified",
-          locator: "UTILIZATION, BRIEF HISTORICAL SUMMARY (Baltic Sea origin hypothesis, 19th-20th century dog carts, otter hunting), GENERAL APPEARANCE, BEHAVIOUR/TEMPERAMENT"
+          locator:
+            "UTILIZATION, BRIEF HISTORICAL SUMMARY (Baltic Sea origin hypothesis, 19th-20th century dog carts, otter hunting), GENERAL APPEARANCE, BEHAVIOUR/TEMPERAMENT"
         },
         {
           id: "raad-van-beheer-wetterhoun-profile",
           role: "verified",
-          locator: "Ras, Karakter, and Gezondheid (outcross project)"
+          locator:
+            "Ras, Karakter, and Gezondheid (otter and polecat hunting, mole catching, outcross project)"
         },
         {
           id: "akc-wetterhoun-breed-profile",
           role: "verified",
-          locator: "Rare Dutch breed native to Friesland, originally bred to hunt otters"
+          locator:
+            "Rare Dutch breed native to Friesland, originally bred to hunt otters"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description and breed.history"
         }
       ],
-      verifiedOn: "2026-11-20",
+      verifiedOn: "2026-12-02",
       note:
-        "Synthesized in original prose from FCI Standard No. 221, Raad van Beheer, and AKC."
+        "Written in original prose from FCI Standard No. 221, Raad van Beheer, AKC, and The Dog API."
     },
 
     physical: {
@@ -488,12 +537,13 @@ export const wetterhoun: Breed = {
         {
           id: "fci-wetterhoun-official-standard",
           role: "verified",
-          locator: "IMPORTANT PROPORTIONS (1:1 ratio, withers-elbow = elbow-ground), HEAD, EYES, EARS (mason's trowel), NECK, BODY, TAIL (spiral), LIMBS, COAT (coarse, greasy curls), COLOUR, SIZE AND WEIGHT"
+          locator:
+            "IMPORTANT PROPORTIONS (1:1 ratio, withers-elbow = elbow-ground), HEAD, EYES, EARS (mason's trowel), NECK, BODY, TAIL (spiral), LIMBS, GAIT/MOVEMENT (broad front movement, tendency to pace), COAT (coarse, greasy curls), COLOUR, SIZE AND WEIGHT"
         }
       ],
-      verifiedOn: "2026-11-20",
+      verifiedOn: "2026-12-02",
       note:
-        "Conformation, 1:1 square proportions, greasy curly coat, trowel-shaped ears, spiral tail, and accepted colours follow FCI Standard No. 221 (2023)."
+        "Conformation, 1:1 square proportions, greasy curly coat, trowel-shaped ears, spiral tail, gait, and accepted colours follow FCI Standard No. 221 (2023). The Dog API colour endpoint lists generic species-wide colours; only the four FCI-accepted colour varieties are retained."
     },
 
     "physical.height": {
@@ -502,12 +552,19 @@ export const wetterhoun: Breed = {
         {
           id: "fci-wetterhoun-official-standard",
           role: "verified",
-          locator: "SIZE AND WEIGHT: Height at the withers: Ideal size: Males: 59 cm. Females: 55 cm."
+          locator:
+            "SIZE AND WEIGHT: Height at the withers: Ideal size: Males: 59 cm. Females: 55 cm."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator:
+            "breed.height.metric: Males 56-64 cm, Females 52-61 cm"
         }
       ],
-      verifiedOn: "2026-11-20",
+      verifiedOn: "2026-12-02",
       note:
-        "Preserved verbatim in published unit of centimetres (ideal 59 cm males, 55 cm females) from FCI Standard No. 221 (2023). (AKC separately publishes 23 inches for males and 21.5 inches for females)."
+        "Preserved verbatim in published centimetres (ideal 59 cm males, 55 cm females) from FCI Standard No. 221 (2023), which takes precedence over The Dog API ranges (56-64 cm males, 52-61 cm females). AKC separately publishes 23 inches for males and 21.5 inches for females."
     },
 
     "physical.weight": {
@@ -516,17 +573,25 @@ export const wetterhoun: Breed = {
         {
           id: "fci-wetterhoun-official-standard",
           role: "verified",
-          locator: "Weight: Males: Approximately 34 kg. Females: Approximately 28 kg."
+          locator:
+            "Weight: Males: Approximately 34 kg. Females: Approximately 28 kg."
         },
         {
           id: "raad-van-beheer-wetterhoun-profile",
           role: "cited",
-          locator: "Notes male weights around 38 kg and female weights around 28 kg in Dutch registry profile"
+          locator:
+            "Notes male weights around 38 kg and female weights around 28 kg in Dutch registry profile"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator:
+            "breed.weight.metric: Males 25-35 kg, Females 20-30 kg"
         }
       ],
-      verifiedOn: "2026-11-20",
+      verifiedOn: "2026-12-02",
       note:
-        "Preserved verbatim in published unit of kilograms (approximately 34 kg males, 28 kg females) from FCI Standard No. 221 (2023)."
+        "Preserved verbatim in published kilograms (approximately 34 kg males, 28 kg females) from FCI Standard No. 221 (2023), taking precedence over The Dog API ranges (25-35 kg males, 20-30 kg females) and AKC's 50-75 pounds."
     },
 
     "physical.lifespanYears": {
@@ -536,10 +601,16 @@ export const wetterhoun: Breed = {
           id: "akc-wetterhoun-breed-profile",
           role: "verified",
           locator: "Life Expectancy: 13 years"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.life_span: 12-14 years"
         }
       ],
-      verifiedOn: "2026-11-20",
-      note: "Verified from AKC breed profile (single average value of 13 years)."
+      verifiedOn: "2026-12-02",
+      note:
+        "AKC publishes a single average value of 13 years; The Dog API lists a consistent 12-14 year range."
     },
 
     "physical.sheddingLevel": {
@@ -548,10 +619,11 @@ export const wetterhoun: Breed = {
         {
           id: "raad-van-beheer-wetterhoun-profile",
           role: "verified",
-          locator: "Verzorging: De vacht kent tweemaal per jaar een ruiperiode. Tussendoor is teveel kammen af te raden, omdat dit extra verharing kan stimuleren."
+          locator:
+            "Verzorging: Two seasonal moults per year; excessive combing in between can stimulate extra shedding."
         }
       ],
-      verifiedOn: "2026-11-20",
+      verifiedOn: "2026-12-02",
       note: null
     },
 
@@ -561,11 +633,12 @@ export const wetterhoun: Breed = {
         {
           id: "fci-wetterhoun-official-standard",
           role: "verified",
-          locator: "Lips: Tightly fitting; NECK: slightly arched without throatiness; SKIN: Firm, well fitting, without wrinkles or folds."
+          locator:
+            "Lips: Tightly fitting; NECK: slightly arched without throatiness; SKIN: Firm, well fitting, without wrinkles or folds."
         }
       ],
-      verifiedOn: "2026-11-20",
-      note: "Tightly fitting lips and dry throat skin prevent excessive drooling."
+      verifiedOn: "2026-12-02",
+      note: "Tightly fitting lips and dry throat skin keep drooling low."
     },
 
     "temperament.traits": {
@@ -574,20 +647,29 @@ export const wetterhoun: Breed = {
         {
           id: "fci-wetterhoun-official-standard",
           role: "verified",
-          locator: "BEHAVIOUR/TEMPERAMENT: Self-willed by nature; affectionate family pet; watchful and keen to catch vermin; initially reserved with strangers but not fearful."
+          locator:
+            "BEHAVIOUR/TEMPERAMENT: Self-willed by nature; affectionate family pet; watchful and keen to catch vermin; initially reserved with strangers but not fearful."
         },
         {
           id: "raad-van-beheer-wetterhoun-profile",
           role: "verified",
-          locator: "Karakter: Calm indoors, watchful but not noisy, tolerant with children though occasionally clumsy in play, requires consistent patient training."
+          locator:
+            "Karakter: Calm indoors, watchful but not noisy, tolerant with children though occasionally clumsy in play, requires consistent patient training."
         },
         {
           id: "nvsw-wetterhoun-profile",
           role: "verified",
-          locator: "Gentle, affectionate, tolerant, full of humour, persistent in tasks."
+          locator:
+            "Gentle, affectionate, tolerant, humorous, sensitive to harsh tones, persevering in tasks."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator:
+            "breed.temperament: Independent, loyal, intelligent, alert, calm, protective"
         }
       ],
-      verifiedOn: "2026-11-20",
+      verifiedOn: "2026-12-02",
       note: null
     },
 
@@ -597,12 +679,13 @@ export const wetterhoun: Breed = {
         {
           id: "raad-van-beheer-wetterhoun-profile",
           role: "cited",
-          locator: "Karakter: calm and quiet indoors, watchful, self-willed, reserved with strangers, tolerant with children"
+          locator:
+            "Karakter: calm and quiet indoors, watchful, self-willed, reserved with strangers, tolerant with children"
         }
       ],
       verifiedOn: null,
       note:
-        "Editorial 1–5 estimates reflecting documented self-willed independence, quiet watchfulness, family affection, and outdoor hunting persistence."
+        "Editorial 1-5 estimates reflecting documented independence, quiet watchfulness, family affection, and outdoor hunting persistence."
     },
 
     care: {
@@ -611,12 +694,19 @@ export const wetterhoun: Breed = {
         {
           id: "raad-van-beheer-wetterhoun-profile",
           role: "cited",
-          locator: "Karakter & Verzorging: minimal grooming, avoid shampooing, outdoor space, long walks, consistent patient training"
+          locator:
+            "Karakter & Verzorging: minimal grooming, avoid shampooing, outdoor space, long walks, consistent patient training"
+        },
+        {
+          id: "nvsw-wetterhoun-profile",
+          role: "cited",
+          locator:
+            "Training & living: sensitive to loud/harsh voices, not a kennel dog, daily free walks (an hour a day as a start), fenced yard recommended due to lack of traffic awareness"
         }
       ],
       verifiedOn: null,
       note:
-        "Combines Dutch kennel club coat-preservation guidance (avoiding shampooing and over-brushing) with general active water-dog care."
+        "Combines Dutch kennel club and parent club guidance with general active water-dog care."
     },
 
     "care.exercise.level": {
@@ -625,21 +715,34 @@ export const wetterhoun: Breed = {
         {
           id: "raad-van-beheer-wetterhoun-profile",
           role: "verified",
-          locator: "Karakter: Appreciates space, fresh air, long walks, and persistent hunting work."
+          locator:
+            "Karakter: Appreciates space, fresh air, long walks, and persistent hunting work."
+        },
+        {
+          id: "nvsw-wetterhoun-profile",
+          role: "verified",
+          locator:
+            "Daily free walks needed; an hour a day is a good start, plus swimming."
         },
         {
           id: "fci-wetterhoun-official-standard",
           role: "verified",
-          locator: "UTILIZATION: Hunting dog, water dog, traditionally otter hunting, guarding the yard."
+          locator:
+            "UTILIZATION: Hunting dog, water dog, traditionally otter hunting, guarding the yard."
         }
       ],
-      verifiedOn: "2026-11-20",
+      verifiedOn: "2026-12-02",
       note: null
     },
 
     "care.exercise.minutesPerDay": {
       reliability: "estimate",
       sources: [
+        {
+          id: "nvsw-wetterhoun-profile",
+          role: "cited",
+          locator: "Daily free walks; an hour a day is a good start"
+        },
         {
           id: "raad-van-beheer-wetterhoun-profile",
           role: "cited",
@@ -648,7 +751,7 @@ export const wetterhoun: Breed = {
       ],
       verifiedOn: null,
       note:
-        "Editorial daily activity range (60 to 90 minutes) reflecting the stamina of a sturdy medium-to-large water hunting breed."
+        "Editorial daily activity range (60 to 90 minutes) aligned with NVSW's 1-hour baseline and working water-dog stamina."
     },
 
     "care.livingEnvironment.apartmentSuitable": {
@@ -657,7 +760,8 @@ export const wetterhoun: Breed = {
         {
           id: "raad-van-beheer-wetterhoun-profile",
           role: "cited",
-          locator: "Karakter: Prefers being an outdoor yard dog with generous space and fresh air."
+          locator:
+            "Karakter: Prefers being an outdoor yard dog with generous space and fresh air."
         }
       ],
       verifiedOn: null,
@@ -671,7 +775,14 @@ export const wetterhoun: Breed = {
         {
           id: "raad-van-beheer-wetterhoun-profile",
           role: "verified",
-          locator: "Karakter: Enjoys being an erfhond (yard dog) spending time outdoors with its owner."
+          locator:
+            "Karakter: Enjoys being an erfhond (yard dog) spending time outdoors with its owner."
+        },
+        {
+          id: "nvsw-wetterhoun-profile",
+          role: "verified",
+          locator:
+            "Loves being outdoors near family; fenced premises strongly recommended because the breed does not recognize traffic danger."
         },
         {
           id: "fci-wetterhoun-official-standard",
@@ -679,7 +790,7 @@ export const wetterhoun: Breed = {
           locator: "UTILIZATION: Guarding the yard."
         }
       ],
-      verifiedOn: "2026-11-20",
+      verifiedOn: "2026-12-02",
       note: null
     },
 
@@ -689,7 +800,8 @@ export const wetterhoun: Breed = {
         {
           id: "raad-van-beheer-wetterhoun-profile",
           role: "verified",
-          locator: "Ras: Dense curly coat ideally suited for working in cold water."
+          locator:
+            "Ras: Dense curly coat ideally suited for working in cold water."
         },
         {
           id: "fci-wetterhoun-official-standard",
@@ -697,7 +809,7 @@ export const wetterhoun: Breed = {
           locator: "COAT: Dense coarse, greasy curls; ORIGIN: The Netherlands."
         }
       ],
-      verifiedOn: "2026-11-20",
+      verifiedOn: "2026-12-02",
       note: null
     },
 
@@ -705,9 +817,16 @@ export const wetterhoun: Breed = {
       reliability: "general_guidance",
       sources: [
         {
+          id: "nvsw-wetterhoun-profile",
+          role: "cited",
+          locator:
+            "Strong attachment to owner; dislikes being shut away from family and is not a suitable kennel dog."
+        },
+        {
           id: "raad-van-beheer-wetterhoun-profile",
           role: "cited",
-          locator: "Karakter: Calm indoors, enjoys staying near its owner outdoors on the property."
+          locator:
+            "Karakter: Calm indoors, enjoys staying near its owner outdoors on the property."
         }
       ],
       verifiedOn: null,
@@ -735,17 +854,25 @@ export const wetterhoun: Breed = {
         {
           id: "raad-van-beheer-wetterhoun-profile",
           role: "verified",
-          locator: "Gezondheid & Foknormen: Mandatory DNA screening for SCID, mandatory hip dysplasia screening, elbow dysplasia screening (Friese Hounen Club), and active outcross project."
+          locator:
+            "Gezondheid & Foknormen: Mandatory DNA screening for SCID, mandatory hip dysplasia screening, elbow dysplasia screening (Friese Hounen Club), and active outcross project."
         },
         {
           id: "pubmed-verfuurden-2011-rag1-scid-frisian-water-dog",
           role: "verified",
-          locator: "Genes Immun. 2011;12(4):310-3 (PMID 21293384): Autosomal-recessive RAG1 nonsense mutation causing fatal SCID in Frisian Water Dog puppies at 8-12 weeks."
+          locator:
+            "Genes Immun. 2011;12(4):310-3 (PMID 21293384): Autosomal-recessive RAG1 nonsense mutation causing fatal SCID in Frisian Water Dog puppies at 8-12 weeks."
+        },
+        {
+          id: "omia-001574-9615-scid-rag1",
+          role: "verified",
+          locator:
+            "OMIA:001574-9615 (Variant ID 284, Chr 18): RAG1-related T-B-NK+ SCID in Frisian Water Dog (VBO_0200555)."
         }
       ],
-      verifiedOn: "2026-11-20",
+      verifiedOn: "2026-12-02",
       note:
-        "Synthesizes Raad van Beheer breeding health regulations and peer-reviewed Utrecht University molecular genetics research."
+        "Cross-checked across Raad van Beheer breeding health regulations, Utrecht University molecular genetics research, and OMIA."
     },
 
     "health.commonConditions": {
@@ -754,7 +881,14 @@ export const wetterhoun: Breed = {
         {
           id: "pubmed-verfuurden-2011-rag1-scid-frisian-water-dog",
           role: "verified",
-          locator: "RAG1 nonsense mutation (c.2893G>T; p.Glu965*) causing Severe Combined Immunodeficiency (SCID) in Frisian Water Dogs"
+          locator:
+            "RAG1 nonsense mutation (c.2893G>T; p.Glu965*) causing Severe Combined Immunodeficiency (SCID) in Frisian Water Dogs"
+        },
+        {
+          id: "omia-001574-9615-scid-rag1",
+          role: "verified",
+          locator:
+            "OMIA:001574-9615: RAG1 variant on chromosome 18 in Frisian Water Dog (VBO_0200555)"
         },
         {
           id: "raad-van-beheer-wetterhoun-profile",
@@ -762,9 +896,9 @@ export const wetterhoun: Breed = {
           locator: "Gezondheid: SCID, Hip Dysplasia (HD), and Elbow Dysplasia (ED)"
         }
       ],
-      verifiedOn: "2026-11-20",
+      verifiedOn: "2026-12-02",
       note:
-        "Distinguishes molecularly proven RAG1 SCID and Dutch-monitored HD/ED from conformation-linked swimming ear-care precautions."
+        "Distinguishes molecularly established RAG1 SCID and Dutch-monitored HD/ED from conformation-linked swimming ear-care risks."
     },
 
     "health.preventiveCare": {
@@ -773,7 +907,8 @@ export const wetterhoun: Breed = {
         {
           id: "raad-van-beheer-wetterhoun-profile",
           role: "cited",
-          locator: "Pre-breeding SCID DNA, hip, and elbow screening; avoiding shampoo to preserve coat oil"
+          locator:
+            "Pre-breeding SCID DNA, hip, and elbow screening; avoiding shampoo to preserve coat oil"
         }
       ],
       verifiedOn: null,
@@ -786,17 +921,23 @@ export const wetterhoun: Breed = {
         {
           id: "raad-van-beheer-wetterhoun-profile",
           role: "verified",
-          locator: "Gezondheid: Mandatory SCID DNA test and Hip Dysplasia radiographs (NVSW & Friese Hounen Club), plus Elbow Dysplasia radiographs (Friese Hounen Club)."
+          locator:
+            "Gezondheid: Mandatory SCID DNA test and Hip Dysplasia radiographs (NVSW & Friese Hounen Club), plus Elbow Dysplasia radiographs (Friese Hounen Club)."
         },
         {
           id: "pubmed-verfuurden-2011-rag1-scid-frisian-water-dog",
           role: "verified",
           locator: "DNA screening for RAG1 c.2893G>T SCID mutation"
+        },
+        {
+          id: "omia-001574-9615-scid-rag1",
+          role: "verified",
+          locator: "OMIA:001574-9615 RAG1 causal variant in Frisian Water Dog"
         }
       ],
-      verifiedOn: "2026-11-20",
+      verifiedOn: "2026-12-02",
       note:
-        "Summarizes Dutch breed-club and Raad van Beheer mandatory screening panels without naming clubs or registries in user-facing prose."
+        "Summarizes mandatory pre-breeding screening panels without naming clubs or registries in user-facing text."
     },
 
     "health.dentalCare": {
@@ -818,7 +959,8 @@ export const wetterhoun: Breed = {
         {
           id: "fci-wetterhoun-official-standard",
           role: "cited",
-          locator: "EARS: Set moderately low, worn smoothly against the head, mason's trowel shape."
+          locator:
+            "EARS: Set moderately low, worn smoothly against the head, mason's trowel shape."
         }
       ],
       verifiedOn: null,
@@ -831,12 +973,14 @@ export const wetterhoun: Breed = {
         {
           id: "raad-van-beheer-wetterhoun-profile",
           role: "cited",
-          locator: "Verzorging: Preserve natural slightly greasy coat oil layer; avoid frequent shampooing."
+          locator:
+            "Verzorging: Preserve natural slightly greasy coat oil layer; avoid frequent shampooing."
         },
         {
           id: "fci-wetterhoun-official-standard",
           role: "cited",
-          locator: "SKIN: Firm, well fitting, without wrinkles or folds; COAT: Coarse and feels greasy."
+          locator:
+            "SKIN: Firm, well fitting, without wrinkles or folds; COAT: Coarse and feels greasy."
         }
       ],
       verifiedOn: null,
@@ -849,12 +993,19 @@ export const wetterhoun: Breed = {
         {
           id: "raad-van-beheer-wetterhoun-profile",
           role: "cited",
-          locator: "Karakter: Calm indoors, tolerant with children, self-willed in training, prefers rural yard space"
+          locator:
+            "Karakter: Calm indoors, tolerant with children, self-willed in training, prefers rural yard space"
+        },
+        {
+          id: "nvsw-wetterhoun-profile",
+          role: "cited",
+          locator:
+            "Not suitable as an isolated kennel dog; needs family involvement and patient, humorous handling"
         }
       ],
       verifiedOn: null,
       note:
-        "Editorial suitability evaluations balancing calm family tolerance and minimal grooming against strong self-willed independence and rural space needs."
+        "Editorial suitability evaluations balancing calm family tolerance and minimal grooming against independence and rural space needs."
     },
 
     funFacts: {
@@ -863,21 +1014,31 @@ export const wetterhoun: Breed = {
         {
           id: "fci-wetterhoun-official-standard",
           role: "verified",
-          locator: "19th-20th century dog cart pulling, otter hunting, mason's trowel ears, coarse greasy curls"
+          locator:
+            "19th-20th century dog cart pulling, otter hunting, mason's trowel ears, coarse greasy curls"
         },
         {
           id: "raad-van-beheer-wetterhoun-profile",
           role: "verified",
-          locator: "Avoiding shampoo preserves natural water-repellent fat layer for fast drying after swimming"
+          locator:
+            "Avoiding shampoo preserves natural water-repellent fat layer for fast drying after swimming"
+        },
+        {
+          id: "nvsw-wetterhoun-profile",
+          role: "verified",
+          locator:
+            "Fences strongly recommended because the breed does not recognize danger from cars/traffic"
         },
         {
           id: "pubmed-verfuurden-2011-rag1-scid-frisian-water-dog",
           role: "verified",
-          locator: "2011 discovery of RAG1 nonsense mutation for SCID in Frisian Water Dogs"
+          locator:
+            "2011 discovery of RAG1 nonsense mutation for SCID in Frisian Water Dogs"
         }
       ],
-      verifiedOn: "2026-11-20",
-      note: "Verified etymological, anatomical, historical, and veterinary genetics facts."
+      verifiedOn: "2026-12-02",
+      note:
+        "Verified etymological, anatomical, behavioral, historical, and veterinary genetics facts."
     },
 
     faq: {
@@ -886,12 +1047,20 @@ export const wetterhoun: Breed = {
         {
           id: "fci-wetterhoun-official-standard",
           role: "verified",
-          locator: "Origin (The Netherlands), ideal height (59 cm males / 55 cm females), approximate weight (34 kg males / 28 kg females), temperament"
+          locator:
+            "Origin (The Netherlands), ideal height (59 cm males / 55 cm females), approximate weight (34 kg males / 28 kg females), temperament"
         },
         {
           id: "raad-van-beheer-wetterhoun-profile",
           role: "verified",
-          locator: "Minimal grooming (avoid shampoo), yard-dog suitability, child tolerance, self-willed training, HD/ED/SCID screenings"
+          locator:
+            "Minimal grooming (avoid shampoo), yard-dog suitability, child tolerance, self-willed training, HD/ED/SCID screenings"
+        },
+        {
+          id: "nvsw-wetterhoun-profile",
+          role: "verified",
+          locator:
+            "Gentle child tolerance with need for quiet retreat space; sensitive to harsh voices"
         },
         {
           id: "akc-wetterhoun-breed-profile",
@@ -902,13 +1071,18 @@ export const wetterhoun: Breed = {
           id: "pubmed-verfuurden-2011-rag1-scid-frisian-water-dog",
           role: "verified",
           locator: "RAG1-related Severe Combined Immunodeficiency (SCID)"
+        },
+        {
+          id: "omia-001574-9615-scid-rag1",
+          role: "verified",
+          locator: "OMIA:001574-9615 RAG1 SCID in Frisian Water Dog"
         }
       ],
-      verifiedOn: "2026-11-20",
+      verifiedOn: "2026-12-02",
       note:
-        "FAQ answers synthesize FCI Standard No. 221, Raad van Beheer, AKC, and peer-reviewed genetics research without naming registries in user-facing prose."
+        "FAQ answers synthesize FCI Standard No. 221, Raad van Beheer, NVSW, AKC, Verfuurden et al. (2011), and OMIA without naming registries in user-facing text."
     }
   },
 
-  updatedOn: "2026-11-20"
+  updatedOn: "2026-12-02"
 };

@@ -9423,7 +9423,7 @@ export const sources = defineSources({
     type: "scientific_publication",
     commercialUse: "reference_only",
     publishedOn: "2011-11-15",
-    accessedOn: "2026-10-27",
+    accessedOn: "2026-12-02",
     note: "Peer-reviewed study documenting the c.1473+1G>A splice-site mutation in ADAMTS17 causing autosomal recessive primary lens luxation (PLL) across terrier breeds including the Jack Russell Terrier.",
   },
   "pubmed-hytonen-2019-enam-amelogenesis-imperfecta": {
@@ -20250,73 +20250,73 @@ export const sources = defineSources({
     note: "Photograph (566 x 396 px) of a red male Polish Hunting Dog by Canarian (EXIF capture date 2013-12-13, uploaded 2014-05-11). Licensed under CC BY-SA 3.0 Unported on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "fci-volpino-italiano-official-standard": {
+"fci-volpino-italiano-official-standard": {
     id: "fci-volpino-italiano-official-standard",
     name: "FCI - Volpino Italiano (Italian Volpino) Official Breed Standard No. 195",
     url: "https://www.fci.be/Nomenclature/Standards/195g05-en.pdf",
     type: "official_breed_standard",
     publishedOn: "2023-09-21",
-    accessedOn: "2026-11-19",
+    accessedOn: "2026-12-02",
     note: "Official English FCI Standard No. 195 (valid standard dated 2023-09-08, English publication dated 2023-09-21). Covers Italian origin, Bronze Age European Spitz heritage, Vittore Carpaccio 1502 painting, Group 5 Section 4 European Spitz classification without working trial, square build, pyramid head, harsh long stand-off coat, uniform white/red/black and other accepted colours, and withers height (males 27-30 cm, females 25-28 cm; weight proportionate to height).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "fci-volpino-italiano-nomenclature": {
+"fci-volpino-italiano-nomenclature": {
     id: "fci-volpino-italiano-nomenclature",
     name: "FCI - Volpino Italiano Breed Nomenclature (No. 195)",
     url: "https://www.fci.be/en/nomenclature/VOLPINO-ITALIANO-195.html",
     type: "official_breed_standard",
     publishedOn: "2023-09-21",
-    accessedOn: "2026-11-19",
+    accessedOn: "2026-12-02",
     note: "Official FCI breed nomenclature record confirming Italy as country of origin, Group 5 Section 4 European Spitz classification without working trial, and official multilingual names (Volpino Italiano, Italian Volpino, Volpino Italien, Italienischer Volpino).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "enci-volpino-italiano-profile": {
+"enci-volpino-italiano-profile": {
     id: "enci-volpino-italiano-profile",
     name: "Ente Nazionale della Cinofilia Italiana (ENCI) - Volpino Italiano",
     url: "https://www.enci.it/libro-genealogico/razze/volpino-italiano",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-19",
+    accessedOn: "2026-12-02",
     note: "Official Italian Kennel Club (ENCI) breed page for Volpino Italiano documenting the early-21st-century recovery of the red coat variety and Riproduzione Selezionata health screening requirements (hereditary ocular diseases and patellar luxation grade 0/1).",
     publisher: "Ente Nazionale della Cinofilia Italiana"
   },
-  "akc-volpino-italiano-breed-profile": {
+"akc-volpino-italiano-breed-profile": {
     id: "akc-volpino-italiano-breed-profile",
     name: "American Kennel Club - Volpino Italiano Dog Breed Information",
     url: "https://www.akc.org/dog-breeds/volpino-italiano/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-19",
+    accessedOn: "2026-12-02",
     note: "Official AKC breed profile (Foundation Stock Service) covering Italian countryside watchdog history, weight (males 10-16 pounds, females 8-12 pounds), life expectancy (12-15 years), shedding, temperament, and Primary Lens Luxation (PLL) DNA testing.",
     publisher: "American Kennel Club"
   },
-  "donner-2018-canine-genetic-variants-study": {
+"donner-2018-canine-genetic-variants-study": {
     id: "donner-2018-canine-genetic-variants-study",
     name: "Frequency and distribution of 152 genetic disease variants in over 100,000 mixed breed and purebred dogs (PLOS Genetics)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5945203/",
     type: "scientific",
     publishedOn: "2018-04-30",
-    accessedOn: "2026-11-19",
+    accessedOn: "2026-12-02",
     note: "Peer-reviewed large-scale canine genetic screening study (PLOS Genetics, PMC5945203) documenting the ADAMTS17 Primary Lens Luxation variant in 7.7% (2/26) of tested Volpino Italiano dogs.",
     publisher: "PLOS Genetics / National Library of Medicine (PMC)"
   },
-  "wikimedia-italianvolpino2-canarian": {
+"wikimedia-italianvolpino2-canarian": {
     id: "wikimedia-italianvolpino2-canarian",
     name: "Wikimedia Commons - File:ItalianVolpino2.jpg",
     url: "https://commons.wikimedia.org/wiki/File:ItalianVolpino2.jpg",
     type: "other",
     publishedOn: "2021-07-05",
-    accessedOn: "2026-11-19",
+    accessedOn: "2026-12-02",
     note: "High-resolution photograph (1303 x 1074 px) of an adult white Volpino Italiano standing outdoors by Canarian (EXIF capture date 2021-07-03, uploaded 2021-07-05). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-cucciolo-volpino-italiano-rosso-cinvic": {
+"wikimedia-cucciolo-volpino-italiano-rosso-cinvic": {
     id: "wikimedia-cucciolo-volpino-italiano-rosso-cinvic",
     name: "Wikimedia Commons - File:Cucciolo volpino italiano rosso.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Cucciolo_volpino_italiano_rosso.jpg",
     type: "other",
     publishedOn: "2023-06-12",
-    accessedOn: "2026-11-19",
+    accessedOn: "2026-12-02",
     note: "High-resolution photograph (2030 x 2048 px) of a young red Volpino Italiano by Cinvic (captured 2023-04-22, uploaded 2023-06-12). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
@@ -20372,193 +20372,193 @@ export const sources = defineSources({
     note: "Peer-reviewed pedigree analysis of nine French dog breeds (Journal of Animal Breeding and Genetics, 2006; PMID 16420259) reporting an effective number of ancestors of 6.7 and average inbreeding coefficient of 12.4% in the 1997–2001 Barbet cohort.",
     publisher: "Journal of Animal Breeding and Genetics (PubMed)"
   },
-  "fci-wetterhoun-official-standard": {
+"fci-wetterhoun-official-standard": {
     id: "fci-wetterhoun-official-standard",
     name: "FCI - Wetterhoun Official Breed Standard No. 221",
     url: "https://www.fci.be/Nomenclature/Standards/221g08-en.pdf",
     type: "official_breed_standard",
     publishedOn: "2023-07-06",
-    accessedOn: "2026-11-20",
+    accessedOn: "2026-12-02",
     note: "Official English FCI Standard No. 221 (valid standard dated 2023-06-08, English publication dated 2023-07-06). Covers Dutch origin, Group 8 Section 3 Water Dogs classification with working trial, Baltic Sea origin history, otter hunting and dog-cart utility, 1:1 square proportions, coarse greasy curly coat with short-haired head/legs, mason's-trowel ears, spiral tail, ideal height (males 59 cm, females 55 cm), and approximate weight (males 34 kg, females 28 kg).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "fci-wetterhoun-nomenclature": {
+"fci-wetterhoun-nomenclature": {
     id: "fci-wetterhoun-nomenclature",
     name: "FCI - Wetterhoun Breed Nomenclature (No. 221)",
     url: "https://www.fci.be/en/nomenclature/Wetterhoun-221.html",
     type: "official_breed_standard",
     publishedOn: "2023-07-06",
-    accessedOn: "2026-11-20",
+    accessedOn: "2026-12-02",
     note: "Official FCI breed nomenclature record confirming The Netherlands as country of origin, Group 8 Section 3 Water Dogs classification subject to a working trial, and official multilingual names (Wetterhoun, Chien d'Eau Frison, Friesischer Wasserhund).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "raad-van-beheer-wetterhoun-profile": {
+"raad-van-beheer-wetterhoun-profile": {
     id: "raad-van-beheer-wetterhoun-profile",
     name: "Raad van Beheer (Houden van honden) - Wetterhoun Rasprofiel & Foknormen",
     url: "https://www.houdenvanhonden.nl/hondenrassen/alle-rassen/fci-groep-8/wetterhoun/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-20",
+    accessedOn: "2026-12-02",
     note: "Official Dutch Kennel Club (Raad van Beheer) breed profile for Wetterhoun detailing conformation, four colour varieties, calm non-noisy indoor character, child tolerance, minimal oily-coat grooming (avoiding shampooing and over-brushing), active outcross project, and mandatory pre-breeding health screenings (SCID DNA test, hip dysplasia, and elbow dysplasia via Dutch parent clubs; breeding standards published 2026-07-01, enforced 2026-10-01).",
     publisher: "Raad van Beheer op Kynologisch Gebied in Nederland"
   },
-  "nvsw-wetterhoun-profile": {
+"nvsw-wetterhoun-profile": {
     id: "nvsw-wetterhoun-profile",
     name: "Nederlandse Vereniging voor Stabij- en Wetterhounen (NVSW) - Frisian Water Dog (Wetterhoun)",
     url: "https://www.nvsw.nl/english/frisian-water-dog-wetterhoun",
     type: "breed_club",
     publishedOn: null,
-    accessedOn: "2026-11-20",
+    accessedOn: "2026-12-02",
     note: "Official Dutch parent breed club (NVSW) English-language profile dedicated to the Frisian Water Dog (Wetterhoun), documenting Frisian heritage, gentle and humorous temperament, persistence in tasks, and breed stewardship.",
     publisher: "Nederlandse Vereniging voor Stabij- en Wetterhounen"
   },
-  "akc-wetterhoun-breed-profile": {
+"akc-wetterhoun-breed-profile": {
     id: "akc-wetterhoun-breed-profile",
     name: "American Kennel Club - Wetterhoun Dog Breed Information",
     url: "https://www.akc.org/dog-breeds/wetterhoun/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-20",
+    accessedOn: "2026-12-02",
     note: "Official AKC breed profile (Foundation Stock Service) documenting Friesland, Netherlands origin, otter-hunting history, rarity, height (23 inches male, 21.5 inches female), weight (50-75 pounds), and life expectancy (13 years).",
     publisher: "American Kennel Club"
   },
-  "pubmed-verfuurden-2011-rag1-scid-frisian-water-dog": {
+"pubmed-verfuurden-2011-rag1-scid-frisian-water-dog": {
     id: "pubmed-verfuurden-2011-rag1-scid-frisian-water-dog",
     name: "Severe combined immunodeficiency in Frisian Water Dogs caused by a RAG1 mutation (Genes & Immunity)",
     url: "https://pubmed.ncbi.nlm.nih.gov/21293384/",
     type: "scientific",
     publishedOn: "2011-06-01",
-    accessedOn: "2026-11-20",
+    accessedOn: "2026-12-02",
     note: "Peer-reviewed study by Verfuurden et al. (Utrecht University) in Genes & Immunity (Vol. 12, No. 4, pp. 310-313, Epub 2011-02-03, PMID 21293384) identifying the autosomal-recessive RAG1 nonsense mutation (c.2893G>T; p.Glu965*) causing T-B-NK+ Severe Combined Immunodeficiency (SCID) and puppy mortality at 8-12 weeks in Frisian Water Dogs (Wetterhouns).",
     publisher: "Genes & Immunity / PubMed"
   },
-  "wikimedia-wetterhoun0002-23dingenvoormusea": {
+"wikimedia-wetterhoun0002-23dingenvoormusea": {
     id: "wikimedia-wetterhoun0002-23dingenvoormusea",
     name: "Wikimedia Commons - File:Wetterhoun0002.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Wetterhoun0002.jpg",
     type: "other",
     publishedOn: "2010-09-30",
-    accessedOn: "2026-11-20",
+    accessedOn: "2026-12-02",
     note: "High-resolution photograph (2800 x 1867 px) of an adult black Wetterhoun (Frisian Water Dog) by 23dingenvoormusea (EXIF capture date 2010-09-29, uploaded 2010-09-30). Licensed under CC BY 3.0 Unported on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-wetterhoun-aka-frisian-waterdog-canarian": {
+"wikimedia-wetterhoun-aka-frisian-waterdog-canarian": {
     id: "wikimedia-wetterhoun-aka-frisian-waterdog-canarian",
     name: "Wikimedia Commons - File:Wetterhoun aka Frisian Waterdog.JPG",
     url: "https://commons.wikimedia.org/wiki/File:Wetterhoun_aka_Frisian_Waterdog.JPG",
     type: "other",
     publishedOn: "2014-05-11",
-    accessedOn: "2026-11-20",
+    accessedOn: "2026-12-02",
     note: "Photograph (684 x 501 px) of a brown-and-white female Wetterhoun (Frisian Water Dog) by Canarian (EXIF capture date 2013-12-14, uploaded 2014-05-11). Licensed under CC BY-SA 3.0 Unported on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "ala-australian-labradoodle-breed-standards": {
+"ala-australian-labradoodle-breed-standards": {
     id: "ala-australian-labradoodle-breed-standards",
     name: "Australian Labradoodle Association (ALA) - Labradoodle Breed Standards",
     url: "https://australianlabradoodleassoc.org.au/labradoodle-breed-standards/",
     type: "breed_club",
     publishedOn: null,
-    accessedOn: "2026-11-20",
+    accessedOn: "2026-12-02",
     note: "Official Australian Labradoodle Association (Australia) breed standard specifying three size tiers in metric first: Miniature (35-42 cm, 7-13 kg), Medium (43-52 cm, 13-20 kg), and Standard (53-63 cm, 21-30 kg), along with compact square proportions, head/ear conformation, movement, and sociable, intuitive temperament.",
     publisher: "Australian Labradoodle Association"
   },
-  "wala-australian-labradoodle-standard": {
+"wala-australian-labradoodle-standard": {
     id: "wala-australian-labradoodle-standard",
     name: "Worldwide Australian Labradoodle Association (WALA) - Australian Labradoodle Breed Standard",
     url: "https://www.walalabradoodles.org/about-australian-labradoodles/australian-labradoodle-breed-standard",
     type: "breed_club",
     publishedOn: null,
-    accessedOn: "2026-11-20",
+    accessedOn: "2026-12-02",
     note: "Official WALA Australian Labradoodle standard detailing conformation, scissor bite, three coat textures (fleece, wool, and early-generation shedding hair), continuous coat growth, grooming needs, and allergy-friendliness caveats.",
     publisher: "Worldwide Australian Labradoodle Association"
   },
-  "alaa-labradoodle-coat-colors-guide": {
+"alaa-labradoodle-coat-colors-guide": {
     id: "alaa-labradoodle-coat-colors-guide",
     name: "Australian Labradoodle Association of America (ALAA) - Coat Types and Coat Colors",
     url: "https://alaa-labradoodles.com/faq-items/australian-labradoodles-have-two-types-of-coats-and-ten-different-coat-colors/",
     type: "breed_club",
     publishedOn: "2024-11-22",
-    accessedOn: "2026-11-20",
+    accessedOn: "2026-12-02",
     note: "Official ALAA guide documenting sixteen accepted coat colours (black-pigmented and brown-pigmented varieties), six patterns (parti, tuxedo, sable, phantom, tri-phantom, roan), and the exclusion of merle from breeding.",
     publisher: "Australian Labradoodle Association of America"
   },
-  "alaa-labradoodle-health-testing-program": {
+"alaa-labradoodle-health-testing-program": {
     id: "alaa-labradoodle-health-testing-program",
     name: "Australian Labradoodle Association of America (ALAA) - Health Testing & Paw Reward Program",
     url: "https://alaa-labradoodles.com/for-breeders/paw-reward-program/",
     type: "breed_club",
     publishedOn: "2026-09-11",
-    accessedOn: "2026-11-20",
+    accessedOn: "2026-12-02",
     note: "Official ALAA breeding health-testing requirements mandating hip and elbow radiographs (OFA/PennHIP/BVA/AVA), DNA testing for prcd-PRA and Exercise-Induced Collapse (EIC), 18-month board-certified ophthalmologist eye exams for Silver/Gold Paw tiers, and optional patella, thyroid, vWD, and cardiac evaluations.",
     publisher: "Australian Labradoodle Association of America"
   },
-  "plos-genetics-2020-australian-labradoodle-ali": {
+"plos-genetics-2020-australian-labradoodle-ali": {
     id: "plos-genetics-2020-australian-labradoodle-ali",
     name: "Genetic analysis of the modern Australian labradoodle dog breed reveals an excess of the poodle genome (PLOS Genetics)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7482835/",
     type: "scientific",
     publishedOn: "2020-09-10",
-    accessedOn: "2026-11-20",
+    accessedOn: "2026-12-02",
     note: "Peer-reviewed study by Ali et al. (PLoS Genet 16(9): e1008956, 2020, PMC7482835) analyzing 150,106 SNPs in Australian Labradoodles and F1 Labradoodles, demonstrating excess Poodle genomic ancestry in multi-generational Australian Labradoodles driven by coat-trait selection (RSPO2 furnishings, FGF5 length, KRT71 curl).",
     publisher: "PLOS Genetics / National Library of Medicine (PMC)"
   },
-  "plos-one-2024-doodle-dilemma-bryson": {
+"plos-one-2024-doodle-dilemma-bryson": {
     id: "plos-one-2024-doodle-dilemma-bryson",
     name: "The doodle dilemma: How the physical health of 'Designer-crossbreed' Cockapoo, Labradoodle and Cavapoo dogs compares to their purebred progenitor breeds (PLOS ONE)",
     url: "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0306350",
     type: "scientific",
     publishedOn: "2024-08-28",
-    accessedOn: "2026-11-20",
+    accessedOn: "2026-12-02",
     note: "Peer-reviewed Royal Veterinary College VetCompass study by Bryson et al. (PLoS ONE 19(8): e0306350, 2024) comparing 9,402 dogs (including 583 Labradoodles) and finding no statistically significant health difference across 86.6% of disorder comparisons between designer crossbreeds and purebred progenitors, with lower patellar luxation risk in Labradoodles compared with Poodles.",
     publisher: "PLOS ONE"
   },
-  "pubmed-2021-uk-otitis-externa-vetcompass": {
+"pubmed-2021-uk-otitis-externa-vetcompass": {
     id: "pubmed-2021-uk-otitis-externa-vetcompass",
     name: "Frequency and predisposing factors for canine otitis externa in the UK - a primary veterinary care epidemiological view (Canine Medicine and Genetics)",
     url: "https://pubmed.ncbi.nlm.nih.gov/34488894/",
     type: "scientific",
     publishedOn: "2021-09-07",
-    accessedOn: "2026-11-20",
+    accessedOn: "2026-12-02",
     note: "Peer-reviewed UK VetCompass epidemiological study (Canine Med Genet 2021;8(1):7, PMID 34488894) of 22,333 dogs documenting significantly increased odds of otitis externa in Labradoodles (OR 2.95 compared with general crossbred dogs) and drop-eared conformations.",
     publisher: "Canine Medicine and Genetics / PubMed"
   },
-  "pubmed-oliver-gould-2012-labradoodle-ophthalmic": {
+"pubmed-oliver-gould-2012-labradoodle-ophthalmic": {
     id: "pubmed-oliver-gould-2012-labradoodle-ophthalmic",
     name: "Survey of ophthalmic abnormalities in the labradoodle in the UK (Veterinary Record)",
     url: "https://pubmed.ncbi.nlm.nih.gov/22278634/",
     type: "scientific",
     publishedOn: "2012-04-14",
-    accessedOn: "2026-11-20",
-    note: "Peer-reviewed ophthalmic survey by Oliver and Gould (Vet Rec 2012;170(15):390, PMID 22278634) of 175 UK Labradoodles documenting 4.6% multifocal retinal dysplasia (MRD) and 3.7% cataracts, advising routine pre-breeding hereditary eye screening.",
+    accessedOn: "2026-12-02",
+    note: "Peer-reviewed ophthalmic survey by Oliver and Gould (Vet Rec 2012;170(15):390, PMID 22278634) of 435 UK Labradoodles (175 directly examined and 260 national eye-scheme certificates) documenting 4.6% multifocal retinal dysplasia (MRD), 3.7% cataracts, and 1.4% iris-to-iris persistent pupillary membrane, advising routine pre-breeding hereditary eye screening.",
     publisher: "Veterinary Record / PubMed"
   },
-  "frontiers-vet-sci-2026-labradoodle-eye-screening-goossens": {
+"frontiers-vet-sci-2026-labradoodle-eye-screening-goossens": {
     id: "frontiers-vet-sci-2026-labradoodle-eye-screening-goossens",
     name: "Retrospective evaluation of the prevalence of known and presumed hereditary eye diseases in a population of Labradoodles referred for ophthalmic screening examinations in the Netherlands (Frontiers in Veterinary Science)",
     url: "https://www.frontiersin.org/journals/veterinary-science/articles/10.3389/fvets.2026.1841935/full",
     type: "scientific",
     publishedOn: "2026-06-08",
-    accessedOn: "2026-11-20",
+    accessedOn: "2026-12-02",
     note: "Peer-reviewed study by Goossens et al. (Front. Vet. Sci. 13:1841935, 2026) evaluating ECVO-certified ophthalmic screenings of 1,182 Labradoodles in the Netherlands (2014-2024), finding 7.8% affected by at least one known or presumed hereditary eye disease: iris-to-iris persistent pupillary membrane (4.7%), distichiasis (2.5%), cataracts (0.5%), and multifocal retinal dysplasia (0.2%).",
     publisher: "Frontiers in Veterinary Science"
   },
-  "wikimedia-labradoodle-brown-male-side-porsche": {
+"wikimedia-labradoodle-brown-male-side-porsche": {
     id: "wikimedia-labradoodle-brown-male-side-porsche",
     name: "Wikimedia Commons - File:Labradoodle-Brown-Male-Side.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Labradoodle-Brown-Male-Side.jpg",
     type: "other",
     publishedOn: "2022-05-16",
-    accessedOn: "2026-11-20",
+    accessedOn: "2026-12-02",
     note: "High-resolution photograph (2571 x 2111 px) of an adult brown male Labradoodle standing in profile by Anton Porsche / Superanton (EXIF capture date 2022-05-15, uploaded 2022-05-16). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-labradoodle-johlum": {
+"wikimedia-labradoodle-johlum": {
     id: "wikimedia-labradoodle-johlum",
     name: "Wikimedia Commons - File:Labradoodle.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Labradoodle.jpg",
     type: "other",
     publishedOn: "2011-02-20",
-    accessedOn: "2026-11-20",
+    accessedOn: "2026-12-02",
     note: "Photograph (400 x 375 px) of a cream-coated Australian Labradoodle by Johlum (capture date 2008-12-07, uploaded 2011-02-20). Dedicated to the public domain under CC0 1.0 on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
@@ -28269,6 +28269,266 @@ export const sources = defineSources({
     accessedOn: "2026-12-02",
     note: "High-resolution photograph (1582 x 1125 px) of an adult Cesky Terrier in profile at an agility tournament in Monschau-Mützenich, Germany by Steffen Heinz (Caronna) (EXIF capture date 2005-04-24 on Konica Minolta DiMAGE X31, uploaded 2005-04-24). Licensed under CC BY-SA 3.0 Unported (and GFDL) on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
+  },
+  "fci-otterhound-official-standard": {
+    id: "fci-otterhound-official-standard",
+    name: "FCI - Otterhound Official Breed Standard No. 294",
+    url: "https://www.fci.be/Nomenclature/Standards/294g06-en.pdf",
+    type: "official_breed_standard",
+    publishedOn: "2026-10-06",
+    accessedOn: "2026-12-02",
+    note: "Official English FCI Standard No. 294 (valid official standard dated 2026-09-08, published 2026-10-06). Covers Great Britain origin (French and English hound ancestry, 12-hour land 'drag' and 5-hour water 'wash' trailing endurance, loud baying call, oily coat, webbed feet), Group 6 Section 1.1 Large-sized hounds classification without working trial, majestic deep head with moustache/beard, generous flews, perfect regular scissor bite, hallmark long pendulous inward-rolling draped ears, high-set sabre stern, loose shambling walk and long-striding trot/gallop, 4-8 cm dense rough harsh waterproof broken double coat (natural untrimmed), all recognized hound colours (liver-and-white or white with separate black & tan patches unacceptable), and approximate withers height (males ~69 cm, females ~61 cm). Omits weight.",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "fci-otterhound-nomenclature": {
+    id: "fci-otterhound-nomenclature",
+    name: "FCI - Otterhound Breed Nomenclature (No. 294)",
+    url: "https://www.fci.be/en/nomenclature/Otterhound-294.html",
+    type: "official_breed_standard",
+    publishedOn: "2026-10-06",
+    accessedOn: "2026-12-02",
+    note: "Official FCI breed nomenclature record confirming Great Britain as country of origin, Group 6 Section 1.1 Large-sized Hounds classification without working trial, definitive acceptance date (1974-09-12), valid official standard date (2026-09-08), English publication date (2026-10-06), and official multilingual names (Otterhound, Chien à loutre, Otterhund, Perro de nutria).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "rkc-otterhound-breed-standard": {
+    id: "rkc-otterhound-breed-standard",
+    name: "The Royal Kennel Club - Otterhound Breed Standard",
+    url: "https://www.royalkennelclub.com/breed-standards/hound/otterhound/",
+    type: "official_breed_standard",
+    publishedOn: "2025-08-01",
+    accessedOn: "2026-12-02",
+    note: "Official country-of-origin Royal Kennel Club breed standard (Hound Group, updated August 1, 2025) establishing approximate shoulder height (dogs 69 cm / 27 in; bitches 61 cm / 24 in), 4-8 cm dense rough waterproof slightly oily double coat (untrimmed), inward-folding draped pendulous ears, webbed feet, regular scissor bite, amiable even-tempered character, and accepted hound colours. Omits weight.",
+    publisher: "The Royal Kennel Club"
+  },
+  "rkc-otterhound-breed-profile": {
+    id: "rkc-otterhound-breed-profile",
+    name: "The Royal Kennel Club - Otterhound Breeds A to Z",
+    url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/otterhound/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-02",
+    note: "Official Royal Kennel Club Breeds A to Z profile confirming 1978 otter-hunting ban impact, Vulnerable Native Breed status, large size, more than 2 hours daily exercise, large house and large garden in country, grooming more than once a week, Sheds Yes, lifespan over 10 years, oily often-odorous waterproof coat, Breed Watch Category 1, Good Practice priorities (genetic diversity, BVA/KC Elbow Dysplasia, Hip Dysplasia), Best Practice DNA test (Glanzmann's thrombasthenia), and UK breeding restriction effective 6 January 2025 requiring Glanzmann's thrombasthenia testing for imported Otterhounds.",
+    publisher: "The Royal Kennel Club"
+  },
+  "akc-otterhound-official-standard": {
+    id: "akc-otterhound-official-standard",
+    name: "American Kennel Club - Official Standard of the Otterhound",
+    url: "https://images.akc.org/pdf/breeds/standards/Otterhound.pdf",
+    type: "official_breed_standard",
+    publishedOn: "1995-11-30",
+    accessedOn: "2026-12-02",
+    note: "Official AKC breed standard (Hound Group; approved October 10, 1995, effective November 30, 1995). Establishes approximate adult weights (males ~115 pounds, females ~80 pounds), approximate US heights (males ~27 inches, females ~24 inches), slightly rectangular body, deep flews, webbed feet, natural untrimmed hunting coat (2-4 in on back; >6 in faulted), all colours accepted equally, and amiable boisterous even-tempered disposition.",
+    publisher: "American Kennel Club"
+  },
+  "akc-otterhound-breed-profile": {
+    id: "akc-otterhound-breed-profile",
+    name: "American Kennel Club - Otterhound Dog Breed Information",
+    url: "https://www.akc.org/dog-breeds/otterhound/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-02",
+    note: "Official AKC breed profile (Hound Group, recognized 1909) documenting medieval English history, Airedale Terrier foundation role, fewer than 800 Otterhounds worldwide, nickname 'OH', weight (115 lb male, 80 lb female), life expectancy (10-13 years), bloat (GDV) awareness, beard cleaning, brushing 1-2x weekly, nail trims every 1-2 weeks, and sensitive positive food-and-praise training.",
+    publisher: "American Kennel Club"
+  },
+  "ohca-otterhound-chic-awards": {
+    id: "ohca-otterhound-chic-awards",
+    name: "Otterhound Club of America, Inc. (OHCA) - Health Award & CHIC Testing Requirements",
+    url: "https://otterhound.org/ohca-awards",
+    type: "breed_club",
+    publishedOn: null,
+    accessedOn: "2026-12-02",
+    note: "Official US parent breed club (OHCA) portal listing OFA/CHIC health testing requirements for Otterhounds: OFA hip certification, OFA elbow certification, Glanzmann's thrombasthenia DNA test, and OFA DNA bank submission.",
+    publisher: "Otterhound Club of America, Inc."
+  },
+  "ohca-otterhound-reproduction-bank": {
+    id: "ohca-otterhound-reproduction-bank",
+    name: "Otterhound Club of America Reproduction Bank Inc. - Genetic Preservation & Donor Health Requirements",
+    url: "https://www.ohca-reprobank.org/",
+    type: "breed_club",
+    publishedOn: null,
+    accessedOn: "2026-12-02",
+    note: "Official non-profit Otterhound frozen-semen Reproduction Bank portal documenting endangered breed genetic preservation, mandatory CHIC / Glanzmann's thrombasthenia / hip X-ray / University of Missouri blood requirements for donors, exclusion of seizing or cryptorchid males, and 10-year reserve hold for unaffected relatives of seizing dogs.",
+    publisher: "Otterhound Club of America Reproduction Bank Inc."
+  },
+  "otterhound-club-uk-history": {
+    id: "otterhound-club-uk-history",
+    name: "The Otterhound Club (UK) - History of the Otterhound",
+    url: "https://otterhoundclub.co.uk/history-of-the-otterhound/",
+    type: "breed_club",
+    publishedOn: "2026-01-23",
+    accessedOn: "2026-12-02",
+    note: "Official UK parent breed club historical account (updated January 23, 2026) documenting 1100s King Henry II otter-hunting records, 1700s/1800 classic rough-coated type, 1861 Leeds dog show debut, J. C. Carrick's Carlisle black-and-tan grizzle strain, 1889 Dumfriesshire pack (Griffon Vendéen 'Frivole' x Bloodhound 'Baxter' -> sire 'Boatman'), 1910 Masters of Otter Hounds Association, 1977 hunt cessation / 1978 England ban (+3 years Scotland), and breed rescue from the last two pure packs (Dumfriesshire and Kendal & District).",
+    publisher: "The Otterhound Club (UK)"
+  },
+  "otterhound-club-uk-health-report-2024": {
+    id: "otterhound-club-uk-health-report-2024",
+    name: "The Otterhound Club (UK) - Annual Breed Health Report 2024",
+    url: "https://otterhoundclub.co.uk/health-report-2024/",
+    type: "breed_club",
+    publishedOn: "2025-11-08",
+    accessedOn: "2026-12-02",
+    note: "Official UK Otterhound Club Breed Health Coordinator report (posted November 8, 2025) summarizing ongoing breed health monitoring including seizure tracking ('Fitters' list), splenic tumours/ruptures, T-cell leukaemia, occasional kidney dysplasia, isolated pancreatitis/EPI reports, and DCM monitoring.",
+    publisher: "The Otterhound Club (UK)"
+  },
+  "skk-otterhound-profile": {
+    id: "skk-otterhound-profile",
+    name: "Svenska Kennelklubben (SKK) - Otterhound Rasprofil",
+    url: "https://www.skk.se/hundraser/otterhound/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-02",
+    note: "Official Swedish Kennel Club (SKK) breed profile confirming Great Britain origin, 1978 first Swedish registration, height (~67 cm males, ~60 cm females), 4-8 cm waterproof oily untrimmed double coat requiring brushing 2-3 times weekly, characteristic 'singing' vocalizations, swimming mastery, high exercise needs, affectionate yet occasionally stubborn temperament, and health note recording hip dysplasia (HD) occurrence.",
+    publisher: "Svenska Kennelklubben"
+  },
+  "pubmed-boudreaux-2001-otterhound-glanzmann": {
+    id: "pubmed-boudreaux-2001-otterhound-glanzmann",
+    name: "Molecular and genetic basis for thrombasthenic thrombopathia in otterhounds (AJVR 2001)",
+    url: "https://pubmed.ncbi.nlm.nih.gov/11703027/",
+    type: "scientific",
+    publishedOn: null,
+    accessedOn: "2026-12-02",
+    note: "Landmark Auburn University molecular genetics study by Boudreaux and Catalfamo (Am J Vet Res. 2001 Nov;62(11):1797-1804, PMID 11703027) analyzing 57 dogs (13 affected, 23 carrier, and 17 unaffected Otterhounds plus 4 controls) and identifying the exon-12 single-nucleotide mutation in the platelet GPIIb (ITGA2B) gene (Asp398His in the third calcium-binding domain) causing autosomal-recessive Type I Glanzmann's thrombasthenia in Otterhounds.",
+    publisher: "American Journal of Veterinary Research / PubMed"
+  },
+  "wikimedia-otterhound-liver-tan-canarian": {
+    id: "wikimedia-otterhound-liver-tan-canarian",
+    name: "Wikimedia Commons - File:Otter-liver&tan4.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Otter-liver%26tan4.jpg",
+    type: "other",
+    publishedOn: "2019-01-31",
+    accessedOn: "2026-12-02",
+    note: "High-resolution photograph (1374 x 1268 px) of an adult liver-and-tan male Otterhound outdoors by Canarian (EXIF capture date 2018-12-15 on Sony DSLR-A350, uploaded 2019-01-31). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-otterhound-black-tan-canarian": {
+    id: "wikimedia-otterhound-black-tan-canarian",
+    name: "Wikimedia Commons - File:Otterhound.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Otterhound.jpg",
+    type: "other",
+    publishedOn: "2016-11-14",
+    accessedOn: "2026-12-02",
+    note: "Photograph (600 x 491 px) of an adult black-and-tan female Otterhound standing in profile outdoors by Canarian (EXIF capture date 2016-11-12 on Sony DSLR-A350, uploaded 2016-11-14). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "omia-001574-9615-scid-rag1": {
+    id: "omia-001574-9615-scid-rag1",
+    name: "OMIA 001574-9615: Severe combined immunodeficiency disease, autosomal, T cell-negative, B cell-negative, NK cell-positive (RAG1) in Canis lupus familiaris",
+    url: "https://omia.org/OMIA001574/9615/",
+    type: "scientific",
+    publishedOn: "2024-06-13",
+    accessedOn: "2026-12-02",
+    note: "Curated veterinary genetics database record (OMIA:001574-9615, Variant ID 284, Chromosome 18) documenting the autosomal-recessive RAG1 gene variant causing T-B-NK+ Severe Combined Immunodeficiency (SCID) specifically in the Frisian Water Dog (Wetterhoun, VBO_0200555).",
+    publisher: "Online Mendelian Inheritance in Animals (OMIA) / University of Sydney"
+  },
+  "fci-russo-european-laika-official-standard": {
+    id: "fci-russo-european-laika-official-standard",
+    name: "FCI - Russko-Evropeïskaïa Laïka (Russian-European Laika) Official Breed Standard No. 304",
+    url: "https://www.fci.be/Nomenclature/Standards/304g05-en.pdf",
+    type: "official_breed_standard",
+    publishedOn: "2011-03-02",
+    accessedOn: "2026-12-02",
+    note: "Official English FCI Standard No. 304 (valid official standard dated 2010-10-13, published 2011-03-02; translated by Anna Samsonova, edited by Dr. Eugene Yerusalimsky, revised by Jennifer Mulholland and Renée Sporre-Willes). Covers Russian origin in European forest areas (Komi, Udmurtia, Arkhangelsk, Yaroslavl, Tver, Moscow; 1895 Shirinsky-Shikhmatov album, 1947 unification, 1952 purebred standard), Group 5 Section 2 Nordic hunting dogs classification with working trial, square-to-slightly-longer format index (100/100-103 males, 100/100-105 females), lean triangular wedge head, black nose in all colours, complete 42-tooth scissor bite, dark brown oblique oval eyes, V-shaped mobile erect ears, curled/sickle tail, oval arched feet with protective interdigital hair, harsh straight outer coat with abundant woolly undercoat/ruff/cheek whiskers, typical black-and-white / white-with-black / solid black / solid white colours (tan/red markings severe fault), and withers height (males 52-58 cm, females 48-54 cm). Omits weight.",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "fci-russo-european-laika-nomenclature": {
+    id: "fci-russo-european-laika-nomenclature",
+    name: "FCI - Russko-Evropeïskaïa Laïka (Russian-European Laika) Breed Nomenclature (No. 304)",
+    url: "https://www.fci.be/en/nomenclature/RUSSKO-EVROPEISKAIA-LAIKA-304.html",
+    type: "official_breed_standard",
+    publishedOn: "2011-03-02",
+    accessedOn: "2026-12-02",
+    note: "Official FCI breed nomenclature record confirming Russian Federation as country of origin, Group 5 Section 2 Nordic Hunting Dogs classification with working trial, definitive acceptance date (1980-06-03), valid official standard date (2010-10-13), English publication date (2011-03-02), and official multilingual names (Russko-Evropeïskaïa Laïka, Russian-European Laika, Laïka russo-européen, Russisch-Europäischer Laïka, Laika ruso-europeo).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "laikajarjesto-russo-european-laika-jto-2026": {
+    id: "laikajarjesto-russo-european-laika-jto-2026",
+    name: "Suomen Laikajärjestö ry. - Venäläis-eurooppalaisen laikan jalostuksen uusi tavoiteohjelma (JTO) 2026–2030",
+    url: "https://laikajarjesto.fi/wp-content/uploads/2020/12/Ve-laikojen-JTO-2026-2030-1.pdf",
+    type: "breed_club",
+    publishedOn: "2025-03-25",
+    accessedOn: "2026-12-02",
+    note: "Official Finnish Laika Organization (Suomen Laikajärjestö ry.) 2026–2030 Breeding Target Program approved by the Finnish Kennel Club Scientific Breeding Committee on 25 March 2025. Documents Komi Republic origin and Zyrian/Komi Laika heritage, post-WWII VNIO Konakovo kennel foundation littermates Putik 65/1 and Pomka 76/1 (Komi sire Muzgar x West Siberian dam Pitjuh II), 1960s Dzhoi and Champion Notshka lines, multi-game hunting trials (moose HIRV, forest birds LINT, small predators), hip structural monitoring, and low-inbreeding genetic-diversity management via unrelated imports.",
+    publisher: "Suomen Laikajärjestö ry. / Suomen Kennelliitto"
+  },
+  "skk-rysk-europeisk-lajka-profile": {
+    id: "skk-rysk-europeisk-lajka-profile",
+    name: "Svenska Kennelklubben (SKK) - Rysk-europeisk lajka Rasprofil",
+    url: "https://www.skk.se/hundraser/rysk-europeisk-lajka/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-02",
+    note: "Official Swedish Kennel Club (SKK) breed profile for Rysk-europeisk lajka confirming Russian origin, FCI Group 5 classification, height (52-58 cm males, 48-54 cm females), versatile hunting and sled/draught use, unsuitability solely as a companion dog, high activity and great daily movement needs, easy-care regularly shedding double coat, brave lively temperament with very strong hunting drive, and health overview confirming overall good health with hip dysplasia (HD) occasionally occurring.",
+    publisher: "Svenska Kennelklubben"
+  },
+  "sak-rysk-europeisk-lajka-profile": {
+    id: "sak-rysk-europeisk-lajka-profile",
+    name: "Svenska Älghundklubben (SÄK) - Rysk-europeisk lajka",
+    url: "https://www.alghundklubben.com/alghundsraser/rysk-europeisk-laika.html",
+    type: "breed_club",
+    publishedOn: null,
+    accessedOn: "2026-12-02",
+    note: "Official Swedish Elkhound Club (special club overseeing laikas in Sweden) breed page corroborating northern European Russian origin, height (52-58 cm males, 48-54 cm females), versatile hunting and draught utility, regular shedding, unsuitability solely as a companion dog, and overall soundness with hip dysplasia (HD) occurrence.",
+    publisher: "Svenska Älghundklubben"
+  },
+  "scc-laika-russo-europeen-profile": {
+    id: "scc-laika-russo-europeen-profile",
+    name: "Société Centrale Canine (SCC) - Laïka russo-européen",
+    url: "https://www.centrale-canine.fr/le-chien-de-race/laika-russo-europeen",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-02",
+    note: "Official French Kennel Club (SCC) breed profile confirming height (48-58 cm), unspecified weight (NP), harsh straight double coat, vocal barker etymology ('laïka' meaning barker), exclusive loyalty to master, wariness of strangers, need for firm upbringing, and unsuitability for apartment living.",
+    publisher: "Société Centrale Canine"
+  },
+  "wikimedia-docfile-russo-canarian": {
+    id: "wikimedia-docfile-russo-canarian",
+    name: "Wikimedia Commons - File:DocFile Russo.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:DocFile_Russo.jpg",
+    type: "other",
+    publishedOn: "2019-02-11",
+    accessedOn: "2026-12-02",
+    note: "Photograph (956 x 816 px) of an adult black-and-white Russo-European Laika outdoors by Canarian (captured 2003-12-06, uploaded 2019-02-11). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-russo-european-laika-1-canarian": {
+    id: "wikimedia-russo-european-laika-1-canarian",
+    name: "Wikimedia Commons - File:Russo-European Laika 1.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Russo-European_Laika_1.jpg",
+    type: "other",
+    publishedOn: "2016-12-05",
+    accessedOn: "2026-12-02",
+    note: "Photograph (600 x 598 px) of an adult black-and-white male Russo-European Laika standing in profile by Canarian (EXIF capture date 2016-12-04 on Sony DSLR-A350, uploaded 2016-12-05). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "pubmed-vredegoor-2012-can-f1-hypoallergenic-dogs": {
+    id: "pubmed-vredegoor-2012-can-f1-hypoallergenic-dogs",
+    name: "Can f 1 levels in hair and homes of different dog breeds: lack of evidence to describe any dog breed as hypoallergenic (Journal of Allergy and Clinical Immunology)",
+    url: "https://pubmed.ncbi.nlm.nih.gov/22728082/",
+    type: "scientific",
+    publishedOn: "2012-10-01",
+    accessedOn: "2026-12-02",
+    note: "Peer-reviewed study by Vredegoor et al. (J Allergy Clin Immunol 2012;130(4):904-909.e7, Epub 2012-06-22, PMID 22728082) measuring Can f 1 allergen levels in hair, coat, and home dust of Labradoodles, Poodles, Spanish Water Dogs, and Airedale Terriers compared with Labrador Retrievers and controls, finding higher Can f 1 in hair/coat of so-called hypoallergenic dogs and no difference in airborne allergen levels.",
+    publisher: "Journal of Allergy and Clinical Immunology / PubMed"
+  },
+  "rkc-komondor-breed-standard": {
+    id: "rkc-komondor-breed-standard",
+    name: "The Royal Kennel Club - Komondor Breed Standard",
+    url: "https://www.royalkennelclub.com/breed-standards/pastoral/komondor/",
+    type: "official_breed_standard",
+    publishedOn: "2025-04-01",
+    accessedOn: "2026-12-02",
+    note: "Official UK Royal Kennel Club Pastoral Group breed standard for the Komondor confirming always-white corded coat, grey skin preferred (pink permissible), dark closely fitting eye rims, medium-sized U-shaped hanging ears, moderately arched neck without dewlap, light long-striding movement, and devoted, vigilant guard temperament.",
+    publisher: "The Royal Kennel Club"
+  },
+  "omia-001786-9615-cobalamin-cubn": {
+    id: "omia-001786-9615-cobalamin-cubn",
+    name: "OMIA 001786-9615: Intestinal cobalamin (vitamin B12) malabsorption, CUBN-related in Canis lupus familiaris",
+    url: "https://omia.org/OMIA001786/9615/",
+    type: "scientific",
+    publishedOn: "2026-05-27",
+    accessedOn: "2026-12-02",
+    note: "Curated veterinary genetics database record (OMIA:001786-9615, Variant ID 1036) documenting CUBN-related intestinal cobalamin (vitamin B12) malabsorption (Imerslund-Gräsbeck syndrome) in the Komondor (VBO_0200779), with clinical signs beginning around 6-12 weeks of age and pre-breeding DNA testing recommended.",
+    publisher: "Online Mendelian Inheritance in Animals (OMIA) / University of Sydney"
   },
 });
 

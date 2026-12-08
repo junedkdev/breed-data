@@ -1,24 +1,24 @@
 import type { Breed } from "../../schema/breed.types";
 
-export const volpino_italiano: Breed = {
-  slug: "volpino-italiano",
-  name: "Volpino Italiano",
+export const cao_fila_de_sao_miguel: Breed = {
+  slug: "cao-fila-de-sao-miguel",
+  name: "Cão Fila de São Miguel",
   scientificName: null,
   alternateNames: [
-    "Cane del Quirinale",
-    "Florentine Spitz",
-    "Italian Spitz",
+    "Saint Miguel Cattle Dog",
+    "Cão Fila de São Miguel",
+    "Azores Cattle Dog",
   ],
-  group: "Non-Sporting",
+  group: "Herding",
   origin: {
-    country: "Italy",
+    country: "São Miguel Island, Azores, Portugal",
     region: null,
   },
   images: [],
   overview: {
     summary: null,
-    description: "Small, compact spitz-type dog with a dense, long white double coat, fox-like expression, and lively, bold temperament. An ancient Italian breed traditionally kept as companion and excellent watchdog.",
-    history: "Ancient Italian spitz-type breed dating back to Roman times, descended from the same stock as German Spitz. Favored by Italian royalty and nobility as palace companions and watchdogs. Faced near extinction before being revived by dedicated enthusiasts in the 1980s.",
+    description: "Medium-sized, robust Portuguese cattle herding dog with distinctive brindle coat, known for intelligence, strong work ethic, and guarding instincts. Native to the Azores islands.",
+    history: "Developed on São Miguel Island in the Azores, Portugal. Origins linked to extinct Terceira Dog and molosser types brought by early settlers. Served for centuries as exceptional cattle herding and farm guardian dog, with first written standard appearing in 1984. Also known as Cão Fila de São Miguel.",
     originalPurpose: null,
     currentRoles: [],
   },
@@ -27,26 +27,29 @@ export const volpino_italiano: Breed = {
     height: {
       unit: "cm",
       male: {
-        min: 27,
-        max: 30,
+        min: 48,
+        max: 60,
       },
       female: {
-        min: 24,
-        max: 28,
+        min: 46,
+        max: 58,
       },
     },
     weight: {
       unit: "kg",
       male: {
-        min: 4,
-        max: 5.5,
+        min: 23,
+        max: 32,
       },
       female: {
-        min: 4,
-        max: 5.5,
+        min: 18,
+        max: 27,
       },
     },
-    lifespanYears: null,
+    lifespanYears: {
+      min: 11,
+      max: 14,
+    },
     coatType: null,
     coatLength: null,
     coatColors: [
@@ -74,12 +77,12 @@ export const volpino_italiano: Breed = {
   },
   temperament: {
     traits: [
-      "Alert",
-      "playful",
-      "loyal",
+      "Loyal",
       "intelligent",
-      "confident",
-      "energetic",
+      "protective",
+      "work-focused",
+      "courageous",
+      "alert",
     ],
     scores: {
       affection: null,
@@ -273,10 +276,16 @@ export const volpino_italiano: Breed = {
       note: null,
     },
     "physical.lifespanYears": {
-      reliability: "unavailable",
-      sources: [],
-      verifiedOn: null,
-      note: "The Dog API response did not include this.",
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span",
+        },
+      ],
+      verifiedOn: "2026-12-02",
+      note: null,
     },
     "physical.coatType": {
       reliability: "unavailable",
@@ -618,7 +627,7 @@ export const volpino_italiano: Breed = {
         },
       ],
       verifiedOn: "2026-12-02",
-      note: "The Dog API gave one range for the breed and did not separate males and females.",
+      note: null,
     },
     "physical.weight.female.max": {
       reliability: "reliable_source",
@@ -630,7 +639,7 @@ export const volpino_italiano: Breed = {
         },
       ],
       verifiedOn: "2026-12-02",
-      note: "The Dog API gave one range for the breed and did not separate males and females.",
+      note: null,
     },
   },
   updatedOn: "2026-12-02",

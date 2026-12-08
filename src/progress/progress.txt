@@ -224,13 +224,13 @@
 221:miniature_schnauzer - CG
 222:pyrenean_sheepdog,_longhaired - CG
 223:polish_hunting_dog - CG
+224:volpino_italiano - CG
+225:wetterhoun - CG
+226:labradoodle - CG
+227:komondor - CG
 
-224:volpino_italiano - CR
+228:cao_fila_de_sao_miguel - CR
 
-225:wetterhoun - C
-226:labradoodle - C
-227:komondor - C
-228:cao_fila_de_sao_miguel - C
 229:anatolian_shepherd_dog - C
 230:soft-coated_wheaten_terrier - C
 231:plott_hound - C
@@ -292,11 +292,11 @@
 287:australian_shepherd - C
 288:czechoslovak_wolfdog - C
 289:cesky_terrier - C
+290:otterhound - C
+291:russo-european_laika - C
 
-290:otterhound - R
+292:border_terrier - R
 
-291:russo-european_laika
-292:border_terrier
 293:redbone_coonhound
 294:anglo-francais_de_petite_venerie
 295:korean_jindo
