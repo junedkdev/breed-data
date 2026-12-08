@@ -1,23 +1,22 @@
 import type { Breed } from "../../schema/breed.types";
 
-export const styrian_coarse_haired_hound: Breed = {
-  slug: "styrian-coarse-haired-hound",
-  name: "Styrian Coarse-haired Hound",
+export const east_siberian_laika: Breed = {
+  slug: "east-siberian-laika",
+  name: "East Siberian Laika",
   scientificName: null,
   alternateNames: [
-    "Steirische Rauhhaarbracke",
-    "Styrian Rough-haired Hound",
+    "Vostochno-Sibirskaia Laika",
   ],
-  group: "Hound",
+  group: "Spitz and Primitive Types",
   origin: {
-    country: "Styria, Austria",
+    country: "Eastern Siberia, Russia",
     region: null,
   },
   images: [],
   overview: {
     summary: null,
-    description: "Medium-sized, rugged Austrian scent hound with a distinctive coarse, wiry red coat, known for its perseverance and stamina as a hunter in mountainous terrain. Bred specifically for tracking wounded game over difficult, high-altitude terrain.",
-    history: "Developed in the 1870s in the Austrian province of Styria by Carl Peintinger by crossing a Hanoverian Scenthound with an Istrian Coarse-haired Hound to create a resilient hound capable of tracking boar and deer in high-altitude, rugged mountainous terrain",
+    description: "Medium to large rugged spitz-type hunting dog from the Siberian taiga with erect ears, curled tail, and thick double coat. Built for harsh climates with strong working drive and balanced temperament.",
+    history: "Developed from aboriginal spitz-type dogs by indigenous peoples of the East Siberian taiga region for hunting big game including bear and wild boar. Standardized in mid-20th century for versatile hunting abilities and adaptability to harsh climates.",
     originalPurpose: null,
     currentRoles: [],
   },
@@ -26,28 +25,28 @@ export const styrian_coarse_haired_hound: Breed = {
     height: {
       unit: "cm",
       male: {
-        min: 47,
-        max: 53,
+        min: 56,
+        max: 64,
       },
       female: {
-        min: 45,
-        max: 51,
+        min: 53,
+        max: 61,
       },
     },
     weight: {
       unit: "kg",
       male: {
-        min: 15,
-        max: 18,
+        min: 18,
+        max: 23,
       },
       female: {
-        min: 15,
-        max: 17,
+        min: 16,
+        max: 20,
       },
     },
     lifespanYears: {
       min: 12,
-      max: 14,
+      max: 15,
     },
     coatType: null,
     coatLength: null,
@@ -76,11 +75,12 @@ export const styrian_coarse_haired_hound: Breed = {
   },
   temperament: {
     traits: [
-      "Work-focused",
-      "loyal",
-      "courageous",
-      "independent",
+      "Independent",
       "alert",
+      "intelligent",
+      "courageous",
+      "loyal",
+      "work-focused",
     ],
     scores: {
       affection: null,

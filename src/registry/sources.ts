@@ -21532,83 +21532,83 @@ export const sources = defineSources({
     note: "Official Royal Kennel Club Breeds A to Z profile confirming Bologna origin, untrimmed white flocky coat, White-only standard colour (Category 0), and Breed Watch status (no points of concern).",
     publisher: "The Royal Kennel Club"
   },
-  "fci-styrian-coarse-haired-hound-official-standard": {
+"fci-styrian-coarse-haired-hound-official-standard": {
     id: "fci-styrian-coarse-haired-hound-official-standard",
     name: "FCI - Coarse-haired Styrian Hound (Steirische Rauhhaarbracke) Official Breed Standard No. 62",
     url: "https://www.fci.be/Nomenclature/Standards/062g06-en.pdf",
     type: "official_breed_standard",
     publishedOn: "1996-06-18",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official English FCI Standard No. 62 (valid standard dated 1995-10-10, English publication dated 1996-06-18). Covers Austrian origin in Styria (1870 Carl Peintinger crossing Hanoverian Scenthound bitch 'Hela 1' with a coarse-haired Istrian Hound), Group 6 Section 1.2 Medium-sized hounds classification with working trial, weatherproof rough matte red or fawn coat with moustache (optional white chest mark), non-pendant lips, 42-tooth scissor bite (max two PM1/PM2 missing tolerated), and withers height (overall 45-53 cm; males 47-53 cm, females 45-51 cm). Omits weight.",
     publisher: "Fédération Cynologique Internationale"
   },
-  "fci-styrian-coarse-haired-hound-nomenclature": {
+"fci-styrian-coarse-haired-hound-nomenclature": {
     id: "fci-styrian-coarse-haired-hound-nomenclature",
     name: "FCI - Steirische Rauhhaarbracke (Coarse-haired Styrian Hound) Breed Nomenclature (No. 62)",
     url: "https://www.fci.be/en/nomenclature/STEIRISCHE-RAUHHAARBRACKE-62.html",
     type: "official_breed_standard",
     publishedOn: "1996-06-18",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official FCI breed nomenclature record confirming Austria as country of origin, Group 6 Section 1.2 Medium-sized Hounds classification with working trial, definitive acceptance date (1954-08-31), and official multilingual names (Coarse-haired Styrian Hound, Brachet de Styrie à poil dur, Steirische Rauhhaarbracke, Sabueso Estirio de pelo áspero).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "obv-steirische-rauhaarbracke-rasseportrait": {
+"obv-steirische-rauhaarbracke-rasseportrait": {
     id: "obv-steirische-rauhaarbracke-rasseportrait",
     name: "Österreichischer Brackenverein (ÖBV) - Rasseportrait Steirische Rauhaarbracke",
     url: "https://www.bracken.at/steirische-rauhaarbracke/rasseportrait",
     type: "breed_club",
     publishedOn: null,
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official Austrian parent breed club (Österreichischer Brackenverein) breed portrait for the Steirische Rauhaarbracke (Peintinger Bracke / Steirische Rauhaarige Hochgebirgsbracke), documenting its Austrian solo-hunting ('brackieren') use on hare, fox, badger, marten, and wild boar alongside wounded-game tracking ('Nachsuche').",
     publisher: "Österreichischer Brackenverein"
   },
-  "obv-formulare-downloads-hd": {
+"obv-formulare-downloads-hd": {
     id: "obv-formulare-downloads-hd",
     name: "Österreichischer Brackenverein (ÖBV) - Formulare & HD-Befundung Steirische Rauhhaarbracke",
     url: "https://www.bracken.at/service-info/formulare-downloads",
     type: "breed_club",
     publishedOn: null,
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official Austrian parent breed club breeding documentation portal publishing the dedicated radiographic Hip Dysplasia screening form ('HD Röntgenuntersuchung Steirische Rauhhaarbracke') and breeding/litter records.",
     publisher: "Österreichischer Brackenverein"
   },
-  "skk-steirische-rauhhaarbracke-profile": {
+"skk-steirische-rauhhaarbracke-profile": {
     id: "skk-steirische-rauhhaarbracke-profile",
     name: "Svenska Kennelklubben (SKK) - Steirische rauhhaarbracke Rasprofil",
     url: "https://www.skk.se/hundraser/steirische-rauhhaarbracke/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official Swedish Kennel Club (SKK) breed profile for Steirische rauhhaarbracke confirming Austrian origin (1870 Carl Peintinger cross of Hanoverian Scenthound and Istarski oštrodlaki gonič), height (47-53 cm males, 45-51 cm females), no special coat grooming required, pronounced hunting temperament unsuited solely as a family pet, and note that small population numbers prevent broad breed-wide health evaluation.",
     publisher: "Svenska Kennelklubben"
   },
-  "scc-brachet-de-styrie-poil-dur-profile": {
+"scc-brachet-de-styrie-poil-dur-profile": {
     id: "scc-brachet-de-styrie-poil-dur-profile",
     name: "Société Centrale Canine (SCC) - Brachet de Styrie à poil dur",
     url: "https://www.centrale-canine.fr/le-chien-de-race/brachet-de-styrie-poil-dur",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official French Kennel Club (SCC) breed profile for Brachet de Styrie à poil dur (Peintinger / Steirische Rauhhaarbracke) confirming height (47-53 cm males, 45-51 cm females), weight explicitly listed as unspecified (NP), and rough harsh coat details.",
     publisher: "Société Centrale Canine"
   },
-  "wikimedia-steirische1-canarian": {
+"wikimedia-steirische1-canarian": {
     id: "wikimedia-steirische1-canarian",
     name: "Wikimedia Commons - File:Steirische1.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Steirische1.jpg",
     type: "other",
     publishedOn: "2019-04-04",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "High-resolution photograph (1638 x 1359 px) of an adult female Styrian Coarse-haired Hound (Steirische Rauhhaarbracke) by Canarian (EXIF capture date 2019-03-31 on Sony DSLR-A350, uploaded 2019-04-04). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-steirische-rauhhaarbracke-u235": {
+"wikimedia-steirische-rauhhaarbracke-u235": {
     id: "wikimedia-steirische-rauhhaarbracke-u235",
     name: "Wikimedia Commons - File:Steirische Rauhhaarbracke.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Steirische_Rauhhaarbracke.jpg",
     type: "other",
     publishedOn: "2006-01-20",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "High-resolution photograph (1476 x 1608 px) of a six-month-old Styrian Coarse-haired Hound by U235~commonswiki (captured 2005-11-13, uploaded 2006-01-20). Licensed under CC BY-SA 3.0 Unported (and GFDL) on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
@@ -21622,113 +21622,113 @@ export const sources = defineSources({
     note: "Official Royal Kennel Club Breeds A to Z profile covering medieval Belgian herding origins, 1891 breed club and Prof. Adolphe Reul's examination of 117 dogs, four coat varieties, and police/armed forces versatility.",
     publisher: "The Royal Kennel Club"
   },
-  "akc-keeshond-official-standard": {
+"akc-keeshond-official-standard": {
     id: "akc-keeshond-official-standard",
     name: "American Kennel Club - Official Standard of the Keeshond",
     url: "https://images.akc.org/pdf/breeds/standards/Keeshond.pdf",
     type: "official_breed_standard",
     publishedOn: "2025-01-01",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official AKC breed standard (Non-Sporting Group; approved October 8, 2024, effective January 1, 2025). Establishes pronunciation ('kayz-hawnd'), ideal height (18 inches males, 17 inches bitches, +/- 1 inch variance acceptable), square compact build, orbital 'spectacles' hallmark, tight black lips, scissor bite, natural untrimmed stand-off double coat, blended grey/black/cream coloration, double-tracking gait, and outgoing, friendly, alert temperament.",
     publisher: "American Kennel Club"
   },
-  "akc-keeshond-breed-profile": {
+"akc-keeshond-breed-profile": {
     id: "akc-keeshond-breed-profile",
     name: "American Kennel Club - Keeshond Dog Breed Information",
     url: "https://www.akc.org/dog-breeds/keeshond/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official AKC breed profile covering Netherlands barge-dog and Dutch Patriot history, plural 'Keeshonden', 1930 AKC registration, ideal height (18 in male, 17 in female), weight (35-45 pounds), life expectancy (12-15 years), high double-coat shedding, and affectionate, vocal watchdog temperament.",
     publisher: "American Kennel Club"
   },
-  "rkc-keeshond-breed-standard": {
+"rkc-keeshond-breed-standard": {
     id: "rkc-keeshond-breed-standard",
     name: "The Royal Kennel Club - Keeshond Breed Standard",
     url: "https://www.royalkennelclub.com/breed-standards/utility/keeshond/",
     type: "official_breed_standard",
     publishedOn: null,
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official Royal Kennel Club breed standard (Utility Group) confirming compact medium spitz conformation, harsh off-standing coat, dense ruff, pale undercoat, spectacles, and confident, alert, friendly temperament.",
     publisher: "The Royal Kennel Club"
   },
-  "kca-keeshond-health-information": {
+"kca-keeshond-health-information": {
     id: "kca-keeshond-health-information",
     name: "Keeshond Club of America (KCA) - Keeshond Health Information & CHIC Requirements",
     url: "https://www.keeshond.org/keeshond-health-information",
     type: "breed_club",
     publishedOn: null,
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official US parent breed club health portal documenting OFA/CHIC screening requirements (hip dysplasia, elbow dysplasia, patellar luxation, ACVO eye exam), additional OFA-listed screenings (PHPT DNA test, thyroid, cardiac), and breed health research priorities including Primary Hyperparathyroidism (PHPT), copper toxicosis, epilepsy, and PRA.",
     publisher: "Keeshond Club of America"
   },
-  "keeshond-club-uk-history": {
+"keeshond-club-uk-history": {
     id: "keeshond-club-uk-history",
     name: "The Keeshond Club (UK) - The History of the Keeshond",
     url: "https://keeshondclub.co.uk/the-keeshond/the-history-of-the-keeshond/",
     type: "breed_club",
     publishedOn: null,
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official UK parent breed club historical account documenting Dutch barge-dog traditions, 1923 British show debut as Dutch Barge Dog, 1925 club founding, 1926 renaming to The Keeshond Club, Dutch plural 'Keeshonden', naturally odourless untrimmed coat, and clever companion temperament.",
     publisher: "The Keeshond Club"
   },
-  "pubmed-wade-2025-keeshond-sirt6-phpt": {
+"pubmed-wade-2025-keeshond-sirt6-phpt": {
     id: "pubmed-wade-2025-keeshond-sirt6-phpt",
     name: "Autosomal dominant primary hyperparathyroidism in the Keeshond dog breed is strongly associated with a missense variant in sirtuin-6 (Animal Genetics 2025)",
     url: "https://pubmed.ncbi.nlm.nih.gov/41134522/",
     type: "scientific",
     publishedOn: "2025-12-01",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Peer-reviewed genomic study by Wade et al. (Anim Genet 2025 Dec;56(6):e70056, PMID 41134522) identifying a likely pathogenic exon 2 missense/possible splice-site variant in SIRT6 (XM_038567756.1:c.193A>G; p.65R>G) strongly associated with autosomal dominant Primary Hyperparathyroidism (PHPT) in Keeshonden and highly concordant with the EEF2 promoter test marker used since 2008.",
     publisher: "Animal Genetics / PubMed"
   },
-  "pubmed-goldstein-2007-keeshond-phpt": {
+"pubmed-goldstein-2007-keeshond-phpt": {
     id: "pubmed-goldstein-2007-keeshond-phpt",
     name: "Inheritance, mode of inheritance, and candidate genes for primary hyperparathyroidism in Keeshonden (JVIM 2007)",
     url: "https://pubmed.ncbi.nlm.nih.gov/17338170/",
     type: "scientific",
     publishedOn: "2007-01-01",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Peer-reviewed veterinary internal medicine study by Goldstein et al. (J Vet Intern Med 2007 Jan-Feb;21(1):199-203, PMID 17338170) establishing autosomal dominant inheritance of Primary Hyperparathyroidism (PHPT) in Keeshonden.",
     publisher: "Journal of Veterinary Internal Medicine / PubMed"
   },
-  "pubmed-werner-2005-keeshond-conotruncal": {
+"pubmed-werner-2005-keeshond-conotruncal": {
     id: "pubmed-werner-2005-keeshond-conotruncal",
     name: "The keeshond defect in cardiac conotruncal development is oligogenic (Human Genetics 2005)",
     url: "https://pubmed.ncbi.nlm.nih.gov/15711798/",
     type: "scientific",
     publishedOn: "2005-04-01",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Peer-reviewed molecular genetics study by Werner et al. (Hum Genet 2005 Apr;116(5):368-377, Epub 2005-02-12, PMID 15711798) demonstrating oligogenic inheritance of congenital cardiac conotruncal defects (including Tetralogy of Fallot) in Keeshonden.",
     publisher: "Human Genetics / PubMed"
   },
-  "pubmed-hall-wallace-1996-keeshond-epilepsy": {
+"pubmed-hall-wallace-1996-keeshond-epilepsy": {
     id: "pubmed-hall-wallace-1996-keeshond-epilepsy",
     name: "Canine epilepsy: a genetic counselling programme for keeshonds (Veterinary Record 1996)",
     url: "https://pubmed.ncbi.nlm.nih.gov/8737262/",
     type: "scientific",
     publishedOn: "1996-04-13",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Peer-reviewed study by Hall and Wallace (Vet Rec 1996 Apr 13;138(15):358-360, PMID 8737262) analyzing inherited idiopathic epilepsy predisposition and breeding counselling in Keeshonden.",
     publisher: "Veterinary Record / PubMed"
   },
-  "wikimedia-keeshond-3-canarian": {
+"wikimedia-keeshond-3-canarian": {
     id: "wikimedia-keeshond-3-canarian",
     name: "Wikimedia Commons - File:Keeshond 3.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Keeshond_3.jpg",
     type: "other",
     publishedOn: "2020-08-24",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "High-resolution photograph (1655 x 1450 px) of an adult Keeshond outdoors by Canarian (EXIF capture date 2020-08-23 on Sony DSLR-A350, uploaded 2020-08-24). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-keeshond-image-001-dancing-with-wolves": {
+"wikimedia-keeshond-image-001-dancing-with-wolves": {
     id: "wikimedia-keeshond-image-001-dancing-with-wolves",
     name: "Wikimedia Commons - File:Keeshond image 001.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Keeshond_image_001.jpg",
     type: "other",
     publishedOn: "2007-03-05",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "High-resolution close-up portrait (1600 x 1812 px) of a Keeshond by Flickr user dancing_with_wolves (captured 2007-01-24, cropped and uploaded to Wikimedia Commons by Ltshears on 2007-03-05, reviewed by MECU on 2007-04-12). Licensed under CC BY 2.0 Generic.",
     publisher: "Wikimedia Commons"
   },
@@ -29318,6 +29318,296 @@ export const sources = defineSources({
     publishedOn: "2006-04-15",
     accessedOn: "2026-12-08",
     note: "Photograph (731 x 599 px) of an adult female Bluetick Coonhound ('Juno') standing outdoors in profile by Mark Riordan (transferred to Wikimedia Commons by Caronna on 2006-04-15). Released into the public domain worldwide by the copyright holder.",
+    publisher: "Wikimedia Commons"
+  },
+  "fci-havanese-official-standard": {
+    id: "fci-havanese-official-standard",
+    name: "FCI - Havanese (Bichon Havanais) Official Breed Standard No. 250",
+    url: "https://www.fci.be/nomenclature/Standards/250g09-en.pdf",
+    type: "official_breed_standard",
+    publishedOn: "2016-12-12",
+    accessedOn: "2026-12-08",
+    note: "Official English FCI Standard No. 250 (valid official standard dated 2016-10-31, English publication dated 2016-12-12; translated by Mrs. Peggy Davis, revised by R. Triquet). Covers Cuban origin (FCI patronage; Western Mediterranean Spanish/Italian coastal ancestry, survival via the U.S.A.), Group 9 Section 1 Bichons and related breeds classification without working trial, 4:3 body-length-to-withers-height ratio, 3:7 head-to-trunk ratio, black or brown nose, fine lean tight lips, scissor bite (missing PM1/M3 tolerated), dark brown almond eyes with dark brown/black rims, discreetly folded fringed drop ears, high-set plumed crozier/rolled tail, very long (12-18 cm) soft flat or wavy untrimmed topcoat with undeveloped/absent woolly undercoat, broad colour palette (rarely pure white, fawn, black, havana-brown, tobacco, reddish-brown, patches, tan markings), and withers height (23 to 27 cm, tolerance 21 to 29 cm). Omits weight.",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "fci-havanese-nomenclature": {
+    id: "fci-havanese-nomenclature",
+    name: "FCI - Bichon Havanais (Havanese) Breed Nomenclature (No. 250)",
+    url: "https://www.fci.be/en/nomenclature/BICHON-HAVANAIS-250.html",
+    type: "official_breed_standard",
+    publishedOn: "2016-12-12",
+    accessedOn: "2026-12-08",
+    note: "Official FCI breed nomenclature record confirming Cuba as country of origin, Western Mediterranean Basin as country of development, FCI patronage, Group 9 Section 1 (Subsection Bichons) classification without working trial, definitive acceptance date (1963-09-24), valid official standard date (2016-10-31), publication date (2016-12-12), and official multilingual names (Bichon Havanais, Havanese, Havaneser, Bichon Habanero).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "akc-havanese-official-standard": {
+    id: "akc-havanese-official-standard",
+    name: "American Kennel Club - Official Standard of the Havanese",
+    url: "https://images.akc.org/pdf/breeds/standards/Havanese.pdf",
+    type: "official_breed_standard",
+    publishedOn: "2011-09-28",
+    accessedOn: "2026-12-08",
+    note: "Official AKC breed standard (Toy Group; approved August 9, 2011, effective September 28, 2011). Details ideal US height (9 to 10.5 in; acceptable 8.5 to 11.5 in, disqualification outside bounds for adults), rectangular outline, slight topline rise from withers to croup, short upper arm driving hallmark springy gait, undocked plumed tail, silky brushed or naturally corded double coat, all colours and patterns accepted equally, solid black pigment (solid brown on chocolate dogs), and disqualifications for coarse/wiry or short/smooth coats and depigmented rims/nose/lips.",
+    publisher: "American Kennel Club"
+  },
+  "akc-havanese-breed-profile": {
+    id: "akc-havanese-breed-profile",
+    name: "American Kennel Club - Havanese Dog Breed Information",
+    url: "https://www.akc.org/dog-breeds/havanese/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-08",
+    note: "Official AKC breed profile (Toy Group, recognized 1996; Havanese Club of America founded 1979) documenting intelligent/outgoing/funny temperament, US height (8.5-11.5 in), weight (7-13 pounds), life expectancy (14-16 years), city and apartment adaptability, natural trick-dog instincts, restrained watchdog barking, and brushed, corded, or short-clipped pet coat options.",
+    publisher: "American Kennel Club"
+  },
+  "rkc-havanese-breed-standard": {
+    id: "rkc-havanese-breed-standard",
+    name: "The Royal Kennel Club - Havanese Breed Standard",
+    url: "https://www.royalkennelclub.com/breed-standards/toy/havanese/",
+    type: "official_breed_standard",
+    publishedOn: "2025-04-01",
+    accessedOn: "2026-12-08",
+    note: "Official Royal Kennel Club breed standard (Toy Group, updated April 2025) confirming ideal height (23-28 cm / 9-11 in), equal nose-to-stop and stop-to-occiput length, solid black pigment (brown in brown shades), perfect regular scissor bite, springy free gait, silky wavy double coat, and acceptance of all colours except merle.",
+    publisher: "The Royal Kennel Club"
+  },
+  "rkc-havanese-breed-profile": {
+    id: "rkc-havanese-breed-profile",
+    name: "The Royal Kennel Club - Havanese Breeds A to Z",
+    url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/havanese/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-08",
+    note: "Official Royal Kennel Club Breeds A to Z profile confirming national dog of Cuba heritage, small size, up to 30 minutes daily exercise, flat/apartment and small/medium garden suitability, daily grooming, Sheds No, lifespan over 12 years, Colour Watch Category 0, Breed Watch Category 1, Good Practice Eye Scheme, and Best Practice Elbow Dysplasia Scheme.",
+    publisher: "The Royal Kennel Club"
+  },
+  "hca-havanese-health-testing-2024": {
+    id: "hca-havanese-health-testing-2024",
+    name: "Havanese Club of America, Inc. (HCA) - Health & Testing Guide",
+    url: "https://havaneseclubofamerica.org/health-issues-and-testing/",
+    type: "breed_club",
+    publishedOn: "2024-05-08",
+    accessedOn: "2026-12-08",
+    note: "Official AKC parent breed club (HCA) Health & Testing Guide (updated May 8, 2024) detailing OFA/CHIC required tests (OFA Hips >=2 yr, OFA Patellas >=1 yr, annual CAER Ophthalmologist exams) and recommended TOP PAW tests (BAER hearing >=6 wk, Congenital and Annual Adult-Onset Cardiologist Cardiac exams, periodic Thyroid panels), plus clinical guidance on Legg-Calvé-Perthes Disease (LCPD), Chondrodysplasia (CD), and Sebaceous Adenitis (0.8+/-0.2% incidence in 2014 Health Survey).",
+    publisher: "Havanese Club of America, Inc."
+  },
+  "skk-bichon-havanais-profile": {
+    id: "skk-bichon-havanais-profile",
+    name: "Svenska Kennelklubben (SKK) - Bichon havanais Rasprofil",
+    url: "https://www.skk.se/hundraser/bichon-havanais/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-08",
+    note: "Official Swedish Kennel Club (SKK) breed profile confirming Cuban origin, height (23-27 cm), non-shedding long silky wavy coat requiring regular combing (daily during 12-to-18-month adult-coat transition) and bathing every 14 days, cheerful clownish trainable temperament, agility/obedience/tracking aptitude, long lifespan, and occurrence of patellar luxation, back pain, and intervertebral disc herniation.",
+    publisher: "Svenska Kennelklubben"
+  },
+  "scc-bichon-havanais-profile": {
+    id: "scc-bichon-havanais-profile",
+    name: "Société Centrale Canine (SCC) - Bichon havanais",
+    url: "https://www.centrale-canine.fr/le-chien-de-race/bichon-havanais",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-08",
+    note: "Official French Kennel Club (SCC) breed profile confirming height (23-27 cm), typical weight (~5 kg female, ~6 kg male), 12-18 cm silky coat, historical name 'Chien de soie de la Havane', survival via U.S.A. and reintroduction to Europe via the Netherlands, restrained barking, high human and dog sociability, apartment/house versatility, and twice-monthly bathing with thorough drying.",
+    publisher: "Société Centrale Canine"
+  },
+  "pmc-bellamy-2023-havanese-cataracts": {
+    id: "pmc-bellamy-2023-havanese-cataracts",
+    name: "Cataracts in Havanese: genome wide association study reveals two loci associated with posterior polar cataract (Canine Medicine and Genetics 2023)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10142750/",
+    type: "scientific",
+    publishedOn: "2023-04-28",
+    accessedOn: "2026-12-08",
+    note: "Peer-reviewed Norwegian University of Life Sciences / Norwegian Kennel Club GWAS by Bellamy and Lingaas (Canine Med Genet 2023 Apr 28;10:5, PMID 37118843, PMC10142750) analyzing 2,581 Norwegian ECVO Havanese eye exams (5.0% cataract prevalence; citing 11.57% North American estimate), identifying two genome-wide significant loci on CFA20 and CFA21 for posterior polar cataract, documenting average cataract onset at 4.8 years (cortical 4.5 yr, anterior suture line 5.0 yr, posterior polar 3.0 yr), and demonstrating strong age-dependence of eye-screening sensitivity.",
+    publisher: "Canine Medicine and Genetics / National Library of Medicine (PMC)"
+  },
+  "pmc-bellamy-2020-havanese-fgf4-forelegs": {
+    id: "pmc-bellamy-2020-havanese-fgf4-forelegs",
+    name: "Short and sweet: foreleg abnormalities in Havanese and the role of the FGF4 retrogene (Canine Medicine and Genetics 2020)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7720493/",
+    type: "scientific",
+    publishedOn: "2020-12-07",
+    accessedOn: "2026-12-08",
+    note: "Peer-reviewed Norwegian University of Life Sciences / Norwegian Kennel Club study by Bellamy and Lingaas (Canine Med Genet 2020 Dec 7;7:19, PMID 33372642, PMC7720493) genotyping 355 Havanese for the CFA18 FGF4 retrogene (allele frequency 0.975 mutant vs. 0.025 non-chondrodystrophic wild type), showing wild-type carriers stand taller (31.3 cm vs. 26.4 cm) and linking chondrodystrophy to shortened/bowed forelegs, short ulna syndrome, and 3.5-fold higher elbow-disease risk.",
+    publisher: "Canine Medicine and Genetics / National Library of Medicine (PMC)"
+  },
+  "pubmed-starr-2007-havanese-abnormalities": {
+    id: "pubmed-starr-2007-havanese-abnormalities",
+    name: "Hereditary evaluation of multiple developmental abnormalities in the Havanese dog breed (Journal of Heredity 2007)",
+    url: "https://pubmed.ncbi.nlm.nih.gov/17621585/",
+    type: "scientific",
+    publishedOn: "2007-07-09",
+    accessedOn: "2026-12-08",
+    note: "Peer-reviewed Texas A&M University genetic study by Starr, Famula, Markward, Baldwin, Fowler, Klumb, Simpson, and Murphy (J Hered. 2007;98(5):510-517, Epub 2007-07-09, PMID 17621585) evaluating hereditary developmental abnormalities in Havanese—identifying osteochondrodysplasia (OCD) as the most frequent skeletal anomaly alongside cataracts, portosystemic liver shunts, heart murmurs, and missing incisors.",
+    publisher: "Journal of Heredity / PubMed"
+  },
+  "wikimedia-havanese-image-1-soderberg": {
+    id: "wikimedia-havanese-image-1-soderberg",
+    name: "Wikimedia Commons - File:Havanese Image 1.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Havanese_Image_1.jpg",
+    type: "other",
+    publishedOn: "2008-03-30",
+    accessedOn: "2026-12-08",
+    note: "High-resolution photograph (2592 x 1944 px) of an adult white Havanese outdoors by Brent Soderberg (EXIF capture date 2006-07-20 on Sony DSC-P100, uploaded from Flickr to Wikimedia Commons on 2008-03-30 by Ltshears via Flickr upload bot with CC BY 2.0 license verification). Licensed under CC BY 2.0 Generic.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-jazzy-havanezer-scheepers100": {
+    id: "wikimedia-jazzy-havanezer-scheepers100",
+    name: "Wikimedia Commons - File:Jazzy Havanezer.JPG",
+    url: "https://commons.wikimedia.org/wiki/File:Jazzy_Havanezer.JPG",
+    type: "other",
+    publishedOn: "2013-04-11",
+    accessedOn: "2026-12-08",
+    note: "High-resolution photograph (4912 x 3264 px) of an adult female Havanese outdoors by Scheepers100 (EXIF capture date 2011-10-16 on Sony SLT-A55V, uploaded to Wikimedia Commons on 2013-04-11). Licensed under CC BY-SA 3.0 Unported.",
+    publisher: "Wikimedia Commons"
+  },
+  "fci-bergamasco-shepherd-official-standard": {
+    id: "fci-bergamasco-shepherd-official-standard",
+    name: "FCI - Cane da Pastore Bergamasco (Bergamasco Shepherd Dog) Official Breed Standard No. 194",
+    url: "https://www.fci.be/Nomenclature/Standards/194g01-en.pdf",
+    type: "official_breed_standard",
+    publishedOn: "2020-09-15",
+    accessedOn: "2026-12-08",
+    note: "Official English FCI Standard No. 194 (valid official standard dated 2020-09-04, published 2020-09-15; translated by Mrs. Jane Moore, revised by Mrs. Renée Sporre-Willes). Covers Italian Alpine and Bergamo-valley origin (16th-century painting, 1891 Italian Stud Book registration), Group 1 Section 1 Sheepdogs classification with working trial, square mesomorphic proportions (head 4/10 height, chest depth 50% height, 1:1 skull:muzzle), tight wrinkle-free skin, black nose/lips/eye rims, complete scissor bite, long eyelashes lifting forehead hair, semi-drop triangular ears (11-13 cm x 6.5-8 cm), sabre tail flagging laterally in action, harsh goat-like front hair and non-moulting woolly mid/rear coat forming protective flocks from 12-15 months, grey/grey-patched/opaque-black colour with isabella/light fawn tinges (white >1/5 body disqualified), ideal withers height (males 60 cm, females 56 cm, +/- 2 cm tolerance), and weight (males 32-38 kg, females 26-32 kg).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "fci-bergamasco-shepherd-nomenclature": {
+    id: "fci-bergamasco-shepherd-nomenclature",
+    name: "FCI - Cane da Pastore Bergamasco Breed Nomenclature (No. 194)",
+    url: "https://www.fci.be/en/nomenclature/BERGAMASCO-SHEPHERD-DOG-194.html",
+    type: "official_breed_standard",
+    publishedOn: "2020-09-15",
+    accessedOn: "2026-12-08",
+    note: "Official FCI breed nomenclature record confirming Italy as country of origin, Group 1 Section 1 Sheepdogs classification subject to a working trial, definitive acceptance date (1956-02-23), valid official standard date (2020-09-04), publication date (2020-09-15), and official multilingual names (Cane da Pastore Bergamasco, Bergamasco Shepherd Dog, Berger Bergamasque, Bergamasker Hirtenhund, Perro de Pastor Bergamasco).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "enci-cane-da-pastore-bergamasco-profile": {
+    id: "enci-cane-da-pastore-bergamasco-profile",
+    name: "Ente Nazionale della Cinofilia Italiana (ENCI) - Cane da Pastore Bergamasco",
+    url: "https://www.enci.it/libro-genealogico/razze/cane-da-pastore-bergamasco",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-08",
+    note: "Official country-of-origin Italian Kennel Club (ENCI) breed profile detailing Alpine/Po Valley transhumance history (flocks of 800-1,000 sheep, movement into Graubünden, Switzerland), 16th-century painting attributed to Lorenzo Lotto, 1891 LOI registration, post-WWII genetic recovery, Italian flock terminology ('taccole' and 'bioccoli'), merle coat genetics and eye faults (heterochromia and disqualifying blue iris), obedience/agility/civil-protection/assistance versatility, and Riproduzione Selezionata requirements (minimum age 18 months, NHAT working trial, Hip Dysplasia HD A/B/C, and Elbow Dysplasia ED 0/BL/1).",
+    publisher: "Ente Nazionale della Cinofilia Italiana"
+  },
+  "akc-bergamasco-sheepdog-official-standard": {
+    id: "akc-bergamasco-sheepdog-official-standard",
+    name: "American Kennel Club - Official Standard of the Bergamasco Sheepdog",
+    url: "https://images.akc.org/pdf/breeds/standards/Bergamasco.pdf",
+    type: "official_breed_standard",
+    publishedOn: "2022-05-04",
+    accessedOn: "2026-12-08",
+    note: "Official AKC breed standard (Herding Group; approved February 8, 2022, effective May 4, 2022). Details US ideal height (23.5 in males, 22 in females; 21-25 in range; under 21 in disqualified for adults), US weight (70-84 lb males, 57-71 lb females), three hair types (undercoat, goat hair, woolly hair) weaving into flat irregular flocks reaching ground by 5-6 years, eumelanin/fading black and merle colour notes, steady slow mountain trot, calm independent guarding temperament, and disqualifications (Dudley nose, depigmented eye rims, full blue eyes, white >1/5 body).",
+    publisher: "American Kennel Club"
+  },
+  "akc-bergamasco-sheepdog-breed-profile": {
+    id: "akc-bergamasco-sheepdog-breed-profile",
+    name: "American Kennel Club - Bergamasco Sheepdog Dog Breed Information",
+    url: "https://www.akc.org/dog-breeds/bergamasco-sheepdog/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-08",
+    note: "Official AKC breed profile (Herding Group, recognized 2015; Bergamasco Sheepdog Club of America official parent club since February 2010) documenting independent/intelligent/sociable character, US height/weight, life expectancy (13-15 years), one-time mat ripping around 1 year of age, essentially maintenance-free non-shedding adult coat (no brushing, 2-3 baths/year, never shave), moderate daily exercise, and equal-partner training approach.",
+    publisher: "American Kennel Club"
+  },
+  "akc-bergamasco-flocked-coat-2024": {
+    id: "akc-bergamasco-flocked-coat-2024",
+    name: "American Kennel Club - Flocked and Fantastic: Meet the Bergamasco (2024)",
+    url: "https://www.akc.org/expert-advice/lifestyle/flocked-and-fantastic-meet-the-bergamasco/",
+    type: "kennel_club",
+    publishedOn: "2024-02-15",
+    accessedOn: "2026-12-08",
+    note: "Published AKC feature article (updated February 15, 2024, by Stephanie Gibeault) detailing how flat Bergamasco flocks differ from round Puli/Komondor cords, the one-time ripping process around 1 year of age, and Dr. Maria Andreoli's historic rescue and re-establishment of the breed.",
+    publisher: "American Kennel Club"
+  },
+  "rkc-bergamasco-breed-standard": {
+    id: "rkc-bergamasco-breed-standard",
+    name: "The Royal Kennel Club - Bergamasco (Imp) Breed Standard",
+    url: "https://www.royalkennelclub.com/breed-standards/pastoral/bergamasco-imp/",
+    type: "official_breed_standard",
+    publishedOn: "2025-04-01",
+    accessedOn: "2026-12-08",
+    note: "Official Royal Kennel Club Imported Breed Register standard (Pastoral Group, updated April 1, 2025) confirming height (dogs 58-62 cm / 23-24.5 in; bitches 54-58 cm / 21-23 in), weight (dogs 32-38 kg / 70-84 lb; bitches 26-32 kg / 56-70 lb), square build, loose flat mats rather than cords, and solid grey, grey-patched, black, isabella, and light fawn colours.",
+    publisher: "The Royal Kennel Club"
+  },
+  "rkc-bergamasco-breed-profile": {
+    id: "rkc-bergamasco-breed-profile",
+    name: "The Royal Kennel Club - Bergamasco (Imp) Breeds A to Z",
+    url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/bergamasco-imp/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-08",
+    note: "Official Royal Kennel Club Breeds A to Z profile confirming Italian Alpine flock-herding and flock-guarding heritage, large size, up to 1 hour daily exercise, large house, country setting, small/medium garden, lifespan over 12 years, Colour Watch Category 0, and Breed Watch Category 1.",
+    publisher: "The Royal Kennel Club"
+  },
+  "skk-bergamasco-profile": {
+    id: "skk-bergamasco-profile",
+    name: "Svenska Kennelklubben (SKK) - Bergamasco Rasprofil",
+    url: "https://www.skk.se/hundraser/bergamasco/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-08",
+    note: "Official Swedish Kennel Club (SKK) breed profile confirming Bergamo Alpine origin, 18th-century literary praise for wolf fearlessness, height (~60 cm males, 56 cm females), weight (32-38 kg males, 26-32 kg females), moderate activity, early ripping of bioccoli around 1 year, non-shedding mature coat washed sparingly like a wool coat, territorial herding guarding style, and strong dislike of being apart from family.",
+    publisher: "Svenska Kennelklubben"
+  },
+  "bsca-bergamasco-considerations": {
+    id: "bsca-bergamasco-considerations",
+    name: "Bergamasco Sheepdog Club of America (BSCA) - Puppy & Breed Considerations",
+    url: "https://bergamascousa.com/breeders",
+    type: "breed_club",
+    publishedOn: null,
+    accessedOn: "2026-12-08",
+    note: "Official AKC parent breed club (BSCA) prospective-owner and breeder guidelines confirming that Bergamascos should not be shaved or live in very hot humid climates, are unsuited to frequent swimming due to wet coat weight, act like velcro for outdoor twigs/leaves, do not thrive outdoors or without human company, are wonderful with puppies yet sometimes selective with strange adult dogs, and identifying PennHIP hip screening as the primary recommended test (with no testable breed-specific genetic defects noted in tested lines).",
+    publisher: "Bergamasco Sheepdog Club of America"
+  },
+  "nbsa-bergamasco-health": {
+    id: "nbsa-bergamasco-health",
+    name: "National Bergamasco Sheepdog Alliance (NBSA) - Health & OFA Testing",
+    url: "http://www.bergamascosheepdog.com/health",
+    type: "breed_club",
+    publishedOn: null,
+    accessedOn: "2026-12-08",
+    note: "National Bergamasco Sheepdog Alliance health portal noting generally healthy longevity alongside a rare limited gene pool, and recommending OFA hip dysplasia evaluations on both parents (and relatives where available), recent veterinary ophthalmologist eye exams, and heart murmur checks after 4 months of age.",
+    publisher: "National Bergamasco Sheepdog Alliance"
+  },
+  "pubmed-bigi-2015-italian-shepherds-genetics": {
+    id: "pubmed-bigi-2015-italian-shepherds-genetics",
+    name: "Genetic characterization of four native Italian shepherd dog breeds and analysis of their relationship to cosmopolitan dog breeds using microsatellite markers (Animal 2015)",
+    url: "https://pubmed.ncbi.nlm.nih.gov/26245492/",
+    type: "scientific",
+    publishedOn: "2015-08-06",
+    accessedOn: "2026-12-08",
+    note: "Peer-reviewed University of Bologna / University of Milan / ISPRA genetics study by Bigi, Marelli, Randi, and Polli (Animal. 2015 Dec;9(12):1921-1928, Epub 2015-08-06, PMID 26245492) genotyping 212 dogs across 10 breeds (including Maremma, Bergamasco, Lupino del Gigante, and Oropa shepherds), confirming clear genetic differentiation and generally higher genetic diversity in native Italian shepherds compared with older cosmopolitan breeds while supporting conservation breeding to minimize inbreeding.",
+    publisher: "Animal / PubMed"
+  },
+  "pmc-mcgreevy-2015-dystrophin-models": {
+    id: "pmc-mcgreevy-2015-dystrophin-models",
+    name: "Dystrophin-deficient large animal models: translational research and therapy (Disease Models & Mechanisms 2015)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4568789/",
+    type: "scientific",
+    publishedOn: "2015-03-01",
+    accessedOn: "2026-12-08",
+    note: "Peer-reviewed comparative neuromuscular review (PMC4568789) cataloging an isolated published case of dystrophin-deficient muscular dystrophy in a female Bergamasco with elevated creatine kinase and truncated dystrophin protein.",
+    publisher: "Disease Models & Mechanisms / National Library of Medicine (PMC)"
+  },
+  "wikimedia-pastore-bergamasco-ctm": {
+    id: "wikimedia-pastore-bergamasco-ctm",
+    name: "Wikimedia Commons - File:Pastore bergamasco.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Pastore_bergamasco.jpg",
+    type: "other",
+    publishedOn: "2008-10-22",
+    accessedOn: "2026-12-08",
+    note: "High-resolution photograph (3072 x 2304 px) of an adult grey-patched Bergamasco Shepherd outdoors by CT M (EXIF capture date 2008-01-11 on Casio Exilim EX-Z75, uploaded from Flickr to Wikimedia Commons on 2008-10-22 by Ltshears via Flickr upload bot with CC BY 2.0 license verification). Licensed under CC BY 2.0 Generic.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-bergamascomusta1-canarian": {
+    id: "wikimedia-bergamascomusta1-canarian",
+    name: "Wikimedia Commons - File:Bergamascomusta1.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Bergamascomusta1.jpg",
+    type: "other",
+    publishedOn: "2026-06-07",
+    accessedOn: "2026-12-08",
+    note: "High-resolution photograph (4025 x 2956 px) of an adult opaque-black Bergamasco Shepherd by Canarian (EXIF capture date 2026-06-07 on Sony ILCE-7M2, uploaded 2026-06-07). Licensed under CC BY 4.0 International on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
 });

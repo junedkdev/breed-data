@@ -236,11 +236,11 @@
 233:sarplaninac - CG
 234:catalan_sheepdog - CG
 235:serbian_hound - CG
+236:styrian_coarse-haired_hound - CG
+237:keeshond - CG
 
-236:styrian_coarse-haired_hound - CR
+238:east_siberian_laika - CR
 
-237:keeshond - C
-238:east_siberian_laika - C
 239:basset_artesien_normand - C
 240:irish_wolfhound - C
 241:burgos_pointer - C
@@ -300,11 +300,11 @@
 295:korean_jindo - C
 296:welsh_corgi,_pembroke - C
 297:bluetick_coonhound - C
+298:havanese - C
+299:bergamasco_shepherd - C
 
-298:havanese - R
+300:american_water_spaniel - R
 
-299:bergamasco_shepherd
-300:american_water_spaniel
 301:jagdterrier
 302:vizsla
 303:tibetan_mastiff

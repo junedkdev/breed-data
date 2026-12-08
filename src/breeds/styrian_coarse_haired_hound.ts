@@ -14,8 +14,7 @@ export const styrian_coarse_haired_hound: Breed = {
     "Sabueso Estirio de pelo áspero"
   ],
 
-  group:
-    "Scenthounds and related breeds; Section 1.2 — Medium-sized Hounds (with working trial)",
+  group: "Scenthounds and related breeds",
 
   origin: {
     country: "Austria",
@@ -29,7 +28,7 @@ export const styrian_coarse_haired_hound: Breed = {
         "https://commons.wikimedia.org/wiki/File:Steirische1.jpg",
       title: "Steirische1.jpg",
       description:
-        "An adult female Styrian Coarse-haired Hound standing outdoors, displaying her strong muscular frame, matte coarse reddish-fawn coat, distinctive facial moustache, and flat-lying drop ears.",
+        "A mature female Styrian Coarse-haired Hound standing outdoors, showing her sturdy muscular build, dull rough reddish-fawn coat, rustic muzzle moustache, and flat-lying drop ears.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2019-03-31",
@@ -40,7 +39,7 @@ export const styrian_coarse_haired_hound: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Steirische1.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-21"
+      metadataCheckedOn: "2026-12-08"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Steirische_Rauhhaarbracke.jpg",
@@ -48,7 +47,7 @@ export const styrian_coarse_haired_hound: Breed = {
         "https://commons.wikimedia.org/wiki/File:Steirische_Rauhhaarbracke.jpg",
       title: "Steirische Rauhhaarbracke.jpg",
       description:
-        "A six-month-old Styrian Coarse-haired Hound photographed outdoors, highlighting its serious dark-eyed expression, rough weatherproof coat texture, and sturdy alpine hound build.",
+        "A six-month-old Styrian Coarse-haired Hound photographed outside, displaying its earnest brown-eyed gaze, harsh weatherproof coat, and solid mountain hound frame.",
       creator: "U235~commonswiki",
       uploader: "U235~commonswiki",
       capturedOn: "2005-11-13",
@@ -59,27 +58,27 @@ export const styrian_coarse_haired_hound: Breed = {
       attribution:
         "Photo by U235~commonswiki, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Steirische_Rauhhaarbracke.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-21"
+      metadataCheckedOn: "2026-12-08"
     }
   ],
 
   overview: {
     summary:
-      "A tough, weatherproof, and passionately driven medium-sized alpine scenthound from Styria, Austria, created in 1870 for solo mountain hunting and wounded-game tracking in harsh highland terrain.",
+      "A rugged, weather-hardy, and fiercely dedicated medium-sized alpine scenthound from Styria, Austria, bred in 1870 to work steep mountain forests as a solo hunter and wounded-game tracker.",
 
     description:
-      "The Styrian Coarse-haired Hound—known in Austria as the Steirische Rauhhaarbracke or Peintinger Bracke—is a medium-sized, powerfully muscled working hound engineered specifically for steep, unforgiving alpine forests. Its hallmark is a matte, harsh, coarse coat in warm red or fawn shades that lies close without ever looking shaggy, shortening on the head to frame the muzzle with a rustic moustache while shielding the dog from freezing rain, snow, and dense brush. Beneath the weatherproof coat stands a solid, athletic body with a straight broad back, deep wide chest, well-angulated muscular limbs, and a well-coated tail carried in a gentle upward sickle curve with a neat underside brush. Its slightly rounded skull, strong straight muzzle, black nose, non-pendant lips, and brown eyes convey a serious, focused expression completely free of viciousness. Relentless and vocal when driving game solo or methodically following a blood trail over mountainous slopes, this specialist working dog is affectionate and responsive with its hunting handler yet poorly suited to a purely sedentary companion lifestyle.",
+      "Developed specifically for harsh, steep alpine woodlands, the Styrian Coarse-haired Hound—locally called the Steirische Rauhhaarbracke or Peintinger Bracke—combines solid muscle and endurance with a protective rustic coat. Its signature dull, wiry, coarse hair comes in warm red or fawn tones, lying close without turning shaggy and shortening over the face to create a distinctive moustache around the muzzle. Underneath sits a well-built, athletic body featuring a broad level back, deep wide ribcage, well-angled legs, and a well-furred tail held upward in a gentle sickle curve with a brush along the underside. A gently rounded skull, straight sturdy muzzle, black nose, tight non-drooping lips, and warm brown eyes lend an earnest, attentive expression free of hostility. Relentless and loud-voiced when trailing game solo or working a blood scent across rugged slopes, this hound can be remarkably calm, loyal, and affectionate indoors with its handler—yet it requires real outdoor tracking work and does not flourish as an idle house pet.",
 
     history:
-      "The breed was founded in 1870 in the Austrian province of Styria by local industrialist Carl Peintinger, who set out to create a weather-hardy, rough-coated mountain tracker capable of enduring harsh alpine climates. Peintinger crossed his Hanoverian Scenthound bitch 'Hela 1' with a coarse-haired Istrian Hound male, then reared and selectively bred the strongest puppies from that foundational litter to fix the tough, dull-textured rough coat and unwavering tracking grit. Known affectionately in its homeland as the Peintinger Bracke in honour of its founder, the breed gained formal recognition in the late nineteenth century and achieved definitive international recognition in August 1954. Rather than working in large European packs, it was shaped in Austria as a dedicated solo hunter ('brackieren') pursuing hare, fox, badger, marten, and wild boar, as well as a specialist wounded-game tracker in steep alpine terrain. Today, it remains deeply treasured by Austrian, Alpine, and Central European foresters and hunters while staying rare outside working hunting circles.",
+      "Styrian industrialist Carl Peintinger established the breed in 1870 in Upper Styria, Austria, aiming to produce a tough, rough-coated mountain hound resilient enough for freezing alpine weather. He crossed his Hanoverian Scenthound female, Hela 1, with a coarse-haired Istrian Hound male, then kept and selectively bred the strongest offspring from that litter to lock in the harsh, matte coat and determined tracking drive. Widely nicknamed the Peintinger Bracke after its creator, the breed gained formal recognition in the late 1800s and received definitive international recognition in August 1954. Unlike European hounds bred for large pack chases, it was shaped in Austria as a solo hunter—working hare, fox, badger, marten, and wild boar on its own—as well as a specialist wounded-game tracker in high mountain country. Today it remains deeply respected by Austrian and Central European foresters and hunters, while remaining uncommon outside active hunting communities.",
 
     originalPurpose:
-      "Solo mountain scenthunting with sustained voice on hare, fox, badger, marten, and wild boar, alongside specialist wounded-game blood tracking in difficult alpine terrain.",
+      "Solo mountain scenthunting with steady voice on hare, fox, badger, marten, and wild boar, plus specialist blood tracking of wounded game over steep alpine ground.",
 
     currentRoles: [
-      "Solo mountain hunting scenthound",
-      "Specialist wounded-game blood-tracking hound",
-      "Scent-trailing and search working dog for foresters and rural hunters"
+      "Solo alpine hunting scenthound",
+      "Specialist wounded-game tracking dog",
+      "Scent-trailing working partner for foresters and rural hunters"
     ]
   },
 
@@ -107,45 +106,45 @@ export const styrian_coarse_haired_hound: Breed = {
     lifespanYears: null,
 
     coatType:
-      "Rough, harsh, coarse, matte coat without gloss and never shaggy, providing strong weather resistance in alpine conditions. The hair on the head is shorter than on the body and forms a characteristic moustache around the muzzle.",
+      "Harsh, coarse, dull-finish rough coat that stays close-lying rather than shaggy, offering strong protection in wet, cold mountain weather. Facial hair is shorter and forms a neat moustache around the muzzle.",
 
     coatLength: "Short",
 
     coatColors: [
       "Red",
       "Fawn",
-      "A white mark ('star') on the chest is permitted; any other colour is not accepted"
+      "A small white chest mark (star) is permitted; all other coat colors are excluded"
     ],
 
     sheddingLevel:
-      "Low to moderate; the harsh, coarse, matte coat sheds modestly throughout the year with mild seasonal shedding",
+      "Low to moderate; the harsh, matte rough coat drops modest hair year-round with light seasonal shedding",
 
     droolingLevel:
-      "Low; clean, non-pendant lips on a strong straight muzzle keep drooling minimal",
+      "Low; tight, non-pendant lips along a straight muzzle keep slobber minimal",
 
     distinctiveFeatures: [
-      "Medium-sized, strongly muscled, rustic mountain hound build expressing serious focus without viciousness",
-      "Height at the withers of 47 to 53 cm for males and 45 to 51 cm for females (overall breed range 45 to 53 cm)",
-      "Slightly rounded skull with a well-developed occiput, pronounced stop, black nose, strong straight muzzle, and non-pendant lips",
-      "Strong scissor bite seeking a full 42-tooth set (absence of up to two PM1 or PM2 premolars tolerated; M3 molars disregarded)",
-      "Expressive eyes with a brown iris",
-      "Moderate-sized drop ears lying flat against the cheeks and covered with fine hair",
-      "Strong neck of moderate length, straight broad back, moderately tucked-up loin, obliquely sloping croup, and deep broad chest",
-      "Medium-length, well-coated tail strong at the root, never curled and carried upward in a slight sickle shape with a brush (no plume) on the underside",
-      "Straight, muscular, well-angulated forequarters with well-laid-back shoulders and strong, straight hindquarters driving an elastic, ground-covering gait",
-      "Compact, moderately sized feet with well-arched close toes and hard pads built for rocky mountain trails",
-      "Harsh, coarse, dull-finish red or fawn coat with a distinctive muzzle moustache and optional white chest mark"
+      "Medium-sized, strongly muscled mountain hound frame with a serious yet gentle expression",
+      "Withers height of 47 to 53 cm in males and 45 to 51 cm in females (45 to 53 cm overall)",
+      "Slightly rounded skull with a distinct occiput, clear stop, black nose, sturdy straight muzzle, and non-drooping lips",
+      "Strong scissor bite targeting a full 42-tooth set (up to two missing PM1 or PM2 premolars tolerated; M3 molars not counted)",
+      "Clear eyes with a brown iris",
+      "Moderate-sized, fine-haired drop ears lying flat against the head",
+      "Muscular neck of medium length, broad level back, gently tucked loin, sloping croup, and deep wide chest",
+      "Medium-length, well-furred tail thick at the base, never curled, carried upward in a mild sickle with an underside brush rather than a long plume",
+      "Straight, well-angled muscular legs with well-laid-back shoulders powering an elastic, ground-covering stride",
+      "Compact, moderately sized feet with tight arched toes and tough pads built for rocky mountain slopes",
+      "Matte, harsh red or fawn rough coat finished with a facial moustache and optional white chest star"
     ]
   },
 
   temperament: {
     traits: [
-      "Passionate, tough, and remarkably enduring when hunting or tracking in rugged mountains",
-      "Firm, determined, and sure-footed on a scent trail, giving tongue unceasingly while driving game",
-      "Serious and focused in appearance without viciousness, aggression, or shyness",
-      "Intelligent, sensitive, and affectionate toward its dedicated handler and immediate household",
-      "Bred as an independent solo hunter rather than a pack follower, capable of decisive initiative in the field",
-      "High-energy working hound that grows frustrated if kept solely as a casual, under-stimulated family pet"
+      "Fiercely driven, hardy, and tireless when hunting or tracking across rugged mountains",
+      "Steady, resolute, and dependable on a trail, giving clear, continuous voice during pursuit",
+      "Earnest and focused in demeanor without aggressiveness or undue shyness",
+      "Warm, calm, loyal, and attentive indoors with its dedicated handler and family",
+      "Independent solo worker capable of making confident decisions in steep woodland terrain",
+      "High-drive working hound that becomes restless if kept solely as a low-activity house pet"
     ],
 
     scores: {
@@ -164,7 +163,7 @@ export const styrian_coarse_haired_hound: Breed = {
   care: {
     exercise: {
       level:
-        "Very high; an intense, robust alpine hunting and blood-tracking hound that requires extensive daily vigorous exercise, forest terrain, and structured scent work",
+        "Very high; a tireless alpine hunter and blood tracker that needs demanding daily outdoor activity, woodland terrain, and structured scenting jobs",
 
       minutesPerDay: {
         min: 90,
@@ -172,10 +171,10 @@ export const styrian_coarse_haired_hound: Breed = {
       },
 
       activities: [
-        "Solo mountain hunting, driving, and blood-tracking fieldwork",
-        "Structured mantrailing, scent-tracking trials, and nosework challenges",
-        "Long, vigorous daily forest hikes or steep hill walks on a secure tracking line",
-        "Supervised free movement inside a large, securely fenced rural property"
+        "Solo mountain hunting, driving, and wounded-game tracking work",
+        "Mantrailing, scent-tracking courses, and structured nosework",
+        "Extended daily forest treks or steep hill walks on a sturdy tracking line",
+        "Supervised free running within a large, escape-proof rural yard"
       ]
     },
 
@@ -183,32 +182,32 @@ export const styrian_coarse_haired_hound: Breed = {
       level: "Low",
 
       brushing:
-        "Very low-maintenance coat—brush once weekly with a firm bristle brush or rubber mitt to clear loose hair and woodland debris without softening its harsh, weatherproof texture.",
+        "Minimal upkeep—brush once weekly with a firm bristle brush or rubber hound mitt to lift loose hair and forest debris while preserving the harsh, weather-resistant texture.",
 
       bathing:
-        "Bathe infrequently, only when heavily soiled or strongly odorous after forest work, using a mild canine shampoo.",
+        "Bathe sparingly—only when heavily muddied or strongly scented after field runs—using a gentle canine shampoo.",
 
       notes: [
-        "Do not clip or shave the rough coat; its harsh, dull texture protects the skin from freezing rain, snow, and thorny underbrush.",
-        "Inspect the fine-haired, flat-lying drop ears weekly—and after every wet forest outing—for moisture, wax, burrs, or redness.",
-        "Check the compact feet, tight arched toes, and hard pads after rocky mountain trails for cuts, thorns, or ticks.",
-        "Trim nails regularly whenever outdoor ground does not wear them down naturally, and brush teeth several times weekly using canine enzymatic toothpaste."
+        "Avoid clipping or shaving the rough coat, since its coarse, dull texture shields the skin against freezing rain, snow, and thorns.",
+        "Check the fine-haired, flat-lying drop ears weekly—and after wet woodland outings—for moisture, wax, burrs, or redness.",
+        "Inspect the tight arched toes and hard pads after rocky mountain hikes for ticks, thorns, or small cuts.",
+        "Trim nails whenever rough trails do not wear them down, and brush teeth several times weekly with enzymatic dog toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Moderate to challenging; intelligent, sensitive, and eager to partner with a hunting handler, yet driven by an overpowering solo-hunting and tracking instinct",
+        "Moderate to challenging; clever, sensitive, and eager to team up with a hunting handler, yet strongly steered by an intense solo-tracking instinct",
 
       tips: [
-        "Use calm, consistent, reward-based training grounded in trust and scent rewards; harsh pressure harms responsiveness in a sensitive working hound.",
-        "Channel its relentless olfactory drive early into formal tracking, blood-trailing, or mantrailing rather than trying to suppress hunting instincts.",
-        "Build steady leash manners and recall on a long tracking line; never assume reliable off-leash recall around wildlife near roads or unfenced suburbs.",
-        "Teach a clear quiet cue early to manage its loud, persistent hunting voice around neighbours."
+        "Build cooperation through patient, reward-based methods using food or scenting opportunities; harsh pressure undermines trust in this sensitive hound.",
+        "Direct its powerful nose early into structured tracking, trailing, or mantrailing rather than trying to extinguish natural hunting drive.",
+        "Practice loose-leash walking and recall on a long tracking line; avoid off-leash freedom near roads or unfenced wildlife country unless recall is thoroughly proofed.",
+        "Introduce a reliable quiet cue early to help manage its strong, persistent hunting voice."
       ],
 
       socialization:
-        "Early, calm, and positive exposure to varied people, unfamiliar dogs, traffic, and household routines helps ensure this serious-faced mountain hound matures into a composed, steady adult without shyness or reactivity."
+        "Calm, positive early exposure to unfamiliar people, balanced dogs, vehicles, and household sounds helps this serious mountain hound grow into a composed, steady adult."
     },
 
     livingEnvironment: {
@@ -216,74 +215,74 @@ export const styrian_coarse_haired_hound: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Cold, wet, and harsh alpine mountain climates, where its rough, harsh, weatherproof coat was specifically bred to excel",
-        "Temperate four-season climates with direct woodland access",
-        "Hot summer weather requires scheduling vigorous exercise for cooler early mornings or evenings and providing steady shade and cool fresh water"
+        "Cold, damp, and rugged alpine mountain climates, for which its harsh weather-resistant coat was specifically developed",
+        "Four-season temperate countryside with regular forest access",
+        "Warm summer periods call for shifting heavy runs to cool early mornings or evenings with plenty of shade and drinking water"
       ],
 
       aloneTimeTolerance:
-        "Low to moderate; an energetic, task-focused working hound that quickly develops boredom, restlessness, or loud vocalizations if left isolated without regular hunting or scent-tracking work."
+        "Low to moderate; an energetic, purpose-bred working hound left idle and isolated for long hours often turns to loud vocalizing, pacing, or restlessness."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced dog food formulated for medium-sized, highly active working and hunting breeds.",
+      "Complete, balanced commercial dog food formulated for medium-sized, high-stamina working and hunting breeds.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured small meals daily until roughly six months of age to support steady musculoskeletal growth.",
+        "Three to four measured portions per day until roughly six months of age to support steady bone and muscle development.",
       adult:
-        "Two measured meals daily to sustain alpine stamina and keep digestion steady.",
+        "Two measured meals per day to maintain alpine endurance and steady digestion.",
       senior:
-        "Two portion-controlled meals daily tailored for lower activity and joint health."
+        "Two carefully measured meals per day adjusted for reduced activity and joint support."
     },
 
     guidelines:
-      "Measure every meal carefully to keep the dog lean, muscular, and agile on steep slopes—excess weight impairs mountain endurance and stresses joints. Active hunting and tracking hounds burn substantially more calories during autumn and winter seasons than dogs in lighter routines. Divide daily adult food into two meals, rest before and after eating, and provide cool, fresh drinking water continuously.",
+      "Measure every ration to preserve a lean, muscular mountain-ready build—extra weight slows alpine agility and adds strain to joints. Hounds actively hunting and tracking through autumn and winter burn far more energy than those on lighter routines and need richer calorie and protein density. Split adult rations into two meals, allow quiet rest around feeding, and keep fresh drinking water constantly available.",
 
     considerations: [
-      "Keep growing puppies lean on a balanced medium-breed growth formula to minimise stress on developing hip joints.",
-      "Count all training and tracking treats inside the daily calorie budget.",
-      "Avoid intense running immediately before or after large meals as a general deep-chested hound precaution.",
-      "Transition gradually between diet formulas over five to seven days to avoid digestive upset."
+      "Keep growing puppies lean on a balanced medium-breed growth diet to protect developing hips.",
+      "Include training and tracking rewards inside the daily calorie budget.",
+      "Avoid vigorous sprinting immediately before or after large meals as a general deep-chested hound precaution.",
+      "Transition between food formulas gradually over five to seven days to prevent stomach upset."
     ],
 
     note:
-      "Caloric needs differ markedly between active alpine hunting dogs and off-season adults. Consult a veterinarian to tailor individual feeding plans."
+      "Calorie requirements shift sharply between peak mountain hunting seasons and off-season rest. Consult a veterinarian to tailor exact daily portions."
   },
 
   health: {
     overview:
-      "The Styrian Coarse-haired Hound is generally regarded as a hardy, rugged working breed forged by demanding alpine fieldwork, though small registered populations outside Austria and Central Europe limit large-scale veterinary epidemiological surveys and no formal actuarial lifespan range is published. In its native country, breeding supervision prioritises radiographic screening for hip dysplasia alongside strict functional hunting soundness. Routine preventive care focuses on orthopedic joint protection, drop-ear hygiene, tick and parasite prevention, and fieldwork injury monitoring.",
+      "The Styrian Coarse-haired Hound is broadly viewed as a sturdy, resilient alpine working dog, though small numbers outside Austria and Central Europe mean no large-scale epidemiological surveys or verified lifespan averages have been published. In Austria, breeding programs prioritize radiographic screening for hip dysplasia alongside strict functional hunting soundness. Day-to-day care centers on joint protection, drop-ear maintenance, tick and parasite control, and checking for field injuries.",
 
     commonConditions: [
-      "Hip dysplasia — developmental laxity and malformation of the hip joints that can progress to osteoarthritis; actively monitored through radiographic hip screening in Austrian breeding programmes",
-      "Otitis externa (outer ear infections) — general conformation-linked risk associated with flat-lying drop ears that can trap woodland moisture, grass seeds, or wax",
-      "Fieldwork trauma and tick-borne exposure — paw cuts, thorn punctures, sprains, and tick bites sustained while pursuing boar or tracking game across rocky mountain undergrowth"
+      "Hip dysplasia — developmental malformation of the hip joint that can lead to arthritis; actively screened through hip radiographs in Austrian breeding programs",
+      "Otitis externa (outer ear inflammation) — general anatomical risk linked to flat-lying drop ears that can hold woodland moisture, seeds, or wax",
+      "Fieldwork injuries and tick-borne exposure — pad cuts, thorn punctures, muscle strains, and tick bites encountered while hunting boar or tracking through dense mountain brush"
     ],
 
     preventiveCare: [
-      "Verify that both breeding parents hold official radiographic hip dysplasia clearances and functional veterinary health records.",
-      "Keep the dog lean and well-conditioned throughout life to minimise joint wear during steep mountain work.",
-      "Inspect and dry the flat-lying drop ears weekly—and after every wet forest hunt—to prevent ear infections.",
-      "Maintain strict year-round protection against ticks, fleas, heartworm, and internal parasites, especially in deer- and boar-inhabited woodlands.",
-      "Schedule annual veterinary wellness check-ups and keep core and lifestyle vaccinations current."
+      "Confirm that both parents carry documented radiographic hip dysplasia clearances and veterinary health records.",
+      "Maintain a lean, athletic body weight throughout life to protect joints during steep mountain travel.",
+      "Inspect and dry the flat-lying drop ears weekly—and after every wet forest outing—to discourage ear infections.",
+      "Keep strict year-round tick, flea, heartworm, and internal parasite prevention active, especially in deer- and boar-rich woodlands.",
+      "Schedule yearly veterinary wellness exams and keep core and lifestyle vaccinations current."
     ],
 
     recommendedScreenings: [
-      "Radiographic hip dysplasia evaluation prior to breeding (established Austrian parent-club breeding screening)",
-      "Routine veterinary ophthalmic and cardiac evaluations during annual wellness examinations"
+      "Pre-breeding radiographic hip dysplasia screening (established Austrian parent-club breeding check)",
+      "Routine eye and heart evaluations during annual veterinary wellness visits"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental checks to keep the strong scissor bite and gums healthy.",
+      "Brush teeth several times per week with enzymatic canine toothpaste and schedule periodic veterinary dental checks to keep the strong scissor bite and gums healthy.",
 
     earCare:
-      "Inspect the fine-haired, flat-lying drop ears weekly for trapped seeds, wax buildup, moisture, or redness, cleaning gently with a veterinarian-approved solution when needed.",
+      "Check the fine-haired, flat-lying drop ears weekly for grass seeds, wax buildup, moisture, or redness, cleaning gently with a veterinarian-approved solution when needed.",
 
     skinCare:
-      "Check through the harsh, coarse coat after every woodland outing to catch ticks, burrs, thorns, or minor scrapes early."
+      "Run hands through the harsh rough coat after every woodland outing to spot ticks, thorns, burrs, or scrapes right away."
   },
 
   suitability: {
@@ -294,72 +293,73 @@ export const styrian_coarse_haired_hound: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Hunters, foresters, and alpine gamekeepers seeking a fearless, weatherproof solo hunter and wounded-game blood tracker",
-      "Experienced rural working-dog handlers able to offer extensive daily woodland exercise and formal mantrailing or tracking work",
-      "Countryside homes with spacious, securely fenced grounds well separated from noise-sensitive neighbours",
-      "Handlers who appreciate a virtually no-fuss harsh coat and a tough, determined working partner"
+      "Hunters, foresters, and alpine gamekeepers needing a fearless, weatherproof solo hunter and wounded-game tracker",
+      "Experienced rural handlers able to commit to extensive daily woodland exercise and structured tracking or mantrailing",
+      "Countryside homes with large, securely fenced grounds well away from noise-sensitive neighbors",
+      "Owners who value a virtually no-fuss harsh coat and a tough, steady working partner"
     ],
 
     notIdealFor: [
-      "Households looking solely for a casual family pet without active hunting or intensive scent-tracking outlets",
-      "Apartment, townhouse, or dense-city dwellers where a loud, unceasing hunting voice and high working drive create daily conflict",
-      "First-time dog owners unprepared for an intense, independent mountain scenthound",
-      "Sedentary owners unable to commit to 90 to 120 minutes of vigorous daily outdoor stimulation"
+      "Households seeking only a casual companion pet without active hunting or demanding scent-tracking outlets",
+      "Apartment, townhouse, or dense urban homes where a loud, persistent hunting voice and strong drive cause friction",
+      "First-time dog owners unaccustomed to an independent, high-drive mountain scenthound",
+      "Low-activity households unable to provide 90 to 120 minutes of vigorous daily outdoor work"
     ]
   },
 
   funFacts: [
-    "The breed traces back to a single foundational cross in 1870 by Styrian industrialist Carl Peintinger, who bred his Hanoverian Scenthound bitch 'Hela 1' to a coarse-haired Istrian Hound to create a weatherproof alpine tracker.",
-    "In Austria, the breed is widely known as the 'Peintinger Bracke' in honour of its founder Carl Peintinger.",
-    "Unlike European pack hounds that hunt in large groups, the Styrian Coarse-haired Hound was developed for traditional Austrian solo hunting ('brackieren'), working independently on hare, fox, badger, marten, and wild boar with a loud, persistent voice.",
-    "Its harsh, dull-finish red or fawn coat—complete with a shorter facial coat forming a moustache—is deliberately coarse without ever being shaggy so freezing mountain snow and thorny brush slide right off.",
-    "The breed achieved definitive international recognition in August 1954 and remains one of Austria's signature alpine mountain scenthounds."
+    "The breed began with a single 1870 cross in Upper Styria by Austrian industrialist Carl Peintinger, who paired his Hanoverian Scenthound bitch Hela 1 with a coarse-haired Istrian Hound to produce a weatherproof alpine tracker.",
+    "Across Austria, the hound is affectionately called the Peintinger Bracke in honor of its founder, Carl Peintinger.",
+    "Rather than hunting in big packs, this breed was shaped for Austria's solo-hunting tradition (brackieren), working independently with a carrying voice on hare, fox, badger, marten, and wild boar.",
+    "Its harsh, dull-finish red or fawn coat—paired with shorter facial hair forming a moustache—is deliberately coarse without being shaggy so freezing snow and thorny brush shed cleanly.",
+    "The breed gained definitive international recognition in August 1954 and remains one of Austria's signature mountain scenthounds."
   ],
 
   faq: [
     {
       question: "What is a Styrian Coarse-haired Hound?",
       answer:
-        "The Styrian Coarse-haired Hound (Steirische Rauhhaarbracke) is a tough, medium-sized Austrian mountain scenthound created in Styria in 1870, recognizable by its harsh matte red or fawn coat, facial moustache, and exceptional solo hunting and blood-tracking endurance."
+        "The Styrian Coarse-haired Hound (Steirische Rauhhaarbracke) is a rugged, medium-sized Austrian mountain scenthound developed in Styria in 1870, recognizable by its harsh matte red or fawn coat, facial moustache, and tireless solo hunting and blood-tracking grit."
     },
     {
       question: "How tall and heavy is a Styrian Coarse-haired Hound?",
       answer:
-        "Adult males stand 47 to 53 cm at the withers and adult females stand 45 to 51 cm (an overall range of 45 to 53 cm). No official weight range is published, as healthy working hounds maintain a lean, strongly muscled medium build proportionate to their frame."
+        "Adult males measure 47 to 53 cm at the withers and adult females measure 45 to 51 cm (45 to 53 cm overall). No official weight range is published, as healthy working dogs maintain a lean, strongly muscled medium frame matched to their height."
     },
     {
       question: "How long does a Styrian Coarse-haired Hound live?",
       answer:
-        "No formal actuarial lifespan survey or official lifespan range is published for the Styrian Coarse-haired Hound, though it is generally regarded as a robust, hardy mountain hunting breed with proper veterinary care."
+        "No formal lifespan survey or official lifespan range is published for this breed, though it is widely regarded as a tough, resilient alpine working hound with routine preventive veterinary care."
     },
     {
       question: "Can a Styrian Coarse-haired Hound live in an apartment or purely as a family pet?",
       answer:
-        "No. It is a pronounced, passionate working hunting hound with a loud, persistent voice and heavy exercise needs; it does not thrive solely as a casual family or apartment pet and belongs with an active hunter or dedicated tracking handler."
+        "No. Although calm and loyal indoors with its handler, it is a pronounced working hunting hound with a loud, persistent voice and heavy daily exercise needs, making it poorly suited to apartment living or a purely sedentary pet role."
     },
     {
       question: "How much grooming does a Styrian Coarse-haired Hound need?",
       answer:
-        "Grooming is minimal: the harsh, matte, coarse coat needs no special trimming—just weekly brushing to clear loose hair and forest debris, occasional baths, nail checks, and weekly inspection of its drop ears."
+        "Very little: its harsh, matte rough coat requires no trimming—just a weekly brush to clear loose hair and forest debris, occasional baths, nail checks, and weekly drop-ear inspections."
     },
     {
-      question: "What coat colours do Styrian Coarse-haired Hounds come in?",
+      question: "What coat colors do Styrian Coarse-haired Hounds come in?",
       answer:
-        "Only red and fawn coats are accepted, with a small white mark ('star') permitted on the chest."
+        "Only red and fawn coats are permitted, with an optional small white mark (star) on the chest."
     },
     {
       question: "Are Styrian Coarse-haired Hounds easy to train?",
       answer:
-        "They are intelligent, sensitive, and cooperative when trained for scent tracking and hunting by a calm, consistent handler, but their intense solo-hunting drive makes casual off-leash obedience around wildlife very challenging."
+        "They are bright, sensitive, and cooperative when guided patiently in tracking and hunting work, but their powerful solo-hunting drive makes casual off-leash obedience around wildlife very demanding."
     },
     {
-      question: "What are the main health concerns for a Styrian Coarse-haired Hound?",
+      question: "What health considerations matter most for a Styrian Coarse-haired Hound?",
       answer:
-        "Small registered numbers outside Central Europe limit broad statistical data, but Austrian breeding oversight prioritises radiographic screening for hip dysplasia alongside routine drop-ear care, tick prevention, and fieldwork injury checks."
+        "Small numbers outside Central Europe limit broad disease statistics, but Austrian breeding oversight focuses on radiographic hip dysplasia screening alongside routine drop-ear hygiene, tick prevention, and checks for fieldwork injuries."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
     "fci-styrian-coarse-haired-hound-official-standard",
     "fci-styrian-coarse-haired-hound-nomenclature",
     "obv-steirische-rauhaarbracke-rasseportrait",
@@ -372,11 +372,17 @@ export const styrian_coarse_haired_hound: Breed = {
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Taxonomic classification: Canis lupus familiaris (Domestic Dog)"
+        }
+      ],
+      verifiedOn: "2026-12-08",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Verified domestic dog subspecies taxonomy via NatureServe Explorer."
     },
 
     alternateNames: {
@@ -398,7 +404,7 @@ export const styrian_coarse_haired_hound: Breed = {
           locator: "Traditional Austrian names: Steirische Rauhaarige Hochgebirgsbracke (Peintinger Bracke)"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note: "Verified across FCI Standard No. 62, FCI Nomenclature No. 62, and Österreichischer Brackenverein."
     },
 
@@ -416,9 +422,9 @@ export const styrian_coarse_haired_hound: Breed = {
           locator: "Group 6, Section Scent hounds, Subsection Medium-sized Hounds"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group simplified to 'Scenthounds and related breeds' without section numbers, registry names, or working-trial qualifiers per Rule 5."
     },
 
     origin: {
@@ -430,7 +436,7 @@ export const styrian_coarse_haired_hound: Breed = {
           locator: "ORIGIN: Austria; BRIEF HISTORICAL SUMMARY: Carl Peintinger, industrialist in Styria"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note: "Both country (Austria) and region (Styria) are verified directly from FCI Standard No. 62."
     },
 
@@ -450,7 +456,7 @@ export const styrian_coarse_haired_hound: Breed = {
         {
           id: "obv-steirische-rauhaarbracke-rasseportrait",
           role: "verified",
-          locator: "Jagdliche Verwendung: Brackieren (solo hunting on hare, fox, badger, marten, wild boar) and Nachsuche (wounded-game tracking)"
+          locator: "Jagdliche Verwendung: Brackieren (solo hunting on hare, fox, badger, marten, wild boar) and Nachsuche (wounded-game tracking); calm, loyal house companion with its hunting handler"
         },
         {
           id: "skk-steirische-rauhhaarbracke-profile",
@@ -458,9 +464,9 @@ export const styrian_coarse_haired_hound: Breed = {
           locator: "Allmänt: Pronounced hunting dog unsuited solely as a companion family pet"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
-        "Synthesized in original prose from FCI Standard No. 62, FCI Nomenclature No. 62, ÖBV, and SKK."
+        "Rewritten in original prose from FCI Standard No. 62, FCI Nomenclature No. 62, ÖBV, and SKK."
     },
 
     physical: {
@@ -472,7 +478,7 @@ export const styrian_coarse_haired_hound: Breed = {
           locator: "GENERAL APPEARANCE, HEAD, JAWS/TEETH (42-tooth scissor bite, max 2 missing PM1/PM2), EYES, EARS, NECK, BODY, TAIL (sickle with brush, no plume), LIMBS, FEET, GAIT, COAT (rough, not shaggy, matte, moustache), COLOUR (red, fawn, optional white chest mark), HEIGHT"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
         "All conformation details, dental tolerances, harsh matte coat with moustache, red/fawn colour rules, and disqualifications follow FCI Standard No. 62."
     },
@@ -486,9 +492,9 @@ export const styrian_coarse_haired_hound: Breed = {
           locator: "HEIGHT: Height at withers: 45-53 cm. Dogs 47-53 cm. Bitches 45-51 cm."
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
-        "Preserved verbatim in published unit of centimetres (47 to 53 cm males, 45 to 51 cm females; overall 45 to 53 cm) from FCI Standard No. 62."
+        "Preserved verbatim in centimetres (47 to 53 cm males, 45 to 51 cm females; overall 45 to 53 cm) from FCI Standard No. 62."
     },
 
     "physical.weight": {
@@ -507,7 +513,7 @@ export const styrian_coarse_haired_hound: Breed = {
       ],
       verifiedOn: null,
       note:
-        "Neither FCI Standard No. 62 nor national kennel-club profiles (SCC, SKK) publish an official weight specification."
+        "Neither FCI Standard No. 62 nor national kennel-club profiles (SCC, SKK, ÖBV) publish an official weight specification."
     },
 
     "physical.lifespanYears": {
@@ -555,12 +561,17 @@ export const styrian_coarse_haired_hound: Breed = {
           locator: "GENERAL APPEARANCE & BEHAVIOUR/TEMPERAMENT: Expression serious but not vicious; passionate, tough hunting dog unceasingly giving tongue; firm and determined tracker; aggressive or overly shy dogs disqualified."
         },
         {
+          id: "obv-steirische-rauhaarbracke-rasseportrait",
+          role: "verified",
+          locator: "Rasseportrait: Passionate and driven in hunting work, yet calm, affectionate, and loyal indoors with its family."
+        },
+        {
           id: "skk-steirische-rauhhaarbracke-profile",
           role: "verified",
           locator: "Allmänt & Egenskaper: Active, robust, enduring driving hunting dog with loud persistent voice; does not thrive solely as a family pet."
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note: null
     },
 
@@ -606,7 +617,7 @@ export const styrian_coarse_haired_hound: Breed = {
           locator: "UTILIZATION: Hunting with giving tongue and tracking wounded game in difficult mountain territory."
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note: null
     },
 
@@ -627,7 +638,7 @@ export const styrian_coarse_haired_hound: Breed = {
           locator: "Allmänt: Pronounced hunting dog with loud persistent voice that does not thrive solely as a companion/family dog."
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note: null
     },
 
@@ -654,7 +665,7 @@ export const styrian_coarse_haired_hound: Breed = {
           locator: "BRIEF HISTORICAL SUMMARY: Their rough coats made the dogs resistant to the inclemencies of the weather; UTILIZATION: difficult mountain territory."
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note: null
     },
 
@@ -662,7 +673,7 @@ export const styrian_coarse_haired_hound: Breed = {
       reliability: "general_guidance",
       sources: [],
       verifiedOn: null,
-      note: "General behavioural guidance for high-drive working mountain scenthounds."
+      note: "General behavioral guidance for high-drive working mountain scenthounds."
     },
 
     nutrition: {
@@ -694,7 +705,7 @@ export const styrian_coarse_haired_hound: Breed = {
           locator: "Hälsa: Very small population outside native region prevents reliable broad population-level health assessment."
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
         "Synthesizes Austrian parent-club radiographic hip-screening practice and SKK population-data transparency without naming clubs or registries in user-facing prose."
     },
@@ -740,7 +751,7 @@ export const styrian_coarse_haired_hound: Breed = {
           locator: "Formulare — HD-Befundung: HD Röntgenuntersuchung Steirische Rauhhaarbracke (official Austrian parent-club hip radiograph examination protocol)."
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
         "Radiographic hip dysplasia evaluation is directly supported by Österreichischer Brackenverein breeding documentation; routine ophthalmic and cardiac checks are included as general wellness precautions."
     },
@@ -817,7 +828,7 @@ export const styrian_coarse_haired_hound: Breed = {
           locator: "Peintinger Bracke name and Austrian solo-hunting ('brackieren') tradition"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note: "Verified historical, working-tradition, and morphological facts."
     },
 
@@ -840,11 +851,11 @@ export const styrian_coarse_haired_hound: Breed = {
           locator: "Austrian parent-club radiographic hip dysplasia screening"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
         "FAQ answers synthesize FCI Standard No. 62, ÖBV, and SKK records, transparently noting unavailable weight and lifespan ranges without naming clubs or registries in user-facing prose."
     }
   },
 
-  updatedOn: "2026-11-21"
+  updatedOn: "2026-12-08"
 };

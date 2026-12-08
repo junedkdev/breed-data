@@ -12,8 +12,7 @@ export const keeshond: Breed = {
     "Wolfsspitz"
   ],
 
-  group:
-    "Spitz and primitive types; Section 4 — European Spitz (without working trial; also classified in the Non-Sporting and Utility groups)",
+  group: "Non-Sporting",
 
   origin: {
     country: "The Netherlands",
@@ -27,7 +26,7 @@ export const keeshond: Breed = {
         "https://commons.wikimedia.org/wiki/File:Keeshond_3.jpg",
       title: "Keeshond 3.jpg",
       description:
-        "An adult Keeshond standing outdoors, showcasing its plush grey-black-and-cream stand-off coat, thick lion-like ruff, dark erect triangular ears, and characteristic eye spectacles.",
+        "A mature Keeshond standing outside, displaying its plush silver-grey and black stand-off coat, abundant neck ruff, dark upright triangular ears, and signature facial spectacles.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2020-08-23",
@@ -38,7 +37,7 @@ export const keeshond: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Keeshond_3.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-21"
+      metadataCheckedOn: "2026-12-08"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Keeshond_image_001.jpg",
@@ -46,7 +45,7 @@ export const keeshond: Breed = {
         "https://commons.wikimedia.org/wiki/File:Keeshond_image_001.jpg",
       title: "Keeshond image 001.jpg",
       description:
-        "A close-up outdoor portrait of a Keeshond highlighting its wedge-shaped head, oblique dark brown almond eyes with black rims, pencilled spectacles, and dense pale-grey undercoat.",
+        "An outdoor portrait of a Keeshond showing its wedge-shaped head, slanted dark almond eyes with black rims, penciled eye spectacles, and thick pale undercoat.",
       creator: "dancing_with_wolves",
       uploader: "Ltshears",
       capturedOn: "2007-01-24",
@@ -57,27 +56,27 @@ export const keeshond: Breed = {
       attribution:
         "Photo by dancing_with_wolves (cropped by Ltshears), Wikimedia Commons, CC BY 2.0. Source: https://commons.wikimedia.org/wiki/File:Keeshond_image_001.jpg. License: https://creativecommons.org/licenses/by/2.0/. Changes, if any, must be indicated.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-21"
+      metadataCheckedOn: "2026-12-08"
     }
   ],
 
   overview: {
     summary:
-      "A lively, outgoing, and deeply affectionate medium-sized Dutch spitz famed for its silver-grey stand-off double coat, fox-like 'spectacled' expression, and historic role as a devoted family barge watchdog.",
+      "A cheerful, people-loving, and expressive medium-sized Dutch spitz celebrated for its silver-grey stand-off double coat, fox-like spectacled face, and long heritage as a devoted riverboat and family watchdog.",
 
     description:
-      "The Keeshond (pronounced 'kayz-hawnd,' plural Keeshonden) is a sturdy, squarely proportioned medium spitz wrapped in a dramatic stand-off double coat of blended grey, black, and cream. Around the neck and chest, profuse fur forms a rich, lion-like ruff—typically fuller in males—balanced by heavily feathered hindquarter 'trousers' and a lushly plumed tail curled tightly over the back so it blends smoothly into the dog's compact outline. Its hallmark feature is an alert, fox-like face accented by 'spectacles': delicate dark lines slanting from the outer corners of oblique dark brown almond eyes toward the lower edges of small, dark, erect triangular ears, paired with expressive eyebrows. Beneath its plush silhouette stands a nimble, clean-moving companion with a deep chest, straight legs, and compact cat-like feet. Unlike more aloof northern breeds, the Keeshond is famously warm, outgoing, comical, and people-oriented—quick to sound a resonant bark at arriving visitors yet welcoming and gentle once introduced.",
+      "Pronounced kayz-hawnd (plural Keeshonden), the Keeshond is a compact, square-built medium spitz dressed in a dramatic stand-off double coat blending silver-grey, black, and cream. Thick fur around the neck and chest forms a generous lion-like ruff—usually fuller on males—paired with lushly feathered hindquarter trousers and a heavily plumed tail curled snugly over the back so it merges cleanly into the silhouette. The breed's unmistakable trademark is its expressive fox-like face framed by spectacles: fine dark lines angling from the outer corners of slanted dark brown almond eyes toward the lower edges of small, dark upright ears, accented by distinct eyebrows. Beneath the abundant fur lies an agile, well-balanced dog with a deep ribcage, straight legs, and tight cat-like feet. Far more sociable than many aloof northern breeds, the Keeshond is warm, playful, and deeply attached to its household—quick to announce newcomers with a bright bark, yet welcoming and friendly once guests step inside.",
 
     history:
-      "Sharing ancient Arctic spitz ancestry with breeds such as the Samoyed, Norwegian Elkhound, and Pomeranian, the Keeshond flourished for centuries across the Netherlands as a nimble-footed guardian and family companion aboard canal barges, riverboats, and rural farms—earning the enduring nickname 'Dutch Barge Dog.' In the late eighteenth century, the breed became the living political emblem of the Dutch Patriot Party opposing the House of Orange, taking its modern name from Patriot leader Cornelis ('Kees') de Gyselaer and his faithful dog, Kees. When the Patriots fell from power, the breed's popularity plunged and numbers dwindled sharply during the nineteenth century, surviving largely among working barge families and country farms. Dedicated revival efforts in the Netherlands and Britain during the 1920s—including the breed's British show debut as the Dutch Barge Dog in 1923, the renaming to Keeshond in 1926, and formal registration in the United States in 1930—restored the breed worldwide. Today, the Keeshond is cherished globally as a joyful household companion, therapy dog, and versatile obedience and agility competitor.",
+      "Tracing back to ancient northern spitz stock related to the Samoyed, Norwegian Elkhound, and Pomeranian, the Keeshond spent centuries across the Netherlands as an agile watchdog and family companion aboard canal barges, riverboats, and rural farms—earning the familiar nickname Dutch Barge Dog. During the late 1700s, the breed became the living emblem of the Dutch Patriot movement opposing the House of Orange, taking its name from Patriot leader Cornelis (Kees) de Gyselaer and his companion dog, Kees. After the Patriots lost political power, the breed fell out of favor and numbers shrank sharply through the nineteenth century, preserved mainly by working barge families and country households. Dedicated enthusiasts in the Netherlands and Britain revived the breed during the 1920s—introducing it in Britain as the Dutch Barge Dog in 1923, adopting the Keeshond name in 1926, and gaining formal US registration in 1930. Today it is enjoyed worldwide as a loving home companion, therapy partner, and enthusiastic obedience and agility competitor.",
 
     originalPurpose:
-      "Serving as a nimble alarm watchdog and devoted family companion aboard Dutch canal barges, riverboats, and rural homesteads.",
+      "Working as an alert watchdog and devoted family companion aboard Dutch canal barges, riverboats, and rural farms.",
 
     currentRoles: [
-      "Devoted, outgoing family companion",
-      "Alert, non-aggressive household watchdog",
-      "Therapy dog",
+      "Warm, people-focused family companion",
+      "Alert, friendly household watchdog",
+      "Certified therapy dog",
       "Obedience, agility, rally, and tracking competitor"
     ]
   },
@@ -115,45 +114,45 @@ export const keeshond: Breed = {
     },
 
     coatType:
-      "Abundant, harsh, straight outer coat standing well off the body over a thick, downy undercoat, without parting down the back. Fur forms a thick lion-like ruff around the neck and shoulders (often fuller in males), profuse 'trousers' down to the hocks, feathering on the forelegs, a rich tail plume, and short thick hair on the head, ears, and lower legs. Puppies initially carry a softer, predominantly undercoat puppy coat before adult guard hairs grow in.",
+      "Dense, harsh, straight outer guard hair standing well away from the body above a thick, soft undercoat, without parting along the spine. Long hair builds a dramatic ruff around the neck and shoulders (often heavier in males), thick trousers down to the hocks, feathered forelegs, and a plush tail plume, while the head, ears, and lower legs carry short, thick fur. Young puppies wear a softer undercoat-dominant coat until mature guard hairs develop.",
 
     coatLength: "Long",
 
     coatColors: [
-      "Blended grey, black, and cream (varying from lighter silver-grey to darker shaded grey, created by black-tipped outer guard hairs over a very pale grey or cream undercoat free of tan, brown, or orange tones)",
-      "Lighter ruff, shoulder line markings, and trousers with very light tail plume tipped in black, cream legs and feet, very dark ears, and distinct dark facial spectacles",
-      "Solid black, solid white, or any solid colour, pronounced white markings, or white feet are not accepted"
+      "Blended grey, black, and cream—ranging from pale silver-grey to deeper shaded grey—produced by black-tipped guard hairs over a very pale grey or cream undercoat free of tan, brown, or orange hues",
+      "Lighter ruff, shoulder markings, and trousers paired with a pale black-tipped tail plume, cream legs and feet, dark ears, and crisp dark facial spectacles",
+      "Solid black, solid white, any uniform solid coat, pronounced white patches, or pure white feet are excluded"
     ],
 
     sheddingLevel:
-      "High; the dense double coat sheds moderately throughout the year and undergoes heavy seasonal blowing of the thick downy undercoat twice a year",
+      "High; the plush double coat sheds steadily year-round and blows its thick downy undercoat heavily twice each year",
 
     droolingLevel:
-      "Low; black, closely meeting lips completely free of thickness, sagging, or corner wrinkles prevent drooling",
+      "Low; tight, clean black lips free of looseness or corner folds keep drooling minimal",
 
     distinctiveFeatures: [
-      "Compact, sturdy, square-appearing medium spitz silhouette with moderate bone and a short-coupled body",
-      "Adult height at the withers of 17 to 19 inches for males (ideal 18 inches, with a 1-inch variance) and 16 to 18 inches for females (ideal 17 inches, with a 1-inch variance)",
-      "Adult weight typically ranging from 35 to 45 pounds",
-      "Wedge-shaped head viewed from above with equal skull and muzzle lengths, a defined stop, parallel planes, black nose, tight black lips, and a strong scissor bite",
-      "Trademark orbital 'spectacles': delicate dark lines slanting from the outer corners of oblique dark brown almond eyes toward the lower edges of the ears, paired with expressive eyebrows",
-      "Small, dark, triangular, high-set erect ears approximately matching the distance from the outer eye corner to the nearest ear edge",
-      "Deep chest extending to the elbow (withers-to-elbow roughly equals elbow-to-ground), short loin, and a slightly sloping straight topline",
-      "High-set, richly plumed tail tightly curled over the back so it integrates seamlessly into the body silhouette, light in colour with a black tip",
-      "Compact, well-rounded cat-like feet with arched toes and black nails supporting clean, brisk, double-tracking movement",
-      "Natural, untrimmed stand-off coat (sculpting or shaving alters the breed's natural appearance and weather insulation)"
+      "Sturdy, square-appearing medium spitz frame with moderate bone and a short-coupled back",
+      "Mature withers height of 17 to 19 inches in males (ideal 18 inches, with a 1-inch allowance) and 16 to 18 inches in females (ideal 17 inches, with a 1-inch allowance)",
+      "Mature weight typically 35 to 45 pounds across both sexes",
+      "Wedge-shaped head from above with balanced skull and muzzle length, clear stop, parallel planes, black nose, tight black lips, and a strong scissor bite",
+      "Signature eye spectacles: fine dark lines slanting from the outer eye corners toward the lower ear edges, paired with expressive eyebrows",
+      "Small, dark, high-set upright triangular ears roughly matching the distance between the outer eye corner and the inner ear base",
+      "Deep ribcage reaching the elbow (withers-to-elbow roughly equals elbow-to-ground), short loin, and a slightly sloping straight topline",
+      "High-set, richly plumed tail curled snugly over the back to blend smoothly into the outline, pale in tone with a black tip",
+      "Tight, rounded cat-like feet with arched toes and black nails supporting crisp, brisk double-tracking movement",
+      "Natural untrimmed stand-off coat whose texture and insulation suffer if shaved or sculpted"
     ]
   },
 
   temperament: {
     traits: [
-      "Outgoing, lively, cheerful, and remarkably affectionate—often acting as a loyal 'velcro' shadow around the home",
-      "Friendly and welcoming toward both people and other dogs, being neither timid nor aggressive",
-      "Highly intelligent, quick-witted, and eager to please, often clever enough to figure out latches or household routines",
-      "Naturally vocal and quick to alert the household with a ringing bark at approaching visitors or unfamiliar noises",
-      "Gentle, playful, and typically wonderful with children when properly socialized",
-      "Low traditional hunting or roaming drive compared with many northern spitz breeds, preferring to stay close to its family",
-      "Sensitive to isolation and prone to nuisance barking if left alone outdoors for long stretches"
+      "Upbeat, outgoing, playful, and deeply affectionate—often shadowing family members from room to room",
+      "Warm and approachable with both people and other dogs, showing neither timidity nor aggression",
+      "Sharp, observant, and eager to please, clever enough to master household routines and simple latches",
+      "Naturally vocal and quick to alert the household with a ringing bark whenever visitors approach",
+      "Gentle, fun-loving, and typically wonderful with children when properly socialized",
+      "Low traditional hunting or roaming instinct compared with many northern spitzes, preferring to stay near its people",
+      "Sensitive to prolonged isolation and prone to nuisance barking if left alone outdoors"
     ],
 
     scores: {
@@ -172,7 +171,7 @@ export const keeshond: Breed = {
   care: {
     exercise: {
       level:
-        "Moderate; an agile, cheerful companion that thrives on brisk daily walks, interactive games, and mental puzzles without demanding extreme endurance running",
+        "Moderate; an agile, cheerful companion that stays happy with brisk daily walks, interactive play, and mental puzzles rather than extreme endurance running",
 
       minutesPerDay: {
         min: 45,
@@ -180,10 +179,10 @@ export const keeshond: Breed = {
       },
 
       activities: [
-        "Brisk daily neighbourhood or park walks during cooler parts of the day",
-        "Interactive obedience, trick training, and puzzle-solving games",
-        "Playtime in a securely fenced garden or yard",
-        "Canine sports such as agility, rally obedience, and tracking"
+        "Brisk daily walks during cooler morning or evening hours",
+        "Interactive trick training, obedience drills, and puzzle toys",
+        "Play sessions inside a securely fenced yard or garden",
+        "Dog sports including agility, rally obedience, and tracking"
       ]
     },
 
@@ -191,32 +190,32 @@ export const keeshond: Breed = {
       level: "High",
 
       brushing:
-        "Line-brush thoroughly down to the skin at least twice weekly—and daily during twice-yearly seasonal coat blows—using a long-pin brush and metal comb, focusing behind the ears, ruff, armpits, and hindquarter trousers to prevent dense undercoat matting.",
+        "Line-brush down to the skin at least twice per week—and daily during twice-yearly coat blows—with a long-pin brush and metal comb, paying close attention behind the ears, ruff, armpits, and hindquarter trousers to prevent dense mats.",
 
       bathing:
-        "The harsh, naturally odourless double coat repels dirt well, so bathing is only needed occasionally (every six to eight weeks or when visibly soiled). Always comb out all tangles before bathing and dry completely down to the skin.",
+        "Because the harsh double coat naturally resists dirt and odor, bathe only every six to eight weeks or when noticeably soiled. Always comb out tangles beforehand and dry thoroughly to the skin.",
 
       notes: [
-        "Never shave or clip the Keeshond's stand-off double coat short; shaving ruins coat texture, increases sunburn risk, and impairs natural temperature regulation. Light tidying should stay limited to hair around the feet, pasterns, and hocks.",
-        "Inspect the small erect ears weekly for wax buildup or debris.",
-        "Trim black nails every two to three weeks and keep fur flush with the paw pads for secure footing.",
-        "Brush teeth several times weekly using canine enzymatic toothpaste."
+        "Never shave or clip the stand-off double coat short; shaving damages coat texture, raises sunburn risk, and interferes with natural temperature regulation. Limit neatening to hair around the feet, pasterns, and hocks.",
+        "Check the small upright ears weekly for wax buildup or debris.",
+        "Trim black nails every two to three weeks and keep fur level with the paw pads for traction.",
+        "Brush teeth several times per week with dog-safe enzymatic toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Easy to moderate; sharp, biddable, and enthusiastic about games and praise, though intelligent enough to grow bored with repetitive drills and quick to adopt vocal habits if unguided",
+        "Easy to moderate; bright, eager, and enthusiastic with praise and games, though quick to lose interest in repetitive drills and inclined to bark if left unguided",
 
       tips: [
-        "Use upbeat, reward-based training with varied short sessions, food treats, and games; harsh corrections erode confidence in this sensitive companion.",
-        "Teach a dependable 'quiet' cue early in puppyhood to manage its instinctive barge-watchdog alert barking.",
-        "Provide daily mental enrichment and trick training so this clever problem-solver does not invent noisy or mischievous self-employment.",
-        "Build gradual alone-time confidence early to prevent separation anxiety and distress barking."
+        "Keep sessions short, upbeat, and reward-based using food treats and games; harsh reprimands hurt confidence in this sensitive companion.",
+        "Teach a dependable quiet cue early in puppyhood to channel its instinctive barge-watchdog barking.",
+        "Offer daily mental enrichment and trick work so this clever thinker stays constructively busy.",
+        "Practice gradual alone-time confidence early to help prevent separation distress and excessive barking."
       ],
 
       socialization:
-        "Early, positive exposure to varied people, friendly dogs, grooming sessions, and household noises reinforces its naturally friendly disposition and makes lifelong line-brushing calm and enjoyable."
+        "Positive early exposure to diverse people, friendly dogs, grooming tools, and everyday sounds supports its naturally outgoing nature and makes lifelong line-brushing stress-free."
     },
 
     livingEnvironment: {
@@ -224,82 +223,82 @@ export const keeshond: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Cool and cold climates, where the thick stand-off double coat and downy undercoat excel outdoors",
-        "Temperate four-season climates",
-        "Hot, humid climates require careful heat management: keep the dog indoors with air conditioning or fans, provide constant cool water, and restrict walks to cool early-morning or evening hours"
+        "Cool and cold weather, where its thick stand-off double coat and downy undercoat perform comfortably outdoors",
+        "Four-season temperate climates",
+        "Hot, humid summers require attentive cooling: provide air-conditioned indoor space, constant cool water, and schedule walks for early morning or evening"
       ],
 
       aloneTimeTolerance:
-        "Low; deeply bonded to its human household, a Keeshond left alone for long workdays or isolated in a yard frequently becomes distressed and persistently vocal."
+        "Low; closely bonded to its people, a Keeshond left alone for long workdays or isolated outdoors often becomes anxious and persistently vocal."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced dog food formulated for medium-sized breeds with moderate energy levels.",
+      "Complete, balanced commercial dog food formulated for medium-sized breeds with moderate energy needs.",
 
     feedingFrequency: {
       puppy:
-        "Three measured small meals daily until roughly six months of age to support steady musculoskeletal growth.",
+        "Three measured meals daily until around six months old to promote steady skeletal growth.",
       adult:
-        "Two measured meals daily to keep energy steady and prevent weight gain.",
+        "Two measured meals daily to maintain steady energy and lean body condition.",
       senior:
-        "Two portion-controlled meals daily tailored for lower metabolic demands and joint support."
+        "Two portion-controlled meals daily adjusted for slower metabolism and joint support."
     },
 
     guidelines:
-      "Measure every meal accurately with a scale or measuring cup and feel beneath the thick stand-off coat weekly to verify rib coverage—the plush fur easily conceals gradual weight gain, which puts extra strain on knees, hips, and elbows. Provide cool, fresh drinking water continuously, and monitor for sudden increases in thirst or urination in older adults.",
+      "Measure every meal carefully and feel beneath the thick stand-off coat each week to check rib coverage—plush fur easily hides gradual weight gain that strains knees, hips, and elbows. Keep fresh cool water available continuously, and watch older adults for sudden increases in thirst or urination.",
 
     considerations: [
-      "Count all training treats inside the daily calorie budget to prevent obesity.",
-      "Keep growing puppies lean on a balanced medium-breed growth formula to minimise stress on developing hips, elbows, and patellas.",
-      "Dogs diagnosed with hepatic copper toxicosis require a specialized low-copper veterinary therapeutic diet and ongoing medical monitoring.",
-      "Transition gradually between food formulas over five to seven days."
+      "Include all training treats within the daily calorie allowance to prevent excess weight.",
+      "Keep growing puppies lean on a balanced medium-breed growth formula to protect developing hips, elbows, and kneecaps.",
+      "Dogs diagnosed with hepatic copper toxicosis need a veterinary low-copper therapeutic diet and ongoing medical follow-up.",
+      "Switch diets gradually over five to seven days to avoid digestive upset."
     ],
 
     note:
-      "Caloric requirements vary with age, coat-shedding season, and daily activity. Consult a veterinarian for individualized feeding advice."
+      "Calorie needs shift with age, shedding cycles, and daily exercise. Work with a veterinarian to set exact portions."
   },
 
   health: {
     overview:
-      "The Keeshond is generally a sturdy, cheerful medium breed with a typical life expectancy of 12 to 15 years, though veterinary genetics research has established several breed-specific hereditary conditions that responsible breeders actively screen for. Most prominent is autosomal-dominant Primary Hyperparathyroidism (PHPT)—strongly associated with a missense variant in the SIRT6 gene and preventable via DNA testing—alongside orthopedic screening for hip dysplasia, elbow dysplasia, and patellar luxation, specialist eye examinations, and monitoring for congenital cardiac conotruncal defects, idiopathic epilepsy, hypothyroidism, and copper toxicosis.",
+      "The Keeshond is generally a resilient, cheerful medium breed living 12 to 15 years, though veterinary genetics studies document several inherited conditions that responsible breeders screen for closely. Most notable is autosomal-dominant Primary Hyperparathyroidism (PHPT)—linked to a missense variant in the SIRT6 gene and preventable via DNA testing—alongside pre-breeding orthopedic screening for hip dysplasia, elbow dysplasia, and patellar luxation, specialist eye exams, and monitoring for congenital cardiac conotruncal defects, idiopathic epilepsy, hypothyroidism, and copper toxicosis.",
 
     commonConditions: [
-      "Primary Hyperparathyroidism (PHPT) — a well-established autosomal-dominant inherited endocrine disorder causing parathyroid gland overactivity and chronically elevated blood calcium (hypercalcemia), typically appearing in middle-aged to senior dogs with increased thirst, urination, weakness, or vomiting; a 2025 genomic study linked PHPT to a likely pathogenic exon 2 missense variant in the SIRT6 gene (c.193A>G; p.65R>G) in strong concordance with the EEF2 promoter marker used for DNA testing since 2008",
-      "Hip dysplasia and elbow dysplasia — developmental laxity and malformation of the hip and elbow joints leading to osteoarthritis, actively monitored through required pre-breeding radiographic evaluations",
-      "Patellar luxation — intermittent slipping of the kneecap out of the femoral groove, monitored through required pre-breeding veterinary orthopedic evaluation",
-      "Hereditary eye disorders — including cataracts and Progressive Retinal Atrophy (PRA), monitored through periodic board-certified veterinary ophthalmologist examinations",
-      "Congenital cardiac conotruncal defects (including Tetralogy of Fallot and ventricular septal defects) — scientifically documented oligogenic inherited heart malformations studied extensively in Keeshonden, monitored via veterinary cardiac evaluation",
-      "Idiopathic epilepsy — inherited seizure predisposition documented in the breed and under active veterinary genetics investigation",
-      "Copper toxicosis (copper-associated hepatopathy) and hypothyroidism / alopecia — progressive liver copper accumulation leading to chronic hepatitis if untreated, alongside endocrine thyroid and northern-breed coat-loss concerns"
+      "Primary Hyperparathyroidism (PHPT) — an established autosomal-dominant inherited endocrine condition causing overactive parathyroid tissue and elevated blood calcium (hypercalcemia), typically emerging after 8 years of age with increased thirst, urination, weakness, or vomiting; a 2025 genomic study linked PHPT to a likely pathogenic exon 2 missense variant in the SIRT6 gene (c.193A>G; p.65R>G), aligning closely with the EEF2 promoter marker used for DNA testing since 2008",
+      "Hip dysplasia and elbow dysplasia — developmental joint malformation leading to osteoarthritis, actively monitored through pre-breeding radiographic evaluations",
+      "Patellar luxation — intermittent slipping of the kneecap out of its groove, monitored via pre-breeding clinical orthopedic exams",
+      "Hereditary eye disorders — including cataracts and Progressive Retinal Atrophy (PRA), monitored through periodic board-certified veterinary ophthalmologist exams",
+      "Congenital cardiac conotruncal defects (including Tetralogy of Fallot and ventricular septal defects) — scientifically established oligogenic inherited heart malformations studied in Keeshonden and monitored through veterinary cardiac screening",
+      "Idiopathic epilepsy — inherited seizure predisposition documented in the breed and monitored through pedigree and genetic research",
+      "Copper toxicosis (copper-associated hepatopathy) and hypothyroidism / alopecia — progressive liver copper buildup that can trigger chronic hepatitis if unmanaged, alongside thyroid and northern-breed coat-loss concerns"
     ],
 
     preventiveCare: [
-      "Verify that both breeding parents hold documented pre-breeding clearances for hips, elbows, patellas, board-certified ophthalmologist eye exams, and DNA test results for Primary Hyperparathyroidism (PHPT), alongside optional cardiac and thyroid clearances.",
-      "Schedule annual veterinary wellness exams—including serum calcium and liver enzyme blood chemistry panels from middle age onward—to detect PHPT or hepatic copper elevation early.",
-      "Keep the dog lean and well-muscled beneath its fluffy double coat to minimise mechanical load on kneecaps, hips, and elbows.",
-      "Watch closely for heat stress during hot, humid weather, and never shave the protective double coat.",
-      "Maintain consistent year-round parasite prevention and keep core vaccinations current."
+      "Verify that both parents have documented pre-breeding clearances for hips, elbows, patellas, board-certified ophthalmologist eye exams, and Primary Hyperparathyroidism (PHPT) DNA testing, along with recommended cardiac and thyroid checks.",
+      "Book annual veterinary wellness exams—adding blood chemistry panels for serum calcium and liver enzymes from middle age onward—to catch PHPT or liver copper elevations early.",
+      "Keep the dog lean and well-muscled beneath its fluffy double coat to ease stress on kneecaps, hips, and elbows.",
+      "Monitor closely for heat fatigue in hot, humid weather and never shave the protective double coat.",
+      "Maintain year-round parasite prevention and keep core vaccinations up to date."
     ],
 
     recommendedScreenings: [
-      "Radiographic hip dysplasia evaluation prior to breeding",
-      "Radiographic elbow dysplasia evaluation prior to breeding",
-      "Clinical patellar luxation orthopedic evaluation by a veterinarian",
-      "Ophthalmic examination by a board-certified veterinary ophthalmologist",
+      "Pre-breeding radiographic hip dysplasia evaluation",
+      "Pre-breeding radiographic elbow dysplasia evaluation",
+      "Clinical veterinary patellar luxation orthopedic exam",
+      "Board-certified veterinary ophthalmologist eye examination",
       "DNA test for Primary Hyperparathyroidism (PHPT)",
       "Additional recommended breeding evaluations for cardiac health and thyroid function"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental checks to keep the strong white scissor bite and gums healthy.",
+      "Brush teeth several times per week with enzymatic dog toothpaste and schedule periodic veterinary dental exams to keep the strong white scissor bite and gums healthy.",
 
     earCare:
-      "Inspect the small, high-set erect triangular ears weekly for wax buildup, dirt, or redness, wiping gently with a veterinarian-approved cleanser when needed.",
+      "Check the small, upright triangular ears weekly for wax, dirt, or redness, wiping gently with a vet-approved ear cleanser when necessary.",
 
     skinCare:
-      "Part the thick stand-off double coat down to the skin during twice-weekly line-brushing to catch mats, hot spots, ticks, or northern-breed hair-loss patches early."
+      "Part the plush double coat down to the skin during twice-weekly line-brushing to spot mats, hot spots, ticks, or coat-thinning areas early."
   },
 
   suitability: {
@@ -310,72 +309,73 @@ export const keeshond: Breed = {
     apartmentLiving: true,
 
     idealFor: [
-      "Families, first-time owners, and active seniors seeking an affectionate, outgoing, cheerful, and trainable medium-sized companion",
-      "Households where people are home often and enjoy a devoted, interactive 'velcro' dog",
-      "Small-home or apartment dwellers who can provide 45 to 60 minutes of daily walks and train polite barking manners",
-      "Owners who enjoy hands-on line-brushing of a plush natural double coat and do not mind seasonal fur shedding"
+      "Families, novice owners, and active seniors wanting a cheerful, affectionate, trainable medium-sized companion",
+      "Homes where people are present often and enjoy a devoted, interactive shadow dog",
+      "Apartment or small-home residents who can provide 45 to 60 minutes of daily walks and train polite barking habits",
+      "Owners who enjoy hands-on line-brushing of a plush natural double coat and accept seasonal shedding"
     ],
 
     notIdealFor: [
-      "People who leave a dog alone for long workdays or expect a dog to live isolated outdoors in a yard",
-      "Noise-sensitive apartment buildings if alert watchdog barking is not consistently guided",
-      "Owners who dislike heavy seasonal shedding or refuse to line-brush a dense double coat twice a week",
-      "Hot, humid outdoor lifestyles without reliable air-conditioned indoor refuge"
+      "Households where a dog is left alone for long workdays or kept isolated outside in a yard",
+      "Noise-sensitive apartment buildings if watchdog barking is not guided consistently",
+      "People who dislike heavy seasonal fur shedding or skip twice-weekly line-brushing",
+      "Hot, humid outdoor lifestyles lacking reliable air-conditioned indoor shelter"
     ]
   },
 
   funFacts: [
-    "In Dutch grammar, the plural of Keeshond is 'Keeshonden,' and the name is pronounced 'kayz-hawnd'—honouring late-eighteenth-century Dutch Patriot leader Cornelis ('Kees') de Gyselaer and his loyal dog, Kees.",
-    "The breed's signature 'spectacles'—delicate dark lines slanting from the outer corners of the eyes toward the ears paired with expressive eyebrows—are so central to its identity that their absence is treated as a very serious fault.",
-    "Because generations of Keeshonden lived aboard riverboats navigating the canals of the Netherlands, the breed was originally exhibited in Britain in 1923 under the name 'Dutch Barge Dog.'",
-    "In late 2025, veterinary geneticists pinpointed a likely pathogenic missense variant in the SIRT6 gene strongly associated with autosomal-dominant Primary Hyperparathyroidism (PHPT) in Keeshonden, advancing nearly two decades of genetic screening research.",
-    "Despite its dramatically plush, lion-like ruff and dense undercoat, a healthy Keeshond coat is naturally odourless, repels mud well, and should never be shaved or sculpted."
+    "In Dutch, the plural of Keeshond is Keeshonden, and the name is pronounced kayz-hawnd—honoring late-1700s Dutch Patriot leader Cornelis (Kees) de Gyselaer and his faithful dog, Kees.",
+    "The breed's iconic spectacles—delicate dark lines angling from the outer corners of the eyes toward the ears paired with expressive eyebrows—are so essential to its look that missing lines are treated as a major flaw.",
+    "Because generations of Keeshonden lived aboard riverboats along the canals of the Netherlands, the breed first appeared publicly in Britain in 1923 as the Dutch Barge Dog.",
+    "In late 2025, veterinary geneticists identified a likely pathogenic missense variant in the SIRT6 gene strongly linked to autosomal-dominant Primary Hyperparathyroidism (PHPT) in Keeshonden, building on nearly twenty years of genetic testing.",
+    "Despite its dramatic lion-like ruff and dense undercoat, a clean Keeshond coat is naturally low-odor, sheds dried mud easily, and should never be shaved or sculpted."
   ],
 
   faq: [
     {
       question: "What is a Keeshond?",
       answer:
-        "The Keeshond (historically called the Dutch Barge Dog) is an outgoing, medium-sized Dutch spitz known for its plush grey, black, and cream stand-off double coat, dark eye 'spectacles,' tightly curled plumed tail, and devoted family personality."
+        "The Keeshond (historically known as the Dutch Barge Dog) is an outgoing, medium-sized Dutch spitz famed for its plush grey, black, and cream stand-off double coat, dark eye spectacles, tightly curled plumed tail, and warm family personality."
     },
     {
       question: "How tall and heavy is a Keeshond?",
       answer:
-        "Adult males stand 17 to 19 inches at the withers (ideally 18 inches) and females stand 16 to 18 inches (ideally 17 inches), with both sexes typically weighing 35 to 45 pounds."
+        "Adult males measure 17 to 19 inches at the withers (ideally 18 inches) and adult females measure 16 to 18 inches (ideally 17 inches), with both sexes typically weighing 35 to 45 pounds."
     },
     {
       question: "How long does a Keeshond live?",
       answer:
-        "With balanced nutrition, moderate daily exercise, and proactive preventive veterinary care, Keeshonden typically live 12 to 15 years."
+        "With balanced nutrition, moderate daily activity, and routine preventive veterinary care, Keeshonden typically live 12 to 15 years."
     },
     {
-      question: "Do Keeshonden shed a lot, and how much grooming do they need?",
+      question: "Do Keeshonden shed heavily, and how much grooming do they need?",
       answer:
-        "Yes, they are high shedders—shedding moderately year-round and blowing their thick downy undercoat heavily twice a year. They require thorough line-brushing down to the skin at least twice weekly (and daily during seasonal blows) and should never be shaved."
+        "Yes—they shed moderately year-round and blow their thick downy undercoat heavily twice a year. Plan to line-brush thoroughly down to the skin at least twice weekly (and daily during seasonal blows), and never shave the coat."
     },
     {
       question: "Can a Keeshond live in an apartment?",
       answer:
-        "Yes. Their moderate exercise needs and adaptable, compact size suit apartment life well, provided they receive 45 to 60 minutes of daily walks, plenty of human company, and early training to curb alert barking."
+        "Yes. Their compact frame and moderate exercise needs fit apartment living well as long as they get 45 to 60 minutes of daily walks, plenty of human company, and early training for alert barking."
     },
     {
       question: "Are Keeshonden good with children and other pets?",
       answer:
-        "Yes. They are famously outgoing, gentle, playful, and friendly with both children and other dogs, and generally have a low hunting or roaming drive compared with many northern spitz breeds."
+        "Yes. They are famously friendly, gentle, playful, and sociable with both children and other dogs, and generally have a lower hunting or roaming urge than many northern spitz breeds."
     },
     {
       question: "Are Keeshonden easy to train?",
       answer:
-        "Yes, they are bright, responsive, and eager to please with upbeat, reward-based training—excelling in obedience, agility, and therapy work—though they can grow bored with dull repetition and need early guidance for alert barking."
+        "Yes—they are smart, eager, and quick to learn through upbeat, reward-based training, shining in obedience, agility, and therapy work, though they dislike boring repetition and need early coaching for alert barking."
     },
     {
-      question: "What are the main health concerns for a Keeshond?",
+      question: "What are the main health priorities for a Keeshond?",
       answer:
-        "Key breed-associated health priorities include Primary Hyperparathyroidism (PHPT, an autosomal-dominant endocrine disorder screenable via DNA testing), hip and elbow dysplasia, patellar luxation, hereditary eye conditions, congenital heart defects, idiopathic epilepsy, hypothyroidism, and copper toxicosis."
+        "Key breed-linked health priorities include Primary Hyperparathyroidism (PHPT, an autosomal-dominant endocrine disorder screenable by DNA testing), hip and elbow dysplasia, patellar luxation, hereditary eye conditions, congenital heart defects, idiopathic epilepsy, hypothyroidism, and copper toxicosis."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
     "akc-keeshond-official-standard",
     "akc-keeshond-breed-profile",
     "rkc-keeshond-breed-standard",
@@ -385,17 +385,24 @@ export const keeshond: Breed = {
     "pubmed-goldstein-2007-keeshond-phpt",
     "pubmed-werner-2005-keeshond-conotruncal",
     "pubmed-hall-wallace-1996-keeshond-epilepsy",
+    "the-dog-api",
     "wikimedia-keeshond-3-canarian",
     "wikimedia-keeshond-image-001-dancing-with-wolves"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Taxonomic classification: Canis lupus familiaris (Domestic Dog)"
+        }
+      ],
+      verifiedOn: "2026-12-08",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Verified domestic dog subspecies taxonomy via NatureServe Explorer."
     },
 
     alternateNames: {
@@ -404,16 +411,21 @@ export const keeshond: Breed = {
         {
           id: "keeshond-club-uk-history",
           role: "verified",
-          locator: "Confirms historic name 'Dutch Barge Dog' (first shown in 1923, renamed Keeshond in 1926) and Dutch plural 'Keeshonden'"
+          locator: "Confirms historic name 'Dutch Barge Dog' (first exhibited in 1923, renamed Keeshond in 1926) and Dutch plural 'Keeshonden'"
         },
         {
           id: "akc-keeshond-breed-profile",
           role: "verified",
           locator: "Confirms plural 'Keeshonden' and Dutch barge-dog heritage"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names: Dutch Barge Dog, Smiling Dutchman"
         }
       ],
-      verifiedOn: "2026-11-21",
-      note: "Verified across Keeshond Club (UK) and AKC; Smiling Dutchman is a widely used nickname and Wolfsspitz is the continental European counterpart name."
+      verifiedOn: "2026-12-08",
+      note: "Verified across Keeshond Club (UK), AKC, and The Dog API; Wolfsspitz is the continental European counterpart name under FCI Standard No. 97."
     },
 
     group: {
@@ -428,11 +440,16 @@ export const keeshond: Breed = {
           id: "rkc-keeshond-breed-standard",
           role: "verified",
           locator: "Royal Kennel Club Utility Group breed standard"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.breed_group: Non-Sporting"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group set to 'Non-Sporting' matching AKC and The Dog API (RKC classifies the breed in Utility; FCI classifies Wolfsspitz/Keeshond in Group 5) without registry names or section numbers per Rule 5."
     },
 
     origin: {
@@ -447,10 +464,15 @@ export const keeshond: Breed = {
           id: "akc-keeshond-breed-profile",
           role: "verified",
           locator: "Developed in the Netherlands as a Dutch barge watchdog and companion"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.origin: Netherlands"
         }
       ],
-      verifiedOn: "2026-11-21",
-      note: "Country of origin (The Netherlands) verified via AKC and Keeshond Club (UK)."
+      verifiedOn: "2026-12-08",
+      note: "Country of origin (The Netherlands) verified via AKC, Keeshond Club (UK), and The Dog API."
     },
 
     "origin.region": {
@@ -458,7 +480,7 @@ export const keeshond: Breed = {
       sources: [],
       verifiedOn: null,
       note:
-        "Neither the AKC Official Standard nor the Royal Kennel Club Standard attributes the Keeshond to a single Dutch province."
+        "Neither the AKC Official Standard, the Royal Kennel Club Standard, nor The Dog API attributes the Keeshond to a single Dutch province."
     },
 
     overview: {
@@ -478,11 +500,16 @@ export const keeshond: Breed = {
           id: "akc-keeshond-breed-profile",
           role: "verified",
           locator: "Dutch Patriot Party heritage and 1930 AKC registration"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description & breed.history: medium compact spitz, spectacles, Dutch Barge Dog, Patriots Party symbol"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
-        "Synthesized in original prose from AKC Official Standard, AKC profile, and Keeshond Club (UK) historical records."
+        "Rewritten in original prose from AKC Official Standard, AKC profile, Keeshond Club (UK) historical records, and cross-checked with The Dog API."
     },
 
     physical: {
@@ -499,9 +526,9 @@ export const keeshond: Breed = {
           locator: "Confirming harsh off-standing coat, dense ruff, pale undercoat, spectacles, and square medium spitz conformation"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
-        "All proportions, spectacles requirement, untrimmed natural coat rules, colour disqualifications, and double-tracking gait follow the 2025 AKC Official Standard and RKC Standard."
+        "All proportions, spectacles requirement, untrimmed natural coat rules, colour disqualifications, and double-tracking gait follow the 2025 AKC Official Standard and RKC Standard; The Dog API's generic species-wide colour list was excluded."
     },
 
     "physical.height": {
@@ -511,11 +538,16 @@ export const keeshond: Breed = {
           id: "akc-keeshond-official-standard",
           role: "verified",
           locator: "Size, Proportion, Substance: The ideal height of fully matured dogs when measured from top of withers to the ground is 18 inches for males and 17 inches for bitches - a 1-inch variance either way is acceptable."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.height.metric: Males 43–48 cm, Females 41–46 cm"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
-        "Preserved verbatim in published unit of inches (males 17 to 19 inches, ideal 18 in; females 16 to 18 inches, ideal 17 in) from the AKC Official Standard."
+        "Preserved verbatim in published inches (males 17 to 19 inches, ideal 18 in; females 16 to 18 inches, ideal 17 in) from the AKC Official Standard per Rule 9; The Dog API reports corresponding metric values (43–48 cm males, 41–46 cm females)."
     },
 
     "physical.weight": {
@@ -525,11 +557,16 @@ export const keeshond: Breed = {
           id: "akc-keeshond-breed-profile",
           role: "verified",
           locator: "Weight: 35-45 pounds (both males and females)"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.weight.metric: 16–20 kg (unsexed)"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
-        "The AKC Official Standard omits numerical weight limits; stored verbatim in published unit of pounds (35 to 45 lb) from the AKC breed profile."
+        "The AKC Official Standard omits numerical weight limits; stored verbatim in published pounds (35 to 45 lb) from the AKC breed profile per Rule 9, matching The Dog API's metric range (16–20 kg)."
     },
 
     "physical.lifespanYears": {
@@ -539,10 +576,15 @@ export const keeshond: Breed = {
           id: "akc-keeshond-breed-profile",
           role: "verified",
           locator: "Life Expectancy: 12-15 years"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span: 12–15 years"
         }
       ],
-      verifiedOn: "2026-11-21",
-      note: "Verified from AKC breed profile (also consistent with UK VetCompass median longevity of 12.3 years)."
+      verifiedOn: "2026-12-08",
+      note: "Verified identically across AKC breed profile and The Dog API (12–15 years)."
     },
 
     "physical.sheddingLevel": {
@@ -559,7 +601,7 @@ export const keeshond: Breed = {
           locator: "Dense double coat with heavy twice-yearly seasonal blowing of the undercoat"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note: null
     },
 
@@ -572,7 +614,7 @@ export const keeshond: Breed = {
           locator: "Mouth: Lips should be black and closely meeting-not thick, coarse or sagging, and with no wrinkle at the corner of the mouth."
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note: "Tight, closely meeting black lips with no sagging or corner wrinkles prevent drooling."
     },
 
@@ -588,9 +630,14 @@ export const keeshond: Breed = {
           id: "keeshond-club-uk-history",
           role: "verified",
           locator: "Clever problem-solver (known to open gates/doors), eager to please, not bred for hunting or killing, devoted family watchdog."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.temperament: Friendly, intelligent, outgoing, alert, eager to please"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note: null
     },
 
@@ -646,7 +693,7 @@ export const keeshond: Breed = {
           locator: "Active, compact companion breed suited to up to an hour of daily exercise"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note: null
     },
 
@@ -667,7 +714,7 @@ export const keeshond: Breed = {
           locator: "Compact medium companion suited to smaller homes provided daily walks and vocal habits are managed"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note: null
     },
 
@@ -680,7 +727,7 @@ export const keeshond: Breed = {
           locator: "Adaptable household companion and watchdog suited to homes with fenced yards"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note: null
     },
 
@@ -693,7 +740,7 @@ export const keeshond: Breed = {
           locator: "Abundant stand-off double coat with thick downy undercoat suited to cool northern climates"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note: "Dense double coat provides strong cold insulation and requires careful cooling in hot, humid conditions."
     },
 
@@ -755,7 +802,7 @@ export const keeshond: Breed = {
           locator: "Vet Rec 1996 (PMID 8737262): Inherited idiopathic epilepsy predisposition in Keeshonden."
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
         "Synthesizes parent-club CHIC health protocols and peer-reviewed veterinary genetics publications without naming clubs or registries in user-facing text."
     },
@@ -766,7 +813,7 @@ export const keeshond: Breed = {
         {
           id: "pubmed-wade-2025-keeshond-sirt6-phpt",
           role: "verified",
-          locator: "Autosomal dominant Primary Hyperparathyroidism (PHPT) linked to SIRT6 exon 2 variant (c.193A>G; p.65R>G) and EEF2 promoter marker"
+          locator: "Autosomal dominant Primary Hyperparathyroidism (PHPT, typical onset >8 years) linked to SIRT6 exon 2 variant (c.193A>G; p.65R>G) and EEF2 promoter marker"
         },
         {
           id: "pubmed-goldstein-2007-keeshond-phpt",
@@ -789,7 +836,7 @@ export const keeshond: Breed = {
           locator: "Idiopathic epilepsy predisposition in Keeshonden"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
         "Distinguishes molecularly characterized autosomal-dominant PHPT and oligogenic cardiac conotruncal defects from CHIC-screened orthopedic/ocular conditions and monitored endocrine/hepatic concerns."
     },
@@ -821,9 +868,9 @@ export const keeshond: Breed = {
           locator: "Genetic DNA screening for autosomal dominant PHPT in Keeshonden"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
-        "Summarizes KCA/OFA CHIC health screening panel and PHPT DNA testing without naming registries or clubs in user-facing text."
+        "Summarizes KCA/OFA CHIC health screening panel and PHPT DNA testing (also aligned with RKC BVA hip/elbow/eye and PHPT recommendations) without naming registries or clubs in user-facing text."
     },
 
     "health.dentalCare": {
@@ -895,7 +942,7 @@ export const keeshond: Breed = {
         {
           id: "keeshond-club-uk-history",
           role: "verified",
-          locator: "Dutch plural 'Keeshonden', 1923 'Dutch Barge Dog' British show debut, naturally odourless coat"
+          locator: "Dutch plural 'Keeshonden', 1923 'Dutch Barge Dog' British public debut, naturally odourless coat"
         },
         {
           id: "pubmed-wade-2025-keeshond-sirt6-phpt",
@@ -903,7 +950,7 @@ export const keeshond: Breed = {
           locator: "2025 identification of likely pathogenic SIRT6 exon 2 missense variant for PHPT in Keeshonden"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note: "Verified linguistic, historical, conformation, and veterinary-genetics facts."
     },
 
@@ -931,11 +978,11 @@ export const keeshond: Breed = {
           locator: "Autosomal dominant PHPT DNA screening"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
         "FAQ answers synthesize AKC Official Standard, AKC profile, KCA health data, and peer-reviewed genetics research without naming clubs or registries in user-facing prose."
     }
   },
 
-  updatedOn: "2026-11-21"
+  updatedOn: "2026-12-08"
 };
