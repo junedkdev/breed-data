@@ -22302,143 +22302,143 @@ export const sources = defineSources({
     note: "Photograph (634 x 636 px) of an adult Billy hound ('Tivoli au Rallye Gaillardet') by MylèneTM (EXIF capture date 2023-10-21, uploaded 2023-10-21). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "fci-newfoundland-official-standard": {
+"fci-newfoundland-official-standard": {
     id: "fci-newfoundland-official-standard",
     name: "FCI - Newfoundland Official Breed Standard No. 50",
     url: "https://www.fci.be/Nomenclature/Standards/050g02-en.pdf",
     type: "official_breed_standard",
     publishedOn: "1996-11-06",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-08",
     note: "Official English FCI Standard No. 50 (valid standard dated 1996-10-29, English publication dated 1996-11-06). Covers Canadian origin, Group 2 Section 2.2 Mountain-type Molossoids classification without working trial, benevolence/gentleness temperament, massive head, soft flews, 30° croup slope, webbed toes, rudder tail, water-resistant double coat, black / white-and-black / brown colours, average height (71 cm males, 66 cm females), and approximate average weight (68 kg males, 54 kg females).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "fci-newfoundland-nomenclature": {
+"fci-newfoundland-nomenclature": {
     id: "fci-newfoundland-nomenclature",
     name: "FCI - Newfoundland Breed Nomenclature (No. 50)",
     url: "https://www.fci.be/en/nomenclature/NEWFOUNDLAND-50.html",
     type: "official_breed_standard",
     publishedOn: "1996-11-06",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-08",
     note: "Official FCI breed nomenclature record confirming Canada as country of origin, Group 2 Section 2.2 Mountain-type Molossoids classification without working trial, definitive acceptance date (1954-08-04), valid standard date (1996-10-29), English publication date (1996-11-06), and official multilingual names (Newfoundland, Chien de Terre-Neuve, Neufundländer, Terranova).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "akc-newfoundland-official-standard": {
+"akc-newfoundland-official-standard": {
     id: "akc-newfoundland-official-standard",
     name: "American Kennel Club - Official Standard of the Newfoundland",
     url: "https://images.akc.org/pdf/breeds/standards/Newfoundland.pdf",
     type: "official_breed_standard",
     publishedOn: "1990-05-08",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-08",
     note: "Official AKC breed standard (Working Group; approved May 8, 1990). Establishes sweet disposition, draft and lifesaving multipurpose role, average adult height (28 inches dogs, 26 inches bitches), approximate weight (130-150 pounds dogs, 100-120 pounds bitches), webbed cat feet, flat water-resistant double coat, four recognized colours (black, brown, gray, white and black), and smooth gait with slight roll of the skin.",
     publisher: "American Kennel Club"
   },
-  "akc-newfoundland-breed-profile": {
+"akc-newfoundland-breed-profile": {
     id: "akc-newfoundland-breed-profile",
     name: "American Kennel Club - Newfoundland Dog Breed Information",
     url: "https://www.akc.org/dog-breeds/newfoundland/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-08",
     note: "Official AKC breed profile covering Canadian coastal water-rescue history (including Seaman on the Lewis and Clark expedition and SS Ethie rescue), height (28 in male, 26 in female), weight (130-150 lb male, 100-120 lb female), life expectancy (9-10 years), heavy shedding, high drooling, and gentle family temperament.",
     publisher: "American Kennel Club"
   },
-  "ckc-newfoundland-profile": {
+"ckc-newfoundland-profile": {
     id: "ckc-newfoundland-profile",
     name: "Canadian Kennel Club (CKC) - Newfoundland Breed Profile",
     url: "https://www.ckc.ca/en/Choosing-a-Dog/Choosing-a-Breed/Working-Dogs/Newfoundland",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-08",
     note: "Official Canadian Kennel Club (country of origin) breed profile for the Newfoundland (Terre-Neuve), covering island province origins, Sir Edwin Landseer's painting ('A Distinguished Member of the Humane Society'), St. Bernard hospice revival, height (26-28 in), weight (120-150 lb), oily water-resistant coat, gentle family nature, and early training needs.",
     publisher: "Canadian Kennel Club"
   },
-  "rkc-newfoundland-breed-standard": {
+"rkc-newfoundland-breed-standard": {
     id: "rkc-newfoundland-breed-standard",
     name: "The Royal Kennel Club - Newfoundland Breed Standard",
     url: "https://www.royalkennelclub.com/breed-standards/working/newfoundland/",
     type: "official_breed_standard",
     publishedOn: "2025-04-01",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-08",
     note: "Official Royal Kennel Club breed standard (Working Group, updated April 1, 2025) confirming extreme-climate evolution, exceptionally gentle docile temperament, oily coarse water-resistant double coat, well-sprung ribs, level underline, and free effortless gait with slight skin roll.",
     publisher: "The Royal Kennel Club"
   },
-  "rkc-newfoundland-breed-profile": {
+"rkc-newfoundland-breed-profile": {
     id: "rkc-newfoundland-breed-profile",
     name: "The Royal Kennel Club - Newfoundland Breeds A to Z",
     url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/newfoundland/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-08",
     note: "Official Royal Kennel Club Breeds A to Z profile specifying large house requirement, daily grooming, shedding, up to 1 hour daily exercise baseline, Breed Watch Category 2 status, Good Practice pre-breeding tests (Cystinuria DNA, BVA/KC Hip and Elbow Dysplasia Schemes), and Best Practice Eye Scheme.",
     publisher: "The Royal Kennel Club"
   },
-  "nca-newfoundland-clearances": {
+"nca-newfoundland-clearances": {
     id: "nca-newfoundland-clearances",
     name: "Newfoundland Club of America (NCA) - CHIC Health Screening Clearances",
     url: "https://www.newfpuppy.com/clearances.html",
     type: "breed_club",
     publishedOn: null,
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-08",
     note: "Official Newfoundland Club of America puppy health portal documenting CHIC breeding requirements: Hip Dysplasia (OFA or PennHIP), Elbow Dysplasia (OFA), OFA Congenital Cardiac Clearance (NCA recommends cardiologist echocardiogram for all breeding stock), and Cystinuria DNA testing.",
     publisher: "Newfoundland Club of America"
   },
-  "pubmed-newfoundland-cystinuria-slc3a1-2006": {
+"pubmed-newfoundland-cystinuria-slc3a1-2006": {
     id: "pubmed-newfoundland-cystinuria-slc3a1-2006",
     name: "Efficient screening of the cystinuria-related C663T Slc3a1 nonsense mutation in Newfoundland dogs by denaturing high-performance liquid chromatography (JVDI 2006)",
     url: "https://pubmed.ncbi.nlm.nih.gov/16566266/",
     type: "scientific",
     publishedOn: "2006-01-01",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-08",
     note: "Peer-reviewed diagnostic genetics study (J Vet Diagn Invest 2006 Jan;18(1):102-105, PMID 16566266) evaluating screening for the autosomal-recessive cystinuria-causing C663T nonsense mutation in the SLC3A1 gene in Newfoundland dogs.",
     publisher: "Journal of Veterinary Diagnostic Investigation / PubMed"
   },
-  "pubmed-reist-marti-2012-newfoundland-sas": {
+"pubmed-reist-marti-2012-newfoundland-sas": {
     id: "pubmed-reist-marti-2012-newfoundland-sas",
     name: "Genetic evidence of subaortic stenosis in the Newfoundland dog (Veterinary Record 2012)",
     url: "https://pubmed.ncbi.nlm.nih.gov/22645160/",
     type: "scientific",
     publishedOn: "2012-06-09",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-08",
     note: "Peer-reviewed genetic study by Reist-Marti et al. (Vet Rec 2012 Jun 9;170(23):597, Epub 2012-05-29, PMID 22645160) establishing autosomal inheritance of subaortic stenosis (SAS) in the Newfoundland dog, noting its elevated breed predisposition and risk of early-adulthood death.",
     publisher: "Veterinary Record / PubMed"
   },
-  "pmc-chetboul-2025-newfoundland-cardiac-screening": {
+"pmc-chetboul-2025-newfoundland-cardiac-screening": {
     id: "pmc-chetboul-2025-newfoundland-cardiac-screening",
     name: "Congenital pulmonic and aortic stenosis in Newfoundland dogs: Results of a 14-year French cardiovascular screening program (921 dogs) (PMC11781725)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11781725/",
     type: "scientific",
     publishedOn: "2025-01-30",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-08",
     note: "Peer-reviewed retrospective study by Chetboul et al. (2025, PMC11781725) analyzing 921 adult Newfoundland dogs screened via transthoracic echocardiography and ECG from 2010 to 2023 in France, finding 0.9% (8/876) affected by aortic stenosis (predominantly subvalvular) and 0.2% (2/879) by pulmonic stenosis, with zero cases detected in the final 3 years while underscoring continued cardiac screening.",
     publisher: "National Library of Medicine (PMC)"
   },
-  "pubmed-wilke-2006-newfoundland-cclr": {
+"pubmed-wilke-2006-newfoundland-cclr": {
     id: "pubmed-wilke-2006-newfoundland-cclr",
     name: "Inheritance of rupture of the cranial cruciate ligament in Newfoundlands (JAVMA 2006)",
     url: "https://pubmed.ncbi.nlm.nih.gov/16426167/",
     type: "scientific",
     publishedOn: "2006-01-01",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-08",
     note: "Peer-reviewed veterinary genetics study by Wilke et al. (J Am Vet Med Assoc 2006 Jan 1;228(1):61-64, PMID 16426167) establishing a genetic basis for naturally occurring cranial cruciate ligament rupture (CCLR) in Newfoundland dogs (recessive major gene model with 0.60 allele frequency and 51% partial penetrance).",
     publisher: "Journal of the American Veterinary Medical Association / PubMed"
   },
-  "wikimedia-newfoundland-dog-001-illryion": {
+"wikimedia-newfoundland-dog-001-illryion": {
     id: "wikimedia-newfoundland-dog-001-illryion",
     name: "Wikimedia Commons - File:Newfoundland dog 001.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Newfoundland_dog_001.jpg",
     type: "other",
     publishedOn: "2008-11-02",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-08",
     note: "High-resolution photograph (3292 x 2466 px) of an adult Newfoundland dog by Flickr user illryion (EXIF capture date 2008-09-28 on Canon PowerShot S5 IS, uploaded to Wikimedia Commons via Flickr upload bot by Ltshears on 2008-11-02). Licensed under CC BY 2.0 Generic.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-newfoundland-brown-2-canarian": {
+"wikimedia-newfoundland-brown-2-canarian": {
     id: "wikimedia-newfoundland-brown-2-canarian",
     name: "Wikimedia Commons - File:Newfoundland brown 2.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Newfoundland_brown_2.jpg",
     type: "other",
     publishedOn: "2020-09-15",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-08",
     note: "High-resolution photograph (1615 x 1351 px) of an adult brown male Newfoundland standing outdoors by Canarian (EXIF capture date 2020-09-13 on Sony DSLR-A350, uploaded 2020-09-15). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
@@ -29988,6 +29988,136 @@ export const sources = defineSources({
     publishedOn: "2024-06-06",
     accessedOn: "2026-12-08",
     note: "High-resolution photograph (1356 x 1078 px) of a 13-month-old Hungarian Short-Haired Pointer (Magyar Vizsla) by Bocfoldi fiu (EXIF capture date 2024-06-02, uploaded 2024-06-06). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "fci-tibetan-mastiff-official-standard": {
+    id: "fci-tibetan-mastiff-official-standard",
+    name: "FCI - Do-Khyi (Tibetan Mastiff) Official Breed Standard No. 230",
+    url: "https://www.fci.be/Nomenclature/Standards/230g02-en.pdf",
+    type: "official_breed_standard",
+    publishedOn: "2026-10-06",
+    accessedOn: "2026-12-08",
+    note: "Official English FCI Standard No. 230 (valid official standard dated 2026-09-08, published 2026-10-06). Covers Tibet (China) origin (FCI patronage), Group 2 Section 2.2 Molossoid breeds Mountain type classification without working trial, ancient Himalayan nomadic herder and Tibetan monastery guardian history (Aristotle, Marco Polo 1271, 1847 Lord Hardinge gift to Queen Victoria, 1880s Edward VII, 1898 Berlin Zoo litter), slow maturation (females 2-3 yr, males >=4 yr), body slightly longer than height, 1:1 skull:muzzle (muzzle slightly shorter allowed), complete scissor bite (level acceptable; over-/undershot eliminating), thick upstanding mane, high-set loosely curled feathered tail, harsh straight off-standing double coat with seasonal woolly undercoat, accepted colours (rich black +/- tan, blue +/- tan, gold from rich fawn to deep red, sable; white breast star and minimal foot white allowed; white/cream/grey/brown-liver/lilac/brindle/particolours eliminating), and minimum withers height (males 66 cm minimum, females 61 cm minimum; 2 cm under tolerance). Omits upper height limit and weight.",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "fci-tibetan-mastiff-nomenclature": {
+    id: "fci-tibetan-mastiff-nomenclature",
+    name: "FCI - Do-Khyi (Tibetan Mastiff) Breed Nomenclature (No. 230)",
+    url: "https://www.fci.be/en/nomenclature/TIBETAN-MASTIFF-230.html",
+    type: "official_breed_standard",
+    publishedOn: "2026-10-06",
+    accessedOn: "2026-12-08",
+    note: "Official FCI breed nomenclature record confirming Tibet (China) as country of origin, FCI patronage, Group 2 Section 2 (Subsection Mountain type) classification without working trial, definitive acceptance date (1961-08-22), valid official standard date (2026-09-08), English publication date (2026-10-06), and official multilingual names (Do-Khyi, Tibetan Mastiff, Dogue du Tibet, Dogo del Tíbet).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "rkc-tibetan-mastiff-breed-standard": {
+    id: "rkc-tibetan-mastiff-breed-standard",
+    name: "The Royal Kennel Club - Tibetan Mastiff Breed Standard",
+    url: "https://www.royalkennelclub.com/breed-standards/working/tibetan-mastiff/",
+    type: "official_breed_standard",
+    publishedOn: "2025-04-01",
+    accessedOn: "2026-12-08",
+    note: "Official Royal Kennel Club breed standard (Working Group, updated April 1, 2025) confirming 10:9 body-length-to-height proportion, broad heavy head, slow maturation, independently minded aloof protective calm temperament, harsh straight double coat with seasonal woolly undercoat, mane, feathered tail loosely curled to one side, and desirable minimum height (66 cm / 26 in dogs; 61 cm / 24 in bitches). Omits weight.",
+    publisher: "The Royal Kennel Club"
+  },
+  "rkc-tibetan-mastiff-breed-profile": {
+    id: "rkc-tibetan-mastiff-breed-profile",
+    name: "The Royal Kennel Club - Tibetan Mastiff Breeds A to Z",
+    url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/tibetan-mastiff/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-08",
+    note: "Official Royal Kennel Club Breeds A to Z profile confirming 1828 King George IV presentation to London Zoo, post-1950 survival in remote areas, large size, up to 1 hour daily exercise, large house, grooming more than once a week, Sheds Yes, Colour Watch Category 0, Breed Watch Category 1, and Good Practice pre-breeding schemes (BVA/KC Hip Dysplasia Scheme and BVA/KC Elbow Dysplasia Scheme).",
+    publisher: "The Royal Kennel Club"
+  },
+  "akc-tibetan-mastiff-official-standard": {
+    id: "akc-tibetan-mastiff-official-standard",
+    name: "American Kennel Club - Official Standard of the Tibetan Mastiff",
+    url: "https://images.akc.org/pdf/breeds/standards/TibetanMastiff.pdf",
+    type: "official_breed_standard",
+    publishedOn: "2012-02-29",
+    accessedOn: "2026-12-08",
+    note: "Official AKC breed standard (Working Group; approved February 10, 2012, effective February 29, 2012). Details US preferred height (26-29 in dogs, 24-27 in bitches; disqualifying <25 in dogs / <23 in bitches at >=18 mo), 10:9 slightly longer-than-tall proportion, broad head with heavy brow ridges, high-set V-shaped pendant ears, scissor or level bite (over-/undershot disqualified), single-curl feathered tail, stand-off double coat with heavy winter undercoat and mane, single-tracking agile gait, and reserved, independent, protective guardian temperament.",
+    publisher: "American Kennel Club"
+  },
+  "akc-tibetan-mastiff-breed-profile": {
+    id: "akc-tibetan-mastiff-breed-profile",
+    name: "American Kennel Club - Tibetan Mastiff Dog Breed Information",
+    url: "https://www.akc.org/dog-breeds/tibetan-mastiff/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-08",
+    note: "Official AKC breed profile (Working Group, recognized 2006; American Tibetan Mastiff Association formed 1974) documenting reserved/independent/intelligent character, mellow calm indoor demeanour vs. territorial vigilance with strangers, US height (min 26 in male, min 24 in female), weight (90-150 pounds male, 70-120 pounds female), life expectancy (10-12 years), and national parent-club recommended health tests (Hip Evaluation, Elbow Evaluation, Ophthalmologist Evaluation, Thyroid Evaluation) plus entropion/ectropion and occasional seizure awareness.",
+    publisher: "American Kennel Club"
+  },
+  "atma-tibetan-mastiff-code-of-ethics": {
+    id: "atma-tibetan-mastiff-code-of-ethics",
+    name: "American Tibetan Mastiff Association (ATMA) - Code of Ethics & Breeder Health Requirements",
+    url: "https://www.tibetanmastiff.org/docs/codeofethics.pdf",
+    type: "breed_club",
+    publishedOn: null,
+    accessedOn: "2026-12-08",
+    note: "Official AKC parent breed club (ATMA) Code of Ethics requiring minimum breeding age of 2 years (females not bred after age 8, max 2 litters in 3 years), mandatory OFA hip dysplasia evaluation after 24 months (Excellent/Good/Fair) or PennHIP at/below large-breed average, mandatory normal thyroid panel (T3, T4, Free T4) within 12 months prior to each breeding, AKC DNA identification, and strongly recommended OFA elbow dysplasia and veterinary ophthalmologist eye clearances.",
+    publisher: "American Tibetan Mastiff Association"
+  },
+  "skk-tibetansk-mastiff-profile": {
+    id: "skk-tibetansk-mastiff-profile",
+    name: "Svenska Kennelklubben (SKK) - Tibetansk mastiff Rasprofil",
+    url: "https://www.skk.se/hundraser/tibetansk-mastiff/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-08",
+    note: "Official Swedish Kennel Club (SKK) breed profile confirming Tibetan origin (lighter livestock-guarding type vs. heavier village-guarding type), slow maturation (2-3 yr females, >=4 yr males), height (>=66 cm males, >=61 cm females), annual single estrus cycle in females (puppies typically born Dec-Feb), dirt-repelling double coat needing heavy spring-moult brushing, escape-prone nature requiring dig/jump/chew-proof fencing, unsuitability for apartments, prolonged solitude, or first-time owners, and health notes covering hip dysplasia (HD), epilepsy, progressive retinal atrophy (PRA), and demodicosis.",
+    publisher: "Svenska Kennelklubben"
+  },
+  "pubmed-cummings-1981-tm-hypertrophic-neuropathy": {
+    id: "pubmed-cummings-1981-tm-hypertrophic-neuropathy",
+    name: "Canine inherited hypertrophic neuropathy (Acta Neuropathologica 1981)",
+    url: "https://pubmed.ncbi.nlm.nih.gov/6259873/",
+    type: "scientific",
+    publishedOn: null,
+    accessedOn: "2026-12-08",
+    note: "Peer-reviewed Cornell University veterinary neuropathology study by Cummings, Cooper, de Lahunta, and van Winkle (Acta Neuropathol. 1981;53(2):137-143, PMID 6259873) describing autosomal-recessive Canine Inherited Demyelinating / Hypertrophic Neuropathy (CIDN) discovered in Tibetan Mastiff puppies—presenting shortly after weaning (10-18 weeks) with generalized weakness, hyporeflexia, reduced nerve conduction velocities, and widespread peripheral Schwann-cell demyelination.",
+    publisher: "Acta Neuropathologica / PubMed"
+  },
+  "pmc-gou-2014-tibetan-mastiff-epas1-hypoxia": {
+    id: "pmc-gou-2014-tibetan-mastiff-epas1-hypoxia",
+    name: "Whole-genome sequencing of six dog breeds from continuous altitudes reveals adaptation to high-altitude hypoxia (Genome Research 2014)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4120084/",
+    type: "scientific",
+    publishedOn: "2014-08-01",
+    accessedOn: "2026-12-08",
+    note: "Peer-reviewed whole-genome sequencing study by Gou, Wang, Li, Qiu, Mao, Zhang, Ding, Li et al. (Genome Res. 2014 Aug;24(8):1308-1315, PMID 24721644, PMC4120084) analyzing 60 dogs across continuous Tibetan Plateau altitudes (800-5,100 m) including Tibetan Mastiffs—identifying strong positive selection and four novel coding variants in EPAS1 (including conserved PAS-domain G305S) plus the beta-hemoglobin cluster associated with reduced blood-flow resistance, paralleling human Tibetan adaptation.",
+    publisher: "Genome Research / National Library of Medicine (PMC)"
+  },
+  "pmc-vonholdt-2017-epas1-wolf-introgression": {
+    id: "pmc-vonholdt-2017-epas1-wolf-introgression",
+    name: "EPAS1 variants in high altitude Tibetan wolves were selectively introgressed into highland dogs (PeerJ 2017)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5510585/",
+    type: "scientific",
+    publishedOn: "2017-07-12",
+    accessedOn: "2026-12-08",
+    note: "Peer-reviewed Princeton / Sichuan / UC Berkeley / UCLA evolutionary genomics study by vonHoldt, Fan, Ortega-Del Vecchyo, and Wayne (PeerJ 2017 Jul 12;5:e3522, PMID 28717592, PMC5510585) demonstrating that the high-altitude hypoxia-adapted 60-kb EPAS1 haplotype on canine chromosome 10 in highland Tibetan Mastiffs and highland dogs originated in high-altitude Tibetan gray wolves and entered dogs through adaptive introgression.",
+    publisher: "PeerJ / National Library of Medicine (PMC)"
+  },
+  "wikimedia-black-tan-tibetan-mastiff-canarian": {
+    id: "wikimedia-black-tan-tibetan-mastiff-canarian",
+    name: "Wikimedia Commons - File:Black & Tan Tibetan Mastiff.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Black_%26_Tan_Tibetan_Mastiff.jpg",
+    type: "other",
+    publishedOn: "2018-01-30",
+    accessedOn: "2026-12-08",
+    note: "High-resolution photograph (2168 x 1947 px) of an adult black-and-tan Tibetan Mastiff by Canarian (EXIF capture date 2017-12-08 on Sony DSLR-A350, uploaded 2018-01-30). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-tibetan-mastiff-sable1-canarian": {
+    id: "wikimedia-tibetan-mastiff-sable1-canarian",
+    name: "Wikimedia Commons - File:Tibetanmastiff-sable1.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Tibetanmastiff-sable1.jpg",
+    type: "other",
+    publishedOn: "2023-10-08",
+    accessedOn: "2026-12-08",
+    note: "High-resolution photograph (2147 x 1985 px) of an adult sable/golden Tibetan Mastiff (Do-Khyi) by Canarian (captured and uploaded 2023-10-08). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
 });

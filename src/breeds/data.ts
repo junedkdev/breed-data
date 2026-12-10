@@ -307,6 +307,7 @@ import { bergamasco_shepherd } from "./bergamasco_shepherd";
 import { american_water_spaniel } from "./american_water_spaniel";
 import { jagdterrier } from "./jagdterrier";
 import { vizsla } from "./vizsla";
+import { tibetan_mastiff } from "./tibetan_mastiff";
 
 
 export const breedData: readonly Breed[] = [
@@ -613,4 +614,5 @@ export const breedData: readonly Breed[] = [
   american_water_spaniel,
   jagdterrier,
   vizsla,
+  tibetan_mastiff,
 ];

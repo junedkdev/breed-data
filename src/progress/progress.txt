@@ -243,8 +243,7 @@
 240:irish_wolfhound - CG
 241:burgos_pointer - CG
 242:billy - CG
-
-243:newfoundland - CR
+243:newfoundland - CG
 
 244:australian_terrier - C
 245:austrian_black_and_tan_hound - C
@@ -305,10 +304,10 @@
 300:american_water_spaniel - C
 301:jagdterrier - C
 302:vizsla - C
+303:tibetan_mastiff - C
 
-303:tibetan_mastiff - R
+304:slovensky_kopov - R
 
-304:slovensky_kopov
 305:english_mastiff
 306:bleu_de_gascogne,_petit
 307:dunker
