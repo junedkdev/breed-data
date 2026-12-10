@@ -8,13 +8,13 @@ export const basset_artesien_normand: Breed = {
   alternateNames: [
     "Norman Artesien Basset",
     "Norman Artesian Basset",
+    "Artésien Normand",
     "Basset Artésien-Normand",
     "Basset artesiano de Normandía",
     "BAN"
   ],
 
-  group:
-    "Scenthounds and related breeds; Section 1.3 — Small-sized Hounds (with working trial)",
+  group: "Scenthounds and related breeds",
 
   origin: {
     country: "France",
@@ -29,7 +29,7 @@ export const basset_artesien_normand: Breed = {
       title:
         "Grupp 6 BASSET ARTÉSIEN NORMAND, Skogvaktarens Queen Sally (24180074612).jpg",
       description:
-        "An adult tricolour Basset Artésien Normand standing in profile at an exhibition, clearly showing its elongated low-slung athletic build, smooth short coat, lyre-shaped forelegs, and long curled drop ears.",
+        "A mature tricolour Basset Artésien Normand posed in side profile, displaying its long low-slung athletic frame, close smooth coat, gently curved forelegs, and long inward-curling drop ears.",
       creator: "Johan Frick-Meijer (Svenska Mässan)",
       uploader: "Томасина",
       capturedOn: "2016-01-08",
@@ -40,7 +40,7 @@ export const basset_artesien_normand: Breed = {
       attribution:
         "Photo by Johan Frick-Meijer / Svenska Mässan, Wikimedia Commons, CC BY 2.0. Source: https://commons.wikimedia.org/wiki/File:Grupp_6_BASSET_ART%C3%89SIEN_NORMAND,_Skogvaktarens_Queen_Sally_(24180074612).jpg. License: https://creativecommons.org/licenses/by/2.0/. Changes, if any, must be indicated.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-21"
+      metadataCheckedOn: "2026-12-08"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Basset_Art%C3%A9sien_Normand.jpg",
@@ -48,7 +48,7 @@ export const basset_artesien_normand: Breed = {
         "https://commons.wikimedia.org/wiki/File:Basset_Art%C3%A9sien_Normand.jpg",
       title: "Basset Artésien Normand.jpg",
       description:
-        "A close-up outdoor portrait of a tricolour Basset Artésien Normand, highlighting its noble domed head, calm dark eyes, reddish-fawn head markings, and supple low-set drop ears.",
+        "An outdoor head portrait of a tricolour Basset Artésien Normand showing its domed skull, calm dark eyes, rich fawn head color, and supple low-set drop ears.",
       creator: "Bernt Sønvisen",
       uploader: "Ltshears",
       capturedOn: "2010-10-31",
@@ -59,27 +59,27 @@ export const basset_artesien_normand: Breed = {
       attribution:
         "Photo by Bernt Sønvisen, Wikimedia Commons, CC BY 2.0. Source: https://commons.wikimedia.org/wiki/File:Basset_Art%C3%A9sien_Normand.jpg. License: https://creativecommons.org/licenses/by/2.0/. Changes, if any, must be indicated.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-21"
+      metadataCheckedOn: "2026-12-08"
     }
   ],
 
   overview: {
     summary:
-      "A compact, athletic, and remarkably good-natured short-legged French scenthound from Normandy and Artois, combining a noble domed head, sleek close coat, and melodious tracking voice with a much lighter, nimbler frame than the British Basset Hound.",
+      "A nimble, sturdy, and warmly good-natured short-legged French scenthound from Normandy and Artois, uniting a noble domed head, sleek close coat, and ringing tracking voice with a far lighter, more agile build than the British Basset Hound.",
 
     description:
-      "The Basset Artésien Normand is a long-bodied, low-slung French hunting hound crafted for athletic agility in dense undergrowth without excess heaviness or exaggerated loose skin. Standing in a classic 5:8 height-to-length ratio, it carries a noble, clean-lined head recalling the great Norman hounds of old—complete with a domed skull, visible occiput, equal skull and muzzle lengths, calm dark eyes, and long, supple, low-set drop ears twisting delicately inward like corkscrews. Its stout, short forelegs display a moderate, functional lyre-shaped curve rather than extreme deformity, supporting oval, slightly elongated feet and a level, well-muscled topline finished by a long sabre-like tail. Dressed in a short, dense, smooth tricolour or bicolour coat, this methodical foot-hunter pushes through thick brambles where taller hounds cannot follow, driving rabbit, hare, or roe deer at a steady, hunter-friendly pace with a rich, ringing cry. Indoors, it is famously cheerful, calm, affectionate, and patient with children, though its deep-seated scenting passion still calls for regular outdoor outings and safe leash management.",
+      "Built to slip smoothly through tangled brush without cumbersome bulk or heavy skin folds, the Basset Artésien Normand is a long-bodied, low-set French hunting hound of balanced athletic grace. Its classic 5:8 height-to-length proportions pair a clean, noble head—featuring a domed skull, noticeable occiput, balanced skull and muzzle lengths, calm dark eyes, and long, thin, low-set ears curling inward like corkscrews—with a level, muscular back and a long sabre tail. Stout, short forelegs show a moderate, functional lyre curve rather than exaggerated twisting, standing over oval, slightly elongated feet. Clad in a smooth, dense tricolour or bicolour coat, this methodical foot-hunter pushes deep into brambles taller hounds cannot enter, driving rabbit, hare, or roe deer at a measured pace hunters can follow on foot while sounding a clear, musical cry. Around the house, it is upbeat, calm, deeply affectionate, and patient with children, though its strong scent drive still calls for generous daily walks and dependable leash safety.",
 
     history:
-      "Short-legged hunting hounds from northern France were celebrated as far back as 1561 in Jacques du Fouilloux's classic treatise 'La Vénerie,' which praised bassets from Artois for pursuing badgers and brush game. Systematic breeding of the modern short-haired French basset began in the 1870s around two distinct lines: Count Le Couteulx de Canteleu near Étrépagny developed a lighter, more Artesian-influenced working type, while Louis Lane near Rouen cultivated a more pronounced Norman style that dominated late-nineteenth-century French shows. Following the formation of a specialist French preservation society in 1910 and formal national recognition in 1911, influential judge and breeder Léon Verrier—author of 'Les Bassets Français et leur Utilisation' (1921)—guided the unification of both types. The breed officially adopted the name Basset Artésien Normand in 1924, attained definitive international recognition in October 1963, and expanded into Scandinavia with its first Swedish litter born in 1966. Today, it remains an active, lighter-framed hunting basset across France and Northern Europe alongside serving as a gentle family companion.",
+      "Low-set French hunting hounds were already admired in 1561 when Jacques du Fouilloux praised bassets from Artois in his classic hunting work La Vénerie for pursuing badgers and brush game. Directed breeding of the modern short-coated French basset took shape in the 1870s around two rival programs: Count Le Couteulx de Canteleu near Étrépagny refined a lighter, straighter-legged Artesian working type, while Louis Lane near Rouen developed a more dramatic, curved-legged Norman style. After a French preservation club formed in 1910 and national recognition followed in 1911, veteran breeder and author Léon Verrier helped guide the merger of both lines. The unified breed adopted the name Basset Artésien Normand in 1924, earned definitive international recognition in October 1963, and spread into Scandinavia with its first Swedish litter in 1966. Today it remains a respected, lighter-framed hunting basset in France and Northern Europe as well as a gentle household companion.",
 
     originalPurpose:
-      "Hunting small game to the gun—especially rabbits, as well as hares and roe deer—solo or in packs by pushing through dense brambles at a steady pace hunters can follow on foot.",
+      "Hunting small game to the gun—especially rabbits, alongside hares and roe deer—alone or in packs by working through thick brambles at a steady pace hunters can follow on foot.",
 
     currentRoles: [
-      "Working small-game and roe-deer hunting scenthound",
+      "Working small-game and roe-deer scenthound",
       "Scent-trailing and tracking specialist",
-      "Gentle, cheerful family companion for active owners"
+      "Cheerful, gentle family companion for active homes"
     ]
   },
 
@@ -110,48 +110,51 @@ export const basset_artesien_normand: Breed = {
       }
     },
 
-    lifespanYears: null,
+    lifespanYears: {
+      min: 12,
+      max: 15
+    },
 
     coatType:
-      "Short, smooth, close-lying, and dense coat without being too fine, protecting the skin cleanly against brambles and wet brush.",
+      "Short, smooth, dense, and close-fitting without being overly fine, shielding the body cleanly through thorns and damp undergrowth.",
 
     coatLength: "Short",
 
     coatColors: [
-      "Tricolour: fawn with a black blanket (or grizzled 'hare-pied' / 'badger-pied' mantle patches) and white markings, with the head largely covered in reddish-fawn",
+      "Tricolour: fawn with a black blanket (or grizzled hare-pied / badger-pied mantle patches) and white markings, with the head mostly reddish-fawn",
       "Bicolour: fawn and white",
-      "Excessive black ticking creating a bluish tint in the white coat or heavily smutty charcoal shading on the head are not accepted"
+      "Heavy black ticking creating a bluish cast in the white areas or overly dark charcoal shading on the head are excluded"
     ],
 
     sheddingLevel:
-      "Moderate; the short, dense, smooth coat sheds lightly throughout the year with moderate seasonal increases",
+      "Moderate; the short, dense smooth coat sheds lightly year-round with moderate seasonal increases",
 
     droolingLevel:
-      "Low to moderate; clean-lined, supple lips without the exaggerated pendulous flews or heavy skin folds of heavier bassets keep drooling modest",
+      "Low to moderate; cleaner, supple lips without the heavy pendulous flews of larger bassets keep drooling modest",
 
     distinctiveFeatures: [
-      "Compact, elongated, athletic low-set build without clumsiness, following a height-to-body-length proportion of 5:8",
-      "Height at the withers of 30 to 36 cm for both males and females (with a ± 1 cm tolerance for exceptional specimens)",
-      "Working weight of 15 to 20 kg for both males and females (typically averaging around 17 kg)",
-      "Deep chest measuring two-thirds of height at the withers (2:3 ratio) with a prominent sternum and well-developed xiphoid process",
-      "Noble domed skull of medium width (skull width to head length 1:2) with visible occiput, equal skull and muzzle lengths (10:10), and a complete scissor bite",
-      "Long, low-set, narrow, supple drop ears twisting gracefully inward like a corkscrew",
-      "Short, stout, slightly crooked or semi-crooked lyre-shaped forelegs (never completely straight and never deformed) with light, non-exaggerated skin folds at the wrists",
-      "Muscular thighs forming an almost spherical outline with the croup, paired with strong, slightly bent hocks",
-      "Oval, slightly elongated feet with fairly tight toes resting squarely upright for steady ground support",
-      "Long, strong-rooted sabre-like tail carried smoothly without curling onto the back (never altered for exhibition)"
+      "Compact, elongated, agile low-set build without heaviness, following a 5:8 height-to-body-length ratio",
+      "Withers height of 30 to 36 cm across both males and females (with a ± 1 cm allowance for exceptional dogs)",
+      "Working weight of 15 to 20 kg for both sexes, averaging around 17 kg",
+      "Deep ribcage equal to two-thirds of withers height (2:3 ratio) with a prominent sternum and well-developed xiphoid process",
+      "Noble domed skull of moderate width (1:2 skull width to head length) with a visible occiput, equal skull and muzzle lengths (10:10), and a complete scissor bite",
+      "Long, narrow, supple low-set drop ears twisting gracefully inward like a corkscrew",
+      "Stout, short, slightly crooked or semi-crooked lyre-shaped forelegs (neither completely straight nor deformed) with light, modest skin folds at the wrists",
+      "Muscular thighs forming a nearly spherical contour with the croup, paired with sturdy, slightly bent hocks",
+      "Oval, slightly elongated feet with fairly tight toes resting squarely upright for solid footing",
+      "Long, strong-based sabre tail carried smoothly without curling over the back"
     ]
   },
 
   temperament: {
     traits: [
-      "Cheerful, outgoing, lively, and deeply affectionate toward its human family",
-      "Calm, gentle, and notably patient with children at home",
-      "Intelligent with a sharp memory and genuine eagerness to please its owner",
-      "Tenacious, methodical, and energetic when following a scent trail, balancing cooperation with independent searching",
-      "Possesses a resonant, melodious hunting voice used freely during pursuit",
-      "Sociable and cooperative with other dogs, reflecting its traditional pack-hunting background",
-      "Driven by a strong hunting instinct that makes unsupervised off-leash roaming near wildlife or roads unsafe"
+      "Upbeat, outgoing, lively, and warmly affectionate with its family",
+      "Calm, gentle, and remarkably patient around children indoors",
+      "Clever with a sharp memory and genuine willingness to please its handler",
+      "Persistent, methodical, and energetic on a scent line, balancing handler cooperation with independent searching",
+      "Carries a rich, musical hunting voice used freely when trailing game",
+      "Friendly and cooperative with other dogs, reflecting its traditional pack-hunting background",
+      "Guided by a strong scenting instinct that makes unsupervised off-leash roaming near wildlife or traffic risky"
     ],
 
     scores: {
@@ -170,7 +173,7 @@ export const basset_artesien_normand: Breed = {
   care: {
     exercise: {
       level:
-        "Moderate to high; despite its short legs and steady pace, this athletic hunting basset has remarkable endurance and needs generous daily walks plus structured scenting outlets",
+        "Moderate to high; despite short legs and a steady hunting pace, this athletic basset possesses deep stamina and needs generous daily walks plus structured scenting work",
 
       minutesPerDay: {
         min: 60,
@@ -178,10 +181,10 @@ export const basset_artesien_normand: Breed = {
       },
 
       activities: [
-        "Methodical woodland hunting, game trailing, and organised scent trials",
-        "Brisk daily countryside walks and varied sniff-focused hikes on a secure leash or long tracking line",
-        "Structured nosework, mantrailing, and scent-search games",
-        "Supervised play inside a securely fenced yard (avoiding high jumps or steep repetitive stair climbing to protect the long spine)"
+        "Methodical woodland hunting, trailing, and structured scent work",
+        "Brisk daily countryside walks and sniff-rich hikes on a sturdy leash or long tracking line",
+        "Mantrailing, nosework puzzles, and scent-search games",
+        "Supervised yard play inside a secure fence (avoiding high jumps or constant steep stairs to safeguard the long back)"
       ]
     },
 
@@ -189,32 +192,32 @@ export const basset_artesien_normand: Breed = {
       level: "Low",
 
       brushing:
-        "Brush once a week with a rubber hound mitt or soft bristle brush to lift dead hair and keep the short dense coat glossy.",
+        "Go over the coat once weekly with a rubber hound mitt or soft bristle brush to lift loose hair and keep the short dense coat glossy.",
 
       bathing:
-        "Bathe only when visibly muddy or odorous after woodland outings, using a mild canine shampoo.",
+        "Bathe only when genuinely muddied or strongly scented after forest outings, using a gentle dog shampoo.",
 
       notes: [
-        "Inspect and gently dry the long, low-set, corkscrew-curled drop ears weekly—and after every wet walk—because narrow curled ears trap moisture, wax, and woodland debris easily.",
-        "Check between toes, paw pads, and the low-hanging chest/belly skin after bramble or forest outings for thorns, ticks, or minor scratches.",
-        "Trim nails every two to three weeks so the oval feet stay solidly supported.",
-        "Brush teeth several times weekly using canine enzymatic toothpaste."
+        "Check and gently dry the long, corkscrew-curled drop ears weekly—and after every damp outing—since narrow curled ears trap moisture, wax, and debris easily.",
+        "Inspect paws, interdigital spaces, and the low-slung belly after bramble walks for thorns, ticks, or scratches.",
+        "Trim nails every two to three weeks so the oval feet remain well supported.",
+        "Brush teeth several times per week using canine enzymatic toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Moderate; intelligent, attentive, and eager to please with a strong memory, yet guided by an intense scent-tracking instinct that challenges off-leash recall",
+        "Moderate; smart, attentive, and eager to please with strong retention, yet steered by an intense scent-tracking instinct that challenges off-leash recall",
 
       tips: [
-        "Use upbeat, patient, reward-based training with small food treats and scent rewards; this affectionate hound responds warmly to praise and gentle consistency.",
-        "Begin recall and loose-leash walking early on a long tracking line, remembering that fresh rabbit or deer scents can quickly override verbal commands.",
-        "Do not let the dog run loose near unfenced roads or wildlife-heavy woods unless in a safe, controlled hunting environment.",
-        "Teach a polite 'quiet' cue early if living close to neighbours to manage its resonant hound voice."
+        "Use cheerful, patient, reward-based training with small treats and scenting games; this affectionate hound responds warmly to praise and gentle consistency.",
+        "Practice recall and loose-leash manners early on a long tracking line, bearing in mind that fresh rabbit or deer scents can quickly override verbal cues.",
+        "Keep the dog leashed near unfenced roads or wildlife-rich woods outside controlled hunting areas.",
+        "Teach a polite quiet cue early if living near close neighbors to manage its carrying hound voice."
       ],
 
       socialization:
-        "Early, positive exposure to varied people, urban noises, calm dogs, and routine ear handling reinforces its naturally cheerful, outgoing temperament and helps it adapt smoothly to family life."
+        "Positive early exposure to diverse people, city noises, calm dogs, and routine ear checks reinforces its naturally cheerful disposition and helps it settle comfortably into family routines."
     },
 
     livingEnvironment: {
@@ -222,77 +225,77 @@ export const basset_artesien_normand: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Temperate maritime and four-season climates, matching northern France",
-        "Cool weather is handled well during active hunting, though the short coat requires warm indoor shelter in freezing temperatures",
-        "Warm weather requires limiting strenuous exertion to cool early-morning or evening hours with shade and cool drinking water, particularly to guard against exercise-related breathing strain"
+        "Temperate maritime and four-season climates similar to northern France",
+        "Cool weather suits active hunting well, though the short coat calls for warm indoor quarters in freezing conditions",
+        "Warm weather calls for shifting strenuous outings to cool dawn or dusk hours with shade and fresh water, helping reduce exercise-related breathing strain"
       ],
 
       aloneTimeTolerance:
-        "Low to moderate; bred as a social pack hound deeply attached to its family, it adapts indoors once exercised yet can grow lonely and vocal if left isolated for long daily periods."
+        "Low to moderate; shaped as a social pack hound closely attached to its people, it relaxes indoors once exercised yet can grow lonely and vocal if left alone for long daily stretches."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced dog food formulated for active small-to-medium working breeds.",
+      "Complete, balanced commercial dog food formulated for active small-to-medium working breeds.",
 
     feedingFrequency: {
       puppy:
-        "Three measured small meals daily until roughly six months of age to support balanced bone and spinal development.",
+        "Three measured portions daily until about six months old to support steady bone and spinal growth.",
       adult:
-        "Two measured meals daily to sustain field stamina and steady digestion.",
+        "Two measured meals daily to maintain field stamina and steady digestion.",
       senior:
-        "Two portion-controlled meals daily adjusted for reduced activity and joint and spinal care."
+        "Two carefully portioned meals daily tailored for lower activity and spinal and joint support."
     },
 
     guidelines:
-      "Weigh or measure every meal accurately to keep this elongated, short-legged hound lean and muscular. Carrying even a few excess kilograms places serious mechanical stress on the long back, intervertebral discs, and curved forelegs. Active hunting hounds require higher caloric density during autumn and winter hunting seasons than companion dogs in quieter routines. Provide cool, fresh drinking water continuously.",
+      "Measure every meal accurately to keep this long-backed, short-legged hound lean and muscular. Even a modest amount of extra weight places heavy mechanical stress on the spine, intervertebral discs, and curved forelegs. Active woodland hunters burn more energy during autumn and winter seasons than quieter companion dogs. Keep cool, fresh water available at all times.",
 
     considerations: [
-      "Strictly prevent obesity—maintaining a lean waist and easily palpable ribs is one of the most important everyday safeguards against spinal disc strain in chondrodysplastic hounds.",
-      "Count all training treats inside the daily calorie allowance.",
-      "Feed two smaller adult meals per day and allow calm rest after eating.",
-      "Transition gradually between diet formulas over five to seven days to avoid digestive upset."
+      "Prevent excess weight strictly—keeping a trim waist and easily felt ribs is a key everyday safeguard against spinal disc strain in short-legged hounds.",
+      "Count all training treats inside the daily calorie budget.",
+      "Divide adult food into two servings and allow calm rest after meals.",
+      "Switch food formulas gradually over five to seven days to avoid digestive upset."
     ],
 
     note:
-      "Caloric requirements vary substantially between active woodland hunting hounds and household companions. Consult a veterinarian for individualized feeding advice."
+      "Calorie requirements differ markedly between active woodland hunting hounds and household companions. Consult a veterinarian to set exact daily portions."
   },
 
   health: {
     overview:
-      "The Basset Artésien Normand is generally regarded as a hardy, resilient, and relatively trouble-free French hunting breed—notably lighter and less exaggerated than heavier bassets—though no formal breed-wide actuarial lifespan range is published by primary registries. Documented breed health considerations include ear and throat/neck ailments, exercise- or hunting-associated respiratory distress and fatigue known in Nordic hunting circles as 'hunting edema' (acute pulmonary edema triggered during or after strenuous hunting), and conformation-linked spinal disc risks (intervertebral disc disease / IVDD) associated with the FGF4 retrogene architecture underlying its short-legged chondrodysplastic build. Because its naturally curved forelegs make standard elbow-dysplasia X-ray grading unsuitable, Nordic veterinary panels exclude the breed from routine elbow scoring while emphasising sound structure, spinal care, ear hygiene, and periodic eye checks.",
+      "The Basset Artésien Normand is broadly viewed as a hardy, athletic French hunting breed living roughly 12 to 15 years—lighter and less exaggerated than heavier bassets. Documented breed health considerations include ear and throat/neck ailments, exercise- or hunting-linked respiratory distress and abnormal fatigue known in Scandinavian hunting circles as hunting edema (acute pulmonary edema during or after strenuous hunting), conformation-linked spinal disc risk (intervertebral disc disease / IVDD) tied to the FGF4 retrogene architecture behind its short-legged build, and several documented hereditary eye conditions—including entropion, third-eyelid cartilage eversion, cherry eye, cataracts, and suspected autosomal-recessive Progressive Retinal Atrophy (PRA). Because its naturally curved forelegs make routine elbow-dysplasia X-ray scoring unsuitable, Nordic veterinary panels exclude the breed from routine elbow grading while emphasizing sound structure, spinal care, ear hygiene, and specialist eye checks.",
 
     commonConditions: [
-      "Otitis externa (outer ear infections) and throat/neck ailments — explicitly documented in Scandinavian breed health records and linked to long, narrow, corkscrew-curled drop ears that limit airflow and retain moisture or woodland debris",
-      "Hunting-associated pulmonary edema ('hunting edema' / jaktödem) — respiratory distress and abnormal exhaustion occurring during or shortly after intense hunting exertion, specifically noted in Swedish breed health documentation for driving scenthounds including this breed",
-      "Intervertebral disc disease (IVDD) and spinal strain — conformation- and genetics-linked risk shared by long-backed, short-legged chondrodysplastic/chondrodystrophic hounds carrying FGF4 retrogene insertions; aggravated by obesity and repetitive jumping",
-      "Early-onset ocular concerns — monitored through preliminary French breed-health surveys on early blindness, warranting periodic veterinary ophthalmic checks",
-      "Fieldwork and undergrowth trauma — paw abrasions, eye scratches from brambles, and tick exposure encountered during dense brush hunting"
+      "Otitis externa (outer ear inflammation) and throat/neck ailments — documented in Scandinavian breed health records and tied to long, narrow, inward-curling drop ears that restrict airflow and trap moisture or woodland debris",
+      "Hunting-associated pulmonary edema (hunting edema / jaktödem) — breathing distress and abnormal exhaustion arising during or shortly after strenuous hunting exertion, explicitly noted in Swedish breed health documentation",
+      "Intervertebral disc disease (IVDD) and spinal strain — conformation- and genetics-linked vulnerability shared by long-backed, short-legged chondrodysplastic hounds carrying FGF4 retrogene insertions; worsened by excess weight and repeated jumping",
+      "Hereditary ocular disorders — documented by European veterinary ophthalmology panels in the breed, including entropion, third-eyelid cartilage eversion, prolapsed nictitating membrane gland (cherry eye), persistent pupillary membranes, iris cysts, pectinate ligament anomaly, posterior polar or nuclear cataracts, and suspected autosomal-recessive Progressive Retinal Atrophy (PRA, typically appearing after 3 years of age)",
+      "Fieldwork and brush injuries — paw cuts, bramble eye scratches, and tick exposure picked up during dense undergrowth hunting"
     ],
 
     preventiveCare: [
-      "Inspect and gently dry the long, curled drop ears weekly—and after every damp forest outing—to reduce ear infection risk.",
-      "Build hunting fitness gradually before each season, rest the dog promptly if abnormal fatigue or laboured breathing appears during or after fieldwork, and seek urgent veterinary care if hunting-associated pulmonary edema is suspected.",
-      "Maintain a lean, athletic weight and use ramps or lifting instead of high jumping from furniture or vehicles to protect the long spine and intervertebral discs.",
-      "Ask breeders for documented parental health history, including any ocular screening results and absence of respiratory or spinal issues.",
-      "Maintain year-round protection against ticks, fleas, heartworm, and internal parasites alongside annual veterinary wellness exams."
+      "Check and gently dry the long, inward-curling drop ears weekly—and after every damp woodland outing—to reduce ear infection risk.",
+      "Condition hunting fitness steadily before each season, stop work immediately if abnormal fatigue or labored breathing appears during or after hunting, and seek urgent veterinary care if hunting-associated pulmonary edema is suspected.",
+      "Keep the dog lean and athletic and use ramps or gentle lifting instead of repeated high jumping from cars or furniture to protect the long spine.",
+      "Ask breeders for documented parental health records, including specialist veterinary ophthalmologist eye exams and clean respiratory and spinal histories.",
+      "Maintain year-round tick, flea, heartworm, and internal parasite prevention alongside annual veterinary wellness visits."
     ],
 
     recommendedScreenings: [
-      "Routine veterinary ophthalmic examination (prudent given preliminary breed monitoring for early-onset blindness)",
-      "Optional DNA testing for FGF4-associated chondrodystrophy (CDDY / IVDD risk) where used in breeding programmes",
-      "Clinical veterinary spinal, respiratory, and ear health evaluations during annual wellness visits (note that standard radiographic elbow-dysplasia grading is excluded for this chondrodysplastic breed by Nordic veterinary panels)"
+      "Periodic ophthalmic examination by a board-certified veterinary ophthalmologist (given documented hereditary eye conditions including cataracts, entropion, and PRA)",
+      "Optional DNA testing for FGF4-associated chondrodystrophy (CDDY / IVDD risk) where used in breeding programs",
+      "Clinical veterinary spinal, respiratory, and ear health checks during annual wellness visits (note that Nordic veterinary panels exclude this chondrodysplastic breed from routine radiographic elbow-dysplasia scoring)"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental checks to keep teeth and gums healthy.",
+      "Brush teeth several times per week with enzymatic dog toothpaste and book routine veterinary dental checks to keep teeth and gums healthy.",
 
     earCare:
-      "Because the long, narrow, inward-curling drop ears restrict ventilation, check them weekly for moisture, excess wax, odour, or redness, cleaning gently with a veterinarian-recommended cleanser.",
+      "Because the long, narrow, inward-curling drop ears limit airflow, inspect them weekly for trapped moisture, wax buildup, odor, or redness, cleaning gently with a vet-approved cleanser.",
 
     skinCare:
-      "Inspect the short smooth coat, light wrist folds, and low-slung underbelly after woodland walks for thorns, ticks, damp skin irritation, or scratches."
+      "Inspect the short smooth coat, light wrist folds, and low underbelly after woodland walks for thorns, ticks, damp skin irritation, or scratches."
   },
 
   suitability: {
@@ -303,89 +306,98 @@ export const basset_artesien_normand: Breed = {
     apartmentLiving: true,
 
     idealFor: [
-      "Hunters and countryside sportsmen looking for a nimble, methodical, foot-paced rabbit, hare, or deer scenthound",
-      "Active families seeking a gentle, cheerful, child-patient, and dog-friendly companion with an easy-care short coat",
-      "Apartment or suburban owners willing to acclimate the dog early, provide 60 to 90 minutes of daily sniff-rich walks, and manage hound vocalizations",
-      "Handlers who love the charm of a French basset in a lighter, more athletic 15 to 20 kg frame"
+      "Hunters and rural sportspeople wanting a nimble, methodical, foot-paced rabbit, hare, or roe-deer scenthound",
+      "Active families seeking a cheerful, gentle, child-patient, and dog-friendly companion with an easy-care short coat",
+      "Apartment or suburban owners willing to acclimate the dog early, provide 60 to 90 minutes of daily sniff-rich walks, and guide hound barking",
+      "People who love the French basset look in a sleeker, more athletic 15 to 20 kg frame"
     ],
 
     notIdealFor: [
-      "Sedentary owners expecting a low-energy couch pet satisfied with brief bathroom breaks",
-      "Owners wanting reliable off-leash walks in unfenced, wildlife-rich areas",
-      "Households that leave a social pack hound alone for long daily hours or live in noise-sensitive apartments unable to handle hound barking",
-      "Multi-storey homes with steep, constant stairs where the dog cannot be shielded from repetitive spinal strain"
+      "Low-activity households expecting a quiet couch pet satisfied with brief potty breaks",
+      "Owners wanting effortless off-leash walks in unfenced, wildlife-rich areas",
+      "Homes that leave a social pack hound isolated for long workdays or noise-sensitive apartments unable to handle hound vocalizations",
+      "Multi-level homes with constant steep stairs where the dog cannot be shielded from repeated spinal strain"
     ]
   },
 
   funFacts: [
-    "In 1561, French hunting author Jacques du Fouilloux praised short-legged bassets from Artois in his celebrated treatise 'La Vénerie' for their bravery in driving badgers out of dense cover.",
-    "The breed was unified from two rival nineteenth-century French lines—Count Le Couteulx de Canteleu's leaner Artesian type and Louis Lane's heavier-headed Norman type—and formally adopted the combined name Basset Artésien Normand in 1924.",
-    "Unlike the heavier British Basset Hound, the Basset Artésien Normand was deliberately preserved as a sleeker, lighter 15 to 20 kg athlete capable of navigating dense brush for hours without cumbersome bulk.",
-    "Its short, stout forelegs feature a purposeful, moderate 'lyre' curve with light skin folds at the wrists—yet completely straight legs and overly twisted, deformed limbs are both rejected to preserve working soundness.",
-    "Modifying or trimming the appearance of the tail for exhibition is strictly prohibited, and its long, narrow drop ears naturally twist inward like a corkscrew."
+    "In 1561, French hunting writer Jacques du Fouilloux praised short-legged bassets from Artois in his classic treatise La Vénerie for their grit in flushing badgers from dense cover.",
+    "The modern breed united two nineteenth-century French lines—Count Le Couteulx de Canteleu's leaner Artesian type and Louis Lane's heavier-headed Norman type—formally taking the name Basset Artésien Normand in 1924.",
+    "Compared with the heavier British Basset Hound, the Basset Artésien Normand was intentionally preserved as a sleeker 15 to 20 kg athlete able to push through thick brush for hours without excess bulk.",
+    "Its stout short forelegs display a purposeful, moderate lyre curve with light skin folds at the wrists—yet completely straight legs and overly twisted limbs are both avoided to keep movement sound.",
+    "Its long, narrow drop ears naturally curl inward like a corkscrew, and its long sabre tail is kept completely natural without artificial shaping."
   ],
 
   faq: [
     {
       question: "What is a Basset Artésien Normand?",
       answer:
-        "The Basset Artésien Normand (Norman Artesien Basset) is a short-legged, athletic French scenthound developed in Normandy and Artois to hunt small game through dense undergrowth at a steady pace hunters can follow on foot."
+        "The Basset Artésien Normand (Norman Artesien Basset) is a short-legged, athletic French scenthound created in Normandy and Artois to push through dense undergrowth and hunt small game at a steady pace hunters can follow on foot."
     },
     {
       question: "How tall and heavy is a Basset Artésien Normand?",
       answer:
-        "Both adult males and females stand 30 to 36 cm at the withers (with a ± 1 cm tolerance for exceptional individuals) and weigh 15 to 20 kg, averaging around 17 kg."
+        "Adult males and females alike stand 30 to 36 cm at the withers (with a ± 1 cm allowance for exceptional dogs) and weigh 15 to 20 kg, averaging around 17 kg."
     },
     {
-      question: "How is the Basset Artésien Normand different from the Basset Hound?",
+      question: "How does the Basset Artésien Normand differ from the Basset Hound?",
       answer:
-        "Although they share French basset ancestry, the Basset Artésien Normand is noticeably lighter, sleeker, and more agile (weighing 15 to 20 kg) with far less loose skin, lighter bone, and less extreme foreleg curvature than the heavier British Basset Hound."
+        "While both share French basset roots, the Basset Artésien Normand is noticeably lighter, sleeker, and nimbler (15 to 20 kg) with far less loose skin, lighter bone, and milder foreleg curvature than the heavier British Basset Hound."
     },
     {
       question: "How long does a Basset Artésien Normand live?",
       answer:
-        "No formal actuarial lifespan survey or official lifespan range is published by primary registries for the Basset Artésien Normand, though it is generally regarded as a hardy, healthy small-to-medium working hound with good weight control and routine veterinary care."
+        "Basset Artésien Normands typically live 12 to 15 years when kept lean, active, and supported with routine preventive veterinary care."
     },
     {
       question: "Can a Basset Artésien Normand live in an apartment?",
       answer:
-        "It can adapt to apartment living if acclimated from puppyhood and given generous daily outdoor walks (60 to 90 minutes) and scent stimulation—though its strong hunting drive and resonant hound voice make it happiest with regular countryside outings."
+        "Yes, if acclimated from puppyhood and given 60 to 90 minutes of daily outdoor walks and scent enrichment—though its strong hunting drive and resonant hound voice make it happiest with regular countryside outings."
     },
     {
       question: "Are Basset Artésien Normands good family dogs?",
       answer:
-        "Yes. They are outgoing, cheerful, calm indoors, deeply affectionate, patient with children, and typically get along very well with other dogs."
+        "Yes. They are outgoing, cheerful, calm indoors, deeply affectionate, patient with children, and usually get along smoothly with other dogs."
     },
     {
       question: "How much grooming does a Basset Artésien Normand need?",
       answer:
-        "Coat care is very simple: weekly brushing with a rubber mitt or soft brush keeps the short dense coat clean, with baths only as needed—though the long, curled drop ears require careful weekly checking and drying."
+        "Coat upkeep is minimal: weekly brushing with a rubber mitt or soft brush keeps the short dense coat tidy, with occasional baths—though the long, curled drop ears need consistent weekly checking and drying."
     },
     {
-      question: "What are the main health concerns for a Basset Artésien Normand?",
+      question: "What are the main health priorities for a Basset Artésien Normand?",
       answer:
-        "Overall a hardy breed, its main documented health considerations include ear and throat/neck ailments, exercise-related hunting pulmonary edema ('hunting edema') during strenuous fieldwork, spinal disc strain (IVDD) linked to its elongated short-legged build, and routine eye checks."
+        "Generally a hardy breed, its primary documented health considerations include ear and throat/neck ailments, exercise-related hunting pulmonary edema (hunting edema) during strenuous fieldwork, spinal disc strain (IVDD) tied to its elongated short-legged build, and hereditary eye conditions such as cataracts, entropion, and Progressive Retinal Atrophy (PRA)."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
     "fci-basset-artesien-normand-official-standard",
     "fci-basset-artesien-normand-nomenclature",
     "scc-basset-artesien-normand-profile",
     "cfban-club-basset-artesien-normand",
     "skk-basset-artesien-normand-profile",
     "nku-chondrodysplastic-ed-exclusion-2025",
+    "ecvo-basset-artesien-normand-ocular-2021",
+    "the-dog-api",
     "wikimedia-ban-skogvaktarens-queen-sally-frick-meijer",
     "wikimedia-basset-artesien-normand-sonvisen"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Taxonomic classification: Canis lupus familiaris (Domestic Dog)"
+        }
+      ],
+      verifiedOn: "2026-12-08",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Verified domestic dog subspecies taxonomy via NatureServe Explorer."
     },
 
     alternateNames: {
@@ -400,10 +412,15 @@ export const basset_artesien_normand: Breed = {
           id: "fci-basset-artesien-normand-official-standard",
           role: "verified",
           locator: "Standard heading: BASSET ARTÉSIEN-NORMAND"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names: Artésien Normand, Norman Artesian Basset"
         }
       ],
-      verifiedOn: "2026-11-21",
-      note: "Verified across FCI Standard No. 34 and FCI Nomenclature No. 34; Norman Artesian Basset and BAN are common English/club abbreviations."
+      verifiedOn: "2026-12-08",
+      note: "Verified across FCI Standard No. 34, FCI Nomenclature No. 34, and The Dog API; BAN is the standard breed-club abbreviation."
     },
 
     group: {
@@ -418,11 +435,16 @@ export const basset_artesien_normand: Breed = {
           id: "fci-basset-artesien-normand-nomenclature",
           role: "verified",
           locator: "Group 6, Section Scent hounds, Subsection Small-sized Hounds"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.breed_group: Hound"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group simplified to 'Scenthounds and related breeds' without section numbers, registry names, or working-trial qualifiers per Rule 5."
     },
 
     origin: {
@@ -437,10 +459,15 @@ export const basset_artesien_normand: Breed = {
           id: "scc-basset-artesien-normand-profile",
           role: "verified",
           locator: "Historique: 19th-century cross of Basset Normand (Normandy) and Basset d'Artois (Artois)"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.origin: Artois and Normandy regions, France"
         }
       ],
-      verifiedOn: "2026-11-21",
-      note: "Country (France) and historic northern French regions (Normandy and Artois) verified from FCI Nomenclature No. 34 and SCC."
+      verifiedOn: "2026-12-08",
+      note: "Country (France) and historic northern French regions (Normandy and Artois) verified across FCI Nomenclature No. 34, SCC, and The Dog API."
     },
 
     overview: {
@@ -465,11 +492,16 @@ export const basset_artesien_normand: Breed = {
           id: "skk-basset-artesien-normand-profile",
           role: "verified",
           locator: "Historik (1870s French breeding, 1966 first Swedish litter), hunting cooperation and independence"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description & breed.history: French short-legged scenthound from Basset d'Artois and Basset Normand, standardized around 1924 by Léon Verrier"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
-        "Synthesized in original prose from FCI Standard No. 34, FCI Nomenclature No. 34, SCC, and SKK."
+        "Rewritten in original prose from FCI Standard No. 34, FCI Nomenclature No. 34, SCC, SKK, and cross-checked with The Dog API."
     },
 
     physical: {
@@ -481,9 +513,9 @@ export const basset_artesien_normand: Breed = {
           locator: "IMPORTANT PROPORTIONS (5:8 height:length, 2:3 chest:height, 1:2 skull width:head length, 10:10 muzzle:skull), HEAD, EARS, BODY (xiphoid process), TAIL (alteration prohibited), LIMBS (crooked/semi-crooked forelegs with light wrist folds, oval elongated feet, spherical thighs/croup), COAT, COLOUR (tricolour / bicolour), SIZE AND WEIGHT"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
-        "All anatomical ratios, lyre-shaped foreleg rules, corkscrew ears, coat texture, colour restrictions, and tail rules follow FCI Standard No. 34."
+        "All anatomical ratios, lyre-shaped foreleg rules, corkscrew ears, coat texture, colour restrictions, and tail rules follow FCI Standard No. 34; The Dog API's generic species-wide colour list was excluded."
     },
 
     "physical.height": {
@@ -503,11 +535,16 @@ export const basset_artesien_normand: Breed = {
           id: "skk-basset-artesien-normand-profile",
           role: "verified",
           locator: "Mankhöjden är 30–36 cm."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.height.metric: 30–36 cm"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
-        "Preserved verbatim in published unit of centimetres (30 to 36 cm for both males and females, ± 1 cm tolerance) from FCI Standard No. 34, SCC, and SKK."
+        "Preserved verbatim in centimetres (30 to 36 cm for both males and females, ± 1 cm tolerance); FCI Standard No. 34, SCC, SKK, and The Dog API match identically."
     },
 
     "physical.weight": {
@@ -527,19 +564,30 @@ export const basset_artesien_normand: Breed = {
           id: "skk-basset-artesien-normand-profile",
           role: "verified",
           locator: "Vikten 15–20 kg."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.weight.metric: 15–20 kg"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
-        "Preserved verbatim in published unit of kilograms (15 to 20 kg for both males and females) from FCI Standard No. 34, SCC, and SKK."
+        "Preserved verbatim in kilograms (15 to 20 kg for both males and females); FCI Standard No. 34, SCC, SKK, and The Dog API match identically."
     },
 
     "physical.lifespanYears": {
-      reliability: "unavailable",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span: 12–15 years"
+        }
+      ],
+      verifiedOn: "2026-12-08",
       note:
-        "Neither FCI Standard No. 34, SCC, SKK, nor peer-reviewed actuarial lifespan surveys publish an official numerical lifespan range for the Basset Artésien Normand, and secondary sites cite conflicting estimates."
+        "FCI Standard No. 34, SCC, and SKK do not publish a lifespan range; 12–15 years is filled from The Dog API."
     },
 
     "physical.sheddingLevel": {
@@ -587,9 +635,14 @@ export const basset_artesien_normand: Breed = {
           id: "skk-basset-artesien-normand-profile",
           role: "verified",
           locator: "Egenskaper och mentalitet: Happy, friendly, affectionate, strong hunting persistence, good cooperation without losing independent search."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.temperament: Affectionate, calm, gentle, intelligent, friendly"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note: null
     },
 
@@ -645,7 +698,7 @@ export const basset_artesien_normand: Breed = {
           locator: "Strong hunting persistence and tracking stamina."
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note: null
     },
 
@@ -671,7 +724,7 @@ export const basset_artesien_normand: Breed = {
           locator: "Notes that in Sweden it thrives best when actively participating in hunting rather than purely as a companion"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
         "Supported by SCC apartment-adaptation guidance with explicit caveats regarding daily exercise and hunting drive."
     },
@@ -739,7 +792,7 @@ export const basset_artesien_normand: Breed = {
           locator: "Alimentation & Santé: Il est conseillé de donner deux repas par jour au basset artésien normand."
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note: "Two daily adult meals verified from SCC; puppy and senior schedules follow standard life-stage guidance."
     },
 
@@ -757,14 +810,19 @@ export const basset_artesien_normand: Breed = {
           locator: "NKU X-ray Panel (January 2025): Explicitly classifies Basset artésien normand as a chondrodysplastic breed (citing Parker et al. 2009 and Batcher et al. 2019 on FGF4 retrogenes and IVDD) excluded from standard radiographic elbow-dysplasia (ED) screening."
         },
         {
+          id: "ecvo-basset-artesien-normand-ocular-2021",
+          role: "verified",
+          locator: "ECVO Manual 2021: Known/presumed hereditary eye disorders including entropion, nictitating membrane eversion/prolapse, cataracts, and suspected autosomal-recessive PRA (>3 years)."
+        },
+        {
           id: "cfban-club-basset-artesien-normand",
           role: "verified",
           locator: "Documents section: Enquête préliminaire cécité précoce (preliminary parent-club survey on early-onset blindness)."
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
-        "Synthesizes SKK breed health documentation, NKU X-ray Panel chondrodysplasia guidance, and French parent-club ocular monitoring without naming clubs or registries in user-facing text."
+        "Synthesizes SKK breed health documentation, NKU X-ray Panel chondrodysplasia guidance, ECVO ophthalmology manual, and French parent-club ocular monitoring without naming clubs or registries in user-facing text."
     },
 
     "health.commonConditions": {
@@ -781,14 +839,19 @@ export const basset_artesien_normand: Breed = {
           locator: "Chondrodysplastic FGF4 retrogene classification referencing Batcher et al. (2019) on FGF4 retrogenes and intervertebral disc disease (IVDD)"
         },
         {
-          id: "cfban-club-basset-artesien-normand",
+          id: "ecvo-basset-artesien-normand-ocular-2021",
           role: "verified",
+          locator: "Documented/presumed hereditary ocular disorders: entropion, third-eyelid cartilage eversion, cherry eye, persistent pupillary membranes, iris cysts, pectinate ligament anomaly, cataracts, and PRA"
+        },
+        {
+          id: "cfban-club-basset-artesien-normand",
+          role: "cited",
           locator: "Preliminary breed survey on early-onset blindness (cécité précoce)"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
-        "Distinguishes kennel-club-documented clinical issues (ear/throat conditions, jaktödem) and chondrodysplastic spinal architecture from preliminary ocular monitoring and undergrowth trauma."
+        "Distinguishes kennel-club-documented clinical issues (ear/throat conditions, jaktödem), chondrodysplastic spinal architecture, and ECVO-cataloged ocular disorders from general undergrowth trauma."
     },
 
     "health.preventiveCare": {
@@ -803,6 +866,11 @@ export const basset_artesien_normand: Breed = {
           id: "nku-chondrodysplastic-ed-exclusion-2025",
           role: "cited",
           locator: "Chondrodysplastic skeletal anatomy considerations"
+        },
+        {
+          id: "ecvo-basset-artesien-normand-ocular-2021",
+          role: "cited",
+          locator: "Periodic specialist eye exams for documented ocular disorders"
         }
       ],
       verifiedOn: null,
@@ -812,6 +880,11 @@ export const basset_artesien_normand: Breed = {
     "health.recommendedScreenings": {
       reliability: "reliable_source",
       sources: [
+        {
+          id: "ecvo-basset-artesien-normand-ocular-2021",
+          role: "verified",
+          locator: "ECVO breed-specific hereditary eye disease screening guidance (entropion, cataracts, PRA)"
+        },
         {
           id: "nku-chondrodysplastic-ed-exclusion-2025",
           role: "verified",
@@ -823,9 +896,9 @@ export const basset_artesien_normand: Breed = {
           locator: "Preliminary ocular monitoring for early-onset blindness."
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
-        "Transparently notes that no single mandatory global CHIC panel exists while highlighting routine eye exams, optional CDDY/IVDD DNA testing, and NKU's exclusion of the breed from standard ED scoring."
+        "Highlights periodic veterinary ophthalmologist screening (per ECVO), optional CDDY/IVDD DNA testing, and NKU's exclusion of the breed from routine ED radiographic grading."
     },
 
     "health.dentalCare": {
@@ -897,7 +970,7 @@ export const basset_artesien_normand: Breed = {
         {
           id: "fci-basset-artesien-normand-official-standard",
           role: "verified",
-          locator: "Light wrist folds valued as a quality, straight or deformed forelegs disqualified, tail alteration for shows strictly prohibited, 15-20 kg athletic build"
+          locator: "Light wrist folds valued as a quality, straight or deformed forelegs disqualified, tail alteration prohibited, 15-20 kg athletic build"
         },
         {
           id: "scc-basset-artesien-normand-profile",
@@ -910,8 +983,8 @@ export const basset_artesien_normand: Breed = {
           locator: "1870s breeding start, characteristic lyre-shaped forelegs"
         }
       ],
-      verifiedOn: "2026-11-21",
-      note: "Verified historical, anatomical, and exhibition-rule facts."
+      verifiedOn: "2026-12-08",
+      note: "Verified historical and anatomical facts."
     },
 
     faq: {
@@ -921,6 +994,11 @@ export const basset_artesien_normand: Breed = {
           id: "fci-basset-artesien-normand-official-standard",
           role: "verified",
           locator: "Origin (France), height (30-36 cm, +/- 1 cm), weight (15-20 kg), hunting purpose"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "Lifespan (12-15 years)"
         },
         {
           id: "scc-basset-artesien-normand-profile",
@@ -933,16 +1011,21 @@ export const basset_artesien_normand: Breed = {
           locator: "Ear/throat issues and hunting pulmonary edema (jaktödem)"
         },
         {
+          id: "ecvo-basset-artesien-normand-ocular-2021",
+          role: "verified",
+          locator: "Documented hereditary ocular disorders (cataracts, entropion, PRA)"
+        },
+        {
           id: "nku-chondrodysplastic-ed-exclusion-2025",
           role: "verified",
           locator: "Chondrodysplastic long-backed build and spinal/IVDD awareness"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
-        "FAQ answers synthesize FCI Standard No. 34, SCC, SKK, and NKU veterinary documentation, transparently noting unavailable official lifespan ranges without naming clubs or registries in user-facing prose."
+        "FAQ answers synthesize FCI Standard No. 34, SCC, SKK, ECVO, NKU, and The Dog API without naming clubs or registries in user-facing prose."
     }
   },
 
-  updatedOn: "2026-11-21"
+  updatedOn: "2026-12-08"
 };

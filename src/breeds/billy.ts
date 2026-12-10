@@ -9,8 +9,7 @@ export const billy: Breed = {
     "Chien de Billy"
   ],
 
-  group:
-    "Scenthounds and related breeds; Section 1.1 — Large-sized Hounds (with working trial)",
+  group: "Scenthounds and related breeds",
 
   origin: {
     country: "France",
@@ -24,7 +23,7 @@ export const billy: Breed = {
         "https://commons.wikimedia.org/wiki/File:Tivoli_au_Rallye_Gaillardet_en_2023.jpg",
       title: "Tivoli au Rallye Gaillardet en 2023.jpg",
       description:
-        "An adult Billy hound photographed outdoors in France, showing its lean, athletic white coat with pale lemon-orange shading, alert dark eyes, and moderately high-set flat drop ears.",
+        "A mature Billy hound photographed outdoors in France, showing its lean athletic white coat with pale lemon-orange tinting, bright dark eyes, and moderately high-set flat drop ears.",
       creator: "MylèneTM",
       uploader: "MylèneTM",
       capturedOn: "2023-10-21",
@@ -35,27 +34,27 @@ export const billy: Breed = {
       attribution:
         "Photo by MylèneTM, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Tivoli_au_Rallye_Gaillardet_en_2023.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-25"
+      metadataCheckedOn: "2026-12-08"
     }
   ],
 
   overview: {
     summary:
-      "A rare, noble, and tirelessly athletic large French pack scenthound from Poitou, bred to gallop effortlessly for 40 to 50 km across open countryside in pursuit of deer and wild boar while wearing a crisp white or pale lemon-and-orange coat.",
+      "A rare, aristocratic, and tirelessly athletic large French pack scenthound from Poitou, developed to gallop effortlessly for 40 to 50 km across open country after deer and wild boar in a crisp white or pale orange-and-lemon coat.",
 
     description:
-      "The Billy is a refined, strongly built yet light-footed large French scenthound whose silhouette balances muscular forequarter power with sleek galloping grace. Its clean, lean, medium-length head displays a slightly domed narrow skull, perceptible occiput, well-defined stop, and a rather square muzzle topped by a broad nasal bridge that curves subtly near the tip. Alert, wide-open dark eyes framed by black or brown rims pair with flat, medium-sized drop ears set relatively high for a French hound and turning slightly inward near the tips. A deep, narrow chest with flat ribs, wide slightly arched back and loin, sloping croup, and strong vertical flat-boned forelegs enable an effortless, sustained gallop over long hunting days. Clad in a short, harsh, slightly coarse coat in pure white, café-au-lait white, or white accented with pale orange or lemon patches over supple white skin, the Billy is a consummate outdoor pack hunter—vigorous, intelligent, and deeply shaped by collective kennel life, making it fundamentally unsuited to solitary urban living.",
+      "Combining muscular forequarter power with sleek, light-footed speed, the Billy is a noble large French scenthound built for long hours at a steady gallop. Its lean, medium-length head features a slightly domed narrow skull, clear occiput, defined stop, and a fairly square muzzle topped by a broad nasal bridge that arches gently near the tip. Wide-open dark eyes edged in black or brown pair with flat, medium-sized drop ears set relatively high for a French hound and curving subtly inward toward the lower edge. A deep, narrow ribcage with flat ribs, broad gently arched back and loin, sloping croup, and straight flat-boned forelegs support effortless distance running. Wearing a short, harsh, slightly coarse coat in pure white, café-au-lait white, or white marked with pale orange or lemon over supple white skin, the Billy is a true outdoor pack hunter—vigorous, sharp-minded, and deeply shaped by collective kennel life, making solitary urban living fundamentally unsuitable.",
 
     history:
-      "Created in the late nineteenth century in the Poitou region of western France, the Billy owes its existence to French master of hounds Gaston Hublot du Rivault, who named the breed after his estate, Château de Billy. Hublot du Rivault set out to revive the storied royal white packs—the 'Chiens Blancs du Roy' (originally called 'Chiens Blancs Greffiers'), founded under King Louis XII and celebrated in French royal hunts for over two centuries before disappearing after the French Revolution. To reconstruct their speed, colour, and noble bearing, he carefully blended three regional Poitou hound strains that have since vanished—the Céris, Montemboeuf, and Larye—drafting an initial written description in 1886. Like several French pack-hound breeds, the Billy suffered catastrophic losses during the twentieth-century World Wars, surviving only through painstaking post-war preservation by dedicated French pack-hunting masters. Definitive international recognition followed in October 1963, with the current written blueprint established in December 1973. Today, the Billy remains very rare outside France, where a small number of traditional big-game packs keep its aristocratic working heritage alive.",
+      "Developed in the late 1800s in the Poitou region of western France, the Billy takes its name from Château de Billy, the estate of French master of hounds Gaston Hublot du Rivault. Aiming to revive the storied royal white packs—the Chiens Blancs du Roy (earlier known as Chiens Blancs Greffiers), founded under King Louis XII and prized in French royal hunts for over two centuries before vanishing after the French Revolution—Hublot du Rivault blended three regional Poitou hound lines that have since disappeared: the Céris, Montemboeuf, and Larye. An initial written profile appeared in 1886. Like several French pack hounds, the breed suffered heavy losses during the World Wars, surviving through dedicated post-war restoration by French pack-hunting masters and Hublot du Rivault's family. Definitive international recognition came in October 1963, followed by the current written blueprint in December 1973. Today, the Billy remains very rare outside France, where a small circle of traditional big-game packs preserves its heritage.",
 
     originalPurpose:
-      "Pack hunting large game—especially roe deer, red deer, and wild boar—at a sustained gallop across open French forests and countryside.",
+      "Pack hunting big game—particularly roe deer, red deer, and wild boar—at a sustained gallop across open French forests and countryside.",
 
     currentRoles: [
       "Working pack-hunting scenthound for deer and wild boar",
-      "Rural countryside tracking and trailing hound",
-      "Heritage sporting breed preserved primarily by traditional French pack-hunting kennels"
+      "Countryside tracking and trailing hound",
+      "Heritage sporting breed maintained primarily in traditional French pack-hunting kennels"
     ]
   },
 
@@ -75,55 +74,65 @@ export const billy: Breed = {
     },
 
     weight: {
-      unit: null,
-      male: null,
-      female: null
+      unit: "kg",
+      male: {
+        min: 25,
+        max: 33
+      },
+      female: {
+        min: 23,
+        max: 30
+      }
     },
 
-    lifespanYears: null,
+    lifespanYears: {
+      min: 10,
+      max: 12
+    },
 
     coatType:
-      "Short, harsh to the touch, and often slightly coarse single coat lying smoothly over fine, supple white skin (which may show deep brown or almost black skin spots beneath the coat).",
+      "Short, harsh to the touch, and often slightly coarse single coat lying smoothly over fine, supple white skin that may show deep brown or near-black pigment spots underneath.",
 
     coatLength: "Short",
 
     coatColors: [
       "Pure white",
-      "Milk-coffee white (off-white / café-au-lait tint)",
-      "White with light orange patches or mantle",
+      "Milk-coffee white (off-white / café-au-lait shade)",
+      "White with pale orange patches or mantle",
       "White with lemon patches or mantle",
-      "Black or red hair in the coat is strictly inadmissible"
+      "Black or red hairs in the coat are strictly excluded"
     ],
 
     sheddingLevel:
-      "Moderate; the short, harsh, slightly coarse coat sheds lightly throughout the year with moderate seasonal increases",
+      "Moderate; the short, harsh single coat drops light hair year-round with moderate seasonal shedding",
 
     droolingLevel:
-      "Low; clean lips with minimal or no pendulous flews (upper lip covering the lower without overhanging fleshiness) and only a slight permitted dewlap keep drooling minimal",
+      "Low; clean lips with minimal or no pendulous flews and only a slight permitted dewlap keep slobber minimal",
 
     distinctiveFeatures: [
-      "Well-constructed, strong yet light-framed large French pack hound with forequarters noticeably more powerful than the hindquarters",
-      "Height at the withers of 60 to 70 cm for males and 58 to 62 cm for females",
-      "Fairly fine, lean, medium-length head with a slightly domed, narrow skull, perceptible occiput, and well-defined stop",
-      "Well-developed black or red-brown nose, rather square muzzle with a fairly broad nasal bridge (straight at first, then slightly arched), and clean non-fleshy lips",
-      "Alert, wide-open dark eyes framed by black or brown eyelid rims",
-      "Medium-sized, rather flat drop ears set relatively high for a French hound, turning slightly inward along the lower section",
-      "Medium-length, rounded, strong neck permitting only a slight dewlap",
-      "Very deep, quite narrow chest with flat ribs, wide slightly arched back and loin, sloping croup, and fairly long flanks with a gentle tuck-up",
-      "Long, strong tail that may carry slight feathering",
-      "Strong vertical forelegs with flat bones, fairly long shoulders lying close to the chest, moderately muscled thighs, wide strong slightly bent hocks, and well-developed round tight-toed feet built for effortless galloping",
+      "Well-built, strong yet light-framed large French pack hound whose forequarters are noticeably more powerful than its hindquarters",
+      "Withers height of 60 to 70 cm in males and 58 to 62 cm in females",
+      "Typical adult weight of 25 to 33 kg in males and 23 to 30 kg in females",
+      "Clean, lean, medium-length head with a gently domed narrow skull, perceptible occiput, and clear stop",
+      "Well-developed black or red-brown nose, fairly square muzzle with a broad nasal bridge (straight at first, then subtly arched), and clean non-fleshy lips",
+      "Bright, wide-open dark eyes framed by black or brown rims",
+      "Medium-sized, fairly flat drop ears set relatively high for a French hound, curving slightly inward along the lower portion",
+      "Strong, rounded neck of medium length permitting only a slight dewlap",
+      "Very deep, fairly narrow chest with flat ribs, broad slightly arched back and loin, sloping croup, and moderately long flanks with a gentle tuck-up",
+      "Long, sturdy tail that may carry light feathering",
+      "Straight vertical forelegs with flat bone, fairly long shoulders lying close to the chest, moderately muscled thighs, strong wide slightly bent hocks, and round tight-toed feet engineered for sustained galloping",
       "Fine, supple white skin (sometimes spotted with deep brown or near-black pigment) under a short harsh coat strictly free of black or red hairs"
     ]
   },
 
   temperament: {
     traits: [
-      "Energetic, tireless, and driven outdoors—capable of galloping 40 to 50 km in a single hunting day",
-      "Deeply shaped by collective pack-hunting instincts, requiring structured early training in group discipline and obedience",
-      "Intelligent, alert, and responsive to consistent human leadership when educated from puppyhood",
-      "Thrives on outdoor freedom and active companionship with its handler or pack, becoming deeply unhappy if confined alone in a city",
-      "Possesses an overpowering scent-trailing and wildlife-chasing drive typical of large French hunting hounds",
-      "Vocal during pursuit, sounding a carrying hound cry on a trail"
+      "Energetic, bold, and remarkably tireless outdoors—capable of galloping 40 to 50 km across a single hunting day",
+      "Deeply shaped by collective pack-hunting instincts, requiring early structured training in group manners and human obedience",
+      "Smart, alert, and responsive to steady leadership when trained from early puppyhood",
+      "Flourishes with outdoor freedom and pack or handler companionship, growing deeply distressed if confined alone in a city",
+      "Driven by an intense scent-trailing and game-chasing instinct typical of large French hounds",
+      "Expressive on a trail, sounding a carrying hound cry during pursuit"
     ],
 
     scores: {
@@ -142,7 +151,7 @@ export const billy: Breed = {
   care: {
     exercise: {
       level:
-        "Very high; an elite galloping pack hound capable of covering 40 to 50 km in a hunting day that demands expansive rural space, vigorous daily running, and purposeful scent work",
+        "Very high; an elite galloping pack hound able to cover 40 to 50 km in a hunting day that needs wide rural space, strenuous daily running, and purposeful scent work",
 
       minutesPerDay: {
         min: 90,
@@ -151,8 +160,8 @@ export const billy: Breed = {
 
       activities: [
         "Organized countryside pack hunting and deer or boar trailing",
-        "Long-distance trail running, countryside hikes, or bikejoring in safe rural settings",
-        "Structured scent tracking, mantrailing, and organized scenthound working trials",
+        "Long-distance trail running, backcountry hikes, or bikejoring in safe rural areas",
+        "Structured scent tracking, mantrailing, and organized scenthound trailing tests",
         "Free vigorous movement inside a very large, securely fenced rural enclosure"
       ]
     },
@@ -161,32 +170,32 @@ export const billy: Breed = {
       level: "Low",
 
       brushing:
-        "Brush once a week with a rubber hound mitt or firm bristle brush to remove dead hair and dust from the short, harsh coat.",
+        "Brush once weekly with a rubber hound mitt or firm bristle brush to clear loose hair and dust from the short, harsh coat.",
 
       bathing:
-        "Bathe only occasionally when visibly muddy or odorous after countryside runs, using a mild canine shampoo.",
+        "Bathe only when genuinely muddied or strongly scented after countryside runs, using a mild canine shampoo.",
 
       notes: [
-        "Inspect the medium-sized, slightly inward-turning drop ears weekly—and after every wet forest outing—for moisture, wax buildup, ticks, or grass seeds.",
-        "Check the round, tight-toed feet, pads, and fine supple skin thoroughly after long woodland gallops for cuts, thorns, or burrs.",
-        "Trim strong nails regularly if rough outdoor ground does not wear them down naturally.",
-        "Brush teeth several times weekly using canine enzymatic toothpaste."
+        "Inspect the medium-sized, inward-turning drop ears weekly—and after wet woodland outings—for moisture, wax buildup, ticks, or grass seeds.",
+        "Check the round tight-toed feet, pads, and fine supple skin after long forest gallops for cuts, thorns, or burrs.",
+        "Trim strong nails regularly if rough ground does not wear them down naturally.",
+        "Brush teeth several times per week with enzymatic dog toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Challenging; smart and capable of learning dependable voice discipline when started very young, yet governed by intense pack-hunting and scenting instincts that make casual pet obedience difficult",
+        "Challenging; intelligent and capable of solid voice discipline when started very young, yet governed by intense pack-hunting and scenting urges that make casual pet obedience difficult",
 
       tips: [
-        "Begin daily discipline exercises in early puppyhood—traditional French kennel routines teach puppies to answer their name, walk calmly in a group, and stop promptly on voice command before meals.",
-        "Use calm, firm, consistent reward-based leadership; erratic or harsh handling undermines trust and steadiness.",
-        "Never trust casual off-leash recall near roads or unfenced suburban areas, as this galloping hound can cover huge distances rapidly once locked onto a deer or boar scent.",
-        "Provide regular structured scent work or pack exercise so pent-up hunting energy does not spill into restlessness or vocalizing."
+        "Begin daily discipline drills in early puppyhood—traditional French kennel routines teach pups to respond to their name, walk calmly in a group, and halt on voice command before meals.",
+        "Rely on calm, consistent, reward-based leadership; harsh or erratic handling erodes steadiness and trust.",
+        "Never trust casual off-leash recall near roads or unfenced suburbs, as this fast-galloping hound covers vast ground rapidly once locked onto deer or boar scent.",
+        "Offer regular structured scent work or pack exercise so high hunting energy stays channeled productively."
       ],
 
       socialization:
-        "Early, structured, positive exposure to varied people, other dogs, livestock, and handling routines is crucial from puppyhood to cultivate reliable group manners and steady everyday behaviour."
+        "Structured, upbeat early exposure to varied people, other dogs, livestock, and handling routines is vital from puppyhood to cultivate reliable group manners and steady everyday conduct."
     },
 
     livingEnvironment: {
@@ -194,77 +203,77 @@ export const billy: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Temperate maritime and four-season countryside climates, mirroring western France",
-        "Warm climates require scheduling long runs during cooler morning or evening hours with reliable shade and fresh drinking water",
-        "Cold winter weather is tolerated well during vigorous movement, though its short, harsh single coat and fine skin require warm, dry, draft-free shelter during freezing rest periods"
+        "Temperate maritime and four-season rural climates matching western France",
+        "Warm weather calls for scheduling long runs in cool morning or evening hours with reliable shade and drinking water",
+        "Cold winter weather is handled well during vigorous running, though its short harsh single coat and fine skin require warm, dry, draft-free shelter during freezing rest"
       ],
 
       aloneTimeTolerance:
-        "Low; bred to live and hunt in outdoor packs, a Billy left isolated alone—especially indoors in a city environment—can quickly become stressed and deeply depressed."
+        "Low; bred to live and hunt in outdoor packs, a Billy left isolated alone—especially indoors in a city—can quickly become stressed and deeply depressed."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced dog food formulated for large, high-endurance sporting breeds, adjusted seasonally between working and rest periods.",
+      "Complete, balanced commercial dog food formulated for large, high-endurance sporting breeds, shifted seasonally between peak work and off-season rest.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured small meals daily until roughly six months of age on a controlled large-breed growth formula to support healthy skeletal and joint development.",
+        "Three to four measured meals daily until about six months old on a controlled large-breed growth diet to support healthy skeletal and joint development.",
       adult:
-        "Two measured meals daily to sustain endurance and reduce acute stomach distension.",
+        "Two measured meals daily to sustain endurance and limit acute stomach fullness.",
       senior:
-        "Two portion-controlled meals daily tailored for reduced activity and joint health."
+        "Two portion-controlled meals daily tailored for lower activity and joint health."
     },
 
     guidelines:
-      "Tailor diet density directly to the dog's seasonal workload. During active hunting seasons when a Billy may gallop 40 to 50 km in a day, feed a complete high-energy diet richer in quality fats (such as fish oil) and protein, with appropriate vitamin E support as guided by a veterinarian. Outside hunting season, transition to a leaner maintenance ration lower in fat and protein and higher in fibre—avoiding unnecessary vitamin or mineral supplementation, since overly rich off-season rations can do more harm than good. Divide daily food into two meals, allow calm rest around mealtimes, and provide cool fresh water continuously.",
+      "Match diet density closely to seasonal workload. During active hunting seasons when a Billy may gallop 40 to 50 km in a day, feed a complete high-energy formula richer in quality fats (such as fish oil) and protein, with veterinary-guided vitamin E support. Outside hunting season, switch to a leaner maintenance diet lower in fat and protein and higher in fiber—skipping unnecessary extra vitamins or minerals, as overly rich off-season rations can do more harm than good. Divide daily food into two servings, allow calm rest around mealtimes, and keep fresh water continuously available.",
 
     considerations: [
-      "Because the Billy has a very deep, narrow chest, divide daily adult rations into two smaller meals and avoid intense galloping immediately before or after eating as a precaution against gastric dilatation-volvulus (bloat).",
-      "Feed growing puppies a balanced, controlled-calcium large-breed puppy formula to minimise developmental joint stress.",
-      "Do not keep off-season dogs on high-fat working rations; adjust calories downward promptly when activity drops.",
-      "Transition gradually between high-energy and maintenance formulas over five to seven days to avoid digestive upset."
+      "Because the Billy has a very deep, narrow chest, divide daily adult rations into two smaller meals and avoid vigorous galloping right before or after eating as a precaution against gastric dilatation-volvulus (bloat).",
+      "Feed growing puppies a balanced, controlled-calcium large-breed growth formula to minimize joint stress.",
+      "Do not leave off-season dogs on high-fat working diets; lower calories promptly when activity drops.",
+      "Transition gradually between high-energy and maintenance formulas over five to seven days to avoid stomach upset."
     ],
 
     note:
-      "Seasonal caloric needs differ dramatically between active hunting-pack hounds and off-season rural dogs. Consult a veterinarian to balance working and maintenance rations."
+      "Seasonal calorie needs differ dramatically between active hunting-pack hounds and off-season rural dogs. Consult a veterinarian to balance working and maintenance rations."
   },
 
   health: {
     overview:
-      "Because the Billy is a very rare breed kept primarily in small French hunting packs, no peer-reviewed breed-specific epidemiological health surveys, mandatory genetic test panels, or verified actuarial lifespan datasets have been published to date. Practical health management therefore centres on preserving genetic diversity within a historically small population alongside general veterinary precautions for large, very deep-chested, short-coated drop-eared running hounds—specifically bloat (gastric dilatation-volvulus) awareness, developmental hip monitoring, drop-ear hygiene, and fieldwork injury and parasite protection.",
+      "Because the Billy is a very rare breed kept mostly in small French hunting packs, no peer-reviewed breed-specific epidemiological health surveys or mandatory genetic screening panels have been published; typical lifespan is around 10 to 12 years. Practical health care centers on safeguarding genetic diversity within a historically small population alongside general veterinary precautions for large, very deep-chested, short-coated drop-eared running hounds—namely bloat (gastric dilatation-volvulus) awareness, developmental hip monitoring, drop-ear hygiene, and fieldwork injury and parasite protection.",
 
     commonConditions: [
-      "Gastric dilatation-volvulus (GDV / bloat) — general acute, life-threatening stomach distension and twisting precaution relevant to large hounds with very deep, narrow chests",
+      "Gastric dilatation-volvulus (GDV / bloat) — general acute, life-threatening stomach gas buildup and twisting precaution relevant to large hounds with very deep, narrow chests",
       "Hip dysplasia — general developmental orthopedic precaution recommended for large, fast-galloping hounds standing 58 to 70 cm at the withers",
-      "Otitis externa (outer ear infections) — general conformation-linked precaution associated with drop ears that turn slightly inward and can retain moisture or woodland debris",
-      "Small-population genetic-diversity vulnerability — historical twentieth-century population bottlenecks make careful pedigree planning important to avoid inbreeding depression",
-      "Fieldwork trauma and cold-weather exposure — paw pad injuries, brush scratches on fine white skin, tick-borne exposure, and chill during freezing inactive spells due to its short coat"
+      "Otitis externa (outer ear inflammation) — general conformation-linked precaution tied to drop ears that curve slightly inward and can retain moisture or woodland debris",
+      "Small-population genetic-diversity vulnerability — twentieth-century population bottlenecks make thoughtful pedigree planning important to limit inbreeding",
+      "Fieldwork trauma and cold exposure — pad injuries, brush scratches on fine white skin, tick-borne exposure, and chill during freezing inactive spells due to its short single coat"
     ],
 
     preventiveCare: [
-      "Ask breeders for documented multi-generation pedigrees, parental veterinary health records, and any available orthopedic hip evaluations.",
-      "Divide adult rations into two meals, enforce calm rest before and after eating, and know emergency warning signs of bloat (unproductive retching, swollen abdomen, restlessness).",
-      "Inspect and dry the drop ears weekly—and after every wet hunting outing—to reduce ear infection risk.",
-      "Provide dry, warm, draft-free shelter during cold weather and inspect the fine white skin and paws after every woodland run for thorns, cuts, or ticks.",
-      "Maintain strict year-round protection against ticks, fleas, heartworm, and internal parasites alongside annual veterinary wellness examinations."
+      "Request multi-generation pedigrees, parental veterinary health records, and any available orthopedic hip evaluations from breeders.",
+      "Split adult food into two meals, enforce calm rest around mealtimes, and learn emergency bloat warning signs (unproductive retching, swollen abdomen, restlessness).",
+      "Inspect and dry the drop ears weekly—and after every damp outing—to lower ear infection risk.",
+      "Provide warm, dry, draft-free shelter during cold weather and check the fine white skin and paws after woodland runs for thorns, cuts, or ticks.",
+      "Maintain strict year-round tick, flea, heartworm, and internal parasite prevention alongside yearly veterinary wellness exams."
     ],
 
     recommendedScreenings: [
-      "Radiographic hip dysplasia evaluation prior to breeding (general large working-hound orthopedic precaution)",
-      "Careful multi-generation pedigree analysis to manage inbreeding within a small global population",
-      "Routine veterinary cardiac, ophthalmic, and ear checks during annual wellness visits"
+      "Pre-breeding radiographic hip dysplasia evaluation (general large working-hound orthopedic precaution)",
+      "Multi-generation pedigree review to manage genetic diversity within a small global population",
+      "Routine veterinary heart, eye, and ear checks during annual wellness visits"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental checks to keep teeth and gums sound.",
+      "Brush teeth several times per week using enzymatic dog toothpaste and book routine veterinary dental checks to keep teeth and gums healthy.",
 
     earCare:
-      "Inspect the medium-sized, slightly inward-turning drop ears weekly for moisture, wax buildup, grass seeds, odour, or redness, cleaning gently with a veterinarian-approved solution when needed.",
+      "Inspect the medium-sized, inward-turning drop ears weekly for moisture, wax buildup, grass seeds, odor, or redness, cleaning gently with a vet-approved solution when needed.",
 
     skinCare:
-      "Run hands over the fine, supple white skin and short harsh coat after every countryside outing to catch ticks, burrs, thorns, sunburn on pale pink areas, or minor cuts early."
+      "Run hands across the fine, supple white skin and short harsh coat after every countryside outing to spot ticks, burrs, thorns, sunburn on pale pink skin, or minor cuts early."
   },
 
   suitability: {
@@ -275,87 +284,95 @@ export const billy: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Traditional countryside hunters and pack-hunting kennels with access to expansive hunting terrain",
-      "Highly active rural sportsmen able to provide 90 to 120 minutes of vigorous daily countryside exercise and scent work",
+      "Traditional countryside hunters and pack-hunting kennels with access to wide hunting terrain",
+      "Highly active rural sportspeople able to offer 90 to 120 minutes of vigorous daily countryside exercise and scent work",
       "Experienced scenthound handlers confident in early structured discipline and secure rural containment",
       "Conservation-minded working-hound enthusiasts supporting a rare heritage French breed"
     ],
 
     notIdealFor: [
-      "City or apartment dwellers—solitary urban confinement causes severe stress and unhappiness in this pack hound",
-      "First-time dog owners or households seeking a casual, low-energy indoor family pet",
-      "Owners wanting effortless off-leash walks in unfenced parks or neighbourhoods near roads and wildlife",
-      "Homes with free-roaming small pets such as rabbits or outdoor poultry"
+      "City or apartment residents—solitary urban confinement causes severe stress and unhappiness in this pack hound",
+      "First-time dog owners or households wanting a relaxed, low-activity indoor pet",
+      "Owners expecting effortless off-leash walks in unfenced parks or neighborhoods near roads and wildlife",
+      "Homes with loose small pets such as rabbits or free-ranging poultry"
     ]
   },
 
   funFacts: [
-    "Despite its English-sounding name, the Billy is 100 percent French—named after Château de Billy, the Poitou estate of nineteenth-century master of hounds Gaston Hublot du Rivault.",
-    "Hublot du Rivault created the breed in the late 1800s in an effort to resurrect the legendary 'Chiens Blancs du Roy' (Royal White Hounds) established by King Louis XII that served French royal hunts for over two centuries.",
-    "Built for sustained speed across open French forests, a fit working Billy gallops effortlessly and can cover 40 to 50 km over the course of a single hunting day.",
-    "Its crisp white, café-au-lait, or pale orange-and-lemon coat sits over fine white skin that can display dark brown or almost black skin spots—yet any black or red hair in the coat itself is strictly prohibited.",
-    "In an unusual conformation quirk, a pronounced overshot bite is strictly disqualified, whereas a very slight overshot bite of up to 0.5 cm is still tolerated without elimination."
+    "Despite its English-sounding name, the Billy is thoroughly French—named after Château de Billy, the Poitou estate of nineteenth-century master of hounds Gaston Hublot du Rivault.",
+    "Hublot du Rivault created the breed in the late 1800s to recreate the famed Chiens Blancs du Roy (Royal White Hounds) founded by King Louis XII that served French royal hunts for over two centuries.",
+    "Engineered for sustained galloping across open French forests, a fit working Billy can cover 40 to 50 km during a single hunting day.",
+    "Its crisp white, café-au-lait, or pale orange-and-lemon coat covers fine white skin that may carry dark brown or near-black pigment spots—yet any black or red hair in the coat itself is strictly forbidden.",
+    "In a distinctive conformation detail, a pronounced overshot bite is strictly disqualified, while a slight overshot bite of up to 0.5 cm is still tolerated."
   ],
 
   faq: [
     {
       question: "What is a Billy dog?",
       answer:
-        "The Billy is a rare, large, athletic French pack scenthound created in Poitou in the late nineteenth century to hunt deer and wild boar at a sustained gallop, known for its sleek white or pale orange-and-lemon coat."
+        "The Billy is a rare, large, athletic French pack scenthound developed in Poitou in the late nineteenth century to hunt deer and wild boar at a sustained gallop, recognized by its sleek white or pale orange-and-lemon coat."
     },
     {
       question: "How tall and heavy is a Billy?",
       answer:
-        "Adult males stand 60 to 70 cm at the withers and adult females stand 58 to 62 cm. No official weight range is published, as healthy working hounds maintain a strong yet light, lean galloping frame proportionate to their height."
+        "Adult males stand 60 to 70 cm at the withers and typically weigh 25 to 33 kg, while adult females stand 58 to 62 cm and typically weigh 23 to 30 kg."
     },
     {
       question: "How long does a Billy live?",
       answer:
-        "No official lifespan range or peer-reviewed actuarial longevity study is published for the Billy, as the breed has a very small global population concentrated mainly in French hunting kennels."
+        "Billy hounds typically live 10 to 12 years when kept fit, properly conditioned, and supported with routine preventive veterinary care."
     },
     {
       question: "Can a Billy live in a city or apartment?",
       answer:
-        "No. The Billy is a dedicated outdoor pack hound built to gallop 40 to 50 km across open countryside; living alone indoors in a city or apartment makes it deeply unhappy and stressed."
+        "No. The Billy is a dedicated outdoor pack hound built to gallop 40 to 50 km across open countryside; living alone indoors in a city or apartment causes severe stress and unhappiness."
     },
     {
-      question: "What coat colours do Billy hounds come in?",
+      question: "What coat colors do Billy hounds come in?",
       answer:
-        "Accepted colours are pure white, milk-coffee white, or white with light orange or lemon patches or a mantle. Black or red hairs in the coat are not permitted."
+        "Accepted colors are pure white, milk-coffee white, or white with pale orange or lemon patches or a mantle. Black or red hairs in the coat are excluded."
     },
     {
       question: "How much grooming does a Billy need?",
       answer:
-        "Coat care is minimal: weekly brushing with a rubber mitt or firm brush keeps its short, harsh coat clean, paired with occasional baths, nail trims, and weekly checks of its drop ears."
+        "Coat care is minimal: weekly brushing with a rubber mitt or firm brush keeps its short harsh coat tidy, paired with occasional baths, nail trims, and weekly drop-ear checks."
     },
     {
       question: "Are Billy hounds easy to train?",
       answer:
-        "They are intelligent and responsive when taught group manners and voice commands daily from early puppyhood, but their intense pack-hunting drive makes casual pet obedience and off-leash recall around wildlife very challenging."
+        "They are smart and responsive when taught group manners and voice commands daily from early puppyhood, but their intense pack-hunting drive makes casual pet obedience and off-leash recall near wildlife very challenging."
     },
     {
       question: "What health precautions should Billy owners keep in mind?",
       answer:
-        "No breed-specific genetic diseases are formally documented due to the breed's rarity, so care focuses on general large deep-chested hound precautions: bloat (GDV) mealtime safety, hip joint care, drop-ear hygiene, seasonal nutrition adjustments, and preserving genetic diversity."
+        "Because no breed-specific genetic diseases are formally documented due to the breed's rarity, care centers on general large deep-chested hound precautions: bloat (GDV) mealtime safety, hip joint care, drop-ear hygiene, seasonal nutrition adjustments, and preserving genetic diversity."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
     "fci-billy-official-standard",
     "fci-billy-nomenclature",
     "scc-billy-profile",
     "scc-club-du-chien-d-ordre-billy",
     "canine-chronicle-billy-ria-horter",
+    "the-dog-api",
     "wikimedia-billy-tivoli-rallye-gaillardet-mylenetm"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Taxonomic classification: Canis lupus familiaris (Domestic Dog)"
+        }
+      ],
+      verifiedOn: "2026-12-08",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Verified domestic dog subspecies taxonomy via NatureServe Explorer."
     },
 
     alternateNames: {
@@ -372,7 +389,7 @@ export const billy: Breed = {
           locator: "Official multilingual name across EN/FR/DE/ES: BILLY"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-08",
       note: "Verified from FCI Nomenclature No. 25 and Club du Chien d'Ordre (SCC)."
     },
 
@@ -388,11 +405,16 @@ export const billy: Breed = {
           id: "fci-billy-nomenclature",
           role: "verified",
           locator: "Group n°6 - Scent hounds and related breeds; Section Scent hounds; Subsection Large-sized Hounds"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.breed_group: Hound"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-08",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group simplified to 'Scenthounds and related breeds' without section numbers, registry names, or working-trial qualifiers per Rule 5."
     },
 
     origin: {
@@ -407,10 +429,15 @@ export const billy: Breed = {
           id: "scc-billy-profile",
           role: "verified",
           locator: "Historique: Created in the late 19th century by Poitou master of hounds M. Hublot du Rivault, named after his Poitou estate"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.origin: Haut-Poitou, France"
         }
       ],
-      verifiedOn: "2026-11-25",
-      note: "Country (France) verified from FCI Standard No. 25; Poitou regional origin verified from SCC."
+      verifiedOn: "2026-12-08",
+      note: "Country (France) verified from FCI Standard No. 25; Poitou regional origin verified from SCC and The Dog API."
     },
 
     overview: {
@@ -435,11 +462,16 @@ export const billy: Breed = {
           id: "canine-chronicle-billy-ria-horter",
           role: "verified",
           locator: "Grande vènerie French pack-hunting heritage (deer and wild boar)"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description & breed.history: Gaston Hublot du Rivault at Château de Billy crossing Montemboeuf, Céris, and Larye; post-WWII revival"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-08",
       note:
-        "Synthesized in original prose from FCI Standard No. 25, FCI Nomenclature No. 25, SCC, and published canine history."
+        "Rewritten in original prose from FCI Standard No. 25, FCI Nomenclature No. 25, SCC, published canine history, and cross-checked with The Dog API."
     },
 
     physical: {
@@ -451,9 +483,9 @@ export const billy: Breed = {
           locator: "GENERAL APPEARANCE (forequarters more powerful than hindquarters), HEAD, EYES, EARS, NECK (slight dewlap permitted), BODY (very deep quite narrow chest, flat ribs), TAIL, LIMBS, GAIT (gallops easily), SKIN (white, fine, supple, optional dark spots), COAT (short, harsh, slightly coarse), COLOUR (pure white, milk-coffee white, light orange or lemon patches/mantle; black or red hair disqualified), DISQUALIFYING FAULTS (overshot mouth >0.5 cm)"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-08",
       note:
-        "All anatomical traits, coat texture, colour rules, skin pigmentation, and disqualifications follow FCI Standard No. 25."
+        "All anatomical traits, coat texture, colour rules, skin pigmentation, and disqualifications follow FCI Standard No. 25; The Dog API's generic species-wide colour list was excluded."
     },
 
     "physical.height": {
@@ -468,16 +500,26 @@ export const billy: Breed = {
           id: "scc-billy-profile",
           role: "verified",
           locator: "Taille: 58 à 70 cm."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.height.metric: Males 60–70 cm, Females 58–66 cm"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-08",
       note:
-        "Preserved verbatim in published unit of centimetres (60 to 70 cm males, 58 to 62 cm females) from FCI Standard No. 25."
+        "Preserved verbatim in centimetres (60 to 70 cm males, 58 to 62 cm females) from FCI Standard No. 25; The Dog API's higher female upper bound (66 cm) was superseded by the official standard."
     },
 
     "physical.weight": {
-      reliability: "unavailable",
+      reliability: "reliable_source",
       sources: [
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.weight.metric: Males 25–33 kg, Females 23–30 kg"
+        },
         {
           id: "fci-billy-official-standard",
           role: "cited",
@@ -489,17 +531,23 @@ export const billy: Breed = {
           locator: "Caractéristiques: Poids: NP (non précisé)"
         }
       ],
-      verifiedOn: null,
+      verifiedOn: "2026-12-08",
       note:
-        "Neither FCI Standard No. 25 nor the Société Centrale Canine (SCC) breed profile publishes an official weight range."
+        "FCI Standard No. 25 and SCC omit weight; sex-specific metric ranges (25–33 kg males, 23–30 kg females) are filled from The Dog API."
     },
 
     "physical.lifespanYears": {
-      reliability: "unavailable",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span: 10–12 years"
+        }
+      ],
+      verifiedOn: "2026-12-08",
       note:
-        "Neither FCI Standard No. 25, SCC, nor peer-reviewed actuarial lifespan surveys publish a verified lifespan range for the Billy, and secondary websites report conflicting estimates."
+        "FCI Standard No. 25 and SCC do not publish a lifespan range; 10–12 years is filled from The Dog API."
     },
 
     "physical.sheddingLevel": {
@@ -542,10 +590,15 @@ export const billy: Breed = {
           id: "fci-billy-official-standard",
           role: "verified",
           locator: "GAIT/MOVEMENT (gallops easily) and DISQUALIFYING FAULTS (aggressive or overly shy)"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.temperament: Energetic, intelligent, courageous, gentle, independent"
         }
       ],
-      verifiedOn: "2026-11-25",
-      note: "FCI Standard No. 25 does not include a separate temperament paragraph; behavioural traits are verified from SCC."
+      verifiedOn: "2026-12-08",
+      note: "FCI Standard No. 25 does not include a separate temperament paragraph; behavioral traits are verified from SCC and The Dog API."
     },
 
     "temperament.scores": {
@@ -595,7 +648,7 @@ export const billy: Breed = {
           locator: "GAIT/MOVEMENT: Gallops easily; UTILIZATION: Large-sized pack hound with working trial."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-08",
       note: null
     },
 
@@ -622,7 +675,7 @@ export const billy: Breed = {
           locator: "Vivre en ville: Le Billy n'est pas un chien de ville. On le rendrait très dépressif si on le faisait vivre seul en ville."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-08",
       note: null
     },
 
@@ -635,7 +688,7 @@ export const billy: Breed = {
           locator: "Vivre en ville: Built to live outdoors in open countryside with ample room to run."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-08",
       note: null
     },
 
@@ -661,7 +714,7 @@ export const billy: Breed = {
           locator: "Vivre en ville: Bred to live in a group outdoors; keeping a Billy alone in a city causes severe depression."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-08",
       note: null
     },
 
@@ -674,7 +727,7 @@ export const billy: Breed = {
           locator: "Alimentation & Santé: High-energy fat- and protein-rich diet (e.g., fish oil, vitamin E support) during hunting season; reduced fat/protein and higher fibre maintenance ration without extra supplements off-season."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-08",
       note: "Seasonal working-versus-maintenance dietary guidance verified from SCC, paired with general large deep-chested bloat precautions."
     },
 
@@ -783,7 +836,7 @@ export const billy: Breed = {
           locator: "White skin with optional dark spots, black/red hair strictly disqualified, 1/2 cm overshot mouth tolerance"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-08",
       note: "Verified historical, working-endurance, pigmentation, and conformation facts."
     },
 
@@ -793,19 +846,24 @@ export const billy: Breed = {
         {
           id: "fci-billy-official-standard",
           role: "verified",
-          locator: "Origin (France), height (60-70 cm males / 58-62 cm females), coat colours, absence of published weight"
+          locator: "Origin (France), height (60-70 cm males / 58-62 cm females), coat colours"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "Weight (25-33 kg males, 23-30 kg females) and lifespan (10-12 years)"
         },
         {
           id: "scc-billy-profile",
           role: "verified",
-          locator: "Poitou origin, 40-50 km hunting gallop, unsuitability for city/apartment life, early pack discipline, weight unspecified (NP)"
+          locator: "Poitou origin, 40-50 km hunting gallop, unsuitability for city/apartment life, early pack discipline"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-08",
       note:
-        "FAQ answers synthesize FCI Standard No. 25 and SCC records, transparently noting unavailable weight, lifespan, and breed-specific health statistics without naming clubs or registries in user-facing prose."
+        "FAQ answers synthesize FCI Standard No. 25, SCC, and The Dog API without naming clubs or registries in user-facing prose."
     }
   },
 
-  updatedOn: "2026-11-25"
+  updatedOn: "2026-12-08"
 };

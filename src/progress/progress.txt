@@ -238,14 +238,14 @@
 235:serbian_hound - CG
 236:styrian_coarse-haired_hound - CG
 237:keeshond - CG
+238:east_siberian_laika - CG
+239:basset_artesien_normand - CG
+240:irish_wolfhound - CG
+241:burgos_pointer - CG
+242:billy - CG
 
-238:east_siberian_laika - CR
+243:newfoundland - CR
 
-239:basset_artesien_normand - C
-240:irish_wolfhound - C
-241:burgos_pointer - C
-242:billy - C
-243:newfoundland - C
 244:australian_terrier - C
 245:austrian_black_and_tan_hound - C
 246:cavalier_king_charles_spaniel - C
@@ -302,12 +302,12 @@
 297:bluetick_coonhound - C
 298:havanese - C
 299:bergamasco_shepherd - C
+300:american_water_spaniel - C
+301:jagdterrier - C
+302:vizsla - C
 
-300:american_water_spaniel - R
+303:tibetan_mastiff - R
 
-301:jagdterrier
-302:vizsla
-303:tibetan_mastiff
 304:slovensky_kopov
 305:english_mastiff
 306:bleu_de_gascogne,_petit

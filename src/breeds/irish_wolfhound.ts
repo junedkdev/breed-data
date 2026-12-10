@@ -7,13 +7,13 @@ export const irish_wolfhound: Breed = {
 
   alternateNames: [
     "Cú Faoil",
+    "Irish Wolf Dog",
     "Wolfhound",
     "Lévrier Irlandais",
     "Irischer Wolfshund"
   ],
 
-  group:
-    "Sighthounds; Section 2 — Rough-haired Sighthounds (without working trial; also classified in the Hound group)",
+  group: "Sighthounds",
 
   origin: {
     country: "Ireland",
@@ -27,7 +27,7 @@ export const irish_wolfhound: Breed = {
         "https://commons.wikimedia.org/wiki/File:Irish_Wolfhound_brindle_1.jpg",
       title: "Irish Wolfhound brindle 1.jpg",
       description:
-        "An adult brindle male Irish Wolfhound standing outdoors, clearly showing its commanding giant sighthound build, rough harsh coat, arched loin, and deep chest.",
+        "A mature brindle male Irish Wolfhound standing outdoors, displaying its towering sighthound outline, harsh rough coat, arched loin, and remarkably deep chest.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2020-08-23",
@@ -38,7 +38,7 @@ export const irish_wolfhound: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Irish_Wolfhound_brindle_1.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-21"
+      metadataCheckedOn: "2026-12-08"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Irish_Wolfhound.jpg",
@@ -46,7 +46,7 @@ export const irish_wolfhound: Breed = {
         "https://commons.wikimedia.org/wiki/File:Irish_Wolfhound.jpg",
       title: "Irish Wolfhound.jpg",
       description:
-        "An Irish Wolfhound outdoors, highlighting its long noble head carried high, wiry eyebrows and underjaw beard, dark oval eyes, and small rose-shaped ears.",
+        "An Irish Wolfhound outdoors, showing its long proud head, wiry eyebrows and jaw beard, dark oval eyes, and small folded rose ears.",
       creator: "D.Schoen",
       uploader: "Connection reset by peer",
       capturedOn: "2007-09-02",
@@ -57,28 +57,28 @@ export const irish_wolfhound: Breed = {
       attribution:
         "Photo by D.Schoen, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Irish_Wolfhound.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-21"
+      metadataCheckedOn: "2026-12-08"
     }
   ],
 
   overview: {
     summary:
-      "The tallest of all sighthounds and a towering yet deeply serene Irish giant, uniting rough-coated athletic grace and historic wolf-coursing power with a famously gentle, patient, and dignified home temperament.",
+      "The tallest of all sighthounds and a towering yet deeply serene Irish giant, blending rough-coated athletic grace and historic wolf-coursing strength with a famously gentle, quiet, and dignified home nature.",
 
     description:
-      "The Irish Wolfhound is a commanding, colossal rough-coated sighthound built on the graceful, aerodynamic lines of a Greyhound—combining immense height and substantial muscle with effortless speed and agility rather than heavy mastiff bulk. Its long, level head is carried proudly atop a strong, muscular, dewlap-free arched neck, featuring dark oval eyes beneath wiry eyebrows, a coarse underjaw beard, a black nose and lips, and small, fine velvet rose ears folded neatly back. A remarkably deep chest, broad breast, long back, arched loins, and well-tucked belly flow into long, heavily boned straight forelegs and powerful hindquarters that drive an easy, ground-covering stride. Cloaked in a harsh, rough weatherproof coat in shades of grey, brindle, red, black, fawn, wheaten, or pure white, the Irish Wolfhound belies its intimidating size indoors: calm, sweet-natured, quiet, and devoted to its household, it embodies the classic 'gentle giant'—though its keen sighthound instinct to chase swift movement outdoors never fully sleeps.",
+      "Built on the sleek, sweeping lines of a Greyhound scaled to colossal proportions, the Irish Wolfhound pairs immense height and powerful muscle with agile, ground-covering speed rather than ponderous mastiff bulk. Its long, level head sits high on a strong, arched, dewlap-free neck, accented by dark oval eyes beneath wiry brows, a rough underjaw beard, black nose and lips, and small velvet rose ears folded neatly back. A remarkably deep chest, broad breast, long back, arched muscular loins, and tucked belly transition into heavily boned straight forelegs and driving hindquarters. Dressed in a harsh, weatherproof coat in grey, brindle, red, black, fawn, wheaten, or pure white, the Irish Wolfhound contrasts sharply with its formidable outline once indoors: calm, warm, quiet, and devoted to its people, it epitomizes the gentle giant—even though its keen sighthound urge to chase distant motion outdoors remains alive.",
 
     history:
-      "Few breeds boast a documented heritage as ancient as the Irish Wolfhound. Bred by Celtic peoples in Ireland to course wolves, Irish elk, and large game—and even to pull combatants from chariots in early warfare—giant Irish hounds entered recorded history in 391 AD, when Roman consul Quintus Aurelius Symmachus wrote of the astonishment in Rome upon receiving seven Irish hounds as a gift. Prized across medieval Europe as royal diplomatic presents, their numbers collapsed after wolves were hunted to extinction in Ireland by the late eighteenth century, compounded by widespread famine in the 1840s. By the mid-nineteenth century, the ancient breed stood on the brink of vanishing entirely. Beginning in 1862, Scottish army officer Captain George Augustus Graham dedicated decades to reviving the type by locating the last surviving Irish strains and carefully outcrossing them with Scottish Deerhounds, Great Danes, Borzois, and a Tibetan Mastiff-type wolfdog before line-breeding back to traditional form. The first formal breed description appeared in 1885, followed by international recognition in the mid-twentieth century. Today, the Irish Wolfhound is treasured worldwide as a serene family companion and lure-coursing athlete.",
+      "Few dog breeds trace a recorded history as deep as the Irish Wolfhound. Bred by Celtic peoples in Ireland to course wolves, wild boar, and deer—and woven into the legends of Ireland's early kings—giant Irish hounds entered written history in 391 AD when Roman consul Quintus Aurelius Symmachus described Rome's amazement upon receiving seven Irish hounds as a gift. Treasured as royal diplomatic presents across medieval Europe, their numbers dwindled dramatically after wolves disappeared from Ireland by the late 1700s, worsened by the Irish famine of the 1840s. By the 1860s the ancient breed stood near extinction. Starting in 1862, Scottish army officer Captain George Augustus Graham spent decades restoring the breed by gathering the last Irish bloodlines and outcrossing carefully with Scottish Deerhounds, Great Danes, Borzois, and a Tibetan Mastiff-type wolfdog before line-breeding back to classic type. The first formal breed description appeared in 1885, international recognition followed in 1955, and Ireland later granted the breed official heritage status. Today it is admired worldwide as a serene family companion and lure-coursing athlete.",
 
     originalPurpose:
-      "Coursing and bringing down wolves and large game by sight across Ireland, while also serving historically as a battlefield war hound and estate guardian.",
+      "Coursing and bringing down wolves, wild boar, and deer by sight across Ireland, while also serving historically as a battlefield war hound and estate guardian.",
 
     currentRoles: [
-      "Serene, devoted family companion",
-      "Lure-coursing and sighthound-sports competitor",
+      "Calm, devoted family companion",
+      "Lure-coursing and sighthound-sport athlete",
       "Therapy dog",
-      "Deterrent household presence through imposing stature"
+      "Imposing visual deterrent around the home"
     ]
   },
 
@@ -115,13 +115,13 @@ export const irish_wolfhound: Breed = {
     },
 
     coatType:
-      "Rough, hard, wiry weatherproof coat covering the body, legs, and head, growing especially long and wiry over the eyes (eyebrows) and under the jaw (beard).",
+      "Rough, hard, wiry weather-resistant coat across the body, legs, and head, growing particularly long and wiry over the eyes (eyebrows) and beneath the jaw (beard).",
 
     coatLength: "Medium",
 
     coatColors: [
       "Grey and steel grey",
-      "Brindle (from light to dark black-brindle)",
+      "Brindle (from pale to dark black-brindle)",
       "Red and wheaten",
       "Fawn",
       "Black",
@@ -129,34 +129,34 @@ export const irish_wolfhound: Breed = {
     ],
 
     sheddingLevel:
-      "Moderate; the harsh, wiry coat sheds moderately throughout the year and benefits from regular brushing and periodic hand-stripping of dead hair",
+      "Moderate; the harsh wiry coat sheds moderately throughout the year and benefits from regular brushing and twice-yearly hand-stripping of dead hair",
 
     droolingLevel:
-      "Low; tight black lips and a strong, arched neck completely free of dewlap or loose throat skin keep drooling minimal, though the wiry beard easily drips water after drinking",
+      "Low; tight black lips and a clean, dewlap-free arched neck keep slobber minimal, though the wiry beard drips water after drinking",
 
     distinctiveFeatures: [
-      "Tallest of all coursing sighthounds, pairing colossal height and commanding presence with graceful, muscular Greyhound-like symmetry",
-      "Minimum height at the withers of 79 cm for males (desired average 81 to 86 cm) and 71 cm for females, with no formal upper height limit",
-      "Minimum expected weight of 54.5 kg for a 79 cm male and 40.5 kg for a 71 cm female, scaling proportionally upward with greater height",
-      "Long, level head carried high with a barely raised brow, minimal indentation between the eyes, a moderately pointed muzzle, black nose and lips, and a complete scissor bite",
-      "Dark, full, elliptical oval eyes framed by black rims and long, wiry eyebrows",
-      "Small, fine velvet-textured rose-shaped ears carried folded back like a Greyhound's",
-      "Rather long, very strong, muscular, well-arched neck completely free of dewlap or loose throat skin",
-      "Very deep chest, wide breast, long back, arched muscular loins, great breadth across the hips, and well-drawn-up belly",
-      "Long, slightly curved, well-coated tail of moderate thickness carried low with a gentle upward sweep near the tip",
+      "Tallest of all coursing sighthounds, uniting colossal stature and commanding presence with graceful, muscular Greyhound-like symmetry",
+      "Minimum withers height of 79 cm for males (desired average 81 to 86 cm) and 71 cm for females, with no upper height limit",
+      "Minimum expected weight of 54.5 kg for a 79 cm male and 40.5 kg for a 71 cm female, rising proportionally with height",
+      "Long, level head held proudly with a barely raised brow, slight indentation between the eyes, moderately pointed muzzle, black nose and lips, and a complete scissor bite",
+      "Dark, full, elliptical oval eyes framed by black rims and long wiry eyebrows",
+      "Small, fine velvet-textured rose ears folded back like a Greyhound's",
+      "Long, very strong, muscular arched neck completely free of dewlap or loose throat skin",
+      "Very deep chest, wide breast, long back, arched muscular loins, broad hips, and well-tucked belly",
+      "Long, slightly curved, well-coated tail of moderate thickness carried low with a gentle upward curve near the tip",
       "Heavily boned straight forelegs, long muscular thighs and second thighs, well-let-down hocks, and moderately large round feet with arched closed toes and strong curved nails"
     ]
   },
 
   temperament: {
     traits: [
-      "Calm, dignified, gentle, and sweet-tempered indoors",
-      "Deeply devoted, loyal, and affectionate toward its human family",
-      "Remarkably quiet at home, rarely barking without good reason",
-      "Kind, patient, and tolerant around people, making a poor aggressive guard dog despite its intimidating presence",
-      "Sensitive and responsive to gentle guidance rather than harsh handling",
-      "Good-natured with respectful children, though its massive frame and swinging tail can easily bump toddlers unintentionally",
-      "Retains a powerful sighthound chasing instinct outdoors toward fleeing rabbits, wildlife, or small running animals"
+      "Serene, dignified, gentle, and sweet-natured indoors",
+      "Deeply loyal, warm, and devoted to its household",
+      "Notably quiet around the house, rarely barking without cause",
+      "Friendly, kind, and patient with people, making a poor aggressive guard dog despite its towering frame",
+      "Emotionally sensitive and responsive to calm, encouraging guidance rather than harsh reprimands",
+      "Gentle with respectful children, though its massive body and long tail can accidentally knock over toddlers",
+      "Retains a swift sighthound chasing instinct outdoors toward fleeing rabbits, wildlife, or running small animals"
     ],
 
     scores: {
@@ -175,7 +175,7 @@ export const irish_wolfhound: Breed = {
   care: {
     exercise: {
       level:
-        "Moderate; calm and lounging indoors, adult Irish Wolfhounds need generous daily walks and safe opportunities to stretch their long strides in large fenced spaces—while puppies require strict exercise moderation to protect developing giant joints",
+        "Moderate; relaxed indoors, adult Irish Wolfhounds need steady daily walks and room to stretch their stride in spacious fenced areas—while growing puppies need careful exercise moderation to protect developing giant joints",
 
       minutesPerDay: {
         min: 60,
@@ -183,10 +183,10 @@ export const irish_wolfhound: Breed = {
       },
 
       activities: [
-        "Long, steady daily walks on a sturdy leash across level ground or open countryside",
+        "Steady daily leash walks over level countryside or open trails",
         "Occasional free galloping inside a very large, securely fenced paddock or yard",
         "Lure coursing and sighthound straight-racing for fit, fully mature adults",
-        "Calm obedience, therapy-dog visits, and mental enrichment"
+        "Calm obedience work, therapy visits, and gentle mental enrichment"
       ]
     },
 
@@ -194,32 +194,32 @@ export const irish_wolfhound: Breed = {
       level: "Moderate",
 
       brushing:
-        "Brush thoroughly once or twice weekly with a stiff bristle brush and metal comb to remove dead wiry hair and prevent mats in the beard, eyebrows, and leg furnishings, hand-stripping dead coat twice a year if desired.",
+        "Brush thoroughly once or twice weekly using a stiff bristle brush and metal comb to clear dead wiry hair and prevent tangles in the beard, brows, and leg furnishings, hand-stripping dead coat twice yearly if desired.",
 
       bathing:
-        "Bathe only occasionally when visibly soiled using a mild canine shampoo; wipe the wiry beard clean after meals and drinking.",
+        "Bathe only when genuinely dirty using a gentle dog shampoo; wipe the wiry beard clean after meals and drinking.",
 
       notes: [
-        "Provide thick, supportive orthopaedic bedding to prevent painful pressure sores and elbow calluses on bony giant joints.",
-        "Inspect the small rose ears weekly for wax buildup or debris.",
-        "Keep the strong, curved nails trimmed regularly so the round feet stay properly aligned under giant body weight.",
-        "Brush teeth several times weekly using canine enzymatic toothpaste."
+        "Provide thick, supportive orthopedic bedding to prevent painful pressure sores and elbow calluses on bony giant joints.",
+        "Check the small rose ears weekly for wax buildup or debris.",
+        "Keep strong curved nails trimmed regularly so the round feet support giant body weight evenly.",
+        "Brush teeth several times per week with dog-safe enzymatic toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Moderate; eager to please and gentle-natured, though somewhat slower and more deliberate in responding to repetitive obedience drills than herding breeds—early leash manners are vital before the dog reaches giant size",
+        "Moderate; gentle and eager to please, though more deliberate in responding to repetitive drills than herding breeds—early leash manners are vital before the dog reaches full giant size",
 
       tips: [
-        "Begin loose-leash walking, polite greeting, and calm handling training immediately in puppyhood while the dog is still small enough to guide effortlessly.",
-        "Use warm, patient, reward-based methods with calm praise and food rewards; harsh scolding hurts this emotionally sensitive giant.",
-        "Never trust off-leash recall near unfenced roads or open wildlife areas—when a sighthound spots swift distant movement, coursing instinct can override verbal commands in seconds.",
-        "Practice calm counter-manners early, as an adult Irish Wolfhound can effortlessly reach kitchen countertops without even standing on its hind legs."
+        "Start loose-leash walking, polite greetings, and calm handling immediately in puppyhood while the dog is still easy to guide.",
+        "Use warm, patient, reward-based training with praise and food rewards; harsh corrections upset this sensitive giant.",
+        "Never assume reliable off-leash recall near unfenced roads or open wildlife country—coursing instinct can override verbal commands in seconds when distant movement flashes past.",
+        "Teach polite kitchen boundaries early, since an adult Irish Wolfhound can easily reach counters without lifting a paw."
       ],
 
       socialization:
-        "Early, calm, positive exposure to varied people, friendly dogs, slippery indoor floors, vehicles, and veterinary clinics builds a composed, easily handled giant adult."
+        "Calm, positive early exposure to diverse people, friendly dogs, slick indoor flooring, cars, and veterinary visits builds a poised, easy-to-handle giant adult."
     },
 
     livingEnvironment: {
@@ -227,81 +227,81 @@ export const irish_wolfhound: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Cool and temperate maritime climates, mirroring Ireland's damp, breezy weather where its rough wiry coat provides dependable protection",
-        "Cold winters are handled comfortably during active walks, though dry, draft-free indoor resting space with thick bedding is essential",
-        "Hot, humid summer weather requires shifting exercise to cool early-morning or evening hours with air-conditioned indoor rest and plenty of fresh water"
+        "Cool and temperate maritime climates resembling Ireland's damp, breezy weather, where its rough wiry coat protects well",
+        "Cold winters are handled comfortably on active walks, though dry, draft-free indoor resting space with thick bedding is essential",
+        "Hot, humid summers require moving exercise to cool dawn or dusk hours with air-conditioned indoor rest and plenty of fresh water"
       ],
 
       aloneTimeTolerance:
-        "Moderate; serene and content napping indoors once exercised, though deeply attached to its family and unhappy if isolated outside in a kennel away from household company."
+        "Moderate; calm and content napping indoors once exercised, though deeply people-bonded and unhappy if isolated outdoors away from family company."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced giant-breed dog food, strictly using a controlled-calcium, moderate-calorie large/giant-breed puppy diet during rapid growth.",
+      "Complete, balanced commercial giant-breed dog food, strictly using a controlled-calcium, moderate-calorie large/giant-breed growth diet during puppyhood.",
 
     feedingFrequency: {
       puppy:
         "Three to four measured meals daily during rapid skeletal growth, carefully moderated so puppies grow slowly and leanly without joint overload.",
       adult:
-        "Two (or three) measured smaller meals daily to support steady energy and help reduce acute stomach distension.",
+        "Two (or three) measured smaller meals daily to support steady energy and help lower acute stomach distension risk.",
       senior:
-        "Two portion-controlled meals daily tailored for older giant-breed cardiac, joint, and metabolic support."
+        "Two portion-controlled meals daily tuned for older giant-breed heart, joint, and metabolic care."
     },
 
     guidelines:
-      "Measure every meal accurately—avoid overfeeding puppies in pursuit of maximum height, because excessive growth rates heighten developmental bone and elbow disorders. Keep mature adults lean and athletically muscled with ribs easily felt beneath the rough coat. Divide daily food into at least two smaller meals, enforce strict calm rest for an hour before and after eating, and keep clean water freely available without encouraging rapid gulping right after intense running.",
+      "Measure every meal accurately and avoid overfeeding puppies in pursuit of rapid height, since accelerated growth raises developmental bone and elbow risks. Keep mature adults lean and athletically muscled with ribs easy to feel under the rough coat. Split daily rations into at least two smaller meals, enforce calm rest for an hour before and after eating, and keep clean water available without encouraging rapid gulping right after hard running.",
 
     considerations: [
-      "Because Irish Wolfhounds are among the highest-risk giant breeds for life-threatening gastric dilatation-volvulus (GDV / bloat), divide daily rations into two or more meals, restrict vigorous running around mealtimes, and discuss prophylactic gastropexy with a veterinarian.",
-      "Feed growing puppies a balanced giant-breed growth diet with controlled calcium and phosphorus—never add unprescribed calcium supplements.",
-      "Avoid high-impact jumping, long forced runs, or repetitive stair climbing until growth plates close around 18 to 24 months of age.",
-      "Transition gradually between diet formulas over five to seven days to avoid digestive upset."
+      "Because Irish Wolfhounds rank among the highest-risk giant breeds for life-threatening gastric dilatation-volvulus (GDV / bloat), split daily food into two or more meals, restrict hard running around meals, and discuss preventive gastropexy with a veterinarian.",
+      "Feed puppies a balanced giant-breed growth diet with controlled calcium and phosphorus—never add unprescribed calcium supplements.",
+      "Avoid high-impact jumping, forced distance running, or repetitive stairs until growth plates close around 18 to 24 months old.",
+      "Switch food formulas gradually over five to seven days to avoid digestive upset."
     ],
 
     note:
-      "Giant-breed puppy growth nutrition and adult cardiac/bloat feeding strategies should always be tailored with a veterinarian familiar with giant sighthounds."
+      "Giant-breed puppy growth nutrition and adult cardiac or bloat feeding plans should always be guided by a veterinarian experienced with giant sighthounds."
   },
 
   health: {
     overview:
-      "The Irish Wolfhound is a beloved giant breed whose greatest heartbreak is its short life expectancy—typically 6 to 8 years (with peer-reviewed UK demographic data reporting a median age at death of 7.04 years). Major veterinary-documented causes of morbidity and mortality include inherited Dilated Cardiomyopathy (DCM) and atrial fibrillation (AF), highly heritable bone cancer (osteosarcoma, estimated heritability 0.65), acute gastric dilatation-volvulus (bloat), recurrent bacterial pneumonia and rhinitis/bronchopneumonia syndrome, and congenital intrahepatic portosystemic liver shunts in puppies. Responsible breeding and veterinary care rely on early puppy serum bile acid screening, annual adult cardiac evaluations (ECG and echocardiography), radiographic hip and elbow screening, specialist eye exams, and careful sighthound anesthetic protocols.",
+      "The Irish Wolfhound is a cherished giant breed whose hardest reality is its brief lifespan—typically 6 to 8 years, with peer-reviewed UK demographic data reporting a median age at death of 7.04 years. Primary veterinary-documented health threats include inherited Dilated Cardiomyopathy (DCM) and atrial fibrillation (AF), highly heritable bone cancer (osteosarcoma, estimated heritability 0.65), acute gastric dilatation-volvulus (bloat), recurrent bacterial pneumonia and rhinitis/bronchopneumonia syndrome, and congenital intrahepatic portosystemic liver shunts in puppies. Responsible care relies on puppy dynamic serum bile acid screening, yearly adult cardiac checks (ECG and echocardiogram), hip and elbow radiographs, specialist eye exams, and careful sighthound anesthesia.",
 
     commonConditions: [
-      "Dilated Cardiomyopathy (DCM) and Atrial Fibrillation (AF) — the leading specific cause of cardiac death in Irish Wolfhounds, involving complex polygenic inheritance and weakened heart-muscle pumping; peer-reviewed clinical trials demonstrate that early preclinical detection via routine ECG/echocardiography and medical therapy (such as pimobendan) significantly delays congestive heart failure and sudden death",
-      "Osteosarcoma (bone cancer) — an aggressive malignant bone tumour primarily affecting the long leg bones, with a 2021 pedigree study of 5,110 Irish Wolfhounds estimating high heritability (0.65) and noting that 93% of osteosarcoma-related deaths occur before age 10",
-      "Gastric dilatation-volvulus (GDV / bloat) — sudden, life-threatening gas distension and twisting of the stomach requiring immediate emergency surgery; a major risk in deep-chested giant hounds",
-      "Congenital intrahepatic portosystemic shunt (liver shunt) — an abnormal blood vessel allowing digestive-tract blood to bypass liver filtration, causing stunted growth and neurological signs; puppies should be screened via a dynamic (pre- and post-meal) serum bile acids blood test before placement",
-      "Rhinitis / bronchopneumonia syndrome and recurrent bacterial pneumonia — a well-documented breed predisposition to acute, rapidly progressing bacterial pneumonia (requiring prompt, prolonged antibiotic therapy) and young-dog nasal/respiratory inflammation",
-      "Hip dysplasia, elbow dysplasia, and developmental bone disorders — giant-breed orthopedic conditions monitored through pre-breeding radiographic hip and elbow evaluations",
-      "Hereditary eye disorders (including Progressive Retinal Atrophy / PRA), lymphoma, von Willebrand disease, and sighthound anesthetic sensitivity — requiring periodic specialist eye checks, awareness of lower anesthetic induction dosing requirements (often one-half to two-thirds standard calculated doses), and monitoring for delayed post-operative bleeding"
+      "Dilated Cardiomyopathy (DCM) and Atrial Fibrillation (AF) — the leading specific cardiac cause of death in the breed, involving polygenic inheritance and weakened heart pumping; peer-reviewed clinical trials show that early preclinical detection via ECG/echocardiography and medical treatment (such as pimobendan) markedly delays congestive heart failure and sudden death",
+      "Osteosarcoma (bone cancer) — an aggressive malignant bone tumor typically striking the long limb bones; a 2021 pedigree analysis of 5,110 Irish Wolfhounds estimated high heritability (0.65) and found that 93% of osteosarcoma deaths occur before age 10",
+      "Gastric dilatation-volvulus (GDV / bloat) — sudden, life-threatening stomach gas buildup and twisting demanding immediate emergency surgery; a major hazard in deep-chested giant hounds",
+      "Congenital intrahepatic portosystemic shunt (liver shunt) — an abnormal vessel allowing digestive-tract blood to bypass liver filtration, causing poor growth and neurological signs; puppies should be screened via dynamic (fasting and post-meal) serum bile acids before placement",
+      "Rhinitis / bronchopneumonia syndrome and recurrent bacterial pneumonia — a documented breed vulnerability to sudden, fast-progressing bacterial pneumonia (needing prompt, extended antibiotic treatment) and young-dog respiratory inflammation",
+      "Hip dysplasia, elbow dysplasia, and developmental bone conditions — giant-breed orthopedic concerns monitored via pre-breeding hip and elbow radiographs",
+      "Hereditary eye disorders (including Progressive Retinal Atrophy / PRA), lymphoma, von Willebrand disease, and sighthound anesthetic sensitivity — warranting periodic specialist eye checks, awareness of lower anesthetic induction doses (often one-half to two-thirds of calculated doses), and monitoring for delayed post-operative bleeding"
     ],
 
     preventiveCare: [
-      "Insist on puppy dynamic serum bile acid test clearance for liver shunt prior to bringing a puppy home, and verify parental cardiac, eye, hip, and elbow screening clearances.",
-      "Schedule annual (or semi-annual in older adults) veterinary cardiac evaluations including an electrocardiogram (ECG) and board-certified cardiologist echocardiography to catch preclinical atrial fibrillation or DCM early.",
-      "Learn emergency warning signs of both bloat (unproductive retching, swollen tight abdomen, restlessness) and acute pneumonia (sudden high fever, laboured breathing, standing with head and neck extended), and discuss prophylactic gastropexy with your veterinarian.",
-      "Remind your veterinarian of giant sighthound physiology before surgery—Irish Wolfhounds typically require lower anesthetic induction doses and monitoring for post-operative bleeding.",
-      "Protect developing puppy joints from forced running and jumping until 18 to 24 months of age, maintain a lean body weight, and keep vaccinations and parasite prevention current."
+      "Require puppy dynamic serum bile acid clearance for liver shunt before bringing a puppy home, and confirm parental cardiac, eye, hip, and elbow screening clearances.",
+      "Schedule annual (or twice-yearly in older adults) veterinary cardiac exams combining an electrocardiogram (ECG) and board-certified cardiologist echocardiogram to spot preclinical atrial fibrillation or DCM early.",
+      "Know the emergency warning signs of both bloat (unproductive retching, tight swollen belly, restlessness) and acute pneumonia (sudden high fever, labored breathing, extended head and neck), and discuss preventive gastropexy with a veterinarian.",
+      "Alert your veterinarian to giant sighthound physiology before surgery, as Irish Wolfhounds often need lower anesthetic induction doses and post-operative bleeding monitoring.",
+      "Shield developing puppy joints from forced running and jumping until 18 to 24 months old, keep body weight lean, and keep vaccinations and parasite prevention current."
     ],
 
     recommendedScreenings: [
-      "Dynamic (fasting and postprandial) serum bile acids test in puppies to screen for congenital intrahepatic portosystemic liver shunt",
-      "Cardiac evaluation by a board-certified veterinary cardiologist (echocardiogram and annual ECG screening for DCM and atrial fibrillation)",
-      "Ophthalmic examination by a board-certified veterinary ophthalmologist (annual screening including PRA)",
-      "Radiographic hip dysplasia evaluation prior to breeding",
-      "Radiographic elbow dysplasia evaluation prior to breeding"
+      "Dynamic (fasting and postprandial) serum bile acids blood test in puppies for congenital intrahepatic portosystemic liver shunt",
+      "Board-certified veterinary cardiologist evaluation (echocardiogram plus annual ECG screening for DCM and atrial fibrillation)",
+      "Board-certified veterinary ophthalmologist eye examination (annual screening including PRA)",
+      "Pre-breeding radiographic hip dysplasia evaluation",
+      "Pre-breeding radiographic elbow dysplasia evaluation"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental checks to keep the strong scissor bite and gums healthy.",
+      "Brush teeth several times per week with enzymatic dog toothpaste and schedule regular veterinary dental exams to keep the strong scissor bite and gums healthy.",
 
     earCare:
-      "Inspect the small velvet rose ears weekly for wax buildup, dirt, or redness, cleaning gently with a veterinarian-approved solution when needed.",
+      "Inspect the small velvet rose ears weekly for wax buildup, dirt, or redness, cleaning gently with a vet-approved solution when needed.",
 
     skinCare:
-      "Check elbows, hocks, and bony pressure points regularly for calluses or sores (prevented by thick supportive bedding), and part the rough coat during brushing to check for ticks or skin irritation."
+      "Check elbows, hocks, and bony pressure points regularly for calluses or sores (minimized with thick supportive bedding), and part the rough coat during brushing to spot ticks or irritation."
   },
 
   suitability: {
@@ -312,72 +312,73 @@ export const irish_wolfhound: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Spacious rural or suburban homes with a large, securely fenced yard and room for a giant sofa-sized companion",
-      "Calm, affectionate families seeking a serene, quiet, gentle-natured dog who are prepared for higher giant-breed food and veterinary costs",
-      "Owners willing to invest in early puppy leash manners, slow-growth joint protection, and proactive annual cardiac monitoring",
-      "People who love the dignified, noble presence of a classic rough-coated giant sighthound"
+      "Spacious suburban or rural homes with a large, securely fenced yard and room for a sofa-sized giant companion",
+      "Calm, warm families wanting a serene, quiet, gentle-natured dog who are ready for higher giant-breed food and veterinary budgets",
+      "Owners committed to early puppy leash manners, slow-growth joint protection, and proactive yearly cardiac monitoring",
+      "People drawn to the noble, understated grace of a rough-coated giant sighthound"
     ],
 
     notIdealFor: [
-      "Small apartments, homes with steep unavoidable staircases, or households with compact vehicles unable to transport a 55+ kg dog safely",
-      "Anyone seeking an aggressive, sharp-barking guard dog",
-      "Owners wanting reliable off-leash walks near unfenced roads or open areas with small wildlife or loose small pets",
-      "Prospective owners unprepared for a relatively short 6- to 8-year lifespan and potentially significant giant-breed medical expenses"
+      "Small apartments, homes with unavoidable steep stairs, or compact cars unable to transport a 55+ kg dog comfortably",
+      "Anyone wanting a sharp-barking, aggressive guard dog",
+      "Owners expecting reliable off-leash walks near unfenced roads, small wildlife, or loose small pets",
+      "Prospective owners unprepared for a brief 6- to 8-year lifespan and substantial giant-breed medical costs"
     ]
   },
 
   funFacts: [
-    "In 391 AD, Roman consul Quintus Aurelius Symmachus wrote to his brother thanking him for a gift of seven Irish hounds, reporting that all of Rome gazed at them in amazement and imagined they must have been transported in iron cages.",
-    "Standing taller than any other coursing sighthound—with males desired to average 81 to 86 cm at the shoulder—an adult Irish Wolfhound can easily rest its chin on a dining table or reach over six feet tall when standing on its hind legs.",
-    "By the mid-nineteenth century the breed was nearly extinct after wolves vanished from Ireland; starting in 1862, Captain George Augustus Graham spent decades painstakingly rebuilding the breed using the last surviving Irish lines alongside Scottish Deerhound and Great Dane outcrosses.",
-    "A traditional motto long linked to the breed captures its dual nature: 'Gentle when stroked, fierce when provoked'—though modern Irish Wolfhounds are overwhelmingly serene, quiet, and friendly companions indoors.",
-    "The Irish Guards regiment of the British Army has maintained an Irish Wolfhound as its ceremonial regimental mascot since 1902, marching proudly at the head of parades."
+    "In 391 AD, Roman consul Quintus Aurelius Symmachus wrote thanking his brother for seven Irish hounds, marveling that all of Rome viewed them in astonishment and wondered if they had traveled in iron cages.",
+    "Standing taller than any other coursing sighthound—with males desired to average 81 to 86 cm at the withers—an adult Irish Wolfhound can rest its chin effortlessly on a dining table.",
+    "Nearly wiped out by the mid-1800s after wolves vanished from Ireland, the breed was painstakingly rebuilt starting in 1862 by Captain George Augustus Graham using the last Irish lines alongside Scottish Deerhound and Great Dane outcrosses.",
+    "Recognized as one of the five official cultural symbols of Ireland, the Irish Wolfhound holds formal heritage status from the Government of Ireland.",
+    "Since 1902, the Irish Guards regiment of the British Army has paraded with an Irish Wolfhound as its ceremonial regimental mascot."
   ],
 
   faq: [
     {
       question: "What is an Irish Wolfhound?",
       answer:
-        "The Irish Wolfhound is an ancient, colossal rough-coated sighthound from Ireland—the tallest of all coursing hounds—originally bred to hunt wolves and large game and prized today as a calm, quiet, affectionate 'gentle giant.'"
+        "The Irish Wolfhound is an ancient, towering rough-coated sighthound from Ireland—the tallest of all coursing hounds—originally bred to hunt wolves and large game and cherished today as a calm, quiet, affectionate gentle giant."
     },
     {
       question: "How tall and heavy is an Irish Wolfhound?",
       answer:
-        "Adult males stand at least 79 cm at the withers (with an average of 81 to 86 cm desired) and weigh at least 54.5 kg, while adult females stand at least 71 cm and weigh at least 40.5 kg, with weight increasing proportionally with greater height and no formal upper limit."
+        "Adult males stand at least 79 cm at the withers (with an average of 81 to 86 cm desired) and weigh at least 54.5 kg, while adult females stand at least 71 cm and weigh at least 40.5 kg, with weight rising proportionally with height and no upper limit."
     },
     {
       question: "How long does an Irish Wolfhound live?",
       answer:
-        "Like many giant breeds, the Irish Wolfhound has a relatively short life expectancy of 6 to 8 years (with peer-reviewed UK studies reporting a median lifespan around 7 years)."
+        "Like many giant breeds, the Irish Wolfhound has a brief life expectancy of 6 to 8 years, with peer-reviewed UK demographic data reporting a median lifespan around 7 years."
     },
     {
       question: "Can an Irish Wolfhound live in an apartment?",
       answer:
-        "Generally no. Although remarkably calm and quiet indoors, its colossal size, long stride, need for spacious stretching room, and avoidance of repetitive stairs during giant growth make a large house with a big securely fenced yard far more practical."
+        "Generally no. Even though it is remarkably calm and quiet indoors, its colossal size, long stride, need for stretching space, and stair avoidance during giant growth make a spacious house with a large fenced yard far more practical."
     },
     {
       question: "Are Irish Wolfhounds good family dogs and good guard dogs?",
       answer:
-        "They are wonderful, gentle, patient family dogs (with supervision around small toddlers who could be bumped by a giant body or tail). However, they are typically too friendly and serene to serve as aggressive guard dogs, relying mainly on their imposing size as a deterrent."
+        "They make wonderful, gentle, patient family dogs (with supervision around toddlers who could be bumped by a giant body or swinging tail). However, they are usually too friendly and serene to act as aggressive guard dogs, serving mainly as a visual deterrent."
     },
     {
       question: "How much grooming and shedding should I expect from an Irish Wolfhound?",
       answer:
-        "They shed moderately and have a rough, wiry coat that is fairly straightforward to maintain: thorough brushing once or twice a week, occasional beard wiping, periodic hand-stripping of dead hair, and regular nail trims keep them tidy."
+        "They shed moderately and carry a rough, wiry coat that is fairly easy to maintain: thorough brushing once or twice weekly, beard wiping after meals, twice-yearly hand-stripping of dead hair, and routine nail trims keep them neat."
     },
     {
       question: "Are Irish Wolfhounds easy to train?",
       answer:
-        "They are gentle, sensitive, and willing to please with warm, patient positive training, though they can respond more deliberately than fast-paced herding breeds. Early loose-leash training is essential, and off-leash reliability near unfenced wildlife or roads should never be assumed."
+        "They are gentle, sensitive, and cooperative with warm, patient positive training, though more deliberate than fast-paced herding breeds. Early loose-leash manners are essential, and off-leash reliability near unfenced wildlife or roads should never be assumed."
     },
     {
-      question: "What are the main health concerns for an Irish Wolfhound?",
+      question: "What are the main health priorities for an Irish Wolfhound?",
       answer:
-        "Major breed health priorities include inherited heart disease (Dilated Cardiomyopathy and atrial fibrillation), osteosarcoma (bone cancer), acute bloat (gastric dilatation-volvulus), congenital liver shunts in puppies (screened via serum bile acids), recurrent bacterial pneumonia, hip and elbow dysplasia, and hereditary eye conditions such as PRA."
+        "Primary breed health concerns include inherited heart disease (Dilated Cardiomyopathy and atrial fibrillation), osteosarcoma (bone cancer), acute bloat (gastric dilatation-volvulus), congenital liver shunts in puppies (screened via serum bile acids), recurrent bacterial pneumonia, hip and elbow dysplasia, and hereditary eye conditions such as PRA."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
     "fci-irish-wolfhound-official-standard",
     "fci-irish-wolfhound-nomenclature",
     "rkc-irish-wolfhound-breed-standard",
@@ -390,17 +391,24 @@ export const irish_wolfhound: Breed = {
     "pmc-iw-osteosarcoma-heritability-2021",
     "pubmed-kerr-1999-iw-portosystemic-shunt",
     "pubmed-urfer-2007-iw-lifespan-diseases",
+    "the-dog-api",
     "wikimedia-irish-wolfhound-brindle-1-canarian",
     "wikimedia-irish-wolfhound-dschoen"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Taxonomic classification: Canis lupus familiaris (Domestic Dog)"
+        }
+      ],
+      verifiedOn: "2026-12-08",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Verified domestic dog subspecies taxonomy via NatureServe Explorer."
     },
 
     alternateNames: {
@@ -415,10 +423,15 @@ export const irish_wolfhound: Breed = {
           id: "fci-irish-wolfhound-official-standard",
           role: "verified",
           locator: "Standard heading: IRISH WOLFHOUND"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names: Irish Wolf Dog"
         }
       ],
-      verifiedOn: "2026-11-21",
-      note: "Verified across FCI Nomenclature No. 160 and FCI Standard No. 160; Cú Faoil is the traditional Irish Gaelic name and Wolfhound is a common short name."
+      verifiedOn: "2026-12-08",
+      note: "Verified across FCI Nomenclature No. 160, FCI Standard No. 160, and The Dog API; Cú Faoil is the traditional Irish Gaelic name and Wolfhound is a common short name."
     },
 
     group: {
@@ -433,11 +446,16 @@ export const irish_wolfhound: Breed = {
           id: "akc-irish-wolfhound-official-standard",
           role: "verified",
           locator: "AKC Hound Group classification"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.breed_group: Hound"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group simplified to 'Sighthounds' without section numbers, registry names, or working-trial qualifiers per Rule 5."
     },
 
     origin: {
@@ -452,10 +470,15 @@ export const irish_wolfhound: Breed = {
           id: "fci-irish-wolfhound-official-standard",
           role: "verified",
           locator: "ORIGIN: Ireland"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.origin: Ireland"
         }
       ],
-      verifiedOn: "2026-11-21",
-      note: "Country of origin (Ireland) verified from FCI Nomenclature No. 160 and FCI Standard No. 160."
+      verifiedOn: "2026-12-08",
+      note: "Country of origin (Ireland) verified across FCI Nomenclature No. 160, FCI Standard No. 160, and The Dog API."
     },
 
     "origin.region": {
@@ -463,7 +486,7 @@ export const irish_wolfhound: Breed = {
       sources: [],
       verifiedOn: null,
       note:
-        "FCI Standard No. 160, RKC, and AKC specify Ireland as a whole without attributing the breed to a single founding county or province."
+        "FCI Standard No. 160, RKC, AKC, and The Dog API specify Ireland as a whole without attributing the breed to a single founding county or province."
     },
 
     overview: {
@@ -472,7 +495,7 @@ export const irish_wolfhound: Breed = {
         {
           id: "fci-irish-wolfhound-official-standard",
           role: "verified",
-          locator: "GENERAL APPEARANCE, CHARACTERISTICS, TEMPERAMENT, COAT, SIZE"
+          locator: "GENERAL APPEARANCE, CHARACTERISTICS, TEMPERAMENT, COAT, SIZE, BRIEF HISTORICAL SUMMARY (391 AD, 1885 standard, official heritage status of Ireland)"
         },
         {
           id: "rkc-irish-wolfhound-breed-standard",
@@ -488,11 +511,16 @@ export const irish_wolfhound: Breed = {
           id: "akc-irish-wolfhound-breed-profile",
           role: "verified",
           locator: "Ancient Irish heritage (391 AD Symmachus record, Captain George Augustus Graham 1862 revival, 1885 standard, 1897 AKC recognition)"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description & breed.history: tallest giant sighthound, rough coat, gentle giant temperament, 1860s Graham revival"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
-        "Synthesized in original prose from FCI Standard No. 160, RKC Standard, FCI Nomenclature, and AKC profile."
+        "Rewritten in original prose from FCI Standard No. 160 (2026), RKC Standard, FCI Nomenclature, AKC profile, and cross-checked with The Dog API."
     },
 
     physical: {
@@ -514,9 +542,9 @@ export const irish_wolfhound: Breed = {
           locator: "Size and minimum height/weight requirements (79 cm / 54.5 kg males; 71 cm / 40.5 kg females)"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
-        "All conformation proportions, rose ears, dewlap-free neck, rough wiry coat, and accepted colours follow FCI Standard No. 160, RKC Standard, and AKC Standard."
+        "All conformation proportions, rose ears, dewlap-free neck, rough wiry coat, and accepted colours follow FCI Standard No. 160, RKC Standard, and AKC Standard; The Dog API's generic species-wide colour list was excluded."
     },
 
     "physical.height": {
@@ -525,17 +553,22 @@ export const irish_wolfhound: Breed = {
         {
           id: "fci-irish-wolfhound-official-standard",
           role: "verified",
-          locator: "SIZE: Minimum height: males 79 cm, females 71 cm."
+          locator: "SIZE: Minimum height: males 79 cm, females 71 cm (desired minimum average 86 cm in males)."
         },
         {
           id: "rkc-irish-wolfhound-breed-standard",
           role: "verified",
           locator: "Size: Minimum height for dogs: 79 cms (31 ins), bitches: 71 cms (28 ins); desired to average from 81-86 cms in dogs."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.height.metric: Males 81–89 cm, Females 76–84 cm"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
-        "Minimum heights preserved verbatim in centimetres (79 cm males, 71 cm females) from FCI Standard No. 160 and RKC Standard. (AKC separately publishes minimums of 32 inches for dogs and 30 inches for bitches)."
+        "Minimum heights preserved verbatim in centimetres (79 cm males, 71 cm females, no upper cap) from FCI Standard No. 160 and RKC Standard; The Dog API lists typical adult ranges of 81–89 cm (males) and 76–84 cm (females), while AKC sets minimums of 32 in / 30 in."
     },
 
     "physical.height.male.max": {
@@ -549,7 +582,7 @@ export const irish_wolfhound: Breed = {
       ],
       verifiedOn: null,
       note:
-        "Neither FCI Standard No. 160, RKC, nor AKC sets an upper height limit for males."
+        "Neither FCI Standard No. 160, RKC, nor AKC sets an upper height limit for males (The Dog API lists an indicative upper figure of 89 cm)."
     },
 
     "physical.height.female.max": {
@@ -563,7 +596,7 @@ export const irish_wolfhound: Breed = {
       ],
       verifiedOn: null,
       note:
-        "Neither FCI Standard No. 160, RKC, nor AKC sets an upper height limit for females."
+        "Neither FCI Standard No. 160, RKC, nor AKC sets an upper height limit for females (The Dog API lists an indicative upper figure of 84 cm)."
     },
 
     "physical.weight": {
@@ -578,11 +611,16 @@ export const irish_wolfhound: Breed = {
           id: "rkc-irish-wolfhound-breed-standard",
           role: "cited",
           locator: "Minimum weight: 54.5 kgs (120 lbs) for dogs, 40.9 kgs (90 lbs) for bitches."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.weight.metric: Males 64–82 kg, Females 52–64 kg"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
-        "Minimum weights preserved verbatim in kilograms (54.5 kg males, 40.5 kg females) from FCI Standard No. 160. (RKC specifies 54.5 kg / 40.9 kg; AKC specifies minimums of 120 lb / 105 lb)."
+        "Minimum weights preserved verbatim in kilograms (54.5 kg males, 40.5 kg females, no upper cap) from FCI Standard No. 160; The Dog API lists typical adult ranges of 64–82 kg (males) and 52–64 kg (females), while RKC sets 54.5 kg / 40.9 kg and AKC sets 120 lb / 105 lb."
     },
 
     "physical.weight.male.max": {
@@ -596,7 +634,7 @@ export const irish_wolfhound: Breed = {
       ],
       verifiedOn: null,
       note:
-        "Neither FCI Standard No. 160, RKC, nor AKC sets an upper weight limit for males."
+        "Neither FCI Standard No. 160, RKC, nor AKC sets an upper weight limit for males (The Dog API lists an indicative upper figure of 82 kg)."
     },
 
     "physical.weight.female.max": {
@@ -610,7 +648,7 @@ export const irish_wolfhound: Breed = {
       ],
       verifiedOn: null,
       note:
-        "Neither FCI Standard No. 160, RKC, nor AKC sets an upper weight limit for females."
+        "Neither FCI Standard No. 160, RKC, nor AKC sets an upper weight limit for females (The Dog API lists an indicative upper figure of 64 kg)."
     },
 
     "physical.lifespanYears": {
@@ -622,13 +660,18 @@ export const irish_wolfhound: Breed = {
           locator: "Life Expectancy: 6-8 years"
         },
         {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span: 6–8 years"
+        },
+        {
           id: "pmc-simpson-2016-iw-dcm-genetics",
           role: "verified",
           locator: "Reports UK median age at death of 7.04 years (maximum reported 11.83 years)"
         }
       ],
-      verifiedOn: "2026-11-21",
-      note: "Verified from AKC breed profile and consistent with peer-reviewed UK demographic longevity data (median 7.04 years)."
+      verifiedOn: "2026-12-08",
+      note: "Verified identically across AKC breed profile and The Dog API (6–8 years), and consistent with peer-reviewed UK demographic longevity data (median 7.04 years)."
     },
 
     "physical.sheddingLevel": {
@@ -640,7 +683,7 @@ export const irish_wolfhound: Breed = {
           locator: "Shedding rating: 3/5 (Moderate)"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note: null
     },
 
@@ -658,7 +701,7 @@ export const irish_wolfhound: Breed = {
           locator: "Neck: without dewlap or loose skin about the throat."
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note: "Clean lips and dewlap-free throat keep drooling low."
     },
 
@@ -674,9 +717,14 @@ export const irish_wolfhound: Breed = {
           id: "akc-irish-wolfhound-breed-profile",
           role: "verified",
           locator: "Dignified, courageous, calm; Vocalization rating 1/5 (very quiet); strong family affection."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.temperament: Gentle, calm, dignified, courageous, loyal"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note: null
     },
 
@@ -722,7 +770,7 @@ export const irish_wolfhound: Breed = {
           locator: "Characteristics: Of great power, activity, speed and courage; Gait: Easy and active."
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note: null
     },
 
@@ -751,7 +799,7 @@ export const irish_wolfhound: Breed = {
           locator: "Best suited to spacious homes with large, securely fenced yards for safe sighthound movement."
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note: null
     },
 
@@ -831,7 +879,7 @@ export const irish_wolfhound: Breed = {
           locator: "CHIC screening panel: hereditary heart disease (cardiologist echo + annual ECG), hereditary eye disease (PRA), hip dysplasia, elbow dysplasia."
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
         "Synthesizes peer-reviewed veterinary studies and parent-club screening protocols without naming clubs or registries in user-facing text."
     },
@@ -870,7 +918,7 @@ export const irish_wolfhound: Breed = {
           locator: "Rhinitis, PRA, von Willebrand disease"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
         "Stratifies leading peer-reviewed causes of mortality (DCM/AF, osteosarcoma, GDV, pneumonia, congenital liver shunt) alongside orthopedic, ocular, and sighthound surgical precautions."
     },
@@ -917,7 +965,7 @@ export const irish_wolfhound: Breed = {
           locator: "Supports dynamic serum bile acid testing in puppies for congenital portosystemic shunts."
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
         "Summarizes IWCA/OFA CHIC health screening panel and puppy serum bile acids testing without naming registries or clubs in user-facing text."
     },
@@ -981,7 +1029,12 @@ export const irish_wolfhound: Breed = {
         {
           id: "akc-irish-wolfhound-breed-profile",
           role: "verified",
-          locator: "391 AD Quintus Aurelius Symmachus gift of seven Irish hounds to Rome; 1862 Captain George Augustus Graham revival; traditional motto; Irish Guards regimental mascot since 1902"
+          locator: "391 AD Quintus Aurelius Symmachus gift of seven Irish hounds to Rome; 1862 Captain George Augustus Graham revival; Irish Guards regimental mascot since 1902"
+        },
+        {
+          id: "fci-irish-wolfhound-official-standard",
+          role: "verified",
+          locator: "One of five official cultural symbols of Ireland with heritage status granted by the Government of Ireland"
         },
         {
           id: "rkc-irish-wolfhound-breed-standard",
@@ -989,7 +1042,7 @@ export const irish_wolfhound: Breed = {
           locator: "Desired average height of 81 to 86 cm in males; tallest coursing sighthound"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note: "Verified historical, anatomical, and cultural facts."
     },
 
@@ -1022,11 +1075,11 @@ export const irish_wolfhound: Breed = {
           locator: "Heart, eye (PRA), hip, elbow, and liver-shunt screening priorities"
         }
       ],
-      verifiedOn: "2026-11-21",
+      verifiedOn: "2026-12-08",
       note:
         "FAQ answers synthesize FCI Standard No. 160, RKC, AKC, IWCA, and peer-reviewed veterinary studies without naming clubs or registries in user-facing prose."
     }
   },
 
-  updatedOn: "2026-11-21"
+  updatedOn: "2026-12-08"
 };

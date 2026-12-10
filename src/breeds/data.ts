@@ -304,6 +304,9 @@ import { welsh_corgi_pembroke } from "./welsh_corgi_pembroke";
 import { bluetick_coonhound } from "./bluetick_coonhound";
 import { havanese } from "./havanese";
 import { bergamasco_shepherd } from "./bergamasco_shepherd";
+import { american_water_spaniel } from "./american_water_spaniel";
+import { jagdterrier } from "./jagdterrier";
+import { vizsla } from "./vizsla";
 
 
 export const breedData: readonly Breed[] = [
@@ -607,4 +610,7 @@ export const breedData: readonly Breed[] = [
   bluetick_coonhound,
   havanese,
   bergamasco_shepherd,
+  american_water_spaniel,
+  jagdterrier,
+  vizsla,
 ];

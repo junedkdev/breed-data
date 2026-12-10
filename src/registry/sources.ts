@@ -20296,7 +20296,7 @@ export const sources = defineSources({
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5945203/",
     type: "scientific",
     publishedOn: "2018-04-30",
-    accessedOn: "2026-12-02",
+    accessedOn: "2026-12-08",
     note: "Peer-reviewed large-scale canine genetic screening study (PLOS Genetics, PMC5945203) documenting the ADAMTS17 Primary Lens Luxation variant in 7.7% (2/26) of tested Volpino Italiano dogs.",
     publisher: "PLOS Genetics / National Library of Medicine (PMC)"
   },
@@ -21772,103 +21772,103 @@ export const sources = defineSources({
     note: "Peer-reviewed veterinary review covering canine natural bobtail genetics (heterozygous TBXT mutation and early in-utero reabsorption of homozygous embryos when two bobtailed dogs are mated).",
     publisher: "PubMed Central"
   },
-  "fci-east-siberian-laika-official-standard": {
+"fci-east-siberian-laika-official-standard": {
     id: "fci-east-siberian-laika-official-standard",
     name: "FCI - East Siberian Laika (Vostotchno-Sibirskaïa Laïka) Official Breed Standard No. 305",
     url: "https://www.fci.be/Nomenclature/Standards/305g05-en.pdf",
     type: "official_breed_standard",
     publishedOn: "2011-03-02",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official English FCI Standard No. 305 (revised valid standard dated 2010-10-13, English publication dated 2011-03-02). Covers Russian origin in Eastern Siberia and the Far East, Group 5 Section 2 Nordic Hunting Dogs classification with working trial, multipurpose hunting and sledge/draught use, wedge-shaped head, dry tight lips, sickle/ring tail, coarse dense double coat, accepted colours, and withers height (males 57-64 cm, females 53-60 cm). Omits weight.",
     publisher: "Fédération Cynologique Internationale"
   },
-  "fci-east-siberian-laika-nomenclature": {
+"fci-east-siberian-laika-nomenclature": {
     id: "fci-east-siberian-laika-nomenclature",
     name: "FCI - Vostotchno-Sibirskaïa Laïka (East Siberian Laika) Breed Nomenclature (No. 305)",
     url: "https://www.fci.be/en/nomenclature/EAST-SIBERIAN-LAIKA-305.html",
     type: "official_breed_standard",
     publishedOn: "2011-03-02",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official FCI breed nomenclature record confirming Russia as country of origin, Group 5 Section 2 Nordic Hunting Dogs classification subject to a working trial, English standard publication date (2011-03-02), and official multilingual names (Vostotchno-Sibirskaïa Laïka, East Siberian Laika, Laïka de Sibérie Orientale, Ostsibirischer Laika).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "kennelliitto-itasiperianlaika-standard": {
+"kennelliitto-itasiperianlaika-standard": {
     id: "kennelliitto-itasiperianlaika-standard",
     name: "Suomen Kennelliitto - Itäsiperianlaika Rotumääritelmä (FCI 305)",
     url: "https://www.kennelliitto.fi/files/itasiperianlaika-0",
     type: "official_breed_standard",
     publishedOn: "2011-03-02",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official Finnish Kennel Club (Suomen Kennelliitto) publication of FCI Standard No. 305 detailing Tungus/Yakut/Baikal/Amur laika origins, 1947 breed recognition, 1949 provisional standard, 1981 approval, Irkutsk/Leningrad/Smolensk/Tver breeding regions, body-length ratios (1.04-1.09 males, 1.06-1.11 females), equilateral-triangle head shape, and friendly, trusting, autonomous temperament.",
     publisher: "Suomen Kennelliitto - Finska Kennelklubben ry"
   },
-  "skk-ostsibirisk-lajka-breed-profile": {
+"skk-ostsibirisk-lajka-breed-profile": {
     id: "skk-ostsibirisk-lajka-breed-profile",
     name: "Svenska Kennelklubben (SKK) - Östsibirisk lajka Rasprofil",
     url: "https://www.skk.se/hundraser/ostsibirisk-lajka/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official Swedish Kennel Club (SKK) breed profile for Östsibirisk lajka confirming Eastern Siberian origin (Yenisei River to Pacific coast), 1978 first Swedish import, height (57-64 cm males, 53-60 cm females), largest/strongest laika status, easy-care double coat with regular shedding, unsuitability solely as a companion dog, and documentation that hip dysplasia (HD) can occur.",
     publisher: "Svenska Kennelklubben"
   },
-  "scc-laika-de-siberie-orientale-profile": {
+"scc-laika-de-siberie-orientale-profile": {
     id: "scc-laika-de-siberie-orientale-profile",
     name: "Société Centrale Canine (SCC) - Laïka de Sibérie orientale",
     url: "https://www.centrale-canine.fr/le-chien-de-race/laika-de-siberie-orientale",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official French Kennel Club (SCC) breed profile for Laïka de Sibérie orientale documenting Evenk/Lamut/Amur crossbreeding origins, vocal 'laïka' ('barker') character, approximate unsexed weight note (20-30 kg), and firm consistent training requirements.",
     publisher: "Société Centrale Canine"
   },
-  "suomen-laikajarjesto-isl-jto-2026-2030": {
+"suomen-laikajarjesto-isl-jto-2026-2030": {
     id: "suomen-laikajarjesto-isl-jto-2026-2030",
     name: "Suomen Laikajärjestö - Itäsiperianlaikan Jalostuksen Tavoiteohjelma (JTO) 2026-2030",
     url: "https://laikajarjesto.fi/wp-content/uploads/2021/02/LIITE-24-ISL-Jalostuksen-tavoiteohjelma-2026-2030.pdf",
     type: "breed_club",
     publishedOn: null,
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official Finnish Laika Club (Suomen Laikajärjestö) Breeding Target Programme (JTO 2026-2030) for the East Siberian Laika documenting 1979 Finnish breed introduction, Aljo kennel history, genetic-diversity inbreeding limits (<=6.25% over 5 generations), and PEVISA-linked health screening priorities (hips, eyes, and POAG DNA testing).",
     publisher: "Suomen Laikajärjestö ry"
   },
-  "pmc-ding-2011-canine-ychromosome-east-asia": {
+"pmc-ding-2011-canine-ychromosome-east-asia": {
     id: "pmc-ding-2011-canine-ychromosome-east-asia",
     name: "Origins of domestic dog in southern East Asia is supported by analysis of Y-chromosome DNA (Heredity 2011)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3330686/",
     type: "scientific",
     publishedOn: "2011-11-01",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Peer-reviewed study by Ding et al. (Heredity 2012 May;108(5):507-514, Epub 2011-11-01, PMID 22108628, PMC3330686) documenting Y-chromosome haplogroup HG9 shared between the East Siberian Laika and African Basenji dogs.",
     publisher: "Heredity / National Library of Medicine (PMC)"
   },
-  "pmc-anderson-2020-ancient-mc1r-r301c": {
+"pmc-anderson-2020-ancient-mc1r-r301c": {
     id: "pmc-anderson-2020-ancient-mc1r-r301c",
     name: "Comprehensive genetic testing combined with citizen science reveals a recently characterized ancient MC1R mutation associated with partial recessive red phenotypes in dog (PLOS Genetics 2020)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7643265/",
     type: "scientific",
     publishedOn: "2020-11-01",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Peer-reviewed genomic study of 11,750 dogs (PMC7643265) identifying the ancient MC1R R301C ('eA') coat-colour allele across 35 breeds including old Nordic spitzes such as the East-Siberian Laika.",
     publisher: "PLOS Genetics / National Library of Medicine (PMC)"
   },
-  "wikimedia-east-siberian-laika-przemekl": {
+"wikimedia-east-siberian-laika-przemekl": {
     id: "wikimedia-east-siberian-laika-przemekl",
     name: "Wikimedia Commons - File:East Siberian Laika.jpg",
     url: "https://commons.wikimedia.org/wiki/File:East_Siberian_Laika.jpg",
     type: "other",
     publishedOn: "2006-11-14",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "High-resolution photograph (1600 x 1200 px) of a young East Siberian Laika taken during the World Dog Show 2006 in Poznań by PrzemekL (EXIF capture date 2006-11-09, uploaded 2006-11-14). Released into the public domain by the copyright holder on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-eastsiberianlaika-mirtu": {
+"wikimedia-eastsiberianlaika-mirtu": {
     id: "wikimedia-eastsiberianlaika-mirtu",
     name: "Wikimedia Commons - File:Eastsiberianlaika.JPG",
     url: "https://commons.wikimedia.org/wiki/File:Eastsiberianlaika.JPG",
     type: "other",
     publishedOn: "2007-04-22",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "High-resolution photograph (2592 x 1952 px) of an adult East Siberian Laika outdoors by Mirtu (EXIF capture date 2005-10-08 on HP PhotoSmart R707, uploaded 2007-04-22). Licensed under CC BY-SA 3.0 Unported (multi-licensed with 2.5/2.0/1.0 and GFDL) on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
@@ -21892,83 +21892,83 @@ export const sources = defineSources({
     accessedOn: "2026-11-21",
     note: "CC BY-SA 4.0 photograph (3072 x 4608 px) of a pedigree Harrier by Evforce, replacing broken File:Harrier_600.jpg."
   },
-  "fci-basset-artesien-normand-official-standard": {
+"fci-basset-artesien-normand-official-standard": {
     id: "fci-basset-artesien-normand-official-standard",
     name: "FCI - Basset Artésien Normand (Norman Artesien Basset) Official Breed Standard No. 34",
     url: "https://www.fci.be/Nomenclature/Standards/034g06-en.pdf",
     type: "official_breed_standard",
     publishedOn: "2023-08-29",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official English FCI Standard No. 34 (valid standard dated 2023-08-01, English publication dated 2023-08-29). Covers French origin, 1870s controlled breeding of short-haired French bassets, Group 6 Section 1.3 Small-sized Hounds classification with working trial, proportions (5:8 height:length, 2:3 chest:height, 1:2 skull width:head length, 10:10 muzzle:skull), noble domed head, corkscrew-curled drop ears, slightly crooked forelegs with light wrist folds, prohibition on altering tail appearance, smooth short tricolour/bicolour coat, withers height (30-36 cm for both sexes, +/- 1 cm tolerance), and weight (15-20 kg).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "fci-basset-artesien-normand-nomenclature": {
+"fci-basset-artesien-normand-nomenclature": {
     id: "fci-basset-artesien-normand-nomenclature",
     name: "FCI - Basset Artésien Normand Breed Nomenclature (No. 34)",
     url: "https://www.fci.be/en/nomenclature/NORMAN-ARTESIEN-BASSET-34.html",
     type: "official_breed_standard",
     publishedOn: "2023-08-29",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official FCI breed nomenclature record confirming France as country of origin, Group 6 Section 1.3 Small-sized Hounds classification with working trial, definitive acceptance date (1963-10-29), valid standard date (2023-08-01), English publication date (2023-08-29), and official multilingual names (Basset Artésien Normand, Norman Artesien Basset, Basset artesiano de Normandía).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "scc-basset-artesien-normand-profile": {
+"scc-basset-artesien-normand-profile": {
     id: "scc-basset-artesien-normand-profile",
     name: "Société Centrale Canine (SCC) - Basset artésien normand",
     url: "https://www.centrale-canine.fr/le-chien-de-race/basset-artesien-normand",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official French Kennel Club (SCC) breed profile for Basset artésien normand confirming 19th-century cross of Basset Normand and Basset d'Artois, athletic build without heaviness, height (30-36 cm), weight (15-20 kg, ~17 kg average), cheerful calm child-patient temperament, apartment adaptation if accustomed young with frequent outings, and recommendation of two daily meals.",
     publisher: "Société Centrale Canine"
   },
-  "cfban-club-basset-artesien-normand": {
+"cfban-club-basset-artesien-normand": {
     id: "cfban-club-basset-artesien-normand",
     name: "Club Français du Basset Artésien Normand et du Chien d'Artois - Site Officiel",
     url: "https://www.centrale-canine.fr/club-francais-du-basset-artesien-normand-et-du-chien-d-artois",
     type: "breed_club",
     publishedOn: null,
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official French parent breed club affiliated with the Société Centrale Canine overseeing the Basset Artésien Normand and Chien d'Artois, documenting breeding evaluations, hunting trials, and the club's preliminary survey on early-onset blindness (Enquête préliminaire cécité précoce).",
     publisher: "Club Français du Basset Artésien Normand et du Chien d'Artois"
   },
-  "skk-basset-artesien-normand-profile": {
+"skk-basset-artesien-normand-profile": {
     id: "skk-basset-artesien-normand-profile",
     name: "Svenska Kennelklubben (SKK) - Basset artésien normand Rasprofil",
     url: "https://www.skk.se/hundraser/basset-artesien-normand/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official Swedish Kennel Club (SKK) breed profile for Basset artésien normand documenting French origin (1870s breeding, lyre-shaped forelegs, 1966 first Swedish litter), height (30-36 cm), weight (15-20 kg), easy-care short coat, cheerful affectionate hunting temperament, and health notes covering ear and throat/neck diseases as well as post-hunt respiratory distress and abnormal fatigue (jaktödem).",
     publisher: "Svenska Kennelklubben"
   },
-  "nku-chondrodysplastic-ed-exclusion-2025": {
+"nku-chondrodysplastic-ed-exclusion-2025": {
     id: "nku-chondrodysplastic-ed-exclusion-2025",
     name: "Nordic Kennel Union (NKU) X-ray Panel - Chondrodysplastic Breeds Excluded from ED Screening (2025)",
     url: "https://www.dkk.dk/uploads/documents/R%C3%A5dgivning/Sundhed/AD-racer.pdf",
     type: "veterinary",
     publishedOn: "2025-01-01",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official Nordic Kennel Union (NKU) X-ray Panel veterinary guidance (January 2025, published via Dansk Kennel Klub) listing Basset artésien normand among chondrodysplastic breeds excluded from standard radiographic elbow-dysplasia (ED) screening due to breed-defining curved foreleg anatomy, citing Parker et al. (Science 2009) and Batcher et al. (Genes 2019) on FGF4 retrogenes and intervertebral disc disease (IVDD).",
     publisher: "Nordic Kennel Union / Dansk Kennel Klub"
   },
-  "wikimedia-ban-skogvaktarens-queen-sally-frick-meijer": {
+"wikimedia-ban-skogvaktarens-queen-sally-frick-meijer": {
     id: "wikimedia-ban-skogvaktarens-queen-sally-frick-meijer",
     name: "Wikimedia Commons - File:Grupp 6 BASSET ARTÉSIEN NORMAND, Skogvaktarens Queen Sally (24180074612).jpg",
     url: "https://commons.wikimedia.org/wiki/File:Grupp_6_BASSET_ART%C3%89SIEN_NORMAND,_Skogvaktarens_Queen_Sally_(24180074612).jpg",
     type: "other",
     publishedOn: "2016-03-30",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "High-resolution photograph (1656 x 1104 px) of a tricolour Basset Artésien Normand (Skogvaktarens Queen Sally) at MyDOG in Gothenburg by Johan Frick-Meijer / Svenska Mässan (EXIF capture date 2016-01-08 on Nikon D800, uploaded to Wikimedia Commons via Flickr2Commons by Томасина on 2016-03-30). Licensed under CC BY 2.0 Generic.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-basset-artesien-normand-sonvisen": {
+"wikimedia-basset-artesien-normand-sonvisen": {
     id: "wikimedia-basset-artesien-normand-sonvisen",
     name: "Wikimedia Commons - File:Basset Artésien Normand.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Basset_Art%C3%A9sien_Normand.jpg",
     type: "other",
     publishedOn: "2012-08-06",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "High-resolution outdoor portrait (2848 x 4272 px) of a tricolour Basset Artésien Normand by Bernt Sønvisen (EXIF capture date 2010-10-31 on Canon EOS 450D, uploaded to Wikimedia Commons via Flickr upload bot by Ltshears on 2012-08-06). Licensed under CC BY 2.0 Generic.",
     publisher: "Wikimedia Commons"
   },
@@ -21992,143 +21992,143 @@ export const sources = defineSources({
     accessedOn: "2026-11-21",
     note: "CC BY-SA 4.0 photograph (600 x 578 px) of a medium-sized coated Peruvian Hairless Dog by Canarian (captured 2016-12-04, uploaded 2016-12-05), replacing broken File:Peruvian_Hairless_Dog_600.jpg."
   },
-  "fci-irish-wolfhound-official-standard": {
+"fci-irish-wolfhound-official-standard": {
     id: "fci-irish-wolfhound-official-standard",
     name: "FCI - Irish Wolfhound Official Breed Standard No. 160",
     url: "https://www.fci.be/Nomenclature/Standards/160g10-en.pdf",
     type: "official_breed_standard",
     publishedOn: "2026-04-17",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official English FCI Standard No. 160 (valid standard dated 2026-04-10, English publication dated 2026-04-17). Covers Irish origin, Group 10 Section 2 Rough-haired Sighthounds classification without working trial, Greyhound-like commanding giant conformation, rough harsh coat, accepted colours, minimum height at withers (males 79 cm, females 71 cm), and minimum expected weight (males 54.5 kg for 79 cm, females 40.5 kg for 71 cm, increasing proportionally with height).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "fci-irish-wolfhound-nomenclature": {
+"fci-irish-wolfhound-nomenclature": {
     id: "fci-irish-wolfhound-nomenclature",
     name: "FCI - Irish Wolfhound Breed Nomenclature (No. 160)",
     url: "https://www.fci.be/en/nomenclature/IRISH-WOLFHOUND-160.html",
     type: "official_breed_standard",
     publishedOn: "2026-04-17",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official FCI breed nomenclature record confirming Ireland as country of origin, Group 10 Section 2 Rough-haired Sighthounds classification without working trial, definitive acceptance date (1955-04-26), English publication date (2026-04-17), and official multilingual names (Irish Wolfhound, Lévrier Irlandais, Irischer Wolfshund).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "rkc-irish-wolfhound-breed-standard": {
+"rkc-irish-wolfhound-breed-standard": {
     id: "rkc-irish-wolfhound-breed-standard",
     name: "The Royal Kennel Club - Irish Wolfhound Breed Standard",
     url: "https://www.royalkennelclub.com/breed-standards/hound/irish-wolfhound/",
     type: "official_breed_standard",
     publishedOn: "2025-08-01",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official Royal Kennel Club breed standard (Hound Group, last updated August 1, 2025) confirming gentle, kind, friendly temperament, dark elliptical eyes, small velvet rose ears, complete scissor bite, dewlap-free arched neck, rough harsh coat, recognised colours (grey, brindle, red, black, pure white, fawn, wheaten, steel grey), minimum height (dogs 79 cm, bitches 71 cm; desired male average 81-86 cm), and minimum weight (dogs 54.5 kg, bitches 40.9 kg).",
     publisher: "The Royal Kennel Club"
   },
-  "akc-irish-wolfhound-official-standard": {
+"akc-irish-wolfhound-official-standard": {
     id: "akc-irish-wolfhound-official-standard",
     name: "American Kennel Club - Official Standard of the Irish Wolfhound",
     url: "https://images.akc.org/pdf/breeds/standards/IrishWolfhound.pdf",
     type: "official_breed_standard",
     publishedOn: null,
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official AKC breed standard (Hound Group; approved September 12, 1950). Establishes conformation, rough hard coat wiry over eyes and underjaw, dewlap-free arched neck, minimum height (32 inches dogs, 30 inches bitches), minimum weight (120 pounds dogs, 105 pounds bitches), and List of Points in Order of Merit.",
     publisher: "American Kennel Club"
   },
-  "akc-irish-wolfhound-breed-profile": {
+"akc-irish-wolfhound-breed-profile": {
     id: "akc-irish-wolfhound-breed-profile",
     name: "American Kennel Club - Irish Wolfhound Dog Breed Information",
     url: "https://www.akc.org/dog-breeds/irish-wolfhound/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official AKC breed profile documenting ancient Irish history (391 AD Symmachus letter, 1862 Captain George Augustus Graham revival, 1897 AKC recognition, Irish Guards mascot since 1902), life expectancy (6-8 years), moderate shedding (3/5), quiet vocalization (1/5), calm dignified temperament, and recommended health evaluations (hips, elbows, cardiac, ophthalmologist, serum bile acids).",
     publisher: "American Kennel Club"
   },
-  "iwca-chic-health-testing": {
+"iwca-chic-health-testing": {
     id: "iwca-chic-health-testing",
     name: "Irish Wolfhound Club of America (IWCA) - CHIC Health Screening Program",
     url: "https://iwclubofamerica.org/chic",
     type: "breed_club",
     publishedOn: null,
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official US parent breed club CHIC health screening guide detailing the four required adult screenings (board-certified veterinary cardiologist echocardiogram plus recommended annual ECG, board-certified ophthalmologist eye exam including PRA, hip dysplasia radiograph, and elbow dysplasia radiograph).",
     publisher: "Irish Wolfhound Club of America"
   },
-  "iwca-adult-health-issues": {
+"iwca-adult-health-issues": {
     id: "iwca-adult-health-issues",
     name: "Irish Wolfhound Club of America (IWCA) - Health Issues in Adult Irish Wolfhounds",
     url: "https://iwclubofamerica.org/health-issues-in-adult-irish-wolfhounds",
     type: "breed_club",
     publishedOn: null,
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Veterinary health article by C.A. Krowzack, DVM (copyright 2014) hosted by the Irish Wolfhound Club of America covering GDV/bloat, heart disease and routine ECG monitoring, osteosarcoma, lymphoma, acute rapid-onset pneumonia requiring prolonged antibiotics, and reduced anesthetic induction dosing (typically 1/2 to 2/3 calculated dose).",
     publisher: "Irish Wolfhound Club of America"
   },
-  "pmc-simpson-2016-iw-dcm-genetics": {
+"pmc-simpson-2016-iw-dcm-genetics": {
     id: "pmc-simpson-2016-iw-dcm-genetics",
     name: "Multiple Genetic Associations with Irish Wolfhound Dilated Cardiomyopathy (BioMed Research International 2016)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5187458/",
     type: "scientific",
     publishedOn: "2016-12-13",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Peer-reviewed study by Simpson et al. (Biomed Res Int 2016:6374082, Epub 2016-12-13, PMID 28070514, PMC5187458) documenting polygenic associations for Dilated Cardiomyopathy (DCM) in Irish Wolfhounds and summarizing UK demographic longevity (median age at death 7.04 years, maximum 11.83 years) and leading causes of death (cardiac disease, osteosarcoma, bronchopneumonia, and GDV).",
     publisher: "BioMed Research International / National Library of Medicine (PMC)"
   },
-  "pmc-vollmar-2016-iw-dcm-clinical-trial": {
+"pmc-vollmar-2016-iw-dcm-clinical-trial": {
     id: "pmc-vollmar-2016-iw-dcm-clinical-trial",
     name: "Long-term Outcome of Irish Wolfhound Dogs with Preclinical Cardiomyopathy, Atrial Fibrillation, or Both Treated with Pimobendan, Benazepril Hydrochloride, or Methyldigoxin Monotherapy (JVIM 2016)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4913600/",
     type: "scientific",
     publishedOn: "2016-03-03",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Peer-reviewed blinded randomized clinical trial of 75 Irish Wolfhounds (Vollmar & Fox, J Vet Intern Med 2016, PMC4913600) demonstrating that early detection and pimobendan therapy significantly prolonged time to congestive heart failure or sudden death (median 1,991 days vs. 858 days for benazepril, P = 0.002), supporting routine cardiac screening.",
     publisher: "Journal of Veterinary Internal Medicine / National Library of Medicine (PMC)"
   },
-  "pmc-iw-osteosarcoma-heritability-2021": {
+"pmc-iw-osteosarcoma-heritability-2021": {
     id: "pmc-iw-osteosarcoma-heritability-2021",
     name: "Heritability and genetic variance estimation of Osteosarcoma (OSA) in Irish Wolfhound, using deep pedigree information (Canine Medicine and Genetics 2021)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8502365/",
     type: "scientific",
     publishedOn: "2021-10-09",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Peer-reviewed pedigree genetics study (Canine Med Genet 2021, PMC8502365) analyzing 5,110 purebred Irish Wolfhounds (332 OSA cases, 360 controls over age 10), estimating high complex-trait heritability for osteosarcoma (h² = 0.65) and reporting that 93% of OSA-related deaths occurred before 10 years of age.",
     publisher: "Canine Medicine and Genetics / National Library of Medicine (PMC)"
   },
-  "pubmed-kerr-1999-iw-portosystemic-shunt": {
+"pubmed-kerr-1999-iw-portosystemic-shunt": {
     id: "pubmed-kerr-1999-iw-portosystemic-shunt",
     name: "Mass screening of Irish wolfhound puppies for portosystemic shunts by the dynamic bile acid test (Veterinary Record 1999)",
     url: "https://pubmed.ncbi.nlm.nih.gov/10420483/",
     type: "scientific",
     publishedOn: "1999-06-19",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Peer-reviewed veterinary diagnostic study by Kerr et al. (Vet Rec 1999 Jun 19;144(25):693-696, PMID 10420483) validating dynamic (postprandial) serum bile acid testing for mass screening of Irish Wolfhound puppies for congenital portosystemic liver shunts.",
     publisher: "Veterinary Record / PubMed"
   },
-  "pubmed-urfer-2007-iw-lifespan-diseases": {
+"pubmed-urfer-2007-iw-lifespan-diseases": {
     id: "pubmed-urfer-2007-iw-lifespan-diseases",
     name: "Lifespan and disease predispositions in the Irish Wolfhound: a review (Veterinary Quarterly 2007)",
     url: "https://pubmed.ncbi.nlm.nih.gov/17970287/",
     type: "scientific",
     publishedOn: null,
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Peer-reviewed breed health review by Urfer et al. (Vet Q 2007 Sep;29(3):102-111, PMID 17970287) reviewing longevity and major documented conditions in Irish Wolfhounds including DCM, osteosarcoma, GDV, intrahepatic portosystemic shunt, rhinitis, epilepsy, progressive retinal atrophy (PRA), von Willebrand disease, and juvenile fibrocartilaginous embolism.",
     publisher: "Veterinary Quarterly / PubMed"
   },
-  "wikimedia-irish-wolfhound-brindle-1-canarian": {
+"wikimedia-irish-wolfhound-brindle-1-canarian": {
     id: "wikimedia-irish-wolfhound-brindle-1-canarian",
     name: "Wikimedia Commons - File:Irish Wolfhound brindle 1.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Irish_Wolfhound_brindle_1.jpg",
     type: "other",
     publishedOn: "2020-08-24",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "High-resolution photograph (1907 x 1432 px) of an adult brindle male Irish Wolfhound standing outdoors by Canarian (EXIF capture date 2020-08-23 on Sony DSLR-A350, uploaded 2020-08-24). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-irish-wolfhound-dschoen": {
+"wikimedia-irish-wolfhound-dschoen": {
     id: "wikimedia-irish-wolfhound-dschoen",
     name: "Wikimedia Commons - File:Irish Wolfhound.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Irish_Wolfhound.jpg",
     type: "other",
     publishedOn: "2007-12-28",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "High-resolution photograph (1410 x 1910 px) of an Irish Wolfhound by D.Schoen (EXIF capture date 2007-09-02 on Canon Digital IXUS 800 IS, uploaded 2007-12-28 by Connection reset by peer). Licensed under CC BY-SA 3.0 Unported (and GFDL) on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
@@ -22152,153 +22152,153 @@ export const sources = defineSources({
     accessedOn: "2026-11-21",
     note: "CC BY-SA 4.0 photograph (444 x 510 px) of a black-and-tan female Montenegrin Mountain Hound by Canarian (captured 2014-08-09, uploaded 2015-08-01), replacing nonexistent File:Crnogorski_planinski_gonic_600.jpg."
   },
-  "fci-burgos-pointing-dog-official-standard": {
+"fci-burgos-pointing-dog-official-standard": {
     id: "fci-burgos-pointing-dog-official-standard",
     name: "FCI - Burgos Pointing Dog (Perdiguero de Burgos) Official Breed Standard No. 90",
     url: "https://www.fci.be/Nomenclature/Standards/090g07-en.pdf",
     type: "official_breed_standard",
     publishedOn: "1998-11-09",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official English FCI Standard No. 90 (valid standard dated 1982-05-26, English publication dated 1998-11-09). Covers Spanish origin, Group 7 Section 1.1 Continental Pointing Dogs ('Braque' type) classification with working trial, fur-and-feather hunting utilization, calm docile temperament, divergent head axes, corkscrew ears with visible vein plexus, double dewlap, square body, chest perimeter (+1/4 withers height), 100°/125° forelimb angles, steady economical trot, pink skin with brown mucous membranes, white-and-liver short coat (black and tan inadmissible), pronounced sexual dimorphism, and withers height (males 62-67 cm, females 59-64 cm). Omits weight.",
     publisher: "Fédération Cynologique Internationale"
   },
-  "fci-burgos-pointing-dog-nomenclature": {
+"fci-burgos-pointing-dog-nomenclature": {
     id: "fci-burgos-pointing-dog-nomenclature",
     name: "FCI - Perdiguero de Burgos (Burgos Pointing Dog) Breed Nomenclature (No. 90)",
     url: "https://www.fci.be/en/nomenclature/PERDIGUERO-DE-BURGOS-90.html",
     type: "official_breed_standard",
     publishedOn: "1998-11-09",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official FCI breed nomenclature record confirming Spain as country of origin, Group 7 Section 1.1 Continental Pointing Dogs ('Braque' type) classification with working trial, definitive acceptance date (1954-11-12), valid standard date (1982-05-26), English publication date (1998-11-09), and official multilingual names (Perdiguero de Burgos, Burgos Pointing Dog, Perdiguero von Burgos).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "rsce-perdiguero-de-burgos-standard": {
+"rsce-perdiguero-de-burgos-standard": {
     id: "rsce-perdiguero-de-burgos-standard",
     name: "Real Sociedad Canina de España (RSCE) - Estándar del Perdiguero de Burgos",
     url: "https://www.rsce.es/razas-espanolas-perdiguero-de-burgos/",
     type: "official_breed_standard",
     publishedOn: null,
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official Spanish Kennel Club (RSCE) breed standard for Perdiguero de Burgos detailing eumetric mediolinear square proportions, croup inclination (<45°), exact limb ratios (forearm twice carpus-to-ground, thigh 3/4 lower leg), corkscrew ears reaching lip corner, complete scissor bite with all premolars, height (males 62-67 cm, females 59-64 cm), pronounced sexual dimorphism, and calm, docile, intelligent character.",
     publisher: "Real Sociedad Canina de España"
   },
-  "aeppb-perdiguero-de-burgos-origenes": {
+"aeppb-perdiguero-de-burgos-origenes": {
     id: "aeppb-perdiguero-de-burgos-origenes",
     name: "Asociación Española del Perro Perdiguero de Burgos (AEPPB) - Orígenes e historia antigua",
     url: "https://perdiguerodeburgos.es/origenes-e-historia-antigua/",
     type: "breed_club",
     publishedOn: "2025-01-08",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official Spanish parent breed association (AEPPB) historical monograph (authored by veterinary geneticist Dr. José Manuel Sanz Timón) documenting the breed's formation across the northern Castilian plateau (Castile and León) rather than exclusively inside Burgos city.",
     publisher: "Asociación Española del Perro Perdiguero de Burgos"
   },
-  "aeppb-boletin-2001-salud-displasia": {
+"aeppb-boletin-2001-salud-displasia": {
     id: "aeppb-boletin-2001-salud-displasia",
     name: "Asociación Española del Perro Perdiguero de Burgos (AEPPB) - Boletín y Normativa de Cría (Displasia de Cadera)",
     url: "https://perdiguerodeburgos.es/wp-content/uploads/2025/01/Boletin-2001-1.pdf",
     type: "breed_club",
     publishedOn: "2025-01-01",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Official AEPPB breeding bulletin archive documenting parent-association health provisions including radiographic hip dysplasia evaluation ('prueba de displasia de cadera') for breeding dogs.",
     publisher: "Asociación Española del Perro Perdiguero de Burgos"
   },
-  "unileon-melo-alonso-perdiguero-burgos-hd": {
+"unileon-melo-alonso-perdiguero-burgos-hd": {
     id: "unileon-melo-alonso-perdiguero-burgos-hd",
     name: "Universidad de León - Índice de distracción en el diagnóstico de la displasia de cadera en razas caninas autóctonas castellano-leonesas: el Perdiguero de Burgos",
     url: "https://portalcientifico.unileon.es/documentos/5d3999492999520684440903",
     type: "scientific",
     publishedOn: null,
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Veterinary academic research from the University of León (Beatriz Melo Alonso) evaluating radiographic distraction-index diagnostics for hip dysplasia specifically in native Castile and León dog breeds including the Perdiguero de Burgos.",
     publisher: "Universidad de León"
   },
-  "jordana-variabilidad-genetica-razas-espanolas": {
+"jordana-variabilidad-genetica-razas-espanolas": {
     id: "jordana-variabilidad-genetica-razas-espanolas",
     name: "Variabilidad genética en diez razas caninas españolas (Jordana et al., Universitat Autònoma de Barcelona)",
     url: "https://www.researchgate.net/profile/Jordi-Jordana/publication/322925713_Variabilidad_genetica_en_diez_razas_caninas_espanolas/links/5a770acd45851541ce5a5754/Variabilidad-genetica-en-diez-razas-caninas-espanolas.pdf",
     type: "scientific",
     publishedOn: null,
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Peer-reviewed population-genetics research by Jordi Jordana et al. evaluating genetic variability across ten native Spanish dog breeds and reporting notably low observed heterozygosity (0.125) in the Perdiguero de Burgos.",
     publisher: "Universitat Autònoma de Barcelona / ResearchGate"
   },
-  "wikimedia-burgos-pointer-canarian-2016": {
+"wikimedia-burgos-pointer-canarian-2016": {
     id: "wikimedia-burgos-pointer-canarian-2016",
     name: "Wikimedia Commons - File:Burgos Pointer.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Burgos_Pointer.jpg",
     type: "other",
     publishedOn: "2016-12-11",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Photograph (600 x 523 px) of an adult liver-roan female Burgos Pointer by Canarian (EXIF capture date 2016-12-10 on Sony DSLR-A350, uploaded 2016-12-11). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-burgos-pointer-perdiguero-canarian-2013": {
+"wikimedia-burgos-pointer-perdiguero-canarian-2013": {
     id: "wikimedia-burgos-pointer-perdiguero-canarian-2013",
     name: "Wikimedia Commons - File:Burgos Pointer or Perdiguero de Burgos.JPG",
     url: "https://commons.wikimedia.org/wiki/File:Burgos_Pointer_or_Perdiguero_de_Burgos.JPG",
     type: "other",
     publishedOn: "2013-09-23",
-    accessedOn: "2026-11-21",
+    accessedOn: "2026-12-08",
     note: "Photograph (597 x 445 px) of a female Burgos Pointer standing in profile by Canarian (EXIF capture date 2013-06-29, uploaded 2013-09-23). Licensed under CC BY-SA 3.0 Unported on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "fci-billy-official-standard": {
+"fci-billy-official-standard": {
     id: "fci-billy-official-standard",
     name: "FCI - Billy Official Breed Standard No. 25",
     url: "https://www.fci.be/Nomenclature/Standards/025g06-en.pdf",
     type: "official_breed_standard",
     publishedOn: "1997-04-24",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-08",
     note: "Official English FCI Standard No. 25 (valid standard dated 1973-12-28, English publication dated 1997-04-24). Covers French origin, Group 6 Section 1.1 Large-sized hounds classification with working trial, forequarters more powerful than hindquarters, clean non-fleshy lips, relatively high-set flat drop ears, very deep narrow chest, fine supple white skin with optional dark spots, short harsh white/milk-coffee/orange-or-lemon coat (black or red hair disqualified), 1/2 cm slight overshot tolerance, and withers height (dogs 60-70 cm, bitches 58-62 cm). Omits weight.",
     publisher: "Fédération Cynologique Internationale"
   },
-  "fci-billy-nomenclature": {
+"fci-billy-nomenclature": {
     id: "fci-billy-nomenclature",
     name: "FCI - Billy Breed Nomenclature (No. 25)",
     url: "https://www.fci.be/en/nomenclature/Billy-25.html",
     type: "official_breed_standard",
     publishedOn: "1997-04-24",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-08",
     note: "Official FCI breed nomenclature record confirming France as country of origin, Group 6 Section 1.1 Large-sized Hounds classification with working trial, definitive acceptance date (1963-10-14), valid standard date (1973-12-28), English publication date (1997-04-24), and official multilingual name (Billy).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "scc-billy-profile": {
+"scc-billy-profile": {
     id: "scc-billy-profile",
     name: "Société Centrale Canine (SCC) - Billy",
     url: "https://www.centrale-canine.fr/le-chien-de-race/billy",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-08",
     note: "Official French Kennel Club (SCC) breed profile for the Billy documenting late-19th-century Poitou origin under Hublot du Rivault (recreating King Louis XII's Chiens Blancs du Roy / Chiens Blancs Greffiers), height (58-70 cm), weight explicitly listed as unspecified (NP), 40-50 km daily hunting gallop, early pack-obedience training, unsuitability for solitary city life, and seasonal hunting versus maintenance nutrition.",
     publisher: "Société Centrale Canine"
   },
-  "scc-club-du-chien-d-ordre-billy": {
+"scc-club-du-chien-d-ordre-billy": {
     id: "scc-club-du-chien-d-ordre-billy",
     name: "Club du Chien d'Ordre (SCC) - Le Billy",
     url: "https://www.centrale-canine.fr/club-du-chien-d-ordre/nos-portees/billy",
     type: "breed_club",
     publishedOn: null,
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-08",
     note: "Official French parent breed club (Club du Chien d'Ordre, affiliated with the Société Centrale Canine) breed portal for Le Billy ('chien de Billy'), overseeing traditional French grande vènerie pack hounds.",
     publisher: "Club du Chien d'Ordre"
   },
-  "canine-chronicle-billy-ria-horter": {
+"canine-chronicle-billy-ria-horter": {
     id: "canine-chronicle-billy-ria-horter",
     name: "Ria Hörter - Billy: The French Pack Hound (Canine Chronicle)",
     url: "https://caninechronicle.com/current-articles/billy-the-french-pack-hound/",
     type: "other",
     publishedOn: "2018-09-13",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-08",
     note: "Published historical breed monograph by Ria Hörter (Canine Chronicle, September 2018) detailing French grande vènerie pack-hunting traditions and the history of the Billy.",
     publisher: "Canine Chronicle / Ria Hörter"
   },
-  "wikimedia-billy-tivoli-rallye-gaillardet-mylenetm": {
+"wikimedia-billy-tivoli-rallye-gaillardet-mylenetm": {
     id: "wikimedia-billy-tivoli-rallye-gaillardet-mylenetm",
     name: "Wikimedia Commons - File:Tivoli au Rallye Gaillardet en 2023.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Tivoli_au_Rallye_Gaillardet_en_2023.jpg",
     type: "other",
     publishedOn: "2023-10-21",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-08",
     note: "Photograph (634 x 636 px) of an adult Billy hound ('Tivoli au Rallye Gaillardet') by MylèneTM (EXIF capture date 2023-10-21, uploaded 2023-10-21). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
@@ -29608,6 +29608,386 @@ export const sources = defineSources({
     publishedOn: "2026-06-07",
     accessedOn: "2026-12-08",
     note: "High-resolution photograph (4025 x 2956 px) of an adult opaque-black Bergamasco Shepherd by Canarian (EXIF capture date 2026-06-07 on Sony ILCE-7M2, uploaded 2026-06-07). Licensed under CC BY 4.0 International on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "ecvo-basset-artesien-normand-ocular-2021": {
+    id: "ecvo-basset-artesien-normand-ocular-2021",
+    name: "ECVO Manual: Breeds (2021) - Basset artésien-normand Ocular Disorders",
+    url: "https://www.ecvo.eu/media/bassetartesien-normand.pdf",
+    type: "veterinary",
+    publishedOn: "2021-01-01",
+    accessedOn: "2026-12-08",
+    note: "Official European College of Veterinary Ophthalmologists (ECVO) breed sheet listing known or presumed hereditary ocular disorders in the Basset artésien-normand, including entropion, third-eyelid cartilage eversion, prolapsed nictitating membrane gland, persistent pupillary membrane, iris cysts, pectinate ligament anomaly, cataracts (posterior polar and nuclear), and suspected autosomal-recessive Progressive Retinal Atrophy (PRA, clinical signs in dogs over 3 years).",
+    publisher: "European College of Veterinary Ophthalmologists"
+  },
+  "akc-american-water-spaniel-official-standard": {
+    id: "akc-american-water-spaniel-official-standard",
+    name: "American Kennel Club - Official Standard for the American Water Spaniel",
+    url: "https://images.akc.org/pdf/breeds/standards/AmericanWaterSpaniel.pdf",
+    type: "official_breed_standard",
+    publishedOn: "1990-05-01",
+    accessedOn: "2026-12-08",
+    note: "Official country-of-origin AKC breed standard (Sporting Group; approved March 13, 1990, effective May 1, 1990). Establishes height (15 to 18 inches for either sex), weight (males 30 to 45 pounds, females 25 to 40 pounds), slightly longer-than-tall proportion, broad full skull, moderate stop, square deep muzzle, clean tight lips, scissor or level bite, medium rounded eyes harmonizing with coat (bright lemon-yellow eyes disqualified), lobular ears extending to nose, rocker-curved moderately feathered tail, webbed well-padded toes, marcel (uniform waves) to closely curled waterproof double coat without topknot on forehead, solid liver/brown/dark chocolate colour (minor white on toes/chest permissible), and intelligent, eager, controllable field temperament.",
+    publisher: "American Kennel Club"
+  },
+  "fci-american-water-spaniel-nomenclature": {
+    id: "fci-american-water-spaniel-nomenclature",
+    name: "FCI - American Water Spaniel Breed Nomenclature (No. 301)",
+    url: "https://www.fci.be/en/nomenclature/AMERICAN-WATER-SPANIEL-301.html",
+    type: "official_breed_standard",
+    publishedOn: "1999-01-22",
+    accessedOn: "2026-12-08",
+    note: "Official FCI breed nomenclature record confirming United States of America as country of origin, Group 8 (Retrievers - Flushing Dogs - Water Dogs) Section 3 Water Dogs classification subject to a working trial, definitive acceptance date (1979-11-02), valid official standard date (1995-02-14), English publication date (1999-01-22), and official multilingual names (American Water Spaniel, Chien d'Eau Américain, Amerikanischer Wasserspaniel, Perro de Agua Americano).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "akc-american-water-spaniel-breed-profile": {
+    id: "akc-american-water-spaniel-breed-profile",
+    name: "American Kennel Club - American Water Spaniel Dog Breed Information",
+    url: "https://www.akc.org/dog-breeds/american-water-spaniel/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-08",
+    note: "Official AKC breed profile (Sporting Group, recognized 1940) documenting charming/eager/happy yet stranger-aloof and slightly stubborn character, height (15-18 inches), weight (30-45 lb male, 25-40 lb female), life expectancy (10-14 years), Great Lakes marsh and icy-water heritage, skiff/boat-retrieving size, weekly brushing (rubber-tipped pin brush in summer, slicker brush for shedding undercoat), high activity needs (barky/destructive if underemployed), weight-gain tendency, companionship needs, and national parent-club recommended health tests (Hip Evaluation, Cardiac Exam, Ophthalmologist Evaluation) plus DM awareness.",
+    publisher: "American Kennel Club"
+  },
+  "awsc-field-working-qualities": {
+    id: "awsc-field-working-qualities",
+    name: "American Water Spaniel Club / AKC - Field Working Qualities of the American Water Spaniel",
+    url: "https://images.akc.org/pdf/events/hunting_tests/spaniels/hunting_style/american_water_spaniel.pdf",
+    type: "breed_club",
+    publishedOn: null,
+    accessedOn: "2026-12-08",
+    note: "Official parent-club field working description approved by the American Water Spaniel Club, Inc., detailing the breed's dual-purpose upland flushing and non-slip waterfowl retrieving versatility, steady methodical sweeping field pace, characteristic soft flush, acute scent trailing, and eager water entries.",
+    publisher: "American Water Spaniel Club, Inc. / American Kennel Club"
+  },
+  "awsc-american-water-spaniel-history": {
+    id: "awsc-american-water-spaniel-history",
+    name: "American Water Spaniel Club (AWSC) - History of the American Water Spaniel",
+    url: "https://www.americanwaterspanielclub.org/aws-history",
+    type: "breed_club",
+    publishedOn: null,
+    accessedOn: "2026-12-08",
+    note: "Official AKC parent breed club (AWSC) history documenting mid-1800s origin in Wisconsin's Fox and Wolf River valleys, Great Lakes market-hunting punt/skiff retrieval heritage, rarity (~3,000 individuals estimated at any given time), early 1900s advocacy by Dr. F. J. Pfeifer of New London, Wisconsin, and registry milestones (UKC 1920, Field Dog Stud Book 1938, AKC 1940).",
+    publisher: "American Water Spaniel Club, Inc."
+  },
+  "awsc-health-clearances": {
+    id: "awsc-health-clearances",
+    name: "American Water Spaniel Club (AWSC) - Health Clearances & CHIC Requirements",
+    url: "https://www.americanwaterspanielclub.org/health-clearances",
+    type: "breed_club",
+    publishedOn: null,
+    accessedOn: "2026-12-08",
+    note: "Official AWSC/OFA CHIC health screening requirements page detailing the three required clearances (OFA Hip Dysplasia X-rays at >=2 yr, board-certified Ophthalmologist CAER Eye exam within 1 yr prior to breeding up to age 8 for cataracts/retinal issues/glaucoma, and OFA Basic Cardiac exam within 1 yr prior to breeding or Advanced Cardiac exam >=1 yr for murmurs/valve malfunctions) alongside optional thyroid and degenerative myelopathy testing.",
+    publisher: "American Water Spaniel Club, Inc."
+  },
+  "awsc-health-diseases": {
+    id: "awsc-health-diseases",
+    name: "American Water Spaniel Club (AWSC) - Health Information & Degenerative Myelopathy Guide",
+    url: "https://www.americanwaterspanielclub.org/diseases",
+    type: "breed_club",
+    publishedOn: null,
+    accessedOn: "2026-12-08",
+    note: "Official AWSC Health & Genetics overview confirming typical 12-15 year lifespan with good care, CHIC screenings (hips, eyes, cardiac), occasional conditions (epilepsy, hypothyroidism, degenerative myelopathy, pattern baldness, diabetes), and breeding guidance for autosomal-recessive Degenerative Myelopathy (ensuring at least one DNA-clear parent to prevent affected puppies while preserving breed genetic diversity).",
+    publisher: "American Water Spaniel Club, Inc."
+  },
+  "awsc-research-alopecia-study": {
+    id: "awsc-research-alopecia-study",
+    name: "American Water Spaniel Club (AWSC) - Research & Alopecia / Pattern Baldness Study",
+    url: "https://www.americanwaterspanielclub.org/studies",
+    type: "breed_club",
+    publishedOn: null,
+    accessedOn: "2026-12-08",
+    note: "Official AWSC Health & Genetics research page detailing ongoing genetic investigation (Drs. Brian Husbands, Sheila Torres, and Steven Friedenberg) into non-inflammatory, non-pruritic alopecia / pattern baldness in American Water Spaniels (typically onset 6 months to 1 year on hind legs, tail, neck, or around eyes, often with darkened normal skin).",
+    publisher: "American Water Spaniel Club, Inc."
+  },
+  "scc-chien-deau-americain-profile": {
+    id: "scc-chien-deau-americain-profile",
+    name: "Société Centrale Canine (SCC) - Chien d'eau américain (American Water Spaniel)",
+    url: "https://www.centrale-canine.fr/le-chien-de-race/chien-deau-americain",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-08",
+    note: "Official French Kennel Club (SCC) breed profile confirming FCI Standard No. 301 conformation, Wisconsin origin with Irish Water Spaniel, Curly-Coated Retriever, and Field Spaniel ancestry, robust energetic affectionate character, and need for space and daily exercise.",
+    publisher: "Société Centrale Canine"
+  },
+  "vca-american-water-spaniel-profile": {
+    id: "vca-american-water-spaniel-profile",
+    name: "VCA Animal Hospitals - American Water Spaniel Breed Profile",
+    url: "https://vcahospitals.com/know-your-pet/american-water-spaniel",
+    type: "veterinary",
+    publishedOn: "2014-05-26",
+    accessedOn: "2026-12-08",
+    note: "Veterinary clinical breed profile (LifeLearn / VCA Animal Hospitals) documenting historical 'American Brown Water Spaniel' name, Dr. Pfeifer's first registered dog 'Curly Pfeifer', oily water-repelling coat needing weekly brushing and monthly baths, regular long-ear moisture/irritation checks, sensitive trainable nature that wilts under harsh treatment, vocal whining/barking when unhappy, and cardiac/orthopaedic concerns (mitral valve disease, pulmonic stenosis, patent ductus arteriosus, and hip dysplasia).",
+    publisher: "VCA Animal Hospitals"
+  },
+  "wisconsin-statute-state-dog": {
+    id: "wisconsin-statute-state-dog",
+    name: "Wisconsin State Legislature - Wisconsin Statutes s. 1.10(3)(k): Official State Dog",
+    url: "https://docs.legis.wisconsin.gov/document/statutes/1.10(3)(i)",
+    type: "other",
+    publishedOn: "2026-08-05",
+    accessedOn: "2026-12-08",
+    note: "Official Wisconsin statutory record (Wis. Stat. s. 1.10(3)(k); enacted by 1985 Wisconsin Act 295) designating the American Water Spaniel as the official state dog of Wisconsin.",
+    publisher: "Wisconsin State Legislature"
+  },
+  "wikimedia-american-water-spaniel-04-canarian": {
+    id: "wikimedia-american-water-spaniel-04-canarian",
+    name: "Wikimedia Commons - File:American Water Spaniel 04.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:American_Water_Spaniel_04.jpg",
+    type: "other",
+    publishedOn: "2018-01-29",
+    accessedOn: "2026-12-08",
+    note: "High-resolution conformational side-view photograph (2067 x 1915 px) of an adult liver-brown male American Water Spaniel by Canarian (EXIF capture date 2017-12-08 on Sony DSLR-A350, uploaded 2018-01-29). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-american-water-spaniel-canarian": {
+    id: "wikimedia-american-water-spaniel-canarian",
+    name: "Wikimedia Commons - File:American Water Spaniel.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:American_Water_Spaniel.jpg",
+    type: "other",
+    publishedOn: "2018-01-29",
+    accessedOn: "2026-12-08",
+    note: "High-resolution photograph (1802 x 1593 px) of an adult dark-chocolate male American Water Spaniel by Canarian (EXIF capture date 2017-12-08 on Sony DSLR-A350, uploaded 2018-01-29). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "fci-jagdterrier-official-standard": {
+    id: "fci-jagdterrier-official-standard",
+    name: "FCI - Deutscher Jagdterrier (German Hunting Terrier) Official Breed Standard No. 103",
+    url: "https://www.fci.be/nomenclature/Standards/103g03-en.pdf",
+    type: "official_breed_standard",
+    publishedOn: "2015-05-26",
+    accessedOn: "2026-12-08",
+    note: "Official English FCI Standard No. 103 (valid official standard dated 2015-03-19, published 2015-05-26; translated by Johan Gallant and Walter Schicker). Covers German origin (post-WWI founders Rudolf Frieß, Walter Zangenberg, Carl-Erich Grünewald, Dr. Herbert Lackner; four black-and-tan terriers gifted by zoo director Lutz Heck; crossings with Old English Wirehaired Terrier and Welsh Terrier; 1926 Deutscher Jagdterrier-Club founding), Group 3 Section 1 Large and medium-sized Terriers classification with working trial, chest circumference 10-12 cm > height, chest depth 55-60% of height, elongated slightly wedge-shaped head, complete 42-tooth scissor bite (missing teeth except M3 disqualified), dark small deep oval eyes, high-set V-shaped semi-drop ears, horizontal/slightly sabre natural or 1/3-docked tail, thick tight fold-free skin, hard rough or coarse smooth dense coat, black/dark-brown/greyish-black colour with yellow-red markings, and height at withers (33 to 40 cm for both sexes). Omits numeric weight.",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "fci-jagdterrier-nomenclature": {
+    id: "fci-jagdterrier-nomenclature",
+    name: "FCI - Deutscher Jagdterrier Breed Nomenclature (No. 103)",
+    url: "https://www.fci.be/en/nomenclature/DEUTSCHER-JAGDTERRIER-103.html",
+    type: "official_breed_standard",
+    publishedOn: "2015-05-26",
+    accessedOn: "2026-12-08",
+    note: "Official FCI breed nomenclature record confirming Germany as country of origin, Group 3 Section 1 Large and medium-sized Terriers classification subject to a working trial, definitive acceptance date (1954-12-02), valid official standard date (2015-03-19), publication dates, and official multilingual names (Deutscher Jagdterrier, German Hunting Terrier, Terrier de Chasse Allemand, Terrier Cazador Alemán).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "djt-club-zuchtordnung-2026": {
+    id: "djt-club-zuchtordnung-2026",
+    name: "Deutscher Jagdterrier-Club e.V. (DJT-Club) - Zuchtordnung (Stand: 25.04.2026)",
+    url: "https://www.djt-club.de/downloads/zuchtwesen.html?download=106:zuchtordnung-stand-2026-04-25",
+    type: "breed_club",
+    publishedOn: "2026-04-25",
+    accessedOn: "2026-12-08",
+    note: "Official German parent breed club (DJT-Club, founded 1926; VDH/JGHV member) breeding regulations effective April 25, 2026. Requires breeders to hold a valid German hunting licence, mandates hunting breeding trials (ZP I earthwork, ZP II above-ground work, trail voice, water aptitude, and natural-game hardiness), and includes official breed eradication/control plans for Primary Lens Luxation (Anlage 3 — PLL) and Myopathy (Anlage 11 — Myopathie-PCR).",
+    publisher: "Deutscher Jagdterrier-Club e.V."
+  },
+  "skk-tysk-jaktterrier-profile": {
+    id: "skk-tysk-jaktterrier-profile",
+    name: "Svenska Kennelklubben (SKK) - Tysk jaktterrier Rasprofil",
+    url: "https://www.skk.se/hundraser/tysk-jaktterrier/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-08",
+    note: "Official Swedish Kennel Club (SKK) breed profile confirming German origin, height (33-40 cm), weight (males 9-10 kg, females 7.5-8.5 kg), two coat types (rough and smooth; some rough coats need regular hand-stripping/trimming), versatile hunting roles (wild boar, earthdog, blood-tracking, short-driving hoofed game, retrieving), explicit unsuitability as a purely companion pet, high activity and consistent experienced handling requirements, and DNA testing guidance for Primary Lens Luxation (carrier only bred to clear) and Myopathy (club recommends both parents DNA-clear).",
+    publisher: "Svenska Kennelklubben"
+  },
+  "scc-terrier-de-chasse-allemand-profile": {
+    id: "scc-terrier-de-chasse-allemand-profile",
+    name: "Société Centrale Canine (SCC) - Terrier de chasse allemand (Deutscher Jagdterrier)",
+    url: "https://www.centrale-canine.fr/le-chien-de-race/terrier-de-chasse-allemand",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-08",
+    note: "Official French Kennel Club (SCC) breed profile confirming near-exclusive hunting utilization (99% in France), height (33-40 cm), general weight (7-10 kg), first French imports from Germany in 1965 (~1,100 LOF births / 200 litters annually since 1994—largest European production), versatile hunting across wild boar, deer, hare, fox, badger, water retrieving, and wounded-game tracking, rustic hardiness, and need for energetic firm early upbringing and socialization.",
+    publisher: "Société Centrale Canine"
+  },
+  "akc-jagdterrier-breed-profile": {
+    id: "akc-jagdterrier-breed-profile",
+    name: "American Kennel Club - Jagdterrier Dog Breed Information",
+    url: "https://www.akc.org/dog-breeds/jagdterrier/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-08",
+    note: "Official AKC breed profile (Foundation Stock Service since June 2014; Earthdog eligibility since January 1, 2016; Terrier Group designation) documenting pronunciation ('Yahk Terrier'), life expectancy (10-12 years), US size figures (13-16 in, 17-22 lb), weekly grooming, nail/ear/dental upkeep, weight monitoring, and active dog-sports outlets.",
+    publisher: "American Kennel Club"
+  },
+  "pmc-lepori-2018-jagdterrier-acadvl-myopathy": {
+    id: "pmc-lepori-2018-jagdterrier-acadvl-myopathy",
+    name: "A Nonsense Variant in the ACADVL Gene in German Hunting Terriers with Exercise Induced Metabolic Myopathy (G3 2018)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5940147/",
+    type: "scientific",
+    publishedOn: "2018-02-28",
+    accessedOn: "2026-12-08",
+    note: "Peer-reviewed University of Bern / TiHo Hannover study by Lepori, Mühlhause, Sewell, Jagannathan, Tipold, Leeb, Kornberg et al. (G3 (Bethesda) 2018 May;8(5):1545-1554, Epub 2018-02-28, PMID 29491033, PMC5940147) identifying the autosomal-recessive nonsense variant ACADVL:c.1728C>A (p.Tyr576*) causing Exercise-Induced Metabolic Myopathy (EIMM / VLCAD deficiency) in German Hunting Terriers—characterized by exercise-induced muscle pain, weakness/tetraparesis, rhabdomyolysis, dark-brown urine (myoglobinuria), and elevated C14:1 acylcarnitine (10/10 affected dogs A/A; 29/110 German Hunting Terrier controls C/A carriers = 26.4%; absent in 435 dogs of other breeds).",
+    publisher: "G3: Genes | Genomes | Genetics / National Library of Medicine (PMC)"
+  },
+  "pubmed-muhlhause-2019-jagdterrier-eimm-followup": {
+    id: "pubmed-muhlhause-2019-jagdterrier-eimm-followup",
+    name: "Follow-up study in German Hunting Terrier dogs with exercise induced metabolic myopathy (Tierärztliche Praxis 2019)",
+    url: "https://pubmed.ncbi.nlm.nih.gov/31814088/",
+    type: "scientific",
+    publishedOn: "2019-12-06",
+    accessedOn: "2026-12-08",
+    note: "Peer-reviewed TiHo Hannover / University of Bern 1-year follow-up study by Mühlhause, Tipold, Rohn, Lepori, Leeb, Sewell, and Kornberg (Tierarztl Prax Ausg K Kleintiere Heimtiere 2019 Dec;47(6):402-410, Epub 2019-12-06, PMID 31814088) evaluating 9 ACADVL-affected German Hunting Terriers treated with oral L-carnitine, coenzyme Q10, and low-long-chain-fatty-acid / high-carbohydrate diet—finding persistent post-exercise stiffness, myalgia, weakness, and myoglobinuria with no clinical or CK/ALT improvement, underscoring genetic testing and preventive breeding hygiene.",
+    publisher: "Tierärztliche Praxis Ausgabe K / PubMed"
+  },
+  "wikimedia-deutscher-jagdterrier-maxi-arand": {
+    id: "wikimedia-deutscher-jagdterrier-maxi-arand",
+    name: "Wikimedia Commons - File:Deutscher Jagdterrier Maxi, FCI-Standard Nr. 103.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Deutscher_Jagdterrier_Maxi,_FCI-Standard_Nr._103.jpg",
+    type: "other",
+    publishedOn: "2026-10-08",
+    accessedOn: "2026-12-08",
+    note: "High-resolution photograph (2048 x 1872 px) of an adult black-and-tan German Hunting Terrier ('Maxi') by Barbara Arand (captured 2026-10-05, uploaded 2026-10-08 by Nadar13a). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-jagdterrier-223-pleple2000": {
+    id: "wikimedia-jagdterrier-223-pleple2000",
+    name: "Wikimedia Commons - File:Jagdterrier 223.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Jagdterrier_223.jpg",
+    type: "other",
+    publishedOn: "2007-03-27",
+    accessedOn: "2026-12-08",
+    note: "High-resolution photograph (2442 x 2084 px) of a German Hunting Terrier at a dog show in Katowice, Poland by Pleple2000 (captured 2007-03-16, uploaded 2007-03-27). Licensed under CC BY-SA 3.0 Unported (and GFDL) on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "fci-vizsla-official-standard": {
+    id: "fci-vizsla-official-standard",
+    name: "FCI - Rövidszőrű Magyar Vizsla (Hungarian Short-Haired Pointer) Official Breed Standard No. 57",
+    url: "https://www.fci.be/Nomenclature/Standards/057g07-en.pdf",
+    type: "official_breed_standard",
+    publishedOn: "2000-09-13",
+    accessedOn: "2026-12-08",
+    note: "Official English FCI Standard No. 57 (valid official standard dated 2000-04-06, published 2000-09-13; translated by Mrs. H. Gross-Richardson, Mrs. Ann Mitchell, and Mrs. Elke Peper). Covers Hungarian origin (Carpathian Basin nomadic tribes, 14th-century written/graphic records, 1920 modern breeding, 1936 FCI recognition), Group 7 Section 1 Continental Pointing Dogs classification with Field and Water working trial, medium-sized lean dry noble structure, body length slightly exceeding height, brisket depth slightly under half height, muzzle slightly under half head length, complete 42-tooth scissor bite (missing teeth except M3 and <=2 PM1 disqualified), brown eyes harmonizing with coat (light yellow/entropion/ectropion/distichiasis disqualified), thin rounded-V pendant ears (~3/4 head length), horizontal moving tail (docked 1/4 where legal or natural to hock), short dense coarse single coat without undercoat, russet-gold / dark sandy gold ('semmelgelb') colour (white chest patch <=5 cm and toe white tolerated; dark brown, pale yellow, white feet, or spotted nose disqualified), and height at withers (males 58-64 cm, females 54-60 cm, +/- 2 cm max tolerance). Omits weight.",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "fci-vizsla-nomenclature": {
+    id: "fci-vizsla-nomenclature",
+    name: "FCI - Rövidszőrű Magyar Vizsla Breed Nomenclature (No. 57)",
+    url: "https://www.fci.be/en/nomenclature/HUNGARIAN-SHORT-HAIRED-POINTER-VIZSLA-57.html",
+    type: "official_breed_standard",
+    publishedOn: "2000-09-13",
+    accessedOn: "2026-12-08",
+    note: "Official FCI breed nomenclature record confirming Hungary as country of origin, Group 7 Section 1 Continental Pointing Dogs (Subsection 'Braque' Type) classification subject to a working trial, definitive acceptance date (1954-08-12), valid official standard date (2000-04-06), publication date (2000-09-13), and official multilingual names (Rövidszőrű Magyar Vizsla, Hungarian Short-Haired Pointer (Vizsla), Braque Hongrois à Poil Court, Kurzhaariger Ungarischer Vorstehhund, Braco Húngaro de Pelo Corto).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "rkc-hungarian-vizsla-breed-standard": {
+    id: "rkc-hungarian-vizsla-breed-standard",
+    name: "The Royal Kennel Club - Hungarian Vizsla Breed Standard",
+    url: "https://www.royalkennelclub.com/breed-standards/gundog/hungarian-vizsla/",
+    type: "official_breed_standard",
+    publishedOn: "2025-11-01",
+    accessedOn: "2026-12-08",
+    note: "Official Royal Kennel Club breed standard (Gundog Group, updated November 1, 2025) confirming russet-gold colour, short dense smooth shiny slightly greasy coat, brown nose, cat-like feet, complete regular scissor bite, height (dogs 57-64 cm, bitches 53-60 cm), and first-stated metric weight (20-30 kg / 44-66 lb).",
+    publisher: "The Royal Kennel Club"
+  },
+  "rkc-hungarian-vizsla-breed-profile": {
+    id: "rkc-hungarian-vizsla-breed-profile",
+    name: "The Royal Kennel Club - Hungarian Vizsla Breeds A to Z",
+    url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/hungarian-vizsla/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-08",
+    note: "Official Royal Kennel Club Breeds A to Z profile confirming 14th-century Hungarian falconry heritage on the central plains, World Wars survival via Hungarian refugees, large size, more than 2 hours daily exercise, large house and large garden suitability, weekly grooming, Sheds Yes, lifespan over 12 years, Colour Watch Category 0, Breed Watch Category 1, and Good Practice pre-breeding schemes (BVA/KC Hip Dysplasia Scheme, BVA/KC Elbow Dysplasia Scheme, and BVA/KC/ISDS Eye Scheme with gonioscopy for PLA).",
+    publisher: "The Royal Kennel Club"
+  },
+  "akc-vizsla-official-standard": {
+    id: "akc-vizsla-official-standard",
+    name: "American Kennel Club - Official Standard for the Vizsla",
+    url: "https://images.akc.org/pdf/breeds/standards/Vizsla.pdf",
+    type: "official_breed_standard",
+    publishedOn: "2009-04-01",
+    accessedOn: "2026-12-08",
+    note: "Official AKC breed standard (Sporting Group; approved January 13, 2009, effective April 1, 2009). Emphasizes dual-dog working versatility, self-coloured golden rust pigment (partially or completely black nose disqualified), short smooth undercoat-free coat (distinctly long coat disqualified), white restrictions (white above toes or outside forechest disqualified), US height limits (ideal 22-24 in male, 21-23 in female), single-tracking fast trot, and lively, gentle, demonstrably affectionate, sensitive, protective temperament.",
+    publisher: "American Kennel Club"
+  },
+  "akc-vizsla-breed-profile": {
+    id: "akc-vizsla-breed-profile",
+    name: "American Kennel Club - Vizsla Dog Breed Information",
+    url: "https://www.akc.org/dog-breeds/vizsla/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-08",
+    note: "Official AKC breed profile (Sporting Group; US imports began 1950s, AKC recognized 1960; Vizsla Club of America organized early 1950s) documenting life expectancy (12-14 years in vital stats; 12-15 years in health prose), US height/weight (22-24 in / 55-60 lb male, 21-23 in / 44-55 lb female), tight owner bonding and strong aversion to being left alone, jogging/biking caution until skeletal maturity (18-24 months), regular off-leash running needs, weekly rubber-brush grooming, frequent ear checks, calorie variation across ages, and national club recommended tests (Hip, Ophthalmologist, Thyroid).",
+    publisher: "American Kennel Club"
+  },
+  "vca-vizsla-health-statement-2024": {
+    id: "vca-vizsla-health-statement-2024",
+    name: "Vizsla Club of America (VCA) - Official Health Statement & CHIC Requirements (2024)",
+    url: "https://vcaweb.org/the-vca/health-screening/",
+    type: "breed_club",
+    publishedOn: "2024-11-20",
+    accessedOn: "2026-12-08",
+    note: "Official AKC parent breed club (Vizsla Club of America, founded 1960) health statement approved November 20, 2024. Details CHIC required screenings (OFA or PennHIP Hip Dysplasia >=24 months, OFA Autoimmune Thyroiditis every other year, annual ACVO board-certified Ophthalmologist Eye exam) plus recommended optional screenings (OFA Elbow Dysplasia >=24 months, board-certified ACVIM Cardiologist Cardiac exam >=12 months, Longhaired DNA test, Skeletal Dysplasia SD3 dwarfism DNA test) and breed-specific DNA awareness (Hyperuricosuria, PRA, vWD).",
+    publisher: "Vizsla Club of America, Inc."
+  },
+  "skk-ungersk-vizsla-kortharig-profile": {
+    id: "skk-ungersk-vizsla-kortharig-profile",
+    name: "Svenska Kennelklubben (SKK) - Ungersk vizsla, korthårig Rasprofil",
+    url: "https://www.skk.se/hundraser/ungersk-vizsla-kortharig/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-08",
+    note: "Official Swedish Kennel Club (SKK) breed profile confirming Hungarian origin ('vizsla' meaning bird dog/pointer), 14th-century records, 1936 FCI recognition, height (58-64 cm males, 54-60 cm females), easy-care short single coat lacking insulating undercoat (chills quickly when sitting still in cold wind or winter water), high exercise and working demands (not suited solely as a casual companion pet), sensitive calm positive training needs, close owner bonding, and hip dysplasia (HD) awareness.",
+    publisher: "Svenska Kennelklubben"
+  },
+  "pmc-tauro-2015-vizsla-polymyopathy": {
+    id: "pmc-tauro-2015-vizsla-polymyopathy",
+    name: "Clinical features of idiopathic inflammatory polymyopathy in the Hungarian Vizsla (BMC Veterinary Research 2015)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4414416/",
+    type: "scientific",
+    publishedOn: "2015-04-21",
+    accessedOn: "2026-12-08",
+    note: "Peer-reviewed multicenter study by Tauro, Addicott, Foale, Bowman, Hahn, Long, Massey, Haley, Knowler, Day, Kennedy, and Rusbridge (BMC Vet Res. 2015 Apr 21;11:97, PMID 25896796, PMC4414416) reviewing 369 records and 77 Hungarian Vizslas with idiopathic inflammatory polymyopathy (VIP): mean onset 2.4 years (range 0.2-10.3), primary signs dysphagia (90%), sialorrhea (87%), masticatory muscle atrophy (84%), regurgitation (79%), elevated CK (>190 IU/L in 87% tested), mean survival 3.9 years (mean age at death 6.4 years, aspiration pneumonia/recurrence main causes of euthanasia), and average inbreeding coefficient (COI) 16.3%.",
+    publisher: "BMC Veterinary Research / National Library of Medicine (PMC)"
+  },
+  "pmc-massey-2013-vizsla-polymyositis-dla": {
+    id: "pmc-massey-2013-vizsla-polymyositis-dla",
+    name: "Association of an MHC Class II Haplotype with Increased Risk of Polymyositis in Hungarian Vizsla Dogs (PLOS ONE 2013)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3572995/",
+    type: "scientific",
+    publishedOn: "2013-02-14",
+    accessedOn: "2026-12-08",
+    note: "Peer-reviewed University of Manchester immunogenetics study by Massey, Rothwell, Rusbridge, Tauro, Addicott, Chinoy, Cooper, Ollier, and Kennedy (PLoS One. 2013 Feb 14;8(2):e56490, PMID 23457575, PMC3572995) genotyping 212 pedigree Hungarian Vizslas (29 polymyositis cases, 183 controls) and demonstrating a significant association between the MHC Class II haplotype DLA-DRB1*02001/DQA1*00401/DQB1*01303 and Vizsla polymyositis (OR 4.08 vs. controls with no family history, p = 0.00011), supporting an immune-mediated aetiology with low penetrance.",
+    publisher: "PLOS ONE / National Library of Medicine (PMC)"
+  },
+  "pubmed-zink-2014-vizsla-gonadectomy": {
+    id: "pubmed-zink-2014-vizsla-gonadectomy",
+    name: "Evaluation of the risk and age of onset of cancer and behavioral disorders in gonadectomized Vizslas (JAVMA 2014)",
+    url: "https://pubmed.ncbi.nlm.nih.gov/24432963/",
+    type: "scientific",
+    publishedOn: "2014-02-01",
+    accessedOn: "2026-12-08",
+    note: "Peer-reviewed retrospective cohort study by Zink, Farhoody, Elser, Ruffini, Gibbons, and Rieger (J Am Vet Med Assoc. 2014 Feb 1;244(3):309-319, PMID 24432963) analyzing 2,505 Vizslas born 1992–2008 and reporting significantly increased odds and earlier onset of mast cell cancer, lymphoma, hemangiosarcoma, all cancers combined, and storm fear/behavioral disorders in gonadectomized dogs (especially when neutered at <=6 months) compared with sexually intact Vizslas.",
+    publisher: "Journal of the American Veterinary Medical Association / PubMed"
+  },
+  "pubmed-patterson-2003-vizsla-epilepsy": {
+    id: "pubmed-patterson-2003-vizsla-epilepsy",
+    name: "Clinical characteristics and inheritance of idiopathic epilepsy in Vizslas (JVIM 2003)",
+    url: "https://pubmed.ncbi.nlm.nih.gov/12774973/",
+    type: "scientific",
+    publishedOn: "2003-05-01",
+    accessedOn: "2026-12-08",
+    note: "Peer-reviewed University of Minnesota neurology genetics study by Patterson, Mickelson, Da, Roberts, McVey, O'Brien, Johnson, and Armstrong (J Vet Intern Med. 2003 May-Jun;17(3):319-325, PMID 12774973) examining 29 Vizslas with idiopathic epilepsy, 74 unaffected siblings, and 41 parents—finding familial partial-onset seizures in 79% of affected dogs (limb tremors, staring, pupillary dilation, or salivation without loss of consciousness) with segregation analysis consistent with autosomal-recessive or polygenic inheritance.",
+    publisher: "Journal of Veterinary Internal Medicine / PubMed"
+  },
+  "wikimedia-vizsla-dorl-caronna": {
+    id: "wikimedia-vizsla-dorl-caronna",
+    name: "Wikimedia Commons - File:Vizsla Dorl.JPG",
+    url: "https://commons.wikimedia.org/wiki/File:Vizsla_Dorl.JPG",
+    type: "other",
+    publishedOn: "2013-01-13",
+    accessedOn: "2026-12-08",
+    note: "High-resolution photograph (3216 x 2366 px) of an adult russet-gold Vizsla outdoors by Steffen Heinz (Caronna) (EXIF capture date 2013-01-12 on Sony DSLR-A100, uploaded 2013-01-13). Licensed under CC BY-SA 3.0 Unported on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-magyar-vizsla-bocfoldi-fiu": {
+    id: "wikimedia-magyar-vizsla-bocfoldi-fiu",
+    name: "Wikimedia Commons - File:Magyar Vizsla.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Magyar_Vizsla.jpg",
+    type: "other",
+    publishedOn: "2024-06-06",
+    accessedOn: "2026-12-08",
+    note: "High-resolution photograph (1356 x 1078 px) of a 13-month-old Hungarian Short-Haired Pointer (Magyar Vizsla) by Bocfoldi fiu (EXIF capture date 2024-06-02, uploaded 2024-06-06). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
 });

@@ -1,22 +1,22 @@
 import type { Breed } from "../../schema/breed.types";
 
-export const east_siberian_laika: Breed = {
-  slug: "east-siberian-laika",
-  name: "East Siberian Laika",
+export const newfoundland: Breed = {
+  slug: "newfoundland",
+  name: "Newfoundland",
   scientificName: null,
   alternateNames: [
-    "Vostochno-Sibirskaia Laika",
+    "Newfie",
   ],
-  group: "Spitz and Primitive Types",
+  group: "Working",
   origin: {
-    country: "Eastern Siberia, Russia",
+    country: "Newfoundland, Canada",
     region: null,
   },
   images: [],
   overview: {
     summary: null,
-    description: "Medium to large rugged spitz-type hunting dog from the Siberian taiga with erect ears, curled tail, and thick double coat. Built for harsh climates with strong working drive and balanced temperament.",
-    history: "Developed from aboriginal spitz-type dogs by indigenous peoples of the East Siberian taiga region for hunting big game including bear and wild boar. Standardized in mid-20th century for versatile hunting abilities and adaptability to harsh climates.",
+    description: "Massive, powerful working dog known for exceptional water rescue abilities and gentle temperament. Often called the 'gentle giant,' this breed features a thick, water-resistant double coat, webbed feet, and natural swimming ability.",
+    history: "Developed by fishermen on the island of Newfoundland for water rescue, hauling nets, and cart pulling. Descended from indigenous water dogs and European breeds brought by fishermen, recognized by major kennel clubs in the 19th century.",
     originalPurpose: null,
     currentRoles: [],
   },
@@ -25,28 +25,28 @@ export const east_siberian_laika: Breed = {
     height: {
       unit: "cm",
       male: {
-        min: 56,
-        max: 64,
+        min: 71,
+        max: 76,
       },
       female: {
-        min: 53,
-        max: 61,
+        min: 66,
+        max: 71,
       },
     },
     weight: {
       unit: "kg",
       male: {
-        min: 18,
-        max: 23,
+        min: 59,
+        max: 68,
       },
       female: {
-        min: 16,
-        max: 20,
+        min: 45,
+        max: 54,
       },
     },
     lifespanYears: {
-      min: 12,
-      max: 15,
+      min: 9,
+      max: 10,
     },
     coatType: null,
     coatLength: null,
@@ -55,11 +55,12 @@ export const east_siberian_laika: Breed = {
       "Black and Tan",
       "Blue",
       "Brindle",
-      "Brown / Chocolate",
+      "Brown",
       "Cream",
       "Fawn",
       "Gold / Yellow",
       "Grey",
+      "Landseer (White & Black)",
       "Liver",
       "Merle",
       "Pied / Piebald",
@@ -75,12 +76,11 @@ export const east_siberian_laika: Breed = {
   },
   temperament: {
     traits: [
-      "Independent",
-      "alert",
-      "intelligent",
-      "courageous",
+      "Gentle",
       "loyal",
-      "work-focused",
+      "devoted",
+      "calm",
+      "intelligent",
     ],
     scores: {
       affection: null,
