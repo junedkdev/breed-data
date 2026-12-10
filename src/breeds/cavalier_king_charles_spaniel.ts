@@ -7,12 +7,12 @@ export const cavalier_king_charles_spaniel: Breed = {
 
   alternateNames: [
     "Cavalier",
+    "Cav",
     "Cavie",
     "CKCS"
   ],
 
-  group:
-    "Companion and Toy Dogs; Section 7 — English Toy Spaniels (without working trial; also classified in the Toy group)",
+  group: "Companion and Toy Dogs — English Toy Spaniels",
 
   origin: {
     country: "United Kingdom",
@@ -26,7 +26,7 @@ export const cavalier_king_charles_spaniel: Breed = {
         "https://commons.wikimedia.org/wiki/File:Cavalier_King_Charles_Spaniel_Blenheim_2.jpg",
       title: "Cavalier King Charles Spaniel Blenheim 2.jpg",
       description:
-        "An adult Blenheim Cavalier King Charles Spaniel standing outdoors, displaying its pearly white and rich chestnut coat, long feathered high-set drop ears, and gentle dark-eyed expression.",
+        "An adult Blenheim Cavalier King Charles Spaniel standing outdoors, showing its pearly white and rich chestnut silky coat, long feathered high-set drop ears, and soft dark-eyed expression.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2020-09-13",
@@ -37,7 +37,7 @@ export const cavalier_king_charles_spaniel: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Cavalier_King_Charles_Spaniel_Blenheim_2.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-25"
+      metadataCheckedOn: "2026-12-10"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Cavalier_King_Charles_Spaniel_trio.jpg",
@@ -45,7 +45,7 @@ export const cavalier_king_charles_spaniel: Breed = {
         "https://commons.wikimedia.org/wiki/File:Cavalier_King_Charles_Spaniel_trio.jpg",
       title: "Cavalier King Charles Spaniel trio.jpg",
       description:
-        "Three Cavalier King Charles Spaniels seated together, showcasing three of the breed's four accepted colour varieties side by side: Blenheim, Tricolour, and Ruby.",
+        "Three Cavalier King Charles Spaniels sitting side by side, illustrating three of the breed's four recognized colour varieties: Blenheim, Tricolour, and Ruby.",
       creator: "tanakawho",
       uploader: "Pharaoh Hound",
       capturedOn: "2007-02-23",
@@ -56,27 +56,27 @@ export const cavalier_king_charles_spaniel: Breed = {
       attribution:
         "Photo by tanakawho, Wikimedia Commons, CC BY 2.0. Source: https://commons.wikimedia.org/wiki/File:Cavalier_King_Charles_Spaniel_trio.jpg. License: https://creativecommons.org/licenses/by/2.0/. Changes, if any, must be indicated.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-25"
+      metadataCheckedOn: "2026-12-10"
     }
   ],
 
   overview: {
     summary:
-      "A graceful, affectionate, and joyfully adaptable British toy spaniel that blends the attentive sweetness of a classic lapdog with the upbeat athleticism and silky untrimmed beauty of a true sporting spaniel.",
+      "A graceful, gentle, and cheerful British toy spaniel that combines the warm devotion of a classic lap companion with the lively spirit and untrimmed silky elegance of a small sporting spaniel.",
 
     description:
-      "The Cavalier King Charles Spaniel is an active, elegantly proportioned toy spaniel prized equally for its melting, gentle expression and its fearless, happy spirit. Slightly longer than tall with moderate bone, a level back, and a moderately deep chest reaching the elbows, it moves freely and parallel with energetic drive from behind and a constantly wagging tail carried happily without curling high over the back. Its balanced head features a nearly flat skull between high-set, long, luxuriously feathered drop ears, a shallow stop, a cleanly tapered muzzle measuring about 1.5 inches from stop to black nose, and large, wide-set, dark round eyes that are lustrous without bulging. Cloaked in an untrimmed, silky coat of moderate length—straight or softly waving, with long feathering on the ears, chest, legs, feet, and tail—it appears exclusively in four classic colour varieties: Blenheim, Tricolour, Black and Tan, and Ruby. Deeply devoted, non-aggressive, and endlessly friendly toward people and other animals, the Cavalier adjusts effortlessly to either an active household or a quiet home, though it relies heavily on close human companionship and proactive lifelong veterinary heart and neurological care.",
+      "The Cavalier King Charles Spaniel is a lively, balanced toy spaniel admired both for its tender, soulful expression and its confident, upbeat temperament. Slightly longer in body than tall at the shoulders with moderate bone, a level back, and a chest reaching down to the elbows, it moves smoothly and parallel with energetic rear drive and a constantly wagging tail carried happily without curling high over the back. Its well-proportioned head features an almost flat skull between high-set, long, richly feathered drop ears, a shallow stop, a neatly tapered muzzle roughly 1.5 inches from stop to black nose, and large, wide-set, dark round eyes that appear warm rather than bulging. Its natural, untrimmed silky coat—straight or gently waving, with flowing feathering on the ears, chest, legs, feet, and tail—occurs in four classic varieties: Blenheim, Tricolour, Black and Tan, and Ruby. Deeply people-focused, friendly, and free of aggression, the Cavalier fits smoothly into active or relaxed households alike, though it depends strongly on daily human togetherness and attentive lifelong heart and neurological veterinary care.",
 
     history:
-      "Miniature spaniels graced European courts from at least the Renaissance, becoming inseparable companions of seventeenth-century British monarchs King Charles I and King Charles II—who famously allowed his beloved spaniels everywhere in court—as well as the Dukes of Marlborough at Blenheim Palace, whose chestnut-and-white strain gave the Blenheim variety its name. By the nineteenth century, however, British breeders began crossing toy spaniels with flat-faced Asian breeds, producing the domed-skulled, shorter-nosed King Charles Spaniel (known as the English Toy Spaniel in North America) while the longer-muzzled portrait type nearly vanished. In 1926, American visitor Roswell Eldridge offered a substantial five-year cash prize at Crufts to revive the 'Blenheim Spaniel of the old type' seen in Old Master paintings by Van Dyck. In 1928, a Blenheim male named Ann's Son won the prize and served as the living model for the restored breed's first written blueprint, with dedicated supporters such as Amice Pitt championing the breed through World War II shortages that left only a handful of surviving foundation dogs. Separate national breed recognition arrived in Britain in 1945, followed by full toy-group recognition in the United States in 1995. Today, the Cavalier ranks among the world's most adored companion and therapy dogs.",
+      "Small companion spaniels appeared in European royal courts from the Renaissance onward and became closely linked with seventeenth-century British monarchs King Charles I and King Charles II, as well as the Dukes of Marlborough at Blenheim Palace, whose chestnut-and-white strain gave the Blenheim variety its name. During the nineteenth century, crosses with flat-faced Asian toy breeds produced the domed-headed, short-nosed King Charles Spaniel (called the English Toy Spaniel in North America), leaving the longer-muzzled portrait type nearly extinct. In 1926, American visitor Roswell Eldridge offered a five-year £25 cash prize in Britain to revive the older flat-skulled, longer-nosed Blenheim spaniel shown in Van Dyck paintings. In 1928, a Blenheim male named Ann's Son won the prize and served as the living model for the restored breed's earliest written description, while dedicated supporters such as Amice Pitt carried the small foundation stock through World War II shortages. Separate national recognition arrived in Britain in 1945, followed by full toy-group recognition in the United States in 1995. Today, the Cavalier is among the most popular companion and therapy breeds worldwide.",
 
     originalPurpose:
-      "Serving as an affectionate royal lapdog, foot-warmer in drafty estates and carriages, and light-hearted companion spaniel retaining modest upland-flushing instincts.",
+      "Serving as a devoted royal lapdog, carriage and castle warmer, and lively companion spaniel retaining light flushing instincts.",
 
     currentRoles: [
-      "Devoted, affectionate family and apartment companion",
-      "Therapy and emotional-support dog",
-      "Canine-sports competitor in obedience, rally, agility, and scent work"
+      "Devoted, adaptable family and apartment companion",
+      "Therapy and comfort dog",
+      "Competitor in obedience, rally, agility, and scent sports"
     ]
   },
 
@@ -113,47 +113,47 @@ export const cavalier_king_charles_spaniel: Breed = {
     },
 
     coatType:
-      "Long to moderate-length, silky single-style spaniel coat that is completely free from curl (a slight wave is acceptable) with abundant, long feathering on the ears, chest, legs, compact cushioned feet, and tail. The coat is kept completely natural with zero trimming, sculpting, or artificial alteration.",
+      "Moderate-to-long, silky, straight spaniel coat free from curl (a gentle wave is permitted) with rich feathering on the ears, chest, legs, compact cushioned feet, and tail. The coat is left entirely natural with no trimming or sculpting.",
 
     coatLength: "Medium",
 
     coatColors: [
-      "Blenheim: rich chestnut markings well broken up on a pearly white ground, evenly divided on the head to leave room between the ears for the prized chestnut lozenge ('Blenheim spot')",
-      "Tricolour: jet black markings well broken up on a pearly white ground, accented with rich tan markings over the eyes, on the cheeks, inside the ears, inside the legs, and on the underside of the tail",
-      "Black and Tan: raven black throughout with bright tan markings above the eyes, on the cheeks, inside the ears, on the chest, legs, and underside of the tail (white marks undesirable)",
-      "Ruby: whole-coloured rich red throughout (white markings undesirable)",
-      "Any other colour or colour combination (such as chocolate or merle) is unacceptable"
+      "Blenheim: rich chestnut patches evenly broken across a pearly white ground, divided neatly on the head to leave space between the ears for the prized chestnut lozenge ('Blenheim spot')",
+      "Tricolour: jet black markings well broken across a pearly white ground, paired with rich tan points over the eyes, on the cheeks, inside the ears and legs, and under the tail",
+      "Black and Tan: glossy raven black throughout with bright tan markings over the eyes, on the cheeks, inside the ears, on the chest and legs, and beneath the tail (white marks undesirable)",
+      "Ruby: solid rich red throughout (white markings undesirable)",
+      "Other colours or combinations (such as chocolate or merle) are not accepted"
     ],
 
     sheddingLevel:
-      "Moderate; the silky feathered coat sheds steadily throughout the year with noticeable seasonal increases",
+      "Moderate; the silky feathered coat sheds consistently throughout the year with heavier seasonal drops",
 
     droolingLevel:
-      "Low; well-developed yet clean, non-pendulous lips keep drooling minimal",
+      "Low; clean, well-developed, non-pendulous lips keep drooling minimal",
 
     distinctiveFeatures: [
-      "Active, graceful, nearly square toy spaniel (slightly longer from shoulder point to buttock than tall at the withers) with withers-to-elbow roughly equal to elbow-to-ground",
-      "Ideal adult height at the withers of 12 to 13 inches for both males and females",
-      "Ideal adult weight of 13 to 18 pounds proportionate to height for both males and females",
-      "Skull almost flat between the ears with a shallow stop, face well filled below the eyes, and a well-tapered muzzle measuring about 1.5 inches from stop to uniformly black nose",
-      "Well-developed, non-pendulous lips and strong jaws closing in a perfect, regular, complete scissor bite",
-      "Large, dark, round, wide-set eyes with a warm, gentle expression—never bulging or prominent",
-      "Long, high-set drop ears heavily draped in silky feathering that frame the face when alert",
-      "Moderate-length slightly arched neck, level topline, short-coupled loin, and moderately deep chest reaching the elbows without a tucked-up flank",
-      "Well-set tail carried happily in constant motion without rising much above the back level",
-      "Compact, well-cushioned feet adorned with distinctive long silky feathering and a completely natural, untrimmed coat"
+      "Graceful, active, nearly square toy spaniel (slightly longer from shoulder point to buttock than tall at the withers) with withers-to-elbow roughly equal to elbow-to-ground",
+      "Ideal adult height of 12 to 13 inches at the withers for both sexes",
+      "Ideal adult weight of 13 to 18 pounds in proportion to height for both sexes",
+      "Nearly flat skull between the ears, shallow stop, well-filled face beneath the eyes, and a tapered muzzle roughly 1.5 inches from stop to black nose",
+      "Clean, non-pendulous lips over strong jaws closing in a complete, regular scissor bite",
+      "Large, round, wide-set dark brown eyes with a soft, warm expression and no bulging",
+      "Long, high-set drop ears heavily draped in silky feathering that frame the face",
+      "Slightly arched medium neck, level back, short-coupled loin, and moderately deep chest reaching the elbows",
+      "Well-set tail carried cheerfully in motion without rising high above the back",
+      "Compact, cushioned feet carrying abundant silky feathering and a completely natural, untrimmed coat"
     ]
   },
 
   temperament: {
     traits: [
-      "Sweet, gentle, affectionate, and deeply people-oriented—thriving on close physical company",
-      "Cheerful, outgoing, friendly, and non-aggressive toward both strangers and other dogs",
-      "Absolutely fearless and sporting in outlook with no tendency toward nervousness or timidity",
-      "Remarkably adaptable, happily matching either brisk outdoor adventures or quiet couch relaxation",
-      "Smart, attentive, and eager to please, making it highly responsive to gentle training",
-      "Gentle and patient with respectful children and multi-pet households when supervised",
-      "Retains classic spaniel scenting and chasing instincts outdoors, meaning it may dart after birds, butterflies, or moving traffic if off-leash"
+      "Gentle, sweet, affectionate, and deeply devoted to close human companionship",
+      "Cheerful, outgoing, friendly, and free of aggression toward visitors and other dogs",
+      "Confident, sporting, and fearless without shyness or nervousness",
+      "Highly adaptable, happy to join brisk daily walks or relax quietly beside its family",
+      "Clever, attentive, and eager to please, making gentle training smooth and enjoyable",
+      "Patient and kind with respectful, supervised children and other household pets",
+      "Retains classic spaniel scenting and chasing instincts outdoors, so it can dart after birds, squirrels, or traffic if unrestrained"
     ],
 
     scores: {
@@ -172,7 +172,7 @@ export const cavalier_king_charles_spaniel: Breed = {
   care: {
     exercise: {
       level:
-        "Moderate; an adaptable toy spaniel that enjoys brisk daily walks, yard play, and canine sports yet settles peacefully indoors alongside homebody owners",
+        "Moderate; an adaptable small spaniel that enjoys brisk daily walks, playful yard outings, and dog sports while settling peacefully indoors with quieter households",
 
       minutesPerDay: {
         min: 30,
@@ -180,10 +180,10 @@ export const cavalier_king_charles_spaniel: Breed = {
       },
 
       activities: [
-        "Daily neighbourhood or park walks on a secure harness and leash (never loose near roads or unfenced areas)",
-        "Interactive fetch, gentle scent puzzles, and obedience games",
-        "Supervised exploration inside a securely fenced yard or garden",
-        "Canine sports such as rally, obedience, agility, and therapy-dog visits"
+        "Daily neighbourhood or park walks on a secure chest harness and leash (never loose near unfenced streets)",
+        "Interactive fetch, gentle scent puzzles, and upbeat obedience games",
+        "Supervised outdoor exploration in a securely fenced yard",
+        "Rally, obedience, agility, and therapy-dog visits"
       ]
     },
 
@@ -191,32 +191,32 @@ export const cavalier_king_charles_spaniel: Breed = {
       level: "Moderate",
 
       brushing:
-        "Brush and comb thoroughly several times a week using a pin brush and metal comb, focusing closely on the long feathered ears, armpits, chest, leg furnishings, and foot feathering to prevent silky tangles and mats.",
+        "Brush and comb carefully several times a week with a pin brush and metal comb, paying close attention to the feathered ears, armpits, chest, leg furnishings, and foot feathering to prevent silky knots.",
 
       bathing:
-        "Bathe every four to six weeks (or whenever feathering collects mud or food) using a mild canine shampoo and conditioner; comb out tangles beforehand and dry completely.",
+        "Bathe every four to six weeks (or whenever long feathering picks up dirt or food) with a mild canine shampoo and conditioner; detangle before washing and dry thoroughly.",
 
       notes: [
-        "Do not clip or trim the silky feathered coat; its natural untrimmed outline is central to the breed's look (light tidying of excess hair solely between the paw pads helps prevent slipping on smooth floors).",
-        "Because long, heavily feathered drop ears restrict airflow and frequently dip into food and water bowls, inspect and dry them weekly and consider using a tall, narrow spaniel bowl.",
-        "Gently wipe beneath the large dark eyes daily with a damp soft cloth to clear tear moisture and prevent staining.",
-        "Trim nails every two to three weeks and brush teeth daily or several times weekly using canine enzymatic toothpaste."
+        "Leave the silky feathered coat natural and untrimmed, trimming only stray hair directly between the paw pads if needed to prevent slipping on smooth indoor floors.",
+        "Inspect and gently dry the long feathered drop ears weekly, and consider using a tall, narrow spaniel bowl so ear hair stays out of food and water.",
+        "Wipe beneath the large dark eyes daily with a soft damp cloth to clear tear moisture and prevent staining.",
+        "Clip nails every two to three weeks and brush teeth daily or several times weekly with canine enzymatic toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Easy; bright, eager to please, and emotionally attuned to its handler, responding enthusiastically to gentle positive methods",
+        "Easy; bright, sensitive, and eager to cooperate, thriving under gentle, reward-based teaching",
 
       tips: [
-        "Use upbeat, reward-based training with small measured treats and warm praise; harsh scolding easily overwhelms this tender-hearted companion.",
-        "Never trust off-leash recall in unfenced parks or near streets—lingering spaniel hunting and chasing instincts can quickly draw a Cavalier into traffic after a bird or scent trail.",
-        "Use a well-fitted chest harness (especially Y-front designs that avoid neck pressure) rather than a tight neck collar on walks, particularly if neck sensitivity is present.",
-        "Build gentle, gradual alone-time routines early to help cushion separation distress."
+        "Keep training upbeat with small measured treats and warm praise; harsh corrections quickly discourage this tender-hearted breed.",
+        "Never rely on off-leash recall near unfenced roads or parks—lingering spaniel chase instincts can send a Cavalier darting into danger after a bird or scent.",
+        "Walk on a comfortable, pressure-free Y-front chest harness rather than a tight neck collar, especially if any neck sensitivity appears.",
+        "Practice calm, gradual alone-time exercises from puppyhood to reduce separation stress."
       ],
 
       socialization:
-        "Early, calm, positive exposure to varied people, friendly dogs, grooming tools, and veterinary handling builds lifelong confidence and keeps routine heart auscultation and eye checks stress-free."
+        "Gentle early introductions to visitors, polite dogs, brushing routines, and veterinary handling support lifelong confidence and make regular heart and eye exams stress-free."
     },
 
     livingEnvironment: {
@@ -224,62 +224,62 @@ export const cavalier_king_charles_spaniel: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Temperate maritime climates, mirroring Great Britain",
-        "Cool weather is handled comfortably during brisk walks",
-        "Warm and humid conditions require careful heat management—avoid strenuous midday walks, provide cool air-conditioned indoor shelter, and offer constant fresh water, especially for dogs with heart murmurs"
+        "Temperate maritime climates similar to Great Britain",
+        "Cool weather suits brisk daily walks comfortably",
+        "Hot, humid weather calls for careful heat management—avoid strenuous midday walks, keep cool indoor shelter available, and offer constant fresh water, especially for dogs with heart murmurs"
       ],
 
       aloneTimeTolerance:
-        "Low; bred for centuries specifically as an intimate human companion, a Cavalier King Charles Spaniel thrives on frequent togetherness and grows anxious or unhappy if left isolated for long workdays."
+        "Low; shaped over centuries for constant human companionship, a Cavalier King Charles Spaniel can grow anxious or lonely when left alone for full workdays."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced small-breed dog food with controlled calories and appropriate nutritional support for cardiac health.",
+      "Complete, balanced small-breed dog food with measured calories and appropriate nutritional support for heart health.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured small meals daily until roughly six months of age to maintain steady blood sugar and balanced growth.",
+        "Three to four measured small meals daily until roughly six months old to maintain steady energy and even growth.",
       adult:
-        "Two measured meals daily on a consistent schedule to maintain a lean silhouette.",
+        "Two measured meals daily on a consistent timetable to maintain a trim waistline.",
       senior:
-        "Two portion-controlled meals daily tailored for lower caloric needs, dental health, and cardiac wellness."
+        "Two portion-controlled meals daily adjusted for lower calorie needs, dental comfort, and cardiac wellness."
     },
 
     guidelines:
-      "Measure every meal accurately with a scale or measuring cup—many Cavaliers have enthusiastic appetites and gain weight effortlessly if overfed. Keeping a Cavalier lean with an easily palpable waist and ribs is essential for lowering strain on the heart valves and kneecaps. Use a narrow spaniel bowl to keep long ear feathering clean and dry, avoid fatty table scraps, and provide fresh water continuously.",
+      "Measure every meal accurately—many Cavaliers love food and put on extra pounds quickly. Keeping a lean body condition with an easily felt waist and ribs reduces extra workload on the heart valves and kneecaps. Use a narrow spaniel bowl to keep long ear feathering clean, skip fatty table scraps, and provide fresh drinking water at all times.",
 
     considerations: [
-      "Count every training treat inside the daily calorie budget to strictly prevent obesity.",
-      "Avoid high-sodium human snacks, particularly in middle-aged and senior Cavaliers diagnosed with mitral valve disease.",
-      "Transition gradually between diet formulas over five to seven days to avoid gastrointestinal upset."
+      "Count every training treat inside the daily calorie budget to prevent weight gain.",
+      "Avoid salty human snacks, especially in middle-aged or older Cavaliers diagnosed with mitral valve disease.",
+      "Switch food formulas gradually over five to seven days to avoid digestive upset."
     ],
 
     note:
-      "Dogs diagnosed with myxomatous mitral valve disease or heart failure should follow a tailored veterinary cardiac nutrition plan supervised by their veterinarian or veterinary cardiologist."
+      "Cavaliers diagnosed with myxomatous mitral valve disease or heart failure should follow a tailored veterinary cardiac nutrition plan supervised by their veterinarian or cardiologist."
   },
 
   health: {
     overview:
-      "Although Cavaliers have a typical life expectancy of 12 to 15 years and many enjoy happy senior years, the breed faces two exceptionally prevalent, high-heritability hereditary conditions that every prospective owner and breeder must understand thoroughly: Myxomatous Mitral Valve Disease (MMVD, estimated heritability 0.67)—a progressive degenerative heart-valve disorder that accounts for up to 37% of deaths in Cavaliers under age 10—and Chiari-like Malformation with Syringomyelia (CM/SM, estimated heritability 0.81), a painful developmental skull-and-spinal-cord condition diagnosed via MRI. Two autosomal-recessive single-gene disorders—Episodic Falling Syndrome (BCAN deletion) and Congenital Keratoconjunctivitis Sicca and Ichthyosiform Dermatosis ('Dry Eye and Curly Coat,' FAM83H deletion)—are completely preventable through DNA testing. Conscientious breeding programmes combine annual cardiologist heart screening, DNA panels, specialist eye exams, patella and hip evaluations, and MRI screening for SM.",
+      "While Cavaliers typically live 12 to 15 years and many enjoy comfortable senior years, the breed carries two major, high-heritability hereditary conditions that every prospective owner must understand: Myxomatous Mitral Valve Disease (MMVD, estimated heritability 0.67)—a progressive degenerative heart-valve disease accounting for up to 37% of deaths in Cavaliers under age 10—and Chiari-like Malformation with Syringomyelia (CM/SM, estimated heritability 0.81), a painful developmental skull-and-spinal-cord disorder confirmed by MRI. Two autosomal-recessive single-gene diseases—Episodic Falling Syndrome (BCAN deletion) and Congenital Keratoconjunctivitis Sicca and Ichthyosiform Dermatosis ('Dry Eye and Curly Coat,' FAM83H deletion)—are fully preventable through pre-breeding DNA screening. Responsible breeding programmes combine annual veterinary cardiologist exams, DNA testing, specialist eye checks, patella and hip evaluations, and MRI screening for SM.",
 
     commonConditions: [
-      "Myxomatous Mitral Valve Disease (MMVD) — the breed's leading cause of cardiac mortality (accounting for up to 37% of deaths under age 10, with polygenic heritability ~0.67), causing progressive mitral valve degeneration, heart murmurs, left-heart enlargement, and eventual congestive heart failure; requires annual veterinary auscultation and pre-breeding cardiologist screening",
-      "Chiari-like Malformation and Syringomyelia (CM/SM) — a highly prevalent, polygenic developmental mismatch between skull volume and hindbrain tissue (heritability ~0.81) leading to fluid-filled cavities (syrinxes) inside the cervical spinal cord; clinical signs include phantom air-scratching near the neck/shoulder, touch aversion around the head/neck/shoulders, yelping, or preferred elevated head sleep postures, definitively diagnosed via MRI",
-      "Episodic Falling Syndrome (EF, BCAN-related) — an autosomal-recessive exercise-, stress-, or excitement-induced neurological movement disorder caused by a deletion in the brevican (BCAN) gene, producing sudden stiff 'deer-stalking' muscle hypertonicity and collapse without loss of consciousness; completely preventable via pre-breeding DNA testing",
-      "Dry Eye and Curly Coat Syndrome (CKCSID / DE/CC, FAM83H-related) — a painful autosomal-recessive congenital disorder caused by a deletion in the FAM83H gene, producing severe tear deficiency (keratoconjunctivitis sicca), harsh curled coat, and scaly skin/footpad hyperkeratosis; completely preventable via pre-breeding DNA testing",
+      "Myxomatous Mitral Valve Disease (MMVD) — the breed's leading cause of cardiac mortality (up to 37% of deaths under age 10; polygenic heritability ~0.67), causing progressive mitral valve leakage, murmurs, heart enlargement, and eventual heart failure; requires annual veterinary auscultation and pre-breeding cardiologist screening",
+      "Chiari-like Malformation and Syringomyelia (CM/SM) — a highly prevalent polygenic skull-and-hindbrain mismatch (heritability ~0.81) producing fluid-filled cavities (syrinxes) in the cervical spinal cord; key signs include phantom air-scratching near the neck or shoulder, sensitivity to touch around the head/neck/shoulders, sudden yelping, or elevated head sleep postures, definitively diagnosed via MRI",
+      "Episodic Falling Syndrome (EF, BCAN-related) — an autosomal-recessive neurological disorder triggered by exercise, stress, or excitement (caused by a BCAN gene deletion) that produces sudden stiff muscle hypertonicity and collapse while remaining conscious; completely preventable through pre-breeding DNA testing",
+      "Dry Eye and Curly Coat Syndrome (CKCSID / DE/CC, FAM83H-related) — a severe autosomal-recessive congenital condition (caused by a FAM83H gene deletion) producing deficient tear production, a rough curled coat, and painful scaly skin and footpad thickening; completely preventable through pre-breeding DNA testing",
       "Hereditary eye disorders (including juvenile cataracts, dry eye / KCS, retinal dysplasia, and corneal dystrophy) — monitored through periodic specialist veterinary ophthalmologist exams",
-      "Patellar luxation and hip dysplasia — developmental kneecap slipping and hip-joint laxity monitored through pre-breeding clinical patella and radiographic hip evaluations",
-      "Primary Secretory Otitis Media (PSOM, 'glue ear'), otitis externa, and benign macrothrombocytopenia — thick mucus buildup in the middle ear mimicking neck pain or hearing loss, routine drop-ear infections, and an inherited harmless platelet trait (fewer, oversized platelets) important for veterinarians to recognize on routine blood counts"
+      "Patellar luxation and hip dysplasia — developmental kneecap slipping and hip-joint laxity evaluated via pre-breeding clinical patella and radiographic hip screening",
+      "Primary Secretory Otitis Media (PSOM, 'glue ear'), otitis externa, and benign macrothrombocytopenia — thick middle-ear mucus buildup that can mimic neck pain or cause hearing loss, routine feathered drop-ear infections, and a harmless inherited platelet trait (fewer, oversized platelets) important for veterinarians to recognize on routine blood counts"
     ],
 
     preventiveCare: [
-      "Insist on documented pre-breeding health clearances for both parents: annual board-certified veterinary cardiologist heart examinations (especially in older breeding parents), DNA clearances for Episodic Falling (BCAN) and Dry Eye/Curly Coat (FAM83H), specialist ophthalmologist eye certifications, clinical patella and radiographic hip evaluations, and ideally MRI screening for Syringomyelia.",
-      "Have your veterinarian listen carefully to your Cavalier's heart at every annual wellness check (and semi-annually once a murmur is detected or in senior years) so modern cardiac medications can begin at the optimal stage.",
-      "Watch closely for early neurological or middle-ear warning signs such as phantom neck scratching, sudden sensitivity when touched around the head or shoulders, or head tilting, and use a pressure-free chest harness instead of a tight neck collar.",
-      "Maintain a strictly lean weight, inspect and dry the long feathered ears weekly, wipe eyes gently, and brush teeth regularly.",
-      "Inform your veterinarian before surgery or blood testing about benign Cavalier macrothrombocytopenia so enlarged platelets are not misdiagnosed as a bleeding crisis."
+      "Verify documented pre-breeding clearances for both parent dogs: annual board-certified veterinary cardiologist heart checks, DNA clearances for Episodic Falling (BCAN) and Dry Eye/Curly Coat (FAM83H), specialist ophthalmologist eye certifications, clinical patella and radiographic hip evaluations, and ideally MRI screening for Syringomyelia.",
+      "Have a veterinarian listen carefully to your Cavalier's heart at every annual wellness check (and every six months once a murmur develops or in senior years) so cardiac treatment starts at the right stage.",
+      "Watch closely for neurological or middle-ear signs such as phantom neck scratching, flinching when touched around the head or shoulders, or head tilting, and walk on a pressure-free chest harness rather than a tight collar.",
+      "Keep body weight strictly lean, check and dry feathered ears weekly, wipe eyes gently, and brush teeth regularly.",
+      "Remind your veterinarian before blood work or surgery about benign Cavalier macrothrombocytopenia so naturally large platelets are not mistaken for a bleeding disorder."
     ],
 
     recommendedScreenings: [
@@ -287,18 +287,18 @@ export const cavalier_king_charles_spaniel: Breed = {
       "DNA test for Episodic Falling Syndrome (BCAN deletion)",
       "DNA test for Dry Eye and Curly Coat Syndrome (FAM83H deletion)",
       "Periodic ophthalmic examination by a board-certified veterinary ophthalmologist",
-      "Clinical patellar luxation orthopedic evaluation and radiographic hip dysplasia evaluation prior to breeding",
-      "Neurological MRI screening for Chiari-like Malformation and Syringomyelia (CM/SM) for breeding stock"
+      "Clinical patellar luxation evaluation and radiographic hip dysplasia evaluation prior to breeding",
+      "Neurological MRI screening for Chiari-like Malformation and Syringomyelia (CM/SM) in breeding stock"
     ],
 
     dentalCare:
-      "Brush teeth daily or several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental cleanings, as toy spaniels are prone to early tartar buildup and periodontal disease (which also places added stress on heart health).",
+      "Brush teeth daily or several times each week with canine enzymatic toothpaste and schedule regular veterinary dental cleanings, as small spaniels accumulate tartar quickly and oral infection adds strain to heart health.",
 
     earCare:
-      "Check and gently dry the long, high-set, heavily feathered drop ears weekly for odour, wax buildup, trapped moisture, or redness, and consult a veterinarian promptly if head shaking, ear scratching, or hearing changes occur.",
+      "Inspect and gently dry the long, high-set, heavily feathered drop ears weekly for odour, moisture, wax, or redness, and see a veterinarian promptly for head shaking, scratching, or hearing changes.",
 
     skinCare:
-      "Part the silky coat and long feathering during regular brushing to catch hidden mats, burrs, skin dryness, or external parasites."
+      "Part the silky coat and long feathering during regular brushing to catch hidden tangles, burrs, dry skin, or external parasites."
   },
 
   suitability: {
@@ -309,33 +309,33 @@ export const cavalier_king_charles_spaniel: Breed = {
     apartmentLiving: true,
 
     idealFor: [
-      "First-time owners, families with respectful children, and seniors seeking an exceptionally gentle, affectionate, eager-to-please companion",
-      "Apartment, city, or suburban dwellers looking for a quiet, adaptable small dog that fits seamlessly into indoor life",
-      "Households where someone is home frequently to satisfy its deep need for close human togetherness",
-      "Prospective owners willing to research health-tested breeding lines thoroughly and budget for proactive lifelong veterinary cardiac care"
+      "First-time owners, families with respectful children, and older adults seeking a remarkably gentle, affectionate, eager-to-please companion",
+      "Apartment, city, or suburban residents looking for a quiet, adaptable small dog suited to indoor living",
+      "Households where people are home often enough to meet its strong need for human companionship",
+      "Prospective owners committed to choosing thoroughly health-tested lines and budgeting for attentive lifelong veterinary cardiac care"
     ],
 
     notIdealFor: [
-      "People who leave a dog home alone for long workdays without human company",
-      "Anyone looking for a territorial, suspicious guard dog",
-      "Owners wanting an off-leash neighbourhood walker near unfenced roads or wildlife",
-      "Buyers unwilling to verify rigorous parental cardiac, DNA, eye, and neurological health screenings or manage potential heart and neurological care costs"
+      "Households leaving a dog alone for long workdays without company",
+      "Anyone wanting an aloof, territorial guard dog",
+      "Owners seeking a reliable off-leash walker near unfenced streets or wildlife",
+      "Buyers unwilling to verify rigorous parental heart, DNA, eye, and neurological screenings or prepare for potential cardiac and neurological care costs"
     ]
   },
 
   funFacts: [
-    "The modern Cavalier King Charles Spaniel is a living historical reconstruction: in 1926, American visitor Roswell Eldridge offered £25 prizes at Crufts for five consecutive years to inspire British breeders to recreate the longer-nosed, flat-skulled spaniels painted alongside King Charles II in the seventeenth century.",
-    "The Blenheim variety takes its name from Blenheim Palace, ancestral seat of the Dukes of Marlborough—and the prized chestnut diamond spot centred on top of the head between the ears is known as the 'Blenheim spot' or 'lozenge.'",
-    "The first Cavalier to win Roswell Eldridge's prize, a Blenheim male named Ann's Son, stood right on a table at the inaugural breed club meeting in 1928 while founders drafted the written blueprint directly from his frame alongside Old Master paintings.",
-    "Its long silky coat—including the luxurious feathering on its compact feet—is meant to be presented completely natural, with zero trimming or sculpting.",
-    "Many healthy Cavaliers carry an inherited, completely harmless blood trait called benign macrothrombocytopenia—having fewer but abnormally large platelets that function normally yet can falsely alarm automated laboratory counters."
+    "The modern Cavalier King Charles Spaniel began as a 1920s historical revival: in 1926, American visitor Roswell Eldridge offered £25 prizes in Britain for five consecutive years to encourage breeders to recreate the longer-nosed, flat-skulled spaniels painted with King Charles II.",
+    "The Blenheim colour takes its name from Blenheim Palace, seat of the Dukes of Marlborough—and the prized chestnut diamond mark centred between the ears is known as the 'Blenheim spot' or 'lozenge.'",
+    "Ann's Son, the first Blenheim male to win Roswell Eldridge's prize, stood on a table at the inaugural 1928 gathering while founders wrote the restored breed's first blueprint directly from his proportions alongside Old Master portraits.",
+    "Its flowing silky coat—including the feathering on its compact feet—is meant to stay completely natural, with zero trimming or sculpting.",
+    "Many healthy Cavaliers inherit a harmless blood trait called benign macrothrombocytopenia, meaning they have fewer but unusually large platelets that work normally yet can trigger false low-count alerts on automated lab machines."
   ],
 
   faq: [
     {
       question: "What is a Cavalier King Charles Spaniel?",
       answer:
-        "The Cavalier King Charles Spaniel is an active, graceful British toy spaniel descended from seventeenth-century royal court spaniels, celebrated for its untrimmed silky feathered coat, large dark gentle eyes, and deeply affectionate, adaptable companion temperament."
+        "The Cavalier King Charles Spaniel is a graceful, active British toy spaniel descended from seventeenth-century royal court spaniels, prized for its untrimmed silky feathered coat, large dark gentle eyes, and deeply affectionate, adaptable companion nature."
     },
     {
       question: "How tall and heavy is a Cavalier King Charles Spaniel?",
@@ -345,36 +345,37 @@ export const cavalier_king_charles_spaniel: Breed = {
     {
       question: "How long does a Cavalier King Charles Spaniel live?",
       answer:
-        "The breed's typical life expectancy is 12 to 15 years, though individual longevity depends heavily on responsible health-tested breeding and proactive lifelong veterinary management of heart and neurological health."
+        "The typical life expectancy is 12 to 15 years, though individual longevity depends strongly on responsible health-tested breeding and proactive lifelong heart and neurological veterinary care."
     },
     {
       question: "What coat colours do Cavalier King Charles Spaniels come in?",
       answer:
-        "Only four classic colours are recognized: Blenheim (chestnut and pearly white, often with the prized head 'lozenge' spot), Tricolour (black, white, and tan), Black and Tan, and solid Ruby (rich red)."
+        "Four classic varieties are recognized: Blenheim (chestnut and pearly white, often with the prized head lozenge spot), Tricolour (black, white, and tan), Black and Tan, and solid Ruby (rich red)."
     },
     {
       question: "Do Cavalier King Charles Spaniels shed, and how much grooming do they need?",
       answer:
-        "Yes, they shed moderately year-round. Their silky coat should be kept untrimmed and brushed several times a week—paying close attention to the long feathered ears, chest, legs, and feet—paired with weekly ear checks and regular toothbrushing."
+        "Yes, they shed moderately year-round. Keep their silky coat untrimmed and brush it several times weekly—focusing on the long feathered ears, chest, legs, and feet—alongside weekly ear checks and regular toothbrushing."
     },
     {
       question: "Can a Cavalier King Charles Spaniel live in an apartment?",
       answer:
-        "Yes. Their compact 12 to 13 inch size, quiet indoor nature, and moderate exercise needs (30 to 60 minutes daily) make them outstanding apartment companions, as long as they are not left home alone for long stretches."
+        "Yes. Their compact 12 to 13 inch frame, quiet indoor manners, and moderate daily exercise needs (30 to 60 minutes) suit apartment living well, provided they are not left alone for long periods."
     },
     {
       question: "Are Cavalier King Charles Spaniels good with children, other pets, and first-time owners?",
       answer:
-        "Yes. They are famously gentle, patient, non-aggressive, and eager to please—making them wonderful for first-time owners, families with respectful children, and multi-pet homes—though they must stay leashed or securely fenced outdoors because they love chasing moving birds and scents."
+        "Yes. They are famously gentle, patient, friendly, and eager to please—great for first-time owners, families with respectful children, and multi-pet homes—though they should stay leashed or securely fenced outdoors due to strong chasing instincts."
     },
     {
       question: "What are the main health concerns for a Cavalier King Charles Spaniel?",
       answer:
-        "The two most serious breed-wide priorities are Myxomatous Mitral Valve Disease (MMVD, a degenerative heart-valve condition requiring annual cardiologist monitoring) and Chiari-like Malformation / Syringomyelia (CM/SM, a neurological spinal-cord condition diagnosed by MRI). Other key concerns include DNA-preventable Episodic Falling (BCAN) and Dry Eye/Curly Coat (FAM83H), hereditary eye conditions, patellar luxation, hip dysplasia, and middle-ear mucus buildup (PSOM)."
+        "The two foremost breed-wide priorities are Myxomatous Mitral Valve Disease (MMVD, a degenerative heart-valve disorder needing annual veterinary monitoring) and Chiari-like Malformation / Syringomyelia (CM/SM, a neurological spinal-cord condition diagnosed via MRI). Other key concerns include DNA-preventable Episodic Falling (BCAN) and Dry Eye/Curly Coat (FAM83H), hereditary eye conditions, patellar luxation, hip dysplasia, and middle-ear mucus buildup (PSOM)."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
     "fci-cavalier-king-charles-spaniel-official-standard",
     "fci-cavalier-king-charles-spaniel-nomenclature",
     "rkc-cavalier-king-charles-spaniel-breed-standard",
@@ -386,17 +387,23 @@ export const cavalier_king_charles_spaniel: Breed = {
     "pmc-sm-mmvd-relationship-ckcs-2024",
     "pmc-sm-clinical-predictors-ckcs-2024",
     "pubmed-forman-2012-ckcs-bcan-fam83h",
+    "the-dog-api",
     "wikimedia-ckcs-blenheim-2-canarian",
     "wikimedia-ckcs-trio-tanakawho"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
-      note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Domestic dog taxonomic classification: Canis lupus familiaris (ITIS TSN 726821)"
+        }
+      ],
+      verifiedOn: "2026-12-10",
+      note: "Verified standard domestic-dog taxonomy via NatureServe Explorer (ITIS TSN 726821)."
     },
 
     alternateNames: {
@@ -410,11 +417,16 @@ export const cavalier_king_charles_spaniel: Breed = {
         {
           id: "pmc-mmvd-genetics-review-ckcs-2025",
           role: "verified",
-          locator: "Uses standard veterinary and breed abbreviation 'CKCS'"
+          locator: "Uses veterinary and breed abbreviation 'CKCS'"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names: Cav"
         }
       ],
-      verifiedOn: "2026-11-25",
-      note: "Cavalier and CKCS verified via AKC and peer-reviewed veterinary literature; Cavie is a widely used informal nickname."
+      verifiedOn: "2026-12-10",
+      note: "Cavalier, CKCS, and Cav verified via AKC, peer-reviewed veterinary literature, and The Dog API; Cavie is a widely used informal nickname."
     },
 
     group: {
@@ -436,9 +448,8 @@ export const cavalier_king_charles_spaniel: Breed = {
           locator: "AKC Toy Group official standard"
         }
       ],
-      verifiedOn: "2026-11-25",
-      note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+      verifiedOn: "2026-12-10",
+      note: "User-facing group label excludes registry names, section numbers, and working-trial wording."
     },
 
     origin: {
@@ -455,7 +466,7 @@ export const cavalier_king_charles_spaniel: Breed = {
           locator: "British toy spaniel recognized separately in Britain in 1945"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-10",
       note: "United Kingdom (Great Britain) verified from FCI Standard No. 136 and The Royal Kennel Club."
     },
 
@@ -463,8 +474,7 @@ export const cavalier_king_charles_spaniel: Breed = {
       reliability: "unavailable",
       sources: [],
       verifiedOn: null,
-      note:
-        "FCI Standard No. 136, The Royal Kennel Club, and AKC specify Great Britain / United Kingdom without limiting the breed's origin to a single county or region."
+      note: "FCI Standard No. 136, The Royal Kennel Club, and AKC specify Great Britain / United Kingdom without limiting origin to a single county or region."
     },
 
     overview: {
@@ -486,9 +496,8 @@ export const cavalier_king_charles_spaniel: Breed = {
           locator: "King Charles I & II royal heritage, Blenheim Palace history, 1995 AKC recognition, sporting-toy versatility"
         }
       ],
-      verifiedOn: "2026-11-25",
-      note:
-        "Synthesized in original prose from FCI Standard No. 136, RKC, and AKC records."
+      verifiedOn: "2026-12-10",
+      note: "Written in original prose verified across FCI Standard No. 136, RKC, and AKC records."
     },
 
     physical: {
@@ -507,12 +516,11 @@ export const cavalier_king_charles_spaniel: Breed = {
         {
           id: "rkc-cavalier-king-charles-spaniel-breed-standard",
           role: "verified",
-          locator: "Confirming all conformation, untrimmed coat, and four recognized colours"
+          locator: "Confirms all conformation, untrimmed coat, and four recognized colours"
         }
       ],
-      verifiedOn: "2026-11-25",
-      note:
-        "All proportions, flat skull, 1.5-inch muzzle, untrimmed silky coat, foot feathering, and four recognized colours follow FCI Standard No. 136 (2026), RKC (2025), and AKC Official Standard (2023)."
+      verifiedOn: "2026-12-10",
+      note: "Proportions, flat skull, 1.5-inch muzzle, untrimmed silky coat, foot feathering, and four recognized colours follow FCI Standard No. 136 (2026), RKC (2025), and AKC Official Standard (2023), excluding The Dog API's generic species-wide colour list."
     },
 
     "physical.height": {
@@ -522,11 +530,15 @@ export const cavalier_king_charles_spaniel: Breed = {
           id: "akc-cavalier-king-charles-spaniel-official-standard",
           role: "verified",
           locator: "Size, Proportion, Substance: Size - Height 12 to 13 inches at the withers."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.height.metric: 30–33 cm (unisex range)"
         }
       ],
-      verifiedOn: "2026-11-25",
-      note:
-        "Preserved verbatim in published unit of inches (12 to 13 in for both males and females) from the AKC Official Standard (2023). Neither FCI Standard No. 136 nor RKC publishes a numerical height range."
+      verifiedOn: "2026-12-10",
+      note: "Kept verbatim in inches (12 to 13 in for both sexes) from the AKC Official Standard (2023); FCI Standard No. 136 and RKC omit numerical height, while The Dog API lists 30–33 cm."
     },
 
     "physical.weight": {
@@ -540,17 +552,21 @@ export const cavalier_king_charles_spaniel: Breed = {
         {
           id: "fci-cavalier-king-charles-spaniel-official-standard",
           role: "cited",
-          locator: "Separately publishes weight in kilograms: 5.4 - 8 kg."
+          locator: "WEIGHT: 5.4 - 8 kg."
         },
         {
           id: "rkc-cavalier-king-charles-spaniel-breed-standard",
           role: "cited",
-          locator: "Separately publishes weight as 5.4 - 8.2 kgs (12 - 18 lbs)."
+          locator: "Weight: 5.4 - 8.2 kgs (12 - 18 lbs)."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.weight.metric: 6–8 kg (unisex range)"
         }
       ],
-      verifiedOn: "2026-11-25",
-      note:
-        "Preserved verbatim in published unit of pounds (13 to 18 lb for both males and females) from the AKC Official Standard (2023) to stay consistent with height in inches; FCI Standard No. 136 publishes 5.4 to 8 kg and RKC publishes 5.4 to 8.2 kg."
+      verifiedOn: "2026-12-10",
+      note: "Kept verbatim in pounds (13 to 18 lb for both sexes) from the AKC Official Standard (2023) to stay consistent with height in inches; FCI lists 5.4–8 kg, RKC lists 5.4–8.2 kg, and The Dog API lists 6–8 kg."
     },
 
     "physical.lifespanYears": {
@@ -565,10 +581,15 @@ export const cavalier_king_charles_spaniel: Breed = {
           id: "rkc-cavalier-king-charles-spaniel-breed-profile",
           role: "verified",
           locator: "Breed characteristics: Lifespan: Over 12 years"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span: 12–15 years"
         }
       ],
-      verifiedOn: "2026-11-25",
-      note: "Verified from AKC breed profile and consistent with Royal Kennel Club longevity guidance."
+      verifiedOn: "2026-12-10",
+      note: "Confirmed across AKC breed profile, The Dog API, and Royal Kennel Club longevity guidance."
     },
 
     "physical.sheddingLevel": {
@@ -585,7 +606,7 @@ export const cavalier_king_charles_spaniel: Breed = {
           locator: "Regular brushing required for silky feathered coat"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-10",
       note: null
     },
 
@@ -603,7 +624,7 @@ export const cavalier_king_charles_spaniel: Breed = {
           locator: "Lips well developed but not pendulous."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-10",
       note: "Well-developed, non-pendulous lips keep drooling low."
     },
 
@@ -619,9 +640,14 @@ export const cavalier_king_charles_spaniel: Breed = {
           id: "akc-cavalier-king-charles-spaniel-breed-profile",
           role: "verified",
           locator: "Sweet, gentle, affectionate, eager to please, friendly with strangers and other animals, adaptable to active or quiet homes, retains scenting/hunting instincts requiring leash/fenced yard."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.temperament: Affectionate, gentle, friendly, playful, eager to please, adaptable"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-10",
       note: null
     },
 
@@ -635,8 +661,7 @@ export const cavalier_king_charles_spaniel: Breed = {
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial 1–5 estimates reflecting documented affectionate, non-aggressive companion character, high trainability, and low independence."
+      note: "Editorial 1–5 estimates reflecting documented affectionate, non-aggressive companion character, high trainability, and low independence."
     },
 
     care: {
@@ -654,8 +679,7 @@ export const cavalier_king_charles_spaniel: Breed = {
         }
       ],
       verifiedOn: null,
-      note:
-        "General companion-spaniel care combining moderate daily walks and strict leash safety with untrimmed-coat brushing, ear drying, and cardiac/neurological awareness."
+      note: "General companion-spaniel care combining moderate daily walks and strict leash safety with untrimmed-coat brushing, ear drying, and cardiac/neurological awareness."
     },
 
     "care.exercise.level": {
@@ -672,7 +696,7 @@ export const cavalier_king_charles_spaniel: Breed = {
           locator: "Adaptable to both active owners and homebodies; excels in obedience, rally, and agility."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-10",
       note: null
     },
 
@@ -686,8 +710,7 @@ export const cavalier_king_charles_spaniel: Breed = {
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial daily activity range (30 to 60 minutes) suited to an adaptable toy spaniel."
+      note: "Editorial daily activity range (30 to 60 minutes) suited to an adaptable toy spaniel."
     },
 
     "care.livingEnvironment.apartmentSuitable": {
@@ -699,7 +722,7 @@ export const cavalier_king_charles_spaniel: Breed = {
           locator: "Breed characteristics: Size of home: Flat/Apartment."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-10",
       note: null
     },
 
@@ -717,7 +740,7 @@ export const cavalier_king_charles_spaniel: Breed = {
           locator: "Recommends a fenced yard due to scenting and chasing instincts."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-10",
       note: null
     },
 
@@ -757,8 +780,7 @@ export const cavalier_king_charles_spaniel: Breed = {
         }
       ],
       verifiedOn: null,
-      note:
-        "General small-breed veterinary nutrition guidance emphasizing strict lean weight control and veterinary cardiac diet oversight when needed."
+      note: "General small-breed veterinary nutrition guidance emphasizing strict lean weight control and veterinary cardiac diet oversight when needed."
     },
 
     "nutrition.feedingFrequency": {
@@ -779,7 +801,7 @@ export const cavalier_king_charles_spaniel: Breed = {
         {
           id: "pmc-mmvd-genetics-review-ckcs-2025",
           role: "verified",
-          locator: "Animals 2025 (PMC12737390): Polygenic MMVD predisposition in CKCS, candidate loci (NEBL, ACE, CDK6, HEPACAM2, COL5A1, FAH), and breeding-program outcomes."
+          locator: "Animals 2025 (PMC12737390): Polygenic MMVD predisposition in CKCS, candidate loci, and breeding-program outcomes."
         },
         {
           id: "pubmed-forman-2012-ckcs-bcan-fam83h",
@@ -797,9 +819,8 @@ export const cavalier_king_charles_spaniel: Breed = {
           locator: "ACKCSC/CHIC requirements (hips, patellas, annual cardiologist heart, periodic ophthalmologist eye) and awareness of MVD, SM, juvenile cataracts, dry eye, PSOM, and EF."
         }
       ],
-      verifiedOn: "2026-11-25",
-      note:
-        "Synthesizes peer-reviewed cardiology, neurology, and molecular-genetics studies alongside RKC and ACKCSC screening protocols without naming clubs or registries in user-facing text."
+      verifiedOn: "2026-12-10",
+      note: "Synthesizes peer-reviewed cardiology, neurology, and molecular-genetics studies alongside RKC and ACKCSC screening protocols."
     },
 
     "health.commonConditions": {
@@ -826,9 +847,8 @@ export const cavalier_king_charles_spaniel: Breed = {
           locator: "Juvenile cataracts, dry eye (KCS), patellar luxation, hip dysplasia, and PSOM/middle-ear neurological signs"
         }
       ],
-      verifiedOn: "2026-11-25",
-      note:
-        "Stratifies peer-reviewed polygenic diseases (MMVD, CM/SM) and Mendelian DNA-screenable deletions (BCAN EF, FAM83H DE/CC) from ocular, orthopaedic, middle-ear, and benign haematological traits."
+      verifiedOn: "2026-12-10",
+      note: "Distinguishes peer-reviewed polygenic diseases (MMVD, CM/SM) and Mendelian DNA-screenable deletions (BCAN EF, FAM83H DE/CC) from ocular, orthopaedic, middle-ear, and benign haematological traits."
     },
 
     "health.preventiveCare": {
@@ -846,7 +866,7 @@ export const cavalier_king_charles_spaniel: Breed = {
         }
       ],
       verifiedOn: null,
-      note: "General preventive veterinary care protocol tailored to Cavalier King Charles Spaniels."
+      note: "General preventive veterinary care tailored to Cavalier King Charles Spaniels."
     },
 
     "health.recommendedScreenings": {
@@ -863,9 +883,8 @@ export const cavalier_king_charles_spaniel: Breed = {
           locator: "CHIC requirements: annual cardiologist heart evaluation, OFA patellar luxation, OFA/PennHIP hip evaluation, and periodic ophthalmologist eye exams."
         }
       ],
-      verifiedOn: "2026-11-25",
-      note:
-        "Summarizes Royal Kennel Club and ACKCSC/OFA CHIC screening protocols without naming clubs or registries in user-facing prose."
+      verifiedOn: "2026-12-10",
+      note: "Summarizes Royal Kennel Club and ACKCSC/OFA CHIC screening protocols."
     },
 
     "health.dentalCare": {
@@ -878,7 +897,7 @@ export const cavalier_king_charles_spaniel: Breed = {
         }
       ],
       verifiedOn: null,
-      note: "Standard small-breed home and veterinary dental hygiene guidelines."
+      note: "Standard small-breed home and veterinary dental hygiene guidance."
     },
 
     "health.earCare": {
@@ -909,7 +928,7 @@ export const cavalier_king_charles_spaniel: Breed = {
         }
       ],
       verifiedOn: null,
-      note: "General silky-coat mat-prevention and skin inspection guidelines."
+      note: "General silky-coat mat-prevention and skin inspection guidance."
     },
 
     suitability: {
@@ -927,8 +946,7 @@ export const cavalier_king_charles_spaniel: Breed = {
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial suitability evaluations balancing extraordinary gentleness and apartment adaptability against low alone-time tolerance, leash safety, and significant cardiac/neurological health vigilance."
+      note: "Editorial suitability ratings balancing gentleness and apartment adaptability against low alone-time tolerance, leash safety, and cardiac/neurological vigilance."
     },
 
     funFacts: {
@@ -947,11 +965,11 @@ export const cavalier_king_charles_spaniel: Breed = {
         {
           id: "akc-cavalier-king-charles-spaniel-breed-profile",
           role: "verified",
-          locator: "King Charles II royal heritage, Blenheim Palace origin of Blenheim variety, and Roswell Eldridge 1926 Crufts revival"
+          locator: "King Charles II royal heritage, Blenheim Palace origin of Blenheim variety, and Roswell Eldridge 1926 revival"
         }
       ],
-      verifiedOn: "2026-11-25",
-      note: "Verified historical, coat-standard, and physiological facts."
+      verifiedOn: "2026-12-10",
+      note: "Verified historical, coat, and physiological facts."
     },
 
     faq: {
@@ -983,11 +1001,10 @@ export const cavalier_king_charles_spaniel: Breed = {
           locator: "BCAN Episodic Falling and FAM83H Dry Eye/Curly Coat DNA testing"
         }
       ],
-      verifiedOn: "2026-11-25",
-      note:
-        "FAQ answers synthesize AKC Official Standard, FCI Standard No. 136, RKC, ACKCSC, and peer-reviewed veterinary studies without naming clubs or registries in user-facing prose."
+      verifiedOn: "2026-12-10",
+      note: "FAQ answers synthesize AKC Official Standard, FCI Standard No. 136, RKC, ACKCSC, and peer-reviewed veterinary studies."
     }
   },
 
-  updatedOn: "2026-11-25"
+  updatedOn: "2026-12-10"
 };

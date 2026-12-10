@@ -244,11 +244,12 @@
 241:burgos_pointer - CG
 242:billy - CG
 243:newfoundland - CG
+244:australian_terrier - CG
+245:austrian_black_and_tan_hound - CG
+246:cavalier_king_charles_spaniel - CG
 
-244:australian_terrier - C
-245:austrian_black_and_tan_hound - C
-246:cavalier_king_charles_spaniel - C
-247:taiwan_dog - C
+247:taiwan_dog - CR
+
 248:smalandsstovare - C
 249:griffon_fauve_de_bretagne - C
 250:st._bernard - C
@@ -305,11 +306,11 @@
 301:jagdterrier - C
 302:vizsla - C
 303:tibetan_mastiff - C
+304:slovensky_kopov - C
+305:english_mastiff - C
 
-304:slovensky_kopov - R
+306:bleu_de_gascogne,_petit - R
 
-305:english_mastiff
-306:bleu_de_gascogne,_petit
 307:dunker
 308:portuguese_podengo
 309:collie,_smooth

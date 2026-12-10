@@ -308,6 +308,8 @@ import { american_water_spaniel } from "./american_water_spaniel";
 import { jagdterrier } from "./jagdterrier";
 import { vizsla } from "./vizsla";
 import { tibetan_mastiff } from "./tibetan_mastiff";
+import { slovensky_kopov } from "./slovensky_kopov";
+import { english_mastiff } from "./english_mastiff";
 
 
 export const breedData: readonly Breed[] = [
@@ -615,4 +617,6 @@ export const breedData: readonly Breed[] = [
   jagdterrier,
   vizsla,
   tibetan_mastiff,
+  slovensky_kopov,
+  english_mastiff,
 ];

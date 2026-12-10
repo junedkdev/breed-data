@@ -7367,8 +7367,8 @@ export const sources = defineSources({
     type: "other",
     commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-11-12",
-    note: "Structured reference dataset used to cross-reference metric height (23–25 cm), metric weight (5–5.5 kg), lifespan (12–16 years), and temperament traits.",
+    accessedOn: "2026-12-10",
+    note: "Structured reference dataset used to cross-reference metric height (23–25 cm), metric weight (5–5.5 kg), lifespan (12–16 years), and temperament traits."
   },
   "fci-pyrenean-mastiff-standard": {
     id: "fci-pyrenean-mastiff-standard",
@@ -20672,13 +20672,13 @@ export const sources = defineSources({
     note: "Photograph (450 x 300 px) of a mature corded Komondor standing on grass by Katri Laitinen / Hvitaharen (captured 2005-08-13, uploaded to Wikimedia Commons by Nironen on 2005-12-28). Licensed under CC BY-SA 3.0 Unported (and GFDL) on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "natureserve-canis-lupus-familiaris": {
+"natureserve-canis-lupus-familiaris": {
     id: "natureserve-canis-lupus-familiaris",
     name: "NatureServe Explorer - Canis familiaris / Canis lupus familiaris (ITIS TSN 726821)",
     url: "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.100911/Canis_familiaris",
     type: "scientific",
     publishedOn: "2026-10-02",
-    accessedOn: "2026-11-20",
+    accessedOn: "2026-12-10",
     note: "Authoritative biodiversity taxonomy record documenting the domestic dog as Canis lupus familiaris Linnaeus, 1758 (ITIS TSN 726821; Wilson & Reeder 2005) and Canis familiaris (ASM Mammal Diversity Database 2025).",
     publisher: "NatureServe Explorer"
   },
@@ -21564,12 +21564,12 @@ export const sources = defineSources({
   },
 "obv-formulare-downloads-hd": {
     id: "obv-formulare-downloads-hd",
-    name: "Österreichischer Brackenverein (ÖBV) - Formulare & HD-Befundung Steirische Rauhhaarbracke",
+    name: "Österreichischer Brackenverein (ÖBV) - Formulare & HD-Befundung (Brandlbracke & Steirische Rauhhaarbracke)",
     url: "https://www.bracken.at/service-info/formulare-downloads",
     type: "breed_club",
     publishedOn: null,
-    accessedOn: "2026-12-08",
-    note: "Official Austrian parent breed club breeding documentation portal publishing the dedicated radiographic Hip Dysplasia screening form ('HD Röntgenuntersuchung Steirische Rauhhaarbracke') and breeding/litter records.",
+    accessedOn: "2026-12-10",
+    note: "Official Austrian parent breed club breeding documentation portal publishing dedicated radiographic Hip Dysplasia screening forms for both breeds ('HD Röntgenuntersuchung Brandlbracke' and 'HD Röntgenuntersuchung Steirische Rauhhaarbracke') alongside breeding and litter records.",
     publisher: "Österreichischer Brackenverein"
   },
 "skk-steirische-rauhhaarbracke-profile": {
@@ -22442,323 +22442,323 @@ export const sources = defineSources({
     note: "High-resolution photograph (1615 x 1351 px) of an adult brown male Newfoundland standing outdoors by Canarian (EXIF capture date 2020-09-13 on Sony DSLR-A350, uploaded 2020-09-15). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "fci-australian-terrier-official-standard": {
+"fci-australian-terrier-official-standard": {
     id: "fci-australian-terrier-official-standard",
     name: "FCI - Australian Terrier Official Breed Standard No. 8",
     url: "https://www.fci.be/Nomenclature/Standards/008g03-en.pdf",
     type: "official_breed_standard",
     publishedOn: "2012-12-05",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-10",
     note: "Official English FCI Standard No. 8 (valid standard dated 2012-10-08, English publication dated 2012-12-05). Covers Australian origin (first breed developed in Australia), Group 3 Section 2 Small-sized Terriers classification without working trial, low-set rectangular build, untrimmed harsh 6 cm topcoat with ruff and soft topknot, blue-and-tan / clear sandy / red colours (white on chest or feet penalized), desirable height (approx. 25 cm dogs, bitches slightly less), and desirable weight (approx. 6.5 kg dogs, bitches slightly less).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "fci-australian-terrier-nomenclature": {
+"fci-australian-terrier-nomenclature": {
     id: "fci-australian-terrier-nomenclature",
     name: "FCI - Australian Terrier Breed Nomenclature (No. 8)",
     url: "https://www.fci.be/en/nomenclature/AUSTRALIAN-TERRIER-8.html",
     type: "official_breed_standard",
     publishedOn: "2012-12-05",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-10",
     note: "Official FCI breed nomenclature record confirming Australia as country of origin, Group 3 Section 2 Small-sized Terriers classification without working trial, definitive acceptance date (1963-06-20), valid standard date (2012-10-08), English publication date (2012-12-05), and official multilingual names (Australian Terrier, Terrier Australien).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "dogs-australia-australian-terrier-profile": {
+"dogs-australia-australian-terrier-profile": {
     id: "dogs-australia-australian-terrier-profile",
     name: "Dogs Australia (ANKC) - Australian Terrier Breed Profile",
     url: "https://dogsaustralia.org.au/BrowseBreed/browse-a-breed/64/Australian-Terrier/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-10",
     note: "Official country-of-origin kennel club (Dogs Australia / ANKC) profile documenting First Fleet British shipboard ratters, bush vermin and snake hunting, goldfields watchdog role, 1887 Victoria first written standard, protective ruff and apron, winter-to-summer seasonal undercoat shedding, and height/weight notes (dogs approx. 25 cm and 6.5 kg, bitches slightly less).",
     publisher: "Dogs Australia"
   },
-  "akc-australian-terrier-official-standard": {
+"akc-australian-terrier-official-standard": {
     id: "akc-australian-terrier-official-standard",
     name: "American Kennel Club - Official Standard of the Australian Terrier",
     url: "https://images.akc.org/pdf/breeds/standards/AustralianTerrier.pdf",
     type: "official_breed_standard",
     publishedOn: "2021-04-07",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-10",
     note: "Official AKC breed standard (Terrier Group; approved January 12, 2021, effective April 7, 2021). Establishes height (10 to 11 inches at the withers), equal skull and muzzle lengths, desirable inverted V-shaped bare black nose-bridge leather, tight dark-rimmed lips, scissor bite, 90° shoulder-to-upper-arm angle, 2.5-inch harsh straight outer coat with soft undercoat, ruff, apron, and silky topknot, accepted colours (blue and tan, solid red, solid sandy), and spirited, affectionate temperament.",
     publisher: "American Kennel Club"
   },
-  "akc-australian-terrier-breed-profile": {
+"akc-australian-terrier-breed-profile": {
     id: "akc-australian-terrier-breed-profile",
     name: "American Kennel Club - Australian Terrier Dog Breed Information",
     url: "https://www.akc.org/dog-breeds/australian-terrier/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-10",
     note: "Official AKC breed profile documenting 1960 AKC admission (114th breed and first terrier addition in 24 years), height (10-11 inches), weight (15-20 pounds), life expectancy (11-15 years), dirt-repelling double coat, high terrier energy, strict leash/fence advice due to chasing instinct, and short varied training sessions.",
     publisher: "American Kennel Club"
   },
-  "rkc-australian-terrier-breed-standard": {
+"rkc-australian-terrier-breed-standard": {
     id: "rkc-australian-terrier-breed-standard",
     name: "The Royal Kennel Club - Australian Terrier Breed Standard",
     url: "https://www.royalkennelclub.com/breed-standards/terrier/australian-terrier/",
     type: "official_breed_standard",
     publishedOn: "2025-04-01",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-10",
     note: "Official Royal Kennel Club breed standard (Terrier Group, updated April 1, 2025) confirming friendly, extroverted, obedient temperament suited to town or country, harsh 6.35 cm (2.5 in) coat with ruff and silky topknot, natural/docked high-set upright tail, and size guide (approx. 25.5 cm / 10 in; approx. 6.5 kg / 14 lb).",
     publisher: "The Royal Kennel Club"
   },
-  "rkc-australian-terrier-breed-profile": {
+"rkc-australian-terrier-breed-profile": {
     id: "rkc-australian-terrier-breed-profile",
     name: "The Royal Kennel Club - Australian Terrier Breeds A to Z",
     url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/australian-terrier/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-10",
     note: "Official Royal Kennel Club Breeds A to Z profile specifying small size, flat/apartment and small/medium garden suitability, up to 1 hour daily exercise, grooming more than once weekly, shedding, lifespan over 12 years, and Breed Watch Category 1 status.",
     publisher: "The Royal Kennel Club"
   },
-  "austtrust-australian-terrier-health": {
+"austtrust-australian-terrier-health": {
     id: "austtrust-australian-terrier-health",
     name: "Australian Terrier Health Education Trust (AustTrust / ATCA) - Health Issues & CHIC Screening",
     url: "https://www.austtrust.org/allegeries",
     type: "breed_club",
     publishedOn: null,
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-10",
     note: "Breed health education resource documenting Australian Terrier Club of America (ATCA) CHIC pre-breeding screening recommendations (thyroid, patellar luxation, and congenital eye disease / OFA Eye Certification Registry including PRA) as well as Legg-Calvé-Perthes disease.",
     publisher: "Australian Terrier Health Education Trust"
   },
-  "pmc-mui-2020-australian-terrier-diabetes": {
+"pmc-mui-2020-australian-terrier-diabetes": {
     id: "pmc-mui-2020-australian-terrier-diabetes",
     name: "Heritability and complex segregation analysis of naturally-occurring diabetes in Australian Terrier Dogs (PLOS ONE 2020)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7514011/",
     type: "scientific",
     publishedOn: "2020-09-24",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-10",
     note: "Peer-reviewed study by Mui, Famula, Henthorn, and Hess (PLoS One 2020 Sep 24;15(9):e0239542, PMID 32970763, PMC7514011) investigating heritability and complex segregation of naturally occurring diabetes mellitus in US-bred Australian Terriers, noting genetic uniformity for diabetes-susceptibility genes in the cohort.",
     publisher: "PLOS ONE / National Library of Medicine (PMC)"
   },
-  "pmc-hess-2019-ins-diabetes-australian-terrier": {
+"pmc-hess-2019-ins-diabetes-australian-terrier": {
     id: "pmc-hess-2019-ins-diabetes-australian-terrier",
     name: "An Exploratory Association Analysis of the Insulin Gene Region With Diabetes Mellitus in Two Dog Breeds (Journal of Heredity 2019)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6916661/",
     type: "scientific",
     publishedOn: "2019-12-17",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-10",
     note: "Peer-reviewed two-stage genetic association study (J Hered 2019 Dec 17;110(7):793-800, PMID 31587057, PMC6916661) identifying 5 Bonferroni-significant SNPs in the INS gene region associated with diabetes mellitus in Australian Terriers and Samoyeds, and citing US epidemiological risk showing Australian Terriers are 32 times more likely than mixed-breed dogs to develop diabetes.",
     publisher: "Journal of Heredity / National Library of Medicine (PMC)"
   },
-  "wikimedia-australian-terrier-001-u-lilly-m": {
+"wikimedia-australian-terrier-001-u-lilly-m": {
     id: "wikimedia-australian-terrier-001-u-lilly-m",
     name: "Wikimedia Commons - File:Australian Terrier 001 U.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Australian_Terrier_001_U.jpg",
     type: "other",
     publishedOn: "2007-07-05",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-10",
     note: "High-resolution photograph (2400 x 1800 px) of an adult Australian Terrier standing on grass at the XXXIII Dog Show in Ustroń, Poland, by Lilly M (EXIF capture date 2007-07-01 on Nikon D80, uploaded 2007-07-05). Licensed under CC BY-SA 3.0 Unported (multi-licensed with 2.5/2.0/1.0 and GFDL) on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-australian-terrier-krumel-ketterechts": {
+"wikimedia-australian-terrier-krumel-ketterechts": {
     id: "wikimedia-australian-terrier-krumel-ketterechts",
     name: "Wikimedia Commons - File:Australian Terrier Krümel in der Abendsonne.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Australian_Terrier_Kr%C3%BCmel_in_der_Abendsonne.jpg",
     type: "other",
     publishedOn: "2021-04-11",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-10",
     note: "High-resolution photograph (4000 x 3000 px) of an adult female Australian Terrier resting on a lawn by Ketterechts (EXIF capture date 2014-09-07 on Nikon Coolpix P7800, uploaded 2021-04-11). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "fci-austrian-black-and-tan-hound-official-standard": {
+"fci-austrian-black-and-tan-hound-official-standard": {
     id: "fci-austrian-black-and-tan-hound-official-standard",
     name: "FCI - Austrian Black and Tan Hound (Brandlbracke, Vieräugl) Official Breed Standard No. 63",
     url: "https://www.fci.be/Nomenclature/Standards/063g06-en.pdf",
     type: "official_breed_standard",
     publishedOn: "1996-06-18",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-10",
     note: "Official English FCI Standard No. 63 (valid standard dated 1995-10-10, English publication dated 1996-06-18). Covers Austrian origin, Keltenbracke (Celtic Hound) descent, Group 6 Section 1.2 Medium-sized Scenthounds classification with working trial, agreeable temperament, sensitive nose giving tongue above all for hare, broad skull, close-fitting pigmented lips, 42-tooth scissor bite (max 2 missing PM1/PM2), dewlap-free neck, smooth resilient ~2 cm coat with coarse hair on tail underside, black coat with small fawn markings and mandatory eyebrow spots (Vieräugl), and withers height (overall 48-56 cm; dogs 50-56 cm, bitches 48-54 cm). Omits weight.",
     publisher: "Fédération Cynologique Internationale"
   },
-  "fci-austrian-black-and-tan-hound-nomenclature": {
+"fci-austrian-black-and-tan-hound-nomenclature": {
     id: "fci-austrian-black-and-tan-hound-nomenclature",
     name: "FCI - Brandlbracke - (Vieräugl) Breed Nomenclature (No. 63)",
     url: "https://www.fci.be/en/nomenclature/BRANDLBRACKE-VIERAUGL-63.html",
     type: "official_breed_standard",
     publishedOn: "1996-06-18",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-10",
     note: "Official FCI breed nomenclature record confirming Austria as country of origin, Group 6 Section 1.2 Medium-sized Hounds classification with working trial, definitive acceptance date (1954-09-03), English publication date (1996-06-18), and official multilingual names (Brandlbracke - Vieräugl, Austrian Black and Tan Hound, Brachet Noir & Feu).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "obv-brandlbracke-rasseportrait": {
+"obv-brandlbracke-rasseportrait": {
     id: "obv-brandlbracke-rasseportrait",
     name: "Österreichischer Brackenverein (ÖBV) - Rasseportrait Brandlbracke",
     url: "https://www.bracken.at/brandlbracke/rasseportrait",
     type: "breed_club",
     publishedOn: null,
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-10",
     note: "Official Austrian parent breed club (Österreichischer Brackenverein) breed portrait for the Brandlbracke, documenting its trail-voiced (spurlaut), biddable (leichtführig) woodland and mountain hunting passion, good family suitability, calm district companionship, Austrian solo-hunting ('Brackieren') use on hare, fox, badger, marten, and wild boar, and wounded-game blood tracking ('Nachsuche').",
     publisher: "Österreichischer Brackenverein"
   },
-  "obv-chronik-geschichte": {
+"obv-chronik-geschichte": {
     id: "obv-chronik-geschichte",
     name: "Österreichischer Brackenverein (ÖBV) - Chronik & Geschichte",
     url: "https://www.bracken.at/verein/chronik",
     type: "breed_club",
     publishedOn: null,
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-10",
     note: "Official Österreichischer Brackenverein historical chronicle documenting Ritter von Frank's 1883 purebred breeding initiative using 'Kärntner Brandl' (Vieräugl) strains, the 1884 first Austrian Studbook volume featuring Brandlbracke 'Bergmann' (owned by F. X. Pleban) as Entry No. 1, the 1896 founding of the Österreichischer Brackenklub, and the 1950 founding of the Österreichischer Brackenverein.",
     publisher: "Österreichischer Brackenverein"
   },
-  "scc-brachet-noir-et-feu-profile": {
+"scc-brachet-noir-et-feu-profile": {
     id: "scc-brachet-noir-et-feu-profile",
     name: "Société Centrale Canine (SCC) - Brachet noir et feu",
     url: "https://www.centrale-canine.fr/le-chien-de-race/brachet-noir-et-feu",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-10",
     note: "Official French Kennel Club (SCC) breed profile for Brachet noir et feu (Brandlbracke / Vieräugl) confirming height (males 50-56 cm, females 48-54 cm), unsexed approximate weight note ('Environ 20 kg'), smooth dense flexible coat, Celtic hound historical summary, and agreeable companion temperament.",
     publisher: "Société Centrale Canine"
   },
-  "wikimedia-austrian-brandlbracke-canarian": {
+"wikimedia-austrian-brandlbracke-canarian": {
     id: "wikimedia-austrian-brandlbracke-canarian",
     name: "Wikimedia Commons - File:Austrian Brandlbracke.JPG",
     url: "https://commons.wikimedia.org/wiki/File:Austrian_Brandlbracke.JPG",
     type: "other",
     publishedOn: "2015-08-01",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-10",
     note: "Photograph (747 x 506 px) of an adult Austrian Black and Tan Hound (Brandlbracke) at World Dog Show Helsinki 2014 by Canarian (EXIF capture date 2014-08-09 on Sony DSLR-A350, uploaded 2015-08-01). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-brandlbracke-caronna": {
+"wikimedia-brandlbracke-caronna": {
     id: "wikimedia-brandlbracke-caronna",
     name: "Wikimedia Commons - File:Brandlbracke.JPG",
     url: "https://commons.wikimedia.org/wiki/File:Brandlbracke.JPG",
     type: "other",
     publishedOn: "2006-11-05",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-10",
     note: "High-resolution photograph (997 x 1287 px) of an Austrian Black and Tan Hound (Brandlbracke) by Steffen Heinz / Caronna (EXIF capture date 2006-11-05 on Konica Minolta DiMAGE X31, uploaded 2006-11-05). Licensed under CC BY-SA 2.5 Generic on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "fci-cavalier-king-charles-spaniel-official-standard": {
+"fci-cavalier-king-charles-spaniel-official-standard": {
     id: "fci-cavalier-king-charles-spaniel-official-standard",
     name: "FCI - Cavalier King Charles Spaniel Official Breed Standard No. 136",
     url: "https://www.fci.be/Nomenclature/Standards/136g09-en.pdf",
     type: "official_breed_standard",
     publishedOn: "2026-10-06",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-10",
     note: "Official English FCI Standard No. 136 (valid standard dated 2026-09-08, English publication dated 2026-10-06). Covers Great Britain origin, Group 9 Section 7 English Toy Spaniels classification without working trial, sporting/affectionate/fearless non-aggressive temperament, almost flat skull, shallow stop, ~1.5 in (3.8 cm) muzzle, non-pendulous lips, complete scissor bite, untrimmed long silky coat, four recognized colours (Black and Tan, Ruby, Blenheim with lozenge spot, Tricolour), and weight (5.4-8 kg). Omits height.",
     publisher: "Fédération Cynologique Internationale"
   },
-  "fci-cavalier-king-charles-spaniel-nomenclature": {
+"fci-cavalier-king-charles-spaniel-nomenclature": {
     id: "fci-cavalier-king-charles-spaniel-nomenclature",
     name: "FCI - Cavalier King Charles Spaniel Breed Nomenclature (No. 136)",
     url: "https://www.fci.be/en/nomenclature/CAVALIER-KING-CHARLES-SPANIEL-136.html",
     type: "official_breed_standard",
     publishedOn: "2026-10-06",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-10",
     note: "Official FCI breed nomenclature record confirming Great Britain as country of origin, Group 9 Section 7 English Toy Spaniels classification without working trial, definitive recognition, four colour varieties, and official breed name.",
     publisher: "Fédération Cynologique Internationale"
   },
-  "rkc-cavalier-king-charles-spaniel-breed-standard": {
+"rkc-cavalier-king-charles-spaniel-breed-standard": {
     id: "rkc-cavalier-king-charles-spaniel-breed-standard",
     name: "The Royal Kennel Club - Cavalier King Charles Spaniel Breed Standard",
     url: "https://www.royalkennelclub.com/breed-standards/toy/cavalier-king-charles-spaniel/",
     type: "official_breed_standard",
     publishedOn: "2025-04-01",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-10",
     note: "Official Royal Kennel Club breed standard (Toy Group, updated April 2025) confirming active, graceful, fearless, gay, non-aggressive character, almost flat skull, ~3.8 cm (1.5 in) muzzle, non-pendulous lips, complete scissor bite, untrimmed silky coat, four accepted colours (Black and Tan, Ruby, Blenheim with lozenge spot, Tricolour), and weight (5.4-8.2 kg / 12-18 lbs).",
     publisher: "The Royal Kennel Club"
   },
-  "rkc-cavalier-king-charles-spaniel-breed-profile": {
+"rkc-cavalier-king-charles-spaniel-breed-profile": {
     id: "rkc-cavalier-king-charles-spaniel-breed-profile",
     name: "The Royal Kennel Club - Cavalier King Charles Spaniel Breeds A to Z",
     url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/cavalier-king-charles-spaniel/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-10",
     note: "Official Royal Kennel Club Breeds A to Z profile confirming 1928 breed club formation and 1945 separate breed recognition, flat/apartment suitability, small/medium garden, up to 1 hour daily exercise, shedding, grooming more than once weekly, lifespan over 12 years, Breed Watch Category 2, Good Practice pre-breeding tests (CC/DE DNA, EF DNA, KC Heart Scheme for MVD), Best Practice Eye Scheme, and collaborative BVA/KC SM screening.",
     publisher: "The Royal Kennel Club"
   },
-  "akc-cavalier-king-charles-spaniel-official-standard": {
+"akc-cavalier-king-charles-spaniel-official-standard": {
     id: "akc-cavalier-king-charles-spaniel-official-standard",
     name: "American Kennel Club - Official Standard of the Cavalier King Charles Spaniel",
     url: "https://images.akc.org/pdf/breeds/standards/CavalierKingCharlesSpaniel.pdf",
     type: "official_breed_standard",
     publishedOn: "2023-03-29",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-10",
     note: "Official AKC breed standard (Toy Group; approved January 10, 2023, effective March 29, 2023). Establishes height (12 to 13 inches at the withers), weight (13 to 18 pounds proportionate to height), nearly square body slightly longer than tall, withers-to-elbow equal to elbow-to-ground, ~1.5-inch muzzle, silky untrimmed coat with foot feathering, and four allowed colours (disqualifying disallowed colours).",
     publisher: "American Kennel Club"
   },
-  "akc-cavalier-king-charles-spaniel-breed-profile": {
+"akc-cavalier-king-charles-spaniel-breed-profile": {
     id: "akc-cavalier-king-charles-spaniel-breed-profile",
     name: "American Kennel Club - Cavalier King Charles Spaniel Dog Breed Information",
     url: "https://www.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-10",
     note: "Official AKC breed profile documenting King Charles I & II history, 1995 AKC recognition, height (12-13 inches), weight (13-18 pounds), life expectancy (12-15 years), adaptable gentle temperament, off-leash safety caveats due to scenting/hunting instincts, and calorie/weight management.",
     publisher: "American Kennel Club"
   },
-  "ackcsc-cavalier-health-information": {
+"ackcsc-cavalier-health-information": {
     id: "ackcsc-cavalier-health-information",
     name: "American Cavalier King Charles Spaniel Club (ACKCSC) - Cavalier Health Information & CHIC",
     url: "https://ackcsc.org/cavalier-health-information/",
     type: "breed_club",
     publishedOn: null,
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-10",
     note: "Official US parent breed club health portal detailing CHIC breeding requirements (OFA/PennHIP hips, OFA patellas, annual cardiologist heart screening, periodic ophthalmologist eye certifications) and breed health priorities including Mitral Valve Disease, Syringomyelia (MRI diagnosis), juvenile cataracts, dry eye (KCS), Episodic Falling, and middle-ear (PSOM) signs.",
     publisher: "American Cavalier King Charles Spaniel Club"
   },
-  "pmc-mmvd-genetics-review-ckcs-2025": {
+"pmc-mmvd-genetics-review-ckcs-2025": {
     id: "pmc-mmvd-genetics-review-ckcs-2025",
     name: "Genetic Basis of Myxomatous Mitral Valve Disease in Cavalier King Charles Spaniels (PMC12737390)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12737390/",
     type: "scientific",
     publishedOn: "2025-12-01",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-10",
     note: "Peer-reviewed 2025 review (PMC12737390) summarizing the complex polygenic basis, candidate gene loci (NEBL, ACE, CDK6, HEPACAM2, COL5A1, FAH), dysregulated TGF-beta/serotonin pathways, and selective breeding-program impact on Myxomatous Mitral Valve Disease (MMVD) in Cavalier King Charles Spaniels.",
     publisher: "National Library of Medicine (PMC)"
   },
-  "pmc-sm-mmvd-relationship-ckcs-2024": {
+"pmc-sm-mmvd-relationship-ckcs-2024": {
     id: "pmc-sm-mmvd-relationship-ckcs-2024",
     name: "Relationship between syringomyelia and myxomatous mitral valve disease in Cavalier King Charles Spaniels (JVIM 2024)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10937514/",
     type: "scientific",
     publishedOn: "2024-02-23",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-10",
     note: "Peer-reviewed study (J Vet Intern Med 2024, PMC10937514) documenting high heritability for clinical Syringomyelia (0.81) and MMVD (0.67) in Cavalier King Charles Spaniels, noting that MMVD accounts for up to 37% of total deaths in Cavaliers younger than 10 years.",
     publisher: "Journal of Veterinary Internal Medicine / National Library of Medicine (PMC)"
   },
-  "pmc-sm-clinical-predictors-ckcs-2024": {
+"pmc-sm-clinical-predictors-ckcs-2024": {
     id: "pmc-sm-clinical-predictors-ckcs-2024",
     name: "Clinical predictors of syringomyelia in Cavalier King Charles Spaniels with Chiari-like malformation (Acta Vet Scand 2024)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10851586/",
     type: "scientific",
     publishedOn: "2024-02-08",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-10",
     note: "Peer-reviewed retrospective MRI study of 89 CKCSs (Acta Vet Scand 2024, PMC10851586) confirming MRI as gold-standard diagnosis and identifying high-PPV clinical predictors of a large clinical syrinx (>=4 mm): phantom scratching, bilateral neck/shoulder scratching, touch aversion around head/neck/shoulder, exacerbation with emotional arousal, and preferred head posture during sleep.",
     publisher: "Acta Veterinaria Scandinavica / National Library of Medicine (PMC)"
   },
-  "pubmed-forman-2012-ckcs-bcan-fam83h": {
+"pubmed-forman-2012-ckcs-bcan-fam83h": {
     id: "pubmed-forman-2012-ckcs-bcan-fam83h",
     name: "Parallel mapping and simultaneous sequencing reveals deletions in BCAN and FAM83H associated with discrete inherited disorders in a domestic dog breed (PLOS Genetics 2012)",
     url: "https://pubmed.ncbi.nlm.nih.gov/22253609/",
     type: "scientific",
     publishedOn: "2012-01-12",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-10",
     note: "Landmark peer-reviewed study by Forman et al. (PLoS Genet 2012 Jan;8(1):e1002462, PMID 22253609, PMC3257292) identifying causal autosomal-recessive deletions in BCAN for Episodic Falling Syndrome (EF) and in FAM83H for Congenital Keratoconjunctivitis Sicca and Ichthyosiform Dermatosis ('Dry Eye and Curly Coat' / CKCSID) in the Cavalier King Charles Spaniel.",
     publisher: "PLOS Genetics / PubMed"
   },
-  "wikimedia-ckcs-blenheim-2-canarian": {
+"wikimedia-ckcs-blenheim-2-canarian": {
     id: "wikimedia-ckcs-blenheim-2-canarian",
     name: "Wikimedia Commons - File:Cavalier King Charles Spaniel Blenheim 2.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Cavalier_King_Charles_Spaniel_Blenheim_2.jpg",
     type: "other",
     publishedOn: "2020-09-14",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-10",
     note: "High-resolution photograph (1055 x 918 px) of an adult Blenheim Cavalier King Charles Spaniel standing outdoors by Canarian (EXIF capture date 2020-09-13 on Sony DSLR-A350, uploaded 2020-09-14). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-ckcs-trio-tanakawho": {
+"wikimedia-ckcs-trio-tanakawho": {
     id: "wikimedia-ckcs-trio-tanakawho",
     name: "Wikimedia Commons - File:Cavalier King Charles Spaniel trio.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Cavalier_King_Charles_Spaniel_trio.jpg",
     type: "other",
     publishedOn: "2007-02-23",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-10",
     note: "High-resolution photograph (1280 x 976 px) of three Cavalier King Charles Spaniels (Blenheim, Tricolour, and Ruby) by Flickr user tanakawho (EXIF capture date 2007-02-23 on Olympus SP-320, uploaded to Wikimedia Commons by Pharaoh Hound on 2007-02-23, license reviewed by FlickreviewR on 2007-08-25). Licensed under CC BY 2.0 Generic.",
     publisher: "Wikimedia Commons"
   },
@@ -30118,6 +30118,256 @@ export const sources = defineSources({
     publishedOn: "2023-10-08",
     accessedOn: "2026-12-08",
     note: "High-resolution photograph (2147 x 1985 px) of an adult sable/golden Tibetan Mastiff (Do-Khyi) by Canarian (captured and uploaded 2023-10-08). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "pubmed-letko-2020-cmo-col1a1": {
+    id: "pubmed-letko-2020-cmo-col1a1",
+    name: "Whole Genome Sequencing Indicates Heterogeneity of Hyperostotic Disorders in Dogs (Genes 2020)",
+    url: "https://pubmed.ncbi.nlm.nih.gov/32033218/",
+    type: "scientific",
+    publishedOn: "2020-02-04",
+    accessedOn: "2026-12-10",
+    note: "Peer-reviewed whole-genome sequencing study by Letko et al. (Genes 2020 Feb 4;11(2):163, PMID 32033218, PMC7074049) reporting an isolated case of craniomandibular osteopathy (CMO) in an Australian Terrier associated with a heterozygous COL1A1 missense variant (c.1786G>A; p.Val596Ile).",
+    publisher: "Genes (MDPI) / PubMed"
+  },
+  "fci-slovensky-kopov-official-standard": {
+    id: "fci-slovensky-kopov-official-standard",
+    name: "FCI - Slovenský kopov (Slovakian Hound) Official Breed Standard No. 244",
+    url: "https://www.fci.be/Nomenclature/Standards/244g06-en.pdf",
+    type: "official_breed_standard",
+    publishedOn: "1996-08-19",
+    accessedOn: "2026-12-10",
+    note: "Official English FCI Standard No. 244 (valid official standard dated 1963-04-16, published 1996-08-19; translated by Mrs. C. Seidler). Covers Slovak origin, Group 6 Section 1.2 Medium-sized Hounds classification with working trial, hours-long voice-giving wild-boar and predator trailing utilization, lightish yet solid rectangular build, spirited temperament and extraordinary sense of direction, parallel skull/muzzle axes with ~45° stop, complete firm bite, dark deep-set almond eyes with black lids, flat-lying rounded medium ears, dewlap-free neck at 135°, sabre tail reaching hock (curving up to 150° when alert), exact ideal measurements (16 kg, 46 cm male / 43 cm female, 55 cm body length, 54 cm chest girth, 31.5 cm chest depth, 22 cm head) and joint angulations (shoulder 110°, elbow 140°, hip 130°, stifle 130°, hock 145°), 2-5 cm dense medium-coarse coat with year-round undercoat, solid black with brown-to-mahogany tan markings (white markings faulted), height (males 45-50 cm, females 40-45 cm), and weight (15-20 kg).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "fci-slovensky-kopov-nomenclature": {
+    id: "fci-slovensky-kopov-nomenclature",
+    name: "FCI - Slovenský kopov Breed Nomenclature (No. 244)",
+    url: "https://www.fci.be/en/nomenclature/SLOVAKIAN-HOUND-244.html",
+    type: "official_breed_standard",
+    publishedOn: "1996-08-19",
+    accessedOn: "2026-12-10",
+    note: "Official FCI breed nomenclature record confirming Slovakia as country of origin, Group 6 Section 1.2 Medium-sized Hounds classification subject to a working trial, definitive acceptance date (1963-04-16), valid official standard date (1963-04-16), publication date (1996-08-19), and official multilingual names (Slovenský kopov, Slovakian Hound, Chien Courant Slovaque, Slowakischer Laufhund, Sabueso Eslovaco).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "kchsk-slovensky-kopov-breeding-rules": {
+    id: "kchsk-slovensky-kopov-breeding-rules",
+    name: "Klub chovateľov slovenských kopovov (KCHSK) - Podmienky chovnosti",
+    url: "https://slovensky-kopov.sk/?page_id=33445",
+    type: "breed_club",
+    publishedOn: null,
+    accessedOn: "2026-12-10",
+    note: "Official Slovak national parent breed club (KCHSK) breeding eligibility rules: mandatory radiographic hip dysplasia (DBK) screening at minimum age 12 months (only grades A/A, A/B, B/A, B/B eligible), SKJ conformation show rating and exterior bonitation (>=12 months), hunting driving or wild-boar working trials (SD), 10-minute wild-boar enclosure courage test, and mandatory DNA profile.",
+    publisher: "Klub chovateľov slovenských kopovov (Slovenský poľovnícky zväz)"
+  },
+  "sbv-schwarzwildbracke-zucht": {
+    id: "sbv-schwarzwildbracke-zucht",
+    name: "Schwarzwildbrackenverein (Slovenský Kopov) e.V. (VDH) - Zuchtvoraussetzungen",
+    url: "https://schwarzwildbracke.de/zucht/allgemeine-infos/",
+    type: "breed_club",
+    publishedOn: null,
+    accessedOn: "2026-12-10",
+    note: "Official German VDH Slovenský kopov breed club (SBV) breeding requirements mandating minimum breeding age 18 months, radiographic hip dysplasia (HD) screening at >=15 months (grades A to C1; C1 may only be mated to A), mandatory veterinary cardiology examination by a Collegium Cardiologicum e.V. specialist, working aptitude score (>=118 points), and conformation evaluation.",
+    publisher: "Schwarzwildbrackenverein (Slovenský Kopov) e.V."
+  },
+  "sbv-schwarzwildbracke-geschichte": {
+    id: "sbv-schwarzwildbracke-geschichte",
+    name: "Schwarzwildbrackenverein (Slovenský Kopov) e.V. (VDH) - Rassegeschichte",
+    url: "https://schwarzwildbracke.de/rasse/geschichte/",
+    type: "breed_club",
+    publishedOn: null,
+    accessedOn: "2026-12-10",
+    note: "Official German VDH Slovenský kopov breed club history confirming mountainous Slovak origin (Tatra Mountains to Carpathian arc), ancient Keltenbracke roots, farm-guarding and boar-hunting heritage, Koloman Slimák's purebred leadership after WWI, the first breeding review on September 12–13, 1936 in Banská Bystrica, post-WWII refinement in Central Slovakia and Spiš, and affectionate child-friendly character.",
+    publisher: "Schwarzwildbrackenverein (Slovenský Kopov) e.V."
+  },
+  "skk-slovensky-kopov-profile": {
+    id: "skk-slovensky-kopov-profile",
+    name: "Svenska Kennelklubben (SKK) - Slovenský kopov Rasprofil",
+    url: "https://www.skk.se/hundraser/slovensky-kopov/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-10",
+    note: "Official Swedish Kennel Club (SKK) breed profile confirming Slovak national hound heritage in mountainous terrain, height (45-50 cm males, 40-45 cm females), weight (15-20 kg), easy-care short double coat, high activity, specialized wild-boar hunting and wounded-game blood-tracking roles, unsuitability solely as a companion family pet, social/loyal/trainable family nature vs. fiery headstrong youth (especially males) needing experienced consistent owners, and relatively healthy status noting occurrence of hip dysplasia (HD).",
+    publisher: "Svenska Kennelklubben"
+  },
+  "scc-chien-courant-slovaque-profile": {
+    id: "scc-chien-courant-slovaque-profile",
+    name: "Société Centrale Canine (SCC) - Chien courant slovaque (Slovenský kopov)",
+    url: "https://www.centrale-canine.fr/le-chien-de-race/chien-courant-slovaque",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-10",
+    note: "Official French Kennel Club (SCC) breed profile confirming height (45-50 cm males, 40-45 cm females), weight (15-20 kg), 2-5 cm dense coat with year-round undercoat, solo wild-boar hunting tenacity, keen scenting and extraordinary sense of direction, spirited independent strong character, good watchdog vigilance, need for firm upbringing, wide space, and abundant exercise, and poor suitability as a purely companion dog.",
+    publisher: "Société Centrale Canine"
+  },
+  "akc-slovensky-kopov-breed-profile": {
+    id: "akc-slovensky-kopov-breed-profile",
+    name: "American Kennel Club - Slovensky Kopov Dog Breed Information",
+    url: "https://www.akc.org/dog-breeds/slovensky-kopov/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-10",
+    note: "Official AKC breed profile (Foundation Stock Service since October 2015, assigned Hound Group designation) documenting pronunciation ('Slovensky Cop-of'), life expectancy (12-13 years), 17th- and 18th-century written references forbidding crossbreeding, US measurements (16-20 in, 33-44 lb), seasonal undercoat shedding, regular nail/ear/dental upkeep, overweight prevention, and active outdoor exercise outlets.",
+    publisher: "American Kennel Club"
+  },
+  "pmc-frynta-2012-canine-sexual-dimorphism": {
+    id: "pmc-frynta-2012-canine-sexual-dimorphism",
+    name: "Allometry of Sexual Size Dimorphism in Domestic Dog (PLOS ONE 2012)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3458007/",
+    type: "scientific",
+    publishedOn: "2012-09-25",
+    accessedOn: "2026-12-10",
+    note: "Peer-reviewed Charles University in Prague morphometric study by Frynta, Baudyšová, Hradcová, Faltusová, and Kratochvíl (PLoS One. 2012;7(9):e46125, Epub 2012-09-25, PMID 23049956, PMC3458007) analyzing 6,221 dogs across 74 breeds and finding the Slovakian Hound exhibited the highest measured male-larger shoulder-height sexual size dimorphism ratio in the dataset (Lovich-Gibbons ratio 1.099).",
+    publisher: "PLOS ONE / National Library of Medicine (PMC)"
+  },
+  "wikimedia-slovakianhound-canarian": {
+    id: "wikimedia-slovakianhound-canarian",
+    name: "Wikimedia Commons - File:Slovakianhound.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Slovakianhound.jpg",
+    type: "other",
+    publishedOn: "2022-04-27",
+    accessedOn: "2026-12-10",
+    note: "High-resolution photograph (1573 x 1408 px) of an adult black-and-tan Slovakian Hound (Slovenský kopov) by Canarian (EXIF capture date 2022-04-24 on Canon EOS 1100D, uploaded 2022-04-27). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-gonczy-slowacki-profil-33-pleple2000": {
+    id: "wikimedia-gonczy-slowacki-profil-33-pleple2000",
+    name: "Wikimedia Commons - File:Gończy słowacki profil 33.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Go%C5%84czy_s%C5%82owacki_profil_33.jpg",
+    type: "other",
+    publishedOn: "2007-03-27",
+    accessedOn: "2026-12-10",
+    note: "High-resolution profile photograph (1815 x 1419 px) of an adult Slovakian Hound (Slovenský kopov) at the Katowice dog show in Poland by Pleple2000 (captured 2007-03-16, uploaded 2007-03-27). Licensed under CC BY-SA 3.0 Unported (and GFDL) on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "rkc-mastiff-breed-standard": {
+    id: "rkc-mastiff-breed-standard",
+    name: "The Royal Kennel Club - Mastiff Breed Standard",
+    url: "https://www.royalkennelclub.com/breed-standards/working/mastiff/",
+    type: "official_breed_standard",
+    publishedOn: "2024-12-01",
+    accessedOn: "2026-12-10",
+    note: "Official country-of-origin Royal Kennel Club breed standard (Working Group, updated December 2024). Establishes square head outline (breadth:length 2:3), truncated muzzle (1:3 head length, 3:5 circumference ratio), level or slightly undershot bite (teeth never visible when closed), small wide-set high thin V-ears, hazel-brown dark eyes without haw or loose lids, unacceptable excess wrinkle/skin in repose, rectangular broad deep body, high-set tapering tail to hocks, short close-lying coat coarser over neck/shoulders, accepted colours (apricot, fawn, brindle with black mask, ears, nose, and eye rims; excessive white highly undesirable), and calm, affectionate, dignified guarding temperament. Omits numeric height and weight.",
+    publisher: "The Royal Kennel Club"
+  },
+  "rkc-mastiff-breed-profile": {
+    id: "rkc-mastiff-breed-profile",
+    name: "The Royal Kennel Club - Mastiff Breeds A to Z",
+    url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/mastiff/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-10",
+    note: "Official Royal Kennel Club Breeds A to Z profile confirming ancient British roots (Old English Mastiff), 1835 baiting ban, WWII near-extinction (only one bitch, Nydia of Frithend, remaining in Britain, revived via North American stock), Vulnerable Native Breed status, large house and large garden suitability, up to 1 hour daily exercise, weekly grooming, Sheds Yes, lifespan under 10 years, Colour Watch Category 0, Breed Watch Category 3 (conformational vigilance), Good Practice schemes (prioritising genetic diversity, BVA/KC Hip Dysplasia Scheme, BVA/KC Elbow Dysplasia Scheme), and Best Practice scheme (BVA/KC/ISDS Eye Scheme).",
+    publisher: "The Royal Kennel Club"
+  },
+  "fci-mastiff-official-standard": {
+    id: "fci-mastiff-official-standard",
+    name: "FCI - Mastiff Official Breed Standard No. 264",
+    url: "https://www.fci.be/Nomenclature/Standards/264g02-en.pdf",
+    type: "official_breed_standard",
+    publishedOn: "2026-10-06",
+    accessedOn: "2026-12-10",
+    note: "Official English FCI Standard No. 264 (valid official standard dated 2026-09-08, published 2026-10-06). Covers Great Britain origin, Group 2 Section 2.1 Molossoid breeds Mastiff Type without working trial, pre-Agincourt and Roman invasion history, Norman 'dogue' etymology, post-WWII British near-extinction and re-importation, square head proportions (2:3 breadth:length, 1:3 muzzle, 3:5 circumference), level or reversed scissor bite, short close-lying coat, apricot/fawn/brindle colours with black mask, and calm, courageous, dignified character. Omits numeric height and weight.",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "fci-mastiff-nomenclature": {
+    id: "fci-mastiff-nomenclature",
+    name: "FCI - Mastiff Breed Nomenclature (No. 264)",
+    url: "https://www.fci.be/en/nomenclature/MASTIFF-264.html",
+    type: "official_breed_standard",
+    publishedOn: "2026-10-06",
+    accessedOn: "2026-12-10",
+    note: "Official FCI breed nomenclature record confirming Great Britain as country of origin, Group 2 Section 2 (Subsection Mastiff type) classification without working trial, definitive acceptance date (1964-11-05), valid official standard date (2026-09-08), and English publication date (2026-10-06).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "akc-mastiff-official-standard": {
+    id: "akc-mastiff-official-standard",
+    name: "American Kennel Club - Official Standard of the Mastiff",
+    url: "https://images.akc.org/pdf/breeds/standards/Mastiff.pdf",
+    type: "official_breed_standard",
+    publishedOn: "1991-12-31",
+    accessedOn: "2026-12-10",
+    note: "Official AKC breed standard (Working Group; approved November 12, 1991, effective December 31, 1991). Establishes minimum withers height (dogs minimum 30 inches, bitches minimum 27.5 inches; below-minimum faulted), rectangular proportion, heavy bone and depth of body, square massive head (1:2 muzzle:skull, 3:5 circumference), scissor bite preferred (moderately undershot acceptable if teeth hidden), short coarse outer coat with dense close-lying undercoat, fawn/apricot/brindle colours with dark mask and small chest white permitted, and grandeur, good nature, courage, and docility.",
+    publisher: "American Kennel Club"
+  },
+  "akc-mastiff-breed-profile": {
+    id: "akc-mastiff-breed-profile",
+    name: "American Kennel Club - Mastiff Dog Breed Information",
+    url: "https://www.akc.org/dog-breeds/mastiff/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-10",
+    note: "Official AKC breed profile (Working Group, recognized 1885; Mastiff Club of America established 1929) documenting height (30 inches & up male, 27.5 inches & up female), weight (160-230 pounds male, 120-170 pounds female), life expectancy (6-10 years), dignified/good-natured/courageous temperament, patient family devotion with natural wariness toward strangers, gentle training needs, elbow hygroma awareness, and breed health considerations.",
+    publisher: "American Kennel Club"
+  },
+  "mcoa-mastiff-health-testing": {
+    id: "mcoa-mastiff-health-testing",
+    name: "Mastiff Club of America (MCOA) - Mastiff Health Testing & CHIC Requirements",
+    url: "https://www.mastiffhealth.org/testing.html",
+    type: "breed_club",
+    publishedOn: null,
+    accessedOn: "2026-12-10",
+    note: "Official AKC parent breed club (MCOA) Health Committee testing guide detailing OFA-CHIC required screenings (Hip Dysplasia >=24 mo, Elbow Dysplasia >=24 mo, ACVO board-certified Ophthalmologist Eye Exam >=24 mo, and Basic or Advanced Cardiac Exam by cardiologist) plus recommended optional screenings (Autoimmune Thyroiditis, Type III Cystinuria DNA susceptibility marker and annual UPenn nitroprusside urine testing in intact males from 18 mo, Patellar Luxation, CMR1 DNA, Degenerative Myelopathy DNA, and Dominant PRA DNA).",
+    publisher: "Mastiff Club of America, Inc."
+  },
+  "skk-mastiff-profile": {
+    id: "skk-mastiff-profile",
+    name: "Svenska Kennelklubben (SKK) - Mastiff Rasprofil",
+    url: "https://www.skk.se/hundraser/mastiff/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-10",
+    note: "Official Swedish Kennel Club (SKK) breed profile noting 55 BCE Roman Britain encounters, first 1251 English record of word 'mastiff' (Anglo-Saxon 'masty'), European weight estimates (90-110 kg males, 75-90 kg females), prolonged skeletal growth requiring sparse controlled puppy exercise, vital early socialization, overweight avoidance, and health/BSI awareness (hip dysplasia, elbow dysplasia, stifle/knee problems, gastric torsion/GDV, loose eyelids, irritated skin folds, breathing, and rear angulation).",
+    publisher: "Svenska Kennelklubben"
+  },
+  "pubmed-kijas-2002-mastiff-rho-dominant-pra": {
+    id: "pubmed-kijas-2002-mastiff-rho-dominant-pra",
+    name: "Naturally occurring rhodopsin mutation in the dog causes retinal dysfunction and degeneration mimicking human dominant retinitis pigmentosa (PNAS 2002)",
+    url: "https://pubmed.ncbi.nlm.nih.gov/11972042/",
+    type: "scientific",
+    publishedOn: "2002-04-23",
+    accessedOn: "2026-12-10",
+    note: "Peer-reviewed Cornell University / University of Pennsylvania landmark study by Kijas, Cideciyan, Aleman, Pianta, Pearce-Kelling, Miller, Jacobson, Aguirre, and Acland (Proc Natl Acad Sci U S A. 2002 Apr 30;99(9):6328-6333, Epub 2002-04-23, PMID 11972042, PMC122948) identifying the autosomal-dominant RHO (Thr4Arg / T4R) point mutation causing Dominant Progressive Retinal Atrophy (D-PRA) in English Mastiffs—providing a genetic test and large-animal model for human autosomal-dominant retinitis pigmentosa.",
+    publisher: "Proceedings of the National Academy of Sciences (PNAS) / PubMed"
+  },
+  "pubmed-guziewicz-2011-cmr1-best1": {
+    id: "pubmed-guziewicz-2011-cmr1-best1",
+    name: "Molecular consequences of BEST1 gene mutations in canine multifocal retinopathy predict functional implications for human bestrophinopathies (IOVS 2011)",
+    url: "https://pubmed.ncbi.nlm.nih.gov/21498618/",
+    type: "scientific",
+    publishedOn: "2011-06-23",
+    accessedOn: "2026-12-10",
+    note: "Peer-reviewed University of Pennsylvania ophthalmology genetics study by Guziewicz, Slavik, Lindauer, Aguirre, and Zangerl (Invest Ophthalmol Vis Sci. 2011 Jun 23;52(7):4497-4505, PMID 21498618, PMC3175949) characterizing the molecular loss-of-function consequences of the autosomal-recessive BEST1 c.73C>T (p.Arg25*) premature stop mutation causing Canine Multifocal Retinopathy Type 1 (CMR1) in Mastiff-related breeds.",
+    publisher: "Investigative Ophthalmology & Visual Science / PubMed"
+  },
+  "pmc-kovarikova-2021-canine-cystinuria-review": {
+    id: "pmc-kovarikova-2021-canine-cystinuria-review",
+    name: "Cystinuria in Dogs and Cats: What Do We Know after Almost 200 Years? (Animals 2021)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8388795/",
+    type: "scientific",
+    publishedOn: "2021-08-19",
+    accessedOn: "2026-12-10",
+    note: "Peer-reviewed veterinary review by Kovaříková, Maršálek, and Vrbová (Animals (Basel) 2021 Aug 19;11(8):2437, PMID 34438894, PMC8388795) summarizing COLA amino-acid transport defects, cystine urolithiasis pathophysiology, and androgen-dependent Type III cystinuria in Mastiff and related breeds—including how castration resolves or prevents stone recurrence in affected intact males.",
+    publisher: "Animals (MDPI) / National Library of Medicine (PMC)"
+  },
+  "wikimedia-english-mastiff-fawn-male-4-canarian": {
+    id: "wikimedia-english-mastiff-fawn-male-4-canarian",
+    name: "Wikimedia Commons - File:English Mastiff fawn male 4.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:English_Mastiff_fawn_male_4.jpg",
+    type: "other",
+    publishedOn: "2020-08-15",
+    accessedOn: "2026-12-10",
+    note: "High-resolution photograph (1627 x 1302 px) of an adult fawn male English Mastiff by Canarian (EXIF capture date 2020-08-15 on Sony DSLR-A350, uploaded 2020-08-15). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-english-mastiff-brindle-male-1-canarian": {
+    id: "wikimedia-english-mastiff-brindle-male-1-canarian",
+    name: "Wikimedia Commons - File:English Mastiff brindle male 1.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:English_Mastiff_brindle_male_1.jpg",
+    type: "other",
+    publishedOn: "2020-08-15",
+    accessedOn: "2026-12-10",
+    note: "High-resolution photograph (2017 x 1442 px) of an adult brindle male English Mastiff by Canarian (EXIF capture date 2020-08-15 on Sony DSLR-A350, uploaded 2020-08-15). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
 });
