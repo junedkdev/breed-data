@@ -256,14 +256,14 @@
 253:kishu_ken - CG
 254:leonberger - CG
 255:braque_francais_(pyrenees) - CG
+256:poodle - CG
+257:karelian_bear_dog - CG
+258:lapponian_herder - CG
+259:australian_kelpie - CG
+260:borzoi - CG
 
-256:poodle - CR
+261:japanese_terrier - CR
 
-257:karelian_bear_dog - C
-258:lapponian_herder - C
-259:australian_kelpie - C
-260:borzoi - C
-261:japanese_terrier - C
 262:fila_brasileiro - C
 263:field_spaniel - C
 264:pumi - C
@@ -315,11 +315,12 @@
 310:deutsche_bracke - C
 311:catahoula_cur - C
 312:dogue_de_bordeaux - C
+313:german_spaniel - C
+314:tosa - C
+315:giant_schnauzer - C
 
-313:german_spaniel
-314:tosa
-315:giant_schnauzer
-316:german_pinscher
+316:german_pinscher - R
+
 317:norwich_terrier
 318:westphalian_dachsbracke
 319:greek_harehound

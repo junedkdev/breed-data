@@ -100,3 +100,32 @@ test("an unrelated name matches nothing", () => {
   });
   assert.equal(result.status, "none");
 });
+
+test("the breed whose own name is ours wins over size varieties", () => {
+  const result = matchBreeds(
+    [
+      breed({ id: "195", name: "Poodle", alt_names: "Caniche, Pudel, Standard Poodle", origin: "Germany, France", breed_group: "Non-Sporting" }),
+      breed({ id: "196", name: "Poodle (Miniature)", alt_names: "Mini Poodle, Caniche Miniature", origin: "Germany", breed_group: "Non-Sporting" }),
+      breed({ id: "197", name: "Poodle (Toy)", alt_names: "Toy Poodle, Caniche Toy", origin: "Germany", breed_group: "Toy" }),
+    ],
+    {
+      names: ["Poodle", "Caniche", "Pudel", "Standard Poodle", "Miniature Poodle", "Toy Poodle"],
+      country: "Germany and France",
+      group: "Companion and Toy Dogs",
+    },
+  );
+  assert.equal(result.status, "one");
+  if (result.status === "one") assert.equal(result.breed.id, "195");
+});
+
+test("a country list matches the same countries written another way", () => {
+  const result = matchBreeds(
+    [
+      breed({ id: "1", name: "Alpha Hound", alt_names: "Example Hound", origin: "Germany, France" }),
+      breed({ id: "2", name: "Beta Hound", alt_names: "Example Hound", origin: "Spain" }),
+    ],
+    { names: ["Example Hound"], country: "France and Germany", group: null },
+  );
+  assert.equal(result.status, "one");
+  if (result.status === "one") assert.equal(result.breed.id, "1");
+});

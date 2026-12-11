@@ -37,6 +37,8 @@ const PLACE_GROUPS: readonly (readonly string[])[] = [
 
 export function matchBreeds(breeds: readonly DogApiBreed[], query: MatchQuery): MatchResult {
   const exact = breeds.filter((breed) => isExact(query.names, breed));
+  const main = sameMainName(exact, query.names[0]);
+  if (main) return { status: "one", breed: main };
   const pool = exact.length > 0 ? exact : breeds.filter((breed) => isRelated(query.names, breed));
   const chosen = narrow(pool, query);
   if (chosen.length === 1) {
@@ -66,6 +68,19 @@ function narrow(breeds: readonly DogApiBreed[], query: MatchQuery): DogApiBreed[
   const groupHits = pool.filter((breed) => groupMatches(query.group, breed));
   if (groupHits.length === 1 && groupHits.length < pool.length) return groupHits;
   return countryHits.length > 1 ? countryHits : [...breeds];
+}
+
+/**
+ * When several breeds share a name, the one whose own name is our breed's
+ * name wins over those that only list it among their other names
+ * (Poodle over Poodle (Miniature) and Poodle (Toy)).
+ */
+function sameMainName(breeds: readonly DogApiBreed[], ourName: string | undefined): DogApiBreed | null {
+  if (breeds.length < 2 || !ourName) return null;
+  const key = nameKey(ourName);
+  if (!key) return null;
+  const hits = breeds.filter((breed) => nameKey(breed.name) === key);
+  return hits.length === 1 ? (hits[0] ?? null) : null;
 }
 
 function isExact(ours: readonly string[], breed: DogApiBreed): boolean {
@@ -104,6 +119,13 @@ function countryMatches(ours: string | null, breed: DogApiBreed): boolean {
     if (!ours || !breed.country_code) return false;
   }
   if (breed.origin && (mentions(breed.origin, ours ?? "") || mentions(ours, breed.origin))) return true;
+  const ourPlaces = places(ours);
+  const apiPlaces = places(breed.origin);
+  if (ourPlaces.length > 1 || apiPlaces.length > 1) {
+    const ourKeys = new Set(ourPlaces.map(normalize));
+    const apiKeys = new Set(apiPlaces.map(normalize));
+    if (ourKeys.size === apiKeys.size && [...ourKeys].every((place) => apiKeys.has(place))) return true;
+  }
   const code = (breed.country_code ?? "").toLowerCase();
   for (const group of PLACE_GROUPS) {
     const ourHit = group.some((item) => mentions(ours, item));
@@ -144,6 +166,15 @@ function normalize(value: string): string {
     .replace(/[^a-z0-9]+/g, " ")
     .trim()
     .replace(/ +/g, " ");
+}
+
+/** "Germany and France" and "Germany, France" both become ["Germany", "France"]. */
+function places(value: string | null | undefined): string[] {
+  if (!value) return [];
+  return value
+    .split(/,|;|\/|&|\band\b/i)
+    .map((part) => part.trim())
+    .filter((part) => part.length > 0);
 }
 
 function splitList(value: string | null | undefined): string[] {

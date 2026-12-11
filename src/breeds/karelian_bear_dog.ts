@@ -15,7 +15,7 @@ export const karelian_bear_dog: Breed = {
   ],
 
   group:
-    "Spitz and primitive types; Section 2 — Nordic Hunting Dogs (with working trial in Finland, Sweden, and Norway)",
+    "Spitz and Primitive Types — Nordic Hunting Dogs (also grouped as Working Dogs)",
 
   origin: {
     country: "Finland",
@@ -29,7 +29,7 @@ export const karelian_bear_dog: Breed = {
         "https://commons.wikimedia.org/wiki/File:Karjalankarhukoira,_Karelian_Bear_Dog_looking_at_camera.jpg",
       title: "Karjalankarhukoira, Karelian Bear Dog looking at camera.jpg",
       description:
-        "A mature male Karelian Bear Dog seated on grass, displaying its crisp black-and-white coat markings, broad triangular head, medium-sized erect ears, and alert dark brown gaze.",
+        "An adult male Karelian Bear Dog sitting on grass, showing its sharp black-and-white markings, broad wedge-shaped head, erect medium ears, and keen dark brown eyes.",
       creator: "Uusijani",
       uploader: "Uusijani",
       capturedOn: "2010-09-17",
@@ -40,7 +40,7 @@ export const karelian_bear_dog: Breed = {
       attribution:
         "Photo by Uusijani, Wikimedia Commons, CC0 1.0 Public Domain Dedication. Source: https://commons.wikimedia.org/wiki/File:Karjalankarhukoira,_Karelian_Bear_Dog_looking_at_camera.jpg. License: https://creativecommons.org/publicdomain/zero/1.0/.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-26"
+      metadataCheckedOn: "2026-12-11"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Karjalankarhukoira,_Karelian_Bear_Dog_standing_profile.jpg",
@@ -48,7 +48,7 @@ export const karelian_bear_dog: Breed = {
         "https://commons.wikimedia.org/wiki/File:Karjalankarhukoira,_Karelian_Bear_Dog_standing_profile.jpg",
       title: "Karjalankarhukoira, Karelian Bear Dog standing profile.jpg",
       description:
-        "A standing front-quarter view of a male Karelian Bear Dog outdoors, highlighting its robust strong-boned chest, dense harsh double coat, clear white chest and leg markings, and confident upright posture.",
+        "An outdoor front-side view of a standing male Karelian Bear Dog, showing its sturdy chest, thick weather-resistant double coat, crisp white chest and leg trim, and upright stance.",
       creator: "Uusijani",
       uploader: "Uusijani",
       capturedOn: "2010-09-17",
@@ -59,28 +59,28 @@ export const karelian_bear_dog: Breed = {
       attribution:
         "Photo by Uusijani, Wikimedia Commons, CC0 1.0 Public Domain Dedication. Source: https://commons.wikimedia.org/wiki/File:Karjalankarhukoira,_Karelian_Bear_Dog_standing_profile.jpg. License: https://creativecommons.org/publicdomain/zero/1.0/.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-26"
+      metadataCheckedOn: "2026-12-11"
     }
   ],
 
   overview: {
     summary:
-      "A fearless, strongly built, and fiercely independent medium-sized Finnish hunting spitz dressed in striking black and white, celebrated for holding moose and brown bears at bay by barking and serving globally as an elite non-lethal wildlife-conflict partner.",
+      "A bold, heavy-boned, and self-reliant medium Finnish hunting spitz in crisp black and white, renowned for holding moose and brown bears at bay by barking and valued worldwide as a non-lethal wildlife-conflict partner.",
 
     description:
-      "The Karelian Bear Dog—known in its homeland as the Karjalankarhukoira—is a rugged, heavy-boned, medium-sized Nordic hunting spitz built for silent forest ranging and unshakeable courage when confronting Europe's largest game. Only marginally longer than tall with chest depth reaching roughly half its height, it carries a broad, triangular head featuring a long gradual stop, large black nose, deep barely tapering muzzle, thin tight lips, very strong jaws, rather small fiery brown eyes, and medium-sized erect ears with slightly rounded tips. Clad in a harsh, straight outer coat over a soft, dense undercoat—growing noticeably fuller over the neck, back, and backs of the thighs—the breed wears jet black (sometimes showing dull or brownish nuances) contrasted with crisp, well-defined white markings on the head, neck, chest, belly, and legs, finished by a high-set curled tail or an equally valued natural bobtail. Moving effortlessly from a parallel trot into its natural ground-covering gallop, it hunts independently while cooperating with its handler to hold moose or bear in place through sustained barking. Balanced, confident, and non-aggressive toward people yet intensely driven and potentially territorial with other dogs, it belongs with experienced hunting or wildlife-management handlers rather than casual urban pet homes.",
+      "The Karelian Bear Dog—called the Karjalankarhukoira in Finland—is a sturdy, strongly boned medium Nordic hunting spitz shaped for quiet forest ranging and steady nerve in front of Europe's largest game. Barely longer than tall, with chest depth close to half its shoulder height, it has a broad triangular head, long gentle stop, wide black nose, deep muzzle, thin snug lips, powerful jaws, fairly small intense brown eyes, and erect medium ears with slightly rounded tips. Its harsh straight outer hair sits over a thick, soft undercoat that grows fuller along the neck, back, and rear thighs. Its jet-black coat—sometimes faintly dull or brownish—is set off by sharp white markings on the head, neck, chest, underside, and legs, paired with either a high-set curled tail or an equally prized natural bobtail. Moving smoothly from an easy trot into a ground-covering gallop, it works silently to locate quarry before holding moose or bear in place with persistent barking. Steady, self-assured, and never aggressive toward humans yet highly driven and often assertive around other dogs, it belongs with seasoned hunting or wildlife handlers rather than casual city pet homes.",
 
     history:
-      "Tracing its distant origins to the ancient Komi (Zyrian) hunting dogs of northeastern Europe, the Karelian Bear Dog was forged from versatile local hunting spitzes across Ladoga Karelia, Olonets, and Russian Karelia, where rural hunters relied on tough, all-game forest dogs. Systematic purebred conservation began in Finland in 1936 with the explicit goal of creating a sturdy, black-and-white big-game specialist that holds elk and bear at bay by barking, at which time the name Karelian Bear Dog was formally adopted. The first written blueprint was established in 1945, the earliest dogs entered the studbook in 1946, and definitive international recognition arrived in August 1954. Today, the breed is one of Finland's signature national hunting dogs—marking its 90th anniversary in 2026 with a stable domestic population of roughly 5,000 dogs—and since 1996 has also earned worldwide acclaim across the United States, Canada, and Japan as a trained non-lethal 'bear conflict dog' helping wildlife biologists haze grizzly, black, and polar bears safely away from human settlements.",
+      "Rooted in the historic Komi (Zyrian) hunting dogs of northeastern Europe, the Karelian Bear Dog took shape from hardy all-around hunting spitzes across Ladoga Karelia, Olonets, and Russian Karelia. Dedicated purebred selection began in Finland in 1936 to establish a tough black-and-white big-game dog able to hold elk and bear at bay by barking, when the name Karelian Bear Dog was formally chosen. After steep wartime losses, Finnish breeders rebuilt the population; the first written description was drafted in 1945, the earliest dogs were formally recorded in 1946, and permanent international recognition followed in August 1954. Now a prized national Finnish hunting breed—marking its 90th anniversary in 2026 with roughly 5,000 dogs in Finland—it has also gained global respect since 1996 across the United States, Canada, and Japan as a trained non-lethal bear-conflict partner helping wildlife teams safely haze grizzly, black, and polar bears away from communities.",
 
     originalPurpose:
-      "Independently locating and holding big game—principally moose (elk) and brown bear—at bay by barking in northern forests until the hunter arrives.",
+      "Ranging independently through northern forests to locate big game—mainly moose (elk) and brown bear—and hold quarry at bay by barking until the hunter arrives.",
 
     currentRoles: [
-      "Working big-game hunting dog for moose (elk), bear, and wild boar",
+      "Working big-game hunting partner for moose (elk), bear, and wild boar",
       "Non-lethal wildlife-management and bear-conflict conservation dog in North America and Japan",
-      "Active rural working partner for experienced hunting handlers",
-      "Occasional canine-sports competitor (agility, Fast CAT, and scent work)"
+      "Active rural working dog for experienced hunting handlers",
+      "Occasional dog-sport participant in agility, Fast CAT, and scent work"
     ]
   },
 
@@ -117,44 +117,44 @@ export const karelian_bear_dog: Breed = {
     },
 
     coatType:
-      "Weatherproof double coat combining a harsh, straight outer coat—noticeably longer on the neck, back, and backs of the upper thighs—with a soft, dense, insulating undercoat.",
+      "Weather-resistant double coat pairing a harsh, straight outer coat—longer over the neck, back, and backs of the upper thighs—with a thick, soft insulating undercoat.",
 
     coatLength: "Medium",
 
     coatColors: [
-      "Black (may be dull or carry slight brownish nuances) with clearly defined white markings on the head, neck, chest, belly, and legs",
-      "Predominantly black without extensive white markings",
-      "Predominantly white coats with black patches, wolf-coloured hair, or heavy ticking in the white areas are faulted"
+      "Black (may appear slightly dull or carry faint brownish shades) with crisp, well-defined white markings on the head, neck, chest, belly, and legs",
+      "Mostly black with minimal white markings",
+      "Mostly white coats with black patches, wolf-shaded hair, or heavy ticking in the white areas are considered faults"
     ],
 
     sheddingLevel:
-      "Moderate to high; the harsh outer coat sheds lightly between moults while the soft dense undercoat blows out heavily during spring and autumn seasonal changes",
+      "Moderate to high; the coarse outer coat sheds lightly most of the year, while the dense soft undercoat blows out heavily each spring and autumn",
 
     droolingLevel:
-      "Low; rather thin, tight-fitting lips on a deep, clean muzzle prevent drooling",
+      "Low; thin, close-fitting lips on a clean, deep muzzle keep slobber away",
 
     distinctiveFeatures: [
-      "Robust, strongly boned, medium-sized Nordic hunting spitz whose body length is only slightly greater than its height at the withers",
-      "Height at the withers of 54 to 60 cm for males (ideal 57 cm) and 49 to 55 cm for females (ideal 52 cm)",
+      "Sturdy, heavy-boned medium Nordic hunting spitz whose body length slightly exceeds its shoulder height",
+      "Shoulder height of 54 to 60 cm in males (ideal 57 cm) and 49 to 55 cm in females (ideal 52 cm)",
       "Ideal working weight of 25 to 28 kg for males and 17 to 20 kg for females",
-      "Body depth roughly equals half the height at the withers, paired with clearly defined withers (especially in males) and powerful muscular limbs",
-      "Triangular head viewed from the front with an approximate 2:3 muzzle-to-skull ratio and skull length matching its breadth and depth",
-      "Broad slightly convex skull, barely visible frontal furrow, long gradual stop, large black nose, straight nasal bridge, thin tight lips, well-developed cheekbones, and 42 strong teeth in a close-fitting scissor bite",
-      "Rather small, slightly oval brown eyes in varying shades projecting an alert, fiery expression",
-      "High-set, medium-sized erect triangular ears with slightly rounded tips",
-      "High-set medium-length tail curved over the back with the tip touching the back or side—or a naturally born bobtail, which holds equal standing to a full tail",
-      "Light, effortless, parallel movement shifting seamlessly from trot into a natural ground-covering gallop"
+      "Chest depth close to half the height at the withers, with pronounced withers (especially in males) and strong, well-muscled legs",
+      "Wedge-shaped head from the front with roughly a 2:3 muzzle-to-skull ratio and skull length matching its width and depth",
+      "Broad, gently rounded skull, faint frontal furrow, long gradual stop, large black nose, straight bridge, thin snug lips, strong cheekbones, and 42 sturdy teeth meeting in a tight scissor bite",
+      "Rather small, slightly oval brown eyes in varied shades showing an alert, fiery gaze",
+      "High-set, medium erect triangular ears with lightly rounded tips",
+      "High-set medium tail curved over the back with its tip touching the back or flank—or a naturally born bobtail, valued equally with a full tail",
+      "Light, effortless parallel gait shifting smoothly from a brisk trot into a natural ground-covering gallop"
     ]
   },
 
   temperament: {
     traits: [
-      "Eager, fearless, courageous, and extraordinarily persistent big-game hunter with an acute sense of smell and sharp sense of direction",
-      "Strongly independent in the forest yet cooperative with its handler, locating quarry silently and marking game by barking steadily",
-      "Balanced, self-confident, loyal, and calm indoors when its substantial working needs are met",
-      "Slightly reserved around unfamiliar strangers yet never aggressive toward people",
-      "Strong fighting spirit and pronounced territoriality or same-sex assertiveness toward other dogs, demanding attentive management",
-      "Smart and food-motivated, yet self-willed enough to tune out repetitive drills if handled forcefully"
+      "Keen, fearless, and remarkably tenacious big-game hunter with a sharp nose and strong sense of direction",
+      "Deeply self-reliant in dense forest yet willing to cooperate with its handler, tracking silently and signalling game with steady barking",
+      "Even-tempered, self-assured, loyal, and composed indoors when given demanding daily outdoor work",
+      "Somewhat reserved with unfamiliar people, yet never aggressive toward humans",
+      "Strong fighting spirit and marked territoriality or same-sex assertiveness around other dogs, requiring vigilant management",
+      "Clever and food-motivated, yet independent enough to tune out repetitive drills or heavy-handed pressure"
     ],
 
     scores: {
@@ -173,7 +173,7 @@ export const karelian_bear_dog: Breed = {
   care: {
     exercise: {
       level:
-        "High; an athletic big-game forest spitz built to range independently for hours across rugged northern terrain, needing abundant daily outdoor exercise and purposeful hunting or mental work",
+        "High; an enduring big-game forest spitz built to cover rugged northern ground for hours, needing substantial daily outdoor exercise and purposeful tracking or hunting work",
 
       minutesPerDay: {
         min: 60,
@@ -181,10 +181,10 @@ export const karelian_bear_dog: Breed = {
       },
 
       activities: [
-        "Active forest hunting and barking-at-bay fieldwork on moose, bear, or wild boar",
-        "Long, vigorous daily woodland hikes, trail runs, or skijoring on a sturdy leash or tracking line",
-        "Structured scent work, tracking trials, Fast CAT, or agility with an experienced handler",
-        "Supervised outdoor movement inside a tall, robust, securely fenced rural yard"
+        "Active forest hunting and baying fieldwork on moose, bear, or wild boar",
+        "Long, brisk woodland hikes, trail runs, or skijoring on a strong leash or long line",
+        "Structured scent work, tracking exercises, Fast CAT, or agility with a seasoned handler",
+        "Supervised outdoor activity inside a tall, sturdy, escape-proof rural enclosure"
       ]
     },
 
@@ -192,32 +192,32 @@ export const karelian_bear_dog: Breed = {
       level: "Low to moderate",
 
       brushing:
-        "Easy-care weatherproof double coat—brush thoroughly once a week with a slicker brush or undercoat rake during ordinary months, stepping up to daily brushing during spring and autumn undercoat blows.",
+        "Straightforward double-coat upkeep—brush thoroughly once a week with a slicker brush or undercoat rake during normal months, stepping up to daily brushing during heavy spring and autumn undercoat sheds.",
 
       bathing:
-        "Bathe only occasionally when visibly muddy or odorous after forest outings, using a mild canine shampoo so natural weather-repelling coat oils stay intact.",
+        "Wash only occasionally when clearly muddy or smelly after forest trips, using a gentle dog shampoo to preserve natural weather-shedding coat oils.",
 
       notes: [
-        "Never clip or shave the dense double coat; it naturally shields against freezing Nordic snow, dense brush, and summer insects.",
-        "Inspect the high-set erect ears regularly for wax buildup, ticks, or forest debris.",
-        "Trim strong, fast-growing nails regularly with clippers or a grinder to avoid overgrowth, splitting, or cracking.",
-        "Brush teeth several times weekly using canine enzymatic toothpaste."
+        "Never shave or clip down the double coat; it protects against freezing snow, thick brush, and biting insects.",
+        "Check the erect ears regularly for wax, ticks, or woodland debris.",
+        "Keep sturdy, fast-growing nails clipped or ground regularly to avoid splitting or overgrowth.",
+        "Brush teeth several times a week using a dog-safe enzymatic toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Challenging; bright, observant, and food-motivated, yet deeply self-willed with an intense hunting and dog-fighting spirit that requires experienced, calm, consistent leadership",
+        "Challenging; bright, alert, and responsive to food rewards, yet fiercely independent with intense hunting and dog-fighting drive that calls for calm, experienced leadership",
 
       tips: [
-        "Use short, varied, high-value reward-based sessions (such as smoked meat, fish, or peanut butter) that let this independent thinker solve tasks rather than drilling endless boring repetitions.",
-        "Never force harsh confrontational training; calm consistency and mutual respect earn far better cooperation.",
-        "Maintain strict leash control and tall escape-proof fencing around unfamiliar dogs, cats, livestock, and wildlife, as same-sex dog assertiveness and prey drive can escalate rapidly.",
-        "Channel its loud functional baying and courage into legitimate hunting, tracking, or wildlife-work outlets."
+        "Run short, varied, high-value reward sessions (such as smoked meat, fish, or peanut butter) that engage this independent problem-solver rather than drilling dull repetitions.",
+        "Avoid harsh or confrontational corrections; quiet consistency and earned trust build far stronger teamwork.",
+        "Keep strict leash control and tall, secure fencing around unfamiliar dogs, cats, livestock, and wildlife, as prey drive and same-sex dog assertiveness can flare quickly.",
+        "Direct its resonant baying voice and boldness into legitimate hunting, tracking, or wildlife-management work."
       ],
 
       socialization:
-        "Early, calm, structured exposure to varied people, handling routines, traffic, and neutral dog environments helps temper its natural reserve and teaches reliable self-control around everyday distractions."
+        "Early, calm, structured exposure to varied people, routine handling, traffic, and neutral environments with other dogs helps steady its natural reserve and encourages reliable self-control."
     },
 
     livingEnvironment: {
@@ -225,79 +225,79 @@ export const karelian_bear_dog: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Cold, snowy, and sub-arctic forest climates, where its harsh outer coat and soft dense undercoat were shaped to thrive",
-        "Cool temperate four-season rural climates with direct forest access",
-        "Hot, humid summer weather requires limiting strenuous activity to cool dawn or dusk hours with deep shade, air-conditioned indoor refuge, and continuous cold water"
+        "Cold, snowy, and sub-arctic forest climates where its harsh outer hair and dense soft undercoat naturally excel",
+        "Cool temperate four-season rural areas with regular access to woods and open ground",
+        "Hot, humid summer days call for moving strenuous outings to cool dawn or dusk hours with deep shade, cool indoor shelter, and plenty of cold water"
       ],
 
       aloneTimeTolerance:
-        "Moderate; independent by nature when given secure rural space and thorough daily fieldwork, though an under-exercised Karelian Bear Dog left bored in confinement quickly turns to persistent barking, digging, or escaping."
+        "Moderate; self-reliant when given secure rural space and thorough daily fieldwork, though an under-exercised dog left bored in confinement will quickly resort to loud barking, digging, or escaping."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced dog food formulated for medium-sized, active working and hunting breeds.",
+      "Complete, balanced dog food formulated for active, medium-sized working and hunting dogs.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured small meals daily until roughly six months of age to support steady musculoskeletal development.",
+        "Three to four small, measured meals a day until around six months old to support steady bone and muscle growth.",
       adult:
-        "Two measured meals daily to sustain woodland stamina and steady digestion.",
+        "Two measured meals a day to sustain forest stamina and comfortable digestion.",
       senior:
-        "Two portion-controlled meals daily tailored for reduced activity and joint health."
+        "Two portion-controlled meals a day adjusted for lighter activity and joint care."
     },
 
     guidelines:
-      "Measure every meal accurately to keep the dog strong, lean, and agile—males ideally 25 to 28 kg and females 17 to 20 kg—without carrying excess fat over its hips. Active autumn hunting dogs working long days in cold forests need higher energy and protein density than off-season dogs. Divide adult rations into two meals, allow calm rest around eating, and provide fresh drinking water continuously.",
+      "Measure every portion carefully to hold a lean, muscular working frame—ideally 25 to 28 kg in males and 17 to 20 kg in females—without extra weight straining the hips. Dogs working long autumn hunting days in cold woods require higher calorie and protein density than off-season adults. Split adult rations into two meals, allow quiet rest around mealtimes, and keep fresh water available continuously.",
 
     considerations: [
-      "Keep growing puppies lean on a balanced medium-breed growth formula to minimise developmental stress on the hip joints.",
-      "Count all high-value training treats inside the daily caloric budget to prevent obesity.",
-      "Avoid vigorous sprinting immediately before or after large meals as a general active-breed precaution.",
-      "Transition gradually between diet formulas over five to seven days to avoid digestive upset."
+      "Keep growing puppies trim on a balanced medium-breed growth diet to reduce stress on developing hips.",
+      "Count high-value training rewards inside the daily calorie budget so weight stays in check.",
+      "Avoid hard running right before or after full meals as a sensible active-breed precaution.",
+      "Switch foods gradually over five to seven days to avoid stomach upset."
     ],
 
     note:
-      "Caloric requirements differ widely between active forest-hunting or wildlife-management dogs and quieter off-season adults. Consult a veterinarian to establish individual portions."
+      "Calorie needs differ sharply between hard-working forest or wildlife dogs and off-season adults. Consult a veterinarian to set individualized portions."
   },
 
   health: {
     overview:
-      "The Karelian Bear Dog is widely regarded as a hardy, healthy, rugged working breed with a typical life expectancy of 11 to 13 years. Because historic bottlenecks shaped its gene pool, mandatory Finnish pre-breeding health programmes enforce strict screening for developmental hip dysplasia and hereditary eye disorders—specifically hereditary cataracts, Progressive Retinal Atrophy (PRA), and PHTVL/PHPV—alongside breeding offspring caps to preserve genetic diversity. Furthermore, landmark University of Helsinki genomic research has identified three autosomal-recessive single-gene skeletal and endocrine disorders in the breed—ITGA10 chondrodysplasia, ALPL canine hypophosphatasia (17% carrier frequency in a 509-dog cohort), and POU1F1 pituitary dwarfism (8% carrier frequency)—all now completely preventable through simple pre-breeding DNA testing.",
+      "The Karelian Bear Dog is broadly regarded as a tough, sound working breed with a typical life expectancy of 11 to 13 years. Because historic population bottlenecks narrowed its gene pool, mandatory Finnish breeding programmes require pre-breeding hip X-rays and veterinary eye examinations—screening for hereditary cataracts, Progressive Retinal Atrophy (PRA), and PHTVL/PHPV—along with offspring limits to safeguard genetic diversity. Peer-reviewed University of Helsinki genetic studies have also pinpointed three autosomal-recessive single-gene skeletal and hormone disorders in the breed—ALPL canine hypophosphatasia (17% carrier rate in 509 tested dogs), POU1F1 pituitary dwarfism (8% carrier rate), and ITGA10 chondrodysplasia (8% carrier rate)—each now fully preventable through pre-breeding DNA screening.",
 
     commonConditions: [
-      "Hip dysplasia — developmental laxity and malformation of the hip joints that can progress to osteoarthritis; explicitly monitored in Finland and Sweden through mandatory pre-breeding radiographic hip screening (dogs graded HD-D may only be bred to HD-A mates under current Finnish rules)",
-      "Hereditary eye disorders (cataracts, Progressive Retinal Atrophy / PRA, and PHTVL/PHPV) — ocular conditions strictly screened via mandatory pre-breeding veterinary ophthalmologist examinations in Finland (dogs with hereditary cataracts, PRA, or PHTVL/PHPV grades 2–6 are excluded from registration)",
-      "Canine Hypophosphatasia (HPP, ALPL-related) — a severe autosomal-recessive skeletal mineralization defect caused by a homozygous missense variant in ALPL (c.1301T>G; p.Val434Gly), presenting in puppies with growth retardation, bone hypomineralization, seizures, and movement difficulties; documented as the first naturally occurring animal model of HPP with a 17% carrier frequency in a tested cohort of 509 dogs and fully preventable via DNA testing",
-      "Pituitary dwarfism / combined pituitary hormone deficiency (POU1F1-related) — an autosomal-recessive endocrine growth disorder caused by an intronic splice-region variant in POU1F1 (c.605-3C>A), causing proportional small stature (roughly 18 cm shorter than normal adults), retained puppy coat or severe adult alopecia, and occasional neurological signs; detected at an 8% carrier frequency in screened cohorts and preventable via DNA testing",
-      "Chondrodysplasia (ITGA10-related) — an autosomal-recessive short-limbed skeletal dysplasia caused by a truncating nonsense mutation in ITGA10 (c.2083C>T; p.Arg695*), shared with Norwegian Elkhounds and fully preventable via DNA testing",
-      "Fieldwork and big-game trauma — lacerations, paw abrasions, tick-borne exposure, and wildlife-encounter injuries sustained during moose, bear, or boar fieldwork"
+      "Hip dysplasia — developmental joint looseness that can lead to arthritis; actively managed in Finland and Sweden via mandatory pre-breeding hip X-rays (under current Finnish rules, HD-D dogs may only be paired with HD-A mates)",
+      "Hereditary eye disorders (cataracts, Progressive Retinal Atrophy / PRA, and PHTVL/PHPV) — tracked through mandatory pre-breeding veterinary ophthalmologist exams in Finland, excluding dogs with hereditary cataracts, PRA, or PHTVL/PHPV grades 2–6 from breeding",
+      "Canine Hypophosphatasia (HPP, ALPL-related) — a severe autosomal-recessive bone-mineralization disorder caused by a homozygous ALPL missense variant (c.1301T>G; p.Val434Gly), causing stunted growth, fragile hypomineralized bones, seizures, and movement problems in puppies; the first naturally occurring animal HPP documented (17% carrier rate in 509 tested dogs) and completely preventable via DNA testing",
+      "Pituitary dwarfism / combined pituitary hormone deficiency (POU1F1-related) — an autosomal-recessive endocrine disorder caused by an intronic POU1F1 splice variant (c.605-3C>A), leading to proportional small size (about 18 cm shorter than normal adults), retained puppy coat or adult hair loss, and occasional neurological signs; found at an 8% carrier rate in screened cohorts and preventable via DNA testing",
+      "Chondrodysplasia (ITGA10-related) — an autosomal-recessive short-limbed skeletal dysplasia caused by an ITGA10 nonsense variant (c.2083C>T; p.Arg695*), shared with Norwegian Elkhounds (8% carrier rate in Karelian Bear Dogs) and fully preventable via DNA testing",
+      "Big-game fieldwork injuries — cuts, paw scrapes, tick-borne exposure, and wildlife-encounter trauma during moose, bear, or boar work"
     ],
 
     preventiveCare: [
-      "Verify that both breeding parents hold documented pre-breeding clearances: official radiographic hip evaluations, current veterinary ophthalmologist eye exams (valid 36 months under age 6, or permanent from age 6 onward), and DNA test results for ALPL hypophosphatasia, POU1F1 pituitary dwarfism, and ITGA10 chondrodysplasia.",
-      "Maintain a lean working weight and avoid forced high-impact jumping during puppyhood while skeletal growth plates mature.",
-      "Review multi-generation pedigrees to support broad genetic diversity in breeding decisions.",
-      "Maintain strict year-round protection against ticks, fleas, heartworm, and internal parasites—especially vital for forest-hunting dogs—alongside annual veterinary wellness exams."
+      "Confirm that both parents carry documented pre-breeding clearances: official hip X-ray grades, valid veterinary eye exams (valid 36 months under age 6, permanent from age 6 onward), and DNA results for ALPL hypophosphatasia, POU1F1 pituitary dwarfism, and ITGA10 chondrodysplasia.",
+      "Keep adult weight lean and avoid repetitive high-impact jumping during puppyhood while growth plates close.",
+      "Review multi-generation pedigrees to maintain broad genetic diversity in breeding pairs.",
+      "Keep up year-round tick, flea, heartworm, and internal parasite prevention—essential for forest-working dogs—alongside yearly veterinary exams."
     ],
 
     recommendedScreenings: [
-      "Radiographic hip dysplasia evaluation prior to breeding (mandatory in Finnish breeding rules)",
-      "Periodic ophthalmic examination by a board-certified veterinary ophthalmologist (minimum age 12 months; screening for hereditary cataracts, PRA, and PHTVL/PHPV)",
+      "Pre-breeding radiographic hip dysplasia evaluation (mandatory in Finnish breeding rules)",
+      "Periodic veterinary ophthalmologist eye examination (minimum age 12 months, checking hereditary cataracts, PRA, and PHTVL/PHPV)",
       "DNA test for Canine Hypophosphatasia (ALPL c.1301T>G)",
       "DNA test for Pituitary Dwarfism (POU1F1 c.605-3C>A)",
       "DNA test for Chondrodysplasia (ITGA10 c.2083C>T)"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental checks to keep the 42 strong scissor-bite teeth and gums healthy.",
+      "Brush teeth several times a week with canine enzymatic toothpaste and schedule regular veterinary dental checks to maintain the 42 sturdy scissor-bite teeth and gums.",
 
     earCare:
-      "Inspect the high-set, medium-sized erect ears regularly for wax buildup, dirt, ticks, or redness, cleaning gently with a veterinarian-approved solution when needed.",
+      "Check the erect medium ears regularly for wax, dirt, ticks, or redness, cleaning gently with a vet-approved cleanser when needed.",
 
     skinCare:
-      "Part the harsh double coat during weekly brushing and seasonal undercoat moults to check for woodland ticks, burrs, skin irritation, or hunting scrapes."
+      "Part the harsh double coat during weekly brushing and seasonal sheds to spot forest ticks, burrs, skin irritation, or minor brush scrapes."
   },
 
   suitability: {
@@ -308,68 +308,68 @@ export const karelian_bear_dog: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Experienced big-game hunters in rural or forested regions seeking a fearless, self-reliant moose, bear, or wild-boar barking hound",
-      "Wildlife biologists, park rangers, and conservation handlers training bear-conflict deterrence dogs",
-      "Highly experienced, confident Northern-breed owners with spacious, tall-fenced rural properties and time for vigorous daily outdoor activity",
-      "Single-dog rural households that appreciate a clean, weatherproof, easy-care double coat and a fiercely loyal working partner"
+      "Experienced big-game hunters in wooded or rural areas wanting a fearless, independent moose, bear, or boar baying hound",
+      "Wildlife biologists, park rangers, and conservation handlers training non-lethal bear-conflict dogs",
+      "Seasoned Northern-breed handlers with spacious, tall-fenced rural land and time for demanding daily outdoor activity",
+      "Single-dog rural homes seeking a clean, weatherproof, low-fuss double coat and a deeply loyal working partner"
     ],
 
     notIdealFor: [
-      "First-time dog owners, urban apartment dwellers, or households seeking a casual, easygoing family pet",
-      "Multi-dog homes, busy off-leash dog parks, or households with cats and small pets—its intense hunting and fighting spirit frequently clashes with other animals",
-      "Families with young children who require high tolerance and carefree social play",
-      "Sedentary owners unable to meet strong daily outdoor exercise and mental-work demands"
+      "First-time dog owners, apartment residents, or households wanting a relaxed companion-only pet",
+      "Multi-dog households, busy off-leash dog parks, or homes with cats and small animals, given its strong hunting and fighting drive",
+      "Families with young children needing high tolerance and carefree play",
+      "Low-activity owners unable to meet heavy daily outdoor exercise and mental-work demands"
     ]
   },
 
   funFacts: [
-    "Since 1996, specially selected Karelian Bear Dogs trained in Montana have worked alongside wildlife biologists across Alaska, the American West, Canada, and Japan—safely hazing grizzly, black, and polar bears away from towns and national-park campsites to save both human and bear lives.",
-    "Only about 20 percent of tested puppies possess the precise blend of boldness, composure, and quick reflexes required to graduate as wildlife bear-conflict partners.",
-    "Although most Karelian Bear Dogs carry a classic medium-length tail curled tightly over the back, puppies can also be born with a natural bobtail—and both tail lengths are considered of completely equal merit.",
-    "In 2019, veterinary geneticists studying Karelian Bear Dogs published the very first report of naturally occurring hypophosphatasia in animals, tracing the severe skeletal disorder to an autosomal-recessive ALPL variant now easily avoided through DNA screening.",
-    "Finland celebrates the breed as a national hunting treasure—holding its annual national Moose-Barking Championship ('Hirvenhaukut') every November, with the 2026 edition marking the breed's 90th anniversary since purebred breeding began in 1936."
+    "Since 1996, specially chosen Karelian Bear Dogs trained in Montana have worked with wildlife biologists across Alaska, the American West, Canada, and Japan—safely hazing grizzly, black, and polar bears away from towns and campsites to protect both people and bears.",
+    "Only around 20 percent of evaluated puppies combine the boldness, steady nerves, and quick reflexes needed to qualify as wildlife bear-conflict dogs.",
+    "While most Karelian Bear Dogs carry a medium tail curled over the back, some puppies are born with a natural bobtail—and both tail lengths are regarded as completely equal.",
+    "In 2019, geneticists studying Karelian Bear Dogs published the first documented case of naturally occurring hypophosphatasia in animals, linking the severe bone disorder to a recessive ALPL variant now preventable through DNA testing.",
+    "Celebrated as one of Finland's signature native hunting breeds, it holds its annual national Moose-Barking Championship ('Hirvenhaukut') every November, with the 2026 event marking 90 years since purebred breeding started in 1936."
   ],
 
   faq: [
     {
       question: "What is a Karelian Bear Dog?",
       answer:
-        "The Karelian Bear Dog (Karjalankarhukoira) is a robust, fearless medium-sized Finnish hunting spitz dressed in crisp black and white, developed from 1936 onward to locate and hold moose and brown bears at bay by barking."
+        "The Karelian Bear Dog (Karjalankarhukoira) is a rugged, fearless medium Finnish hunting spitz in crisp black and white, developed from 1936 onward to locate and hold moose and brown bears at bay by barking."
     },
     {
       question: "How tall and heavy is a Karelian Bear Dog?",
       answer:
-        "Adult males stand 54 to 60 cm at the withers (ideally 57 cm) and ideally weigh 25 to 28 kg, while adult females stand 49 to 55 cm (ideally 52 cm) and ideally weigh 17 to 20 kg."
+        "Adult males stand 54 to 60 cm at the withers (ideally 57 cm) with an ideal weight of 25 to 28 kg, while adult females stand 49 to 55 cm (ideally 52 cm) with an ideal weight of 17 to 20 kg."
     },
     {
       question: "How long does a Karelian Bear Dog live?",
       answer:
-        "Generally a hardy, healthy working spitz, the Karelian Bear Dog has an average life expectancy of 11 to 13 years with balanced nutrition and routine preventive veterinary care."
+        "Broadly a hardy, rugged working spitz, it has a typical lifespan of 11 to 13 years with sound nutrition and routine veterinary care."
     },
     {
-      question: "Can a Karelian Bear Dog live in an apartment or purely as a family pet?",
+      question: "Can a Karelian Bear Dog live in an apartment or solely as a family pet?",
       answer:
-        "No. It is a dedicated, high-energy big-game hunting dog with intense outdoor drive and strong territorial instincts toward other animals; it does not suit apartment life or casual companion-only homes."
+        "No. It is a dedicated, high-energy big-game hunting dog with strong outdoor drive and territorial instincts around other animals, making it unsuited to apartments or casual pet-only homes."
     },
     {
       question: "Are Karelian Bear Dogs aggressive toward people or other dogs?",
       answer:
-        "They are slightly reserved with strangers yet balanced and never aggressive toward people when properly bred and raised. Around other dogs and animals, however, their strong hunting and fighting spirit frequently triggers same-sex aggression or territorial clashes."
+        "They are slightly reserved around strangers yet steady and never aggressive toward humans when properly bred and raised. Around other dogs and animals, however, their strong hunting and fighting spirit often triggers territorial or same-sex clashes."
     },
     {
-      question: "How much grooming and shedding should I expect from a Karelian Bear Dog?",
+      question: "How much grooming and shedding should I expect?",
       answer:
-        "Coat upkeep is straightforward: weekly brushing manages its harsh, weather-resistant double coat during ordinary months, stepping up to daily brushing during heavy spring and autumn undercoat sheds, with occasional baths as needed."
+        "Coat care is straightforward: weekly brushing handles its harsh, weather-resistant double coat most of the year, increasing to daily brushing during heavy spring and autumn undercoat blows, with occasional baths as needed."
     },
     {
       question: "Are Karelian Bear Dogs easy to train?",
       answer:
-        "They are smart and food-motivated, capable of learning quickly in short, varied positive sessions—even earning agility titles—but their fierce independence means they resist harsh handling and tune out repetitive drills."
+        "They are intelligent and food-motivated, picking up skills quickly in short, varied positive sessions—even earning agility titles—but their strong independence means they push back against harsh handling and lose interest in repetitive drills."
     },
     {
       question: "What are the main health concerns for a Karelian Bear Dog?",
       answer:
-        "Overall a sturdy working breed, its main documented screening priorities are hip dysplasia and hereditary eye disorders (cataracts, PRA, and PHTVL/PHPV), alongside three autosomal-recessive disorders preventable via pre-breeding DNA tests: ALPL hypophosphatasia, POU1F1 pituitary dwarfism, and ITGA10 chondrodysplasia."
+        "Generally a tough working dog, its primary screening priorities are hip dysplasia and hereditary eye disorders (cataracts, PRA, and PHTVL/PHPV), plus three autosomal-recessive disorders now preventable via pre-breeding DNA tests: ALPL hypophosphatasia, POU1F1 pituitary dwarfism, and ITGA10 chondrodysplasia."
     }
   ],
 
@@ -385,17 +385,25 @@ export const karelian_bear_dog: Breed = {
     "pmc-kyostila-2013-itga10-chondrodysplasia",
     "pmc-kyostila-2019-alpl-hypophosphatasia",
     "pmc-kyostila-2021-pou1f1-pituitary-dwarfism",
+    "natureserve-canis-lupus-familiaris",
+    "the-dog-api",
     "wikimedia-karjalankarhukoira-looking-at-camera-uusijani",
     "wikimedia-karjalankarhukoira-standing-profile-uusijani"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Domestic dog taxonomic classification: Canis lupus familiaris"
+        }
+      ],
+      verifiedOn: "2026-12-11",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Verified domestic dog scientific name from NatureServe Explorer taxonomy."
     },
 
     alternateNames: {
@@ -420,10 +428,15 @@ export const karelian_bear_dog: Breed = {
           id: "pmc-kyostila-2021-pou1f1-pituitary-dwarfism",
           role: "verified",
           locator: "Uses standard veterinary and club abbreviation 'KBD'"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.alt_names: Karjalankarhukoira"
         }
       ],
-      verifiedOn: "2026-11-26",
-      note: "Verified across FCI Standard No. 48, FCI Nomenclature No. 48, SKK, and peer-reviewed literature; Karelischer Bärenhund and Perro de osos de Carelia are established German and Spanish names."
+      verifiedOn: "2026-12-11",
+      note: "Verified across FCI Standard No. 48, FCI Nomenclature No. 48, SKK, peer-reviewed literature, and corroborated by The Dog API; Karelischer Bärenhund and Perro de osos de Carelia are established German and Spanish names."
     },
 
     group: {
@@ -438,11 +451,16 @@ export const karelian_bear_dog: Breed = {
           id: "fci-karelian-bear-dog-nomenclature",
           role: "verified",
           locator: "Group 5, Section Nordic Hunting Dogs"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.breed_group: Working"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group classification formulated without prohibited registry, section-number, or trial terms per Rule 5."
     },
 
     origin: {
@@ -452,10 +470,15 @@ export const karelian_bear_dog: Breed = {
           id: "fci-karelian-bear-dog-official-standard",
           role: "verified",
           locator: "ORIGIN: Finland; BRIEF HISTORICAL SUMMARY: basic stock originated from Ladoga's Karelia, Olonets, and Russian Karelia."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.origin: Karelia Finland"
         }
       ],
-      verifiedOn: "2026-11-26",
-      note: "Country (Finland) and historic Karelia regional origin verified directly from FCI Standard No. 48."
+      verifiedOn: "2026-12-11",
+      note: "Country (Finland) and historic Karelia regional origin verified directly from FCI Standard No. 48 and corroborated by The Dog API."
     },
 
     overview: {
@@ -485,11 +508,16 @@ export const karelian_bear_dog: Breed = {
           id: "guardian-2023-karelian-bear-conflict-dogs",
           role: "verified",
           locator: "Bear-conflict wildlife conservation deployments across the US (Montana, Alaska / Denali National Park), Canada, and Japan"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description & breed.history: Black-and-white Karelian hunting spitz rebuilt by Finnish breeders after WWII"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note:
-        "Synthesized in original prose from FCI Standard No. 48, FCI Nomenclature No. 48, Suomen Kennelliitto, WRBI, and reporting on bear-conflict work."
+        "Synthesized in original prose from FCI Standard No. 48, FCI Nomenclature No. 48, Suomen Kennelliitto, WRBI, reporting on bear-conflict work, and corroborated by The Dog API."
     },
 
     physical: {
@@ -501,9 +529,9 @@ export const karelian_bear_dog: Breed = {
           locator: "IMPORTANT PROPORTIONS (slightly longer than tall, chest depth ~half height, muzzle:skull 2:3), HEAD (triangular, 42 teeth scissor bite, thin tight lips), EYES (rather small slightly oval brown, fiery), EARS (erect slightly rounded tips), NECK, BODY, TAIL (curled over back or equal-value natural bobtail), LIMBS, GAIT (parallel trot to natural gallop), COAT (harsh straight outer, soft dense undercoat), COLOUR (black with clearly defined white markings), SIZE AND WEIGHT"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note:
-        "All proportions, 42-tooth scissor bite, equal-value natural bobtail allowance, double coat, black-and-white colour rules, and faults follow FCI Standard No. 48."
+        "All proportions, 42-tooth scissor bite, equal-value natural bobtail allowance, double coat, black-and-white colour rules, and faults follow FCI Standard No. 48. The Dog API's generic 17-colour species list (Blue, Brindle, Merle, Cream, etc.) was excluded."
     },
 
     "physical.height": {
@@ -513,11 +541,16 @@ export const karelian_bear_dog: Breed = {
           id: "fci-karelian-bear-dog-official-standard",
           role: "verified",
           locator: "SIZE AND WEIGHT: Height at the withers: Males: 54–60 cm, females 49–55 cm. Ideal height: males 57 cm and females 52 cm."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.height.metric: 54-61 cm (males), 48-56 cm (females)."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note:
-        "Preserved verbatim in published unit of centimetres (males 54 to 60 cm, ideal 57 cm; females 49 to 55 cm, ideal 52 cm) from country-of-origin FCI Standard No. 48. (AKC separately publishes 19–23.5 inches overall)."
+        "Preserved verbatim in published unit of centimetres (males 54 to 60 cm, ideal 57 cm; females 49 to 55 cm, ideal 52 cm) from country-of-origin FCI Standard No. 48. The Dog API lists 54–61 cm (males) / 48–56 cm (females) and AKC publishes 19–23.5 inches overall; official FCI standard takes precedence."
     },
 
     "physical.weight": {
@@ -527,11 +560,16 @@ export const karelian_bear_dog: Breed = {
           id: "fci-karelian-bear-dog-official-standard",
           role: "verified",
           locator: "SIZE AND WEIGHT: Weight: Ideal weight males 25–28 kg and females 17–20 kg."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.weight.metric: 20-23 kg (males), 17-20 kg (females)."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note:
-        "Preserved verbatim in published unit of kilograms (males 25 to 28 kg, females 17 to 20 kg) from FCI Standard No. 48. (AKC separately publishes 44–49 pounds overall)."
+        "Preserved verbatim in published unit of kilograms (males 25 to 28 kg, females 17 to 20 kg) from FCI Standard No. 48. The Dog API lists 20–23 kg (males) / 17–20 kg (females) and AKC publishes 44–49 pounds overall; official FCI standard takes precedence."
     },
 
     "physical.lifespanYears": {
@@ -541,10 +579,15 @@ export const karelian_bear_dog: Breed = {
           id: "akc-karelian-bear-dog-profile",
           role: "verified",
           locator: "AKC breed record: Life Expectancy 11-13 years."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span: 11-13 years."
         }
       ],
-      verifiedOn: "2026-11-26",
-      note: "Verified from AKC breed profile; FCI Standard No. 48 omits lifespan."
+      verifiedOn: "2026-12-11",
+      note: "Verified from AKC breed profile and corroborated by The Dog API (11–13 years); FCI Standard No. 48 omits lifespan."
     },
 
     "physical.sheddingLevel": {
@@ -561,7 +604,7 @@ export const karelian_bear_dog: Breed = {
           locator: "Shedding: Moderate; weekly grooming."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note: null
     },
 
@@ -574,7 +617,7 @@ export const karelian_bear_dog: Breed = {
           locator: "Lips: Rather thin and tight."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note: "Thin, tight lips prevent drooling."
     },
 
@@ -595,9 +638,14 @@ export const karelian_bear_dog: Breed = {
           id: "akc-karelian-bear-dog-profile",
           role: "verified",
           locator: "Independent, courageous, loyal; fighting spirit surfaces around other dogs; not recommended for young children."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.temperament: Courageous, independent, loyal, alert, protective."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note: null
     },
 
@@ -653,7 +701,7 @@ export const karelian_bear_dog: Breed = {
           locator: "GAIT & UTILIZATION: Ground-covering natural gallop; elk and bear hunting."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note: null
     },
 
@@ -674,7 +722,7 @@ export const karelian_bear_dog: Breed = {
           locator: "Allmänt: Intended mainly for elk and bear hunting and is not suitable solely as a companion dog ('passar inte enbart som sällskapshund')."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note: null
     },
 
@@ -687,7 +735,7 @@ export const karelian_bear_dog: Breed = {
           locator: "Exercise: Play time in a securely fenced backyard alongside daily walks."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note: null
     },
 
@@ -700,7 +748,7 @@ export const karelian_bear_dog: Breed = {
           locator: "Finnish/Karelian sub-arctic forest origin and dense weatherproof double coat (harsh straight outer coat with soft dense undercoat)."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note: null
     },
 
@@ -753,7 +801,7 @@ export const karelian_bear_dog: Breed = {
         {
           id: "pmc-kyostila-2013-itga10-chondrodysplasia",
           role: "verified",
-          locator: "PLoS One 2013 (PMC3783422, PMID 24086591): Autosomal-recessive ITGA10 nonsense mutation (c.2083C>T; p.Arg695*) causing short-limbed chondrodysplasia in Norwegian Elkhounds and Karelian Bear Dogs."
+          locator: "PLoS One 2013 (PMC3783422, PMID 24086591): Autosomal-recessive ITGA10 nonsense mutation (c.2083C>T; p.Arg695*) causing short-limbed chondrodysplasia in Norwegian Elkhounds and Karelian Bear Dogs (8% carrier frequency in KBDs)."
         },
         {
           id: "skk-karelsk-bjornhund-profile",
@@ -761,7 +809,7 @@ export const karelian_bear_dog: Breed = {
           locator: "Hälsa: Considered healthy and sound overall; hip dysplasia (HD) occurs."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note:
         "Synthesizes 2026–2028 Finnish PEVISA mandatory screening rules, SKK health profile, and three University of Helsinki peer-reviewed Mendelian gene discoveries without naming clubs or registries in user-facing text."
     },
@@ -787,10 +835,10 @@ export const karelian_bear_dog: Breed = {
         {
           id: "pmc-kyostila-2013-itga10-chondrodysplasia",
           role: "verified",
-          locator: "ITGA10-related chondrodysplasia (c.2083C>T; p.Arg695*)"
+          locator: "ITGA10-related chondrodysplasia (c.2083C>T; p.Arg695*; 8% carrier rate in KBDs)"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note:
         "Explicitly stratifies mandatory PEVISA-screened hip/ocular disorders and three molecularly characterized recessive genetic conditions (ALPL, POU1F1, ITGA10) from big-game fieldwork trauma precautions."
     },
@@ -837,7 +885,7 @@ export const karelian_bear_dog: Breed = {
           locator: "DNA test for ITGA10 chondrodysplasia (c.2083C>T)"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note:
         "Summarizes mandatory Finnish PEVISA screenings and three peer-reviewed breed-specific DNA tests without naming registries or clubs in user-facing prose."
     },
@@ -939,7 +987,7 @@ export const karelian_bear_dog: Breed = {
           locator: "Finland's annual Hirvenhaukut national championship and 90th anniversary in 2026"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note: "Verified conservation, anatomical, veterinary-genetics, and cultural facts."
     },
 
@@ -982,11 +1030,11 @@ export const karelian_bear_dog: Breed = {
           locator: "ITGA10 chondrodysplasia DNA testing"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note:
         "FAQ answers synthesize FCI Standard No. 48, Finnish PEVISA rules, SKK, AKC, and University of Helsinki genetic studies without naming clubs or registries in user-facing prose."
     }
   },
 
-  updatedOn: "2026-11-26"
+  updatedOn: "2026-12-11"
 };

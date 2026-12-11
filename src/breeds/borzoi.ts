@@ -7,6 +7,7 @@ export const borzoi: Breed = {
 
   alternateNames: [
     "Russkaya Psovaya Borzaya",
+    "Psovaya Borzaya",
     "Russian Hunting Sighthound",
     "Russian Wolfhound",
     "Barzoï",
@@ -14,7 +15,7 @@ export const borzoi: Breed = {
   ],
 
   group:
-    "Sighthounds; Section 1 — Long-haired or fringed Sighthounds (without working trial outside Russia; also classified in the Hound group)",
+    "Sighthounds — Long-haired or fringed Sighthounds (also grouped as Hounds)",
 
   origin: {
     country: "Russia",
@@ -28,7 +29,7 @@ export const borzoi: Breed = {
         "https://commons.wikimedia.org/wiki/File:Borzoi_white_%26_grey_2.jpg",
       title: "Borzoi white & grey 2.jpg",
       description:
-        "An adult white-and-grey male Borzoi standing outdoors, clearly displaying its tall narrow aristocratic frame, gently arched loin, long lean head, small folded ears, and silky feathered coat.",
+        "A white-and-grey adult male Borzoi standing outdoors, showcasing its tall narrow silhouette, smoothly arched loin, slender head, small folded ears, and flowing feathered coat.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2020-08-23",
@@ -39,7 +40,7 @@ export const borzoi: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Borzoi_white_%26_grey_2.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-26"
+      metadataCheckedOn: "2026-12-11"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Borzoi_red_%26_white.jpg",
@@ -47,7 +48,7 @@ export const borzoi: Breed = {
         "https://commons.wikimedia.org/wiki/File:Borzoi_red_%26_white.jpg",
       title: "Borzoi red & white.jpg",
       description:
-        "An adult red-and-white female Borzoi photographed outdoors in profile, highlighting her refined elongated silhouette, deep narrow brisket, wavy silky coat with full neck frill, and low-carried feathered tail.",
+        "A red-and-white adult female Borzoi seen outdoors in side profile, highlighting her long graceful frame, deep narrow chest, wavy silky coat with full neck frill, and low-set feathered tail.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2020-08-23",
@@ -58,27 +59,27 @@ export const borzoi: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Borzoi_red_%26_white.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-26"
+      metadataCheckedOn: "2026-12-11"
     }
   ],
 
   overview: {
     summary:
-      "An aristocratic, swift, and silky-coated giant Russian sighthound once kept by imperial nobility to course wolves, hares, and foxes across open steppes, admired today for its quiet, dignified indoor composure and breathtaking bursts of speed outdoors.",
+      "A tall, swift, silky-coated giant Russian sighthound originally bred by the aristocracy to course wolves, hares, and foxes across open steppes, prized today for its quiet indoor poise and explosive outdoor speed.",
 
     description:
-      "The Borzoi—known in Russia as the Russkaya Psovaya Borzaya and formerly called the Russian Wolfhound—is a tall, lean, narrow-bodied sighthound built for explosive agility and graceful coursing power. Slightly elongated in outline (with females marginally longer than males), it pairs a deeply dropped yet fairly narrow chest, a smoothly arched muscular loin, and blade-like straight forelegs with a long, slender, gently domed head inclined toward a subtle Roman nose and scarcely visible stop. Large, obliquely set dark almond eyes lined in black convey soft intelligence, complemented by small, thin, mobile ears folded neatly back toward the nape in repose. Its hallmark coat is long, supple, and silky—lying flat, wavy, or loosely curled over the body with short smooth hair on the head, ears, and front legs, a curly frill around the neck, and abundant feathering down the chest, hindquarters, and low-carried curved tail. Quiet, clean, and almost cat-like in calm indoor dignity, the Borzoi transforms instantly outdoors into a lightning-fast sprinter capable of 35 to 40 miles per hour whenever fleeing game catches its eye.",
+      "The Borzoi—called Russkaya Psovaya Borzaya in its homeland and once known as the Russian Wolfhound—is a towering, lean, narrow-built sighthound engineered for effortless speed and agile pursuit. Slightly longer than tall (with females a touch longer in body than males), it combines a deep, narrow brisket, a smoothly arched muscular loin, and flat, blade-like straight forelegs with a long, slender head curving softly toward a subtle Roman nose and barely perceptible stop. Large, dark almond-shaped eyes rimmed in black give a gentle, intelligent look, framed by small, thin, mobile ears folded back toward the nape when relaxed. Its signature coat is long, fine, and silky—lying flat, wavy, or in loose curls over the body, short and smooth on the head, ears, and front of the legs, with a rich curly frill around the neck and abundant feathering along the chest, hindquarters, and low-carried curved tail. Serene, tidy, and almost cat-like indoors, the Borzoi switches instantly into a lightning-fast sprinter outdoors, reaching 35 to 40 miles per hour when chasing fleeing game.",
 
     history:
-      "The ancestry of the Borzoi stretches back at least to the fifteenth century in Russia, shaped across the open steppes by blending swift, long-coated local coursing dogs with Greyhound, Mountain (Gorsky), and Crimean sighthound blood to create an agile, cold-hardy hunter. By the sixteenth and seventeenth centuries, the breed was firmly established among the Russian aristocracy, who maintained grand country kennels and staged elaborate hunts where matched pairs of Borzoi coursed hares, foxes, and wolves across open terrain—holding wolves pinned until mounted hunters arrived. Known internationally as the Russian Wolfhound until 1936, the breed took its modern name from the Russian word for 'swift.' Following the Russian Revolution of 1917, many imperial kennels were lost, and the breed's global survival owed much to dogs previously gifted to Western European and American fanciers. Definitive international recognition followed in January 1956. Today, the Borzoi excels in lure coursing, oval-track racing, and conformation while living peacefully in calm homes as a serene, independent companion.",
+      "Borzoi history in Russia dates back to at least the fifteenth century, when swift Arab-type coursing hounds met sturdy local Russian hunting dogs, later refined with Polish Greyhound, bearded Courland sighthound, Greyhound, Mountain (Gorsky), and Crimean sighthound blood to produce a fast, cold-weather coursing dog. By the sixteenth and seventeenth centuries, Russian noble estates kept extensive kennels and organised grand open-country hunts in which matched pairs of Borzoi pursued hares, foxes, and wolves—holding wolves down until mounted hunters arrived. Known in English as the Russian Wolfhound until 1936, the breed takes its modern name from an old Russian word meaning 'swift.' Many imperial kennels vanished after the 1917 Russian Revolution, and the breed endured thanks largely to dogs previously gifted to enthusiasts in Western Europe and North America. International recognition was granted in January 1956. Today, the Borzoi shines in lure coursing and sighthound racing while serving as a quiet, dignified companion in peaceful homes.",
 
     originalPurpose:
-      "Coursing wild game by sight—principally hare and fox, and historically wolves in matched pairs—across open Russian terrain.",
+      "Sight-coursing wild game—mainly hare and fox, and historically wolves in matched pairs—across open Russian plains.",
 
     currentRoles: [
-      "Calm, dignified household companion",
+      "Quiet, dignified household companion",
       "Lure-coursing and sighthound-racing athlete",
-      "Conformation and calm therapy-dog partner"
+      "Gentle, calm therapy-dog partner"
     ]
   },
 
@@ -115,45 +116,45 @@ export const borzoi: Breed = {
     },
 
     coatType:
-      "Long, supple, silky coat (never woolly or harshly bristled) that lies flat, wavy, or in loose large curls over thin, elastic, fold-free skin. Hair on the head, ears, and fronts of the legs is short and smooth, while a profuse curly frill frames the neck and long silky feathering drapes the chest, backs of the forelegs, hindquarters, and long tail.",
+      "Long, light, supple, silky coat (never woolly or harsh) lying flat, wavy, or in loose curls over thin, elastic, wrinkle-free skin. Hair stays short and smooth on the head, ears, and fronts of the legs, while forming a thick curly frill around the neck and rich silky feathering down the chest, backs of the forelegs, thighs, and long tail.",
 
     coatLength: "Long",
 
     coatColors: [
-      "Any colour or combination of colours—solid or patched on a white ground—including white, gold, sable, red, grey, brindle, and black with tan points",
-      "Nose, lips, and eyelid rims must always carry black pigment regardless of coat shade (brown/chocolate, blue, lilac/isabella, and dilute coats with non-black noses are not accepted under international guidelines)"
+      "Any colour or colour combination—solid or patched on a white base—including white, gold, sable, red, grey, brindle, and black with tan markings",
+      "Nose, lips, and eye rims must always be black regardless of coat colour (brown/chocolate, blue, lilac/isabella, and dilute coats with non-black noses are not accepted)"
     ],
 
     sheddingLevel:
-      "Moderate to high; sheds steadily throughout the year and drops large amounts of long silky hair during seasonal shedding periods (roughly once or twice a year)",
+      "Moderate to high; sheds steadily year-round and drops heavy volumes of long silky hair during seasonal coat blows (about once or twice a year).",
 
     droolingLevel:
-      "Low; thin, elastic, fold-free skin and tight, clean black-edged lips free of pendulous flews keep drooling minimal",
+      "Low; thin, tight, fold-free skin and clean, snug black-rimmed lips keep drooling minimal.",
 
     distinctiveFeatures: [
-      "Tall, narrow, lean, aristocratic giant sighthound built slightly longer than tall (ideal body length 5 to 10 percent greater than withers height; females longer than males)",
-      "Desirable height at the withers of 75 to 85 cm for males and 68 to 78 cm for females (elbow height sits slightly above half of height at the withers)",
-      "Adult weight typically ranging from 75 to 105 pounds for males and 60 to 85 pounds for females",
-      "Long, narrow, oval-shaped skull almost flat or slightly domed in profile with pronounced occiput, scarcely perceptible stop, and a long, deep muzzle inclined toward a subtle Roman nose",
-      "Large, prominent always-black nose, flat cheeks, tight lips, and strong clean jaws meeting in a scissor or even bite",
-      "Large, obliquely set dark brown almond eyes with tight black-edged lids projecting a soft, intelligent gaze (never round, bulging, or light)",
-      "Small, thin, mobile pointed ears clad in short hair, set above eye level and folded close and backward toward the nape in repose (lifting when attentive)",
-      "Long, lean, muscular, laterally flattened slightly arched neck flowing into an unpronounced withers, smoothly arched muscular back and loin, and deeply tucked belly",
-      "Narrow yet very deep brisket, blade-like flattened straight forelegs, long muscular hindquarters wider than the forequarters, and hare-shaped feet with arched tight toes",
-      "Long, low-set, profusely feathered tail carried low in a graceful curve",
-      "Effortless, flowing, ground-covering trot that converges toward the centreline at speed and shifts into an explosive coursing gallop"
+      "Tall, narrow, lean giant sighthound slightly longer than tall (body length roughly 5 to 10 percent greater than height at the withers; females longer than males)",
+      "Desirable withers height of 75 to 85 cm for males and 68 to 78 cm for females, with elbows positioned slightly above half the withers height",
+      "Adult weight typically 75 to 105 lb for males and 60 to 85 lb for females",
+      "Long, narrow oval skull that is nearly flat or gently domed with a clear occiput, barely visible stop, and a long deep muzzle sloping into a subtle Roman nose",
+      "Large, prominent always-black nose, flat cheeks, tight lips, and strong clean jaws closing in a scissor or even bite",
+      "Large, obliquely placed dark brown almond eyes with tight black-edged lids giving a gentle, intelligent gaze",
+      "Small, thin, mobile pointed ears covered in short hair, set above eye level and folded neatly backward toward the neck at rest",
+      "Long, lean, muscular laterally flattened neck with a slight arch, unpronounced withers, smoothly arched back and loin, and deeply tucked abdomen",
+      "Narrow yet very deep brisket, flat blade-like straight forelegs, long muscular hindquarters wider than the front, and narrow hare-shaped feet with arched tight toes",
+      "Long, low-set, richly feathered tail carried low in a graceful curve",
+      "Flowing, ground-covering trot that converges toward the centreline at speed and opens into an explosive coursing gallop"
     ]
   },
 
   temperament: {
     traits: [
-      "Calm, serene, dignified, and remarkably quiet indoors—rarely barking without cause",
-      "Gentle, affectionate, and deeply devoted to its immediate family, often showing an endearing cat-like independence",
-      "Naturally reserved, polite, or mildly aloof around unfamiliar strangers without nervous shyness or aggression",
-      "Clever, observant, and self-willed rather than mechanically eager to please, responding best to respectful partnership",
-      "Expressive in canine body language and generally harmonious living alongside other sighthounds or large respectful dogs",
-      "Possesses a powerful, lightning-fast visual chasing instinct triggered instantly by running rabbits, squirrels, cats, or small dogs outdoors",
-      "Delicate and sensitive around roughhousing, making calm supervision essential around young children"
+      "Quiet, poised, and calm indoors—seldom barking without good reason",
+      "Gentle, loving, and loyal to its family, often displaying an endearing cat-like independence",
+      "Polite and mildly aloof with strangers rather than overly effusive, without nervousness or aggression",
+      "Bright, observant, and self-directed rather than mechanically eager to obey, thriving on respectful partnership",
+      "Clear in canine body language and usually easygoing with other sighthounds and polite large dogs",
+      "Driven by a sudden, powerful visual chase instinct outdoors whenever rabbits, squirrels, cats, or small running animals appear",
+      "Sensitive to rough play, so calm supervision is important around young children"
     ],
 
     scores: {
@@ -172,7 +173,7 @@ export const borzoi: Breed = {
   care: {
     exercise: {
       level:
-        "Moderate; calm, graceful, and happy lounging indoors for much of the day, adult Borzoi need daily brisk leashed walks paired with safe, regular opportunities to sprint in large, securely fenced enclosures",
+        "Moderate; calm and content lounging indoors for much of the day, adult Borzoi need brisk daily leashed walks plus regular safe sprints in large, securely fenced areas.",
 
       minutesPerDay: {
         min: 45,
@@ -180,10 +181,10 @@ export const borzoi: Breed = {
       },
 
       activities: [
-        "Brisk daily leashed walks across quiet neighbourhoods or open trails (always on leash outside secure fences)",
-        "Short, exuberant full-speed sprints inside a very large, high-fenced paddock or yard",
-        "Organised lure coursing and straight or oval sighthound racing for fit adults",
-        "Calm, low-pressure obedience, trick enrichment, and relaxed indoor lounging"
+        "Brisk daily leashed walks along quiet streets or trails (always on leash outside secure enclosures)",
+        "Short, joyful full-speed sprints in a large, high-fenced yard or paddock",
+        "Organised lure coursing and sighthound racing for fit adults",
+        "Low-pressure trick or obedience sessions and relaxed indoor lounging"
       ]
     },
 
@@ -191,32 +192,32 @@ export const borzoi: Breed = {
       level: "Moderate",
 
       brushing:
-        "Despite its regal length, the silky coat is surprisingly manageable—brush and comb thoroughly two to three times a week (and daily during the heavy seasonal shedding weeks) with a pin brush and wide-toothed comb, focusing behind the ears, neck frill, armpits, chest, hindquarter feathering, and tail to prevent mats.",
+        "The long silky coat is surprisingly easy to manage; brush and comb two to three times a week (and daily during heavy seasonal shedding) using a pin brush and wide-toothed comb, checking behind the ears, neck frill, armpits, chest, leg feathering, and tail to stop tangles.",
 
       bathing:
-        "Bathe periodically with a mild canine shampoo—and add an extra bath or two during heavy seasonal coat blows to loosen and clear dead hair quickly.",
+        "Bathe periodically with mild dog shampoo, adding extra baths during seasonal coat blows to loosen and clear dead hair quickly.",
 
       notes: [
-        "Trim excess hair cleanly around the hare-shaped paw pads for sure footing and keep strong nails clipped regularly.",
-        "Check the small folded ears weekly for wax buildup, dirt, or redness.",
-        "Provide soft, thick, supportive bedding to cushion lean sighthound joints and prevent elbow calluses.",
-        "Brush teeth several times weekly using canine enzymatic toothpaste."
+        "Keep excess hair neatly trimmed around the hare-shaped paw pads for better traction and clip strong nails regularly.",
+        "Check the small backward-folded ears every week for wax, dirt, or redness.",
+        "Offer thick, soft bedding to cushion lean sighthound joints and help prevent elbow calluses.",
+        "Brush teeth several times weekly with canine enzymatic toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Moderate to challenging; intelligent and gently well-mannered, yet deeply independent and easily bored by repetitive drills—and its hardwired visual chase drive makes off-leash recall unreliable near moving wildlife",
+        "Moderate to challenging; clever and gently mannered, yet strongly independent and quick to lose interest in repetitive drills—and its hardwired visual chase drive makes off-leash recall unreliable near moving wildlife.",
 
       tips: [
-        "Enrol in calm, positive puppy socialization and obedience classes early using patience, consistency, and appealing food rewards; harsh pressure causes this sensitive aristocrat to withdraw.",
-        "Keep training sessions brief, upbeat, and varied rather than drilling mechanical repetitions.",
-        "Never allow a Borzoi off-leash in unfenced parks, roadsides, or open fields—flying at 35 to 40 miles per hour after a squirrel or rabbit can carry it out of earshot in seconds.",
-        "Use a snug Martingale collar or well-fitted sighthound harness on walks, as the narrow head and sleek neck slip easily out of ordinary flat buckle collars."
+        "Start calm, positive puppy socialization and obedience early using patience, consistency, and high-value treats; harsh corrections make this sensitive hound shut down.",
+        "Keep practice sessions short, upbeat, and varied instead of repeating monotonous drills.",
+        "Never let a Borzoi off-leash in unfenced parks, fields, or near roads—at 35 to 40 miles per hour, a chasing hound can vanish out of earshot in seconds.",
+        "Walk on a snug Martingale collar or well-fitted sighthound harness, since the narrow head and sleek neck slip easily out of ordinary flat buckle collars."
       ],
 
       socialization:
-        "Early, unhurried, positive exposure to varied people, friendly dogs, everyday noises, and veterinary handling builds quiet confidence while respecting its naturally reserved sighthound dignity."
+        "Early, unhurried, positive exposure to unfamiliar people, polite dogs, everyday sounds, and gentle veterinary handling builds quiet confidence while respecting its naturally reserved sighthound nature."
     },
 
     livingEnvironment: {
@@ -224,78 +225,78 @@ export const borzoi: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Cool, crisp, and snowy climates—bred for open Russian winters, where its silky double-layering coat keeps it comfortable during vigorous outdoor exercise",
-        "Temperate four-season climates with spacious indoor resting areas",
-        "Warm climates are handled well indoors with air conditioning; schedule sprinting and brisk walks during cool early-morning or evening hours with constant shade and cool water"
+        "Cool, crisp, and snowy climates—shaped for Russian winters, where its long silky coat keeps it comfortable during active outdoor exercise",
+        "Temperate four-season climates with roomy indoor lounging areas",
+        "Warm climates are fine indoors with air conditioning; schedule brisk walks and sprints for cool early mornings or evenings with shade and cool water"
       ],
 
       aloneTimeTolerance:
-        "Moderate; calm, clean, and quiet indoors once exercised, though many Borzoi enjoy the quiet company of their household or another compatible sighthound."
+        "Moderate; calm, clean, and quiet indoors once exercised, though many Borzoi appreciate the quiet company of their family or another compatible sighthound."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced large- or giant-breed dog food, using a controlled-growth large-breed puppy diet during rapid skeletal development.",
+      "Complete, balanced large- or giant-breed dog food, using a controlled-growth large-breed puppy formula during rapid skeletal development.",
 
     feedingFrequency: {
       puppy:
-        "Three measured meals daily during rapid early growth (growing Borzoi puppies consume significantly more calories than mature adults).",
+        "Three measured meals daily during rapid growth, as growing Borzoi puppies typically eat noticeably more than mature adults.",
       adult:
-        "Two measured meals daily (important for lowering acute stomach distension in a deep-chested giant sighthound).",
+        "Two measured meals daily to help reduce stomach overload in a deep-chested giant sighthound.",
       senior:
-        "Two portion-controlled meals daily tailored for slower metabolism, cardiac support, and joint wellness."
+        "Two portion-controlled meals daily tailored for slower metabolism, heart health, and joint support."
     },
 
     guidelines:
-      "Adult Borzoi often eat less than people expect for a dog of their towering height, whereas fast-growing puppies require carefully balanced nutrition to support rapid bone growth without excess weight. Measure every meal accurately so the dog keeps a lean, hard-muscled coursing frame with visible rib contours and deep tuck-up. Divide daily adult food into two smaller meals, enforce strict calm rest for at least an hour before and after eating, and provide cool fresh drinking water continuously.",
+      "Mature Borzoi often eat less than their towering size suggests, while fast-growing puppies need carefully balanced nutrition to support steady bone growth without excess weight. Measure every portion so the dog stays lean and hard-muscled with a clean tuck-up. Split adult rations into two smaller daily meals, enforce quiet rest before and for a couple of hours after eating, and keep fresh water available at all times.",
 
     considerations: [
-      "Because the Borzoi has a very deep, narrow chest, strictly avoid vigorous running immediately before or for a couple of hours after meals to help reduce the risk of life-threatening gastric dilatation-volvulus (GDV / bloat), and discuss prophylactic gastropexy with a veterinarian.",
-      "Keep growing puppies lean on a balanced large-breed growth formula—rapid growth combined with high-speed puppy running increases developmental orthopaedic and injury risk.",
-      "Count all training treats inside the daily calorie budget and transition gradually between diets over five to seven days."
+      "Because this giant sighthound has a very deep, narrow chest, avoid vigorous running right before or for a couple of hours after meals to lower the risk of life-threatening gastric dilatation-volvulus (GDV / bloat), and ask a veterinarian about preventive gastropexy.",
+      "Keep growing puppies trim on a balanced large-breed growth formula, since rapid skeletal growth paired with high-speed play increases orthopaedic injury risk.",
+      "Count training treats within the daily calorie budget and transition gradually between foods over five to seven days."
     ],
 
     note:
-      "Caloric needs differ substantially between rapidly growing puppies, coursing athletes, and serene indoor adults. Consult a veterinarian familiar with giant sighthounds to tailor feeding quantities."
+      "Calorie needs differ sharply between rapidly growing puppies, coursing athletes, and quiet indoor adults. Consult a veterinarian experienced with giant sighthounds to fine-tune portions."
   },
 
   health: {
     overview:
-      "The Borzoi is generally a robust, athletic giant sighthound with a typical life expectancy of 9 to 14 years (a 2021 Swedish owner survey reported a mean age of 8.8 years overall—7.4 years in males and 9.8 years in females—reflecting giant-breed mortality patterns). Peer-reviewed veterinary cardiology, genetics, and ophthalmology studies identify five key breed health priorities: cardiac arrhythmias and Dilated Cardiomyopathy (DCM, with a 2023 multicenter study of 152 Borzoi documenting ventricular arrhythmias in 19%—76% without major structural changes—and recommending echocardiographic and ECG/Holter screening), acute gastric dilatation-volvulus (bloat), autosomal-recessive Degenerative Myelopathy (SOD1:c.118G>A allele frequency 0.17 across 787 tested Borzoi), familial autoimmune lymphocytic thyroiditis (hypothyroidism), and multifocal chorioretinopathy ('Borzoi retinopathy'), alongside giant-breed osteosarcoma risk and sighthound anaesthetic sensitivity.",
+      "The Borzoi is generally a resilient, athletic giant sighthound with a typical lifespan of 9 to 14 years (a 2021 Swedish owner survey recorded a mean age of 8.8 years overall—7.4 years in males and 9.8 years in females—reflecting giant-breed longevity patterns). Peer-reviewed cardiology, genetics, endocrinology, and ophthalmology studies point to five primary breed health priorities: ventricular arrhythmias and dilated cardiomyopathy (DCM, with a 2023 multicenter study of 152 Borzoi finding ventricular arrhythmias in 19%—76% without major structural disease—and a 2024 study publishing breed-specific echocardiographic reference values), acute gastric dilatation-volvulus (bloat), autosomal-recessive degenerative myelopathy (SOD1:c.118G>A allele frequency 0.17 across 787 tested Borzoi), familial autoimmune lymphocytic thyroiditis (hypothyroidism), and multifocal chorioretinopathy ('Borzoi retinopathy'), along with senior bone cancer (osteosarcoma) and sighthound anaesthetic sensitivity.",
 
     commonConditions: [
-      "Cardiac arrhythmias, Dilated Cardiomyopathy (DCM), and sudden cardiac death — a 2023 multicenter retrospective study of 152 Borzoi across 14 cardiology centres detected ventricular arrhythmias in 19% (25/131, of which 76% had minimal or no structural heart disease) alongside DCM (n = 13), mostly mild myxomatous mitral valve disease (n = 12), tricuspid valve dysplasia (n = 6), and sudden death in 5% (3/55) with follow-up; a 2024 study established breed-specific echocardiographic reference values and urged routine cardiac screening",
-      "Gastric dilatation-volvulus (GDV / bloat) — sudden, life-threatening gas distension and twisting of the stomach requiring immediate emergency surgery; a top non-testable emergency concern in this very deep-chested giant sighthound",
-      "Degenerative Myelopathy (DM, SOD1-related) — a late-onset, progressive, painless spinal cord degeneration (typically starting around age 8) associated with homozygosity for the SOD1:c.118G>A variant (found at an allele frequency of 0.17 across 787 tested Borzoi, with incomplete penetrance); preventable through pre-breeding DNA screening",
-      "Autoimmune lymphocytic thyroiditis (primary hypothyroidism) — a well-documented familial endocrine disorder studied across four generations of Borzoi, causing lethargy, coat thinning, or weight gain and managed with thyroid hormone replacement; monitored via pre-breeding thyroid panels",
-      "Multifocal chorioretinopathy ('Borzoi retinopathy') and other hereditary eye disorders — focal chorioretinal lesions documented in Borzoi (distinct from Progressive Retinal Atrophy) alongside cataracts, monitored through periodic specialist veterinary ophthalmologist examinations",
-      "Osteosarcoma (bone cancer) and other senior cancers — a major non-testable cause of senior mortality in giant sighthounds (owner surveys note cancer predominantly in older adults)",
-      "Sighthound anaesthetic sensitivity and rapid-growth musculoskeletal injuries — lower body-fat stores and sighthound drug metabolism increase sensitivity to certain anaesthetics, while rapid giant puppy growth heightens vulnerability to developmental or high-speed running injuries"
+      "Cardiac arrhythmias, dilated cardiomyopathy (DCM), and sudden cardiac death — a 2023 multicenter study of 152 Borzoi across 14 cardiology centres detected ventricular arrhythmias in 19% (25/131, of which 76% had minimal or no structural heart disease) alongside DCM (n = 13), mostly mild myxomatous mitral valve disease (n = 12), tricuspid valve dysplasia (n = 6), and sudden death in 5% (3/55) with follow-up; a 2024 study of 146 clinically healthy adult Borzoi established sex-specific echocardiographic reference values, noted common physiologic murmurs (53.8% of structurally normal dogs), and found structural heart disease in 14.4% (6.2% DCM, 6.2% stage B1 MMVD)",
+      "Gastric dilatation-volvulus (GDV / bloat) — sudden, life-threatening gas distension and twisting of the stomach requiring immediate emergency surgery; a top non-testable emergency risk in this deep-chested giant breed",
+      "Degenerative myelopathy (DM, SOD1-related) — a late-onset, painless, progressive spinal cord disease (usually beginning around age 8) linked to homozygosity for the SOD1:c.118G>A variant (allele frequency 0.17 across 787 tested Borzoi, with incomplete penetrance); managed through pre-breeding DNA screening",
+      "Autoimmune lymphocytic thyroiditis (primary hypothyroidism) — a familial endocrine condition documented across three successive generations of Borzoi, causing lethargy, coat thinning, or weight gain and treated with thyroid hormone replacement; monitored via pre-breeding thyroid panels",
+      "Multifocal chorioretinopathy ('Borzoi retinopathy') and cataracts — focal chorioretinal lesions documented in Borzoi (observed as non-progressive peripheral tapetal lesions distinct from progressive retinal atrophy) alongside cataracts, monitored through periodic specialist eye exams",
+      "Osteosarcoma (bone cancer) and other senior cancers — a major non-testable cause of senior mortality in giant sighthounds",
+      "Sighthound anaesthetic sensitivity and rapid-growth musculoskeletal injuries — low body fat and sighthound drug metabolism heighten sensitivity to certain anaesthetics, while rapid giant puppy growth increases vulnerability to developmental or high-speed running injuries"
     ],
 
     preventiveCare: [
-      "Verify documented pre-breeding health clearances for both parents: veterinary cardiac examination (ideally cardiologist echocardiogram plus ECG/Holter screening where available), board-certified veterinary ophthalmologist eye examination, thyroid panel, and Degenerative Myelopathy (SOD1) DNA testing.",
-      "Divide daily adult meals into two portions, avoid vigorous exercise right before and for a couple of hours after eating, learn emergency warning signs of bloat (unproductive retching, swollen tight abdomen, restlessness), and discuss prophylactic gastropexy with a veterinarian.",
-      "Always remind veterinarians prior to surgery or dental procedures that sighthounds such as Borzoi have heightened anaesthetic sensitivity and unique sighthound blood-chemistry baselines.",
-      "Protect rapidly growing Borzoi puppies from excessive forced jumping or uncontrolled collisions during high-speed play, and schedule annual veterinary wellness exams including cardiac auscultation."
+      "Ask breeders for documented parental health clearances: veterinary cardiac evaluation (ideally cardiologist echocardiogram plus ECG/Holter monitoring where available), board-certified veterinary ophthalmologist eye exam, thyroid panel, and degenerative myelopathy (SOD1) DNA test.",
+      "Feed adults two measured meals daily, keep the dog calm before and for a couple of hours after eating, know the emergency signs of bloat (unproductive retching, tight swollen belly, restlessness), and discuss preventive gastropexy with a veterinarian.",
+      "Remind veterinarians before any surgery or dental procedure that sighthounds have heightened anaesthetic sensitivity and distinct sighthound blood-work baselines.",
+      "Protect fast-growing puppies from heavy jumping or rough collisions during high-speed play, and book annual veterinary wellness exams including cardiac auscultation."
     ],
 
     recommendedScreenings: [
-      "Cardiac evaluation by a board-certified veterinary cardiologist (echocardiogram using breed-specific reference values and ECG / 24-hour Holter monitoring for arrhythmias and DCM)",
-      "Ophthalmic examination by a board-certified veterinary ophthalmologist (screening for Borzoi multifocal chorioretinopathy and cataracts)",
-      "Thyroid panel evaluation prior to breeding",
-      "DNA test for Degenerative Myelopathy (SOD1:c.118G>A)"
+      "Cardiac evaluation by a veterinary cardiologist (echocardiogram using Borzoi-specific reference values plus ECG / 24-hour Holter monitoring for arrhythmias and DCM)",
+      "Eye examination by a board-certified veterinary ophthalmologist (screening for Borzoi multifocal chorioretinopathy and cataracts)",
+      "Pre-breeding thyroid panel evaluation",
+      "DNA test for degenerative myelopathy (SOD1:c.118G>A)"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental evaluations to keep the long, powerful jaws and scissor or even bite healthy.",
+      "Brush teeth several times a week with canine enzymatic toothpaste and schedule regular veterinary dental checks—especially checking lower canine tooth alignment in growing dogs, as narrow jaws can occasionally cause misplaced lower canines.",
 
     earCare:
-      "Inspect the small, thin, backward-folded ears weekly for wax buildup, dirt, or redness, cleaning gently with a veterinarian-approved solution when needed.",
+      "Check the small, thin, backward-folded ears each week for wax buildup, dirt, or irritation, cleaning gently with a vet-approved solution when needed.",
 
     skinCare:
-      "Part the long silky coat during regular brushing to check the thin, elastic skin for mats behind the ears or feathering, ticks, scrapes from sprinting, or pressure calluses on bony elbows."
+      "Part the long silky coat during brushing to spot mats behind the ears or in the feathering, ticks, sprint scrapes, or pressure calluses on lean elbows."
   },
 
   suitability: {
@@ -306,68 +307,68 @@ export const borzoi: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Calm, spacious homes with a very large, securely fenced yard seeking a quiet, serene, cat-like giant companion",
-      "Sighthound enthusiasts interested in lure coursing, oval racing, or showcasing an aristocratic long-coated hound",
-      "Quiet families with older, respectful children who appreciate a gentle, dignified, low-barking household dog",
-      "Owners willing to provide regular silky-coat brushing, strict on-leash safety, and proactive cardiac and bloat vigilance"
+      "Calm, spacious homes with a large, securely fenced yard looking for a quiet, dignified, cat-like giant companion",
+      "Sighthound fans interested in lure coursing, oval racing, or living with an aristocratic long-coated hound",
+      "Peaceful families with older, respectful children who enjoy a gentle, low-barking household dog",
+      "Owners prepared for regular silky-coat brushing, strict on-leash safety, and proactive heart and bloat awareness"
     ],
 
     notIdealFor: [
-      "Small apartments or households lacking safe, spacious fenced areas for high-speed sighthound sprinting",
-      "Owners wanting an off-leash hiking dog or instant, mechanical obedience in distracting outdoor environments",
-      "Homes with free-roaming cats, rabbits, small rodents, or boisterous roughhousing toddlers",
-      "People seeking a loud, fiercely territorial guard dog or unwilling to manage seasonal long-coat shedding"
+      "Small apartments or homes without access to safe, spacious fenced areas for high-speed sprinting",
+      "Owners wanting an off-leash hiking partner or snappy, repetitive obedience outdoors",
+      "Households with loose cats, rabbits, small rodents, or boisterous roughhousing toddlers",
+      "People seeking a loud guard dog or unwilling to deal with heavy seasonal long-coat shedding"
     ]
   },
 
   funFacts: [
-    "The Russian word 'borzoi' translates directly to 'swift'—and in full stride across open ground, a fit Borzoi can accelerate to 35 to 40 miles per hour.",
-    "Until 1936, the breed was officially known in the English-speaking world as the 'Russian Wolfhound,' reflecting imperial hunts where matched pairs of Borzoi coursed wolves across the Russian steppes and pinned them until mounted hunters arrived.",
-    "Before the 1917 Russian Revolution, Russian aristocrats kept immense country estates devoted to Borzoi hunting packs—often celebrating successful hunts with lavish ceremonial feasts in field tents.",
-    "Despite its towering 75 to 85 cm male frame and flowing silky coat, the Borzoi is famously quiet, tidy, and serene indoors—often likened to an oversized aristocratic cat that may flatly refuse to step outside on a rainy day.",
-    "Because sighthounds have uniquely proportioned athletic hearts, veterinary cardiologists published dedicated Borzoi-specific echocardiographic reference values in 2024 to help screen accurately for dilated cardiomyopathy and arrhythmias."
+    "The Russian word 'borzoi' means 'swift'—and at full gallop across open ground, a fit Borzoi can reach 35 to 40 miles per hour.",
+    "Until 1936, the breed was known in English as the 'Russian Wolfhound,' reflecting imperial hunts where matched pairs of Borzoi coursed wolves across open plains and pinned them until mounted hunters arrived.",
+    "Before the 1917 Russian Revolution, Russian aristocrats kept vast estate kennels of Borzoi and often celebrated successful hunts with elaborate feasts in field tents.",
+    "Despite standing 75 to 85 cm tall at the shoulder in males, the Borzoi is famously quiet, tidy, and serene indoors—often compared to a giant aristocratic cat that may refuse to step outside in the rain.",
+    "Because sighthounds have uniquely proportioned athletic hearts, veterinary cardiologists published dedicated sex-specific Borzoi echocardiographic reference values in 2024 to improve screening for dilated cardiomyopathy and arrhythmias."
   ],
 
   faq: [
     {
       question: "What is a Borzoi?",
       answer:
-        "The Borzoi (Russkaya Psovaya Borzaya, formerly called the Russian Wolfhound) is a tall, lean, silky-coated giant Russian sighthound historically bred by the aristocracy to course hares, foxes, and wolves across open terrain."
+        "The Borzoi (Russkaya Psovaya Borzaya, formerly called the Russian Wolfhound) is a tall, lean, silky-coated giant Russian sighthound originally bred by the nobility to course hares, foxes, and wolves across open terrain."
     },
     {
       question: "How tall and heavy is a Borzoi?",
       answer:
-        "Desirable height at the withers is 75 to 85 cm for males and 68 to 78 cm for females, with adult males typically weighing 75 to 105 pounds and adult females typically weighing 60 to 85 pounds."
+        "Desirable height at the withers is 75 to 85 cm for males and 68 to 78 cm for females, with adult males typically weighing 75 to 105 lb and adult females typically weighing 60 to 85 lb."
     },
     {
       question: "How long does a Borzoi live?",
       answer:
-        "The breed's typical life expectancy is 9 to 14 years (though giant-breed owner surveys report an average age around 9 years, with females often living slightly longer than males)."
+        "Typical life expectancy is 9 to 14 years, though giant-breed owner surveys report an average lifespan around 9 years, with females often living slightly longer than males."
     },
     {
       question: "Can a Borzoi live in an apartment?",
       answer:
-        "Generally no. Although remarkably quiet, clean, and calm indoors, its giant size and need for safe, spacious fenced areas to sprint at full speed make a large house with a big, securely fenced yard far more practical."
+        "Generally no. Even though it is remarkably calm, quiet, and clean indoors, its giant size and need for safe, spacious fenced areas to sprint make a large house with a securely fenced yard much more practical."
     },
     {
-      question: "Do Borzoi shed a lot, and how much grooming do they need?",
+      question: "Do Borzoi shed heavily, and how much grooming do they need?",
       answer:
-        "They shed moderately year-round and drop substantial amounts of long hair during seasonal shedding periods (once or twice a year). Thorough brushing two to three times a week—and daily plus extra baths during heavy shedding—keeps the silky coat tangle-free."
+        "They shed moderately throughout the year and drop heavy volumes of long silky hair once or twice a year during seasonal coat blows. Brushing two to three times weekly—and daily plus extra baths during heavy shedding—keeps the coat smooth and mat-free."
     },
     {
       question: "Are Borzoi good with children and other pets?",
       answer:
-        "They are gentle, calm, and affectionate with older, respectful children (always supervised, as they dislike roughhousing) and generally live harmoniously with other large, polite dogs. Because of their intense visual chasing instinct, however, they should never be trusted loose around small running animals or unfamiliar outdoor cats."
+        "They are gentle and affectionate with older, respectful children (always supervised, as they dislike roughhousing) and usually live smoothly with other polite large dogs. Because of their powerful visual chase instinct, they should never be trusted loose around small running animals or unfamiliar outdoor cats."
     },
     {
       question: "Are Borzoi easy to train?",
       answer:
-        "They are intelligent and polite, but deeply independent rather than eager to please through repetitive obedience drills. Patient, positive, short sessions work best—and they must always be walked on a leash outside secure fences because running prey instantly triggers their chase instinct."
+        "They are smart and polite, but deeply independent rather than eager for repetitive drills. Short, patient, reward-based sessions work best—and they must always stay on a leash outside secure fences because fleeing prey triggers an instant chase."
     },
     {
-      question: "What are the main health concerns for a Borzoi?",
+      question: "What are the main health concerns in Borzoi?",
       answer:
-        "Major breed health priorities include ventricular arrhythmias and Dilated Cardiomyopathy (DCM, screened via cardiologist echo and ECG/Holter monitoring), acute bloat (gastric dilatation-volvulus), Degenerative Myelopathy (SOD1 DNA-screenable), autoimmune hypothyroidism, multifocal chorioretinopathy ('Borzoi retinopathy'), senior bone cancer (osteosarcoma), and sighthound anaesthetic sensitivity."
+        "Key breed health priorities include ventricular arrhythmias and dilated cardiomyopathy (DCM, screened via cardiologist echocardiogram and ECG/Holter monitoring), acute bloat (gastric dilatation-volvulus), degenerative myelopathy (SOD1 DNA-screenable), autoimmune hypothyroidism, multifocal chorioretinopathy ('Borzoi retinopathy'), senior bone cancer (osteosarcoma), and sighthound anaesthetic sensitivity."
     }
   ],
 
@@ -385,17 +386,25 @@ export const borzoi: Breed = {
     "pmc-zeng-2014-sod1-dm-breeds",
     "pmc-grahn-2006-borzoi-retinopathy",
     "pubmed-conaway-1985-borzoi-lymphocytic-thyroiditis",
+    "natureserve-canis-lupus-familiaris",
+    "the-dog-api",
     "wikimedia-borzoi-white-grey-2-canarian",
     "wikimedia-borzoi-red-white-canarian"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Taxon record: Canis lupus familiaris Linnaeus, 1758 (ITIS TSN 726821)"
+        }
+      ],
+      verifiedOn: "2026-12-11",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Standard domestic dog taxonomic classification verified via NatureServe Explorer (ITIS TSN 726821)."
     },
 
     alternateNames: {
@@ -410,10 +419,15 @@ export const borzoi: Breed = {
           id: "fci-borzoi-nomenclature",
           role: "verified",
           locator: "Official multilingual names: RUSSKAYA PSOVAYA BORZAYA, BORZOI - RUSSIAN HUNTING SIGHTHOUND, BARZOI"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names: Russian Wolfhound, Psovaya Borzaya"
         }
       ],
-      verifiedOn: "2026-11-26",
-      note: "Verified across FCI Standard No. 193 and FCI Nomenclature No. 193; Russian Wolfhound (used until 1936) and Barsoi (German) are well-established historical and multilingual names."
+      verifiedOn: "2026-12-11",
+      note: "Verified across FCI Standard No. 193, FCI Nomenclature No. 193, and The Dog API; Russian Wolfhound (used until 1936) and Barsoi (German) are established historical and multilingual names."
     },
 
     group: {
@@ -422,17 +436,22 @@ export const borzoi: Breed = {
         {
           id: "fci-borzoi-official-standard",
           role: "verified",
-          locator: "FCI-CLASSIFICATION: Group 10 Sighthounds; Section 1 Long-haired or fringed Sighthounds (working trial not required outside Russia)"
+          locator: "FCI-CLASSIFICATION: Group 10 Sighthounds; Section 1 Long-haired or fringed Sighthounds; Without working trial"
         },
         {
           id: "rkc-borzoi-breed-profile",
           role: "verified",
           locator: "Hound Group classification"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.breed_group: Hound"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group label omits registry names, section numbers, and working-trial phrasing per Rule 5."
     },
 
     origin: {
@@ -447,10 +466,15 @@ export const borzoi: Breed = {
           id: "skk-borzoi-breed-profile",
           role: "verified",
           locator: "Ursprungsland/hemland: Ryssland"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.origin: Russia"
         }
       ],
-      verifiedOn: "2026-11-26",
-      note: "Country of origin (Russia) verified directly from FCI Standard No. 193 and SKK."
+      verifiedOn: "2026-12-11",
+      note: "Country of origin (Russia) verified directly from FCI Standard No. 193, SKK, and The Dog API."
     },
 
     "origin.region": {
@@ -458,7 +482,7 @@ export const borzoi: Breed = {
       sources: [],
       verifiedOn: null,
       note:
-        "FCI Standard No. 193, AKC, RKC, and SKK specify Russia as a whole without restricting the breed's founding origin to a single Russian province."
+        "FCI Standard No. 193, AKC, RKC, SKK, and The Dog API specify Russia as a whole without restricting the breed's origin to one province."
     },
 
     overview: {
@@ -467,7 +491,7 @@ export const borzoi: Breed = {
         {
           id: "fci-borzoi-official-standard",
           role: "verified",
-          locator: "UTILIZATION (hare, fox, less wolf hunting; coursing and racing), BRIEF HISTORICAL SUMMARY (15th-century Russian roots, Greyhound / Chistopsovy, Mountain Gorsky, and Crimean Sighthound crosses), GENERAL APPEARANCE"
+          locator: "UTILIZATION (hare, fox, less wolf hunting; coursing and racing), BRIEF HISTORICAL SUMMARY (15th-century Russian roots: Koutsi, Loshaya, Polish Greyhound, Courland Sighthound, Greyhound, Mountain Gorsky, and Crimean Sighthound), GENERAL APPEARANCE"
         },
         {
           id: "fci-borzoi-nomenclature",
@@ -483,11 +507,16 @@ export const borzoi: Breed = {
           id: "akc-borzoi-breed-profile",
           role: "verified",
           locator: "Running speed of 35 to 40 miles per hour and calm agreeable indoor character"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description and breed.history (Russian Wolfhound name until 1936, post-1917 survival outside Russia)"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note:
-        "Synthesized in original prose from FCI Standard No. 193, FCI Nomenclature No. 193, RKC, and AKC records."
+        "Synthesized in original prose from FCI Standard No. 193, FCI Nomenclature No. 193, RKC, AKC, and The Dog API."
     },
 
     physical: {
@@ -496,7 +525,7 @@ export const borzoi: Breed = {
         {
           id: "fci-borzoi-official-standard",
           role: "verified",
-          locator: "IMPORTANT PROPORTIONS (5-10% longer than tall, elbow height slightly above half withers height), HEAD (narrow oval skull, hardly visible stop, always-black prominent nose), EYES (large dark almond, black-edged tight lids), EARS (small thin mobile folded back), NECK, BODY (smooth arch), LIMBS, COAT (long supple silky, fold-free thin skin), COLOUR (disqualifying brown/blue/isabella/dilute with non-black nose), SIZE"
+          locator: "IMPORTANT PROPORTIONS (5-10% longer than tall, elbow height slightly above half withers height), HEAD, EYES, EARS, NECK, BODY, LIMBS, COAT (long supple silky, fold-free thin skin), COLOUR (disqualifying brown/blue/isabella/dilute with non-black nose), SIZE"
         },
         {
           id: "bcoa-borzoi-breed-standard",
@@ -504,9 +533,9 @@ export const borzoi: Breed = {
           locator: "Roman-nosed profile, scissor or even bite, blade-like flattened forelegs, hare-shaped feet, silky flat/wavy/curly coat with curly neck frill, low-carried curved tail, single-tracking fast trot"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note:
-        "All proportions, head geometry, thin fold-free skin, silky feathered coat, black-pigment requirements, and gait details follow FCI Standard No. 193 (2019) and BCOA/AKC Official Standard."
+        "Proportions, head geometry, thin fold-free skin, silky feathered coat, black-pigment rules, and gait details follow FCI Standard No. 193 (2019) and BCOA/AKC Official Standard. The Dog API's generic 17-colour species list is excluded."
     },
 
     "physical.height": {
@@ -525,12 +554,17 @@ export const borzoi: Breed = {
         {
           id: "bcoa-borzoi-breed-standard",
           role: "cited",
-          locator: "Separately publishes minimum heights in inches: mature males at least 28 inches, mature bitches at least 26 inches."
+          locator: "Publishes minimum heights in inches: mature males at least 28 inches, mature bitches at least 26 inches."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.height.metric: males 71-81 cm, females 66-76 cm"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note:
-        "Preserved verbatim in published unit of centimetres (males 75 to 85 cm, females 68 to 78 cm) from FCI Standard No. 193 (2019) and SKK."
+        "Kept verbatim in published centimetres (males 75–85 cm, females 68–78 cm) from FCI Standard No. 193 (2019) and SKK. The Dog API lists slightly lower metric bounds (71–81 cm males, 66–76 cm females); official standard values take precedence."
     },
 
     "physical.weight": {
@@ -545,11 +579,16 @@ export const borzoi: Breed = {
           id: "bcoa-borzoi-breed-standard",
           role: "verified",
           locator: "Range in weight for males from 75 to 105 pounds and for bitches from 15 to 20 pounds less."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.weight.metric: males 34-48 kg, females 27-39 kg"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note:
-        "FCI Standard No. 193 omits weight; stored verbatim in published unit of pounds (75 to 105 lb males, 60 to 85 lb females) from AKC and BCOA."
+        "FCI Standard No. 193 omits weight; stored verbatim in published pounds (75–105 lb males, 60–85 lb females) from AKC and BCOA. The Dog API lists corresponding metric values (34–48 kg males, 27–39 kg females)."
     },
 
     "physical.lifespanYears": {
@@ -561,13 +600,18 @@ export const borzoi: Breed = {
           locator: "Life Expectancy: 9-14 years."
         },
         {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span: 9-14 years"
+        },
+        {
           id: "skk-borzoi-ras-2022",
           role: "cited",
           locator: "2021 Swedish Borzoi-Ringen owner survey reported mean age of 8.8 years (7.4 males, 9.8 females)."
         }
       ],
-      verifiedOn: "2026-11-26",
-      note: "Stored verbatim as 9 to 14 years from AKC, with 2021 Swedish survey mean longevity transparently noted in health and FAQ text."
+      verifiedOn: "2026-12-11",
+      note: "Stored verbatim as 9 to 14 years (confirmed by both AKC and The Dog API), with 2021 Swedish survey mean longevity noted in health and FAQ text."
     },
 
     "physical.sheddingLevel": {
@@ -589,7 +633,7 @@ export const borzoi: Breed = {
           locator: "Breed characteristics: Sheds Yes; Grooming more than once a week."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note: null
     },
 
@@ -602,7 +646,7 @@ export const borzoi: Breed = {
           locator: "GENERAL APPEARANCE: Skin is thin, elastic, without folds; SEVERE FAULTS: loose thick skin, pendulous lips."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note: "Tight, non-pendulous lips and fold-free skin prevent drooling."
     },
 
@@ -623,9 +667,14 @@ export const borzoi: Breed = {
           id: "akc-borzoi-breed-profile",
           role: "verified",
           locator: "Gentle, well-mannered companion; strong visual chase instinct toward small running animals requiring on-leash control."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.temperament: Gentle, independent, calm, intelligent, affectionate"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note: null
     },
 
@@ -681,7 +730,7 @@ export const borzoi: Breed = {
           locator: "Graceful, athletic animals that make calm housedogs when given daily exercise and safe space to run."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note: null
     },
 
@@ -708,7 +757,7 @@ export const borzoi: Breed = {
           locator: "Breed characteristics: Size of home: Large house."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note: null
     },
 
@@ -726,7 +775,7 @@ export const borzoi: Breed = {
           locator: "Hunting instinct limits off-leash freedom, requiring safe enclosed areas for running."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note: null
     },
 
@@ -770,7 +819,7 @@ export const borzoi: Breed = {
           locator: "Hälsa: Do not exercise immediately before or for a couple of hours after feeding due to gastric dilatation-volvulus (bloat) risk."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note: "Feeding intake contrast and post-meal bloat rest guidance verified directly from AKC and SKK."
     },
 
@@ -778,7 +827,7 @@ export const borzoi: Breed = {
       reliability: "general_guidance",
       sources: [],
       verifiedOn: null,
-      note: "Standard giant deep-chested breed life-stage feeding schedule dividing adult food into two smaller meals."
+      note: "General giant deep-chested breed life-stage feeding schedule dividing adult food into two smaller meals."
     },
 
     "health.overview": {
@@ -792,7 +841,7 @@ export const borzoi: Breed = {
         {
           id: "pubmed-borzoi-echocardiography-2024",
           role: "verified",
-          locator: "Am J Vet Res 2024 (PMID 38154250): Establishes Borzoi-specific echocardiographic reference values and advises screening for DCM."
+          locator: "Am J Vet Res 2024 (PMID 38154250): Evaluates 146 clinically healthy adult Borzoi, establishes sex-specific echocardiographic reference values, and advises screening for DCM."
         },
         {
           id: "pmc-zeng-2014-sod1-dm-breeds",
@@ -802,12 +851,12 @@ export const borzoi: Breed = {
         {
           id: "pmc-grahn-2006-borzoi-retinopathy",
           role: "verified",
-          locator: "PMC1482450 (citing Storey, Grahn, & Alcorn, Vet Ophthalmol 2005): Documents multifocal chorioretinopathy of Borzoi dogs (distinct from PRA)."
+          locator: "PMC1482450 (citing Storey, Grahn, & Alcorn, Vet Ophthalmol 2005): Documents multifocal chorioretinopathy of Borzoi dogs (observed as non-progressive focal peripheral tapetal lesions distinct from PRA)."
         },
         {
           id: "pubmed-conaway-1985-borzoi-lymphocytic-thyroiditis",
           role: "verified",
-          locator: "PMID 3840332: Documents familial primary hypothyroidism / lymphocytic thyroiditis across four generations of Borzoi."
+          locator: "PMID 3840332: Documents familial primary hypothyroidism / lymphocytic thyroiditis across three successive generations of Borzoi."
         },
         {
           id: "akc-borzoi-breed-profile",
@@ -815,7 +864,7 @@ export const borzoi: Breed = {
           locator: "Recommended national breed-club screenings (Cardiac, Ophthalmologist, Thyroid, DM DNA SOD1A), bloat awareness, and sighthound anaesthetic sensitivity."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note:
         "Synthesizes peer-reviewed cardiology, molecular genetics, ophthalmology, and endocrinology studies alongside AKC, BCOA, and SKK records without naming clubs or registries in user-facing text."
     },
@@ -829,6 +878,11 @@ export const borzoi: Breed = {
           locator: "Ventricular arrhythmias (19%), DCM, mostly mild MMVD, tricuspid valve dysplasia, and sudden cardiac death"
         },
         {
+          id: "pubmed-borzoi-echocardiography-2024",
+          role: "verified",
+          locator: "146 clinically healthy adult Borzoi: physiologic murmurs in 53.8% of structurally normal dogs, structural heart disease in 14.4% (6.2% DCM, 6.2% stage B1 MMVD)"
+        },
+        {
           id: "pmc-zeng-2014-sod1-dm-breeds",
           role: "verified",
           locator: "Degenerative Myelopathy SOD1:c.118G>A (allele frequency 0.17 in 787 tested Borzoi)"
@@ -836,7 +890,7 @@ export const borzoi: Breed = {
         {
           id: "pubmed-conaway-1985-borzoi-lymphocytic-thyroiditis",
           role: "verified",
-          locator: "Familial lymphocytic thyroiditis (primary hypothyroidism)"
+          locator: "Familial lymphocytic thyroiditis (primary hypothyroidism) across three successive generations"
         },
         {
           id: "pmc-grahn-2006-borzoi-retinopathy",
@@ -854,9 +908,9 @@ export const borzoi: Breed = {
           locator: "Rapid-growth musculoskeletal/traumatic injuries, senior cancer (8%), bloat, thyroid, and cardiac notes"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note:
-        "Explicitly stratifies peer-reviewed cardiac, genetic (SOD1 DM), endocrine (lymphocytic thyroiditis), and ocular (Borzoi retinopathy) conditions alongside GDV, senior cancer, and sighthound anaesthetic sensitivity."
+        "Distinguishes peer-reviewed cardiac, genetic (SOD1 DM), endocrine (lymphocytic thyroiditis), and ocular (Borzoi retinopathy) conditions alongside GDV, senior cancer, and sighthound anaesthetic sensitivity."
     },
 
     "health.preventiveCare": {
@@ -874,7 +928,7 @@ export const borzoi: Breed = {
         }
       ],
       verifiedOn: null,
-      note: "General preventive veterinary care protocol tailored to Borzoi."
+      note: "General preventive veterinary care tailored to Borzoi."
     },
 
     "health.recommendedScreenings": {
@@ -896,7 +950,7 @@ export const borzoi: Breed = {
           locator: "Supports echocardiographic screening for DCM using Borzoi-specific reference values."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note:
         "Summarizes BCOA/OFA CHIC recommended screening panel and peer-reviewed cardiac screening guidance without naming clubs or registries in user-facing prose."
     },
@@ -913,10 +967,15 @@ export const borzoi: Breed = {
           id: "bcoa-borzoi-breed-standard",
           role: "cited",
           locator: "Teeth strong and clean with either an even or a scissors bite."
+        },
+        {
+          id: "rkc-borzoi-breed-profile",
+          role: "cited",
+          locator: "Breed Watch Category 2 monitors misplaced lower canine teeth and excessively narrow jaws."
         }
       ],
       verifiedOn: null,
-      note: "Standard home and veterinary dental care guidelines."
+      note: "Routine home and veterinary dental care guidelines including lower canine alignment checks."
     },
 
     "health.earCare": {
@@ -990,10 +1049,10 @@ export const borzoi: Breed = {
         {
           id: "pubmed-borzoi-echocardiography-2024",
           role: "verified",
-          locator: "2024 publication of dedicated Borzoi-specific echocardiographic reference values"
+          locator: "2024 publication of dedicated sex-specific Borzoi echocardiographic reference values"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note: "Verified etymological, historical, behavioural, and veterinary-cardiology facts."
     },
 
@@ -1008,7 +1067,7 @@ export const borzoi: Breed = {
         {
           id: "akc-borzoi-breed-profile",
           role: "verified",
-          locator: "Weight (75-105 lb males / 60-85 lb females), lifespan (9-14 years), shedding, leash safety, bloat/anaesthesia/CHIC screenings"
+          locator: "Weight (75-105 lb males / 60-85 lb females), lifespan (9-14 years), shedding, leash safety, bloat/anaesthesia/screenings"
         },
         {
           id: "rkc-borzoi-breed-profile",
@@ -1031,11 +1090,11 @@ export const borzoi: Breed = {
           locator: "Borzoi multifocal chorioretinopathy"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note:
         "FAQ answers synthesize FCI Standard No. 193, AKC, BCOA, RKC, SKK, and peer-reviewed veterinary studies without naming clubs or registries in user-facing prose."
     }
   },
 
-  updatedOn: "2026-11-26"
+  updatedOn: "2026-12-11"
 };

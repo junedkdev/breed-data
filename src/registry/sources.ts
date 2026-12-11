@@ -23662,603 +23662,603 @@ export const sources = defineSources({
     note: "High-resolution photograph (2208 x 2010 px) of an adult Braque Français, type Pyrénées at the World Dog Show in Poznań by Pleple2000 (captured 2006-11-12, uploaded 2006-11-22). Licensed under CC BY-SA 3.0 Unported (multi-licensed with 2.5/2.0/1.0 and GFDL) on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "fci-poodle-official-standard-172": {
+"fci-poodle-official-standard-172": {
     id: "fci-poodle-official-standard-172",
     name: "FCI - Caniche (Poodle) Official Breed Standard No. 172",
     url: "https://www.fci.be/nomenclature/Standards/172g09-en.pdf",
     type: "official_breed_standard",
     publishedOn: "2024-04-05",
-    accessedOn: "2026-11-25",
-    note: "Official English FCI Standard No. 172 (dated 2024-04-05). Covers Group 9 Section 2 Poodle classification without working trial, conformation, curly and corded coat types, colours, and size categories (Standard 45-62 cm, Medium 35-45 cm, Miniature 28-35 cm, Toy 24-28 cm).",
+    accessedOn: "2026-12-11",
+    note: "Official English FCI Standard No. 172 (05.04.2024, valid from 01.08.2024). Covers French origin, Barbet descent and 1743 Caniche etymology, Group 9 Section 2 Poodle classification without working trial, conformation, curly and corded single-coat types, 2024 recognized colours (solid, parti-coloured, and black/brown with fawn markings), and size categories (Standard over 45-60 cm with +2 cm tolerance, Medium over 35-45 cm, Miniature over 28-35 cm, Toy 24-28 cm with -1 cm tolerance).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "akc-poodle-toy-breed-profile": {
+"akc-poodle-toy-breed-profile": {
     id: "akc-poodle-toy-breed-profile",
     name: "American Kennel Club - Poodle (Toy) Dog Breed Information",
     url: "https://www.akc.org/dog-breeds/poodle-toy/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-11",
     note: "Official AKC breed profile covering Caniche and Pudel history, temperament, sports versatility, coat grooming, and health screening.",
     publisher: "American Kennel Club"
   },
-  "pcaf-poodle-health-concerns": {
+"pcaf-poodle-health-concerns": {
     id: "pcaf-poodle-health-concerns",
     name: "The Poodle Club of America - Health Concerns & Testing",
     url: "https://poodleclubofamerica.org/health-concerns/",
     type: "breed_club",
     publishedOn: null,
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-11",
     note: "Breed club health resource documenting sebaceous adenitis, Addison's disease, Cushing's disease, bloat/GDV, hip and patella evaluations, eye exams, and prcd-PRA screening.",
     publisher: "The Poodle Club of America"
   },
-  "pmc-canine-sebaceous-adenitis-7877684": {
+"pmc-canine-sebaceous-adenitis-7877684": {
     id: "pmc-canine-sebaceous-adenitis-7877684",
     name: "Canine sebaceous adenitis (PMC7877684)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7877684/",
     type: "scientific",
     publishedOn: null,
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-11",
     note: "Peer-reviewed veterinary review (PMC7877684, PMID 33692587) on canine sebaceous adenitis clinical signs, breed predisposition including Poodles, and lifelong management.",
     publisher: "National Library of Medicine (PMC)"
   },
-  "wikimedia-standard-poodle-black-lying-down-miller": {
+"wikimedia-standard-poodle-black-lying-down-miller": {
     id: "wikimedia-standard-poodle-black-lying-down-miller",
     name: "Wikimedia Commons - File:Standard Poodle black lying down.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Standard_Poodle_black_lying_down.jpg",
     type: "other",
     publishedOn: "2007-09-24",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-11",
     note: "Photograph (1828 x 1827 px) of a black Standard Poodle by Belinda Hankins Miller (captured 2007-09-18, uploaded 2007-09-24). Licensed under CC BY 2.0 on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-standard-poodle-black-male-sitting-aw": {
+"wikimedia-standard-poodle-black-male-sitting-aw": {
     id: "wikimedia-standard-poodle-black-male-sitting-aw",
     name: "Wikimedia Commons - File:Standard Poodle black male sitting.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Standard_Poodle_black_male_sitting.jpg",
     type: "other",
     publishedOn: "2007-07-05",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-11",
     note: "Photograph (854 x 1279 px) of a black male Standard Poodle named Theo by A W (captured 2007-06-29, uploaded 2007-07-05). Licensed under CC BY-SA 2.0 on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "fci-karelian-bear-dog-official-standard": {
+"fci-karelian-bear-dog-official-standard": {
     id: "fci-karelian-bear-dog-official-standard",
     name: "FCI - Karelian Bear Dog (Karjalankarhukoira) Official Breed Standard No. 48",
     url: "https://www.fci.be/Nomenclature/Standards/048g05-en.pdf",
     type: "official_breed_standard",
     publishedOn: "2015-05-27",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "Official English FCI Standard No. 48 (valid standard dated 2014-11-03, English publication dated 2015-05-27, translated by Finnish Kennel Club and revised by Renée Sporre-Willes). Covers Finnish origin (Ladoga Karelia, Olonets, Russian Karelia; Komi/Zyrians dog ancestry; 1936 breeding start, 1945 first standard, 1946 first registrations), Group 5 Section 2 Nordic hunting dogs classification (working trial in Finland, Sweden, and Norway), elk and bear baying role, 2:3 muzzle-to-skull ratio, 42-tooth scissor bite, natural bobtail equal to curled tail, harsh straight black-and-white double coat, withers height (males 54-60 cm, ideal 57 cm; females 49-55 cm, ideal 52 cm), and ideal weight (males 25-28 kg, females 17-20 kg).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "fci-karelian-bear-dog-nomenclature": {
+"fci-karelian-bear-dog-nomenclature": {
     id: "fci-karelian-bear-dog-nomenclature",
     name: "FCI - Karjalankarhukoira (Karelian Bear Dog) Breed Nomenclature (No. 48)",
     url: "https://www.fci.be/en/nomenclature/KARELIAN-BEAR-DOG-48.html",
     type: "official_breed_standard",
     publishedOn: "2015-05-27",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "Official FCI breed nomenclature record confirming Finland as country of origin, Group 5 Section 2 Nordic Hunting Dogs classification, definitive acceptance date (1954-08-02), valid standard date (2014-11-03), English publication date (2015-05-27), and official multilingual names (Karjalankarhukoira, Karelian Bear Dog, Chien d'ours de Carélie).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "spj-karjalankarhukoira-pevisa-2026-2028": {
+"spj-karjalankarhukoira-pevisa-2026-2028": {
     id: "spj-karjalankarhukoira-pevisa-2026-2028",
     name: "Suomen Pystykorvajärjestö (SPJ) - Karjalankarhukoiran PEVISA-ohjelma 2026–2028",
     url: "https://spj.fi/rodut/karjalankarhukoira/terveys/pevisa/",
     type: "breed_club",
     publishedOn: "2025-09-17",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "Official Finnish parent breed club (Suomen Pystykorvajärjestö) publication of the Finnish Kennel Club Breeding Science Committee decision (17.9.2025) establishing the mandatory 2026–2028 PEVISA breeding programme for Karelian Bear Dogs: official hip dysplasia radiographs (HD-D mated only to HD-A), official eye exams (min age 12 mo; excluding hereditary cataracts, PRA, and PHTVL/PHPV grades 2–6; grade 1 mated to clear), and genetic-diversity cap of max 60 registered offspring per dog (max 25 from matings under age 5).",
     publisher: "Suomen Pystykorvajärjestö ry"
   },
-  "kennelliitto-karjalankarhukoira-hirvenhaukut-2026": {
+"kennelliitto-karjalankarhukoira-hirvenhaukut-2026": {
     id: "kennelliitto-karjalankarhukoira-hirvenhaukut-2026",
     name: "Suomen Kennelliitto - Karjalankarhukoirien Hirvenhaukut-ottelu 2026 (90th Anniversary)",
     url: "https://www.kennelliitto.fi/uutinen/2026/karjalankarhukoirien-hirvikuninkaaksi-kruunattiin-muorinkallion-athos/",
     type: "kennel_club",
     publishedOn: "2026-11-22",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "Official Finnish Kennel Club (Suomen Kennelliitto) news report documenting the 2026 national Hirvenhaukut moose-barking championship in Ilmajoki and confirming the Karelian Bear Dog's 90th anniversary year (1936–2026) as one of Finland's three flagship native hunting-trial breeds.",
     publisher: "Suomen Kennelliitto - Finska Kennelklubben ry"
   },
-  "skk-karelsk-bjornhund-profile": {
+"skk-karelsk-bjornhund-profile": {
     id: "skk-karelsk-bjornhund-profile",
     name: "Svenska Kennelklubben (SKK) - Karelsk björnhund Rasprofil",
     url: "https://www.skk.se/hundraser/karelsk-bjornhund/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "Official Swedish Kennel Club (SKK) breed profile for Karelsk björnhund confirming Finnish/Karelian origin, elk and bear baying utilization, unsuitability solely as a companion dog, ideal height (approx. 57 cm males, 52 cm females), easy-care double coat brushed during moults, strong fighting spirit and potential dog aggression (never human aggression), and health status noting hip dysplasia (HD) occurs.",
     publisher: "Svenska Kennelklubben"
   },
-  "akc-karelian-bear-dog-profile": {
+"akc-karelian-bear-dog-profile": {
     id: "akc-karelian-bear-dog-profile",
     name: "American Kennel Club - Karelian Bear Dog Breed Information",
     url: "https://www.akc.org/dog-breeds/karelian-bear-dog/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "Official AKC breed profile (Foundation Stock Service; parent club American Karelian Bear Dog Alliance) documenting pronunciation ('Ka-reel-e-an Bear Dog'), height (19-23.5 in), weight (44-49 lb), life expectancy (11-13 years), weekly grooming, nail/ear/dental care, fenced yard exercise, fighting spirit around other dogs, and non-recommendation with young children.",
     publisher: "American Kennel Club"
   },
-  "wrbi-wind-river-bear-institute": {
+"wrbi-wind-river-bear-institute": {
     id: "wrbi-wind-river-bear-institute",
     name: "Wind River Bear Institute (WRBI) - About Us & Karelian Bear Dog Partners",
     url: "https://beardogs.org/about-us/",
     type: "other",
     publishedOn: null,
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "Official portal of the Wind River Bear Institute (founded 1996 in Montana by wildlife biologist Carrie L. Hunt) documenting the training and deployment of Finnish-lineage Karelian Bear Dogs for non-lethal human-wildlife conflict mitigation with black, grizzly, and polar bears.",
     publisher: "Wind River Bear Institute"
   },
-  "guardian-2023-karelian-bear-conflict-dogs": {
+"guardian-2023-karelian-bear-conflict-dogs": {
     id: "guardian-2023-karelian-bear-conflict-dogs",
     name: "The Guardian - How training dogs to chase bears might just save a grizzly or two (2023)",
     url: "https://www.theguardian.com/environment/2023/may/23/how-training-dogs-to-chase-bears-might-just-save-a-grizzly-or-two-aoe",
     type: "other",
     publishedOn: "2023-05-23",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "Feature report by Isabelle Groc (The Guardian, May 23, 2023) documenting Wind River Bear Institute Karelian Bear Dog deployments across Montana, Alaska (including Denali National Park and Alaska fire service), Canada, and Japan, noting that roughly 20% of evaluated puppies qualify as bear-conflict dogs.",
     publisher: "The Guardian"
   },
-  "pmc-kyostila-2013-itga10-chondrodysplasia": {
+"pmc-kyostila-2013-itga10-chondrodysplasia": {
     id: "pmc-kyostila-2013-itga10-chondrodysplasia",
     name: "Canine Chondrodysplasia Caused by a Truncating Mutation in Collagen-Binding Integrin Alpha Subunit 10 (PLOS ONE 2013)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3783422/",
     type: "scientific",
     publishedOn: "2013-09-25",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "Peer-reviewed study by Kyöstilä, Lappalainen, and Lohi (PLoS One 2013 Sep 25;8(9):e75621, PMID 24086591, PMC3783422) identifying an autosomal-recessive nonsense mutation (c.2083C>T; p.Arg695*) in ITGA10 causing short-limbed chondrodysplasia in Norwegian Elkhound and Karelian Bear Dog breeds.",
     publisher: "PLOS ONE / National Library of Medicine (PMC)"
   },
-  "pmc-kyostila-2019-alpl-hypophosphatasia": {
+"pmc-kyostila-2019-alpl-hypophosphatasia": {
     id: "pmc-kyostila-2019-alpl-hypophosphatasia",
     name: "A homozygous missense variant in the alkaline phosphatase gene ALPL is associated with a severe form of canine hypophosphatasia (Scientific Reports 2019)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6353930/",
     type: "scientific",
     publishedOn: "2019-01-30",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "Peer-reviewed study by Kyöstilä, Syrjä, Lappalainen, Arumilli, Hundi, Karkamo, Viitmaa, Hytönen, and Lohi (Sci Rep 2019 Jan 30;9:973, PMID 30700765, PMC6353930) reporting the first naturally occurring hypophosphatasia (HPP) in animals, caused by an autosomal-recessive missense variant in ALPL (c.1301T>G; p.Val434Gly) in Karelian Bear Dogs with a 17% carrier frequency across 509 tested KBDs.",
     publisher: "Scientific Reports / National Library of Medicine (PMC)"
   },
-  "pmc-kyostila-2021-pou1f1-pituitary-dwarfism": {
+"pmc-kyostila-2021-pou1f1-pituitary-dwarfism": {
     id: "pmc-kyostila-2021-pou1f1-pituitary-dwarfism",
     name: "Intronic variant in POU1F1 associated with canine pituitary dwarfism (Human Genetics 2021)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8519942/",
     type: "scientific",
     publishedOn: "2021-02-06",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "Peer-reviewed study by Kyöstilä, Niskanen, Arumilli, Donner, Hytönen, and Lohi (Hum Genet 2021;140:1553-1562, Epub 2021-02-06, PMID 33550451, PMC8519942) identifying an autosomal-recessive intronic splice-region variant in POU1F1 (c.605-3C>A) causing combined pituitary hormone deficiency / pituitary dwarfism in Karelian Bear Dogs (8% carrier frequency across screened KBDs).",
     publisher: "Human Genetics / National Library of Medicine (PMC)"
   },
-  "wikimedia-karjalankarhukoira-looking-at-camera-uusijani": {
+"wikimedia-karjalankarhukoira-looking-at-camera-uusijani": {
     id: "wikimedia-karjalankarhukoira-looking-at-camera-uusijani",
     name: "Wikimedia Commons - File:Karjalankarhukoira, Karelian Bear Dog looking at camera.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Karjalankarhukoira,_Karelian_Bear_Dog_looking_at_camera.jpg",
     type: "other",
     publishedOn: "2010-09-20",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "High-resolution photograph (3888 x 2592 px) of a 10-year-old male Karelian Bear Dog sitting on grass by Uusijani (EXIF capture date 2010-09-17 on Canon EOS 1000D, uploaded 2010-09-20). Dedicated to the public domain under CC0 1.0 on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-karjalankarhukoira-standing-profile-uusijani": {
+"wikimedia-karjalankarhukoira-standing-profile-uusijani": {
     id: "wikimedia-karjalankarhukoira-standing-profile-uusijani",
     name: "Wikimedia Commons - File:Karjalankarhukoira, Karelian Bear Dog standing profile.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Karjalankarhukoira,_Karelian_Bear_Dog_standing_profile.jpg",
     type: "other",
     publishedOn: "2010-09-20",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "High-resolution photograph (2444 x 3667 px) of a 10-year-old male Karelian Bear Dog standing outdoors by Uusijani (EXIF capture date 2010-09-17 on Canon EOS 1000D, uploaded 2010-09-20). Dedicated to the public domain under CC0 1.0 on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "fci-lapponian-herder-official-standard": {
+"fci-lapponian-herder-official-standard": {
     id: "fci-lapponian-herder-official-standard",
     name: "FCI - Lapponian Herder (Lapinporokoira) Official Breed Standard No. 284",
     url: "https://www.fci.be/Nomenclature/Standards/284g05-en.pdf",
     type: "official_breed_standard",
     publishedOn: "2026-03-23",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "Official English FCI Standard No. 284 (valid standard dated 2026-02-11, English publication dated 2026-03-23, translated by the Finnish Kennel Club). Covers Finnish origin, Sámi reindeer-herding history, 1950s registration and 1966-12-10 separation from Finnish Lapphund, Group 5 Section 3 Nordic Watchdogs and Herders classification without working trial, rectangular proportions (+10% length, chest depth ~half height), docile/calm/friendly/energetic temperament barking readily when working, low-set hanging/rotating tail never curled over back, coarse straight Arctic double coat, black/greyish/dark brown coloration with lighter markings (blue, sable, and fawn disqualified), and withers height (ideal males 51 cm, females 46 cm, tolerance +/- 3 cm). Omits weight.",
     publisher: "Fédération Cynologique Internationale"
   },
-  "fci-lapponian-herder-nomenclature": {
+"fci-lapponian-herder-nomenclature": {
     id: "fci-lapponian-herder-nomenclature",
     name: "FCI - Lapinporokoira (Lapponian Herder) Breed Nomenclature (No. 284)",
     url: "https://www.fci.be/en/nomenclature/LAPPONIAN-HERDER-284.html",
     type: "official_breed_standard",
     publishedOn: "2026-03-23",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "Official FCI breed nomenclature record confirming Finland as country of origin, Group 5 Section 3 Nordic Watchdogs and Herders classification without working trial, definitive acceptance date (1970-11-13), English publication date (2026-03-23), and official multilingual names (Lapinporokoira, Lapponian Herder, Berger Finnois de Laponie, Finnischer Lapplandhirtenhund).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "kennelliitto-lapinporokoira-breed-profile": {
+"kennelliitto-lapinporokoira-breed-profile": {
     id: "kennelliitto-lapinporokoira-breed-profile",
     name: "Suomen Kennelliitto - Lapinporokoira Rotuesittely",
     url: "https://www.kennelliitto.fi/koirarotu/lapinporokoira/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "Official country-of-origin Finnish Kennel Club (Suomen Kennelliitto) breed profile confirming height (males 51 cm +/- 3 cm, females 46 cm +/- 3 cm), sexed weight (males 19-25 kg, females 15-20 kg), average lifespan (11-14 years), May 2025 survey count of 61 actively herding Lapponian Herders in Finland, open breed register for northern working reindeer dogs, tangle-free dirt- and snow-repelling double coat, PEVISA eye-exam timing, and hereditary eye priorities (cataracts and two DNA-testable types of PRA).",
     publisher: "Suomen Kennelliitto - Finska Kennelklubben ry"
   },
-  "lappalaiskoirat-lapinporokoira-pevisa-2029": {
+"lappalaiskoirat-lapinporokoira-pevisa-2029": {
     id: "lappalaiskoirat-lapinporokoira-pevisa-2029",
     name: "Lappalaiskoirat ry - Lapinporokoiran PEVISA-ohjelma (valid through 31.12.2029)",
     url: "https://www.lappalaiskoirat.fi/jalostus/terveys-luonne-ja-ulkomuoto/pevisa-ohjelmat/lapinporokoiran-pevisa/",
     type: "breed_club",
     publishedOn: "2025-11-11",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "Official Finnish parent breed club (Lappalaiskoirat ry) publication of the Lapponian Herder PEVISA breeding health programme valid until 31 December 2029: minimum mating age 22 months, mandatory valid eye examination (<=24 months old at mating) required before a dog's third mating (after two litters), and official Finnish Kennel Club hip dysplasia radiograph evaluations.",
     publisher: "Lappalaiskoirat ry"
   },
-  "lappalaiskoirat-hereditary-diseases-appendix-2025": {
+"lappalaiskoirat-hereditary-diseases-appendix-2025": {
     id: "lappalaiskoirat-hereditary-diseases-appendix-2025",
     name: "Lappalaiskoirat ry - Hereditary Diseases Occurring in Lapponian Dogs (Buyer Agreement Appendix)",
     url: "https://www.lappalaiskoirat.fi/site/assets/files/2212/kauppakirjan_liite_eng_05012025.pdf",
     type: "breed_club",
     publishedOn: "2025-01-05",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "Official English-language health disclosure appendix published by Lappalaiskoirat ry (dated 5 January 2025) summarizing hereditary diseases occurring in Lapponian breeds: cataracts, PRA, elbow dysplasia, hip dysplasia, hypothyroidism, rare Addison's disease, Pompe disease (genetic test available), malocclusions, and rarity of allergies.",
     publisher: "Lappalaiskoirat ry"
   },
-  "skk-lapsk-vallhund-profile": {
+"skk-lapsk-vallhund-profile": {
     id: "skk-lapsk-vallhund-profile",
     name: "Svenska Kennelklubben (SKK) - Lapsk vallhund Rasprofil",
     url: "https://www.skk.se/hundraser/lapsk-vallhund/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "Official Swedish Kennel Club (SKK) breed profile for Lapsk vallhund confirming 1966 breed separation, open studbook registration of working reindeer dogs in Sweden and Finland to protect genetic diversity, profuse twice-yearly shedding, minimal dirt-repelling coat care, vocal barking herding style, and health notes covering PRA (at least two variants), RD, PPM, cataract, retinopathy, HD, cryptorchidism, and isolated cases of epilepsy and hypothyroidism.",
     publisher: "Svenska Kennelklubben"
   },
-  "akc-lapponian-herder-profile": {
+"akc-lapponian-herder-profile": {
     id: "akc-lapponian-herder-profile",
     name: "American Kennel Club - Lapponian Herder Dog Breed Information",
     url: "https://www.akc.org/dog-breeds/lapponian-herder/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "Official AKC breed profile (Foundation Stock Service, Herding Group) documenting Sámi reindeer-herding history, vocal barking (4/5), trainability (4/5), life expectancy (10-14 years), stranger reserve (especially females), and high mental/physical stimulation needs. (Note: AKC's web summary box prints an unsexed 70-pound weight figure that conflicts with country-of-origin Finnish Kennel Club weights of 19-25 kg / 15-20 kg).",
     publisher: "American Kennel Club"
   },
-  "pmc-kaukonen-2021-lapponian-herder-ift122-pra": {
+"pmc-kaukonen-2021-lapponian-herder-ift122-pra": {
     id: "pmc-kaukonen-2021-lapponian-herder-ift122-pra",
     name: "A missense variant in IFT122 associated with a canine model of retinitis pigmentosa (Human Genetics 2021)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8519925/",
     type: "scientific",
     publishedOn: "2021-02-19",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "Peer-reviewed University of Helsinki study (Hum Genet 2021 Nov;140(11):1569-1579, Epub 2021-02-19, PMID 33606121, PMC8519925) screening 563 Lapponian Herders and identifying an autosomal-recessive missense variant in IFT122 (c.3176G>A; p.R1059H) causing slowly progressing late-onset PRA (mean diagnosis age 9.0 +/- 2.9 years) distinct from PRCD-PRA and BEST1 cmr3.",
     publisher: "Human Genetics / National Library of Medicine (PMC)"
   },
-  "pmc-zangerl-2010-lapponian-herder-best1-cmr3": {
+"pmc-zangerl-2010-lapponian-herder-best1-cmr3": {
     id: "pmc-zangerl-2010-lapponian-herder-best1-cmr3",
     name: "Assessment of canine BEST1 variations identifies new mutations and establishes an independent bestrophinopathy model (cmr3) (Molecular Vision 2010)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3008713/",
     type: "scientific",
     publishedOn: "2010-12-16",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "Peer-reviewed ocular genetics study by Zangerl, Wickström, Slavik, Lindauer et al. (Mol Vis 2010 Dec 16;16:2791-2804, PMID 21197113, PMC3008713) identifying two linked exon 10 mutations in BEST1 (p.P463fs, p.G489V) causing autosomal-recessive Canine Multifocal Retinopathy Type 3 (cmr3) in the Lapponian Herder.",
     publisher: "Molecular Vision / National Library of Medicine (PMC)"
   },
-  "pmc-seppala-2013-lapphund-gaa-pompe": {
+"pmc-seppala-2013-lapphund-gaa-pompe": {
     id: "pmc-seppala-2013-lapphund-gaa-pompe",
     name: "A Nonsense Mutation in the Acid α-Glucosidase Gene Causes Pompe Disease in Finnish and Swedish Lapphunds (PLOS ONE 2013)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3573005/",
     type: "scientific",
     publishedOn: "2013-02-14",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "Peer-reviewed study by Seppälä, Reuser, and Lohi (PLoS One 2013 Feb 14;8(2):e56825, PMID 23457621, PMC3573005) identifying the autosomal-recessive GAA nonsense mutation (c.2237G>A; p.W746*) causing Pompe disease in Finnish and Swedish Lapphunds and explicitly documenting heterozygous carriers in Lapponian Herders (with no clinical cases reported in the breed at publication).",
     publisher: "PLOS ONE / National Library of Medicine (PMC)"
   },
-  "wikimedia-lapponian-herder-black-tan-3-canarian": {
+"wikimedia-lapponian-herder-black-tan-3-canarian": {
     id: "wikimedia-lapponian-herder-black-tan-3-canarian",
     name: "Wikimedia Commons - File:Lapponian Herder black & tan 3.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Lapponian_Herder_black_%26_tan_3.jpg",
     type: "other",
     publishedOn: "2020-08-23",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "High-resolution photograph (1099 x 1193 px) of an adult black-and-tan male Lapponian Herder by Canarian (EXIF capture date 2020-08-23 on Sony DSLR-A350, uploaded 2020-08-23). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-lapinporokoira-in-riga-tomasina": {
+"wikimedia-lapinporokoira-in-riga-tomasina": {
     id: "wikimedia-lapinporokoira-in-riga-tomasina",
     name: "Wikimedia Commons - File:Lapinporokoira in Riga.JPG",
     url: "https://commons.wikimedia.org/wiki/File:Lapinporokoira_in_Riga.JPG",
     type: "other",
     publishedOn: "2013-11-25",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "High-resolution photograph (2254 x 1742 px) of an adult Lapponian Herder (Lapinporokoira) at Baltic Winner 2013 in Riga by Томасина (EXIF capture date 2013-11-10 on Canon PowerShot SX50 HS, uploaded 2013-11-25). Licensed under CC BY-SA 3.0 Unported on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "fci-australian-kelpie-official-standard": {
+"fci-australian-kelpie-official-standard": {
     id: "fci-australian-kelpie-official-standard",
     name: "FCI - Australian Kelpie Official Breed Standard No. 293",
     url: "https://www.fci.be/Nomenclature/Standards/293g01-en.pdf",
     type: "official_breed_standard",
     publishedOn: "2012-12-11",
-    accessedOn: "2026-11-26",
-    note: "Official English FCI Standard No. 293 (valid standard dated 2012-10-08, English publication dated 2012-12-11). Covers Australian origin, Group 1 Section 1 Sheepdogs classification without working trial, lithe muscular appearance free of weediness, fox-like head, tight clean lips, scissor bite, almond brown eyes, pointed erect ears, right-angle shoulder/upper arm, low-set brushed tail never carried past vertical, single-tracking movement settling four-square, 2-3 cm rain-resisting double coat, seven accepted colours (black, black and tan, red, red and tan, fawn, chocolate, smoke blue), and withers height (males 46-51 cm, females 43-48 cm). Omits weight.",
+    accessedOn: "2026-12-11",
+    note: "Official English FCI Standard No. 293 (valid standard dated 2012-10-08, English publication dated 2012-12-11). Covers Australian origin, Group 1 Section 1 Sheepdogs classification with working trial, lithe muscular appearance free of weediness, fox-like head, tight clean lips, scissor bite, almond brown eyes, pointed erect ears, right-angle shoulder/upper arm, low-set brushed tail never carried past vertical, single-tracking movement settling four-square, 2-3 cm rain-resisting double coat, seven accepted colours (black, black and tan, red, red and tan, fawn, chocolate, smoke blue), and withers height (males 46-51 cm, females 43-48 cm). Omits weight.",
     publisher: "Fédération Cynologique Internationale"
   },
-  "fci-australian-kelpie-nomenclature": {
+"fci-australian-kelpie-nomenclature": {
     id: "fci-australian-kelpie-nomenclature",
     name: "FCI - Australian Kelpie Breed Nomenclature (No. 293)",
     url: "https://www.fci.be/en/nomenclature/AUSTRALIAN-KELPIE-293.html",
     type: "official_breed_standard",
     publishedOn: "2012-12-11",
-    accessedOn: "2026-11-26",
-    note: "Official FCI breed nomenclature record confirming Australia as country of origin, Group 1 Section 1 Sheepdogs classification without working trial, definitive acceptance date (1973-09-03), valid standard date (2012-10-08), English publication date (2012-12-11), and official multilingual names (Australian Kelpie, Kelpie Australien).",
+    accessedOn: "2026-12-11",
+    note: "Official FCI breed nomenclature record confirming Australia as country of origin, Group 1 Section 1 Sheepdogs classification with working trial, definitive acceptance date (1973-09-03), valid standard date (2012-10-08), English publication date (2012-12-11), and official multilingual names (Australian Kelpie, Kelpie Australien).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "fci-australian-kelpie-extended-standard": {
+"fci-australian-kelpie-extended-standard": {
     id: "fci-australian-kelpie-extended-standard",
     name: "FCI / ANKC - Extended Breed Standard of the Australian Kelpie (No. 293)",
     url: "https://www.fci.be/Nomenclature/Education/293g01-PRE-en.pdf",
     type: "official_breed_standard",
     publishedOn: null,
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "Official FCI/ANKC illustrated extended breed standard for the Australian Kelpie detailing breed history (Warrock Station in Victoria, Gleeson's Kelpie, Brutus & Jennie, Caesar, King's Kelpie, Forbes trial, Barb named after the Melbourne Cup horse, John Quinn, King & McLeod), height (dogs 46-51 cm, bitches 43-48 cm), coat (2-3 cm), anatomical faults, and temperament (human biting foreign to the breed).",
     publisher: "Fédération Cynologique Internationale / Australian National Kennel Council"
   },
-  "dogs-australia-australian-kelpie-standard": {
+"dogs-australia-australian-kelpie-standard": {
     id: "dogs-australia-australian-kelpie-standard",
     name: "Dogs Australia (ANKC) - Australian Kelpie Breed Standard",
     url: "https://dogsaustralia.org.au/members/breeds/breed-standards/Australian-Kelpie",
     type: "official_breed_standard",
     publishedOn: "1994-01-01",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "Official country-of-origin kennel club (Dogs Australia / ANKC) breed standard (Group 5 Working Dogs) confirming Australian origin, mild tractable disposition with inexhaustible energy, 10:9 body-length-to-withers-height proportion, chest deep rather than wide, fox-like head, almond eyes, pricked ears, and low-set brush tail.",
     publisher: "Dogs Australia"
   },
-  "akc-australian-kelpie-breed-profile": {
+"akc-australian-kelpie-breed-profile": {
     id: "akc-australian-kelpie-breed-profile",
     name: "American Kennel Club - Australian Kelpie Dog Breed Information",
     url: "https://www.akc.org/dog-breeds/australian-kelpie/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "Official AKC breed profile (Foundation Stock Service, Herding Group) covering New South Wales and Victoria pastoral history, height (17-20 inches), weight (35-50 pounds), life expectancy (10-13 years), moderate shedding, weekly brushing, unsuitability for apartment living, indoor 'off switch' after heavy exercise, herding tendency toward children/pets, and sports versatility.",
     publisher: "American Kennel Club"
   },
-  "skk-australian-kelpie-profile": {
+"skk-australian-kelpie-profile": {
     id: "skk-australian-kelpie-profile",
     name: "Svenska Kennelklubben (SKK) - Australian kelpie Rasprofil",
     url: "https://www.skk.se/hundraser/australian-kelpie/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "Official Swedish Kennel Club (SKK) breed profile for Australian kelpie confirming 1902 first standard, height (46-51 cm males, 43-48 cm females), easy-care short double coat, mild benevolent human temperament, unsuitability solely as a companion dog, tendency to become stressed if mismanaged, age-appropriate puppy walk lengths, working/rescue/agility/obedience roles, and health status (relatively healthy; low proportion of mostly mild HD; isolated ED and patellar luxation).",
     publisher: "Svenska Kennelklubben"
   },
-  "svekk-australian-kelpie-health": {
+"svekk-australian-kelpie-health": {
     id: "svekk-australian-kelpie-health",
     name: "Svenska Kelpieklubben (SVEKK) - Hälsa hos Australian Kelpie",
     url: "https://www.kelpieklubben.se/australian-kelpie/halsa",
     type: "breed_club",
     publishedOn: null,
-    accessedOn: "2026-11-26",
-    note: "Official Swedish breed club health resource for Australian Kelpie documenting Cerebellar Abiotrophy (CA, two variants, DNA risk/marker test), Inborn Lipid Malabsorption (ILM / lipase 1 deficiency in newborn puppies with breed-validated DNA test and lipase 2 onset around 12 weeks), Collie Eye Anomaly (CEA), caution regarding unvalidated multi-breed DNA panels, 2011-2015 screened HD average (~12%, range 7-14%), and Agria Breed Profile heart-disease notes (endocardiosis / mitral insufficiency).",
+    accessedOn: "2026-12-11",
+    note: "Official Swedish breed club health resource for Australian Kelpie documenting Cerebellar Abiotrophy (CA, two variants, DNA risk/marker test), Intestinal Lipid Malabsorption (ILM, autosomal-recessive with breed-validated DNA test), trauma as the top cause of veterinary visits (Agria Breed Profile), Collie Eye Anomaly (CEA), caution regarding unvalidated multi-breed DNA panels, 2011-2015 screened HD average (~12%, range 7-14%), and Agria Breed Profile heart-disease notes (endocardiosis / mitral insufficiency).",
     publisher: "Svenska Kelpieklubben"
   },
-  "scc-kelpie-australien-profile": {
+"scc-kelpie-australien-profile": {
     id: "scc-kelpie-australien-profile",
     name: "Société Centrale Canine (SCC) - Kelpie australien",
     url: "https://www.centrale-canine.fr/le-chien-de-race/kelpie-australien",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "Official French Kennel Club (SCC) breed profile for Kelpie australien confirming height (43-51 cm), weight unspecified (NP), divergence of Working Kelpie and Show Kelpie lines, 'backing' over sheep's backs, preference for company over solitary confinement, and recommendation to divide adult meals into two daily feedings.",
     publisher: "Société Centrale Canine"
   },
-  "pmc-wade-2022-kelpie-cerebellar-abiotrophy": {
+"pmc-wade-2022-kelpie-cerebellar-abiotrophy": {
     id: "pmc-wade-2022-kelpie-cerebellar-abiotrophy",
     name: "Cerebellar Abiotrophy in Australian Working Kelpies Is Associated with Two Major Risk Loci (Genes 2022)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9602046/",
     type: "scientific",
     publishedOn: "2022-09-23",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "Peer-reviewed University of Sydney GWAS study by Wade, Pan, Taylor, and Williamson (Genes (Basel) 2022 Sep 23;13(10):1709, PMID 36292596, PMC9602046) analyzing 49 affected Kelpies and mapping autosomal-recessive Cerebellar Abiotrophy (CA) to two major risk loci: an early-onset locus on CFA20 (visible within days to weeks of birth) and a later-onset ataxia locus on CFA9 carrying a missense variant in exon 5 of VMP1 (p.P160Q).",
     publisher: "Genes (Basel) / National Library of Medicine (PMC)"
   },
-  "pmc-kucharczyk-2019-kelpie-cea-nhej1": {
+"pmc-kucharczyk-2019-kelpie-cea-nhej1": {
     id: "pmc-kucharczyk-2019-kelpie-cea-nhej1",
     name: "Collie Eye Anomaly in Australian Kelpie dogs in Poland (BMC Veterinary Research 2019)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6829813/",
     type: "scientific",
     publishedOn: "2019-11-04",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "Peer-reviewed clinical and molecular report by Kucharczyk, Cislo-Pakuluk, and Bedford (BMC Vet Res 2019 Nov 4;15(1):392, PMID 31684941, PMC6829813) documenting choroidal hypoplasia (Collie Eye Anomaly) confirmed by the 7.8-kb NHEJ1 deletion DNA test in an Australian Kelpie breeding line in Poland (affected proband, affected dam, and 8 carriers among 21 tested relatives) and emphasizing DNA testing alongside ophthalmoscopy due to 'go normal' masking.",
     publisher: "BMC Veterinary Research / National Library of Medicine (PMC)"
   },
-  "pmc-chew-2019-kelpie-morphology-dingo": {
+"pmc-chew-2019-kelpie-morphology-dingo": {
     id: "pmc-chew-2019-kelpie-morphology-dingo",
     name: "Genomic Characterization of External Morphology Traits in Kelpies Does Not Support Common Ancestry with the Australian Dingo (Genes 2019)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6563003/",
     type: "scientific",
     publishedOn: "2019-05-03",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "Peer-reviewed University of Sydney genomic study by Chew, Willet, Haase, and Wade (Genes (Basel) 2019 May 3;10(5):337, PMID 31058880, PMC6563003) characterizing external morphology gene variants (ear carriage and coat colour) across Australian Kelpies and Working Kelpies and showing they do not support shared ancestry with the Australian Dingo.",
     publisher: "Genes (Basel) / National Library of Medicine (PMC)"
   },
-  "pmc-kelpie-herding-personality-2022": {
+"pmc-kelpie-herding-personality-2022": {
     id: "pmc-kelpie-herding-personality-2022",
     name: "Valued personality traits in livestock herding Kelpies—Development and application of the Herding Dog Assessment Form (PLOS ONE 2022)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9041829/",
     type: "scientific",
     publishedOn: "2022-04-26",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "Peer-reviewed behavioural study (PLOS ONE 2022 Apr 26, PMC9041829) analyzing personality and working-trait assessments across 228 purebred livestock-herding Kelpies in Australia, highlighting behavioural regulation/cognition (calmness, intelligence, patience), persistence, and stamina.",
     publisher: "PLOS ONE / National Library of Medicine (PMC)"
   },
-  "wikimedia-australian-kelpie-red-canarian": {
+"wikimedia-australian-kelpie-red-canarian": {
     id: "wikimedia-australian-kelpie-red-canarian",
     name: "Wikimedia Commons - File:AustralianKelpieRed.jpg",
     url: "https://commons.wikimedia.org/wiki/File:AustralianKelpieRed.jpg",
     type: "other",
     publishedOn: "2021-07-05",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "High-resolution photograph (1222 x 1038 px) of an adult red Australian Kelpie by Canarian (EXIF capture date 2021-07-03 on Sony DSLR-A350, uploaded 2021-07-05). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-australian-kelpie-portrait-davepaku": {
+"wikimedia-australian-kelpie-portrait-davepaku": {
     id: "wikimedia-australian-kelpie-portrait-davepaku",
     name: "Wikimedia Commons - File:Australian Kelpie portrait.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Australian_Kelpie_portrait.jpg",
     type: "other",
     publishedOn: "2007-05-16",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "High-resolution outdoor portrait (2592 x 3872 px) of a purebred Australian Kelpie named Diesel by Flickr user davepaku (EXIF capture date 2007-05-13 on Nikon D80, uploaded to Wikimedia Commons by Pharaoh Hound on 2007-05-16, license reviewed by Vaya on 2007-05-17). Licensed under CC BY-SA 2.0 Generic.",
     publisher: "Wikimedia Commons"
   },
-  "fci-borzoi-official-standard": {
+"fci-borzoi-official-standard": {
     id: "fci-borzoi-official-standard",
     name: "FCI - Russkaya Psovaya Borzaya (Borzoi – Russian Hunting Sighthound) Official Breed Standard No. 193",
     url: "https://www.fci.be/nomenclature/Standards/193g10-en.pdf",
     type: "official_breed_standard",
     publishedOn: "2019-11-05",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "Official English FCI Standard No. 193 (dated 2019-11-05, translated by Anna Samsonova and edited by Dr. Eugene Yerusalimsky). Covers Russian origin (15th-century roots; Greyhound / Chistopsovy, Mountain Gorsky, and Crimean Sighthound heritage), Group 10 Section 1 Long-haired or fringed Sighthounds classification, hare/fox/wolf coursing utilization, 5-10% elongated proportions, calm temperament, thin fold-free skin, always-black nose and eye rims, long silky coat, disqualifying colours (brown, blue, isabella/lilac, dilute with non-black nose), and desirable withers height (males 75-85 cm, females 68-78 cm). Omits weight.",
     publisher: "Fédération Cynologique Internationale"
   },
-  "fci-borzoi-nomenclature": {
+"fci-borzoi-nomenclature": {
     id: "fci-borzoi-nomenclature",
     name: "FCI - Russkaya Psovaya Borzaya (Borzoi) Breed Nomenclature (No. 193)",
     url: "https://www.fci.be/en/nomenclature/RUSSKAYA-PSOVAYA-BORZAYA-193.html",
     type: "official_breed_standard",
     publishedOn: "2019-11-05",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "Official FCI breed nomenclature record confirming Russia as country of origin, Group 10 Section 1 Long-haired or fringed Sighthounds classification, definitive acceptance date (1956-01-13), English standard publication date (2019-11-05), and official multilingual names (Russkaya Psovaya Borzaya, Borzoi – Russian Hunting Sighthound, Barzoï).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "bcoa-borzoi-breed-standard": {
+"bcoa-borzoi-breed-standard": {
     id: "bcoa-borzoi-breed-standard",
     name: "Borzoi Club of America (BCOA) - Official Breed Standard of the Borzoi",
     url: "https://borzoiclubofamerica.org/aboutborzoi/borzoi-standard.php",
     type: "official_breed_standard",
     publishedOn: "2019-08-09",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "Official US parent breed club publication of the AKC Borzoi Breed Standard detailing Roman-nosed profile, scissor or even bite, blade-like flattened forelegs, hare-shaped feet, silky coat with curly neck frill, low-carried curved tail, minimum heights (males >=28 in, bitches >=26 in), weight range (males 75-105 pounds, bitches 15-20 pounds less), and ground-covering single-tracking trot.",
     publisher: "Borzoi Club of America"
   },
-  "akc-borzoi-breed-profile": {
+"akc-borzoi-breed-profile": {
     id: "akc-borzoi-breed-profile",
     name: "American Kennel Club - Borzoi Dog Breed Information",
     url: "https://www.akc.org/dog-breeds/borzoi/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "Official AKC breed profile confirming height (28 in & up male, 26 in & up female), weight (75-105 pounds male, 60-85 pounds female), life expectancy (9-14 years), 35-40 mph running speed, calm housedog demeanour, on-leash safety around small running animals, modest adult food intake vs. growing puppies, sighthound anaesthetic sensitivity, bloat awareness, and national breed club recommended health tests (Cardiac Exam, Ophthalmologist Evaluation, Thyroid Evaluation, and Degenerative Myelopathy DNA SOD1A).",
     publisher: "American Kennel Club"
   },
-  "rkc-borzoi-breed-profile": {
+"rkc-borzoi-breed-profile": {
     id: "rkc-borzoi-breed-profile",
     name: "The Royal Kennel Club - Borzoi Breeds A to Z",
     url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/borzoi/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "Official Royal Kennel Club Breeds A to Z profile (Hound Group) confirming 'Borzoi' etymology ('swift'), 16th-century Russian imperial aristocracy wolf-hunting history, large house requirement, up to 1 hour daily exercise baseline, shedding, grooming more than once weekly, and Breed Watch Category 2 status.",
     publisher: "The Royal Kennel Club"
   },
-  "skk-borzoi-breed-profile": {
+"skk-borzoi-breed-profile": {
     id: "skk-borzoi-breed-profile",
     name: "Svenska Kennelklubben (SKK) - Borzoi Rasprofil",
     url: "https://www.skk.se/hundraser/borzoi/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "Official Swedish Kennel Club (SKK) breed profile for Borzoi confirming Russian origin, height (75-85 cm males, 68-78 cm females), easy-care silky coat brushed a couple of times weekly with heavy twice-yearly seasonal shedding, calm quiet indoor demeanour (rarely barks; may refuse rainy outings), strong dog-pack sociability, and bloat exercise precautions around feeding.",
     publisher: "Svenska Kennelklubben"
   },
-  "skk-borzoi-ras-2022": {
+"skk-borzoi-ras-2022": {
     id: "skk-borzoi-ras-2022",
     name: "Borzoi-Ringen / SKK - Rasspecifik avelsstrategi (RAS) för Borzoi (2022)",
     url: "https://www.skk.se/contentassets/44d43f7d8b8549f9958da03fcc99f1ad/ras-borzoi.pdf?timestamp=20231101120444",
     type: "breed_club",
     publishedOn: "2023-11-01",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "Official Swedish breed-specific breeding strategy (RAS, revised 2022, published via SKK) detailing the 2021 Borzoi-Ringen owner health survey (cancer 8% mainly in older dogs, thyroid, bloat, rapid-growth musculoskeletal injuries, and mean longevity of 8.8 years overall: 7.4 years males, 9.8 years females).",
     publisher: "Borzoi-Ringen / Svenska Kennelklubben"
   },
-  "bcoa-health-information": {
+"bcoa-health-information": {
     id: "bcoa-health-information",
     name: "Borzoi Club of America (BCOA) - Health Information & Holter Screening Program",
     url: "https://www.borzoiclubofamerica.org/health/health.php",
     type: "breed_club",
     publishedOn: "2025-12-29",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "Official Borzoi Club of America Health Committee portal (updated December 29, 2025) documenting the BCOA Holter monitor rental committee, OFA open-database screening clinics, degenerative myelopathy education, and bloat (GDV) research links.",
     publisher: "Borzoi Club of America"
   },
-  "pmc-sykes-2023-borzoi-cardiac-disease": {
+"pmc-sykes-2023-borzoi-cardiac-disease": {
     id: "pmc-sykes-2023-borzoi-cardiac-disease",
     name: "A multicenter, retrospective study of cardiac disease in Borzoi dogs (Frontiers in Veterinary Science 2023)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9909344/",
     type: "scientific",
     publishedOn: "2023-01-26",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "Peer-reviewed multicenter study across 14 veterinary cardiology centres by Sykes, Wesselowski, Saunders et al. (Front Vet Sci 2023 Jan 26;10:1102494, PMID 36777677, PMC9909344) evaluating 152 client-owned Borzoi: ventricular arrhythmias identified in 25/131 (19%, with 76% having minimal or no structural heart disease), DCM (n = 13), MMVD (n = 12, 92% mild), tricuspid valve dysplasia (n = 6), and sudden death in 3/55 (5%) with long-term follow-up.",
     publisher: "Frontiers in Veterinary Science / National Library of Medicine (PMC)"
   },
-  "pubmed-borzoi-echocardiography-2024": {
+"pubmed-borzoi-echocardiography-2024": {
     id: "pubmed-borzoi-echocardiography-2024",
     name: "Echocardiographic values and prevalence of cardiac abnormalities in clinically healthy adult Borzoi dogs (Am J Vet Res 2024)",
     url: "https://pubmed.ncbi.nlm.nih.gov/38154250/",
     type: "scientific",
     publishedOn: "2024-01-02",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "Peer-reviewed cardiology study (Am J Vet Res 2024 Jan 2:1-10, PMID 38154250) establishing Borzoi-specific echocardiographic reference intervals and reporting DCM and mild MMVD at similar frequencies in clinically healthy adult Borzoi, supporting echocardiographic screening for DCM.",
     publisher: "American Journal of Veterinary Research / PubMed"
   },
-  "pmc-zeng-2014-sod1-dm-breeds": {
+"pmc-zeng-2014-sod1-dm-breeds": {
     id: "pmc-zeng-2014-sod1-dm-breeds",
     name: "Breed Distribution of SOD1 Alleles Previously Associated with Canine Degenerative Myelopathy (JVIM 2014)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4238831/",
     type: "scientific",
     publishedOn: null,
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "Peer-reviewed multi-breed genetic survey (J Vet Intern Med 2014, PMC4238831) reporting SOD1:c.118G>A genotypes across 787 tested Borzoi (548 G/G, 209 G/A, 30 A/A; mutant A allele frequency 0.17).",
     publisher: "Journal of Veterinary Internal Medicine / National Library of Medicine (PMC)"
   },
-  "pmc-grahn-2006-borzoi-retinopathy": {
+"pmc-grahn-2006-borzoi-retinopathy": {
     id: "pmc-grahn-2006-borzoi-retinopathy",
     name: "Diagnostic Ophthalmology: Multi-focal chorioretinopathy of Borzoi dogs (Canadian Veterinary Journal / PMC1482450)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC1482450/",
     type: "scientific",
     publishedOn: null,
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "Peer-reviewed veterinary ophthalmology report (PMC1482450, citing Storey, Grahn, and Alcorn, Vet Ophthalmol 2005;8:337-347) detailing multifocal chorioretinopathy ('Borzoi retinopathy') and confirming it is distinct from Progressive Retinal Atrophy.",
     publisher: "Canadian Veterinary Journal / National Library of Medicine (PMC)"
   },
-  "pubmed-conaway-1985-borzoi-lymphocytic-thyroiditis": {
+"pubmed-conaway-1985-borzoi-lymphocytic-thyroiditis": {
     id: "pubmed-conaway-1985-borzoi-lymphocytic-thyroiditis",
     name: "The familial occurrence of lymphocytic thyroiditis in borzoi dogs (Am J Med Genet 1985)",
     url: "https://pubmed.ncbi.nlm.nih.gov/3840332/",
     type: "scientific",
     publishedOn: null,
-    accessedOn: "2026-11-26",
-    note: "Peer-reviewed six-year clinical and pedigree study across four generations of Borzoi dogs (PMID 3840332) documenting the familial occurrence of autoimmune lymphocytic thyroiditis causing primary hypothyroidism.",
+    accessedOn: "2026-12-11",
+    note: "Peer-reviewed six-year clinical and pedigree study across three successive generations of an inbred group of Borzoi dogs (PMID 3840332) documenting the familial occurrence of autoimmune lymphocytic thyroiditis causing primary hypothyroidism.",
     publisher: "American Journal of Medical Genetics / PubMed"
   },
-  "wikimedia-borzoi-white-grey-2-canarian": {
+"wikimedia-borzoi-white-grey-2-canarian": {
     id: "wikimedia-borzoi-white-grey-2-canarian",
     name: "Wikimedia Commons - File:Borzoi white & grey 2.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Borzoi_white_%26_grey_2.jpg",
     type: "other",
     publishedOn: "2020-08-24",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "High-resolution photograph (1708 x 1471 px) of an adult white-and-grey male Borzoi by Canarian (EXIF capture date 2020-08-23 on Sony DSLR-A350, uploaded 2020-08-24). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-borzoi-red-white-canarian": {
+"wikimedia-borzoi-red-white-canarian": {
     id: "wikimedia-borzoi-red-white-canarian",
     name: "Wikimedia Commons - File:Borzoi red & white.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Borzoi_red_%26_white.jpg",
     type: "other",
     publishedOn: "2020-08-24",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "High-resolution photograph (1950 x 1699 px) of an adult red-and-white female Borzoi by Canarian (EXIF capture date 2020-08-23 on Sony DSLR-A350, uploaded 2020-08-24). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
@@ -31148,6 +31148,396 @@ export const sources = defineSources({
     publishedOn: "2018-10-26",
     accessedOn: "2026-12-11",
     note: "High-resolution photograph (3424 x 3238 px) of a black-masked Dogue de Bordeaux originally published on Pixabay under CC0 1.0 Universal (EXIF capture date 2015-05-30 on Canon EOS 600D, uploaded to Commons 2018-10-26, Pixabay CC0 verified by reviewer Leoboudv on 2019-02-19).",
+    publisher: "Wikimedia Commons"
+  },
+  "akc-poodle-standard-breed-profile": {
+    id: "akc-poodle-standard-breed-profile",
+    name: "American Kennel Club - Poodle (Standard) Dog Breed Information",
+    url: "https://www.akc.org/dog-breeds/poodle-standard/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-11",
+    note: "Official AKC breed profile for Standard Poodle (Non-Sporting Group), documenting height (over 15 in), weight (60-70 lb male, 40-50 lb female), life expectancy (10-18 years), coat care, temperament, and sports versatility.",
+    publisher: "American Kennel Club"
+  },
+  "pmc-pedersen-2015-poodle-autoimmune-bottleneck": {
+    id: "pmc-pedersen-2015-poodle-autoimmune-bottleneck",
+    name: "The effect of genetic bottlenecks and inbreeding on the incidence of two major autoimmune diseases in standard poodles, sebaceous adenitis and Addison's disease (Canine Genetics and Epidemiology 2015)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4579369/",
+    type: "scientific",
+    publishedOn: "2015-08-27",
+    accessedOn: "2026-12-11",
+    note: "Peer-reviewed study by Pedersen, Brucker, Tessier, Liu, Penedo, Hughes, Oberbauer, and Sacks (Canine Genet Epidemiol 2015;2:14, PMC4579369) showing that a mid-20th-century genetic bottleneck in Standard Poodles concentrated ancestral risk factors for both sebaceous adenitis and Addison's disease.",
+    publisher: "Canine Genetics and Epidemiology / National Library of Medicine (PMC)"
+  },
+  "vdw-deutscher-wachtelhund-official-standard": {
+    id: "vdw-deutscher-wachtelhund-official-standard",
+    name: "Verein für Deutsche Wachtelhunde (VDW) - Anhang A: Standard Deutscher Wachtelhund (FCI No. 104)",
+    url: "https://www.wachtelhund.de/wp-content/uploads/2025/07/vdw-pruefungsordnung_AnhangA_Rassestandard.pdf",
+    type: "official_breed_standard",
+    publishedOn: "2025-07-01",
+    accessedOn: "2026-12-11",
+    note: "Official German parent-club breed standard (Appendix A to VDW Prüfungsordnung, July 2025; aligned with FCI Standard No. 104). Establishes proportions (body length:height 1.2:1, chest depth:height 0.5:1, muzzle:skull 1:1), height (males 48-54 cm, females 45-52 cm), weight (18-25 kg, females slightly lighter), flat moderately broad skull, minimal stop, large dark nose (Roman nose prized), complete 42-tooth scissor bite (level tolerated; over-/undershot/wry bite disqualifying), dark medium-brown tight-lidded eyes (entropion/ectropion disqualifying), flat broad nose-length ears (narrow ear canals predisposing to otitis faulted), strong wavy/curly/flat coat with dense undercoat, two colour varieties (solid brown/red and brown/red roan including parti and tiger; black coat disqualifying; dermatitis/atopy severe fault), and spoon-shaped tight feet.",
+    publisher: "Verein für Deutsche Wachtelhunde e.V."
+  },
+  "fci-german-spaniel-nomenclature": {
+    id: "fci-german-spaniel-nomenclature",
+    name: "FCI - Deutscher Wachtelhund (German Spaniel) Breed Nomenclature (No. 104)",
+    url: "https://www.fci.be/en/nomenclature/GERMAN-SPANIEL-104.html",
+    type: "official_breed_standard",
+    publishedOn: "1999-03-12",
+    accessedOn: "2026-12-11",
+    note: "Official FCI breed nomenclature record confirming Germany as country of origin, Group 8 Section 2 Flushing Dogs classification subject to a working trial, definitive acceptance date (1954-12-03), official authentic German language, valid official standard date (1996-07-24), German and English publication date (1999-03-12), and official multilingual names (Deutscher Wachtelhund, German Spaniel, Chien d'Oysel Allemand, Perdiguero Alemán).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "vdw-zuchtbestimmungen-2018": {
+    id: "vdw-zuchtbestimmungen-2018",
+    name: "Verein für Deutsche Wachtelhunde e.V. (VDW) - Zuchtbestimmungen (Breeding Regulations)",
+    url: "https://www.wachtelhund.de/wp-content/uploads/2014/03/zuchtbestimmungen-2018.pdf",
+    type: "breed_club",
+    publishedOn: "2018-01-01",
+    accessedOn: "2026-12-11",
+    note: "Official VDW breeding regulations (club founded 1903) detailing separate breeding of the two colour lines (Braune and Braunschimmel) to prevent inbreeding depression, mandatory radiographic HD screening (grades A, B, or C; HD breeding value <115, parental average <=105 Brown / <=100 Brown Roan), mandatory radiographic ED screening since birth year 2010 (ED-free or ED 1 only; ED 2/3 excluded), mandatory 30% litter X-ray compliance quota (18-36 months), strict epilepsy breeding bans (affected dog or >=2 affected among parents/full siblings/direct offspring), mandatory hunting aptitude & gunshot steadiness tests, minimum breeding age 15 months (females max age 8), and stud mating limits (max 3/year).",
+    publisher: "Verein für Deutsche Wachtelhunde e.V."
+  },
+  "vdw-gesundheitsumfrage-2014": {
+    id: "vdw-gesundheitsumfrage-2014",
+    name: "Verein für Deutsche Wachtelhunde (VDW) - Bericht zur Gesundheitsumfrage 2014 (Adolph & Schlecht, 2016)",
+    url: "https://www.wachtelhund.de/wp-content/uploads/2024/04/gesundheitsumfrage-2014.pdf",
+    type: "breed_club",
+    publishedOn: "2016-05-01",
+    accessedOn: "2026-12-11",
+    note: "Comprehensive VDW German health survey (n = 2,143 usable responses across 2001–2009 birth cohorts; 42.8% response rate; published May 2016) documenting 90% owner re-acquisition satisfaction and quantifying primary clinical problems: ear problems (28.4%, n=608), skin changes (12.6%, n=271), eye problems (10.9%, n=233), claw problems (10.5%, n=225), skin allergies (10.3%, n=220), cancers/mammary tumours (n=256), food intolerance (n=123), epilepsy (2.8%, n=61), and elbow surgeries (n=66, including ~15 estimated IOCH / incomplete ossification of the humeral condyle cases).",
+    publisher: "Verein für Deutsche Wachtelhunde e.V. / Gesellschaft für kynologische Forschung"
+  },
+  "scc-chien-doysel-allemand-profile": {
+    id: "scc-chien-doysel-allemand-profile",
+    name: "Société Centrale Canine (SCC) - Chien d'oysel allemand (Deutscher Wachtelhund) Fiche de Race",
+    url: "https://www.centrale-canine.fr/le-chien-de-race/chien-doysel-allemand",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-11",
+    note: "Official French Kennel Club (SCC) breed profile confirming height (48-54 cm males, 45-52 cm females), weight (18-25 kg), early stud-book founders ('Lord Augusta 1834 L' from Staufenberg, Upper Bavaria, and roan founder bitch 'Baby auf der Schanze 1838 L'), Rudolf Frieß's separate Brown vs. Roan colour-line breeding strategy, versatile flushing/water/blood-tracking/retrieving utilization without pointing selection, firm upbringing and space/exercise requirements, and ear-monitoring guidance.",
+    publisher: "Société Centrale Canine"
+  },
+  "skk-wachtelhund-profile": {
+    id: "skk-wachtelhund-profile",
+    name: "Svenska Kennelklubben (SKK) - Wachtelhund Rasprofil",
+    url: "https://www.skk.se/hundraser/wachtelhund/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-11",
+    note: "Official Swedish Kennel Club (SKK) breed profile confirming German origin (in Sweden since 1940s), height (48-54 cm males, 45-52 cm females), weight (18-25 kg), short-driving woodland hunting (5-30 min drives on hoofed game and wild boar), wounded-game tracking, bird retrieving, strong water passion, unsuitability solely as a companion pet (active hunters only), calm friendly indoor nature vs. strong-willed forest drive, minimal grooming (occasional interdigital trimming), and active health programs for HD, ED, and eyes alongside ear infections and allergies.",
+    publisher: "Svenska Kennelklubben"
+  },
+  "akc-deutscher-wachtelhund-profile": {
+    id: "akc-deutscher-wachtelhund-profile",
+    name: "American Kennel Club - Deutscher Wachtelhund Dog Breed Information",
+    url: "https://www.akc.org/dog-breeds/deutscher-wachtelhund/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-11",
+    note: "Official AKC breed profile (Foundation Stock Service since October 2011, Sporting Group designation) documenting pronunciation ('Doy-cher Walk-tel-hund'), life expectancy (12-14 years), 1719 Stöber historical roots, 1903 German registry founding, Rudolf Frieß's 11 geographically separated foundation dogs, 40-hour-old blood-tracking endurance, vocalizing on fresh trail, water/waterfowl passion, weekly grooming, regular nail/ear/dental upkeep, and US measurements (18-21 in, 40-55 lb).",
+    publisher: "American Kennel Club"
+  },
+  "pmc-inal-gultekin-2012-wachtelhund-pfkm": {
+    id: "pmc-inal-gultekin-2012-wachtelhund-pfkm",
+    name: "Missense mutation in PFKM associated with muscle-type phosphofructokinase deficiency in the Wachtelhund dog (Molecular and Cellular Probes 2012)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3485442/",
+    type: "scientific",
+    publishedOn: "2012-03-16",
+    accessedOn: "2026-12-11",
+    note: "Peer-reviewed University of Pennsylvania / Swedish University of Agricultural Sciences genetics study by Inal Gultekin, Raj, Lehman, Hillström, and Giger (Mol Cell Probes. 2012 Dec;26(6):243-247, Epub 2012-03-16, PMID 22446493, PMC3485442) identifying a breed-specific autosomal-recessive missense mutation in PFKM (c.550C>T; p.Arg184Trp) causing muscle-type phosphofructokinase (PFK) deficiency (intermittent hemolytic anemia crises and exertional myopathy) in Wachtelhunds—distinct from the English Springer/American Cocker Spaniel nonsense mutation—and providing a diagnostic DNA screening assay.",
+    publisher: "Molecular and Cellular Probes / National Library of Medicine (PMC)"
+  },
+  "wikimedia-german-spaniel-canarian": {
+    id: "wikimedia-german-spaniel-canarian",
+    name: "Wikimedia Commons - File:German Spaniel.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:German_Spaniel.jpg",
+    type: "other",
+    publishedOn: "2018-01-29",
+    accessedOn: "2026-12-11",
+    note: "High-resolution photograph (2084 x 1520 px) of an adult solid brown female German Spaniel (Deutscher Wachtelhund) by Canarian (EXIF capture date 2017-12-09 on Sony DSLR-A350, uploaded 2018-01-29). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-wachtelhund-braunschimmel-arand": {
+    id: "wikimedia-wachtelhund-braunschimmel-arand",
+    name: "Wikimedia Commons - File:Deutscher Wachtelhund, Braunschimmel ,FCI-Standard Nr. 104.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Deutscher_Wachtelhund,_Braunschimmel_,FCI-Standard_Nr._104.jpg",
+    type: "other",
+    publishedOn: "2026-10-08",
+    accessedOn: "2026-12-11",
+    note: "High-resolution photograph (2048 x 1618 px) of an adult brown-roan (Braunschimmel) Deutscher Wachtelhund by Barbara Arand (Nadar13a; captured 2026-10-07, uploaded 2026-10-08). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-viiriaiskoi1-canarian": {
+    id: "wikimedia-viiriaiskoi1-canarian",
+    name: "Wikimedia Commons - File:Viiriäiskoi1.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Viiri%C3%A4iskoi1.jpg",
+    type: "other",
+    publishedOn: "2021-12-22",
+    accessedOn: "2026-12-11",
+    note: "High-resolution photograph (2239 x 1794 px) of an adult German Spaniel (Deutscher Wachtelhund) by Canarian (EXIF capture date 2021-12-18 on Canon EOS 1100D, uploaded 2021-12-22). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "fci-tosa-official-standard": {
+    id: "fci-tosa-official-standard",
+    name: "FCI - Tosa Official Breed Standard No. 260",
+    url: "https://www.fci.be/Nomenclature/Standards/260g02-en.pdf",
+    type: "official_breed_standard",
+    publishedOn: "1997-12-09",
+    accessedOn: "2026-12-11",
+    note: "Official authentic English FCI Standard No. 260 (valid official standard and publication date 1997-12-09). Covers Japanese origin (14th-century dog-fighting background; Shikoku-ken crossed sequentially with Bulldogs [1872], Mastiffs [1874], German Pointers [1876], Great Danes [1924], plus St. Bernards and Bull Terriers), Group 2 Section 2.1 Molossoid breeds Mastiff Type without working trial, formerly fighting dog / nowadays watchdog utilization, stately large robust build, patient/composed/bold/courageous temperament, broad skull with rather abrupt stop, large black nose, straight moderately long square muzzle, strong scissor bite (slightly over-/undershot faulted; extremely over-/undershot disqualifying), small dark brown dignified eyes, small thin high-set cheek-hugging drop ears, muscular neck with dewlap, high withers, level back, deep broad chest, well-drawn-up belly, thick-rooted tapering tail to hocks, tightly closed dark-nailed feet, short hard dense coat (red, fawn, apricot, black, brindle; slight white on chest/feet permitted), and minimum height at withers (males 60 cm, females 55 cm; no upper height limit or weight published).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "fci-tosa-nomenclature": {
+    id: "fci-tosa-nomenclature",
+    name: "FCI - Tosa Breed Nomenclature (No. 260)",
+    url: "https://www.fci.be/en/nomenclature/TOSA-260.html",
+    type: "official_breed_standard",
+    publishedOn: "1997-12-09",
+    accessedOn: "2026-12-11",
+    note: "Official FCI breed nomenclature record confirming Japan as country of origin, Group 2 Section 2 (Subsection Mastiff type) classification without working trial, definitive acceptance date (1964-04-01), official authentic English language, valid official standard date (1997-12-09), and official name TOSA across all four FCI languages.",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "jkc-tosa-breed-standard": {
+    id: "jkc-tosa-breed-standard",
+    name: "Japan Kennel Club (JKC) - Tosa (FCI Standard No. 260)",
+    url: "https://www.jkc.or.jp/breeds/tosa/",
+    type: "official_breed_standard",
+    publishedOn: "2025-03-04",
+    accessedOn: "2026-12-11",
+    note: "Official country-of-origin Japan Kennel Club breed page (updated March 4, 2025; FCI Standard No. 260) confirming Japanese origin, historical crossing of Shikoku-ken with Western breeds (Bulldog 1872, Mastiff 1874, German Pointer 1876, Great Dane 1924, plus St. Bernard and Bull Terrier), alternate name Japanese Mastiff, patient/composed/bold/courageous temperament, red/fawn/apricot/black/brindle colours with slight white chest/foot markings allowed, and minimum withers height (60 cm males, 55 cm females).",
+    publisher: "Japan Kennel Club"
+  },
+  "akc-tosa-breed-profile": {
+    id: "akc-tosa-breed-profile",
+    name: "American Kennel Club - Tosa Dog Breed Information",
+    url: "https://www.akc.org/dog-breeds/tosa/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-11",
+    note: "Official AKC breed profile (Foundation Stock Service since 1997; Companion Events eligible since January 1, 2010; assigned Working Group designation) documenting largest Japanese dog breed status, alternate names (Tosa Ken, Tosa Dog, Tosa Token, Tosa Inu, Japanese Fighting Dog, Japanese Mastiff), weight (100-200 pounds), life expectancy (10-12 years), WWII near-extinction, ceremonial regalia tradition, slow maturation (up to 4 years to reach prime), quiet/tranquil/obedient family devotion vs. aloofness toward strangers and watchfulness/potential aggression toward other dogs, positive-reinforcement training, minimal coat grooming, regular nail/ear/dental checks, and overweight prevention.",
+    publisher: "American Kennel Club"
+  },
+  "scc-tosa-profile": {
+    id: "scc-tosa-profile",
+    name: "Société Centrale Canine (SCC) - Tosa (Tosa Inu) Fiche de Race",
+    url: "https://www.centrale-canine.fr/le-chien-de-race/tosa",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-11",
+    note: "Official French Kennel Club (SCC) breed profile confirming minimum height (60 cm males, 55 cm females), short hard dense coat, patient/calm/courageous character devoted to owners yet wary of strangers, need for firm upbringing, and need for space and exercise.",
+    publisher: "Société Centrale Canine"
+  },
+  "skk-tosa-profile": {
+    id: "skk-tosa-profile",
+    name: "Svenska Kennelklubben (SKK) - Tosa Rasprofil",
+    url: "https://www.skk.se/hundraser/tosa/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-11",
+    note: "Official Swedish Kennel Club (SKK) breed profile confirming Shikoku/Tosa region origin, minimum height (60 cm males, 55 cm females), minimal short-coat care, strong guarding and territorial independence, unsuitability for first-time owners (demands responsible experienced handler), and explicit note that very small Swedish numbers preclude definitive breed-wide health statistics.",
+    publisher: "Svenska Kennelklubben"
+  },
+  "pubmed-matsuu-2004-tosa-babesia-gibsoni": {
+    id: "pubmed-matsuu-2004-tosa-babesia-gibsoni",
+    name: "Incidence of canine Babesia gibsoni infection and subclinical infection among Tosa dogs in Aomori Prefecture, Japan (J Vet Med Sci 2004)",
+    url: "https://pubmed.ncbi.nlm.nih.gov/15353837/",
+    type: "scientific",
+    publishedOn: "2004-08-01",
+    accessedOn: "2026-12-11",
+    note: "Peer-reviewed Kitasato University veterinary epidemiology study by Matsuu, Kawabe, Koshida, Ikadai, Okano, and Higuchi (J Vet Med Sci. 2004 Aug;66(8):893-897, PMID 15353837) investigating Babesia gibsoni in 141 Tosa dogs in Aomori Prefecture, Japan—finding 29.8% (42/141) PCR-positive overall (47.1% [41/87] among dogs with dog-fighting histories vs. 1.9% [1/54] without), demonstrating direct bite-wound transmission and chronic immune-mediated thrombocytopenia/anemia risk in subclinically infected dogs.",
+    publisher: "Journal of Veterinary Medical Science / PubMed"
+  },
+  "pmc-bell-2021-mastiff-breed-mortality": {
+    id: "pmc-bell-2021-mastiff-breed-mortality",
+    name: "Mastiff breed mortality: A study of owner experience, dog age and longevity (Veterinary and Animal Science 2021)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8379649/",
+    type: "scientific",
+    publishedOn: "2021-08-14",
+    accessedOn: "2026-12-11",
+    note: "Peer-reviewed global Mastiff mortality study by Bell and Hesketh (Vet Anim Sci. 2021 Aug 14;13:100194, PMID 34458644, PMC8379649) surveying 1,036 deceased Mastiff-group dogs (listing Japanese Mastiff / Tosa Inu among the 19 Mastiff breeds worldwide and noting UK Dangerous Dogs Act 1991 restriction), identifying leading Mastiff-group mortality causes across the cohort as cancer (47%, notably osteosarcoma), old age (16%), cardiac problems (8%), and gastric dilatation-volvulus/bloat (7%).",
+    publisher: "Veterinary and Animal Science / National Library of Medicine (PMC)"
+  },
+  "wikimedia-red-tosa-canarian": {
+    id: "wikimedia-red-tosa-canarian",
+    name: "Wikimedia Commons - File:Red Tosa.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Red_Tosa.jpg",
+    type: "other",
+    publishedOn: "2018-01-29",
+    accessedOn: "2026-12-11",
+    note: "High-resolution photograph (2087 x 1699 px) of an adult red male Tosa (Japanese Mastiff) by Canarian (EXIF capture date 2017-12-09 on Sony DSLR-A350, uploaded 2018-01-29). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-red-tosa-2-canarian": {
+    id: "wikimedia-red-tosa-2-canarian",
+    name: "Wikimedia Commons - File:Red Tosa 2.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Red_Tosa_2.jpg",
+    type: "other",
+    publishedOn: "2018-01-29",
+    accessedOn: "2026-12-11",
+    note: "High-resolution photograph (2422 x 1901 px) of an adult red male Tosa (Japanese Mastiff) by Canarian (EXIF capture date 2017-12-09 on Sony DSLR-A350, uploaded 2018-01-29). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-brindle-tosa-canarian": {
+    id: "wikimedia-brindle-tosa-canarian",
+    name: "Wikimedia Commons - File:Brindle Tosa.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Brindle_Tosa.jpg",
+    type: "other",
+    publishedOn: "2018-01-29",
+    accessedOn: "2026-12-11",
+    note: "High-resolution photograph (2357 x 1760 px) of an adult brindle male Tosa (Japanese Mastiff) by Canarian (EXIF capture date 2017-12-09 on Sony DSLR-A350, uploaded 2018-01-29). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "pmc-obrien-2020-kelpie-acsl5-ilm": {
+    id: "pmc-obrien-2020-kelpie-acsl5-ilm",
+    name: "A large deletion on CFA28 omitting ACSL5 gene is associated with intestinal lipid malabsorption in the Australian Kelpie dog breed (Scientific Reports 2020)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7589484/",
+    type: "scientific",
+    publishedOn: "2020-10-26",
+    accessedOn: "2026-12-11",
+    note: "Peer-reviewed University of Sydney study by O'Brien, Beijerink, Sansom, Thornton, Chew, and Wade (Sci Rep 2020 Oct 26;10(1):18223, PMID 33106515, PMC7589484) identifying a 103.3 kb autosomal-recessive deletion on CFA28 omitting the ACSL5 gene (and disrupting ZDHHC6) as the cause of intestinal lipid malabsorption (ILM) in Australian Kelpies, characterized by stunted juvenile growth, steatorrhoea, abdominal distension, and wiry coat, with a diagnostic PCR DNA test.",
+    publisher: "Scientific Reports / National Library of Medicine (PMC)"
+  },
+  "fci-giant-schnauzer-official-standard": {
+    id: "fci-giant-schnauzer-official-standard",
+    name: "FCI - Riesenschnauzer (Giant Schnauzer) Official Breed Standard No. 181",
+    url: "https://www.fci.be/Nomenclature/Standards/181g02-en.pdf",
+    type: "official_breed_standard",
+    publishedOn: "2021-06-10",
+    accessedOn: "2026-12-11",
+    note: "Official English FCI Standard No. 181 (valid official standard dated 2021-05-25, published 2021-06-10; translated by Mrs. C. Seidler; official authentic language DE). Covers Southern German cattle-droving origin (stud-book registration since 1913; recognized as working dog in 1925), Group 2 Section 1 Pinscher and Schnauzer type with working trial, square powerful stocky build (height ~ body length; head length = half topline), complete 42-tooth scissor bite (pincer fault; over-/undershot/wry mouth disqualifying), dark oval close-lidded eyes, high-set V-shaped drop ears, natural sabre/sickle tail, short round cat feet with dark nails, wiry harsh dense double coat with beard and bushy eyebrows, three official colour varieties (pure black with black undercoat, pepper and salt with dark mask, and black/silver with specific markings), height at withers (60-70 cm for dogs and bitches; >4 cm deviation disqualifying), and weight (35-47 kg for dogs and bitches).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "fci-giant-schnauzer-nomenclature": {
+    id: "fci-giant-schnauzer-nomenclature",
+    name: "FCI - Riesenschnauzer (Giant Schnauzer) Breed Nomenclature (No. 181)",
+    url: "https://www.fci.be/en/nomenclature/GIANT-SCHNAUZER-181.html",
+    type: "official_breed_standard",
+    publishedOn: "2021-06-10",
+    accessedOn: "2026-12-11",
+    note: "Official FCI breed nomenclature record confirming Germany as country of origin, Group 2 Section 1 (Subsection Schnauzer) classification subject to a working trial, definitive acceptance date (1955-07-11), official authentic German language, valid official standard date (2021-05-25), publication date (2021-06-10), three CACIB colour varieties (pepper and salt, pure black with black undercoat, black and silver), and official multilingual names (Riesenschnauzer, Giant Schnauzer, Schnauzer Géant, Schnauzer Gigante).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "rkc-giant-schnauzer-breed-standard": {
+    id: "rkc-giant-schnauzer-breed-standard",
+    name: "The Royal Kennel Club - Giant Schnauzer Breed Standard",
+    url: "https://www.royalkennelclub.com/breed-standards/working/giant-schnauzer/",
+    type: "official_breed_standard",
+    publishedOn: "2026-04-01",
+    accessedOn: "2026-12-11",
+    note: "Official Royal Kennel Club breed standard (Working Group, updated April 1, 2026) confirming square robust sinewy build, 1:2 head-to-back ratio, complete scissor bite, harsh wiry double coat, three accepted colours (pure black, pepper and salt, black and silver), and first-stated metric height (dogs 65-70 cm, bitches 60-65 cm).",
+    publisher: "The Royal Kennel Club"
+  },
+  "rkc-giant-schnauzer-breed-profile": {
+    id: "rkc-giant-schnauzer-breed-profile",
+    name: "The Royal Kennel Club - Giant Schnauzer Breeds A to Z",
+    url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/giant-schnauzer/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-11",
+    note: "Official Royal Kennel Club Breeds A to Z profile confirming historical name 'Munich Schnauzer' (developed around Munich from Standard Schnauzer crossed with Rottweiler, Great Dane, sheepdogs, and possibly Bouvier), transition from cattle droving to city guarding/police/tracking work, >2 hours daily exercise, large house and large garden, daily grooming, low/non-shedding wiry coat ('Sheds: No'), over 12 years lifespan, Breed Watch Category 1, Colour Watch Category 0, Good Practice pre-breeding tests (genetic diversity, BVA/RKC Elbow Dysplasia, BVA/RKC Hip Dysplasia, prcd-PRA DNA), and Best Practice tests (Dilated Cardiomyopathy [DCM], PRA5, BVA/KC/ISDS Eye Scheme including litter screening, and Hyperuricosuria [HUU]).",
+    publisher: "The Royal Kennel Club"
+  },
+  "akc-giant-schnauzer-breed-profile": {
+    id: "akc-giant-schnauzer-breed-profile",
+    name: "American Kennel Club - Giant Schnauzer Dog Breed Information",
+    url: "https://www.akc.org/dog-breeds/giant-schnauzer/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-11",
+    note: "Official AKC breed profile (Working Group, recognized 1930) documenting Württemberg and Bavarian Alpine cattle-droving history, pre-WWI Berlin police-dog recognition, life expectancy (10-13 years), high-energy up-tempo exercise needs (running, hiking, swimming, skijoring, carting, herding, agility, obedience), strong territorial loyalty unsuitable for casual owners or being ignored in a yard, weekly brushing plus regular stripping/clipping, ear and dental care, and national breed club recommended tests (Hip, Elbow, Ophthalmologist, Thyroid).",
+    publisher: "American Kennel Club"
+  },
+  "gsca-giant-schnauzer-health-statement-2022": {
+    id: "gsca-giant-schnauzer-health-statement-2022",
+    name: "Giant Schnauzer Club of America (GSCA) - Official Health Statement (2022)",
+    url: "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2023/05/25082936/Giant-Schnauzer-Health-Statement-November-2022-.pdf",
+    type: "breed_club",
+    publishedOn: "2022-11-09",
+    accessedOn: "2026-12-11",
+    note: "Official AKC parent breed club (GSCA, founded 1962) health statement approved November 9, 2022 detailing CHIC required pre-breeding tests (OFA or PennHIP Hip Dysplasia, OFA Elbow Dysplasia, board-certified ophthalmologist Eye Examination, and OFA approved-laboratory Hypothyroidism panel) plus strongly recommended optional CHIC tests (board-certified cardiologist Cardiac Evaluation via auscultation or preferred echocardiogram, and genetic DNA tests for prcd-PRA and Dilated Cardiomyopathy [DCM]).",
+    publisher: "Giant Schnauzer Club of America, Inc."
+  },
+  "skk-riesenschnauzer-profile": {
+    id: "skk-riesenschnauzer-profile",
+    name: "Svenska Kennelklubben (SKK) - Riesenschnauzer Rasprofil",
+    url: "https://www.skk.se/hundraser/riesenschnauzer-svart/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-11",
+    note: "Official Swedish Kennel Club (SKK) breed profile confirming German origin (still used as police and military dog), height (60-70 cm), weight (35-47 kg), three FCI colours (black, pepper and salt, black and silver), working-dog tracking/search/guard/rescue aptitude, hand-stripping/trimming 3-4 times per year (noting clipping can alter coat quality and colour), strong willpower needing consistent upbringing, and documented health issues including hip dysplasia (HD) and hypothyroidism.",
+    publisher: "Svenska Kennelklubben"
+  },
+  "scc-schnauzer-geant-profile": {
+    id: "scc-schnauzer-geant-profile",
+    name: "Société Centrale Canine (SCC) - Schnauzer géant (Riesenschnauzer) Fiche de Race",
+    url: "https://www.centrale-canine.fr/le-chien-de-race/schnauzer-geant",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-11",
+    note: "Official French Kennel Club (SCC) breed profile confirming Bavarian origin, 'Schnauze' (muzzle) etymology, height (60-70 cm), weight (35-47 kg), harsh wire coat, intelligent non-submissive temperament requiring firm, fair partnership without brutality or unfair reprimands, and two-meal feeding guidance.",
+    publisher: "Société Centrale Canine"
+  },
+  "pmc-aupperle-lellbach-2023-giant-schnauzer-kitlg-dscc": {
+    id: "pmc-aupperle-lellbach-2023-giant-schnauzer-kitlg-dscc",
+    name: "KITLG Copy Number Germline Variations in Schnauzer Breeds and Their Relevance in Digital Squamous Cell Carcinoma in Black Giant Schnauzers (Veterinary Sciences 2023)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9966798/",
+    type: "scientific",
+    publishedOn: "2023-02-11",
+    accessedOn: "2026-12-11",
+    note: "Peer-reviewed German genetics study by Aupperle-Lellbach, Heidrich, Kehl, Conrad, Brockmann, Törner, Beitzinger, and Müller (Vet Sci. 2023 Feb 11;10(2):147, PMID 36851451, PMC9966798) demonstrating strong predisposition of black Giant Schnauzers to digital/subungual squamous cell carcinoma (dSCC; citing Canadian OR 56.7), typically presenting around mean age 10 on forelimb digits mimicking nail-bed inflammation, and proving significantly higher germline KITLG copy number variation (CNV) in black Giant Schnauzers with dSCC vs. controls (p = 0.02; CNV >5.8 significantly increased risk, <4.7 reduced risk).",
+    publisher: "Veterinary Sciences / National Library of Medicine (PMC)"
+  },
+  "pubmed-leach-2022-schnauzer-rbm20-dcm": {
+    id: "pubmed-leach-2022-schnauzer-rbm20-dcm",
+    name: "Prevalence, geographic distribution, and impact on lifespan of a dilated cardiomyopathy-associated RNA-binding motif protein 20 variant in genotyped dogs (Journal of Veterinary Cardiology 2022)",
+    url: "https://pubmed.ncbi.nlm.nih.gov/34144877/",
+    type: "scientific",
+    publishedOn: "2021-05-21",
+    accessedOn: "2026-12-11",
+    note: "Peer-reviewed University of Missouri genetics study by Leach, Briggs, Hansen, and Johnson (J Vet Cardiol. 2022 Apr;40:119-125, Epub 2021-05-21, PMID 34144877) genotyping 2,136 dogs (including 266 Giant Schnauzers and 1,834 Standard Schnauzers) for the autosomal-recessive 22-bp deletion in RBM20—detecting the variant exclusively in Standard and Giant Schnauzers, with 9.8% (26/266) Giant Schnauzers variant-positive (8.6% [23] heterozygous carriers and 1.1% [3] homozygous affected, all three homozygous Giant Schnauzers confirmed with early-onset dilated cardiomyopathy [DCM] and premature death).",
+    publisher: "Journal of Veterinary Cardiology / PubMed"
+  },
+  "pmc-hitti-2019-giant-schnauzer-necap1-pra5": {
+    id: "pmc-hitti-2019-giant-schnauzer-necap1-pra5",
+    name: "Whole Genome Sequencing of Giant Schnauzer Dogs with Progressive Retinal Atrophy Establishes NECAP1 as a Novel Candidate Gene for Retinal Degeneration (Genes 2019)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6562617/",
+    type: "scientific",
+    publishedOn: "2019-05-21",
+    accessedOn: "2026-12-11",
+    note: "Peer-reviewed Animal Health Trust / University of Cambridge / University of Bern / University of Helsinki study by Hitti, Oliver, Schofield, Bauer, Kaukonen, Forman, Leeb, Lohi, Burmeister, Sargan, and Mellersh (Genes (Basel). 2019 May 21;10(5):385, PMID 31117272, PMC6562617) identifying an autosomal-recessive missense variant in NECAP1 (c.544G>A; p.Gly182Arg; designated PRA5) causing adult-onset progressive retinal atrophy (~4 years of age) in Giant Schnauzers (allele frequency 0.015 across 322 Giant Schnauzers excluding proband family), enabling diagnostic DNA testing.",
+    publisher: "Genes (Basel) / National Library of Medicine (PMC)"
+  },
+  "wikimedia-riesenschnauzer-black-canarian": {
+    id: "wikimedia-riesenschnauzer-black-canarian",
+    name: "Wikimedia Commons - File:RiesenSchnauzer-black.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:RiesenSchnauzer-black.jpg",
+    type: "other",
+    publishedOn: "2021-08-01",
+    accessedOn: "2026-12-11",
+    note: "High-resolution photograph (1354 x 1604 px) of an adult pure black male Giant Schnauzer (Riesenschnauzer) by Canarian (EXIF capture date and upload date 2021-08-01). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-riesen-pepper-salt3-canarian": {
+    id: "wikimedia-riesen-pepper-salt3-canarian",
+    name: "Wikimedia Commons - File:Riesen-pepper&salt3.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Riesen-pepper%26salt3.jpg",
+    type: "other",
+    publishedOn: "2019-01-31",
+    accessedOn: "2026-12-11",
+    note: "High-resolution photograph (2017 x 1754 px) of an adult pepper-and-salt male Giant Schnauzer (Riesenschnauzer) by Canarian (EXIF capture date 2018-12-15 on Sony DSLR-A350, uploaded 2019-01-31). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-giantschnauzer-blacksilver1-canarian": {
+    id: "wikimedia-giantschnauzer-blacksilver1-canarian",
+    name: "Wikimedia Commons - File:Giantschnauzerblacksilver1.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Giantschnauzerblacksilver1.jpg",
+    type: "other",
+    publishedOn: "2022-06-26",
+    accessedOn: "2026-12-11",
+    note: "High-resolution photograph (2298 x 1963 px) of an adult black-and-silver Giant Schnauzer (Riesenschnauzer) by Canarian (EXIF capture date and upload date 2022-06-26 on Canon EOS 1100D). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
 });

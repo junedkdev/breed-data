@@ -14,7 +14,7 @@ export const lapponian_herder: Breed = {
   ],
 
   group:
-    "Spitz and primitive types; Section 3 — Nordic Watchdogs and Herders (without working trial; also classified in the Herding group)",
+    "Spitz and Primitive Types — Nordic Watchdogs and Herders (also grouped as Herding Dogs)",
 
   origin: {
     country: "Finland",
@@ -28,7 +28,7 @@ export const lapponian_herder: Breed = {
         "https://commons.wikimedia.org/wiki/File:Lapponian_Herder_black_%26_tan_3.jpg",
       title: "Lapponian Herder black & tan 3.jpg",
       description:
-        "An adult black-and-tan male Lapponian Herder outdoors, displaying its strong-boned elongated build, erect broad-based ears with furry interiors, dark intelligent oval eyes, and weatherproof arctic double coat.",
+        "An outdoor photo of a mature black-and-tan male Lapponian Herder, showing its sturdy elongated body, broad-based erect ears lined with protective fur, dark oval eyes, and dense Arctic double coat.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2020-08-23",
@@ -39,7 +39,7 @@ export const lapponian_herder: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Lapponian_Herder_black_%26_tan_3.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-26"
+      metadataCheckedOn: "2026-12-11"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Lapinporokoira_in_Riga.JPG",
@@ -47,7 +47,7 @@ export const lapponian_herder: Breed = {
         "https://commons.wikimedia.org/wiki/File:Lapinporokoira_in_Riga.JPG",
       title: "Lapinporokoira in Riga.JPG",
       description:
-        "An adult Lapponian Herder photographed in profile at an exhibition in Riga, clearly showing its rectangular 10 percent longer-than-tall outline, muscular hindquarters, dense dark double coat with lighter tan markings, and low-set hairy tail.",
+        "A side-view portrait of an adult Lapponian Herder in Riga, displaying its rectangular 10 percent longer-than-tall outline, strong hindquarters, dark weatherproof double coat with pale tan trim, and low-set bushy tail.",
       creator: "Томасина",
       uploader: "Томасина",
       capturedOn: "2013-11-10",
@@ -58,27 +58,27 @@ export const lapponian_herder: Breed = {
       attribution:
         "Photo by Томасина, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Lapinporokoira_in_Riga.JPG. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-26"
+      metadataCheckedOn: "2026-12-11"
     }
   ],
 
   overview: {
     summary:
-      "An agile, tireless, and vocal medium-sized Arctic reindeer-herding spitz from Finnish Lapland, combining effortless all-day trotting stamina and a self-cleaning weatherproof coat with a calm, docile, and devoted companion nature.",
+      "A nimble, enduring, and vocal medium Arctic reindeer-herding spitz from Finnish Lapland, pairing all-day trotting stamina and a dirt-shedding weatherproof double coat with a calm, cooperative, and loyal family temperament.",
 
     description:
-      "The Lapponian Herder—known in Finland as the Lapinporokoira—is a medium-sized, strongly boned yet never heavy herding spitz shaped for gruelling endurance across sub-arctic tundra and snow. Distinctly rectangular—with body length exceeding height at the withers by roughly 10 percent—it displays clear sexual dimorphism between masculine males and finer, softer-featured females. Its elongated head balances a gently convex skull, marked frontal furrow, and slightly shorter tapering muzzle with tight lips, a strong scissor bite, lively dark oval eyes, and broad-based erect ears densely lined with insulating fur. Unlike many Nordic spitz breeds that curl their tails high over the back, the Lapponian Herder carries a low-set, profusely coated tail hanging downward at rest and extending level or in a loose, sometimes rotating arc when moving. Wrapped in a straight, coarse, dirt- and snow-repelling outer coat over a fine, dense undercoat in shades of black, dark grey, or dark brown accented by lighter head, belly, and leg markings, it moves in an effortless, tireless trot. Vocally enthusiastic when herding yet calm, friendly, and deeply loyal to its household, it excels both on northern reindeer pastures and in modern dog sports.",
+      "The Lapponian Herder—known in Finland as the Lapinporokoira—is a medium, strong-boned yet athletic herding spitz built for long days across sub-arctic tundra and deep snow. Noticeably rectangular, with body length roughly 10 percent greater than shoulder height, it shows clear differences between bolder, masculine males and lighter, softer-featured females. Its elongated head combines a gently arched skull, clear frontal furrow, and slightly shorter tapering muzzle with snug lips, a strong scissor bite, lively dark oval eyes, and broad-based erect ears packed with insulating hair. Unlike most Nordic spitzes that curl their tails tightly over the back, the Lapponian Herder carries a low-set, bushy tail that hangs down at rest and lifts level or in a loose, sometimes rotating motion when trotting. Clad in a straight, coarse outer coat that shrugs off mud and snow over a thick fine undercoat in black, dark grey, or dark brown with paler head, belly, and leg accents, it moves in a smooth, tireless trot. Vocal and energetic on the job yet gentle, steady, and deeply devoted at home, it fits active outdoor owners and dog-sport enthusiasts as naturally as northern reindeer pastures.",
 
     history:
-      "For centuries, the indigenous Sámi people of northern Fennoscandia relied on hardy, bark-herding spitz dogs to gather, move, and guard reindeer across Arctic Lapland. Systematic registration began in Finland during the 1950s, when the longer-coated Finnish Lapphund and the shorter-coated, longer-bodied Lapponian Herder were still grouped under a single breed name. Recognizing that two distinct working reindeer-herding types existed, Finnish authorities formally separated the Lapponian Herder into its own breed on December 10, 1966, followed by definitive international recognition on November 13, 1970. World War II and the rapid adoption of snowmobiles in Lapland during the 1960s caused working numbers to plummet sharply, prompting dedicated rescue breeding by reindeer herders and southern Finnish enthusiasts—with the studbook remaining open to verified working reindeer dogs from northern Lapland to safeguard broad genetic diversity. Registrations rebounded strongly from the mid-1990s onward; today, roughly 3,000 Lapponian Herders live in Finland, where dozens still actively herd reindeer while the majority thrive as versatile sport and companion dogs across the Nordic region and abroad.",
+      "For generations, the indigenous Sámi people of northern Fennoscandia depended on tough, bark-herding spitzes to gather, drive, and watch reindeer across Arctic Lapland. Formal record-keeping started in Finland in the 1950s, when the longer-haired Finnish Lapphund and the sleeker, longer-bodied Lapponian Herder were initially grouped together. Once breeders recognized two distinct working reindeer-herding types, Finland formally separated the Lapponian Herder as an independent breed on December 10, 1966, with permanent international recognition following on November 13, 1970. Wartime losses and the spread of snowmobiles in the 1960s caused working populations to drop sharply, leading reindeer herders and southern Finnish breeders to mount a careful revival—keeping the breed's register open to verified working reindeer dogs from northern Lapland to protect genetic breadth. Numbers recovered steadily from the mid-1990s onward; roughly 3,000 Lapponian Herders live in Finland today, where dozens still herd reindeer while most serve as energetic sport and family dogs across the Nordic countries and beyond.",
 
     originalPurpose:
-      "Herding, moving, and guarding reindeer herds by barking across the harsh Arctic climate and vast tundra of northern Lapland.",
+      "Gathering, moving, and guarding reindeer herds by barking across the harsh Arctic terrain and open tundra of northern Lapland.",
 
     currentRoles: [
-      "Working reindeer-herding dog in northern Finland and Sweden",
-      "Versatile canine-sports competitor (agility, obedience, rally, nosework, tracking, and search-and-rescue)",
-      "Active, devoted family companion for outdoor-oriented owners"
+      "Working reindeer-herding partner in northern Finland and Sweden",
+      "Versatile dog-sport competitor in agility, obedience, rally, nosework, tracking, and search-and-rescue",
+      "Loyal, energetic family companion for outdoor-focused households"
     ]
   },
 
@@ -115,45 +115,45 @@ export const lapponian_herder: Breed = {
     },
 
     coatType:
-      "Arctic-adapted weatherproof double coat combining a medium-length or long, straight, rather stand-off, coarse outer guard coat with a fine, dense undercoat. Coat grows fuller and longer on the neck, chest, and backs of the thighs, naturally repelling mud, water, snow buildup, and insects while resisting tangling.",
+      "Arctic-ready weatherproof double coat pairing a medium or long, straight, slightly stand-off coarse outer coat with a fine, thick undercoat. Longer hair frames the neck, chest, and backs of the thighs, naturally shedding dirt, rain, snow, and insects without tangling.",
 
     coatLength: "Medium",
 
     coatColors: [
-      "Black in varying shades (including greyish-black) with lighter greyish or brownish markings commonly appearing on the head, lower body, and legs",
-      "Dark brown (bark brown) with lighter brownish or greyish markings on the head, lower body, and legs",
-      "White markings may appear on the neck, chest, and legs (undercoat is black, greyish, or brownish; blue, sable, and fawn colours are not accepted)"
+      "Black in varied tones (including greyish-black), often with paler greyish or brownish markings on the head, lower body, and legs",
+      "Dark brown (bark brown) with paler brownish or greyish markings on the head, lower body, and legs",
+      "Small white markings are allowed on the neck, chest, and legs (undercoat is black, greyish, or brownish; blue, sable, and fawn coats are not permitted)"
     ],
 
     sheddingLevel:
-      "High seasonally; the coarse outer coat stays neat between seasons while the fine dense undercoat sheds profusely twice a year",
+      "High seasonally; the coarse topcoat stays tidy between seasons, while the thick fine undercoat blows out heavily twice each year",
 
     droolingLevel:
-      "Low; tight lips on an evenly tapering muzzle and a strong dewlap-free neck prevent drooling",
+      "Low; snug lips on a clean tapering muzzle and a smooth dewlap-free neck keep slobber minimal",
 
     distinctiveFeatures: [
-      "Muscular, strongly boned yet never heavy rectangular herding spitz whose body length is roughly 10 percent longer than its height at the withers",
-      "Height at the withers of 48 to 54 cm for males (ideal 51 cm, ± 3 cm tolerance) and 43 to 49 cm for females (ideal 46 cm, ± 3 cm tolerance)",
+      "Athletic, strongly boned yet never bulky rectangular herding spitz measuring about 10 percent longer in body than tall at the withers",
+      "Shoulder height of 48 to 54 cm for males (ideal 51 cm, ± 3 cm tolerance) and 43 to 49 cm for females (ideal 46 cm, ± 3 cm tolerance)",
       "Adult weight of 19 to 25 kg for males and 15 to 20 kg for females",
-      "Deep, long, spacious chest measuring roughly half the height at the withers with well-arched ribs and a gently tucked underline",
-      "Elongated head with muzzle slightly shorter than the slightly convex skull, gentle stop, marked frontal furrow, well-defined brow arches, tight lips, and strong scissor bite",
-      "Lively, wide-set oval dark eyes harmonizing with coat colour, projecting an intelligent expression (and a softer, humble expression in females)",
-      "Medium-length, broad-based pricked ears set well apart and heavily lined inside with protective hair (slightly soft ears accepted; drop ears disqualified)",
-      "Low-set, medium-length, profusely coated tail hanging downward at rest and extending level or in a loose, sometimes rotating arc when moving—never curled tightly over the back",
-      "Slightly oval feet heavily furred all over—including between the thick, elastic pads—with well-arched toes supporting an effortless, tireless, single-tracking trot",
-      "Tight, wrinkle-free skin beneath a self-cleaning, coarse double coat that prevents Arctic snow from clumping"
+      "Long, roomy chest reaching roughly half the shoulder height, with well-sprung ribs and a modest underline tuck",
+      "Elongated head with a slightly shorter muzzle than the gently rounded skull, mild stop, clear frontal furrow, distinct brow ridges, tight lips, and strong scissor bite",
+      "Wide-set, lively dark oval eyes matching coat tone, giving an intelligent look (softer and gentler in females)",
+      "Medium-length, broad-based erect ears spaced well apart and densely lined inside with hair (slightly soft tips accepted; hanging ears are not permitted)",
+      "Low-set, medium-length, heavily furred tail hanging straight down at rest and rising level or in a loose, sometimes rotating motion when trotting—never curled tightly over the back",
+      "Slightly oval paws thickly furred all over—including between the dense, elastic pads—supporting a smooth, tireless single-tracking trot",
+      "Snug, wrinkle-free skin under a self-cleaning coarse double coat that stops Arctic snow from balling up"
     ]
   },
 
   temperament: {
     traits: [
-      "Docile, calm, friendly, energetic, and genuinely eager to work alongside its handler",
-      "Combines sharp independent problem-solving with steady attentiveness to its owner",
-      "Naturally vocal and barks readily when working, excited, or alerting to visitors",
-      "Balanced and capable of settling quietly indoors once daily physical and mental work is completed",
-      "Frequently reserved or aloof around unfamiliar strangers (especially females), yet warm and affectionate with its own people",
-      "Cooperative with other working dogs, though some individuals carry a noticeable wildlife-chasing instinct requiring solid recall training",
-      "Females are often slightly softer and more accommodating than males, while lines vary noticeably in drive and sensitivity across this genetically diverse breed"
+      "Calm, friendly, obedient, energetic, and genuinely eager to work with its person",
+      "Blends independent problem-solving with steady focus on its handler",
+      "Naturally vocal, barking readily while herding, playing, or announcing visitors",
+      "Well-balanced and able to relax quietly indoors once daily exercise and mental work are met",
+      "Often reserved or indifferent toward unfamiliar strangers (particularly females), yet affectionate and devoted with its own household",
+      "Generally cooperative with other working dogs, though some dogs show notable wildlife-chasing drive that calls for reliable recall",
+      "Females tend to be slightly softer and easier to guide than males, while drive and sensitivity vary noticeably across lines in this genetically diverse breed"
     ],
 
     scores: {
@@ -172,7 +172,7 @@ export const lapponian_herder: Breed = {
   care: {
     exercise: {
       level:
-        "High; an athletic, tireless Arctic reindeer herder that does not require actual livestock herding to thrive yet demands an active daily lifestyle with vigorous walks and engaging mental jobs",
+        "High; a tireless Arctic reindeer herder that does not need actual livestock to stay happy, but does require brisk daily outdoor movement and engaging mental tasks",
 
       minutesPerDay: {
         min: 60,
@@ -180,10 +180,10 @@ export const lapponian_herder: Breed = {
       },
 
       activities: [
-        "Brisk daily forest walks, trail hikes, running, or winter skijoring",
-        "Canine sports including agility, obedience, rally, nosework, blood tracking, and search-and-rescue",
-        "Reindeer or livestock herding trials and interactive problem-solving puzzles",
-        "Supervised vigorous play inside a securely fenced yard"
+        "Brisk daily woodland walks, trail hikes, jogging, or winter skijoring",
+        "Canine sports such as agility, obedience, rally, nosework, blood tracking, and search-and-rescue",
+        "Reindeer or livestock herding exercises and interactive brain puzzles",
+        "Active supervised play in a securely fenced yard"
       ]
     },
 
@@ -191,32 +191,32 @@ export const lapponian_herder: Breed = {
       level: "Low to moderate",
 
       brushing:
-        "A properly textured coarse double coat resists tangling and repels dirt effortlessly—brush once a week during ordinary months with a slicker brush or undercoat rake, stepping up to frequent brushing during the two heavy seasonal undercoat blows each year.",
+        "A true coarse double coat resists mats and sheds mud on its own—weekly brushing with a slicker brush or undercoat rake handles normal months, increasing to frequent brushing during the two heavy seasonal undercoat blows.",
 
       bathing:
-        "Bathe infrequently—only when genuinely soiled or to help loosen dead hair during heavy seasonal moults—using a mild canine shampoo.",
+        "Wash sparingly—only when genuinely dirty or to help release loose undercoat during heavy seasonal sheds—using a gentle dog shampoo.",
 
       notes: [
-        "Never clip or shave the Arctic double coat; it protects against freezing cold, moisture, summer heat, and biting insects.",
-        "Inspect the heavily furred erect ears weekly for wax buildup, dirt, or debris.",
-        "Check the densely furred oval paws and thick elastic pads after outdoor trails for thorns, burrs, or ticks, and trim strong nails regularly.",
-        "Brush teeth several times weekly using canine enzymatic toothpaste."
+        "Never clip or shave the Arctic double coat; it shields against freezing temperatures, dampness, summer heat, and biting insects.",
+        "Check the thickly furred erect ears weekly for wax, dirt, or debris.",
+        "Inspect the densely furred paws and tough pads after trail walks for ticks, thorns, or burrs, and keep strong nails trimmed.",
+        "Brush teeth several times a week with a dog-safe enzymatic toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Moderate; bright, docile, and willing to work across many disciplines, though maintaining high-level competitive motivation and curbing functional herding barking or prey drive require consistent, engaging leadership",
+        "Moderate; quick-witted, willing, and versatile across many dog sports, though sustaining peak competitive focus and managing natural herding barking or wildlife chase require upbeat, consistent guidance",
 
       tips: [
-        "Begin consistent, reward-based foundational obedience early—focusing on reliable recall (to manage occasional wildlife prey drive) and a dependable 'quiet' cue for its natural herding bark.",
-        "Keep training varied, purposeful, and game-like; this thinking herder thrives on problem-solving and loses interest in repetitive mechanical drills.",
-        "Redirect any youthful heel-nipping or circling impulses around running children into structured retrieve, scent, or herding-ball games.",
-        "Match puppy selection carefully to parental temperament and working drive, as individual lines vary widely across the breed."
+        "Start positive, reward-based foundations early—prioritizing solid recall (for occasional wildlife prey drive) and a clear 'quiet' cue for its natural herding bark.",
+        "Keep lessons lively, varied, and meaningful; this smart problem-solver bores quickly with repetitive mechanical drills.",
+        "Channel any young heel-nipping or circling habits around running kids into structured fetch, scent games, or herding-ball play.",
+        "Choose a puppy carefully based on parental drive and temperament, since working energy differs widely across lines."
       ],
 
       socialization:
-        "Early, calm, positive exposure to varied strangers, children, friendly dogs, traffic, and urban noises ensures its natural reserve matures into composed, polite confidence."
+        "Early, pleasant exposure to unfamiliar people, polite dogs, children, traffic, and city noises helps its natural reserve settle into calm, steady confidence."
     },
 
     livingEnvironment: {
@@ -224,78 +224,78 @@ export const lapponian_herder: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Cold, snowy, and Arctic climates, where its straight coarse double coat, densely furred paws, and thick undercoat excel naturally",
-        "Cool and temperate four-season climates with active outdoor access",
-        "Hot, humid summer weather requires shifting vigorous exercise to cool early-morning or evening hours with reliable shade and cool fresh water"
+        "Cold, snowy, and Arctic environments where its coarse straight double coat, thickly furred feet, and dense undercoat naturally excel",
+        "Cool and temperate four-season regions with regular access to trails and outdoor space",
+        "Hot, humid summer days require shifting heavy exercise to cool morning or evening hours with shade and plenty of cold water"
       ],
 
       aloneTimeTolerance:
-        "Moderate; settles calmly indoors once thoroughly exercised and mentally engaged, though an under-stimulated Lapponian Herder left bored frequently barks or turns destructive."
+        "Moderate; rests quietly indoors once well-exercised and mentally fulfilled, though an under-stimulated dog left bored often barks or looks for mischief."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced dog food formulated for medium-sized, active working and herding breeds.",
+      "Complete, balanced dog food formulated for active, medium-sized working and herding breeds.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured small meals daily until roughly six months of age to support steady musculoskeletal development.",
+        "Three to four small, measured meals a day until about six months of age to support steady bone and muscle development.",
       adult:
-        "Two measured meals daily to sustain trotting endurance and steady digestion.",
+        "Two measured meals a day to sustain trotting endurance and comfortable digestion.",
       senior:
-        "Two portion-controlled meals daily tailored for lower activity and joint and metabolic wellness."
+        "Two portion-controlled meals a day adjusted for lighter activity, joint support, and metabolic health."
     },
 
     guidelines:
-      "Measure every meal accurately with a scale or measuring cup and feel beneath the thick double coat weekly so ribs stay easily palpable without excess fat. Keep growing puppies lean on a balanced medium-breed growth formula, adjust portions upward during intense winter or sports seasons, and keep clean fresh drinking water available continuously.",
+      "Measure every meal accurately and feel beneath the thick double coat weekly so the ribs stay easily felt without excess fat. Keep growing puppies trim on a balanced medium-breed growth diet, bump calories up during busy winter or sport seasons, and provide fresh water at all times.",
 
     considerations: [
-      "Count all training treats inside the daily calorie allowance to prevent weight gain.",
-      "Maintain a lean working weight to minimise mechanical load on hip and elbow joints.",
-      "Transition gradually between diet formulas over five to seven days to avoid gastrointestinal upset."
+      "Count training treats within the daily calorie budget so weight stays lean.",
+      "Maintain a fit working condition to keep unnecessary strain off the hips and elbows.",
+      "Switch diets gradually over five to seven days to prevent stomach upset."
     ],
 
     note:
-      "Caloric needs differ substantially between working reindeer-herding or search-and-rescue dogs and quieter companion adults. Consult a veterinarian to establish individual feeding portions."
+      "Daily calorie needs vary widely between active reindeer-herding or search-and-rescue dogs and quieter family companions. Ask a veterinarian to set individualized portions."
   },
 
   health: {
     overview:
-      "The Lapponian Herder is generally a hardy, genetically diverse working breed with an average life expectancy of 11 to 14 years—helped in its homeland by an open studbook that still admits verified working reindeer dogs from northern Lapland. Finnish and Swedish health monitoring identifies hereditary ocular conditions and developmental joint disorders as the primary breeding priorities. Notably, peer-reviewed molecular research has mapped three autosomal-recessive retinal disorders in the breed—PRCD-related Progressive Retinal Atrophy (prcd-PRA), a distinct late-onset IFT122-related PRA (average diagnosis age 9.0 years), and BEST1-related Canine Multifocal Retinopathy Type 3 (cmr3)—alongside identifying asymptomatic carriers of the GAA nonsense variant causing Pompe disease. Mandatory Finnish breeding rules enforce periodic specialist eye exams (at least every 24 months after two litters, minimum mating age 22 months), while responsible breeders also screen hips, elbows, and available DNA panels.",
+      "The Lapponian Herder is broadly a robust, genetically diverse working dog with an average lifespan of 11 to 14 years—bolstered in Finland by an open register that still welcomes verified working reindeer dogs from northern Lapland. Nordic health tracking highlights hereditary eye conditions and developmental joint disorders as the main breeding priorities. Peer-reviewed genetic studies have mapped three autosomal-recessive retinal disorders in the breed—PRCD-related Progressive Retinal Atrophy (prcd-PRA), a distinct late-onset IFT122-related PRA (mean diagnosis age 9.0 years), and BEST1-related Canine Multifocal Retinopathy Type 3 (cmr3)—and also detected asymptomatic carriers of the GAA nonsense variant behind Pompe disease. Mandatory Finnish breeding rules require regular specialist eye checks (no older than 24 months before a dog's third mating, minimum mating age 22 months), alongside hip, elbow, and DNA screening by conscientious breeders.",
 
     commonConditions: [
-      "Progressive Retinal Atrophy (prcd-PRA and IFT122-PRA) — two distinct autosomal-recessive forms of progressive retinal degeneration documented in Lapponian Herders: classic PRCD (c.5G>A) and a slowly progressing late-onset form mapped in 2021 to a missense variant in IFT122 (c.3176G>A; p.R1059H, diagnosed at an average age of 9.0 years with some vision sometimes retained to age 13); both are preventable through pre-breeding DNA testing alongside specialist eye exams",
-      "Canine Multifocal Retinopathy Type 3 (cmr3, BEST1-related) — an autosomal-recessive bestrophinopathy caused by linked exon 10 mutations in BEST1 (p.P463fs and p.G489V) that produce multifocal retinal elevations typically appearing before 2 years of age; lesions often progress slowly or heal without blindness, and the condition is preventable via DNA testing",
-      "Cataracts and other ocular findings (retinal dysplasia / RD and persistent pupillary membranes / PPM) — mature-onset cataracts and congenital eye anomalies monitored via periodic specialist veterinary ophthalmologist exams",
-      "Hip dysplasia (HD) and elbow dysplasia (ED) — developmental joint laxity and cartilage incongruity monitored through pre-breeding radiographic evaluations in Nordic breeding programmes",
-      "Pompe disease carrier status (Glycogen Storage Disease Type II, GAA-related) — a severe autosomal-recessive lysosomal storage disorder caused by a GAA nonsense mutation (c.2237G>A; p.W746*); peer-reviewed Finnish research detected asymptomatic carriers in Lapponian Herders (though no affected clinical cases have been reported in this breed), making pre-breeding DNA screening valuable",
-      "Cryptorchidism and occasional endocrine/neurological cases — undescended testicles occur occasionally in males, alongside rare/isolated Swedish and Finnish reports of hypothyroidism, epilepsy, and Addison's disease (allergies are notably uncommon)"
+      "Progressive Retinal Atrophy (prcd-PRA and IFT122-PRA) — two separate autosomal-recessive retinal degeneration disorders documented in the breed: classic PRCD (c.5G>A) and a slowly progressing late-onset form mapped in 2021 to IFT122 (c.3176G>A; p.R1059H, diagnosed at an average age of 9.0 years with some vision sometimes lasting into the early teens); both are preventable through pre-breeding DNA tests and specialist eye exams",
+      "Canine Multifocal Retinopathy Type 3 (cmr3, BEST1-related) — an autosomal-recessive bestrophinopathy caused by linked exon 10 BEST1 mutations (p.P463fs and p.G489V) producing multifocal retinal spots typically seen before age 2; lesions often progress slowly or resolve without blindness, and DNA testing prevents affected puppies",
+      "Cataracts and congenital eye anomalies (retinal dysplasia / RD and persistent pupillary membranes / PPM) — mature-onset cataracts and structural eye findings tracked through periodic veterinary ophthalmologist exams",
+      "Hip dysplasia (HD) and elbow dysplasia (ED) — developmental joint disorders monitored through pre-breeding X-ray evaluations in Nordic breeding programmes",
+      "Pompe disease carrier status (Glycogen Storage Disease Type II, GAA-related) — a severe autosomal-recessive lysosomal storage disorder caused by a GAA nonsense mutation (c.2237G>A; p.W746*); Finnish researchers detected asymptomatic carriers in Lapponian Herders (with no clinical cases reported in the breed), making pre-breeding DNA screening helpful",
+      "Cryptorchidism and occasional endocrine or neurological reports — undescended testicles occur occasionally in males, alongside rare/isolated Nordic reports of hypothyroidism, epilepsy, and Addison's disease (skin allergies are notably rare)"
     ],
 
     preventiveCare: [
-      "Verify that both breeding parents hold current specialist veterinary ophthalmologist eye certificates (within 24 months of mating), official radiographic hip (and ideally elbow) evaluations, and DNA test results for prcd-PRA, IFT122-PRA, cmr3 (BEST1), and Pompe disease (GAA).",
-      "Maintain a lean, athletic working weight and avoid forced high-impact jumping during puppyhood while joints mature.",
-      "Schedule annual veterinary wellness exams (including periodic eye checks into senior years to monitor for late-onset cataracts or retinal changes).",
-      "Inspect the heavily furred ears and paws regularly and keep vaccinations and year-round parasite prevention current."
+      "Ask breeders for current specialist veterinary eye certificates (within 24 months of mating), official hip (and ideally elbow) X-ray grades, and DNA results for prcd-PRA, IFT122-PRA, cmr3 (BEST1), and Pompe disease (GAA).",
+      "Keep working weight lean and avoid forced repetitive jumping during puppyhood while joints mature.",
+      "Schedule yearly veterinary wellness visits, including periodic eye checks into senior years to catch late-onset cataracts or retinal changes early.",
+      "Check the thickly furred ears and paws routinely and maintain up-to-date vaccines and parasite prevention."
     ],
 
     recommendedScreenings: [
-      "Periodic ophthalmic examination by a board-certified veterinary ophthalmologist (not older than 24 months at mating; screening for cataracts, PRA, RD, PPM, and retinopathy)",
+      "Periodic veterinary ophthalmologist eye examination (no older than 24 months at mating, checking cataracts, PRA, RD, PPM, and retinopathy)",
       "DNA tests for prcd-PRA (PRCD) and late-onset IFT122-PRA (IFT122 c.3176G>A)",
       "DNA test for Canine Multifocal Retinopathy Type 3 (cmr3 / BEST1)",
-      "DNA test for Pompe disease (GAA c.2237G>A) to avoid pairing carriers",
-      "Radiographic hip dysplasia evaluation and elective radiographic elbow dysplasia evaluation prior to breeding"
+      "DNA test for Pompe disease (GAA c.2237G>A) to avoid mating two carriers",
+      "Pre-breeding radiographic hip dysplasia evaluation and elective radiographic elbow dysplasia evaluation"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental checks to keep the strong scissor bite and gums healthy.",
+      "Brush teeth several times a week with canine enzymatic toothpaste and include regular veterinary dental checks to protect the strong scissor bite and gums.",
 
     earCare:
-      "Check the heavily furred, broad-based erect ears weekly for wax buildup, dirt, or debris, cleaning gently with a veterinarian-approved cleanser when needed.",
+      "Inspect the broad-based, heavily furred erect ears every week for wax, dirt, or debris, cleaning gently with a vet-approved solution when needed.",
 
     skinCare:
-      "Part the coarse outer coat and dense undercoat during weekly brushing and twice-yearly seasonal moults to check for ticks, burrs, or skin dryness."
+      "Part the coarse topcoat and thick undercoat during weekly brushing and twice-yearly sheds to check for ticks, burrs, or dry skin."
   },
 
   suitability: {
@@ -306,68 +306,68 @@ export const lapponian_herder: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Active outdoor enthusiasts, hikers, and canine-sports competitors interested in agility, obedience, rally, nosework, tracking, or search-and-rescue",
-      "Reindeer or livestock herders seeking a vocal, tireless, weatherproof working partner",
-      "Active rural or suburban families with fenced yards who can provide 60 to 90 minutes of daily physical and mental engagement (females are often slightly more accommodating for newer handlers)",
-      "Owners who value a self-cleaning, non-tangling Arctic double coat and do not mind twice-yearly heavy shedding"
+      "Active outdoor people, hikers, and dog-sport fans interested in agility, obedience, rally, nosework, tracking, or search-and-rescue",
+      "Reindeer or livestock herders needing a vocal, enduring, weatherproof working dog",
+      "Energetic suburban or rural families with fenced yards who can provide 60 to 90 minutes of daily exercise and mental work (females are often slightly more accommodating for newer handlers)",
+      "Owners who appreciate a mud-shedding, tangle-free Arctic coat and accept heavy twice-yearly seasonal moults"
     ],
 
     notIdealFor: [
-      "Noise-sensitive apartments or dense urban neighbourhoods where instinctive alert and herding barking causes friction",
-      "Sedentary households unable to provide daily vigorous outdoor exercise and structured mental jobs",
-      "Owners who dislike heavy spring and autumn undercoat shedding",
-      "Hot, humid outdoor lifestyles lacking cool exercise hours and air-conditioned indoor refuge"
+      "Noise-sensitive apartments or dense urban buildings where natural alert and herding barking creates friction",
+      "Low-activity households unable to provide daily vigorous outdoor walks and structured mental jobs",
+      "People who cannot tolerate heavy spring and autumn undercoat shedding",
+      "Hot, humid outdoor lifestyles without cool exercise hours and air-conditioned indoor rest"
     ]
   },
 
   funFacts: [
-    "Unlike almost all other Arctic spitz breeds that curl their tails tightly over their backs, the Lapponian Herder carries a low-set tail that hangs down at rest—and can rotate in a lively circular motion while trotting.",
-    "Because it still actively works alongside northern reindeer herders, Finland keeps the Lapponian Herder studbook open so verified, untitled working reindeer dogs from Lapland can be registered after evaluation—giving the breed unusually broad genetic diversity.",
-    "A May 2025 survey in Finland documented at least 61 Lapponian Herders actively working on reindeer farms (with the true working count even higher), proving its ancient Arctic partnership remains alive today.",
-    "In 2003, a commemorative statue honouring the Lapponian Herder was erected in Inari, deep in Finnish Lapland.",
-    "Geneticists at the University of Helsinki discovered in 2021 that Lapponian Herders carry a distinct late-onset form of Progressive Retinal Atrophy caused by a variant in IFT122—separate from both prcd-PRA and cmr3—making it an important model for human retinitis pigmentosa research."
+    "Unlike almost all other Arctic spitzes that curl their tails tightly over their backs, the Lapponian Herder carries a low-set tail that hangs down at rest and can rotate in a circular motion while trotting.",
+    "Because it still works on northern reindeer farms, Finland keeps its breed register open so verified working reindeer dogs from Lapland can be added after evaluation—helping preserve unusually rich genetic diversity.",
+    "A May 2025 survey in Finland counted at least 61 Lapponian Herders actively working on reindeer farms (with the true total even higher), showing its ancient Arctic partnership remains active today.",
+    "In 2003, a statue honouring the Lapponian Herder was unveiled in Inari, deep in Finnish Lapland.",
+    "In 2021, University of Helsinki geneticists found that Lapponian Herders carry a distinct late-onset form of Progressive Retinal Atrophy caused by an IFT122 variant—separate from prcd-PRA and cmr3—providing a valuable model for human retinitis pigmentosa."
   ],
 
   faq: [
     {
       question: "What is a Lapponian Herder?",
       answer:
-        "The Lapponian Herder (Lapinporokoira) is a medium-sized, rectangular Arctic reindeer-herding spitz from Finnish Lapland, formally separated from the longer-coated Finnish Lapphund in December 1966 and prized for its tireless trotting endurance and cooperative working spirit."
+        "The Lapponian Herder (Lapinporokoira) is a medium, rectangular Arctic reindeer-herding spitz from Finnish Lapland, separated from the longer-coated Finnish Lapphund in December 1966 and prized for its tireless trot and willing working nature."
     },
     {
       question: "How tall and heavy is a Lapponian Herder?",
       answer:
-        "Adult males stand 48 to 54 cm at the withers (ideally 51 cm) and weigh 19 to 25 kg, while adult females stand 43 to 49 cm (ideally 46 cm) and weigh 15 to 20 kg."
+        "Adult males stand 48 to 54 cm at the shoulder (ideally 51 cm) and weigh 19 to 25 kg, while adult females stand 43 to 49 cm (ideally 46 cm) and weigh 15 to 20 kg."
     },
     {
       question: "How long does a Lapponian Herder live?",
       answer:
-        "Generally a hardy, genetically diverse working breed, the Lapponian Herder has an average life expectancy of 11 to 14 years with balanced nutrition and routine preventive veterinary care."
+        "Generally a hardy, genetically diverse working dog, it has an average lifespan of 11 to 14 years with sensible nutrition and routine veterinary care."
     },
     {
-      question: "How is the Lapponian Herder different from the Finnish Lapphund?",
+      question: "How does the Lapponian Herder differ from the Finnish Lapphund?",
       answer:
-        "Both share ancient Sámi reindeer-herding roots, but the Lapponian Herder has a noticeably longer, sleeker rectangular body, a shorter and more close-fitting coarse double coat, and a low-set tail carried below back level rather than curled tightly over the back."
+        "Both share ancient Sámi reindeer-herding heritage, but the Lapponian Herder has a longer, sleeker rectangular frame, a shorter closer-fitting coarse double coat, and a low-set tail carried below back level instead of curled tightly over the back."
     },
     {
       question: "Can a Lapponian Herder live in an apartment?",
       answer:
-        "Apartments are generally not ideal. Although calm indoors once worked, its high daily exercise needs (60 to 90 minutes) and strong natural tendency to bark readily make a house with a securely fenced yard and outdoor trail access much better suited."
+        "Usually not. Although calm indoors once exercised, its strong daily activity needs (60 to 90 minutes) and tendency to bark readily make a house with a fenced yard and outdoor trail access a much better fit."
     },
     {
-      question: "Do Lapponian Herders shed a lot, and how much grooming do they need?",
+      question: "Do Lapponian Herders shed heavily, and how much grooming do they need?",
       answer:
-        "Routine grooming is minimal because the coarse, straight double coat naturally repels dirt, water, and snow without tangling—weekly brushing suffices between seasons. However, they shed their dense undercoat profusely twice a year, requiring frequent brushing during spring and autumn moults."
+        "Day-to-day grooming is easy because the coarse double coat shrugs off mud, water, and snow without matting—weekly brushing handles normal months. Twice a year, however, the dense undercoat blows out heavily, calling for frequent brushing in spring and autumn."
     },
     {
       question: "Are Lapponian Herders good family dogs and easy to train?",
       answer:
-        "Yes, for active households. They are calm, friendly, docile, and eager to learn in agility, obedience, rally, and nosework—though they can be reserved with strangers, bark readily, and need consistent early training to manage herding and occasional wildlife-chasing instincts."
+        "Yes, for energetic homes. They are friendly, calm, loyal, and quick to learn in agility, obedience, rally, and nosework—though they can be reserved with strangers, bark readily, and need steady early training for herding and occasional wildlife-chasing drive."
     },
     {
       question: "What are the main health concerns for a Lapponian Herder?",
       answer:
-        "Overall a healthy breed, its main documented screening priorities are hereditary eye disorders—including cataracts, prcd-PRA, late-onset IFT122-PRA, and BEST1 multifocal retinopathy (cmr3)—alongside hip and elbow dysplasia, DNA screening for Pompe disease (GAA) carrier status, cryptorchidism, and occasional hypothyroidism or epilepsy."
+        "Overall a sturdy breed, its key documented screening priorities are hereditary eye disorders—cataracts, prcd-PRA, late-onset IFT122-PRA, and BEST1 multifocal retinopathy (cmr3)—plus hip and elbow dysplasia, DNA checks for Pompe disease (GAA) carrier status, cryptorchidism, and occasional hypothyroidism or epilepsy."
     }
   ],
 
@@ -382,17 +382,25 @@ export const lapponian_herder: Breed = {
     "pmc-kaukonen-2021-lapponian-herder-ift122-pra",
     "pmc-zangerl-2010-lapponian-herder-best1-cmr3",
     "pmc-seppala-2013-lapphund-gaa-pompe",
+    "natureserve-canis-lupus-familiaris",
+    "the-dog-api",
     "wikimedia-lapponian-herder-black-tan-3-canarian",
     "wikimedia-lapinporokoira-in-riga-tomasina"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Domestic dog taxonomic classification: Canis lupus familiaris"
+        }
+      ],
+      verifiedOn: "2026-12-11",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Verified domestic dog scientific name from NatureServe Explorer taxonomy."
     },
 
     alternateNames: {
@@ -407,10 +415,15 @@ export const lapponian_herder: Breed = {
           id: "skk-lapsk-vallhund-profile",
           role: "verified",
           locator: "Swedish breed name: Lapsk vallhund"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.alt_names: Lapinporokoira, Lappischer Rentierhund"
         }
       ],
-      verifiedOn: "2026-11-26",
-      note: "Verified across FCI Nomenclature No. 284 and SKK; Lapp Reindeer Dog is a widely used English equivalent."
+      verifiedOn: "2026-12-11",
+      note: "Verified across FCI Nomenclature No. 284, SKK, and corroborated by The Dog API; Lapp Reindeer Dog is a widely used English equivalent."
     },
 
     group: {
@@ -425,11 +438,16 @@ export const lapponian_herder: Breed = {
           id: "akc-lapponian-herder-profile",
           role: "verified",
           locator: "AKC Foundation Stock Service assigned to the Herding Group"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.breed_group: Herding"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group classification formulated without prohibited registry, section-number, or trial terms per Rule 5."
     },
 
     origin: {
@@ -444,10 +462,15 @@ export const lapponian_herder: Breed = {
           id: "kennelliitto-lapinporokoira-breed-profile",
           role: "verified",
           locator: "Rodun alkuperämaa: Suomi (reindeer-herding region / Lapland)"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.origin: Finland (Lapland region)"
         }
       ],
-      verifiedOn: "2026-11-26",
-      note: "Country (Finland) and Lapland regional origin verified directly from FCI Standard No. 284 and Suomen Kennelliitto."
+      verifiedOn: "2026-12-11",
+      note: "Country (Finland) and Lapland regional origin verified directly from FCI Standard No. 284, Suomen Kennelliitto, and corroborated by The Dog API."
     },
 
     overview: {
@@ -472,11 +495,16 @@ export const lapponian_herder: Breed = {
           id: "skk-lapsk-vallhund-profile",
           role: "verified",
           locator: "Open studbook evaluation in Finland and Sweden to preserve genetic diversity"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description & breed.history: Sámi reindeer-herding spitz from Finnish Lapland, slightly longer than tall"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note:
-        "Synthesized in original prose from FCI Standard No. 284 (2026), FCI Nomenclature, Suomen Kennelliitto, and SKK."
+        "Synthesized in original prose from FCI Standard No. 284 (2026), FCI Nomenclature, Suomen Kennelliitto, SKK, and corroborated by The Dog API."
     },
 
     physical: {
@@ -488,9 +516,9 @@ export const lapponian_herder: Breed = {
           locator: "IMPORTANT PROPORTIONS (+10% length, chest depth ~half height), HEAD (muzzle slightly shorter than skull, tight lips, scissor bite), EYES (dark oval, humble in females), EARS (pricked, profuse inner hair, slightly soft accepted, drop disqualified), NECK (without dewlap), BODY, TAIL (low set, hanging at rest, rotating action, never over back), LIMBS/FEET (oval densely furred including between pads), GAIT (tireless trot, single-tracking), COAT (straight coarse stand-off double coat), COLOUR (black/greyish/dark brown with lighter markings; blue/sable/fawn disqualified), SIZE"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note:
-        "All proportions, head structure, low-set rotating tail, furred oval feet, coarse Arctic double coat, colour rules, and disqualifications follow FCI Standard No. 284 (2026)."
+        "All proportions, head structure, low-set rotating tail, furred oval feet, coarse Arctic double coat, colour rules, and disqualifications follow FCI Standard No. 284 (2026). The Dog API's generic 17-colour species list (including disqualified Blue, Sable, Fawn, plus Brindle/Merle) was excluded."
     },
 
     "physical.height": {
@@ -505,11 +533,16 @@ export const lapponian_herder: Breed = {
           id: "kennelliitto-lapinporokoira-breed-profile",
           role: "verified",
           locator: "Koko: Urokset säkäkorkeus 51 cm ±3 cm; Nartut säkäkorkeus 46 cm ±3 cm."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.height.metric: 46-54 cm (males), 42-49 cm (females)."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note:
-        "Preserved verbatim in published unit of centimetres (males 48 to 54 cm, ideal 51 cm; females 43 to 49 cm, ideal 46 cm) from FCI Standard No. 284 (2026) and Suomen Kennelliitto."
+        "Preserved verbatim in published unit of centimetres (males 48 to 54 cm, ideal 51 cm; females 43 to 49 cm, ideal 46 cm) from FCI Standard No. 284 (2026) and Suomen Kennelliitto. The Dog API lists 46–54 cm (males) / 42–49 cm (females); official FCI standard takes precedence."
     },
 
     "physical.weight": {
@@ -521,14 +554,19 @@ export const lapponian_herder: Breed = {
           locator: "Koko: Urokset: 19-25 kg; Nartut: 15-20 kg."
         },
         {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.weight.metric: 30-35 kg (males), 25-30 kg (females) — higher than country-of-origin Finnish Kennel Club figures."
+        },
+        {
           id: "akc-lapponian-herder-profile",
           role: "cited",
           locator: "AKC web summary lists an unsexed outlier figure of 70 pounds, disagreeing with country-of-origin Finnish Kennel Club sexed weights."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note:
-        "FCI Standard No. 284 omits weight; preserved verbatim in published unit of kilograms (males 19 to 25 kg, females 15 to 20 kg) from the country-of-origin Finnish Kennel Club (Suomen Kennelliitto)."
+        "FCI Standard No. 284 omits weight; preserved verbatim in published unit of kilograms (males 19 to 25 kg, females 15 to 20 kg) from the country-of-origin Finnish Kennel Club (Suomen Kennelliitto), taking precedence over higher figures on The Dog API (30–35 kg / 25–30 kg) and AKC (70 lb)."
     },
 
     "physical.lifespanYears": {
@@ -543,10 +581,15 @@ export const lapponian_herder: Breed = {
           id: "akc-lapponian-herder-profile",
           role: "cited",
           locator: "AKC separately cites 10–14 years."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.life_span: 10-14 years."
         }
       ],
-      verifiedOn: "2026-11-26",
-      note: "Verified from country-of-origin Finnish Kennel Club (Suomen Kennelliitto)."
+      verifiedOn: "2026-12-11",
+      note: "Verified as 11 to 14 years from country-of-origin Finnish Kennel Club (Suomen Kennelliitto); AKC and The Dog API cite 10–14 years."
     },
 
     "physical.sheddingLevel": {
@@ -563,7 +606,7 @@ export const lapponian_herder: Breed = {
           locator: "Sheds undercoat once or twice a year, usually in spring and fall."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note: null
     },
 
@@ -576,7 +619,7 @@ export const lapponian_herder: Breed = {
           locator: "Lips: Tight; NECK: Without dewlap."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note: "Tight lips and dewlap-free neck prevent drooling."
     },
 
@@ -602,9 +645,14 @@ export const lapponian_herder: Breed = {
           id: "akc-lapponian-herder-profile",
           role: "verified",
           locator: "Reserved/aloof with strangers (especially females), friendly and loving with its own people, very vocal."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.temperament: Alert, energetic, intelligent, loyal, work-focused, calm, friendly."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note: null
     },
 
@@ -660,7 +708,7 @@ export const lapponian_herder: Breed = {
           locator: "High-energy herding breed that thrives when given jobs and can turn destructive if under-stimulated."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note: null
     },
 
@@ -719,7 +767,7 @@ export const lapponian_herder: Breed = {
           locator: "Double coat shields against cold, moisture, snow buildup, and insects."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note: null
     },
 
@@ -785,7 +833,7 @@ export const lapponian_herder: Breed = {
           locator: "Hälsa: Generally healthy; notes PRA (at least two forms), RD, PPM, cataract, retinopathy, HD, cryptorchidism, and isolated epilepsy/hypothyroidism."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note:
         "Synthesizes Finnish PEVISA rules, Suomen Kennelliitto, SKK, Lappalaiskoirat ry health documentation, and three peer-reviewed molecular-genetics studies without naming clubs or registries in user-facing text."
     },
@@ -819,7 +867,7 @@ export const lapponian_herder: Breed = {
           locator: "Documents elbow dysplasia, cataracts, PRA, hypothyroidism, rare Addison's disease, Pompe DNA testing, and rarity of allergies in Lapponian breeds."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note:
         "Explicitly distinguishes molecularly characterized ocular/metabolic conditions (PRCD, IFT122, BEST1 cmr3, GAA carrier status) from screened orthopaedic disorders and rare endocrine/neurological reports."
     },
@@ -866,7 +914,7 @@ export const lapponian_herder: Breed = {
           locator: "DNA testing for GAA Pompe disease carrier status"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note:
         "Summarizes Finnish PEVISA screening requirements and peer-reviewed breed-specific DNA tests without naming registries or clubs in user-facing prose."
     },
@@ -948,7 +996,7 @@ export const lapponian_herder: Breed = {
           locator: "2021 University of Helsinki discovery of IFT122 late-onset PRA as a spontaneous model for human retinitis pigmentosa"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note: "Verified anatomical, working-conservation, cultural, and veterinary-genetics facts."
     },
 
@@ -986,11 +1034,11 @@ export const lapponian_herder: Breed = {
           locator: "GAA Pompe disease carrier testing"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note:
         "FAQ answers synthesize FCI Standard No. 284 (2026), Suomen Kennelliitto, SKK, Lappalaiskoirat ry, and peer-reviewed genetics studies without naming clubs or registries in user-facing prose."
     }
   },
 
-  updatedOn: "2026-11-26"
+  updatedOn: "2026-12-11"
 };

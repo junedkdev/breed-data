@@ -317,6 +317,9 @@ import { collie_smooth } from "./collie_smooth";
 import { deutsche_bracke } from "./deutsche_bracke";
 import { catahoula_cur } from "./catahoula_cur";
 import { dogue_de_bordeaux } from "./dogue_de_bordeaux";
+import { german_spaniel } from "./german_spaniel";
+import { tosa } from "./tosa";
+import { giant_schnauzer } from "./giant_schnauzer";
 
 
 export const breedData: readonly Breed[] = [
@@ -633,4 +636,7 @@ export const breedData: readonly Breed[] = [
   deutsche_bracke,
   catahoula_cur,
   dogue_de_bordeaux,
+  german_spaniel,
+  tosa,
+  giant_schnauzer,
 ];
