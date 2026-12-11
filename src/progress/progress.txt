@@ -247,13 +247,12 @@
 244:australian_terrier - CG
 245:austrian_black_and_tan_hound - CG
 246:cavalier_king_charles_spaniel - CG
+247:taiwan_dog - CG
+248:smalandsstovare - CG
+249:griffon_fauve_de_bretagne - CG
+250:st._bernard - CG
+251:griffon_nivernais - CG
 
-247:taiwan_dog - CR
-
-248:smalandsstovare - C
-249:griffon_fauve_de_bretagne - C
-250:st._bernard - C
-251:griffon_nivernais - C
 252:carolina_dog - C
 253:kishu_ken - C
 254:leonberger - C
@@ -308,12 +307,11 @@
 303:tibetan_mastiff - C
 304:slovensky_kopov - C
 305:english_mastiff - C
+306:bleu_de_gascogne,_petit - C
+307:dunker - C
+308:portuguese_podengo - C
+309:collie,_smooth - C
 
-306:bleu_de_gascogne,_petit - R
-
-307:dunker
-308:portuguese_podengo
-309:collie,_smooth
 310:deutsche_bracke
 311:catahoula_cur
 312:dogue_de_bordeaux

@@ -15,8 +15,7 @@ export const smalandsstovare: Breed = {
     "Smålandsstøver"
   ],
 
-  group:
-    "Scenthounds and related breeds; Section 1.2 — Medium-sized Hounds (with working trial)",
+  group: "Scenthounds and Related Breeds — Medium-sized Hounds",
 
   origin: {
     country: "Sweden",
@@ -30,7 +29,7 @@ export const smalandsstovare: Breed = {
         "https://commons.wikimedia.org/wiki/File:Sm%C3%A5landst%C3%B6vare_aka_Smaland_Hound.JPG",
       title: "Smålandstövare aka Smaland Hound.JPG",
       description:
-        "An adult female Smålandsstövare photographed in profile, clearly displaying her almost square compact athletic build, harsh black-and-tan coat, and flat-hanging rounded drop ears.",
+        "Side profile of an adult female Smålandsstövare standing outdoors, showing her compact nearly square frame, coarse black-and-tan coat, and flat-hanging rounded ears.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2013-12-13",
@@ -41,7 +40,7 @@ export const smalandsstovare: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Sm%C3%A5landst%C3%B6vare_aka_Smaland_Hound.JPG. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-25"
+      metadataCheckedOn: "2026-12-11"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Smaland_Hound_aka_Sm%C3%A5landsst%C3%B6vare.jpg",
@@ -49,7 +48,7 @@ export const smalandsstovare: Breed = {
         "https://commons.wikimedia.org/wiki/File:Smaland_Hound_aka_Sm%C3%A5landsst%C3%B6vare.jpg",
       title: "Smaland Hound aka Smålandsstövare.jpg",
       description:
-        "A male Smålandsstövare standing outdoors, showing his robust medium-sized build, clearly defined tan markings, dark calm eyes, and natural bobtail silhouette.",
+        "A male Smålandsstövare outdoors, highlighting his sturdy medium build, clear tan markings, calm dark eyes, and natural bobtail outline.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2006-03-02",
@@ -60,27 +59,27 @@ export const smalandsstovare: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Smaland_Hound_aka_Sm%C3%A5landsst%C3%B6vare.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-25"
+      metadataCheckedOn: "2026-12-11"
     }
   ],
 
   overview: {
     summary:
-      "A robust, compact, and tireless medium-sized Swedish scenthound from the province of Småland, uniquely distinguished among Nordic hunting hounds by its nearly square frame, natural bobtail or full tail, and calm, devoted family nature.",
+      "A sturdy, nearly square medium-sized Swedish scenthound from Småland, known for solo hare and fox hunting, natural bobtail or full-length tails, and a steady, loyal home temperament.",
 
     description:
-      "The Smålandsstövare—known in English as the Småland Hound—is a sturdy, athletic yet lightly elegant Swedish hunting hound bred for solo pursuit of hare and fox in all Nordic weather conditions. Unlike longer-bodied scenthounds, its body is almost perfectly square, combining strong bone without heaviness, a short powerful back, well-sprung ribs, and tightly closed feet densely packed with protective hair between the toes and pads to survive multi-day forest hunts. Its lean, medium-length head features equal skull and muzzle lengths, a well-defined stop, barely overhanging upper lips, calm dark brown almond eyes (or hazel in liver-brown dogs), and fairly high-set flat drop ears with rounded tips that lift slightly when alert. Wrapped in a harsh, close-lying medium-length double coat in rich black-and-tan or liver-brown-and-tan, the breed famously occurs with either a naturally born short stumpy tail, a half-length tail, or a full sabre tail. Quick to strike a trail and vocal with a dense, nuanced cry in the woods, it reliably seeks out its owner once a hunt concludes and settles peacefully at home as a steady, affectionate household companion—provided its intense hunting energy receives genuine outdoor work.",
+      "The Smålandsstövare, often called the Småland Hound in English, is a tough, athletic Swedish hunting dog built to work solo on hare and fox through harsh Nordic weather. Unlike longer-backed scenthounds, it has a compact, almost square outline that blends strong bone with light-footed agility. Tightly knit paws cushioned by thick hair between the toes and pads help it cover rough woodland ground over several days in a row. Its lean, medium-length head has an even balance between skull and muzzle, a clear stop, trim lips, calm dark brown eyes (or hazel in liver-brown dogs), and rounded flat drop ears that lift slightly when something catches its attention. The harsh, close-lying double coat comes in black-and-tan or liver-brown-and-tan, and puppies may be born with a naturally short bobtail, a half-length tail, or a full tail. Fast to find a trail and rich in voice while driving game, it returns dependably to its handler once the chase ends and relaxes indoors as a gentle, faithful family companion when its strong hunting drive is well exercised.",
 
     history:
-      "During the nineteenth century, the wooded province of Småland in southern Sweden supported a colourful mosaic of local scenthounds. Their ancestry traced back to German, Polish, and Baltic hounds brought home by Swedish officers and soldiers returning from the great European wars between 1611 and 1718, which subsequently blended with local farmers' spitz-type homestead dogs and later English hunting hounds. Early Småland hounds varied widely in size, coat shade (black-and-tan, red, yellow, and white markings), and tail length, with many puppies born naturally short-tailed. In the early twentieth century, dedicated Swedish sportsmen worked systematically to restore the historic Småland type—placing particular emphasis on the traditional bobtailed line—and drafted the breed's first national written blueprint in 1921, recognizing both naturally short and full-length tails. New outcross blood of accepted type was last registered during the 1950s, and definitive international recognition arrived in January 1955. Today, the Smålandsstövare stands as one of Sweden's treasured national breeds, yet remains rare even in its homeland and relies on active hunting-focused conservation breeding.",
+      "Throughout the 1800s, southern Sweden's forested Småland province was home to a wide mix of local hunting hounds. Many descended from German, Polish, and Baltic hounds brought home by Swedish officers and soldiers after the European wars of 1611 to 1718. Over generations, those dogs crossed with local spitz-type farm dogs and later with English hounds, producing dogs of varied height, coat colour, and tail length—including many born with naturally short tails. Early in the twentieth century, Swedish breeders set out to preserve the traditional Småland type, especially the bobtailed lines, and formalized the breed's first written description in 1921 permitting both natural short tails and full tails. A final wave of approved outcross blood was registered in the 1950s, and full international recognition followed in January 1955. Although prized as one of Sweden's native heritage breeds, numbers remain small even inside Sweden, keeping active hunting and careful conservation breeding essential.",
 
     originalPurpose:
-      "Solo scenthunting with sustained, nuanced voice on hare and fox—and traditionally other small furred and forest game, though never deer—across Sweden's rugged woodlands.",
+      "Solo woodland hunting with a strong, expressive bay for hare and fox—as well as other small game traditionally, though never deer.",
 
     currentRoles: [
-      "Solo hare and fox hunting scenthound",
-      "Scent-tracking and woodland-trailing working dog",
-      "Loyal rural family companion for active hunting households"
+      "Solo hare and fox scenthound",
+      "Woodland scent-tracking and trailing dog",
+      "Devoted rural companion for active hunting households"
     ]
   },
 
@@ -100,52 +99,61 @@ export const smalandsstovare: Breed = {
     },
 
     weight: {
-      unit: null,
-      male: null,
-      female: null
+      unit: "kg",
+      male: {
+        min: 13.6,
+        max: 20.4
+      },
+      female: {
+        min: 13.6,
+        max: 20.4
+      }
     },
 
-    lifespanYears: null,
+    lifespanYears: {
+      min: 12,
+      max: 15
+    },
 
     coatType:
-      "Medium-length, harsh, straight, close-fitting outer coat growing coarser across the back and neck, backed by a short, dense, soft undercoat. Hair on the head, ears, and fronts of the legs is short and smooth, while longer guard hair may appear under the tail and along the backs of the thighs, with dense protective hair growing between the toes and pads.",
+      "Medium-length, harsh, straight, close-lying outer coat that grows coarser along the neck and back, layered over a short, thick, soft undercoat. Hair stays short and smooth on the head, ears, and front of the legs, may grow slightly longer along the back of the thighs and underside of the tail, and grows densely between the toes and paw pads.",
 
     coatLength: "Medium",
 
     coatColors: [
-      "Black with clearly defined tan markings (ranging from amber to warm auburn over the eyes, sides of muzzle, throat, chest, legs, feet, under brisket and belly, inner thighs, under tail, and around anus)",
-      "Liver brown with clearly defined tan markings (paired with a dark brown nose and lighter, preferably hazel eyes)",
-      "Small white markings are permissible on the chest and toes"
+      "Black with crisp tan markings (amber to warm auburn above the eyes, along the muzzle sides, throat, chest, legs, feet, under the chest and belly, inner thighs, under the tail, and around the rear)",
+      "Liver brown with crisp tan markings (accompanied by a dark brown nose and lighter, preferably hazel eyes)",
+      "Small white markings are allowed on the chest and toes"
     ],
 
     sheddingLevel:
-      "Moderate; the harsh double coat sheds lightly year-round with moderate seasonal undercoat shedding",
+      "Moderate; the coarse double coat sheds lightly throughout the year with heavier seasonal undercoat shedding",
 
     droolingLevel:
-      "Low; lean cheeks, supple close-fitting neck skin, and upper lips that overhang only very slightly prevent drooling",
+      "Low; lean cheeks, tight neck skin, and upper lips with minimal overhang keep drooling to a minimum",
 
     distinctiveFeatures: [
-      "Robust, compact, almost square medium hound frame (excessively rectangular bodies are faulted) with body depth nearly equalling half the height at the withers",
-      "Height at the withers of 46 to 54 cm for males (ideal 50 cm) and 42 to 50 cm for females (ideal 46 cm)",
-      "Occurs naturally with either a full tail barely reaching the hocks (straight or gently sabre-curved), a half-length tail, or a naturally born short stumpy tail (bear-tail also permissible)",
-      "Lean, medium-length head with equal occiput-to-stop and stop-to-nose lengths, straight nasal bridge parallel to the skull, well-defined stop, barely overhanging upper lips, and strong scissor bite",
-      "Almond-shaped dark brown eyes with a calm expression (lighter, preferably hazel eyes in liver-brown dogs; blue eyes disqualified)",
-      "Fairly high-set, flat-hanging drop ears with rounded tips that lift slightly above the skull line when attentive, reaching just short of halfway along the muzzle",
-      "Moderately long, strong neck with close-fitting skin, short powerful back, muscular slightly arched loin, and long broad gently sloping croup",
-      "Parallel, strong-boned straight forelegs with right-angled shoulder-to-upper-arm assembly and elbows tucked closely under the ribcage",
-      "Firm, tightly closed feet with well-knuckled toes and dense protective hair between the toes and pads built to endure multi-day hunting",
-      "Parallel, strong, long-reaching stride in black-and-tan or liver-brown-and-tan harsh double coat"
+      "Compact, sturdy, almost square body frame where chest depth is nearly half the height at the withers",
+      "Withers height of 46 to 54 cm in males (ideal 50 cm) and 42 to 50 cm in females (ideal 46 cm)",
+      "Naturally occurs with a full tail reaching barely to the hocks, a half-length tail, or a naturally born short bobtail (including bear-tail)",
+      "Lean medium-length head with equal skull and muzzle lengths, a straight nasal bridge parallel to the skull, a clear stop, trim lips, and a strong scissor bite",
+      "Almond-shaped dark brown eyes with a calm gaze (lighter, preferably hazel eyes in liver-brown dogs)",
+      "Fairly high-set, flat-hanging rounded drop ears that rise slightly above the skull line when alert and reach just short of halfway along the muzzle",
+      "Strong, moderately long neck with close-fitting skin, short firm back, muscular slightly arched loin, and broad gently sloping croup",
+      "Straight, parallel, strong-boned forelegs with elbows tucked close to the ribs and well-angled shoulders",
+      "Tightly closed, well-knuckled feet packed with dense hair between the toes and pads for multi-day forest work",
+      "Long, powerful, parallel stride paired with a weather-resistant black-and-tan or liver-brown-and-tan double coat"
     ]
   },
 
   temperament: {
     traits: [
-      "Calm, friendly, kind, and mentally stable in everyday household life",
-      "Deeply faithful and strongly bonded to its owner and family—reliably seeking out its handler after finishing a hunt",
-      "Keen, vigorous, tenacious, and remarkably enduring outdoors, capable of hunting for multiple consecutive days",
-      "Quick to pick up a scent trail and drives game with a dense, richly nuanced voice",
-      "Intelligent, social, and pleasant around people when properly raised",
-      "Driven by an intense solo hunting instinct for hare and fox, making it unsuited solely as an inactive companion pet"
+      "Calm, gentle, friendly, and mentally steady indoors",
+      "Deeply loyal to its owner and family, reliably returning to its handler after a hunt",
+      "Alert, energetic, persistent, and built for multi-day woodland endurance",
+      "Quick to locate game on scent and voices a dense, varied bay while trailing",
+      "Intelligent and sociable with people when well raised",
+      "Driven by a strong solo instinct for hare and fox, making it poorly suited to a purely inactive pet life"
     ],
 
     scores: {
@@ -164,7 +172,7 @@ export const smalandsstovare: Breed = {
   care: {
     exercise: {
       level:
-        "Very high; an extraordinarily enduring woodland scenthound built to hunt hare and fox across consecutive days that requires generous daily outdoor exercise and purposeful scent-tracking work",
+        "Very high; a tireless woodland scenthound bred for consecutive days of hunting that needs substantial daily outdoor activity and structured scent work",
 
       minutesPerDay: {
         min: 90,
@@ -172,10 +180,10 @@ export const smalandsstovare: Breed = {
       },
 
       activities: [
-        "Active solo forest hunting on hare and fox during hunting season",
-        "Structured scent tracking, mantrailing, and organised hunting trials",
-        "Long, brisk daily forest hikes and countryside trail runs on a secure leash or long tracking line",
-        "Supervised outdoor exploration inside a spacious, securely fenced rural yard"
+        "Active solo hare and fox hunting during open hunting seasons",
+        "Structured scent tracking, mantrailing, and organized woodland field work",
+        "Long daily forest hikes and countryside trail runs on a secure leash or long tracking line",
+        "Supervised outdoor time in a large, securely fenced rural yard"
       ]
     },
 
@@ -183,32 +191,32 @@ export const smalandsstovare: Breed = {
       level: "Low",
 
       brushing:
-        "Easy-care harsh double coat—brush once a week with a firm bristle brush or rubber hound mitt to lift loose hair and woodland debris, increasing slightly during seasonal undercoat moults.",
+        "Brush once a week with a firm bristle brush or hound mitt to clear dead hair and forest debris from the harsh double coat, brushing more often during seasonal undercoat sheds.",
 
       bathing:
-        "Bathe only when genuinely dirty or odorous after forest work, using a mild canine shampoo.",
+        "Bathe only when muddy or smelly after outdoor work, using a gentle dog shampoo.",
 
       notes: [
-        "Preserve the dense protective hair between the toes and paw pads, checking after every woodland or snowy outing for ice balls, thorns, burrs, or pad scrapes.",
-        "Inspect the flat-hanging drop ears weekly—and after every wet forest hunt—for trapped moisture, wax buildup, ticks, or redness.",
-        "Trim strong nails regularly whenever rough outdoor terrain does not wear them down naturally.",
-        "Brush teeth several times weekly using canine enzymatic toothpaste."
+        "Leave the thick protective hair between the toes and paw pads intact, checking paws after forest or snow outings for ice clumps, thorns, burrs, or cuts.",
+        "Check the flat-hanging drop ears weekly and after wet outings for trapped moisture, wax, ticks, or redness.",
+        "Trim strong nails regularly whenever rough outdoor terrain does not keep them short naturally.",
+        "Brush teeth several times a week with dog-safe enzymatic toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Moderate; intelligent, calm, and loyal to its handler, making it cooperative for scent work and hunting trials—yet its strong independent hunting drive demands patient recall and deer-avoidance training",
+        "Moderate; smart, steady, and handler-focused for scenting tasks, though its deep-seated hunting drive calls for patient recall and wildlife-focus training",
 
       tips: [
-        "Use calm, consistent, reward-based training built on trust, food rewards, and structured scenting games; harsh pressure harms responsiveness in this kind-natured hound.",
-        "Begin recall, check-in habits, and wildlife-impulse control early on a long tracking line—traditional Swedish training specifically teaches the hound to focus on hare and fox while ignoring deer.",
-        "Provide genuine hunting or intensive tracking outlets so its high energy does not spill into boredom or restless barking.",
-        "Avoid assuming off-leash safety near unfenced roads or wildlife-rich suburbs."
+        "Train with calm consistency, food rewards, and structured scent games; heavy-handed corrections work poorly on this good-natured hound.",
+        "Build reliable recall, check-ins, and wildlife impulse control early on a long tracking line, traditionally reinforcing focus on hare and fox while ignoring deer.",
+        "Channel its stamina into real hunting or regular tracking routines to prevent boredom and restless vocalizing.",
+        "Do not count on off-leash reliability near unfenced roads or wildlife-heavy neighbourhoods."
       ],
 
       socialization:
-        "Early, positive exposure to varied people, friendly dogs, forest terrain, and everyday household noises supports its naturally calm, friendly, mentally stable temperament."
+        "Early, positive introductions to diverse people, friendly dogs, varied forest terrain, and normal household activity reinforce its naturally calm, social, stable character."
     },
 
     livingEnvironment: {
@@ -216,77 +224,77 @@ export const smalandsstovare: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Cold, snowy, and cool Nordic climates—its harsh weatherproof outer coat, dense soft undercoat, and densely furred paws are tailored for all-weather Scandinavian forest hunting",
-        "Temperate four-season countryside climates with woodland access",
-        "Warm summer weather requires shifting brisk exercise to cool early-morning or evening hours with reliable shade and cool drinking water"
+        "Cold, snowy, and cool northern climates suited to its weatherproof outer coat, thick undercoat, and well-furred paws",
+        "Four-season rural and woodland climates",
+        "Warm summer days require moving strenuous exercise to cooler morning or evening hours with shade and plenty of water"
       ],
 
       aloneTimeTolerance:
-        "Low to moderate; deeply bonded to its family and bred to spend hunting seasons actively in the forest rather than sitting confined in a kennel run or apartment."
+        "Low to moderate; bonds closely with its family and thrives on active outdoor time rather than long stretches confined in a kennel or apartment."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced dog food formulated for medium-sized, highly active sporting and hunting breeds.",
+      "Complete, balanced dog food formulated for active, high-stamina medium-sized working breeds.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured small meals daily until roughly six months of age to support steady musculoskeletal development.",
+        "Three to four measured meals per day until about six months of age to support steady bone and joint growth.",
       adult:
-        "Two measured meals daily to sustain multi-day hunting endurance and steady digestion.",
+        "Two measured meals daily to fuel long hunting outings and support steady digestion.",
       senior:
-        "Two portion-controlled meals daily tailored for reduced activity and joint health."
+        "Two portion-controlled meals daily adjusted for lower activity levels and joint support."
     },
 
     guidelines:
-      "Measure every meal accurately to keep the dog strong, compact, and lean—never heavy or soft. Active hunting hounds working consecutive days in autumn and winter need higher energy and protein density than off-season dogs. Divide daily adult food into two meals, allow calm rest before and after eating, and keep clean fresh drinking water available continuously.",
+      "Portion meals carefully so the dog stays compact, muscular, and lean without carrying extra weight. Working hounds hunting several days in a row during autumn and winter need more calories and protein than dogs in the off-season. Split daily adult rations into two meals, provide quiet rest around mealtimes, and keep fresh water available at all times.",
 
     considerations: [
-      "Keep growing puppies lean on a balanced medium-breed growth diet to minimise stress on developing hip joints.",
-      "Count all training treats inside the daily calorie allowance.",
-      "Avoid intense running immediately before or after large meals as a general deep-chested hound precaution.",
-      "Transition gradually between diet formulas over five to seven days to avoid digestive upset."
+      "Keep puppies lean on a balanced medium-breed growth diet to avoid excess stress on developing hips.",
+      "Include training treats within the daily calorie budget.",
+      "Avoid vigorous running right before or after full meals as a sensible precaution for deep-chested hounds.",
+      "Switch foods gradually over five to seven days to avoid stomach upset."
     ],
 
     note:
-      "Caloric demands vary substantially between active autumn-winter hunting seasons and quieter off-season routines. Consult a veterinarian to establish individual feeding quantities."
+      "Daily calorie needs shift significantly between active autumn-winter hunting months and quieter off-season periods. Ask a veterinarian to fine-tune meal sizes."
   },
 
   health: {
     overview:
-      "The Smålandsstövare is widely regarded as a relatively healthy, hardy working breed, though no formal breed-wide actuarial lifespan range is published by primary registries. Swedish national breeding documentation identifies epilepsy and hip dysplasia (HD) as conditions occurring in the breed, alongside occasional or isolated reports of Patent Ductus Arteriosus (PDA) or other cardiac defects and cryptorchidism. Because the global population is numerically very small, modern Swedish breeding strategy balances strict exclusion of epileptic lines and repeat PDA-producing parents with careful genetic-diversity preservation—including controlled outcrosses with other Nordic scenthound breeds and lifting mandatory pre-mating hip-scoring requirements in 2020 to avoid overly narrowing the gene pool.",
+      "The Smålandsstövare is generally regarded as a hardy, healthy working hound with a typical lifespan of 12 to 15 years. Swedish breed health records note that epilepsy and hip dysplasia occur in the breed, alongside isolated cases of Patent Ductus Arteriosus (PDA) or other heart conditions and cryptorchidism. Because the worldwide population is quite small, modern breeding efforts combine strict exclusion of epileptic lines and repeat PDA- or cryptorchidism-producing parents with careful genetic-diversity preservation, including managed outcrosses with other Nordic scenthounds and the 2020 removal of mandatory pre-mating hip-scoring requirements to avoid narrowing the gene pool too far.",
 
     commonConditions: [
-      "Epilepsy — documented as occurring in occasional cases; strict Swedish breeding rules exclude affected dogs, parents of affected offspring, offspring of affected parents, and full siblings from breeding while avoiding half-siblings whenever possible",
-      "Hip dysplasia (HD) — developmental laxity and malformation of the hip joints documented as occurring in the breed; monitored historically in Swedish breeding programmes",
-      "Patent Ductus Arteriosus (PDA) and congenital cardiac defects — occasional/isolated cases documented in Swedish breed health records, with breeding guidelines excluding parents that produce more than one affected puppy",
-      "Cryptorchidism — occasional failure of one or both testicles to descend normally into the scrotum, noted in Swedish breed health monitoring",
-      "Otitis externa (outer ear infections) and fieldwork trauma — general conformation- and lifestyle-linked precautions for flat-hanging drop ears and multi-day forest hunting (ticks, thorns, and paw wear)"
+      "Epilepsy — occurs in occasional cases; strict Swedish breeding rules exclude affected dogs, their parents, their offspring, and full siblings from breeding while avoiding half-siblings whenever possible",
+      "Hip dysplasia — developmental looseness and malformation of the hip joint documented in the breed and monitored historically in Swedish breeding programmes",
+      "Patent Ductus Arteriosus (PDA) and congenital heart defects — isolated cases noted in breed health records, with breeding guidelines excluding parents that produce more than one affected puppy",
+      "Cryptorchidism — occasional failure of one or both testicles to descend normally, with breeding restrictions applied when more than one male in a litter is affected",
+      "Outer ear infections (otitis externa) and field injuries — general precautions tied to flat-hanging drop ears and multi-day woodland hunting (ticks, thorns, and paw wear)"
     ],
 
     preventiveCare: [
-      "Choose puppies from health-checked, hunting-tested parents and ask breeders for transparent multi-generation pedigree history regarding epilepsy, heart defects (PDA), and hip health.",
-      "Ensure breeding decisions respect genetic diversity and avoid mating two naturally short-tailed dogs without veterinary genetic guidance where dominant bobtail genetics could affect litter viability.",
-      "Inspect and dry the flat-hanging drop ears weekly—and after every wet forest hunt—to prevent moisture-related ear infections.",
-      "Check the densely furred paws, toes, and skin after woodland outings for ticks, thorns, or ice buildup, and maintain strict year-round tick, flea, and internal parasite protection.",
-      "Schedule annual veterinary wellness exams (including cardiac auscultation for murmurs in puppies and adults) and keep vaccinations current."
+      "Work with responsible breeders who share multi-generation pedigree history covering epilepsy, congenital heart defects (PDA), cryptorchidism, and hip health.",
+      "Support thoughtful breeding choices that protect genetic diversity within this numerically small breed.",
+      "Inspect and dry the flat drop ears each week—and after every wet outing—to discourage moisture-driven ear infections.",
+      "Check the densely furred paws, toes, and coat after woodland trips for ticks, thorns, cuts, or packed snow, and maintain year-round parasite prevention.",
+      "Keep up with annual veterinary checkups, including puppy and adult heart auscultation for murmurs, along with core vaccinations."
     ],
 
     recommendedScreenings: [
-      "Thorough multi-generation pedigree screening for idiopathic epilepsy history (affected dogs, parents, offspring, and full siblings excluded from breeding)",
-      "Veterinary cardiac auscultation in puppies and breeding adults to screen for Patent Ductus Arteriosus (PDA) and other congenital heart defects",
-      "Elective radiographic hip dysplasia evaluation prior to breeding (monitored in the breed, though Sweden lifted its mandatory pre-mating requirement in 2020 to protect genetic diversity)"
+      "Multi-generation pedigree review for epilepsy history (excluding affected dogs, parents, offspring, and full siblings from breeding)",
+      "Veterinary cardiac auscultation in puppies and breeding adults to detect Patent Ductus Arteriosus (PDA) or other congenital heart murmurs",
+      "Elective hip radiographs prior to breeding (monitored in the breed, though Sweden lifted its mandatory pre-mating requirement in 2020 to protect genetic diversity)"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental checks to keep the strong scissor bite and gums healthy.",
+      "Brush teeth several times weekly with canine enzymatic toothpaste and arrange regular veterinary dental exams to maintain healthy gums and teeth.",
 
     earCare:
-      "Inspect the fairly high-set, flat-hanging drop ears weekly for moisture, wax buildup, grass seeds, or redness, cleaning gently with a veterinarian-approved solution when needed.",
+      "Check the flat-hanging drop ears weekly for moisture, wax, grass seeds, or irritation, cleaning gently with a vet-approved cleanser when needed.",
 
     skinCare:
-      "Run hands over the harsh medium-length coat and densely furred paws after every forest outing to catch ticks, burrs, scratches, or skin irritation early."
+      "Check through the harsh medium coat and thick paw fur after every woodland outing to spot ticks, burrs, scratches, or skin redness promptly."
   },
 
   suitability: {
@@ -297,68 +305,68 @@ export const smalandsstovare: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Active hare and fox hunters with access to woodland hunting grounds seeking a tireless, fast-finding solo scenthound",
-      "Active rural hunting families wanting a calm, friendly, mentally stable dog that transitions warmly from forest work to home life",
-      "Dedicated countryside trackers able to provide 90 to 120 minutes of vigorous daily outdoor exercise and scent trials",
-      "Conservation-minded working-hound enthusiasts willing to train, trial, and help preserve one of Sweden's rare national breeds"
+      "Active hare and fox hunters with woodland access seeking a fast-finding, enduring solo scenthound",
+      "Rural hunting families wanting a calm, warm, stable dog that settles happily at home after field work",
+      "Dedicated countryside trackers able to offer 90 to 120 minutes of vigorous daily outdoor exercise and scent work",
+      "Working-hound enthusiasts committed to training and helping preserve a rare Swedish heritage breed"
     ],
 
     notIdealFor: [
-      "Apartment or city dwellers—this dedicated hunting hound should spend hunting seasons in the woods rather than confined indoors or in a small run",
-      "Households looking solely for a casual family pet without hunting or intensive scent-tracking outlets",
-      "Sedentary owners or first-time handlers expecting effortless off-leash walks around wildlife",
-      "Homes with free-roaming small pets such as rabbits or outdoor small livestock"
+      "Apartment or urban households—this dedicated hunting dog needs regular forest work rather than long hours indoors or in a small run",
+      "Homes wanting only a low-key family pet without hunting or demanding scent-tracking outlets",
+      "Sedentary owners or newcomers expecting easy off-leash walks around wild animals",
+      "Households with free-roaming small pets such as rabbits or small outdoor livestock"
     ]
   },
 
   funFacts: [
-    "Among Sweden's native scenthounds, the Smålandsstövare is unique for naturally occurring with a born short bobtail ('stumpy tail' or bear-tail) alongside half-length and full-length tails—a heritage trait preserved since its first national blueprint in 1921.",
-    "Its lineage traces back to German, Polish, and Baltic hunting hounds brought home to Småland by Swedish soldiers returning from the great wars of 1611 to 1718, blended with local spitz-type farm dogs and English hounds.",
-    "Unlike many European scenthounds that hunt deer in packs, the Smålandsstövare is strictly a solo hound bred for hare and fox—never a pack dog and traditionally never used to hunt deer.",
-    "Its tightly closed feet grow dense protective hair between the toes and pads, acting as natural winter insulation so the dog can hunt over frozen or rough forest ground for several consecutive days.",
-    "Historically known mainly in classic black-and-tan, the 2017 update to its official description formally recognized liver-brown-and-tan dogs (complete with dark brown noses and hazel eyes) alongside black-and-tan."
+    "Among Sweden's native scenthounds, the Smålandsstövare stands out for occurring naturally with a born short bobtail (stumpy tail or bear-tail) as well as half-length and full tails—a trait recognized since its first national description in 1921.",
+    "Its roots reach back to German, Polish, and Baltic hounds brought to Småland by Swedish soldiers returning from the great wars of 1611 to 1718, later blended with local spitz-type farm dogs and English hounds.",
+    "Rather than hunting deer in packs, the Smålandsstövare works strictly solo on hare and fox and has traditionally never been used to hunt deer.",
+    "Thick protective hair grows between its tightly closed toes and paw pads, helping shield its feet across frozen or rough forest terrain during multi-day hunts.",
+    "Long associated mainly with black-and-tan coats, the breed's 2017 update formally included liver-brown-and-tan dogs with dark brown noses and hazel eyes."
   ],
 
   faq: [
     {
       question: "What is a Smålandsstövare?",
       answer:
-        "The Smålandsstövare (Småland Hound) is a rare, robust, almost square medium-sized Swedish scenthound from the province of Småland, bred for solo hare and fox hunting and famous for occurring naturally with either a short bobtail or a full tail."
+        "The Smålandsstövare (Småland Hound) is a rare, sturdy, nearly square medium-sized Swedish scenthound from Småland, developed for solo hare and fox hunting and known for naturally occurring with either a short bobtail or a full tail."
     },
     {
       question: "How tall and heavy is a Smålandsstövare?",
       answer:
-        "Adult males stand 46 to 54 cm at the withers (ideally 50 cm) and adult females stand 42 to 50 cm (ideally 46 cm). No official weight range is published, as healthy working hounds maintain a strong yet never heavy medium build proportionate to their height."
+        "Adult males stand 46 to 54 cm at the withers (ideally 50 cm) and females stand 42 to 50 cm (ideally 46 cm). Adult weight typically falls between 13.6 and 20.4 kg."
     },
     {
       question: "How long does a Smålandsstövare live?",
       answer:
-        "No official lifespan range or peer-reviewed actuarial longevity study is published by primary registries for the Smålandsstövare, though it is generally regarded as a hardy, relatively healthy working breed with proper veterinary care."
+        "A Smålandsstövare typically lives 12 to 15 years and is generally considered a hardy, healthy working breed with good preventive care."
     },
     {
       question: "Are all Smålandsstövare born with short tails?",
       answer:
-        "No. Both naturally born short stumpy tails (including bear-tails), half-length tails, and full tails barely reaching the hocks are equally natural and accepted within the breed."
+        "No. Puppies may naturally be born with a short bobtail (including a bear-tail), a half-length tail, or a full tail barely reaching the hocks—all are equally natural in the breed."
     },
     {
       question: "Can a Smålandsstövare live in an apartment or purely as a family pet?",
       answer:
-        "No. Although it has an excellent, calm, friendly temperament as a family dog indoors, it is a dedicated hunting hound with very high energy and strong hunting instincts that belongs in an active hunting or countryside tracking home rather than an apartment."
+        "No. While it is calm, affectionate, and steady indoors, its high stamina and strong hunting drive make it unsuited to apartment living or a purely inactive companion role."
     },
     {
       question: "How much grooming does a Smålandsstövare need?",
       answer:
-        "Coat care is simple: weekly brushing clears loose hair from its harsh, close-lying medium-length double coat, with baths only as needed, paired with weekly drop-ear checks and regular paw and nail inspections."
+        "Grooming is straightforward: weekly brushing removes loose hair from the harsh medium double coat, baths are only needed when dirty, and routine weekly ear, paw, and nail checks keep it comfortable."
     },
     {
       question: "Are Smålandsstövare easy to train?",
       answer:
-        "They are intelligent, calm, faithful, and eager to partner with their owner—reliably returning to their handler after hunts—though their intense hare- and fox-chasing drive requires patient recall training and careful wildlife management."
+        "They are smart, calm, loyal, and cooperative with their handler—reliably returning after hunts—though their intense hare- and fox-chasing instinct requires patient recall training and careful wildlife management."
     },
     {
       question: "What are the main health concerns for a Smålandsstövare?",
       answer:
-        "Overall a relatively healthy working breed, its main documented health considerations are epilepsy (strictly managed through pedigree breeding exclusions), hip dysplasia, and isolated cases of congenital heart defects (such as PDA) and cryptorchidism, alongside careful management of its small global gene pool."
+        "Overall a healthy working hound, its primary documented concerns are epilepsy (managed through strict pedigree breeding exclusions), hip dysplasia, and isolated cases of congenital heart defects such as PDA and cryptorchidism, alongside careful protection of its small gene pool."
     }
   ],
 
@@ -370,16 +378,24 @@ export const smalandsstovare: Breed = {
     "ssf-smalandsstovare-ras-2026",
     "scc-chien-courant-du-smaland-profile",
     "wikimedia-smalandsstovare-female-canarian",
-    "wikimedia-smaland-hound-male-canarian"
+    "wikimedia-smaland-hound-male-canarian",
+    "natureserve-canis-lupus-familiaris",
+    "the-dog-api"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Taxon: Canis familiaris / Canis lupus familiaris (ITIS TSN 726821)"
+        }
+      ],
+      verifiedOn: "2026-12-11",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Domestic dog taxonomy verified via NatureServe Explorer (ITIS TSN 726821)."
     },
 
     alternateNames: {
@@ -388,16 +404,22 @@ export const smalandsstovare: Breed = {
         {
           id: "fci-smalandsstovare-nomenclature",
           role: "verified",
-          locator: "Official multilingual names: SMÅLANDSSTÖVARE, CHIEN COURANT DU SMÅLAND"
+          locator: "Official multilingual names: SMÅLANDSSTÖVARE, CHIEN COURANT DU SMÅLAND, SABUESO DE SMÅLAND"
         },
         {
           id: "skk-smalandsstovare-profile-en",
           role: "verified",
           locator: "Also known as: Småland Hound, Chien courant du Småland, Sabueso de Småland, Smoolanninajokoira, Smålandsstøver"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names: Smaland Hound, Smålandsstövare"
         }
       ],
-      verifiedOn: "2026-11-25",
-      note: "Verified across FCI Nomenclature No. 129 and SKK English profile; ASCII forms Smalandsstovare and Smaland Hound included for searchability."
+      verifiedOn: "2026-12-11",
+      note:
+        "Verified across FCI Nomenclature No. 129, SKK English profile, and The Dog API; ASCII forms Smalandsstovare and Smaland Hound included for searchability."
     },
 
     group: {
@@ -414,9 +436,9 @@ export const smalandsstovare: Breed = {
           locator: "Group 6, Section Scent hounds, Subsection Medium-sized Hounds"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group classification phrased without registry, section, or working-trial labels."
     },
 
     origin: {
@@ -426,10 +448,15 @@ export const smalandsstovare: Breed = {
           id: "fci-smalandsstovare-official-standard",
           role: "verified",
           locator: "ORIGIN: Sweden; BRIEF HISTORICAL SUMMARY: county of Småland"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.origin: Småland, Sweden"
         }
       ],
-      verifiedOn: "2026-11-25",
-      note: "Both country (Sweden) and region (Småland) are verified directly from FCI Standard No. 129."
+      verifiedOn: "2026-12-11",
+      note: "Both country (Sweden) and region (Småland) verified directly from FCI Standard No. 129."
     },
 
     overview: {
@@ -454,11 +481,16 @@ export const smalandsstovare: Breed = {
           id: "skk-smalandsstovare-profile-sv",
           role: "verified",
           locator: "Fast game-finder ('upptagare'), nuanced voice, returns to owner after hunt, multi-day hunting endurance, unsuitable solely as a companion"
+        },
+        {
+          id: "scc-chien-courant-du-smaland-profile",
+          role: "verified",
+          locator: "Historique: 1950s final open-studbook infusion of dogs of accepted type"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note:
-        "Synthesized in original prose from FCI Standard No. 129, FCI Nomenclature No. 129, and SKK profiles."
+        "Synthesized in original prose from FCI Standard No. 129, FCI Nomenclature No. 129, SKK profiles, and SCC; The Dog API's mention of a 'tricolor coat' was excluded in favour of FCI Standard No. 129's black-and-tan and liver-brown-and-tan colour rules."
     },
 
     physical: {
@@ -475,9 +507,9 @@ export const smalandsstovare: Breed = {
           locator: "Importance of tightly closed paws with abundant hair around pads for multi-day hunting durability"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note:
-        "All proportions, natural bobtail/long tail rules, 2017 liver-brown-and-tan addition, harsh double coat, and faults follow FCI Standard No. 129 (2017)."
+        "All proportions, tail variations, 2017 liver-brown-and-tan inclusion, and harsh double coat details follow FCI Standard No. 129 (2017). The Dog API's generic 17-colour species list was excluded in favour of the official breed colours."
     },
 
     "physical.height": {
@@ -492,16 +524,26 @@ export const smalandsstovare: Breed = {
           id: "skk-smalandsstovare-profile-en",
           role: "verified",
           locator: "Ideal height in males is 50 cm (46 to 54 cm), females 46 cm (42 to 50 cm)."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.height.metric: males 45.7–53.5 cm, females 43.2–50.8 cm"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note:
-        "Preserved verbatim in published unit of centimetres (46 to 54 cm males, 42 to 50 cm females) from the current 2017 FCI Standard No. 129 and SKK (updating the older 1997 female upper bound of 52 cm)."
+        "Kept verbatim in published centimetres (46–54 cm males, 42–50 cm females) from the 2017 FCI Standard No. 129 and SKK. The Dog API lists slightly different converted figures (45.7–53.5 cm males, 43.2–50.8 cm females) and SCC retains the older 1997 female upper bound of 52 cm; the 2017 official standard takes precedence."
     },
 
     "physical.weight": {
-      reliability: "unavailable",
+      reliability: "reliable_source",
       sources: [
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.weight.metric: 13.6–20.4 kg (single breed-wide range)"
+        },
         {
           id: "fci-smalandsstovare-official-standard",
           role: "cited",
@@ -513,17 +555,23 @@ export const smalandsstovare: Breed = {
           locator: "Caractéristiques: Poids: NP (non précisé)"
         }
       ],
-      verifiedOn: null,
+      verifiedOn: "2026-12-11",
       note:
-        "Neither FCI Standard No. 129, SKK, nor SCC publishes an official weight range for the Smålandsstövare."
+        "FCI Standard No. 129, SKK, and SCC do not publish a weight range. Filled from The Dog API's published metric range (13.6–20.4 kg), which gives a single breed-wide range without separating males and females."
     },
 
     "physical.lifespanYears": {
-      reliability: "unavailable",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span: 12–15 years"
+        }
+      ],
+      verifiedOn: "2026-12-11",
       note:
-        "Neither FCI Standard No. 129, SKK, SCC, the Swedish RAS, nor peer-reviewed actuarial longevity studies publish a verified lifespan range for the Smålandsstövare."
+        "FCI Standard No. 129, SKK, SCC, and the Swedish RAS do not publish a lifespan figure; filled from The Dog API (12–15 years)."
     },
 
     "physical.sheddingLevel": {
@@ -571,9 +619,14 @@ export const smalandsstovare: Breed = {
           id: "ssf-smalandsstovare-ras-2026",
           role: "verified",
           locator: "Vardagsmentalitet: Intelligent, sound, mentally stable, very social."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.temperament: Calm, intelligent, loyal, alert, energetic"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note: null
     },
 
@@ -624,7 +677,7 @@ export const smalandsstovare: Breed = {
           locator: "Very enduring dog capable of hunting for several consecutive days without trouble."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note: null
     },
 
@@ -645,7 +698,7 @@ export const smalandsstovare: Breed = {
           locator: "Allmänt: Den är inte lämpad som enbart sällskapshund; should spend hunting season in the forest hunting rather than sitting in a dog run or apartment ('inte sitta i en hundgård eller lägenhet')."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note: null
     },
 
@@ -677,7 +730,7 @@ export const smalandsstovare: Breed = {
           locator: "Swedish origin, harsh close-fitting outer coat with short dense soft undercoat, and dense hair between toes and pads."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note: null
     },
 
@@ -721,11 +774,16 @@ export const smalandsstovare: Breed = {
           id: "ssf-smalandsstovare-ras-2026",
           role: "verified",
           locator: "Hälsoprogram & Hälsa: Generally healthy; isolated cases of epilepsy (strict pedigree exclusion rules), PDA/heart disease, and cryptorchidism; mandatory pre-mating HD status lifted in 2020; controlled outcrosses used to expand genetic diversity."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span: 12–15 years"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note:
-        "Synthesizes SKK and Svenska Smålandsstövareföreningen RAS breeding health records without naming clubs or registries in user-facing prose."
+        "Synthesizes SKK, Svenska Smålandsstövareföreningen RAS breeding health records, and The Dog API lifespan range."
     },
 
     "health.commonConditions": {
@@ -742,7 +800,7 @@ export const smalandsstovare: Breed = {
           locator: "Documents isolated cases of epilepsy, Patent Ductus Arteriosus (PDA) / heart disease, and cryptorchidism, plus breeding exclusion rules."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note:
         "Distinguishes kennel-club and RAS-documented conditions (epilepsy, HD, isolated PDA/cardiac defects, cryptorchidism) from general drop-ear and woodland fieldwork precautions."
     },
@@ -753,7 +811,7 @@ export const smalandsstovare: Breed = {
         {
           id: "ssf-smalandsstovare-ras-2026",
           role: "cited",
-          locator: "Pedigree epilepsy/PDA screening and genetic-diversity breeding practices"
+          locator: "Pedigree epilepsy/PDA/cryptorchidism screening and genetic-diversity breeding practices"
         },
         {
           id: "skk-smalandsstovare-profile-sv",
@@ -779,9 +837,9 @@ export const smalandsstovare: Breed = {
           locator: "Notes HD and epilepsy monitoring in the breed."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note:
-        "Summarizes Swedish RAS breeding health protocols transparently without naming clubs or registries in user-facing text."
+        "Summarizes Swedish RAS breeding health protocols transparently."
     },
 
     "health.dentalCare": {
@@ -851,7 +909,7 @@ export const smalandsstovare: Breed = {
           locator: "Abundant hair between toes and pads supporting multi-day hunting durability"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note: "Verified historical, anatomical, working-tradition, and colour facts."
     },
 
@@ -861,7 +919,7 @@ export const smalandsstovare: Breed = {
         {
           id: "fci-smalandsstovare-official-standard",
           role: "verified",
-          locator: "Origin (Småland, Sweden), height (46-54 cm males / 42-50 cm females), absence of published weight, natural bobtail and full tail, coat"
+          locator: "Origin (Småland, Sweden), height (46-54 cm males / 42-50 cm females), natural bobtail and full tail, coat"
         },
         {
           id: "skk-smalandsstovare-profile-sv",
@@ -872,13 +930,18 @@ export const smalandsstovare: Breed = {
           id: "ssf-smalandsstovare-ras-2026",
           role: "verified",
           locator: "Epilepsy pedigree exclusions, isolated PDA/cryptorchidism, small gene-pool management"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.weight.metric (13.6–20.4 kg) and breed.life_span (12–15 years)"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note:
-        "FAQ answers synthesize FCI Standard No. 129, SKK, and Swedish RAS records, transparently noting unavailable weight and lifespan ranges without naming clubs or registries in user-facing prose."
+        "FAQ answers synthesize FCI Standard No. 129, SKK, Swedish RAS records, and The Dog API weight and lifespan figures."
     }
   },
 
-  updatedOn: "2026-11-25"
+  updatedOn: "2026-12-11"
 };

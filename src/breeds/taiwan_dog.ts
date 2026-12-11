@@ -8,14 +8,14 @@ export const taiwan_dog: Breed = {
   alternateNames: [
     "Formosan Mountain Dog",
     "Taiwan Native Dog",
+    "Taiwanese Native Dog",
     "Formosan Dog",
     "Chien de Taïwan",
     "Taiwan Hund",
     "Perro de Taiwan"
   ],
 
-  group:
-    "Spitz and primitive types; Section 7 — Primitive Type – Hunting Dogs (without working trial)",
+  group: "Spitz and Primitive Types — Primitive Hunting Dogs",
 
   origin: {
     country: "Taiwan",
@@ -29,7 +29,7 @@ export const taiwan_dog: Breed = {
         "https://commons.wikimedia.org/wiki/File:Black_8_Year_Taiwan_Dog.jpg",
       title: "Black 8 Year Taiwan Dog.jpg",
       description:
-        "An eight-year-old black Taiwan Dog displaying its triangular head, dark almond eyes, thin upright ears set at a 45-degree angle, and tight short glossy coat.",
+        "An eight-year-old black Taiwan Dog displaying its clean triangular head, dark almond eyes, thin upright ears angled outward at 45 degrees, and sleek close-fitting short coat.",
       creator: "KatieHuang (Flyskykatie)",
       uploader: "Flyskykatie",
       capturedOn: "2018-05-08",
@@ -40,7 +40,7 @@ export const taiwan_dog: Breed = {
       attribution:
         "Photo by KatieHuang (Flyskykatie), Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Black_8_Year_Taiwan_Dog.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-25"
+      metadataCheckedOn: "2026-12-10"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Formosan_nina.jpg",
@@ -48,7 +48,7 @@ export const taiwan_dog: Breed = {
         "https://commons.wikimedia.org/wiki/File:Formosan_nina.jpg",
       title: "Formosan nina.jpg",
       description:
-        "A Taiwan Dog outdoors, showing its lean, athletic medium-sized frame, alert erect ears, dark almond eyes, and short weather-tight coat.",
+        "A Taiwan Dog outdoors, displaying its dry, sinewy medium frame, alert pricked ears, dark almond eyes, and tight short coat.",
       creator: "Aechris",
       uploader: "ToB",
       capturedOn: "2007-05-09",
@@ -59,28 +59,28 @@ export const taiwan_dog: Breed = {
       attribution:
         "Photo by Aechris, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Formosan_nina.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-25"
+      metadataCheckedOn: "2026-12-10"
     }
   ],
 
   overview: {
     summary:
-      "A lean, sinewy, and extraordinarily agile medium-sized primitive hunting dog native to Taiwan's central mountains, prized for razor-sharp senses, fearless loyalty to its master, and athletic versatility as a watchdog and companion.",
+      "A dry, sinewy, and remarkably agile medium-sized primitive hunting dog indigenous to Taiwan's central mountains, known for sharp senses, fierce devotion to its owner, and versatile skill as a watchdog and active companion.",
 
     description:
-      "The Taiwan Dog—widely known across Asia as the Formosan Mountain Dog—is a dry, muscular, nearly square primitive hound shaped by centuries of survival in Taiwan's steep, densely forested central mountains. Its clean triangular head pairs a broad, wrinkle-free forehead and well-defined stop with a slightly tapering straight muzzle, tight lips free of flews, dark brown almond eyes, and thin, alert prick ears angled outward at 45 degrees. A muscular, dewlap-free neck flows into a short straight back, a well-tucked belly, and a fairly deep chest that stops just short of the elbows—creating the sleek athleticism that lets this dog execute crisp 180-degree turns at full speed. Finished with a high-set, active sickle tail curving forward and a tight, hard, short coat in black, brindle, fawn, white, or pied combinations, the Taiwan Dog is bold, keenly observant, and fiercely faithful to its household. Naturally cautious and strongly protective around unfamiliar strangers, it flourishes indoors as a devoted family member when given thorough early socialization, engaging mental games, and vigorous daily exercise.",
+      "Widely known as the Formosan Mountain Dog, the Taiwan Dog is a lean, muscular, nearly square primitive breed honed by generations of life in Taiwan's steep, densely wooded central mountains. Its triangular head pairs a broad, wrinkle-free forehead and clear stop with a slightly tapering straight muzzle, snug lips without flews, dark brown almond eyes, and thin erect ears tilted outward at 45 degrees. A strong, dewlap-free neck flows into a short level back, tucked belly, and fairly deep chest stopping just above the elbows—giving the breed the clearance and balance needed to pivot 180 degrees at full speed. Topped off by an active, high-set sickle tail curving forward and a tight, hard short coat in black, brindle, fawn, white, or pied patterns, the Taiwan Dog is courageous, keenly observant, and deeply loyal to its household. Naturally cautious and protective around strangers, it thrives indoors as a close family companion when given thorough early socialization, engaging mental work, and vigorous daily exercise.",
 
     history:
-      "Native to the island of Taiwan, the Taiwan Dog descends directly from ancient South Asian hunting dogs that lived alongside indigenous peoples in Taiwan's rugged central mountain ranges, serving as fearless forest hunting companions and village sentinels. Over subsequent centuries of foreign settlement and widespread introduction of outside dog breeds, pure native mountain strains declined sharply and came perilously close to disappearing. In 1980, researchers from National Taiwan University, Japan's Gifu University, and Nagoya University launched a landmark collaborative field study across twenty-nine indigenous mountain villages, confirming the breed's direct descent from ancient South Asian hunting dogs and sparking dedicated preservation efforts. Provisional international recognition followed in November 2004, culminating in full definitive recognition in June 2015. Today, the Taiwan Dog is popular throughout Taiwan as a watchful home guardian and loyal companion while earning a growing following abroad in agility, obedience, and active family homes.",
+      "Indigenous to Taiwan, the Taiwan Dog descends from ancient South Asian hunting dogs that lived beside native mountain communities across Taiwan's central ranges, serving as fearless forest hunters and village watchdogs. Centuries of outside settlement and crossbreeding with imported dogs caused pure mountain populations to shrink dramatically. In 1980, researchers from National Taiwan University, Gifu University, and Nagoya University conducted a joint field survey across twenty-nine indigenous villages, confirming the breed's link to ancient South Asian hunting dogs and sparking formal conservation work. Provisional international recognition arrived in November 2004, followed by full definitive recognition in June 2015. Today, the Taiwan Dog is widely appreciated across Taiwan as a vigilant home guardian and faithful companion, and is steadily gaining fans internationally in dog sports and active family homes.",
 
     originalPurpose:
-      "Accompanying indigenous hunters across Taiwan's steep, forested central mountains to track and hunt wild game while guarding remote villages.",
+      "Hunting wild forest game alongside indigenous communities in Taiwan's steep central mountains while serving as an alert village guardian.",
 
     currentRoles: [
-      "Alert household watchdog and family guardian",
-      "Loyal, active family companion",
-      "Canine-sports competitor in agility, obedience, and rally",
-      "Hunting and scent-tracking dog in its native region"
+      "Vigilant household watchdog and family guardian",
+      "Faithful, active family companion",
+      "Competitor in agility, obedience, and rally",
+      "Forest hunting and tracking dog in its homeland"
     ]
   },
 
@@ -117,7 +117,7 @@ export const taiwan_dog: Breed = {
     },
 
     coatType:
-      "Short, hard, close-fitting coat lying tightly against the body and measuring 1.5 to 3 cm in length, providing sleek protection in dense subtropical mountain forests. Long hair exceeding 4.5 cm is not accepted.",
+      "Short, hard, close-lying coat hugging the body closely at 1.5 to 3 cm in length, suited to dense subtropical mountain brush. Coat hair longer than 4.5 cm is not accepted.",
 
     coatLength: "Short",
 
@@ -132,35 +132,35 @@ export const taiwan_dog: Breed = {
     ],
 
     sheddingLevel:
-      "Moderate; the short, tight coat sheds lightly year-round with moderate seasonal increases",
+      "Moderate; the short, tight coat sheds lightly year-round with moderate seasonal drops",
 
     droolingLevel:
-      "Low; tight-fitting lips completely free of flews and a strong, dewlap-free neck prevent drooling",
+      "Low; snug, flew-free lips and a clean, dewlap-free neck keep drooling minimal",
 
     distinctiveFeatures: [
-      "Dry, sinewy, muscular, nearly square medium frame with a height-to-body-length ratio of 10:10.5 (females permitted to be slightly longer)",
-      "Height at the withers of 48 to 53 cm for males and 43 to 48 cm for females",
+      "Dry, sinewy, muscular, nearly square medium build with a 10:10.5 height-to-body-length ratio (females may be slightly longer)",
+      "Withers height of 48 to 53 cm for males and 43 to 48 cm for females",
       "Adult working weight of 14 to 18 kg for males and 12 to 16 kg for females",
-      "Chest depth equals 4.5 to 4.7 tenths of height at the withers (fairly deep yet intentionally not reaching down to the elbow) with well-sprung ribs and a well-tucked belly",
-      "Triangular head with a muzzle-to-skull length ratio of 4.5:5.5, broad wrinkle-free forehead, defined stop with slight furrow, and well-developed slightly protruding cheeks",
-      "Moderate-sized black nose with wide nostrils (slightly lighter permitted in non-black coats), straight nasal bridge, tight lips without flews, and strong jaws in a scissor bite",
-      "Almond-shaped dark brown eyes (brown acceptable; yellow or pale eyes undesirable)",
-      "Thin, pricked ears set on the sides of the skull at a 45-degree angle, with a straight inner edge and slightly rounded outer edge",
-      "High-set, active sickle-shaped tail carried erect with the tip curving forward (never curled over the back)",
-      "Well-angulated muscular shoulders meeting the upper arms at 105 to 110 degrees, slender strong-boned parallel limbs, and firm thick pads enabling effortless 180-degree turns at speed",
-      "Short, hard body coat measuring 1.5 to 3 cm in length"
+      "Fairly deep chest measuring 4.5 to 4.7 tenths of withers height (stopping slightly above the elbows) with well-sprung ribs and a neat belly tuck",
+      "Triangular head with a 4.5:5.5 muzzle-to-skull ratio, broad smooth forehead, clear stop with a slight furrow, and well-developed, lightly protruding cheeks",
+      "Medium black nose with wide nostrils (slightly lighter permitted on non-black coats), straight nasal bridge, tight lips without flews, and strong jaws meeting in a scissor bite",
+      "Dark brown almond-shaped eyes (brown accepted; pale or yellow eyes undesirable)",
+      "Thin, pricked ears placed on the sides of the skull at a 45-degree angle, straight along the inner edge and softly curved outside",
+      "High-set, active sickle tail carried upright with its tip curving forward rather than curling over the back",
+      "Muscular shoulders meeting the upper arms at 105 to 110 degrees, lean strong-boned parallel legs, and thick firm pads supporting instant 180-degree turns at speed",
+      "Short, hard close-fitting coat 1.5 to 3 cm long"
     ]
   },
 
   temperament: {
     traits: [
-      "Extremely faithful, deeply bonded, and devoted to its master and immediate household",
-      "Bold, fearless, and keenly observant with sharp sight, hearing, and scenting abilities",
-      "Agile, lively, and swift in movement, thriving on daily physical and mental challenges",
-      "Naturally vigilant and strongly protective, making a dependable household watchdog",
-      "Reserved or cautious toward unfamiliar strangers, requiring consistent early socialization to prevent over-protectiveness",
-      "Intelligent and versatile, responding eagerly to positive reward-based games and training while becoming stubborn under harsh handling",
-      "Requires supervision around young children and unfamiliar dogs, and performs best living indoors as an integrated family member rather than isolated outdoors"
+      "Fiercely faithful, deeply attached, and loyal to its owner and immediate family",
+      "Bold, fearless, and keenly alert with sharp sight, hearing, and scenting instincts",
+      "Swift, athletic, and energetic, thriving on daily physical movement and mental engagement",
+      "Naturally watchful and protective, making an effective home guardian",
+      "Reserved or wary around unfamiliar strangers, needing steady early socialization to keep protectiveness balanced",
+      "Clever and adaptable, responding eagerly to positive reward-based training while turning stubborn under harsh correction",
+      "Needs supervision with young children and unfamiliar dogs, and does best living indoors as a full household member rather than left alone in a yard"
     ],
 
     scores: {
@@ -179,7 +179,7 @@ export const taiwan_dog: Breed = {
   care: {
     exercise: {
       level:
-        "High; an athletic, mountain-adapted primitive hunter with explosive agility that needs vigorous daily exercise alongside stimulating games and dog sports to stay balanced",
+        "High; an athletic, mountain-bred primitive dog with explosive agility needing vigorous daily workouts paired with engaging games or dog sports",
 
       minutesPerDay: {
         min: 60,
@@ -187,10 +187,10 @@ export const taiwan_dog: Breed = {
       },
 
       activities: [
-        "Brisk daily trail hikes, forest walks, or structured running on a secure leash",
-        "Canine sports including agility, obedience, rally, and scent-tracking games",
-        "Interactive fetch, puzzle toys, and learning novel tricks",
-        "Supervised vigorous play inside a high, securely fenced yard"
+        "Brisk daily trail hikes, forest walks, or structured jogging on a sturdy leash",
+        "Dog sports such as agility, obedience, rally, and scent-tracking games",
+        "Interactive fetch, puzzle feeders, and trick training",
+        "Supervised vigorous play inside a tall, securely enclosed yard"
       ]
     },
 
@@ -198,32 +198,32 @@ export const taiwan_dog: Breed = {
       level: "Low",
 
       brushing:
-        "Brush once a week with a rubber grooming mitt or soft bristle brush to clear loose hairs and keep the short 1.5 to 3 cm coat clean and sleek.",
+        "Brush once a week with a rubber grooming mitt or soft bristle brush to clear loose hair and keep the tight 1.5 to 3 cm coat sleek.",
 
       bathing:
-        "Bathe only occasionally when visibly muddy or odorous after outdoor adventures, using a mild canine shampoo.",
+        "Bathe only occasionally when muddy or odorous after outdoor outings, using a mild canine shampoo.",
 
       notes: [
-        "Check the thin, upright ears regularly for wax buildup, dirt, or debris to prevent ear infections.",
-        "Trim nails as needed with clippers or a grinder to prevent overgrowth, splitting, or cracking.",
-        "Inspect the firm thick pads and short coat after forest hikes for ticks, burrs, or minor cuts.",
-        "Brush teeth several times weekly using canine enzymatic toothpaste to prevent tartar buildup."
+        "Inspect the thin upright ears regularly for wax, dirt, or debris to prevent ear infections.",
+        "Trim nails regularly with clippers or a grinder to avoid overgrowth or splitting.",
+        "Check the firm paw pads and short coat after forest trails for ticks, burrs, or small cuts.",
+        "Brush teeth several times weekly using canine enzymatic toothpaste to limit tartar buildup."
       ]
     },
 
     training: {
       difficulty:
-        "Moderate; bright, loyal, and capable of high achievement in obedience and agility when motivated positively, yet strong protective and primitive hunting instincts demand early socialization and patient consistency",
+        "Moderate; smart, devoted, and capable in obedience and agility with upbeat guidance, yet strong primitive hunting and guarding instincts require patient consistency and early socialization",
 
       tips: [
-        "Use upbeat, reward-based training with treats, play, and praise; rough or harsh corrections quickly trigger stubbornness or distrust in a primitive breed.",
-        "Start structured socialization and calm visitor-greeting routines in early puppyhood to mediate its intense protective instincts.",
-        "Channel its explosive 180-degree agility and keen senses into structured sports such as agility, rally, or nosework.",
-        "Maintain reliable leash or secure high-fenced containment outdoors, as sharp mountain hunting instincts and jumping prowess can quickly send an untethered dog after wildlife."
+        "Use upbeat, reward-based training built around treats, play, and praise; harsh methods quickly erode trust and spark stubbornness.",
+        "Start structured socialization and calm visitor routines early in puppyhood to balance its strong protective drive.",
+        "Channel its rapid 180-degree agility and keen senses into agility, rally, or nosework.",
+        "Keep securely leashed or inside a tall, escape-proof fence outdoors, since sharp hunting instincts and jumping ability can send an unrestrained dog after wildlife."
       ],
 
       socialization:
-        "Extensive, calm, and positive socialization from puppyhood is essential. Daily family interaction and repeated positive exposure to varied strangers, children, friendly dogs, and urban noises prevent its strong guarding instinct from escalating into wariness or reactivity."
+        "Thorough, calm, positive socialization from puppyhood is vital. Daily indoor family life plus repeated positive meetings with strangers, children, polite dogs, and urban noises help keep its guarding instincts steady and controlled."
     },
 
     livingEnvironment: {
@@ -231,71 +231,71 @@ export const taiwan_dog: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Subtropical, warm, and temperate climates—naturally adapted to Taiwan's humid mountain and coastal conditions",
-        "Cool climates are handled well during vigorous active walks, though its short 1.5 to 3 cm coat requires warm indoor shelter during freezing rest periods",
-        "Very hot summer conditions require shifting intense exercise to cooler morning or evening hours with shade and cool fresh water"
+        "Subtropical, warm, and temperate regions matching Taiwan's humid mountain and coastal conditions",
+        "Cool weather suits active walks well, though its short 1.5 to 3 cm coat requires warm indoor shelter when resting in freezing weather",
+        "Hot summer days require scheduling vigorous exercise during cooler morning or evening hours with shade and cool water"
       ],
 
       aloneTimeTolerance:
-        "Low to moderate; deeply faithful to its master, the Taiwan Dog excels when kept indoors as an integral part of the family household and does poorly if isolated as an unattended outdoor yard dog."
+        "Low to moderate; deeply loyal to its household, the Taiwan Dog thrives indoors as part of daily family life and fares poorly if left isolated as a backyard dog."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced dog food formulated for medium-sized, highly active working breeds.",
+      "Complete, balanced dog food formulated for medium-sized, highly active working breeds.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured small meals daily until roughly six months of age to support steady, lean musculoskeletal development.",
+        "Three to four measured small meals daily until about six months old to support steady, lean bone and muscle growth.",
       adult:
-        "Two measured meals daily to sustain athletic energy and steady digestion.",
+        "Two measured meals daily to sustain athletic energy and comfortable digestion.",
       senior:
-        "Two portion-controlled meals daily tailored for lower caloric needs and age-related joint wellness."
+        "Two portion-controlled meals daily adjusted for lighter activity and senior joint support."
     },
 
     guidelines:
-      "Measure every meal accurately with a scale or measuring cup to preserve the breed's dry, sinewy, well-muscled silhouette—carrying excess weight dulls its trademark agility and stresses joints as it ages. Adjust portions modestly upward during heavy agility or hiking routines and keep clean, fresh drinking water available at all times.",
+      "Measure every meal accurately to keep the dog dry, sinewy, and muscular—extra weight dulls its agility and strains joints with age. Increase portions modestly during heavy hiking or agility seasons, and keep fresh drinking water available continuously.",
 
     considerations: [
-      "Keep body condition lean and athletic with a clearly visible abdominal tuck-up.",
-      "Count all training treats inside the daily calorie budget.",
-      "Transition gradually between diet formulas over five to seven days to avoid digestive upset."
+      "Maintain a lean athletic outline with a clear abdominal tuck.",
+      "Include training treats within the daily calorie budget.",
+      "Switch diets gradually over five to seven days to avoid stomach upset."
     ],
 
     note:
-      "Caloric requirements vary with age, metabolism, and daily activity level. Consult a veterinarian to tailor individual portions."
+      "Daily calorie needs depend on age, metabolism, and workload. Consult a veterinarian to set individualized portions."
   },
 
   health: {
     overview:
-      "The Taiwan Dog is widely regarded as a hardy, resilient primitive breed with a typical life expectancy of 9 to 13 years and no major breed-specific hereditary disease predispositions or mandatory national health-testing panels formally established to date. Aside from normal age-related degenerative changes in senior years, practical veterinary care focuses on general active medium-breed wellness: maintaining lean joint health, dental hygiene, ear care, fieldwork injury checks, and consistent vaccinations and parasite protection—especially against ticks and endemic vector-borne pathogens in warm or forested regions.",
+      "The Taiwan Dog is widely considered a hardy, resilient primitive breed with a typical life expectancy of 9 to 13 years and no formally established breed-specific genetic disorders or mandatory national screening panels to date. Beyond normal age-related changes in older dogs, routine veterinary care centres on general active medium-breed wellness: lean joint care, dental hygiene, regular ear checks, outdoor injury inspection, and consistent vaccinations and parasite control—especially against ticks and insect-borne infections in warm or wooded climates.",
 
     commonConditions: [
-      "Age-related degenerative changes — typical senior-dog joint stiffness, dental wear, and metabolic shifts monitored through routine wellness exams",
-      "Developmental orthopaedic precautions (hip and elbow joints) — general medium-sized active-breed monitoring recommended for breeding stock even without elevated breed-wide prevalence data",
-      "Vector-borne parasites and fieldwork trauma — general outdoor exposure risks (ticks, fleas, heartworm, and minor brush cuts) relevant to active forest and subtropical dogs"
+      "Age-related degenerative changes — typical senior joint stiffness, dental wear, and metabolic shifts tracked during routine checkups",
+      "General medium-breed orthopaedic precautions (hips and elbows) — sensible monitoring for active dogs and breeding stock despite no established elevated breed prevalence",
+      "Outdoor parasites and minor trail trauma — ticks, fleas, heartworm, and brush scrapes relevant to active woodland and subtropical dogs"
     ],
 
     preventiveCare: [
-      "Work with responsible breeders who provide documented parental veterinary wellness records and discuss any family health history.",
-      "Maintain a lean, athletic weight throughout life to protect developing and senior joints.",
-      "Schedule annual veterinary wellness examinations (semi-annually in senior years) and keep core vaccinations—including rabies—and year-round tick, flea, and heartworm prevention strictly current.",
-      "Inspect erect ears, nails, paws, and teeth regularly as part of routine home care."
+      "Choose responsible breeders who share parental veterinary wellness records and open family health histories.",
+      "Maintain a lean, athletic weight throughout life to protect developing and aging joints.",
+      "Book annual veterinary exams (twice yearly in senior years) and keep core vaccinations—including rabies—plus year-round tick, flea, and heartworm prevention current.",
+      "Check upright ears, nails, paws, and teeth regularly at home."
     ],
 
     recommendedScreenings: [
-      "No mandatory national breed-specific genetic or screening panel is currently established; discuss elective baseline orthopaedic (hip/elbow) and ophthalmic checks with a veterinarian when evaluating breeding stock"
+      "No mandatory national breed-specific genetic or health-screening panel is currently established; discuss optional baseline orthopaedic (hip/elbow) and eye checks with a veterinarian when evaluating breeding dogs"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental checks to prevent tartar buildup and keep the strong scissor bite healthy.",
+      "Brush teeth several times weekly using dog-safe enzymatic toothpaste and schedule periodic veterinary dental checks to prevent tartar buildup and protect the strong scissor bite.",
 
     earCare:
-      "Check the thin, upright 45-degree ears regularly for wax buildup, dirt, or debris and clean gently with a veterinarian-approved solution when needed to prevent ear infections.",
+      "Inspect the thin, upright 45-degree ears regularly for wax, dirt, or debris and clean gently with a veterinarian-approved solution when needed.",
 
     skinCare:
-      "Inspect the short, tight 1.5 to 3 cm coat after woodland hikes or park play for ticks, burrs, scratches, or skin irritation."
+      "Check the short, tight 1.5 to 3 cm coat after woodland hikes or park play for ticks, burrs, scratches, or skin irritation."
   },
 
   suitability: {
@@ -306,88 +306,95 @@ export const taiwan_dog: Breed = {
     apartmentLiving: true,
 
     idealFor: [
-      "Active, engaged owners and dog-sport enthusiasts seeking a fiercely loyal, athletic partner for hiking, agility, obedience, or rally",
-      "Committed households willing to invest in thorough early socialization and upbeat, reward-based training",
-      "Indoor-integrated families (including apartment dwellers who provide 60 to 90 minutes of vigorous daily exercise) wanting an alert watchdog with a low-grooming short coat",
-      "Experienced dog handlers who appreciate the sharp instincts and devotion of a classic primitive hunting breed"
+      "Active owners and dog-sport fans seeking a fiercely devoted, athletic partner for hiking, agility, obedience, or rally",
+      "Dedicated households ready to invest in thorough early socialization and reward-based training",
+      "Indoor-oriented families (including active apartment dwellers providing 60 to 90 minutes of daily exercise) wanting an alert watchdog with a low-grooming short coat",
+      "Experienced handlers who understand and respect the sharp instincts of a primitive hunting breed"
     ],
 
     notIdealFor: [
-      "Owners wanting an unattended outdoor yard dog—this faithful breed needs daily indoor family interaction",
-      "First-time or passive handlers unprepared to socialize and guide strong protective instincts",
-      "Sedentary households unable to provide daily vigorous exercise and stimulating mental games",
-      "Homes expecting an effortlessly outgoing dog that greets every stranger without hesitation or runs safely off-leash near wildlife"
+      "Owners looking for an unattended yard dog—this loyal breed needs daily indoor family involvement",
+      "First-time or passive owners unprepared to socialize and guide strong guarding instincts",
+      "Sedentary households unable to provide vigorous daily exercise and mental engagement",
+      "Homes wanting an effortlessly outgoing greeter for every stranger or casual off-leash reliability near wildlife"
     ]
   },
 
   funFacts: [
-    "The Taiwan Dog is so remarkably agile and well-balanced that it can execute a crisp 180-degree turnaround on the spot while moving at speed.",
-    "In 1980, scholars from National Taiwan University, Japan's Gifu University, and Nagoya University visited twenty-nine indigenous villages across Taiwan's central mountains and confirmed the breed's direct descent from ancient South Asian hunting dogs.",
-    "Its thin, erect ears are set on the sides of the skull at a distinctive 45-degree angle—straight along the inner edge and gently rounded along the outer edge—enhancing directional hearing in dense mountain forests.",
-    "Its body proportions are uniquely engineered for mountain mobility: the chest stops slightly above the elbows (4.5 to 4.7 tenths of height at the withers), leaving extra clearance for leaping over rugged forest terrain.",
-    "Historically known as the Formosan Mountain Dog—after 'Formosa,' the sixteenth-century Portuguese name for Taiwan—the breed gained provisional international recognition in November 2004 and full definitive recognition in June 2015."
+    "So agile and well-balanced is the Taiwan Dog that it can execute a crisp 180-degree turn on the spot while running at speed.",
+    "In 1980, researchers from National Taiwan University, Gifu University, and Nagoya University surveyed twenty-nine indigenous villages in Taiwan's central mountains and confirmed the breed's descent from ancient South Asian hunting dogs.",
+    "Its thin erect ears sit on the sides of the skull at a signature 45-degree angle—straight along the inner edge and gently rounded outside—for sharp directional hearing in dense mountain forest.",
+    "Its chest is designed for rugged mountain agility, stopping slightly above the elbows (4.5 to 4.7 tenths of withers height) for extra ground clearance over steep brush.",
+    "Also called the Formosan Mountain Dog after 'Formosa,' the sixteenth-century Portuguese name for Taiwan, the breed gained provisional international recognition in November 2004 and full definitive recognition in June 2015."
   ],
 
   faq: [
     {
       question: "What is a Taiwan Dog?",
       answer:
-        "The Taiwan Dog (also known as the Formosan Mountain Dog) is an ancient, agile medium-sized primitive hunting dog indigenous to Taiwan's central mountains, recognizable by its triangular head, 45-degree pricked ears, sickle tail, and fierce devotion to its owner."
+        "The Taiwan Dog (or Formosan Mountain Dog) is an ancient, agile medium-sized primitive hunting breed native to Taiwan's central mountains, known for its triangular head, 45-degree erect ears, sickle tail, and deep devotion to its owner."
     },
     {
       question: "How tall and heavy is a Taiwan Dog?",
       answer:
-        "Adult males stand 48 to 53 cm at the withers and weigh 14 to 18 kg, while adult females stand 43 to 48 cm and weigh 12 to 16 kg."
+        "Adult males stand 48 to 53 cm tall at the withers and weigh 14 to 18 kg, while adult females stand 43 to 48 cm tall and weigh 12 to 16 kg."
     },
     {
       question: "How long does a Taiwan Dog live?",
       answer:
-        "With balanced nutrition, vigorous daily exercise, and routine veterinary wellness care, the Taiwan Dog typically lives 9 to 13 years."
+        "With balanced feeding, vigorous daily exercise, and routine veterinary care, a Taiwan Dog typically lives 9 to 13 years."
     },
     {
       question: "Can a Taiwan Dog live in an apartment?",
       answer:
-        "Yes, with a committed, active owner. It adapts to apartment living provided it receives 60 to 90 minutes of daily outdoor exercise, stimulating indoor games, and consistent socialization to manage its watchful nature."
+        "Yes, with a dedicated, active owner. It adapts to apartment life as long as it receives 60 to 90 minutes of daily outdoor exercise, engaging indoor games, and consistent socialization to balance its watchful nature."
     },
     {
       question: "Are Taiwan Dogs good family dogs?",
       answer:
-        "They are deeply faithful and affectionate with their own family and thrive when kept indoors as an integral part of the household. Early socialization is vital to channel their strong protective instincts, and interactions with young children and unfamiliar dogs should always be supervised."
+        "They are intensely faithful and affectionate with their own family and thrive indoors as part of daily household life. Early socialization is essential to channel strong protective instincts, and interactions with young children and unfamiliar dogs should be supervised."
     },
     {
       question: "How much grooming and shedding should I expect from a Taiwan Dog?",
       answer:
-        "Grooming is minimal: its tight, hard, 1.5 to 3 cm short coat sheds moderately and stays clean with weekly brushing and occasional baths, alongside regular ear checks, nail trims, and toothbrushing."
+        "Grooming is minimal: its tight, hard 1.5 to 3 cm coat sheds moderately and stays sleek with weekly brushing and occasional baths, alongside regular ear checks, nail trims, and toothbrushing."
     },
     {
       question: "Are Taiwan Dogs easy to train?",
       answer:
-        "They are intelligent, versatile, and eager to learn in agility, obedience, and rally using positive, reward-based training—though harsh handling backfires, and early socialization is crucial to manage stranger wariness."
+        "They are smart, versatile, and eager to work in agility, obedience, and rally using positive reward-based training, though harsh handling backfires and early socialization is crucial to manage stranger caution."
     },
     {
       question: "What are the main health concerns for a Taiwan Dog?",
       answer:
-        "The Taiwan Dog is generally regarded as a very healthy, resilient primitive breed with no formally established breed-specific genetic diseases or mandatory screening panels. Care focuses on normal age-related changes, lean joint maintenance, dental hygiene, and year-round parasite prevention."
+        "The breed is generally considered very hardy with no formally established breed-specific genetic diseases or mandatory screening panels. Routine care focuses on normal age-related changes, lean joint maintenance, dental hygiene, and year-round parasite protection."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
     "fci-taiwan-dog-official-standard",
     "fci-taiwan-dog-nomenclature",
     "kct-taiwan-dog-standard-348",
     "akc-taiwan-dog-breed-profile",
     "scc-chien-de-taiwan-profile",
+    "the-dog-api",
     "wikimedia-black-8-year-taiwan-dog-katiehuang",
     "wikimedia-formosan-nina-aechris"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
-      note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Domestic dog taxonomic classification: Canis lupus familiaris (ITIS TSN 726821)"
+        }
+      ],
+      verifiedOn: "2026-12-10",
+      note: "Verified standard domestic-dog taxonomy via NatureServe Explorer (ITIS TSN 726821)."
     },
 
     alternateNames: {
@@ -396,16 +403,21 @@ export const taiwan_dog: Breed = {
         {
           id: "fci-taiwan-dog-nomenclature",
           role: "verified",
-          locator: "Official multilingual names: TAIWAN DOG (EN), CHIEN DE TAIWAN (FR)"
+          locator: "Official multilingual names: TAIWAN DOG (EN), CHIEN DE TAIWAN (FR), TAIWAN-HUND (DE)"
         },
         {
           id: "scc-chien-de-taiwan-profile",
           role: "verified",
           locator: "French official profile name: Chien de Taïwan"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names: Formosan Mountain Dog, Formosan Dog, Taiwanese Native Dog"
         }
       ],
-      verifiedOn: "2026-11-25",
-      note: "Verified across FCI Nomenclature No. 348 and SCC; Formosan Mountain Dog, Taiwan Native Dog, Formosan Dog, Taiwan Hund, and Perro de Taiwan are widely established English, German, and Spanish designations."
+      verifiedOn: "2026-12-10",
+      note: "Verified across FCI Nomenclature No. 348, SCC, and The Dog API; Taiwan Native Dog and Perro de Taiwan are also widely used designations."
     },
 
     group: {
@@ -422,9 +434,8 @@ export const taiwan_dog: Breed = {
           locator: "Group 5, Section 7 Primitive type - Hunting Dogs"
         }
       ],
-      verifiedOn: "2026-11-25",
-      note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+      verifiedOn: "2026-12-10",
+      note: "User-facing group label excludes registry names, section numbers, and working-trial wording."
     },
 
     origin: {
@@ -436,7 +447,7 @@ export const taiwan_dog: Breed = {
           locator: "ORIGIN: Taiwan; BRIEF HISTORICAL SUMMARY: native Taiwanese dogs... in the central mountainous districts."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-10",
       note: "Both country (Taiwan) and region (central mountainous districts of Taiwan) are verified directly from FCI Standard No. 348."
     },
 
@@ -459,9 +470,8 @@ export const taiwan_dog: Breed = {
           locator: "Loyal, intelligent, versatile; strong protective instinct needing socialization; excels as an indoor household member"
         }
       ],
-      verifiedOn: "2026-11-25",
-      note:
-        "Synthesized in original prose from FCI Standard No. 348, FCI Nomenclature No. 348, and AKC profile."
+      verifiedOn: "2026-12-10",
+      note: "Written in original prose verified across FCI Standard No. 348, FCI Nomenclature No. 348, and AKC profile."
     },
 
     physical: {
@@ -478,9 +488,8 @@ export const taiwan_dog: Breed = {
           locator: "Full KCT publication of FCI Standard No. 348 including faults and disqualifying faults"
         }
       ],
-      verifiedOn: "2026-11-25",
-      note:
-        "All anatomical proportions, 45-degree ears, 105–110° shoulder angulation, sickle tail, 1.5 to 3 cm short hard coat, seven accepted colour varieties, and disqualifications follow FCI Standard No. 348 and KCT."
+      verifiedOn: "2026-12-10",
+      note: "Proportions, 45-degree ears, 105–110° shoulder angulation, sickle tail, 1.5 to 3 cm short hard coat, and seven accepted colour varieties follow FCI Standard No. 348 and KCT (excluding The Dog API's generic species-wide colour list)."
     },
 
     "physical.height": {
@@ -495,11 +504,15 @@ export const taiwan_dog: Breed = {
           id: "kct-taiwan-dog-standard-348",
           role: "verified",
           locator: "SIZE AND WEIGHT: Males 48 cm - 53 cm; Females 43 cm - 48 cm."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.height.metric: males 46–52 cm, females 43–47 cm"
         }
       ],
-      verifiedOn: "2026-11-25",
-      note:
-        "Preserved verbatim in published unit of centimetres (48 to 53 cm males, 43 to 48 cm females) from the 2015 definitive FCI Standard No. 348 and KCT. (Note: AKC separately publishes 17 to 20 inches overall, and SCC's older summary page still lists the 2004 provisional 48–52 / 43–47 cm bounds)."
+      verifiedOn: "2026-12-10",
+      note: "Kept verbatim in centimetres (48 to 53 cm males, 43 to 48 cm females) from the 2015 definitive FCI Standard No. 348 and KCT. The Dog API lists slightly lower bounds (46–52 cm males, 43–47 cm females), SCC's older page lists 48–52 / 43–47 cm, and AKC lists 17–20 inches overall."
     },
 
     "physical.weight": {
@@ -514,11 +527,15 @@ export const taiwan_dog: Breed = {
           id: "scc-chien-de-taiwan-profile",
           role: "verified",
           locator: "TAILLE ET POIDS: Mâles 14 à 18 kg; Femelles 12 à 16 kg."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.weight.metric: males 13–18 kg, females 11–16 kg"
         }
       ],
-      verifiedOn: "2026-11-25",
-      note:
-        "Preserved verbatim in published unit of kilograms (14 to 18 kg males, 12 to 16 kg females) from FCI Standard No. 348. (AKC separately publishes 26 to 40 pounds overall)."
+      verifiedOn: "2026-12-10",
+      note: "Kept verbatim in kilograms (14 to 18 kg males, 12 to 16 kg females) from FCI Standard No. 348 and SCC; The Dog API lists 13–18 kg males / 11–16 kg females, and AKC lists 26–40 pounds overall."
     },
 
     "physical.lifespanYears": {
@@ -528,10 +545,15 @@ export const taiwan_dog: Breed = {
           id: "akc-taiwan-dog-breed-profile",
           role: "verified",
           locator: "AKC breed record: Life Expectancy 9-13 years"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.life_span: 12–15 years"
         }
       ],
-      verifiedOn: "2026-11-25",
-      note: "Verified from AKC breed data; FCI Standard No. 348 omits lifespan."
+      verifiedOn: "2026-12-10",
+      note: "Kept 9–13 years from the official AKC breed profile; The Dog API separately lists 12–15 years, and FCI Standard No. 348 omits lifespan."
     },
 
     "physical.sheddingLevel": {
@@ -548,7 +570,7 @@ export const taiwan_dog: Breed = {
           locator: "COAT: Short and hard, lying tight to the body, 1.5 to 3 cm."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-10",
       note: null
     },
 
@@ -561,7 +583,7 @@ export const taiwan_dog: Breed = {
           locator: "Lips: Tight, without flews; NECK: Without dewlap."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-10",
       note: "Tight, flew-free lips and a dewlap-free neck prevent drooling."
     },
 
@@ -577,9 +599,14 @@ export const taiwan_dog: Breed = {
           id: "akc-taiwan-dog-breed-profile",
           role: "verified",
           locator: "Loyal, intelligent, versatile; strong instinct to protect master and family requiring socialization; supervision advised with young children and other dogs; excels indoors as a family household member."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.temperament: Alert, loyal, courageous, intelligent, independent"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-10",
       note: null
     },
 
@@ -593,8 +620,7 @@ export const taiwan_dog: Breed = {
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial 1–5 estimates reflecting documented strong protective loyalty, high activity level, stranger reserve, and intelligent trainability."
+      note: "Editorial 1–5 estimates reflecting documented strong protective loyalty, high activity level, stranger reserve, and intelligent trainability."
     },
 
     care: {
@@ -607,8 +633,7 @@ export const taiwan_dog: Breed = {
         }
       ],
       verifiedOn: null,
-      note:
-        "General primitive hunting-dog care combining vigorous daily exercise and structured socialization with minimal short-coat grooming."
+      note: "General primitive hunting-dog care combining vigorous daily exercise and structured socialization with minimal short-coat grooming."
     },
 
     "care.exercise.level": {
@@ -625,7 +650,7 @@ export const taiwan_dog: Breed = {
           locator: "GAIT/MOVEMENT: Powerful gait with reaching stride; agile enough to easily turn 180 degrees quickly."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-10",
       note: null
     },
 
@@ -633,8 +658,7 @@ export const taiwan_dog: Breed = {
       reliability: "estimate",
       sources: [],
       verifiedOn: null,
-      note:
-        "Editorial daily activity range (60 to 90 minutes) matching a high-energy, mountain-adapted primitive hunting breed."
+      note: "Editorial daily activity range (60 to 90 minutes) matching a high-energy, mountain-adapted primitive hunting breed."
     },
 
     "care.livingEnvironment.apartmentSuitable": {
@@ -643,10 +667,10 @@ export const taiwan_dog: Breed = {
         {
           id: "akc-taiwan-dog-breed-profile",
           role: "verified",
-          locator: "Exercise & Care: Notes adaptability to apartment living when owners provide regular exercise, hallway/indoor movement in bad weather, and dog sports."
+          locator: "Exercise & Care: Notes adaptability to apartment living when owners provide regular exercise, indoor movement in bad weather, and dog sports."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-10",
       note: "Supported by AKC guidance with explicit exercise and socialization caveats."
     },
 
@@ -660,8 +684,7 @@ export const taiwan_dog: Breed = {
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial assessment that a home with a high, securely fenced yard suits this agile breed—provided it lives indoors with its family rather than isolated outside."
+      note: "Editorial assessment that a home with a tall, securely fenced yard suits this agile breed—provided it lives indoors with its family rather than isolated outside."
     },
 
     "care.livingEnvironment.climates": {
@@ -686,7 +709,7 @@ export const taiwan_dog: Breed = {
           locator: "Should be an integral part of the family household and not an outside dog as they excel with daily interaction and socialization."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-10",
       note: null
     },
 
@@ -694,8 +717,7 @@ export const taiwan_dog: Breed = {
       reliability: "general_guidance",
       sources: [],
       verifiedOn: null,
-      note:
-        "General veterinary nutrition principles for lean, high-energy medium-sized primitive working dogs."
+      note: "General veterinary nutrition principles for lean, high-energy medium-sized primitive working dogs."
     },
 
     "nutrition.feedingFrequency": {
@@ -714,9 +736,8 @@ export const taiwan_dog: Breed = {
           locator: "Health: Other than age-related degenerative conditions, the Taiwan Dog is a healthy breed with no known health issues; no recommended national breed-club health tests established."
         }
       ],
-      verifiedOn: "2026-11-25",
-      note:
-        "Directly reflects AKC's health statement without inventing unsupported genetic disease claims."
+      verifiedOn: "2026-12-10",
+      note: "Directly reflects AKC's health summary without inventing unsupported genetic disease claims."
     },
 
     "health.commonConditions": {
@@ -729,8 +750,7 @@ export const taiwan_dog: Breed = {
         }
       ],
       verifiedOn: null,
-      note:
-        "Transparently limits entries to normal age-related changes and general active outdoor medium-breed precautions rather than claiming unverified breed-specific conditions."
+      note: "Transparently limits entries to normal age-related changes and general active outdoor medium-breed precautions."
     },
 
     "health.preventiveCare": {
@@ -743,7 +763,7 @@ export const taiwan_dog: Breed = {
         }
       ],
       verifiedOn: null,
-      note: "General preventive veterinary care protocol tailored to active medium-sized primitive breeds."
+      note: "General preventive veterinary care tailored to active medium-sized primitive breeds."
     },
 
     "health.recommendedScreenings": {
@@ -756,8 +776,7 @@ export const taiwan_dog: Breed = {
         }
       ],
       verifiedOn: null,
-      note:
-        "Explicitly states that no mandatory national screening panel exists while noting elective baseline orthopaedic and eye discussions for breeding stock."
+      note: "States transparently that no mandatory national screening panel exists while noting optional baseline orthopaedic and eye checks for breeding dogs."
     },
 
     "health.dentalCare": {
@@ -819,8 +838,7 @@ export const taiwan_dog: Breed = {
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial suitability evaluations balancing fierce loyalty, intelligence, and low-grooming coat against high exercise demands, strong protectiveness, and socialization needs."
+      note: "Editorial suitability ratings balancing fierce loyalty, intelligence, and low-grooming coat against high exercise demands, strong protectiveness, and socialization needs."
     },
 
     funFacts: {
@@ -837,7 +855,7 @@ export const taiwan_dog: Breed = {
           locator: "Provisional recognition November 2004 and definitive recognition June 2015"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-10",
       note: "Verified historical, anatomical, and biomechanical facts."
     },
 
@@ -855,11 +873,10 @@ export const taiwan_dog: Breed = {
           locator: "Lifespan (9-13 years), apartment adaptability with exercise, indoor family integration, socialization, and healthy breed profile with no established breed-specific hereditary disorders"
         }
       ],
-      verifiedOn: "2026-11-25",
-      note:
-        "FAQ answers synthesize FCI Standard No. 348 and AKC records without naming clubs or registries in user-facing prose."
+      verifiedOn: "2026-12-10",
+      note: "FAQ answers synthesize FCI Standard No. 348 and AKC records."
     }
   },
 
-  updatedOn: "2026-11-25"
+  updatedOn: "2026-12-10"
 };

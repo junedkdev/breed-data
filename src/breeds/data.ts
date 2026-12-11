@@ -310,6 +310,10 @@ import { vizsla } from "./vizsla";
 import { tibetan_mastiff } from "./tibetan_mastiff";
 import { slovensky_kopov } from "./slovensky_kopov";
 import { english_mastiff } from "./english_mastiff";
+import { bleu_de_gascogne_petit } from "./bleu_de_gascogne_petit";
+import { dunker } from "./dunker";
+import { portuguese_podengo } from "./portuguese_podengo";
+import { collie_smooth } from "./collie_smooth";
 
 
 export const breedData: readonly Breed[] = [
@@ -619,4 +623,8 @@ export const breedData: readonly Breed[] = [
   tibetan_mastiff,
   slovensky_kopov,
   english_mastiff,
+  bleu_de_gascogne_petit,
+  dunker,
+  portuguese_podengo,
+  collie_smooth,
 ];

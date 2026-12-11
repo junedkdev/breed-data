@@ -11,8 +11,7 @@ export const griffon_nivernais: Breed = {
     "Niverne Griffon"
   ],
 
-  group:
-    "Scenthounds and related breeds; Section 1.2 — Medium-sized Hounds (with working trial)",
+  group: "Scenthounds and Related Breeds — Medium-sized Hounds",
 
   origin: {
     country: "France",
@@ -26,7 +25,7 @@ export const griffon_nivernais: Breed = {
         "https://commons.wikimedia.org/wiki/File:Griffon_nivernais.jpg",
       title: "Griffon nivernais.jpg",
       description:
-        "An adult Griffon Nivernais photographed outdoors, showcasing its shaggy, bushy black-overlaid grey-fawn coat, pronounced eyebrows, chin beard, and supple hairy drop ears.",
+        "A mature Griffon Nivernais standing outdoors, highlighting its tousled black-tipped grey-fawn coat, distinct brow tufts, chin beard, and soft hairy pendant ears.",
       creator: "Alephalpha",
       uploader: "Alephalpha",
       capturedOn: "2004-03-27",
@@ -37,7 +36,7 @@ export const griffon_nivernais: Breed = {
       attribution:
         "Photo by Alephalpha, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Griffon_nivernais.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-25"
+      metadataCheckedOn: "2026-12-11"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Chien_griffon_nivernais.jpg",
@@ -45,7 +44,7 @@ export const griffon_nivernais: Breed = {
         "https://commons.wikimedia.org/wiki/File:Chien_griffon_nivernais.jpg",
       title: "Chien griffon nivernais.jpg",
       description:
-        "A Griffon Nivernais photographed at the Paris International Agricultural Show in 2023, displaying its rustic tousled coat, dry muscular limbs, dark alert gaze, and slightly pensive expression.",
+        "A Griffon Nivernais photographed at a Paris agricultural exhibition in March 2023, illustrating its rough shaggy coat, lean sinewy legs, keen dark eyes, and thoughtful look.",
       creator: "Thomon",
       uploader: "Thomon",
       capturedOn: "2023-03-04",
@@ -56,27 +55,27 @@ export const griffon_nivernais: Breed = {
       attribution:
         "Photo by Thomon, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Chien_griffon_nivernais.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-25"
+      metadataCheckedOn: "2026-12-11"
     }
   ],
 
   overview: {
     summary:
-      "A rugged, shaggy-coated, and remarkably courageous medium-sized French scenthound from the historic Nivernais province, celebrated as an elite wild-boar specialist built for tireless endurance across dense brambles and cold wet terrain.",
+      "A hardy, rough-coated medium French scenthound from historic Nivernais, prized for its stamina, keen nose, and bold determination when tracking wild boar through dense woodland and wet brush.",
 
     description:
-      "The Griffon Nivernais is a rustic, tough, and distinctly tousled medium-sized French scenthound whose lean, dry limbs and sinewy musculature prioritize all-day stamina over sheer sprinting speed. Framed slightly longer than tall in a balanced rectangle, it wears a slightly wistful yet completely fearless expression framed by prominent eyebrows that leave its dark, penetrating eyes clearly visible, a small chin beard, well-pigmented moustaches, and medium-length, supple, hairy drop ears turning gently inward at the tips. Its hallmark is a long, rough, shaggy, weatherproof coat—known in French as 'Barbouillaud'—that sheds burrs cleanly and is always overlaid with dark hair tips across wolf-grey, wild-boar-grey, blue-grey, or hare-coloured shades. Specialized in locating and baying wild boar in small packs or solo across thorny thickets, the Griffon Nivernais combines an extraordinary nose and bold initiative with a resonant, carrying cry. Calm, friendly, and non-aggressive toward people around the home or kennel, it remains headstrong and intensely driven outdoors, demanding rural countryside access and consistent early leadership.",
+      "Built for all-day staying power rather than pure sprinting pace, the Griffon Nivernais is a lean, wiry, medium-sized French scenthound with a slightly rectangular outline and dry, sinewy legs. Its thoughtful yet fearless face is framed by dark, sharp eyes under pronounced eyebrows that never block its sight, dark-rimmed moustaches, a modest chin beard, and supple, hairy drop ears that curl gently inward at the ends. The hallmark long, coarse, weather-resistant coat—traditionally called 'Barbouillaud' in French—sheds burrs easily and always carries dark-tipped hairs across wolf-grey, wild-boar-grey, blue-grey, or hare-fawn tones. Working alone or in small packs, this specialist locates and holds wild boar with fearless initiative and a deep, carrying bay. Around people and in the kennel it is calm, friendly, and non-aggressive, yet its strong independence and intense hunting drive require rural space and steady guidance from a young age.",
 
     history:
-      "Tracing its distant ancestry to the ancient Segusian hunting hounds (Canis Segusius) kept by the Gauls and to the famous Grey Dogs of Saint Louis ('Chiens Gris de Saint Louis') brought back from the East by King Louis IX in the mid-thirteenth century, the Griffon Nivernais lineage enjoyed two centuries of royal acclaim for wolf and wild-boar hunting through the reign of Louis XI. When King Francis I later favoured white royal packs, loyal country noblemen in the central French province of Nivernais (modern-day Nièvre) preserved the hardy grey hounds until the French Revolution of 1789 nearly erased the breed. Roughly a century later, local sportsmen reconstructed the breed—often called simply 'chien de pays' ('country dog')—from surviving regional dogs infused carefully with Vendéen, Foxhound, and Otterhound blood to restore its size, rough coat, and tracking grit. A dedicated French preservation society was founded in 1925 under the presidency of the Vicomte d'Anchald; after World War II reduced numbers sharply, the society was revitalized in 1969, building on definitive international recognition achieved in December 1959. Today, the Griffon Nivernais is highly esteemed across France and parts of Scandinavia as a premier wild-boar hound while remaining uncommon outside active hunting circles.",
+      "The Griffon Nivernais traces its distant roots to ancient Gallic hunting hounds (Canis Segusius) and to the celebrated grey hounds ('Chiens Gris de Saint Louis') brought back to France from the East by King Louis IX in the mid-13th century. Favored in royal wolf and wild-boar hunts for roughly two hundred years through the reign of Louis XI, the grey type lost royal preference under Francis I but was kept alive by rural nobles in the central French province of Nivernais, today's Nièvre. The French Revolution of 1789 nearly wiped out the population. About a century later, local hunters rebuilt these hardy country hounds—known simply as 'chiens de pays'—from surviving regional stock with careful infusions of Vendéen, Foxhound, and Otterhound ancestry to restore their rough coat, size, and scenting grit. A dedicated French breed association formed in 1925 under the Vicomte d'Anchald; after World War II again depleted numbers, the club was revived in 1969 following full international recognition in December 1959. Today the breed remains rare outside hunting circles, yet it is highly respected across France and parts of Scandinavia for wild-boar work.",
 
     originalPurpose:
-      "Trailing, closing in on, and baying wild boar (and historically wolves) to the gun—typically in small packs, though also individually—across thorny, rugged forests and wet terrain.",
+      "Trailing, flushing, and holding wild boar—and historically wolves—for hunters on foot, working solo or in small packs across thorny woodland and wet, broken ground.",
 
     currentRoles: [
-      "Specialist wild-boar hunting scenthound (small pack or solo)",
-      "Cold-trailing and scent-tracking countryside hound",
-      "Active rural working companion for dedicated hunting households"
+      "Dedicated wild-boar scenthound working in small packs or individually",
+      "Cold-trailing and forest scent-tracking specialist",
+      "Rural working companion for active hunting households"
     ]
   },
 
@@ -96,55 +95,64 @@ export const griffon_nivernais: Breed = {
     },
 
     weight: {
-      unit: null,
-      male: null,
-      female: null
+      unit: "kg",
+      male: {
+        min: 22,
+        max: 25
+      },
+      female: {
+        min: 20,
+        max: 23
+      }
     },
 
-    lifespanYears: null,
+    lifespanYears: {
+      min: 10,
+      max: 14
+    },
 
     coatType:
-      "Long, shaggy, bushy, rough, and strong outer coat ('Barbouillaud') that is never woolly or curly, naturally shrugging off thorns and mud. The belly and inner thighs are well coated, eyebrows are pronounced without obstructing vision, the chin bears a modest beard, and the lips are veiled by well-pigmented moustaches.",
+      "Long, bushy, coarse, and shaggy outer coat ('Barbouillaud') that is never curly or woolly and resists thorns, mud, and burrs. Hair covers the belly and inner thighs thoroughly, with clear eyebrows that leave the eyes unobstructed, dark-toned moustaches over the lips, and a modest beard on the chin.",
 
     coatLength: "Long",
 
     coatColors: [
-      "Always black-overlaid (fawn hairs with tips darker than the base, never bright orange), spanning light to dark shades depending on the density of dark-tipped and interspersed white hairs",
+      "Always black-overlaid (fawn hairs with darker tips than bases, never bright orange), ranging from lighter to darker shades depending on dark-tip and white-hair density",
       "Wolf grey (black-overlaid sandy fawn) and wild-boar grey (dark smoky grizzle)",
-      "Blue grey (black-overlaid fawn with a bluish cast on the mantle)",
+      "Blue grey (black-overlaid fawn showing a cool bluish sheen on the body)",
       "Hare coat (lightly black-overlaid fawn)",
-      "A small white patch on the chest is tolerated; solid black, golden wheaten/orange, bright tricolour patterns, and white feet are not accepted"
+      "A small white chest patch is permitted; solid black, bright orange or golden wheaten, vivid tricolour markings, and white feet are excluded"
     ],
 
     sheddingLevel:
-      "Low to moderate; the rough, shaggy coat sheds modestly and holds dead hair until brushed out seasonally",
+      "Low to moderate; the coarse shaggy coat sheds lightly and retains loose hair until combed out seasonally",
 
     droolingLevel:
-      "Low; tight, well-pigmented lips that just cover the lower jaw without excess flews and a light, dry dewlap-free neck keep drooling minimal",
+      "Low; snug, dark-rimmed lips that just cover the lower jaw and a clean, dewlap-free neck keep slobbering to a minimum",
 
     distinctiveFeatures: [
-      "Robust, hardy, shaggy medium-sized scenthound built slightly longer than tall with lean, dry limbs designed for endurance rather than pure speed",
-      "Height at the withers of 55 to 62 cm for males and 53 to 60 cm for females",
-      "Very dry, light yet well-proportioned head with parallel skull and muzzle lines, equal skull and muzzle lengths, a nearly flat skull, and a subtly marked stop",
-      "Well-marked black nose, gently converging non-pointed muzzle with a small chin beard, tight pigmented lips under strong moustaches, and robust jaws meeting in a scissor bite (pincer bite occasionally seen)",
-      "Dark, lively, penetrating eyes with well-pigmented rims and no visible haw, framed by pronounced eyebrows that never obscure vision",
-      "Supple, fairly thin, medium-width hairy drop ears set level with the upper eye line (roughly 3 cm wide at attachment), reaching the base of the nose and turning gently inward at the tips",
-      "Deep, long chest descending to the elbow—narrower in front and widening toward the rounder rear ribs—paired with a level topline, solid narrow back, slightly arched loin, and a slightly rising underline",
-      "Fairly high-set, medium-length tail bushiest in the middle, carried slightly below horizontal at rest and lifted upward in a sabre curve (sometimes curving toward the back at the tip) in motion",
-      "Straight, lean forelegs and slightly tucked-under stance at rest with slightly closed hock angles and elongated oval hare-like feet with tight toes and dark pigmented pads and nails",
-      "Supple, thick, tight, dewlap-free skin displaying black body spots beneath a shaggy black-overlaid coat"
+      "Tough, tousled medium scenthound slightly longer than tall, built with lean limbs and sinewy muscle for endurance over sprinting speed",
+      "Adult shoulder height of 55 to 62 cm for males and 53 to 60 cm for females, with typical working weights of 22 to 25 kg for males and 20 to 23 kg for females",
+      "Lean, light, cleanly balanced head with equal skull and muzzle lengths, parallel head planes, a nearly flat skull, and a gentle stop",
+      "Prominent black nose, gently tapering non-snipey muzzle with a small chin beard, tight dark lips under full moustaches, and strong jaws meeting in a scissor bite (pincer bite occasionally present)",
+      "Dark, keen, expressive eyes with dark rims and no exposed inner lid, set beneath distinct eyebrows that never block vision",
+      "Thin, supple, hairy drop ears of medium width (about 3 cm at the base) set level with the upper eye line, reaching the nose base and curling gently inward at the tips",
+      "Long, deep chest reaching the elbow—narrower in front and broadening across rounder rear ribs—with a level topline, firm narrow back, slightly arched loin, and modest tuck-up",
+      "Medium-length, fairly high-set tail thickest in the middle, hanging slightly below level at rest and rising in a sabre curve (sometimes tipping toward the back) when moving",
+      "Straight, lean forelegs, a slightly tucked-under standing posture with moderately closed hocks, and oval hare-like feet with tight toes and dark pads and nails",
+      "Thick, supple, close-fitting skin free of dewlap, marked with dark body spots beneath its shaggy black-overlaid coat"
     ]
   },
 
   temperament: {
     traits: [
-      "Courageous, determined, and bold when baying wild boar—brave without reckless foolishness",
-      "Keenly scented, tenacious, and resourceful with strong initiative in dense brush and rugged terrain",
-      "Balanced, calm, friendly, and completely non-aggressive toward humans around the home or kennel",
-      "Deeply pack-oriented with a strong sense of social hierarchy and peaceful sociability toward other dogs",
-      "Independent, self-assured, and often stubborn when locked onto a scent trail, requiring patient yet firm guidance from puppyhood",
-      "Vocal during pursuit, driving game with a resonant, carrying, howling hunting cry",
-      "Affectionate and pleasant as a family dog when given genuine hunting or intensive tracking outlets"
+      "Brave, persistent, and resolute when confronting wild boar—courageous without being reckless",
+      "Sharp-nosed, determined, and resourceful with strong independent initiative in dense undergrowth",
+      "Steady, calm, friendly, and never aggressive toward people in the home or kennel",
+      "Strongly pack-minded with a clear sense of canine hierarchy and easygoing sociability with other dogs",
+      "Self-willed, independent, and sometimes stubborn on a fresh trail, needing calm, firm training started early",
+      "Resonant and vocal during pursuit, driving game with a loud, carrying howling bay",
+      "Warm, affectionate family companion when its deep hunting and tracking drive is regularly satisfied"
     ],
 
     scores: {
@@ -163,7 +171,7 @@ export const griffon_nivernais: Breed = {
   care: {
     exercise: {
       level:
-        "Very high; a tireless woodland wild-boar hound built for endurance over harsh terrain that demands extensive daily outdoor exercise alongside hunting or structured scent tracking",
+        "Very high; an enduring woodland wild-boar hound that needs substantial daily outdoor activity paired with hunting or structured scent work",
 
       minutesPerDay: {
         min: 90,
@@ -171,10 +179,10 @@ export const griffon_nivernais: Breed = {
       },
 
       activities: [
-        "Small-pack or solo wild-boar hunting and cold-trailing fieldwork",
-        "Structured mantrailing, blood tracking, and organised scenthound working trials",
-        "Long, vigorous daily forest hikes and rough countryside walks on a sturdy leash or long tracking line",
-        "Free outdoor movement inside a large, securely fenced rural property"
+        "Wild-boar hunting and cold-trailing fieldwork solo or in small packs",
+        "Structured mantrailing, blood tracking, and organized scent-tracking field work",
+        "Long, brisk daily forest hikes and countryside walks on a strong leash or tracking line",
+        "Unrestricted outdoor movement inside a large, securely fenced rural yard"
       ]
     },
 
@@ -182,32 +190,32 @@ export const griffon_nivernais: Breed = {
       level: "Low",
 
       brushing:
-        "Remarkably low-maintenance rough coat whose coarse texture naturally prevents burrs and debris from clinging—a thorough brushing and combing three to four times a year (or weekly during heavy seasonal shedding) removes dead hair cleanly.",
+        "Very easy to maintain despite its shaggy appearance: the harsh hair naturally repels burrs and mud, so a thorough brushing and combing three to four times a year (or weekly during seasonal shedding) clears dead coat effectively.",
 
       bathing:
-        "Bathe infrequently, only when heavily soiled or strongly odorous after forest hunting, using a mild canine shampoo.",
+        "Bathe only when noticeably muddy or odorous after woodland work, using a gentle dog shampoo.",
 
       notes: [
-        "Because the long, hairy, inward-turning drop ears are prone to collecting moisture and debris, inspect them weekly, gently pluck excess inner-ear hair when recommended by a veterinarian, and clean with a dog-safe ear cleanser.",
-        "Check the elongated hare-like feet, tight toes, pads, and hairy belly after rugged brush hunting for thorns, cuts, or ticks.",
-        "Trim dark nails regularly whenever rough outdoor ground does not wear them down naturally.",
-        "Brush teeth several times weekly using canine enzymatic toothpaste."
+        "Inspect the long, hairy, inward-curving drop ears every week; clean with a veterinarian-approved ear wash and gently trim or pluck excess inner-ear hair when your vet advises it.",
+        "Check the oval hare-like feet, tight toes, pads, and hairy belly after brush runs for thorns, cuts, or ticks.",
+        "Trim dark nails regularly whenever rough terrain does not keep them short naturally.",
+        "Brush teeth several times each week with canine enzymatic toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Moderate to challenging; receptive and eager when trained on wild boar, yet dominant, independent, and stubborn around distracting scents—demanding calm, gentle firmness from early puppyhood",
+        "Moderate to challenging; quick to learn wild-boar work, yet dominant, self-directed, and stubborn around tempting scents—requiring calm, consistent leadership from puppyhood",
 
       tips: [
-        "Begin obedience, recall, and calm handler-leadership training very young using gentle yet unwavering consistency—neither harsh force nor permissive laxity works well with a dominant scenthound.",
-        "Channel its intense hunting passion early into structured wild-boar training, mantrailing, or tracking trials rather than expecting casual urban obedience.",
-        "Never trust off-leash reliability near unfenced roads or wildlife-heavy woods unless extensive recall and game-steadiness training has been achieved.",
-        "Respect its pack-oriented nature by fostering calm canine socialization while supervising around small non-canine pets."
+        "Start recall, basic manners, and steady leadership early with gentle firmness; harsh methods and lax boundaries both backfire with a dominant scenthound.",
+        "Direct its strong hunting drive into structured wild-boar work, mantrailing, or organized tracking work rather than expecting casual city-pet obedience.",
+        "Keep the dog on a leash or long line near unfenced roads and wildlife-rich woods unless rock-solid game steadiness and recall have been proven.",
+        "Support its natural pack sociability through calm introductions to other dogs while closely supervising around small non-canine pets."
       ],
 
       socialization:
-        "Early, calm, positive exposure to varied people, other dogs, woodland environments, and routine ear handling ensures this courageous hound matures into a steady, trustworthy working companion."
+        "Early, positive exposure to varied people, friendly dogs, woodland terrain, and routine ear checks helps this bold hound grow into a composed, reliable working partner."
     },
 
     livingEnvironment: {
@@ -215,76 +223,76 @@ export const griffon_nivernais: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Cold, damp, and wet woodland climates—exceptionally hardy outdoors in winter cold, rain, and marshland thanks to its thick, rough, weatherproof coat",
-        "Temperate four-season countryside climates with forest access",
-        "Hot summer climates are more challenging than for smooth-coated hounds; restrict vigorous exercise to cool dawn or evening hours and provide reliable shade and cool fresh water"
+        "Cold, damp, and rainy forest climates—remarkably resilient outdoors in winter weather and wet cover thanks to its coarse, protective coat",
+        "Temperate four-season rural regions with nearby woodland trails",
+        "Hot summers are harder for shaggy griffons than for smooth-coated hounds; schedule hard activity at cool dawn or dusk hours and provide shade and cool water"
       ],
 
       aloneTimeTolerance:
-        "Low to moderate; accustomed to living and hunting in social packs, a Griffon Nivernais settles calmly in a rural kennel or home with canine companions after work but struggles with solitary city confinement."
+        "Low to moderate; used to living and working in packs, a Griffon Nivernais relaxes well in a rural home or kennel with other dogs after exercise but fares poorly in solitary urban confinement."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced dog food formulated for medium-sized, highly active working and hunting breeds.",
+      "Complete, balanced, high-quality dog food tailored for medium-sized, high-energy working and hunting breeds.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured small meals daily until roughly six months of age to support steady, lean musculoskeletal growth.",
+        "Three to four measured meals a day until about six months of age to support steady, lean bone and muscle development.",
       adult:
-        "Two measured meals daily (preferred by veterinarians over a single large evening meal to help reduce bloat risk).",
+        "Two measured meals a day (favored by veterinarians over a single large evening meal to help lower bloat risk).",
       senior:
-        "Two portion-controlled meals daily tailored for lower activity and joint wellness."
+        "Two measured daily meals adjusted for reduced workload and joint support."
     },
 
     guidelines:
-      "Measure every meal accurately according to age and seasonal hunting workload so the hound keeps its lean, dry, enduring working build. Traditional French hunting kennels often feed once in the evening after work, but splitting the daily ration into two smaller meals and enforcing strict calm rest after every meal is strongly advised to lower the risk of gastric dilatation-volvulus (bloat). Provide cool, fresh drinking water continuously.",
+      "Weigh or measure portions carefully based on age and seasonal hunting effort so the dog stays lean, dry, and fit for endurance work. Although traditional French hunting kennels often feed one evening meal after the hunt, splitting the daily ration into two smaller meals and requiring quiet rest after every meal is strongly recommended to reduce the risk of gastric dilatation-volvulus (bloat). Keep fresh, cool water available at all times.",
 
     considerations: [
-      "Always follow every meal with a calm rest period—and consider dividing daily adult food into two meals—specifically to help guard against gastric dilatation-volvulus (stomach torsion / bloat).",
-      "Adjust caloric density upward during strenuous autumn and winter wild-boar hunting seasons and scale back during quieter off-season months.",
-      "Keep growing puppies lean on a balanced medium-breed growth formula.",
-      "Transition gradually between diet formulas over five to seven days to avoid digestive upset."
+      "Enforce calm rest after every meal—and consider splitting adult food into two daily portions—to help protect against gastric dilatation-volvulus (bloat).",
+      "Increase calories during demanding autumn and winter wild-boar hunting periods and trim portions back during lighter off-season months.",
+      "Keep growing puppies lean on a balanced medium-breed growth diet.",
+      "Switch foods gradually over five to seven days to avoid digestive upset."
     ],
 
     note:
-      "Caloric requirements vary substantially between active forest-hunting hounds and off-season adults. Consult a veterinarian to establish individual feeding quantities."
+      "Energy needs differ sharply between active hunting hounds and off-season adults. Work with a veterinarian to set exact daily portions."
   },
 
   health: {
     overview:
-      "The Griffon Nivernais is widely regarded as an exceptionally hardy, rustic working hound with no formally established breed-specific congenital or hereditary disease predispositions and no verified actuarial lifespan range published by primary registries. Small registered populations outside France limit large-scale epidemiological surveys, though Nordic monitoring notes isolated cases of missing teeth and healthy radiographic hip findings among small screened numbers. Practical preventive veterinary care centres on mealtime precautions against gastric dilatation-volvulus (bloat), diligent ear hygiene for its hairy drop ears, heat awareness in warm weather, and protection against wild-boar hunting trauma and woodland parasites.",
+      "The Griffon Nivernais is a notably hardy, rustic working hound with a typical lifespan of 10 to 14 years and no formally established breed-specific congenital or hereditary disease predispositions. Small populations outside France limit broad statistical health studies, though Nordic monitoring records healthy radiographic hip results among small screened groups alongside isolated cases of missing teeth. Everyday veterinary care centers on mealtime habits that lower gastric dilatation-volvulus (bloat) risk, steady drop-ear hygiene, warm-weather heat precautions, and protection from wild-boar hunting injuries and woodland parasites.",
 
     commonConditions: [
-      "Gastric dilatation-volvulus (GDV / bloat) — acute, life-threatening stomach distension and twisting highlighted specifically in French breed-care guidance for deep-chested hunting hounds, mitigated by dividing meals and enforcing post-meal rest",
-      "Otitis externa (outer ear infections) — conformation-linked risk associated with long, hairy, inward-turning drop ears that retain moisture, wax, or woodland debris without regular cleaning",
-      "Fieldwork and wild-boar hunting trauma — tusk lacerations, thorn punctures, paw abrasions, and tick-borne exposure encountered during dense brush and big-game hunting",
-      "Heat sensitivity in warm weather — rough, shaggy-coated griffons tolerate heat less comfortably than smooth-coated hounds during strenuous summer exertion",
-      "Isolated missing teeth — occasional tooth-loss/oligodontia cases noted in Nordic breeding monitoring, warranting attention to dentition in breeding stock"
+      "Gastric dilatation-volvulus (GDV / bloat) — acute, life-threatening stomach expansion and twisting noted in French breed-care advice for deep-chested hunting hounds, reduced by splitting meals and resting after eating",
+      "Otitis externa (outer ear infections) — ear-shape risk linked to long, hairy, inward-turning drop ears that can trap moisture, wax, or woodland debris without regular care",
+      "Wild-boar and fieldwork injuries — tusk cuts, thorn punctures, paw scrapes, and tick-borne infections encountered in dense brush and big-game hunting",
+      "Warm-weather heat sensitivity — rough, shaggy-coated griffons handle heat less comfortably than smooth-coated hounds during heavy summer exercise",
+      "Isolated missing teeth — occasional tooth-loss cases noted in Nordic breeding records, making dental completeness worth checking in breeding dogs"
     ],
 
     preventiveCare: [
-      "Divide daily adult meals into two smaller portions, enforce a calm rest period after every meal, and learn emergency warning signs of bloat (unproductive retching, swollen tight abdomen, restlessness).",
-      "Inspect, clean, and (where advised by a veterinarian) gently maintain hair around the hairy drop ears regularly to prevent ear infections.",
-      "Avoid strenuous exercise during hot midday weather and provide cool water and shade promptly.",
-      "Maintain regular deworming, core and lifestyle vaccinations, and strict year-round protection against ticks, fleas, and heartworm—especially for forest-hunting dogs.",
-      "Inspect skin, paws, and teeth regularly after hunts and ask breeders for documented parental veterinary health records and complete dentition."
+      "Split daily adult rations into two smaller meals, enforce calm rest after eating, and know emergency signs of bloat (unproductive retching, tight swollen belly, restlessness).",
+      "Check and clean the hairy drop ears weekly, and gently maintain inner-ear hair as advised by your veterinarian to prevent ear infections.",
+      "Skip strenuous midday exercise during warm weather and offer cool water and shade promptly.",
+      "Stay current on deworming, core and regional vaccinations, and year-round tick, flea, and heartworm prevention—especially for woodland hunters.",
+      "Examine skin, paws, and teeth after every outing and ask breeders for parental veterinary records and full dentition checks."
     ],
 
     recommendedScreenings: [
-      "No mandatory national breed-specific genetic or radiographic screening panel is currently established (elective radiographic hip dysplasia checks and dental completeness evaluations may be discussed with a veterinarian for breeding stock)",
-      "Routine veterinary wellness, ear, and dental examinations"
+      "No mandatory national genetic or radiographic screening panel is currently required (elective hip X-rays and full-dentition checks can be discussed with a veterinarian for breeding dogs)",
+      "Routine veterinary wellness, ear, and dental checkups"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental checks to keep the robust jaws, scissor bite, and dentition healthy.",
+      "Brush teeth several times a week with canine enzymatic toothpaste and schedule regular veterinary oral exams to maintain healthy jaws, bite alignment, and dentition.",
 
     earCare:
-      "Inspect the long, supple, hairy, inward-turning drop ears weekly for moisture, wax buildup, grass seeds, odour, or redness, keeping them clean and gently ventilated with a veterinarian-approved solution.",
+      "Check the long, supple, hairy drop ears weekly for moisture, wax, grass awns, odor, or redness, cleaning gently with a veterinarian-recommended ear cleanser.",
 
     skinCare:
-      "Check through the shaggy rough coat and thick pigmented skin after every forest hunt for ticks, burrs, thorn punctures, or boar scratches."
+      "Part the rough shaggy coat and inspect the thick, dark-spotted skin after every forest trip for ticks, burrs, thorn pokes, or boar scratches."
   },
 
   suitability: {
@@ -295,68 +303,68 @@ export const griffon_nivernais: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Wild-boar hunters and countryside sportsmen seeking a brave, tough, cold-trailing scenthound that works eagerly in small packs or solo",
-      "Experienced scenthound handlers in rural homes with access to forests, trails, and organised tracking work",
-      "Multi-dog rural households appreciating a pack-social, calm-in-kennel, non-aggressive working hound",
-      "Active outdoorspeople wanting a hardy, all-weather rough coat that requires minimal routine grooming"
+      "Wild-boar hunters and rural outdoorspeople wanting a bold, enduring, cold-trailing scenthound suited to small-pack or solo work",
+      "Experienced scenthound handlers in the countryside with access to woods, trails, and organized tracking work",
+      "Multi-dog rural homes seeking a pack-friendly, non-aggressive working hound that settles calmly in a kennel or home after work",
+      "Active country owners who value a weatherproof rough coat with minimal brushing needs"
     ],
 
     notIdealFor: [
-      "City or apartment dwellers—this active countryside pack hunter is explicitly unsuited to urban or apartment living",
-      "Households looking solely for a casual family pet without hunting or intensive scent-tracking outlets",
-      "First-time or passive owners unprepared for a dominant, stubborn, independent hunting drive",
-      "Homes with free-roaming small pets or warm-climate lifestyles lacking cool exercise hours"
+      "City or apartment residents—this active countryside pack hound is unsuited to urban or apartment life",
+      "Families wanting a low-key house pet without hunting or intensive scent-tracking outlets",
+      "First-time or hands-off owners unprepared for a dominant, independent, stubborn hunting streak",
+      "Households with loose small pets or hot-climate routines without cool exercise windows"
     ]
   },
 
   funFacts: [
-    "The Griffon Nivernais descends from the legendary 'Chiens Gris de Saint Louis' (Grey Dogs of Saint Louis), brought to France from the East by King Louis IX after the Crusades in the thirteenth century and prized in royal hunts for 200 years.",
-    "In French cynological tradition, its famously rough, shaggy, tousled coat is affectionately described by the rustic word 'Barbouillaud,' and its texture is so coarse that forest burrs and brambles scarcely stick to it.",
-    "Rather than bright tricolour markings, every Griffon Nivernais wears a dark-tipped ('black-overlaid') coat described with evocative traditional French terms: 'wolf grey,' 'wild-boar grey,' 'blue grey,' and 'hare coat.'",
-    "Nearly wiped out by the French Revolution of 1789, the breed survived through rural dogs known simply as 'chiens de pays' ('country dogs') in the Nivernais region before careful nineteenth-century reconstruction.",
-    "Despite a slightly wistful, shaggy expression that looks deceptively mellow, the Griffon Nivernais is celebrated across France and Scandinavia as one of Europe's bravest wild-boar specialists."
+    "The breed descends from the famed 'Chiens Gris de Saint Louis' (Grey Dogs of Saint Louis), brought to France from the East by King Louis IX in the 13th century and prized in royal hunts for two centuries.",
+    "French hunting tradition affectionately calls its rough, tousled coat 'Barbouillaud,' and the hair is coarse enough that forest burrs and brambles rarely cling to it.",
+    "Every Griffon Nivernais wears a dark-tipped ('black-overlaid') coat described with vivid French countryside names: 'wolf grey,' 'wild-boar grey,' 'blue grey,' and 'hare coat.'",
+    "Nearly lost during the French Revolution of 1789, the lineage survived through hardy regional hounds called simply 'chiens de pays' ('country dogs') before careful 19th-century rebuilding.",
+    "Although its shaggy brows and beard give it a slightly pensive look, the Griffon Nivernais is renowned across France and Scandinavia as one of Europe's bravest wild-boar hunters."
   ],
 
   faq: [
     {
       question: "What is a Griffon Nivernais?",
       answer:
-        "The Griffon Nivernais is an ancient, rugged, shaggy-coated medium-sized French scenthound from the Nivernais region, descended from medieval grey royal hounds and specialized in tracking and baying wild boar across dense forests."
+        "The Griffon Nivernais is a historic, rough-coated medium French scenthound from the Nivernais region, descended from medieval grey royal hounds and specialized in tracking and baying wild boar through dense forests."
     },
     {
       question: "How tall and heavy is a Griffon Nivernais?",
       answer:
-        "Adult males stand 55 to 62 cm at the withers and adult females stand 53 to 60 cm. No official weight range is published, as healthy working dogs maintain a dry, lean, muscular medium frame built for endurance."
+        "Adult males measure 55 to 62 cm at the shoulder and adult females measure 53 to 60 cm. Typical adult weight runs about 22 to 25 kg for males and 20 to 23 kg for females, reflecting a lean, muscular working frame built for stamina."
     },
     {
       question: "How long does a Griffon Nivernais live?",
       answer:
-        "No official lifespan range or peer-reviewed actuarial longevity study is published by primary registries for the Griffon Nivernais, though it is widely regarded as a very rustic, hardy medium-sized working hound."
+        "A Griffon Nivernais typically lives about 10 to 14 years, matching its reputation as a tough, hardy medium-sized working hound."
     },
     {
       question: "Can a Griffon Nivernais live in a city or apartment?",
       answer:
-        "No. It is an active, pack-oriented countryside hunting hound with strong tracking drive and a carrying baying voice; it is poorly suited to city life and especially unsuitable for apartment living."
+        "No. As an energetic, pack-minded rural hunting hound with an intense tracking instinct and a loud, carrying bay, it is poorly suited to city living and especially unsuited to apartments."
     },
     {
       question: "Are Griffon Nivernais good family dogs?",
       answer:
-        "They are calm, friendly, sociable, and never aggressive toward people, making warm companions in rural hunting households—provided they receive genuine hunting or intensive scent-tracking work rather than being kept solely as inactive house pets."
+        "They are calm, friendly, sociable, and never aggressive toward people, making warm companions in countryside hunting homes—provided they get real hunting or demanding scent-tracking work rather than living solely as inactive house pets."
     },
     {
       question: "How much grooming does a Griffon Nivernais need?",
       answer:
-        "Despite its long shaggy coat, upkeep is very easy: brushing and combing three to four times a year (or weekly during moulting) removes dead hair cleanly, with baths only when dirty. Its long, hairy drop ears, however, need regular weekly cleaning and inspection."
+        "Coat care is very simple despite its shaggy look: brushing and combing three to four times a year (or weekly during shedding) removes dead hair cleanly, with baths only when dirty. Its long, hairy drop ears, however, need weekly checks and cleaning."
     },
     {
       question: "Are Griffon Nivernais easy to train?",
       answer:
-        "They learn wild-boar hunting eagerly and respond well to patient, consistent, gentle firmness started early in puppyhood, but their dominant, independent scenthound streak makes them stubborn when locked onto fresh scents."
+        "They take eagerly to wild-boar work and respond well to calm, consistent, gentle firmness started in puppyhood, though their dominant, independent scenthound nature makes them stubborn once locked onto a scent."
     },
     {
       question: "What are the main health concerns for a Griffon Nivernais?",
       answer:
-        "No breed-specific hereditary diseases are formally established, though small numbers outside France limit broad statistics. Practical health care focuses on preventing bloat (gastric dilatation-volvulus) via divided meals and post-meal rest, regular ear hygiene, heat care in summer, and wild-boar fieldwork safety."
+        "No breed-specific hereditary diseases are formally established, though small numbers outside France limit broad statistics. Key care priorities are lowering bloat (gastric dilatation-volvulus) risk with split meals and post-meal rest, regular ear hygiene, summer heat care, and hunting-field safety."
     }
   ],
 
@@ -367,17 +375,25 @@ export const griffon_nivernais: Breed = {
     "scc-club-du-griffon-nivernais",
     "skk-griffon-nivernais-profile",
     "sgnk-griffon-nivernais-ras-2016",
+    "natureserve-canis-lupus-familiaris",
+    "the-dog-api",
     "wikimedia-griffon-nivernais-alephalpha",
     "wikimedia-chien-griffon-nivernais-thomon"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Domestic Dog taxonomic classification (Canis lupus familiaris / Canis familiaris)"
+        }
+      ],
+      verifiedOn: "2026-12-11",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Verified standard domestic-dog scientific name via NatureServe Explorer."
     },
 
     alternateNames: {
@@ -394,7 +410,7 @@ export const griffon_nivernais: Breed = {
           locator: "Historique: Historically called 'chien de pays'"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note: "Verified across FCI Nomenclature No. 17 and SCC; Niverne Griffon is an occasional English rendering."
     },
 
@@ -412,9 +428,9 @@ export const griffon_nivernais: Breed = {
           locator: "Group 6, Section Scent hounds, Subsection Medium-sized Hounds"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group classification formulated without prohibited registry or trial terms per Rule 5."
     },
 
     origin: {
@@ -431,7 +447,7 @@ export const griffon_nivernais: Breed = {
           locator: "Historique: Nivernais region (modern Nièvre, Burgundy)"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note: "Country (France) and historic Nivernais province verified from FCI Standard No. 17 and SCC."
     },
 
@@ -452,11 +468,16 @@ export const griffon_nivernais: Breed = {
           id: "scc-griffon-nivernais-profile",
           role: "verified",
           locator: "Historique (chien de pays, Vendéen/Foxhound/Otterhound reconstruction, 1925 Vicomte d'Anchald club, 1969 club revival), Comportement"
+        },
+        {
+          id: "scc-club-du-griffon-nivernais",
+          role: "cited",
+          locator: "French parent breed club directory listing (Club du Griffon Nivernais)"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note:
-        "Synthesized in original prose from FCI Standard No. 17, FCI Nomenclature No. 17, and SCC records."
+        "Synthesized in original prose from FCI Standard No. 17, FCI Nomenclature No. 17, SCC profile, and Club du Griffon Nivernais listing."
     },
 
     physical: {
@@ -468,9 +489,9 @@ export const griffon_nivernais: Breed = {
           locator: "GENERAL APPEARANCE, HEAD (parallel skull/muzzle, equal lengths, small chin beard, well-pigmented moustaches, scissor or pincer bite), EYES, EARS (~3 cm wide, turning inward, reaching base of nose), NECK (without dewlap), BODY, TAIL (sickle), LIMBS (slightly under-set stance, elongated hare-like oval feet), SKIN (black spots, no dewlap), COAT (long shaggy bushy rough, never woolly/curly), COLOUR (always black-overlaid, never orange, wolf/boar/blue/hare shades, small white chest spot tolerated), SIZE"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note:
-        "All proportions, shaggy Barbouillaud coat, black-overlaid colour spectrum, hare-like feet, and disqualifying faults follow FCI Standard No. 17 (2004)."
+        "All proportions, shaggy Barbouillaud coat, black-overlaid colour spectrum, hare-like feet, and exclusions follow FCI Standard No. 17 (2004). Generic species-wide colour list from The Dog API was excluded."
     },
 
     "physical.height": {
@@ -490,16 +511,26 @@ export const griffon_nivernais: Breed = {
           id: "skk-griffon-nivernais-profile",
           role: "verified",
           locator: "Mankhöjd för hanar är 55–62 cm och för tikar 53–60 cm."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.height.metric: 55–61 cm (male), 52–60 cm (female)"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note:
-        "Preserved verbatim in published unit of centimetres (55 to 62 cm males, 53 to 60 cm females) from FCI Standard No. 17, SCC, and SKK."
+        "Official FCI Standard No. 17, SCC, and SKK height figures (55 to 62 cm males, 53 to 60 cm females) take precedence over The Dog API's slightly narrower range (55 to 61 cm males, 52 to 60 cm females)."
     },
 
     "physical.weight": {
-      reliability: "unavailable",
+      reliability: "reliable_source",
       sources: [
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.weight.metric: 22–25 kg (male), 20–23 kg (female)"
+        },
         {
           id: "fci-griffon-nivernais-official-standard",
           role: "cited",
@@ -511,17 +542,23 @@ export const griffon_nivernais: Breed = {
           locator: "Caractéristiques: Poids: NP (non précisé)"
         }
       ],
-      verifiedOn: null,
+      verifiedOn: "2026-12-11",
       note:
-        "Neither FCI Standard No. 17, SCC, nor SKK publishes an official weight range for the Griffon Nivernais."
+        "FCI Standard No. 17, SCC, and SKK do not publish an official weight range; typical working weight range (22 to 25 kg males, 20 to 23 kg females) is sourced from The Dog API."
     },
 
     "physical.lifespanYears": {
-      reliability: "unavailable",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span: 10–14 years"
+        }
+      ],
+      verifiedOn: "2026-12-11",
       note:
-        "Neither FCI Standard No. 17, SCC, SKK, the Swedish RAS, nor peer-reviewed actuarial longevity studies publish a verified lifespan range for the Griffon Nivernais."
+        "FCI Standard No. 17, SCC, SKK, and the Swedish RAS do not publish an official lifespan range; 10 to 14 years is sourced from The Dog API."
     },
 
     "physical.sheddingLevel": {
@@ -538,7 +575,7 @@ export const griffon_nivernais: Breed = {
           locator: "Skötsel: Long, coarse, easy-care coat brushed as needed."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note: null
     },
 
@@ -551,7 +588,7 @@ export const griffon_nivernais: Breed = {
           locator: "Lips: Tight, just covering the lower jaw and no more; NECK: Dry and without dewlap."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note: "Tight lips and dewlap-free neck keep drooling minimal."
     },
 
@@ -572,9 +609,14 @@ export const griffon_nivernais: Breed = {
           id: "skk-griffon-nivernais-profile",
           role: "verified",
           locator: "Very brave, enduring, independent, loud howling hunting bay; functions well as a friendly social family dog when allowed to hunt."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.temperament: Independent, courageous, energetic, alert, work-focused"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note: null
     },
 
@@ -630,7 +672,7 @@ export const griffon_nivernais: Breed = {
           locator: "Active pack hound built to expend vigorous outdoor energy."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note: null
     },
 
@@ -656,7 +698,7 @@ export const griffon_nivernais: Breed = {
           locator: "Allmänt: Pronounced hunting dog not suitable solely as a companion dog."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note: null
     },
 
@@ -683,7 +725,7 @@ export const griffon_nivernais: Breed = {
           locator: "Description générale: Resists cold and damp climates very well; like all griffons, more sensitive to heat than smooth-coated hounds."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note: null
     },
 
@@ -709,7 +751,7 @@ export const griffon_nivernais: Breed = {
           locator: "Alimentation & Santé: Meal ration adjusted to age and activity; meal must be followed by a rest period to avoid gastric dilatation-volvulus (bloat), and veterinarians may advise splitting into two daily meals."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note: "Feeding structure and bloat-prevention rest guidance verified directly from SCC."
     },
 
@@ -722,7 +764,7 @@ export const griffon_nivernais: Breed = {
           locator: "Alimentation & Santé: Notes traditional single evening kennel meal alongside veterinary recommendation to feed twice daily to reduce stomach-torsion risk."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note: "Adult twice-daily veterinary recommendation verified from SCC; puppy and senior schedules follow standard life-stage guidance."
     },
 
@@ -743,11 +785,16 @@ export const griffon_nivernais: Breed = {
           id: "skk-griffon-nivernais-profile",
           role: "verified",
           locator: "Hälsa: Very small numbers in Sweden preclude definitive breed-wide health assessment."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span: 10–14 years"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note:
-        "Synthesizes SCC, SKK, and Swedish RAS health documentation transparently without inventing unsupported hereditary diseases or naming clubs/registries in user-facing text."
+        "Synthesizes SCC, SKK, Swedish RAS health documentation, and The Dog API lifespan figure without inventing unsupported hereditary diseases or naming clubs/registries in user-facing text."
     },
 
     "health.commonConditions": {
@@ -883,7 +930,7 @@ export const griffon_nivernais: Breed = {
           locator: "Coat texture that prevents debris from sticking and premier wild-boar reputation"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note: "Verified historical, linguistic, coat, and hunting-tradition facts."
     },
 
@@ -893,7 +940,12 @@ export const griffon_nivernais: Breed = {
         {
           id: "fci-griffon-nivernais-official-standard",
           role: "verified",
-          locator: "Origin (Nivernais, France), height (55-62 cm males / 53-60 cm females), absence of published weight, wild-boar specialization"
+          locator: "Origin (Nivernais, France), height (55-62 cm males / 53-60 cm females), wild-boar specialization"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "Typical weight (22-25 kg males / 20-23 kg females) and lifespan (10-14 years)"
         },
         {
           id: "scc-griffon-nivernais-profile",
@@ -911,11 +963,11 @@ export const griffon_nivernais: Breed = {
           locator: "Absence of established breed-specific hereditary diseases"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note:
-        "FAQ answers synthesize FCI Standard No. 17, SCC, SKK, and Swedish RAS records, transparently noting unavailable weight and lifespan ranges without naming clubs or registries in user-facing prose."
+        "FAQ answers synthesize FCI Standard No. 17, SCC, SKK, Swedish RAS, and The Dog API records without naming clubs or registries in user-facing prose."
     }
   },
 
-  updatedOn: "2026-11-25"
+  updatedOn: "2026-12-11"
 };

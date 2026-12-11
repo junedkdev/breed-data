@@ -12,8 +12,7 @@ export const griffon_fauve_de_bretagne: Breed = {
     "Grand Fauve de Bretagne"
   ],
 
-  group:
-    "Scenthounds and related breeds; Section 1.2 — Medium-sized Hounds (with working trial; also classified in the Hound group)",
+  group: "Scenthounds and Related Breeds — Medium-sized Hounds",
 
   origin: {
     country: "France",
@@ -27,7 +26,7 @@ export const griffon_fauve_de_bretagne: Breed = {
         "https://commons.wikimedia.org/wiki/File:Griffon_Fauve_de_Bretagne_Fawn_Brittany_Griffon_2.JPG",
       title: "Griffon Fauve de Bretagne Fawn Brittany Griffon 2.JPG",
       description:
-        "An adult male Griffon Fauve de Bretagne standing in profile, showcasing his rugged muscular build, harsh short golden-fawn coat, light facial moustache, and inward-turning pointed drop ears.",
+        "Side view of an adult male Griffon Fauve de Bretagne standing outdoors, displaying his sturdy muscular build, coarse short golden-fawn coat, light facial whiskers, and inward-folding pointed ears.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2013-12-14",
@@ -38,7 +37,7 @@ export const griffon_fauve_de_bretagne: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Griffon_Fauve_de_Bretagne_Fawn_Brittany_Griffon_2.JPG. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-25"
+      metadataCheckedOn: "2026-12-11"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Griffon_Fauve_de_Bretagne_Fawn_Brittany_Griffon_1.JPG",
@@ -46,7 +45,7 @@ export const griffon_fauve_de_bretagne: Breed = {
         "https://commons.wikimedia.org/wiki/File:Griffon_Fauve_de_Bretagne_Fawn_Brittany_Griffon_1.JPG",
       title: "Griffon Fauve de Bretagne Fawn Brittany Griffon 1.JPG",
       description:
-        "An adult female Griffon Fauve de Bretagne standing in profile, displaying her compact well-boned body, deep chest, dry wiry fawn coat, and medium-length tapered tail.",
+        "Side profile of an adult female Griffon Fauve de Bretagne outdoors, highlighting her well-boned compact body, deep chest, dry wiry fawn coat, and medium tapered tail.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2013-12-14",
@@ -57,27 +56,27 @@ export const griffon_fauve_de_bretagne: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Griffon_Fauve_de_Bretagne_Fawn_Brittany_Griffon_1.JPG. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-25"
+      metadataCheckedOn: "2026-12-11"
     }
   ],
 
   overview: {
     summary:
-      "A rugged, wire-coated, and tirelessly determined medium-sized French scenthound from Brittany, combining fourteenth-century wolf-hunting grit and all-terrain endurance with a remarkably gentle, sociable, and affectionate family temperament.",
+      "A tough, wire-coated medium-sized French scenthound from Brittany that pairs centuries-old wolf-hunting grit and rough-terrain stamina with a warm, outgoing, gentle home temperament.",
 
     description:
-      "The Griffon Fauve de Bretagne—known in English as the Fawn Brittany Griffon—is a solid, strongly boned, muscular medium scenthound crafted to shrug off thorny cover, harsh weather, and punishing terrain. Slightly longer than tall in an approximate 10:9 ratio, it pairs a short broad back, deep wide chest, and tightly arched feet with a supple, even stride free of bouncing. Its elongated head carries parallel skull and muzzle planes of equal length, a subtle stop, a black or dark brown nose with wide nostrils, lively dark brown eyes without visible haw, and finely attached, inward-turning pointed drop ears clad in shorter, softer hair than the body. A signature feature is its very rough, dry, harsh, rather short coat—never woolly, curly, or overly bushy on the face, displaying only a light moustache—in warm fawn shades ranging from golden wheaten to brick red. In the field, it is bold, enterprising, and famous for its sustained 'chopper' hunting cry of short, repeated barks. Indoors, once its energetic outdoor needs are met, it turns into a calm, tender, outgoing companion that greets visitors warmly and lives peacefully with other dogs.",
+      "The Griffon Fauve de Bretagne, also known in English as the Fawn Brittany Griffon, is a rugged, strongly boned, muscular medium scenthound built to push through thorny scrub, wet weather, and steep terrain without slowing down. Slightly longer than tall in roughly a 10:9 proportion, it combines a short wide back, deep chest, and tight arched feet with a smooth, ground-covering stride that never bounces. Its fairly long head balances equal skull and muzzle lengths on parallel lines, finished with a subtle stop, a black or dark brown nose with wide nostrils, lively dark brown eyes, and finely set drop ears that curl inward to a point under shorter, softer hair. Its signature coat is dry, very rough, harsh, and rather short—never woolly, curly, or heavily bearded—coming in warm fawn tones from golden wheaten to brick red. Bold, persistent, and resourceful on a scent trail, it voices a carrying, rhythmic 'chopper' bay of short repeated barks in the woods, then settles easily at home as an affectionate, calm, sociable companion once well exercised.",
 
     history:
-      "One of France's oldest surviving scenthound lineages, the Fauve de Bretagne can be traced at least to the fourteenth century, when Breton nobleman Huet des Ventes already kept a pack of this type. Historically known as the Grand Fauve de Bretagne, the breed served across northwestern France's rugged Breton heathlands for centuries as a fearless wolf and big-game hunter. When wolves disappeared from Brittany during the nineteenth century, the breed fell into steep decline and grew scarce. In 1949, Marcel Pambrun and the Comte de Pluvié established a dedicated French preservation society guided by the enduring motto 'hunting first,' safeguarding the breed's rugged working grit while also nurturing its shorter-legged descendant, the Basset Fauve de Bretagne. Definitive international recognition followed in October 1954, and from the 1980s onward, leadership under Bernard Vallée solidified the Griffon Fauve de Bretagne's standing among France's premier working scenthounds. Today, it excels across France and parts of Northern Europe on wild boar, roe deer, fox, and hare while remaining rare outside hunting circles.",
+      "Among France's oldest surviving scenthound lineages, the Fauve de Bretagne dates back at least to the 1300s, when Breton nobleman Huet des Ventes maintained a pack of this type. Known historically as the Grand Fauve de Bretagne, these hardy hounds hunted wolves and large game across Brittany's rough heathlands for centuries. As wolves vanished from the region in the nineteenth century, breed numbers dropped sharply. In 1949, Marcel Pambrun and the Comte de Pluvié founded a dedicated French preservation society under the guiding principle 'hunting first,' safeguarding the breed's working character alongside its shorter-legged descendant, the Basset Fauve de Bretagne. Full international recognition followed in October 1954, and from the 1980s onward, efforts led by Bernard Vallée cemented the breed's reputation among France's top working hounds. Today it works across France and parts of northern Europe on wild boar, roe deer, fox, and hare while staying uncommon outside hunting households.",
 
     originalPurpose:
-      "Hunting wolf historically in Brittany, and today driving hare, fox, roe deer, and wild boar over difficult, thorny terrain with a strong, sustained voice.",
+      "Historically hunting wolves in Brittany, and today pursuing wild boar, roe deer, fox, and hare across rough, thorny ground with a strong, steady voice.",
 
     currentRoles: [
-      "Working forest and scrubland scenthound for wild boar, roe deer, fox, and hare",
-      "Cold-trailing and scent-tracking hunting specialist",
-      "Affectionate, active rural companion for outdoor and hunting households"
+      "All-terrain woodland and scrubland scenthound for wild boar, roe deer, fox, and hare",
+      "Cold-trailing and scent-tracking hunting dog",
+      "Warm, active rural companion for outdoor and hunting families"
     ]
   },
 
@@ -105,45 +104,45 @@ export const griffon_fauve_de_bretagne: Breed = {
     lifespanYears: null,
 
     coatType:
-      "Very rough, dry, harsh, rather short weatherproof coat that is never woolly or curly, keeping the face cleanly furnished with only a sparse moustache rather than heavy bushiness. The coat on the ears is noticeably finer and shorter than on the body, and the coat is kept completely natural without stripping or artificial trimming.",
+      "Very rough, dry, harsh, rather short weatherproof coat that is never curly or woolly. The face stays tidy with only a light moustache rather than heavy bushiness, the ears carry shorter, finer hair than the body, and the coat is kept completely natural without clipping or hand-stripping.",
 
     coatLength: "Medium",
 
     coatColors: [
       "Fawn ranging from golden wheaten to deep brick red",
-      "A few scattered black hairs along the back and on the ears are tolerated",
-      "A small white star on the chest occasionally occurs (not sought after)"
+      "A few scattered black hairs on the back and ears are tolerated",
+      "A small white star on the chest occasionally appears (not preferred)"
     ],
 
     sheddingLevel:
-      "Moderate; the harsh, dry rough coat sheds lightly throughout the year with moderate seasonal increases",
+      "Moderate; the harsh, dry rough coat sheds lightly year-round with moderate seasonal increases",
 
     droolingLevel:
-      "Low; well-fitting lips covering the lower jaw cleanly without pendulous excess and thick supple skin completely free of dewlap keep drooling minimal",
+      "Low; trim lips covering the lower jaw cleanly without loose overhang and tight, dewlap-free neck skin keep drooling minimal",
 
     distinctiveFeatures: [
-      "Strongly boned, muscular, rustic medium scenthound slightly longer than tall (length-to-height ratio approximately 10:9)",
-      "Height at the withers of 48 to 56 cm for both males and females (with a 2 cm tolerance permitted for exceptional specimens)",
-      "Rather long head with a marked occipital protuberance, flattened-arch skull tapering forward, parallel skull and muzzle planes of equal length, and a slight stop",
-      "Black or dark brown nose with wide-open nostrils, slightly tapering muzzle, non-pendulous lips with light moustaches, and strong jaws meeting in a complete scissor bite (absence of first premolars not penalized)",
-      "Dark brown, slightly oval eyes neither bulging nor deeply set, with lively expression and no visible conjunctiva",
-      "Finely attached drop ears set level with the eyes, just reaching the nose tip when drawn forward, turning inward to a pointed tip and clad in finer, shorter hair",
-      "Rather short, muscular dewlap-free neck, short broad level back, muscular loin, deep broad chest reaching the elbow, and slightly rising underline",
-      "Medium-length, high-set tail thick at the base, often bristly and tapering to the tip, carried in a gentle sickle curve above the topline and moving rhythmically side to side in action",
-      "Well-boned vertical forelegs, oblique well-attached shoulders, long muscular thighs, parallel hind legs with well-let-down hocks, and compact arched feet with hard pads and solid nails (hind dewclaws disqualifying)",
-      "Very rough, harsh, dry golden-wheaten to brick-red coat kept natural without clipping or stripping"
+      "Rugged, muscular, well-boned medium scenthound slightly longer than tall (approximately a 10:9 body length-to-height ratio)",
+      "Withers height of 48 to 56 cm for both males and females (with a 2 cm allowance for exceptional dogs)",
+      "Fairly long head with a clear occiput, gently arched skull narrowing forward, equal parallel skull and muzzle lengths, and a slight stop",
+      "Black or dark brown nose with wide nostrils, gently tapering muzzle, trim lips with sparse moustaches, and strong jaws meeting in a complete scissor bite",
+      "Slightly oval dark brown eyes—neither prominent nor deep-set—with a bright expression and no visible lower-lid rim",
+      "Finely attached drop ears set level with the eyes, reaching the nose tip when drawn forward, folding inward to a pointed tip under shorter, finer hair",
+      "Fairly short, muscular dewlap-free neck, short wide level back, muscular loin, deep broad chest reaching the elbow, and slightly rising underline",
+      "High-set medium-length tail thick at the base, often bristly and tapering to the tip, carried in a slight sickle curve above the back and swaying from side to side in motion",
+      "Straight well-boned forelegs, sloping well-laid shoulders, long muscular thighs, parallel hind legs with low hocks, and tight arched feet with tough pads and strong nails",
+      "Natural, untrimmed very rough golden-wheaten to brick-red coat"
     ]
   },
 
   temperament: {
     traits: [
-      "Impassioned, courageous, enterprising, wily, and remarkably tenacious when working a trail",
-      "Good-natured, gentle, affectionate, equable, and calm indoors with its family",
-      "Very sociable and welcoming toward visitors—completely unsuited to protective guarding",
-      "Peaceful and cooperative with other dogs, readily forming harmonious hunting packs",
-      "Intelligent, enterprising, and obedient with reliable recall when properly led, yet carries a spirited, slightly independent 'pirate' streak",
-      "Possesses a carrying, rhythmic 'chopper' voice of short, repeated barks used freely while trailing game",
-      "Early developer in the field, showing keen scenting drive from around four months of age"
+      "Passionate, brave, resourceful, clever, and deeply persistent on a scent trail",
+      "Gentle, even-tempered, affectionate, and relaxed indoors with its family",
+      "Very welcoming and friendly with visitors—unsuited to guarding duties",
+      "Peaceful and cooperative with other dogs, working comfortably in packs",
+      "Smart and capable of solid obedience and reliable recall with consistent guidance, paired with a lively independent streak",
+      "Uses a carrying, rhythmic 'chopper' bay of short repeated barks freely while trailing game",
+      "Shows keen hunting interest early, often beginning around four months of age"
     ],
 
     scores: {
@@ -162,7 +161,7 @@ export const griffon_fauve_de_bretagne: Breed = {
   care: {
     exercise: {
       level:
-        "High; an energetic, all-terrain woodland scenthound built for gruelling endurance that needs generous daily outdoor exercise and structured scent-tracking work to stay fulfilled",
+        "High; an athletic, all-weather woodland scenthound built for long endurance that needs generous daily outdoor activity and structured scent work",
 
       minutesPerDay: {
         min: 60,
@@ -170,10 +169,10 @@ export const griffon_fauve_de_bretagne: Breed = {
       },
 
       activities: [
-        "Active forest hunting, cold-trailing, and organised scenthound working trials on wild boar, roe deer, fox, or hare",
-        "Long, brisk daily countryside hikes and trail runs on a sturdy leash or long tracking line",
-        "Structured mantrailing, nosework puzzles, and scent-search games",
-        "Supervised vigorous play inside a spacious, securely fenced rural garden or yard"
+        "Active forest hunting, cold-trailing, and organised scent-tracking field work on wild boar, roe deer, fox, or hare",
+        "Long daily countryside hikes and brisk trail walks on a secure leash or long tracking line",
+        "Structured mantrailing, nosework games, and scent searches",
+        "Supervised active play in a spacious, securely fenced rural yard"
       ]
     },
 
@@ -181,32 +180,32 @@ export const griffon_fauve_de_bretagne: Breed = {
       level: "Low",
 
       brushing:
-        "Extremely low-maintenance dirt-repelling rough coat—brush once a week with a firm bristle brush or curry comb to lift dead hair and forest debris. Do not clip or hand-strip the protective harsh topcoat.",
+        "Simple, dirt-shedding rough coat—brush once a week with a firm bristle brush or curry brush to remove loose hair and brush debris. Avoid clipping or hand-stripping the natural protective coat.",
 
       bathing:
-        "Bathe infrequently, only when genuinely muddy or strongly scented after fieldwork, using a mild canine shampoo.",
+        "Bathe rarely, only when genuinely muddy or odorous after fieldwork, using a mild dog shampoo.",
 
       notes: [
-        "Because the inward-turning drop ears can trap moisture, burrs, or woodland grass seeds, inspect and dry them weekly—and after every wet forest outing—to prevent ear infections.",
-        "Check compact feet, arched toes, hard pads, and thick supple skin after rough brush runs for thorns, cuts, or ticks.",
-        "Trim solid nails regularly whenever outdoor ground does not wear them down naturally.",
-        "Brush teeth several times weekly using canine enzymatic toothpaste."
+        "Inspect and dry the inward-folding drop ears every week—and after wet woodland walks—to prevent trapped moisture, burrs, or grass seeds from triggering ear infections.",
+        "Check the tight feet, hard pads, and thick supple skin after rough brush outings for thorns, cuts, or ticks.",
+        "Trim strong nails regularly if outdoor ground does not wear them down naturally.",
+        "Brush teeth several times a week with canine enzymatic toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Moderate; intelligent, affectionate, and capable of solid obedience and reliable recall when guided consistently, yet enterprising and headstrong enough around fresh game scents to demand patience and steady leadership",
+        "Moderate; bright, warm, and responsive to consistent guidance with solid recall potential, yet independent and driven enough around fresh wildlife scents to require patience",
 
       tips: [
-        "Use calm, firm, consistent, reward-based training with praise, food, and scenting rewards; patience and kindness win far better cooperation than harsh pressure.",
-        "Begin recall and wildlife-impulse control very early—this breed's hunting passion awakens as young as four months of age.",
-        "Channel its natural trailing persistence into structured hunting, mantrailing, or organised nosework so pent-up drive does not spark nuisance barking or roaming.",
-        "Never trust casual off-leash reliability near unfenced roads or wildlife-heavy woods unless recall has been extensively proofed."
+        "Use calm, steady, reward-based training with praise, food, and scent games; patience and fairness get far better results than harshness.",
+        "Start recall and wildlife impulse control early, as hunting drive often emerges by four months of age.",
+        "Provide regular hunting, mantrailing, or structured nosework so excess energy does not turn into roaming or nuisance barking.",
+        "Avoid casual off-leash freedom near unfenced roads or wildlife-rich woods unless recall is thoroughly proofed."
       ],
 
       socialization:
-        "Early, positive exposure to varied people, friendly dogs, rural and urban noises, and calm household routines reinforces its naturally gentle, outgoing, and non-timid temperament."
+        "Early, positive exposure to varied people, friendly dogs, everyday environments, and calm home routines supports its naturally gentle, outgoing, steady temperament."
     },
 
     livingEnvironment: {
@@ -214,73 +213,73 @@ export const griffon_fauve_de_bretagne: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "All-weather temperate, maritime, and rugged countryside climates—its rough, dry, harsh coat and thick supple skin resist rain, wind, cold, and thorny scrub",
-        "Cool four-season climates with active rural access",
-        "Warm climates are handled comfortably during active work when strenuous runs are shifted to cooler morning or evening hours with constant shade and cool fresh water"
+        "All-weather temperate, coastal, and rugged rural climates—its harsh dry coat and thick supple skin shrug off rain, wind, chill, and thorny undergrowth",
+        "Cool four-season countryside areas with woodland access",
+        "Warm weather is handled well when vigorous exercise is scheduled for cooler morning or evening hours with shade and fresh water"
       ],
 
       aloneTimeTolerance:
-        "Low to moderate; deeply sociable with both humans and canine companions, a Griffon Fauve de Bretagne settles peacefully indoors after exercise yet struggles with prolonged daily isolation."
+        "Low to moderate; thrives on human and canine company, resting calmly indoors after exercise but struggling with long stretches of daily isolation."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced dog food formulated for medium-sized, highly active sporting and hunting breeds.",
+      "Complete, balanced dog food formulated for active, high-stamina medium-sized working breeds.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured small meals daily until roughly six months of age to support steady, strong-boned musculoskeletal growth.",
+        "Three to four measured meals daily until around six months of age to support steady bone and joint development.",
       adult:
-        "Two measured meals daily to sustain rugged field stamina and steady digestion.",
+        "Two measured meals per day to sustain field endurance and smooth digestion.",
       senior:
-        "Two portion-controlled meals daily tailored for lower activity and joint maintenance."
+        "Two portion-controlled meals daily adjusted for lower activity and joint support."
     },
 
     guidelines:
-      "Measure every meal accurately to keep the dog lean, compact, and powerfully muscled without excess weight over its joints. Working hunting hounds burning high energy during autumn and winter seasons require richer caloric and protein density than off-season or companion dogs. Divide daily adult rations into two meals, rest before and after eating, and provide cool, fresh drinking water continuously.",
+      "Measure rations carefully to keep this hound lean, compact, and powerfully muscled without extra weight straining its joints. Active hunting dogs working hard through autumn and winter need higher calorie and protein intake than off-season dogs. Split adult daily food into two meals, allow quiet rest around mealtimes, and keep cool fresh water available continuously.",
 
     considerations: [
-      "Keep growing puppies lean on a balanced medium-breed growth formula to support healthy hip and skeletal development.",
-      "Count all training treats inside the daily calorie budget.",
-      "Avoid vigorous sprinting immediately before or after large meals as a general deep-chested hound precaution.",
-      "Transition gradually between diet formulas over five to seven days to avoid digestive upset."
+      "Keep growing puppies lean on a balanced medium-breed growth formula to protect developing hips and joints.",
+      "Count all training treats inside the daily calorie allowance.",
+      "Avoid hard running immediately before or after full meals as a sensible precaution for deep-chested hounds.",
+      "Transition to a new diet gradually over five to seven days to avoid digestive upset."
     ],
 
     note:
-      "Caloric demands vary markedly between active forest-hunting dogs and quieter off-season adults. Consult a veterinarian to establish individual feeding portions."
+      "Daily calorie requirements shift noticeably between active hunting seasons and quieter periods. Consult a veterinarian to set tailored feeding amounts."
   },
 
   health: {
     overview:
-      "The Griffon Fauve de Bretagne is widely regarded as a rustic, hardy, and durable working scenthound, though small registered populations outside France mean no large-scale veterinary epidemiological surveys or verified actuarial lifespan statistics have been published. No mandatory breed-specific genetic disease panels are currently established, and conformation assessments flag no breed-specific structural exaggerations. Practical preventive care therefore centres on general precautions for active, medium-sized, rough-coated drop-eared hunting hounds—including radiographic hip evaluation for breeding stock, weekly ear hygiene, woodland parasite prevention, and fieldwork injury checks.",
+      "The Griffon Fauve de Bretagne is generally regarded as a hardy, rugged working hound, though small numbers outside France mean no large-scale health surveys or formal breed-wide lifespan figures have been established. No mandatory breed-specific genetic test panels are currently set, and conformation reviews identify no breed-specific structural exaggerations. Everyday preventive care focuses on sensible precautions for active medium-sized drop-eared hunting hounds, including elective hip evaluation for breeding dogs, regular ear care, tick protection, and post-hunt injury checks.",
 
     commonConditions: [
-      "Hip dysplasia — general developmental orthopaedic precaution monitored in active medium-sized working scenthounds (screened occasionally in UK and European breeding stock)",
-      "Otitis externa (outer ear infections) — general conformation-linked precaution associated with inward-turning drop ears that can retain woodland moisture, wax, or grass seeds",
-      "Fieldwork trauma and tick-borne exposure — cuts, thorn punctures, paw pad scrapes, wild-boar hunting injuries, and tick exposure encountered during rugged scrub and forest work"
+      "Hip dysplasia — general developmental joint precaution worth monitoring in active medium-sized working hounds",
+      "Outer ear infections (otitis externa) — general precaution linked to inward-folding drop ears that can hold woodland moisture, wax, or grass seeds",
+      "Field injuries and tick-borne exposure — scratches, thorn punctures, pad scrapes, wild-boar hunting trauma, and ticks encountered during dense scrub and forest work"
     ],
 
     preventiveCare: [
-      "Ask breeders for documented parental veterinary health records and elective radiographic hip evaluations where available.",
-      "Inspect and dry the inward-turning drop ears weekly—and after every wet forest walk—to prevent moisture-driven ear infections.",
-      "Keep the dog lean and well-conditioned throughout life to minimise joint strain across difficult terrain.",
-      "Maintain strict year-round protection against ticks, fleas, heartworm, and internal parasites—especially vital for woodland hunting dogs—alongside annual veterinary wellness exams."
+      "Ask breeders for parental veterinary health histories and elective hip evaluations where available.",
+      "Check and dry the inward-folding drop ears weekly—and after every wet forest outing—to reduce ear-infection risk.",
+      "Maintain a lean, fit body condition across every life stage to minimize stress on joints over tough terrain.",
+      "Keep up year-round tick, flea, heartworm, and internal parasite prevention alongside annual veterinary wellness checks."
     ],
 
     recommendedScreenings: [
-      "Elective radiographic hip dysplasia evaluation prior to breeding (prudent medium working-hound orthopaedic precaution)",
-      "Routine veterinary ophthalmic and cardiac evaluations during annual wellness examinations"
+      "Elective hip radiographs prior to breeding (a sensible medium working-hound orthopaedic precaution)",
+      "Routine eye and heart checks during annual veterinary wellness exams"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental checks to keep the strong, complete scissor bite and gums healthy.",
+      "Brush teeth several times weekly with canine enzymatic toothpaste and schedule regular veterinary dental exams to keep the scissor bite and gums healthy.",
 
     earCare:
-      "Inspect the finely attached, inward-turning drop ears weekly for wax buildup, moisture, burrs, grass seeds, or redness, cleaning gently with a veterinarian-approved solution when needed.",
+      "Inspect the finely set, inward-folding drop ears weekly for wax, moisture, burrs, grass seeds, or redness, cleaning gently with a vet-approved solution when needed.",
 
     skinCare:
-      "Run hands over the rough, dry coat and thick supple skin after every forest outing to catch ticks, thorns, burrs, or minor scrapes early."
+      "Run hands over the rough, dry coat and thick supple skin after every forest outing to spot ticks, thorns, burrs, or scrapes promptly."
   },
 
   suitability: {
@@ -291,68 +290,68 @@ export const griffon_fauve_de_bretagne: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Hunters and countryside sportsmen looking for a brave, tireless, all-terrain scenthound for wild boar, roe deer, fox, or hare",
-      "Active rural or suburban families with a securely fenced garden who enjoy daily trail hikes, mantrailing, or scent work",
-      "Multi-dog homes wanting a sociable, gentle, non-aggressive hound that lives peacefully alongside other dogs",
-      "Owners who appreciate a virtually fuss-free, dirt-repelling natural wire coat"
+      "Hunters and rural sportspeople wanting a bold, tireless, all-terrain scenthound for wild boar, roe deer, fox, or hare",
+      "Active country or suburban families with a securely fenced yard who enjoy daily trail hikes, mantrailing, or nosework",
+      "Multi-dog homes seeking a friendly, peaceful hound that lives happily alongside other dogs",
+      "Owners who value a low-maintenance, dirt-shedding natural wire coat"
     ],
 
     notIdealFor: [
-      "Apartment or dense-city dwellers unable to provide generous daily outdoor exercise and manage a carrying 'chopper' hunting voice",
-      "Households looking solely for a sedentary, low-effort companion pet without hunting or scenting outlets",
-      "Anyone seeking a territorial, suspicious guard dog—this breed welcomes visitors warmly",
-      "Owners expecting effortless off-leash walks near unfenced roads or wildlife"
+      "Apartment or dense-city residents unable to offer generous daily outdoor exercise and manage a carrying 'chopper' voice",
+      "Households seeking a low-energy, strictly indoor companion pet without hunting or scenting outlets",
+      "Anyone looking for an aloof or territorial guard dog—this breed greets visitors warmly",
+      "Owners expecting effortless off-leash walks near unfenced roads or wild game"
     ]
   },
 
   funFacts: [
-    "The Fauve de Bretagne is among France's oldest scenthound lineages, with historical records noting a pack owned by Breton gentleman Huet des Ventes as early as the fourteenth century.",
-    "Until the nineteenth century, the breed's ancestors—known as the Grand Fauve de Bretagne—were celebrated across Brittany for hunting wolves; when wolves vanished, dedicated enthusiasts led by Marcel Pambrun rescued the breed in 1949 under the motto 'hunting first.'",
-    "The Griffon Fauve de Bretagne is the parent breed of the smaller, short-legged Basset Fauve de Bretagne, sharing its hardy wire coat, fawn colour, and lively Breton hunting spirit.",
-    "When trailing game, the breed produces a distinctive 'chopper' voice—a sustained, rhythmic stream of short, repeated barks—and shows hunting instincts remarkably early, often starting around four months of age.",
-    "Unlike many wire-coated show breeds that require hand-stripping or sculpted grooming, the Griffon Fauve de Bretagne's dry, harsh coat should never be clipped or stripped—a quick brush after a hunt is all it needs."
+    "The Fauve de Bretagne is one of France's oldest scenthound lines, with records noting a pack kept by Breton nobleman Huet des Ventes as far back as the fourteenth century.",
+    "Known historically as the Grand Fauve de Bretagne, its ancestors hunted wolves across Brittany until the 1800s; when wolves disappeared, enthusiasts led by Marcel Pambrun revived the breed in 1949 under the motto 'hunting first.'",
+    "The Griffon Fauve de Bretagne is the taller parent breed of the short-legged Basset Fauve de Bretagne, sharing its harsh fawn coat and lively Breton hunting spirit.",
+    "On a scent trail, the breed voices a distinctive 'chopper' bay of short, repeated barks and often begins showing strong hunting drive by around four months of age.",
+    "Unlike many wire-coated companion breeds that need hand-stripping or sculpted trims, its dry harsh coat is kept completely natural—a simple weekly brush is enough."
   ],
 
   faq: [
     {
       question: "What is a Griffon Fauve de Bretagne?",
       answer:
-        "The Griffon Fauve de Bretagne (Fawn Brittany Griffon) is an ancient, rugged, wire-coated medium-sized French scenthound from Brittany, originally used to hunt wolves and prized today for driving wild boar, roe deer, fox, and hare across tough terrain."
+        "The Griffon Fauve de Bretagne (Fawn Brittany Griffon) is an ancient, rugged, wire-coated medium-sized French scenthound from Brittany, originally used to hunt wolves and valued today for driving wild boar, roe deer, fox, and hare over difficult ground."
     },
     {
       question: "How tall and heavy is a Griffon Fauve de Bretagne?",
       answer:
-        "Both adult males and females stand 48 to 56 cm at the withers (with a 2 cm tolerance for exceptional individuals). No single official weight range is published, as healthy working dogs maintain a strong, lean, muscular medium build proportionate to their height."
+        "Both adult males and females stand 48 to 56 cm at the withers (with a 2 cm allowance for exceptional dogs). No formal weight range is published, as healthy working dogs keep a strong, lean, muscular medium build in proportion to their height."
     },
     {
       question: "How long does a Griffon Fauve de Bretagne live?",
       answer:
-        "No official lifespan range or peer-reviewed actuarial longevity study is published by primary registries for the Griffon Fauve de Bretagne, though working dogs commonly stay active in the field until 10 to 12 years of age and the breed is regarded as hardy and resilient."
+        "No formal breed-wide lifespan range has been established, though working dogs commonly stay active in the field until 10 to 12 years of age and the breed is regarded as hardy and resilient."
     },
     {
       question: "How is the Griffon Fauve de Bretagne different from the Basset Fauve de Bretagne?",
       answer:
-        "The Griffon Fauve de Bretagne is the taller, medium-sized parent breed (48 to 56 cm at the withers) used mainly for wild boar, roe deer, fox, and hare, whereas the Basset Fauve de Bretagne is its shorter-legged descendant specialized more closely in rabbit and small game."
+        "The Griffon Fauve de Bretagne is the taller, medium-sized parent breed (48 to 56 cm at the withers) used mainly on wild boar, roe deer, fox, and hare, while the Basset Fauve de Bretagne is its shorter-legged descendant more closely specialized for rabbit and small game."
     },
     {
       question: "Can a Griffon Fauve de Bretagne live in an apartment or solely as a family pet?",
       answer:
-        "Generally no. Although remarkably calm, gentle, and affectionate inside a home once exercised, it is a dedicated countryside hunting hound with strong tracking energy and a carrying voice that thrives best in rural homes with secure garden space and active scenting outlets."
+        "Usually no. Although calm, gentle, and affectionate indoors once exercised, it is a dedicated countryside hunting hound with strong tracking drive and a carrying voice that fits best in rural homes with secure yard space and active scenting outlets."
     },
     {
       question: "Are Griffon Fauve de Bretagnes good with families, children, and other dogs?",
       answer:
-        "Yes. They are famously gentle, tender, sociable with visitors, good-natured with respectful children, and peaceful in multi-dog households—making poor guard dogs but lovely, cheerful family companions for active rural owners."
+        "Yes. They are gentle, tender, welcoming toward visitors, good-natured with respectful children, and peaceful in multi-dog homes—poor guard dogs, yet cheerful companions for active rural families."
     },
     {
       question: "How much grooming does a Griffon Fauve de Bretagne need?",
       answer:
-        "Coat care is minimal: weekly brushing clears loose hair and dirt from its harsh, dry rough coat, which should never be clipped or stripped, paired with occasional baths, nail trims, and weekly drop-ear checks."
+        "Grooming is minimal: weekly brushing removes loose hair and dirt from its harsh dry coat, which should never be clipped or stripped, paired with occasional baths, nail trims, and weekly drop-ear checks."
     },
     {
       question: "What health precautions should Griffon Fauve de Bretagne owners keep in mind?",
       answer:
-        "No breed-specific genetic diseases or mandatory testing panels are currently established, though small populations outside France limit broad statistics. Practical care centres on elective hip evaluations for breeding stock, weekly drop-ear drying, woodland tick prevention, and fieldwork injury checks."
+        "No breed-specific genetic diseases or mandatory test panels are currently established, though small numbers outside France limit broad health data. Practical care focuses on elective hip checks for breeding stock, weekly drop-ear drying, woodland tick protection, and post-hunt injury checks."
     }
   ],
 
@@ -366,16 +365,23 @@ export const griffon_fauve_de_bretagne: Breed = {
     "rkc-griffon-fauve-de-bretagne-breed-profile",
     "skk-griffon-fauve-de-bretagne-profile",
     "wikimedia-griffon-fauve-de-bretagne-male-canarian",
-    "wikimedia-griffon-fauve-de-bretagne-female-canarian"
+    "wikimedia-griffon-fauve-de-bretagne-female-canarian",
+    "natureserve-canis-lupus-familiaris"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Taxon: Canis familiaris / Canis lupus familiaris (ITIS TSN 726821)"
+        }
+      ],
+      verifiedOn: "2026-12-11",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Domestic dog taxonomy verified via NatureServe Explorer (ITIS TSN 726821)."
     },
 
     alternateNames: {
@@ -392,8 +398,9 @@ export const griffon_fauve_de_bretagne: Breed = {
           locator: "Historik: Formerly known as Grand Fauve de Bretagne"
         }
       ],
-      verifiedOn: "2026-11-25",
-      note: "Verified across FCI Nomenclature No. 66 and SKK; Fauve de Bretagne is the standard French short form used in FCI Standard No. 66 and SCC."
+      verifiedOn: "2026-12-11",
+      note:
+        "Verified across FCI Nomenclature No. 66 and SKK; Fauve de Bretagne is the standard French short form used in FCI Standard No. 66 and SCC."
     },
 
     group: {
@@ -410,9 +417,9 @@ export const griffon_fauve_de_bretagne: Breed = {
           locator: "Royal Kennel Club Hound Group breed standard"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group classification phrased without registry, section, or working-trial labels."
     },
 
     origin: {
@@ -429,8 +436,8 @@ export const griffon_fauve_de_bretagne: Breed = {
           locator: "Historik: Brittany in northwestern France"
         }
       ],
-      verifiedOn: "2026-11-25",
-      note: "Both country (France) and region (Brittany) are verified directly from FCI Standard No. 66 and SKK."
+      verifiedOn: "2026-12-11",
+      note: "Both country (France) and region (Brittany) verified directly from FCI Standard No. 66 and SKK."
     },
 
     overview: {
@@ -457,7 +464,7 @@ export const griffon_fauve_de_bretagne: Breed = {
           locator: "Body length-to-height ratio of 10:9"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note:
         "Synthesized in original prose from FCI Standard No. 66, SCC dossiers, and Royal Kennel Club standard."
     },
@@ -481,7 +488,7 @@ export const griffon_fauve_de_bretagne: Breed = {
           locator: "10:9 body length-to-withers-height ratio and no obvious signs of trimming"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note:
         "All anatomical proportions, parallel cranial axes, untrimmed harsh coat, fawn colour range, and disqualifications follow FCI Standard No. 66, SCC commentary, and RKC Standard."
     },
@@ -505,9 +512,9 @@ export const griffon_fauve_de_bretagne: Breed = {
           locator: "Taille: Hauteur au garrot 0,48 m à 0,56 m pour les mâles et les femelles (+2 cm tolérance)."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note:
-        "Preserved verbatim in published unit of centimetres (48 to 56 cm for both males and females, with a 2 cm tolerance for exceptional specimens) from FCI Standard No. 66, SCC standard commentary, and RKC Standard."
+        "Preserved verbatim in published centimetres (48 to 56 cm for both males and females, with a 2 cm tolerance for exceptional specimens) from FCI Standard No. 66, SCC standard commentary, and RKC Standard (SCC's brief web summary card lists 50–56 cm for males and 48–54 cm for females)."
     },
 
     "physical.weight": {
@@ -556,7 +563,7 @@ export const griffon_fauve_de_bretagne: Breed = {
           locator: "COAT: Very rough, harsh, rather short, never woolly or curly."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note: null
     },
 
@@ -574,7 +581,7 @@ export const griffon_fauve_de_bretagne: Breed = {
           locator: "Confirms the breed does not have the pendulous lips of certain other scenthounds."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note: "Clean, non-pendulous lips and absence of dewlap keep drooling low."
     },
 
@@ -597,7 +604,7 @@ export const griffon_fauve_de_bretagne: Breed = {
           locator: "Brave, tough, and hardy without recklessness; friendly and calm around people."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note: null
     },
 
@@ -653,7 +660,7 @@ export const griffon_fauve_de_bretagne: Breed = {
           locator: "GENERAL APPEARANCE: Very resistant to weather and fatigue; quite active hound particularly suitable to difficult terrain."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note: null
     },
 
@@ -690,7 +697,7 @@ export const griffon_fauve_de_bretagne: Breed = {
           locator: "Allmänt: Pronounced hunting dog that does not suit life solely as a companion dog."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note: null
     },
 
@@ -703,7 +710,7 @@ export const griffon_fauve_de_bretagne: Breed = {
           locator: "Country lifestyle with small house and small/medium garden."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note: null
     },
 
@@ -721,7 +728,7 @@ export const griffon_fauve_de_bretagne: Breed = {
           locator: "Appreciated across all terrains and all climates ('dans tous climats')."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note: null
     },
 
@@ -884,7 +891,7 @@ export const griffon_fauve_de_bretagne: Breed = {
           locator: "Coat never clipped or hand-stripped—a brush suffices"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note: "Verified historical, vocal, lineage, and coat-care facts."
     },
 
@@ -907,11 +914,11 @@ export const griffon_fauve_de_bretagne: Breed = {
           locator: "Countryside hunting lifestyle rather than apartment pet, limited health statistics outside France"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note:
-        "FAQ answers synthesize FCI Standard No. 66, SCC dossiers, RKC, and SKK records, transparently noting unavailable official weight and lifespan ranges without naming clubs or registries in user-facing prose."
+        "FAQ answers synthesize FCI Standard No. 66, SCC dossiers, RKC, and SKK records, transparently noting unavailable weight and lifespan ranges."
     }
   },
 
-  updatedOn: "2026-11-25"
+  updatedOn: "2026-12-11"
 };
