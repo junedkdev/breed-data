@@ -11,8 +11,7 @@ export const leonberger: Breed = {
     "Gentle Lion"
   ],
 
-  group:
-    "Pinscher and Schnauzer Type, Molossoid Breeds, and Swiss Mountain and Cattle Dogs; Section 2.2 — Mountain-type Molossoids (without working trial; also classified in the Working group)",
+  group: "Mountain-type Molossoids (also grouped as Working Dogs)",
 
   origin: {
     country: "Germany",
@@ -26,7 +25,7 @@ export const leonberger: Breed = {
         "https://commons.wikimedia.org/wiki/File:Leonberger_dog_001.jpg",
       title: "Leonberger dog 001.jpg",
       description:
-        "An adult Leonberger bounding outdoors, showing its massive yet graceful lion-yellow coat, pronounced black facial mask, feathered forelegs, and lush plumed tail.",
+        "A mature Leonberger striding outdoors, displaying its big yet agile lion-yellow coat, bold black facial mask, feathered front legs, and full plumed tail.",
       creator: "t f",
       uploader: "Ltshears",
       capturedOn: "2008-09-14",
@@ -37,7 +36,7 @@ export const leonberger: Breed = {
       attribution:
         "Photo by t f, Wikimedia Commons, CC BY 2.0. Source: https://commons.wikimedia.org/wiki/File:Leonberger_dog_001.jpg. License: https://creativecommons.org/licenses/by/2.0/. Changes, if any, must be indicated.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-25"
+      metadataCheckedOn: "2026-12-11"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Leonberger_g%C5%82owa40tt.jpg",
@@ -45,7 +44,7 @@ export const leonberger: Breed = {
         "https://commons.wikimedia.org/wiki/File:Leonberger_g%C5%82owa40tt.jpg",
       title: "Leonberger głowa40tt.jpg",
       description:
-        "A detailed portrait of a Leonberger displaying its wrinkle-free rectangular head, deep black mask extending over kind brown oval eyes, close-fitting black lips, high-set fleshy drop ears, and thick neck mane.",
+        "A close-up portrait of a Leonberger showing its smooth rectangular head, dark black mask framing warm brown oval eyes, snug black lips, high-set fleshy drop ears, and full neck ruff.",
       creator: "Pleple2000",
       uploader: "Pleple2000",
       capturedOn: "2006-10-01",
@@ -56,28 +55,28 @@ export const leonberger: Breed = {
       attribution:
         "Photo by Pleple2000, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Leonberger_g%C5%82owa40tt.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-25"
+      metadataCheckedOn: "2026-12-11"
     }
   ],
 
   overview: {
     summary:
-      "A majestic, lion-maned giant German mountain dog from Leonberg, Baden-Württemberg, uniting water-rescue athleticism, webbed paws, and unmistakable masculine-feminine elegance with a famously gentle, steady, child-loving companion temperament.",
+      "A grand, lion-maned giant German mountain dog from Leonberg, Baden-Württemberg, pairing webbed swimming paws, water-rescue strength, and clear masculine-feminine grace with a calm, patient, child-loving family nature.",
 
     description:
-      "The Leonberger—affectionately nicknamed the 'Leo'—is a colossal, strongly muscled yet remarkably graceful working giant instantly recognized by its warm lion-yellow, golden, red-brown, or sandy double coat and dramatic black facial mask. Slightly longer than tall in a balanced 9:10 height-to-body ratio, the breed exhibits strong sexual dimorphism: mature males carry commanding power and a rich lion-like mane framing the neck and chest, while females remain distinctly lighter and unmistakably feminine. Its elongated, rectangular, wrinkle-free head balances equal skull and muzzle lengths with a slightly arched nasal bridge, tight dry black lips free of heavy flews, a dewlap-free muscular neck, warm medium-to-dark brown oval eyes with close-fitting lids, and fleshy high-set drop ears hanging neatly beside the cheeks. Built for effortless, ground-covering movement on land and buoyant breaststroke swimming through webbed feet and a water-resistant double coat, the Leonberger shines most brightly as a serene, self-assured, and deeply affectionate family companion—patient with children, discerning yet friendly with polite strangers, and versatile in water rescue, drafting, therapy, and obedience.",
+      "Affectionately nicknamed the 'Leo,' the Leonberger is a massive, powerfully muscled yet surprisingly agile working giant immediately recognized by its warm lion-yellow, golden, reddish-brown, or sandy double coat and striking black facial mask. Slightly longer than tall in a balanced 9:10 height-to-length frame, the breed shows clear differences between the sexes: mature males display commanding substance and a full lion-like mane framing the neck and chest, while females remain distinctly lighter and unmistakably feminine. Its long, rectangular, wrinkle-free head pairs equal skull and muzzle lengths with a gently arched bridge, snug dry black lips without heavy flews, a strong dewlap-free neck, kind medium-to-dark brown oval eyes with tight rims, and fleshy high-set drop ears resting close to the cheeks. Built for smooth, ground-covering movement on land and buoyant swimming through webbed feet and a water-resistant double coat, the Leonberger is treasured above all as a steady, self-assured, deeply affectionate family dog—gentle with children, friendly yet discerning with guests, and capable in water rescue, carting, therapy, and obedience.",
 
     history:
-      "Created in the late 1830s and early 1840s in the German town of Leonberg near Stuttgart (in modern-day Baden-Württemberg), the Leonberger was the deliberate vision of local town councillor and entrepreneur Heinrich Essig. Seeking a majestic companion dog resembling the lion on Leonberg's town coat of arms, Essig crossed a black-and-white Landseer-type Newfoundland female with a 'Barry' mountain dog from the Great St. Bernard hospice, later introducing Pyrenean Mountain Dog blood. The first litters formally named 'Leonbergers' were born in 1846. Initially often white and marketed enthusiastically by Essig across Europe as prestigious companions for royalty and prominent figures, the breed later became standardized around its iconic tawny, black-masked, lion-maned appearance after Essig's death—and was prized across late-nineteenth-century Baden-Württemberg as an all-around farm watchdog and draught dog. Both World Wars devastated German breeding stocks, reducing survivors to only a handful of dogs before dedicated post-war breeders rebuilt the population. Definitive international recognition followed in February 1955, with full Working Group admission in the United States arriving in January 2010. Today, the Leonberger is cherished worldwide as a gentle giant companion, therapy partner, and water-rescue and drafting athlete.",
+      "Developed in the late 1830s and early 1840s in Leonberg near Stuttgart (modern Baden-Württemberg, Germany), the Leonberger began as the project of town councillor and entrepreneur Heinrich Essig. Wanting an impressive companion resembling the lion on Leonberg's town crest, Essig crossed a black-and-white Landseer-type Newfoundland female with a 'Barry' mountain dog from the Great St. Bernard hospice, later adding Pyrenean Mountain Dog lines. The first litters officially called 'Leonbergers' arrived in 1846. Early dogs were often predominantly white and were promoted widely across Europe as prestigious companions for royalty and public figures; after Essig's death, breeders focused on the modern tawny, black-masked, lion-maned look while late-19th-century Baden-Württemberg farmers valued the breed for guarding and cart-pulling. Both World Wars nearly wiped out German stock, leaving only a small number of survivors from which dedicated post-war breeders rebuilt the breed. Full international recognition came in February 1955, followed by full working-breed recognition in the United States in January 2010. Today, the Leonberger is prized worldwide as a gentle giant companion, therapy partner, and water-rescue and drafting athlete.",
 
     originalPurpose:
-      "Serving as a majestic royal and household companion alongside all-around German farm guarding, draught carting, and coastal water-rescue work.",
+      "Acting as a grand household and estate companion alongside all-purpose German farm guarding, draught carting, and water-rescue work.",
 
     currentRoles: [
-      "Gentle, devoted family companion",
-      "Water-rescue and swimming work dog",
-      "Draught-carting, agility, obedience, and tracking competitor",
-      "Therapy dog and calm household watchdog"
+      "Gentle, deeply devoted family companion",
+      "Water-rescue and swimming working dog",
+      "Carting, agility, obedience, and tracking competitor",
+      "Therapy dog and composed household watchdog"
     ]
   },
 
@@ -114,45 +113,45 @@ export const leonberger: Breed = {
     },
 
     coatType:
-      "Medium-soft to coarse, profusely long, close-fitting water-resistant double coat that lies straight (a slight wave is permitted) without parting down the back and without hiding body contours beneath its thick, soft undercoat. Mature males develop a prominent lion-like mane across the neck and chest, balanced by distinct foreleg feathering, ample hindquarter breeches, short coat on the face and front legs, and a richly furnished tail. Presented completely natural without sculpting or trimming.",
+      "Medium-soft to coarse, abundant, long, close-lying water-resistant double coat that hangs straight (slight wave allowed) without parting down the spine and without hiding body outline over its dense, soft undercoat. Adult males grow a full lion-like mane across the neck and chest, complemented by feathered front legs, lush hindquarter breeches, shorter hair on the face and front limbs, and a richly plumed tail. Kept completely natural without sculpting or clipping.",
 
     coatLength: "Long",
 
     coatColors: [
       "Lion yellow, golden, red, and reddish brown, always with a black facial mask",
-      "Sandy (pale yellow or cream) and all intermediate combinations, always with a black facial mask",
-      "Black outer-coat hair tips are permitted provided black never becomes the dog's basic colour; a small white patch or stripe on the chest and white hairs on the toes are tolerated (solid black, black-and-tan, brown with brown nose, white, silver, or complete lack of mask are unacceptable)"
+      "Sandy (pale yellow or cream) and all intermediate blends, always with a black facial mask",
+      "Black outer-coat hair tips are allowed so long as black never becomes the main ground colour; a small white chest patch or stripe and white hairs on the toes are tolerated (solid black, black-and-tan, brown with a brown nose, white, silver, or absence of mask are excluded)"
     ],
 
     sheddingLevel:
-      "High; sheds generously throughout the year and blows its thick, soft undercoat heavily twice a year",
+      "High; sheds steadily all year and blows its thick, soft undercoat heavily twice a year",
 
     droolingLevel:
-      "Low; unlike heavier-flewed alpine giants, close-fitting, tight, dry black lips with closed corners and a dewlap-free neck keep drooling remarkably modest",
+      "Low; unlike looser-lipped alpine giants, tight, dry black lips with closed corners and a clean dewlap-free neck keep drooling surprisingly light",
 
     distinctiveFeatures: [
-      "Strongly dimorphic, muscular yet elegant giant build combining commanding male substance (with lion-like neck and chest mane) and unmistakably feminine females",
-      "Height at the withers of 72 to 80 cm for males (recommended average 76 cm) and 65 to 75 cm for females (recommended average 70 cm)",
-      "Adult weight typically ranging from 110 to 170 pounds for males and 90 to 140 pounds for females",
-      "Balanced 9:10 height-to-body-length ratio with chest depth nearly 50 percent of withers height reaching at least to the elbows, firm level back, broad oval ribcage, and slight abdominal tuck-up",
-      "Elongated, deeper-than-broad rectangular wrinkle-free head with equal 1:1 skull-to-muzzle length, moderately defined stop, even slightly arched nasal bridge, and full black mask extending over the eyes",
-      "Always-black nose, tight dry black lips with closed corners, strong dewlap-free neck, and strong jaws meeting in a complete 42-tooth scissor bite (pincer bite accepted; missing M3 tolerated)",
-      "Medium-sized oval light-to-dark brown eyes with close-fitting eyelids showing no conjunctiva or haw and a kind, steady expression",
-      "High-set, fleshy, medium-sized triangular drop ears hanging flat and close to the cheeks",
-      "Richly feathered tail reaching at least to the hock—hanging straight at rest and carried gently curved never above back level in motion",
-      "Tight, rounded, well-arched cat-like webbed feet with black pads supporting an elastic, ground-covering, single-tracking gait"
+      "Clearly dimorphic, muscular yet graceful giant frame pairing powerful males (crowned with a lion-like neck and chest mane) with unmistakably feminine females",
+      "Adult shoulder height of 72 to 80 cm for males (recommended average 76 cm) and 65 to 75 cm for females (recommended average 70 cm)",
+      "Typical adult weight of 110 to 170 pounds for males and 90 to 140 pounds for females",
+      "Balanced 9:10 height-to-length ratio with chest depth nearly 50 percent of shoulder height reaching at least to the elbows, firm level back, broad oval ribs, and modest tuck-up",
+      "Long, deeper-than-broad rectangular wrinkle-free head with a 1:1 skull-to-muzzle ratio, moderate stop, gently arched nasal bridge, and full black mask extending over the eyes",
+      "Always-black nose, snug dry black lips with closed corners, clean dewlap-free neck, and strong jaws meeting in a complete 42-tooth scissor bite (pincer bite allowed; missing M3 tolerated)",
+      "Medium oval light-to-dark brown eyes with close-fitting rims showing no loose inner lid and a calm, kindly gaze",
+      "High-set, fleshy, medium-sized triangular drop ears hanging flat beside the cheeks",
+      "Lushly feathered tail reaching at least to the hock—hanging straight at rest and lifted in a gentle curve never above the topline when moving",
+      "Compact, rounded, well-arched webbed cat feet with black pads driving an elastic, ground-covering, single-tracking stride"
     ]
   },
 
   temperament: {
     traits: [
-      "Gentle, serene, self-assured, and remarkably even-tempered indoors—prized above all as a devoted family companion",
-      "Notably friendly, patient, and tolerant around children (though its massive bulk can easily knock toddlers over accidentally)",
-      "Neither shy nor aggressive; confident, calm, playful, and insensitive to sudden everyday noises",
-      "Intelligent, alert, and eager to please with sound judgement, making a reassuring, discriminating watchdog",
-      "Deeply people-oriented and thrives on constant integration into family activities rather than solitary yard life",
-      "Generally sociable with other dogs when properly socialized, while puppies and adolescents are notably exuberant and energetic",
-      "Natural swimmer drawn enthusiastically to lakes, rivers, and water-rescue tasks"
+      "Calm, gentle, self-assured, and remarkably even-tempered indoors—valued first and foremost as a loyal family companion",
+      "Notably warm, patient, and tolerant with children (though its sheer bulk can easily topple toddlers by accident)",
+      "Neither timid nor aggressive; steady, playful, confident, and unbothered by everyday noise",
+      "Bright, alert, and eager to cooperate with sound judgment, serving as a reassuring, discerning watchdog",
+      "Deeply people-oriented and happiest included in daily household life rather than left outside alone",
+      "Generally amiable with other dogs when properly socialized, while puppies and teenagers can be notably exuberant",
+      "Instinctive swimmer eager for lakes, rivers, and water-rescue activities"
     ],
 
     scores: {
@@ -171,7 +170,7 @@ export const leonberger: Breed = {
   care: {
     exercise: {
       level:
-        "Moderate to high; calm and relaxed inside the house, adult Leonbergers still require vigorous daily outdoor exercise, swimming, or working tasks—while fast-growing puppies need strictly moderated low-impact activity to protect developing giant joints",
+        "Moderate to high; relaxed and settled indoors, mature Leonbergers still need energetic daily outdoor walks, swimming, or working tasks—while fast-growing puppies need carefully limited low-impact play to protect giant joints",
 
       minutesPerDay: {
         min: 60,
@@ -179,10 +178,10 @@ export const leonberger: Breed = {
       },
 
       activities: [
-        "Brisk daily walks, trail hikes, or steady cool-weather jogging for fully mature adults",
-        "Swimming and structured water-rescue training (ideal joint-friendly exercise)",
-        "Draught carting, agility, obedience, rally, and tracking sports",
-        "Supervised romping inside a large, tall, securely fenced yard"
+        "Brisk daily walks, trail hikes, or steady cool-weather jogging once fully mature",
+        "Swimming and organized water-rescue practice (outstanding joint-friendly exercise)",
+        "Carting, agility, obedience, rally, and tracking work",
+        "Supervised play inside a large, tall, securely fenced yard"
       ]
     },
 
@@ -190,32 +189,32 @@ export const leonberger: Breed = {
       level: "High",
 
       brushing:
-        "Line-brush and comb thoroughly down to the skin several times a week—and daily during spring and autumn coat blows—using a long-pin brush, slicker brush, undercoat rake, and metal comb, concentrating behind the ears, chest mane, armpits, belly, and hindquarter breeches to prevent dense felted mats.",
+        "Line-brush and comb down to the skin several times each week—and daily during spring and autumn undercoat blows—using a long-pin brush, slicker brush, undercoat rake, and metal comb, paying close attention behind the ears, mane, armpits, belly, and breeches to stop dense mats from forming.",
 
       bathing:
-        "Bathe every six to eight weeks (or after muddy swims) using a mild canine shampoo; always comb out every tangle before bathing and blow-dry thoroughly down to the skin to prevent damp hot spots.",
+        "Bathe every six to eight weeks (or after muddy swims) using a mild dog shampoo; comb out all tangles before bathing and dry thoroughly down to the skin to prevent damp hot spots.",
 
       notes: [
-        "Never clip or shave the water-resistant double coat short; present the coat naturally untrimmed, limiting neatening only to stray hairs around the webbed feet and sanitary areas.",
-        "Inspect and dry the fleshy, close-hanging drop ears weekly—and after every swimming session—to prevent moisture-related ear infections.",
-        "Trim strong nails every two weeks so the rounded cat feet stay tight and balanced under giant weight.",
-        "Brush teeth several times weekly using canine enzymatic toothpaste."
+        "Never shave or clip the water-resistant double coat short; leave the coat natural, tidying only stray hairs around the webbed paws and sanitary areas.",
+        "Check and dry the fleshy, close-hanging drop ears weekly—and after every swim—to prevent moisture-driven ear infections.",
+        "Trim strong nails every two weeks so the rounded feet stay compact under giant body weight.",
+        "Brush teeth several times a week using canine enzymatic toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Easy to moderate; intelligent, sensitive, and eager to please, making it highly trainable with upbeat positive reinforcement—though early leash manners are mandatory because exuberant adolescents rapidly outweigh their handlers",
+        "Easy to moderate; smart, sensitive, and eager to please with upbeat positive training—though early leash manners are vital because lively adolescents quickly outweigh their owners",
 
       tips: [
-        "Enrol in group puppy socialization and obedience classes early so your Leonberger masters loose-leash walking, polite non-jumping greetings, and calm focus long before reaching 90 to 170 pounds.",
-        "Use calm, warm, reward-based training with praise and measured treats; harsh corrections damage trust in this sensitive giant.",
-        "Keep training engaging through real working jobs such as carting, water rescue, rally, or therapy work.",
-        "Accustom puppies early to grooming tables, high-velocity dryers, paw handling, ear checks, and vehicle ramps."
+        "Join group puppy socialization and obedience classes early so your Leonberger learns loose-leash walking, polite four-paws-on-the-floor greetings, and steady focus well before reaching 90 to 170 pounds.",
+        "Use warm, calm reward-based training with praise and measured treats; harsh corrections quickly undermine confidence in this sensitive giant.",
+        "Channel its intelligence into purposeful jobs like carting, water rescue, rally, or therapy visits.",
+        "Introduce puppies early to grooming routines, high-velocity dryers, paw handling, ear checks, and vehicle ramps."
       ],
 
       socialization:
-        "Broad, positive early socialization across varied people, friendly dogs, children, indoor surfaces, and busy public places reinforces its confident, noise-steady, universally amiable character."
+        "Broad, upbeat early exposure to varied people, friendly dogs, children, indoor flooring, and busy settings supports its confident, noise-steady, sociable nature."
     },
 
     livingEnvironment: {
@@ -223,63 +222,63 @@ export const leonberger: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Cold, snowy, and cool temperate climates, where its thick water-resistant double coat and dense undercoat excel outdoors",
-        "Four-season climates with air-conditioned indoor space during summer months",
-        "Hot, humid climates are ill-suited and pose a real overheating risk; schedule exercise for dawn or dusk, keep cool air conditioning available indoors, and supply continuous cold drinking water"
+        "Cold, snowy, and cool temperate regions where its thick water-resistant double coat thrives outside",
+        "Four-season areas with reliable air-conditioned indoor space during summer",
+        "Hot, humid climates carry a real overheating risk; limit exercise to cool dawn or evening hours, keep cool indoor air conditioning available, and offer cold fresh water continuously"
       ],
 
       aloneTimeTolerance:
-        "Low; developed first and foremost as a family companion, a Leonberger thrives on daily togetherness and becomes lonely or restless if left isolated outside or alone for long workdays."
+        "Low; bred primarily as a devoted family companion, a Leonberger thrives on daily human company and grows lonely or restless if left outside or alone through long workdays."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced giant-breed dog food, strictly using a controlled-calcium, moderate-calorie large/giant-breed puppy diet throughout skeletal growth.",
+      "Complete, balanced, high-quality giant-breed dog food, using a controlled-calcium, moderate-calorie giant-breed growth formula throughout puppyhood.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured meals daily during rapid growth on a controlled giant-breed puppy diet designed to promote slow, steady, lean bone development.",
+        "Three to four measured meals a day during rapid growth on a controlled giant-breed puppy diet to encourage slow, steady, lean bone development.",
       adult:
-        "Two measured meals daily to sustain condition and reduce acute stomach distension.",
+        "Two measured meals a day to sustain condition and avoid heavy single-meal stomach distension.",
       senior:
-        "Two portion-controlled meals daily adjusted for slower giant-breed metabolism, cardiac support, and joint comfort."
+        "Two portion-controlled meals daily adjusted for slower giant-breed metabolism, heart support, and joint comfort."
     },
 
     guidelines:
-      "Weigh or measure every meal accurately and feel beneath the thick double coat weekly to verify easily palpable ribs without excess fat. Keeping a Leonberger lean is one of the most effective safeguards against hip dysplasia, elbow arthritis, and joint strain across a 90- to 170-pound frame. Divide daily adult food into two smaller meals, enforce calm rest for an hour before and after eating, and provide cool fresh water continuously.",
+      "Measure every meal accurately and check weekly beneath the thick coat that ribs remain easily felt without extra fat. Keeping a Leonberger lean is one of the best protections against hip dysplasia, elbow arthritis, and joint strain across a 90- to 170-pound frame. Split adult rations into two smaller meals, enforce calm rest for an hour before and after eating, and supply cool fresh water continuously.",
 
     considerations: [
-      "Because this deep-chested giant is vulnerable to life-threatening gastric dilatation-volvulus (GDV / bloat), divide daily rations into two meals, avoid vigorous running around mealtimes, and discuss prophylactic gastropexy with a veterinarian.",
-      "Feed growing puppies a balanced giant-breed growth diet with controlled calcium and energy—never add unprescribed calcium supplements.",
-      "Avoid high-impact jumping, forced jogging, and frequent steep staircases until giant growth plates close around 18 to 24 months.",
-      "Transition gradually between diet formulas over five to seven days to avoid digestive upset."
+      "Because deep-chested giants face a serious risk of gastric dilatation-volvulus (GDV / bloat), divide daily adult food into two meals, avoid vigorous activity around meals, and discuss preventive gastropexy with a veterinarian.",
+      "Feed growing puppies a balanced giant-breed growth diet with controlled calcium and calories—never add unprescribed calcium supplements.",
+      "Avoid high-impact jumping, forced jogging, and frequent steep stairs until giant growth plates close around 18 to 24 months.",
+      "Switch foods gradually over five to seven days to avoid digestive upset."
     ],
 
     note:
-      "Giant-breed puppy growth nutrition and adult joint/bloat dietary routines should always be tailored with a veterinarian."
+      "Giant-breed puppy nutrition and adult joint- and bloat-safe feeding routines should always be planned with a veterinarian."
   },
 
   health: {
     overview:
-      "The Leonberger is a deeply loved giant breed with a relatively short life expectancy—typically 8 to 10 years according to breed guides, while peer-reviewed demographic mortality studies report median ages at death between 7 and 8 years, driven heavily by giant-breed cancers (such as osteosarcoma and hemangiosarcoma) and cardiac disease. Because twentieth-century wartime bottlenecks narrowed the breed's gene pool, veterinary geneticists have mapped four key DNA-screenable hereditary neurological disorders in Leonbergers: three distinct forms of Leonberger polyneuropathy / laryngeal paralysis (LPN1 via ARHGEF10, LPN2 via GJA9, and LPPN3 via CNTNAP1) and juvenile-onset Leukoencephalomyelopathy (LEMP via NAPEPLD). Responsible breeding programmes combine all four neurological DNA tests with pre-breeding radiographic hip and elbow evaluations, specialist eye exams (including gonioscopy where advised), thyroid panels, and cardiologist heart clearances.",
+      "The Leonberger is a deeply cherished giant breed with a relatively brief life expectancy—commonly cited as 8 to 10 years in breed guides, while peer-reviewed demographic studies report median lifespans around 7 to 8 years, heavily influenced by giant-breed cancers (such as osteosarcoma and hemangiosarcoma) and heart disease. Because 20th-century wartime population bottlenecks narrowed genetic diversity, veterinary geneticists have identified four DNA-screenable inherited neurological conditions in the breed: three forms of Leonberger polyneuropathy / laryngeal paralysis (LPN1 via ARHGEF10, LPN2 via GJA9, and LPPN3 via CNTNAP1) and juvenile-onset Leukoencephalomyelopathy (LEMP via NAPEPLD). Responsible breeding programs pair all four neurological DNA tests with pre-breeding hip and elbow X-rays, specialist eye exams (including gonioscopy where advised), thyroid panels, and veterinary cardiac clearances.",
 
     commonConditions: [
-      "Inherited Leonberger Polyneuropathy and Laryngeal Paralysis (LPN1, LPN2, and LPPN3) — progressive peripheral-nerve degeneration causing exercise intolerance, noisy breathing or voice change from laryngeal paralysis, hind-limb weakness, and high-stepping gait; genetically linked to a 10-bp deletion in ARHGEF10 (LPN1, juvenile onset), an autosomal incomplete-dominant frameshift variant in GJA9 (LPN2, c.1107_1108delAG), and an autosomal-recessive missense variant in CNTNAP1 (LPPN3, c.2810G>A), all screenable via DNA testing",
-      "Leukoencephalomyelopathy (LEMP, NAPEPLD-related) — a severe juvenile-onset autosomal-recessive neurodegenerative white-matter disorder (onset typically between 1 and 4 years of age) causing progressive ataxia and loss of coordination, linked in Leonbergers to a missense variant in NAPEPLD (c.538G>C; p.A180P) and fully preventable via pre-breeding DNA screening",
-      "Cancers (including osteosarcoma and hemangiosarcoma) — major giant-breed causes of premature mortality documented in peer-reviewed demographic surveys (with cancer accounting for over 40% of recorded deaths in UK pedigree cohorts)",
-      "Hip dysplasia and elbow dysplasia — developmental joint laxity and malformation leading to painful osteoarthritis in heavy-boned giants; monitored through mandatory pre-breeding radiographic evaluations",
-      "Gastric dilatation-volvulus (GDV / bloat) — acute, life-threatening gas distension and twisting of the stomach requiring immediate emergency surgery in deep-chested giants",
-      "Dilated Cardiomyopathy (DCM), hypothyroidism, and Addison's disease — acquired heart-muscle weakening and autoimmune endocrine disorders monitored via veterinary cardiac and thyroid evaluations",
-      "Hereditary eye disorders (including cataracts, entropion/ectropion, and pectinate ligament abnormality) and moisture-related ear or skin infections — monitored via periodic specialist ophthalmologist examinations, thorough post-swim drying, and weekly ear hygiene"
+      "Inherited Leonberger Polyneuropathy and Laryngeal Paralysis (LPN1, LPN2, and LPPN3) — progressive peripheral-nerve degeneration causing exercise intolerance, noisy breathing or voice changes from laryngeal paralysis, hind-leg weakness, and high-stepping gait; mapped to a 10-bp deletion in ARHGEF10 (LPN1, juvenile onset), an autosomal incomplete-dominant frameshift variant in GJA9 (LPN2, c.1107_1108delAG), and an autosomal-recessive missense variant in CNTNAP1 (LPPN3, c.2810G>A), all detectable via DNA testing",
+      "Leukoencephalomyelopathy (LEMP, NAPEPLD-related) — a severe juvenile-onset autosomal-recessive white-matter neurodegenerative disease (usually starting between 1 and 4 years of age) causing progressive loss of coordination, linked in Leonbergers to a missense variant in NAPEPLD (c.538G>C; p.A180P) and preventable through pre-breeding DNA testing",
+      "Cancers (including osteosarcoma and hemangiosarcoma) — leading giant-breed causes of premature death reported in demographic mortality studies (cancer accounting for over 40% of recorded deaths in UK pedigree cohorts)",
+      "Hip dysplasia and elbow dysplasia — developmental joint malformation leading to painful arthritis in heavy giants; tracked via pre-breeding radiographic evaluations",
+      "Gastric dilatation-volvulus (GDV / bloat) — acute, life-threatening stomach gas buildup and twisting needing immediate emergency surgery in deep-chested giants",
+      "Dilated Cardiomyopathy (DCM), hypothyroidism, and Addison's disease — heart-muscle weakening and autoimmune endocrine conditions monitored through veterinary cardiac and thyroid checks",
+      "Hereditary eye disorders (such as cataracts, entropion/ectropion, and pectinate ligament abnormality) and moisture-linked ear or skin infections — managed through periodic specialist eye exams, thorough post-swim drying, and weekly ear care"
     ],
 
     preventiveCare: [
-      "Insist on documented pre-breeding clearances for both parents: radiographic hip and elbow evaluations, specialist veterinary ophthalmologist eye examination, thyroid panel, cardiac evaluation, and DNA tests for LPN1 (ARHGEF10), LPN2 (GJA9), LPPN3 (CNTNAP1), and LEMP (NAPEPLD).",
-      "Protect developing giant joints during the first 18 to 24 months by avoiding forced running, high jumping, and repetitive stair climbing while keeping the dog strictly lean.",
-      "Divide daily adult meals into two portions, enforce calm post-meal rest, know emergency warning signs of bloat (unproductive retching, swollen tight abdomen, restlessness), and discuss prophylactic gastropexy with a veterinarian.",
-      "Dry the dense double coat and fleshy drop ears thoroughly after every swim to prevent ear infections and moist hot spots, and guard carefully against heatstroke in warm weather.",
-      "Schedule annual veterinary wellness exams (semi-annually from age 6 onward) to watch early for subtle lameness, breathing changes, or cardiac murmurs."
+      "Request documented pre-breeding clearances on both parents: hip and elbow X-rays, specialist veterinary ophthalmologist eye exam, thyroid panel, cardiac check, and DNA tests for LPN1 (ARHGEF10), LPN2 (GJA9), LPPN3 (CNTNAP1), and LEMP (NAPEPLD).",
+      "Safeguard developing giant joints during the first 18 to 24 months by avoiding forced running, high jumping, and repeated stairs while keeping the dog strictly lean.",
+      "Split daily adult food into two meals, enforce calm rest after eating, learn emergency bloat symptoms (unproductive retching, swollen tight belly, restlessness), and ask your veterinarian about preventive gastropexy.",
+      "Dry the thick double coat and fleshy drop ears completely after every swim to prevent ear infections and moist hot spots, and guard carefully against overheating in warm weather.",
+      "Schedule yearly veterinary wellness visits (every six months from age 6 onward) to spot early lameness, breathing changes, or heart murmurs."
     ],
 
     recommendedScreenings: [
@@ -287,18 +286,18 @@ export const leonberger: Breed = {
       "DNA test for Leonberger Polyneuropathy Type 2 (LPN2 / GJA9)",
       "DNA test for Laryngeal Paralysis and Polyneuropathy Type 3 (LPPN3 / CNTNAP1)",
       "DNA test for Leukoencephalomyelopathy (LEMP / NAPEPLD)",
-      "Radiographic hip dysplasia evaluation and radiographic elbow dysplasia evaluation prior to breeding",
-      "Ophthalmic examination by a board-certified veterinary ophthalmologist (including gonioscopy where regionally advised), plus thyroid panel and cardiac evaluation"
+      "Pre-breeding radiographic hip dysplasia evaluation and radiographic elbow dysplasia evaluation",
+      "Specialist veterinary ophthalmologist eye examination (including gonioscopy where regionally advised), plus thyroid panel and cardiac evaluation"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental checks to keep the strong 42-tooth scissor or level bite and gums healthy.",
+      "Brush teeth several times a week with canine enzymatic toothpaste and schedule regular veterinary dental checks to keep the complete 42-tooth scissor or level bite and gums healthy.",
 
     earCare:
-      "Inspect and thoroughly dry the high-set, fleshy, close-hanging drop ears weekly—and after every swimming outing—to clear moisture, wax, or debris and prevent ear infections.",
+      "Check and thoroughly dry the high-set, fleshy, close-hanging drop ears every week—and after every swim—to remove moisture, wax, or debris and prevent ear infections.",
 
     skinCare:
-      "Dry the lush water-resistant double coat completely down to the skin after bathing or swimming and check beneath the thick mane and breeches during frequent line-brushing for mats, ticks, or moist dermatitis ('hot spots')."
+      "Dry the lush double coat completely to the skin after baths or swims and inspect beneath the thick mane and breeches during regular line-brushing for mats, ticks, or moist dermatitis ('hot spots')."
   },
 
   suitability: {
@@ -309,68 +308,68 @@ export const leonberger: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Active families living in spacious houses with large, tall, securely fenced yards seeking a serene, patient, child-loving gentle giant",
-      "Owners in cool or temperate climates who enjoy daily outdoor walks, hiking, swimming, water rescue, or draught carting",
-      "Committed handlers willing to dedicate significant weekly time to brushing a lush double coat, invest in early group obedience classes, and budget for giant-breed care",
-      "People seeking a friendly, non-aggressive giant with noticeably less drool than heavier-flewed alpine mastiffs"
+      "Active families in spacious homes with large, tall, securely fenced yards wanting a calm, patient, child-friendly gentle giant",
+      "Owners in cool or temperate areas who enjoy daily walks, hiking, swimming, water rescue, or carting",
+      "Dedicated handlers ready to spend substantial weekly time brushing a thick double coat, attend early group obedience classes, and budget for giant-breed care",
+      "Households seeking a friendly, steady giant with noticeably less drool than heavier-flewed alpine mastiffs"
     ],
 
     notIdealFor: [
-      "City apartment dwellers, small-lot homes, or households lacking room and vehicle capacity for a 90- to 170-pound giant",
-      "Fastidious housekeepers unwilling to manage heavy year-round shedding and dramatic twice-yearly undercoat blows",
-      "Hot, humid outdoor lifestyles lacking reliable air-conditioned indoor refuge",
-      "Owners who leave a family-oriented companion alone all day or are unprepared for a relatively short lifespan and rigorous genetic health screening research"
+      "Apartment dwellers, small-lot homes, or households without space and vehicle capacity for a 90- to 170-pound giant",
+      "Very tidy housekeepers unwilling to live with heavy year-round shedding and dramatic twice-yearly undercoat blows",
+      "Hot, humid outdoor lifestyles without dependable air-conditioned indoor refuge",
+      "Owners who leave a family-centered companion alone all day or are unprepared for a shorter giant-breed lifespan and thorough genetic screening research"
     ]
   },
 
   funFacts: [
-    "Town councillor Heinrich Essig created the Leonberger in the 1840s specifically to resemble the lion on the coat of arms of Leonberg, Germany—and promoted the first litters (born in 1846) so masterfully that European royalty and celebrities soon prized them as status companions.",
-    "Although its iconic tawny, black-masked, lion-maned coat is famous today, Essig's earliest Leonbergers were predominantly white—the modern golden-red colour with a mandatory black mask was standardized only after his death in 1899.",
-    "Unlike heavily flewed giant mountain dogs, the Leonberger has tight, dry black lips and a dewlap-free neck—giving it the presence of a giant alpine lion with surprisingly modest drooling.",
-    "Thanks to webbed feet and a water-resistant double coat that traps buoyant air, Leonbergers are extraordinary natural swimmers actively trained for maritime water-rescue work across Europe and North America.",
-    "Between 2014 and 2020, collaborative international veterinary genetics teams unlocked four separate causal gene variants in Leonbergers—ARHGEF10 (LPN1), GJA9 (LPN2), NAPEPLD (LEMP), and CNTNAP1 (LPPN3)—transforming breeding safety through simple DNA tests."
+    "Town councillor Heinrich Essig developed the Leonberger in the 1840s to echo the lion on the coat of arms of Leonberg, Germany—and promoted the first litters (born in 1846) so effectively that European royalty and notable figures soon prized them as status companions.",
+    "Although its warm tawny, black-masked, lion-maned coat is iconic today, Essig's earliest Leonbergers were mostly white—the modern golden-red look with a mandatory black mask was established only after his death in 1899.",
+    "Unlike looser-lipped giant mountain dogs, the Leonberger has snug, dry black lips and a dewlap-free neck—delivering the presence of a giant alpine lion with surprisingly light drooling.",
+    "Webbed feet and a buoyant, water-resistant double coat make Leonbergers gifted natural swimmers actively trained for coastal water-rescue work across Europe and North America.",
+    "Between 2014 and 2020, international veterinary genetics teams mapped four separate causal gene variants in Leonbergers—ARHGEF10 (LPN1), GJA9 (LPN2), NAPEPLD (LEMP), and CNTNAP1 (LPPN3)—making safer breeding possible through simple DNA tests."
   ],
 
   faq: [
     {
       question: "What is a Leonberger?",
       answer:
-        "The Leonberger ('Leo') is a giant, lion-maned German mountain dog created in Leonberg in 1846 to resemble the town's heraldic lion, renowned for its lush tawny coat, black facial mask, webbed swimming feet, and extraordinarily gentle family nature."
+        "The Leonberger ('Leo') is a giant, lion-maned German mountain dog created in Leonberg in 1846 to resemble the town's heraldic lion, celebrated for its rich tawny coat, black facial mask, webbed swimming feet, and remarkably gentle family temperament."
     },
     {
       question: "How tall and heavy is a Leonberger?",
       answer:
-        "Adult males stand 72 to 80 cm at the withers (averaging 76 cm) and typically weigh 110 to 170 pounds, while adult females stand 65 to 75 cm (averaging 70 cm) and typically weigh 90 to 140 pounds."
+        "Adult males measure 72 to 80 cm at the shoulder (averaging 76 cm) and typically weigh 110 to 170 pounds, while adult females measure 65 to 75 cm (averaging 70 cm) and typically weigh 90 to 140 pounds."
     },
     {
       question: "How long does a Leonberger live?",
       answer:
-        "Like most giant breeds, the Leonberger has a relatively short life expectancy—commonly cited as 8 to 10 years in breed guides, while large veterinary demographic studies report median lifespans around 7 to 8 years."
+        "Like most giant breeds, the Leonberger has a relatively short life expectancy—commonly listed as 8 to 10 years in breed guides, while large veterinary demographic studies report median lifespans around 7 to 8 years."
     },
     {
       question: "Do Leonbergers shed and drool a lot?",
       answer:
-        "They are heavy shedders—shedding generously year-round and blowing their thick undercoat dramatically twice a year—requiring thorough line-brushing several times a week (and daily during moults). However, thanks to tight dry lips and no dewlap, they drool far less than heavier-flewed giants like St. Bernards or Newfoundlands."
+        "They shed heavily—steadily all year and dramatically twice a year when blowing their thick undercoat—requiring thorough line-brushing several times a week (and daily during moults). Thanks to snug dry lips and no dewlap, however, they drool far less than heavier-flewed giants like St. Bernards or Newfoundlands."
     },
     {
       question: "Can a Leonberger live in an apartment?",
       answer:
-        "No. Their colossal 90- to 170-pound size, exuberant puppy energy, avoidance of constant staircases during giant growth, and daily exercise needs make a large house with a big, strongly fenced yard essential."
+        "No. Their huge 90- to 170-pound size, lively puppy phase, need to limit constant staircases during giant growth, and daily exercise demands make a spacious house with a large, strongly fenced yard essential."
     },
     {
       question: "Are Leonbergers good family dogs and easy to train?",
       answer:
-        "Yes. Bred first and foremost as family companions, they are famously gentle, patient, playful, and child-friendly (always supervised so toddlers are not accidentally toppled). They are intelligent and eager to please with positive group obedience training started early before they reach giant adult strength."
+        "Yes. Bred above all as family companions, they are notably gentle, patient, playful, and warm with children (always supervised so toddlers are not accidentally knocked down). They are bright and eager to please with positive group obedience classes started early before they reach giant adult strength."
     },
     {
       question: "What coat colours do Leonbergers come in?",
       answer:
-        "Accepted colours are lion yellow, golden, red, reddish brown, and sandy (pale yellow or cream) in any intermediate blend—always paired with a mandatory black facial mask (black hair tips and small white chest or toe hairs are permitted)."
+        "Accepted shades are lion yellow, golden, red, reddish brown, and sandy (pale yellow or cream) in any intermediate mix—always paired with a mandatory black facial mask (black hair tips and small white chest or toe hairs are tolerated)."
     },
     {
       question: "What are the main health concerns for a Leonberger?",
       answer:
-        "Key breed-associated health priorities include four DNA-screenable inherited neurological disorders—Leonberger Polyneuropathy types LPN1 (ARHGEF10), LPN2 (GJA9), and LPPN3 (CNTNAP1), plus Leukoencephalomyelopathy (LEMP / NAPEPLD)—alongside hip and elbow dysplasia, giant-breed cancers (osteosarcoma and hemangiosarcoma), acute bloat (GDV), Dilated Cardiomyopathy, hypothyroidism, and hereditary eye conditions."
+        "Major breed-associated health priorities include four DNA-screenable inherited neurological conditions—Leonberger Polyneuropathy types LPN1 (ARHGEF10), LPN2 (GJA9), and LPPN3 (CNTNAP1), plus Leukoencephalomyelopathy (LEMP / NAPEPLD)—alongside hip and elbow dysplasia, giant-breed cancers (osteosarcoma and hemangiosarcoma), acute bloat (GDV), Dilated Cardiomyopathy, hypothyroidism, and hereditary eye conditions."
     }
   ],
 
@@ -388,17 +387,25 @@ export const leonberger: Breed = {
     "pmc-minor-2018-leonberger-napepld-lemp",
     "pmc-letko-2020-st-bernard-cntnap1-lppn3",
     "pmc-letko-2020-leonberger-genomic-diversity",
+    "natureserve-canis-lupus-familiaris",
+    "the-dog-api",
     "wikimedia-leonberger-dog-001-tf",
     "wikimedia-leonberger-glowa40tt-pleple2000"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Domestic Dog taxonomic classification (Canis lupus familiaris / Canis familiaris)"
+        }
+      ],
+      verifiedOn: "2026-12-11",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Verified standard domestic-dog scientific name via NatureServe Explorer."
     },
 
     alternateNames: {
@@ -413,10 +420,15 @@ export const leonberger: Breed = {
           id: "fci-leonberger-nomenclature",
           role: "verified",
           locator: "Official breed name: LEONBERGER"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.alt_names: Leo"
         }
       ],
-      verifiedOn: "2026-11-25",
-      note: "Leo verified via AKC and LCA; Chien de Leonberg and Gentle Lion are widely used French and English nicknames."
+      verifiedOn: "2026-12-11",
+      note: "Leo verified via AKC, LCA, and The Dog API; Chien de Leonberg and Gentle Lion are widely used French and English nicknames."
     },
 
     group: {
@@ -438,9 +450,9 @@ export const leonberger: Breed = {
           locator: "Royal Kennel Club Working Group breed standard"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group classification formulated without prohibited registry or trial terms per Rule 5."
     },
 
     origin: {
@@ -452,7 +464,7 @@ export const leonberger: Breed = {
           locator: "ORIGIN: Germany; BRIEF HISTORICAL SUMMARY: Leonberg near Stuttgart, Baden-Württemberg"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note: "Country (Germany) and region (Leonberg, Baden-Württemberg) verified directly from FCI Standard No. 145."
     },
 
@@ -480,7 +492,7 @@ export const leonberger: Breed = {
           locator: "2010 AKC Working Group recognition, drafting/agility/therapy versatility"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note:
         "Synthesized in original prose from FCI Standard No. 145, FCI Nomenclature No. 145, AKC Standard, and AKC profile."
     },
@@ -504,9 +516,9 @@ export const leonberger: Breed = {
           locator: "Confirming all conformation details, 9:10 ratio, tight dry lips, and dewlap-free neck"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note:
-        "All proportions, wrinkle-free head, tight dry black lips, dewlap-free neck, mandatory black mask, natural untrimmed coat, and colour disqualifications follow FCI Standard No. 145, AKC Official Standard, and 2025 RKC Standard."
+        "All proportions, wrinkle-free head, tight dry black lips, dewlap-free neck, mandatory black mask, natural untrimmed coat, and colour exclusions follow FCI Standard No. 145, AKC Official Standard, and 2025 RKC Standard. The Dog API's generic 17-colour species list was excluded."
     },
 
     "physical.height": {
@@ -526,11 +538,16 @@ export const leonberger: Breed = {
           id: "akc-leonberger-official-standard",
           role: "cited",
           locator: "Separately publishes height in inches: males 28 to 31.5 inches (30 in preferred), females 25.5 to 29.5 inches (27.5 in preferred)."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.height.metric: 71–80 cm (male), 65–75 cm (female)"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note:
-        "Preserved verbatim in published unit of centimetres (72 to 80 cm males, 65 to 75 cm females) from country-of-origin FCI Standard No. 145 and RKC Standard."
+        "Preserved verbatim in published unit of centimetres (72 to 80 cm males, 65 to 75 cm females) from country-of-origin FCI Standard No. 145 and RKC Standard. AKC publishes 28–31.5 in / 25.5–29.5 in and The Dog API lists 71–80 cm / 65–75 cm."
     },
 
     "physical.weight": {
@@ -540,11 +557,16 @@ export const leonberger: Breed = {
           id: "akc-leonberger-breed-profile",
           role: "verified",
           locator: "Weight: 110-170 pounds (male), 90-140 pounds (female)."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.weight.metric: 50–77 kg (male), 41–64 kg (female)"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note:
-        "FCI Standard No. 145 and RKC do not publish numerical weight bounds; stored verbatim in published unit of pounds (110 to 170 lb males, 90 to 140 lb females) from the AKC breed profile."
+        "FCI Standard No. 145 and RKC do not publish numerical weight bounds; stored verbatim in published unit of pounds (110 to 170 lb males, 90 to 140 lb females) from the AKC breed profile. The Dog API lists 50 to 77 kg (males) and 41 to 64 kg (females)."
     },
 
     "physical.lifespanYears": {
@@ -566,14 +588,19 @@ export const leonberger: Breed = {
           locator: "AKC profile lists Life Expectancy: 7 years (single figure)."
         },
         {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.life_span: 7–9 years."
+        },
+        {
           id: "pmc-letko-2020-leonberger-genomic-diversity",
           role: "cited",
           locator: "Peer-reviewed longevity data reporting mean male lifespan 7.9 years (females higher)."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note:
-        "Stored verbatim as 8 to 10 years from the Leonberger Club of America, with peer-reviewed median lifespans (~7–8 years) and AKC's 7-year figure transparently explained in health and FAQ text."
+        "Stored verbatim as 8 to 10 years from the Leonberger Club of America, with peer-reviewed median lifespans (~7–8 years), The Dog API (7–9 years), and AKC's 7-year figure transparently explained in health and FAQ text."
     },
 
     "physical.sheddingLevel": {
@@ -590,7 +617,7 @@ export const leonberger: Breed = {
           locator: "Breed characteristics: Sheds Yes."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note: null
     },
 
@@ -608,7 +635,7 @@ export const leonberger: Breed = {
           locator: "Lips: Tight, corners closed and dry, outer lips black in color."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note: "Tight, dry, closed-corner lips and a dewlap-free neck keep drooling noticeably lower than heavier-flewed alpine giants."
     },
 
@@ -629,9 +656,14 @@ export const leonberger: Breed = {
           id: "akc-leonberger-breed-profile",
           role: "verified",
           locator: "Friendly yet discriminating watchdog; exuberant puppies/adolescents; calm subdued adults; strong therapy-dog potential."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.temperament: Gentle, calm, loyal, friendly, intelligent, confident"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note: null
     },
 
@@ -682,7 +714,7 @@ export const leonberger: Breed = {
           locator: "Breed characteristics: High outdoor exercise capacity (up to/over 2 hours daily for fit adults)."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note: null
     },
 
@@ -714,7 +746,7 @@ export const leonberger: Breed = {
           locator: "Breed characteristics: Size of home: Large house."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note: null
     },
 
@@ -732,7 +764,7 @@ export const leonberger: Breed = {
           locator: "Size of home: Large house; Town or country: Country."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note: null
     },
 
@@ -745,7 +777,7 @@ export const leonberger: Breed = {
           locator: "Water-resistant double coat with soft, dense undercoat (lighter in summer/warmer climates); German mountain-dog heritage."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note: "Dense double coat excels in cool/cold climates and requires air-conditioned indoor refuge in hot, humid weather."
     },
 
@@ -816,7 +848,7 @@ export const leonberger: Breed = {
           locator: "Good Practice tests (Elbows, Eyes with gonioscopy for PLA, Hips) and Best Practice DNA tests (LPPN3, LPN1, LPN2, LEMP)."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note:
         "Synthesizes four molecularly mapped neurological DNA disorders, population-longevity research, and LCA/RKC screening schemes without naming clubs or registries in user-facing text."
     },
@@ -855,7 +887,7 @@ export const leonberger: Breed = {
           locator: "Hips, elbows, eyes, thyroid, cardiac, LPN1, LPN2, LEMP"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note:
         "Explicitly stratifies the four molecularly mapped neurological conditions (LPN1, LPN2, LPPN3, LEMP) and CHIC/RKC-screened orthopaedic/ocular/thyroid/cardiac conditions from giant-breed cancer, bloat, and moisture-linked ear/skin precautions."
     },
@@ -892,7 +924,7 @@ export const leonberger: Breed = {
           locator: "LCA/CHIC required tests (OFA/PennHIP hips, OFA elbows, OFA/CERF eye exam, OFA thyroid, LPN1, LPN2, LEMP) and recommended OFA cardiac evaluation."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note:
         "Summarizes Royal Kennel Club and LCA/OFA CHIC health screening panels without naming registries or clubs in user-facing prose."
     },
@@ -984,7 +1016,7 @@ export const leonberger: Breed = {
           locator: "2020 discovery of CNTNAP1 (LPPN3)"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note: "Verified historical, anatomical, water-work, and veterinary-genetics facts."
     },
 
@@ -1022,11 +1054,11 @@ export const leonberger: Breed = {
           locator: "LPN1, LPN2, LPPN3, LEMP, hips, elbows, and eye screenings"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note:
         "FAQ answers synthesize FCI Standard No. 145, AKC, RKC, LCA, and peer-reviewed genetics studies without naming clubs or registries in user-facing prose."
     }
   },
 
-  updatedOn: "2026-11-25"
+  updatedOn: "2026-12-11"
 };

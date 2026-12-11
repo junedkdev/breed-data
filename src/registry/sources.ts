@@ -23222,323 +23222,323 @@ export const sources = defineSources({
     note: "High-resolution photograph (1280 x 858 px) of an adult Griffon Nivernais at the Salon International de l'Agriculture de Paris 2023 by Thomon (captured and uploaded 2023-03-04). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "ukc-carolina-dog-official-standard": {
+"ukc-carolina-dog-official-standard": {
     id: "ukc-carolina-dog-official-standard",
     name: "United Kennel Club - Carolina Dog Official Breed Standard",
     url: "https://www.ukcdogs.com/carolina-dog",
     type: "official_breed_standard",
     publishedOn: "2008-05-01",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-11",
     note: "Official UKC breed standard (Sighthound & Pariah Group, recognized 1995/1996, revised May 2008; also referenced directly by the AKC FSS Breed Standards compendium). Covers Southeastern US origin, shy/suspicious pariah character (outward aggression a very serious fault), equal skull and muzzle lengths, tight predominantly black lips, scissor or level bite, oblique dark brown almond eyes with unbroken black rims, versatile upright ears, solid pink tongue (dark spots disqualifying), seasonal double coat with erect coarse dorsal guard hairs, preferred deep red ginger colour (plus piebald and black blanket), average height (17 to 24 inches), and approximate weight (30 to 55 pounds, sexes overlapping broadly).",
     publisher: "United Kennel Club"
   },
-  "akc-carolina-dog-breed-profile": {
+"akc-carolina-dog-breed-profile": {
     id: "akc-carolina-dog-breed-profile",
     name: "American Kennel Club - Carolina Dog Breed Information",
     url: "https://www.akc.org/dog-breeds/carolina-dog/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-11",
     note: "Official AKC breed profile (Foundation Stock Service, admitted 2017; parent club Carolina Dog Fanciers of America) documenting height (17.75-19.5 inches), weight (30-55 pounds), life expectancy (12-15 years), moderate seasonal shedding, cat-like minimal grooming, low drooling, pack mentality, stranger reserve, daily exercise and sports suitability (agility, obedience, rally), and health note stating no mandatory national breed-club health tests are currently published.",
     publisher: "American Kennel Club"
   },
-  "cdfa-carolina-dog-breed-standard": {
+"cdfa-carolina-dog-breed-standard": {
     id: "cdfa-carolina-dog-breed-standard",
     name: "Carolina Dog Fanciers of America (CDFA) - Breed Standard",
     url: "https://carolinadogfanciers.com/breed-standard/",
     type: "breed_club",
     publishedOn: null,
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-11",
     note: "Official AKC parent breed club (recognized April 2022) breed standard page for the Carolina Dog detailing history, general appearance, average withers height (18 to 24 inches depending on sex and build), weight, head, and body conformation.",
     publisher: "Carolina Dog Fanciers of America"
   },
-  "pubmed-brisbin-risch-1997-primitive-dogs": {
+"pubmed-brisbin-risch-1997-primitive-dogs": {
     id: "pubmed-brisbin-risch-1997-primitive-dogs",
     name: "Primitive dogs, their ecology and behavior: unique opportunities to study the early development of the human-canine bond (JAVMA 1997)",
     url: "https://pubmed.ncbi.nlm.nih.gov/9108912/",
     type: "scientific",
     publishedOn: "1997-04-15",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-11",
     note: "Peer-reviewed landmark paper by I. Lehr Brisbin Jr. (Savannah River Ecology Laboratory, University of Georgia, Aiken, SC) and Thomas S. Risch (J Am Vet Med Assoc 1997 Apr 15;210(8):1122-1126, PMID 9108912) documenting the ecology, social behaviour, digging habits, and American Dingo / Carolina Dog population of the Southeastern United States.",
     publisher: "Journal of the American Veterinary Medical Association / PubMed"
   },
-  "pmc-van-asch-2013-precolumbian-dogs": {
+"pmc-van-asch-2013-precolumbian-dogs": {
     id: "pmc-van-asch-2013-precolumbian-dogs",
     name: "Pre-Columbian origins of Native American dog breeds, with only limited replacement by European dogs, confirmed by mtDNA analysis (Proc Biol Sci 2013)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3730590/",
     type: "scientific",
     publishedOn: "2013-09-07",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-11",
     note: "Peer-reviewed mitochondrial DNA study by van Asch, Zhang, Oskarsson, and Savolainen (Proc Biol Sci 2013 Sep 7;280(1766):20131142, PMID 23843389, PMC3730590) providing the first DNA-based evidence that free-ranging Carolina Dogs of South Carolina and Georgia retain ancient East Asian / pre-Columbian maternal ancestry, including the frequent unique haplotype A184.",
     publisher: "Proceedings of the Royal Society B / National Library of Medicine (PMC)"
   },
-  "pmc-mealey-2023-pglycoprotein-abcb1": {
+"pmc-mealey-2023-pglycoprotein-abcb1": {
     id: "pmc-mealey-2023-pglycoprotein-abcb1",
     name: "Canine and feline P-glycoprotein deficiency: What we know and where we need to go (J Vet Pharmacol Ther 2023)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10092536/",
     type: "scientific",
     publishedOn: "2023-01-01",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-11",
     note: "Peer-reviewed veterinary pharmacology review by Katrina L. Mealey, Jane G. Owens, and Elaine Freeman (J Vet Pharmacol Ther 2023 Jan;46(1):1-16, Epub 2022-11-03, PMID 36326478, PMC10092536) documenting ABCB1-1Δ (MDR1) P-glycoprotein deficiency drug sensitivity (e.g., ivermectin neurotoxicity) and reporting detection of the variant in 4 of 13 tested Carolina Dogs.",
     publisher: "Journal of Veterinary Pharmacology and Therapeutics / National Library of Medicine (PMC)"
   },
-  "wikimedia-dixiedingo-0019-apishion": {
+"wikimedia-dixiedingo-0019-apishion": {
     id: "wikimedia-dixiedingo-0019-apishion",
     name: "Wikimedia Commons - File:DixieDingo 0019.jpg",
     url: "https://commons.wikimedia.org/wiki/File:DixieDingo_0019.jpg",
     type: "other",
     publishedOn: "2009-02-09",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-11",
     note: "High-resolution photograph (2304 x 3072 px) of an adult Carolina Dog / American 'Dixie' Dingo by Apishion (EXIF capture date 2007-06-17 on Canon PowerShot SD550, originally uploaded to en.wikipedia 2008-01-15, transferred to Wikimedia Commons by MU on 2009-02-09). Released into the public domain by the copyright holder.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-carolina-dog-hunter-calabash13": {
+"wikimedia-carolina-dog-hunter-calabash13": {
     id: "wikimedia-carolina-dog-hunter-calabash13",
     name: "Wikimedia Commons - File:Carolina dog 3-13-13.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Carolina_dog_3-13-13.jpg",
     type: "other",
     publishedOn: "2013-05-05",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-11",
     note: "High-resolution photograph (1776 x 1198 px) of Carolina Dog 'Hunter' in Calabash, North Carolina, by Calabash13 (EXIF capture date 2007-06-10 on Kodak DX4330, file description dated 2013-03-13, uploaded 2013-05-05). Licensed under CC BY-SA 3.0 Unported on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "fci-kishu-official-standard": {
+"fci-kishu-official-standard": {
     id: "fci-kishu-official-standard",
     name: "FCI - Kishu Official Breed Standard No. 318",
     url: "https://www.fci.be/Nomenclature/Standards/318g05-en.pdf",
     type: "official_breed_standard",
     publishedOn: "2017-02-10",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-11",
     note: "Official English FCI Standard No. 318 (valid standard dated 2016-10-30, English publication dated 2017-02-10). Covers Japanese origin in Kishu (Wakayama and Mie Prefectures), 1934 Natural Monument designation, Group 5 Section 5 Asian Spitz and related breeds classification without working trial, 10:11 height-to-body ratio, faithful/docile/alert temperament, tight lips, scissor bite, nearly triangular dark brown eyes, small forward-inclined prick ears, curled or sickle tail, harsh straight double coat (white, red, and sesame), and withers height (males 52 cm, females 49 cm, tolerance +/- 3 cm). Omits weight.",
     publisher: "Fédération Cynologique Internationale"
   },
-  "fci-kishu-nomenclature": {
+"fci-kishu-nomenclature": {
     id: "fci-kishu-nomenclature",
     name: "FCI - Kishu Breed Nomenclature (No. 318)",
     url: "https://www.fci.be/en/nomenclature/Kishu-318.html",
     type: "official_breed_standard",
     publishedOn: "2017-02-10",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-11",
     note: "Official FCI breed nomenclature record confirming Japan as country of origin, Group 5 Section 5 Asian Spitz and related breeds classification without working trial, definitive acceptance date (1982-02-01), English publication date (2017-02-10), and official breed name (Kishu).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "jkc-kishu-breed-standard": {
+"jkc-kishu-breed-standard": {
     id: "jkc-kishu-breed-standard",
     name: "Japan Kennel Club (JKC) - Kishu (紀州) Breed Standard",
     url: "https://www.jkc.or.jp/breeds/kishu/",
     type: "official_breed_standard",
     publishedOn: null,
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-11",
     note: "Official country-of-origin kennel club (Japan Kennel Club / JKC) breed standard page for Kishu (紀州, Standard No. 318), confirming Kishu region origin (Wakayama and Mie Prefectures), 1934 colour unification and disappearance of spotted coats after 1945, predominance of white coats, 1934 Natural Monument status, accepted colours (white, red, sesame), and withers height (males 52 cm +/- 3 cm, females 49 cm +/- 3 cm).",
     publisher: "Japan Kennel Club"
   },
-  "akc-kishu-ken-breed-profile": {
+"akc-kishu-ken-breed-profile": {
     id: "akc-kishu-ken-breed-profile",
     name: "American Kennel Club - Kishu Ken Dog Breed Information",
     url: "https://www.akc.org/dog-breeds/kishu-ken/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-11",
     note: "Official AKC breed profile (Foundation Stock Service since 2005, Hound Group designation, Companion Events since 2008) documenting Wakayama police mascot 'Kishu-kun', height (19-22 inches), weight (30-60 pounds), life expectancy (12-15 years), seasonal moulting (1-2 times/year), fast-paced food-motivated training, sports versatility, starch/beef/chicken dietary allergy sensitivity, and autoimmune health priorities (allergies, autoimmune thyroiditis, Addison's disease, SLE/CLE/DLE) with recommended patella, hip, elbow, ophthalmologist, and thyroid tests.",
     publisher: "American Kennel Club"
   },
-  "nkkc-national-kishu-ken-club": {
+"nkkc-national-kishu-ken-club": {
     id: "nkkc-national-kishu-ken-club",
     name: "National Kishu Ken Club (NKKC) - Breed Standard, History & NAKC Health Statement",
     url: "https://www.kishuclub.com/",
     type: "breed_club",
     publishedOn: null,
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-11",
     note: "Official US AKC parent breed club portal documenting Japan's most common purebred boar-hunting dog, late-1960s US introduction (1971 California/Massachusetts breeding), Japanese temperament principles (kan'i, ryosei, soboku), conformation (oval chest 45-50% of height, 110-120° shoulder angle, full seasonal undercoat shed), and NAKC Health Statement covering owner-reported allergy rates (30% skin inflammation, 40% itching), genetic Autoimmune Thyroiditis (OFA thyroid panel CHIC required, retest every 2-3 years), Addison's Disease, SLE/CLE, OFA dentition and eye CHIC requirements, DNA repository recommendation, and optional joint evaluations.",
     publisher: "National Kishu Ken Club"
   },
-  "skk-kishu-breed-profile": {
+"skk-kishu-breed-profile": {
     id: "skk-kishu-breed-profile",
     name: "Svenska Kennelklubben (SKK) - Kishu Rasprofil",
     url: "https://www.skk.se/hundraser/kishu/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-11",
     note: "Official Swedish Kennel Club (SKK) breed profile for Kishu confirming Kii Peninsula origin (Wakayama and Mie), shika-inu grouping alongside Kai and Shikoku, 2020 first Swedish registration, height (approx. 52 cm males, 49 cm females), easy-care double coat, loyal yet stranger-reserved hunting/watchdog character, and note that very few Swedish individuals prevent national health assessment.",
     publisher: "Svenska Kennelklubben"
   },
-  "scc-kishu-breed-profile": {
+"scc-kishu-breed-profile": {
     id: "scc-kishu-breed-profile",
     name: "Société Centrale Canine (SCC) - Kishu",
     url: "https://www.centrale-canine.fr/le-chien-de-race/kishu",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-11",
     note: "Official French Kennel Club (SCC) breed profile for the Kishu confirming Japanese Kishu mountain origin, 1934 Natural Monument designation, rough straight double coat, and approximate unsexed weight note (20 to 25 kg).",
     publisher: "Société Centrale Canine"
   },
-  "pmc-tanabe-2007-japanese-asian-dog-phylogeny": {
+"pmc-tanabe-2007-japanese-asian-dog-phylogeny": {
     id: "pmc-tanabe-2007-japanese-asian-dog-phylogeny",
     name: "Phylogenetic studies of dogs with emphasis on Japanese and Asian breeds (Proc Jpn Acad Ser B 2007)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4338834/",
     type: "scientific",
     publishedOn: "2007-01-12",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-11",
     note: "Peer-reviewed study by Yuichi Tanabe (Proc Jpn Acad Ser B Phys Biol Sci 2007 Jan;82(10):375-387, PMID 25792769, PMC4338834) analyzing the phylogeny and blood protein polymorphisms of Japanese native dog breeds including the Kishu (designated Natural Monument in 1934).",
     publisher: "Proceedings of the Japan Academy, Series B / National Library of Medicine (PMC)"
   },
-  "pmc-cmah-2019-japanese-dogs-neu5gc": {
+"pmc-cmah-2019-japanese-dogs-neu5gc": {
     id: "pmc-cmah-2019-japanese-dogs-neu5gc",
     name: "Molecular characterization of cytidine monophospho-N-acetylneuraminic acid hydroxylase (CMAH) associated with the erythrocyte Neu5Gc/Neu5Ac phenotype in dogs (PMC6842231)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6842231/",
     type: "scientific",
     publishedOn: "2019-11-07",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-11",
     note: "Peer-reviewed molecular haematology study (2019, PMC6842231) documenting erythrocyte Neu5Ac/Neu5Gc sialic acid polymorphism (CMAH gene variation) across traditional Japanese dog breeds including Kishu dogs, Kai dogs, Shiba dogs, and Japanese Spaniels.",
     publisher: "National Library of Medicine (PMC)"
   },
-  "wikimedia-kishu-ken-snow-crispette": {
+"wikimedia-kishu-ken-snow-crispette": {
     id: "wikimedia-kishu-ken-snow-crispette",
     name: "Wikimedia Commons - File:Kishu Ken in the Snow.png",
     url: "https://commons.wikimedia.org/wiki/File:Kishu_Ken_in_the_Snow.png",
     type: "other",
     publishedOn: "2015-01-29",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-11",
     note: "High-resolution photograph (2000 x 1333 px) of an eight-month-old white Kishu Ken ('Fionna') in snow by CJ Hammond / Crispette (EXIF capture date 2015-01-27 on Canon EOS Rebel T3i, uploaded 2015-01-29). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-kishu-sesame2-canarian": {
+"wikimedia-kishu-sesame2-canarian": {
     id: "wikimedia-kishu-sesame2-canarian",
     name: "Wikimedia Commons - File:Kishu-sesame2.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Kishu-sesame2.jpg",
     type: "other",
     publishedOn: "2021-08-11",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-11",
     note: "High-resolution photograph (2001 x 1940 px) of an adult sesame Kishu Ken standing outdoors by Canarian (EXIF capture date 2021-08-07 on Canon EOS 1100D, uploaded 2021-08-11). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "fci-leonberger-official-standard": {
+"fci-leonberger-official-standard": {
     id: "fci-leonberger-official-standard",
     name: "FCI - Leonberger Official Breed Standard No. 145",
     url: "https://www.fci.be/Nomenclature/Standards/145g02-en.pdf",
     type: "official_breed_standard",
     publishedOn: "2002-09-20",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-11",
     note: "Official English FCI Standard No. 145 (valid standard dated 1996-01-04, English publication dated 2002-09-20). Covers German origin in Leonberg near Stuttgart (Baden-Württemberg), Heinrich Essig's 1830s–1846 foundation crossing black-and-white Newfoundland, Grand St. Bernard 'Barry', and Pyrenean Mountain Dog, Group 2 Section 2.2 Mountain-type Molossoids classification without working trial, 9:10 height-to-body ratio, ~50% chest depth, 1:1 skull-to-muzzle ratio, wrinkle-free head, tight black lips, dewlap-free neck, 42-tooth scissor bite (pincer accepted), lion-yellow/red/red-brown/sandy coat with mandatory black mask, and withers height (dogs 72-80 cm, avg 76 cm; bitches 65-75 cm, avg 70 cm). Omits weight.",
     publisher: "Fédération Cynologique Internationale"
   },
-  "fci-leonberger-nomenclature": {
+"fci-leonberger-nomenclature": {
     id: "fci-leonberger-nomenclature",
     name: "FCI - Leonberger Breed Nomenclature (No. 145)",
     url: "https://www.fci.be/en/nomenclature/Leonberger-145.html",
     type: "official_breed_standard",
     publishedOn: "2002-09-20",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-11",
     note: "Official FCI breed nomenclature record confirming Germany as country of origin, Group 2 Section 2.2 Molossian/Mountain type classification without working trial, definitive acceptance date (1955-02-17), valid standard date (1996-01-04), and official breed name (Leonberger).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "akc-leonberger-official-standard": {
+"akc-leonberger-official-standard": {
     id: "akc-leonberger-official-standard",
     name: "American Kennel Club - Official Standard of the Leonberger",
     url: "https://images.akc.org/pdf/breeds/standards/Leonberger.pdf",
     type: "official_breed_standard",
     publishedOn: null,
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-11",
     note: "Official AKC breed standard (Working Group, recognized January 1, 2010). Establishes strong sexual dimorphism, untrimmed natural water-resistant double coat with lion-like male mane, tight dry black lips, mandatory black mask, cat feet, height (males 28-31.5 in, 30 in preferred; females 25.5-29.5 in, 27.5 in preferred), 9:10 body ratio, white chest patch <=5 in limit, and gentle, steady family temperament.",
     publisher: "American Kennel Club"
   },
-  "akc-leonberger-breed-profile": {
+"akc-leonberger-breed-profile": {
     id: "akc-leonberger-breed-profile",
     name: "American Kennel Club - Leonberger Dog Breed Information",
     url: "https://www.akc.org/dog-breeds/leonberger/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-11",
     note: "Official AKC breed profile documenting Heinrich Essig's Leonberg history, nickname 'Leo', pronunciation ('Lee-uhn-berger'), height (28-31.5 in males, 25.5-29.5 in females), weight (110-170 lb males, 90-140 lb females), life expectancy (7 years), heavy year-round and seasonal shedding, daily vigorous adult exercise, unsuitability for apartments/small lots, group obedience training, and therapy/drafting versatility.",
     publisher: "American Kennel Club"
   },
-  "rkc-leonberger-breed-standard": {
+"rkc-leonberger-breed-standard": {
     id: "rkc-leonberger-breed-standard",
     name: "The Royal Kennel Club - Leonberger Breed Standard",
     url: "https://www.royalkennelclub.com/breed-standards/working/leonberger/",
     type: "official_breed_standard",
     publishedOn: "2025-04-01",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-11",
     note: "Official Royal Kennel Club breed standard (Working Group, updated April 1, 2025) confirming friendly, self-assured, playful non-aggressive temperament, 9:10 body ratio, tight black lips, dewlap-free neck, natural double coat with lion mane and mandatory black mask, and withers height (dogs 72-80 cm, bitches 65-75 cm). Omits weight.",
     publisher: "The Royal Kennel Club"
   },
-  "rkc-leonberger-breed-profile": {
+"rkc-leonberger-breed-profile": {
     id: "rkc-leonberger-breed-profile",
     name: "The Royal Kennel Club - Leonberger Breeds A to Z",
     url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/leonberger/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-11",
     note: "Official Royal Kennel Club Breeds A to Z profile specifying large house requirement, country lifestyle, shedding, lifespan under 10 years, Breed Watch Category 2 status, Good Practice pre-breeding tests (BVA/KC Elbow Dysplasia, BVA/KC/ISDS Eye Scheme with gonioscopy for PLA, BVA/KC Hip Dysplasia), and Best Practice DNA tests (LPPN3, LPN1, LPN2, LEMP).",
     publisher: "The Royal Kennel Club"
   },
-  "lca-leonberger-health-glossary": {
+"lca-leonberger-health-glossary": {
     id: "lca-leonberger-health-glossary",
     name: "Leonberger Club of America (LCA) - New Owner's Glossary & CHIC Required Health Tests",
     url: "https://leonbergerclubofamerica.com/new-owner-glossary/",
     type: "breed_club",
     publishedOn: null,
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-11",
     note: "Official US parent breed club owner's glossary detailing CHIC required breeding health tests: hip conformation (OFA fair/good/excellent or PennHIP <=0.47), elbow conformation (OFA), eye evaluation (CERF/OFA), OFA thyroid, LPN1, LPN2, and LEMP DNA status, plus recommended OFA cardiac evaluation.",
     publisher: "Leonberger Club of America"
   },
-  "lca-leonberger-find-a-leo": {
+"lca-leonberger-find-a-leo": {
     id: "lca-leonberger-find-a-leo",
     name: "Leonberger Club of America (LCA) - Find a Leonberger",
     url: "https://leonbergerclubofamerica.com/leo-search/",
     type: "breed_club",
     publishedOn: null,
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-11",
     note: "Official Leonberger Club of America breed overview noting Leonberg, Germany origin, thick double-coat frequent care, daily exercise, regular nail trimming, and average lifespan of 8 to 10 years.",
     publisher: "Leonberger Club of America"
   },
-  "pmc-becker-2017-leonberger-gja9-lpn2": {
+"pmc-becker-2017-leonberger-gja9-lpn2": {
     id: "pmc-becker-2017-leonberger-gja9-lpn2",
     name: "A GJA9 frameshift variant is associated with polyneuropathy in Leonberger dogs (BMC Genomics 2017)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5574090/",
     type: "scientific",
     publishedOn: "2017-08-25",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-11",
     note: "Peer-reviewed whole-genome sequencing study by Becker et al. (BMC Genomics 2017 Aug 25;18(1):662, PMID 28841859, PMC5574090) identifying a GJA9 frameshift variant (c.1107_1108delAG; p.Glu370AsnfsTer12) causing autosomal incomplete-dominant Leonberger Polyneuropathy Type 2 (LPN2).",
     publisher: "BMC Genomics / National Library of Medicine (PMC)"
   },
-  "pmc-minor-2018-leonberger-napepld-lemp": {
+"pmc-minor-2018-leonberger-napepld-lemp": {
     id: "pmc-minor-2018-leonberger-napepld-lemp",
     name: "Canine NAPEPLD-associated models of human myelin disorders (Scientific Reports 2018)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5895582/",
     type: "scientific",
     publishedOn: "2018-04-11",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-11",
     note: "Peer-reviewed study by Minor, Letko, Becker, Drögemüller et al. (Sci Rep 2018 Apr 11;8:5818, PMID 29643404, PMC5895582) identifying an autosomal-recessive NAPEPLD missense variant (c.538G>C; p.A180P) causing juvenile-onset Leukoencephalomyelopathy (LEMP, onset ages 1.3 to 4 years) in Leonberger dogs.",
     publisher: "Scientific Reports / National Library of Medicine (PMC)"
   },
-  "pmc-letko-2020-leonberger-genomic-diversity": {
+"pmc-letko-2020-leonberger-genomic-diversity": {
     id: "pmc-letko-2020-leonberger-genomic-diversity",
     name: "Genomic diversity and population structure of the Leonberger dog breed (Genetics Selection Evolution 2020)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7557023/",
     type: "scientific",
     publishedOn: "2020-10-14",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-11",
     note: "Peer-reviewed study (2020, PMC7557023) examining genomic diversity, historical wartime population bottlenecks, inbreeding, and longevity (mean male lifespan 7.9 years, lower than female longevity) in the Leonberger breed.",
     publisher: "Genetics Selection Evolution / National Library of Medicine (PMC)"
   },
-  "wikimedia-leonberger-dog-001-tf": {
+"wikimedia-leonberger-dog-001-tf": {
     id: "wikimedia-leonberger-dog-001-tf",
     name: "Wikimedia Commons - File:Leonberger dog 001.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Leonberger_dog_001.jpg",
     type: "other",
     publishedOn: "2008-11-02",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-11",
     note: "High-resolution photograph (3008 x 2000 px) of an adult Leonberger outdoors by Flickr user t f (EXIF capture date 2008-09-14 on Pentax *ist DS, uploaded to Wikimedia Commons via Flickr upload bot by Ltshears on 2008-11-02). Licensed under CC BY 2.0 Generic.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-leonberger-glowa40tt-pleple2000": {
+"wikimedia-leonberger-glowa40tt-pleple2000": {
     id: "wikimedia-leonberger-glowa40tt-pleple2000",
     name: "Wikimedia Commons - File:Leonberger głowa40tt.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Leonberger_g%C5%82owa40tt.jpg",
     type: "other",
     publishedOn: "2006-10-04",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-11",
     note: "High-resolution Wikimedia Commons Quality Image (2628 x 2040 px) portrait of a Leonberger at the Rybnik Dog Show 2006 by Pleple2000 (captured 2006-10-01, uploaded 2006-10-04). Licensed under CC BY-SA 3.0 Unported (multi-licensed with 2.5/2.0/1.0 and GFDL).",
     publisher: "Wikimedia Commons"
   },
@@ -23552,113 +23552,113 @@ export const sources = defineSources({
     note: "Peer-reviewed PLoS One study (PMID 26474315; DOI 10.1371/journal.pone.0140436) establishing the strong association between an ADAMTS17 mutation and primary open angle glaucoma (POAG) in the Basset Fauve de Bretagne.",
     publisher: "National Library of Medicine (PubMed / PLoS One)"
   },
-  "fci-braque-francais-pyrenees-official-standard": {
+"fci-braque-francais-pyrenees-official-standard": {
     id: "fci-braque-francais-pyrenees-official-standard",
     name: "FCI - Braque Français, type Pyrénées (French Pointing Dog Pyrenean Type) Official Breed Standard No. 134",
     url: "https://www.fci.be/Nomenclature/Standards/134g07-en.pdf",
     type: "official_breed_standard",
     publishedOn: "2023-09-22",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-11",
     note: "Official English FCI Standard No. 134 (valid standard dated 2023-08-01, English publication dated 2023-09-22, translated by Peggy Davis). Covers French origin, Group 7 Section 1.1 Continental Pointing Dogs ('Braque' type) classification with working trial, structural distinctions from the Gascogne type (tighter skin, chestnut-brown nose, less pendulous lips, ears set above eye line ending 2 cm from nose leather, slight or no dewlap, lighter limbs, tight feet, finer shorter coat, fine docked or naturally short tail), disqualifications (entropion, ectropion, anury, split nose, syndactyly), and withers height (males 51-58 cm, females 49-56 cm). Omits weight.",
     publisher: "Fédération Cynologique Internationale"
   },
-  "fci-braque-francais-pyrenees-nomenclature": {
+"fci-braque-francais-pyrenees-nomenclature": {
     id: "fci-braque-francais-pyrenees-nomenclature",
     name: "FCI - Braque Français - Type Pyrénées Breed Nomenclature (No. 134)",
     url: "https://www.fci.be/en/nomenclature/BRAQUE-FRANCAIS-TYPE-PYRENEES-134.html",
     type: "official_breed_standard",
     publishedOn: "2023-09-22",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-11",
     note: "Official FCI breed nomenclature record confirming France as country of origin, Group 7 Section 1.1 Continental Pointing Dogs ('Braque' type) classification with working trial, definitive acceptance date (1955-01-18), English standard publication date (2023-09-22), and official multilingual names.",
     publisher: "Fédération Cynologique Internationale"
   },
-  "scc-braque-francais-type-pyrenees-profile": {
+"scc-braque-francais-type-pyrenees-profile": {
     id: "scc-braque-francais-type-pyrenees-profile",
     name: "Société Centrale Canine (SCC) - Braque français, type pyrénées",
     url: "https://www.centrale-canine.fr/le-chien-de-race/braque-francais-type-pyrenees",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-11",
     note: "Official French Kennel Club (SCC) breed profile confirming Gaston Phebus (Count of Foix) heritage, height (males 51-58 cm, females 49-56 cm), weight explicitly unspecified (NP), finer shorter coat than Gascogne, intelligent/obedient temperament sensitive to undeserved punishment, strong bond with owner and children, and city adaptability when acclimated young with regular sporting exercise.",
     publisher: "Société Centrale Canine"
   },
-  "ckc-braque-francais-pyrenees-standard": {
+"ckc-braque-francais-pyrenees-standard": {
     id: "ckc-braque-francais-pyrenees-standard",
     name: "Canadian Kennel Club (CKC) - Official Breed Standard: Braque Français (Pyrenees)",
-    url: "https://www.ckc.ca/CanadianKennelClub/media/Breed-Standards/Group%201/Braque-Francais-Pyrenees.pdf",
+    url: "https://www.ckc.ca/wp-content/uploads/Braque-Francais-Pyrenees.pdf",
     type: "official_breed_standard",
     publishedOn: "2015-01-01",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-11",
     note: "Official Canadian Kennel Club breed standard (Group I Sporting Dogs; recognized 1992, effective January 2015) establishing weight (17 to 25 kg / 37.5 to 55 lb), chestnut/cinnamon-and-white or solid brown coloration with optional pale tan points, disqualifications (black nose, split nose, traces of black in coat), and structural traits.",
     publisher: "Canadian Kennel Club"
   },
-  "akc-braque-francais-pyrenean-profile": {
+"akc-braque-francais-pyrenean-profile": {
     id: "akc-braque-francais-pyrenean-profile",
     name: "American Kennel Club - Braque Francais Pyrenean Dog Breed Information",
     url: "https://www.akc.org/dog-breeds/braque-francais-pyrenean/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-11",
     note: "Official AKC breed profile (Foundation Stock Service) documenting smaller and more popular status vs. Gascogne type, natural retrieve and love of water, gentle sociable submissive temperament, height (18.5-23 in), weight (40-55 lb via AKC weight chart), life expectancy (12-15 years), minimal weekly grooming, nail/ear/dental care, sports versatility, and generally healthy breed profile.",
     publisher: "American Kennel Club"
   },
-  "skk-braque-francais-type-pyrenees-profile": {
+"skk-braque-francais-type-pyrenees-profile": {
     id: "skk-braque-francais-type-pyrenees-profile",
     name: "Svenska Kennelklubben (SKK) - Braque français, type pyrénées Rasprofil",
     url: "https://www.skk.se/hundraser/braque-francais-type-pyrenees/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-11",
     note: "Official Swedish Kennel Club (SKK) breed profile confirming southwestern France and central Pyrenees origin, twice-yearly seasonal shedding, very easy-care short fine coat, friendly/easygoing/cooperative hunting and active-family character, and note that very few individuals in Sweden preclude national breed-wide health assessment.",
     publisher: "Svenska Kennelklubben"
   },
-  "skk-skf-braque-francais-pyrenees-ras": {
+"skk-skf-braque-francais-pyrenees-ras": {
     id: "skk-skf-braque-francais-pyrenees-ras",
     name: "Specialklubb för Kontinentala Fågelhundar (SKF) / SKK - Rasspecifik avelsstrategi (RAS): Braque français, type pyrénées",
     url: "https://www.skk.se/contentassets/d622812e31cc48359e33006304392719/ras-braque-francais-type-pyrenees.pdf",
     type: "breed_club",
     publishedOn: null,
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-11",
     note: "Official Swedish breed-specific breeding strategy (RAS, published via SKK and SKF) documenting small regional population management and recommending pre-breeding radiographic hip dysplasia screening (HD-A or HD-B).",
     publisher: "Specialklubb för Kontinentala Fågelhundar / Svenska Kennelklubben"
   },
-  "pmc-mastrangelo-2018-bfp-genomic-characterization": {
+"pmc-mastrangelo-2018-bfp-genomic-characterization": {
     id: "pmc-mastrangelo-2018-bfp-genomic-characterization",
     name: "Genomic characterization of the Braque Français type Pyrénées dog and relationship with other breeds (PLOS ONE 2018)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6281230/",
     type: "scientific",
     publishedOn: "2018-12-05",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-11",
     note: "Peer-reviewed genome-wide SNP study by Mastrangelo, Biscarini, Tolone, Auzino, Ragatzu, Spaterna, and Ciampolini (PLoS One 2018 Dec 5;13(12):e0208548, PMID 30517199, PMC6281230) analyzing genetic variation, LD decay, recent Ne (51 at 13 generations ago vs. ~1,530 historically), and FROH inbreeding in Braque Français, type Pyrénées, showing inbreeding well within the range of other dog breeds.",
     publisher: "PLOS ONE / National Library of Medicine (PMC)"
   },
-  "pmc-mastrangelo-2018-bfp-roh-diversity": {
+"pmc-mastrangelo-2018-bfp-roh-diversity": {
     id: "pmc-mastrangelo-2018-bfp-roh-diversity",
     name: "Genome-wide diversity and runs of homozygosity in the 'Braque Français, type Pyrénées' dog breed (BMC Research Notes 2018)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5761150/",
     type: "scientific",
     publishedOn: "2018-01-09",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-11",
     note: "Peer-reviewed high-density SNP-array study by Mastrangelo, Biscarini, Auzino, Ragatzu, Spaterna, and Ciampolini (BMC Res Notes 2018 Jan 9;11:13, PMC5761150) reporting observed/expected heterozygosity (0.371 / 0.359), effective population size (Ne = 27.5), and FROH range (0.0526-0.225), concluding the breed retains sufficient genetic variability for conservation and improvement.",
     publisher: "BMC Research Notes / National Library of Medicine (PMC)"
   },
-  "wikimedia-french-pointer-pyrenean-canarian": {
+"wikimedia-french-pointer-pyrenean-canarian": {
     id: "wikimedia-french-pointer-pyrenean-canarian",
     name: "Wikimedia Commons - File:French Pointer type Pyrenean.jpg",
     url: "https://commons.wikimedia.org/wiki/File:French_Pointer_type_Pyrenean.jpg",
     type: "other",
     publishedOn: "2018-01-30",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-11",
     note: "High-resolution photograph (1712 x 1451 px) of an adult Braque Français, type Pyrénées by Canarian (EXIF capture date 2017-12-08 on Sony DSLR-A350, uploaded 2018-01-30). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-wyzel-pirenejski-308-pleple2000": {
+"wikimedia-wyzel-pirenejski-308-pleple2000": {
     id: "wikimedia-wyzel-pirenejski-308-pleple2000",
     name: "Wikimedia Commons - File:Wyżeł pirenejski 308.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Wy%C5%BCe%C5%82_pirenejski_308.jpg",
     type: "other",
     publishedOn: "2006-11-22",
-    accessedOn: "2026-11-25",
+    accessedOn: "2026-12-11",
     note: "High-resolution photograph (2208 x 2010 px) of an adult Braque Français, type Pyrénées at the World Dog Show in Poznań by Pleple2000 (captured 2006-11-12, uploaded 2006-11-22). Licensed under CC BY-SA 3.0 Unported (multi-licensed with 2.5/2.0/1.0 and GFDL) on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
@@ -30808,6 +30808,346 @@ export const sources = defineSources({
     publishedOn: "2024-12-12",
     accessedOn: "2026-12-11",
     note: "High-resolution photograph (2119 x 1835 px) of an adult Blue Merle Smooth Collie by Canarian (captured 2024-12-08, uploaded 2024-12-12). Licensed under CC BY 4.0 International on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "fci-deutsche-bracke-official-standard": {
+    id: "fci-deutsche-bracke-official-standard",
+    name: "FCI - Deutsche Bracke (German Hound) Official Breed Standard No. 299",
+    url: "https://www.fci.be/nomenclature/Standards/299g06-de.pdf",
+    type: "official_breed_standard",
+    publishedOn: "1997-09-15",
+    accessedOn: "2026-12-11",
+    note: "Official authentic German FCI Standard No. 299 (published 1997-09-15; revised by Dr. J.-M. Paschoud). Covers German origin (Westphalian Bracke / tricolour Sauerländer Holzbracke merged with local Steinbracken, unified since 1900 as Deutsche Bracke), Group 6 Section 1.3 Small-sized Hounds classification with working trial, light high-stationed elegant yet strongly built frame, head length ~21 cm (muzzle ~9 cm), minimal stop, characteristic light flesh-coloured central stripe on the nose with darker wings, extremely strong teeth with level or scissor bite and prominent canines, dark friendly eyes, long broad rounded close-fitting ears (~14 cm long, ~9 cm wide), deep chest reaching below elbows, thick bushy brush-like protective tail, coarse tight feet longer than cat-feet, dense hard almost bristly coat (long for a short-haired dog) covering belly and forming slight tail brush, red-to-yellow colour with black saddle/mantle and white Bracken markings (blaze, white muzzle, closed neck ring desired, white chest, legs, and tail tip; chocolate brown and spotted body faulted), and height at withers (40-53 cm, moderate departure allowed). Omits numeric weight.",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "fci-deutsche-bracke-nomenclature": {
+    id: "fci-deutsche-bracke-nomenclature",
+    name: "FCI - Deutsche Bracke Breed Nomenclature (No. 299)",
+    url: "https://www.fci.be/en/nomenclature/DEUTSCHE-BRACKE-299.html",
+    type: "official_breed_standard",
+    publishedOn: "1997-09-15",
+    accessedOn: "2026-12-11",
+    note: "Official FCI breed nomenclature record confirming Germany as country of origin, Group 6 Section 1.3 Small-sized Hounds classification subject to a working trial, definitive acceptance date (1964-01-28), official authentic German language, valid official standard date (1997-06-24), German and English publication date (1997-09-15), and official multilingual names (Deutsche Bracke, German Hound, Brachet Allemand, Sabueso Alemán).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "dbc-deutsche-bracke-club": {
+    id: "dbc-deutsche-bracke-club",
+    name: "Deutscher Bracken-Club e.V. (DBC 1896) - Official Club Overview",
+    url: "https://deutscher-bracken-club.de/",
+    type: "breed_club",
+    publishedOn: null,
+    accessedOn: "2026-12-11",
+    note: "Official German parent breed club (founded 1896 in Olpe, overseeing Deutsche Bracke and Westfälische Dachsbracke) confirming calm, balanced family-compatible indoor temperament when integrated into the household, pleasant hunting-ground size, and controlled genetic-diversity management including managed Finnish Hound (Finnenbracke) outcross stud listings.",
+    publisher: "Deutscher Bracken-Club e.V."
+  },
+  "dbc-zuchtordnung-2016": {
+    id: "dbc-zuchtordnung-2016",
+    name: "Deutscher Bracken-Club e.V. (DBC) - Zuchtordnung (Breeding Regulations, 2016)",
+    url: "https://deutscher-bracken-club.de/wp-content/uploads/2022/11/DBC_Zuchtordnung_2016.pdf",
+    type: "breed_club",
+    publishedOn: "2016-01-01",
+    accessedOn: "2026-12-11",
+    note: "Official DBC breeding regulations (adopted September 12, 2015 in Olpe, effective January 1, 2016) mandating hunting aptitude trials on hare/fox (minimum grade 3 'good' in search, trail will, trail steadiness, and voice on trail) plus unrestricted gunshot steadiness, conformation evaluation (>=18 months), mandatory microchipping and DNA parentage profiling for all registered puppies, optional stud-book-ordered HD radiography, breeding age 2–9 years, strict lifetime caps (max 4 litters for bitches, max 3 matings for stud dogs, or 20 registered offspring max), ban on close inbreeding/incest, and breeding exclusions for aggression, shyness, deafness/blindness, cleft palate, severe bite/premolar defects, epilepsy, cryptorchidism, entropion/ectropion, chronic skin disease, and severe skeletal defects.",
+    publisher: "Deutscher Bracken-Club e.V."
+  },
+  "skk-deutsche-bracke-profile": {
+    id: "skk-deutsche-bracke-profile",
+    name: "Svenska Kennelklubben (SKK) - Deutsche bracke Rasprofil",
+    url: "https://www.skk.se/hundraser/deutsche-bracke/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-11",
+    note: "Official Swedish Kennel Club (SKK) breed profile confirming German origin (1900 unification), height (40-53 cm for both sexes), slow-driving small-game hunting (hare, fox, rabbit) plus persistent pre- and post-shot tracking, acute nose, carrying voice, strong orientation, energetic affectionate responsive stable character, unsuitability solely as a companion pet, hard bristly topcoat over short soft dense undercoat, and explicit note that very small Swedish numbers preclude definitive breed-wide health assessment.",
+    publisher: "Svenska Kennelklubben"
+  },
+  "scc-brachet-allemand-profile": {
+    id: "scc-brachet-allemand-profile",
+    name: "Société Centrale Canine (SCC) - Brachet allemand (Deutsche Bracke) Fiche de Race",
+    url: "https://www.centrale-canine.fr/le-chien-de-race/brachet-allemand",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-11",
+    note: "Official French Kennel Club (SCC) breed profile confirming height (40-53 cm), unspecified weight (Poids: NP), long dense hard bristly coat, thick brush-like protective tail, Sauerland tricolour Holzbracke and Steinbracken history (named Deutsche Bracke since 1900), hardy ardent mountain hare hunting and wounded big-game tracking, calm balanced temperament needing firm upbringing, and need for space and abundant exercise.",
+    publisher: "Société Centrale Canine"
+  },
+  "scc-club-europe-est-brachet-allemand": {
+    id: "scc-club-europe-est-brachet-allemand",
+    name: "Club des Chiens Courants de l'Europe de l'Est (SCC) - Le Brachet Allemand (Deutsche Bracke)",
+    url: "https://www.centrale-canine.fr/club-des-chiens-courants-de-l-europe-de-l-est/articles/brachet-allemand-deutsche-bracke-origine-allemagne",
+    type: "breed_club",
+    publishedOn: "2020-09-24",
+    accessedOn: "2026-12-11",
+    note: "Official French breed club profile (updated September 24, 2020) confirming Sauerland regional origin, tireless hunting passion across varied terrain, preferred game hare plus larger game, extremely fine nose on warm trails, sonorous continuous voice, and calm balanced character.",
+    publisher: "Club des Chiens Courants de l'Europe de l'Est (SCC)"
+  },
+  "royal-canin-ca-deutsche-bracke": {
+    id: "royal-canin-ca-deutsche-bracke",
+    name: "Royal Canin - Deutsche Bracke Breed Profile",
+    url: "https://www.royalcanin.com/ca/dogs/breeds/deutsche-bracke",
+    type: "veterinary",
+    publishedOn: null,
+    accessedOn: "2026-12-11",
+    note: "FCI-partner breed profile documenting German origin, medium size category, average life expectancy (10-12 years), loving and even-tempered character, minimal grooming, need for active outdoor work/living, and need for an experienced hound owner.",
+    publisher: "Royal Canin"
+  },
+  "wikimedia-saksanajo1-canarian": {
+    id: "wikimedia-saksanajo1-canarian",
+    name: "Wikimedia Commons - File:Saksanajo1.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Saksanajo1.jpg",
+    type: "other",
+    publishedOn: "2025-04-10",
+    accessedOn: "2026-12-11",
+    note: "High-resolution photograph (3321 x 2377 px) of an adult male Deutsche Bracke (German Hound) by Canarian (captured and uploaded 2025-04-10). Licensed under CC BY 4.0 International on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-saksanajo2-canarian": {
+    id: "wikimedia-saksanajo2-canarian",
+    name: "Wikimedia Commons - File:Saksanajo2.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Saksanajo2.jpg",
+    type: "other",
+    publishedOn: "2025-04-10",
+    accessedOn: "2026-12-11",
+    note: "High-resolution photograph (2857 x 2455 px) of an adult male Deutsche Bracke (German Hound) by Canarian (captured and uploaded 2025-04-10). Licensed under CC BY 4.0 International on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "nalc-catahoula-official-standard": {
+    id: "nalc-catahoula-official-standard",
+    name: "National Association of Louisiana Catahoulas (NALC) - Official Standard for the Louisiana Catahoula Leopard Dog",
+    url: "https://www.nalc-inc.org/nalc-standard",
+    type: "official_breed_standard",
+    publishedOn: null,
+    accessedOn: "2026-12-11",
+    note: "Official primary US breed-registry standard (written by NALC Certified Breeders in early 1984; NALC registered dogs designated official Louisiana State Dog by Louisiana R.S. 49:165). Covers Louisiana origin, stock/bay/tree/watch/guard/companion utilization, medium-to-medium-large well-muscled trim build, independent protective territorial temperament, height (males 22-26 in, females 20-24 in), short-to-medium single coat (long/fuzzy coat disqualifying), preferred leopard/merle and accepted solid colours, glass eyes preferred (any eye colour or partial-glass 'cracks' allowed; malformed/acentric pupil serious fault), medium close-hanging or laid-back drop ears (cropped or erect ears disqualifying), strong scissor or level bite (over-/undershot serious fault), deep below-elbow chest, 50-60% foreleg length, evident webbing between toes (cat/coon feet faulted), natural medium-to-high-set tail (bobtail/docked serious fault), cryptorchidism disqualifying, and smooth agile gait.",
+    publisher: "National Association of Louisiana Catahoulas, Inc."
+  },
+  "nalc-catahoula-history": {
+    id: "nalc-catahoula-history",
+    name: "National Association of Louisiana Catahoulas (NALC) - Our History",
+    url: "https://www.nalc-inc.org/our-history",
+    type: "breed_club",
+    publishedOn: null,
+    accessedOn: "2026-12-11",
+    note: "Official NALC historical record documenting NALC's founding in 1977, early 1984 drafting of the NALC Official Standard, signing of the Louisiana State Dog bill on July 9, 1979, Instinct Trials and Obedience Trials, and the club's realistic motto: 'not everyone needs a Louisiana Catahoula.'",
+    publisher: "National Association of Louisiana Catahoulas, Inc."
+  },
+  "nalc-catahoula-coat-colors": {
+    id: "nalc-catahoula-coat-colors",
+    name: "National Association of Louisiana Catahoulas (NALC) - Coat Color Examples",
+    url: "https://www.nalc-inc.org/coat-colors",
+    type: "breed_club",
+    publishedOn: null,
+    accessedOn: "2026-12-11",
+    note: "Official NALC coat-colour guide distinguishing the breed's signature 'leopard' (merle) patterns (blue leopard, dark leopard, red leopard, patchy/white-trimmed leopard) from non-leopard solid colours (solid black, silver/gunmetal, chocolate/brown, tan, yellow, red, and brindle).",
+    publisher: "National Association of Louisiana Catahoulas, Inc."
+  },
+  "louisiana-rs-49-165-state-dog": {
+    id: "louisiana-rs-49-165-state-dog",
+    name: "Louisiana Revised Statutes §49:165 - Official State Dog (Acts 1979, No. 239)",
+    url: "https://www.legis.la.gov/legis/Law.aspx?d=103559",
+    type: "other",
+    publishedOn: "1979-07-09",
+    accessedOn: "2026-12-11",
+    note: "Official Louisiana statute (Acts 1979, No. 239, §1; R.S. 49:165) designating the Louisiana Catahoula Leopard Dog, as registered by the National Association of Louisiana Catahoulas, as the official State Dog of Louisiana.",
+    publisher: "Louisiana State Legislature"
+  },
+  "akc-catahoula-leopard-dog-profile": {
+    id: "akc-catahoula-leopard-dog-profile",
+    name: "American Kennel Club - Catahoula Leopard Dog Breed Information",
+    url: "https://www.akc.org/dog-breeds/catahoula-leopard-dog/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-11",
+    note: "Official AKC breed profile (Foundation Stock Service since 1996, assigned Herding Group designation) documenting pronunciation ('Cat-a-who-la'), Choctaw word origin ('sacred lake'), only breed historically originating in Louisiana, alternate names (Louisiana Catahoula Leopard Dog, Catahoula Cur, Catahoula Hog Dog, Catahoula Hound), weight (50-95 pounds), height (22-24 in typical average), life expectancy (10-14 years), 1979 State Dog designation, working maturity by ~10 months vs. full maturity at 2 years, swimming prowess, unsuitability for cities/apartments, weekly grooming, nail/ear/dental upkeep, overweight prevention, and health notes covering hip dysplasia, deafness, and eye problems.",
+    publisher: "American Kennel Club"
+  },
+  "pmc-langevin-2018-merle-silv-catahoula": {
+    id: "pmc-langevin-2018-merle-silv-catahoula",
+    name: "Merle phenotypes in dogs – SILV SINE insertions from Mc to Mh (PLOS ONE 2018)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6147463/",
+    type: "scientific",
+    publishedOn: "2018-09-20",
+    accessedOn: "2026-12-11",
+    note: "Peer-reviewed PLOS ONE study led by Louisiana Catahoula breeders and veterinary molecular geneticists Langevin, Synkova, Jancuskova, and Pekova (PLoS One. 2018 Sep 20;13(9):e0198536, PMID 30235206, PMC6147463) analyzing 181 merle dogs (heavily informed by Louisiana Catahoula breeding cohorts) and identifying six distinct SILV/PMEL SINE insertion length alleles (Mc, Mc+, Ma, Ma+, M, Mh), 16.6% mosaicism (30/181), cryptic/atypical merle alleles carried by solid-appearing Catahoulas, and stratified risk of congenital deafness and ocular malformations (microphthalmia, iris hypoplasia, cataract, retinal detachment) in M/M and Mh-bearing genotypes—advocating precise SINE-length merle allele DNA testing prior to breeding.",
+    publisher: "PLOS ONE / National Library of Medicine (PMC)"
+  },
+  "pmc-strain-2015-genetics-deafness": {
+    id: "pmc-strain-2015-genetics-deafness",
+    name: "The Genetics of Deafness in Domestic Animals (Frontiers in Veterinary Science 2015)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4672198/",
+    type: "scientific",
+    publishedOn: "2015-09-08",
+    accessedOn: "2026-12-11",
+    note: "Peer-reviewed Louisiana State University veterinary neurology review by George M. Strain (Front Vet Sci. 2015 Sep 8;2:29, PMID 26664958, PMC4672198) detailing pigment-associated cochleo-saccular congenital sensorineural deafness linked to PMEL (merle) and MITF (white spotting) loci across at-risk breeds including the Catahoula Leopard Dog.",
+    publisher: "Frontiers in Veterinary Science / National Library of Medicine (PMC)"
+  },
+  "pubmed-strain-2004-deafness-prevalence": {
+    id: "pubmed-strain-2004-deafness-prevalence",
+    name: "Deafness prevalence and pigmentation and gender associations in dog breeds at risk (The Veterinary Journal 2004)",
+    url: "https://pubmed.ncbi.nlm.nih.gov/14623147/",
+    type: "scientific",
+    publishedOn: "2004-01-01",
+    accessedOn: "2026-12-11",
+    note: "Peer-reviewed Louisiana State University BAER testing study by George M. Strain (Vet J. 2004 Jan;167(1):23-32, PMID 14623147) evaluating brainstem auditory evoked response (BAER) hearing function across pigment-associated at-risk breeds including the Catahoula Leopard Dog, establishing BAER testing as the definitive diagnostic standard for unilateral and bilateral congenital sensorineural deafness.",
+    publisher: "The Veterinary Journal / PubMed"
+  },
+  "wikimedia-catahoulamerle1-canarian": {
+    id: "wikimedia-catahoulamerle1-canarian",
+    name: "Wikimedia Commons - File:Catahoulamerle1.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Catahoulamerle1.jpg",
+    type: "other",
+    publishedOn: "2024-05-01",
+    accessedOn: "2026-12-11",
+    note: "High-resolution photograph (2407 x 2243 px) of an adult blue-leopard (blue merle and tan) Catahoula Leopard Dog by Canarian (captured and uploaded 2024-05-01). Licensed under CC BY 4.0 International on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-catahoulanleopardikoira-canarian": {
+    id: "wikimedia-catahoulanleopardikoira-canarian",
+    name: "Wikimedia Commons - File:Catahoulanleopardikoira.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Catahoulanleopardikoira.jpg",
+    type: "other",
+    publishedOn: "2024-10-04",
+    accessedOn: "2026-12-11",
+    note: "High-resolution photograph (2332 x 1998 px) of an adult slate-merle Catahoula Leopard Dog by Canarian (captured and uploaded 2024-10-04). Licensed under CC BY 4.0 International on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-catahoulared-white1-canarian": {
+    id: "wikimedia-catahoulared-white1-canarian",
+    name: "Wikimedia Commons - File:Catahoulared&white1.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Catahoulared%26white1.jpg",
+    type: "other",
+    publishedOn: "2024-05-01",
+    accessedOn: "2026-12-11",
+    note: "High-resolution photograph (2714 x 2322 px) of an adult red-leopard and white Catahoula Leopard Dog by Canarian (captured and uploaded 2024-05-01). Licensed under CC BY 4.0 International on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "fci-dogue-de-bordeaux-official-standard": {
+    id: "fci-dogue-de-bordeaux-official-standard",
+    name: "FCI - Dogue de Bordeaux Official Breed Standard No. 116",
+    url: "https://www.fci.be/Nomenclature/Standards/116g02-en.pdf",
+    type: "official_breed_standard",
+    publishedOn: "2009-01-23",
+    accessedOn: "2026-12-11",
+    note: "Official English FCI Standard No. 116 (valid official standard dated 2008-11-04, published 2009-01-23; translated by Tim Taylor and Raymond Triquet, revised by Jennifer Mulholland; official authentic language FR). Covers French Aquitaine origin (14th-century Gaston Phébus Livre de Chasse Alan vautre, 1863 Paris Jardin d'Acclimatation first show, 1896 Mégnin, 1910 Kunstler, 1971/1993/2007 Triquet & SADB standards, WWII near-extinction and 1960s revival), Group 2 Section 2.1 Molossoid breeds without working trial, concave-lined brachycephalic molossoid outline (body length:height 11:10; chest depth > half height; chest perimeter 25-35 cm > height; muzzle 1/4 to 1/3 head length; male skull perimeter ~ height), mandatory undershot jaw (non-undershot mouth, constantly visible canines/tongue, twisted jaw, blue/bulging eyes, kinked/screw/atrophied tail, brindle, solid chocolate, or white on head/body all disqualifying; bulldoggy hypertype and rasping/laboured breathing severe faults), self-coloured fawn (mahogany to isabella) with black mask, brown mask, or no mask, height (males 60-68 cm, females 58-66 cm; -1/+2 cm tolerance), and minimum weight (males >=50 kg, females >=45 kg; no upper cap).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "fci-dogue-de-bordeaux-nomenclature": {
+    id: "fci-dogue-de-bordeaux-nomenclature",
+    name: "FCI - Dogue de Bordeaux Breed Nomenclature (No. 116)",
+    url: "https://www.fci.be/en/nomenclature/DOGUE-DE-BORDEAUX-116.html",
+    type: "official_breed_standard",
+    publishedOn: "2009-01-23",
+    accessedOn: "2026-12-11",
+    note: "Official FCI breed nomenclature record confirming France as country of origin, Group 2 Section 2 (Subsection Mastiff type) classification without working trial, definitive acceptance date (1954-01-01), official authentic French language, valid official standard date (2008-11-04), publication date (2009-01-23), and official multilingual names (Dogue de Bordeaux, Bordeauxdogge, Dogo de Burdeos).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "scc-dogue-de-bordeaux-profile": {
+    id: "scc-dogue-de-bordeaux-profile",
+    name: "Société Centrale Canine (SCC) - Dogue de Bordeaux Fiche de Race",
+    url: "https://www.centrale-canine.fr/le-chien-de-race/dogue-de-bordeaux",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-11",
+    note: "Official French Kennel Club (SCC) breed profile confirming Aquitaine origin (Bordeaux, Toulouse, and Paris historical types; 1863 Paris first show; post-WWII revival led by Maurice Van Cappel and Prof. Raymond Triquet / SADB), height (males 60-68 cm, females 58-66 cm), minimum weight (males >=50 kg, females >=45 kg), prolonged 18-20 month skeletal growth requiring balanced commercial diet to help reduce hip dysplasia, calm patient affectionate family nature, strong dislike of solitude, and regular ear/dental checks.",
+    publisher: "Société Centrale Canine"
+  },
+  "rkc-dogue-de-bordeaux-breed-standard": {
+    id: "rkc-dogue-de-bordeaux-breed-standard",
+    name: "The Royal Kennel Club - Dogue de Bordeaux Breed Standard",
+    url: "https://www.royalkennelclub.com/breed-standards/working/dogue-de-bordeaux/",
+    type: "official_breed_standard",
+    publishedOn: "2025-04-01",
+    accessedOn: "2026-12-11",
+    note: "Official Royal Kennel Club breed standard (Working Group, updated April 1, 2025) confirming 11:10 body proportion, undershot bite with hidden teeth when closed, fine short soft coat without excessive wrinkles, fawn shades from mahogany to isabella with black, brown, or no mask, first-stated metric height (dogs 60-68 cm, bitches 58-66 cm), and minimum weight (dogs at least 50 kg, bitches at least 45 kg).",
+    publisher: "The Royal Kennel Club"
+  },
+  "rkc-dogue-de-bordeaux-breed-profile": {
+    id: "rkc-dogue-de-bordeaux-breed-profile",
+    name: "The Royal Kennel Club - Dogue de Bordeaux Breeds A to Z",
+    url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/dogue-de-bordeaux/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-11",
+    note: "Official Royal Kennel Club Breeds A to Z profile confirming 14th-century French vineyard/farm guarding, 1780s French Revolution losses, 1897 first UK record, 2016 UK Championship status, large house and large garden suitability, up to 1 hour daily exercise, weekly grooming, Sheds Yes, Colour Watch Category 0, Breed Watch Category 3 (conformational vigilance), and Good Practice pre-breeding schemes (BVA/KC Elbow Dysplasia Scheme, BVA/KC/ISDS Eye Scheme, and BVA/KC Hip Dysplasia Scheme).",
+    publisher: "The Royal Kennel Club"
+  },
+  "akc-dogue-de-bordeaux-breed-profile": {
+    id: "akc-dogue-de-bordeaux-breed-profile",
+    name: "American Kennel Club - Dogue de Bordeaux Dog Breed Information",
+    url: "https://www.akc.org/dog-breeds/dogue-de-bordeaux/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-11",
+    note: "Official AKC breed profile (Working Group, recognized 2008; FSS since 1996) documenting pronunciation ('Dog de Bor-doe'), life expectancy (5-8 years), proportionate massive head, loyal/courageous/affectionate yet sensitive/stubborn temperament requiring firm gentle early training, heavy drooling and daily/weekly facial-fold cleaning, low-impact puppy exercise until >=18 months (avoiding stairs/jumping; swimming ideal), overweight prevention, GDV/bloat alert, and national club recommended tests (Hip, Elbow, Cardiac, Shoulder).",
+    publisher: "American Kennel Club"
+  },
+  "ddbsa-health-statement-2017": {
+    id: "ddbsa-health-statement-2017",
+    name: "Dogue de Bordeaux Society of America (DDBSA) - Official Health Statement (2017)",
+    url: "http://cdn.akc.org/Marketplace/Health-Statement/Dogue-de-Bordeaux.pdf",
+    type: "breed_club",
+    publishedOn: "2017-09-25",
+    accessedOn: "2026-12-11",
+    note: "Official AKC parent breed club (DDBSA) health statement approved September 25, 2017 detailing CHIC required pre-breeding screens (OFA or PennHIP Hip Dysplasia, OFA Elbow Dysplasia, OFA Shoulder Dysplasia/OCD, and board-certified veterinary cardiologist echocardiogram) plus highly recommended optional screens (OFA Patellar Luxation, annual OFA Autoimmune Thyroiditis, and ACVO Ophthalmologist Eye Exam), noting cancer, congenital heart disease, epilepsy, and immune-system issues.",
+    publisher: "Dogue de Bordeaux Society of America, Inc."
+  },
+  "skk-dogue-de-bordeaux-profile": {
+    id: "skk-dogue-de-bordeaux-profile",
+    name: "Svenska Kennelklubben (SKK) - Dogue de bordeaux Rasprofil",
+    url: "https://www.skk.se/hundraser/dogue-de-bordeaux/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-11",
+    note: "Official Swedish Kennel Club (SKK) breed profile confirming height (60-68 cm males, 58-66 cm females), minimum weight (50 kg / 45 kg; explicitly notes no maximum weight), rapid first-year growth requiring careful diet/exercise, fine scenting nose suited to search games, and key health/BSI oversight—including overweight tendency, heavy facial folds affecting eyes, hip and elbow dysplasia, loose eyelids, and SKK's official RFG-S respiratory function health program for Brachycephalic Obstructive Airway Syndrome (BOAS).",
+    publisher: "Svenska Kennelklubben"
+  },
+  "pubmed-hollmer-2008-ddb-aortic-stenosis": {
+    id: "pubmed-hollmer-2008-ddb-aortic-stenosis",
+    name: "Aortic stenosis in the Dogue de Bordeaux (Journal of Small Animal Practice 2008)",
+    url: "https://pubmed.ncbi.nlm.nih.gov/18684150/",
+    type: "scientific",
+    publishedOn: "2008-08-05",
+    accessedOn: "2026-12-11",
+    note: "Peer-reviewed University of Copenhagen prospective cardiology study by Höllmer, Willesen, Jensen, and Koch (J Small Anim Pract. 2008 Sep;49(9):432-437, Epub 2008-08-05, PMID 18684150) evaluating 53 Dogues de Bordeaux via auscultation and full echocardiography—detecting left-basilar ejection murmurs in 38/53 (72%) and aortic stenosis (peak velocity >2.5 m/s) in 9/53 (17%), associated with a smaller aortic annulus and decreased aortoseptal angle.",
+    publisher: "Journal of Small Animal Practice / PubMed"
+  },
+  "pubmed-plassais-2015-ddb-krt16-hyperkeratosis": {
+    id: "pubmed-plassais-2015-ddb-krt16-hyperkeratosis",
+    name: "A spontaneous KRT16 mutation in a dog breed: a model for human focal non-epidermolytic palmoplantar keratoderma (J Invest Dermatol 2015)",
+    url: "https://pubmed.ncbi.nlm.nih.gov/25521457/",
+    type: "scientific",
+    publishedOn: "2014-12-18",
+    accessedOn: "2026-12-11",
+    note: "Peer-reviewed CNRS / Université Rennes 1 / Antagene French genetics study by Plassais, Guaguère, Lagoutte, Thomas, André et al. (J Invest Dermatol. 2015 Apr;135(4):1187-1190, Epub 2014-12-18, PMID 25521457) identifying the autosomal-recessive spontaneous frameshift mutation in the KRT16 gene causing debilitating Hereditary Footpad Hyperkeratosis (HFH / focal non-epidermolytic palmoplantar keratoderma) in Dogues de Bordeaux—enabling preventive DNA screening.",
+    publisher: "Journal of Investigative Dermatology / PubMed"
+  },
+  "wikimedia-ddb-standing-original-stbrecht": {
+    id: "wikimedia-ddb-standing-original-stbrecht",
+    name: "Wikimedia Commons - File:Dogue de Bordeaux standing original.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Dogue_de_Bordeaux_standing_original.jpg",
+    type: "other",
+    publishedOn: "2005-11-27",
+    accessedOn: "2026-12-11",
+    note: "High-resolution photograph (1600 x 1200 px) of an adult male Dogue de Bordeaux standing outdoors by StBrecht (EXIF capture date 2005-10-11, originally uploaded 2005-11-27, transferred to Commons 2007-05-25). Released into the public domain by the copyright holder.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-bordeaux1-canarian": {
+    id: "wikimedia-bordeaux1-canarian",
+    name: "Wikimedia Commons - File:Bordeaux1.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Bordeaux1.jpg",
+    type: "other",
+    publishedOn: "2019-01-31",
+    accessedOn: "2026-12-11",
+    note: "High-resolution photograph (2013 x 1596 px) of an adult female Dogue de Bordeaux by Canarian (EXIF capture date 2018-12-16 on Sony DSLR-A350, uploaded 2019-01-31). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-black-masked-ddb-pixabay": {
+    id: "wikimedia-black-masked-ddb-pixabay",
+    name: "Wikimedia Commons - File:Black masked Dogue de Bordeaux.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Black_masked_Dogue_de_Bordeaux.jpg",
+    type: "other",
+    publishedOn: "2018-10-26",
+    accessedOn: "2026-12-11",
+    note: "High-resolution photograph (3424 x 3238 px) of a black-masked Dogue de Bordeaux originally published on Pixabay under CC0 1.0 Universal (EXIF capture date 2015-05-30 on Canon EOS 600D, uploaded to Commons 2018-10-26, Pixabay CC0 verified by reviewer Leoboudv on 2019-02-19).",
     publisher: "Wikimedia Commons"
   },
 });

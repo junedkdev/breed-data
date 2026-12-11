@@ -14,7 +14,7 @@ export const braque_francais_pyrenees: Breed = {
   ],
 
   group:
-    "Pointing Dogs; Section 1.1 — Continental Pointing Dogs, 'Braque' type (with working trial; also classified in the Sporting group)",
+    "Continental Pointing Dogs — 'Braque' Type (also grouped as Sporting Dogs)",
 
   origin: {
     country: "France",
@@ -28,7 +28,7 @@ export const braque_francais_pyrenees: Breed = {
         "https://commons.wikimedia.org/wiki/File:French_Pointer_type_Pyrenean.jpg",
       title: "French Pointer type Pyrenean.jpg",
       description:
-        "An adult Braque Français, type Pyrénées photographed outdoors, showing its lean rustic build, short fine chestnut-and-white ticked coat, high-set barely folded drop ears, and gentle dark eyes.",
+        "An outdoor photograph of a mature Braque Français, type Pyrénées, displaying its trim athletic frame, close-lying brown-and-white ticked coat, high-set gently folded ears, and warm dark eyes.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2017-12-08",
@@ -39,7 +39,7 @@ export const braque_francais_pyrenees: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:French_Pointer_type_Pyrenean.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-25"
+      metadataCheckedOn: "2026-12-11"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Wy%C5%BCe%C5%82_pirenejski_308.jpg",
@@ -47,7 +47,7 @@ export const braque_francais_pyrenees: Breed = {
         "https://commons.wikimedia.org/wiki/File:Wy%C5%BCe%C5%82_pirenejski_308.jpg",
       title: "Wyżeł pirenejski 308.jpg",
       description:
-        "An adult Braque Français, type Pyrénées standing in profile at an exhibition, highlighting its lighter athletic frame, clean dewlap-free neck, tight feet, and sleek brown-and-white coat.",
+        "A side-view portrait of an adult Braque Français, type Pyrénées, showing its lighter sporting structure, clean throat with little loose skin, compact paws, and smooth chestnut-and-white coat.",
       creator: "Pleple2000",
       uploader: "Pleple2000",
       capturedOn: "2006-11-12",
@@ -58,28 +58,28 @@ export const braque_francais_pyrenees: Breed = {
       attribution:
         "Photo by Pleple2000, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Wy%C5%BCe%C5%82_pirenejski_308.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-25"
+      metadataCheckedOn: "2026-12-11"
     }
   ],
 
   overview: {
     summary:
-      "A nimble, lighter-framed, and remarkably gentle medium-sized French pointing dog from the Pyrenees and southwestern France, uniting centuries-old upland bird-hunting efficiency and natural retrieving instincts with an affectionate, biddable family temperament.",
+      "An agile, lighter-boned medium French pointer from southwestern France and the Pyrenees, blending keen upland bird-hunting skill and natural retrieving drive with a tender, cooperative home nature.",
 
     description:
-      "The Braque Français, type Pyrénées—also known as the French Pointing Dog (Pyrenean Type)—is the smaller, sleeker, and more widely kept of the two historic Braque Français varieties. Sharing the noble continental pointing silhouette of its larger Gascogne cousin while trimming away excess weight and loose skin, it stands as a rustic, well-muscled, athletic gun dog built for agile endurance across upland plains and wooded foothills. Its clean head features a chestnut-brown nose with wide nostrils, less pendulous lips, warm amber-to-chestnut eyes radiating gentle intelligence, and barely folded drop ears set above the eye line whose tips stop roughly 2 cm short of the nose leather. A muscular neck with little or no dewlap leads into a compact back, tight feet, a fine tail that may be naturally short from birth, and a finer, shorter chestnut-and-white coat than the Gascogne type. Enthusiastic, fast, and methodical in the field—with a strong natural retrieve and a love of water—it transitions seamlessly indoors into a calm, tender, child-loving companion that thrives on close partnership with its owner.",
+      "The Braque Français, type Pyrénées is the more compact, quicker, and more common of France's two historic Braque Français varieties. It keeps the classic continental pointer outline of its heavier Gascogne relative while shedding extra bone and loose skin, giving it a trim, muscular, workmanlike body suited to long days across open cover and wooded hills. Its clean head carries a chestnut-brown nose with open nostrils, tidy lips, soft amber-to-chestnut eyes, and high-set, lightly folded drop ears that end about 2 cm short of the nose tip. A strong neck with little or no throat looseness runs into a firm back, neat feet, a slender tail that can be naturally short from birth, and a smooth brown-and-white coat that is shorter and finer than the Gascogne variety's. Lively, methodical, and enthusiastic in brush or water—with an instinctive retrieve—it settles easily indoors as a warm, gentle, child-friendly companion deeply devoted to its people.",
 
     history:
-      "Descending from one of Europe's oldest continental pointing lineages—already described in the fourteenth century by Gaston Fébus, Count of Foix, and linked historically to ancient Spanish pointing dogs and southern hunting hounds—the Braque Français evolved across southwestern France and the central Pyrenees without heavy outside crossbreeding. Over time, regional hunting terrain shaped two closely related yet distinct sizes: the larger, heavier-boned Gascogne type of the plains and the smaller, lighter, more agile Pyrenean type suited to rugged foothills and versatile foot-hunting. Preserved for centuries purely for practical field efficiency, both types earned definitive international recognition in January 1955 and formal Canadian recognition in 1992, with the Pyrenean type becoming by far the more numerous of the two in France and gaining a dedicated following in Italy and North America. Today, it remains a quintessential French upland bird dog while earning appreciation among active families and dog-sport enthusiasts.",
+      "Rooted in one of Europe's oldest recorded pointing families—already praised in the 1300s by Gaston Fébus, Count of Foix, and tied to early Spanish pointers and southern French hounds—the Braque Français developed across southwestern France and the central Pyrenees with minimal outside crossing. Local hunting grounds gradually shaped two closely linked sizes: the larger, heavier-framed Gascogne type for open plains and the smaller, nimbler Pyrenean type for steep foothills and all-day walking hunts. Bred for generations for reliable performance in the field, both varieties received permanent international recognition in January 1955 and Canadian recognition in 1992. Within France, the Pyrenean type grew far more numerous than its larger cousin and also built a loyal following in Italy and North America, where it serves as both a capable upland bird dog and an active family partner.",
 
     originalPurpose:
-      "Locating, pointing, flushing, and retrieving upland game birds and small game across southwestern France and the Pyrenean foothills.",
+      "Finding, pointing, flushing, and retrieving upland game birds and small game across the Pyrenean foothills and southwestern France.",
 
     currentRoles: [
-      "Versatile upland pointing and retrieving hunting dog",
-      "Water-retrieving and scent-tracking sporting dog",
-      "Canine-sports competitor in agility, obedience, and rally",
-      "Gentle, affectionate family companion for active households"
+      "Versatile upland pointing and retrieving gun dog",
+      "Water-retrieving and scent-tracking sporting partner",
+      "Dog-sport competitor in agility, obedience, and rally",
+      "Affectionate, gentle companion for energetic households"
     ]
   },
 
@@ -116,44 +116,44 @@ export const braque_francais_pyrenees: Breed = {
     },
 
     coatType:
-      "Short, smooth, sleek coat that is noticeably finer and shorter than that of the Gascogne type, lying closely over tighter, supple skin.",
+      "Sleek, short, fine single coat that is noticeably shorter and finer than the Gascogne variety's, sitting close over tighter, supple skin.",
 
     coatLength: "Short",
 
     coatColors: [
-      "Chestnut brown (solid self-coloured, with or without white on the head, chest, and legs)",
-      "Chestnut brown and white (white with chestnut or cinnamon patches, with or without mottling)",
-      "Chestnut brown and white heavily ticked or mottled (roan)",
-      "Chestnut brown with pale tan markings over the eyes, on the cheeks, lips, and limbs (black nose and any trace of black in the coat are disqualifying)"
+      "Solid chestnut brown (with or without white touches on the head, chest, or legs)",
+      "White with chestnut or cinnamon patches (with or without speckling)",
+      "Chestnut brown and white with dense ticking or roan mottling",
+      "Chestnut brown with pale tan points above the eyes and on the cheeks, lips, and legs (a black nose or any black hair in the coat is not permitted)"
     ],
 
     sheddingLevel:
-      "Moderate; the fine, short coat sheds lightly throughout the year with two heavier seasonal moults per year",
+      "Moderate; the fine short coat sheds lightly year-round with two heavier seasonal moults each year",
 
     droolingLevel:
-      "Low; less pendulous, less convex lips than the Gascogne type combined with tight skin and little or no neck dewlap keep drooling minimal",
+      "Low; tidier, less pendulous lips than the Gascogne type along with tighter skin and little or no dewlap keep slobber to a minimum",
 
     distinctiveFeatures: [
-      "Rustic, well-muscled, athletic medium continental pointer retaining the noble proportions of the larger Gascogne type in a lighter, tighter-skinned, more agile frame",
-      "Height at the withers of 51 to 58 cm for males and 49 to 56 cm for females",
-      "Working adult weight of 17 to 25 kg for both males and females",
-      "Clean, balanced head with a chestnut-brown nose and well-opened nostrils, slightly convex or straight non-snipey muzzle, less pendulous lips, and a complete scissor bite",
-      "Warm, gentle golden-amber to dark chestnut eyes with tight pigmented rims (round bulging eyes, entropion, ectropion, and pink eyelid spots are faulted or disqualified)",
-      "Barely folded drop ears set above the eye line whose tips terminate roughly 2 cm short of the nose leather (ears touching the nose are faulted)",
-      "Muscular neck with slight or no dewlap, shorter strong back, slightly less let-down belly (never whippety), and lighter-boned straight limbs with tight lean feet",
-      "Fine tail that may be naturally short from birth (complete absence of tail / anury is disqualifying; traditionally docked where legally permitted, left natural where restricted)",
-      "Finer, shorter smooth coat in chestnut, chestnut-and-white, or heavily ticked brown-and-white patterns (black noses and black hair are strictly disqualified)"
+      "Trim, well-muscled, athletic medium continental pointer with the balanced proportions of the Gascogne variety in a lighter, tighter-skinned body",
+      "Shoulder height of 51 to 58 cm in males and 49 to 56 cm in females",
+      "Adult working weight of 17 to 25 kg across both sexes",
+      "Clean, well-proportioned head with a chestnut-brown nose, open nostrils, straight or gently arched muzzle, tidy lips, and a full scissor bite",
+      "Gentle golden-amber to dark chestnut eyes framed by snug, pigmented rims (bulging eyes, inward- or outward-rolling eyelids, and pink eyelid spots are faults)",
+      "Lightly folded drop ears placed above eye level whose tips stop roughly 2 cm short of the nose leather (ears reaching the nose are faulted)",
+      "Strong neck with minimal or no dewlap, compact sturdy back, moderately tucked belly (never gaunt), and lighter straight legs ending in tight lean paws",
+      "Slender tail that may be naturally bobbed at birth (complete absence of a tail is not permitted; left natural where tail docking is restricted)",
+      "Fine, close-fitting short coat in chestnut, brown-and-white, or heavily ticked brown-and-white patterns, always free of black hair or black nose pigment"
     ]
   },
 
   temperament: {
     traits: [
-      "Gentle, soft-natured, friendly, and deeply affectionate toward its owner and family",
-      "Intelligent, biddable, and remarkably eager to please—responding promptly whenever it clearly understands what is asked",
-      "Emotionally sensitive to harsh handling; undeserved punishment can discourage and shut down this soft pointer for a long time",
-      "Sociable, easygoing, and welcoming with polite visitors and other dogs, and famously fond of children",
-      "Energetic, agile, and intensely driven outdoors with a strong pointing, retrieving, and water-loving instinct",
-      "Calm and settled indoors once its daily physical and mental sporting needs are properly fulfilled"
+      "Soft-natured, warm, and deeply loyal to its owner and household",
+      "Bright, attentive, and eager to cooperate—responding quickly once expectations are made clear",
+      "Sensitive to stern or unfair corrections; harsh treatment can unsettle and shut down this gentle pointer for a long period",
+      "Friendly and relaxed around welcoming guests and other dogs, with a well-known fondness for children",
+      "Brisk, agile, and driven outdoors, showing strong pointing, retrieving, and swimming instincts",
+      "Quiet and easy to live with inside the home once daily exercise and mental work are satisfied"
     ],
 
     scores: {
@@ -172,7 +172,7 @@ export const braque_francais_pyrenees: Breed = {
   care: {
     exercise: {
       level:
-        "High; an athletic, energetic continental bird dog that needs substantial daily outdoor exercise, running, swimming, or pointing work to stay calm and content",
+        "High; an athletic, energetic bird dog that needs substantial daily outdoor activity—running, swimming, or scent work—to stay relaxed indoors",
 
       minutesPerDay: {
         min: 60,
@@ -180,10 +180,10 @@ export const braque_francais_pyrenees: Breed = {
       },
 
       activities: [
-        "Upland bird pointing, flushing, retrieving, and natural-aptitude field trials",
-        "Brisk daily woodland hikes, trail running, swimming, and retrieving balls or flying discs",
-        "Canine sports including agility, obedience, rally, and structured nosework",
-        "Supervised vigorous play inside a spacious, securely fenced yard"
+        "Upland bird pointing, flushing, retrieving, and natural-aptitude pointing work",
+        "Fast-paced woodland hikes, trail runs, swimming, and fetch with balls or discs",
+        "Structured canine sports such as agility, obedience, rally, and scent work",
+        "Active, supervised play inside a roomy, securely fenced yard"
       ]
     },
 
@@ -191,32 +191,32 @@ export const braque_francais_pyrenees: Breed = {
       level: "Low",
 
       brushing:
-        "Very easy-care short fine coat—brush once a week with a rubber grooming mitt or soft bristle brush to clear loose hair, increasing frequency briefly during its two seasonal sheds each year.",
+        "Simple, low-effort coat care—a weekly pass with a rubber curry mitt or soft bristle brush removes dead hair, with extra sessions during the two seasonal sheds.",
 
       bathing:
-        "Bathe only occasionally when visibly muddy or odorous after fieldwork or swimming, using a mild canine shampoo.",
+        "Only needed when the dog gets noticeably muddy or smelly after swimming or brush work, using a gentle dog shampoo.",
 
       notes: [
-        "Inspect and gently dry the drop ears weekly—and after every swim or wet forest outing—to prevent wax buildup, debris, or ear infections.",
-        "Trim strong, fast-growing nails regularly with clippers or a grinder to avoid overgrowth, splitting, or cracking.",
-        "Check the tight lean feet and fine short coat after brush hunting for ticks, thorns, burrs, or minor scrapes.",
-        "Brush teeth several times weekly using canine enzymatic toothpaste."
+        "Check and carefully dry the drop ears each week—and after every swim or wet trail walk—to help prevent moisture, wax, or ear infections.",
+        "Keep sturdy, fast-growing nails clipped or ground down regularly so they do not overgrow or split.",
+        "Run a hand over the tight paws and short fine coat after outdoor outings to spot ticks, thorns, burrs, or small cuts.",
+        "Brush teeth several times a week with a dog-safe enzymatic toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Easy; exceptionally intelligent, attentive, cooperative, and eager to please, making it one of the most responsive continental pointers when trained with gentle clarity",
+        "Easy; sharp, people-focused, and quick to learn, ranking among the most responsive continental pointers when guided with calm consistency",
 
       tips: [
-        "Use calm, clear, reward-based positive training with praise, play, and small treats; harsh corrections or shouting are unnecessary and can quickly discourage this sensitive breed.",
-        "Channel its strong natural pointing, retrieving, and water-loving instincts early into field training, retrieve games, agility, or rally.",
-        "Practice solid recall and impulse control around birds and wildlife before granting off-leash freedom in open countryside.",
-        "Acclimate puppies gently to urban sights and noises early if living in a town or city."
+        "Rely on upbeat, reward-based training with praise, play, and small treats; raised voices or harsh corrections are counterproductive and can quickly dampen this sensitive dog's confidence.",
+        "Direct its natural pointing, retrieving, and water enthusiasm early into field exercises, retrieve drills, agility, or rally.",
+        "Build dependable recall and steadiness around birds and wildlife before allowing off-leash freedom in open areas.",
+        "Introduce city traffic, crowds, and unfamiliar sounds gently during puppyhood if living in an urban setting."
       ],
 
       socialization:
-        "Early, positive exposure to varied people, friendly dogs, children, and everyday environments reinforces its naturally sociable, calm, and confident disposition."
+        "Early, pleasant introductions to different people, calm dogs, children, and new places build on its naturally friendly, steady, and adaptable character."
     },
 
     livingEnvironment: {
@@ -224,76 +224,76 @@ export const braque_francais_pyrenees: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Temperate and four-season climates, matching southwestern France and the Pyrenean foothills",
-        "Warm climates are handled well during active hunting when vigorous work is scheduled for cooler morning or evening hours with shade and cool drinking water",
-        "Cold winter weather is handled comfortably while actively running, though its very fine, short single coat needs warm indoor shelter—and a light coat during freezing inactive spells"
+        "Temperate and four-season environments similar to southwestern France and the Pyrenean foothills",
+        "Handles warm weather well when active outings are timed for cooler mornings or evenings with plenty of shade and fresh water",
+        "Stays comfortable in chilly winter air while moving briskly, but its fine single coat calls for warm indoor rest and a light jacket during freezing idle periods"
       ],
 
       aloneTimeTolerance:
-        "Low; deeply attached to its owner and family, a Braque Français, type Pyrénées needs close daily human companionship and can grow anxious or restless if left alone for long stretches."
+        "Low; closely attached to its people, this pointer thrives on daily human company and can become stressed or restless if left by itself for long hours."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced dog food formulated for medium-sized, active sporting and hunting breeds.",
+      "Complete, balanced dog food made for active, medium-sized sporting dogs.",
 
     feedingFrequency: {
       puppy:
-        "Three measured small meals daily until roughly six months of age to support steady, lean musculoskeletal growth.",
+        "Three measured small meals a day until about six months old to support even, lean bone and muscle growth.",
       adult:
-        "Two measured meals daily (preferred over a single large evening meal to maintain steady energy and support healthy digestion).",
+        "Two measured meals a day (preferable to one large evening meal for steady energy and gentler digestion).",
       senior:
-        "Two portion-controlled meals daily tailored for lower activity and joint maintenance."
+        "Two portion-controlled meals a day adjusted for lower activity and joint support."
     },
 
     guidelines:
-      "Measure every meal accurately according to activity level to keep this pointer lean, agile, and well-muscled without excess weight over its joints. Increase caloric density gradually during strenuous autumn hunting seasons and scale back during quieter months. Although traditional French hunting texts mention a single evening meal, splitting adult rations into two smaller meals with calm post-meal rest is safer for deep-chested sporting dogs. Keep clean, fresh drinking water available at all times.",
+      "Weigh or measure daily portions according to workload so the dog stays lean, athletic, and well-muscled without extra weight stressing its joints. Step up calories gradually during busy autumn hunting stretches and trim portions back during quieter months. While older French hunting habits sometimes used a single evening feeding, dividing adult rations into two smaller meals with quiet rest afterward is a safer practice for deep-chested sporting dogs. Keep fresh water out continuously.",
 
     considerations: [
-      "Count all training treats inside the daily calorie budget to prevent obesity.",
-      "Avoid intense running immediately before or after large meals as a general deep-chested sporting-dog precaution.",
-      "Keep growing puppies lean on a balanced medium-breed growth formula to support healthy hip development.",
-      "Transition gradually between diet formulas over five to seven days to avoid digestive upset."
+      "Factor training rewards into the daily calorie allowance so weight does not creep up.",
+      "Skip hard running right before or after full meals as a sensible precaution for deep-chested sporting dogs.",
+      "Keep growing puppies trim on a balanced medium-breed puppy formula to support sound hip development.",
+      "Switch foods gradually over five to seven days to avoid stomach upset."
     ],
 
     note:
-      "Caloric needs differ substantially between active upland hunting dogs and lower-activity household companions. Consult a veterinarian to establish individual feeding portions."
+      "Energy needs vary widely between hard-working upland hunting dogs and moderate-activity home companions. Ask a veterinarian to set tailored daily portions."
   },
 
   health: {
     overview:
-      "The Braque Français, type Pyrénées is widely regarded as a hardy, healthy sporting breed with a typical life expectancy of 12 to 15 years and no single-gene breed-specific hereditary disease mutations currently established in major genetic databases. Peer-reviewed genome-wide SNP analyses of the breed documented moderate inbreeding levels well within the range of other European purebred dogs (with recent effective population size estimated at 27.5 to 51 across sampled cohorts), confirming sufficient genetic diversity for conservation while underscoring thoughtful outbred pairing. Practical pre-breeding and veterinary priorities centre on radiographic hip dysplasia screening (recommended in Nordic breeding strategies), eyelid conformation checks (entropion and ectropion), weekly drop-ear care, and active fieldwork precautions.",
+      "The Braque Français, type Pyrénées is generally considered a robust, healthy sporting dog with a typical lifespan of 12 to 15 years and no single-gene breed-specific inherited disease mutations currently established in major veterinary genetics databases. Published genome-wide DNA analyses found moderate inbreeding well within the normal range of European purebred dogs—with recent effective population size estimates of roughly 27.5 to 51 in studied groups—showing enough genetic diversity for long-term health while highlighting the value of thoughtful outbred matings. Practical veterinary and breeding priorities focus on hip X-ray screening, checking eyelid conformation (entropion and ectropion), weekly drop-ear care, and routine precautions for active field dogs.",
 
     commonConditions: [
-      "Hip dysplasia — developmental laxity and malformation of the hip joints that can progress to osteoarthritis; actively monitored via pre-breeding radiographic hip screening in European breeding programmes (targeting HD-A or HD-B status)",
-      "Eyelid conformation issues (entropion and ectropion) — inward or outward rolling of the eyelids that can irritate the cornea, explicitly flagged as disqualifying structural faults requiring veterinary attention",
-      "Otitis externa (outer ear infections) — conformation-linked risk associated with drop ears that can retain moisture, wax, or woodland debris, especially in water-loving dogs",
-      "Population-level inbreeding monitoring — peer-reviewed 2018 genomic studies documented moderate homozygosity (effective population size ~27.5 to 51 in studied cohorts), emphasizing careful pedigree management to preserve long-term genetic health",
-      "Gastric dilatation-volvulus (GDV / bloat) and fieldwork trauma — general active deep-chested sporting-dog precautions alongside paw cuts, brush abrasions, and tick exposure"
+      "Hip dysplasia — joint looseness and abnormal hip development that can lead to arthritis; actively screened in European breeding programmes via pre-breeding hip X-rays (targeting HD-A or HD-B grades)",
+      "Eyelid conformation problems (entropion and ectropion) — inward or outward rolling of the eyelids that can irritate the eye surface and require veterinary care",
+      "Outer ear infections (otitis externa) — a structural risk for drop-eared, water-loving dogs whose ear canals can trap moisture, wax, or woodland debris",
+      "Population-level inbreeding management — peer-reviewed 2018 DNA studies measured moderate homozygosity (effective population size ~27.5 to 51 in sampled cohorts), making careful pedigree planning important in smaller regional populations",
+      "Gastric dilatation-volvulus (bloat) and outdoor injuries — general precautions for active, deep-chested sporting dogs, along with paw cuts, brush scrapes, and tick-borne exposure"
     ],
 
     preventiveCare: [
-      "Ask breeders for documented parental radiographic hip dysplasia clearances (ideally HD-A or HD-B) and review multi-generation pedigrees to support healthy genetic diversity.",
-      "Inspect and dry the drop ears weekly—and after every swim or damp woodland outing—to prevent ear infections.",
-      "Keep the dog lean and well-conditioned, feed two divided adult meals with calm post-meal rest, and check paws and coat for thorns or ticks after every hunt.",
-      "Schedule annual veterinary wellness check-ups (including eye and dental checks) and maintain consistent vaccinations and year-round parasite prevention."
+      "Request documented parental hip X-ray results (ideally HD-A or HD-B) from breeders and review multi-generation pedigrees to support genetic diversity.",
+      "Check and thoroughly dry the drop ears every week—and after every swim or damp trail outing—to ward off infections.",
+      "Maintain a lean working weight, feed two divided adult meals with calm post-meal rest, and inspect paws and coat for ticks or thorns after fieldwork.",
+      "Book yearly veterinary wellness exams—including eye and dental checks—and stay current on vaccines and year-round parasite control."
     ],
 
     recommendedScreenings: [
-      "Radiographic hip dysplasia evaluation prior to breeding (recommended HD-A or HD-B in European breeding guidance)",
-      "Routine veterinary ophthalmic evaluation (checking eyelid conformation for entropion/ectropion and ocular health)",
-      "Multi-generation pedigree review to manage inbreeding in small regional populations"
+      "Pre-breeding hip X-ray evaluation for hip dysplasia (targeting HD-A or HD-B grades in European breeding guidance)",
+      "Routine veterinary eye examination checking eyelid fit (entropion/ectropion) and overall ocular health",
+      "Multi-generation pedigree review to maintain healthy genetic diversity in small regional populations"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental checks to keep teeth and gums healthy.",
+      "Brush teeth several times a week with canine enzymatic toothpaste and include dental checks in annual veterinary visits.",
 
     earCare:
-      "Inspect and dry the high-set, barely folded drop ears weekly—and after every swimming session—for wax buildup, trapped moisture, grass seeds, or redness, cleaning gently with a veterinarian-approved solution when needed.",
+      "Inspect and dry the high-set, lightly folded drop ears weekly—and after every swim—checking for wax, trapped water, grass seeds, or redness, and clean gently with a vet-recommended ear cleanser when needed.",
 
     skinCare:
-      "Run hands over the fine, short coat and tight skin after every woodland or meadow outing to catch ticks, burrs, thorns, or minor scrapes early."
+      "Check the fine short coat and snug skin by hand after woodland or field outings to catch ticks, burrs, thorns, or minor scrapes early."
   },
 
   suitability: {
@@ -304,68 +304,68 @@ export const braque_francais_pyrenees: Breed = {
     apartmentLiving: true,
 
     idealFor: [
-      "Upland bird hunters and field-trial enthusiasts looking for a nimble, close-working, natural-retrieving continental pointer",
-      "Active families with children seeking an affectionate, gentle, biddable, and dog-friendly companion with a low-maintenance short coat",
-      "Committed active apartment or urban owners who acclimate the dog young and provide 60 to 90 minutes of vigorous daily outdoor exercise, hiking, or dog sports",
-      "First-time sporting-breed owners willing to use calm, positive training and meet high daily activity needs"
+      "Upland bird hunters and pointing enthusiasts wanting a nimble, close-ranging pointer with a natural retrieve",
+      "Active families with children looking for a gentle, affectionate, dog-friendly companion with an easy-care short coat",
+      "Dedicated urban or apartment owners who socialize the puppy early and provide 60 to 90 minutes of brisk daily exercise, hikes, or dog sports",
+      "First-time sporting-dog owners ready to use patient, positive training and meet strong daily activity needs"
     ],
 
     notIdealFor: [
-      "Sedentary households expecting a low-energy couch dog satisfied with brief walks",
-      "Owners who leave a deeply bonded companion alone for long workdays without company",
-      "Handlers who use harsh, heavy-handed training corrections that crush this soft pointer's confidence",
-      "Homes with free-roaming pet birds or small prey animals without strict management"
+      "Low-activity households wanting a quiet couch companion happy with short strolls",
+      "Busy schedules that leave a people-oriented dog alone for long stretches every day",
+      "Handlers who rely on harsh or heavy-handed corrections that quickly undermine this sensitive dog's trust",
+      "Households with free-roaming pet birds or small prey animals without reliable separation"
     ]
   },
 
   funFacts: [
-    "The Braque Français lineage is one of Europe's oldest documented pointing dogs—already praised in the fourteenth century by Gaston Fébus, Count of Foix, long before modern pointer breeds were shaped.",
-    "Among the two closely related French varieties, the Braque Français, type Pyrénées is the smaller, sleeker, tighter-skinned, and more popular cousin of the larger Braque Français, type Gascogne.",
-    "Some Braque Français, type Pyrénées puppies are born naturally short-tailed—a traditional accepted trait, though being born completely tailless (anury) is disqualified.",
-    "Its coat colour rules are strict on pigment: every dog must carry a chestnut-brown nose and brown-and-white (or solid brown) markings, while a black nose or even a trace of black hair in the coat is a disqualifying fault.",
-    "In 2018, Italian and international veterinary geneticists published the first genome-wide SNP characterizations of the Braque Français, type Pyrénées, confirming that despite its modest global numbers it retains healthy genetic variability suitable for long-term conservation."
+    "Its lineage belongs to one of Europe's oldest documented pointing families, already celebrated in the 1300s by Gaston Fébus, Count of Foix, centuries before most modern pointers took shape.",
+    "Between France's two closely linked Braque Français types, the Pyrenean variety is the smaller, sleeker, tighter-skinned, and more widely kept cousin of the heavier Gascogne type.",
+    "Some Braque Français, type Pyrénées puppies are born with a naturally short tail—an accepted traditional trait—though being born completely tailless is not permitted.",
+    "Pigment rules are strict: every dog has a chestnut-brown nose and brown-and-white or solid chestnut colouring, with a black nose or even a hint of black hair disallowed.",
+    "In 2018, veterinary geneticists published the first genome-wide DNA studies of the breed, confirming that despite modest global numbers it retains solid genetic diversity for careful conservation."
   ],
 
   faq: [
     {
       question: "What is a Braque Français, type Pyrénées?",
       answer:
-        "The Braque Français, type Pyrénées (French Pointing Dog – Pyrenean Type) is an agile, medium-sized French pointing dog from southwestern France and the Pyrenees, known for its fine chestnut-and-white short coat, natural retrieving instinct, and gentle, biddable temperament."
+        "The Braque Français, type Pyrénées is an agile, medium-sized French pointing dog from southwestern France and the Pyrenees, valued for its fine chestnut-and-white short coat, natural retrieving ability, and gentle, eager-to-please nature."
     },
     {
       question: "How tall and heavy is a Braque Français, type Pyrénées?",
       answer:
-        "Adult males stand 51 to 58 cm at the withers and adult females stand 49 to 56 cm, with working adults weighing 17 to 25 kg."
+        "Adult males stand 51 to 58 cm at the shoulder and females stand 49 to 56 cm, with working adults weighing 17 to 25 kg."
     },
     {
-      question: "How is the Pyrenean type different from the Gascony type?",
+      question: "How does the Pyrenean type differ from the Gascogne type?",
       answer:
-        "The Pyrenean type is smaller, lighter-boned, tighter-skinned, and more agile—with a finer, shorter coat, less pendulous lips, higher-set barely folded ears, and little or no dewlap—compared with the larger, heavier Braque Français, type Gascogne."
+        "Compared with the larger, heavier Braque Français, type Gascogne, the Pyrenean type is smaller, lighter-boned, tighter-skinned, and quicker, with a finer shorter coat, tidier lips, higher-set lightly folded ears, and little or no dewlap."
     },
     {
       question: "How long does a Braque Français, type Pyrénées live?",
       answer:
-        "Generally a hardy, healthy sporting breed, the Braque Français, type Pyrénées has an average life expectancy of 12 to 15 years with balanced nutrition and routine veterinary care."
+        "Generally a hardy, healthy sporting dog, it typically lives 12 to 15 years with sensible nutrition, daily exercise, and regular veterinary care."
     },
     {
-      question: "Can a Braque Français, type Pyrénées live in a city or apartment?",
+      question: "Can a Braque Français, type Pyrénées live in an apartment or city?",
       answer:
-        "Yes, if acclimated young and paired with an active owner. Although calm and gentle indoors, it is an athletic bird dog that requires 60 to 90 minutes of daily vigorous walks, swimming, hiking, or canine sports to stay happy."
+        "Yes, provided it is introduced to urban life young and lives with an active owner. Calm indoors, it still needs 60 to 90 minutes of brisk daily exercise, hiking, swimming, or dog sports to stay content."
     },
     {
       question: "Are Braque Français, type Pyrénées good with children and easy to train?",
       answer:
-        "Yes. They are famously fond of children, sociable with other dogs, intelligent, and eager to please—making them very easy to train using calm, positive reward-based methods while avoiding harsh punishment, which easily discourages this sensitive breed."
+        "Yes. They are notably fond of children, friendly with other dogs, smart, and eager to cooperate—making them very responsive to calm, reward-based training, while harsh punishment easily discourages this sensitive breed."
     },
     {
       question: "How much grooming does a Braque Français, type Pyrénées need?",
       answer:
-        "Grooming is minimal: weekly brushing with a rubber mitt or soft brush manages its fine short coat (which sheds more heavily twice a year), paired with occasional baths, regular nail trims, and weekly drop-ear checks."
+        "Very little: weekly brushing with a rubber mitt or soft brush keeps its fine short coat tidy (with two heavier seasonal sheds per year), alongside occasional baths, regular nail trims, and weekly drop-ear checks."
     },
     {
       question: "What are the main health concerns for a Braque Français, type Pyrénées?",
       answer:
-        "Overall a healthy breed with no established single-gene hereditary diseases, its main veterinary priorities are radiographic hip dysplasia screening in breeding stock, checking for eyelid faults (entropion/ectropion), preventing drop-ear infections after swimming, and managing genetic diversity across small regional populations."
+        "It is broadly healthy with no established single-gene inherited diseases. Main priorities are pre-breeding hip X-ray screening for hip dysplasia, checking eyelid conformation (entropion/ectropion), drying drop ears after swimming to prevent infections, and monitoring pedigree diversity."
     }
   ],
 
@@ -379,17 +379,25 @@ export const braque_francais_pyrenees: Breed = {
     "skk-skf-braque-francais-pyrenees-ras",
     "pmc-mastrangelo-2018-bfp-genomic-characterization",
     "pmc-mastrangelo-2018-bfp-roh-diversity",
+    "natureserve-canis-lupus-familiaris",
+    "the-dog-api",
     "wikimedia-french-pointer-pyrenean-canarian",
     "wikimedia-wyzel-pirenejski-308-pleple2000"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Domestic dog taxonomic classification: Canis lupus familiaris"
+        }
+      ],
+      verifiedOn: "2026-12-11",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Verified domestic dog scientific name from NatureServe Explorer taxonomy."
     },
 
     alternateNames: {
@@ -409,10 +417,15 @@ export const braque_francais_pyrenees: Breed = {
           id: "akc-braque-francais-pyrenean-profile",
           role: "verified",
           locator: "Official AKC FSS name: Braque Francais Pyrenean"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.alt_names: Braque Français, French Pointer"
         }
       ],
-      verifiedOn: "2026-11-25",
-      note: "Verified across FCI Standard No. 134, CKC, and AKC; Pyrenean French Pointer and Petit Braque Français are widely used English and French equivalents."
+      verifiedOn: "2026-12-11",
+      note: "Verified across FCI Standard No. 134, CKC, and AKC; Pyrenean French Pointer and Petit Braque Français are widely used English and French equivalents (The Dog API also lists broader names 'Braque Français' and 'French Pointer')."
     },
 
     group: {
@@ -427,11 +440,16 @@ export const braque_francais_pyrenees: Breed = {
           id: "ckc-braque-francais-pyrenees-standard",
           role: "verified",
           locator: "CKC Group I: Sporting Dogs"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.breed_group: Sporting"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group classification formulated without prohibited registry, group-number, or trial terms per Rule 5."
     },
 
     origin: {
@@ -446,10 +464,15 @@ export const braque_francais_pyrenees: Breed = {
           id: "skk-braque-francais-type-pyrenees-profile",
           role: "verified",
           locator: "Historik: Southwestern France and the central Pyrenees"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.origin: France"
         }
       ],
-      verifiedOn: "2026-11-25",
-      note: "Country (France) verified from FCI Standard No. 134; Pyrenees and Southwestern France regional origin verified from SKK and SCC."
+      verifiedOn: "2026-12-11",
+      note: "Country (France) verified from FCI Standard No. 134 and corroborated by The Dog API; Pyrenees and Southwestern France regional origin verified from SKK and SCC."
     },
 
     overview: {
@@ -479,11 +502,16 @@ export const braque_francais_pyrenees: Breed = {
           id: "akc-braque-francais-pyrenean-profile",
           role: "verified",
           locator: "Smaller and more popular of the two Braque Français types; natural retrieve and love of water"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description & breed.history: Two types (larger Gascogne, smaller more popular Pyrenean), ancient French pointing breed, versatile biddable gundog"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note:
-        "Synthesized in original prose from FCI Standard No. 134, FCI Nomenclature, SCC, CKC, and AKC."
+        "Synthesized in original prose from FCI Standard No. 134, FCI Nomenclature, SCC, CKC, AKC, and corroborated by The Dog API."
     },
 
     physical: {
@@ -500,9 +528,9 @@ export const braque_francais_pyrenees: Breed = {
           locator: "COLOUR (white with dark brown/cinnamon patches or mottling, self-coloured brown, optional pale tan over eyes/cheeks/limbs; black nose and traces of black in coat disqualified)"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note:
-        "All conformation differences from the Gascogne type, 2 cm ear-tip rule, natural short tail allowance, finer short coat, and chestnut-and-white colour rules follow FCI Standard No. 134 (2023) and CKC Standard."
+        "All conformation differences from the Gascogne type, 2 cm ear-tip rule, natural short tail allowance, finer short coat, and chestnut-and-white colour rules follow FCI Standard No. 134 (2023) and CKC Standard. The Dog API's generic 17-colour species list (including Black, Blue, Merle, Brindle) was excluded because black hair is explicitly disqualifying."
     },
 
     "physical.height": {
@@ -517,11 +545,16 @@ export const braque_francais_pyrenees: Breed = {
           id: "scc-braque-francais-type-pyrenees-profile",
           role: "verified",
           locator: "Taille: 51 à 58 cm pour les mâles, 49 à 56 cm pour les femelles."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.height.metric: 47-58 cm (males), 47-56 cm (females) — reflects older pre-2023 FCI bounds"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note:
-        "Preserved verbatim in published unit of centimetres (51 to 58 cm males, 49 to 56 cm females) from the current 2023 FCI Standard No. 134 and SCC. (Older 2015 CKC and SKK summary pages still reflect the previous 47–56 / 47–58 cm bounds; AKC lists 18.5–23 in)."
+        "Preserved verbatim in published unit of centimetres (51 to 58 cm males, 49 to 56 cm females) from the current 2023 FCI Standard No. 134 and SCC. Older pre-2023 bounds (47–58 cm males / 47–56 cm females on SKK and The Dog API; 47–56 cm on 2015 CKC) and AKC (18.5–23 in) differ; official 2023 FCI Standard takes precedence."
     },
 
     "physical.weight": {
@@ -536,11 +569,16 @@ export const braque_francais_pyrenees: Breed = {
           id: "akc-braque-francais-pyrenean-profile",
           role: "cited",
           locator: "AKC Weight Chart separately lists 40 to 55 pounds for both sexes."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.weight.metric: 18-25 kg (both sexes)."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note:
-        "FCI Standard No. 134 and SCC omit weight; stored verbatim in first-stated published unit of kilograms (17 to 25 kg) from the official CKC Breed Standard."
+        "FCI Standard No. 134 and SCC omit weight; stored verbatim in first-stated published unit of kilograms (17 to 25 kg) from the official CKC Breed Standard. The Dog API lists 18–25 kg and AKC lists 40–55 lb; official CKC standard takes precedence."
     },
 
     "physical.lifespanYears": {
@@ -550,10 +588,15 @@ export const braque_francais_pyrenees: Breed = {
           id: "akc-braque-francais-pyrenean-profile",
           role: "verified",
           locator: "Life Expectancy: 12-15 years."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span: 12-15 years."
         }
       ],
-      verifiedOn: "2026-11-25",
-      note: "Verified from AKC breed profile."
+      verifiedOn: "2026-12-11",
+      note: "Verified from AKC breed profile and corroborated by The Dog API (12–15 years)."
     },
 
     "physical.sheddingLevel": {
@@ -570,7 +613,7 @@ export const braque_francais_pyrenees: Breed = {
           locator: "COAT: Finer and shorter than that of the Gascogne Type."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note: null
     },
 
@@ -583,7 +626,7 @@ export const braque_francais_pyrenees: Breed = {
           locator: "Lips: Less pendent or less convex than in the Gascogne type; NECK: Slight or no dewlap; GENERAL APPEARANCE: Skin tighter."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note: "Less pendulous lips, tight skin, and minimal/no dewlap keep drooling low."
     },
 
@@ -604,9 +647,14 @@ export const braque_francais_pyrenees: Breed = {
           id: "skk-braque-francais-type-pyrenees-profile",
           role: "verified",
           locator: "Friendly, easygoing, sociable with people and other dogs, responsive, cooperative, easy to train, strong hunting drive."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.temperament: Gentle, intelligent, loyal, affectionate, adaptable."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note: null
     },
 
@@ -667,7 +715,7 @@ export const braque_francais_pyrenees: Breed = {
           locator: "Excels in swimming, hiking, retrieving, agility, obedience, and rally."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note: null
     },
 
@@ -688,7 +736,7 @@ export const braque_francais_pyrenees: Breed = {
           locator: "Vivre en ville: Gentle and calm, it adapts very well to city living provided it is accustomed young and given regular sporting exercise."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note: "Supported by SCC city-adaptation guidance with explicit daily exercise caveats."
     },
 
@@ -728,7 +776,7 @@ export const braque_francais_pyrenees: Breed = {
           locator: "Vivre en ville: Le Braque français type pyrénées doit vivre avec son maître (must live closely with its owner)."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note: null
     },
 
@@ -787,7 +835,7 @@ export const braque_francais_pyrenees: Breed = {
           locator: "DISQUALIFYING FAULTS: Entropion, ectropion."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note:
         "Synthesizes AKC health status, Swedish RAS hip-screening recommendations, FCI eyelid disqualifications, and peer-reviewed genomic diversity studies without naming clubs or registries in user-facing text."
     },
@@ -811,7 +859,7 @@ export const braque_francais_pyrenees: Breed = {
           locator: "Population-level homozygosity and Ne monitoring (~27.5 to 51 across 2018 studies)"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note:
         "Explicitly distinguishes documented screening/genomic priorities (hip dysplasia, eyelid conformation, genetic diversity) from general drop-ear and active deep-chested sporting-dog precautions."
     },
@@ -848,7 +896,7 @@ export const braque_francais_pyrenees: Breed = {
           locator: "Supports ongoing pedigree and genetic-diversity management."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note:
         "Summarizes European RAS hip-screening guidance and genomic diversity recommendations alongside routine ophthalmic checks without naming clubs or registries in user-facing prose."
     },
@@ -945,7 +993,7 @@ export const braque_francais_pyrenees: Breed = {
           locator: "2018 first genome-wide SNP characterization confirming sufficient diversity for conservation"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note: "Verified historical, morphological, pigmentation, and genomic facts."
     },
 
@@ -978,11 +1026,11 @@ export const braque_francais_pyrenees: Breed = {
           locator: "Hip dysplasia radiographic screening"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note:
         "FAQ answers synthesize FCI Standard No. 134, SCC, CKC, AKC, SKK/RAS, and peer-reviewed genomic studies without naming clubs or registries in user-facing prose."
     }
   },
 
-  updatedOn: "2026-11-25"
+  updatedOn: "2026-12-11"
 };

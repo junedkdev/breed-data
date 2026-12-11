@@ -314,6 +314,9 @@ import { bleu_de_gascogne_petit } from "./bleu_de_gascogne_petit";
 import { dunker } from "./dunker";
 import { portuguese_podengo } from "./portuguese_podengo";
 import { collie_smooth } from "./collie_smooth";
+import { deutsche_bracke } from "./deutsche_bracke";
+import { catahoula_cur } from "./catahoula_cur";
+import { dogue_de_bordeaux } from "./dogue_de_bordeaux";
 
 
 export const breedData: readonly Breed[] = [
@@ -627,4 +630,7 @@ export const breedData: readonly Breed[] = [
   dunker,
   portuguese_podengo,
   collie_smooth,
+  deutsche_bracke,
+  catahoula_cur,
+  dogue_de_bordeaux,
 ];

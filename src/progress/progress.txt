@@ -252,12 +252,13 @@
 249:griffon_fauve_de_bretagne - CG
 250:st._bernard - CG
 251:griffon_nivernais - CG
+252:carolina_dog - CG
+253:kishu_ken - CG
+254:leonberger - CG
+255:braque_francais_(pyrenees) - CG
 
-252:carolina_dog - C
-253:kishu_ken - C
-254:leonberger - C
-255:braque_francais_(pyrenees) - C
-256:poodle - C
+256:poodle - CR
+
 257:karelian_bear_dog - C
 258:lapponian_herder - C
 259:australian_kelpie - C
@@ -311,10 +312,10 @@
 307:dunker - C
 308:portuguese_podengo - C
 309:collie,_smooth - C
+310:deutsche_bracke - C
+311:catahoula_cur - C
+312:dogue_de_bordeaux - C
 
-310:deutsche_bracke
-311:catahoula_cur
-312:dogue_de_bordeaux
 313:german_spaniel
 314:tosa
 315:giant_schnauzer

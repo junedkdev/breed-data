@@ -11,8 +11,7 @@ export const carolina_dog: Breed = {
     "North American Native Dog"
   ],
 
-  group:
-    "Sighthounds and Pariah Dogs (also classified in the Hound group)",
+  group: "Sighthounds and Pariah Dogs (also grouped with Hounds)",
 
   origin: {
     country: "United States",
@@ -26,7 +25,7 @@ export const carolina_dog: Breed = {
         "https://commons.wikimedia.org/wiki/File:DixieDingo_0019.jpg",
       title: "DixieDingo 0019.jpg",
       description:
-        "An adult ginger Carolina Dog outdoors, displaying its alert fox-like head, large upright pointed ears, oblique dark brown almond eyes with black rims, and sleek short coat.",
+        "A mature ginger Carolina Dog standing outdoors, showing its sharp fox-like head, tall pointed upright ears, slanted dark brown almond eyes rimmed in black, and sleek short coat.",
       creator: "Apishion",
       uploader: "MU",
       capturedOn: "2007-06-17",
@@ -37,7 +36,7 @@ export const carolina_dog: Breed = {
       attribution:
         "Photo by Apishion, Wikimedia Commons, Public Domain. Source: https://commons.wikimedia.org/wiki/File:DixieDingo_0019.jpg.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-25"
+      metadataCheckedOn: "2026-12-11"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Carolina_dog_3-13-13.jpg",
@@ -45,7 +44,7 @@ export const carolina_dog: Breed = {
         "https://commons.wikimedia.org/wiki/File:Carolina_dog_3-13-13.jpg",
       title: "Carolina dog 3-13-13.jpg",
       description:
-        "A pale-ginger Carolina Dog named Hunter in North Carolina, highlighting its lean athletic pariah build, straight muscular limbs, expressive erect ears, and upturned hooked tail.",
+        "A pale-ginger Carolina Dog named Hunter in North Carolina, illustrating its lean pariah frame, straight athletic legs, mobile upright ears, and curved fishhook tail.",
       creator: "Calabash13",
       uploader: "Calabash13",
       capturedOn: "2007-06-10",
@@ -56,28 +55,28 @@ export const carolina_dog: Breed = {
       attribution:
         "Photo by Calabash13, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Carolina_dog_3-13-13.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-25"
+      metadataCheckedOn: "2026-12-11"
     }
   ],
 
   overview: {
     summary:
-      "A lean, agile, and deeply pack-bonded medium-sized American primitive pariah dog rediscovered living wild in the longleaf pine woods and cypress swamps of South Carolina and Georgia, prized for its jackal-like elegance, keen survival instincts, and fierce loyalty to its household.",
+      "An agile, slender, and fiercely pack-loyal medium American primitive dog rediscovered roaming wild in the pine woods and cypress swamps of South Carolina and Georgia, noted for its dingo-like silhouette, sharp survival instincts, and deep devotion to its household.",
 
     description:
-      "The Carolina Dog—widely nicknamed the American Dingo or Dixie Dingo—is a lithe, athletic, medium-sized primitive dog combining the streamlined balance of a sighthound with the fox- or jackal-like alertness of ancient free-ranging pariah hounds. Standing lightly on straight, moderately boned legs with compact arched feet and powerful, racing-muscled hindquarters, it is never heavy-bodied. Its strong, broad skull tapers smoothly into an equal-length muzzle with tight predominantly black lips, a black nose, a solid pink tongue, oblique dark brown almond eyes lined in black, and remarkably large, expressive, slightly rounded upright ears that swivel independently to track distant sounds. Cloaked in a seasonally adaptive coat—short and smooth across the head, ears, and front legs, with coarse, longer guard hairs along the neck, withers, and back that stand erect when aroused and a dense winter undercoat in cooler months—it most famously wears rich red ginger with pale buff shoulder and muzzle shading, topped by an expressive fishhook-curved tail. Cautious and suspicious around unfamiliar strangers, the Carolina Dog drops its guard completely once it accepts someone into its family pack, becoming an intensely loyal, tidy, and intelligent companion for experienced owners.",
+      "Often called the American Dingo or Dixie Dingo, the Carolina Dog is a nimble, athletic, medium-sized primitive breed blending the lean proportions of a sighthound with the watchful grace of free-roaming pariah dogs. Moving lightly on straight, moderately boned limbs with tight arched paws and powerful hindquarters, it keeps a streamlined build that is never stocky or heavy. Its broad, solid skull narrows cleanly into a muzzle of equal length, finished with a black nose, tight mostly black lips, a solid pink tongue, dark brown slanted almond eyes edged in black, and notably large, slightly rounded upright ears that swivel independently toward distant sounds. Its coat shifts with the weather—short and close on the face, ears, and front legs, with coarser, longer guard hairs along the neck, shoulders, and back that stand up when excited, plus a thicker winter undercoat in cold months. Deep red ginger with pale buff shading on the shoulders and muzzle is the signature color, accented by a tapered tail that often curls into a fishhook. Reserved and cautious around unfamiliar people, the Carolina Dog relaxes completely once someone earns a place in its family pack, proving remarkably clean, bright, and devoted in experienced hands.",
 
     history:
-      "Originally a free-ranging landrace adapted to isolated stretches of longleaf pine forests and cypress swamps across the Southeastern United States—particularly South Carolina and Georgia—the Carolina Dog was brought to scientific attention in the late 1970s by ecologist Dr. I. Lehr Brisbin Jr. of the University of Georgia's Savannah River Ecology Laboratory. Working around the restricted Savannah River Site, which had been closed to public traffic since 1950, Brisbin encountered free-roaming ginger dogs exhibiting strikingly primitive anatomy and wild-canid behaviours such as digging 'snout pits' and burying waste. Early skeletal comparisons with pre-contact Native American burial sites sparked decades of debate over their ancestry. In 2013, a peer-reviewed mitochondrial DNA study provided the first genetic evidence linking Carolina Dogs to ancient East Asian and pre-Columbian maternal lineages—including a unique frequent haplotype (A184)—while later nuclear-genome analyses indicated mixed ancient East Asian/pariah and European dog ancestry. Formal breed recognition arrived in the United States in the mid-1990s, followed by acceptance into major American breed-development registration in 2017. Today, the Carolina Dog remains rare both in the wild and in domestic homes, cherished by dedicated enthusiasts in rural households and canine sports.",
+      "Once a free-roaming landrace thriving in remote longleaf pine woodlands and cypress swamps of the Southeastern United States—especially South Carolina and Georgia—the Carolina Dog came to scientific notice in the late 1970s through ecologist Dr. I. Lehr Brisbin Jr. at the University of Georgia's Savannah River Ecology Laboratory. Surveying the restricted Savannah River Site, sealed from public traffic since 1950, Brisbin documented wild ginger dogs displaying striking primitive anatomy and wild-canid habits such as digging neat 'snout pits' in sandy soil. Comparisons with skeletal remains from ancient Native American burial sites sparked long-running study into their origins. In 2013, a peer-reviewed mitochondrial DNA analysis offered the first genetic evidence connecting Carolina Dogs to ancient East Asian and pre-Columbian maternal lines—including a unique haplotype (A184) carried by 37% of tested dogs—while broader genomic studies point to mixed ancient East Asian/pariah and European dog ancestry. The breed received formal American recognition in the mid-1990s and entered wider national breed-development tracking in 2017. Still uncommon in both wild habitats and private homes, it is kept today by dedicated rural owners and canine-sports enthusiasts.",
 
     originalPurpose:
-      "Surviving independently as a free-ranging primitive pariah dog and historic companion-hunter of small game across the pine forests and swamps of the American Southeast.",
+      "Living self-sufficiently as a free-ranging primitive pariah dog and historic hunter of small game across the pine forests and swamps of the Southeastern United States.",
 
     currentRoles: [
-      "Devoted, pack-oriented companion for experienced owners",
-      "Alert, discerning household watchdog",
-      "Canine-sports competitor in rally, obedience, agility, Fast CAT, and lure coursing",
-      "Small-game hunting and outdoor trail partner"
+      "Loyal, closely bonded companion for experienced households",
+      "Watchful, discerning home alert dog",
+      "Dog-sports partner in rally, obedience, agility, sprint coursing, and lure coursing",
+      "Small-game hunting and outdoor trail companion"
     ]
   },
 
@@ -114,46 +113,46 @@ export const carolina_dog: Breed = {
     },
 
     coatType:
-      "Seasonally adaptive double coat that grows noticeably heavier with a pronounced, dense undercoat during cooler months and thins out in warm weather. Hair on the head, ears, and fronts of the legs is short and smooth, while coarse, longer guard hairs extend over the neck, withers, and back—standing erect when the dog is aroused—over pliant, close-fitting skin. Long, curly, wavy, or broken coats are faulted.",
+      "Seasonally responsive double coat that thickens with a dense undercoat in cool weather and thins out during warm months. Hair across the head, ears, and front legs stays short and smooth, while coarser, longer guard hairs run down the neck, shoulders, and back—rising upright when aroused—over supple, close-fitting skin. Long, wavy, curly, or broken coats are undesirable.",
 
     coatLength: "Short",
 
     coatColors: [
-      "Deep red ginger with pale buff markings over the shoulders and along the muzzle (preferred coloration)",
-      "Light ginger, buff, wheaten, and warm tan shades (coat behind the shoulder blades is often lighter; dogs under two years of age frequently display an all-black muzzle mask that fades with maturity)",
+      "Deep red ginger with pale buff shading across the shoulders and muzzle (preferred shade)",
+      "Light ginger, buff, wheaten, and warm tan tones (hair behind the shoulder blades often appears lighter; dogs under two years old commonly wear a black muzzle mask that fades with age)",
       "Black and tan",
-      "Piebald spotting and black blanket back patterns (permitted)"
+      "Piebald spotting and black blanket back markings (accepted)"
     ],
 
     sheddingLevel:
-      "Moderate; sheds lightly during warmer months and blows its pronounced winter undercoat more noticeably during seasonal temperature shifts",
+      "Moderate; sheds lightly through warm months and blows its thicker winter undercoat more heavily during seasonal changes",
 
     droolingLevel:
-      "Low; tight-fitting, predominantly black lips on clean, deep jaws prevent drooling",
+      "Low; snug, mostly black lips along clean, dry jaws keep drooling minimal",
 
     distinctiveFeatures: [
-      "Lean, athletic, well-muscled sighthound-like pariah frame that should never appear heavy-bodied, with broad overlap in size between males and females",
-      "Average adult height at the withers generally ranging from 17 to 24 inches, with females typically lighter in build than males",
-      "Adult working weight varying approximately from 30 to 55 pounds depending on individual build",
-      "Strong, impressive, moderately rounded skull broad between the ears with a distinct furrow extending between the eyes, a distinct occiput, a slight stop, and an equal-length muzzle",
-      "Black nose with wide nostrils, tight predominantly black lips, solid pink tongue (dark tongue spots are disqualifying), and a full set of white teeth meeting in a scissor or level bite",
-      "Obliquely set dark brown almond eyes framed by unbroken black rims ('eyeliner'), projecting a soft, intelligent, yet highly cautious expression (orange or blue flecks permitted)",
-      "Large, fine-textured, slightly rounded-tip upright ears notable for versatile, independent mobility",
-      "Strong, straight back with a slight rise over the loin, powerful racing-muscled hindquarters set cleanly under the body, and compact arched feet with hard pads",
-      "Expressive, tapered tail frequently held upward in a distinctive fishhook curve when alert",
-      "Coarse, longer guard hairs along the neck, withers, and back that bristle upright when aroused"
+      "Slender, well-muscled, sighthound-like pariah frame that never looks heavy or stocky, with wide size overlap between males and females",
+      "Typical adult height of 17 to 24 inches at the shoulder, with females usually lighter in frame than males",
+      "Adult weight roughly 30 to 55 pounds depending on individual size and build",
+      "Broad, strong, gently rounded skull with a clear furrow between the eyes, defined occiput, mild stop, and a muzzle matching skull length",
+      "Black nose with open nostrils, snug predominantly black lips, solid pink tongue (dark tongue spots are excluded), and complete white teeth meeting in a scissor or level bite",
+      "Slanted dark brown almond eyes rimmed in unbroken black ('eyeliner'), giving a soft, alert, watchful look (orange or blue flecks may appear)",
+      "Large, thin-textured upright ears with slightly rounded tips and remarkable independent movement",
+      "Firm, level back rising slightly over the loin, muscular driving hindquarters tucked cleanly beneath the body, and tight arched paws with tough pads",
+      "Tapered, expressive tail often carried up in a signature fishhook curve when alert",
+      "Longer, coarser guard hairs along the neck, withers, and back that bristle upright when excited"
     ]
   },
 
   temperament: {
     traits: [
-      "Naturally shy, cautious, and suspicious around unfamiliar strangers—yet neither excessively fearful nor outwardly aggressive when properly socialized",
-      "Deeply loyal, warm, and intensely pack-oriented once a human is accepted into its trusted inner circle",
-      "Quick to sound an alert when unfamiliar visitors approach the door, shifting immediately into joyful greeting once it recognizes its own people",
-      "Intelligent, observant, and eager to cooperate with a trusted leader, while remaining independent enough to lock onto outdoor distractions",
-      "Remarkably clean and self-grooming around the home, often compared to a cat in fastidiousness",
-      "Carries a strong, hardwired prey drive toward wild rodents, rabbits, and other small animals outdoors",
-      "Requires adult supervision around young children and thoughtful, gradual introductions with unfamiliar dogs"
+      "Naturally reserved, cautious, and watchful around unfamiliar people—never overly fearful or outwardly aggressive when well socialized",
+      "Fiercely loyal, affectionate, and deeply pack-bonded once someone is welcomed into its trusted family circle",
+      "Alert to approaching strangers at the door, yet switches smoothly to warm excitement when greeting its own household",
+      "Sharp, observant, and willing to work with a trusted handler, while independent enough to fixate on outdoor motion",
+      "Unusually tidy and self-cleaning indoors, frequently likened to a cat in personal grooming",
+      "Possesses a strong, instinctive prey drive toward wild rodents, rabbits, and other small animals outside",
+      "Best supervised with young children and introduced patiently and gradually to unfamiliar dogs"
     ],
 
     scores: {
@@ -172,7 +171,7 @@ export const carolina_dog: Breed = {
   care: {
     exercise: {
       level:
-        "Moderate to high; an athletic, outdoor-loving primitive dog that does not demand frantic nonstop sprinting indoors yet needs daily brisk walks, outdoor exploration, and engaging mental work to stay balanced",
+        "Moderate to high; an athletic, outdoor-minded primitive dog that stays fairly calm inside yet requires brisk daily walks, outdoor exploration, and mental engagement to stay content",
 
       minutesPerDay: {
         min: 45,
@@ -180,10 +179,10 @@ export const carolina_dog: Breed = {
       },
 
       activities: [
-        "Brisk daily neighbourhood walks, woodland hikes, or outdoor trail exploration on a secure leash",
-        "Interactive fetching of balls or flying discs and swimming in safe areas",
-        "Canine sports including rally, obedience, agility, and lure coursing",
-        "Supervised outdoor play inside a tall, securely fenced yard"
+        "Brisk daily walks, forest hikes, or trail outings on a reliable leash",
+        "Interactive fetch with balls or flying discs and safe supervised swimming",
+        "Structured canine sports such as rally, obedience, agility, and lure coursing",
+        "Supervised free play inside a tall, securely fenced yard"
       ]
     },
 
@@ -191,32 +190,32 @@ export const carolina_dog: Breed = {
       level: "Low",
 
       brushing:
-        "Minimal grooming required—many Carolina Dogs keep themselves remarkably clean like cats. Brush once a week with a bristle brush or rubber curry mitt to lift loose hair, increasing frequency slightly when the dense winter undercoat blows.",
+        "Very low-maintenance coat—many Carolina Dogs keep themselves almost as spotless as cats. Weekly brushing with a bristle brush or rubber mitt lifts loose hair, with slightly more frequent sessions when the winter undercoat sheds out.",
 
       bathing:
-        "Bathe only occasionally when visibly muddy or odorous using a mild canine shampoo.",
+        "Bathe only on occasion when noticeably muddy or smelly, using a mild canine shampoo.",
 
       notes: [
-        "Check the large upright ears weekly for dirt, wax buildup, or redness, cleaning gently with a veterinarian-approved cleanser when needed.",
-        "Inspect the coat, paws, and skin after woodland or yard play for ticks, burrs, or thorns.",
-        "Trim strong nails monthly (or whenever they click on hard floors).",
-        "Brush teeth several times weekly using canine enzymatic toothpaste."
+        "Inspect the tall upright ears weekly for wax, dirt, or redness, wiping gently with a veterinarian-approved ear wash when needed.",
+        "Check coat, paws, and skin after hikes or yard runs for ticks, thorns, or burrs.",
+        "Trim nails about once a month or whenever they tap on hard flooring.",
+        "Brush teeth several times a week with canine enzymatic toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Moderate; smart, observant, and eager to please once deep trust is built, yet easily distracted by outdoor sights and reserved in unfamiliar settings—making patient confidence-building essential",
+        "Moderate; bright, attentive, and cooperative once strong trust is earned, yet easily drawn to outdoor distractions and guarded in unfamiliar settings—requiring patient confidence-building",
 
       tips: [
-        "Start calm, positive foundation training early focused on mutual trust and handler engagement; harsh corrections damage trust quickly in a naturally cautious primitive dog.",
-        "Experiment with varied motivators—some Carolina Dogs work enthusiastically for praise, toys, or play rather than food treats alone.",
-        "Practice focus and confidence-building exercises gradually in new locations so the dog stays connected to you despite environmental distractions.",
-        "Always use a secure leash or sturdy high fencing outdoors, as intense prey drive and agility can send an untethered dog chasing wild prey."
+        "Begin gentle, reward-based foundation training early to build mutual trust and engagement; harsh corrections quickly erode confidence in a cautious primitive dog.",
+        "Test different rewards—many Carolina Dogs respond enthusiastically to praise, play, or toys rather than treats alone.",
+        "Work gradually on focus and calm confidence in novel places so the dog stays tuned in around outdoor sights and sounds.",
+        "Rely on a secure leash or tall, sturdy fencing outdoors, since strong prey drive and agility can send an off-leash dog chasing wildlife."
       ],
 
       socialization:
-        "Early, unhurried, positive exposure to varied people, friendly dogs, novel environments, and calm handling is vital so its natural pariah caution matures into steady discernment rather than fearful shyness."
+        "Early, unhurried, positive introductions to varied people, polite dogs, new places, and calm handling help natural pariah wariness settle into composed judgment rather than timidity."
     },
 
     livingEnvironment: {
@@ -224,72 +223,72 @@ export const carolina_dog: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Warm and humid subtropical climates, reflecting its native Southeastern longleaf pine woods and cypress swamps",
-        "Four-season temperate climates—its coat adapts naturally by growing a pronounced, dense winter undercoat during cooler months",
-        "Freezing winter conditions still require warm, dry indoor shelter when inactive"
+        "Warm, humid subtropical climates matching its native Southeastern pine forests and cypress swamps",
+        "Four-season temperate climates—its double coat naturally thickens with a dense undercoat during cool months",
+        "Freezing winter weather still calls for warm, dry indoor shelter when resting"
       ],
 
       aloneTimeTolerance:
-        "Low to moderate; shaped by intense pack-survival instincts, a Carolina Dog thrives as a closely bonded member of an active household or alongside compatible canine companions and dislikes spending most of the day isolated indoors without outdoor access."
+        "Low to moderate; driven by strong pack instincts, a Carolina Dog does best closely integrated into an active household or with compatible dog companions and dislikes long stretches cooped up alone indoors."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced dog food formulated for medium-sized, active adult breeds.",
+      "Complete, balanced, high-quality dog food made for medium-sized, active adult breeds.",
 
     feedingFrequency: {
       puppy:
-        "Three measured small meals daily until roughly six months of age to support steady, lean skeletal development.",
+        "Three measured small meals a day until about six months old to support steady, lean skeletal growth.",
       adult:
-        "Two measured meals daily (morning and evening) to sustain steady energy and healthy digestion.",
+        "Two measured meals a day (morning and evening) to maintain even energy and comfortable digestion.",
       senior:
-        "Two portion-controlled meals daily adjusted for reduced activity and joint maintenance."
+        "Two portion-controlled meals daily tailored for lower activity and joint support."
     },
 
     guidelines:
-      "Measure every meal accurately with a scale or measuring cup to preserve the breed's lean, svelte, athletic silhouette—a Carolina Dog should never look heavy-bodied or soft. Adjust daily portions to match activity level and seasonal outdoor exertion, and keep clean, fresh drinking water available continuously.",
+      "Measure every meal accurately to keep the breed's lean, athletic, tucked-up outline—a Carolina Dog should never carry excess weight or look stocky. Scale portions up or down with daily exercise and seasonal activity, and keep fresh drinking water available at all times.",
 
     considerations: [
-      "Count all training treats inside the daily calorie budget to prevent weight gain.",
-      "Supervise outdoor time carefully, as Carolina Dogs with strong hunting instincts may catch and consume wild rodents or small yard prey, increasing intestinal parasite risk.",
-      "Transition gradually between diet formulas over five to seven days to avoid digestive upset."
+      "Include training treats in the daily calorie allowance to prevent unwanted weight gain.",
+      "Watch outdoor time closely, since strong hunting instincts may lead the dog to catch and eat wild rodents or small yard prey, raising intestinal parasite risk.",
+      "Change diets gradually over five to seven days to prevent stomach upset."
     ],
 
     note:
-      "Caloric requirements vary with individual build (30 to 55 pounds) and daily activity. Consult a veterinarian to establish personalized feeding quantities."
+      "Daily calorie needs vary across the 30 to 55 pound adult weight range and activity level. Ask your veterinarian to set exact portions."
   },
 
   health: {
     overview:
-      "Forged through generations of natural selection in the American Southeast, the Carolina Dog is widely regarded as a remarkably hardy, long-lived primitive breed with a typical life expectancy of 12 to 15 years and no mandatory national breed-wide disease screening panel currently established. One clinically critical genetic precaution, however, is documented in peer-reviewed veterinary pharmacology literature: the ABCB1-1Δ (MDR1 / P-glycoprotein deficiency) multidrug-sensitivity variant was detected in 4 of 13 tested Carolina Dogs (a small tested sample that should not be extrapolated as universal breed prevalence), warranting DNA screening prior to using medications such as high-dose ivermectin. Beyond MDR1 awareness, practical preventive care centres on routine heartworm and tick prevention, elective orthopaedic checks for breeding stock, and general wellness exams.",
+      "Shaped by generations of natural selection in the American Southeast, the Carolina Dog is widely considered a hardy, long-lived primitive breed with a typical lifespan of 12 to 15 years and no mandatory national breed-wide screening panel currently established. One clinically important genetic precaution stands out in peer-reviewed veterinary pharmacology research: the ABCB1-1Δ (MDR1 / P-glycoprotein deficiency) multidrug-sensitivity variant was identified in 4 of 13 tested Carolina Dogs—a small sample that should not be taken as universal breed prevalence, yet clearly justifies a simple DNA check before giving sensitive drugs such as high-dose ivermectin. Beyond MDR1 testing, routine care focuses on year-round heartworm and tick prevention, elective joint evaluations for breeding dogs, and regular wellness exams.",
 
     commonConditions: [
-      "MDR1 / ABCB1-1Δ multidrug sensitivity (P-glycoprotein deficiency) — a clinically important inherited drug-transport defect allowing certain medications (such as high-dose ivermectin, loperamide, and specific chemotherapy or anaesthetic agents) to cross the blood-brain barrier and cause neurotoxicity (tremors, ataxia, seizures); peer-reviewed veterinary data documented the ABCB1-1Δ variant in 4 of 13 tested Carolina Dogs, making a simple DNA test strongly advisable",
-      "Developmental orthopaedic precautions (hip dysplasia and elbow dysplasia) — general medium-sized athletic-breed considerations warranting elective radiographic evaluation in breeding stock, though breed-wide incidence is not established",
-      "Parasitic exposure (heartworm, ticks, and intestinal parasites) — lifestyle- and region-linked risks heightened in warm southeastern environments and in dogs that catch wild prey outdoors"
+      "MDR1 / ABCB1-1Δ multidrug sensitivity (P-glycoprotein deficiency) — an inherited drug-transport defect that lets certain medications (such as high-dose ivermectin, loperamide, and specific anesthetic or chemotherapy drugs) enter the brain and trigger neurotoxicity (tremors, poor coordination, seizures); veterinary pharmacology data found the variant in 4 of 13 tested Carolina Dogs, making DNA screening strongly advisable",
+      "Developmental joint precautions (hip dysplasia and elbow dysplasia) — general medium-sized athletic-breed considerations worth checking with elective X-rays in breeding dogs, though breed-wide rates are not established",
+      "Parasite exposure (heartworm, ticks, and intestinal worms) — regional and lifestyle risks heightened in warm southeastern habitats and in dogs that catch wild prey outdoors"
     ],
 
     preventiveCare: [
-      "Complete a simple ABCB1 (MDR1) DNA test through a veterinary laboratory before administering MDR1-sensitive medications, and share results directly with your veterinarian.",
-      "Work with responsible breeders who provide documented parentage, clear domestic versus field-caught background history, and any elective hip, elbow, or genetic test records.",
-      "Maintain strict year-round heartworm, flea, tick, and intestinal parasite prevention—especially critical given warm-climate origins and small-prey hunting instincts.",
-      "Keep the dog lean and well-conditioned, inspect erect ears and skin for ticks after outdoor outings, and schedule annual veterinary wellness examinations."
+      "Run a simple ABCB1 (MDR1) DNA test through a veterinary lab before using MDR1-sensitive drugs, and keep the result on file with your clinic.",
+      "Choose responsible breeders who share documented lineage, transparent domestic or field-caught background records, and any elective hip, elbow, or genetic test results.",
+      "Keep up strict year-round heartworm, flea, tick, and intestinal parasite prevention—especially important in warm climates and for dogs that hunt small yard prey.",
+      "Maintain a lean working weight, check erect ears and skin for ticks after outdoor outings, and schedule yearly veterinary wellness visits."
     ],
 
     recommendedScreenings: [
-      "DNA test for ABCB1-1Δ (MDR1) multidrug sensitivity (strongly supported by peer-reviewed pharmacology data detecting the variant in 4 of 13 tested Carolina Dogs)",
-      "Elective baseline radiographic hip dysplasia and elbow dysplasia evaluations for breeding stock (no mandatory national breed screening panel is currently established)"
+      "ABCB1-1Δ (MDR1) multidrug-sensitivity DNA test (supported by veterinary pharmacology findings detecting the variant in 4 of 13 tested Carolina Dogs)",
+      "Elective hip dysplasia and elbow dysplasia X-rays for breeding stock (no mandatory national screening panel is currently required)"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental checks to keep the white, even scissor or level bite and gums healthy.",
+      "Brush teeth several times weekly with canine enzymatic toothpaste and book regular veterinary dental checks to keep the white, even scissor or level bite and gums healthy.",
 
     earCare:
-      "Inspect the large, fine-textured upright ears weekly for dirt, excess wax, odour, or redness, cleaning gently with a veterinarian-approved cleanser when needed.",
+      "Check the large, thin-textured upright ears every week for dirt, wax buildup, odor, or redness, cleaning gently with a veterinarian-approved solution as needed.",
 
     skinCare:
-      "Check the pliant skin and seasonally dense double coat thoroughly after forest or yard play for ticks, burrs, thorns, or minor scratches."
+      "Inspect the supple skin and seasonally dense double coat carefully after trail or yard play for ticks, burrs, thorns, or minor scrapes."
   },
 
   suitability: {
@@ -300,68 +299,68 @@ export const carolina_dog: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Experienced, patient dog owners who appreciate the sharp intelligence, independence, and deep pack loyalty of a genuine primitive pariah breed",
-      "Active countryside or suburban households with a tall, securely fenced yard and time for daily outdoor walks, hiking, or canine sports (rally, agility, Fast CAT)",
-      "Families with older, respectful children willing to supervise interactions and commit to calm, early socialization",
-      "Handlers seeking a remarkably tidy, cat-like self-grooming dog with minimal coat-care needs"
+      "Experienced, patient owners who value the keen mind, self-reliance, and intense pack devotion of a true primitive pariah breed",
+      "Active rural or suburban homes with a tall, securely fenced yard and time for daily walks, hiking, or canine sports (rally, agility, lure coursing)",
+      "Families with older, respectful children who supervise interactions and commit to calm early socialization",
+      "People wanting a remarkably clean, cat-like self-grooming dog with easy coat upkeep"
     ],
 
     notIdealFor: [
-      "First-time dog owners or passive handlers unprepared to build trust and guide a cautious, independent primitive dog",
-      "Apartment dwellers or sedentary households expecting a dog to stay indoors most of the day",
-      "Homes with free-roaming cats, rabbits, rodents, or small outdoor pets given its strong prey drive",
-      "Owners wanting an indiscriminately outgoing dog that greets every stranger like an instant best friend"
+      "First-time or passive owners unprepared to earn trust and guide a watchful, independent primitive dog",
+      "Apartment households or sedentary routines that keep a dog indoors most of the day",
+      "Homes with free-roaming cats, rabbits, rodents, or small pets due to strong hunting instincts",
+      "Owners hoping for a gregarious dog that eagerly greets every stranger on sight"
     ]
   },
 
   funFacts: [
-    "Rediscovered in the late 1970s by ecologist Dr. I. Lehr Brisbin Jr. around South Carolina's restricted Savannah River Site—which had been sealed off from public traffic since 1950—the Carolina Dog survived largely undisturbed in remote longleaf pine woods and cypress swamps.",
-    "A landmark 2013 mitochondrial DNA study confirmed that Carolina Dogs retain ancient East Asian / pre-Columbian maternal ancestry, including a unique haplotype (A184) found nowhere else in modern dog breeds.",
-    "Wild and domestic Carolina Dogs exhibit distinctive primitive behaviours rarely seen in modern show breeds, such as digging neat 'snout pits' with their muzzles in sandy soil and grooming themselves fastidiously like cats.",
-    "When a Carolina Dog becomes alert or aroused, the coarse longer guard hairs running down its neck, withers, and back stand straight up—while its tapered tail curves upward into a trademark 'fishhook' silhouette.",
-    "In 2022, a real Carolina Dog named Coco gained widespread screen fame portraying Sarii, the loyal hunting dog alongside Comanche warrior Naru in the film 'Prey.'"
+    "Rediscovered in the late 1970s by ecologist Dr. I. Lehr Brisbin Jr. near South Carolina's restricted Savannah River Site—closed to public traffic since 1950—the Carolina Dog persisted quietly in remote longleaf pine woods and cypress swamps.",
+    "A 2013 mitochondrial DNA study found that Carolina Dogs retain ancient East Asian and pre-Columbian maternal ancestry, including a unique haplotype (A184) absent from other modern dog breeds.",
+    "Both free-ranging and household Carolina Dogs display rare primitive habits seldom seen in modern domestic breeds, such as digging neat 'snout pits' with their noses in sandy soil and grooming themselves fastidiously like cats.",
+    "When alert or excited, the coarse longer guard hairs along a Carolina Dog's neck, shoulders, and back stand straight up while its tapered tail lifts into a trademark 'fishhook' curve.",
+    "In 2022, a rescued Carolina Dog named Coco won wide attention on screen playing Sarii, the loyal hunting companion of Comanche warrior Naru in the film 'Prey.'"
   ],
 
   faq: [
     {
       question: "What is a Carolina Dog?",
       answer:
-        "The Carolina Dog (also called the American Dingo or Dixie Dingo) is a medium-sized, agile primitive pariah dog rediscovered in the late 1970s living free in the pine woods and swamps of South Carolina and Georgia, known for its jackal-like look, upright ears, fishhook tail, and intense pack loyalty."
+        "The Carolina Dog (also known as the American Dingo or Dixie Dingo) is an agile, medium-sized primitive pariah dog rediscovered in the late 1970s living wild in the pine woods and swamps of South Carolina and Georgia, recognized for its dingo-like build, upright ears, fishhook tail, and deep pack loyalty."
     },
     {
       question: "How tall and heavy is a Carolina Dog?",
       answer:
-        "Adults generally stand 17 to 24 inches at the withers and weigh approximately 30 to 55 pounds, with females typically lighter in build than males though the sexes overlap broadly in size."
+        "Adults typically stand 17 to 24 inches tall at the shoulder and weigh roughly 30 to 55 pounds. Females are generally lighter in frame than males, though both sexes overlap widely in size."
     },
     {
       question: "How long does a Carolina Dog live?",
       answer:
-        "Generally a remarkably hardy primitive breed, the Carolina Dog has an average life expectancy of 12 to 15 years with balanced nutrition and routine veterinary care."
+        "As a notably hardy primitive breed, the Carolina Dog typically lives 12 to 15 years with proper nutrition and regular veterinary care."
     },
     {
       question: "Can a Carolina Dog live in an apartment?",
       answer:
-        "Generally no. Although not hyperactive indoors, Carolina Dogs are outdoor-oriented primitive pack dogs that thrive with daily outdoor exploration and a securely fenced yard rather than spending most of the day confined inside an apartment."
+        "Generally no. Although calm enough indoors once exercised, Carolina Dogs are outdoor-minded primitive pack dogs that need daily outdoor exploration and a securely fenced yard rather than spending most of the day inside an apartment."
     },
     {
       question: "Are Carolina Dogs good family dogs and safe around cats or other pets?",
       answer:
-        "Once accepted into their trusted pack, they are deeply loyal and affectionate with their family and can live well with older, respectful children under supervision. However, their strong wild-prey drive makes them risky around cats, rabbits, or small pets, and introductions with unfamiliar dogs should always be supervised."
+        "Once someone joins their trusted family pack, Carolina Dogs are intensely loyal and warm, and they can do well with older, respectful children under supervision. Because of their strong prey drive, however, they are risky around cats, rabbits, or small pets, and meetings with unfamiliar dogs should always be supervised."
     },
     {
       question: "How much grooming and shedding should I expect from a Carolina Dog?",
       answer:
-        "Grooming is minimal—many keep themselves as clean as cats. Weekly brushing manages moderate year-round shedding and helps clear the thicker winter undercoat during seasonal moults, paired with occasional baths, nail trims, and ear checks."
+        "Upkeep is minimal—many keep themselves nearly as tidy as cats. Weekly brushing handles moderate shedding and helps clear the heavier winter undercoat during seasonal shifts, alongside occasional baths, nail trims, and ear checks."
     },
     {
       question: "Are Carolina Dogs easy to train?",
       answer:
-        "They are smart and excel in rally, obedience, and agility once a strong bond of trust is built, but their natural wariness around strangers and sharp focus on outdoor distractions make them best suited to patient, experienced handlers using calm positive methods."
+        "They are bright and capable in rally, obedience, and agility once solid trust is built, but their natural caution around strangers and sharp focus on outdoor motion make them best for patient, experienced handlers using gentle positive methods."
     },
     {
       question: "What are the main health concerns for a Carolina Dog?",
       answer:
-        "The Carolina Dog is typically a very healthy breed with few documented genetic disorders. Its most notable scientifically documented precaution is MDR1 (ABCB1-1Δ) multidrug sensitivity—found in 4 of 13 tested dogs in veterinary pharmacology research—making a simple DNA test wise before using medications such as ivermectin, alongside standard parasite prevention and elective joint checks."
+        "The Carolina Dog is generally a very healthy breed with few documented inherited conditions. Its most notable documented precaution is MDR1 (ABCB1-1Δ) multidrug sensitivity—identified in 4 of 13 tested dogs in veterinary pharmacology research—so a simple DNA test is wise before using drugs like ivermectin, alongside routine parasite prevention and elective joint checks."
     }
   ],
 
@@ -372,17 +371,25 @@ export const carolina_dog: Breed = {
     "pubmed-brisbin-risch-1997-primitive-dogs",
     "pmc-van-asch-2013-precolumbian-dogs",
     "pmc-mealey-2023-pglycoprotein-abcb1",
+    "natureserve-canis-lupus-familiaris",
+    "the-dog-api",
     "wikimedia-dixiedingo-0019-apishion",
     "wikimedia-carolina-dog-hunter-calabash13"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Domestic Dog taxonomic classification (Canis lupus familiaris / Canis familiaris)"
+        }
+      ],
+      verifiedOn: "2026-12-11",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Verified standard domestic-dog scientific name via NatureServe Explorer."
     },
 
     alternateNames: {
@@ -394,13 +401,18 @@ export const carolina_dog: Breed = {
           locator: "Documents 'American Dingo' terminology in Savannah River Ecology Laboratory research on Carolina Dogs"
         },
         {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names: American Dingo, Dixie Dingo, North American Native Dog"
+        },
+        {
           id: "wikimedia-dixiedingo-0019-apishion",
           role: "cited",
           locator: "Common regional name 'Dixie Dingo'"
         }
       ],
-      verifiedOn: "2026-11-25",
-      note: "American Dingo verified via peer-reviewed literature; Dixie Dingo and North American Native Dog are widely established vernacular names."
+      verifiedOn: "2026-12-11",
+      note: "American Dingo verified via peer-reviewed literature; Dixie Dingo and North American Native Dog corroborated by The Dog API and regional usage."
     },
 
     group: {
@@ -417,7 +429,7 @@ export const carolina_dog: Breed = {
           locator: "AKC Foundation Stock Service (Hound Group eligibility, admitted 2017)"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note:
         "User-facing group classification formulated without prohibited registry names per Rule 5."
     },
@@ -441,7 +453,7 @@ export const carolina_dog: Breed = {
           locator: "Savannah River Ecology Laboratory, Aiken, South Carolina"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note: "Country (United States) and region (Southeastern United States: South Carolina and Georgia) verified from UKC, peer-reviewed genetics, and ecological literature."
     },
 
@@ -466,10 +478,10 @@ export const carolina_dog: Breed = {
         {
           id: "pmc-van-asch-2013-precolumbian-dogs",
           role: "verified",
-          locator: "First DNA-based evidence of ancient East Asian / pre-Columbian mtDNA ancestry including unique haplotype A184"
+          locator: "First DNA-based evidence of ancient East Asian / pre-Columbian mtDNA ancestry including unique haplotype A184 (37%, 7/19 dogs)"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note:
         "Synthesized in original prose from UKC Official Standard, AKC profile, Brisbin & Risch (1997), and van Asch et al. (2013)."
     },
@@ -488,9 +500,9 @@ export const carolina_dog: Breed = {
           locator: "Confirms seasonal coat density, pronounced winter undercoat, short smooth head/ears/front-leg hair, and coarse long guard hairs on neck/withers/back"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note:
-        "All anatomical proportions, solid-pink-tongue rule, seasonal double coat, and colour allowances follow the UKC Official Breed Standard (also referenced directly by AKC FSS)."
+        "All anatomical proportions, solid-pink-tongue rule, seasonal double coat, and colour allowances follow the UKC Official Breed Standard (also referenced directly by AKC FSS). The Dog API's generic 17-colour species list was excluded."
     },
 
     "physical.height": {
@@ -510,11 +522,16 @@ export const carolina_dog: Breed = {
           id: "akc-carolina-dog-breed-profile",
           role: "cited",
           locator: "AKC summary box lists narrower 17.75-19.5 inches range."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.height.metric: 46–51 cm (male), 43–48 cm (female)"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note:
-        "Preserved verbatim in published unit of inches (17 to 24 in for both sexes, noting broad sexual overlap) from the UKC Official Breed Standard (which AKC FSS officially references). CDFA separately lists 18 to 24 inches, and AKC's web summary box lists 17.75 to 19.5 inches."
+        "Preserved verbatim in published unit of inches (17 to 24 in for both sexes, noting broad sexual overlap) from the UKC Official Breed Standard (which AKC FSS references). CDFA separately lists 18 to 24 inches, AKC's web summary lists 17.75 to 19.5 inches, and The Dog API lists metric 46 to 51 cm (males) and 43 to 48 cm (females)."
     },
 
     "physical.weight": {
@@ -529,11 +546,21 @@ export const carolina_dog: Breed = {
           id: "akc-carolina-dog-breed-profile",
           role: "verified",
           locator: "Weight: 30-55 pounds."
+        },
+        {
+          id: "cdfa-carolina-dog-breed-standard",
+          role: "cited",
+          locator: "Weight usually varies from approximately 35 to 50 pounds."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.weight.metric: 14–25 kg (both sexes)"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note:
-        "Preserved verbatim in published unit of pounds (30 to 55 lb for both sexes) from both the UKC Official Breed Standard and the AKC breed profile."
+        "Preserved verbatim in published unit of pounds (30 to 55 lb for both sexes) from both the UKC Official Breed Standard and the AKC breed profile. CDFA lists 35 to 50 pounds and The Dog API lists 14 to 25 kg."
     },
 
     "physical.lifespanYears": {
@@ -543,10 +570,15 @@ export const carolina_dog: Breed = {
           id: "akc-carolina-dog-breed-profile",
           role: "verified",
           locator: "Life Expectancy: 12-15 years."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span: 12–15 years."
         }
       ],
-      verifiedOn: "2026-11-25",
-      note: "Verified from AKC breed profile."
+      verifiedOn: "2026-12-11",
+      note: "Verified from both AKC breed profile and The Dog API."
     },
 
     "physical.sheddingLevel": {
@@ -563,7 +595,7 @@ export const carolina_dog: Breed = {
           locator: "COAT & SKIN: Winter coat distinctly heavier than summer coat with wealth of undercoat in cooler months."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note: null
     },
 
@@ -581,7 +613,7 @@ export const carolina_dog: Breed = {
           locator: "Drooling Level: Less Likely to Drool."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note: "Tight-fitting lips and dry neck prevent drooling."
     },
 
@@ -597,9 +629,14 @@ export const carolina_dog: Breed = {
           id: "akc-carolina-dog-breed-profile",
           role: "verified",
           locator: "Independent, loyal, reserved with strangers; extreme pack mentality; sounds the alarm for unfamiliar door visitors then greets family ecstatically; supervision advised with young children and other dogs; cat-like cleanliness."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.temperament: Alert, intelligent, independent, loyal, adaptable, gentle"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note: null
     },
 
@@ -640,7 +677,7 @@ export const carolina_dog: Breed = {
           locator: "Exercise: Not hyperactive indoors yet requires daily exercise—walks, fenced yard play, swimming, hiking, retrieving, or agility/obedience/rally."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note: null
     },
 
@@ -675,7 +712,7 @@ export const carolina_dog: Breed = {
           locator: "Exercise: Play time in a securely fenced backyard paired with daily walks."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note: null
     },
 
@@ -688,7 +725,7 @@ export const carolina_dog: Breed = {
           locator: "COAT & SKIN: Appearance affected by the seasons; winter coat distinctly heavier with a wealth of undercoat in cooler months and lighter in warmer months; native to Southeastern USA."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note: null
     },
 
@@ -740,7 +777,7 @@ export const carolina_dog: Breed = {
           locator: "Health: Generally healthy breed (12-15 year lifespan) with no mandatory national parent-club recommended health tests currently published."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note:
         "Synthesizes peer-reviewed ABCB1/MDR1 pharmacology data (explicitly noting the small tested sample of 13 dogs) and AKC health status without naming clubs or registries in user-facing text."
     },
@@ -759,7 +796,7 @@ export const carolina_dog: Breed = {
           locator: "Confirms overall healthy profile with no mandatory national breed-club disease screening list."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note:
         "Explicitly distinguishes peer-reviewed MDR1 (ABCB1-1Δ) findings (4/13 tested dogs) from general medium-breed orthopaedic and warm-climate parasite precautions."
     },
@@ -796,7 +833,7 @@ export const carolina_dog: Breed = {
           locator: "Confirms no mandatory national parent-club health-testing list is currently published."
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note:
         "Highlights peer-reviewed MDR1 DNA testing alongside transparent disclosure that no mandatory national screening panel currently exists."
     },
@@ -878,7 +915,7 @@ export const carolina_dog: Breed = {
           locator: "Cat-like self-grooming cleanliness"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note: "Verified ecological, molecular-genetics, behavioural, and anatomical facts."
     },
 
@@ -901,11 +938,11 @@ export const carolina_dog: Breed = {
           locator: "ABCB1-1Δ (MDR1) multidrug sensitivity in 4 of 13 tested Carolina Dogs"
         }
       ],
-      verifiedOn: "2026-11-25",
+      verifiedOn: "2026-12-11",
       note:
         "FAQ answers synthesize UKC Official Standard, AKC profile, and peer-reviewed pharmacology research without naming clubs or registries in user-facing prose."
     }
   },
 
-  updatedOn: "2026-11-25"
+  updatedOn: "2026-12-11"
 };
