@@ -13,8 +13,7 @@ export const pomeranian: Breed = {
     "Loulou de Poméranie"
   ],
 
-  group:
-    "Spitz and primitive types; Section 4 — European Spitz (without working trial; also classified in the Toy group)",
+  group: "European Spitz (Toy)",
 
   origin: {
     country: "Germany",
@@ -28,7 +27,7 @@ export const pomeranian: Breed = {
         "https://commons.wikimedia.org/wiki/File:Pomeranian_orange_1.jpg",
       title: "Pomeranian orange 1.jpg",
       description:
-        "An adult orange female Pomeranian photographed outdoors, clearly showcasing her square compact frame, abundant stand-off double coat with lush neck ruff, foxy wedge head, small high-set erect ears, and dark bright eyes.",
+        "Adult orange female Pomeranian standing outdoors, showing her compact square build, dense stand-off double coat with a full chest ruff, fox-like wedge head, small upright ears, and dark eyes.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2020-08-23",
@@ -39,7 +38,7 @@ export const pomeranian: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Pomeranian_orange_1.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-01"
+      metadataCheckedOn: "2026-12-13"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Pomeranian.JPG",
@@ -47,7 +46,7 @@ export const pomeranian: Breed = {
         "https://commons.wikimedia.org/wiki/File:Pomeranian.JPG",
       title: "Pomeranian.JPG",
       description:
-        "An 18-month-old male Pomeranian outdoors in profile, highlighting its dainty cat-like feet, profuse fluffy neck frill, feathered hindquarters, and heavily plumed tail carried flat over its short back.",
+        "Eighteen-month-old male Pomeranian viewed from the side outdoors, displaying neat cat-like paws, a thick neck frill, feathered rear legs, and a heavily plumed tail resting flat along the back.",
       creator: "Blackoranges",
       uploader: "Blackoranges",
       capturedOn: "2008-12-12",
@@ -58,28 +57,28 @@ export const pomeranian: Breed = {
       attribution:
         "Photo by Blackoranges, Wikimedia Commons, released into the public domain by the copyright holder. Source: https://commons.wikimedia.org/wiki/File:Pomeranian.JPG.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-01"
+      metadataCheckedOn: "2026-12-13"
     }
   ],
 
   overview: {
     summary:
-      "The smallest member of the historic German Spitz family—a buoyant, extroverted, and foxy-faced toy companion crowned by a plush stand-off double coat, lush neck frill, and plumed tail carried flat over its short back.",
+      "The smallest variety of the German Spitz family: a lively, outgoing, fox-faced toy companion with a thick stand-off double coat, generous neck ruff, and plumed tail resting flat over a short back.",
 
     description:
-      "The Pomeranian—fondly called the 'Pom' and known across German-speaking Europe as the Zwergspitz—packs commanding big-dog swagger and Nordic spitz resilience into a dainty, square-proportioned toy body. Built on a 1:1 length-to-height outline with a short level back, compact well-ribbed chest, fine-to-medium straight legs, and small cat-like feet, it moves with a brisk, smooth, buoyant stride and proud high head carriage. Its balanced wedge-shaped, foxy head pairs a slightly rounded non-domed skull and pronounced stop with a short straight muzzle (1:2 muzzle-to-skull ratio) free of lippiness, a regular scissor bite, bright dark almond eyes, and small high-set triangular ears carried upright. Draped in a glorious double coat—a soft, fluffy, dense undercoat supporting a long, straight, harsh-textured stand-off outer coat that forms a full neck ruff, feathered legs, hindquarter skirt, and signature heavily plumed tail laid flat along the back—the breed shines in nearly two dozen colours, most famously glowing orange and red. Playful, inquisitive, vocal, and intensely devoted to its family, the Pomeranian adapts seamlessly to city apartments and suburban homes while still demanding sensible training, careful physical handling, and regular coat maintenance.",
+      "Often nicknamed the Pom and known in German as the Zwergspitz, the Pomeranian pairs bold, confident presence with a tiny, square-built body. Its length matches its height in a 1:1 outline, with a short level back, well-sprung ribs, straight fine-to-medium legs, and small compact paws that support a light, brisk gait. The wedge-shaped head has a gently rounded rather than domed skull, a clear stop, and a short straight muzzle roughly half the skull's length, finished cleanly without loose lips. Bright dark almond-shaped eyes, a scissor bite, and small high-set triangular ears held upright give the face its characteristic alert expression. A dense, woolly undercoat lifts a long, straight, crisp outer coat away from the body, creating a full ruff across the neck and chest, feathered legs, fuller rear breeches, and a heavily plumed tail laid flat over the spine. Found in nearly two dozen colours—most famously rich orange and red—this bright, vocal, affectionate dog thrives in both flats and houses when given consistent training, gentle handling, and regular brushing.",
 
     history:
-      "Named after the Baltic coastal province of Pomerania (spanning modern northeastern Germany and northwestern Poland), the Pomeranian descends from ancient Central European and Arctic spitz working dogs—larger sturdy canines originally used for herding, guarding homesteads, and pulling sledges. As the smallest of the five traditional German Spitz size varieties, the breed achieved its decisive miniaturization and modern glamour in nineteenth-century Great Britain. After encountering tiny Italian spitz dogs in Florence, Queen Victoria became an ardent patron, breeding and exhibiting notably smaller Pomeranians in London and inspiring breeders to shrink the breed dramatically from its heavier working ancestors down to modern toy proportions. The Pomeranian earned formal American recognition in 1888, gained its first British breed society and earliest written blueprint in 1891, and went on to become one of the world's most recognizable and beloved toy companions and competitive show dogs.",
+      "The breed takes its name from Pomerania, a Baltic coastal region spanning parts of northeastern Germany and northwestern Poland. Its ancestors were much larger northern and Central European spitz dogs used to herd livestock, pull sleds, and guard farms. As the tiniest of the five German Spitz sizes, the Pomeranian reached its modern toy form largely in nineteenth-century Britain. Queen Victoria admired smaller spitz dogs she encountered in Florence and went on to breed and champion diminutive Pomeranians in London, inspiring breeders to reduce the breed's size dramatically over a few decades. Formal recognition in the United States followed in 1888, the first British breed club and written description appeared in 1891, and the breed soon became a favourite companion worldwide.",
 
     originalPurpose:
-      "Bred down from larger northern herding, sledding, and farmyard-guarding spitz ancestors to serve as a lively, alert household watchdog and cherished royal and family lap companion.",
+      "Scaled down from larger northern herding, sled-pulling, and farm-guarding spitz dogs to serve as an alert household watchdog and close companion.",
 
     currentRoles: [
-      "Devoted, extroverted urban and suburban companion dog",
-      "Alert, vocal household watchdog",
-      "Agile miniature dog-sports competitor (obedience, rally, agility, nosework, and tricks)",
-      "Therapy dog and popular conformation show dog"
+      "Affectionate, outgoing companion for city flats and suburban homes",
+      "Alert, vocal indoor watchdog",
+      "Nimble miniature dog-sport partner in agility, rally, obedience, nosework, and tricks",
+      "Gentle therapy dog"
     ]
   },
 
@@ -116,46 +115,46 @@ export const pomeranian: Breed = {
     },
 
     coatType:
-      "Profuse double coat consisting of a short, soft, dense, fluffy undercoat supporting a long, straight, harsh-textured stand-off outer coat across the body. Forms an abundant mane-like ruff around the neck, chest, and shoulders, dense shorter velvety hair on the head, ears, and fronts of the legs, well-feathered forelegs, heavy hindquarter feathering down to the hocks ('skirt'), and a profusely plumed tail. Females often carry slightly less coat than males, and a soft, flat, open, or cottony adult coat is faulted.",
+      "Thick double coat made up of a short, soft, dense undercoat and a longer, straight, harsh-textured outer coat that stands off from the body. Hair forms a full mane-like ruff around the neck, chest, and shoulders, stays short and plush on the face, ears, and front of the legs, feathers the forelegs and rear thighs down to the hocks, and creates a heavy plume on the tail. Females often carry slightly less coat volume than males, while soft, flat, or open adult coats are undesirable.",
 
     coatLength: "Long",
 
     coatColors: [
-      "Orange (ranging from bright to light or red-orange) and red—the most widely recognized shades",
-      "Solid black, pure white, cream, chocolate/brown, blue, and beaver",
-      "Sable variations including orange sable, red sable, cream sable, wolf sable, shaded sable, chocolate sable, and blue sable",
-      "Parti-colour (white base with evenly distributed coloured patches), piebald, Irish marked, black-and-tan, brindle, and other variations (accepted in North American shows on an equal basis, whereas British standards prefer whole colours and exclude merle and mismatched markings)"
+      "Orange (from light to bright or red-orange) and red, the most familiar shades",
+      "Solid black, white, cream, chocolate or brown, blue, and beaver",
+      "Sable shades including orange sable, red sable, cream sable, wolf sable, shaded sable, chocolate sable, and blue sable",
+      "Parti-colour (white with coloured patches), piebald, Irish-marked, black-and-tan, and brindle patterns (widely accepted in some regions, while other regional traditions favour solid colours and exclude merle)"
     ],
 
     sheddingLevel:
-      "Moderate to high; the dense fluffy double coat sheds moderately throughout the year and blows its woolly undercoat heavily during seasonal coat changes (as well as during the dramatic 'puppy uglies' coat transition)",
+      "Moderate to high; sheds steadily year-round and drops heavy amounts of woolly undercoat during seasonal coat changes and the adolescent puppy-coat transition",
 
     droolingLevel:
-      "Low; a finely finished, short, straight foxy muzzle completely free of lippiness keeps drooling virtually absent",
+      "Low; the short, neatly finished muzzle has tight lips and produces virtually no drool",
 
     distinctiveFeatures: [
-      "Compact, short-backed, square-proportioned toy spitz (1:1 body-length-to-height ratio) projecting buoyancy and big-dog command",
-      "Height at the withers of 18 to 24 cm (ideal 21 cm) for both males and females",
+      "Compact, short-backed square toy frame (1:1 length-to-height ratio) with lively, buoyant carriage",
+      "Shoulder height of 18 to 24 cm (ideal 21 cm) for both males and females",
       "Ideal adult weight of 1.8 to 2 kg for males and 2 to 2.5 kg for females",
-      "Foxy wedge-shaped head broadening at the back skull and tapering smoothly to the nose, with a closed slightly rounded (non-domed) skull, well-pronounced stop, and short straight muzzle in a 1:2 muzzle-to-skull ratio",
-      "Black nose and eye rims on most colours (self-coloured permitted in chocolate, beaver, and blue; never parti-coloured or flesh), and a neat scissor bite",
-      "Medium-sized, bright, dark, slightly oval almond eyes set well into the skull (light blue, blue-marbled, or blue-flecked eyes disqualified)",
-      "Small, triangular, high-set ears carried perfectly erect and framed cleanly by the lush neck ruff",
-      "Level topline, compact well-ribbed barrel, fairly deep oval chest extending to the elbows, and straight parallel legs ending in small, compact, tight-toed cat feet",
-      "Signature high-set tail turning straight over the back and lying flat, profusely clothed in long harsh spreading hair forming a dramatic plume",
-      "Abundant stand-off double coat forming a lush neck frill, feathered forelegs, and full hindquarter skirt"
+      "Fox-like wedge head that tapers cleanly from a slightly rounded skull to a short straight muzzle (1:2 muzzle-to-skull ratio) with a clear stop",
+      "Black nose and eye rims in most colours (matching pigment allowed in chocolate, beaver, and blue) paired with a neat scissor bite",
+      "Medium-sized, dark, bright almond-shaped eyes set securely in the skull",
+      "Small, triangular, high-set ears held straight up and framed by the neck ruff",
+      "Level back, oval ribcage reaching the elbows, straight parallel legs, and small tight-toed cat feet",
+      "High-set tail that turns cleanly over the back and lies flat, covered in long spreading hair",
+      "Stand-off double coat forming a lush neck ruff, feathered legs, and full hindquarter trousers"
     ]
   },
 
   temperament: {
     traits: [
-      "Extroverted, cheerful, vivacious, inquisitive, and brimming with big-dog boldness and cocky charm",
-      "Deeply affectionate, gregarious, and strongly bonded to its human family—equally happy playing lively games or curling snugly on a lap",
-      "Highly intelligent, alert, and quick to learn tricks, agility, rally, and nosework, though occasionally stubborn when it chooses",
-      "Vigilant, territorial, and notably vocal—quick to sound a sharp alert bark at doorbell sounds, hallway footsteps, or unfamiliar visitors",
-      "Virtually free of strong hunting instinct compared with scenting or terrier breeds, staying closely focused on its owners",
-      "Can be cheekily fearless toward much larger dogs despite its fragile 1.8 to 2.5 kg frame, requiring careful supervision outdoors",
-      "Strong attachment to its owner makes it poorly suited to being left completely alone for long stretches"
+      "Outgoing, cheerful, curious, and spirited, carrying big-dog confidence in a tiny frame",
+      "Warm, affectionate, and deeply devoted to family members, enjoying both lively play and quiet lap time",
+      "Clever, alert, and quick to pick up tricks, agility, rally, and nosework, though occasionally headstrong",
+      "Watchful and notably vocal, quick to sound a sharp bark at knocks, doorbells, or unfamiliar movement",
+      "Minimal hunting drive compared with scenting or terrier breeds, helping it stay focused on its people",
+      "Often bold around much larger dogs despite its delicate 1.8 to 2.5 kg build, making close outdoor supervision essential",
+      "Strongly people-oriented and unhappy when left on its own for long periods"
     ],
 
     scores: {
@@ -174,7 +173,7 @@ export const pomeranian: Breed = {
   care: {
     exercise: {
       level:
-        "Low to moderate; lively and playful yet easily satisfied by brisk short daily walks, indoor games, and fun brain exercises—always walked on a soft chest harness rather than a neck collar",
+        "Low to moderate; energetic and playful indoors, easily satisfied by short brisk walks, interactive games, and mental enrichment—always on a soft chest harness rather than a neck collar",
 
       minutesPerDay: {
         min: 30,
@@ -182,10 +181,10 @@ export const pomeranian: Breed = {
       },
 
       activities: [
-        "Short brisk daily neighbourhood walks wearing a well-fitted chest harness (never a collar that presses on the delicate windpipe)",
-        "Lively indoor fetch, trick-training sessions, and interactive food puzzles",
-        "Miniature dog sports including agility, rally obedience, and nosework",
-        "Supervised outdoor play in a tightly secured, predator-safe small garden or yard"
+        "Short daily walks using a well-fitted chest harness to keep pressure off the delicate windpipe",
+        "Indoor fetch, trick training, and puzzle feeders for mental stimulation",
+        "Small-dog sports such as agility, rally obedience, and nosework",
+        "Supervised play inside a secure, predator-safe garden or yard"
       ]
     },
 
@@ -193,32 +192,32 @@ export const pomeranian: Breed = {
       level: "Moderate to high",
 
       brushing:
-        "Although the harsh outer coat resists matting better than silky toy coats, line-brush thoroughly down to the skin two to three times weekly (daily during seasonal undercoat blows) using a slicker brush, pin brush, and metal comb—paying close attention behind the ears, armpits, chest frill, breeches, and tail to prevent compacted undercoat felting.",
+        "Line-brush down to the skin two to three times a week—and daily during heavy seasonal shedding—using a slicker brush, pin brush, and metal comb. Pay extra attention behind the ears, under the front legs, through the chest ruff, along the rear breeches, and in the tail so the dense undercoat does not pack into mats.",
 
       bathing:
-        "Bathe every few weeks or when needed using a mild canine shampoo and conditioner, rinsing thoroughly and drying completely down to the skin while brushing out the coat.",
+        "Bathe every few weeks or as needed with a gentle dog shampoo and conditioner, rinsing thoroughly and drying completely down to the skin while brushing.",
 
       notes: [
-        "Never shave or clip a Pomeranian's double coat short—shaving damages natural thermal protection and can trigger poor or arrested coat regrowth in breeds prone to hair cycle arrest.",
-        "Light neatening trims around the feet, hocks, sanitary areas, and outlines keep the silhouette tidy.",
-        "Brush teeth daily or several times weekly using canine enzymatic toothpaste, as tiny toy jaws accumulate tartar and periodontal disease rapidly.",
-        "Trim small nails regularly and inspect the small erect ears weekly for wax or debris."
+        "Never shave or clip the double coat short; doing so strips natural insulation and can trigger poor or halted coat regrowth.",
+        "Light trimming around the paws, hocks, sanitary zones, and stray edges keeps the outline tidy.",
+        "Brush teeth daily or several times a week with canine enzymatic toothpaste because tiny jaws build tartar quickly.",
+        "Trim nails regularly and check the upright ears weekly for wax or irritation."
       ]
     },
 
     training: {
       difficulty:
-        "Easy to moderate; bright, eager to please, and fast-learning in tricks, rally, and agility, yet vocal and occasionally stubborn—needing firm, upbeat, consistent boundaries so tiny size never encourages 'small-dog syndrome'",
+        "Easy to moderate; smart, eager, and quick to learn tricks and small-dog sports, yet vocal and sometimes stubborn, so steady, cheerful rules are essential from day one",
 
       tips: [
-        "Treat a Pomeranian like a real dog from puppyhood—train polite manners, calm doorway habits, and a dependable 'quiet' cue early to manage enthusiastic barking.",
-        "Use tiny, tasty, reward-based treats and short cheerful sessions; harshness intimidates tiny toy dogs while permissiveness fosters bossiness.",
-        "Always use a snug, soft step-in or Y-shaped chest harness instead of a neck collar to protect the delicate trachea.",
-        "Keep safe steps or ramps beside high sofas and beds, and teach calm handling so this tiny dog never jumps from unsafe heights."
+        "Apply real-dog manners from puppyhood, teaching calm greetings and a reliable quiet cue early to keep alert barking manageable.",
+        "Keep sessions short, upbeat, and reward-based with tiny treats; harsh corrections frighten small dogs while leniency invites bossy habits.",
+        "Fit a soft step-in or Y-shaped chest harness instead of a neck collar to protect the windpipe.",
+        "Provide pet steps or ramps for tall furniture and discourage jumping from heights to protect fragile legs and knees."
       ],
 
       socialization:
-        "Early, calm, positive exposure to varied visitors, hallway sounds, polite small dogs, and gentle grooming builds confident poise and helps curb reactive alert barking."
+        "Calm, positive early exposure to guests, household sounds, polite small dogs, and routine brushing builds steady confidence and reduces reactive barking."
     },
 
     livingEnvironment: {
@@ -226,79 +225,79 @@ export const pomeranian: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Temperate indoor-focused urban apartments and suburban houses across four seasons",
-        "Cool weather is handled well during brisk walks thanks to its insulating woolly undercoat and harsh outer coat",
-        "Hot, humid summer weather requires shifting walks to cool morning or evening hours with air-conditioned indoor rest and cool fresh water, as the dense double coat traps warmth and tiny dogs overheat rapidly"
+        "Indoor-focused flats and houses across temperate four-season climates",
+        "Cool weather is comfortable during short brisk walks thanks to the insulating double coat",
+        "Hot or humid weather calls for early-morning or evening walks, air-conditioned indoor rest, and cool water because the thick coat holds heat and tiny bodies warm up fast"
       ],
 
       aloneTimeTolerance:
-        "Low to moderate; deeply attached to its owner and happiest participating in everyday household life, a Pomeranian can learn to rest calmly alone for a few hours with gradual conditioning but dislikes all-day isolation."
+        "Low to moderate; closely bonded to its household, a Pomeranian can learn to settle alone for a few hours with gradual practice but does poorly with all-day isolation."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced toy-breed dog food formulated with tiny, nutrient-dense kibble suited to delicate miniature jaws.",
+      "Complete, balanced toy-breed dog food with small, nutrient-dense kibble suited to miniature jaws.",
 
     feedingFrequency: {
       puppy:
-        "Three to four small, frequent measured meals daily until roughly six months of age—crucial to prevent dangerous drops in blood sugar (juvenile hypoglycemia).",
+        "Three to four small, measured meals a day until roughly six months old to help prevent dangerous blood-sugar drops (juvenile hypoglycemia).",
       adult:
-        "Two to three small measured meals daily to sustain steady energy without overtaxing a tiny stomach.",
+        "Two to three small measured meals daily to keep energy steady without overloading a tiny stomach.",
       senior:
-        "Two portion-controlled small meals daily tailored for dental comfort, heart wellness, and lean joint maintenance."
+        "Two portion-controlled small meals daily supporting dental comfort, heart health, and lean joints."
     },
 
     guidelines:
-      "Measure every gram accurately with a digital kitchen scale—on a tiny 1.8 to 2.5 kg frame, even a couple of hundred extra grams represents substantial obesity that worsens patellar luxation, collapsing trachea, and heart workload. Some toy dogs can be slightly finicky eaters; avoid filling them up on rich table scraps, count every training crumb inside the daily calorie budget, and keep clean fresh water available at all times.",
+      "Weigh portions accurately on a digital kitchen scale. On a 1.8 to 2.5 kg frame, even a couple of hundred extra grams adds serious weight strain that worsens kneecap slipping, airway collapse, and heart workload. Because some toy dogs are picky eaters, avoid rich table scraps, count every training treat inside the daily allowance, and provide fresh water at all times.",
 
     considerations: [
-      "Monitor tiny puppies closely for signs of hypoglycemia (sudden lethargy, trembling, wobbliness, or weakness), ensuring they eat frequent, regular small meals.",
-      "Choose small-bite kibble or veterinary dental-support diets paired with daily toothbrushing to help slow early tartar buildup.",
-      "Transition gradually between diet formulas over five to seven days to avoid digestive upset."
+      "Watch small puppies closely for signs of low blood sugar—sudden weakness, trembling, wobbliness, or lethargy—and keep meal times consistent.",
+      "Pair small-bite kibble or veterinary dental diets with regular toothbrushing to slow tartar accumulation.",
+      "Switch diets gradually over five to seven days to avoid stomach upset."
     ],
 
     note:
-      "Tiny 1.8 kg males and sturdier 2.5 kg females need very small, precise portions. Consult a veterinarian to establish exact gram quantities for each life stage."
+      "Because adult weights sit between 1.8 and 2.5 kg, tiny portion changes matter. Work with a veterinarian to set exact daily gram amounts for each life stage."
   },
 
   health: {
     overview:
-      "The Pomeranian is generally a long-lived toy breed with a typical life expectancy of 12 to 16 years (a UK veterinary mortality analysis reported a median age at death of 12.33 years). However, extreme miniaturization brings well-documented structural, endocrine, dermatological, and respiratory vulnerabilities that conscientious breeders and owners must manage carefully. Core screening and clinical priorities include medial patellar luxation (the breed's most common orthopaedic disorder, with small breeds facing roughly twelve times the incidence of large breeds and genomic studies identifying risk regions in Pomeranians), collapsing trachea (dorsoventral flattening of weak tracheal cartilage rings causing a characteristic 'honking' cough), congenital and degenerative heart disease (such as myxomatous mitral valve disease), hypothyroidism, periodontal disease and retained baby teeth, juvenile hypoglycemia, and Alopecia X (non-inflammatory hair cycle arrest, informally called 'Black Skin Disease'—a cosmetic coat-loss disorder linked in 2017–2024 peer-reviewed studies to downregulated Wnt/Shh hair-follicle pathways, altered local sex-hormone metabolism, and marked hair-shaft fragility, without systemic illness). Overly short-muzzled individuals can also experience upper-airway restriction monitored in Nordic respiratory screening.",
+      "The Pomeranian is typically a long-lived toy dog with an expected lifespan of 12 to 16 years (a large UK veterinary mortality study recorded a median age at death of 12.33 years). Still, very small size carries well-documented orthopaedic, airway, heart, hormone, dental, and coat concerns. Key established priorities include medial patellar luxation (the breed's most frequent joint issue, seen roughly twelve times more often in small breeds than large ones, with genetic risk regions identified in Pomeranians), tracheal collapse (weakened, flattened windpipe rings producing a honking cough), heart conditions such as degenerative valve disease, hypothyroidism, early periodontal disease and retained baby teeth, juvenile hypoglycemia, and Alopecia X (non-inflammatory hair cycle arrest, often called 'Black Skin Disease'). Peer-reviewed studies from 2017 and 2024 linked Alopecia X in Pomeranians to downregulated Wnt and Shh hair-follicle pathways, altered local hormone metabolism, and marked hair-shaft fragility without internal illness. Overly short-muzzled dogs can also face upper-airway narrowing.",
 
     commonConditions: [
-      "Patellar luxation — intermittent or permanent slipping of the kneecap out of the femoral groove (most commonly medial in toy breeds); widely recognized as the most frequent orthopaedic disorder in Pomeranians and actively screened clinically prior to breeding",
-      "Tracheal collapse — progressive weakening and dorsoventral flattening of the windpipe cartilage rings (frequently affecting miniature and toy breeds including Pomeranians), producing a classic goose-honk cough triggered by excitement, heat, obesity, or collar pressure",
-      "Alopecia X (Hair Cycle Arrest / 'Black Skin Disease') — a non-inflammatory, cosmetically striking truncal coat-loss and skin-hyperpigmentation disorder strongly associated with plush-coated Nordic toy breeds; peer-reviewed studies (2017 and 2024) documented downregulated Wnt/Shh stem-cell pathways, altered local steroid-hormone metabolism, and pronounced hair-shaft fragility (trichorrhexis nodosa) in affected Pomeranians without systemic illness (euthanasia of otherwise healthy affected dogs is firmly opposed by breed welfare groups)",
-      "Cardiac disease (myxomatous mitral valve disease and patent ductus arteriosus) — acquired age-related valve degeneration and congenital heart defects screened via pre-breeding veterinary cardiac evaluations and senior auscultation",
-      "Hypothyroidism and idiopathic epilepsy — endocrine thyroid underactivity (monitored via autoimmune thyroiditis blood panels) and occasional inherited seizure disorders (typically appearing between 3 and 7 years of age)",
-      "Legg-Calvé-Perthes disease and hip dysplasia — aseptic necrosis of the femoral head in young toy dogs (4 to 12 months) and developmental hip laxity monitored via optional pre-breeding radiographs",
-      "Periodontal disease, retained deciduous teeth, juvenile hypoglycemia, and skeletal fragility — early dental crowding in tiny jaws, dangerous low blood sugar in small puppies, and fracture risk from falls or rough handling (plus upper-airway/BOAS screening in overly short-muzzled European lines)"
+      "Patellar luxation — intermittent or permanent slipping of the kneecap out of its groove (usually inward in toy breeds); scientifically established as the breed's most frequent orthopaedic disorder and routinely screened before breeding",
+      "Tracheal collapse — progressive weakening and flattening of windpipe cartilage rings, well documented in Pomeranians and other toy breeds, causing a dry honking cough worsened by excitement, heat, excess weight, or collar pressure",
+      "Alopecia X (hair cycle arrest / 'Black Skin Disease') — a non-inflammatory cosmetic coat-loss and skin-darkening condition strongly associated with Pomeranians; peer-reviewed studies (2017 and 2024) documented reduced Wnt/Shh follicle signalling, altered local sex-hormone metabolism, and high hair-shaft fragility (trichorrhexis nodosa) without systemic disease",
+      "Heart disease (myxomatous mitral valve disease and congenital patent ductus arteriosus) — acquired age-related valve wear and congenital defects screened through pre-breeding cardiac checks and senior exams",
+      "Hypothyroidism and idiopathic epilepsy — underactive thyroid function (screened via autoimmune thyroiditis blood panels) and occasional inherited seizures, typically first appearing between 3 and 7 years of age",
+      "Legg-Calvé-Perthes disease and hip dysplasia — reduced blood flow to the hip ball joint in young toy dogs (4 to 12 months) and developmental hip looseness, optionally screened with X-rays prior to breeding",
+      "Periodontal disease, retained baby teeth, juvenile hypoglycemia, skeletal fragility, and upper-airway narrowing — crowded small jaws, low blood sugar in young puppies, fracture risk from drops or rough play, and breathing restriction in overly short-muzzled individuals"
     ],
 
     preventiveCare: [
-      "Insist on documented public pre-breeding health clearances for both parents: veterinary patellar luxation certification, cardiac examination (basic or advanced), specialist veterinary ophthalmologist eye examination, and autoimmune thyroiditis lab panel—plus elective hip and Legg-Calvé-Perthes radiographs and respiratory checks where regionally practiced.",
-      "Always walk a Pomeranian on a soft chest harness—never a neck collar—to protect the delicate trachea, and keep body weight strictly lean to minimise knee, airway, and heart strain.",
-      "Brush teeth daily or several times weekly, check puppies for retained baby teeth around 6 months, and never shave the double coat short.",
-      "Protect tiny puppies against hypoglycemia with frequent measured meals, block access to high furniture jumps or rough larger dogs, and schedule annual veterinary wellness checks (semi-annually in senior years)."
+      "Ask for documented pre-breeding health clearances on both parents: veterinary patellar luxation assessment, cardiac examination, specialist eye examination, and autoimmune thyroiditis panel, plus optional hip, Legg-Calvé-Perthes, and respiratory checks where used.",
+      "Always use a soft chest harness instead of a neck collar to protect the windpipe, and maintain a strictly lean body weight to ease stress on knees, airways, and the heart.",
+      "Brush teeth daily or several times weekly, have a veterinarian check for retained baby teeth around six months, and never shave the double coat short.",
+      "Feed small puppies on a strict schedule to prevent hypoglycemia, guard against high jumps or rough play with large dogs, and schedule yearly veterinary checkups (twice yearly in senior years)."
     ],
 
     recommendedScreenings: [
-      "Clinical patellar luxation orthopedic evaluation prior to breeding",
-      "Cardiac examination (basic or advanced veterinary cardiac evaluation) prior to breeding",
-      "Ophthalmic examination by a board-certified veterinary ophthalmologist prior to breeding",
-      "Autoimmune thyroiditis laboratory panel prior to breeding",
-      "Optional pre-breeding radiographic hip dysplasia and Legg-Calvé-Perthes evaluations (plus veterinary respiratory/BOAS grading where overly short muzzles are monitored)"
+      "Clinical patellar luxation orthopaedic exam before breeding",
+      "Basic or advanced veterinary cardiac exam before breeding",
+      "Eye exam by a board-certified veterinary ophthalmologist before breeding",
+      "Autoimmune thyroiditis blood panel before breeding",
+      "Optional pre-breeding X-ray screening for hip dysplasia and Legg-Calvé-Perthes disease, plus respiratory grading where overly short muzzles are monitored"
     ],
 
     dentalCare:
-      "Brush teeth daily or several times weekly using canine enzymatic toothpaste, monitor puppies for retained baby teeth, and schedule regular veterinary dental cleanings to combat toy-breed periodontal disease.",
+      "Brush teeth daily or several times weekly with canine enzymatic toothpaste, check puppies for retained baby teeth, and schedule routine veterinary dental cleanings.",
 
     earCare:
-      "Inspect the small, high-set erect ears weekly for wax buildup, dirt, or irritation, cleaning gently with a veterinarian-approved solution when needed.",
+      "Check the small upright ears once a week for wax, dirt, or redness, cleaning gently with a vet-approved cleanser when needed.",
 
     skinCare:
-      "Line-brush the dense double coat down to the skin two to three times weekly to prevent mats, never shave the coat short, and consult a veterinary dermatologist promptly if symmetrical trunk hair loss, hair brittleness, or darkened bare skin develops."
+      "Line-brush the double coat down to the skin two to three times weekly to prevent compacted mats, avoid shaving the coat short, and seek veterinary dermatology advice if symmetrical trunk hair loss, brittle hair, or darkened bare skin appears."
   },
 
   suitability: {
@@ -309,72 +308,74 @@ export const pomeranian: Breed = {
     apartmentLiving: true,
 
     idealFor: [
-      "Apartment and city dwellers wanting a tiny, cheerful, low-exercise-footprint companion full of lively personality",
-      "Active seniors, singles, and couples who enjoy regular brushing, trick training, and close lap-companion togetherness",
-      "Families with older, gentle children who understand how to handle a delicate 1.8 to 2.5 kg dog safely without dropping or squeezing it",
-      "Committed first-time owners willing to train polite quiet manners early and use a protective chest harness"
+      "Flat and city residents looking for a tiny, lively companion with modest daily exercise needs",
+      "Active seniors, singles, and couples who enjoy regular coat brushing, trick training, and close lap-dog company",
+      "Households with older, gentle children who know how to hold and handle a delicate 1.8 to 2.5 kg dog safely",
+      "Dedicated first-time owners ready to teach quiet manners early and walk the dog on a chest harness"
     ],
 
     notIdealFor: [
-      "Households with very young toddlers who might accidentally drop, squeeze, or injure a tiny, fragile toy dog",
-      "Noise-sensitive apartment neighbours if alert spitz barking is left untrained",
-      "Owners wanting a zero-grooming coat or unwilling to brush a dense double coat several times a week",
-      "Homes where the dog will be left isolated all day or play unsupervised with boisterous large dogs"
+      "Families with toddlers or very young children who could accidentally drop or squeeze a fragile toy dog",
+      "Noise-sensitive flats if alert barking is not guided and managed early",
+      "Owners seeking a wash-and-wear coat without several thorough brushings each week",
+      "Homes where the dog would be left alone all day or play unsupervised with boisterous large dogs"
     ]
   },
 
   funFacts: [
-    "Queen Victoria fell so deeply in love with small Pomeranians during the nineteenth century—exhibiting her own diminutive dogs in London—that royal fashion sparked the selective shrinking of the breed from sturdy 20- to 30-pound northern working ancestors down to today's 1.8 to 2.5 kg toy companions.",
-    "The breed's name honours the historic Baltic coastal region of Pomerania, spanning parts of modern northeastern Germany and northwestern Poland, where its German Spitz forebears were long refined.",
-    "Pomeranians are the smallest of the five classic German Spitz sizes—sharing direct ancestry with the Keeshond (Wolfsspitz), Giant, Medium, and Miniature German Spitz.",
-    "In British conformation standards, adult female Pomeranians are actually ideally slightly heavier than males (2 to 2.5 kg for females vs. 1.8 to 2 kg for males)—the opposite of most dog breeds—to support safer whelping.",
-    "Because a Pomeranian's windpipe is tiny and prone to tracheal collapse, experienced owners and veterinarians strongly recommend walking them exclusively in a soft chest harness rather than a neck collar."
+    "Queen Victoria's enthusiasm for small Pomeranians in nineteenth-century Britain sparked selective breeding that reduced the breed from sturdy northern working ancestors down to today's 1.8 to 2.5 kg toy companions.",
+    "The breed is named after Pomerania, a historic Baltic coastal territory spanning parts of modern northeastern Germany and northwestern Poland.",
+    "The Pomeranian is the smallest of the five German Spitz sizes, sharing direct roots with the Wolfsspitz (Keeshond), Giant, Medium, and Miniature German Spitz.",
+    "Unlike most dog breeds, adult female Pomeranians have a slightly higher ideal weight range (2 to 2.5 kg) than males (1.8 to 2 kg) to support safer whelping.",
+    "Because the breed's narrow windpipe is vulnerable to tracheal collapse, veterinarians and experienced owners recommend using a soft chest harness rather than a neck collar on every walk."
   ],
 
   faq: [
     {
       question: "What is a Pomeranian?",
       answer:
-        "The Pomeranian ('Pom' or Zwergspitz) is a tiny, square-built, foxy-faced toy dog—the smallest member of the German Spitz family—famous for its plush stand-off double coat, lush neck ruff, plumed tail carried flat over its back, and extroverted, big-dog personality."
+        "The Pomeranian (also called the Pom or Zwergspitz) is a tiny, square-built, fox-faced toy dog—the smallest member of the German Spitz family—known for its plush stand-off double coat, full neck ruff, plumed tail carried flat on the back, and bright, outgoing personality."
     },
     {
       question: "How tall and heavy is a Pomeranian?",
       answer:
-        "Adult Pomeranians stand 18 to 24 cm at the withers (ideally 21 cm), with an ideal adult weight of 1.8 to 2 kg for males and 2 to 2.5 kg for females."
+        "Adult Pomeranians measure 18 to 24 cm at the shoulder (ideal 21 cm), with an ideal weight of 1.8 to 2 kg for males and 2 to 2.5 kg for females."
     },
     {
       question: "How long does a Pomeranian live?",
       answer:
-        "Pomeranians are generally long-lived toy companions with a typical life expectancy of 12 to 16 years when kept strictly lean and supported with regular dental and veterinary care."
+        "Pomeranians typically live 12 to 16 years when kept at a lean weight and supported with regular dental and veterinary care."
     },
     {
       question: "Can a Pomeranian live in an apartment?",
       answer:
-        "Yes—its compact size and modest exercise needs (30 to 45 minutes of short harness walks and indoor play daily) fit apartment living very well, provided owners guide and curb its naturally vocal alert barking early."
+        "Yes. Its small size and modest daily exercise needs (30 to 45 minutes of short harness walks and indoor play) suit apartment living well, as long as owners train calm manners to manage its alert barking."
     },
     {
       question: "Are Pomeranians good with children and other pets?",
       answer:
-        "They are affectionate and playful with gentle older children and often coexist smoothly with cats and polite small dogs. However, because their tiny 1.8 to 2.5 kg bones are easily injured by drops, squeezing, or clumsy jumps, they are not ideal for unsupervised play with toddlers or boisterous large dogs."
+        "They are affectionate and fun with gentle older children and often live peacefully with cats and polite small dogs. Because their tiny 1.8 to 2.5 kg frame is fragile, they are not well suited to unsupervised play with toddlers or rough larger dogs."
     },
     {
-      question: "Do Pomeranians shed, and should you shave their coat?",
+      question: "Do Pomeranians shed, and can you shave their coat?",
       answer:
-        "They shed moderately year-round and heavily during seasonal undercoat blows, needing thorough brushing two to three times a week (daily when shedding). Never shave a Pomeranian short: clipping ruins thermal insulation and can worsen poor coat regrowth or hair cycle arrest."
+        "They shed moderately all year and heavily during seasonal coat blows, so they need thorough brushing two to three times a week (daily when shedding). Do not shave a Pomeranian short, as clipping harms thermal insulation and can worsen poor coat regrowth or hair cycle arrest."
     },
     {
       question: "Are Pomeranians easy to train?",
       answer:
-        "Yes—they are bright, inquisitive, and fast to learn tricks, rally, and agility with upbeat reward-based training. Early consistency is important to manage enthusiastic barking and prevent stubborn, bossy habits."
+        "Yes. They are clever, curious, and quick to learn tricks, rally, and agility with upbeat reward-based training. Steady, consistent rules from puppyhood help curb frequent barking and occasional stubbornness."
     },
     {
       question: "What are the main health concerns for a Pomeranian?",
       answer:
-        "Key documented health priorities include medial patellar luxation, collapsing trachea, Alopecia X (non-inflammatory hair cycle arrest), heart valve disease, hypothyroidism, periodontal disease and retained baby teeth, juvenile hypoglycemia in tiny puppies, Legg-Calvé-Perthes disease, and occasional idiopathic epilepsy."
+        "Documented breed priorities include medial patellar luxation, tracheal collapse, Alopecia X (non-inflammatory hair cycle arrest), heart valve disease, hypothyroidism, periodontal disease and retained baby teeth, juvenile hypoglycemia in small puppies, Legg-Calvé-Perthes disease, and occasional idiopathic epilepsy."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
+    "fci-german-spitz-standard-97",
     "akc-pomeranian-official-standard",
     "akc-pomeranian-breed-profile",
     "akc-pomeranian-club-flier",
@@ -389,16 +390,23 @@ export const pomeranian: Breed = {
     "pmc-patellar-luxation-dogs-2018",
     "pmc-savsnet-2024-pet-longevity",
     "wikimedia-pomeranian-orange-1-canarian",
-    "wikimedia-pomeranian-blackoranges"
+    "wikimedia-pomeranian-blackoranges",
+    "the-dog-api"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Domestic dog taxonomy: Canis lupus familiaris Linnaeus, 1758 (ITIS TSN 726821)."
+        }
+      ],
+      verifiedOn: "2026-12-13",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Canis lupus familiaris verified via NatureServe Explorer / ITIS taxonomy."
     },
 
     alternateNames: {
@@ -413,39 +421,64 @@ export const pomeranian: Breed = {
           id: "akc-pomeranian-breed-profile",
           role: "verified",
           locator: "Uses common short form 'Pom'."
+        },
+        {
+          id: "fci-german-spitz-standard-97",
+          role: "verified",
+          locator: "Recognised variety name: Toy Spitz (Zwergspitz / Pomeranian)."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names: Pom, Zwergspitz, Toi-Spitz."
         }
       ],
-      verifiedOn: "2026-12-01",
-      note: "Pom and Zwergspitz verified directly via AKC and SKK; Toy Spitz, Dwarf Spitz, and Loulou de Poméranie are established international designations."
+      verifiedOn: "2026-12-13",
+      note: "Pom, Zwergspitz, and Toy Spitz verified via AKC, SKK, FCI Standard No. 97, and The Dog API; Dwarf Spitz and Loulou de Poméranie are established international names."
     },
 
     group: {
       reliability: "official_standard",
       sources: [
         {
+          id: "fci-german-spitz-standard-97",
+          role: "verified",
+          locator: "Group 5 Spitz and primitive types, Section 4 European Spitz (without working trial)."
+        },
+        {
           id: "skk-pomeranian-profile",
           role: "verified",
-          locator: "Rasgrupp: Grupp 5, Spetsar och raser av urhundstyp (Section 4 European Spitz, without working trial)."
+          locator: "Rasgrupp: Grupp 5, Spetsar och raser av urhundstyp."
         },
         {
           id: "akc-pomeranian-official-standard",
           role: "verified",
-          locator: "AKC Toy Group official breed standard"
+          locator: "AKC Toy Group official breed standard."
         },
         {
           id: "rkc-pomeranian-breed-standard",
           role: "verified",
-          locator: "Royal Kennel Club Toy Group breed standard"
+          locator: "Royal Kennel Club Toy Group breed standard."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.breed_group: Toy."
         }
       ],
-      verifiedOn: "2026-12-01",
+      verifiedOn: "2026-12-13",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group label kept concise and free of registry/section jargon per Rule 5."
     },
 
     origin: {
-      reliability: "reliable_source",
+      reliability: "official_standard",
       sources: [
+        {
+          id: "fci-german-spitz-standard-97",
+          role: "verified",
+          locator: "Country of origin: Germany."
+        },
         {
           id: "skk-pomeranian-profile",
           role: "verified",
@@ -455,77 +488,112 @@ export const pomeranian: Breed = {
           id: "akc-pomeranian-club-flier",
           role: "verified",
           locator: "History: Breed name pays homage to Pomerania, an area now part of northern Germany and Poland."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.origin: Pomerania region (now parts of Germany and Poland)."
         }
       ],
-      verifiedOn: "2026-12-01",
-      note: "Country (Germany) and historical Pomerania region verified from SKK and AKC."
+      verifiedOn: "2026-12-13",
+      note: "Country (Germany) and historical Pomerania region verified from FCI, SKK, AKC, and The Dog API."
     },
 
     overview: {
       reliability: "official_standard",
       sources: [
         {
+          id: "fci-german-spitz-standard-97",
+          role: "verified",
+          locator: "Smallest of the five German Spitz varieties; compact square build, double coat, plumed tail."
+        },
+        {
           id: "akc-pomeranian-official-standard",
           role: "verified",
-          locator: "General Appearance (compact short-backed active toy dog of Nordic descent, double coat, heavily plumed tail flat on back), Proportion (1:1 square), Head (foxy wedge, 1/3 to 2/3 muzzle:skull), Temperament (extrovert, vivacious)"
+          locator: "General Appearance (compact short-backed active toy dog of Nordic descent, double coat, heavily plumed tail flat on back), Proportion (1:1 square), Head (foxy wedge, 1/3 to 2/3 muzzle:skull), Temperament (extrovert, vivacious)."
         },
         {
           id: "rkc-pomeranian-breed-profile",
           role: "verified",
-          locator: "Smallest spitz bred down from German Spitz; Victorian Era UK arrival and Queen Victoria patronage popularizing the breed"
+          locator: "Smallest spitz bred down from German Spitz; Victorian Era UK arrival and Queen Victoria patronage popularizing the breed."
         },
         {
           id: "skk-pomeranian-profile",
           role: "verified",
-          locator: "1891 founding of The Pomeranian Club in England and first breed standard; agility, rally, and nosework roles"
+          locator: "1891 founding of The Pomeranian Club in England and first breed standard; agility, rally, and nosework roles."
         },
         {
           id: "akc-pomeranian-breed-profile",
           role: "verified",
-          locator: "Recognized by AKC in 1888; nearly two dozen colours, most commonly orange or red"
+          locator: "Recognized by AKC in 1888; nearly two dozen colours, most commonly orange or red."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.description and breed.history (compact toy spitz, double coat, Queen Victoria patronage)."
         }
       ],
-      verifiedOn: "2026-12-01",
+      verifiedOn: "2026-12-13",
       note:
-        "Synthesized in original prose from AKC Official Standard (2011), RKC Standard (2025), RKC profile, SKK, and AKC."
+        "Rewritten in original prose from FCI Standard No. 97, AKC Official Standard (2011), RKC Standard (2025), RKC profile, SKK, AKC, and The Dog API."
     },
 
     physical: {
       reliability: "official_standard",
       sources: [
         {
+          id: "fci-german-spitz-standard-97",
+          role: "verified",
+          locator: "Double coat (short dense woolly undercoat, long straight stand-off outer coat), neck ruff, plumed tail, colours."
+        },
+        {
           id: "akc-pomeranian-official-standard",
           role: "verified",
-          locator: "Proportion (1:1 square), Head (wedge, foxy expression, closed slightly round non-domed skull, 1/3:2/3 muzzle:skull, free of lippiness, black nose/rims except chocolate/beaver/blue, scissor bite), Eyes (dark bright almond; light blue/marbled/flecked disqualified), Ears (small high erect), Tail (heavily plumed set high flat on back), Feet (round tight cat-like), Coat (short dense undercoat + long harsh stand-off outer coat, neck ruff, foreleg feathering, hind skirt; soft/flat/open coat faulted), Color (all colours/patterns equal in AKC)"
+          locator: "Proportion (1:1 square), Head (wedge, foxy expression, closed slightly round non-domed skull, 1/3:2/3 muzzle:skull, free of lippiness, black nose/rims except chocolate/beaver/blue, scissor bite), Eyes (dark bright almond), Ears (small high erect), Tail (heavily plumed set high flat on back), Feet (round tight cat-like), Coat (double coat with ruff and hind skirt), Color (all colours/patterns equal)."
         },
         {
           id: "rkc-pomeranian-breed-standard",
           role: "verified",
-          locator: "Confirms cat-like feet, flat tail carriage, double coat, whole colours/sables/parti-colour, and RKC exclusion of merle and non-standard markings"
+          locator: "Confirms cat-like feet, flat tail carriage, double coat, whole colours/sables/parti-colour, and exclusion of merle."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "GET /breeds/{id}/colours lists 19 broad colour tags including Merle, Liver, and Tricolour; kept official breed-standard colour groups and regional merle exclusion note."
         }
       ],
-      verifiedOn: "2026-12-01",
+      verifiedOn: "2026-12-13",
       note:
-        "All proportions, head ratios, erect ears, flat plumed tail, stand-off double coat, and colour distinctions follow AKC Official Standard (2011) and RKC Standard (2025)."
+        "All proportions, head ratios, erect ears, flat plumed tail, stand-off double coat, and colour distinctions follow FCI Standard No. 97, AKC Official Standard (2011), and RKC Standard (2025)."
     },
 
     "physical.height": {
-      reliability: "reliable_source",
+      reliability: "official_standard",
       sources: [
+        {
+          id: "fci-german-spitz-standard-97",
+          role: "verified",
+          locator: "Size — Toy Spitz / Pomeranian: 21 cm +/- 3 cm (18 to 24 cm)."
+        },
         {
           id: "skk-pomeranian-profile",
           role: "verified",
-          locator: "Storlek och utseende: Mankhöjd är 21 cm +/- 3 cm (i.e. 18 to 24 cm)."
+          locator: "Storlek och utseende: Mankhöjd är 21 cm +/- 3 cm (18 to 24 cm)."
         },
         {
           id: "akc-pomeranian-breed-profile",
           role: "cited",
           locator: "AKC web profile separately publishes 6-7 inches."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.height.metric: 15-18 cm (narrower range converted from AKC web profile); official FCI Standard No. 97 range (18-24 cm) retained."
         }
       ],
-      verifiedOn: "2026-12-01",
+      verifiedOn: "2026-12-13",
       note:
-        "Preserved verbatim in published unit of centimetres (18 to 24 cm, ideal 21 cm, from 21 cm ± 3 cm) from the FCI-affiliated Swedish Kennel Club (SKK); AKC Official Standard and RKC Breed Standard omit height."
+        "Preserved verbatim in published centimetres (18 to 24 cm, ideal 21 cm, from 21 cm ± 3 cm) from FCI Standard No. 97 and SKK; AKC Official Standard and RKC Breed Standard omit height."
     },
 
     "physical.weight": {
@@ -540,9 +608,14 @@ export const pomeranian: Breed = {
           id: "akc-pomeranian-official-standard",
           role: "cited",
           locator: "AKC Official Standard separately publishes 3 to 7 pounds (ideal show weight 4 to 6 pounds)."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.weight.metric: 1.4-3.2 kg (unseparated range converted from AKC pounds); official Royal Kennel Club sex-specific kg figures retained."
         }
       ],
-      verifiedOn: "2026-12-01",
+      verifiedOn: "2026-12-13",
       note:
         "Preserved verbatim in first-stated published unit of kilograms (males 1.8 to 2 kg, females 2 to 2.5 kg) from The Royal Kennel Club Breed Standard (April 2025)."
     },
@@ -564,10 +637,15 @@ export const pomeranian: Breed = {
           id: "pmc-savsnet-2024-pet-longevity",
           role: "verified",
           locator: "SAVSNET UK mortality study (PMC11579424): Pomeranian median age at death 12.33 years (95% CI 12.1-12.56)."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span: 12-16 years."
         }
       ],
-      verifiedOn: "2026-12-01",
-      note: "Verified from AKC breed profile and corroborated by RKC and UK SAVSNET mortality data."
+      verifiedOn: "2026-12-13",
+      note: "Verified from AKC breed profile and The Dog API, corroborated by RKC and UK SAVSNET mortality data."
     },
 
     "physical.sheddingLevel": {
@@ -584,7 +662,7 @@ export const pomeranian: Breed = {
           locator: "Skötsel: Double coat requires more frequent brushing during seasonal shedding."
         }
       ],
-      verifiedOn: "2026-12-01",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -602,7 +680,7 @@ export const pomeranian: Breed = {
           locator: "Muzzle finishes finely and free from lippiness."
         }
       ],
-      verifiedOn: "2026-12-01",
+      verifiedOn: "2026-12-13",
       note: "Fine, lippiness-free muzzle keeps drooling virtually absent."
     },
 
@@ -628,9 +706,14 @@ export const pomeranian: Breed = {
           id: "akc-pomeranian-club-flier",
           role: "verified",
           locator: "Gregarious family companion, playful yet loves curling in lap, territorial watchdog alert, strong desire to please yet can be stubborn."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.temperament: Alert, intelligent, playful, confident, outgoing."
         }
       ],
-      verifiedOn: "2026-12-01",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -640,12 +723,12 @@ export const pomeranian: Breed = {
         {
           id: "akc-pomeranian-breed-profile",
           role: "cited",
-          locator: "Inquisitive, lively, bold, affectionate, vigilant watchdog, vocal barking, trainable"
+          locator: "Inquisitive, lively, bold, affectionate, vigilant watchdog, vocal barking, trainable."
         },
         {
           id: "skk-pomeranian-profile",
           role: "cited",
-          locator: "Very attached to owner, quick to bark, cautious around rough children and big dogs"
+          locator: "Very attached to owner, quick to bark, cautious around rough children and big dogs."
         }
       ],
       verifiedOn: null,
@@ -659,12 +742,12 @@ export const pomeranian: Breed = {
         {
           id: "skk-pomeranian-profile",
           role: "cited",
-          locator: "Regular brushing (more often when shedding), agility/rally/nosework enrichment, gentle supervision around large dogs and small children"
+          locator: "Regular brushing (more often when shedding), agility/rally/nosework enrichment, gentle supervision around large dogs and small children."
         },
         {
           id: "rkc-pomeranian-breed-profile",
           role: "cited",
-          locator: "Up to 30 minutes daily baseline exercise, flat/apartment suitability, grooming more than once a week"
+          locator: "Up to 30 minutes daily baseline exercise, flat/apartment suitability, grooming more than once a week."
         }
       ],
       verifiedOn: null,
@@ -686,7 +769,7 @@ export const pomeranian: Breed = {
           locator: "Active yet easily exercised with indoor play and short walks, content in city and suburbs."
         }
       ],
-      verifiedOn: "2026-12-01",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -696,7 +779,7 @@ export const pomeranian: Breed = {
         {
           id: "rkc-pomeranian-breed-profile",
           role: "cited",
-          locator: "Up to 30 minutes per day baseline walk guidance"
+          locator: "Up to 30 minutes per day baseline walk guidance."
         }
       ],
       verifiedOn: null,
@@ -718,7 +801,7 @@ export const pomeranian: Breed = {
           locator: "Content in both city and suburbs."
         }
       ],
-      verifiedOn: "2026-12-01",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -731,7 +814,7 @@ export const pomeranian: Breed = {
           locator: "Size of garden: Small/medium garden; Town or country: Either."
         }
       ],
-      verifiedOn: "2026-12-01",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -741,7 +824,7 @@ export const pomeranian: Breed = {
         {
           id: "akc-pomeranian-official-standard",
           role: "cited",
-          locator: "Nordic spitz descent and dense insulating double coat"
+          locator: "Nordic spitz descent and dense insulating double coat."
         }
       ],
       verifiedOn: null,
@@ -754,10 +837,10 @@ export const pomeranian: Breed = {
         {
           id: "skk-pomeranian-profile",
           role: "verified",
-          locator: "Om du funderar på pomeranian: Den vill inte vara ensam längre stunder då den är mycket bunden till sin ägare (does not want to be alone for long periods because it is very attached to its owner)."
+          locator: "Om du funderar på pomeranian: Den vill inte vara ensam längre stunder då den är mycket bunden till sin ägare."
         }
       ],
-      verifiedOn: "2026-12-01",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -780,7 +863,7 @@ export const pomeranian: Breed = {
           locator: "Weight control is essential to reduce undue stress on stifle joints in patellar luxation."
         }
       ],
-      verifiedOn: "2026-12-01",
+      verifiedOn: "2026-12-13",
       note:
         "Toy-breed feeding guidance grounded in documented juvenile hypoglycemia risk, finicky appetite traits, and strict weight control for knee and airway wellness."
     },
@@ -804,7 +887,7 @@ export const pomeranian: Breed = {
         {
           id: "apc-pomeranian-health",
           role: "verified",
-          locator: "Common health concerns: Luxating patellas (most common), hypothyroidism, collapsing trachea, heart issues, juvenile hypoglycemia, Alopecia X ('Black Skin Disease'—APC opposes euthanasia), idiopathic epilepsy (3-7 yr), eyes, Legg-Calvé-Perthes (4-12 mo), and hip dysplasia."
+          locator: "Common health concerns: Luxating patellas (most common), hypothyroidism, collapsing trachea, heart issues, juvenile hypoglycemia, Alopecia X ('Black Skin Disease'), idiopathic epilepsy (3-7 yr), eyes, Legg-Calvé-Perthes (4-12 mo), and hip dysplasia."
         },
         {
           id: "apc-pomeranian-health-testing",
@@ -824,17 +907,17 @@ export const pomeranian: Breed = {
         {
           id: "pmc-brennan-2024-pomeranian-hair-fragility-hca",
           role: "verified",
-          locator: "Vet Dermatol 2024 (PMC11696478): Median 66.0 hair fragility events (trichorrhexis nodosa) per 10 mg hair in alopecic HCA Pomeranians vs. 9.75 upper reference limit in unaffected Pomeranians."
+          locator: "Vet Dermatol 2024 (PMC11696478): Elevated hair-shaft fragility (trichorrhexis nodosa) in alopecic HCA Pomeranians."
         },
         {
           id: "pmc-tracheal-collapse-small-breeds-2024",
           role: "verified",
-          locator: "PMC11349713 (2024): Tracheal collapse predominantly affects toy/small breeds including Pomeranians."
+          locator: "PMC11349713 (2024): Tracheal collapse predominantly affects toy/small breeds including Pomeranians (25 of 110 cases)."
         },
         {
           id: "pmc-patellar-luxation-dogs-2018",
           role: "verified",
-          locator: "PMC6055913 (2018): 12x higher medial patellar luxation incidence in small breeds vs. large breeds; chromosomal anomalies implicated in Pomeranians."
+          locator: "PMC6055913 (2018): 12x higher medial patellar luxation incidence in small breeds vs. large breeds; chromosomal risk regions identified in Pomeranians."
         },
         {
           id: "pmc-savsnet-2024-pet-longevity",
@@ -842,7 +925,7 @@ export const pomeranian: Breed = {
           locator: "PMC11579424: Median age at death of 12.33 years in UK Pomeranians."
         }
       ],
-      verifiedOn: "2026-12-01",
+      verifiedOn: "2026-12-13",
       note:
         "Synthesizes APC/OFA CHIC, RKC, SKK, and five peer-reviewed veterinary publications without naming clubs or registries in user-facing text."
     },
@@ -853,37 +936,37 @@ export const pomeranian: Breed = {
         {
           id: "apc-pomeranian-health",
           role: "verified",
-          locator: "Patellar luxation, collapsing trachea, hypothyroidism, heart disease, Alopecia X, idiopathic epilepsy, hypoglycemia, Legg-Calvé-Perthes, hip dysplasia, eyes"
+          locator: "Patellar luxation, collapsing trachea, hypothyroidism, heart disease, Alopecia X, idiopathic epilepsy, hypoglycemia, Legg-Calvé-Perthes, hip dysplasia, eyes."
         },
         {
           id: "pmc-brunner-2017-pomeranian-alopecia-x",
           role: "verified",
-          locator: "Alopecia X Wnt/Shh and sex-hormone pathway deregulation"
+          locator: "Alopecia X Wnt/Shh and sex-hormone pathway deregulation."
         },
         {
           id: "pmc-brennan-2024-pomeranian-hair-fragility-hca",
           role: "verified",
-          locator: "Trichorrhexis nodosa hair fragility in HCA Pomeranians"
+          locator: "Trichorrhexis nodosa hair fragility in HCA Pomeranians."
         },
         {
           id: "pmc-tracheal-collapse-small-breeds-2024",
           role: "verified",
-          locator: "Tracheal collapse predisposition in Pomeranians"
+          locator: "Tracheal collapse predisposition in Pomeranians."
         },
         {
           id: "pmc-patellar-luxation-dogs-2018",
           role: "verified",
-          locator: "Medial patellar luxation genomic risk in Pomeranians"
+          locator: "Medial patellar luxation genomic risk in Pomeranians."
         },
         {
           id: "skk-pomeranian-profile",
           role: "verified",
-          locator: "BOAS respiratory monitoring in overly short-muzzled individuals"
+          locator: "BOAS respiratory monitoring in overly short-muzzled individuals."
         }
       ],
-      verifiedOn: "2026-12-01",
+      verifiedOn: "2026-12-13",
       note:
-        "Explicitly stratifies peer-reviewed dermatological/orthopaedic/respiratory disorders (patellar luxation, tracheal collapse, Alopecia X / HCA) and CHIC-screened cardiac/endocrine/ocular conditions from general toy-breed dental and fracture precautions."
+        "Distinguishes peer-reviewed breed-associated disorders (patellar luxation, tracheal collapse, Alopecia X) and screened cardiac/endocrine/ocular conditions from general toy-breed dental and fracture precautions."
     },
 
     "health.preventiveCare": {
@@ -892,12 +975,12 @@ export const pomeranian: Breed = {
         {
           id: "apc-pomeranian-health-testing",
           role: "cited",
-          locator: "Pre-breeding patella, cardiac, eye, thyroid, and optional hip/Legg-Calvé-Perthes clearances"
+          locator: "Pre-breeding patella, cardiac, eye, thyroid, and optional hip/Legg-Calvé-Perthes clearances."
         },
         {
           id: "pmc-tracheal-collapse-small-breeds-2024",
           role: "cited",
-          locator: "Weight control and airway protection (chest harness instead of neck collar)"
+          locator: "Weight control and airway protection (chest harness instead of neck collar)."
         }
       ],
       verifiedOn: null,
@@ -923,7 +1006,7 @@ export const pomeranian: Breed = {
           locator: "Nordic RFG-S respiratory/BOAS health programme."
         }
       ],
-      verifiedOn: "2026-12-01",
+      verifiedOn: "2026-12-13",
       note:
         "Summarizes APC/OFA CHIC, Royal Kennel Club, and SKK screening protocols without naming clubs or registries in user-facing prose."
     },
@@ -934,7 +1017,7 @@ export const pomeranian: Breed = {
         {
           id: "akc-pomeranian-official-standard",
           role: "cited",
-          locator: "Scissor bite (one tooth out of alignment acceptable; undershot/overshot/wry bite major faults)."
+          locator: "Scissor bite."
         }
       ],
       verifiedOn: null,
@@ -973,17 +1056,17 @@ export const pomeranian: Breed = {
         {
           id: "rkc-pomeranian-breed-profile",
           role: "cited",
-          locator: "Flat/apartment suitability, up to 30 min daily exercise, grooming more than once a week"
+          locator: "Flat/apartment suitability, up to 30 min daily exercise, grooming more than once a week."
         },
         {
           id: "akc-pomeranian-breed-profile",
           role: "cited",
-          locator: "Best for families with children old enough to distinguish a toy dog from a toy; easily trained"
+          locator: "Best for families with children old enough to distinguish a toy dog from a toy; easily trained."
         },
         {
           id: "skk-pomeranian-profile",
           role: "cited",
-          locator: "Careful around small children and larger dogs; dislikes long stretches alone; vocal barker"
+          locator: "Careful around small children and larger dogs; dislikes long stretches alone; vocal barker."
         }
       ],
       verifiedOn: null,
@@ -997,62 +1080,67 @@ export const pomeranian: Breed = {
         {
           id: "akc-pomeranian-club-flier",
           role: "verified",
-          locator: "Pomerania regional origin, 20-30 lb Nordic herding/sledding ancestors, and Queen Victoria's miniaturization and popularization"
+          locator: "Pomerania regional origin, larger Nordic herding/sledding ancestors, and Queen Victoria's miniaturization and popularization."
         },
         {
-          id: "skk-pomeranian-profile",
+          id: "fci-german-spitz-standard-97",
           role: "verified",
-          locator: "Smallest of the five German Spitz size variants"
+          locator: "Smallest of the five German Spitz size variants."
         },
         {
           id: "rkc-pomeranian-breed-standard",
           role: "verified",
-          locator: "British ideal weight heavier for bitches (2-2.5 kg) than for dogs (1.8-2 kg)"
+          locator: "British ideal weight heavier for bitches (2-2.5 kg) than for dogs (1.8-2 kg)."
         },
         {
           id: "pmc-tracheal-collapse-small-breeds-2024",
           role: "cited",
-          locator: "Tracheal collapse predisposition motivating chest-harness walks"
+          locator: "Tracheal collapse predisposition motivating chest-harness walks."
         }
       ],
-      verifiedOn: "2026-12-01",
-      note: "Verified historical, taxonomic, conformation, and welfare facts."
+      verifiedOn: "2026-12-13",
+      note: "Verified historical, taxonomic, weight-range, and welfare facts."
     },
 
     faq: {
       reliability: "reliable_source",
       sources: [
         {
+          id: "fci-german-spitz-standard-97",
+          role: "verified",
+          locator: "Height (18-24 cm, ideal 21 cm) and smallest German Spitz variety."
+        },
+        {
           id: "skk-pomeranian-profile",
           role: "verified",
-          locator: "Height (18-24 cm, ideal 21 cm), careful handling with small children and large dogs, vocal barking"
+          locator: "Height (18-24 cm, ideal 21 cm), careful handling with small children and large dogs, vocal barking."
         },
         {
           id: "rkc-pomeranian-breed-standard",
           role: "verified",
-          locator: "Ideal weight (1.8-2 kg males / 2-2.5 kg females)"
+          locator: "Ideal weight (1.8-2 kg males / 2-2.5 kg females)."
         },
         {
           id: "akc-pomeranian-breed-profile",
           role: "verified",
-          locator: "Lifespan (12-16 years), city/apartment suitability, easy training"
+          locator: "Lifespan (12-16 years), city/apartment suitability, easy training."
         },
         {
           id: "apc-pomeranian-health",
           role: "verified",
-          locator: "Patellar luxation, collapsing trachea, Alopecia X, heart, hypothyroidism, hypoglycemia, Legg-Calvé-Perthes, epilepsy"
+          locator: "Patellar luxation, collapsing trachea, Alopecia X, heart, hypothyroidism, hypoglycemia, Legg-Calvé-Perthes, epilepsy."
         },
         {
           id: "pmc-brunner-2017-pomeranian-alopecia-x",
           role: "verified",
-          locator: "Alopecia X hair cycle arrest research"
+          locator: "Alopecia X hair cycle arrest research."
         }
       ],
-      verifiedOn: "2026-12-01",
+      verifiedOn: "2026-12-13",
       note:
-        "FAQ answers synthesize AKC Official Standard, RKC Standard, SKK, APC, and peer-reviewed veterinary studies without naming clubs or registries in user-facing prose."
+        "FAQ answers synthesize FCI Standard No. 97, AKC Official Standard, RKC Standard, SKK, APC, and peer-reviewed veterinary studies without naming clubs or registries in user-facing prose."
     }
   },
 
-  updatedOn: "2026-12-01"
+  updatedOn: "2026-12-13"
 };

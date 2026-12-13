@@ -275,16 +275,16 @@
 272:dutch_shepherd_dog - CG
 273:norwegian_lundehund - CG
 274:chien_francais_blanc_et_orange - CG
+275:polish_tatra_sheepdog - CG
+276:german_wirehaired_pointer - CG
+277:labrador_retriever - CG
+278:rottweiler - CG
+279:porcelaine - CG
+280:pomeranian - CG
+281:bosnian_coarse-haired_hound - CG
 
-275:polish_tatra_sheepdog - CR
+282:american_pit_bull_terrier - CR
 
-276:german_wirehaired_pointer - C
-277:labrador_retriever - C
-278:rottweiler - C
-279:porcelaine - C
-280:pomeranian - C
-281:bosnian_coarse-haired_hound - C
-282:american_pit_bull_terrier - C
 283:hanover_hound - C
 284:irish_setter - C
 285:brazilian_terrier - C
@@ -324,12 +324,12 @@
 319:greek_harehound - C
 320:maltese - C
 321:bleu_de_gascogne,_grand - C
+322:goldendoodle - C
+323:alaskan_klee_kai - C
+324:olde_english_bulldogge - C
 
-322:goldendoodle - R
+325:basenji - R
 
-323:alaskan_klee_kai
-324:olde_english_bulldogge
-325:basenji
 326:briquet_griffon_vendeen
 327:bracco_italiano
 328:polish_greyhound

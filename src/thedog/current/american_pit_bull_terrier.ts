@@ -1,25 +1,24 @@
 import type { Breed } from "../../schema/breed.types";
 
-export const polish_tatra_sheepdog: Breed = {
-  slug: "polish-tatra-sheepdog",
-  name: "Polish Tatra Sheepdog",
+export const american_pit_bull_terrier: Breed = {
+  slug: "american-pit-bull-terrier",
+  name: "American Pit Bull Terrier",
   scientificName: null,
   alternateNames: [
-    "Tatra Shepherd Dog",
-    "Polski Owczarek Podhalański",
-    "Polish Tatra Sheepdog",
-    "Podhalan",
+    "APBT",
+    "Pit Bull",
+    "Pit",
   ],
-  group: "Working",
+  group: "Terrier",
   origin: {
-    country: "Tatra Mountains, Poland",
+    country: "United States",
     region: null,
   },
   images: [],
   overview: {
     summary: null,
-    description: "Large, powerful, and purely white livestock guardian dog from the Tatra Mountains with dense double coat, imposing presence, and noble bearing. Ancient flock guardian bred for autonomous work protecting sheep from wolves and bears.",
-    history: "Ancient breed developed for centuries by Goral highlanders in the Polish Tatra Mountains as independent livestock guardian protecting flocks from wolves and bears. White coat helped shepherds distinguish it from predators at night. Recognized by FCI and The Kennel Club (UK).",
+    description: "Medium-sized, muscular terrier with athletic build and short coat, known for its strength, confidence, intelligence, and affectionate nature towards people. Possesses great strength for its size and is both athletic and agile.",
+    history: "Developed in the late 19th century from English bull-and-terrier breeds brought to America. Originally bred for bull-baiting and later refined as all-around farm dogs and loyal family companions. First recognized by the United Kennel Club in 1898.",
     originalPurpose: null,
     currentRoles: [],
   },
@@ -28,28 +27,28 @@ export const polish_tatra_sheepdog: Breed = {
     height: {
       unit: "cm",
       male: {
-        min: 65,
-        max: 71,
+        min: 46,
+        max: 53,
       },
       female: {
-        min: 60,
-        max: 66,
+        min: 43,
+        max: 51,
       },
     },
     weight: {
       unit: "kg",
       male: {
-        min: 40,
-        max: 59,
+        min: 16,
+        max: 27,
       },
       female: {
-        min: 36,
-        max: 51,
+        min: 14,
+        max: 23,
       },
     },
     lifespanYears: {
-      min: 10,
-      max: 13,
+      min: 12,
+      max: 16,
     },
     coatType: null,
     coatLength: null,
@@ -78,13 +77,12 @@ export const polish_tatra_sheepdog: Breed = {
   },
   temperament: {
     traits: [
-      "Protective",
+      "Confident",
       "intelligent",
-      "calm",
-      "confident",
       "loyal",
-      "independent",
-      "courageous",
+      "affectionate",
+      "eager to please",
+      "energetic",
     ],
     scores: {
       affection: null,

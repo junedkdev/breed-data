@@ -8710,7 +8710,7 @@ export const sources = defineSources({
     type: "official_breed_standard",
     commercialUse: "reference_only",
     publishedOn: "2024-09-03",
-    accessedOn: "2026-11-10",
+    accessedOn: "2026-12-13",
     note: "Official English-language breed standard dated 20 September 2024 (valid from 3 September 2024). Covers origin, Group 5 Section 4 classification, five recognised varieties (Wolfspitz, Giant Spitz, Medium Spitz, Miniature Spitz, Toy Spitz), appearance, double coat, colours, and variety-specific height ranges (18–55 cm combined).",
   },
 "vdh-german-spitz-profile": {
@@ -21488,7 +21488,7 @@ export const sources = defineSources({
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12047765/",
     type: "scientific",
     publishedOn: "2025-05-02",
-    accessedOn: "2026-12-08",
+    accessedOn: "2026-12-13",
     note: "Peer-reviewed University of Sarajevo Veterinary Faculty study by Katica, Goletić, Kavazović, Varatanović, and Crnkić (PLoS One 2025 May 2;20(5):e0322775, PMID 40315231, PMC12047765) examining 85 dogs across 8 native Balkan breeds including 14 Bosnian Broken-Haired Hounds - Barak, documenting European-range AMY2B starch-digestion gene copy numbers and finding that the Barak exhibited the highest serum amylase activity among all eight studied Balkan breeds (p = 0.004).",
     publisher: "PLOS ONE / National Library of Medicine (PMC)"
   },
@@ -23508,7 +23508,7 @@ export const sources = defineSources({
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5895582/",
     type: "scientific",
     publishedOn: "2018-04-11",
-    accessedOn: "2026-12-11",
+    accessedOn: "2026-12-13",
     note: "Peer-reviewed study by Minor, Letko, Becker, Drögemüller et al. (Sci Rep 2018 Apr 11;8:5818, PMID 29643404, PMC5895582) identifying an autosomal-recessive NAPEPLD missense variant (c.538G>C; p.A180P) causing juvenile-onset Leukoencephalomyelopathy (LEMP, onset ages 1.3 to 4 years) in Leonberger dogs.",
     publisher: "Scientific Reports / National Library of Medicine (PMC)"
   },
@@ -26217,24 +26217,24 @@ export const sources = defineSources({
     note: "Peer-reviewed study in Brazilian Journal of Veterinary Medicine (2026 Sep 11;48:e005526; PMID: 42746632; PMCID: PMC13577606) genotyping 82 Cimarrón Uruguayo dogs across Uruguay and reporting the degenerative-myelopathy-associated SOD1:c.118G>A (E40K) allele frequency at q = 0.177.",
     publisher: "Brazilian Journal of Veterinary Medicine (via PubMed Central)"
   },
-  "fci-tatra-shepherd-dog-official-standard": {
+"fci-tatra-shepherd-dog-official-standard": {
     id: "fci-tatra-shepherd-dog-official-standard",
     name: "FCI - Polski Owczarek Podhalański (Tatra Shepherd Dog) Official Breed Standard No. 252",
     url: "https://www.fci.be/Nomenclature/Standards/252g01-en.pdf",
     type: "official_breed_standard",
-    publishedOn: null,
-    accessedOn: "2026-12-01",
+    publishedOn: "1997-07-14",
+    accessedOn: "2026-12-13",
     note: "Official English FCI Standard No. 252 for the Polski Owczarek Podhalański (Tatra Shepherd Dog). Covers Polish origin in the Podhale and Tatra Mountains, Group 1 Section 1 Sheepdogs classification without working trial, livestock-guardian utilization, rectangular proportions, dry proportionate head, black nose, taut dark-edged lips, scissor bite (pincer accepted), dark brown slightly slanting eyes, medium thick triangular well-furred drop ears, dewlap-free neck with abundant mane, non-curling hock-length tail, dense white double coat (cream patches undesirable), calm alert courageous temperament, and withers height (males 65-70 cm, females 60-65 cm). Omits weight.",
     publisher: "Fédération Cynologique Internationale"
   },
-  "fci-tatra-shepherd-dog-nomenclature": {
+"fci-tatra-shepherd-dog-nomenclature": {
     id: "fci-tatra-shepherd-dog-nomenclature",
     name: "FCI - Polski Owczarek Podhalański (Tatra Shepherd Dog) Breed Nomenclature (No. 252)",
     url: "https://www.fci.be/en/nomenclature/TATRA-SHEPHERD-DOG-252.html",
     type: "official_breed_standard",
-    publishedOn: null,
-    accessedOn: "2026-12-01",
-    note: "Official FCI breed nomenclature record confirming Poland as country of origin, Group 1 Section 1 Sheepdogs classification without working trial, and official multilingual names (Polski Owczarek Podhalański, Tatra Shepherd Dog, Chien de berger des Tatras, Perro pastor de Tatra).",
+    publishedOn: "1988-06-08",
+    accessedOn: "2026-12-13",
+    note: "Official FCI breed nomenclature record confirming Poland as country of origin, Group 1 Section 1 Sheepdogs classification without working trial, and official multilingual names (Polski Owczarek Podhalański, Tatra Shepherd Dog, Chien de berger des Tatras, Perro de pastor polaco de Podhale).",
     publisher: "Fédération Cynologique Internationale"
   },
   "pmc-finnish-spitzes-laika-2018": {
@@ -26247,7 +26247,7 @@ export const sources = defineSources({
     note: "Peer-reviewed PLOS ONE study (2018 Jun 29;13(6):e0199992; PMCID: PMC6025854) analyzing population genetics and TreeMix gene flow among Nordic hunting spitzes, documenting historical admixture involving the West Siberian Laika.",
     publisher: "PLOS ONE (via PubMed Central)"
   },
-  "wikimedia-polish-tatra-sheepdog-lilly-m-r04": {
+"wikimedia-polish-tatra-sheepdog-lilly-m-r04": {
     id: "wikimedia-polish-tatra-sheepdog-lilly-m-r04",
     name: "Wikimedia Commons - File:Polski Owczarek Podhalański R 04.JPG",
     publisher: "Wikimedia Commons",
@@ -26255,10 +26255,10 @@ export const sources = defineSources({
     type: "other",
     commercialUse: "commercial_use",
     publishedOn: null,
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Photograph by Lilly M (own work) of a Polish Tatra Sheepdog at a dog show in Racibórz, taken 2007-06-10 per Exif data; 1814 × 2710 px. Offered under CC BY-SA 2.5, 2.0 and 1.0 Generic and GFDL 1.2+; this catalog uses CC BY-SA 2.5. Upload date not confirmed.",
   },
-  "wikimedia-polish-tatra-sheepdog-podhale-wodka": {
+"wikimedia-polish-tatra-sheepdog-podhale-wodka": {
     id: "wikimedia-polish-tatra-sheepdog-podhale-wodka",
     name: "Wikimedia Commons - File:Wodka Polski Owczarek Podhalanski.jpg",
     publisher: "Wikimedia Commons",
@@ -26266,7 +26266,7 @@ export const sources = defineSources({
     type: "other",
     commercialUse: "commercial_use",
     publishedOn: null,
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Photograph by Podhale (own work) of the Polish Tatra Sheepdog Wodka, dated 2005-08-05; 600 × 450 px. The author released it into the public domain worldwide. Upload date not confirmed.",
   },
   "rkc-japanese-spitz-breed-standard": {
@@ -26299,133 +26299,133 @@ export const sources = defineSources({
     note: "Peer-reviewed Frontiers in Veterinary Science study (PMCID: PMC9574212) screening 105 dogs in Portugal for the MDR1 (ABCB1) 4-bp deletion; all 10 sampled Cão da Serra de Aires dogs were wild-type (0/10 mutant alleles), with authors recommending larger breed-wide sampling.",
     publisher: "Frontiers in Veterinary Science (via PubMed Central)"
   },
-  "fci-deutsch-drahthaar-official-standard": {
+"fci-deutsch-drahthaar-official-standard": {
     id: "fci-deutsch-drahthaar-official-standard",
     name: "FCI - Deutsch Drahthaar (German Wirehaired Pointer) Official Breed Standard No. 98",
     url: "https://www.fci.be/Nomenclature/Standards/098g07-en.pdf",
     type: "official_breed_standard",
     publishedOn: "2002-10-23",
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Official English FCI Standard No. 98 (valid official standard dated 2000-10-25, English publication dated 2002-10-23, translated by Elke Peper). Covers German origin (Hegewald / Sigismund Freiherr von Zedlitz und Neukirch; 'by working ability to type'; Griffon Korthals, Pudelpointer, Deutsch Stichelhaar, and German Shorthaired Pointer foundation), Group 7 Section 1.1 Continental Pointing Dogs classification with working trial, body length exceeding withers height by at most 3 cm, slightly diverging head lines, slight roman nose, thick close-fitting non-overhanging lips, 42-tooth scissor bite, dewlap-free throat, docked or natural hock-length tail, harsh flat dense 2-4 cm wire outer coat with dense water-resistant undercoat, eyebrows and beard, colours (brown roan, black roan, solid brown +/- white chest patch, light roan), disqualifying faults (entropion, ectropion, missing teeth other than P1, kinky/stumpy tail), and withers height (dogs 61-68 cm, bitches 57-64 cm). Omits weight.",
     publisher: "Fédération Cynologique Internationale"
   },
-  "fci-deutsch-drahthaar-nomenclature": {
+"fci-deutsch-drahthaar-nomenclature": {
     id: "fci-deutsch-drahthaar-nomenclature",
     name: "FCI - Deutsch Drahthaar (German Wire-haired Pointing Dog) Breed Nomenclature (No. 98)",
     url: "https://www.fci.be/EN/nomenclature/GERMAN-WIRE-HAIRED-POINTING-DOG-98.html",
     type: "official_breed_standard",
     publishedOn: "2002-10-23",
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Official FCI breed nomenclature record confirming Germany as country of origin, Group 7 Section 1.1 Continental Pointing Dogs (Type Braque) classification with working trial, definitive acceptance date (1954-11-26), valid official standard date (2000-10-25), English publication date (2002-10-23), and official multilingual names (Deutsch Drahthaar, German Wire-haired Pointing Dog, Chien d'arrêt allemand à poil dur, Perro de muestra alemán de pelo duro).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "vdd-deutsch-drahthaar-zuchtordnung-2024": {
+"vdd-deutsch-drahthaar-zuchtordnung-2024": {
     id: "vdd-deutsch-drahthaar-zuchtordnung-2024",
     name: "Verein Deutsch-Drahthaar e.V. (VDD) - Zuchtordnung (Stand 1. April 2024)",
     url: "https://www.drahthaar.de/wp-content/uploads/2025/04/Zuchtordnung-2024.pdf",
     type: "breed_club",
     publishedOn: "2024-04-01",
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Official German parent breed club (Verein Deutsch-Drahthaar e.V.) breeding regulations effective 1 April 2024. Affirms the 'Über die Leistung zum Typ' versatile hunting-dog principle, abbreviation 'DD', mandatory pre-breeding blood storage/DNA, HD-free and OCD-free radiographic certification (plus ED and bleeding-disorder oversight), mandatory hunting trials (VJP, HZP/Hegewald, VGP), gun-steadiness and game-steadiness verification, and minimum/maximum breeding age limits.",
     publisher: "Verein Deutsch-Drahthaar e.V."
   },
-  "rkc-german-wirehaired-pointer-breed-standard": {
+"rkc-german-wirehaired-pointer-breed-standard": {
     id: "rkc-german-wirehaired-pointer-breed-standard",
     name: "The Royal Kennel Club - German Wirehaired Pointer Breed Standard",
     url: "https://www.royalkennelclub.com/breed-standards/gundog/german-wirehaired-pointer/",
     type: "official_breed_standard",
     publishedOn: "2025-04-01",
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Official Royal Kennel Club breed standard (Gundog Group, updated April 1, 2025) confirming harsh outer coat <=4 cm with dense undercoat (heavier in winter than summer), bushy eyebrows and beard, liver & white / solid liver / black & white colours (solid black and tricolour highly undesirable), ideal height (dogs 60-67 cm, bitches 56-62 cm), and published weight (dogs 25-34 kg / 55-75 lb; bitches 20.5-29 kg / 45-64 lb).",
     publisher: "The Royal Kennel Club"
   },
-  "rkc-german-wirehaired-pointer-breed-profile": {
+"rkc-german-wirehaired-pointer-breed-profile": {
     id: "rkc-german-wirehaired-pointer-breed-profile",
     name: "The Royal Kennel Club - German Wirehaired Pointer Breeds A to Z",
     url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/german-wirehaired-pointer/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Official Royal Kennel Club Breeds A to Z profile confirming large size, more than 2 hours daily exercise, large house suitability, grooming more than once a week, medium coat length, Sheds Yes, Breed Watch Category 1 status, and Best Practice tests: DNA test for von Willebrand disease Type 2 (vWD2 — mandatory for imported/overseas breeding stock), Elbow Dysplasia, Eye Scheme, and Hip Dysplasia.",
     publisher: "The Royal Kennel Club"
   },
-  "akc-german-wirehaired-pointer-breed-profile": {
+"akc-german-wirehaired-pointer-breed-profile": {
     id: "akc-german-wirehaired-pointer-breed-profile",
     name: "American Kennel Club - German Wirehaired Pointer Dog Breed Information",
     url: "https://www.akc.org/dog-breeds/german-wirehaired-pointer/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Official AKC breed profile (Sporting Group, recognized 1959) documenting affectionate/eager/enthusiastic temperament, slightly taller and heavier build than the German Shorthaired Pointer, US height (24-26 in male, min 22 in female), US weight (50-70 pounds), life expectancy (14-16 years), abbreviation 'GWP', high outdoor running needs, and inquisitive independence that may challenge novice owners.",
     publisher: "American Kennel Club"
   },
-  "gwpca-health-and-chic-requirements": {
+"gwpca-health-and-chic-requirements": {
     id: "gwpca-health-and-chic-requirements",
     name: "German Wirehaired Pointer Club of America (GWPCA) - Health Information & CHIC Requirements",
     url: "https://gwpca.com/health/",
     type: "breed_club",
     publishedOn: null,
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Official US parent breed club health portal detailing OFA/CHIC requirements for German Wirehaired Pointers (Hip Dysplasia via OFA >=24 mo or PennHIP >=12 mo, Elbow Dysplasia >=24 mo, Autoimmune Thyroiditis >=2 yr and yearly to age 4, Yearly Boarded ACVO Ophthalmologist Eye Exam, Cardiologist Congenital/Advanced Cardiac Exam, and optional vWD DNA test) plus OFA screened-cohort statistics through December 2019 (4,927 hips: 89.9% normal / 9% abnormal; 1,208 elbows: 97.1% normal / 2.7% abnormal; 1,033 thyroid: 80.3% normal / 8.9% abnormal / 10.7% equivocal; 368 eyes: 98.9% normal; 316 cardiac: 98.7% normal; 121 vWD: 99.2% normal / 0.8% carrier).",
     publisher: "German Wirehaired Pointer Club of America"
   },
-  "skk-stravharig-vorsteh-profile": {
+"skk-stravharig-vorsteh-profile": {
     id: "skk-stravharig-vorsteh-profile",
     name: "Svenska Kennelklubben (SKK) - Strävhårig vorsteh Rasprofil",
     url: "https://www.skk.se/hundraser/stravharig-vorsteh/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Official Swedish Kennel Club (SKK) breed profile for Strävhårig vorsteh confirming German origin (Hegewald, Griffon Korthals, Deutsch Stichelhaar, Pudelpointer, German Shorthaired Pointer), height (61-68 cm males, 57-64 cm females), body length <= height + 3 cm, twice-yearly shedding, beard/sanitary/winter paw-pad trimming, finger-stripping softer coats rather than clipping, sociable temperament with bold predator-sharpness, unsuitability solely as a companion dog, and health note confirming generally sound breed with HD occurring.",
     publisher: "Svenska Kennelklubben"
   },
-  "pubmed-vos-loohuis-2017-gwp-vwf-vwd2": {
+"pubmed-vos-loohuis-2017-gwp-vwf-vwd2": {
     id: "pubmed-vos-loohuis-2017-gwp-vwf-vwd2",
     name: "A novel VWF variant associated with type 2 von Willebrand disease in German Wirehaired Pointers and German Shorthaired Pointers (Animal Genetics 2017)",
     url: "https://pubmed.ncbi.nlm.nih.gov/28696025/",
     type: "scientific",
     publishedOn: "2017-08-01",
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Peer-reviewed Utrecht University and Laboklin study (Anim Genet 2017 Aug;48(4):493-496, PMID 28696025) mapping the causal autosomal-recessive VWF missense variant (c.1657T>G; p.Trp553Gly) associated with Type 2 von Willebrand Disease (vWD2) in German Wirehaired Pointers and segregating in German Shorthaired Pointers.",
     publisher: "Animal Genetics / PubMed"
   },
-  "pubmed-hudak-2012-gwp-vwd2-europe": {
+"pubmed-hudak-2012-gwp-vwd2-europe": {
     id: "pubmed-hudak-2012-gwp-vwd2-europe",
     name: "Estimated prevalence of canine Type 2 Von Willebrand disease in the Deutsch-Drahthaar (German Wirehaired Pointer) in Europe (Res Vet Sci 2012)",
     url: "https://pubmed.ncbi.nlm.nih.gov/22824509/",
     type: "scientific",
     publishedOn: "2012-12-01",
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Peer-reviewed European prevalence study (Res Vet Sci 2012 Dec;93(3):1462-1466, PMID 22824509) estimating canine Type 2 von Willebrand Disease allele frequency in Deutsch-Drahthaar populations at almost 5% in Germany and Sweden and roughly 1% in Denmark, Finland, and Norway.",
     publisher: "Research in Veterinary Science / PubMed"
   },
-  "pubmed-slappendel-2001-gwp-vwf-heritability": {
+"pubmed-slappendel-2001-gwp-vwf-heritability": {
     id: "pubmed-slappendel-2001-gwp-vwf-heritability",
     name: "Heritability of plasma von Willebrand factor antigen concentration in German Wirehaired pointers (Veterinary Quarterly 2001)",
     url: "https://pubmed.ncbi.nlm.nih.gov/11513254/",
     type: "scientific",
     publishedOn: "2001-07-01",
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Peer-reviewed genetic epidemiology study (Vet Q 2001 Jul;23(3):126-128, PMID 11513254) estimating a 0.52 heritability and major gene effect for plasma von Willebrand factor antigen concentration in German Wirehaired Pointers.",
     publisher: "Veterinary Quarterly / PubMed"
   },
-  "wikimedia-drahthaar-2-tomasina": {
+"wikimedia-drahthaar-2-tomasina": {
     id: "wikimedia-drahthaar-2-tomasina",
     name: "Wikimedia Commons - File:Drahthaar 2.JPG",
     url: "https://commons.wikimedia.org/wiki/File:Drahthaar_2.JPG",
     type: "other",
     publishedOn: "2013-10-16",
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "High-resolution photograph (2367 x 1710 px) of an adult German Wirehaired Pointer (Deutsch Drahthaar) at the Tallinn duo CACIB show by Томасина (EXIF capture date 2013-08-17 on Canon PowerShot SX50 HS, uploaded 2013-10-16). Licensed under CC BY-SA 3.0 Unported on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-german-wirehaired-pointer-nero2006": {
+"wikimedia-german-wirehaired-pointer-nero2006": {
     id: "wikimedia-german-wirehaired-pointer-nero2006",
     name: "Wikimedia Commons - File:German Wirehaired Pointer.JPG",
     url: "https://commons.wikimedia.org/wiki/File:German_Wirehaired_Pointer.JPG",
     type: "other",
     publishedOn: "2008-10-16",
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "High-resolution photograph (2560 x 1920 px) of an adult German Wirehaired Pointer (Deutsch Drahthaar) outdoors by Nero2006 (EXIF capture date 2007-11-14 on BenQ DC C530, uploaded 2008-10-16). Released into the public domain worldwide by the copyright holder on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
@@ -26439,193 +26439,193 @@ export const sources = defineSources({
     note: "Peer-reviewed case report in Animals (2021 Oct 12;11(10):2945; PMCID: PMC8538799) documenting the first isolated case of adult-onset neuronal ceroid lipofuscinosis (NCL) in a 2-year-11-month-old male Shikoku Inu (negative for known canine CLN12/ATP13A2 mutations).",
     publisher: "Animals / MDPI (via PubMed Central)"
   },
-  "fci-labrador-retriever-official-standard": {
+"fci-labrador-retriever-official-standard": {
     id: "fci-labrador-retriever-official-standard",
     name: "FCI - Labrador Retriever Official Breed Standard No. 122",
     url: "https://www.fci.be/Nomenclature/Standards/122g08-en.pdf",
     type: "official_breed_standard",
     publishedOn: "2026-10-06",
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Official English FCI Standard No. 122 (valid official standard dated 2026-09-08, published 2026-10-06). Covers Great Britain origin, Group 8 Section 1 Retrievers classification with working trial, strongly built short-coupled active build precluding excessive weight/substance, soft mouth, keen love of water, kindly non-aggressive temperament, broad clean-cut skull, complete regular scissor bite, brown/hazel eyes, close-hanging ears, distinctive rounded feather-free 'Otter' tail, short dense fairly hard coat with weather-resistant undercoat, wholly black / yellow (light cream to fox red) / liver-chocolate colours (small white chest/rear-pastern spot permissible), and ideal withers height (males 56-57 cm, females 54-56 cm). Omits weight.",
     publisher: "Fédération Cynologique Internationale"
   },
-  "fci-labrador-retriever-nomenclature": {
+"fci-labrador-retriever-nomenclature": {
     id: "fci-labrador-retriever-nomenclature",
     name: "FCI - Labrador Retriever Breed Nomenclature (No. 122)",
     url: "https://www.fci.be/en/nomenclature/LABRADOR-RETRIEVER-122.html",
     type: "official_breed_standard",
     publishedOn: "2026-10-06",
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Official FCI breed nomenclature record confirming Great Britain as country of origin, Group 8 Section 1 Retrievers classification with working trial, definitive acceptance date (1954-12-24), valid standard date (2026-09-08), English publication date (2026-10-06), and official multilingual names (Labrador Retriever, Retriever du Labrador).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "rkc-retriever-labrador-standard": {
+"rkc-retriever-labrador-standard": {
     id: "rkc-retriever-labrador-standard",
     name: "The Royal Kennel Club - Retriever (Labrador) Breed Standard",
     url: "https://www.royalkennelclub.com/breed-standards/gundog/retriever-labrador/",
     type: "official_breed_standard",
     publishedOn: "2025-04-01",
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Official country-of-origin Royal Kennel Club breed standard (Gundog Group, updated April 1, 2025) confirming Retriever (Labrador) designation, otter tail, short dense weather-resistant double coat, three accepted colours (wholly black, yellow from light cream to fox red, liver/chocolate), complete scissor bite, and ideal height at withers (dogs 56-57 cm / 22-22.5 in; bitches 55-56 cm / 21.5-22 in). Omits weight.",
     publisher: "The Royal Kennel Club"
   },
-  "rkc-retriever-labrador-profile": {
+"rkc-retriever-labrador-profile": {
     id: "rkc-retriever-labrador-profile",
     name: "The Royal Kennel Club - Retriever (Labrador) Breeds A to Z",
     url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/retriever-labrador/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Official Royal Kennel Club Breeds A to Z profile confirming Earl of Malmesbury naming history, 1916 first UK breed club, large size, more than 2 hours daily exercise, large house suitability, weekly grooming, Sheds Yes, non-breed-standard dilute colours (Charcoal, Champagne, Silver), Breed Watch Category 2 status, and Good Practice / Best Practice health screenings (Hips, Elbows, Eye Scheme, CNM, EIC, MCD, prcd-PRA, SD2, STGD, HNPK, and Dilute coat DNA test).",
     publisher: "The Royal Kennel Club"
   },
-  "akc-labrador-retriever-official-standard": {
+"akc-labrador-retriever-official-standard": {
     id: "akc-labrador-retriever-official-standard",
     name: "American Kennel Club - Official Standard for the Labrador Retriever",
     url: "https://images.akc.org/pdf/breeds/standards/LabradorRetriever.pdf",
     type: "official_breed_standard",
     publishedOn: "1994-03-31",
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Official AKC breed standard (Sporting Group; approved February 12, 1994, effective March 31, 1994). Establishes working weight (dogs 65 to 80 pounds, bitches 55 to 70 pounds), US height (dogs 22.5-24.5 inches, bitches 21.5-23.5 inches), 90-degree shoulder-upper arm angle, curving non-pendulous lips, otter tail, weather-resistant undercoat, and disqualifications (height variance >1/2 in, thoroughly pink nose, unpigmented eye rims, tail docking, and non-standard colours or tan/brindle markings).",
     publisher: "American Kennel Club"
   },
-  "akc-labrador-retriever-breed-profile": {
+"akc-labrador-retriever-breed-profile": {
     id: "akc-labrador-retriever-breed-profile",
     name: "American Kennel Club - Labrador Retriever Dog Breed Information",
     url: "https://www.akc.org/dog-breeds/labrador-retriever/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Official AKC breed profile documenting Newfoundland waterdog heritage, early 1800s English noble imports, 1917 AKC recognition, weight (65-80 lb male, 55-70 lb female), life expectancy (11-13 years), active/friendly/outgoing temperament, heavy shedding, retrieving and swimming passion, service/search-and-rescue/detection roles, and deep-chested bloat awareness.",
     publisher: "American Kennel Club"
   },
-  "lrc-labrador-retriever-health": {
+"lrc-labrador-retriever-health": {
     id: "lrc-labrador-retriever-health",
     name: "The Labrador Retriever Club, Inc. (LRC) - Health Issues & CHIC Clearances",
     url: "https://thelabradorclub.com/health-issues/",
     type: "breed_club",
     publishedOn: null,
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Official US parent breed club health portal detailing OFA/CHIC health testing requirements (Hips, Elbows, Boarded ACVO Ophthalmologist Eye Exam, EIC DNA test required since 2013-06-15, Dilute D-locus DNA test required since 2016-11-01, plus CNM, prcd-PRA, and Congenital/Advanced Cardiac exams including echocardiogram for stud males).",
     publisher: "The Labrador Retriever Club, Inc."
   },
-  "lrc-labrador-retriever-faqs": {
+"lrc-labrador-retriever-faqs": {
     id: "lrc-labrador-retriever-faqs",
     name: "The Labrador Retriever Club, Inc. (LRC) - FAQs for Puppy Buyers",
     url: "https://thelabradorclub.com/faqs-for-puppy-buyers/",
     type: "breed_club",
     publishedOn: null,
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Official LRC puppy-buyer FAQ clarifying accepted colours (black, yellow including fox red, chocolate; silver/charcoal/champagne excluded as dilute), show-style vs. field-style single-breed unity, CHIC health testing requirements (hips, elbows, eyes, EIC, CNM, dilute gene, prcd-PRA, cardiac), and unsuitability for long periods alone.",
     publisher: "The Labrador Retriever Club, Inc."
   },
-  "skk-labrador-retriever-profile": {
+"skk-labrador-retriever-profile": {
     id: "skk-labrador-retriever-profile",
     name: "Svenska Kennelklubben (SKK) - Labrador retriever Rasprofil",
     url: "https://www.skk.se/hundraser/labrador-retriever/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Official Swedish Kennel Club (SKK) breed profile confirming height (56-57 cm males, 55-56 cm females), easy-care dirt-repelling short double coat brushed with a rubber-bristle brush during shedding, after-shot retrieving heritage, guide/service/narcotics roles, and family-dog suitability for active homes.",
     publisher: "Svenska Kennelklubben"
   },
-  "pmc-raffan-2016-labrador-pomc-obesity": {
+"pmc-raffan-2016-labrador-pomc-obesity": {
     id: "pmc-raffan-2016-labrador-pomc-obesity",
     name: "A Deletion in the Canine POMC Gene Is Associated with Weight and Appetite in Obesity-Prone Labrador Retriever Dogs (Cell Metabolism 2016)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4873617/",
     type: "scientific",
     publishedOn: "2016-05-03",
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Landmark University of Cambridge study by Raffan, Dennis, O'Donovan, Becker, Yeo, O'Rahilly et al. (Cell Metab 2016 May 10;23(5):893-900, Epub 2016-05-03, PMID 27157046, PMC4873617) identifying a 14-bp deletion in canine POMC (~12% allele frequency in Labrador Retrievers, significantly higher in assistance-dog lines) that disrupts beta-MSH and beta-endorphin production and strongly increases body weight, adiposity, and food motivation.",
     publisher: "Cell Metabolism / National Library of Medicine (PMC)"
   },
-  "pmc-mcgreevy-2018-uk-labrador-epidemiology": {
+"pmc-mcgreevy-2018-uk-labrador-epidemiology": {
     id: "pmc-mcgreevy-2018-uk-labrador-epidemiology",
     name: "Labrador retrievers under primary veterinary care in the UK: demography, mortality and disorders (Canine Genetics and Epidemiology 2018)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6196571/",
     type: "scientific",
     publishedOn: "2018-10-22",
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Peer-reviewed VetCompass primary-care epidemiological study by McGreevy, Wilson, Mansfield, Brodbelt, Church, Dhand, Soares Magalhães, and O'Neill (Canine Genet Epidemiol 2018 Oct 22;5:8, PMID 30377534, PMC6196571) covering 33,320 UK Labrador Retrievers: overall median longevity 12.0 years (12.1 yr non-chocolate vs. 10.7 yr chocolate, P=0.028), top causes of death musculoskeletal (24.5%) and neoplasia (21.1%), top diagnoses otitis externa (10.4%; 23.4% in chocolate vs. 12.8% black and 17.0% yellow), overweight/obesity (8.8%), degenerative joint disease (5.5%), periodontal disease (4.2%), lipoma (4.1%), and pyo-traumatic dermatitis (4.0% in chocolate vs. 1.1% black and 1.6% yellow).",
     publisher: "Canine Genetics and Epidemiology / National Library of Medicine (PMC)"
   },
-  "pubmed-patterson-2008-labrador-dnm1-eic": {
+"pubmed-patterson-2008-labrador-dnm1-eic": {
     id: "pubmed-patterson-2008-labrador-dnm1-eic",
     name: "A canine DNM1 mutation is highly associated with the syndrome of exercise-induced collapse (Nature Genetics 2008)",
     url: "https://pubmed.ncbi.nlm.nih.gov/18806795/",
     type: "scientific",
     publishedOn: "2008-09-21",
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Peer-reviewed discovery study by Patterson, Minor, Tchernatynskaia, Taylor, Shelton, Ekenstedt, and Mickelson (Nat Genet 2008 Oct;40(10):1235-1239, Epub 2008-09-21, PMID 18806795) identifying the causal autosomal-recessive dynamin-1 (DNM1) mutation underlying Exercise-Induced Collapse (EIC) in Labrador Retrievers.",
     publisher: "Nature Genetics / PubMed"
   },
-  "pmc-maurer-2012-labrador-ptpla-cnm": {
+"pmc-maurer-2012-labrador-ptpla-cnm": {
     id: "pmc-maurer-2012-labrador-ptpla-cnm",
     name: "Centronuclear Myopathy in Labrador Retrievers: A Recent Founder Mutation in the PTPLA Gene Has Rapidly Disseminated Worldwide (PLOS ONE 2012)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3465307/",
     type: "scientific",
     publishedOn: "2012-10-05",
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Peer-reviewed study (PLoS One 2012 Oct 5, PMC3465307) confirming the autosomal-recessive PTPLA (HACD1) SINE-insertion founder mutation as the global cause of Centronuclear Myopathy (CNM) in Labrador Retrievers and estimating a 13.9% worldwide carrier rate (245/1,757 dogs: 19% UK, 13% USA, 11.5% Canada).",
     publisher: "PLOS ONE / National Library of Medicine (PMC)"
   },
-  "pmc-jagannathan-2013-labrador-suv39h2-hnpk": {
+"pmc-jagannathan-2013-labrador-suv39h2-hnpk": {
     id: "pmc-jagannathan-2013-labrador-suv39h2-hnpk",
     name: "A Mutation in the SUV39H2 Gene in Labrador Retrievers with Hereditary Nasal Parakeratosis (HNPK) Provides Insights into the Epigenetics of Keratinocyte Differentiation (PLOS Genetics 2013)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3789836/",
     type: "scientific",
     publishedOn: "2013-10-03",
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Peer-reviewed University of Bern study by Jagannathan, Bannoehr, Plattet, Drögemüller, Leeb et al. (PLoS Genet 2013 Oct 3, PMC3789836) identifying the Labrador Retriever-specific autosomal-recessive SUV39H2:c.972T>G (p.N324K) missense mutation causing Hereditary Nasal Parakeratosis (HNPK).",
     publisher: "PLOS Genetics / National Library of Medicine (PMC)"
   },
-  "pubmed-frischknecht-2013-labrador-col11a2-sd2": {
+"pubmed-frischknecht-2013-labrador-col11a2-sd2": {
     id: "pubmed-frischknecht-2013-labrador-col11a2-sd2",
     name: "A COL11A2 mutation in Labrador retrievers with mild disproportionate dwarfism (PLOS ONE 2013)",
     url: "https://pubmed.ncbi.nlm.nih.gov/23527306/",
     type: "scientific",
     publishedOn: "2013-03-20",
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Peer-reviewed study by Frischknecht, Niehof-Oellers, Jagannathan, Lohi, Leeb et al. (PLoS One 2013;8(3):e60149, Epub 2013-03-20, PMID 23527306, PMC3603880) identifying the autosomal-recessive COL11A2:c.143G>C (p.R48P) variant causing mild disproportionate dwarfism / Skeletal Dysplasia 2 (SD2) predominantly in working-line Labrador Retrievers (~12% European carrier rate at discovery).",
     publisher: "PLOS ONE / PubMed"
   },
-  "pmc-makelainen-2019-labrador-abca4-stargardt": {
+"pmc-makelainen-2019-labrador-abca4-stargardt": {
     id: "pmc-makelainen-2019-labrador-abca4-stargardt",
     name: "An ABCA4 loss-of-function mutation causes a canine form of Stargardt disease (PLOS Genetics 2019)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6424408/",
     type: "scientific",
     publishedOn: "2019-03-19",
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Peer-reviewed study by Mäkeläinen et al. (PLoS Genet 2019 Mar 19, PMC6424408) identifying an autosomal-recessive ABCA4 loss-of-function insertion (c.4176insC; p.F1393Lfs*1395) causing canine Stargardt retinal degeneration (STGD) in Labrador Retrievers.",
     publisher: "PLOS Genetics / National Library of Medicine (PMC)"
   },
-  "pmc-cclr-dnm1-labrador-2017": {
+"pmc-cclr-dnm1-labrador-2017": {
     id: "pmc-cclr-dnm1-labrador-2017",
     name: "DNM1 mutation status, sex, and sterilization status of a cohort of Labrador retrievers with and without cranial cruciate ligament rupture (Canine Genetics and Epidemiology 2017)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5288950/",
     type: "scientific",
     publishedOn: "2017-02-02",
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Peer-reviewed cohort study of 313 Labrador Retrievers (published February 2, 2017, PMC5288950) investigating cranial cruciate ligament rupture (CCLR) and DNM1 EIC status, finding no large EIC-CCLR link while noting significantly higher CCLR occurrence in females sterilized at <=1 year of age (OR 4.30, P=0.0021).",
     publisher: "Canine Genetics and Epidemiology / National Library of Medicine (PMC)"
   },
-  "wikimedia-labrador-retriever-yellow-portrait-franca": {
+"wikimedia-labrador-retriever-yellow-portrait-franca": {
     id: "wikimedia-labrador-retriever-yellow-portrait-franca",
     name: "Wikimedia Commons - File:Labrador Retriever yellow portrait.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Labrador_Retriever_yellow_portrait.jpg",
     type: "other",
     publishedOn: "2007-05-07",
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "High-resolution photograph (1280 x 960 px) of a yellow Labrador Retriever ('Jespah') by Franca from Le Muids, Switzerland (EXIF capture date 2006-12-06 on Canon PowerShot S3 IS, uploaded to Wikimedia Commons by Pharaoh Hound on 2007-05-07, license confirmed by FlickreviewR on 2007-05-08). Licensed under CC BY 2.0 Generic.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-labrador-retrievers-black-chocolate-dmealiffe": {
+"wikimedia-labrador-retrievers-black-chocolate-dmealiffe": {
     id: "wikimedia-labrador-retrievers-black-chocolate-dmealiffe",
     name: "Wikimedia Commons - File:Labrador Retrievers black and chocolate.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Labrador_Retrievers_black_and_chocolate.jpg",
     type: "other",
     publishedOn: "2007-03-22",
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "High-resolution photograph (1024 x 768 px) of a black Labrador Retriever and a chocolate Labrador Retriever outdoors by Flickr user dmealiffe (EXIF capture date 2006-03-05 on Nikon D50, uploaded to Wikimedia Commons by Pharaoh Hound on 2007-03-22, license confirmed by FlickreviewR on 2007-04-05). Licensed under CC BY-SA 2.0 Generic.",
     publisher: "Wikimedia Commons"
   },
@@ -26649,133 +26649,133 @@ export const sources = defineSources({
     note: "Peer-reviewed Human Genetics paper (2019;138:535-539; PMCID: PMC6536473) detailing the American Hairless Terrier's autosomal recessive 4-bp exon 4 deletion in SGK3 (Parker et al. 2017) and early postnatal loss of sparse birth hair without dominant-gene dental defects.",
     publisher: "Human Genetics (via PubMed Central)"
   },
-  "fci-rottweiler-official-standard": {
+"fci-rottweiler-official-standard": {
     id: "fci-rottweiler-official-standard",
     name: "FCI - Rottweiler Official Breed Standard No. 147",
     url: "https://www.fci.be/Nomenclature/Standards/147g02-en.pdf",
     type: "official_breed_standard",
     publishedOn: "2018-07-24",
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Official English FCI Standard No. 147 (valid official standard dated 2018-06-15, English publication dated 2018-07-24, translated by Mrs. Chris Seidler, revised by Peter Friedrich). Covers German origin in Rottweil (Roman legion drover dogs, 'Rottweil butcher's dog' cattle-driving and carting heritage, 1910 police-dog recognition), Group 2 Section 2.1 Molossian/Mastiff type classification with working trial, body length <= height + 15%, chest depth ~50% height, 1:1.5 muzzle-to-skull ratio, tight black lips, dark gums, complete 42-tooth scissor bite, dark brown almond eyes, high wide triangular drop ears, natural hock-length tail, 45° shoulder slope, coarse flat medium black-and-tan double coat with hidden undercoat, disqualifications (missing any tooth, entropion/ectropion, yellow eyes, long/wavy coat, white markings, natural bobtail), withers height (males 61-68 cm, correct 65-66 cm; females 56-63 cm, correct 60-61 cm), and weight (males 50 kg, females approx. 42 kg).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "fci-rottweiler-nomenclature": {
+"fci-rottweiler-nomenclature": {
     id: "fci-rottweiler-nomenclature",
     name: "FCI - Rottweiler Breed Nomenclature (No. 147)",
     url: "https://www.fci.be/en/nomenclature/Rottweiler-147.html",
     type: "official_breed_standard",
     publishedOn: "2018-07-24",
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Official FCI breed nomenclature record confirming Germany as country of origin, Group 2 Section 2.1 Molossian/Mastiff type classification with working trial, definitive acceptance date (1955-01-01), valid official standard date (2018-06-15), English standard publication date (2018-07-24), and official multilingual name (Rottweiler).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "adrk-rottweiler-zuchtordnung-2026": {
+"adrk-rottweiler-zuchtordnung-2026": {
     id: "adrk-rottweiler-zuchtordnung-2026",
     name: "Allgemeiner Deutscher Rottweiler-Klub e.V. (ADRK) - Zuchtordnung (Stand 01.07.2026)",
     url: "https://adrk.de/attachments/article/87/Zuchtordnung_0726.pdf",
     type: "breed_club",
     publishedOn: "2026-07-01",
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Official country-of-origin German parent breed club (ADRK) breeding regulations edition dated 1 July 2026. Mandates pre-breeding radiographic hip dysplasia (HD) and elbow dysplasia (ED, required concurrently with HD since 1996) evaluations, passed BH companion-dog test, passed ZTP breeding suitability and temperament evaluation, litter protection intervals, and breeding-exclusion registry oversight.",
     publisher: "Allgemeiner Deutscher Rottweiler-Klub e.V."
   },
-  "rkc-rottweiler-breed-standard": {
+"rkc-rottweiler-breed-standard": {
     id: "rkc-rottweiler-breed-standard",
     name: "The Royal Kennel Club - Rottweiler Breed Standard",
     url: "https://www.royalkennelclub.com/breed-standards/working/rottweiler/",
     type: "official_breed_standard",
     publishedOn: "2025-04-01",
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Official Royal Kennel Club breed standard (Working Group, updated April 1, 2025) confirming stalwart compact powerful build, good-natured courageous biddable temperament, 50% brisket depth, 9:10 height-to-body-length ratio, 2:3 muzzle-to-skull ratio, complete scissor bite, dark brown almond eyes, natural horizontal/sabre undocked tail carriage, and coarse flat double coat with undercoat essential on neck and thighs.",
     publisher: "The Royal Kennel Club"
   },
-  "rkc-rottweiler-breed-profile": {
+"rkc-rottweiler-breed-profile": {
     id: "rkc-rottweiler-breed-profile",
     name: "The Royal Kennel Club - Rottweiler Breeds A to Z",
     url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/rottweiler/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Official Royal Kennel Club Breeds A to Z profile confirming large size, more than 2 hours daily exercise, large house suitability, weekly grooming, Sheds Yes, Black & Tan as sole standard colour, Breed Watch Category 2 status, Good Practice pre-breeding tests (JLPP DNA test, BVA/KC Elbow Dysplasia Scheme, BVA/KC Hip Dysplasia Scheme), and Best Practice tests (LEMP-2 DNA test and BVA/KC/ISDS Eye Scheme).",
     publisher: "The Royal Kennel Club"
   },
-  "akc-rottweiler-breed-profile": {
+"akc-rottweiler-breed-profile": {
     id: "akc-rottweiler-breed-profile",
     name: "American Kennel Club - Rottweiler Dog Breed Information",
     url: "https://www.akc.org/dog-breeds/rottweiler/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Official AKC breed profile (Working Group, recognized 1931; 1901 German club, 1971 US parent club) documenting US height (24-27 in male, 22-25 in female), US weight (95-135 lb male, 80-100 lb female), life expectancy (9-10 years), loyal/loving/confident guardian character, nickname 'Rottie', moderate shedding with heavier spring/fall blows, weekly brushing/toothbrushing/nail grinding, swimming/carting/herding/tracking aptitude, no-roughhousing training guidance, and national club recommended health tests (Hips, Elbows, Cardiac, Ophthalmologist, JLPP DNA).",
     publisher: "American Kennel Club"
   },
-  "arc-rottweiler-mandatory-practices": {
+"arc-rottweiler-mandatory-practices": {
     id: "arc-rottweiler-mandatory-practices",
     name: "American Rottweiler Club (ARC) - Mandatory Practices & CHIC Health Requirements",
     url: "https://www.amrottclub.org/wp-content/uploads/2019/10/Mandatory-Practices-eff-2019-10-15.pdf",
     type: "breed_club",
     publishedOn: "2019-10-15",
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Official US parent breed club (American Rottweiler Club) Mandatory Practices effective October 15, 2019 detailing CHIC requirements for breeding stock: OFA Hip Certification (>=24 months), OFA Elbow radiographs (>=24 months), Cardiac Normal evaluation (>=24 months, board-certified cardiologist echocardiogram strongly recommended), Ophthalmologist Eye exam (>=24 months), and mandatory avoidance of producing puppies affected by Juvenile Laryngeal Paralysis & Polyneuropathy (JLPP).",
     publisher: "American Rottweiler Club"
   },
-  "skk-rottweiler-profile": {
+"skk-rottweiler-profile": {
     id: "skk-rottweiler-profile",
     name: "Svenska Kennelklubben (SKK) - Rottweiler Rasprofil",
     url: "https://www.skk.se/hundraser/rottweiler/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Official Swedish Kennel Club (SKK) breed profile confirming German Rottweil origin ('Rottweiler Metzgerhund'), height (61-68 cm males, 56-63 cm females), easy-care short double coat, friendly stable working nature paired with drive/integrity/some dominance requiring training from 8 weeks of age plus puppy and obedience classes, and breed health highlights noting hip dysplasia (HD), elbow dysplasia (ED), and JLPP.",
     publisher: "Svenska Kennelklubben"
   },
-  "pmc-oneill-2017-uk-rottweiler-epidemiology": {
+"pmc-oneill-2017-uk-rottweiler-epidemiology": {
     id: "pmc-oneill-2017-uk-rottweiler-epidemiology",
     name: "Rottweilers under primary veterinary care in the UK: demography, mortality and disorders (Canine Genetics and Epidemiology 2017)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5698930/",
     type: "scientific",
     publishedOn: "2017-11-22",
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Peer-reviewed VetCompass primary-care epidemiological study by O'Neill, Seah, Church, and Brodbelt (Canine Genet Epidemiol 2017 Nov 22;4:13, PMID 29201384, PMC5698930) covering 5,321 UK Rottweilers: median adult weight 48.5 kg (males) and 41.5 kg (females); median longevity 9.0 years overall (9.5 yr females vs. 8.7 yr males, P=0.002); top causes of death neoplasia (33.0%), inability to stand (16.0%), and mass-associated disorder (7.1%); most prevalent specific disorders aggression (7.46%), overweight/obesity (7.06%), otitis externa (6.14%), and degenerative joint disease (4.69%); male predisposition to pyotraumatic dermatitis (4.05% vs. 1.76%).",
     publisher: "Canine Genetics and Epidemiology / National Library of Medicine (PMC)"
   },
-  "pmc-mhlanga-2016-rottweiler-rab3gap1-jlpp": {
+"pmc-mhlanga-2016-rottweiler-rab3gap1-jlpp": {
     id: "pmc-mhlanga-2016-rottweiler-rab3gap1-jlpp",
     name: "A Homozygous RAB3GAP1:c.743delC Mutation in Rottweilers with Neuronal Vacuolation and Spinocerebellar Degeneration (JVIM 2016)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4913561/",
     type: "scientific",
     publishedOn: "2016-03-10",
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Peer-reviewed University of Missouri study by Mhlanga-Mutangadura, Johnson, Ashwini, Shelton, Wennogle, Kuroki, and O'Brien (J Vet Intern Med 2016;30(3):813-818, Epub 2016-03-10, PMID 26968732, PMC4913561) identifying the homozygous autosomal-recessive RAB3GAP1:c.743delC deletion in 8/8 Rottweilers with early-onset (3-4 months) laryngeal paralysis, pelvic-limb ataxia, cataracts, and neuronal vacuolation (JLPP / NVSD), with 23 heterozygous carriers found among 128 clinically unaffected Rottweilers.",
     publisher: "Journal of Veterinary Internal Medicine / National Library of Medicine (PMC)"
   },
-  "pmc-canine-sas-genetics-2021": {
+"pmc-canine-sas-genetics-2021": {
     id: "pmc-canine-sas-genetics-2021",
     name: "Genetics of canine subvalvular aortic stenosis (SAS) (PMC8103588, 2021)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8103588/",
     type: "scientific",
     publishedOn: "2021-05-07",
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Peer-reviewed veterinary cardiology genetics review (published May 7, 2021, PMC8103588) examining congenital subvalvular aortic stenosis (SAS) predisposition and breeding screening in high-risk large breeds including the Rottweiler, Newfoundland, Boxer, Golden Retriever, and German Shepherd.",
     publisher: "National Library of Medicine (PMC)"
   },
-  "wikimedia-rottweiler-adrk-herrmann": {
+"wikimedia-rottweiler-adrk-herrmann": {
     id: "wikimedia-rottweiler-adrk-herrmann",
     name: "Wikimedia Commons - File:Rottweiler.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Rottweiler.jpg",
     type: "other",
     publishedOn: "2005-06-20",
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Photograph (1000 x 760 px) of an adult male Rottweiler with natural undocked tail donated by Dr. Manfred Herrmann (Allgemeiner Deutscher Rottweiler-Klub e.V., ADRK) and uploaded to Wikimedia Commons by Caronna on 2005-06-20. Licensed under CC BY-SA 3.0 Unported (and GFDL).",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-rottweiler-portrait-pedro-simoes": {
+"wikimedia-rottweiler-portrait-pedro-simoes": {
     id: "wikimedia-rottweiler-portrait-pedro-simoes",
     name: "Wikimedia Commons - File:Rottweiler portrait.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Rottweiler_portrait.jpg",
     type: "other",
     publishedOn: "2007-06-08",
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "High-resolution portrait photograph (3216 x 2136 px) of a Rottweiler in Sesimbra, Portugal by Pedro Simões (EXIF capture date 2006-04-08 on Nikon D2X, uploaded to Wikimedia Commons via Flickr upload bot on 2007-06-08 and reviewed by Pharaoh Hound). Licensed under CC BY 2.0 Generic.",
     publisher: "Wikimedia Commons"
   },
@@ -26834,243 +26834,243 @@ export const sources = defineSources({
     accessedOn: "2026-12-01",
     note: "Peer-reviewed study (PMCID: PMC7552306; 153 genotyped PONs) assessing pedigree and SNP-array genetic diversity and citing OFA screening rates: canine hip dysplasia 16.7% (n=634), rcd4 PRA 17.5% (n=331), and elbow dysplasia 1.6% (n=127).",
   },
-  "fci-porcelaine-official-standard": {
+"fci-porcelaine-official-standard": {
     id: "fci-porcelaine-official-standard",
     name: "FCI - Porcelaine Official Breed Standard No. 30",
     url: "https://www.fci.be/Nomenclature/Standards/030g06-en.pdf",
     type: "official_breed_standard",
     publishedOn: "1997-04-22",
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Official English FCI Standard No. 30 (valid official standard dated 1964-10-19, English publication dated 1997-04-22, updated by Dr. Paschoud). Covers French origin, Group 6 Section 1.2 Medium-sized Hounds classification with working trial, distinguished small-game hunting build, lean finely sculptured long head, wide flat skull, rounded occiput, jet-black nose, black mucous membranes, non-droopy lips, dark eyes, thin inward-curling pointed drop ears set narrowly at or below eye line, slight lean tense neck dewlap, smooth tapering tail without coarse off-standing 'ears of grain' hairs, galloping shoulders, elongated tight-toed French hound feet, fine supple black-marbled skin, smooth thin shining coat, very white coat with roundish orange spots (no mantle) and characteristic orange ear ticking, disqualifications, and withers height (dogs 55-58 cm / 22-23.5 in, exception up to 60 cm for stud males; bitches 53-56 cm / 21.5-22.5 in). Omits weight.",
     publisher: "Fédération Cynologique Internationale"
   },
-  "fci-porcelaine-nomenclature": {
+"fci-porcelaine-nomenclature": {
     id: "fci-porcelaine-nomenclature",
     name: "FCI - Porcelaine Breed Nomenclature (No. 30)",
     url: "https://www.fci.be/en/nomenclature/Porcelaine-30.html",
     type: "official_breed_standard",
     publishedOn: "1997-04-22",
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Official FCI breed nomenclature record confirming France as country of origin, Group 6 Section 1.2 Medium-sized Hounds classification with working trial, definitive acceptance date (1964-10-26), valid official standard date (1964-10-19), English publication date (1997-04-22), and official multilingual name (Porcelaine).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "scc-porcelaine-profile": {
+"scc-porcelaine-profile": {
     id: "scc-porcelaine-profile",
     name: "Société Centrale Canine (SCC) - Porcelaine",
     url: "https://www.centrale-canine.fr/le-chien-de-race/porcelaine",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Official country-of-origin French Kennel Club (SCC) breed profile confirming Franche-Comté origin, 1844 'Briquets Francs comtois' / 'de Luneville' names, pre-Revolution Luxeuil and Cluny abbey heritage, 'Blancs du Roy' / Grands St Hubert Blancs de Lorraine descent, mid-19th-century Marquis de Foudras naming, height (53-58 cm), unspecified weight (NP), smooth glossy thin coat, very docile trainable character, pack-kennel roots, and high exercise needs.",
     publisher: "Société Centrale Canine"
   },
-  "club-du-porcelaine-history": {
+"club-du-porcelaine-history": {
     id: "club-du-porcelaine-history",
     name: "Club du Porcelaine (SCC) - Histoire, Utilisation et Expression du Porcelaine",
     url: "https://www.centrale-canine.fr/club-du-porcelaine/articles/histoire-du-porcelaine",
     type: "breed_club",
     publishedOn: "2022-11-09",
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Official French parent breed club (Club du Porcelaine, affiliated with Société Centrale Canine) historical and breed-type article (published 9 November 2022) documenting Choiseul family ownership, Somerset Harrier / Gascon-Saintongeois / Billy crosses, Marquis de Foudras naming, porcelain-glaze optical effect over black skin spots (unrelated to fragility), pear-shaped head and 'papillotées' ears, steep rocky terrain stamina, mountain visibility of white coat, and hare, roe-deer, and wild-boar hunting versatility.",
     publisher: "Club du Porcelaine"
   },
-  "akc-porcelaine-breed-profile": {
+"akc-porcelaine-breed-profile": {
     id: "akc-porcelaine-breed-profile",
     name: "American Kennel Club - Porcelaine Dog Breed Information",
     url: "https://www.akc.org/dog-breeds/porcelaine/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Official AKC breed profile (Foundation Stock Service since April 2017, Hound Group designation) documenting Chien de Franche-Comté alternate name, affectionate family/child friendliness, quiet indoor manners paired with melodious baying call, therapy/medical-alert/search-and-rescue aptitude, easy crate-training and housebreaking, fenced-yard and leash/GPS safety, unsuitability for apartments, weekly grooming, ear/nail/dental care, and general hardiness with hip dysplasia noted as a medium-to-large dog consideration.",
     publisher: "American Kennel Club"
   },
-  "akc-porcelaine-marketplace": {
+"akc-porcelaine-marketplace": {
     id: "akc-porcelaine-marketplace",
     name: "American Kennel Club Marketplace - Porcelaine Breed Traits & Health Summary",
     url: "https://marketplace.akc.org/puppies/porcelaine",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Official AKC Marketplace breed-traits record publishing Porcelaine weight (55-62 pounds), life expectancy (12-13 years), US height (22-23 inches), moderate shedding, eager-to-please trainability, barking level 2, and confirming no national breed club recommended health tests are currently listed.",
     publisher: "American Kennel Club"
   },
-  "skk-porcelaine-profile": {
+"skk-porcelaine-profile": {
     id: "skk-porcelaine-profile",
     name: "Svenska Kennelklubben (SKK) - Porcelaine Rasprofil",
     url: "https://www.skk.se/hundraser/porcelaine/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Official Swedish Kennel Club (SKK) breed profile confirming French origin, post-Revolution and post-WWII near-extinction and revival, 2012 first Swedish registration, height (55-58 cm males, 53-56 cm females), thin undercoat-free single coat with translucent hairs creating the porcelain sheen, need for a warm winter coat in cold climates, nosework/game-tracking aptitude, difficulty off-leash due to hunting drive, affectionate social family character, and note that very few Swedish dogs preclude statistical national health assessment.",
     publisher: "Svenska Kennelklubben"
   },
-  "wikimedia-porcelaine-hound-canarian": {
+"wikimedia-porcelaine-hound-canarian": {
     id: "wikimedia-porcelaine-hound-canarian",
     name: "Wikimedia Commons - File:Porcelaine Hound.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Porcelaine_Hound.jpg",
     type: "other",
     publishedOn: "2018-01-27",
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "High-resolution photograph (2357 x 2272 px) of an adult female Porcelaine outdoors by Canarian (EXIF capture date 2017-12-09 on Sony DSLR-A350, uploaded 2018-01-27). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-porcelaine-2009-pl2-pleple2000": {
+"wikimedia-porcelaine-2009-pl2-pleple2000": {
     id: "wikimedia-porcelaine-2009-pl2-pleple2000",
     name: "Wikimedia Commons - File:Porcelaine 2009 pl2.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Porcelaine_2009_pl2.jpg",
     type: "other",
     publishedOn: "2009-04-03",
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "High-resolution photograph (2740 x 1944 px) of a Porcelaine at the international dog show in Katowice, Poland by Pleple2000 (captured 2009-03-20, uploaded 2009-04-03). Licensed under CC BY-SA 4.0 International (and multi-licensed under CC BY-SA 3.0/2.5/2.0/1.0 and GFDL) on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "akc-pomeranian-official-standard": {
+"akc-pomeranian-official-standard": {
     id: "akc-pomeranian-official-standard",
     name: "American Kennel Club - Official Standard of the Pomeranian",
     url: "https://images.akc.org/pdf/breeds/standards/Pomeranian.pdf",
     type: "official_breed_standard",
     publishedOn: "2011-08-31",
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Official AKC breed standard (Toy Group; approved July 12, 2011, effective August 31, 2011). Establishes 1:1 square proportion, Nordic descent, US weight (3 to 7 pounds, ideal show weight 4 to 6 pounds), wedge foxy head (1/3 to 2/3 muzzle-to-skull ratio, free of lippiness), scissor bite, dark almond eyes (light blue/marbled/flecked disqualified), small high erect ears, flat heavily plumed tail, cat-like feet, double coat with neck ruff and hind skirt, all colours/patterns judged equally, and extroverted vivacious temperament. Omits height.",
     publisher: "American Kennel Club"
   },
-  "akc-pomeranian-breed-profile": {
+"akc-pomeranian-breed-profile": {
     id: "akc-pomeranian-breed-profile",
     name: "American Kennel Club - Pomeranian Dog Breed Information",
     url: "https://www.akc.org/dog-breeds/pomeranian/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Official AKC breed profile (Toy Group, recognized 1888) documenting inquisitive/lively/bold personality, nickname 'Pom', US height (6-7 inches), US weight (3-7 pounds), life expectancy (12-16 years), nearly two dozen colours (most commonly orange or red), city/suburban adaptability, trainability, and suitability for families with older children.",
     publisher: "American Kennel Club"
   },
-  "akc-pomeranian-club-flier": {
+"akc-pomeranian-club-flier": {
     id: "akc-pomeranian-club-flier",
     name: "American Kennel Club / American Pomeranian Club - An Introduction to the Pomeranian",
     url: "http://cdn.akc.org/Pomeranian-club-flier.pdf",
     type: "breed_club",
     publishedOn: null,
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Official AKC/APC breed flyer documenting Pomerania regional heritage (northern Germany and Poland), 20-30 lb Nordic herding and sledding ancestors, Queen Victoria's miniaturization and popularization, gregarious family loyalty, territorial alert barking, and occasional stubbornness.",
     publisher: "American Kennel Club / American Pomeranian Club"
   },
-  "rkc-pomeranian-breed-standard": {
+"rkc-pomeranian-breed-standard": {
     id: "rkc-pomeranian-breed-standard",
     name: "The Royal Kennel Club - Pomeranian Breed Standard",
     url: "https://www.royalkennelclub.com/breed-standards/toy/pomeranian/",
     type: "official_breed_standard",
     publishedOn: "2025-04-01",
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Official Royal Kennel Club breed standard (Toy Group, updated April 2025) confirming foxy lippiness-free head, complete scissor bite, cat-like feet, high-set flat plumed tail, stand-off double coat, whole/shaded-sable/parti colours (merle unacceptable), extrovert lively temperament, and ideal weight (dogs 1.8-2 kg / 4-4.5 lb; bitches 2-2.5 kg / 4.5-5.5 lb). Omits height.",
     publisher: "The Royal Kennel Club"
   },
-  "rkc-pomeranian-breed-profile": {
+"rkc-pomeranian-breed-profile": {
     id: "rkc-pomeranian-breed-profile",
     name: "The Royal Kennel Club - Pomeranian Breeds A to Z",
     url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/pomeranian/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Official Royal Kennel Club Breeds A to Z profile confirming Victorian Era UK arrival and Queen Victoria patronage, small size, up to 30 minutes daily baseline exercise, flat/apartment and small/medium garden suitability, grooming more than once a week, Sheds Yes, lifespan over 12 years, Breed Watch Category 2, Colour Watch Category 3, and Best Practice Eye Scheme testing.",
     publisher: "The Royal Kennel Club"
   },
-  "skk-pomeranian-profile": {
+"skk-pomeranian-profile": {
     id: "skk-pomeranian-profile",
     name: "Svenska Kennelklubben (SKK) - Pomeranian Rasprofil",
     url: "https://www.skk.se/hundraser/pomeranian/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Official Swedish Kennel Club (SKK) breed profile confirming German origin (smallest of 5 German Spitz varieties, German name Zwergspitz), 1891 founding of The Pomeranian Club in England and first standard, FCI Group 5 classification, height at withers (21 cm +/- 3 cm, i.e., 18-24 cm), agility/rally/nosework aptitude, low hunting drive, vocal barking, dislike of long alone time, caution around small children and big dogs, and health oversight covering patellar luxation, hormonal coat loss, BSI coat-quality focus, and RFG-S respiratory/BOAS health programme.",
     publisher: "Svenska Kennelklubben"
   },
-  "apc-pomeranian-health-testing": {
+"apc-pomeranian-health-testing": {
     id: "apc-pomeranian-health-testing",
     name: "American Pomeranian Club, Inc. (APC) - Poms and Health Testing (CHIC Requirements)",
     url: "https://www.ampomclub.org/poms-and-health-testing",
     type: "breed_club",
     publishedOn: null,
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Official AKC parent breed club health-testing portal listing CHIC requirements for Pomeranians: required Cardiac Evaluation (Basic or Advanced), required Veterinary Patellar Luxation evaluation, required Health Elective (ACVO Eye Examination or Autoimmune Thyroiditis lab panel), plus optional recommended Hip Dysplasia and Legg-Calvé-Perthes radiographic evaluations.",
     publisher: "American Pomeranian Club, Inc."
   },
-  "apc-pomeranian-health": {
+"apc-pomeranian-health": {
     id: "apc-pomeranian-health",
     name: "American Pomeranian Club, Inc. (APC) - Common Health Concerns in the Pomeranian",
     url: "https://www.ampomclub.org/pomeranian-health",
     type: "breed_club",
     publishedOn: null,
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Official APC health guide detailing common Pomeranian clinical conditions: luxating patellas (most common), hypothyroidism, collapsing trachea, heart issues, juvenile hypoglycemia, Alopecia X / 'Black Skin Disease' (with APC statement opposing euthanasia of otherwise healthy affected dogs), idiopathic epilepsy (3-7 years), eye disease, Legg-Calvé-Perthes disease (4-12 months), and hip dysplasia.",
     publisher: "American Pomeranian Club, Inc."
   },
-  "pmc-brunner-2017-pomeranian-alopecia-x": {
+"pmc-brunner-2017-pomeranian-alopecia-x": {
     id: "pmc-brunner-2017-pomeranian-alopecia-x",
     name: "Novel insights into the pathways regulating the canine hair cycle and their deregulation in alopecia X (PLOS ONE 2017)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5655477/",
     type: "scientific",
     publishedOn: "2017-10-24",
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Peer-reviewed University of Bern study by Brunner, Jagannathan, Waluk, Roosje, Linek, Panakova, Leeb, Wiener, and Welle (PLoS One 2017 Oct 24;12(10):e0186469, PMID 29065140, PMC5655477) investigating skin biopsies from Pomeranians with non-inflammatory hair cycle arrest (Alopecia X), demonstrating downregulation of Wnt and Shh stem-cell pathways and altered sex-hormone metabolism (CYP1A1, CYP1B1, HSD17B14) without systemic illness.",
     publisher: "PLOS ONE / National Library of Medicine (PMC)"
   },
-  "pmc-brennan-2024-pomeranian-hair-fragility-hca": {
+"pmc-brennan-2024-pomeranian-hair-fragility-hca": {
     id: "pmc-brennan-2024-pomeranian-hair-fragility-hca",
     name: "Hair fragility (trichorrhexis nodosa) in alopecic Pomeranian dogs (Veterinary Dermatology 2024)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11696478/",
     type: "scientific",
     publishedOn: "2024-09-30",
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Peer-reviewed Royal Veterinary College study by Brennan, Juhola, Ferguson, Loeffler, Cerundolo, Hendricks, and Bond (Vet Dermatol 2025 Feb;36(1):64-73, Epub 2024-09-30, PMID 39344877, PMC11696478) finding markedly elevated hair-shaft fragility / trichorrhexis nodosa in Pomeranians with hair cycle arrest (Alopecia X): median 66.0 events per 10 mg hair vs. upper reference limit 9.75 in unaffected Pomeranians.",
     publisher: "Veterinary Dermatology / National Library of Medicine (PMC)"
   },
-  "pmc-tracheal-collapse-small-breeds-2024": {
+"pmc-tracheal-collapse-small-breeds-2024": {
     id: "pmc-tracheal-collapse-small-breeds-2024",
     name: "A retrospective study of tracheal collapse in small-breed dogs (2024, PMC11349713)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11349713/",
     type: "scientific",
     publishedOn: "2024-08-14",
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Peer-reviewed retrospective clinical study (published August 14, 2024, PMC11349713) characterizing dorsoventral tracheal cartilage ring flattening and chronic cough in predisposed miniature and toy breeds including Pomeranians, Yorkshire Terriers, Pugs, Poodles, and Chihuahuas.",
     publisher: "National Library of Medicine (PMC)"
   },
-  "pmc-patellar-luxation-dogs-2018": {
+"pmc-patellar-luxation-dogs-2018": {
     id: "pmc-patellar-luxation-dogs-2018",
     name: "Patellar luxation in dogs (2018, PMC6055913)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6055913/",
     type: "scientific",
     publishedOn: "2018-05-31",
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Peer-reviewed veterinary orthopaedics review (published May 31, 2018, PMC6055913) summarizing the 12-fold higher incidence of medial patellar luxation in small-breed dogs vs. large breeds, grading (I-IV), chromosomal risk loci identified in Pomeranians, and importance of weight control.",
     publisher: "National Library of Medicine (PMC)"
   },
-  "pmc-savsnet-2024-pet-longevity": {
+"pmc-savsnet-2024-pet-longevity": {
     id: "pmc-savsnet-2024-pet-longevity",
     name: "Premature mortality analysis of 52,000 deceased cats and dogs (SAVSNET, PMC11579424)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11579424/",
     type: "scientific",
     publishedOn: null,
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Peer-reviewed UK SAVSNET mortality study (PMC11579424) analyzing 28,159 deceased dogs and reporting a median age at death of 12.33 years (95% CI 12.1-12.56; premature threshold 10.28 years) for Pomeranians.",
     publisher: "National Library of Medicine (PMC)"
   },
-  "wikimedia-pomeranian-orange-1-canarian": {
+"wikimedia-pomeranian-orange-1-canarian": {
     id: "wikimedia-pomeranian-orange-1-canarian",
     name: "Wikimedia Commons - File:Pomeranian orange 1.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Pomeranian_orange_1.jpg",
     type: "other",
     publishedOn: "2020-08-24",
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Photograph (925 x 1006 px) of an adult orange female Pomeranian outdoors by Canarian (EXIF capture date 2020-08-23 on Sony DSLR-A350, uploaded 2020-08-24). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-pomeranian-blackoranges": {
+"wikimedia-pomeranian-blackoranges": {
     id: "wikimedia-pomeranian-blackoranges",
     name: "Wikimedia Commons - File:Pomeranian.JPG",
     url: "https://commons.wikimedia.org/wiki/File:Pomeranian.JPG",
     type: "other",
     publishedOn: "2008-12-14",
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Photograph (768 x 636 px) of an 18-month-old male Pomeranian outdoors by Blackoranges (captured 2008-12-12 on Olympus u-mini Digital S, uploaded 2008-12-14). Released into the public domain worldwide by the copyright holder on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
@@ -27140,83 +27140,83 @@ export const sources = defineSources({
     accessedOn: "2026-12-01",
     note: "High-resolution photograph (2172 × 2308 px) of a blue merle female Border Collie by Atlawhorne (captured 2021-11-13, uploaded 2022-10-13). Licensed CC BY-SA 4.0 on Wikimedia Commons.",
   },
-  "fci-bosnian-coarse-haired-hound-nomenclature": {
+"fci-bosnian-coarse-haired-hound-nomenclature": {
     id: "fci-bosnian-coarse-haired-hound-nomenclature",
     name: "FCI - Bosanski Ostrodlaki Gonic-Barak (Bosnian Broken-Haired Hound - called Barak) Breed Nomenclature (No. 155)",
     url: "https://www.fci.be/en/nomenclature/BOSNIAN-BROKEN-HAIRED-HOUND-CALLED-BARAK-155.html",
     type: "official_breed_standard",
     publishedOn: "1996-04-01",
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Official FCI breed nomenclature record confirming Bosnia and Herzegovina as country of origin (FCI patronage), Group 6 Section 1.2 Medium-sized Hounds classification with working trial, definitive acceptance date (1955-04-09), official valid standard date (1973-01-15), English publication date (1996-04-01), and official multilingual names (Bosanski Ostrodlaki Gonic-Barak, Bosnian Broken-Haired Hound - called Barak, Chien courant de Bosnie à poil raide - dit Barak, Stichelhaariger Bosnischer Laufhund - genannt Barak, Sabueso Bosnio de Pelo Cerdoso - llamado Barak).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "kennelliitto-bosnian-coarse-haired-hound-standard": {
+"kennelliitto-bosnian-coarse-haired-hound-standard": {
     id: "kennelliitto-bosnian-coarse-haired-hound-standard",
     name: "Suomen Kennelliitto (Nordic Kennel Union) - Official FCI Breed Standard No. 155: Karkeakarvainen bosnianajokoira / Barak",
     url: "https://www.kennelliitto.fi/files/karkeakarvainen-bosnianajokoira-barak",
     type: "official_breed_standard",
     publishedOn: "2018-04-05",
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Official Finnish Kennel Club / Nordic Kennel Union translation of FCI Standard No. 155 (FCI approved 1996-04-01, Kennelliitto edition 2018-04-05). Covers June 19, 1965 registration originally as Illyrian Hound, body length 10% greater than height, 20-25 cm head length, rectangular bearded muzzle longer than skull, black/dark-brown nose, tight thick lips, complete scissor bite, chestnut-brown oval eyes, medium thick pendant ears, tight elastic throat skin (slight dewlap severe fault), sabre tail to hock, ~90° shoulder-upper arm angle, pasterns <=10°, cat feet, long hard bristly outer coat with dense undercoat, wheaten/reddish-yellow/earthy-grey/blackish colours with white markings (solid black/chocolate-brown disqualified), withers height (males 46-56 cm, ideal 52 cm; females slightly smaller), and weight (16-24 kg, ideal 20 kg).",
     publisher: "Suomen Kennelliitto - Finska Kennelklubben ry / FCI"
   },
-  "skk-bosnian-coarse-haired-hound-profile": {
+"skk-bosnian-coarse-haired-hound-profile": {
     id: "skk-bosnian-coarse-haired-hound-profile",
     name: "Svenska Kennelklubben (SKK) - Bosanski ostrodlaki gonic-barak Rasprofil",
     url: "https://www.skk.se/hundraser/bosanski-ostrodlaki-gonic-barak/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Official Swedish Kennel Club (SKK) breed profile confirming Bosnia and Herzegovina origin, 1965 international recognition as Illyrian Hound, height (46-56 cm males, females slightly smaller), weight (16-24 kg), shaggy bristly coat with dense undercoat, wild-boar driving specialty, unsuitability solely as a companion dog, extensive exercise and tracking needs, kind affectionate indoor nature with mild stranger reserve, puppy socialization, and note that very few Swedish individuals prevent formal national health evaluation.",
     publisher: "Svenska Kennelklubben"
   },
-  "skk-bosnian-coarse-haired-hound-ras-2018": {
+"skk-bosnian-coarse-haired-hound-ras-2018": {
     id: "skk-bosnian-coarse-haired-hound-ras-2018",
     name: "Svenska Barakklubben / SKK - Rasspecifik avelsstrategi (RAS) för Bosnisk strävhårig stövare (Bosanski ostrodlaki gonic - barak)",
     url: "https://www.skk.se/contentassets/5d40c5dcbcb945628855b2646981edc6/ras-bosanski-ostrodlaki-gonic-barak.pdf",
     type: "breed_club",
     publishedOn: "2018-04-30",
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Official Swedish breed-specific breeding strategy (RAS, published 30 April 2018 via SKK) documenting Franc Laska's 286-dog measurements and 1905 book ('Das Waidwerk in Bosnien und Hercegovina'), Ottoman 'Barak' name, 1924 Ljubljana club ('Celtic Hound'), 1938 'Celtic Barak', 1939 Stockholm / 1948 Bled ('Illyrian Hound', Dr. Janka Lokar), 1955 renaming, 2012 first Swedish registration ('Gaga'), 2014 breed club founding, prudent wild-boar hunting style and game-dependent vocal baying nuances, slow mental maturation, homeland and import ear infections (otitis externa resolving after treatment), and club goals for pre-breeding HD radiographs and unrelated imports.",
     publisher: "Svenska Bosanski Ostrodlaki Gonic Barakklubben / Svenska Kennelklubben"
   },
-  "scc-chien-courant-de-bosnie-poil-dur-profile": {
+"scc-chien-courant-de-bosnie-poil-dur-profile": {
     id: "scc-chien-courant-de-bosnie-poil-dur-profile",
     name: "Société Centrale Canine (SCC) - Chien courant de Bosnie à poil dur (Bosanski ostrodlaki gonic - barak)",
     url: "https://www.centrale-canine.fr/le-chien-de-race/chien-courant-de-bosnie-poil-dur",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Official French Kennel Club (SCC) breed profile confirming June 19, 1965 FCI registration as 'Chien courant d'Illyrie', height (males 46-56 cm, females slightly smaller), weight (16-24 kg), long hard shaggy coat with abundant undercoat, lively courageous persistent temperament with resonant deep voice, need for space beyond city apartments, and note that no breed-specific hereditary pathology is documented.",
     publisher: "Société Centrale Canine"
   },
-  "pubmed-nikitovic-2023-barak-genetic-diversity": {
+"pubmed-nikitovic-2023-barak-genetic-diversity": {
     id: "pubmed-nikitovic-2023-barak-genetic-diversity",
     name: "Genetic Diversity of Bosnian and Herzegovinian Autochthonous Dog Breed Bosnian Broken-Haired Hound-Barak (Biochemical Genetics 2023)",
     url: "https://pubmed.ncbi.nlm.nih.gov/36229562/",
     type: "scientific",
     publishedOn: "2022-10-13",
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "Peer-reviewed study by Nikitović, Pojskić, Kalajdžić, Ušanović, Maletić, and Kalamujić Stroil (Biochem Genet 2023 Jun;61(3):901-915, Epub 2022-10-13, PMID 36229562) genotyping 30 unrelated pedigreed Bosnian Broken-Haired Hounds (22 males, 8 females) across 17 locations in Bosnia and Herzegovina, demonstrating high genetic variability, clear differentiation with Tornjak as closest phylogenetic neighbour among 15 compared breeds, and urging gene-bank and in situ conservation due to declining regional numbers.",
     publisher: "Biochemical Genetics / PubMed"
   },
-  "wikimedia-bosniancoarsehairedhound1-canarian": {
+"wikimedia-bosniancoarsehairedhound1-canarian": {
     id: "wikimedia-bosniancoarsehairedhound1-canarian",
     name: "Wikimedia Commons - File:Bosniancoarsehairedhound1.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Bosniancoarsehairedhound1.jpg",
     type: "other",
     publishedOn: "2022-12-08",
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "High-resolution photograph (2400 x 2087 px) of an adult Bosnian Coarse-haired Hound (Barak) outdoors by Canarian (EXIF capture date 2022-12-03 on Canon EOS 1100D, uploaded 2022-12-08). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-bosnian-hound-canarian": {
+"wikimedia-bosnian-hound-canarian": {
     id: "wikimedia-bosnian-hound-canarian",
     name: "Wikimedia Commons - File:Bosnian Hound.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Bosnian_Hound.jpg",
     type: "other",
     publishedOn: "2018-01-27",
-    accessedOn: "2026-12-01",
+    accessedOn: "2026-12-13",
     note: "High-resolution photograph (2307 x 1713 px) of an adult female Bosnian Coarse-haired Hound outdoors by Canarian (EXIF capture date 2017-12-09 on Sony DSLR-A350, uploaded 2018-01-27). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
@@ -32249,6 +32249,316 @@ export const sources = defineSources({
     publishedOn: "2006-05-11",
     accessedOn: "2026-12-13",
     note: "High-resolution photograph (1199 x 1600 px) of an adult Grand Bleu de Gascogne by RanchoRosco (EXIF capture date 2002-06-29 on Canon PowerShot S40, transferred to Commons by Vonvon on 2006-05-11). Licensed under CC BY-SA 3.0 Unported (dual-licensed with GFDL) on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "skk-polski-owczarek-podhalanski-profile": {
+    id: "skk-polski-owczarek-podhalanski-profile",
+    name: "Svenska Kennelklubben (SKK) - Polski owczarek podhalanski Rasprofil",
+    url: "https://www.skk.se/hundraser/polski-owczarek-podhalanski/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-13",
+    note: "Official Swedish Kennel Club (SKK) breed profile confirming Carpathian/Polish white flock-guardian history, height (65-70 cm males, 60-65 cm females), pure white long hard double coat needing weekly brushing (more during shedding), calm alert independent temperament with strong territorial guarding instinct and suspicion toward strangers, unsuitability for apartments/urban settings or first-time owners, and note that small regional population makes breed-wide health assessment difficult.",
+    publisher: "Svenska Kennelklubben"
+  },
+  "gana-goldendoodle-breed-standard": {
+    id: "gana-goldendoodle-breed-standard",
+    name: "Goldendoodle Association of North America (GANA) - Goldendoodle Breed Standard",
+    url: "https://www.goldendoodleassociation.com/about-the-breed/goldendoodle-breed-standard/",
+    type: "breed_club",
+    publishedOn: null,
+    accessedOn: "2026-12-13",
+    note: "Non-profit parent-club breed standard (first established 2017) defining the Goldendoodle as a Golden Retriever × Poodle crossbreed/multigenerational companion, therapy, and service dog with an open stud book. Details four size categories measured at the withers (Petite Mini: under 14 in, typically 25 lb or less; Mini: over 14 to under 17 in, typically 26-35 lb; Medium: over 17 to under 21 in, typically 36-50 lb; Standard: over 21 in, typically 51 lb or more), slightly longer endurance-trotter proportions, parallel skull/muzzle planes, required scissor bite, drop ears hanging to just below the lower jaw, three approved soft furnished coat types (curly, wavy, straight) plus shedding unfurnished 'incorrect coats', all colours excluding health-risk patterns (double merles, extreme deafness-linked whites, double dilutes), and friendly, confident, trustworthy temperament.",
+    publisher: "Goldendoodle Association of North America"
+  },
+  "gana-goldendoodle-history": {
+    id: "gana-goldendoodle-history",
+    name: "Goldendoodle Association of North America (GANA) - History of the Goldendoodle",
+    url: "https://www.goldendoodleassociation.com/about-the-breed/history-of-the-goldendoodle/",
+    type: "breed_club",
+    publishedOn: null,
+    accessedOn: "2026-12-13",
+    note: "Official breed-club historical record documenting Monica Dickens's 1960s Golden Retriever × Poodle guide-dog crosses, late-1990s North American development inspired by Labradoodles, Amy Lane's 2001/January 2002 first documented Miniature Goldendoodle litter (Golden Retriever × Miniature Poodle), the 2008 founding of GANA (2009 online pedigree database, >38,000 registered dogs by early 2024), and the 2017 adoption of GANA's first written breed standard.",
+    publisher: "Goldendoodle Association of North America"
+  },
+  "gana-goldendoodle-health-testing-standards": {
+    id: "gana-goldendoodle-health-testing-standards",
+    name: "Goldendoodle Association of North America (GANA) - Health Testing Standards",
+    url: "https://www.goldendoodleassociation.com/for-breeders/health-standards-and-ethical-breeding/",
+    type: "breed_club",
+    publishedOn: "2024-07-31",
+    accessedOn: "2026-12-13",
+    note: "Official breed-club Bronze, Silver, and Gold pre-breeding health-testing tiers (effective for dogs born on or after July 31, 2024) requiring OFA/PennHIP/BVA hip evaluations, OFA/BVA elbow evaluations, OFA Basic Cardiac clearances, permanent OFA patella clearances (all sizes), biennial CAER ophthalmic exams, and autosomal-recessive DNA clearances for prcd-PRA, GR-PRA1, GR-PRA2, von Willebrand Disease Type I (vWD1), Neonatal Encephalopathy with Seizures (NEWS), Golden Retriever Ichthyosis (ICH1), and Degenerative Myelopathy (DM), plus optional CDPA/CDDY/IVDD monitoring in smaller sizes.",
+    publisher: "Goldendoodle Association of North America"
+  },
+  "petmd-goldendoodle-health-care-2025": {
+    id: "petmd-goldendoodle-health-care-2025",
+    name: "PetMD - Goldendoodle Dog Breed Health and Care (Veterinary-Reviewed, 2025)",
+    url: "https://www.petmd.com/dog/breeds/goldendoodle",
+    type: "veterinary",
+    publishedOn: "2025-02-18",
+    accessedOn: "2026-12-13",
+    note: "Veterinarian-reviewed breed health and care guide (reviewed by Jo Cornett, DVM; updated February 18, 2025; quoting Jamie Whittenburg, DVM and Sophie Whoriskey, DVM) confirming Standard Goldendoodle size (20-24 inches tall, 50-90 pounds), average lifespan (10-15 years), 30-60 minutes daily exercise baseline, separation-anxiety susceptibility (avoid leaving >8 hours alone), two daily adult meals (three to four for puppies) with slow-feeder and post-meal rest precautions against GDV/bloat, high-maintenance coat grooming, and key health conditions inherited from Golden Retrievers and Poodles (hip dysplasia, subvalvular aortic stenosis [SAS], glaucoma, cataracts, PRA, and GDV).",
+    publisher: "PetMD"
+  },
+  "vca-designer-dog-breeds-2026": {
+    id: "vca-designer-dog-breeds-2026",
+    name: "VCA Animal Hospitals - Designer Dog Breeds",
+    url: "https://vcahospitals.com/know-your-pet/designer-dog-breeds",
+    type: "veterinary",
+    publishedOn: "2026-01-19",
+    accessedOn: "2026-12-13",
+    note: "Veterinary hospital guide (published January 19, 2026) confirming the Goldendoodle as a Golden Retriever × Poodle crossbreed valued for a friendly, loyal companion temperament while highlighting crossbreed variability.",
+    publisher: "VCA Animal Hospitals"
+  },
+  "pmc-shouldice-2019-goldendoodle-behaviour": {
+    id: "pmc-shouldice-2019-goldendoodle-behaviour",
+    name: "Expression of Behavioural Traits in Goldendoodles and Labradoodles (Animals 2019)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6940824/",
+    type: "scientific",
+    publishedOn: "2019-12-17",
+    accessedOn: "2026-12-13",
+    note: "Peer-reviewed University of Guelph / University of Pennsylvania C-BARQ study of 5,141 dogs by Shouldice, Edwards, Serpell, Niel, and Robinson (Animals (Basel). 2019 Dec 17;9(12):1162, PMID 31861203, PMC6940824) comparing F1 Goldendoodles and Labradoodles against Standard Poodles, Miniature Poodles, Golden Retrievers, and Labrador Retrievers across 14 behavioural traits—finding that while F1 crosses generally fell between their parent breeds, F1 Goldendoodles differed significantly from one or more constituent breeds in dog rivalry, dog-directed aggression, dog-directed fear, and stranger-directed fear, underscoring the importance of early socialization and ethical breeding.",
+    publisher: "Animals (Basel) / National Library of Medicine (PMC)"
+  },
+  "pmc-hladky-krage-2022-designer-dog-reality": {
+    id: "pmc-hladky-krage-2022-designer-dog-reality",
+    name: "Expectations versus Reality of Designer Dog Ownership in the United States (Animals 2022)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9736103/",
+    type: "scientific",
+    publishedOn: "2022-11-23",
+    accessedOn: "2026-12-13",
+    note: "Peer-reviewed Canisius College survey of 2,191 US dog owners by Hladky-Krage and Hoffman (Animals (Basel). 2022 Nov 23;12(23):3247, PMID 36496768, PMC9736103) showing that although doodle owners reported high overall satisfaction, more than twice as many doodle owners as non-doodle owners found grooming and coat maintenance more intensive than expected, and highlighting that crossbreeding does not automatically guarantee non-shedding coats or immunity from parent-breed genetic diseases.",
+    publisher: "Animals (Basel) / National Library of Medicine (PMC)"
+  },
+  "wikimedia-goldendoodle-standing-lyrandian": {
+    id: "wikimedia-goldendoodle-standing-lyrandian",
+    name: "Wikimedia Commons - File:Goldendoodle standing.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Goldendoodle_standing.jpg",
+    type: "other",
+    publishedOn: "2007-10-23",
+    accessedOn: "2026-12-13",
+    note: "High-resolution photograph (2048 x 1536 px) of an adult male cream/apricot wavy-coated Goldendoodle standing outdoors by lyrandian (EXIF capture date 2007-10-20 on Canon PowerShot G9, transferred to Commons via Flickr upload bot on 2007-10-23). Licensed under CC BY 2.0 Generic on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-goldendoodle-gullpavon": {
+    id: "wikimedia-goldendoodle-gullpavon",
+    name: "Wikimedia Commons - File:Goldendoodle.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Goldendoodle.jpg",
+    type: "other",
+    publishedOn: "2017-02-11",
+    accessedOn: "2026-12-13",
+    note: "High-resolution photograph (4480 x 2520 px) of a seated golden wavy-coated Goldendoodle indoors by Gullpavon (EXIF capture date 2017-01-23 on Panasonic DMC-LX100, uploaded 2017-02-11). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-golden-doodle-tony-alter": {
+    id: "wikimedia-golden-doodle-tony-alter",
+    name: "Wikimedia Commons - File:Golden-Doodle (9088186397).jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Golden-Doodle_(9088186397).jpg",
+    type: "other",
+    publishedOn: "2013-06-28",
+    accessedOn: "2026-12-13",
+    note: "High-resolution photograph (4608 x 3072 px) of an adult curly-coated Goldendoodle outdoors by Tony Alter (EXIF capture date 2013-06-19 on Nikon D3100, transferred from Flickr by User:theveravee on 2013-06-28). Licensed under CC BY 2.0 Generic on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "akc-alaskan-klee-kai-official-standard": {
+    id: "akc-alaskan-klee-kai-official-standard",
+    name: "American Kennel Club (FSS/Miscellaneous) - Alaskan Klee Kai Breed Standard",
+    url: "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2021/01/25104849/Alaskan_Klee_Kai_Standard_AKCFSS6_LS.pdf",
+    type: "official_breed_standard",
+    publishedOn: "2021-01-25",
+    accessedOn: "2026-12-13",
+    note: "Official AKC FSS/Miscellaneous Alaskan Klee Kai breed standard detailing three height-based varieties at the withers (Toy up to and including 13 in; Miniature over 13 in up to and including 15 in; Standard over 15 in up to and including 17.5 in; over 17.5 in disqualifying), slightly longer-than-tall proportions, broad-based wedge head, medium almond/oval/round eyes of any colour or combination (black rims on black/gray; liver/brown on red — black rims/lips/nose on red disqualifying), high-set slightly large erect triangular ears (drop ears disqualifying), tight scissor bite (over-/undershot/wry disqualifying; level fault), loosely curled tail over back/side (kinked or too short disqualifying), medium-length natural double coat (only foot trimming permitted), three contrasting symmetrical colour varieties (black with white, gray with white, red with white; solid coats, absent mask, or asymmetrical markings disqualifying), single-tracking agile trot, and intelligent, curious, talkative, sensitive, reserved temperament.",
+    publisher: "American Kennel Club"
+  },
+  "akc-alaskan-klee-kai-breed-profile": {
+    id: "akc-alaskan-klee-kai-breed-profile",
+    name: "American Kennel Club - Alaskan Klee Kai Dog Breed Information",
+    url: "https://www.akc.org/dog-breeds/alaskan-klee-kai/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-13",
+    note: "Official AKC Miscellaneous Class breed profile confirming overall height (12-17 inches), weight (6-25 lbs), life expectancy (13-16 years), three standard colour varieties (Black & White, Gray & White, Red & White), loyal/intelligent/vigilant character, reservedness with unfamiliar people and situations, and breeder screening priorities (patellar luxation, autoimmune thyroiditis, heart murmur, eye disorders, and Factor VII deficiency).",
+    publisher: "American Kennel Club"
+  },
+  "akkcoa-alaskan-klee-kai-about": {
+    id: "akkcoa-alaskan-klee-kai-about",
+    name: "Alaskan Klee Kai Club of America (AKKCOA) - About the Breed",
+    url: "https://www.akkcoa.org/about-the-breed",
+    type: "breed_club",
+    publishedOn: null,
+    accessedOn: "2026-12-13",
+    note: "Official AKC National Parent Club (AKKCOA) breed guide confirming 12-17 inches height, 6-25 pounds approximate weight, medium-high energy and outdoor versatility (hiking, camping, kayaking, paddle boarding, fetch), high prey drive and escape artistry requiring leash/secure fencing, twice-yearly heavy coat blowing with weekly brushing and few baths (naturally clean/low dog odour; avoid blade tools and body trimming), obesity prevention, and five recommended pre-breeding screenings (Thyroid, Patella, Ophthalmologist, Cardiac, Factor VII DNA).",
+    publisher: "Alaskan Klee Kai Club of America"
+  },
+  "akkcoa-alaskan-klee-kai-club-history": {
+    id: "akkcoa-alaskan-klee-kai-club-history",
+    name: "Alaskan Klee Kai Club of America (AKKCOA) - History & AKC Milestones",
+    url: "https://www.akkcoa.org/",
+    type: "breed_club",
+    publishedOn: null,
+    accessedOn: "2026-12-13",
+    note: "Official AKKCOA home record documenting Athabaskan 'little dog' etymology, invariant singular/plural spelling ('Alaskan Klee Kai' without 's'), vocal talking/howling/yodeling/chirping/purring repertoire, escape-artist problem-solving (digging, climbing, opening gates/crates), AKKCOA founding (2002), AKC FSS acceptance (October 2020), AKC National Parent Club approval (April 19, 2022), and AKC Miscellaneous Class advancement (approved November 13, 2024; effective June 25, 2025).",
+    publisher: "Alaskan Klee Kai Club of America"
+  },
+  "akkaoa-alaskan-klee-kai-standards": {
+    id: "akkaoa-alaskan-klee-kai-standards",
+    name: "Alaskan Klee Kai Association of America (AKKAOA) - Breed Standards & Origin",
+    url: "https://www.akkaoa.org/breed-standards",
+    type: "breed_club",
+    publishedOn: null,
+    accessedOn: "2026-12-13",
+    note: "Original Alaskan Klee Kai breed club (founded 1988) documenting Linda Spurlin's original breed standard (first AKKAOA standard April 1, 1993) and United Kennel Club recognition on January 1, 1997 (revised through January 1, 2019).",
+    publisher: "Alaskan Klee Kai Association of America"
+  },
+  "petmd-alaskan-klee-kai-health-care-2023": {
+    id: "petmd-alaskan-klee-kai-health-care-2023",
+    name: "PetMD - Alaskan Klee Kai Dog Breed Health and Care (Veterinary-Reviewed, 2023)",
+    url: "https://www.petmd.com/dog/breeds/alaskan-klee-kai",
+    type: "veterinary",
+    publishedOn: "2023-08-28",
+    accessedOn: "2026-12-13",
+    note: "Veterinarian-reviewed breed care guide (reviewed by Barri J. Morrison, DVM; updated August 28, 2023) documenting Linda Spurlin's 1970s foundation dog 'Curious' (a 17-pound small Husky), size-tier approximate weights (Toy <13 in / 6-12 lb; Miniature 13-15 in / 10-18 lb; Standard 15-17 in / 16-25 lb), 13-16 year lifespan, ~1 hour daily exercise need, two daily adult meals (3-4 for puppies) with puzzle/slow-feeder enrichment, cat-like self-grooming, vocal noise considerations for apartments, and clinical signs of patellar luxation, autoimmune thyroiditis, heart murmurs, and Factor VII deficiency.",
+    publisher: "PetMD"
+  },
+  "pubmed-kaae-2007-alaskan-klee-kai-factor-vii": {
+    id: "pubmed-kaae-2007-alaskan-klee-kai-factor-vii",
+    name: "Hereditary factor VII deficiency in the Alaskan Klee Kai dog (Journal of Veterinary Internal Medicine 2007)",
+    url: "https://pubmed.ncbi.nlm.nih.gov/17939552/",
+    type: "scientific",
+    publishedOn: "2007-09-01",
+    accessedOn: "2026-12-13",
+    note: "Peer-reviewed University of Wisconsin / Cornell / University of Pennsylvania genetics study by Kaae, Callan, and Brooks (J Vet Intern Med. 2007 Sep-Oct;21(5):976-981, PMID 17939552) investigating 18 client-owned Alaskan Klee Kai after severe post-traumatic bleeding, diagnosing hereditary Factor VII deficiency in 6 dogs (median FVII activity 5% vs. 50-150% reference range) all homozygous for the exon 5 G-to-A missense mutation (Gly96Glu / c.407G>A) in the F7 gene and proving that DNA testing is required to detect heterozygous carriers accurately.",
+    publisher: "Journal of Veterinary Internal Medicine / PubMed"
+  },
+  "wikimedia-alaskan-klee-kai-nakoa-valena": {
+    id: "wikimedia-alaskan-klee-kai-nakoa-valena",
+    name: "Wikimedia Commons - File:Nakoa.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Nakoa.jpg",
+    type: "other",
+    publishedOn: "2009-12-30",
+    accessedOn: "2026-12-13",
+    note: "High-resolution photograph (2832 x 4256 px) of an athletic Miniature Alaskan Klee Kai bounding across an open field by Jay Valena (Pauxcide; EXIF capture date 2009-12-28 on Nikon D700, uploaded 2009-12-30). Licensed under CC BY-SA 3.0 Unported (dual-licensed with GFDL) on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-alaskan-klee-kai-standard-cometguy1961": {
+    id: "wikimedia-alaskan-klee-kai-standard-cometguy1961",
+    name: "Wikimedia Commons - File:Standard Klee Kai.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Standard_Klee_Kai.jpg",
+    type: "other",
+    publishedOn: "2019-07-30",
+    accessedOn: "2026-12-13",
+    note: "High-resolution photograph (5312 x 2988 px) of an adult female Standard Alaskan Klee Kai (TeeKee) by Cometguy1961 (EXIF capture date 2018-02-10, uploaded 2019-07-30). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-alaskan-klee-kai-just-chaos": {
+    id: "wikimedia-alaskan-klee-kai-just-chaos",
+    name: "Wikimedia Commons - File:Alaskan Klee Kai.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Alaskan_Klee_Kai.jpg",
+    type: "other",
+    publishedOn: "2011-04-08",
+    accessedOn: "2026-12-13",
+    note: "Photograph (1024 x 803 px) of an adult black-and-white masked Alaskan Klee Kai by Just Chaos (captured 2009-05-06 on Flickr, reviewed and uploaded to Commons by Raghith on 2011-04-08). Licensed under CC BY 2.0 Generic on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "oebkc-ukc-olde-english-bulldogge-standard": {
+    id: "oebkc-ukc-olde-english-bulldogge-standard",
+    name: "Olde English Bulldogge Kennel Club (OEBKC) - Official UKC Olde English Bulldogge Breed Standard",
+    url: "http://oebkc.com/standard.htm",
+    type: "official_breed_standard",
+    publishedOn: "2014-01-01",
+    accessedOn: "2026-12-13",
+    note: "Official UKC breed standard (Guardian Dog Group, recognized January 1, 2014) hosted by the UKC Parent Club (OEBKC). Documents 1971 breeding project using Dr. Fechheimer's Ohio State linebreeding scheme to recreate the healthy, athletic Regency-period bull-baiting bulldog (1100–1835), muscular medium-sized build moving freely without breathing restrictions, confident friendly animated temperament (viciousness or extreme shyness disqualifying), large skull with defined furrow, square deep muzzle (<=1/3 of nose-to-occiput distance) with semi-pendulous flews, undershot or reverse scissors bite (wry jaw/overbite disqualifying), wide black nose (non-black nose disqualifying; slit nostrils serious fault), medium almond brown eyes with black rims (non-brown/wall/crossed eyes disqualifying), small rose/button/tulip ears (rose preferred), double dewlap, slightly rectangular roached body, crank/pump-handle or straight tail to hock (kinked/docked/bob/screw tail disqualifying), short close shiny coat, accepted brindle and solid colours with or without white (albinism, blue, and black with rust/mahogany/tan trim disqualifying), and adult measurements at age 2+ (males 17-20 inches and 60-80 pounds; females 16-19 inches and 50-70 pounds).",
+    publisher: "Olde English Bulldogge Kennel Club / United Kennel Club"
+  },
+  "ioeba-olde-english-bulldogge-standard": {
+    id: "ioeba-olde-english-bulldogge-standard",
+    name: "International Olde English Bulldogge Association (IOEBA) - History and Breed Standard",
+    url: "https://ioeba.net/olde-english-bulldogge.htm",
+    type: "breed_club",
+    publishedOn: null,
+    accessedOn: "2026-12-13",
+    note: "Official IOEBA breed standard and historical profile confirming foundation ancestry (English Bulldog, American Bulldog, American Pit Bull Terrier, and Mastiff crosses), breeding goal of free breathers, free breeders, and free whelpers, typical lifespan of 10 to 14 years, outgoing trainable protective family temperament, and separate IOEBA size/colour conventions (males 18-20 in / 65-85 lb, females 17-19 in / 50-70 lb; broader colour and tail/coat allowances than UKC).",
+    publisher: "International Olde English Bulldogge Association"
+  },
+  "ebkc-olde-english-bulldogge-profile": {
+    id: "ebkc-olde-english-bulldogge-profile",
+    name: "European Bully Kennel Club (EBKC) - Olde English Bulldogge Breed Standard",
+    url: "https://ebkc.org/dog-breeds/olde-english-bulldogge/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-13",
+    note: "Kennel club profile documenting David Leavitt of Coatesville, Pennsylvania launching his 1971 breeding program with Dr. Fechheimer's Ohio State cattle linebreeding scheme (1/2 English Bulldog and 1/2 Bullmastiff, American Pit Bull Terrier, and American Bulldog) and corroborating UKC height/weight bounds (males 17-20 in / 60-80 lb; females 16-19 in / 50-70 lb).",
+    publisher: "European Bully Kennel Club"
+  },
+  "valley-vet-olde-english-bulldogge-health": {
+    id: "valley-vet-olde-english-bulldogge-health",
+    name: "Valley Veterinary Clinic - Olde English Bulldogge Breed Health and Care Guide",
+    url: "https://valleyveterinaryclinicwa.com/client-resources/breed-info/olde-english-bulldogge/",
+    type: "veterinary",
+    publishedOn: null,
+    accessedOn: "2026-12-13",
+    note: "Veterinary clinical care guide noting fewer breathing and whelping issues than modern English Bulldogs alongside clinical predispositions and suspected parent-breed risks: hip dysplasia, patellar luxation, cranial cruciate ligament (CCL) tears, entropion, atopic skin allergies (feet, belly, folds, ears) and chronic ear infections, heart disease, hypothyroidism, senior laryngeal paralysis, dental disease, obesity, heat sensitivity, drooling/flatulence, foreign-body chewing, and same-sex territoriality; advises weekly brushing, weekly ear cleaning, and at least twice-weekly toothbrushing.",
+    publisher: "Valley Veterinary Clinic (LifeLearn WebDVM)"
+  },
+  "pmc-pedersen-2016-english-bulldog-genetics": {
+    id: "pmc-pedersen-2016-english-bulldog-genetics",
+    name: "A genetic assessment of the English bulldog (Canine Genetics and Epidemiology 2016)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4965900/",
+    type: "scientific",
+    publishedOn: "2016-07-29",
+    accessedOn: "2026-12-13",
+    note: "Peer-reviewed UC Davis study by Pedersen, Pooch, and Liu (Canine Genet Epidemiol. 2016 Jul 29;3:6, PMID 27478618, PMC4965900) documenting severe genetic bottlenecks in modern English Bulldogs, describing the modern Olde English Bulldogge as a reconstruction of the original bulldog from English Bulldog, American Bulldog, American Pit Bull Terrier, and Mastiff crosses, and noting its use in Swiss outcrossing programs (such as the Continental Bulldog) to restore genetic diversity and healthier conformation.",
+    publisher: "Canine Genetics and Epidemiology / National Library of Medicine (PMC)"
+  },
+  "pmc-niskanen-2021-dvl2-brachycephaly-caudal": {
+    id: "pmc-niskanen-2021-dvl2-brachycephaly-caudal",
+    name: "Canine DVL2 variant contributes to brachycephalic phenotype and caudal vertebral anomalies (Human Genetics 2021)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8519842/",
+    type: "scientific",
+    publishedOn: "2021-02-18",
+    accessedOn: "2026-12-13",
+    note: "Peer-reviewed University of Helsinki / UC Davis genetics study by Niskanen, Reunanen, Salonen, Bannasch, Lappalainen, Lohi, and Hytönen (Hum Genet. 2021 Feb 18;140(11):1535-1545, PMID 33599851, PMC8519842) screening 1,954 dogs across 15 breeds for the DVL2 frameshift deletion linked to brachycephalic Robinow-like morphology and screw-tail/caudal vertebral anomalies: while 100% of English Bulldogs (297/297), French Bulldogs (211/211), and Boston Terriers (165/165) were homozygous (del/del), the small Olde English Bulldogge sample (n = 4) showed 0% homozygous and 50% heterozygous carriers (2/4 wt/del), showing that the DVL2 variant still segregates in some Olde English Bulldogge lines.",
+    publisher: "Human Genetics / National Library of Medicine (PMC)"
+  },
+  "pmc-lulich-2025-canine-cystine-uroliths": {
+    id: "pmc-lulich-2025-canine-cystine-uroliths",
+    name: "Epidemiological Evaluation of Neuter Status, Sex, and Breed in Dogs With Cystine Uroliths (Journal of Veterinary Internal Medicine 2025)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12038738/",
+    type: "scientific",
+    publishedOn: "2025-04-29",
+    accessedOn: "2026-12-13",
+    note: "Peer-reviewed University of Minnesota epidemiology study by Lulich, Ulrich, and Furrow (J Vet Intern Med. 2025 Apr 29;39(3):e70110, PMID 40298126, PMC12038738) analyzing 5,477 dogs with cystine uroliths (99% male, 98% median intact across 60 breeds, including Olde English Bulldogge), highlighting androgen-dependent Type III cystinuria alongside SLC3A1/SLC7A9 hereditary cystinuria and demonstrating that intact male status drives cystine stone risk and recurrence.",
+    publisher: "Journal of Veterinary Internal Medicine / National Library of Medicine (PMC)"
+  },
+  "wikimedia-olde-english-bulldogge-duke-funk": {
+    id: "wikimedia-olde-english-bulldogge-duke-funk",
+    name: "Wikimedia Commons - File:Olde English Bulldogge Duke.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Olde_English_Bulldogge_Duke.jpg",
+    type: "other",
+    publishedOn: "2007-03-20",
+    accessedOn: "2026-12-13",
+    note: "Photograph (781 x 790 px) of an adult male Olde English Bulldogge (Duke) outdoors by Cindy Funk (EXIF capture date 2006-10-23 on Minolta DiMAGE Z1, uploaded to Commons by Pharaoh Hound on 2007-03-20 and verified by FlickreviewR). Licensed under CC BY 2.0 Generic on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-ukc-olde-english-bulldogge-8yo-ss051": {
+    id: "wikimedia-ukc-olde-english-bulldogge-8yo-ss051",
+    name: "Wikimedia Commons - File:UKC Olde English Bulldogge at 8 years old.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:UKC_Olde_English_Bulldogge_at_8_years_old.jpg",
+    type: "other",
+    publishedOn: "2013-11-07",
+    accessedOn: "2026-12-13",
+    note: "Photograph (788 x 809 px) of an 8-year-old UKC Olde English Bulldogge female outdoors by Ss 051 (EXIF capture date 2013-03-31, uploaded 2013-11-07). Licensed under CC BY-SA 3.0 Unported (dual-licensed with GFDL) on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-olde-english-bulldogge-portrait-funk": {
+    id: "wikimedia-olde-english-bulldogge-portrait-funk",
+    name: "Wikimedia Commons - File:Olde English Bulldogge portrait.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Olde_English_Bulldogge_portrait.jpg",
+    type: "other",
+    publishedOn: "2007-07-08",
+    accessedOn: "2026-12-13",
+    note: "Close portrait photograph (677 x 673 px) of an adult male Olde English Bulldogge by Cindy Funk (EXIF capture date 2007-05-13 on Minolta DiMAGE Z1, transferred to Commons via Flickr upload bot on 2007-07-08). Licensed under CC BY 2.0 Generic on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
 });

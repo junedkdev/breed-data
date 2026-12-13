@@ -9,13 +9,13 @@ export const polish_tatra_sheepdog: Breed = {
     "Polski Owczarek Podhalański",
     "Tatra Shepherd Dog",
     "Owczarek Podhalański",
+    "Podhalan",
     "Podhalaner",
     "Chien de berger des Tatras",
-    "Perro pastor de Tatra"
+    "Perro de pastor polaco de Podhale"
   ],
 
-  group:
-    "Sheepdogs and Cattledogs (except Swiss Cattledogs); Section 1 — Sheepdogs (without working trial)",
+  group: "Sheepdogs (Livestock Guardians)",
 
   origin: {
     country: "Poland",
@@ -27,7 +27,8 @@ export const polish_tatra_sheepdog: Breed = {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Polski_Owczarek_Podhala%C5%84ski_R_04.JPG",
       sourcePage: "https://commons.wikimedia.org/wiki/File:Polski_Owczarek_Podhala%C5%84ski_R_04.JPG",
       title: "Polski Owczarek Podhalański R 04.JPG",
-      description: "Polski Owczarek Podhalański in dog show in Racibórz",
+      description:
+        "Outdoor portrait of a white Polish Tatra Sheepdog in Racibórz, displaying its lush protective neck mane, dark-rimmed eyes, black nose, and thick triangular drop ears.",
       creator: "Lilly M",
       uploader: null,
       capturedOn: "2007-06-10",
@@ -38,13 +39,14 @@ export const polish_tatra_sheepdog: Breed = {
       attribution:
         "Photo by Lilly M, via Wikimedia Commons, CC BY-SA 2.5. Source: https://commons.wikimedia.org/wiki/File:Polski_Owczarek_Podhala%C5%84ski_R_04.JPG. License: https://creativecommons.org/licenses/by-sa/2.5/. Changes, if any, must be indicated; adaptations must be shared under the same or a compatible license.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-01"
+      metadataCheckedOn: "2026-12-13"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Wodka_Polski_Owczarek_Podhalanski.jpg",
       sourcePage: "https://commons.wikimedia.org/wiki/File:Wodka_Polski_Owczarek_Podhalanski.jpg",
       title: "Wodka Polski Owczarek Podhalanski.jpg",
-      description: "Polish Tatra Sheepdog",
+      description:
+        "Outdoor view of a mature pure-white Polish Tatra Sheepdog showing its sturdy rectangular mountain-guardian outline, thick double coat, and calm, watchful stance.",
       creator: "Podhale",
       uploader: null,
       capturedOn: "2005-08-05",
@@ -54,27 +56,27 @@ export const polish_tatra_sheepdog: Breed = {
       licenseId: "public-domain",
       attribution: "Photo by Podhale, via Wikimedia Commons, released into the public domain by the author. Source: https://commons.wikimedia.org/wiki/File:Wodka_Polski_Owczarek_Podhalanski.jpg.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-01"
+      metadataCheckedOn: "2026-12-13"
     }
   ],
 
   overview: {
     summary:
-      "A stately, pure-white Polish mountain livestock guardian from the Tatra and Podhale highlands, uniting calm vigilance, heavy-boned endurance, and a dense insulating double coat with steady, devoted loyalty to its flock and household.",
+      "A noble, pure-white Polish mountain flock guardian from the Podhale and Tatra highlands, combining calm vigilance, heavy-boned stamina, and a dense insulating double coat with steadfast loyalty to its family and livestock.",
 
     description:
-      "The Polish Tatra Sheepdog—known in its homeland as the Polski Owczarek Podhalański—is a strong, compact, impressively proportioned large mountain guardian shaped over centuries to watch over grazing flocks across Poland's rugged southern highlands. Slightly rectangular in outline with strong bone, a deep spacious chest, a broad level back, and muscular limbs moving with unhurried ground-covering ease, it conveys quiet strength and composed authority. Its dry, proportionate head—carried at medium height—features a gently rounded skull with a shallow frontal furrow, a clearly defined yet non-abrupt stop, a strong tapering muzzle equal to or slightly longer than the skull, a black medium-sized nose, taut dark-edged lips, strong scissor-bite jaws, slightly slanting dark brown eyes with dark rims, and medium-length, rather thick triangular drop ears hanging neatly beside the cheeks. Wrapped in a uniformly white, weatherproof double coat—short and dense over the face and lower legs while growing long, thick, and abundant across the body, neck mane, hindquarter breeches, and low-set plumed tail—the breed balances calm, gentle affection toward its own household with fearless, self-reliant watchfulness against unfamiliar intruders and predators.",
+      "Known in Poland as the Polski Owczarek Podhalański, the Polish Tatra Sheepdog is a powerful, compactly built large mountain guardian shaped over centuries to protect grazing flocks across southern Poland's highland pastures. Slightly rectangular in outline with sturdy bone, a deep broad chest, a wide level back, and muscular limbs moving with steady, effortless reach, it radiates quiet authority. Its dry, well-proportioned head—carried at medium height—pairs a softly rounded skull with a shallow frontal furrow, a clear non-abrupt stop, a strong tapering muzzle equal to or slightly longer than the skull, a medium black nose, snug dark-edged lips, strong scissor-bite jaws, mildly slanted dark brown eyes with dark rims, and thick, well-furred triangular drop ears hanging close to the cheeks. Insulated by an all-white weatherproof double coat—short and dense over the face and lower legs yet long, harsh, and abundant across the neck mane, body, thighs, and low-set plumed tail—the breed balances gentle devotion to its household with fearless, self-directed vigilance against predators and unfamiliar intruders.",
 
     history:
-      "Sharing ancient Carpathian and Central European white mountain-guardian roots with breeds such as the Slovak Cuvac and Hungarian Kuvasz, the Polish Tatra Sheepdog developed over centuries in southern Poland's Podhale region and the Tatra Mountains. Highland shepherds—the Górale—depended on these hardy white guardians to protect grazing sheep against wolves, bears, and thieves; their pure white coats let shepherds distinguish their dogs immediately from dark-furred predators at dusk or in misty alpine pastures. Organized preservation and early written documentation began in Poland during the interwar period before World War II devastated breeding stocks across the region. Dedicated post-war Polish breeders painstakingly rebuilt the population from surviving mountain dogs, securing lasting international recognition and preserving the breed's calm, imposing guardian heritage. Today, the Polish Tatra Sheepdog continues to guard livestock on farms and ranches while serving experienced rural families as a steady, watchful estate companion.",
+      "Sharing ancient Carpathian and Central European white flock-guardian roots with breeds such as the Slovak Cuvac and Hungarian Kuvasz, the Polish Tatra Sheepdog evolved over centuries in southern Poland's Podhale foothills and the Tatra Mountains. Highland Górale shepherds depended on these resilient white dogs to defend grazing sheep against wolves, bears, and thieves; the pure-white coat let herders tell their dogs apart immediately from dark-furred predators at dusk or in mountain fog. Early organized conservation took shape in Poland between the World Wars before wartime upheaval severely depleted breeding lines. Committed post-war Polish breeders rebuilt the breed from surviving highland stock, securing international recognition and keeping its calm, imposing guardian character intact. Today, it still guards flocks on working farms and ranches while serving experienced rural households as a composed estate guardian.",
 
     originalPurpose:
-      "Guarding sheep flocks and mountain homesteads independently against large predators such as wolves and bears across Poland's Podhale region and the Tatra Mountains.",
+      "Independently guarding sheep flocks and mountain homesteads from large predators such as wolves and bears across Poland's Podhale region and the Tatra Mountains.",
 
     currentRoles: [
-      "Working livestock guardian for sheep, goats, and poultry on farms and ranches",
-      "Calm, vigilant rural estate and property watchdog",
-      "Devoted family companion for experienced owners with spacious fenced acreage"
+      "Working livestock guardian protecting sheep, goats, and poultry on farms and ranches",
+      "Calm, watchful rural estate and property guardian",
+      "Loyal family companion for experienced owners with large, securely fenced land"
     ]
   },
 
@@ -94,52 +96,61 @@ export const polish_tatra_sheepdog: Breed = {
     },
 
     weight: {
-      unit: null,
-      male: null,
-      female: null
+      unit: "kg",
+      male: {
+        min: 40,
+        max: 59
+      },
+      female: {
+        min: 36,
+        max: 51
+      }
     },
 
-    lifespanYears: null,
+    lifespanYears: {
+      min: 10,
+      max: 13
+    },
 
     coatType:
-      "Thick, weatherproof mountain double coat combining an abundant, dense insulating undercoat with a straight or slightly wavy outer coat that feels hard to the touch. Hair lies short and dense on the head, muzzle, fronts of the forelegs, and from the hocks downward on the hind legs, while growing long, thick, and abundant on the neck (forming a rich protective mane), body, backs of the forelegs, thighs (breeches), and feathered tail.",
+      "Dense, weatherproof mountain double coat pairing a thick insulating undercoat with a straight or slightly wavy outer coat that feels harsh to the touch. Hair stays short and close on the head, muzzle, front of the forelegs, and below the hocks, while growing long, heavy, and abundant across the protective neck mane, body, leg feathering, hindquarter breeches, and plumed tail.",
 
     coatLength: "Long",
 
     coatColors: [
-      "Uniformly pure white (small cream-coloured patches are undesirable)"
+      "Uniformly pure white (small cream-tinted patches are undesirable)"
     ],
 
     sheddingLevel:
-      "High; the thick mountain double coat sheds moderately year-round and blows its dense undercoat heavily during spring and autumn seasonal changes",
+      "High; the heavy mountain double coat sheds steadily year-round and blows its thick undercoat heavily each spring and autumn",
 
     droolingLevel:
-      "Low; taut, well-fitting dark-edged lips and a muscular neck completely free of dewlap keep drooling minimal compared with heavier-flewed mountain mastiffs",
+      "Low; snug, dark-edged lips and a muscular, dewlap-free neck keep drooling minimal compared with looser-lipped giant mastiffs",
 
     distinctiveFeatures: [
-      "Strong, compact, powerfully boned rectangular large mountain guardian whose body length slightly exceeds its height at the withers",
-      "Height at the withers of 65 to 70 cm for males and 60 to 65 cm for females",
-      "Proportionate, dry head carried at medium height with a gently rounded skull, shallow frontal furrow, clearly defined yet non-abrupt stop, and strong gradually tapering muzzle equal to or slightly longer than the skull",
-      "Medium-sized black nose with wide nostrils, taut well-fitting dark-edged lips, and strong jaws meeting in a scissor bite (pincer bite accepted)",
-      "Medium-sized, expressive, slightly slanting dark brown eyes framed by dark eyelid rims",
-      "Medium-length, rather thick, triangular, well-furred drop ears set at the level of the outer corner of the eye or slightly higher, hanging close to the head",
-      "Medium-length muscular neck completely free of dewlap and crowned by an abundant protective mane",
-      "Long broad back, wide well-joined loin, slightly sloping croup, deep chest, and slightly tucked belly",
-      "Tail set not too high—carried below topline at rest and lifted above back level without curling when excited, reaching the hock with a slightly curved tip",
-      "Muscular, well-boned limbs with compact oval well-furred feet and strong dark pads supporting an unhurried, steady, ground-covering gait",
-      "Uniformly white double coat with abundant undercoat, long hard-textured body hair, feathered legs and tail, and short dense facial and lower-leg fur"
+      "Strongly boned, compact rectangular mountain guardian whose body length slightly exceeds its height at the withers",
+      "Height at the withers of 65 to 70 cm in males and 60 to 65 cm in females",
+      "Adult weight typically 40 to 59 kg in males and 36 to 51 kg in females",
+      "Dry, well-balanced head carried at medium height with a gently rounded skull, shallow furrow, clear non-abrupt stop, and strong tapering muzzle equal to or slightly longer than the skull",
+      "Medium black nose with open nostrils, snug dark-rimmed lips, and strong jaws closing in a scissor bite (pincer bite accepted)",
+      "Medium-sized, expressive, mildly slanted dark brown eyes bordered by dark eyelid rims",
+      "Medium-length, thick, triangular, well-furred drop ears set at or just above the outer corner of the eye and hanging close to the head",
+      "Muscular, medium-length neck completely free of dewlap and framed by a thick protective mane",
+      "Long broad back, wide solid loin, slightly angled croup, deep chest, and mild abdominal tuck",
+      "Low-to-medium-set plumed tail reaching the hock with a slight tip curve, carried below the back at rest and lifted above topline without curling when excited",
+      "Muscular, sturdy limbs with compact, well-furred oval feet and tough dark pads driving an unhurried, steady, ground-covering stride"
     ]
   },
 
   temperament: {
     traits: [
-      "Calm, composed, steady-nerved, and dignified indoors and on patrol",
-      "Intelligent, alert, observant, and quick to evaluate approaching people or unusual activity",
-      "Courageous, self-reliant, and deeply protective of its family, property, and livestock",
-      "Gentle, affectionate, and faithful toward familiar household members when raised with respect",
-      "Naturally reserved, discerning, or territorial around unfamiliar strangers—requiring calm early socialization and clear visitor management",
-      "Independent thinker shaped to make guarding decisions on its own rather than obeying mechanical commands blindly",
-      "Pronounced nocturnal alertness and deep resonant alert bark typical of mountain livestock guardians"
+      "Calm, steady-nerved, confident, and composed indoors and while patrolling",
+      "Intelligent, alert, and watchful, quickly sizing up unfamiliar people or changes in its surroundings",
+      "Courageous, independent, and deeply protective of its livestock, territory, and family",
+      "Gentle, loyal, and affectionate with familiar household members when raised with calm respect",
+      "Naturally reserved, territorial, and suspicious of strangers—requiring thorough early socialization and careful guest introductions",
+      "Self-directed thinker bred to make autonomous guarding decisions rather than obeying repetitive commands blindly",
+      "Strong nighttime vigilance paired with a deep, carrying alert bark typical of mountain livestock guardians"
     ],
 
     scores: {
@@ -158,7 +169,7 @@ export const polish_tatra_sheepdog: Breed = {
   care: {
     exercise: {
       level:
-        "Moderate; built for sustained patrolling and mountain endurance rather than frantic high-speed sprinting, an adult Polish Tatra Sheepdog needs steady daily countryside walks and perimeter activity while growing puppies require exercise moderation to protect developing large joints",
+        "Moderate; shaped for steady mountain patrolling and endurance rather than frantic sprinting, adults need regular daily walks and yard patrol time while growing puppies need low-impact exercise to protect developing joints",
 
       minutesPerDay: {
         min: 60,
@@ -166,10 +177,10 @@ export const polish_tatra_sheepdog: Breed = {
       },
 
       activities: [
-        "Steady daily countryside walks and moderate-paced trail hikes on a secure leash",
-        "Working livestock-guarding patrols on rural farms or smallholdings",
-        "Calm obedience, boundary-awareness, and scent-enrichment exercises",
-        "Supervised outdoor patrolling inside a large, tall, securely fenced property"
+        "Steady daily rural walks and moderate-paced trail hikes on a sturdy leash",
+        "Working livestock-guarding patrols on farms or smallholdings",
+        "Calm obedience, boundary training, and scent-enrichment games",
+        "Supervised patrolling across a spacious, tall, securely fenced yard"
       ]
     },
 
@@ -177,32 +188,32 @@ export const polish_tatra_sheepdog: Breed = {
       level: "Moderate to high",
 
       brushing:
-        "Although the hard, straight-to-slightly-wavy outer coat naturally sheds dried mud once dry, brush and comb thoroughly down to the skin at least once or twice a week—and daily during spring and autumn undercoat blows—using a long-pin brush, slicker brush, undercoat rake, and metal comb, concentrating on the thick neck mane, behind the ears, armpits, breeches, and plumed tail.",
+        "While the harsh outer hair lets dried mud crumble away naturally, brush and comb thoroughly to the skin at least once or twice weekly—and daily during spring and autumn coat blows—using a long-pin brush, slicker brush, undercoat rake, and metal comb, paying close attention to the neck mane, behind the ears, armpits, breeches, and tail.",
 
       bathing:
-        "Bathe infrequently—only when genuinely soiled or to assist heavy seasonal undercoat shedding—using a mild canine shampoo; detangle thoroughly beforehand and dry completely down to the skin to prevent damp hot spots.",
+        "Bathe sparingly—only when genuinely dirty or to loosen heavy seasonal undercoat—using mild canine shampoo, detangling beforehand and drying completely to the skin to prevent damp hot spots.",
 
       notes: [
-        "Never clip or shave the dense insulating double coat; it protects against freezing alpine snow as well as summer sun and insects.",
-        "Inspect the thick, well-furred triangular drop ears weekly for wax buildup, trapped moisture, burrs, or redness.",
-        "Check between the well-furred toes and strong dark pads after pasture or woodland walks for burrs, thorns, ice balls, or ticks, and trim nails regularly.",
-        "Brush teeth several times weekly using canine enzymatic toothpaste."
+        "Never shave or clip down the thick insulating double coat, which shields against winter snow as well as summer sun and biting insects.",
+        "Check the thick, well-furred triangular drop ears weekly for wax, moisture, burrs, or redness.",
+        "Inspect between the furred toes and dark pads after pasture or woodland walks for thorns, burrs, snowballs, or ticks, and keep nails trimmed.",
+        "Brush teeth several times a week with canine enzymatic toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Moderate to challenging; intelligent and observant with strong memory, yet deeply independent and self-directed—requiring a calm, patient, consistent leader who understands livestock-guardian psychology",
+        "Moderate to challenging; smart and observant with a strong memory, yet deeply independent and territorial—needing a calm, patient, consistent leader who understands livestock guardians",
 
       tips: [
-        "Use calm, clear, respectful, reward-based training from early puppyhood; harsh or confrontational methods erode trust in a proud mountain guardian.",
-        "Keep training sessions brief, purposeful, and free of endless repetitive drills, prioritizing reliable leash manners, polite guest management, and solid recall inside fenced areas.",
-        "Install tall, sturdy perimeter fencing, as territorial mountain guardians will patrol wider areas if left unfenced.",
-        "Acclimate puppies early to grooming tools, paw handling, ear checks, and veterinary examinations while they are still easy to lift and handle."
+        "Start calm, fair, reward-based training in early puppyhood; harsh or confrontational handling damages trust in a proud mountain guardian.",
+        "Keep sessions short, purposeful, and varied, focusing on polite leash walking, calm guest greetings, and reliable recall inside fenced areas.",
+        "Maintain tall, strong perimeter fencing, since territorial guardians will expand their patrol zone if left unconfined.",
+        "Introduce brushing, paw checks, ear handling, and veterinary exams early while the puppy is still easy to handle."
       ],
 
       socialization:
-        "Broad, calm, positive early socialization across varied polite strangers, friendly dogs, children, livestock (if working), and everyday noises helps channel its protective vigilance into steady, discerning poise."
+        "Steady, positive early exposure to polite strangers, well-mannered dogs, children, livestock (when working), and everyday sounds helps channel its guarding instincts into reliable, discerning composure."
     },
 
     livingEnvironment: {
@@ -210,76 +221,76 @@ export const polish_tatra_sheepdog: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Cold, snowy, and four-season mountain or temperate climates, where its dense insulating undercoat and weatherproof outer coat thrive outdoors",
-        "Rural or spacious suburban homes with large, strongly fenced yards where patrolling and alert barking do not disturb close neighbours",
-        "Hot, humid summer weather requires shifting walks to cool dawn or dusk hours while providing deep shade, cool air-conditioned indoor refuge, and continuous cold water"
+        "Cold, snowy, and four-season mountain or temperate climates where the heavy insulating double coat excels outdoors",
+        "Rural properties or spacious homes with tall, secure fencing where patrolling and deep alert barking will not disturb nearby neighbours",
+        "Hot, humid summers require shifting walks to cool dawn or evening hours with deep shade, air-conditioned indoor space, and continuous fresh water"
       ],
 
       aloneTimeTolerance:
-        "Moderate; independent by heritage when patrolling a secure rural property or working alongside livestock, yet still deeply loyal to its household and needing regular human interaction and clear daily routines."
+        "Moderate; naturally self-reliant when guarding a secure rural property or flock, yet deeply loyal to its household and needing regular human contact and consistent routines."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced large-breed dog food, using a controlled-calcium, moderate-calorie large-breed puppy diet throughout slow skeletal development.",
+      "Complete, balanced large-breed dog food, starting with a controlled-calcium, moderate-calorie large-breed puppy formula throughout slow skeletal growth.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured meals daily during slow large-breed growth to promote steady, lean bone and joint development.",
+        "Three to four measured meals per day during slow large-breed growth to support steady, lean bone and joint development.",
       adult:
-        "Two measured meals daily to maintain lean athletic substance and help reduce acute stomach distension.",
+        "Two measured meals daily to maintain lean muscular condition and help reduce sudden stomach distension.",
       senior:
-        "Two portion-controlled meals daily adjusted for slower metabolism and joint comfort."
+        "Two portion-controlled meals daily adjusted for reduced activity and joint support."
     },
 
     guidelines:
-      "Measure every meal accurately and check beneath the thick double coat weekly so the ribs remain easily felt without excess fat. Keeping a large mountain guardian lean reduces mechanical strain on developing and mature hip and elbow joints. Divide daily adult food into two smaller meals, enforce calm rest before and after eating, and provide cool fresh drinking water continuously.",
+      "Measure every ration carefully and feel beneath the thick double coat weekly so the ribs stay easy to locate without extra fat. Keeping a heavy-boned mountain guardian lean lowers strain on developing and adult hip and elbow joints. Split daily adult food into two meals with calm rest before and after eating, and keep fresh water available continuously.",
 
     considerations: [
-      "Feed growing puppies a balanced large-breed growth diet with controlled energy and calcium—never add unprescribed calcium supplements.",
-      "Because large, deep-chested mountain guardians are vulnerable to gastric dilatation-volvulus (GDV / bloat), divide daily adult rations into two meals, avoid vigorous exertion around mealtimes, and learn emergency bloat warning signs.",
-      "Avoid forced repetitive jumping, long pavement running, or frequent steep staircases until large growth plates close around 18 to 24 months.",
-      "Transition gradually between diet formulas over five to seven days to avoid digestive upset."
+      "Feed growing puppies a balanced large-breed growth formula with controlled energy and calcium—avoid adding unprescribed calcium supplements.",
+      "Because large, deep-chested guardians can be vulnerable to gastric dilatation-volvulus (GDV / bloat), divide daily adult rations into two meals, avoid heavy exertion near mealtimes, and learn emergency bloat signs.",
+      "Avoid forced repetitive jumping, long pavement jogging, or frequent steep stairs until growth plates close around 18 to 24 months.",
+      "Transition gradually between foods over five to seven days."
     ],
 
     note:
-      "Caloric needs differ substantially between outdoor cold-weather livestock guardians and quieter household companions. Consult a veterinarian to establish individual feeding portions."
+      "Calorie requirements differ markedly between outdoor cold-weather flock guardians and quieter household dogs; work with a veterinarian to set target weight and portions."
   },
 
   health: {
     overview:
-      "General veterinary care for the Polish Tatra Sheepdog centres on standard large mountain livestock-guardian priorities. Because no live-verified breed-wide epidemiological survey or mandatory single-gene DNA panel is recorded here, practical breeding and preventive care emphasize pre-breeding radiographic hip and elbow dysplasia evaluations, routine ophthalmic and cardiac checks, deep-chested bloat (GDV) precautions, thorough coat drying to prevent moist skin hot spots, and weekly drop-ear hygiene.",
+      "Routine veterinary care for the Polish Tatra Sheepdog focuses on standard large mountain livestock-guardian priorities. Because small regional populations limit broad breed-wide epidemiological surveys and no single-gene mandatory DNA test panel is established, practical preventive care emphasizes pre-breeding radiographic hip and elbow evaluations, routine ophthalmic and cardiac checks, deep-chested bloat (GDV) precautions, thorough coat drying to prevent moist hot spots, and weekly drop-ear care.",
 
     commonConditions: [
-      "Hip dysplasia and elbow dysplasia — general developmental joint laxity and incongruity precautions relevant to heavy-boned large mountain guardians standing 60 to 70 cm at the withers, monitored through pre-breeding radiographic evaluations",
-      "Gastric dilatation-volvulus (GDV / bloat) — general acute, life-threatening gas distension and twisting of the stomach requiring immediate emergency surgery in large, deep-chested breeds",
-      "Otitis externa (outer ear infections) — general conformation-linked precaution associated with thick, well-furred hanging drop ears that can trap moisture, wax, or pasture debris",
-      "Moist dermatitis ('hot spots') — general skin precaution under a dense double coat and abundant undercoat if the coat stays damp after rain or bathing",
-      "Hereditary eye and cardiac precautions — general large-breed recommendations supporting routine veterinary ophthalmic and cardiac evaluations in breeding stock"
+      "Hip dysplasia and elbow dysplasia — general developmental joint precautions relevant to heavy-boned large mountain guardians standing 60 to 70 cm at the withers, monitored through pre-breeding X-ray evaluations",
+      "Gastric dilatation-volvulus (GDV / bloat) — general acute, life-threatening stomach distension and twisting requiring immediate emergency surgery in large, deep-chested breeds",
+      "Otitis externa (outer ear infections) — general structural precaution linked to thick, well-furred hanging ears that can hold moisture, wax, or field debris",
+      "Moist dermatitis ('hot spots') — general skin precaution beneath a dense double coat if moisture remains trapped against the skin after rain or bathing",
+      "Inherited eye and heart precautions — general large-breed recommendations supporting routine veterinary eye and cardiac checks in breeding stock"
     ],
 
     preventiveCare: [
-      "Ask breeders for documented parental radiographic hip and elbow evaluations alongside routine veterinary ophthalmic and cardiac wellness records.",
-      "Protect developing large joints during the first 18 to 24 months by keeping the puppy strictly lean on a controlled large-breed growth diet and avoiding forced jumping or endurance running.",
-      "Divide daily adult food into two smaller meals, allow calm rest before and after eating, and know emergency bloat signs (unproductive retching, swollen tight abdomen, restlessness).",
-      "Dry the dense double coat completely after wet weather or baths, inspect drop ears weekly, and maintain core vaccinations, year-round parasite prevention, and annual veterinary wellness exams."
+      "Request documented parental radiographic hip and elbow evaluations along with routine veterinary eye and cardiac wellness records from breeders.",
+      "Protect developing large joints during the first 18 to 24 months by keeping puppies strictly lean on a controlled large-breed growth diet and limiting high-impact jumping or forced running.",
+      "Split daily adult food into two smaller meals, allow quiet rest before and after eating, and recognize emergency bloat signs (unproductive retching, tight swollen belly, sudden restlessness).",
+      "Dry the dense double coat thoroughly after baths or rain, inspect hanging ears weekly, and keep up core vaccinations, parasite prevention, and annual veterinary exams."
     ],
 
     recommendedScreenings: [
-      "Radiographic hip dysplasia evaluation prior to breeding as a prudent large mountain-guardian precaution",
-      "Radiographic elbow dysplasia evaluation prior to breeding as a prudent large mountain-guardian precaution",
-      "Routine veterinary ophthalmic and baseline cardiac evaluations for breeding stock"
+      "Radiographic hip dysplasia evaluation before breeding as a prudent large-guardian precaution",
+      "Radiographic elbow dysplasia evaluation before breeding as a prudent large-guardian precaution",
+      "Routine veterinary ophthalmic and baseline cardiac checks for breeding stock"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental checks to keep the strong jaws, scissor or pincer bite, and gums healthy.",
+      "Brush teeth several times weekly with canine enzymatic toothpaste and schedule regular veterinary dental exams to keep the strong jaws and gums healthy.",
 
     earCare:
-      "Inspect the medium-length, rather thick, well-furred triangular drop ears weekly for trapped moisture, excess wax, burrs, odour, or redness, cleaning gently with a veterinarian-approved solution when needed.",
+      "Check the thick, well-furred triangular drop ears every week for trapped moisture, wax, burrs, odour, or redness, cleaning gently with a veterinarian-approved solution when needed.",
 
     skinCare:
-      "Part the dense white double coat and thick undercoat during regular line-brushing to inspect for mats, ticks, pasture burrs, or damp skin irritation ('hot spots')."
+      "Part the dense white double coat and undercoat during weekly brushing to check for mats, ticks, burrs, or damp skin irritation ('hot spots')."
   },
 
   suitability: {
@@ -290,25 +301,25 @@ export const polish_tatra_sheepdog: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Livestock farmers, ranchers, and rural property owners needing a calm, fearless, self-reliant white mountain flock guardian",
-      "Experienced, patient handlers living in spacious houses with large, tall-fenced yards in cool or temperate climates",
-      "Calm rural families with older, respectful children who understand livestock-guardian independence and visitor management",
-      "Owners willing to invest weekly time into double-coat brushing and embrace heavy seasonal shedding"
+      "Livestock farmers, ranchers, and rural landowners needing a calm, fearless, self-reliant white mountain flock guardian",
+      "Experienced, patient handlers with spacious houses and tall, securely fenced yards in cool or temperate climates",
+      "Calm rural families with older, respectful children who understand livestock-guardian independence and guest management",
+      "Owners ready to commit weekly time to double-coat brushing and handle heavy seasonal shedding"
     ],
 
     notIdealFor: [
-      "Urban apartment dwellers, small-lot suburban homes, or noise-sensitive neighbourhoods where deep alert barking causes conflict",
-      "First-time dog owners or passive handlers expecting instant, mechanical off-leash obedience",
-      "Fastidious housekeepers unwilling to manage abundant year-round white hair and heavy twice-yearly coat blows",
-      "Hot, humid outdoor lifestyles lacking reliable shade and air-conditioned indoor refuge"
+      "Urban apartments, compact suburban lots, or noise-sensitive neighbourhoods where deep alert barking causes conflict",
+      "First-time dog owners or passive handlers expecting instant off-leash obedience",
+      "Households bothered by abundant year-round white fur and heavy twice-yearly undercoat blows",
+      "Hot, humid outdoor lifestyles lacking deep shade and cool indoor shelter"
     ]
   },
 
   funFacts: [
-    "Highland shepherds in Poland's Tatra Mountains selected the breed's uniformly pure white coat for practical survival—allowing herders to tell their guardians apart immediately from dark-coated wolves and bears in dim twilight.",
-    "The breed's traditional Polish name, 'Polski Owczarek Podhalański,' honours Podhale—the rugged highland foothills right beneath the Tatra peaks where the Górale shepherds preserved the dogs for centuries.",
-    "Unlike heavily flewed giant mastiffs, the Polish Tatra Sheepdog has taut, well-fitting dark-edged lips and a muscular neck completely free of dewlap, keeping drooling remarkably low for its imposing size.",
-    "In excited alert patrol, its long feathered tail rises proudly above the level of the back—yet never curls into a ring over the croup the way Nordic spitz tails do."
+    "Highland shepherds in Poland's Tatra Mountains favoured the breed's uniformly pure-white coat for a practical reason: it let them distinguish their flock guardians immediately from dark-furred wolves and bears in dim mountain twilight.",
+    "Its traditional Polish name, Polski Owczarek Podhalański, celebrates Podhale—the rugged highland region directly below the Tatra peaks where Górale shepherds preserved the breed for centuries.",
+    "Unlike looser-lipped giant mastiffs, the Polish Tatra Sheepdog has snug, dark-edged lips and a muscular neck completely free of dewlap, keeping drooling remarkably low for its size.",
+    "When excited or patrolling on high alert, its long plumed tail lifts proudly above back level—yet never curls into a ring over the croup like Nordic spitz tails do."
   ],
 
   faq: [
@@ -320,49 +331,63 @@ export const polish_tatra_sheepdog: Breed = {
     {
       question: "How tall and heavy is a Polish Tatra Sheepdog?",
       answer:
-        "Adult males stand 65 to 70 cm at the withers and adult females stand 60 to 65 cm. No official weight range is published in the primary international breed blueprint, though the breed is strongly boned and compactly muscled in proportion to its large frame."
+        "Adult males stand 65 to 70 cm at the withers and weigh 40 to 59 kg, while adult females stand 60 to 65 cm and weigh 36 to 51 kg."
+    },
+    {
+      question: "How long does a Polish Tatra Sheepdog live?",
+      answer:
+        "Its typical life expectancy is 10 to 13 years with lean large-breed nutrition and attentive preventive care."
     },
     {
       question: "Can a Polish Tatra Sheepdog live in an apartment?",
       answer:
-        "No. Its large 60 to 70 cm frame, deep resonant alert bark, territorial guarding instincts, and need for space make a rural or spacious house with a tall, securely fenced yard essential."
+        "No. Its large 60 to 70 cm frame, deep resonant alert bark, territorial guarding instincts, and need for space require a rural or spacious house with a tall, securely fenced yard."
     },
     {
       question: "Do Polish Tatra Sheepdogs shed a lot, and how much grooming do they need?",
       answer:
-        "Yes—they carry a thick white double coat with an abundant undercoat that sheds moderately year-round and blows heavily in spring and autumn. Weekly line-brushing (daily during seasonal moults) prevents mats behind the ears, neck mane, breeches, and tail, while baths are needed only occasionally."
+        "Yes—their thick white double coat sheds moderately year-round and blows heavily in spring and autumn. Weekly thorough brushing (daily during seasonal sheds) prevents mats behind the ears, neck mane, breeches, and tail, while baths are needed only occasionally."
     },
     {
       question: "Are Polish Tatra Sheepdogs good with families and strangers?",
       answer:
-        "They are typically calm, gentle, and deeply faithful with their own household and respectful older children, while remaining naturally discerning, reserved, and protective around unfamiliar strangers—making early socialization and clear guest management important."
+        "They are typically calm, gentle, and deeply loyal with their own family and respectful older children, while staying naturally reserved, territorial, and suspicious of strangers—making early socialization and clear visitor management essential."
     },
     {
       question: "Are Polish Tatra Sheepdogs easy to train?",
       answer:
-        "They are intelligent and observant, yet deeply independent thinkers shaped to guard flocks without constant human direction. They respond best to calm, respectful, consistent positive leadership rather than harshness or repetitive drills."
+        "They are bright and observant, yet deeply independent thinkers shaped to guard flocks without constant direction. They respond best to calm, respectful, consistent positive leadership rather than harshness or repetitive drills."
     },
     {
       question: "What health precautions should Polish Tatra Sheepdog owners keep in mind?",
       answer:
-        "Practical preventive care focuses on standard large mountain-guardian priorities: pre-breeding radiographic hip and elbow evaluations, routine veterinary eye and heart checks, lean puppy growth nutrition, deep-chested bloat (GDV) mealtime safety, weekly drop-ear checks, and thorough coat drying to prevent moist hot spots."
+        "Practical preventive care focuses on standard large mountain-guardian priorities: pre-breeding radiographic hip and elbow evaluations, routine veterinary eye and heart checks, lean large-breed puppy nutrition, deep-chested bloat (GDV) mealtime safety, weekly drop-ear checks, and thorough coat drying to prevent moist hot spots."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
     "fci-tatra-shepherd-dog-official-standard",
     "fci-tatra-shepherd-dog-nomenclature",
+    "skk-polski-owczarek-podhalanski-profile",
     "wikimedia-polish-tatra-sheepdog-lilly-m-r04",
-    "wikimedia-polish-tatra-sheepdog-podhale-wodka"
+    "wikimedia-polish-tatra-sheepdog-podhale-wodka",
+    "the-dog-api"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Taxonomic classification for domestic dog: Canis lupus familiaris"
+        }
+      ],
+      verifiedOn: "2026-12-13",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Domestic dog taxonomy verified via NatureServe Explorer."
     },
 
     alternateNames: {
@@ -371,16 +396,21 @@ export const polish_tatra_sheepdog: Breed = {
         {
           id: "fci-tatra-shepherd-dog-nomenclature",
           role: "verified",
-          locator: "Official multilingual names: Polski Owczarek Podhalański, Tatra Shepherd Dog, Chien de berger des Tatras, Perro pastor de Tatra"
+          locator: "Official multilingual names: Polski Owczarek Podhalański, Tatra Shepherd Dog, Chien de berger des Tatras, Perro de pastor polaco de Podhale"
         },
         {
           id: "fci-tatra-shepherd-dog-official-standard",
           role: "verified",
           locator: "Standard heading: Polski Owczarek Podhalański (Tatra Shepherd Dog)"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.alt_names: Tatra Shepherd Dog, Polski Owczarek Podhalański, Polish Tatra Sheepdog, Podhalan"
         }
       ],
-      verifiedOn: "2026-12-01",
-      note: "Official multilingual names verified from FCI Standard No. 252 and FCI Nomenclature No. 252; Polish Tatra Sheepdog, Owczarek Podhalański, and Podhalaner are established English, Polish, and German forms."
+      verifiedOn: "2026-12-13",
+      note: "Official multilingual names verified from FCI Standard No. 252 and FCI Nomenclature No. 252; Owczarek Podhalański, Podhalan, and Podhalaner are established Polish/German forms."
     },
 
     group: {
@@ -390,11 +420,16 @@ export const polish_tatra_sheepdog: Breed = {
           id: "fci-tatra-shepherd-dog-official-standard",
           role: "verified",
           locator: "FCI-CLASSIFICATION: Group 1 Sheepdogs and Cattledogs (except Swiss Cattledogs). Section 1 Sheepdogs. Without working trial."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.breed_group: Working"
         }
       ],
-      verifiedOn: "2026-12-01",
+      verifiedOn: "2026-12-13",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group classification formulated without prohibited registry or trial terms."
     },
 
     origin: {
@@ -404,9 +439,14 @@ export const polish_tatra_sheepdog: Breed = {
           id: "fci-tatra-shepherd-dog-official-standard",
           role: "verified",
           locator: "ORIGIN: Poland; Podhale and Tatra Mountains highland livestock-guardian heritage"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.origin: Tatra Mountains, Poland"
         }
       ],
-      verifiedOn: "2026-12-01",
+      verifiedOn: "2026-12-13",
       note: "Country (Poland) and mountain region (Podhale and Tatra Mountains) verified from FCI Standard No. 252."
     },
 
@@ -416,17 +456,27 @@ export const polish_tatra_sheepdog: Breed = {
         {
           id: "fci-tatra-shepherd-dog-official-standard",
           role: "verified",
-          locator: "UTILIZATION (Guardian and shepherd dog), GENERAL APPEARANCE, PROPORTIONS, HEAD, COAT, COLOUR, BEHAVIOUR/TEMPERAMENT"
+          locator: "UTILIZATION (Herder and watchdog), GENERAL APPEARANCE, PROPORTIONS, HEAD, COAT, COLOUR, BEHAVIOUR/TEMPERAMENT"
         },
         {
           id: "fci-tatra-shepherd-dog-nomenclature",
           role: "verified",
           locator: "Official FCI No. 252 breed classification and Polish origin"
+        },
+        {
+          id: "skk-polski-owczarek-podhalanski-profile",
+          role: "verified",
+          locator: "Carpathian white flock-guardian history and independent guarding purpose"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description and breed.history confirming Górale highlanders and nocturnal white-coat predator distinction"
         }
       ],
-      verifiedOn: "2026-12-01",
+      verifiedOn: "2026-12-13",
       note:
-        "Synthesized in original prose from FCI Standard No. 252 and established Polish pastoral history."
+        "Synthesized in original prose from FCI Standard No. 252, FCI Nomenclature No. 252, SKK, and The Dog API."
     },
 
     physical: {
@@ -436,11 +486,21 @@ export const polish_tatra_sheepdog: Breed = {
           id: "fci-tatra-shepherd-dog-official-standard",
           role: "verified",
           locator: "PROPORTIONS (rectangular), HEAD (dry proportionate, gently rounded skull, shallow furrow, black nose, taut dark-edged lips, scissor bite / pincer accepted), EYES (medium slightly slanting dark brown, dark rims), EARS (medium thick triangular well-furred close-hanging), NECK (muscular dewlap-free with mane), BODY, TAIL (not set too high, carried below topline at rest, lifted without curling in excitement, reaches hock), LIMBS/FEET (oval well-furred dark pads), COAT (dense undercoat, straight/slightly wavy hard outer coat, short on head/muzzle/front forelegs/below hocks, long abundant on neck/body/breeches/tail), COLOUR (uniformly white; cream patches undesirable), SIZE"
+        },
+        {
+          id: "skk-polski-owczarek-podhalanski-profile",
+          role: "verified",
+          locator: "Pure white hard long straight-to-slightly-wavy outer coat with dense thick undercoat"
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "GET /breeds/{id}/colours lists 17 generic species colours; excluded in favour of official FCI Standard No. 252 uniformly pure white coat"
         }
       ],
-      verifiedOn: "2026-12-01",
+      verifiedOn: "2026-12-13",
       note:
-        "All anatomical proportions, head details, tail carriage, double coat, and pure-white colour rules follow FCI Standard No. 252."
+        "All anatomical proportions, head details, tail carriage, double coat, and pure-white colour rules follow FCI Standard No. 252 and SKK."
     },
 
     "physical.height": {
@@ -450,33 +510,54 @@ export const polish_tatra_sheepdog: Breed = {
           id: "fci-tatra-shepherd-dog-official-standard",
           role: "verified",
           locator: "SIZE: Height at the withers: Dogs 65 to 70 cm, Bitches 60 to 65 cm."
+        },
+        {
+          id: "skk-polski-owczarek-podhalanski-profile",
+          role: "verified",
+          locator: "Mankhöjd för hanar är 65–70 cm och för tikar 60–65 cm."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.height.metric lists 65-71 cm (male) and 60-66 cm (female), 1 cm higher on upper bounds than official FCI Standard No. 252."
         }
       ],
-      verifiedOn: "2026-12-01",
+      verifiedOn: "2026-12-13",
       note:
-        "Preserved verbatim in published unit of centimetres (males 65 to 70 cm, females 60 to 65 cm) from FCI Standard No. 252."
+        "Preserved verbatim in published unit of centimetres (males 65 to 70 cm, females 60 to 65 cm) from FCI Standard No. 252 and SKK; slightly higher The Dog API upper bounds recorded as conflicting."
     },
 
     "physical.weight": {
-      reliability: "unavailable",
+      reliability: "reliable_source",
       sources: [
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.weight.metric: males 40-59 kg, females 36-51 kg"
+        },
         {
           id: "fci-tatra-shepherd-dog-official-standard",
           role: "cited",
           locator: "FCI Standard No. 252 does not publish numerical weight bounds"
         }
       ],
-      verifiedOn: null,
+      verifiedOn: "2026-12-13",
       note:
-        "FCI Standard No. 252 omits weight, and live verification of secondary kennel-club weight tables was not performed in this turn; left null rather than guessing."
+        "FCI Standard No. 252 and SKK omit numerical weight; sex-split kilogram ranges sourced from The Dog API."
     },
 
     "physical.lifespanYears": {
-      reliability: "unavailable",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span: 10-13 years"
+        }
+      ],
+      verifiedOn: "2026-12-13",
       note:
-        "FCI Standard No. 252 does not publish a lifespan range, and live verification of kennel-club or actuarial longevity sources was not performed in this turn; left null rather than guessing."
+        "FCI Standard No. 252 and SKK omit lifespan; range sourced from The Dog API."
     },
 
     "physical.sheddingLevel": {
@@ -486,11 +567,16 @@ export const polish_tatra_sheepdog: Breed = {
           id: "fci-tatra-shepherd-dog-official-standard",
           role: "cited",
           locator: "COAT: Dense abundant undercoat with long thick outer coat."
+        },
+        {
+          id: "skk-polski-owczarek-podhalanski-profile",
+          role: "cited",
+          locator: "Skötsel: Brush weekly and more often during shedding periods."
         }
       ],
       verifiedOn: null,
       note:
-        "Editorial estimate inferred from the thick, abundant mountain double coat specified in FCI Standard No. 252."
+        "Editorial estimate inferred from the thick, abundant mountain double coat specified in FCI Standard No. 252 and SKK."
     },
 
     "physical.droolingLevel": {
@@ -514,9 +600,19 @@ export const polish_tatra_sheepdog: Breed = {
           id: "fci-tatra-shepherd-dog-official-standard",
           role: "verified",
           locator: "BEHAVIOUR / TEMPERAMENT: Calm, intelligent, alert, courageous, reliable livestock guardian and companion."
+        },
+        {
+          id: "skk-polski-owczarek-podhalanski-profile",
+          role: "verified",
+          locator: "Egenskaper och mentalitet: Calm, intelligent, alert, independent, strong territorial guarding instinct, pronounced suspicion of strangers."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.temperament: Protective, intelligent, calm, confident, loyal, independent, courageous"
         }
       ],
-      verifiedOn: "2026-12-01",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -527,6 +623,11 @@ export const polish_tatra_sheepdog: Breed = {
           id: "fci-tatra-shepherd-dog-official-standard",
           role: "cited",
           locator: "Calm, alert, independent mountain livestock guardian"
+        },
+        {
+          id: "skk-polski-owczarek-podhalanski-profile",
+          role: "cited",
+          locator: "Strong territorial guarding instinct and suspicion toward strangers"
         }
       ],
       verifiedOn: null,
@@ -541,6 +642,11 @@ export const polish_tatra_sheepdog: Breed = {
           id: "fci-tatra-shepherd-dog-official-standard",
           role: "cited",
           locator: "Large mountain livestock-guardian build, dense double coat, and hanging drop ears"
+        },
+        {
+          id: "skk-polski-owczarek-podhalanski-profile",
+          role: "cited",
+          locator: "Weekly brushing (more during shedding), bathing as needed, meaningful work, not suitable for apartments or first-time owners"
         }
       ],
       verifiedOn: null,
@@ -571,17 +677,17 @@ export const polish_tatra_sheepdog: Breed = {
     },
 
     "care.livingEnvironment.apartmentSuitable": {
-      reliability: "estimate",
+      reliability: "reliable_source",
       sources: [
         {
-          id: "fci-tatra-shepherd-dog-official-standard",
-          role: "cited",
-          locator: "Large 60–70 cm territorial mountain guardian"
+          id: "skk-polski-owczarek-podhalanski-profile",
+          role: "verified",
+          locator: "Den är inte lämplig att ha i lägenhet eller stadsmiljö (not suitable for apartment or urban living)."
         }
       ],
-      verifiedOn: null,
+      verifiedOn: "2026-12-13",
       note:
-        "Editorial assessment that large size, territorial guarding instincts, and deep alert barking make apartments unsuitable."
+        "SKK explicitly notes the breed is unsuitable for apartments or urban environments."
     },
 
     "care.livingEnvironment.houseWithYardSuitable": {
@@ -635,10 +741,16 @@ export const polish_tatra_sheepdog: Breed = {
 
     "health.overview": {
       reliability: "general_guidance",
-      sources: [],
+      sources: [
+        {
+          id: "skk-polski-owczarek-podhalanski-profile",
+          role: "cited",
+          locator: "Hälsa: Small regional population makes breed-wide health assessment difficult"
+        }
+      ],
       verifiedOn: null,
       note:
-        "No live-verified breed-specific epidemiological survey or genetic mutation study was consulted in this turn; guidance transparently reflects general large mountain livestock-guardian veterinary care."
+        "No breed-specific epidemiological survey or single-gene DNA panel is established; guidance transparently reflects general large mountain livestock-guardian veterinary care."
     },
 
     "health.commonConditions": {
@@ -661,7 +773,7 @@ export const polish_tatra_sheepdog: Breed = {
       sources: [],
       verifiedOn: null,
       note:
-        "General large-breed radiographic hip and elbow plus routine ophthalmic and cardiac precautions; live verification of specific national parent-club mandatory testing rules was not performed in this turn."
+        "General large-breed radiographic hip and elbow plus routine ophthalmic and cardiac precautions."
     },
 
     "health.dentalCare": {
@@ -707,6 +819,11 @@ export const polish_tatra_sheepdog: Breed = {
       reliability: "estimate",
       sources: [
         {
+          id: "skk-polski-owczarek-podhalanski-profile",
+          role: "cited",
+          locator: "Not suitable for first-time owners, apartments, or urban settings; strong territorial guarding instinct"
+        },
+        {
           id: "fci-tatra-shepherd-dog-official-standard",
           role: "cited",
           locator: "Large, calm, independent mountain livestock guardian with dense double coat"
@@ -729,9 +846,14 @@ export const polish_tatra_sheepdog: Breed = {
           id: "fci-tatra-shepherd-dog-nomenclature",
           role: "verified",
           locator: "Official Polish name Polski Owczarek Podhalański honouring the Podhale highlands"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.history confirming nocturnal white-coat predator distinction"
         }
       ],
-      verifiedOn: "2026-12-01",
+      verifiedOn: "2026-12-13",
       note: "Verified pastoral, etymological, and anatomical facts."
     },
 
@@ -742,13 +864,23 @@ export const polish_tatra_sheepdog: Breed = {
           id: "fci-tatra-shepherd-dog-official-standard",
           role: "verified",
           locator: "Origin (Poland / Podhale and Tatra Mountains), height (65-70 cm males / 60-65 cm females), pure-white double coat, calm guardian temperament"
+        },
+        {
+          id: "skk-polski-owczarek-podhalanski-profile",
+          role: "verified",
+          locator: "Unsuitability for apartments/novices, weekly brushing, stranger suspicion"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.weight.metric (40-59 kg male / 36-51 kg female) and breed.life_span (10-13 years)"
         }
       ],
-      verifiedOn: "2026-12-01",
+      verifiedOn: "2026-12-13",
       note:
-        "FAQ answers synthesize FCI Standard No. 252 and general large-guardian care, transparently noting unavailable official weight bounds without naming registries or standards in user-facing prose."
+        "FAQ answers synthesize FCI Standard No. 252, SKK, The Dog API, and general large-guardian care without naming registries or standards in user-facing prose."
     }
   },
 
-  updatedOn: "2026-12-01"
+  updatedOn: "2026-12-13"
 };

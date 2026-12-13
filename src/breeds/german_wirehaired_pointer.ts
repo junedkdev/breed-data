@@ -7,6 +7,8 @@ export const german_wirehaired_pointer: Breed = {
 
   alternateNames: [
     "Deutsch Drahthaar",
+    "Deutscher Drahthaariger Vorstehhund",
+    "Drahthaar",
     "German Wire-haired Pointing Dog",
     "Chien d'arrêt allemand à poil dur",
     "Perro de muestra alemán de pelo duro",
@@ -15,8 +17,7 @@ export const german_wirehaired_pointer: Breed = {
     "DD"
   ],
 
-  group:
-    "Pointing Dogs; Section 1.1 — Continental Pointing Dogs, 'Braque' type (with working trial; also classified in the Sporting and Gundog groups)",
+  group: "Continental Pointing Dogs (Sporting & Gundogs)",
 
   origin: {
     country: "Germany",
@@ -30,7 +31,7 @@ export const german_wirehaired_pointer: Breed = {
         "https://commons.wikimedia.org/wiki/File:Drahthaar_2.JPG",
       title: "Drahthaar 2.JPG",
       description:
-        "An adult brown-roan German Wirehaired Pointer outdoors in profile at an exhibition in Tallinn, clearly showing its square muscular outline, harsh flat-lying wire coat, pronounced eyebrows, bearded muzzle, and natural tail.",
+        "Side view of a mature brown-roan German Wirehaired Pointer standing outdoors in Tallinn, highlighting its nearly square athletic frame, flat harsh wire coat, bushy brow hair, bearded muzzle, and full natural tail.",
       creator: "Томасина",
       uploader: "Томасина",
       capturedOn: "2013-08-17",
@@ -41,7 +42,7 @@ export const german_wirehaired_pointer: Breed = {
       attribution:
         "Photo by Томасина, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Drahthaar_2.JPG. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-01"
+      metadataCheckedOn: "2026-12-13"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/German_Wirehaired_Pointer.JPG",
@@ -49,7 +50,7 @@ export const german_wirehaired_pointer: Breed = {
         "https://commons.wikimedia.org/wiki/File:German_Wirehaired_Pointer.JPG",
       title: "German Wirehaired Pointer.JPG",
       description:
-        "An adult German Wirehaired Pointer photographed outdoors, displaying its noble dry head, bushy eyebrows, harsh weather-protective beard, dark alert eyes, and close-fitting ticked wire coat.",
+        "Outdoor portrait of an adult German Wirehaired Pointer showing its clean-cut head, prominent bushy eyebrows, coarse protective beard, dark expressive eyes, and tight-lying ticked wiry coat.",
       creator: "Nero2006",
       uploader: "Nero2006~commonswiki",
       capturedOn: "2007-11-14",
@@ -60,28 +61,28 @@ export const german_wirehaired_pointer: Breed = {
       attribution:
         "Photo by Nero2006, Wikimedia Commons, released into the public domain by the copyright holder. Source: https://commons.wikimedia.org/wiki/File:German_Wirehaired_Pointer.JPG.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-01"
+      metadataCheckedOn: "2026-12-13"
     }
   ],
 
   overview: {
     summary:
-      "A rugged, noble, and tirelessly versatile large German pointing dog cloaked in an armour-like harsh wire double coat, famed for its bushy eyebrows and beard, fearless performance across field, forest, and icy water, and devoted, energetic partnership.",
+      "A tough, athletic large German pointing dog protected by a dense, harsh wire double coat, bushy eyebrows, and a crisp beard, built for all-weather fieldwork across open terrain, dense woods, and cold water while bonding closely with active owners.",
 
     description:
-      "The German Wirehaired Pointer—known in its homeland as the Deutsch Drahthaar—is a powerfully muscled, noble large continental pointing dog crafted to work seamlessly before and after the shot across open plains, thorny woods, and freezing marshes. Built as close to square as possible (with body length exceeding withers height by at most 3 cm), it pairs a broad deep chest, firm muscled back, and clean vertical limbs with powerful, flowing, ground-covering movement. Its proportionate head features slightly diverging planes, a flat skull with prominent brow ridges, a clearly defined stop, a long deep muzzle showing a slight roman nose, thick non-overhanging lips, a complete 42-tooth scissor bite, dark alert eyes framed by tight lids, and high-set medium-sized flat drop ears. Instantly recognizable by its dense, harsh, flat-lying 2 to 4 cm wire outer coat backed by a water-resistant undercoat—topped with expressive bushy eyebrows and a crisp protective beard—the breed appears in brown roan, black roan, solid brown, or light roan shades. Firm, self-controlled, eager, and deeply loyal to its household, it is an intensely driven all-purpose hunter that needs substantial daily outdoor exercise and purposeful jobs rather than a quiet couch-bound routine.",
+      "Known in Germany as the Deutsch Drahthaar, the German Wirehaired Pointer is a strong, well-muscled large continental pointing dog shaped to handle every hunting task both before and after the shot, from open fields and bramble-choked woods to icy marshes. Its frame is nearly square, with body length extending past height at the withers by no more than 3 cm, combining a deep, wide chest, a solid back, and straight, lean limbs that produce smooth, energetic, ground-covering strides. The balanced head shows slightly diverging skull-to-muzzle planes, a flat skull with clear brow ridges, a distinct stop, a long deep muzzle with a slight roman bridge, tight non-pendulous lips, a complete 42-tooth scissor bite, dark keen eyes framed by snug rims, and medium-sized flat drop ears set high and wide. Its signature feature is a tough, flat-lying 2 to 4 cm wire outer coat layered over a water-repellent undercoat, finished with prominent eyebrows and a wiry beard; accepted coat shades are brown roan, black roan, solid brown, and light roan. Steady, self-assured, enthusiastic, and deeply attached to its people, this driven working pointer needs heavy daily outdoor exercise and structured tasks rather than a sedentary indoor lifestyle.",
 
     history:
-      "Developed in Germany during the late nineteenth and early twentieth centuries, the German Wirehaired Pointer grew out of a deliberate drive to forge a tough, assertive, weatherproof all-purpose hunting dog. Guided by the vision of German cynologist Sigismund Freiherr von Zedlitz und Neukirch—famous under his pen name 'Hegewald'—and the strict motto 'by working ability to type,' German breeders combined the finest working individuals from existing rough-coated pointing lines (including the Griffon Korthals, Pudelpointer, and German Broken-Coated Pointing Dog) with the German Shorthaired Pointer. Dedicated preservation took formal shape in Germany in 1902, quickly elevating the Deutsch Drahthaar into Germany's most popular and widely proven large versatile gundog. Definitive international recognition followed in November 1954, and the breed entered sporting-group competition in the United States in 1959. Today, it remains a premier multi-discipline hunting partner worldwide—excelling in upland pointing, blood-tracking wounded game, cold-water retrieving, and demanding canine sports.",
+      "German breeders created the German Wirehaired Pointer in the late 1800s and early 1900s to fill the need for a bold, hardy, all-weather hunting dog capable of working land, forest, and water alike. Shaped by the ideas of German dog expert Sigismund Freiherr von Zedlitz und Neukirch—better known by his pen name 'Hegewald'—and guided by the strict rule 'by working ability to type,' early breeders selected top working dogs from rough-coated pointing breeds including the Griffon Korthals, Pudelpointer, and German Broken-Coated Pointing Dog and crossed them with the German Shorthaired Pointer. Organized breeding began in Germany in 1902, and within a few decades the Deutsch Drahthaar grew into Germany's most widely used large versatile hunting dog. Full international recognition arrived in November 1954, followed by sporting-group recognition in the United States in 1959. Across the globe today, it remains a top all-round hunting partner and an energetic competitor in tracking, water retrieving, and active canine sports.",
 
     originalPurpose:
-      "Performing every versatile gundog task before and after the shot across open fields, dense thorny forests, and cold water—pointing birds, tracking wounded game, and retrieving on land and water.",
+      "Handling all versatile hunting duties before and after the shot across fields, dense thorny forests, and cold water, including pointing upland birds, tracking wounded game, and retrieving on land and water.",
 
     currentRoles: [
-      "Versatile upland pointing, forest blood-tracking, and cold-water retrieving gundog",
-      "Organised field-trial and versatile hunting-test competitor",
-      "Active sporting partner in agility, obedience, rally, tracking, dock diving, and sled-dog/canicross sports",
-      "Affectionate, energetic companion for dedicated outdoor and hunting families"
+      "All-purpose upland bird pointer, forest blood-tracker, and cold-water retriever",
+      "Hunting-test and field-performance competitor",
+      "High-energy sporting partner in agility, obedience, rally, tracking, dock diving, and canicross or pulling sports",
+      "Devoted, active family companion for experienced outdoor and hunting households"
     ]
   },
 
@@ -118,46 +119,46 @@ export const german_wirehaired_pointer: Breed = {
     },
 
     coatType:
-      "Wirehaired, harsh, flat-lying, and dense protective double coat with an outer coat approximately 2 to 4 cm long over a dense, water-resistant undercoat (heavier in winter than summer) that shields against thorns, injury, and freezing water without obscuring body outlines. Hair lies shorter yet dense on the head, ears (never soft), lower legs, lower brisket, and belly, while pronounced bushy eyebrows and a well-developed, not-too-long harsh beard frame the face.",
+      "Dense, harsh, flat-lying wirehaired double coat with a 2 to 4 cm outer coat over a thick, water-repellent undercoat that grows fuller in winter than in summer, shielding the dog from briars, scrapes, and cold water without hiding its muscular outline. Hair is shorter yet dense on the head, ears (never soft), lower legs, underside of the chest, and belly, while bold bushy eyebrows and a firm, moderately long wiry beard guard the face.",
 
     coatLength: "Medium",
 
     coatColors: [
-      "Brown roan (liver roan) with or without brown patches",
-      "Black roan with or without black patches",
-      "Solid brown (liver) with or without a white chest patch",
-      "Light roan (also liver-and-white or black-and-white ticked/spotted; solid black, tricolour, and other colours are excluded)"
+      "Brown roan (liver roan), with or without solid brown patches",
+      "Black roan, with or without solid black patches",
+      "Solid brown (liver), with or without a white patch on the chest",
+      "Light roan (also liver-and-white or black-and-white ticked or spotted; solid black, tricolour, and other colours are not permitted)"
     ],
 
     sheddingLevel:
-      "Moderate; the harsh wire double coat sheds moderately throughout the year and blows its dense undercoat heavily twice a year",
+      "Moderate; drops hair at a moderate rate year-round and sheds its thick undercoat heavily twice each year",
 
     droolingLevel:
-      "Low; thick, close-fitting, non-overhanging pigmented lips and a clean-cut throat completely free of dewlap keep drooling minimal",
+      "Low; thick, snug, non-pendulous lips and a dry, clean throat free of dewlap keep drooling to a minimum",
 
     distinctiveFeatures: [
-      "Noble, powerfully muscled large continental pointing dog whose body length is as equal as possible to height at the withers (exceeding height by no more than 3 cm)",
-      "Height at the withers of 61 to 68 cm for males and 57 to 64 cm for females",
-      "Adult working weight of 25 to 34 kg for males and 20.5 to 29 kg for females",
-      "Distance from the elbows to the ground matches the distance from the elbows to the withers, paired with a broad deep chest, well-developed forechest, well-arched ribs, firm back, and slight rear tuck-up",
-      "Proportionate head with slightly diverging skull-to-muzzle planes, flat moderately broad skull, prominent brow ridges, clearly visible stop, and long broad deep muzzle displaying a slight roman nose",
-      "Strongly pigmented nose matching coat colour, thick close-fitting non-overhanging lips, and powerful jaws with 42 large teeth in a complete regular scissor bite (missing teeth other than P1, over-/undershot bite, wry mouth, or narrow canines disqualified)",
-      "Dark, alert, lively eyes neither deep-set nor protruding with close-fitting pigmented rims (entropion, ectropion, and differently coloured eyes disqualified)",
-      "Medium-sized, high- and wide-set untwisted drop ears lying cleanly beside the head",
-      "Medium-length muscular neck free of dewlap and tail continuing the topline horizontally or slightly raised—traditionally docked for hunting where legally permitted, or left natural reaching the hocks straight or slightly sabre-like (innate kinky or stumpy tails disqualified)",
-      "Straight parallel lean-boned limbs, oval-round parallel feet with well-knit toes and thick tough dark pads, and a harsh 2 to 4 cm wire double coat with bushy eyebrows and crisp beard"
+      "Strong, athletic large continental pointer built close to square, with body length exceeding height at the withers by no more than 3 cm",
+      "Stands 61 to 68 cm at the withers in males and 57 to 64 cm in females",
+      "Working adult weight ranges from 25 to 34 kg for males and 20.5 to 29 kg for females",
+      "Leg length from elbows to ground roughly equals chest depth from elbows to withers, paired with a wide deep ribcage, pronounced forechest, strong back, and light rear tuck-up",
+      "Well-proportioned head with slightly diverging skull-to-muzzle lines, flat moderately wide skull, prominent brow ridges, clear stop, and long deep muzzle showing a slight roman arch",
+      "Richly pigmented nose matching the coat, thick snug non-pendulous lips, and strong jaws holding 42 large teeth in a full scissor bite (missing teeth other than P1, overbite, underbite, wry jaw, or narrow canines are serious structural faults)",
+      "Dark, keen, lively eyes neither sunken nor bulging, framed by tight pigmented eyelids (inward-rolling or outward-drooping eyelids and mismatched eye colours are disqualifying faults)",
+      "Medium-sized, flat, untwisted drop ears placed high and wide on the head",
+      "Muscular, medium-length neck free of dewlap and a tail following the backline horizontally or slightly raised—either docked for fieldwork where lawful or carried naturally to the hocks, straight or gently curved (naturally kinked or stumpy tails are disqualifying faults)",
+      "Straight, parallel, lean-boned legs, oval-round feet with tight toes and tough dark pads, and a harsh 2 to 4 cm wire double coat topped with bushy eyebrows and a firm beard"
     ]
   },
 
   temperament: {
     traits: [
-      "Firm, self-controlled, well-balanced, and completely free of game shyness or gun shyness—neither shy nor aggressive",
-      "Energetic, attentive, tireless, and driven by intense hunting, water-retrieving, and bold predator-control instincts",
-      "Deeply loyal, affectionate, eager, and often amusing around its family—generally sociable with people rather than strictly a one-person dog",
-      "Alert, observant, and vigilant around the home, promptly announcing approaching visitors",
-      "Highly intelligent and quick to learn, yet independent and inquisitive enough to challenge passive or inexperienced handlers",
-      "Thrives on purposeful year-round physical and mental stimulation and becomes restless or inventive if left idle indoors",
-      "Strong wildlife- and prey-chasing drive demands careful supervision around unfamiliar small pets and strict fence security"
+      "Steady, self-controlled, and well-balanced, showing no fear of game or gunfire and neither timidity nor aggression",
+      "Energetic, alert, and tireless, powered by strong instincts for pointing, cold-water retrieving, and bold predator work",
+      "Warm, devoted, eager to engage, and often playful at home—typically friendly with people in general rather than bonding to only one person",
+      "Watchful and observant around its territory, quickly alerting owners to approaching visitors",
+      "Smart and quick to pick up complex tasks, yet curious and independent enough to test passive or inexperienced handlers",
+      "Needs purposeful daily physical and mental outlets throughout the year and can turn restless or mischievous if left under-stimulated indoors",
+      "High wildlife and chase drive calls for tall, secure fencing and careful supervision around unfamiliar small animals"
     ],
 
     scores: {
@@ -176,7 +177,7 @@ export const german_wirehaired_pointer: Breed = {
   care: {
     exercise: {
       level:
-        "Very high; an indefatigable versatile hunting pointer engineered to beat brush, swim freezing water, and track game all day—requiring more than two hours of vigorous daily outdoor activity and mental stimulation",
+        "Very high; a tireless all-purpose hunting dog built to push through thick cover, swim in cold water, and track game for hours, needing more than two hours of vigorous daily outdoor exercise and mental work",
 
       minutesPerDay: {
         min: 90,
@@ -184,10 +185,10 @@ export const german_wirehaired_pointer: Breed = {
       },
 
       activities: [
-        "Upland bird pointing, woodland blood-tracking, and cold-water retrieving fieldwork",
-        "Vigorous swimming and water-retrieving drills across seasons",
-        "Long daily countryside trail runs, hikes, biking, or canicross/pulling sports",
-        "Structured canine sports including hunting tests, agility, obedience, rally, and dock diving"
+        "Upland bird pointing, woodland blood-tracking, and cold-water retrieving sessions",
+        "Regular swimming and water-retrieving practice across the seasons",
+        "Long daily trail runs, countryside hikes, biking, or canicross and pulling sports",
+        "Organized canine sports such as hunting tests, agility, obedience, rally, and dock diving"
       ]
     },
 
@@ -195,32 +196,32 @@ export const german_wirehaired_pointer: Breed = {
       level: "Moderate",
 
       brushing:
-        "A proper harsh, flat-lying 2 to 4 cm wire coat resists burrs and mud and needs no heavy clipping: brush once or twice a week with a stiff bristle brush, slicker, or rubber curry brush to clear loose hair (raking out the dense undercoat thoroughly during the twice-yearly coat blows). Individuals carrying slightly longer or softer coats should be hand-stripped with the fingers rather than clipped soft.",
+        "A correct harsh, flat-lying 2 to 4 cm wire coat sheds dirt and burrs naturally and does not need heavy clipping: brush once or twice weekly with a stiff bristle brush, slicker, or rubber curry to lift dead hair, and rake out the dense undercoat thoroughly during the twice-yearly seasonal sheds. Dogs with slightly softer or longer hair should be hand-stripped with the fingers rather than clipped, which softens the texture.",
 
       bathing:
-        "Bathe only occasionally when visibly soiled or odorous after marsh outings, using a mild canine shampoo.",
+        "Bathe only when genuinely dirty or smelly after muddy wetland outings, using a gentle canine shampoo.",
 
       notes: [
-        "Tidy the facial beard cleanly after meals or muddy hunts, and trim excess hair around the sanitary areas and between the paw pads in winter so snow and ice do not ball up.",
-        "Inspect and gently dry the high-set medium drop ears weekly—and after every swim—to prevent trapped moisture, wax buildup, and ear infections.",
-        "Check the oval-round feet, tough pads, and tight skin after brush hunting for thorns, burrs, cuts, or ticks, and trim strong nails regularly.",
-        "Brush teeth several times weekly using canine enzymatic toothpaste."
+        "Clean and tidy the beard after meals or muddy hunts, and trim excess hair around sanitary areas and between the paw pads in winter to prevent ice and snow balls from forming.",
+        "Check and gently dry the high-set drop ears every week—and after every swim—to clear trapped water and help prevent ear infections.",
+        "Examine the feet, pads, and tight skin after brush hunts for thorns, burrs, small cuts, or ticks, and keep sturdy nails trimmed regularly.",
+        "Brush teeth several times a week with enzymatic dog toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Moderate; bright, eager, and fast-learning across complex hunting and obedience tasks, yet independent, inquisitive, and bold enough to frustrate novice or inconsistent handlers",
+        "Moderate; sharp, willing, and quick to learn complex fieldwork and obedience skills, but bold, curious, and independent enough to challenge novice or inconsistent owners",
 
       tips: [
-        "Begin firm, upbeat, consistent reward-based training in early puppyhood, channelling its intense hunting and retrieving drive into clear daily work.",
-        "Provide genuine year-round mental challenges—retrieving drills, scent tracking, obedience, or hunting tests—so its active mind does not invent household mischief.",
-        "Proof recall thoroughly on a long line around birds, rabbits, and water before granting off-leash freedom in safe hunting areas.",
-        "Protect developing large joints by avoiding forced repetitive jumping or long pavement runs until skeletal maturity."
+        "Start upbeat, consistent, reward-based training early in puppyhood, directing strong hunting and retrieving instincts into structured daily jobs.",
+        "Supply year-round mental stimulation—such as retrieving drills, scent work, obedience, or hunting tests—so an active brain stays productively occupied.",
+        "Build reliable recall on a long training line around birds, wildlife, and water before allowing off-leash freedom in safe open areas.",
+        "Safeguard growing large joints by holding off on repetitive high jumps or long runs on hard pavement until skeletal growth finishes."
       ],
 
       socialization:
-        "Early, positive exposure to varied people, friendly dogs, children, livestock (if rural), gunfire acclimatization (for hunting dogs), and everyday household sights builds steady, self-controlled reliability."
+        "Early, positive introductions to diverse people, calm dogs, children, rural livestock where relevant, gradual gunfire conditioning for working dogs, and everyday sights and sounds foster steady, reliable manners."
     },
 
     livingEnvironment: {
@@ -228,78 +229,78 @@ export const german_wirehaired_pointer: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Cold, wet, windy, and four-season northern and continental climates—its harsh 2 to 4 cm double coat and dense water-resistant undercoat excel in icy marshes and thorny autumn woods",
-        "Spacious rural or suburban houses with large, tall, securely fenced yards and direct trail, field, or water access",
-        "Hot summer climates require scheduling vigorous field runs for cool dawn or dusk hours with shade, water breaks, and swimming opportunities"
+        "Cold, damp, windy, and four-season northern or continental climates—its harsh 2 to 4 cm double coat and dense water-repellent undercoat are made for icy marshes and thorny woods",
+        "Spacious rural or suburban homes with large, tall, securely fenced yards and easy access to trails, fields, or water",
+        "Warm summer regions require shifting hard runs to cool early mornings or evenings, with plenty of shade, drinking water, and swimming breaks"
       ],
 
       aloneTimeTolerance:
-        "Low to moderate; deeply people-oriented and eager for active togetherness, a German Wirehaired Pointer left bored and isolated indoors for long hours quickly turns restless or destructive."
+        "Low to moderate; socially bonded and eager to work alongside its family, a German Wirehaired Pointer left bored and alone indoors for long stretches readily grows restless or destructive."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced dog food formulated for large, high-endurance sporting and working breeds, using a controlled large-breed growth formula during puppyhood.",
+      "Complete, balanced, high-quality dog food formulated for large, high-stamina sporting breeds, starting with a controlled large-breed growth formula during puppyhood.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured meals daily until roughly six months of age on a balanced large-breed puppy formula to support steady bone and joint development.",
+        "Three to four measured meals per day up to around six months of age using a balanced large-breed puppy formula to support steady bone and joint growth.",
       adult:
-        "Two measured meals daily to sustain all-day field stamina and help reduce acute stomach distension.",
+        "Two measured meals per day to fuel sustained outdoor stamina while avoiding overly large single meals.",
       senior:
-        "Two portion-controlled meals daily tailored for reduced caloric needs, thyroid wellness, and joint comfort."
+        "Two portion-controlled meals per day adjusted for lower energy demands, thyroid health, and joint comfort."
     },
 
     guidelines:
-      "Measure every meal accurately to keep this large working pointer lean, hard-muscled, and agile—carrying excess body fat places avoidable stress on its hip, elbow, and shoulder joints. Hard-working autumn and winter hunting dogs burn markedly more calories than off-season household dogs and need higher protein and fat density during hunting months. Divide adult rations into two smaller meals, allow calm rest before and after eating, and provide cool fresh water continuously.",
+      "Measure every portion carefully to maintain a lean, hard-muscled working body condition, since extra weight puts unnecessary strain on hips, elbows, and shoulders. Dogs working long autumn and winter hunting days burn far more energy than off-season household dogs and benefit from higher protein and fat levels during peak work. Split daily adult rations into two meals, provide quiet rest before and after eating, and keep fresh water available at all times.",
 
     considerations: [
-      "Because this large sporting breed has a broad, deep chest, divide daily adult meals into two portions and avoid strenuous running immediately before or after eating as a precaution against gastric dilatation-volvulus (GDV / bloat).",
-      "Keep growing puppies lean on a controlled-calcium large-breed growth diet to help minimise developmental hip, elbow, and shoulder OCD stress.",
-      "Count all training treats inside the daily calorie allowance and transition gradually between diet formulas over five to seven days."
+      "Given this large sporting dog's deep, wide chest, split adult rations into two smaller meals and avoid heavy running right before or after eating to help lower the risk of gastric dilatation-volvulus (GDV / bloat).",
+      "Feed growing puppies a controlled-calcium large-breed growth diet and keep them lean to reduce developmental stress on hips, elbows, and shoulders.",
+      "Include training treats within the daily calorie budget and shift gradually between foods over five to seven days."
     ],
 
     note:
-      "Caloric requirements vary substantially between active all-day hunting pointers and moderately active off-season adults. Consult a veterinarian to establish individual feeding portions."
+      "Daily calorie needs differ sharply between hard-working field dogs and moderately active off-season adults. Work with a veterinarian to set tailored meal portions."
   },
 
   health: {
     overview:
-      "The German Wirehaired Pointer is widely regarded as a rugged, sound, and remarkably long-lived large sporting breed with a typical life expectancy of 14 to 16 years. Disciplined international breeding programmes screen breeding stock rigorously for orthopaedic, bleeding, endocrine, ocular, and cardiac priorities. Core documented concerns include developmental hip dysplasia, elbow dysplasia, and shoulder osteochondritis dissecans (OCD — mandatory radiographic clearances alongside HD in German breeding rules; in a voluntary North American screened cohort of 4,927 hip evaluations and 1,208 elbow evaluations through 2019, 89.9% of hips and 97.1% of elbows scored normal—reflecting screened breeding stock rather than random population prevalence), autoimmune thyroiditis (8.9% abnormal and 10.7% equivocal across 1,033 screened evaluations), and Type 2 von Willebrand Disease (vWD2)—a clinically significant inherited bleeding disorder mapped in 2017 to a VWF missense variant (c.1657T>G; p.Trp553Gly), with a 2012 European survey estimating disease allele frequencies near 5% in Germany and Sweden and around 1% in Denmark, Finland, and Norway. Pre-breeding specialist eye exams (screening for cataracts and disqualifying entropion/ectropion), cardiologist heart evaluations, bloat precautions, and post-swim ear care round out comprehensive health management.",
+      "The German Wirehaired Pointer is generally a hardy, durable, and notably long-lived large sporting dog with a typical lifespan of 14 to 16 years. Responsible breeding programmes across Europe and North America emphasize pre-breeding checks for joint, bleeding, thyroid, eye, and heart conditions. Established screening priorities include hip dysplasia, elbow dysplasia, and shoulder osteochondritis dissecans (OCD — required radiographic clearances alongside hip checks in German breeding rules; in a voluntary North American screened breeding database through 2019 covering 4,927 hip evaluations and 1,208 elbow evaluations, 89.9% of hips and 97.1% of elbows were rated normal, figures that reflect tested breeding stock rather than a random population survey), autoimmune thyroiditis (8.9% abnormal and 10.7% equivocal among 1,033 voluntary screened evaluations), and Type 2 von Willebrand Disease (vWD2)—a well-documented inherited bleeding disorder linked in 2017 genetic research to an autosomal-recessive VWF missense mutation (c.1657T>G; p.Trp553Gly), with a 2012 European survey of 1,855 dogs finding 91.8% clear, 7.8% carriers, and 0.4% affected (disease allele frequencies near 5% in Germany and Sweden and around 1% in Denmark, Finland, and Norway). Routine specialist eye exams (checking for cataracts and eyelid structural faults), cardiologist heart evaluations, bloat awareness, and post-swim ear care complete sound preventive care.",
 
     commonConditions: [
-      "Hip dysplasia (HD), elbow dysplasia (ED), and shoulder osteochondritis dissecans (OCD) — developmental orthopaedic joint disorders actively screened via mandatory or recommended pre-breeding radiographs across Germany, Britain, Scandinavia, and North America (in one North American screened breeding database through 2019, 9.0% of 4,927 hip evaluations and 2.7% of 1,208 elbow evaluations were abnormal—representing a tested cohort rather than universal prevalence)",
-      "Type 2 von Willebrand Disease (vWD2, VWF-related) — an inherited bleeding disorder causing severe reductions in functional von Willebrand factor and prolonged mucosal or surgical bleeding; mapped in 2017 peer-reviewed research to an autosomal-recessive VWF missense mutation (c.1657T>G; p.Trp553Gly), with a 2012 European study reporting ~5% disease allele frequency in Germany and Sweden and ~1% in Denmark, Finland, and Norway; completely preventable through DNA testing (mandatory for overseas breeding imports into Britain)",
-      "Autoimmune thyroiditis / hypothyroidism — immune-mediated thyroid gland underactivity monitored through biennial adult thyroid antibody and hormone panels (showing 8.9% abnormal and 10.7% equivocal across 1,033 voluntary North American screened evaluations through 2019)",
-      "Hereditary eye disorders and eyelid conformation faults (entropion, ectropion, cataracts) — ocular conditions screened via periodic board-certified veterinary ophthalmologist examinations (entropion and ectropion are explicitly disqualifying structural faults)",
-      "Cardiac conditions — congenital and acquired heart murmurs or arrhythmias monitored through veterinary cardiologist evaluations prior to breeding",
-      "Gastric dilatation-volvulus (GDV / bloat), otitis externa, and fieldwork trauma — general conformation- and lifestyle-linked risks relevant to large, deep-chested, water-working drop-eared pointers"
+      "Hip dysplasia (HD), elbow dysplasia (ED), and shoulder osteochondritis dissecans (OCD) — developmental joint disorders monitored through required or recommended pre-breeding X-ray evaluations across Germany, Britain, Scandinavia, and North America (in one voluntary North American screened breeding cohort through 2019, 9.0% of 4,927 hip evaluations and 2.7% of 1,208 elbow evaluations scored abnormal, reflecting tested breeding dogs rather than general population prevalence)",
+      "Type 2 von Willebrand Disease (vWD2, VWF-related) — an established inherited bleeding disorder that sharply reduces functional von Willebrand factor and can cause prolonged mucosal or surgical bleeding; mapped in 2017 peer-reviewed research to an autosomal-recessive VWF variant (c.1657T>G; p.Trp553Gly), with a 2012 European survey of 1,855 dogs reporting ~5% disease allele frequency in Germany and Sweden and ~1% in Denmark, Finland, and Norway; preventable through pre-breeding DNA screening (required for overseas breeding imports into Britain)",
+      "Autoimmune thyroiditis / hypothyroidism — immune-driven thyroid underactivity tracked via repeat adult thyroid hormone and antibody panels (with 8.9% abnormal and 10.7% equivocal across 1,033 voluntary North American screened evaluations through 2019)",
+      "Inherited eye conditions and eyelid structural faults (entropion, ectropion, cataracts) — ocular issues monitored through periodic veterinary ophthalmologist exams (inward- or outward-turning eyelids are explicit structural disqualifications)",
+      "Heart conditions — congenital and adult-onset murmurs or rhythm disorders screened through veterinary cardiologist evaluations prior to breeding",
+      "Gastric dilatation-volvulus (GDV / bloat), ear infections (otitis externa), and fieldwork scrapes — general build- and lifestyle-linked risks relevant to large, deep-chested, drop-eared water-working pointers"
     ],
 
     preventiveCare: [
-      "Verify documented public pre-breeding health clearances for both parents: official radiographic hip dysplasia, elbow dysplasia, and (especially in German lines) shoulder OCD evaluations, DNA test for Type 2 von Willebrand Disease (vWD2 / VWF c.1657T>G), adult autoimmune thyroiditis panel, periodic board-certified veterinary ophthalmologist eye examination, and veterinary cardiologist heart exam.",
-      "Protect developing large joints during puppyhood by feeding a controlled large-breed growth diet and avoiding forced repetitive jumping or long pavement runs until skeletal growth plates close.",
-      "Divide daily adult meals into two portions, enforce calm rest around mealtimes, and learn emergency bloat warning signs (unproductive retching, swollen tight abdomen, severe restlessness).",
-      "Inspect and dry the drop ears after every swim, trim excess hair between paw pads in winter, check skin and feet for burrs or ticks after brush hunts, and maintain annual veterinary exams with core vaccinations and year-round parasite prevention."
+      "Ask breeders for verified pre-breeding health results on both parents: radiographic hip dysplasia, elbow dysplasia, and (especially in German lines) shoulder OCD clearances, a DNA test for Type 2 von Willebrand Disease (vWD2 / VWF c.1657T>G), an adult autoimmune thyroiditis panel, periodic board-certified veterinary ophthalmologist eye exams, and a veterinary cardiologist heart exam.",
+      "Protect developing large joints during puppyhood with a controlled large-breed growth diet and by avoiding repetitive high-impact jumping or long runs on pavement until growth plates close.",
+      "Split daily adult food into two meals, encourage quiet rest before and after eating, and recognize emergency signs of bloat (unproductive retching, swollen tight abdomen, acute restlessness).",
+      "Check and dry drop ears after every swim, trim excess hair between paw pads in winter, inspect feet and skin for thorns, burrs, or ticks after outdoor work, and keep up annual veterinary checkups, core vaccines, and year-round parasite control."
     ],
 
     recommendedScreenings: [
-      "Radiographic hip dysplasia (HD) evaluation prior to breeding (minimum 24 months in North American schemes or mandatory pre-breeding certification in European schemes)",
-      "Radiographic elbow dysplasia (ED) evaluation and shoulder osteochondritis dissecans (OCD) evaluation prior to breeding",
+      "Pre-breeding radiographic hip dysplasia (HD) evaluation (at 24 months or older in North American schemes, or per European pre-breeding rules)",
+      "Pre-breeding radiographic elbow dysplasia (ED) and shoulder osteochondritis dissecans (OCD) evaluations",
       "DNA test for Type 2 von Willebrand Disease (vWD2 / VWF c.1657T>G)",
-      "Autoimmune thyroiditis laboratory panel (beginning at age 2 and repeated periodically during breeding years)",
-      "Periodic ophthalmic examination by a board-certified veterinary ophthalmologist and congenital/advanced cardiac examination by a veterinary cardiologist"
+      "Autoimmune thyroiditis blood panel (starting at age 2 and repeated periodically across breeding years)",
+      "Periodic eye exam by a board-certified veterinary ophthalmologist and congenital/advanced heart exam by a veterinary cardiologist"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental evaluations to keep the 42 large scissor-bite teeth and gums healthy.",
+      "Brush teeth several times weekly with enzymatic dog toothpaste and schedule regular veterinary dental checks to keep the 42 large teeth and gums in good shape.",
 
     earCare:
-      "Inspect and gently dry the medium-sized, high-set drop ears weekly—and thoroughly after every swimming or wet field outing—to clear moisture, wax, burrs, or grass seeds and prevent ear infections.",
+      "Check and gently dry the medium-sized, high-set drop ears weekly—and right after every swim or wet field trip—to remove moisture, wax, burrs, or grass awns and discourage ear infections.",
 
     skinCare:
-      "Brush the dense, harsh 2 to 4 cm wire double coat regularly and inspect the tight, fold-free skin after woodland hunting for thorns, ticks, burrs, or minor brush scrapes."
+      "Brush the dense, harsh 2 to 4 cm wire double coat regularly and check the tight, fold-free skin after woodland outings for thorns, ticks, burrs, or minor brush scrapes."
   },
 
   suitability: {
@@ -310,72 +311,74 @@ export const german_wirehaired_pointer: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Active upland and waterfowl hunters wanting an all-weather, bold, tireless pointing, tracking, and retrieving partner",
-      "Experienced, very active outdoor families living in large houses with tall, securely fenced yards able to supply 90 to 120 minutes or more of vigorous daily running, swimming, and training",
-      "Canine-sports competitors pursuing hunting tests, field trials, agility, obedience, rally, dock diving, or canicross/sled-dog sports",
-      "Owners who love a rugged, bearded, affectionate, long-lived working companion and embrace brisk year-round outdoor weather"
+      "Dedicated upland and waterfowl hunters seeking a bold, tireless, all-weather pointing, tracking, and retrieving partner",
+      "Experienced, highly active outdoor families with a spacious house and tall, securely fenced yard who can provide 90 to 120 minutes or more of vigorous daily running, swimming, and training",
+      "Canine-sports enthusiasts taking part in hunting tests, agility, obedience, rally, dock diving, or canicross and pulling sports",
+      "Owners who want a rugged, bearded, affectionate, long-lived working companion and enjoy being outdoors in every season"
     ],
 
     notIdealFor: [
-      "Urban apartment dwellers, small-lot homes, or sedentary households expecting a casual companion satisfied with short walks",
-      "First-time dog owners or passive handlers unprepared for an independent, inquisitive, bold, high-drive hunting dog",
-      "Homes with free-roaming pet birds, rabbits, or small outdoor prey animals given its intense hunting and predator instincts",
-      "People who leave a social, work-driven gundog isolated indoors for long workdays"
+      "Apartment dwellers, small-yard homes, or low-activity households looking for an easygoing pet content with brief walks",
+      "First-time dog owners or hands-off handlers not ready for a bold, curious, independent, high-drive hunting dog",
+      "Households with loose pet birds, rabbits, or small outdoor prey animals, given its strong hunting and chase instincts",
+      "People who must leave an affectionate, work-focused dog alone indoors for long workdays"
     ]
   },
 
   funFacts: [
-    "German breeders forged the German Wirehaired Pointer at the dawn of the twentieth century under the famous no-nonsense motto 'Durch Leistung zum Typ'—'by working ability to type'—prioritizing fearless performance in field, forest, and icy water above show-ring fashion.",
-    "Within just a few decades of its creation from the Pudelpointer, Griffon Korthals, German Broken-Coated Pointing Dog, and German Shorthaired Pointer, the Deutsch Drahthaar became the most popular large versatile hunting dog in Germany.",
-    "Its signature bushy eyebrows and harsh protective beard are not merely decorative—together with its flat 2 to 4 cm armour-like wire coat, they shield the eyes, muzzle, and skin from briars, thorny brambles, and freezing water.",
-    "In 2017, veterinary geneticists in the Netherlands and Germany pinpointed the exact VWF gene mutation behind Type 2 von Willebrand Disease in German Wirehaired Pointers, making pre-breeding DNA screening a global standard—especially for breeding imports into Britain.",
-    "For a large 25 to 34 kg sporting dog, the German Wirehaired Pointer boasts remarkable longevity, commonly thriving for 14 to 16 active years."
+    "Early German breeders shaped the German Wirehaired Pointer around the uncompromising motto 'Durch Leistung zum Typ'—'by working ability to type'—placing fearless skill in fields, woods, and icy water ahead of cosmetic fashion.",
+    "Within a few decades of combining the Pudelpointer, Griffon Korthals, German Broken-Coated Pointing Dog, and German Shorthaired Pointer, the Deutsch Drahthaar became Germany's most popular large versatile hunting dog.",
+    "Those unmistakable bushy eyebrows and coarse beard serve a real job: paired with the flat 2 to 4 cm wire double coat, they shield the eyes, muzzle, and body from thorns, brambles, and freezing water.",
+    "In 2017, veterinary geneticists in the Netherlands and Germany identified the exact VWF gene mutation behind Type 2 von Willebrand Disease in this breed, making pre-breeding DNA testing a worldwide breeding priority—and mandatory for overseas breeding imports into Britain.",
+    "For a large 25 to 34 kg sporting breed, the German Wirehaired Pointer enjoys impressive longevity, often remaining active for 14 to 16 years."
   ],
 
   faq: [
     {
       question: "What is a German Wirehaired Pointer?",
       answer:
-        "The German Wirehaired Pointer (Deutsch Drahthaar) is a large, rugged, harsh-coated versatile hunting dog developed in Germany to point upland birds, track wounded game in forests, and retrieve waterfowl from freezing water—recognizable by its bushy eyebrows, crisp beard, and flat 2 to 4 cm wire double coat."
+        "The German Wirehaired Pointer (Deutsch Drahthaar) is a large, sturdy, wire-coated versatile hunting dog developed in Germany to point upland birds, track wounded game in woodland, and retrieve waterfowl from cold water. It is easily recognized by its bushy eyebrows, crisp beard, and flat 2 to 4 cm wire double coat."
     },
     {
       question: "How tall and heavy is a German Wirehaired Pointer?",
       answer:
-        "Adult males stand 61 to 68 cm at the withers and weigh 25 to 34 kg, while adult females stand 57 to 64 cm and weigh 20.5 to 29 kg."
+        "Adult males measure 61 to 68 cm at the withers and weigh 25 to 34 kg, while adult females measure 57 to 64 cm and weigh 20.5 to 29 kg."
     },
     {
       question: "How long does a German Wirehaired Pointer live?",
       answer:
-        "For a large sporting breed, the German Wirehaired Pointer is notably long-lived, with a typical life expectancy of 14 to 16 years with lean nutrition, ample exercise, and preventive veterinary care."
+        "For a large sporting dog, the German Wirehaired Pointer is notably long-lived, commonly reaching 14 to 16 years with lean feeding, plenty of exercise, and routine veterinary care."
     },
     {
       question: "Can a German Wirehaired Pointer live in an apartment or with first-time owners?",
       answer:
-        "Generally no. Its large build, intense daily need for 90 to 120 minutes or more of vigorous outdoor running and mental work, and bold, independent hunting drive suit experienced, very active owners in a large house with a securely fenced yard far better than apartments or first-time owners."
+        "Usually not. Its large frame, intense daily need for 90 to 120 minutes or more of vigorous outdoor activity and mental work, and bold, independent hunting drive fit experienced, very active owners in a spacious home with a securely fenced yard much better than apartments or beginners."
     },
     {
       question: "How much grooming and shedding should I expect from a German Wirehaired Pointer?",
       answer:
-        "They shed moderately year-round and blow their dense undercoat twice a year. Weekly brushing (more frequent raking during seasonal sheds) keeps a proper harsh 2 to 4 cm coat tidy without clipping; softer or longer coats should be hand-stripped rather than shaved, paired with occasional baths, beard tidying, winter paw-pad trims, and weekly ear drying."
+        "Expect moderate shedding throughout the year plus two heavy seasonal undercoat sheds. Brushing once or twice weekly (and raking more often during seasonal sheds) keeps a proper harsh 2 to 4 cm coat neat without clipping; softer or longer coats should be hand-stripped rather than shaved, along with occasional baths, beard cleanup, winter paw-pad trims, and weekly ear drying."
     },
     {
       question: "How is a German Wirehaired Pointer different from a German Shorthaired Pointer?",
       answer:
-        "Although closely related—with the Shorthaired Pointer directly used in creating the Wirehaired—the German Wirehaired Pointer is slightly larger and heavier-boned, wears a weather- and briar-resistant 2 to 4 cm wire double coat with distinctive eyebrows and beard, and handles icy marshes and thorny cover even more ruggedly."
+        "While closely linked—the Shorthaired Pointer was used directly in developing the Wirehaired—the German Wirehaired Pointer is slightly larger and heavier-boned, grows a tough 2 to 4 cm wire double coat with signature eyebrows and beard, and handles icy water and thorny cover even more ruggedly."
     },
     {
       question: "Are German Wirehaired Pointers good family dogs and easy to train?",
       answer:
-        "In active outdoor households, they are deeply loyal, affectionate, amusing, and eager to learn across hunting tests, obedience, and agility. However, their inquisitive independence and strong prey drive require consistent, experienced positive leadership and supervision around small pets."
+        "In active outdoor families, they are affectionate, loyal, playful, and quick to learn across hunting tests, obedience, and agility. Because they are curious, independent, and high-prey-drive, they need consistent, experienced positive guidance and close supervision around small pets."
     },
     {
       question: "What are the main health concerns for a German Wirehaired Pointer?",
       answer:
-        "Overall a sturdy, long-lived breed, its main documented screening priorities are hip dysplasia, elbow dysplasia, shoulder osteochondritis dissecans (OCD), Type 2 von Willebrand Disease (vWD2 / VWF DNA-testable bleeding disorder), autoimmune thyroiditis, hereditary eye exams (including entropion/ectropion), cardiac evaluations, bloat (GDV) precautions, and post-swim ear infections."
+        "Generally a rugged, long-lived breed, its primary documented screening concerns are hip dysplasia, elbow dysplasia, shoulder osteochondritis dissecans (OCD), Type 2 von Willebrand Disease (vWD2 / VWF DNA-testable bleeding disorder), autoimmune thyroiditis, hereditary eye exams (including entropion and ectropion), heart evaluations, bloat (GDV) precautions, and post-swim ear infections."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
+    "the-dog-api",
     "fci-deutsch-drahthaar-official-standard",
     "fci-deutsch-drahthaar-nomenclature",
     "vdd-deutsch-drahthaar-zuchtordnung-2024",
@@ -393,11 +396,17 @@ export const german_wirehaired_pointer: Breed = {
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Domestic Dog taxonomic entry: Canis lupus familiaris"
+        }
+      ],
+      verifiedOn: "2026-12-13",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Domestic dog scientific name verified via NatureServe Explorer."
     },
 
     alternateNames: {
@@ -422,10 +431,15 @@ export const german_wirehaired_pointer: Breed = {
           id: "vdd-deutsch-drahthaar-zuchtordnung-2024",
           role: "verified",
           locator: "Official German parent-club abbreviation: DD"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names: GWP, Deutscher Drahthaariger Vorstehhund, Drahthaar"
         }
       ],
-      verifiedOn: "2026-12-01",
-      note: "Verified across FCI Nomenclature No. 98, SKK, AKC, and Verein Deutsch-Drahthaar e.V."
+      verifiedOn: "2026-12-13",
+      note: "Verified across FCI Nomenclature No. 98, SKK, AKC, Verein Deutsch-Drahthaar e.V., and The Dog API."
     },
 
     group: {
@@ -445,11 +459,16 @@ export const german_wirehaired_pointer: Breed = {
           id: "rkc-german-wirehaired-pointer-breed-profile",
           role: "verified",
           locator: "Royal Kennel Club Gundog Group"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.breed_group: Sporting"
         }
       ],
-      verifiedOn: "2026-12-01",
+      verifiedOn: "2026-12-13",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group label formulated cleanly without registry names or working-trial terminology."
     },
 
     origin: {
@@ -464,10 +483,15 @@ export const german_wirehaired_pointer: Breed = {
           id: "fci-deutsch-drahthaar-nomenclature",
           role: "verified",
           locator: "Country of origin of the breed: ALLEMAGNE (Germany)"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.origin: Germany"
         }
       ],
-      verifiedOn: "2026-12-01",
-      note: "Country of origin (Germany) verified directly from FCI Standard No. 98 and FCI Nomenclature No. 98."
+      verifiedOn: "2026-12-13",
+      note: "Country of origin (Germany) verified directly from FCI Standard No. 98, FCI Nomenclature No. 98, and The Dog API."
     },
 
     "origin.region": {
@@ -475,7 +499,7 @@ export const german_wirehaired_pointer: Breed = {
       sources: [],
       verifiedOn: null,
       note:
-        "FCI Standard No. 98, Verein Deutsch-Drahthaar e.V., AKC, RKC, and SKK specify Germany as a whole without restricting the breed's origin to a single German federal state or region."
+        "FCI Standard No. 98, Verein Deutsch-Drahthaar e.V., AKC, RKC, SKK, and The Dog API list Germany as a whole without restricting origin to a single region."
     },
 
     overview: {
@@ -500,11 +524,16 @@ export const german_wirehaired_pointer: Breed = {
           id: "vdd-deutsch-drahthaar-zuchtordnung-2024",
           role: "verified",
           locator: "Artikel 1: 'Über die Leistung zum Typ' versatile full-utility hunting dog principle"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.description and breed.history (late 19th-century German versatile weather-resistant wire-coated gundog)"
         }
       ],
-      verifiedOn: "2026-12-01",
+      verifiedOn: "2026-12-13",
       note:
-        "Synthesized in original prose from FCI Standard No. 98, FCI Nomenclature No. 98, Verein Deutsch-Drahthaar e.V., and AKC."
+        "Written in original prose from FCI Standard No. 98, FCI Nomenclature No. 98, Verein Deutsch-Drahthaar e.V., AKC, and The Dog API."
     },
 
     physical: {
@@ -521,7 +550,7 @@ export const german_wirehaired_pointer: Breed = {
           locator: "Confirms dense undercoat heavier in winter than summer, liver & white / solid liver / black & white colours (solid black and tricolour highly undesirable), and non-hackney ground-covering gait"
         }
       ],
-      verifiedOn: "2026-12-01",
+      verifiedOn: "2026-12-13",
       note:
         "All proportions, 42-tooth scissor bite, 2 to 4 cm wire double coat, colour rules, and disqualifications follow FCI Standard No. 98 (2000/2002) and RKC Breed Standard (2025)."
     },
@@ -543,11 +572,16 @@ export const german_wirehaired_pointer: Breed = {
           id: "rkc-german-wirehaired-pointer-breed-standard",
           role: "cited",
           locator: "RKC separately publishes 60-67 cm (dogs) and 56-62 cm (bitches); AKC publishes 24-26 in (male) and minimum 22 in (female)."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.height.metric: 61–66 cm (male), 56–61 cm (female)"
         }
       ],
-      verifiedOn: "2026-12-01",
+      verifiedOn: "2026-12-13",
       note:
-        "Preserved verbatim in published unit of centimetres (males 61 to 68 cm, females 57 to 64 cm) from country-of-origin FCI Standard No. 98 and SKK."
+        "Preserved verbatim in centimetres (males 61 to 68 cm, females 57 to 64 cm) from country-of-origin FCI Standard No. 98 and SKK; The Dog API gives narrower figures (61–66 cm males, 56–61 cm females)."
     },
 
     "physical.weight": {
@@ -562,11 +596,16 @@ export const german_wirehaired_pointer: Breed = {
           id: "akc-german-wirehaired-pointer-breed-profile",
           role: "cited",
           locator: "AKC web profile separately publishes an unsexed range of 50-70 pounds."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.weight.metric: unsexed 23–32 kg"
         }
       ],
-      verifiedOn: "2026-12-01",
+      verifiedOn: "2026-12-13",
       note:
-        "FCI Standard No. 98 omits weight; preserved verbatim in the first-stated published unit of kilograms (males 25 to 34 kg, females 20.5 to 29 kg) from The Royal Kennel Club Breed Standard (2025-04-01)."
+        "FCI Standard No. 98 omits weight; preserved verbatim in kilograms (males 25 to 34 kg, females 20.5 to 29 kg) from The Royal Kennel Club Breed Standard (2025-04-01). The Dog API gives a single unsexed range of 23–32 kg."
     },
 
     "physical.lifespanYears": {
@@ -576,10 +615,38 @@ export const german_wirehaired_pointer: Breed = {
           id: "akc-german-wirehaired-pointer-breed-profile",
           role: "verified",
           locator: "Life Expectancy: 14-16 years."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.life_span: 12-16 years"
         }
       ],
-      verifiedOn: "2026-12-01",
-      note: "Verified directly from AKC breed profile; FCI Standard No. 98 and RKC omit lifespan."
+      verifiedOn: "2026-12-13",
+      note: "Verified from AKC breed profile (14–16 years); The Dog API lists a wider 12–16 year range. FCI Standard No. 98 and RKC omit lifespan."
+    },
+
+    "physical.coatColors": {
+      reliability: "official_standard",
+      sources: [
+        {
+          id: "fci-deutsch-drahthaar-official-standard",
+          role: "verified",
+          locator: "COLOUR: Brown roan, black roan, solid brown with or without white chest patch, light roan; other colours not allowed."
+        },
+        {
+          id: "rkc-german-wirehaired-pointer-breed-standard",
+          role: "verified",
+          locator: "Colour: Liver and white, solid liver, black and white; solid black and tricolour highly undesirable."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "GET /breeds/{id}/colours returned a generic 17-colour species list including disallowed colours (blue, brindle, merle, red, sable, tricolour, solid black, etc.)."
+        }
+      ],
+      verifiedOn: "2026-12-13",
+      note: "Official FCI and RKC coat-colour rules take precedence over The Dog API's generic species-wide colour list."
     },
 
     "physical.sheddingLevel": {
@@ -596,7 +663,7 @@ export const german_wirehaired_pointer: Breed = {
           locator: "Breed characteristics: Sheds Yes; Coat length Medium."
         }
       ],
-      verifiedOn: "2026-12-01",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -609,7 +676,7 @@ export const german_wirehaired_pointer: Breed = {
           locator: "Lips: Thick, close-fitting, not overhanging; NECK: clean cut throat, no dewlap."
         }
       ],
-      verifiedOn: "2026-12-01",
+      verifiedOn: "2026-12-13",
       note: "Close-fitting, non-overhanging lips and a clean-cut dewlap-free throat keep drooling low."
     },
 
@@ -630,9 +697,14 @@ export const german_wirehaired_pointer: Breed = {
           id: "akc-german-wirehaired-pointer-breed-profile",
           role: "verified",
           locator: "Affectionate, eager, enthusiastic, amusing family companion indoors; bright yet independent and inquisitive, potentially frustrating novice owners."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.temperament: intelligent, energetic, loyal, affectionate, alert, eager to please"
         }
       ],
-      verifiedOn: "2026-12-01",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -693,7 +765,7 @@ export const german_wirehaired_pointer: Breed = {
           locator: "Needs both physical and mental stimulation year-round ('fysisk och psykisk stimulans hela året om')."
         }
       ],
-      verifiedOn: "2026-12-01",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -725,7 +797,7 @@ export const german_wirehaired_pointer: Breed = {
           locator: "Dedicated hunting dog unsuitable solely as a companion pet ('passar inte som enbart sällskapshund')."
         }
       ],
-      verifiedOn: "2026-12-01",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -738,7 +810,7 @@ export const german_wirehaired_pointer: Breed = {
           locator: "Size of home: Large house."
         }
       ],
-      verifiedOn: "2026-12-01",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -756,7 +828,7 @@ export const german_wirehaired_pointer: Breed = {
           locator: "Dense undercoat more prevalent in winter than summer."
         }
       ],
-      verifiedOn: "2026-12-01",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -814,7 +886,7 @@ export const german_wirehaired_pointer: Breed = {
         {
           id: "pubmed-hudak-2012-gwp-vwd2-europe",
           role: "verified",
-          locator: "Res Vet Sci 2012;93(3):1462-1466 (PMID 22824509): Estimates European vWD2 allele frequency (~5% Germany and Sweden; ~1% Denmark, Finland, and Norway)."
+          locator: "Res Vet Sci 2012;93(3):1462-1466 (PMID 22824509, Gavazza et al.): Surveyed 1,855 DD/GWP dogs (91.8% clear, 7.8% carriers, 0.4% affected; ~5% disease allele frequency in Germany and Sweden, ~1% in Denmark, Finland, and Norway)."
         },
         {
           id: "pubmed-slappendel-2001-gwp-vwf-heritability",
@@ -822,7 +894,7 @@ export const german_wirehaired_pointer: Breed = {
           locator: "Vet Q 2001;23(3):126-128 (PMID 11513254): Estimates heritability of 0.52 and major gene effect for plasma vWF antigen concentration in German Wirehaired Pointers."
         }
       ],
-      verifiedOn: "2026-12-01",
+      verifiedOn: "2026-12-13",
       note:
         "Synthesizes VDD, RKC, GWPCA/OFA CHIC screened-cohort figures, and three peer-reviewed vWD2 veterinary genetics publications without naming clubs or registries in user-facing text."
     },
@@ -848,7 +920,7 @@ export const german_wirehaired_pointer: Breed = {
         {
           id: "pubmed-hudak-2012-gwp-vwd2-europe",
           role: "verified",
-          locator: "European vWD2 disease allele frequencies (~5% DE/SE, ~1% DK/FI/NO)"
+          locator: "European vWD2 survey of 1,855 dogs (~5% DE/SE, ~1% DK/FI/NO)"
         },
         {
           id: "fci-deutsch-drahthaar-official-standard",
@@ -856,7 +928,7 @@ export const german_wirehaired_pointer: Breed = {
           locator: "Entropion and ectropion disqualifying faults"
         }
       ],
-      verifiedOn: "2026-12-01",
+      verifiedOn: "2026-12-13",
       note:
         "Explicitly distinguishes molecularly mapped Type 2 vWD (VWF), mandatory/CHIC-screened orthopaedic/endocrine/ocular/cardiac conditions (noting screened-cohort origin of OFA numbers), and general deep-chested GDV and water-working ear precautions."
     },
@@ -898,7 +970,7 @@ export const german_wirehaired_pointer: Breed = {
           locator: "Best Practice tests: vWD2 DNA (mandatory for imported/overseas sires), Elbows, Eyes, Hips."
         }
       ],
-      verifiedOn: "2026-12-01",
+      verifiedOn: "2026-12-13",
       note:
         "Summarizes VDD, RKC, and GWPCA/OFA CHIC pre-breeding screening panels without naming clubs or registries in user-facing prose."
     },
@@ -990,7 +1062,7 @@ export const german_wirehaired_pointer: Breed = {
           locator: "14-16 year life expectancy"
         }
       ],
-      verifiedOn: "2026-12-01",
+      verifiedOn: "2026-12-13",
       note: "Verified historical, grooming, genetics, and longevity facts."
     },
 
@@ -1028,11 +1100,11 @@ export const german_wirehaired_pointer: Breed = {
           locator: "VWF Type 2 vWD DNA testing"
         }
       ],
-      verifiedOn: "2026-12-01",
+      verifiedOn: "2026-12-13",
       note:
         "FAQ answers synthesize FCI Standard No. 98, VDD, RKC, AKC, GWPCA, SKK, and peer-reviewed vWD2 studies without naming clubs or registries in user-facing prose."
     }
   },
 
-  updatedOn: "2026-12-01"
+  updatedOn: "2026-12-13"
 };
