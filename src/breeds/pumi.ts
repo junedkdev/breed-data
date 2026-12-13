@@ -7,11 +7,12 @@ export const pumi: Breed = {
 
   alternateNames: [
     "Hungarian Pumi",
+    "Hungarian Herding Terrier",
     "Pumik"
   ],
 
   group:
-    "Sheepdogs and Cattledogs (except Swiss Cattledogs); Section 1 — Sheepdogs (without working trial; also classified in the Herding and Pastoral groups)",
+    "Sheepdogs and Cattledogs (except Swiss Cattledogs) — Sheepdogs (also classed in the Herding and Pastoral groups)",
 
   origin: {
     country: "Hungary",
@@ -25,7 +26,7 @@ export const pumi: Breed = {
         "https://commons.wikimedia.org/wiki/File:Pumi_grey.jpg",
       title: "Pumi grey.jpg",
       description:
-        "An adult grey female Pumi outdoors, clearly showing her square agile build, corkscrew-curled solid grey coat, elongated terrier-like muzzle, dark oval eyes, and high-set semi-erect tipped ears.",
+        "An adult grey female Pumi outdoors, displaying her square athletic frame, solid grey corkscrew curls, elongated terrier-like muzzle, dark oval eyes, and high-set semi-erect tipped ears.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2016-11-13",
@@ -36,7 +37,7 @@ export const pumi: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Pumi_grey.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-26"
+      metadataCheckedOn: "2026-12-13"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Pumi-agility.jpg",
@@ -44,7 +45,7 @@ export const pumi: Breed = {
         "https://commons.wikimedia.org/wiki/File:Pumi-agility.jpg",
       title: "Pumi-agility.jpg",
       description:
-        "A Pumi soaring cleanly over an agility jump, highlighting its athletic compact silhouette, bouncy corkscrew curls, expressive mobile ears, and intense sporting focus.",
+        "A Pumi clearing an agility jump mid-stride, showing its compact square outline, springy corkscrew coat, expressive tipped ears, and intense sporting drive.",
       creator: "Frantseï Blè",
       uploader: "Frantseï Blè",
       capturedOn: "2019-11-20",
@@ -55,27 +56,27 @@ export const pumi: Breed = {
       attribution:
         "Photo by Frantseï Blè, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Pumi-agility.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-26"
+      metadataCheckedOn: "2026-12-13"
     }
   ],
 
   overview: {
     summary:
-      "A nimble, whimsical, and tirelessly alert medium-sized Hungarian herding dog of terrier-like dash, instantly recognizable by its corkscrew-curled coat, animated semi-erect ears, and eager athleticism in livestock work and modern dog sports.",
+      "A lively, whimsical, and tireless medium-sized Hungarian herding dog with terrier-like energy, known for its corkscrew curls, animated semi-erect ears, and standout talent in livestock work and dog sports.",
 
     description:
-      "The Pumi is a compact, square-built, dryly muscled medium-sized Hungarian sheepdog that pairs the focused work ethic of a traditional livestock herder with the lively spirit and crisp head lines of a terrier. Carrying its muscular neck proudly at a 50- to 55-degree angle, it displays a relatively long, narrow head with a flat forehead, barely visible stop, straight tapering muzzle ending in an always-black nose, dark oval eyes sparkling with alertness, and its signature high-set ears—held two-thirds upright with the upper third tipping forward in an inverted V and constantly swivelling toward every sound. Cloaked in an elastic, wavy-to-curly medium coat averaging 4 to 7 cm that forms tight corkscrew curls (balanced evenly between harsh guard hair and soft undercoat) in solid grey, black, fawn, or white, the Pumi finishes its silhouette with a high-set tail curving in a wide circle over the croup. Bold, quick-witted, vocal, and perpetually ready for action outdoors, it settles happily indoors near its family—even adapting well to apartments—provided its sharp mind and boundless energy receive generous daily exercise and engaging mental work.",
+      "The Pumi is a compact, square-framed, leanly muscled medium Hungarian sheepdog that blends the focused drive of a traditional flock herder with the brisk spirit and clean head lines of a terrier. Holding its muscular neck high at a 50- to 55-degree angle, it has a fairly long, narrow head with a flat forehead, barely noticeable stop, straight tapering muzzle ending in a black nose, bright dark oval eyes, and signature high-set ears—held two-thirds upright with the top third folding forward in an inverted V that pivots toward every sound. Its springy, wavy-to-curly medium coat averages 4 to 7 cm and forms bouncy corkscrew curls (an even mix of harsh outer hair and soft undercoat) in solid grey, black, fawn, or white, finished by a high-set tail curving in a wide circle over the croup. Bold, clever, vocal, and always ready for action outdoors, the Pumi relaxes comfortably inside with its family—even in apartments—so long as its bright mind and high energy get generous daily exercise and real mental jobs.",
 
     history:
-      "One of Hungary's three native herding breeds alongside the Puli and Mudi, the Pumi emerged during the seventeenth and eighteenth centuries in Hungary through crosses between primitive ancestral Pulis and imported German and French prick-eared, terrier-type herding dogs. The name 'Pumi' first appeared in print in 1815 to describe a distinct sheepdog variety capable of moving sheep and larger cattle, guarding farmyards, and clearing out rodents and small predators. Long interbred with the Puli on Hungarian farms, the Pumi was separated with its own independent studbook in the early twentieth century, receiving formal international approval in the 1930s, definitive international recognition in August 1954, and a refined modern blueprint from 1960 onward. Outside Hungary, the breed blossomed dramatically in Scandinavia after its first imports to Finland in 1972—becoming the most popular Hungarian herding breed in Finland—before entering full herding-group competition in the United States in July 2016. Today, the Pumi remains both a capable working farm herder and a rising star in agility, obedience, and herding trials worldwide.",
+      "One of Hungary's three native herding breeds alongside the Puli and Mudi, the Pumi took shape during the seventeenth and eighteenth centuries when ancestral Hungarian Pulis were crossed with imported German and French prick-eared, terrier-type herding dogs. The name 'Pumi' first appeared in print in 1815 for a distinct farm dog able to move sheep, cattle, and swine, watch over homesteads, and hunt rodents and small predators. After generations of interbreeding with the Puli on rural farms, the Pumi gained its own separate studbook in the early twentieth century, earned formal international approval in the 1930s, received full international recognition in August 1954, and adopted a refined modern breed blueprint from 1960 onward. Beyond Hungary, the breed flourished in Scandinavia after reaching Finland in 1972—growing into Finland's most popular Hungarian herder—and entered full herding-group competition in the United States in July 2016. Today, the Pumi excels both as an agile farm herder and as a top competitor in agility, obedience, and livestock herding events worldwide.",
 
     originalPurpose:
-      "Driving, gathering, and controlling sheep as well as larger livestock on Hungarian farms while acting as an alert farmyard sentinel and vermin hunter.",
+      "Driving, gathering, and managing sheep, cattle, and other livestock on Hungarian farms while serving as an alert farmyard watchdog and vermin hunter.",
 
     currentRoles: [
       "Working sheep and livestock herding dog",
-      "Elite canine-sports competitor (agility, obedience, rally, herding trials, tracking, and flyball)",
-      "Lively, devoted companion for active urban or rural households"
+      "Top dog-sport competitor in agility, obedience, rally, livestock herding competitions, tracking, and flyball",
+      "Spirited, devoted companion for active urban or rural households"
     ]
   },
 
@@ -112,47 +113,47 @@ export const pumi: Breed = {
     },
 
     coatType:
-      "Wavy, curly, medium-length double coat averaging 4 to 7 cm across the body that forms elastic corkscrew curls and tufts—never cords or smooth straight hair. Composed of roughly 50 percent harsh, strong (not coarse) outer hair and 50 percent soft undercoat, with medium-length dense upright wiry hair crowning the ears while the eyes and muzzle stay free of long hair. Continuously growing and groomed by hand-trimming and light scissor tidying, never blow-dried straight.",
+      "Wavy, curly medium-length double coat averaging 4 to 7 cm across the body that forms springy corkscrew curls and tufts—never cords or straight smooth hair. Made up of roughly 50 percent harsh, strong (never coarse) outer coat and 50 percent soft undercoat, with dense upright wiry hair crowning the ears while the eyes and muzzle stay free of long hair. Continuously growing and maintained by combing, air-drying, and light hand- or scissor-trimming—never blow-dried straight.",
 
     coatLength: "Medium",
 
     coatColors: [
-      "Grey in various shades (puppies are normally born black and lighten to grey as they mature)",
+      "Grey in varied shades (puppies are usually born black and lighten to grey as they grow)",
       "Black",
-      "Fawn (Hungarian 'fakó') with red, yellow, or cream primary shades (slight black or grey shading and a distinct mask are desirable)",
+      "Fawn (Hungarian 'fakó') in red, yellow, or cream base tones, where slight black or grey shading and a clear mask are valued",
       "White",
-      "Always intense and solid unicolour; a white chest mark under 3 cm in diameter and/or a thin white line on the toes are permitted (chocolate, multicoloured, tan-pointed, or mantled coats are disqualified)"
+      "Always rich solid unicolour; a white chest spot smaller than 3 cm across and/or a thin white line on the toes are permitted (chocolate, multicoloured, tan-pointed, and mantled coats are disqualified)"
     ],
 
     sheddingLevel:
-      "Low; the curly corkscrew coat normally sheds minimally around the home because dead hairs remain trapped in the curls until combed out during regular grooming",
+      "Low; the corkscrew-curled coat sheds very little around the house because loose hair stays caught in the curls until combed out during regular grooming",
 
     droolingLevel:
-      "Low; tight-fitting dark-pigmented lips resting cleanly against the teeth and a dry, wrinkle-free throat keep drooling minimal",
+      "Low; tight, dark-pigmented lips fitting cleanly over the teeth and a dry, smooth throat keep drooling minimal",
 
     distinctiveFeatures: [
-      "Compact, square-built, dryly muscled medium herding dog whose body length equals its height at the withers (1:1 proportion)",
-      "Height at the withers of 41 to 47 cm for males (ideal 43 to 45 cm) and 38 to 44 cm for females (ideal 40 to 42 cm)",
-      "Adult weight of 10 to 15 kg for males (ideal 12 to 13 kg) and 8 to 13 kg for females (ideal 10 to 11 kg)",
-      "Chest depth is slightly less than half the height at the withers, while neck length matches head length (45 percent of height at the withers) and rises proudly at a 50- to 55-degree angle",
-      "Relatively long, narrow terrier-like head with muzzle slightly shorter than half total head length (shorter than 40 percent disqualified), flat forehead in profile, barely perceptible stop, narrow blunt always-black nose, and tight dark-pigmented lips",
-      "Powerful jaws with strong white teeth meeting in a complete scissor bite (missing incisors, canines, premolars 2–4, or molars 1–2 are disqualified)",
-      "Medium-sized, oval, dark brown eyes framed by tight dark lids projecting a whimsical, lively, intelligent gaze",
-      "High-set, medium-sized, inverted V-shaped ears held two-thirds upright with the upper third folding forward, crowned in upright wiry hair and constantly swivelling (fully prick or fully pendant ears disqualified)",
-      "High-set tail curving in a wide circle over the croup with 7 to 12 cm wiry open underside hair (docking and natural bobtails are not permitted)",
-      "Vertical pillar-like straight forelegs (55-degree shoulder layback, 100- to 110-degree shoulder-to-upper-arm angle), powerful hindquarters, elastic pads with black or slate-grey nails, and a light, dynamic single-tracking trot"
+      "Compact, square, leanly muscled medium herding dog whose body length matches its withers height (1:1 ratio)",
+      "Withers height of 41 to 47 cm in males (ideal 43 to 45 cm) and 38 to 44 cm in females (ideal 40 to 42 cm)",
+      "Adult weight of 10 to 15 kg in males (ideal 12 to 13 kg) and 8 to 13 kg in females (ideal 10 to 11 kg)",
+      "Chest depth is slightly less than half the withers height, while neck length equals head length (45 percent of withers height) and rises at a 50- to 55-degree angle",
+      "Fairly long, narrow terrier-like head with muzzle slightly shorter than half the head length (under 40 percent is disqualified), flat forehead in profile, barely visible stop, blunt narrow black nose, and tight dark lips",
+      "Strong jaws with sturdy white teeth meeting in a complete scissor bite (missing incisors, canines, premolars 2–4, or molars 1–2 are disqualified)",
+      "Medium-sized, dark-brown oval eyes with tight dark lids giving a lively, inquisitive, whimsical gaze",
+      "High-set, medium inverted V-shaped ears held two-thirds upright with the top third tipping forward, topped with upright wiry hair and constantly swivelling (fully upright or fully hanging ears are disqualified)",
+      "High-set tail forming a wide circle over the croup with 7 to 12 cm wiry open hair underneath (docked tails and natural bobtails are not allowed)",
+      "Straight pillar-like forelegs (55-degree shoulder layback, 100- to 110-degree shoulder-to-upper-arm angle), strong hindquarters, elastic pads with black or slate-grey nails, and a light, energetic single-tracking trot"
     ]
   },
 
   temperament: {
     traits: [
-      "Exceptionally lively, cheerful, spirited, bold, and perpetually ready for action—shyness or sluggishness is untypical of the breed",
-      "Deeply loyal, attentive, and family-oriented, treating its household as its flock and loving close daily companionship",
-      "Quick-witted, responsive, and eager to learn with boundless working enthusiasm—yet without obsessive hyperactivity when properly exercised",
-      "Calm and able to settle quietly indoors once daily physical and mental outlets are met",
-      "Naturally reserved or mildly suspicious around unfamiliar strangers and carries an alert protective watchdog streak",
-      "Notably vocal and quick to bark during herding, play, or alerting to unusual noises, requiring early guidance not to reinforce nuisance barking",
-      "Retains a sharp traditional vermin- and rodent-hunting instinct alongside strong livestock-herding drive"
+      "Remarkably lively, cheerful, spirited, confident, and eager for action—shyness or sluggishness is uncharacteristic",
+      "Deeply loyal, attentive, and family-centred, treating its household as its flock and thriving on close daily contact",
+      "Quick-witted, responsive, and keen to learn with tireless working energy, yet without obsessive hyperactivity when properly exercised",
+      "Able to relax quietly indoors once daily physical and mental outlets are met",
+      "Naturally reserved or mildly cautious around strangers with an alert watchdog instinct",
+      "Noticeably vocal and quick to bark during herding, play, or alerting to strange noises, needing early guidance so nuisance barking is not reinforced",
+      "Retains a crisp vermin- and rodent-hunting instinct alongside strong livestock-herding drive"
     ],
 
     scores: {
@@ -171,7 +172,7 @@ export const pumi: Breed = {
   care: {
     exercise: {
       level:
-        "High; an energetic, tireless working herder that cannot be tired out by simple neighbourhood walks alone and thrives on varied daily running, fetch games, and demanding mental jobs",
+        "High; an energetic, tireless herder that needs far more than short neighbourhood strolls, thriving on varied daily running, fetch, and demanding mental work",
 
       minutesPerDay: {
         min: 60,
@@ -179,10 +180,10 @@ export const pumi: Breed = {
       },
 
       activities: [
-        "High-tempo canine sports including agility, obedience, rally, flyball, and herding trials",
-        "Vigorous daily fetch games with tennis balls or flying discs alongside brisk walks or trail hikes",
+        "Fast-paced dog sports such as agility, obedience, rally, flyball, and livestock herding competitions",
+        "Active daily fetch with tennis balls or flying discs paired with brisk walks or trail hikes",
         "Structured nosework, scent tracking, and daily trick or puzzle-solving sessions",
-        "Working livestock herding on farms or rural properties"
+        "Working livestock herding on farms or smallholdings"
       ]
     },
 
@@ -190,31 +191,31 @@ export const pumi: Breed = {
       level: "Moderate",
 
       brushing:
-        "Comb thoroughly down to the skin with a metal comb once weekly—or every three to six weeks depending on coat density—to prevent felting and clear trapped dead hair, then wet the coat down thoroughly and allow it to air-dry naturally so the signature corkscrew curls spring back.",
+        "Comb all the way to the skin with a metal comb once a week—or every three to six weeks depending on coat thickness—to stop felting and clear trapped dead hair, then soak the coat thoroughly with water and let it air-dry naturally so the corkscrew curls bounce back.",
 
       bathing:
-        "The curly coat naturally sheds dried forest dirt once dry; bathe only when genuinely dirty using a mild canine shampoo and never blow-dry the coat straight, as blow-drying destroys the trademark curls.",
+        "Dried outdoor dirt drops out of the curly coat easily; bathe only when genuinely dirty with a gentle dog shampoo and never blow-dry straight, as blow-drying ruins the signature curls.",
 
       notes: [
-        "Because the coat grows continuously, hand-trim or lightly scissor-tidy the body, head, and legs several times a year to maintain the 4 to 7 cm length and keep the eyes and muzzle clear of long hair.",
-        "Inspect the high-set semi-erect ears weekly for wax buildup, dirt, or debris.",
-        "Trim strong black or slate-grey nails regularly and brush teeth several times weekly using canine enzymatic toothpaste."
+        "Because the hair grows continuously, hand-trim or lightly scissor-shape the body, head, and legs several times a year to hold the 4 to 7 cm length and keep hair clear of the eyes and muzzle.",
+        "Check the high-set semi-erect ears weekly for wax buildup, dirt, or debris.",
+        "Trim strong black or slate-grey nails regularly and brush teeth several times a week with canine enzymatic toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Easy to moderate; brilliantly sharp, quick-learning, and eager to cooperate with a fair, consistent handler—requiring structured boundaries from puppyhood so its vocal herding instincts stay well-mannered",
+        "Easy to moderate; razor-sharp, fast-learning, and eager to partner with a fair, consistent handler—needing clear boundaries from puppyhood so vocal herding habits stay polite",
 
       tips: [
-        "Begin consistent, upbeat, reward-based training early in puppyhood, pairing physical exercise with brain work so this inventive herder does not invent mischievous jobs of its own.",
-        "Avoid inadvertently reinforcing barking during play, greetings, or excitement, and teach a dependable 'quiet' cue early.",
-        "Channel its nimble agility and strong toy/ball drive into structured sports such as agility, obedience, rally, or herding.",
-        "Use fair, clear, positive leadership rather than harsh corrections, which conflict with its attentive, sensitive herding nature."
+        "Start upbeat, consistent reward-based training early in puppyhood, pairing physical activity with brain work so this clever herder does not invent its own noisy jobs.",
+        "Avoid accidentally rewarding barking during play, greetings, or excitement, and teach a reliable 'quiet' cue early.",
+        "Direct its quick reflexes and strong ball/toy drive into structured sports like agility, obedience, rally, or herding.",
+        "Use calm, positive, clear leadership instead of harsh corrections, which work poorly with an attentive, sensitive herder."
       ],
 
       socialization:
-        "Early, calm, positive exposure to varied strangers, respectful children, friendly dogs, urban sounds, and grooming handling is essential so its natural stranger reserve stays poised and friendly rather than reactive."
+        "Calm, positive early exposure to unfamiliar people, respectful children, friendly dogs, city sounds, and grooming handling helps keep its natural reserve poised and manageable rather than reactive."
     },
 
     livingEnvironment: {
@@ -222,78 +223,78 @@ export const pumi: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Temperate and four-season climates, mirroring Hungary's continental seasons and Scandinavia's cool woodlands",
-        "Cool and snowy winter weather is handled comfortably during active movement thanks to its dense insulating double coat",
-        "Warm climates are tolerated well when strenuous sports and fetch games are scheduled during cooler morning or evening hours with shade and fresh drinking water"
+        "Temperate and four-season climates matching Hungary's continental seasons and Scandinavia's cool woodlands",
+        "Cool and snowy winter weather is handled comfortably during active outings thanks to the insulating curly double coat",
+        "Warm regions work well when strenuous sports and fetch sessions shift to cooler morning or evening hours with shade and fresh water"
       ],
 
       aloneTimeTolerance:
-        "Low to moderate; deeply attached to its family flock and eager to be involved in everything, a Pumi settles quietly indoors after thorough mental and physical work yet can become vocal or inventive if left bored for long hours."
+        "Low to moderate; closely attached to its family flock and eager to join daily life, a Pumi rests calmly indoors after thorough exercise and brain work but can grow vocal or restless if left bored for long stretches."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced dog food formulated for small-to-medium active working and herding breeds.",
+      "Complete and balanced dog food formulated for small-to-medium active working and herding dogs.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured small meals daily until roughly six months of age to support steady, lean skeletal development.",
+        "Three to four measured small meals daily until about six months of age to support steady, lean skeletal growth.",
       adult:
-        "Two measured meals daily on a consistent schedule to sustain athletic agility and steady digestion.",
+        "Two measured meals daily on a regular schedule to fuel athletic agility and steady digestion.",
       senior:
-        "Two portion-controlled meals daily tailored for reduced caloric needs and joint wellness."
+        "Two portion-controlled meals daily adjusted for lower calorie needs and joint comfort."
     },
 
     guidelines:
-      "Measure every meal accurately with a scale or measuring cup and feel beneath the curly coat weekly to ensure the ribs remain easily palpable—preserving the Pumi's lean, dryly muscled frame is essential for protecting its kneecaps, cruciate ligaments, and hips during high-impact agility and herding work. Count all training rewards inside the daily calorie budget and provide clean fresh water continuously.",
+      "Measure every meal accurately and feel beneath the curly coat each week so the ribs remain easy to detect—maintaining the Pumi's lean, dryly muscled build helps protect its kneecaps, cruciate ligaments, and hips during agility and herding. Count training treats within the daily calorie allowance and keep clean fresh water available at all times.",
 
     considerations: [
-      "Keep growing puppies lean on a balanced medium-breed growth formula to minimise stress on developing hip and elbow joints.",
-      "Adjust caloric intake modestly upward during peak competition or herding seasons and downward during rest periods.",
-      "Transition gradually between diet formulas over five to seven days to avoid digestive upset."
+      "Keep growing puppies lean on a balanced medium-breed growth formula to reduce strain on developing hips and elbows.",
+      "Increase portions modestly during heavy competition or farm-work seasons and trim back during quieter periods.",
+      "Switch diets gradually over five to seven days to avoid digestive upset."
     ],
 
     note:
-      "Caloric requirements vary substantially between competitive agility or working farm Pumis and moderately active household companions. Consult a veterinarian to establish individual feeding quantities."
+      "Calorie needs differ widely between competitive agility or working farm dogs and moderately active home companions, so confirm portions with a veterinarian."
   },
 
   health: {
     overview:
-      "The Pumi is widely regarded as a generally healthy, sound, and long-lived herding breed with an average life expectancy of 12 to 15 years. Conscientious international breeding programmes actively screen breeding stock for four primary hereditary priorities: developmental hip dysplasia (mandatory in Finnish breeding rules and required in North American and UK health programmes), patellar luxation (and related stifle/cruciate ligament vigilance in active jumping dogs), autosomal-recessive Primary Lens Luxation (PLL, linked to ADAMTS17 and documented in Scandinavian puppies—significantly reduced where DNA screening is used), and Degenerative Myelopathy (DM, with peer-reviewed studies reporting a SOD1 allele frequency of 0.06 and 13% carrier rate in tested Pumis). Periodic specialist eye examinations, elective elbow and spinal evaluations, and vigilance for general canine allergies or autoimmune conditions round out responsible preventive care.",
+      "The Pumi is generally regarded as a hardy, sound, long-lived herding dog with an average lifespan of 12 to 15 years. Responsible breeding programmes routinely screen breeding stock for four key hereditary priorities: developmental hip dysplasia, patellar luxation (alongside knee/cruciate-ligament vigilance in athletic jumpers), autosomal-recessive Primary Lens Luxation (PLL, tied to ADAMTS17 and documented in Scandinavian puppies—sharply reduced where DNA testing is practised), and Degenerative Myelopathy (DM, where peer-reviewed multi-breed genotyping found a SOD1 mutant allele frequency of 0.06 and a 13% carrier rate in tested Pumis). Periodic specialist eye examinations, elbow and spinal evaluations, and routine monitoring for general canine allergies or autoimmune issues complete prudent preventive care.",
 
     commonConditions: [
-      "Hip dysplasia (HD) — developmental laxity and malformation of the hip joints that can progress to painful osteoarthritis; actively monitored via mandatory or recommended pre-breeding radiographic evaluations in Finland, Sweden, the UK, and North America",
-      "Patellar luxation and cranial cruciate ligament injuries — intermittent slipping of the kneecap out of the femoral groove and athletic knee-ligament tears noted as key orthopaedic challenges in active Pumis; patellas are screened clinically prior to breeding",
-      "Primary Lens Luxation (PLL, ADAMTS17-related) — an autosomal-recessive hereditary eye disorder causing painful dislocation of the eye lens and secondary glaucoma, documented in Scandinavian Pumis; DNA testing has markedly lowered affected cases while carriers remain in the gene pool, making pre-breeding DNA screening essential",
-      "Degenerative Myelopathy (DM, SOD1-related) — a late-onset, progressive, painless spinal cord degeneration; peer-reviewed multi-breed genotyping documented a SOD1 mutant allele frequency of 0.06 (88% clear, 13% carriers, 0% affected homozygotes) in tested Pumis, and pre-breeding DNA testing prevents producing at-risk puppies",
-      "Elbow dysplasia and general hereditary eye disorders — developmental elbow incongruity (included in UK Good Practice and Nordic recommendations) and ocular conditions screened via periodic veterinary ophthalmologist exams (required every 36 months in Finnish breeding rules)",
-      "General canine allergies, autoimmune conditions, and senior tumours — occasional non-breed-exclusive conditions noted in Finnish breed health monitoring"
+      "Hip dysplasia (HD) — developmental hip-joint looseness and malformation that can lead to osteoarthritis; routinely screened through pre-breeding radiographs across Nordic, British, and North American programmes",
+      "Patellar luxation and cranial cruciate ligament injuries — slipping kneecaps and athletic knee-ligament tears noted as key orthopaedic issues in active Pumis; patellas are clinically checked prior to breeding",
+      "Primary Lens Luxation (PLL, ADAMTS17-related) — an autosomal-recessive eye condition causing painful lens dislocation and secondary glaucoma, documented in Scandinavian Pumis; DNA testing has greatly reduced affected cases, though carriers remain in the gene pool",
+      "Degenerative Myelopathy (DM, SOD1-related) — a late-onset, progressive, painless spinal cord disease; peer-reviewed multi-breed testing recorded a SOD1 mutant allele frequency of 0.06 (88% clear, 13% carriers, 0% affected homozygotes) in Pumis, and pre-breeding DNA screening avoids producing at-risk puppies",
+      "Elbow dysplasia and hereditary eye conditions — developmental elbow incongruity and ocular disorders checked via radiographic elbow screening and periodic veterinary ophthalmologist exams (required within 36 months of mating in Nordic breeding rules)",
+      "General canine allergies, autoimmune issues, and senior tumours — occasional non-breed-specific conditions noted in Nordic health monitoring"
     ],
 
     preventiveCare: [
-      "Verify documented pre-breeding health clearances for both parents: official radiographic hip (and ideally elbow) evaluations, clinical patellar luxation certification, DNA tests for Primary Lens Luxation (PLL / ADAMTS17) and Degenerative Myelopathy (DM / SOD1), and periodic specialist veterinary ophthalmologist eye exams.",
-      "Keep the dog lean and well-conditioned, and avoid repetitive high-impact agility jumping until skeletal growth plates close around 12 to 15 months to protect knees, hips, and spine.",
-      "Avoid ever mating two genetic carriers of PLL or DM together.",
-      "Schedule annual veterinary wellness exams, maintain regular toothbrushing and weekly ear checks, and keep core vaccinations and year-round parasite prevention current."
+      "Ask breeders for documented parental pre-breeding clearances: radiographic hip (and ideally elbow) evaluations, clinical patellar luxation certification, DNA tests for Primary Lens Luxation (PLL / ADAMTS17) and Degenerative Myelopathy (DM / SOD1), and periodic specialist veterinary eye exams.",
+      "Keep the dog lean and fit, and hold off on repetitive high-impact agility jumping until growth plates close around 12 to 15 months to protect knees, hips, and back.",
+      "Never breed two genetic carriers of PLL or DM together.",
+      "Keep up annual veterinary checkups, regular toothbrushing, weekly ear checks, core vaccinations, and year-round parasite control."
     ],
 
     recommendedScreenings: [
-      "Radiographic hip dysplasia evaluation prior to breeding",
-      "Clinical patellar luxation orthopedic evaluation prior to breeding",
+      "Radiographic hip dysplasia evaluation before breeding",
+      "Clinical patellar luxation orthopaedic exam before breeding",
       "DNA test for Primary Lens Luxation (PLL / ADAMTS17)",
       "DNA test for Degenerative Myelopathy (DM / SOD1)",
-      "Periodic ophthalmic examination by a board-certified veterinary ophthalmologist (valid up to 36 months in Nordic breeding rules) and radiographic elbow dysplasia evaluation"
+      "Periodic eye exam by a board-certified veterinary ophthalmologist (valid up to 36 months in Nordic breeding rules) and radiographic elbow dysplasia evaluation"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental evaluations to keep the strong, complete scissor bite and gums healthy.",
+      "Brush teeth several times a week with canine enzymatic toothpaste and schedule regular veterinary dental checks to keep the strong, complete scissor bite and gums healthy.",
 
     earCare:
-      "Inspect the high-set, semi-erect, hair-crowned ears weekly for wax buildup, dirt, or debris, cleaning gently with a veterinarian-approved solution when needed.",
+      "Check the high-set, semi-erect, hair-crowned ears weekly for wax buildup, dirt, or debris, cleaning gently with a vet-approved solution when needed.",
 
     skinCare:
-      "Part the corkscrew-curled coat down to the skin during regular combing to check for hidden mats, ticks, dry flakes, or allergic skin irritation."
+      "Part the corkscrew curls down to the skin during regular combing to spot hidden mats, ticks, dry flakes, or allergic skin irritation."
   },
 
   suitability: {
@@ -304,33 +305,33 @@ export const pumi: Breed = {
     apartmentLiving: true,
 
     idealFor: [
-      "Active dog-sport enthusiasts competing in agility, obedience, rally, herding, tracking, or flyball who want a razor-sharp, tireless partner",
-      "Energetic urban, suburban, or rural families (including active apartment dwellers willing to train quiet manners) able to provide 60 to 90 minutes of daily varied exercise and brain work",
-      "Livestock farmers or smallholders needing a nimble, bold sheep and cattle herder and farmyard ratter",
-      "Owners who appreciate a low-shedding, dirt-repelling curly coat and enjoy periodic combing and hand-trimming"
+      "Active dog-sport handlers competing in agility, obedience, rally, herding, tracking, or flyball who want a razor-sharp, tireless teammate",
+      "Energetic urban, suburban, or rural families (including active apartment owners committed to quiet-bark training) able to provide 60 to 90 minutes of varied daily exercise and brain work",
+      "Farmers or smallholders seeking a nimble, bold sheep and livestock herder and farmyard ratter",
+      "Owners who want a low-shedding, dirt-shedding curly coat and enjoy regular combing and light trimming"
     ],
 
     notIdealFor: [
-      "Sedentary households expecting a couch companion satisfied with brief walks around the block",
-      "Noise-sensitive neighbours or owners unwilling to guide and curb an enthusiastic, vocal herding bark",
-      "Passive or inconsistent first-time owners unprepared for an alert, inventive, mildly stranger-reserved herding dog",
-      "Owners wanting a zero-grooming coat or unwilling to comb and trim continuously growing curls"
+      "Sedentary households wanting a low-key lapdog satisfied with brief daily strolls",
+      "Noise-sensitive neighbours or owners unwilling to train and guide an alert, vocal herding bark",
+      "Passive or inconsistent first-time owners unprepared for an inventive, alert, mildly stranger-reserved herder",
+      "Owners seeking a zero-grooming coat or unwilling to comb and trim continuously growing curls"
     ]
   },
 
   funFacts: [
-    "In Hungarian, the plural of 'Pumi' is 'Pumik'—and the breed's name first appeared in writing in 1815, distinguishing these agile, terrier-faced herders from their corded Puli ancestors.",
-    "Because of its round curly head, dark expressive eyes, and high-set semi-erect ears crowned with fluffy upright hair, admirers often say the Pumi's face resembles a cheerful koala or teddy bear.",
-    "Grey Pumis—the breed's signature shade—are almost always born solid black, gradually transforming into luminous shades of silver, slate, or pearl grey as they mature.",
-    "Never use a blow-dryer on a wet Pumi: its trademark corkscrew curls form naturally only when the freshly combed coat is soaked with water and left to air-dry.",
-    "After the first Pumis arrived in Finland in 1972, the breed soared in popularity across Scandinavia—becoming the most numerous Hungarian herding dog in Finland and a standout competitor in international agility."
+    "In Hungarian, the plural of 'Pumi' is 'Pumik,' and the name first appeared in print in 1815 to set these agile, terrier-faced herders apart from their corded Puli relatives.",
+    "With its round curly head, bright dark eyes, and high-set semi-erect ears topped with fluffy upright hair, fans often compare the Pumi's face to a cheerful koala or teddy bear.",
+    "Grey Pumis—the breed's hallmark colour—are nearly always born solid black and gradually lighten into silver, slate, or pearl grey as they grow up.",
+    "Skip the hair dryer on a wet Pumi: its trademark corkscrew curls form properly only when the freshly combed coat is soaked with water and left to air-dry.",
+    "After arriving in Finland in 1972, the Pumi surged in popularity across Scandinavia, becoming Finland's most numerous Hungarian herding dog and a standout in international agility."
   ],
 
   faq: [
     {
       question: "What is a Pumi?",
       answer:
-        "The Pumi is a compact, square, medium-sized Hungarian herding dog with terrier-like dash, famous for its corkscrew-curled solid coat, expressive two-thirds-upright tipped ears, and bright, tireless athleticism."
+        "The Pumi is a compact, square, medium-sized Hungarian herding dog with terrier-like energy, instantly recognized by its solid corkscrew-curled coat, expressive two-thirds-upright tipped ears, and bright athleticism."
     },
     {
       question: "How tall and heavy is a Pumi?",
@@ -340,36 +341,37 @@ export const pumi: Breed = {
     {
       question: "How long does a Pumi live?",
       answer:
-        "Generally a healthy, robust herding breed, the Pumi has an average life expectancy of 12 to 15 years with lean nutrition and routine preventive veterinary care."
+        "Generally a healthy, sturdy herding dog, the Pumi has an average lifespan of 12 to 15 years with lean nutrition and routine veterinary care."
     },
     {
       question: "Can a Pumi live in an apartment?",
       answer:
-        "Yes, if paired with a very active owner. It settles calmly indoors and adapts well to apartment living provided it receives 60 to 90 minutes of varied daily exercise and mental challenges—and early training to manage its natural, vocal herding bark."
+        "Yes, with a very active owner. It relaxes calmly inside and adapts well to apartments as long as it gets 60 to 90 minutes of varied daily exercise and mental work, plus early training to guide its naturally vocal bark."
     },
     {
       question: "Do Pumis shed, and how do you groom their curly coat?",
       answer:
-        "Free household shedding is low because dead hair stays held inside the curls until removed during grooming. Comb the coat down to the skin weekly (or every three to six weeks), wet it down thoroughly to air-dry back into corkscrew curls—never blow-dry—and trim periodically since the hair grows continuously."
+        "Household shedding is low because dead hairs stay held in the curls until combed out. Comb to the skin weekly (or every three to six weeks), soak the coat with water to air-dry back into corkscrew curls—never blow-dry—and trim periodically since the coat grows continuously."
     },
     {
       question: "How is the Pumi different from the Puli?",
       answer:
-        "While both are square Hungarian sheepdogs sharing common roots, the Puli carries a long, heavy, naturally corded coat with pendant ears, whereas the Pumi has a longer terrier-like muzzle, animated semi-erect tipped ears, and a medium-length 4 to 7 cm coat of bouncy corkscrew curls that never cords."
+        "Both are square Hungarian sheepdogs sharing common roots, but the Puli has a long, heavy, naturally corded coat and drop ears, whereas the Pumi has a longer terrier-like muzzle, animated semi-erect tipped ears, and a medium 4 to 7 cm coat of springy corkscrew curls that never cords."
     },
     {
       question: "Are Pumis good with families and easy to train?",
       answer:
-        "They are affectionate, cheerful, and deeply devoted to active families, and exceptionally sharp and eager to learn in agility, obedience, rally, and herding. Early socialization helps soften their natural reserve with strangers, and consistent training keeps barking and herding impulses polite."
+        "They are cheerful, affectionate, and deeply devoted to active families, and remarkably sharp and eager to learn in agility, obedience, rally, and herding. Early socialization softens their natural reserve around strangers, and consistent guidance keeps barking and herding habits polite."
     },
     {
       question: "What are the main health concerns for a Pumi?",
       answer:
-        "Overall a very healthy breed, its main documented screening priorities are hip dysplasia, patellar luxation (and athletic knee-ligament care), elbow dysplasia, hereditary eye exams, and two DNA-screenable recessive conditions: Primary Lens Luxation (PLL / ADAMTS17) and Degenerative Myelopathy (DM / SOD1)."
+        "Overall a very healthy breed, its primary documented screening priorities are hip dysplasia, patellar luxation (plus knee-ligament care), elbow dysplasia, hereditary eye exams, and two DNA-testable recessive conditions: Primary Lens Luxation (PLL / ADAMTS17) and Degenerative Myelopathy (DM / SOD1)."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
     "fci-pumi-official-standard",
     "fci-pumi-nomenclature",
     "akc-pumi-official-standard",
@@ -381,17 +383,24 @@ export const pumi: Breed = {
     "scc-pumi-breed-profile",
     "hpca-pumi-health",
     "pmc-sod1-dm-allele-frequencies-8304418",
+    "the-dog-api",
     "wikimedia-pumi-grey-canarian",
     "wikimedia-pumi-agility-frantsei-ble"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Domestic dog taxonomic entry: Canis lupus familiaris (ITIS TSN 726821)"
+        }
+      ],
+      verifiedOn: "2026-12-13",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Verified domestic-dog trinomial taxonomy (Canis lupus familiaris) via NatureServe Explorer."
     },
 
     alternateNames: {
@@ -411,10 +420,15 @@ export const pumi: Breed = {
           id: "fci-pumi-nomenclature",
           role: "verified",
           locator: "Official multilingual name: PUMI"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names ('Hungarian Pumi', 'Hungarian Herding Terrier')"
         }
       ],
-      verifiedOn: "2026-11-26",
-      note: "Verified across The Royal Kennel Club, AKC, and FCI Nomenclature No. 56."
+      verifiedOn: "2026-12-13",
+      note: "Verified across The Royal Kennel Club, AKC, FCI Nomenclature No. 56, and The Dog API."
     },
 
     group: {
@@ -434,11 +448,16 @@ export const pumi: Breed = {
           id: "rkc-hungarian-pumi-breed-standard",
           role: "verified",
           locator: "Royal Kennel Club Pastoral Group breed standard"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.breed_group ('Herding')"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "Follows FCI Standard No. 56, AKC/The Dog API Herding Group, and RKC Pastoral Group; user-facing text omits registry, section, and trial labels per Rule 5."
     },
 
     origin: {
@@ -453,10 +472,15 @@ export const pumi: Breed = {
           id: "skk-pumi-breed-profile",
           role: "verified",
           locator: "Ursprungsland/hemland: Ungern"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.origin ('Hungary')"
         }
       ],
-      verifiedOn: "2026-11-26",
-      note: "Country of origin (Hungary) verified directly from FCI Standard No. 56 and SKK."
+      verifiedOn: "2026-12-13",
+      note: "Country of origin (Hungary) verified across FCI Standard No. 56, SKK, and The Dog API."
     },
 
     "origin.region": {
@@ -464,7 +488,7 @@ export const pumi: Breed = {
       sources: [],
       verifiedOn: null,
       note:
-        "FCI Standard No. 56, AKC, RKC, SKK, and Suomen Kennelliitto specify Hungary as a whole without restricting the breed's origin to a single Hungarian county or region."
+        "FCI Standard No. 56, AKC, RKC, SKK, Suomen Kennelliitto, and The Dog API specify Hungary without narrowing origin to a single county or region."
     },
 
     overview: {
@@ -491,9 +515,9 @@ export const pumi: Breed = {
           locator: "Modern breed standard drawn up in 1960"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note:
-        "Synthesized in original prose from FCI Standard No. 56, FCI Nomenclature No. 56, AKC, and RKC records."
+        "Written in original prose from FCI Standard No. 56, FCI Nomenclature No. 56, AKC, and RKC records."
     },
 
     physical: {
@@ -510,9 +534,9 @@ export const pumi: Breed = {
           locator: "50% soft hair and 50% harsher hair of equal length forming corkscrew curls"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note:
-        "All proportions, neck/shoulder angles, semi-erect reverse-V ears, wide-circle tail, 4 to 7 cm corkscrew double coat, solid colours, and disqualifications follow FCI Standard No. 56 (2000) and AKC."
+        "All proportions, neck/shoulder angles, semi-erect reverse-V ears, wide-circle tail, 4 to 7 cm corkscrew double coat, solid colours, and disqualifications follow FCI Standard No. 56 (2000) and AKC. The Dog API's generic 17-colour species list (which includes disqualified colours such as chocolate, merle, brindle, black and tan, and tricolour) was excluded."
     },
 
     "physical.height": {
@@ -532,11 +556,16 @@ export const pumi: Breed = {
           id: "kennelliitto-pumi-breed-profile",
           role: "verified",
           locator: "Koko: Urokset säkäkorkeus 41-47 cm; Nartut säkäkorkeus 38-44 cm."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.height.metric (males 41–47 cm, females 38–44 cm)"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note:
-        "Preserved verbatim in published unit of centimetres (males 41 to 47 cm, ideal 43 to 45 cm; females 38 to 44 cm, ideal 40 to 42 cm) from FCI Standard No. 56, SKK, and Suomen Kennelliitto."
+        "Preserved verbatim in centimetres (males 41 to 47 cm, ideal 43 to 45 cm; females 38 to 44 cm, ideal 40 to 42 cm) from FCI Standard No. 56, SKK, Suomen Kennelliitto, and corroborated identically by The Dog API."
     },
 
     "physical.weight": {
@@ -556,11 +585,16 @@ export const pumi: Breed = {
           id: "kennelliitto-pumi-breed-profile",
           role: "verified",
           locator: "Urokset: 10-15 kg; Nartut: 8-13 kg."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.weight.metric lists 10–13 kg for both sexes."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note:
-        "Preserved verbatim in published unit of kilograms (males 10 to 15 kg, ideal 12 to 13 kg; females 8 to 13 kg, ideal 10 to 11 kg) from FCI Standard No. 56, SKK, and Suomen Kennelliitto. (AKC Official Standard separately lists ideal weights of 27 to 29 lb for dogs and 22 to 24 lb for bitches)."
+        "Preserved verbatim in kilograms (males 10 to 15 kg, ideal 12 to 13 kg; females 8 to 13 kg, ideal 10 to 11 kg) from FCI Standard No. 56, SKK, and Suomen Kennelliitto. The Dog API lists an unsexed 10–13 kg range, and AKC lists ideal weights of 27–29 lb (males) and 22–24 lb (females)."
     },
 
     "physical.lifespanYears": {
@@ -580,10 +614,15 @@ export const pumi: Breed = {
           id: "akc-pumi-breed-profile",
           role: "cited",
           locator: "AKC web profile separately cites 12-13 years."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.life_span cites 12-13 years."
         }
       ],
-      verifiedOn: "2026-11-26",
-      note: "Verified from Suomen Kennelliitto and consistent with Royal Kennel Club longevity guidance."
+      verifiedOn: "2026-12-13",
+      note: "Verified 12–15 years from Suomen Kennelliitto and Royal Kennel Club; AKC and The Dog API cite a narrower 12–13 year range."
     },
 
     "physical.sheddingLevel": {
@@ -605,7 +644,7 @@ export const pumi: Breed = {
           locator: "Breed characteristics: Sheds No."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -618,7 +657,7 @@ export const pumi: Breed = {
           locator: "Lips: Tight-fitting to the teeth, dark pigmented; NECK: skin at the throat is tight, dry, without folds."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: "Tight-fitting lips and a dry, fold-free throat prevent drooling."
     },
 
@@ -639,9 +678,14 @@ export const pumi: Breed = {
           id: "akc-pumi-breed-profile",
           role: "verified",
           locator: "Boundless willingness to work without being obsessive; wonderful housedog when exercised; barking should not be reinforced."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.temperament (intelligent, energetic, alert, playful, loyal, confident)"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -702,7 +746,7 @@ export const pumi: Breed = {
           locator: "Very intelligent and energetic, needing regular exercise, fetch, and mental stimulation."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -739,7 +783,7 @@ export const pumi: Breed = {
           locator: "Prone to barking yet suitable for urban environments when its activity needs are fulfilled."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: "Directly verified from FCI Standard No. 56, SCC, and Suomen Kennelliitto with explicit exercise and bark-management caveats."
     },
 
@@ -752,7 +796,7 @@ export const pumi: Breed = {
           locator: "Breed characteristics: Size of home: Small house; Size of garden: Small/medium garden."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -821,7 +865,7 @@ export const pumi: Breed = {
           locator: "PMC8304418 (PMID 34316194): Reports SOD1 Degenerative Myelopathy frequencies in Pumi (0.88 G/G, 0.13 G/A, 0.00 A/A; mutant allele frequency 0.06)."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note:
         "Synthesizes HPCA/OFA CHIC, Finnish PEVISA, RKC, SKK, and peer-reviewed SOD1 genotyping data without naming clubs or registries in user-facing text."
     },
@@ -850,9 +894,9 @@ export const pumi: Breed = {
           locator: "SOD1 DM carrier frequency 0.13 / allele frequency 0.06 in Pumis"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note:
-        "Explicitly stratifies screened orthopedic conditions (HD, patellar luxation, ED, cruciate injuries) and DNA-testable recessive disorders (ADAMTS17 PLL, SOD1 DM) from general canine allergies and senior conditions."
+        "Distinguishes screened orthopaedic conditions (HD, patellar luxation, ED, cruciate injuries) and DNA-testable recessive disorders (ADAMTS17 PLL, SOD1 DM) from general canine allergies and senior conditions."
     },
 
     "health.preventiveCare": {
@@ -892,9 +936,9 @@ export const pumi: Breed = {
           locator: "Good Practice tests: BVA/KC Elbow Dysplasia and BVA/KC Hip Dysplasia."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note:
-        "Summarizes HPCA/OFA CHIC, Finnish PEVISA, and Royal Kennel Club health screening protocols without naming clubs or registries in user-facing prose."
+        "Summarizes HPCA/OFA CHIC, Finnish PEVISA, and Royal Kennel Club health screening protocols without naming clubs or registries in user-facing text."
     },
 
     "health.dentalCare": {
@@ -974,7 +1018,7 @@ export const pumi: Breed = {
           locator: "Grey Pumis are normally born black and turn grey over time"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: "Verified linguistic, historical, grooming, pigmentation, and demographic facts."
     },
 
@@ -1002,11 +1046,11 @@ export const pumi: Breed = {
           locator: "Hip dysplasia, patellar luxation, PLL DNA, DM DNA screenings"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note:
-        "FAQ answers synthesize FCI Standard No. 56, AKC, RKC, Suomen Kennelliitto, SKK, HPCA, and peer-reviewed genetics data without naming clubs or registries in user-facing prose."
+        "FAQ answers synthesize FCI Standard No. 56, AKC, RKC, Suomen Kennelliitto, SKK, HPCA, and peer-reviewed genetics data without naming clubs or registries in user-facing text."
     }
   },
 
-  updatedOn: "2026-11-26"
+  updatedOn: "2026-12-13"
 };

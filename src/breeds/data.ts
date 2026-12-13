@@ -320,6 +320,9 @@ import { dogue_de_bordeaux } from "./dogue_de_bordeaux";
 import { german_spaniel } from "./german_spaniel";
 import { tosa } from "./tosa";
 import { giant_schnauzer } from "./giant_schnauzer";
+import { german_pinscher } from "./german_pinscher";
+import { norwich_terrier } from "./norwich_terrier";
+import { westphalian_dachsbracke } from "./westphalian_dachsbracke";
 
 
 export const breedData: readonly Breed[] = [
@@ -639,4 +642,7 @@ export const breedData: readonly Breed[] = [
   german_spaniel,
   tosa,
   giant_schnauzer,
+  german_pinscher,
+  norwich_terrier,
+  westphalian_dachsbracke,
 ];

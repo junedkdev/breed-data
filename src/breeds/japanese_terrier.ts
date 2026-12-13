@@ -7,6 +7,7 @@ export const japanese_terrier: Breed = {
 
   alternateNames: [
     "Nihon Teria",
+    "Nippon Terrier",
     "Oyuki Terrier",
     "Mikado Terrier",
     "Kobe Terrier",
@@ -15,8 +16,7 @@ export const japanese_terrier: Breed = {
     "日本テリア"
   ],
 
-  group:
-    "Terriers; Section 2 — Small-sized Terriers (without working trial)",
+  group: "Terriers — Small-sized Terriers",
 
   origin: {
     country: "Japan",
@@ -30,7 +30,7 @@ export const japanese_terrier: Breed = {
         "https://commons.wikimedia.org/wiki/File:Japanese_Terrier_22.04.2012_2pl.jpg",
       title: "Japanese Terrier 22.04.2012 2pl.jpg",
       description:
-        "An adult Japanese Terrier photographed outdoors in Poland, clearly showing its compact square outline, ultra-short glossy white coat with black body markings, tricolour head, dark oval eyes, and high-set V-shaped forward-dropping ears.",
+        "An adult Japanese Terrier outdoors in Poland, showing its tidy square build, ultra-short sleek white coat with black patches, tricolour head, dark oval eyes, and high-set V-shaped forward-dropping ears.",
       creator: "Pleple2000",
       uploader: "Pleple2000",
       capturedOn: "2012-04-22",
@@ -41,7 +41,7 @@ export const japanese_terrier: Breed = {
       attribution:
         "Photo by Pleple2000, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Japanese_Terrier_22.04.2012_2pl.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-26"
+      metadataCheckedOn: "2026-12-11"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Nihon_teria_aka_Japanese_Terrier.JPG",
@@ -49,7 +49,7 @@ export const japanese_terrier: Breed = {
         "https://commons.wikimedia.org/wiki/File:Nihon_teria_aka_Japanese_Terrier.JPG",
       title: "Nihon teria aka Japanese Terrier.JPG",
       description:
-        "An adult female Japanese Terrier displaying her sleek, crisp black-and-tan-marked head, fine straight limbs, well-tucked underline, and glossy white body coat.",
+        "An adult female Japanese Terrier showing her crisp black-and-tan-marked head, slender straight legs, neatly tucked belly, and glossy white body coat.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2013-12-14",
@@ -60,27 +60,27 @@ export const japanese_terrier: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Nihon_teria_aka_Japanese_Terrier.JPG. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-26"
+      metadataCheckedOn: "2026-12-11"
     }
   ],
 
   overview: {
     summary:
-      "A rare, crisp, and sleekly elegant small companion terrier—the only terrier breed native to Japan—instantly recognized by its velvety 2 mm glossy coat, square outline, tricolour head over a white spotted body, and devoted, vigilant one-person loyalty.",
+      "A rare, sleek, compact companion terrier—the only terrier native to Japan—instantly set apart by its velvety 2 mm glossy coat, square frame, tricolour head over a white marked body, and devoted household loyalty.",
 
     description:
-      "The Japanese Terrier (Nihon Teria) is a refined, compact, and lightly stepping small companion terrier whose sharply defined silhouette balances nimble athleticism with unmistakable lapdog elegance. Squarely built in a 1:1 height-to-length proportion with slender, straight bone, a deep narrow chest, and a well-tucked belly, it carries a flat, moderately narrow skull and an equal-length straight muzzle finished by a black nose, thin tight lips, lean cheeks, dark oval eyes, and small, thin V-shaped ears set high and dropping forward (or folded neatly outward from the skull). Its most remarkable hallmark is its ultra-short, dense, lustrous coat—measuring roughly 2 mm across the body—wearing a rich black, tan, and white tricolour head above a predominantly white body dotted with black or tan spots and markings. Unlike harsh, rough-and-tumble earthworking terriers, the Japanese Terrier was cherished primarily as an urban ladies' lapdog and keen household sentinel: bright, swift, cheerful, and deeply affectionate toward its chosen owner, while staying alert, curious, and politely reserved around unfamiliar strangers.",
+      "The Japanese Terrier (Nihon Teria) is a smart, crisp-outlined small companion terrier that blends nimble lightness with unmistakable lapdog polish. Built on an exact 1:1 square frame with slender straight legs, a deep narrow chest, and a clean tuck-up, it has a flat, moderately narrow skull matched in length by a straight muzzle, black nose, lean cheeks, tight thin lips, dark oval eyes, and small, thin V-shaped ears set high to drop forward or fold outward from the sides of the head. Its defining feature is an extraordinarily short, dense, shiny coat—roughly 2 mm long across the body—displaying a black, tan, and white tricolour head above a mostly white body accented with black spots or black or tan markings. Unlike rugged earth-going hunting terriers, the Japanese Terrier was prized mainly as an indoor city lapdog and keen household watchdog: lively, cheerful, bright, and deeply devoted to its chosen owner, yet politely cautious around strangers.",
 
     history:
-      "The only terrier breed developed in Japan, the Japanese Terrier traces its origins to the seventeenth-century Edo period, when Dutch merchant ships brought early Smooth Fox Terriers into the port of Nagasaki. Crossed with small-sized pointers or small native Japanese dogs to fill urban households' demand for a compact companion—at a time when most native Japanese breeds were medium or large—these nimble little dogs flourished in cosmopolitan port cities such as Kobe and Yokohama, earning affectionate regional nicknames including 'Kobe Terrier,' 'Oyuki Terrier,' and 'Mikado Terrier.' Around 1916 in the Nada district of Hyogo, a notable foundation dog named Kuro-Go bred with local Kobe Terriers helped refine the modern short-coated type; planned close breeding followed primarily around Osaka from about 1920, fixing the breed's distinct character and appearance by 1930. World War II and a post-war surge in fashionable imported Western toy breeds pushed the Japanese Terrier dangerously close to extinction twice—first during the 1940s and again by the 1980s. Definitive international recognition arrived in April 1964, followed by US development-registry admission in October 2020. Today, the Japanese Terrier remains exceedingly rare worldwide, with only several dozen puppies typically born and registered in Japan each year.",
+      "The only terrier breed originating in Japan, the Japanese Terrier grew out of seventeenth-century Edo-period trade, when Dutch vessels brought Smooth Fox Terriers to the port of Nagasaki. Crossed with small pointers or compact local Japanese dogs at a time when most native breeds were medium or large, these nimble little dogs became popular city lapdogs in cosmopolitan ports such as Kobe and Yokohama, picking up local nicknames like 'Kobe Terrier,' 'Oyuki Terrier,' and 'Mikado Terrier.' Around 1916 in the Nada area of Hyogo, a foundation dog named Kuro-Go was bred with Kobe Terriers to shape the sleek modern look; deliberate breeding centred around Osaka from roughly 1920 fixed the breed's type by 1930. World War II and a later wave of popular Western toy breeds brought the Japanese Terrier dangerously close to disappearing twice—in the 1940s and again by the 1980s. International recognition arrived in April 1964, with further overseas recognition following in 2008 and 2020. It remains very rare worldwide, with only several dozen puppies typically born and recorded in Japan each year.",
 
     originalPurpose:
-      "Serving primarily as an affectionate urban lapdog and vigilant small household watchdog in Japanese port cities, with modest historical vermin-catching duties.",
+      "Prized primarily as an affectionate city lapdog and alert small household watchdog in Japanese port towns, alongside occasional light vermin control.",
 
     currentRoles: [
-      "Devoted, affectionate indoor companion and lapdog",
-      "Keen, sensitive household watchdog",
-      "Rare heritage companion and occasional agility or rally partner"
+      "Affectionate, devoted indoor companion and lapdog",
+      "Alert, sharp-eared household watchdog",
+      "Rare heritage companion and occasional rally or small-dog agility partner"
     ]
   },
 
@@ -117,44 +117,44 @@ export const japanese_terrier: Breed = {
     },
 
     coatType:
-      "Extremely short, smooth, dense, glossy single-style coat measuring approximately 2 mm in length across the body, offering minimal cold-weather insulation. Long hair is strictly disqualified.",
+      "Ultra-short, smooth, dense, glossy coat measuring about 2 mm across the body, giving very little natural insulation against cold weather. Long hair is disqualified.",
 
     coatLength: "Short",
 
     coatColors: [
-      "Tricolour head (black, tan, and white) paired with a predominantly white body carrying black spots, black markings, or tan markings",
-      "Solid-body or bicolour patterns without the defining tricolour head are faulted"
+      "Tricolour head (black, tan, and white) paired with a mostly white body showing black spots, black markings, or tan markings",
+      "Solid or bicolour patterns lacking the signature tricolour head are faulted"
     ],
 
     sheddingLevel:
-      "Moderate; the ultra-short 2 mm smooth coat sheds fine short hairs steadily throughout the year",
+      "Moderate; the ultra-short 2 mm smooth coat drops fine short hairs steadily through the year.",
 
     droolingLevel:
-      "Low; thin, tight lips on lean cheeks and a clean dewlap-free neck keep drooling minimal",
+      "Low; tight thin lips, lean cheeks, and a clean neck without dewlap keep drooling minimal.",
 
     distinctiveFeatures: [
-      "Small, smart, compact square terrier with an exact 1:1 height-to-body-length ratio and light, agile, lively movement",
-      "Height at the withers of approximately 30 to 33 cm for both males and females",
-      "Adult weight typically ranging from 10 to 12 pounds",
-      "Ultra-short, dense, glossy coat measuring approximately 2 mm across the body",
-      "Distinctive tricolour head (black, tan, and white) contrasted with a white body accented by black spots or black or tan markings",
-      "Equal 1:1 skull-to-nasal-bridge length with a flat moderately narrow skull, subtle stop, straight nasal bridge, black nose, lean cheeks, thin tight lips, and strong white teeth in a scissor bite",
-      "Moderately sized, dark, oval eyes projecting a keen, lively expression",
-      "High-set, moderately small, thin V-shaped ears dropping forward—or folded and carried standing outward from the sides of the skull",
-      "Strong, moderate-length dewlap-free neck widening gradually into lightly sloping shoulders, high withers, short firm back, slightly arched loin, deep narrow chest, and well-tucked belly",
-      "Moderately thin tail carried moderately high in motion—traditionally docked in Japan, or left natural with a slight curve tapering to the tip where docking is restricted",
-      "Straight fine-boned forelegs, long thighs, moderately angulated hind legs, and tightly closed feet with elastic pads and hard preferably dark nails"
+      "Small, tidy square terrier with a 1:1 height-to-body-length proportion and light, lively movement",
+      "Height at the withers of roughly 30 to 33 cm for both males and females",
+      "Adult weight typically 10 to 12 lb",
+      "Ultra-short, dense, glossy coat measuring about 2 mm across the body",
+      "Signature tricolour head (black, tan, and white) above a white body marked with black spots or black or tan patches",
+      "Equal 1:1 skull-to-muzzle length with a flat moderately narrow skull, slight stop, straight nasal bridge, black nose, lean cheeks, thin tight lips, and strong white teeth closing in a scissor bite",
+      "Medium-sized, dark oval eyes with a bright, attentive expression",
+      "High-set, moderately small, thin V-shaped ears dropping forward—or folded and standing outward from the skull",
+      "Strong, medium-length dewlap-free neck flowing into slightly sloping shoulders, clear withers, short firm back, gently arched loin, deep narrow chest, and well-tucked underline",
+      "Moderately thin tail carried moderately high in motion—traditionally docked in its homeland, or left natural with a slight curve tapering to the tip where docking is restricted",
+      "Straight fine-boned front legs, long thighs, moderately angled hind legs, and tight feet with elastic pads and hard, preferably dark nails"
     ]
   },
 
   temperament: {
     traits: [
-      "Swift, lively, cheerful, bright, and intensely alert indoors and outdoors",
-      "Deeply devoted, affectionate, and often strongly bonded as a 'one-person' or close-family lapdog",
-      "Naturally reserved, discerning, or cautious around unfamiliar strangers without nervous shyness",
-      "Exceptionally keen hearing that promptly announces approaching visitors or unusual noises, barking primarily to alert",
-      "Independent, curious, and slightly self-willed in classic terrier fashion while remaining sensitive to its owner's mood",
-      "Typically gets along well with respectful children and other dogs under supervision, though small-prey chasing instincts remain present"
+      "Quick, cheerful, lively, bright, and keenly attentive indoors and out",
+      "Deeply loving and loyal, often forming an especially close 'one-person' or tight family bond",
+      "Naturally selective and mildly reserved with unfamiliar people without fearful shyness",
+      "Sharp-eared household sentinel that quickly announces visitors or strange sounds, barking mainly to alert",
+      "Independent, inquisitive, and a little self-willed in classic terrier style while staying tuned to its owner's mood",
+      "Usually gets along well with respectful children and other dogs under supervision, though small-prey chasing instincts can surface"
     ],
 
     scores: {
@@ -173,7 +173,7 @@ export const japanese_terrier: Breed = {
   care: {
     exercise: {
       level:
-        "Moderate; a lively, agile small terrier that stays fit and happy with a couple of brisk daily walks or fenced yard play sessions before curling up contentedly beside its owner",
+        "Moderate; an agile, cheerful little terrier that stays happy and fit with two brisk daily walks or fenced-yard play sessions before curling up next to its owner.",
 
       minutesPerDay: {
         min: 30,
@@ -181,10 +181,10 @@ export const japanese_terrier: Breed = {
       },
 
       activities: [
-        "Two brisk daily neighbourhood walks on a secure leash (wearing a warm sweater in chilly weather)",
-        "Supervised play and zoomies inside a securely fenced yard",
-        "Interactive indoor fetch, trick training, and mental enrichment puzzles",
-        "Light canine sports such as rally, obedience, or small-dog agility"
+        "Two brisk daily leashed walks (with a warm sweater in chilly weather)",
+        "Supervised play and short sprints inside a securely fenced yard",
+        "Indoor fetch, trick training, and simple puzzle enrichment",
+        "Light dog sports such as rally, obedience, or small-dog agility"
       ]
     },
 
@@ -192,32 +192,32 @@ export const japanese_terrier: Breed = {
       level: "Low",
 
       brushing:
-        "Virtually fuss-free 2 mm glossy coat—wipe down or brush once a week with a soft bristle brush, hound glove, or damp chamois cloth to lift loose short hairs and keep the coat gleaming.",
+        "Very easy-care 2 mm glossy coat; wipe or brush weekly with a soft bristle brush, hound glove, or damp cloth to remove loose short hairs and keep the coat shining.",
 
       bathing:
-        "Bathe only occasionally when visibly soiled using a gentle canine shampoo, drying promptly afterward so this ultra-short-coated terrier does not chill.",
+        "Bathe only occasionally when visibly dirty using mild dog shampoo, drying thoroughly right away so this ultra-short-coated dog does not get chilled.",
 
       notes: [
-        "Trim hard dark nails frequently to keep them short and neat, as overly long nails quickly cause discomfort on small tight feet.",
-        "Brush teeth daily—or several times weekly at minimum—using canine enzymatic toothpaste, as small breeds accumulate dental tartar rapidly.",
-        "Inspect the high-set thin V-shaped ears weekly for wax buildup, dirt, or allergy-related redness.",
-        "Protect the thin 2 mm coat in winter with a well-fitted dog sweater or jacket, and guard pale white skin areas against strong midday sunburn."
+        "Clip the hard dark nails often to keep them short, as long nails quickly cause soreness on small tight feet.",
+        "Brush teeth daily—or at least several times a week—with canine enzymatic toothpaste to stay ahead of small-breed tartar.",
+        "Check the high-set thin V-shaped ears weekly for wax, dirt, or allergy-related redness.",
+        "Dress the dog in a fitted sweater or jacket during cold weather, and protect pale white skin areas from harsh midday sun."
       ]
     },
 
     training: {
       difficulty:
-        "Moderate; bright, keen, and quick to learn, yet independent and self-willed enough to require upbeat, patient consistency rather than rigid drills",
+        "Moderate; sharp, alert, and quick to pick up cues, yet independent enough to need upbeat, patient consistency rather than stiff repetition.",
 
       tips: [
-        "Use short, joyful, reward-based sessions with small soft treats and warm praise; harsh corrections can trigger wariness or stubbornness in this sensitive companion.",
-        "Begin polite visitor greetings and a calm 'quiet' cue early in puppyhood to balance its alert watchdog instinct.",
-        "Keep the dog leashed in unfenced areas or provide a secure fence, as terrier curiosity and agility can quickly lure it after passing scents or small animals.",
-        "Acclimate puppies gently to nail trims, toothbrushing, and wearing cosy winter sweaters."
+        "Keep sessions short, lively, and reward-based with tiny soft treats and warm praise; harsh corrections can trigger wariness or stubbornness.",
+        "Teach polite guest greetings and a calm 'quiet' cue early to balance its keen watchdog alertness.",
+        "Use a secure leash in unfenced spaces, since terrier curiosity and agility can draw it quickly toward scents or small animals.",
+        "Introduce puppies gently to nail clipping, toothbrushing, and wearing cosy winter sweaters."
       ],
 
       socialization:
-        "Early, calm, positive exposure to varied visitors, respectful children, friendly dogs, and everyday urban sounds ensures its natural stranger reserve stays poised and confident rather than timid."
+        "Early, unhurried, positive exposure to visitors, gentle children, friendly dogs, and everyday city noises keeps its natural stranger reserve poised and confident rather than nervous."
     },
 
     livingEnvironment: {
@@ -225,77 +225,77 @@ export const japanese_terrier: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Mild, temperate, and warm indoor-oriented climates—well suited to urban apartments and homes",
-        "Warm sunny climates require shade and careful sun protection over white-coated areas with minimal 2 mm hair cover",
-        "Cold and winter climates require a warming dog sweater or insulated coat outdoors, as the ultra-short 2 mm coat offers almost no natural cold insulation"
+        "Mild, temperate, and warm indoor-focused climates—well suited to city apartments and houses",
+        "Bright, hot climates call for shade and sun protection over white skin areas under the thin 2 mm coat",
+        "Cold winter climates require a warm dog sweater or coat outdoors, since the 2 mm coat provides almost no natural cold insulation"
       ],
 
       aloneTimeTolerance:
-        "Low to moderate; deeply bonded to its family and cherished historically as a close lapdog, a Japanese Terrier prefers being near its household members and can grow anxious or vocal if isolated for long workdays."
+        "Low to moderate; bred for close indoor companionship, this dog prefers staying near its family and can become anxious or vocal if left alone for long workdays."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced small-breed dog food formulated for active small companions.",
+      "Complete, balanced small-breed dog food suited to active small companions.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured small meals daily until roughly six months of age to maintain steady blood sugar and balanced growth.",
+        "Three to four measured small meals daily until roughly six months of age to keep blood sugar steady and support healthy growth.",
       adult:
-        "Two measured meals daily on a consistent schedule to sustain lively energy without weight gain.",
+        "Two measured meals daily on a steady schedule to fuel lively energy without weight gain.",
       senior:
-        "Two portion-controlled meals daily tailored for slower metabolism, dental comfort, and joint wellness."
+        "Two portion-controlled meals daily adjusted for slower metabolism, dental comfort, and joint health."
     },
 
     guidelines:
-      "Measure every meal accurately with a kitchen scale or measuring cup—on a slender 10- to 12-pound frame, even a single extra pound places noticeable stress on the kneecaps and heart. Count all training treats inside the daily caloric budget, avoid fatty human table scraps, and provide clean fresh drinking water continuously.",
+      "Measure every portion carefully with a scale or measuring cup—on a slender 10 to 12 lb frame, even one extra pound adds noticeable strain to the kneecaps and heart. Count training treats within the daily calorie allowance, skip fatty table scraps, and keep fresh water available at all times.",
 
     considerations: [
-      "Choose small-breed kibble appropriately sized for narrow terrier jaws.",
-      "Watch for skin itchiness or digestive sensitivity, as minor-to-moderate food allergies are occasionally reported by owners; consult a veterinarian if an elimination diet is needed.",
-      "Transition gradually between diet formulas over five to seven days to prevent stomach upset."
+      "Pick small-breed kibble sized comfortably for narrow terrier jaws.",
+      "Watch for itchy skin or digestive sensitivity, as mild-to-moderate food allergies are occasionally reported by owners; work with a veterinarian if a diet trial is needed.",
+      "Switch foods gradually over five to seven days to prevent stomach upset."
     ],
 
     note:
-      "Caloric needs vary with age, metabolism, and daily activity. Consult a veterinarian to establish exact daily portions."
+      "Daily calorie needs depend on age, metabolism, and activity level. Ask a veterinarian to set exact portions."
   },
 
   health: {
     overview:
-      "Because the Japanese Terrier is an exceedingly rare breed worldwide—with only several dozen puppies registered each year in Japan and tiny populations across Europe and North America—no large-scale peer-reviewed epidemiological surveys or breed-specific genetic mutations have been established to date, and national registries note insufficient population size for broad statistical assessment. Owner reports and small-breed veterinary oversight indicate a generally hardy, long-lived companion (13 to 15 years) with occasional observations of minor-to-moderate food or environmental allergies, umbilical hernias, cataracts, and small-breed patellar luxation, alongside heightened dental-care needs and cold sensitivity from its 2 mm coat.",
+      "Because the Japanese Terrier is extremely rare worldwide—with only several dozen puppies recorded each year in Japan and very small numbers in Europe and North America—no large-scale peer-reviewed epidemiological studies or breed-specific genetic mutations have been published to date, and national breed records note that populations are too small for broad statistical health assessment. Owner reports and small-breed veterinary care point to a generally hardy, long-lived companion (13 to 15 years), with occasional reports of mild-to-moderate food or environmental allergies, umbilical hernias, cataracts, and small-breed patellar luxation, alongside dental tartar risk and winter cold sensitivity from its 2 mm coat.",
 
     commonConditions: [
-      "Food and environmental allergies — minor-to-moderate allergic sensitivities reported by owners, managed through veterinary diet trials and skin care",
-      "Patellar luxation — intermittent slipping of the kneecap out of the femoral groove, a classic small-breed orthopaedic concern actively recommended for pre-breeding clinical screening",
-      "Hereditary eye disorders (including cataracts and Progressive Retinal Atrophy / PRA) — cataracts appear in owner health reports, and periodic specialist ophthalmologist exams plus PRA screening are advised for breeding stock",
-      "Umbilical hernia — small congenital abdominal-wall openings noted in owner reports, evaluated by veterinarians during puppy check-ups",
-      "Small-breed periodontal disease and cold sensitivity — rapid tartar accumulation on compact jaws and rapid chilling in winter weather due to the 2 mm coat",
-      "Small-population genetic-diversity vulnerability — with historically tiny global numbers and multiple twentieth-century bottlenecks, careful multi-generation pedigree planning is vital to preserve breed vitality"
+      "Food and environmental allergies — mild-to-moderate allergic sensitivities noted in owner reports, managed with veterinary diet trials and skin care",
+      "Patellar luxation — occasional slipping of the kneecap out of its groove, a common small-breed joint concern recommended for pre-breeding clinical screening",
+      "Hereditary eye concerns (cataracts and progressive retinal atrophy / PRA) — cataracts appear in owner reports, and periodic specialist eye exams plus PRA screening are advised for breeding dogs",
+      "Umbilical hernia — small congenital abdominal-wall openings noted in owner reports and checked by veterinarians during puppy exams",
+      "Small-breed periodontal disease and cold sensitivity — quick tartar buildup on compact jaws and rapid chilling in winter weather due to the 2 mm coat",
+      "Small-population genetic-diversity risk — after multiple twentieth-century bottlenecks and tiny global numbers, thoughtful multi-generation pedigree planning is essential to maintain breed vitality"
     ],
 
     preventiveCare: [
-      "Ask breeders for documented parental health evaluations—specifically specialist veterinary ophthalmologist eye exams, clinical patellar luxation evaluations, PRA screening, and multi-generation pedigree diversity details.",
-      "Brush teeth daily (or several times weekly) with canine enzymatic toothpaste and schedule regular veterinary dental cleanings.",
-      "Keep the dog lean to minimise stress on small kneecaps and joints.",
-      "Dress the dog in a warm sweater during cold walks and schedule annual veterinary wellness check-ups with consistent vaccinations and parasite prevention."
+      "Request documented parental health checks from breeders, including specialist veterinary ophthalmologist eye exams, clinical patellar luxation evaluations, PRA screening, and multi-generation pedigree diversity information.",
+      "Brush teeth daily (or several times a week) with canine enzymatic toothpaste and schedule regular veterinary dental cleanings.",
+      "Keep the dog trim to protect small kneecaps and joints.",
+      "Use a warm sweater on chilly walks and maintain annual veterinary wellness visits, vaccinations, and parasite prevention."
     ],
 
     recommendedScreenings: [
-      "Clinical patellar luxation orthopedic evaluation prior to breeding",
-      "Ophthalmic examination by a board-certified veterinary ophthalmologist",
-      "Progressive Retinal Atrophy (PRA) screening for breeding stock",
-      "Elective baseline radiographic hip and elbow evaluations and careful multi-generation pedigree review to protect genetic diversity"
+      "Clinical patellar luxation evaluation before breeding",
+      "Eye examination by a board-certified veterinary ophthalmologist",
+      "Progressive retinal atrophy (PRA) screening for breeding stock",
+      "Optional baseline hip and elbow radiographs plus careful multi-generation pedigree review to protect genetic diversity"
     ],
 
     dentalCare:
-      "Brush teeth daily if possible (or several times weekly) using canine enzymatic toothpaste and schedule routine veterinary dental exams to keep the strong white scissor bite and gums healthy.",
+      "Brush teeth daily if possible (or several times weekly) with canine enzymatic toothpaste and book regular veterinary dental checks to keep the strong white scissor bite and gums healthy.",
 
     earCare:
-      "Inspect the high-set, thin V-shaped ears weekly for wax buildup, dirt, or allergy-related redness, cleaning gently with a veterinarian-approved solution when needed.",
+      "Inspect the high-set, thin V-shaped ears every week for wax, dust, or allergy-related redness, cleaning gently with a vet-approved solution when needed.",
 
     skinCare:
-      "Check the thin skin beneath the 2 mm coat regularly for allergic redness, dry flakes, minor scratches, cold chapping, or sunburn on exposed white areas."
+      "Check the thin skin under the 2 mm coat regularly for allergic redness, dry flakes, tiny scratches, winter chapping, or sunburn on exposed white areas."
   },
 
   suitability: {
@@ -306,68 +306,68 @@ export const japanese_terrier: Breed = {
     apartmentLiving: true,
 
     idealFor: [
-      "Apartment or house dwellers seeking a rare, ultra-clean, compact lapdog with moderate exercise needs and virtually fuss-free coat care",
-      "Singles, couples, active seniors, and calm families with respectful children wanting an affectionate, loyal 'one-person' companion and alert watchdog",
-      "Committed first-time owners willing to provide gentle, consistent training, winter sweaters, and regular dental care",
-      "Heritage-breed enthusiasts interested in helping safeguard one of Japan's rarest native dogs"
+      "Apartment or house dwellers looking for a rare, tidy, compact lapdog with moderate exercise needs and effortless coat care",
+      "Singles, couples, active seniors, and calm families with respectful children who want an affectionate, loyal 'one-person' companion and alert watchdog",
+      "Dedicated first-time owners ready for gentle consistent training, winter sweaters, and regular dental care",
+      "Heritage-breed fans interested in supporting one of Japan's rarest native dogs"
     ],
 
     notIdealFor: [
-      "Outdoor-only or cold-kennel lifestyles—this 2 mm-coated lapdog must live indoors and needs warm clothing in cold weather",
-      "Boisterous households with unsupervised roughhousing toddlers or free-roaming pet rodents",
-      "Owners who leave a deeply bonded companion isolated alone all day",
-      "People expecting an indiscriminately outgoing dog that immediately jumps into every stranger's arms"
+      "Outdoor-only or cold-kennel living—this 2 mm-coated lapdog belongs indoors and needs warm clothing in cold weather",
+      "Noisy homes with unsupervised roughhousing toddlers or loose pet rodents",
+      "Households that leave a closely bonded companion alone all day",
+      "People expecting an indiscriminately outgoing dog that leaps into every stranger's lap right away"
     ]
   },
 
   funFacts: [
-    "The Japanese Terrier is the only terrier breed ever developed in Japan, descending from seventeenth-century Smooth Fox Terriers brought by Dutch ships to Nagasaki and blended with small local dogs.",
-    "Its extraordinarily short, velvety, glossy coat measures only about 2 mm across the body—making it one of the shortest-coated dog breeds in the world and meaning it often needs a cosy sweater on cold winter walks.",
-    "Before the name 'Japanese Terrier' became standard around 1930, port-city residents in Kobe and Yokohama fondly called these cherished lapdogs 'Oyuki Terriers,' 'Mikado Terriers,' and 'Kobe Terriers.'",
-    "World War II and a subsequent boom in Western toy breeds pushed the Japanese Terrier to the brink of extinction twice—and it remains so rare today that typically only around 50 to 80 puppies are registered in Japan each year.",
-    "Unlike rugged earthworking terriers bred to dive underground after foxes and badgers, the Japanese Terrier is classified officially as a companion dog, prized for centuries as a devoted indoor lapdog and keen household sentinel."
+    "The Japanese Terrier is the only terrier breed developed in Japan, tracing back to seventeenth-century Smooth Fox Terriers brought by Dutch ships to Nagasaki and blended with small local dogs.",
+    "Its sleek, velvety coat measures only about 2 mm across the body—one of the shortest coats of any dog breed—so it often wears a cosy sweater on cold walks.",
+    "Before the name 'Japanese Terrier' became established around 1930, port-city residents in Kobe and Yokohama fondly called these little lapdogs 'Oyuki Terriers,' 'Mikado Terriers,' and 'Kobe Terriers.'",
+    "World War II and a later boom in Western toy breeds pushed the Japanese Terrier close to extinction twice, and it remains so rare today that only about 50 to 80 puppies are typically registered in Japan each year.",
+    "Unlike rugged earthworking terriers bred to chase foxes and badgers underground, the Japanese Terrier is classified as a toy/companion dog, cherished for centuries as an indoor lapdog and keen household sentinel."
   ],
 
   faq: [
     {
       question: "What is a Japanese Terrier?",
       answer:
-        "The Japanese Terrier (Nihon Teria) is a rare, sleek, compact small companion terrier—the only terrier breed native to Japan—famous for its velvety 2 mm glossy coat, tricolour head, white spotted body, and devoted lapdog personality."
+        "The Japanese Terrier (Nihon Teria) is a rare, sleek, compact companion terrier—the only terrier breed native to Japan—known for its velvety 2 mm glossy coat, tricolour head, white marked body, and devoted lapdog character."
     },
     {
       question: "How tall and heavy is a Japanese Terrier?",
       answer:
-        "Both adult males and females stand approximately 30 to 33 cm at the withers and typically weigh 10 to 12 pounds."
+        "Both adult males and females stand about 30 to 33 cm at the withers and typically weigh 10 to 12 lb."
     },
     {
       question: "How long does a Japanese Terrier live?",
       answer:
-        "With balanced nutrition, diligent dental care, and routine veterinary check-ups, the Japanese Terrier typically lives 13 to 15 years."
+        "With balanced nutrition, steady dental care, and regular veterinary check-ups, the Japanese Terrier typically lives 13 to 15 years."
     },
     {
       question: "Can a Japanese Terrier live in an apartment?",
       answer:
-        "Yes. Its compact 30 to 33 cm square frame, moderate daily exercise needs (30 to 45 minutes), and quiet indoor lapdog nature make it very adaptable to apartment living—provided it gets daily walks and gentle training to manage alert watchdog barking."
+        "Yes. Its compact 30 to 33 cm square size, moderate daily exercise needs (30 to 45 minutes), and indoor lapdog temperament suit apartment life well, as long as it gets daily walks and gentle training to manage alert barking."
     },
     {
       question: "How much grooming does a Japanese Terrier need, and does it get cold easily?",
       answer:
-        "Grooming is minimal—weekly wiping or soft brushing keeps its ultra-short 2 mm coat gleaming, paired with frequent nail trims and daily toothbrushing. Because its coat is so short and sleek, it chills quickly in cold weather and benefits from a warm sweater or jacket outdoors."
+        "Coat care is minimal—weekly wiping or soft brushing keeps the 2 mm coat gleaming, alongside regular nail trims and daily toothbrushing. Because its hair is so short, it chills quickly in winter and benefits from a warm sweater or jacket outdoors."
     },
     {
       question: "Are Japanese Terriers good with children and other pets?",
       answer:
-        "They generally get along well with respectful children and other dogs under supervision, though rough handling does not suit their slender 10- to 12-pound frame and early socialization helps temper their natural reserve around strangers."
+        "They usually get along well with respectful children and other dogs under supervision, though rough play does not suit their slender 10 to 12 lb frame and early socialization helps keep their natural stranger reserve relaxed."
     },
     {
       question: "Are Japanese Terriers easy to train?",
       answer:
-        "They are bright, observant, and quick learners in short, positive, reward-based sessions, though they carry a classic independent terrier streak and can become wary under harsh corrections."
+        "They are smart, alert, and quick learners in short, upbeat, reward-based sessions, though they have an independent terrier streak and can grow wary under harsh corrections."
     },
     {
-      question: "What are the main health concerns for a Japanese Terrier?",
+      question: "What are the main health concerns in Japanese Terriers?",
       answer:
-        "Tiny global numbers prevent large epidemiological studies, though the breed is generally considered hardy. Owner reports and small-breed care highlight minor-to-moderate allergies, cataracts, umbilical hernias, patellar luxation, PRA screening, dental tartar, and winter cold sensitivity."
+        "Very small global numbers prevent large epidemiological studies, though the breed is generally considered hardy. Owner reports and small-breed care highlight mild-to-moderate allergies, cataracts, umbilical hernias, patellar luxation, PRA screening, dental tartar, and winter cold sensitivity."
     }
   ],
 
@@ -380,17 +380,25 @@ export const japanese_terrier: Breed = {
     "jtca-japanese-terrier-history",
     "skk-nihon-teria-profile",
     "scc-terrier-japonais-profile",
+    "natureserve-canis-lupus-familiaris",
+    "the-dog-api",
     "wikimedia-japanese-terrier-22-04-2012-2pl-pleple2000",
     "wikimedia-nihon-teria-canarian"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Taxon record: Canis lupus familiaris Linnaeus, 1758 (ITIS TSN 726821)"
+        }
+      ],
+      verifiedOn: "2026-12-11",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Standard domestic dog taxonomic classification verified via NatureServe Explorer (ITIS TSN 726821)."
     },
 
     alternateNames: {
@@ -410,10 +418,15 @@ export const japanese_terrier: Breed = {
           id: "jtca-japanese-terrier-history",
           role: "verified",
           locator: "Documents historic regional name 'Kobe Terrier'"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names: Nippon Terrier"
         }
       ],
-      verifiedOn: "2026-11-26",
-      note: "Verified across FCI Nomenclature No. 259, JKC, and JTCA."
+      verifiedOn: "2026-12-11",
+      note: "Verified across FCI Nomenclature No. 259, JKC, JTCA, and The Dog API."
     },
 
     group: {
@@ -422,17 +435,22 @@ export const japanese_terrier: Breed = {
         {
           id: "fci-japanese-terrier-official-standard",
           role: "verified",
-          locator: "FCI-CLASSIFICATION: Group 3 Terriers. Section 2 Small-sized Terriers. Without working trial."
+          locator: "FCI-CLASSIFICATION: Group 3 Terriers. Section 2 Small sized Terriers. Without working trial."
         },
         {
           id: "fci-japanese-terrier-nomenclature",
           role: "verified",
           locator: "Group 3 - Terriers; Section: Small sized Terriers"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.breed_group: Terrier"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group label omits registry names, section numbers, and working-trial phrasing per Rule 5."
     },
 
     origin: {
@@ -447,9 +465,14 @@ export const japanese_terrier: Breed = {
           id: "jkc-japanese-terrier-breed-standard",
           role: "verified",
           locator: "Origin: Japan; Nagasaki, Kobe, and Yokohama port-city heritage"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.origin: Japan"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note: "Country (Japan) and historic port cities (Nagasaki, Kobe, and Yokohama) verified directly from FCI Standard No. 259 and JKC."
     },
 
@@ -459,7 +482,7 @@ export const japanese_terrier: Breed = {
         {
           id: "fci-japanese-terrier-official-standard",
           role: "verified",
-          locator: "UTILIZATION (Companion dog), BRIEF HISTORICAL SUMMARY (17th-century Dutch Smooth Fox Terrier imports to Nagasaki crossed with small pointers/native dogs, Kobe & Yokohama lapdogs, ~1920 planned breeding, ~1930 type established), GENERAL APPEARANCE (approx. 2 mm coat)"
+          locator: "UTILIZATION (Toy Dog / Chien de compagnie), BRIEF HISTORICAL SUMMARY (17th-century Dutch Smooth Fox Terrier imports to Nagasaki crossed with small pointers/native dogs, Kobe & Yokohama lapdogs, ~1920 planned breeding, ~1930 type fixed), GENERAL APPEARANCE (approx. 2 mm coat)"
         },
         {
           id: "fci-japanese-terrier-nomenclature",
@@ -479,12 +502,17 @@ export const japanese_terrier: Breed = {
         {
           id: "jtca-japanese-terrier-history",
           role: "verified",
-          locator: "1916 Nada/Hyogo foundation dog Kuro-Go, Osaka close breeding, 1980s near-extinction, ~50-80 annual registrations in Japan"
+          locator: "1916 Nada/Hyogo foundation dog Kuro-Go, Osaka close breeding, 1980s near-extinction, UKC (2008), ~50-80 annual registrations in Japan"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description and breed.history"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note:
-        "Synthesized in original prose from FCI Standard No. 259, FCI Nomenclature No. 259, JKC, AKC, and JTCA."
+        "Synthesized in original prose from FCI Standard No. 259, FCI Nomenclature No. 259, JKC, AKC, JTCA, and The Dog API."
     },
 
     physical: {
@@ -501,9 +529,9 @@ export const japanese_terrier: Breed = {
           locator: "Confirms ~2 mm coat length, tricolour head, white body with markings, and 30–33 cm height"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note:
-        "All proportions, ~2 mm glossy coat, tricolour-head colour pattern, ear carriage options, and disqualifications follow FCI Standard No. 259 (2016) and JKC."
+        "Proportions, ~2 mm glossy coat, tricolour-head colour pattern, ear carriage options, and disqualifications follow FCI Standard No. 259 (2016) and JKC. The Dog API's generic 17-colour species list is excluded."
     },
 
     "physical.height": {
@@ -518,11 +546,16 @@ export const japanese_terrier: Breed = {
           id: "jkc-japanese-terrier-breed-standard",
           role: "verified",
           locator: "体高 牡牝とも約30～33cm (both males and females approx. 30 to 33 cm)."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.height.metric: 30-33 cm"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note:
-        "Preserved verbatim in published unit of centimetres (30 to 33 cm for both males and females) from country-of-origin JKC and FCI Standard No. 259. (AKC separately publishes 10 to 13 inches)."
+        "Kept verbatim in published centimetres (30–33 cm for both sexes) from country-of-origin JKC, FCI Standard No. 259, and The Dog API. (AKC separately publishes 10–13 inches)."
     },
 
     "physical.weight": {
@@ -537,11 +570,16 @@ export const japanese_terrier: Breed = {
           id: "scc-terrier-japonais-profile",
           role: "cited",
           locator: "SCC lists weight as unspecified (NP), mirroring FCI Standard No. 259."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.weight.metric: 2.5-4 kg"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note:
-        "FCI Standard No. 259, JKC, and SCC omit weight; stored verbatim in published unit of pounds (10 to 12 lb) from AKC."
+        "FCI Standard No. 259, JKC, and SCC omit weight; stored verbatim in published pounds (10–12 lb) from AKC. The Dog API separately lists a lighter metric range of 2.5–4 kg."
     },
 
     "physical.lifespanYears": {
@@ -551,10 +589,15 @@ export const japanese_terrier: Breed = {
           id: "akc-japanese-terrier-breed-profile",
           role: "verified",
           locator: "AKC breed record: Life Expectancy 13-15 years."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.life_span: 12-15 years"
         }
       ],
-      verifiedOn: "2026-11-26",
-      note: "Verified from AKC breed record; FCI Standard No. 259 and JKC omit lifespan."
+      verifiedOn: "2026-12-11",
+      note: "Kept verbatim from AKC (13–15 years); The Dog API lists 12–15 years. FCI Standard No. 259 and JKC omit lifespan."
     },
 
     "physical.sheddingLevel": {
@@ -571,7 +614,7 @@ export const japanese_terrier: Breed = {
           locator: "COAT: Very short (~2 mm), smooth, dense, and glossy."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note: null
     },
 
@@ -584,7 +627,7 @@ export const japanese_terrier: Breed = {
           locator: "Lips: Thin and tight; Cheeks: Lean, not full; NECK: Without dewlap."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note: "Thin tight lips, lean cheeks, and a dewlap-free neck keep drooling low."
     },
 
@@ -610,9 +653,14 @@ export const japanese_terrier: Breed = {
           id: "scc-terrier-japonais-profile",
           role: "verified",
           locator: "Lively, vigilant, joyful, and very affectionate pleasant companion."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.temperament: Lively, alert, intelligent, playful, affectionate"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note: null
     },
 
@@ -658,7 +706,7 @@ export const japanese_terrier: Breed = {
           locator: "Exercise: Moderate exercise needs—a couple of good walks or daily fenced-yard sessions while happily curling up on the couch next to its owner."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note: null
     },
 
@@ -687,10 +735,10 @@ export const japanese_terrier: Breed = {
         {
           id: "fci-japanese-terrier-official-standard",
           role: "verified",
-          locator: "UTILIZATION: Companion dog; historically kept as urban lapdogs in Kobe and Yokohama."
+          locator: "UTILIZATION: Toy Dog / Companion dog; historically kept as urban lapdogs in Kobe and Yokohama."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note: null
     },
 
@@ -703,7 +751,7 @@ export const japanese_terrier: Breed = {
           locator: "Does very well with a securely fenced yard for daily play sessions."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note: null
     },
 
@@ -721,7 +769,7 @@ export const japanese_terrier: Breed = {
           locator: "Ultra-short ~2 mm single-style coat."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note: null
     },
 
@@ -756,7 +804,7 @@ export const japanese_terrier: Breed = {
       reliability: "general_guidance",
       sources: [],
       verifiedOn: null,
-      note: "Standard small-breed canine life-stage feeding schedule."
+      note: "General small-breed canine life-stage feeding schedule."
     },
 
     "health.overview": {
@@ -778,7 +826,7 @@ export const japanese_terrier: Breed = {
           locator: "Regular veterinary check-ups, dental brushing, parasite control, and no formal AKC CHIC panel yet established."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note:
         "Synthesizes parent-club owner reports, SKK rarity caveats, and AKC preventive guidance without overclaiming unverified disease prevalence or naming clubs/registries in user-facing text."
     },
@@ -797,9 +845,9 @@ export const japanese_terrier: Breed = {
           locator: "Cold sensitivity due to ultra-short coat and rarity limitation on population-wide health data"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note:
-        "Explicitly distinguishes owner-reported concerns and recommended screenings from general small-breed dental, cold-weather, and small-population genetic-diversity precautions."
+        "Distinguishes owner-reported concerns and recommended screenings from general small-breed dental, cold-weather, and small-population genetic-diversity precautions."
     },
 
     "health.preventiveCare": {
@@ -817,7 +865,7 @@ export const japanese_terrier: Breed = {
         }
       ],
       verifiedOn: null,
-      note: "General preventive veterinary care protocol tailored to Japanese Terriers."
+      note: "General preventive veterinary care tailored to Japanese Terriers."
     },
 
     "health.recommendedScreenings": {
@@ -829,7 +877,7 @@ export const japanese_terrier: Breed = {
           locator: "JTCA Recommended Testing: Progressive Retinal Atrophy (PRA), OFA CAER eye exam, and OFA Patellar Luxation; Additional Testings: OFA Elbows and OFA Hips."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note:
         "Summarizes Japanese Terrier Club of America recommended and elective screenings without naming registries or clubs in user-facing prose."
     },
@@ -849,7 +897,7 @@ export const japanese_terrier: Breed = {
         }
       ],
       verifiedOn: null,
-      note: "Standard small-breed home and veterinary dental hygiene guidelines."
+      note: "General small-breed home and veterinary dental hygiene guidelines."
     },
 
     "health.earCare": {
@@ -913,7 +961,7 @@ export const japanese_terrier: Breed = {
         {
           id: "fci-japanese-terrier-official-standard",
           role: "verified",
-          locator: "Approx. 2 mm ultra-short glossy coat; classified as companion dog; 17th-century Nagasaki Dutch Smooth Fox Terrier origins"
+          locator: "Approx. 2 mm ultra-short glossy coat; classified as toy/companion dog; 17th-century Nagasaki Dutch Smooth Fox Terrier origins"
         },
         {
           id: "jkc-japanese-terrier-breed-standard",
@@ -926,7 +974,7 @@ export const japanese_terrier: Breed = {
           locator: "Kobe Terrier name and ~50-80 annual registrations in Japan"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note: "Verified historical, anatomical, demographic, and cultural facts."
     },
 
@@ -954,11 +1002,11 @@ export const japanese_terrier: Breed = {
           locator: "Owner-reported allergies, cataracts, umbilical hernia, patellar luxation, and PRA screening"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-11",
       note:
         "FAQ answers synthesize FCI Standard No. 259, JKC, AKC, JTCA, and SKK records without naming clubs or registries in user-facing prose."
     }
   },
 
-  updatedOn: "2026-11-26"
+  updatedOn: "2026-12-11"
 };

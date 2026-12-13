@@ -1,22 +1,20 @@
 import type { Breed } from "../../schema/breed.types";
 
-export const japanese_terrier: Breed = {
-  slug: "japanese-terrier",
-  name: "Japanese Terrier",
+export const pudelpointer: Breed = {
+  slug: "pudelpointer",
+  name: "Pudelpointer",
   scientificName: null,
-  alternateNames: [
-    "Nippon Terrier",
-  ],
-  group: "Terrier",
+  alternateNames: [],
+  group: "Sporting",
   origin: {
-    country: "Japan",
+    country: "Germany",
     region: null,
   },
   images: [],
   overview: {
     summary: null,
-    description: "Small, compact terrier with distinctive short, smooth coat and lively, alert disposition. Characterized by its clean-cut, smart appearance and cheerful character, this breed combines typical terrier alertness with a friendly companion nature.",
-    history: "Descended from Smooth Fox Terriers brought to Japan by Dutch traders in the 17th century, crossed with native Japanese dogs. Refined as companions in port cities like Kobe and Yokohama with planned breeding beginning around 1920 and official recognition by Japan Kennel Club in 1930.",
+    description: "Medium to large versatile hunting dog combining Poodle intelligence with Pointer field abilities, featuring a distinctive dense wiry coat and keen, energetic temperament bred for exceptional performance in both field and water",
+    history: "Developed in Germany in the late 19th century by Baron von Zedlitz, who crossed German Poodles (Pudel) with English Pointers to create the ideal versatile gundog for field and water work",
     originalPurpose: null,
     currentRoles: [],
   },
@@ -25,28 +23,28 @@ export const japanese_terrier: Breed = {
     height: {
       unit: "cm",
       male: {
-        min: 30,
-        max: 33,
+        min: 56,
+        max: 69,
       },
       female: {
-        min: 30,
-        max: 33,
+        min: 53,
+        max: 64,
       },
     },
     weight: {
       unit: "kg",
       male: {
-        min: 2.5,
-        max: 4,
+        min: 25,
+        max: 32,
       },
       female: {
-        min: 2.5,
-        max: 4,
+        min: 20,
+        max: 29,
       },
     },
     lifespanYears: {
-      min: 12,
-      max: 15,
+      min: 11,
+      max: 14,
     },
     coatType: null,
     coatLength: null,
@@ -75,11 +73,12 @@ export const japanese_terrier: Breed = {
   },
   temperament: {
     traits: [
-      "Lively",
-      "alert",
-      "intelligent",
+      "Intelligent",
+      "loyal",
+      "eager to please",
+      "work-focused",
+      "energetic",
       "playful",
-      "affectionate",
     ],
     scores: {
       affection: null,
@@ -153,16 +152,10 @@ export const japanese_terrier: Breed = {
   ],
   evidence: {
     alternateNames: {
-      reliability: "reliable_source",
-      sources: [
-        {
-          id: "the-dog-api",
-          role: "verified",
-          locator: "breed.alt_names",
-        },
-      ],
-      verifiedOn: "2026-12-11",
-      note: null,
+      reliability: "unavailable",
+      sources: [],
+      verifiedOn: null,
+      note: "The Dog API response did not include this.",
     },
     scientificName: {
       reliability: "unavailable",
@@ -179,7 +172,7 @@ export const japanese_terrier: Breed = {
           locator: "breed.breed_group",
         },
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-13",
       note: null,
     },
     "origin.country": {
@@ -191,7 +184,7 @@ export const japanese_terrier: Breed = {
           locator: "breed.origin",
         },
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-13",
       note: null,
     },
     "origin.region": {
@@ -215,7 +208,7 @@ export const japanese_terrier: Breed = {
           locator: "breed.description",
         },
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-13",
       note: null,
     },
     "overview.history": {
@@ -227,7 +220,7 @@ export const japanese_terrier: Breed = {
           locator: "breed.history",
         },
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-13",
       note: null,
     },
     "overview.originalPurpose": {
@@ -257,8 +250,8 @@ export const japanese_terrier: Breed = {
           locator: "breed.height.metric",
         },
       ],
-      verifiedOn: "2026-12-11",
-      note: "The Dog API gave one range for the breed and did not separate males and females.",
+      verifiedOn: "2026-12-13",
+      note: null,
     },
     "physical.height.female.max": {
       reliability: "reliable_source",
@@ -269,8 +262,8 @@ export const japanese_terrier: Breed = {
           locator: "breed.height.metric",
         },
       ],
-      verifiedOn: "2026-12-11",
-      note: "The Dog API gave one range for the breed and did not separate males and females.",
+      verifiedOn: "2026-12-13",
+      note: null,
     },
     "physical.lifespanYears": {
       reliability: "reliable_source",
@@ -281,7 +274,7 @@ export const japanese_terrier: Breed = {
           locator: "breed.life_span",
         },
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-13",
       note: null,
     },
     "physical.coatType": {
@@ -305,7 +298,7 @@ export const japanese_terrier: Breed = {
           locator: "GET /breeds/{id}/colours",
         },
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-13",
       note: "The colour endpoint lists variants registered for this breed, including variants applied across the species. Keep only the colours that belong to this breed.",
     },
     "physical.sheddingLevel": {
@@ -335,7 +328,7 @@ export const japanese_terrier: Breed = {
           locator: "breed.temperament",
         },
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-13",
       note: null,
     },
     "temperament.scores.affection": {
@@ -623,8 +616,8 @@ export const japanese_terrier: Breed = {
           locator: "breed.weight.metric",
         },
       ],
-      verifiedOn: "2026-12-11",
-      note: "The Dog API gave one range for the breed and did not separate males and females.",
+      verifiedOn: "2026-12-13",
+      note: null,
     },
     "physical.weight.female.max": {
       reliability: "reliable_source",
@@ -635,9 +628,9 @@ export const japanese_terrier: Breed = {
           locator: "breed.weight.metric",
         },
       ],
-      verifiedOn: "2026-12-11",
-      note: "The Dog API gave one range for the breed and did not separate males and females.",
+      verifiedOn: "2026-12-13",
+      note: null,
     },
   },
-  updatedOn: "2026-12-11",
+  updatedOn: "2026-12-13",
 };

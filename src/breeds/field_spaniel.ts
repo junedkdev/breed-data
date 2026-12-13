@@ -13,7 +13,7 @@ export const field_spaniel: Breed = {
   ],
 
   group:
-    "Retrievers, Flushing Dogs, and Water Dogs; Section 2 — Flushing Dogs (with working trial; also classified in the Gundog and Sporting groups)",
+    "Retrievers, Flushing Dogs, and Water Dogs — Flushing Dogs (also classed in the Gundog and Sporting groups)",
 
   origin: {
     country: "United Kingdom",
@@ -27,7 +27,7 @@ export const field_spaniel: Breed = {
         "https://commons.wikimedia.org/wiki/File:Field-liver1.jpg",
       title: "Field-liver1.jpg",
       description:
-        "An adult solid liver Field Spaniel outdoors, clearly showing its noble chiselled head, grave gentle dark-hazel eyes, low-set well-feathered ears, and glossy flat silky coat.",
+        "An adult solid liver Field Spaniel outdoors, showing its cleanly sculpted head, soft dark-hazel eyes, low-set feathered ears, and smooth glossy coat.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2021-07-31",
@@ -38,7 +38,7 @@ export const field_spaniel: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Field-liver1.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-26"
+      metadataCheckedOn: "2026-12-13"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Field-liverwhite1.jpg",
@@ -46,7 +46,7 @@ export const field_spaniel: Breed = {
         "https://commons.wikimedia.org/wiki/File:Field-liverwhite1.jpg",
       title: "Field-liverwhite1.jpg",
       description:
-        "An adult liver-roan Field Spaniel standing outdoors in profile, displaying its well-balanced rectangular 7:6 outline, muscular level back, abundant body feathering, clean hocks, and low-set tail.",
+        "An adult liver-roan Field Spaniel in side profile outdoors, showing its balanced rectangular 7:6 outline, strong level back, rich chest and leg feathering, tidy lower hocks, and low-set tail.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2021-07-31",
@@ -57,27 +57,27 @@ export const field_spaniel: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Field-liverwhite1.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-26"
+      metadataCheckedOn: "2026-12-13"
     }
   ],
 
   overview: {
     summary:
-      "A noble, silky-coated, and quietly dignified rare British sporting spaniel crafted for unhurried endurance in rough shooting, uniting a soulful expression and tender, docile family devotion with an independent, thoughtful working mind.",
+      "A rare, silky-coated British sporting spaniel built for steady countryside endurance, pairing a gentle, dignified indoor manner with an independent, scent-driven hunting mind.",
 
     description:
-      "The Field Spaniel is a medium-sized, well-balanced, upstanding British flushing and retrieving spaniel prized as a harmonious blend of elegance and practical countryside utility. Moderately longer than tall in an approximate 7:6 ratio, it carries strong flat bone, a deep ribcage extending two-thirds of body length, a level muscular back, and a long, unhurried, driving stride built for all-day stamina rather than frantic sprinting. Its unmistakably noble head features a cleanly chiselled skull with a distinct occiput, slightly raised eyebrows, a long lean curved-under muzzle, tight lips free of heavy flews, wide-open dark hazel almond eyes radiating a grave yet gentle gaze, and moderately long, wide, low-set feathered drop ears. Clad in a dense, weatherproof, flat, glossy silky single coat—abundant in setter-like feathering along the chest, underbody, and backs of the legs yet tidy from hock to ground—the breed appears predominantly in solid liver or black, as well as roan and tan-pointed variations. Unusually docile, calm, and sensitive indoors, the Field Spaniel is slightly more independent and dignified than its busier spaniel cousins, politely reserved around strangers while deeply faithful and fun-loving with its own household.",
+      "The Field Spaniel is a medium-sized, upstanding British flushing and retrieving spaniel admired for combining quiet elegance with true rural stamina. Slightly longer than tall in roughly a 7:6 outline, it has strong flat bone, a deep ribcage spanning two-thirds of body length, a level muscular back, and a long, unhurried, ground-covering stride suited to all-day field work rather than frantic sprinting. Its refined head shows a cleanly sculpted skull with a clear occiput, lightly raised brows, a long lean muzzle tapering smoothly underneath, close-fitting lips without heavy jowls, wide dark-hazel almond eyes with a grave yet kind expression, and moderately long, wide, low-set feathered drop ears. Its dense, weatherproof, flat, glossy silky single coat carries generous feathering on the chest, belly, and backs of the legs while staying neat from hock to ground, appearing mainly in solid liver or black alongside roan and tan-marked patterns. Calm, docile, and emotionally sensitive inside the home, the Field Spaniel is more reserved and independent than busier spaniel relatives, remaining politely discerning with strangers while deeply affectionate and playful with its own family.",
 
     history:
-      "Sharing ancient British land-spaniel ancestry with the English Cocker, Sussex, and English Springer Spaniels, the Field Spaniel began separating into a distinct type during the mid-to-late nineteenth century—when British land spaniels were initially sorted largely by weight (under 25 pounds classed as Cockers, over 25 pounds as Fields, inspiring the old joke 'before breakfast a Cocker, after breakfast a Field'). During the late 1800s, Victorian exhibition trends led by breeder Phineas Bullock pushed the breed toward extreme, heavy-boned, low-slung proportions caricatured by contemporary writers as resembling a 'caterpillar'—undermining its hunting soundness and driving its popularity into steep decline. By the mid-twentieth century, the Field Spaniel stood on the brink of extinction. Dedicated British enthusiasts revived the breed during the 1950s and 1960s through carefully planned outcrosses—principally with English Springer Spaniels—restoring its balanced, athletic hunting frame while introducing roan coat colours alongside traditional liver and black. Definitive international recognition arrived in December 1954. Today, the Field Spaniel remains a rare heritage sporting breed officially designated as a vulnerable native breed in the United Kingdom, treasured by hunters, dog-sport competitors, and country families.",
+      "Descending from old British land spaniels alongside the English Cocker, Sussex, and English Springer Spaniels, the Field Spaniel emerged as a separate type in the mid-to-late nineteenth century. Early British land spaniels were sorted largely by weight—dogs under 25 pounds classed as Cockers and heavier ones as Fields, inspiring the old joke 'before breakfast a Cocker, after breakfast a Field.' Late-1800s exhibition fashions led by breeder Phineas Bullock pushed the breed into extreme, heavy-boned, low-slung shapes mocked by writers of the era as resembling a 'caterpillar,' which harmed working soundness and caused numbers to plunge. By the mid-twentieth century, the breed nearly vanished. Committed British breeders rescued it in the 1950s and 1960s through careful outcrosses—mainly with English Springer Spaniels—bringing back a balanced hunting frame while adding roan patterns alongside traditional solid liver and black. Full international recognition came in December 1954. Today, the Field Spaniel remains a scarce heritage gundog listed as a vulnerable native breed in the United Kingdom, valued by rough-shooting hunters, dog-sport handlers, and rural families.",
 
     originalPurpose:
-      "Finding, flushing, and retrieving upland and wetland game birds and small furred game from dense cover and water during rough countryside shooting.",
+      "Locating, flushing, and retrieving upland and wetland game birds and small furred quarry from thick cover and water during rough countryside shooting.",
 
     currentRoles: [
       "Working flushing and retrieving rough-shooting gundog",
-      "Devoted, adaptable country and active-family companion",
-      "Versatile canine-sports competitor (nosework, tracking, rally, obedience, agility, and hunting tests)",
+      "Devoted, adaptable rural and active-family companion",
+      "Versatile dog-sport partner in nosework, tracking, rally, obedience, agility, and hunting tests",
       "Therapy and service dog"
     ]
   },
@@ -115,7 +115,7 @@ export const field_spaniel: Breed = {
     },
 
     coatType:
-      "Moderately long, flat (or very slightly wavy), dense, weatherproof, glossy silky single coat—never curly, short, or wiry. Setter-like feathering adorns the chest, underbody, backs of the legs, buttocks, and underside of the tail, while the pasterns and lower hind legs from hock to ground remain clean. Presented naturally without body clipping.",
+      "Moderately long, flat (or very slightly wavy), dense, weatherproof, glossy silky single coat—never curly, short, or wiry. Rich feathering frames the chest, underbody, backs of the legs, hindquarters, and underside of the tail, while the lower hind legs from hock to ground stay clean. Kept natural rather than clipped short over the body.",
 
     coatLength: "Medium",
 
@@ -124,38 +124,38 @@ export const field_spaniel: Breed = {
       "Black and black and tan",
       "Liver roan and liver roan and tan",
       "Blue roan and blue roan and tan",
-      "In solid-coloured dogs, white or roan markings on the chest are acceptable (clear black-and-white, clear liver-and-white, orange, red, golden, and sable are unacceptable)"
+      "In solid-coloured dogs, white or roan markings on the chest are permitted (clear black-and-white, clear liver-and-white, orange, red, golden, and sable are unacceptable)"
     ],
 
     sheddingLevel:
-      "Moderate; the glossy silky single coat sheds steadily throughout the year and benefits from weekly brushing and combing",
+      "Moderate; the silky glossy single coat sheds steadily all year and stays tidy with weekly brushing and combing",
 
     droolingLevel:
-      "Low; close-fitting, clean lips covering the lower jaw without pendulous heaviness keep drooling low (though owners note messy drinking around the mouth)",
+      "Low; tight, clean lips that neatly cover the lower jaw keep drooling minimal, though some dogs are messy drinkers",
 
     distinctiveFeatures: [
-      "Well-balanced, noble, upstanding medium sporting spaniel built slightly longer than tall (approximate length-to-height ratio of 7:6)",
-      "Height at the withers of approximately 46 cm for both males and females",
-      "Adult working weight between 18 and 25 kg for both males and females",
-      "Cleanly chiselled, noble head lean beneath the eyes with a distinct occiput, slightly raised eyebrows, moderate stop, long lean curving-under muzzle, large open-nostril nose, close-fitting lips, and complete scissor bite",
-      "Wide-open almond-shaped dark hazel to dark brown eyes with tight lids showing no haw and a grave, gentle, intelligent expression",
-      "Moderately long and wide, low-set, supple rounded-tip drop ears hanging close and heavily feathered",
-      "Long, strong, muscular neck enabling game retrieval without undue fatigue, level muscular back, deep ribcage spanning two-thirds of body length, and short strong loin with minimal tuck-up",
-      "Low-set feathered tail never carried above back level, moving with lively action (natural tails reach roughly to the hocks; docked by one-third where historically practiced)",
-      "Straight flat-boned legs with oblique well-laid-back shoulders, well-let-down hocks, and large, round, tight webbed feet with strong pads driving a long, unhurried, powerful stride",
-      "Slow physical and mental maturation—females typically reach full maturity around 2 to 3 years of age and males closer to 4 years"
+      "Balanced, noble, upstanding medium sporting spaniel slightly longer than tall in an approximate 7:6 length-to-height ratio",
+      "Withers height of approximately 46 cm for both males and females",
+      "Adult weight of 18 to 25 kg for both males and females",
+      "Cleanly chiselled head lean below the eyes, with a distinct occiput, slightly raised brows, moderate stop, long lean curving-under muzzle, open-nostril nose, close-fitting lips, and complete scissor bite",
+      "Wide-open almond dark-hazel to dark-brown eyes with tight lids showing no haw and a grave, gentle, thoughtful expression",
+      "Moderately long, wide, low-set, supple rounded-tip drop ears hanging close and generously feathered",
+      "Long, strong muscular neck built to carry game without tiring, level muscular back, deep ribcage covering two-thirds of body length, and strong short loin",
+      "Low-set feathered tail never raised above back level, moving briskly (natural tails reach about to the hocks; previously docked by one-third where customary)",
+      "Straight flat-boned legs with well-sloped shoulders, low hocks, and large, round, tight webbed feet with sturdy pads driving a long, unhurried stride",
+      "Slow physical and mental maturity—females typically finish maturing around 2 to 3 years of age and males closer to 4 years"
     ]
   },
 
   temperament: {
     traits: [
-      "Unusually docile, calm, peaceful, and even-tempered indoors—less frenetic than many other sporting spaniels",
-      "Sweet, deeply affectionate, loyal, and fun-loving with its family, thriving on close inclusion in daily activities",
-      "Emotionally soft and sensitive to tone and atmosphere, responding poorly to harshness",
-      "Carries a quiet, dignified integrity—naturally reserved or discerning around unfamiliar strangers without nervous shyness",
-      "Intelligent, independent problem-solver that can be noticeably more stubborn than busier spaniel cousins when unmotivated",
-      "Rarely barks excessively, though many individuals 'talk' expressively with soft vocalizations",
-      "Vigorous, persistent, and deeply scent-driven outdoors—working methodically to flush birds and locate wounded game"
+      "Unusually docile, calm, peaceful, and steady indoors—less hyperactive than many other sporting spaniels",
+      "Affectionate, sweet, loyal, and playful with its own household, thriving on close inclusion in family life",
+      "Emotionally soft and attuned to tone and mood, shutting down under harsh handling",
+      "Quietly dignified and discerning—naturally reserved around unfamiliar people without nervous shyness",
+      "Smart, independent thinker that can be more stubborn than busier spaniel cousins when unmotivated",
+      "Seldom barks excessively, though many dogs 'talk' with gentle expressive vocalizations",
+      "Energetic, thorough, and deeply scent-driven outdoors—working methodically through cover to flush and recover game"
     ],
 
     scores: {
@@ -174,7 +174,7 @@ export const field_spaniel: Breed = {
   care: {
     exercise: {
       level:
-        "High; an enduring, active countryside flushing spaniel that settles peacefully indoors once exercised yet needs vigorous daily walks, scent tracking, or swimming alongside mental challenges",
+        "High; an enduring, athletic countryside spaniel that relaxes calmly indoors once exercised yet needs vigorous daily walks, scent work, or swimming paired with mental engagement",
 
       minutesPerDay: {
         min: 60,
@@ -183,9 +183,9 @@ export const field_spaniel: Breed = {
 
       activities: [
         "Countryside rough shooting, upland flushing, and water retrieving",
-        "Long daily woodland walks, hikes, and swimming in safe rural settings",
+        "Long daily woodland walks, hikes, and swimming in safe rural areas",
         "Structured nosework, wildlife tracking, rally, obedience, and agility",
-        "Interactive retrieve games and backyard exploration inside a securely fenced garden"
+        "Retrieve games and scent exploration inside a securely fenced yard"
       ]
     },
 
@@ -193,31 +193,31 @@ export const field_spaniel: Breed = {
       level: "Moderate",
 
       brushing:
-        "Brush and comb thoroughly at least once or twice a week using a pin brush and metal comb—paying close attention to the long feathered ears, chest, underbody, and leg furnishings—to keep the silky single coat shiny, mat-free, and clean.",
+        "Brush and comb thoroughly at least once or twice a week with a pin brush and metal comb, paying extra attention to the feathered ears, chest, belly, and leg furnishings to keep the silky coat glossy and tangle-free.",
 
       bathing:
-        "Bathe as needed when muddy or after swampy outdoor romps using a mild canine shampoo, detangling beforehand and drying completely.",
+        "Bathe as needed after muddy or wet outdoor trips using a gentle dog shampoo, brushing out tangles beforehand and drying fully.",
 
       notes: [
-        "Never body-clip the silky, weatherproof coat short; limit routine tidy trimming to excess hair around the feet, pasterns, and inside the ears roughly once a month.",
-        "Because the long, wide, low-set feathered drop ears restrict airflow and readily trail through wet brush and bowls, inspect and dry them weekly to prevent ear infections.",
-        "Keep nails neatly trimmed and brush teeth several times weekly using canine enzymatic toothpaste."
+        "Avoid clipping the weatherproof silky body coat short; keep routine trimming to stray hair around the feet, pasterns, and inner ears about once a month.",
+        "Inspect and dry the long, wide, low-set feathered drop ears every week, as limited airflow and damp trail brush can lead to ear infections.",
+        "Trim nails regularly and brush teeth several times a week with canine enzymatic toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Moderate; a smart, food-motivated 'thinking dog' that excels across obedience, tracking, and hunting tests when guided patiently, yet carries a sensitive, slightly stubborn independent streak",
+        "Moderate; an intelligent, food-motivated 'thinking dog' that shines in obedience, tracking, and field work with patient guidance, though it has a sensitive, slightly stubborn independent streak",
 
       tips: [
-        "Use warm, clear, reward-based training with measured food treats and praise—Field Spaniels are famously food-motivated ('Food Spaniels') and blossom with positive encouragement, whereas harsh corrections shut them down.",
-        "Start calm, consistent foundations in early puppyhood and stay patient through their slow physical and mental maturation (2 to 4 years).",
-        "Keep lessons engaging and varied; mechanical repetition invites quiet spaniel stubbornness.",
-        "Proof recall thoroughly on a long line around birds and woodland scents before granting off-leash freedom in safe rural areas."
+        "Use warm, upbeat, reward-based training with measured treats and praise—Field Spaniels are famously food-driven ('Food Spaniels') and flourish with encouragement, while harsh corrections make them withdraw.",
+        "Begin gentle, steady training early and stay patient through their slow 2-to-4-year physical and mental maturation.",
+        "Keep training sessions varied and engaging, as dull repetition encourages quiet spaniel stubbornness.",
+        "Proof recall thoroughly on a long line around birds and woodland scents before allowing off-leash walks in safe countryside areas."
       ],
 
       socialization:
-        "Early, unhurried, positive exposure to varied visitors, friendly dogs, children, and new environments ensures their natural dignified reserve matures into poised, confident sociability rather than shyness."
+        "Unhurried, positive early exposure to different people, friendly dogs, children, and everyday settings helps their natural dignified reserve grow into calm, confident sociability rather than timidity."
     },
 
     livingEnvironment: {
@@ -225,78 +225,78 @@ export const field_spaniel: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Cool, damp, and temperate maritime countryside climates, matching its British rough-shooting heritage",
-        "Four-season climates with outdoor woodland and garden access; its dense, weatherproof silky coat resists rain and brush well",
-        "Warm climates require shifting brisk exercise and swimming to cooler morning or evening hours with reliable shade and cool fresh water"
+        "Cool, damp, and temperate rural climates suited to its British rough-shooting origins",
+        "Four-season climates with outdoor trail and yard access, where its dense weatherproof silky coat handles rain and brush well",
+        "Warm regions call for shifting active walks and swimming to cooler morning or evening hours with shade and fresh cool water"
       ],
 
       aloneTimeTolerance:
-        "Low to moderate; deeply devoted to its household and eager to stay near its people, a Field Spaniel can become unhappy or restless if isolated alone for long stretches without daily mental and physical engagement."
+        "Low to moderate; deeply bonded to its household and eager to stay close to its people, a Field Spaniel can grow unhappy or restless if left alone for long stretches without daily engagement."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced medium-breed dog food with high nutrient bioavailability tailored to an active sporting dog.",
+      "Complete and balanced medium-breed dog food with high nutrient bioavailability suited to an active sporting dog.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured small meals daily until roughly six months of age to support steady, unhurried skeletal development.",
+        "Three to four measured small meals daily until about six months of age to support steady, unhurried skeletal growth.",
       adult:
-        "Two measured meals daily on a consistent schedule to sustain countryside endurance without excess weight.",
+        "Two measured meals daily on a regular schedule to fuel outdoor stamina without adding excess weight.",
       senior:
-        "Two portion-controlled meals daily tailored for slower metabolism, thyroid wellness, and joint comfort."
+        "Two portion-controlled meals daily adjusted for slower metabolism, thyroid wellness, and joint comfort."
     },
 
     guidelines:
-      "Field Spaniels adore meals and treats—so much so that devotees fondly nickname them 'Food Spaniels.' Measure every portion accurately with a scale or measuring cup and feel beneath the silky coat weekly so ribs stay easily palpable without excess fat, protecting developing and mature hip joints. Count all training treats inside the daily calorie budget, avoid fatty table scraps and cooked bones, and keep clean fresh water continuously available.",
+      "Field Spaniels love food so much that owners jokingly call them 'Food Spaniels.' Measure every meal carefully and check beneath the silky coat each week so the ribs remain easy to feel without excess fat, helping protect both growing and mature hip joints. Count training treats within the daily calorie allowance, skip fatty table scraps and cooked bones, and keep fresh water available at all times.",
 
     considerations: [
-      "Keep growing puppies lean on a balanced medium-breed growth formula to minimise environmental stress on hip and elbow joints.",
-      "Watch for sudden unexplained weight gain accompanied by coat thinning or lethargy, which can signal hypothyroidism—a relatively common, treatable endocrine condition in the breed.",
-      "Transition gradually between diet formulas over five to seven days to avoid digestive upset."
+      "Keep growing puppies lean on a balanced medium-breed growth diet to reduce stress on developing hip and elbow joints.",
+      "Watch for unexplained weight gain paired with sluggishness or coat thinning, which can point to hypothyroidism—a relatively common, treatable thyroid condition in this breed.",
+      "Switch foods gradually over five to seven days to avoid stomach upset."
     ],
 
     note:
-      "Caloric requirements differ markedly between active rough-shooting gundogs and quieter companion adults. Consult a veterinarian to establish individual feeding portions."
+      "Daily calorie needs vary widely between hard-working field dogs and quieter family companions, so tailor portions with a veterinarian."
   },
 
   health: {
     overview:
-      "The Field Spaniel is generally a hardy, reasonably long-lived sporting spaniel with a typical life expectancy of 11 to 15 years, though its twentieth-century population bottleneck means most dogs share close ancestry and disciplined pre-breeding health screening is essential. Documented breed priorities include polygenic hip dysplasia, autoimmune thyroiditis (hypothyroidism, noted as fairly common and linked to broader autoimmune vigilance including rare autoimmune hemolytic anemia), ocular findings (retinal folds, entropion, ectropion, and very rare Progressive Retinal Atrophy), congenital and acquired cardiac defects (leading North American health programmes to elevate pre-breeding cardiac screening to cardiologist echocardiography), and late-onset seizure disorder (actively under ongoing data collection). Additionally, a 2025 peer-reviewed clinical report documented lysosomal acid lipase (LAL) deficiency causing Cholesterol Ester Storage Disease (CESD) in two unrelated Field Spaniels—an isolated finding rather than an established breed-wide prevalence.",
+      "The Field Spaniel is generally a hardy, reasonably long-lived sporting dog with a typical lifespan of 11 to 15 years, though its mid-twentieth-century population bottleneck means most dogs share close ancestry and careful pre-breeding screening is vital. Documented health concerns include polygenic hip dysplasia, autoimmune thyroiditis (hypothyroidism, noted as fairly common and accompanied by broader autoimmune vigilance including rare autoimmune hemolytic anemia), eye conditions (retinal folds, ectropion, entropion, and very rare Progressive Retinal Atrophy), heart defects such as mitral valve disease (prompting elevated pre-breeding cardiologist echocardiogram screening), and late-onset seizure disorder (under ongoing data collection). In addition, a 2025 peer-reviewed clinical report documented lysosomal acid lipase (LAL) deficiency causing Cholesterol Ester Storage Disease (CESD) in two unrelated Field Spaniels—an isolated finding rather than an established breed-wide rate.",
 
     commonConditions: [
-      "Hip dysplasia — polygenic developmental laxity and malformation of the hip joints that can lead to painful osteoarthritis; actively screened prior to breeding in both UK and North American programmes",
-      "Hypothyroidism (autoimmune thyroiditis) — a fairly common endocrine condition in Field Spaniels causing weight gain, lethargy, or sparse coat growth, readily managed with daily veterinary hormone replacement; screened via pre-breeding thyroid blood panels alongside vigilance for broader autoimmune disorders (such as autoimmune hemolytic anemia and skin allergies)",
-      "Hereditary eye disorders (retinal folds, ectropion, entropion, and rare PRA) — eyelid conformation issues (saggy or inward-rolling eyelids) and retinal folds (which sometimes resolve by age one without severe vision impact), monitored via periodic specialist veterinary ophthalmologist exams",
-      "Cardiac defects — heart murmurs and structural cardiac abnormalities monitored via pre-breeding veterinary cardiologist echocardiography (preferred over auscultation alone to catch subtle murmurs)",
-      "Late-onset seizure disorder / epilepsy — idiopathic or cryptogenic seizures actively tracked in ongoing breed health data collection; suspected polygenic with no predictive DNA test currently available",
-      "Elbow dysplasia and otitis externa (outer ear infections) — developmental elbow incongruity included in UK Best Practice radiographic screening, plus conformation-linked ear infections tied to long, wide, low-set feathered drop ears",
-      "Cholesterol Ester Storage Disease (CESD / Lysosomal Acid Lipase deficiency — rare isolated clinical evidence) — a peer-reviewed 2025 veterinary internal medicine case report documented LAL deficiency and hepatic lipid accumulation in two unrelated Field Spaniels; breed-wide prevalence is not established"
+      "Hip dysplasia — polygenic developmental hip-joint looseness and malformation that can lead to painful osteoarthritis; routinely screened before breeding",
+      "Hypothyroidism (autoimmune thyroiditis) — a fairly common endocrine disorder causing weight gain, low energy, or thinning coat, readily treated with daily veterinary medication; checked via pre-breeding thyroid panels alongside vigilance for broader autoimmune conditions (such as autoimmune hemolytic anemia and skin allergies)",
+      "Hereditary eye conditions (retinal folds, ectropion, entropion, and rare PRA) — eyelid-shape problems (drooping or inward-rolling lids) and retinal folds (which may resolve by one year of age without major vision loss), monitored through periodic specialist veterinary eye exams",
+      "Heart defects (including mitral valve disease) — structural cardiac abnormalities and heart murmurs monitored through pre-breeding veterinary cardiologist echocardiograms, preferred over basic listening alone to detect subtle murmurs",
+      "Late-onset seizure disorder / epilepsy — idiopathic or cryptogenic seizures tracked in ongoing breed health data collection; suspected polygenic with no predictive DNA test yet available",
+      "Elbow dysplasia and otitis externa (outer ear infections) — developmental elbow incongruity included in radiographic pre-breeding screening, plus ear infections linked to long, wide, low-set feathered drop ears",
+      "Cholesterol Ester Storage Disease (CESD / Lysosomal Acid Lipase deficiency — isolated clinical case evidence) — a 2025 peer-reviewed veterinary internal medicine report documented LAL deficiency and liver lipid accumulation in two unrelated Field Spaniels; breed-wide prevalence is not established"
     ],
 
     preventiveCare: [
-      "Verify documented pre-breeding clearances for both parents: official radiographic hip (and ideally elbow) evaluations, annual board-certified veterinary ophthalmologist eye examination, thyroid panel, and board-certified veterinary cardiologist echocardiogram.",
-      "Keep puppies and adults strictly lean and avoid over-exercising young joints during their slow maturation period to help reduce hip-dysplasia severity.",
-      "Inspect and thoroughly dry the long, low-set feathered drop ears weekly—and after every swim or damp countryside walk—to prevent ear infections.",
-      "Schedule annual veterinary wellness exams (including cardiac auscultation and periodic thyroid blood screening in adulthood) alongside regular toothbrushing, vaccinations, and year-round parasite prevention."
+      "Ask breeders for documented parental pre-breeding clearances: radiographic hip (and ideally elbow) evaluations, annual board-certified veterinary eye exam, thyroid blood panel, and board-certified veterinary cardiologist echocardiogram.",
+      "Keep puppies and adults lean and avoid overworking young joints during their slow maturation period to help lower hip-dysplasia severity.",
+      "Inspect and dry the long, low-set feathered drop ears every week—and after every swim or wet countryside walk—to prevent ear infections.",
+      "Keep up annual veterinary wellness checks (including heart auscultation and periodic adult thyroid screening), regular toothbrushing, vaccinations, and year-round parasite prevention."
     ],
 
     recommendedScreenings: [
-      "Radiographic hip dysplasia evaluation prior to breeding (and radiographic elbow dysplasia evaluation in UK Best Practice guidance)",
-      "Periodic ophthalmic examination by a board-certified veterinary ophthalmologist",
-      "Thyroid panel / autoimmune thyroiditis blood evaluation prior to breeding",
-      "Advanced cardiac evaluation (echocardiogram) by a board-certified veterinary cardiologist prior to breeding"
+      "Radiographic hip dysplasia evaluation before breeding (alongside radiographic elbow dysplasia evaluation)",
+      "Periodic eye examination by a board-certified veterinary ophthalmologist",
+      "Thyroid panel / autoimmune thyroiditis blood test before breeding",
+      "Advanced cardiac evaluation (echocardiogram) by a board-certified veterinary cardiologist before breeding"
     ],
 
     dentalCare:
-      "Brush teeth often—several times weekly—using canine enzymatic toothpaste and schedule regular veterinary dental evaluations to keep the strong jaws and complete scissor bite healthy.",
+      "Brush teeth several times a week with canine enzymatic toothpaste and schedule regular veterinary dental checkups to maintain the strong jaws and complete scissor bite.",
 
     earCare:
-      "Check and gently dry the moderately long, wide, low-set feathered drop ears weekly—and after every wet field outing—for odour, moisture, wax buildup, burrs, or redness, trimming excess inner-ear hair monthly.",
+      "Check and gently dry the moderately long, wide, low-set feathered drop ears weekly—and after every damp field outing—for odour, moisture, wax, burrs, or redness, trimming excess inner-ear hair monthly.",
 
     skinCare:
-      "Part the glossy silky single coat during weekly brushing to check for burrs, ticks, hidden mats in the feathering, or signs of allergic skin irritation."
+      "Part the glossy silky coat during weekly brushing to check for burrs, ticks, hidden tangles in the feathering, or allergic skin redness."
   },
 
   suitability: {
@@ -307,72 +307,73 @@ export const field_spaniel: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Active country or suburban families with a securely fenced garden wanting a calm, sweet, dignified, and deeply devoted sporting companion",
-      "Rough-shooting hunters and dog-sport fans seeking a methodical, scent-driven partner for flushing, tracking, nosework, rally, or obedience",
-      "Patient, sensitive owners (including committed first-time sporting-dog owners) willing to use gentle food-motivated positive training and embrace slow maturation",
-      "Conservation-minded dog lovers interested in supporting a rare, vulnerable heritage British spaniel"
+      "Active rural or suburban families with a securely fenced yard wanting a calm, sweet, dignified, and deeply loyal sporting companion",
+      "Rough-shooting hunters and dog-sport enthusiasts seeking a methodical, scent-focused partner for flushing, tracking, nosework, rally, or obedience",
+      "Patient, gentle owners (including dedicated first-time sporting-dog owners) happy to use positive food-reward training and embrace slow maturation",
+      "Dog lovers interested in supporting a rare, vulnerable heritage British spaniel"
     ],
 
     notIdealFor: [
-      "Dense city apartments or sedentary households unable to provide 60 to 120 minutes of daily countryside walks and mental enrichment",
-      "Handlers who use loud, harsh, or impatient training corrections that crush this soft, sensitive spaniel",
-      "Owners wanting a zero-grooming, zero-shedding coat or unwilling to check long feathered ears weekly",
-      "Households leaving a family-oriented companion isolated alone all day"
+      "Dense city apartments or sedentary homes unable to offer 60 to 120 minutes of daily outdoor walks and mental stimulation",
+      "Handlers who rely on loud, harsh, or impatient corrections that upset a soft, sensitive spaniel",
+      "Owners wanting a zero-shedding, zero-brushing coat or unwilling to inspect long feathered ears every week",
+      "Households leaving a people-oriented companion alone for long stretches every day"
     ]
   },
 
   funFacts: [
-    "In 1900, British Cocker Spaniels and Field Spaniels were still separated chiefly by a 25-pound weight line—giving rise to the wry saying, 'before breakfast a Cocker, and after breakfast a Field.'",
-    "During the late nineteenth century, Victorian show-ring exaggeration bred Field Spaniels so long and low to the ground that a writer compared the dog to 'a cucumber or a caterpillar,' nearly ending the breed before 1950s–1960s outcrosses restored its athletic hunting frame.",
-    "Today the Field Spaniel is officially listed among the United Kingdom's Vulnerable Native Breeds due to its small annual puppy registrations, making it far rarer than its Cocker and Springer cousins.",
-    "Unlike fast-maturing small spaniels, Field Spaniels grow up remarkably slowly both physically and mentally—females generally mature around 2 to 3 years of age and males closer to 4 years.",
-    "Because they are so joyfully enthusiastic about meals and treats, breed devotees affectionately joke that they actually own 'Food Spaniels'—a handy trait for upbeat reward-based training."
+    "In 1900, British Cocker Spaniels and Field Spaniels were still divided mainly by a 25-pound weight line, sparking the old joke: 'before breakfast a Cocker, and after breakfast a Field.'",
+    "Late-nineteenth-century exhibition trends bred Field Spaniels so long and low that a writer of the period likened the dog to 'a cucumber or a caterpillar,' nearly ending the breed before 1950s–1960s outcrosses restored its athletic hunting frame.",
+    "Because so few puppies are born each year, the Field Spaniel is listed among the United Kingdom's Vulnerable Native Breeds—far scarcer than its Cocker and Springer cousins.",
+    "Field Spaniels mature slowly both physically and mentally: females usually reach full maturity around 2 to 3 years of age and males closer to 4 years.",
+    "Their enthusiastic love of meals and treats earned them the affectionate nickname 'Food Spaniels' among devotees, which also makes them eager learners in reward-based training."
   ],
 
   faq: [
     {
       question: "What is a Field Spaniel?",
       answer:
-        "The Field Spaniel is a rare, noble, medium-sized British flushing and retrieving gundog sharing heritage with Cocker, Sussex, and Springer Spaniels, admired for its glossy silky coat, soulful gaze, and docile, dignified family nature."
+        "The Field Spaniel is a rare, noble, medium-sized British flushing and retrieving gundog sharing roots with Cocker, Sussex, and Springer Spaniels, known for its glossy silky coat, soulful gaze, and calm, dignified family nature."
     },
     {
       question: "How tall and heavy is a Field Spaniel?",
       answer:
-        "Adult males and females stand approximately 46 cm at the withers and weigh between 18 and 25 kg."
+        "Adult males and females stand approximately 46 cm at the withers and weigh 18 to 25 kg."
     },
     {
       question: "How long does a Field Spaniel live?",
       answer:
-        "Generally a hardy, well-balanced sporting spaniel, the Field Spaniel has a typical life expectancy of 11 to 15 years with lean nutrition and preventive veterinary care."
+        "Generally a hardy, well-balanced sporting spaniel, the Field Spaniel typically lives 11 to 15 years with lean nutrition and preventive veterinary care."
     },
     {
       question: "Can a Field Spaniel live in a city apartment?",
       answer:
-        "No. Designed as an active countryside rough-shooting spaniel with strong daily exercise and scent-work needs, it is poorly suited to city apartment living and thrives best in a house with a securely fenced garden and rural trail access."
+        "No. Built as an active countryside rough-shooting spaniel with strong daily exercise and scent-work needs, it is poorly suited to city apartment living and thrives best in a home with a securely fenced garden and rural trail access."
     },
     {
       question: "How much grooming and shedding should I expect from a Field Spaniel?",
       answer:
-        "Its glossy, silky single coat sheds moderately year-round and needs thorough brushing and combing at least once or twice a week, baths as needed, and light monthly tidying around the feet and inner ears—never body-clipping the coat short."
+        "Its glossy silky single coat sheds moderately year-round and needs thorough brushing and combing at least once or twice a week, baths as needed, and light monthly tidying around the feet and inner ears—without clipping the body coat short."
     },
     {
       question: "Are Field Spaniels good with children and other dogs?",
       answer:
-        "Yes. They are sweet, calm, peaceful, and affectionate with respectful children and generally sociable with other dogs, though their natural dignified reserve around unfamiliar strangers benefits from calm early socialization."
+        "Yes. They are gentle, peaceful, and affectionate with respectful children and usually sociable with other dogs, while their natural dignified reserve around unfamiliar people benefits from calm early socialization."
     },
     {
       question: "Are Field Spaniels easy to train?",
       answer:
-        "They are intelligent, sensitive, food-motivated problem-solvers that excel in nosework, tracking, rally, obedience, and fieldwork using gentle positive rewards—though they mature slowly (2 to 4 years) and can show a mild stubborn streak under harsh or boring drills."
+        "They are smart, sensitive, food-motivated thinkers that do well in nosework, tracking, rally, obedience, and fieldwork using warm positive rewards—though they mature slowly (2 to 4 years) and can turn mildly stubborn under harsh or repetitive drills."
     },
     {
       question: "What are the main health concerns for a Field Spaniel?",
       answer:
-        "Key documented health priorities include hip dysplasia, hypothyroidism (autoimmune thyroiditis), hereditary eye findings (retinal folds, ectropion, entropion, and rare PRA), cardiac defects (screened via cardiologist echocardiogram), late-onset seizures, elbow dysplasia, and drop-ear infections."
+        "Primary documented health concerns include hip dysplasia, hypothyroidism (autoimmune thyroiditis), hereditary eye findings (retinal folds, ectropion, entropion, and rare PRA), heart defects such as mitral valve disease (checked by cardiologist echocardiogram), late-onset seizures, elbow dysplasia, and drop-ear infections."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
     "fci-field-spaniel-official-standard",
     "fci-field-spaniel-nomenclature",
     "rkc-spaniel-field-breed-standard",
@@ -387,17 +388,24 @@ export const field_spaniel: Breed = {
     "scc-field-spaniel-profile",
     "pmc-syrja-2025-field-spaniel-cesd-lal",
     "pmc-robinson-1996-field-spaniel-coat-colour",
+    "the-dog-api",
     "wikimedia-field-liver1-canarian",
     "wikimedia-field-liverwhite1-canarian"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Domestic dog taxonomic entry: Canis lupus familiaris (ITIS TSN 726821)"
+        }
+      ],
+      verifiedOn: "2026-12-13",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Verified domestic-dog trinomial taxonomy (Canis lupus familiaris) via NatureServe Explorer."
     },
 
     alternateNames: {
@@ -419,7 +427,7 @@ export const field_spaniel: Breed = {
           locator: "Official breed nomenclature (No. 123): FIELD SPANIEL"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: "Verified across RKC, AKC, and FCI Nomenclature No. 123; Épagneul de chasse and Fieldspanieli are established French and Finnish forms."
     },
 
@@ -440,11 +448,16 @@ export const field_spaniel: Breed = {
           id: "akc-field-spaniel-official-standard",
           role: "verified",
           locator: "AKC Sporting Group official standard"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.breed_group ('Sporting')"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "Follows FCI Standard No. 123, RKC Gundog Group, and AKC/The Dog API Sporting Group; user-facing text omits registry, section, and trial labels per Rule 5."
     },
 
     origin: {
@@ -459,10 +472,15 @@ export const field_spaniel: Breed = {
           id: "rkc-spaniel-field-breed-profile",
           role: "verified",
           locator: "Designated British and Irish Vulnerable Native Breed"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.origin ('England')"
         }
       ],
-      verifiedOn: "2026-11-26",
-      note: "United Kingdom (Great Britain / England) verified from FCI Standard No. 123, RKC, and AKC."
+      verifiedOn: "2026-12-13",
+      note: "United Kingdom (Great Britain / England) verified across FCI Standard No. 123, RKC, AKC, and The Dog API."
     },
 
     "origin.region": {
@@ -470,7 +488,7 @@ export const field_spaniel: Breed = {
       sources: [],
       verifiedOn: null,
       note:
-        "FCI Standard No. 123, The Royal Kennel Club, and AKC specify Great Britain / England without restricting the breed's origin to a single British county or region."
+        "FCI Standard No. 123, The Royal Kennel Club, AKC, and The Dog API specify Great Britain / England without narrowing origin to a single county or region."
     },
 
     overview: {
@@ -502,9 +520,9 @@ export const field_spaniel: Breed = {
           locator: "1950s revival via English Springer Spaniel outcrosses and shared heritage with Cocker, Sussex, and Springer Spaniels"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note:
-        "Synthesized in original prose from FCI Standard No. 123 (2026), FCI Nomenclature, RKC, AKC, and SKK."
+        "Written in original prose from FCI Standard No. 123 (2026), FCI Nomenclature, RKC, AKC, and SKK."
     },
 
     physical: {
@@ -531,9 +549,9 @@ export const field_spaniel: Breed = {
           locator: "Genet Sel Evol 1996 (PMC2708312): Genetic analysis of Field Spaniel coat colour inheritance"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note:
-        "All anatomical proportions, 7:6 ratio, webbed feet, natural/docked tail rules, silky single coat, and eight accepted colours follow FCI Standard No. 123 (2026), AKC Standard (2020), and SKK."
+        "All anatomical proportions, 7:6 ratio, webbed feet, natural/docked tail rules, silky single coat, and eight accepted colours follow FCI Standard No. 123 (2026), RKC (2025), AKC Standard (2020), and SKK. The Dog API's generic 17-colour species list (which includes unacceptable colours such as white, red, cream, merle, brindle, and sable) was excluded."
     },
 
     "physical.height": {
@@ -545,6 +563,11 @@ export const field_spaniel: Breed = {
           locator: "SIZE AND WEIGHT: Height at the withers: Males and females: Approximately 46 cm at the withers."
         },
         {
+          id: "rkc-spaniel-field-breed-standard",
+          role: "verified",
+          locator: "Size: Height: approximately 46 cms (18 ins) at the shoulders."
+        },
+        {
           id: "skk-field-spaniel-profile",
           role: "verified",
           locator: "Mankhöjden för både hanar och tikar är cirka 46 cm."
@@ -553,11 +576,16 @@ export const field_spaniel: Breed = {
           id: "akc-field-spaniel-official-standard",
           role: "cited",
           locator: "Separately publishes sexed heights in inches: ideal 18 inches for dogs, 17 inches for bitches (+/- 1 inch deviation acceptable)."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.height.metric lists 43–46 cm for both sexes."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note:
-        "Preserved verbatim in published unit of centimetres (approx. 46 cm for both males and females) from the country-of-origin FCI Standard No. 123 (2026-10-06), SKK, and SCC."
+        "Preserved verbatim in centimetres (approx. 46 cm for both sexes) from country-of-origin RKC (2025) and FCI Standard No. 123 (2026); The Dog API lists 43–46 cm and AKC lists 18 in males / 17 in females (+/- 1 in)."
     },
 
     "physical.weight": {
@@ -569,6 +597,11 @@ export const field_spaniel: Breed = {
           locator: "SIZE AND WEIGHT: Weight: Males and females: Between 18–25 kg."
         },
         {
+          id: "rkc-spaniel-field-breed-standard",
+          role: "verified",
+          locator: "Size: Weight: between 18-25 kgs (40-55 lbs)."
+        },
+        {
           id: "skk-field-spaniel-profile",
           role: "verified",
           locator: "Vikten 18–25 kg."
@@ -577,11 +610,16 @@ export const field_spaniel: Breed = {
           id: "akc-field-spaniel-breed-profile",
           role: "cited",
           locator: "Separately publishes 35 to 50 pounds in US breed profile."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.weight.metric lists 16–23 kg for both sexes."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note:
-        "Preserved verbatim in published unit of kilograms (18 to 25 kg for both males and females) from FCI Standard No. 123 (2026-10-06), SKK, and SCC."
+        "Preserved verbatim in kilograms (18 to 25 kg for both sexes) from country-of-origin RKC (2025) and FCI Standard No. 123 (2026); The Dog API lists 16–23 kg and AKC lists 35–50 lbs."
     },
 
     "physical.lifespanYears": {
@@ -596,10 +634,15 @@ export const field_spaniel: Breed = {
           id: "akc-field-spaniel-breed-profile",
           role: "cited",
           locator: "AKC web profile separately cites 12-13 years."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.life_span cites 12-13 years."
         }
       ],
-      verifiedOn: "2026-11-26",
-      note: "Verified from the Field Spaniel Society of America (FSSA) health portal."
+      verifiedOn: "2026-12-13",
+      note: "Verified 11–15 years from the Field Spaniel Society of America (FSSA) health portal; AKC and The Dog API cite a narrower 12–13 year range."
     },
 
     "physical.sheddingLevel": {
@@ -616,7 +659,7 @@ export const field_spaniel: Breed = {
           locator: "Shedding: Moderate; weekly brushing and combing keeps coat shiny and reduces shedding."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -634,7 +677,7 @@ export const field_spaniel: Breed = {
           locator: "Notes occasional sloppy drinking habits."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: "Close-fitting, non-pendulous lips keep baseline drooling low."
     },
 
@@ -655,9 +698,14 @@ export const field_spaniel: Breed = {
           id: "akc-field-spaniel-breed-profile",
           role: "verified",
           locator: "Sweet, fun-loving, sensitive 'thinking dog' and intelligent problem-solver; vigorous and persistent in the field."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.temperament (docile, intelligent, affectionate, gentle, sensitive)"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -718,7 +766,7 @@ export const field_spaniel: Breed = {
           locator: "Athletic, energetic, and active, though not hyper when exercised regularly."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -750,7 +798,7 @@ export const field_spaniel: Breed = {
           locator: "Vivre en ville: Ce n'est pas du tout un chien d'appartement; a garden is essential."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: "Directly verified from FCI Standard No. 123 (2026) and SCC (AKC separately notes adaptability to varied lifestyles when mental and physical challenges are met)."
     },
 
@@ -768,7 +816,7 @@ export const field_spaniel: Breed = {
           locator: "Suited to country lifestyle; Size of home: Small house."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -781,7 +829,7 @@ export const field_spaniel: Breed = {
           locator: "British origin and dense, weatherproof silky coat."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -807,7 +855,7 @@ export const field_spaniel: Breed = {
           locator: "Nutrition: Enthusiastic appetite ('Food Spaniels'); thrives on balanced bioavailable diet; give table scraps sparingly and avoid cooked bones and high-fat foods."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: "Verified from AKC, paired with general active medium-breed veterinary nutrition guidance."
     },
 
@@ -834,7 +882,7 @@ export const field_spaniel: Breed = {
         {
           id: "fssa-health-committee-2023-cardiac",
           role: "verified",
-          locator: "September 2023 FSSA Health Committee update elevating CHIC heart clearance to Advanced Cardiac (echocardiogram) to catch subtle murmurs."
+          locator: "September 2023 FSSA Health Committee update noting 8 of 22 examined dogs at June 2023 clinic had heart disease (including mitral valve dysplasia) and elevating CHIC heart clearance to Advanced Cardiac (echocardiogram)."
         },
         {
           id: "rkc-spaniel-field-breed-profile",
@@ -847,7 +895,7 @@ export const field_spaniel: Breed = {
           locator: "JVIM 2025 (PMC12380722, PMID 40859629): Clinical and lipidomic case report of Lysosomal Acid Lipase (LAL) deficiency causing Cholesterol Ester Storage Disease (CESD) in two unrelated Field Spaniels."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note:
         "Synthesizes FSSA, RKC, AKC, and peer-reviewed 2025 clinical case-report evidence without overclaiming rare-case prevalence or naming clubs/registries in user-facing text."
     },
@@ -859,6 +907,11 @@ export const field_spaniel: Breed = {
           id: "fssa-field-spaniel-health-issues",
           role: "verified",
           locator: "Hip dysplasia, hypothyroidism, retinal folds, ectropion, entropion, rare PRA, heart defects, and epilepsy"
+        },
+        {
+          id: "fssa-health-committee-2023-cardiac",
+          role: "verified",
+          locator: "Cardiac disease including mitral valve dysplasia; Advanced Cardiac echocardiogram screening"
         },
         {
           id: "fssa-field-spaniel-health",
@@ -876,9 +929,9 @@ export const field_spaniel: Breed = {
           locator: "Rare isolated 2025 case report of CESD / LAL deficiency in two unrelated Field Spaniels"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note:
-        "Explicitly stratifies documented breed priorities (hips, thyroid, eyes, cardiac, late-onset seizures) from UK elbow screening, drop-ear infections, and the isolated 2025 CESD/LAL case report."
+        "Distinguishes documented breed priorities (hips, thyroid, eyes, cardiac/mitral valve disease, late-onset seizures) from UK elbow screening, drop-ear infections, and the isolated 2025 CESD/LAL case report."
     },
 
     "health.preventiveCare": {
@@ -918,9 +971,9 @@ export const field_spaniel: Breed = {
           locator: "Best Practice tests: BVA/KC Elbow Dysplasia, BVA/KC/ISDS Eye Scheme, and BVA/KC Hip Dysplasia."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note:
-        "Summarizes FSSA/OFA CHIC and Royal Kennel Club health screening protocols without naming clubs or registries in user-facing prose."
+        "Summarizes FSSA/OFA CHIC and Royal Kennel Club health screening protocols without naming clubs or registries in user-facing text."
     },
 
     "health.dentalCare": {
@@ -1020,7 +1073,7 @@ export const field_spaniel: Breed = {
           locator: "'Food Spaniels' affectionate owner nickname"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: "Verified historical, conservation, developmental, and behavioural facts."
     },
 
@@ -1050,14 +1103,14 @@ export const field_spaniel: Breed = {
         {
           id: "fssa-health-committee-2023-cardiac",
           role: "verified",
-          locator: "Advanced cardiac echocardiogram screening"
+          locator: "Advanced cardiac echocardiogram screening and mitral valve dysplasia"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note:
-        "FAQ answers synthesize FCI Standard No. 123 (2026), RKC, AKC, FSSA, and SKK records without naming clubs or registries in user-facing prose."
+        "FAQ answers synthesize FCI Standard No. 123 (2026), RKC, AKC, FSSA, and SKK records without naming clubs or registries in user-facing text."
     }
   },
 
-  updatedOn: "2026-11-26"
+  updatedOn: "2026-12-13"
 };

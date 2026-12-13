@@ -7367,8 +7367,8 @@ export const sources = defineSources({
     type: "other",
     commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-11",
-    note: "Structured reference dataset used to cross-reference metric height (23–25 cm), metric weight (5–5.5 kg), lifespan (12–16 years), and temperament traits."
+    accessedOn: "2026-12-13",
+    note: "Structured reference dataset used to cross-check breed facts, alternate names, dimensions, lifespan, and temperament traits."
   },
   "fci-pyrenean-mastiff-standard": {
     id: "fci-pyrenean-mastiff-standard",
@@ -20678,7 +20678,7 @@ export const sources = defineSources({
     url: "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.100911/Canis_familiaris",
     type: "scientific",
     publishedOn: "2026-10-02",
-    accessedOn: "2026-12-11",
+    accessedOn: "2026-12-13",
     note: "Authoritative biodiversity taxonomy record documenting the domestic dog as Canis lupus familiaris Linnaeus, 1758 (ITIS TSN 726821; Wilson & Reeder 2005) and Canis familiaris (ASM Mammal Diversity Database 2025).",
     publisher: "NatureServe Explorer"
   },
@@ -24272,213 +24272,213 @@ export const sources = defineSources({
     note: "Peer-reviewed Veterinary Record retrospective study (Vet Rec. 2021 May;188(9):e299, Epub 2021-04-19, PMID 33870537, DOI 10.1002/vetr.299) analyzing BAER results for 811 US Dogo Argentinos: 74.23% bilaterally hearing, 20.35% unilaterally deaf, and 5.43% bilaterally deaf (25.77% overall), with significantly lower prevalence in head-patched dogs.",
     publisher: "Veterinary Record / PubMed"
   },
-  "fci-japanese-terrier-official-standard": {
+"fci-japanese-terrier-official-standard": {
     id: "fci-japanese-terrier-official-standard",
     name: "FCI - Nihon Teria (Japanese Terrier) Official Breed Standard No. 259",
     url: "https://www.fci.be/Nomenclature/Standards/259g03-en.pdf",
     type: "official_breed_standard",
     publishedOn: "2016-06-03",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "Official English FCI Standard No. 259 (valid standard dated 2016-04-04, English publication dated 2016-06-03). Covers Japanese origin (17th-century Dutch Smooth Fox Terrier imports to Nagasaki crossed with small pointers/native dogs; Kobe and Yokohama lapdogs; ~1920 planned breeding; ~1930 established type), Group 3 Section 2 Small-sized Terriers classification without working trial, companion-dog utilization, 1:1 square proportion, 1:1 skull-to-nasal-bridge ratio, thin tight lips, scissor bite, high-set V-shaped forward-drop or folded ears, traditionally docked or slightly curved natural tail, ultra-short ~2 mm smooth dense glossy coat (long coat disqualified), tricolour head with white spotted/marked body, and withers height (males and females approx. 30-33 cm). Omits weight.",
     publisher: "Fédération Cynologique Internationale"
   },
-  "fci-japanese-terrier-nomenclature": {
+"fci-japanese-terrier-nomenclature": {
     id: "fci-japanese-terrier-nomenclature",
     name: "FCI - Nihon Teria (Japanese Terrier) Breed Nomenclature (No. 259)",
     url: "https://www.fci.be/en/nomenclature/NIHON-TERIA-259.html",
     type: "official_breed_standard",
     publishedOn: "2016-06-03",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "Official FCI breed nomenclature record confirming Japan as country of origin, Group 3 Section 2 Small-sized Terriers classification without working trial, definitive acceptance date (1964-04-01), valid standard date (2016-04-04), English publication date (2016-06-03), and official multilingual names (Nihon Teria, Japanese Terrier, Terrier Japonais, Japanischer Terrier, Terrier Japonés).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "jkc-japanese-terrier-breed-standard": {
+"jkc-japanese-terrier-breed-standard": {
     id: "jkc-japanese-terrier-breed-standard",
     name: "Japan Kennel Club (JKC) - Japanese Terrier (日本テリア) Breed Standard",
     url: "https://www.jkc.or.jp/breeds/japanese-terrier/",
     type: "official_breed_standard",
     publishedOn: null,
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "Official country-of-origin kennel club (Japan Kennel Club / JKC) breed standard page for Japanese Terrier (日本テリア, Standard No. 259) confirming Edo-era Nagasaki Dutch Smooth Fox Terrier origins, historic nicknames 'Oyuki Terrier' (お雪テリア) and 'Mikado Terrier' (ミカド・テリア) in Kobe and Yokohama, early Showa planned breeding, ~2 mm coat length, tricolour head and white spotted body, and withers height (both sexes approx. 30-33 cm).",
     publisher: "Japan Kennel Club"
   },
-  "akc-japanese-terrier-breed-profile": {
+"akc-japanese-terrier-breed-profile": {
     id: "akc-japanese-terrier-breed-profile",
     name: "American Kennel Club - Japanese Terrier Dog Breed Information",
     url: "https://www.akc.org/dog-breeds/japanese-terrier/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "Official AKC breed profile (Foundation Stock Service, accepted October 2020) documenting only-terrier-from-Japan status, WWII and ~1948 near-extinction bottlenecks, height (10-13 inches), weight (10-12 lbs), life expectancy (13-15 years), reserved/independent/curious one-person character, alert watchdog barking, moderate exercise (walks/fenced yard plus couch companionship), minimal smooth-coat care, frequent nail trims, daily toothbrushing, and supervision with children and other dogs.",
     publisher: "American Kennel Club"
   },
-  "jtca-japanese-terrier-health": {
+"jtca-japanese-terrier-health": {
     id: "jtca-japanese-terrier-health",
     name: "Japanese Terrier Club of America (JTCA) - Breed Health & Recommended Testing",
     url: "https://www.japaneseterrier.org/health.html",
     type: "breed_club",
     publishedOn: null,
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "Official US parent breed club health portal documenting owner-reported health concerns (minor to moderate food/environmental allergies, umbilical hernia, cataracts, and general small-breed luxating patella) and parent-club recommended screenings (PRA, OFA CAER eye exam, OFA Patellar Luxation) plus additional elective screenings (OFA Elbows and OFA Hips).",
     publisher: "Japanese Terrier Club of America"
   },
-  "jtca-japanese-terrier-history": {
+"jtca-japanese-terrier-history": {
     id: "jtca-japanese-terrier-history",
     name: "Japanese Terrier Club of America (JTCA) - Breed History",
     url: "https://www.japaneseterrier.org/history.html",
     type: "breed_club",
     publishedOn: null,
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "Official US parent breed club history portal documenting 1916 Nada/Hyogo foundation dog Kuro-Go (bred with Kobe Terriers), Osaka close breeding establishing the breed in the 1930s, 1980s near-extinction, FCI (1964) / UKC (2008) / AKC FSS (2020) milestones, and current global rarity (~50-80 puppies born and registered annually with JKC).",
     publisher: "Japanese Terrier Club of America"
   },
-  "skk-nihon-teria-profile": {
+"skk-nihon-teria-profile": {
     id: "skk-nihon-teria-profile",
     name: "Svenska Kennelklubben (SKK) - Nihon teria Rasprofil",
     url: "https://www.skk.se/hundraser/nihon-teria/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "Official Swedish Kennel Club (SKK) breed profile for Nihon teria confirming Japanese companion-dog status, height (approx. 30-33 cm for both sexes), very easy-care short glossy coat, cold-weather sweater/coat recommendation, lively affectionate family nature, and note that very few Swedish individuals prevent reliable national health assessment.",
     publisher: "Svenska Kennelklubben"
   },
-  "scc-terrier-japonais-profile": {
+"scc-terrier-japonais-profile": {
     id: "scc-terrier-japonais-profile",
     name: "Société Centrale Canine (SCC) - Terrier japonais",
     url: "https://www.centrale-canine.fr/le-chien-de-race/terrier-japonais",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "Official French Kennel Club (SCC) breed profile for Terrier japonais confirming height (30-33 cm), weight explicitly unspecified (NP), ~2 mm glossy coat, historic ladies' lapdog ('chiens de dames') role in Kobe and Yokohama, and lively, vigilant, affectionate temperament.",
     publisher: "Société Centrale Canine"
   },
-  "wikimedia-japanese-terrier-22-04-2012-2pl-pleple2000": {
+"wikimedia-japanese-terrier-22-04-2012-2pl-pleple2000": {
     id: "wikimedia-japanese-terrier-22-04-2012-2pl-pleple2000",
     name: "Wikimedia Commons - File:Japanese Terrier 22.04.2012 2pl.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Japanese_Terrier_22.04.2012_2pl.jpg",
     type: "other",
     publishedOn: "2012-05-07",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "High-resolution photograph (2012 x 2016 px) of Japanese Terrier 'Amakakeru-Meiji White Oleander' at a dog show in Konopiska, Poland, by Pleple2000 (EXIF capture date 2012-04-22 on Canon EOS 350D DIGITAL, uploaded 2012-05-07). Licensed under CC BY-SA 3.0 Unported (multi-licensed with 2.5/2.0/1.0 and GFDL) on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-nihon-teria-canarian": {
+"wikimedia-nihon-teria-canarian": {
     id: "wikimedia-nihon-teria-canarian",
     name: "Wikimedia Commons - File:Nihon teria aka Japanese Terrier.JPG",
     url: "https://commons.wikimedia.org/wiki/File:Nihon_teria_aka_Japanese_Terrier.JPG",
     type: "other",
     publishedOn: "2014-04-16",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-11",
     note: "Photograph (530 x 483 px) of an adult female Japanese Terrier by Canarian (EXIF capture date 2013-12-14 on Sony DSLR-A350, uploaded 2014-04-16). Licensed under CC BY-SA 3.0 Unported on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "fci-fila-brasileiro-official-standard": {
+"fci-fila-brasileiro-official-standard": {
     id: "fci-fila-brasileiro-official-standard",
     name: "FCI - Fila Brasileiro Official Breed Standard No. 225",
     url: "https://www.fci.be/Nomenclature/Standards/225g02-en.pdf",
     type: "official_breed_standard",
     publishedOn: "2016-10-04",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-13",
     note: "Official English FCI Standard No. 225 (valid standard dated 2016-09-29, English publication dated 2016-10-04, translated by Jennifer Mulholland and Raymond Triquet). Covers Brazilian origin, Group 2 Section 2.1 Mastiff-type Molossoids classification without working trial, watch-dog utilization, 15% rectangular proportion, trapezoid/pear head, wider-than-long teeth, dark-brown-to-yellow eyes, courage/loyalty/stranger aloofness with controlled handling, disqualifying faults (not walking at camel's pace, skin not loose and supple, croup lower than withers, cropped ears/docked tail), withers height (males 65-75 cm, females 60-70 cm), and minimum weights (males min 50 kg, females min 40 kg).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "fci-fila-brasileiro-nomenclature": {
+"fci-fila-brasileiro-nomenclature": {
     id: "fci-fila-brasileiro-nomenclature",
     name: "FCI - Fila Brasileiro Breed Nomenclature (No. 225)",
     url: "https://www.fci.be/en/nomenclature/FILA-BRASILEIRO-225.html",
     type: "official_breed_standard",
     publishedOn: "2016-10-04",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-13",
     note: "Official FCI breed nomenclature record confirming Brazil as country of origin, Group 2 Section 2.1 Mastiff-type Molossoids classification without working trial, definitive acceptance date (1960-01-01), valid standard date (2016-09-29), English publication date (2016-10-04), and official breed name (Fila Brasileiro).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "cbkc-fila-brasileiro-official-standard": {
+"cbkc-fila-brasileiro-official-standard": {
     id: "cbkc-fila-brasileiro-official-standard",
     name: "Confederação Brasileira de Cinofilia (CBKC) - Padrão Oficial da Raça Fila Brasileiro (FCI No. 225)",
     url: "https://cbkc.org/application/views/docs/padroes/padrao-raca_217.pdf",
     type: "official_breed_standard",
     publishedOn: "2016-10-18",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-13",
     note: "Official country-of-origin Portuguese breed standard published by the Confederação Brasileira de Cinofilia (CBKC, updated 18 October 2016) confirming Brazil origin, guarding and cattle-herding role, 15% body-length excess, short/soft/dense close-lying coat, height (males 65-75 cm, females 60-70 cm), minimum weight (males 50 kg, females 40 kg), and disqualifying faults (absence of camel's pace, absence of loose skin, croup lower than withers, white/mouse-grey/dappled/black-and-tan/blue coats, cropped ears/docked tail, blue eyes, and dental faults).",
     publisher: "Confederação Brasileira de Cinofilia"
   },
-  "skk-fila-brasileiro-profile": {
+"skk-fila-brasileiro-profile": {
     id: "skk-fila-brasileiro-profile",
     name: "Svenska Kennelklubben (SKK) - Fila brasileiro Rasprofil",
     url: "https://www.skk.se/hundraser/fila-brasileiro/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-13",
     note: "Official Swedish Kennel Club (SKK) breed profile for Fila brasileiro confirming 16th-century Spanish/Portuguese origins (mastiff, bloodhound, Portuguese cattle dogs), 1946 first official standard, Brazilian proverb ('Trofast som en fila'), height (65-75 cm males, 60-70 cm females), minimum weight (50 kg males, 40 kg females), easy-care short coat, unsuitability for first-time owners, strong guarding instinct and stranger suspicion, and health note documenting hip dysplasia (HD) occurrence with no other known breed-bound diseases currently established in Sweden.",
     publisher: "Svenska Kennelklubben"
   },
-  "scc-fila-brasileiro-profile": {
+"scc-fila-brasileiro-profile": {
     id: "scc-fila-brasileiro-profile",
     name: "Société Centrale Canine (SCC) - Fila brasileiro",
     url: "https://www.centrale-canine.fr/le-chien-de-race/fila-brasileiro",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-13",
     note: "Official French Kennel Club (SCC) breed profile for Fila brasileiro confirming 16th-century colonial arrival and plantation history prior to slavery abolition, 1946 standard, height (60-75 cm), minimum weight (40 kg female, 50 kg male), intense family affection and stranger wariness, structured visitor management, unsuitability for urban apartments ('chien des champs'), and slow-growth mastiff nutritional demands.",
     publisher: "Société Centrale Canine"
   },
-  "uk-gov-dangerous-dogs-act-2026": {
+"uk-gov-dangerous-dogs-act-2026": {
     id: "uk-gov-dangerous-dogs-act-2026",
     name: "UK Government (GOV.UK) - Dangerous Dogs Act 1991 Prohibited Dog Types (2026 Response)",
     url: "https://www.gov.uk/government/publications/government-response-to-the-animal-sentience-committee-report-on-xl-bullies-and-the-dangerous-dogs-act/government-response-to-the-animal-sentience-committee-report-on-xl-bullies-and-the-dangerous-dogs-act",
     type: "other",
     publishedOn: "2026-03-25",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-13",
     note: "Official UK Government publication (25 March 2026) confirming that Section 1 of the Dangerous Dogs Act 1991 prohibits the ownership, breeding, gifting, and sale of five designated dog types in the United Kingdom, including the Fila Brasileiro.",
     publisher: "GOV.UK / HM Government"
   },
-  "ofa-fila-brasileiro-hip-statistics": {
+"ofa-fila-brasileiro-hip-statistics": {
     id: "ofa-fila-brasileiro-hip-statistics",
     name: "Orthopedic Foundation for Animals (OFA) - Hip Dysplasia Disease Statistics by Breed (Fila Brasileiro)",
     url: "https://ofa.org/diseases/disease-statistics/",
     type: "veterinary",
     publishedOn: null,
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-13",
     note: "Official OFA breed-by-breed radiographic hip dysplasia statistics table recording 228 evaluated Fila Brasileiros: 67.5% graded normal and 32.5% graded dysplastic (19.7% mild, 9.6% moderate, 3.1% severe; screened registry cohort).",
     publisher: "Orthopedic Foundation for Animals"
   },
-  "pmc-belerenian-2022-fila-brasileiro-acm": {
+"pmc-belerenian-2022-fila-brasileiro-acm": {
     id: "pmc-belerenian-2022-fila-brasileiro-acm",
     name: "Left-dominant arrhythmogenic cardiomyopathy in a Fila Brasileiro dog (PMC9473371)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9473371/",
     type: "scientific",
-    publishedOn: null,
-    accessedOn: "2026-11-26",
+    publishedOn: "2022-08-01",
+    accessedOn: "2026-12-13",
     note: "Peer-reviewed veterinary cardiology case report by Belerenian, Donati, Rodríguez, Castillo, and Guevara (PMC9473371) documenting an isolated clinical and postmortem case of left-dominant arrhythmogenic cardiomyopathy with myocardial fibroadipose replacement in a Fila Brasileiro dog.",
     publisher: "National Library of Medicine (PMC)"
   },
-  "pmc-brazilian-mastiff-mitogenomics-2026": {
+"pmc-brazilian-mastiff-mitogenomics-2026": {
     id: "pmc-brazilian-mastiff-mitogenomics-2026",
     name: "Mitogenomic sequencing of the Brazilian Mastiff and Brazilian Terrier suggests a complex scenario of breed formation for two established Brazilian dog breeds (2026)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13123249/",
     type: "scientific",
     publishedOn: "2026-04-17",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-13",
     note: "Peer-reviewed 2026 mitochondrial genomics study (PMID 42047518, PMC13123249) investigating the complex historical breed formation of Brazil's two FCI-recognized native breeds, the Brazilian Mastiff (Fila Brasileiro) and Brazilian Terrier.",
     publisher: "National Library of Medicine (PMC)"
   },
-  "wikimedia-brazilianmastifffila-canarian": {
+"wikimedia-brazilianmastifffila-canarian": {
     id: "wikimedia-brazilianmastifffila-canarian",
     name: "Wikimedia Commons - File:Brazilianmastifffila.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Brazilianmastifffila.jpg",
     type: "other",
     publishedOn: "2023-08-27",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-13",
     note: "High-resolution photograph (2028 x 1859 px) of an adult fawn Fila Brasileiro (Brazilian Mastiff) by Canarian (EXIF capture date 2023-08-26 on Canon EOS 1100D, uploaded 2023-08-27). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-fila-brasileiro-ppk9-pleple2000": {
+"wikimedia-fila-brasileiro-ppk9-pleple2000": {
     id: "wikimedia-fila-brasileiro-ppk9-pleple2000",
     name: "Wikimedia Commons - File:Fila brasileiro ppk9.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Fila_brasileiro_ppk9.jpg",
     type: "other",
     publishedOn: "2006-10-04",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-13",
     note: "High-resolution photograph (1758 x 1782 px) of an adult brindle Fila Brasileiro ('Almodovar Rio Grande') at the Rybnik Dog Show 2006 by Pleple2000 (captured 2006-10-01, uploaded 2006-10-04). Licensed under CC BY-SA 3.0 Unported (multi-licensed with 2.5/2.0/1.0 and GFDL) on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
@@ -24502,163 +24502,163 @@ export const sources = defineSources({
     note: "Peer-reviewed study (Kyöstilä et al., PLoS Genet 2015 Apr 15;11(4):e1005169, PMID 25875846) identifying an autosomal recessive ATG4D missense variant (c.1288G>A; p.A430T) causing Lagotto Storage Disease in a cohort of >2,300 Lagotto Romagnolo dogs.",
     publisher: "PLoS Genetics / PubMed"
   },
-  "fci-field-spaniel-official-standard": {
+"fci-field-spaniel-official-standard": {
     id: "fci-field-spaniel-official-standard",
     name: "FCI - Field Spaniel Official Breed Standard No. 123",
     url: "https://www.fci.be/Nomenclature/Standards/123g08-en.pdf",
     type: "official_breed_standard",
     publishedOn: "2026-10-06",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-13",
     note: "Official English FCI Standard No. 123 (published 2026-10-06). Covers Great Britain origin, Group 8 Section 2 Flushing Dogs classification with working trial, rough-shooting / country-dweller utilization (not suitable for city), unusually docile/active/sensitive/independent temperament, noble chiselled head, dark hazel almond eyes, low-set feathered ears, ribcage 2/3 body length, low-set tail (natural to hocks or previously docked 1/3), long flat glossy silky weatherproof coat (clean hock to ground), eight accepted colours (black, black & tan, blue roan, blue roan & tan, liver, liver & tan, liver roan, liver roan & tan; white/roan on chest acceptable in solids), withers height (approx. 46 cm for both sexes), and weight (18-25 kg for both sexes).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "fci-field-spaniel-nomenclature": {
+"fci-field-spaniel-nomenclature": {
     id: "fci-field-spaniel-nomenclature",
     name: "FCI - Field Spaniel Breed Nomenclature (No. 123)",
     url: "https://www.fci.be/en/nomenclature/FIELD-SPANIEL-123.html",
     type: "official_breed_standard",
     publishedOn: "2026-10-06",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-13",
     note: "Official FCI breed nomenclature record confirming Great Britain as country of origin, Group 8 Section 2 Flushing Dogs classification with working trial, definitive acceptance date (1954-12-27), valid standard publication date (2026-10-06), and official breed name (Field Spaniel).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "rkc-spaniel-field-breed-standard": {
+"rkc-spaniel-field-breed-standard": {
     id: "rkc-spaniel-field-breed-standard",
     name: "The Royal Kennel Club - Spaniel (Field) Breed Standard",
     url: "https://www.royalkennelclub.com/breed-standards/gundog/spaniel-field/",
     type: "official_breed_standard",
     publishedOn: "2025-08-01",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-13",
     note: "Official country-of-origin Royal Kennel Club breed standard (Gundog Group, updated August 1, 2025) for Spaniel (Field) establishing conformation, temperament, coat texture, and accepted colours.",
     publisher: "The Royal Kennel Club"
   },
-  "rkc-spaniel-field-breed-profile": {
+"rkc-spaniel-field-breed-profile": {
     id: "rkc-spaniel-field-breed-profile",
     name: "The Royal Kennel Club - Spaniel (Field) Breeds A to Z",
     url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/spaniel-field/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-13",
     note: "Official Royal Kennel Club Breeds A to Z profile confirming Vulnerable Native Breed status, country lifestyle, medium size, more than 2 hours daily exercise, grooming more than once weekly, shedding, eight accepted colours, Breed Watch Category 1 status, and Best Practice health tests (BVA/KC Elbow Dysplasia, BVA/KC/ISDS Eye Scheme, and BVA/KC Hip Dysplasia).",
     publisher: "The Royal Kennel Club"
   },
-  "akc-field-spaniel-official-standard": {
+"akc-field-spaniel-official-standard": {
     id: "akc-field-spaniel-official-standard",
     name: "American Kennel Club - Official Standard of the Field Spaniel",
     url: "https://images.akc.org/pdf/breeds/standards/FieldSpaniel.pdf",
     type: "official_breed_standard",
     publishedOn: "2020-06-30",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-13",
     note: "Official AKC breed standard (Sporting Group; approved April 6, 2020, effective June 30, 2020). Establishes 7:6 length-to-height proportion, ideal height (18 inches dogs, 17 inches bitches, +/- 1 inch acceptable), single water-repellent glossy coat, close-fitting clean non-pendulous lips, scissor or level bite (scissor preferred), large rounded webbed feet, and docked or natural low-set tail.",
     publisher: "American Kennel Club"
   },
-  "akc-field-spaniel-breed-profile": {
+"akc-field-spaniel-breed-profile": {
     id: "akc-field-spaniel-breed-profile",
     name: "American Kennel Club - Field Spaniel Dog Breed Information",
     url: "https://www.akc.org/dog-breeds/field-spaniel/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-13",
     note: "Official AKC breed profile documenting sweet/fun-loving/sensitive 'thinking dog' temperament, Phineas Bullock history, height (18 in male, 17 in female), weight (35-50 pounds), life expectancy (12-13 years), 'Food Spaniels' food motivation, weekly brushing (no body clipping), ear checks, frequent toothbrushing, and breeding-stock testing across orthopaedics, thyroid, eyes, cardiac, and late-onset seizures.",
     publisher: "American Kennel Club"
   },
-  "akc-field-spaniel-history-2022": {
+"akc-field-spaniel-history-2022": {
     id: "akc-field-spaniel-history-2022",
     name: "American Kennel Club - Field Spaniel History: A Type Brought Back From Extinction (2022)",
     url: "https://www.akc.org/expert-advice/dog-breeds/field-spaniel-history-a-type-brought-back-from-extinction/",
     type: "kennel_club",
     publishedOn: "2022-05-09",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-13",
     note: "Published AKC historical feature (May 9, 2022) documenting the 1900 25-pound weight division between Cockers and Fields ('before breakfast a Cocker, after breakfast a Field'), the late-1800s 'cucumber or caterpillar' exaggeration era, and the mid-20th-century rescue of the breed.",
     publisher: "American Kennel Club"
   },
-  "fssa-field-spaniel-health": {
+"fssa-field-spaniel-health": {
     id: "fssa-field-spaniel-health",
     name: "Field Spaniel Society of America (FSSA) - Health & CHIC Overview",
     url: "https://www.fieldspanielsocietyofamerica.org/health/",
     type: "breed_club",
     publishedOn: "2020-04-21",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-13",
     note: "Official US parent breed club health overview confirming typical lifespan (11-15 years), close genetic relatedness due to rarity, 2003 FSSA health survey (446 dogs), CHIC database participation (eyes, hips, thyroid), and ongoing Data Collection for Late Onset Seizure Disorder.",
     publisher: "Field Spaniel Society of America"
   },
-  "fssa-field-spaniel-health-issues": {
+"fssa-field-spaniel-health-issues": {
     id: "fssa-field-spaniel-health-issues",
     name: "Field Spaniel Society of America (FSSA) - Health Issues in Field Spaniels",
     url: "https://www.fieldspanielsocietyofamerica.org/health-issues-in-field-spaniels/",
     type: "breed_club",
     publishedOn: "2020-04-20",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-13",
     note: "Official FSSA health monograph detailing polygenic hip dysplasia (OFA/PennHIP), fairly common hypothyroidism (and possible autoimmune link with anemia/sterility), eye issues (retinal folds, ectropion, entropion, very rare PRA), heart defects, and suspected polygenic epilepsy.",
     publisher: "Field Spaniel Society of America"
   },
-  "fssa-health-committee-2023-cardiac": {
+"fssa-health-committee-2023-cardiac": {
     id: "fssa-health-committee-2023-cardiac",
     name: "Field Spaniel Society of America (FSSA) - Health Committee Update: Advanced Cardiac CHIC Requirement (2023)",
     url: "https://www.fieldspanielsocietyofamerica.org/health-committee-september-2023/",
     type: "breed_club",
     publishedOn: "2023-09-14",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-13",
     note: "Official FSSA Health Committee announcement (September 14, 2023) elevating the Field Spaniel CHIC cardiac clearance requirement to Advanced Cardiac (cardiologist echocardiogram) to detect subtle heart murmurs missed by basic auscultation.",
     publisher: "Field Spaniel Society of America"
   },
-  "skk-field-spaniel-profile": {
+"skk-field-spaniel-profile": {
     id: "skk-field-spaniel-profile",
     name: "Svenska Kennelklubben (SKK) - Field spaniel Rasprofil",
     url: "https://www.skk.se/hundraser/field-spaniel/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-13",
     note: "Official Swedish Kennel Club (SKK) breed profile for Field spaniel confirming height (~46 cm), weight (18-25 kg), solid liver as most common colour, slow physical and mental maturation (females 2-3 years, males ~4 years), monthly paw/inner-ear trimming, peaceful yet mildly stubborn dignified character (rarely barks; reserved with strangers, never shy), 1950s English Springer Spaniel outcross revival, and hip dysplasia (HD) occurrence.",
     publisher: "Svenska Kennelklubben"
   },
-  "scc-field-spaniel-profile": {
+"scc-field-spaniel-profile": {
     id: "scc-field-spaniel-profile",
     name: "Société Centrale Canine (SCC) - Field spaniel",
     url: "https://www.centrale-canine.fr/le-chien-de-race/field-spaniel",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-13",
     note: "Official French Kennel Club (SCC) breed profile confirming height (~46 cm), weight (18-25 kg), gentle sensitive owner-oriented character, unsuitability for apartment living (requiring a garden and generous exercise), and historic crosses with Sussex, Basset, and English Springer Spaniels.",
     publisher: "Société Centrale Canine"
   },
-  "pmc-syrja-2025-field-spaniel-cesd-lal": {
+"pmc-syrja-2025-field-spaniel-cesd-lal": {
     id: "pmc-syrja-2025-field-spaniel-cesd-lal",
     name: "Cholesterol Ester Storage Disease in Two Field Spaniels With Lysosomal Acid Lipase Deficiency (JVIM 2025)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12380722/",
     type: "scientific",
     publishedOn: "2025-08-26",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-13",
     note: "Peer-reviewed University of Helsinki clinical, enzymatic, and lipidomic case report by Syrjä, Ylenius, Kråkström, Dickens, Rautala, Huupponen, Eriksson, and Viitanen (J Vet Intern Med 2025 Sep-Oct;39(5):e70223, PMID 40859629, PMC12380722) documenting Lysosomal Acid Lipase (LAL) deficiency causing Cholesterol Ester Storage Disease (CESD) in two unrelated Field Spaniels.",
     publisher: "Journal of Veterinary Internal Medicine / National Library of Medicine (PMC)"
   },
-  "pmc-robinson-1996-field-spaniel-coat-colour": {
+"pmc-robinson-1996-field-spaniel-coat-colour": {
     id: "pmc-robinson-1996-field-spaniel-coat-colour",
     name: "Inheritance of coat colour in the field spaniel dog (Genetics Selection Evolution 1996)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC2708312/",
     type: "scientific",
     publishedOn: "1996-09-15",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-13",
     note: "Peer-reviewed genetics paper by Roy Robinson (Genet Sel Evol 1996 Sep 15;28(3):285-288, PMC2708312) analyzing the Mendelian inheritance of black, liver, tan-point, and roan coat colours in the Field Spaniel.",
     publisher: "Genetics Selection Evolution / National Library of Medicine (PMC)"
   },
-  "wikimedia-field-liver1-canarian": {
+"wikimedia-field-liver1-canarian": {
     id: "wikimedia-field-liver1-canarian",
     name: "Wikimedia Commons - File:Field-liver1.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Field-liver1.jpg",
     type: "other",
     publishedOn: "2021-07-31",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-13",
     note: "High-resolution photograph (1790 x 1504 px) of an adult solid liver Field Spaniel outdoors by Canarian (EXIF capture date 2021-07-31 on Sony DSLR-A350, uploaded 2021-07-31). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-field-liverwhite1-canarian": {
+"wikimedia-field-liverwhite1-canarian": {
     id: "wikimedia-field-liverwhite1-canarian",
     name: "Wikimedia Commons - File:Field-liverwhite1.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Field-liverwhite1.jpg",
     type: "other",
     publishedOn: "2021-07-31",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-13",
     note: "High-resolution photograph (1527 x 1377 px) of an adult liver-roan Field Spaniel standing outdoors in profile by Canarian (EXIF capture date 2021-07-31, uploaded 2021-07-31). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
@@ -24672,133 +24672,133 @@ export const sources = defineSources({
     note: "Official Royal Kennel Club breed standard (Gundog Group, updated 2025-04-01) covering general appearance, versatile field/forest/water characteristics, double coat (~4 cm harsh outer coat, summer-shedding undercoat), amber adult / blue young eyes, and tail carriage.",
     publisher: "The Royal Kennel Club"
   },
-  "fci-pumi-official-standard": {
+"fci-pumi-official-standard": {
     id: "fci-pumi-official-standard",
     name: "FCI - Pumi Official Breed Standard No. 56",
     url: "https://www.fci.be/Nomenclature/Standards/056g01-en.pdf",
     type: "official_breed_standard",
     publishedOn: "2000-09-13",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-13",
     note: "Official English FCI Standard No. 56 (valid standard dated 2000-04-06, English publication dated 2000-09-13, translated by Mrs. C. Seidler and Mrs. Elke Peper). Covers Hungarian origin (17th–18th century primitive Puli crossed with imported German and French prick-eared terrier-type dogs; independent breed since early 20th century), Group 1 Section 1 Sheepdogs classification without working trial, apartment-capable active family/sport dog utilization, 1:1 square proportions, 50-55° neck angle (45% of height), 55° shoulder layback (100-110° angle), terrier-like narrow head, barely visible stop, always-black nose, tight lips, reverse-V ears tipped forward in upper third, wide-circle tail (7-12 cm wiry underside hair; docking/bobtail banned), curly 4-7 cm solid coat (grey born black, black, fawn/fakó, white), withers height (dogs 41-47 cm, ideal 43-45 cm; bitches 38-44 cm, ideal 40-42 cm), and weight (dogs 10-15 kg, ideal 12-13 kg; bitches 8-13 kg, ideal 10-11 kg).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "fci-pumi-nomenclature": {
+"fci-pumi-nomenclature": {
     id: "fci-pumi-nomenclature",
     name: "FCI - Pumi Breed Nomenclature (No. 56)",
     url: "https://www.fci.be/en/nomenclature/Pumi-56.html",
     type: "official_breed_standard",
     publishedOn: "2000-09-13",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-13",
     note: "Official FCI breed nomenclature record confirming Hungary as country of origin, Group 1 Section 1 Sheepdogs classification without working trial, definitive acceptance date (1954-08-11), valid standard date (2000-04-06), English publication date (2000-09-13), four colour varieties (grey, black, fawn/fakó, white), and official breed name (Pumi).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "akc-pumi-official-standard": {
+"akc-pumi-official-standard": {
     id: "akc-pumi-official-standard",
     name: "American Kennel Club - Official Standard of the Pumi",
     url: "https://images.akc.org/pdf/breeds/standards/Pumi.pdf",
     type: "official_breed_standard",
     publishedOn: null,
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-13",
     note: "Official AKC breed standard (Herding Group, eligible July 1, 2016) establishing medium alert agile Hungarian herding conformation, ideal weight (dogs 27-29 pounds, bitches 22-24 pounds), height limits (disqualification >1/2 inch beyond range), corkscrew-curled coat, and semi-erect tipped ears.",
     publisher: "American Kennel Club"
   },
-  "akc-pumi-breed-profile": {
+"akc-pumi-breed-profile": {
     id: "akc-pumi-breed-profile",
     name: "American Kennel Club - Pumi Dog Breed Information",
     url: "https://www.akc.org/dog-breeds/pumi/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-13",
     note: "Official AKC breed profile documenting 1815 first printed mention of 'Pumi', 1972 first Finnish imports (most popular Hungarian herding dog in Finland), July 1, 2016 AKC Herding Group entry, life expectancy (12-13 years), 50/50 soft-and-harsh coat composition, combing every 3-6 weeks followed by wetting and air-drying (no blow-dryer), non-shedding indoor coat, bark management, fetch/agility/obedience aptitude, and health screening for hips, elbows, patellas, DM, and eyes.",
     publisher: "American Kennel Club"
   },
-  "rkc-hungarian-pumi-breed-standard": {
+"rkc-hungarian-pumi-breed-standard": {
     id: "rkc-hungarian-pumi-breed-standard",
     name: "The Royal Kennel Club - Hungarian Pumi Breed Standard",
     url: "https://www.royalkennelclub.com/breed-standards/pastoral/hungarian-pumi/",
     type: "official_breed_standard",
     publishedOn: "2025-04-01",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-13",
     note: "Official Royal Kennel Club breed standard (Pastoral Group, updated April 1, 2025) under the UK designation 'Hungarian Pumi', covering conformation, terrier-like herding character, and coat.",
     publisher: "The Royal Kennel Club"
   },
-  "rkc-hungarian-pumi-breed-profile": {
+"rkc-hungarian-pumi-breed-profile": {
     id: "rkc-hungarian-pumi-breed-profile",
     name: "The Royal Kennel Club - Hungarian Pumi Breeds A to Z",
     url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/hungarian-pumi/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-13",
     note: "Official Royal Kennel Club Breeds A to Z profile confirming 1960 modern standard milestone, small house and small/medium garden suitability, weekly grooming, Sheds No, lifespan over 12 years, Breed Watch Category 1 status, and Good Practice pre-breeding tests (BVA/KC Elbow Dysplasia Scheme and BVA/KC Hip Dysplasia Scheme).",
     publisher: "The Royal Kennel Club"
   },
-  "kennelliitto-pumi-breed-profile": {
+"kennelliitto-pumi-breed-profile": {
     id: "kennelliitto-pumi-breed-profile",
     name: "Suomen Kennelliitto - Pumi Rotuesittely ja PEVISA",
     url: "https://www.kennelliitto.fi/koirarotu/pumi/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-13",
     note: "Official Finnish Kennel Club (Suomen Kennelliitto) breed profile confirming height (41-47 cm males, 38-44 cm females), weight (10-15 kg males, 8-13 kg females), average lifespan (12-15 years), urban/apartment adaptability despite barkiness, weekly combing and continuous scissor-trimmed coat growth, mandatory PEVISA hip radiographs and eye exams (<=36 months old at mating), plus club recommendations for knees (patellar luxation and cruciate ligament care), elbows, spine, and PLL DNA testing.",
     publisher: "Suomen Kennelliitto - Finska Kennelklubben ry"
   },
-  "skk-pumi-breed-profile": {
+"skk-pumi-breed-profile": {
     id: "skk-pumi-breed-profile",
     name: "Svenska Kennelklubben (SKK) - Pumi Rasprofil",
     url: "https://www.skk.se/hundraser/pumi/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-13",
     note: "Official Swedish Kennel Club (SKK) breed profile for Pumi confirming height (41-47 cm males, 38-44 cm females), weight (10-15 kg males, 8-13 kg females), koala-like face, 4-7 cm dirt-repelling non-shedding curly coat requiring periodic combing and trimming, calm indoor behaviour with vocal herding bark, stranger reserve, and generally healthy status with hip dysplasia (HD) occurring.",
     publisher: "Svenska Kennelklubben"
   },
-  "scc-pumi-breed-profile": {
+"scc-pumi-breed-profile": {
     id: "scc-pumi-breed-profile",
     name: "Société Centrale Canine (SCC) - Pumi",
     url: "https://www.centrale-canine.fr/le-chien-de-race/pumi",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-13",
     note: "Official French Kennel Club (SCC) breed profile for Pumi confirming height (41-47 cm males, 38-44 cm females), weight (10-15 kg males, 8-13 kg females), black-born grey colour transition, hand-grooming, affectionate yet stranger-wary watchdog character, and apartment adaptability with ample exercise.",
     publisher: "Société Centrale Canine"
   },
-  "hpca-pumi-health": {
+"hpca-pumi-health": {
     id: "hpca-pumi-health",
     name: "Hungarian Pumi Club of America (HPCA) - Pumi Health & CHIC Requirements",
     url: "https://pumiclub.org/about-the-pumi/pumi-health/",
     type: "breed_club",
     publishedOn: null,
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-13",
     note: "Official US parent breed club health portal detailing OFA/CHIC required pre-breeding screenings (Hip Dysplasia X-ray, Patellar Luxation certification, Primary Lens Luxation DNA test citing Scandinavian cases, and Degenerative Myelopathy DNA test) alongside optional ACVO eye exam, elbow dysplasia X-ray, DNA repository, and rule against breeding two carriers together.",
     publisher: "Hungarian Pumi Club of America"
   },
-  "pmc-sod1-dm-allele-frequencies-8304418": {
+"pmc-sod1-dm-allele-frequencies-8304418": {
     id: "pmc-sod1-dm-allele-frequencies-8304418",
     name: "Allele and genotype frequencies of the SOD1 gene polymorphism associated with canine degenerative myelopathy across breeds (PMC8304418)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8304418/",
     type: "scientific",
     publishedOn: null,
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-13",
     note: "Peer-reviewed veterinary genetics compilation (PMID 34316194, PMC8304418) reporting SOD1:c.118G>A Degenerative Myelopathy genotype and allele frequencies in the Pumi (0.88 G/G clear, 0.13 G/A heterozygous carriers, 0.00 A/A homozygotes; mutant A allele frequency 0.06).",
     publisher: "National Library of Medicine (PMC)"
   },
-  "wikimedia-pumi-grey-canarian": {
+"wikimedia-pumi-grey-canarian": {
     id: "wikimedia-pumi-grey-canarian",
     name: "Wikimedia Commons - File:Pumi grey.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Pumi_grey.jpg",
     type: "other",
     publishedOn: "2016-11-14",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-13",
     note: "Photograph (600 x 522 px) of an adult grey female Pumi by Canarian (EXIF capture date 2016-11-13 on Sony DSLR-A350, uploaded 2016-11-14). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-pumi-agility-frantsei-ble": {
+"wikimedia-pumi-agility-frantsei-ble": {
     id: "wikimedia-pumi-agility-frantsei-ble",
     name: "Wikimedia Commons - File:Pumi-agility.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Pumi-agility.jpg",
     type: "other",
     publishedOn: "2020-11-19",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-13",
     note: "High-resolution photograph (5743 x 3829 px) of a Pumi clearing an agility jump by Frantseï Blè (EXIF capture date 2019-11-20 on Canon EOS M50, uploaded to Wikimedia Commons 2020-11-19). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
@@ -24822,113 +24822,113 @@ export const sources = defineSources({
     note: "Peer-reviewed study (J Vet Sci 2015;16(1):67-74, Epub 2014-09-30, PMID 25269713, PMCID PMC4367151, DOI 10.4142/jvs.2015.16.1.67) documenting distinct normal electroretinography (ERG) implicit times in Thai Bangkaew Dogs.",
     publisher: "Journal of Veterinary Science / PubMed"
   },
-  "akc-rat-terrier-official-standard": {
+"akc-rat-terrier-official-standard": {
     id: "akc-rat-terrier-official-standard",
     name: "American Kennel Club - Official Standard of the Rat Terrier",
     url: "https://images.akc.org/pdf/breeds/standards/RatTerrier.pdf",
     type: "official_breed_standard",
     publishedOn: "2010-07-01",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-13",
     note: "Official AKC breed standard (Terrier Group; approved November 11, 2009, effective July 1, 2010). Establishes two size divisions at the withers (Miniature 10 to 13 inches; Standard over 13 up to 18 inches; <10 in or >18 in over 6 months disqualified), body depth equal to elbow-to-ground height, smooth blunt wedge head, clean tight lips, scissor preferred / level bite acceptable, erect / semi-erect tipped / button ears (cropped disqualified), docked / natural bobtail / natural long tail, short smooth shiny coat with intact whiskers (kink, curl, or genetic hairlessness disqualified), pied patterning (solid non-white, <1 in white, brindle, and merle disqualified), and non-sparring, devoted, easily trained temperament.",
     publisher: "American Kennel Club"
   },
-  "akc-rat-terrier-breed-profile": {
+"akc-rat-terrier-breed-profile": {
     id: "akc-rat-terrier-breed-profile",
     name: "American Kennel Club - Rat Terrier Dog Breed Information",
     url: "https://www.akc.org/dog-breeds/rat-terrier/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-13",
     note: "Official AKC breed profile documenting 19th-century US farm-ratting origins, 2013 AKC Terrier Group recognition, height (10-13 in miniature, 13-18 in standard), weight (10-25 pounds), life expectancy (12-18 years), friendly/inquisitive/lovable temperament, occasional barking, moderate shedding, lure coursing and agility aptitude, and national breed club recommended health tests (Patella Evaluation, Hip Evaluation, Cardiac Exam, and Primary Lens Luxation DNA Test).",
     publisher: "American Kennel Club"
   },
-  "rtca-about-the-rat-terrier": {
+"rtca-about-the-rat-terrier": {
     id: "rtca-about-the-rat-terrier",
     name: "Rat Terrier Club of America (RTCA) - About the Rat Terrier",
     url: "https://ratterrierclubofamerica.org/about-the-rat-terrier",
     type: "breed_club",
     publishedOn: null,
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-13",
     note: "Official AKC parent breed club overview confirming US origin, Theodore Roosevelt naming legend, two size divisions (10-13 in miniature, 13-18 in standard), weight (10-25 pounds), life expectancy (12-18 years), and compact, portable companion nature.",
     publisher: "Rat Terrier Club of America"
   },
-  "rtca-health-and-genetics": {
+"rtca-health-and-genetics": {
     id: "rtca-health-and-genetics",
     name: "Rat Terrier Club of America (RTCA) - Health & Genetics",
     url: "https://ratterrierclubofamerica.org/health-genetics",
     type: "breed_club",
     publishedOn: null,
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-13",
     note: "Official parent breed club health and genetics portal detailing OFA Rat Terrier CHIC program requirements, breed-specific owner/breeder health survey links, and OFA Rat Terrier health testing statistics.",
     publisher: "Rat Terrier Club of America"
   },
-  "rtca-find-a-rat-terrier": {
+"rtca-find-a-rat-terrier": {
     id: "rtca-find-a-rat-terrier",
     name: "Rat Terrier Club of America (RTCA) - Finding a Rat Terrier & Pre-Breeding Health Screening",
     url: "https://ratterrierclubofamerica.org/find-a-rat-terrier",
     type: "breed_club",
     publishedOn: "2021-07-01",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-13",
     note: "Official RTCA buyer guide and Health & Genetics Committee summary detailing consistent puppy obedience, public socialization, breeding age >=2 years, genetic carrier testing, OFA hips and elbows X-rays, patellar luxation checks, veterinary ophthalmologist eye exams, and cardiac evaluations (noting cardiologist exams are preferred due to reported heart issues in the breed).",
     publisher: "Rat Terrier Club of America"
   },
-  "ofa-rat-terrier-chic-requirements": {
+"ofa-rat-terrier-chic-requirements": {
     id: "ofa-rat-terrier-chic-requirements",
     name: "Orthopedic Foundation for Animals (OFA) - Rat Terrier CHIC Program",
     url: "https://ofa.org/chic-programs/browse-by-breed/?breed=RT",
     type: "veterinary",
     publishedOn: null,
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-13",
     note: "Official OFA Canine Health Information Center (CHIC) breed screening registry page for the Rat Terrier (code RT), maintained jointly with the Rat Terrier Club of America.",
     publisher: "Orthopedic Foundation for Animals"
   },
-  "ofa-primary-lens-luxation": {
+"ofa-primary-lens-luxation": {
     id: "ofa-primary-lens-luxation",
     name: "Orthopedic Foundation for Animals (OFA) - Primary Lens Luxation (PLL) DNA Testing",
     url: "https://ofa.org/primary-lens-luxation/",
     type: "veterinary",
     publishedOn: null,
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-13",
     note: "Official OFA veterinary genetics resource (with University of Missouri-Columbia College of Veterinary Medicine) explaining Primary Lens Luxation (zonular ligament weakness, secondary uveitis and glaucoma, typical clinical onset 4-8 years) and cheek-swab DNA screening for affected terrier breeds including the Rat Terrier.",
     publisher: "Orthopedic Foundation for Animals"
   },
-  "pubmed-pettigrew-2007-rat-terrier-tpo-chg": {
+"pubmed-pettigrew-2007-rat-terrier-tpo-chg": {
     id: "pubmed-pettigrew-2007-rat-terrier-tpo-chg",
     name: "CNS hypomyelination in Rat Terrier dogs with congenital goiter and a mutation in the thyroid peroxidase gene (Veterinary Pathology 2007)",
     url: "https://pubmed.ncbi.nlm.nih.gov/17197623/",
     type: "scientific",
     publishedOn: "2007-01-01",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-13",
     note: "Peer-reviewed study by Pettigrew, Fyfe, Gregory, Lipsitz, de Lahunta, Summers, and Shelton (Vet Pathol 2007 Jan;44(1):50-56, PMID 17197623) documenting central nervous system hypomyelination and congenital goiter in Rat Terrier dogs caused by a mutation in the thyroid peroxidase (TPO) gene shared with Toy Fox Terriers.",
     publisher: "Veterinary Pathology / PubMed"
   },
-  "omia-canine-congenital-hypothyroidism-tpo": {
+"omia-canine-congenital-hypothyroidism-tpo": {
     id: "omia-canine-congenital-hypothyroidism-tpo",
     name: "OMIA (Online Mendelian Inheritance in Animals) - Congenital Hypothyroidism with Goiter (TPO) in Canis lupus familiaris (OMIA 000536-9615)",
     url: "https://omia.org/OMIA000536/9615/",
     type: "scientific",
     publishedOn: "2022-05-22",
-    accessedOn: "2026-11-26",
-    note: "Curated veterinary genetics database entry (OMIA000536/9615, edited by Dr. John C. Fyfe) confirming the autosomal-recessive TPO nonsense mutation (c.331C>T; p.Arg111Ter) on CFA17 causing Congenital Hypothyroidism with Goiter (CHG) in Rat Terriers and Toy Fox Terriers and documenting DNA test availability.",
+    accessedOn: "2026-12-13",
+    note: "Curated veterinary genetics database entry (OMIA000536/9615, edited by Dr. John C. Fyfe) confirming the autosomal-recessive TPO nonsense mutation (c.331C>T; p.(Gln111*)) on CFA17 causing Congenital Hypothyroidism with Goiter (CHG) in Rat Terriers and Toy Fox Terriers and documenting DNA test availability.",
     publisher: "Online Mendelian Inheritance in Animals (University of Sydney)"
   },
-  "wikimedia-amberina-the-rat-terrier-jadenschaul": {
+"wikimedia-amberina-the-rat-terrier-jadenschaul": {
     id: "wikimedia-amberina-the-rat-terrier-jadenschaul",
     name: "Wikimedia Commons - File:Amberina the Rat Terrier.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Amberina_the_Rat_Terrier.jpg",
     type: "other",
     publishedOn: "2024-08-31",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-13",
     note: "High-resolution photograph (3070 x 2456 px) of an adult Rat Terrier with a natural undocked tail by Jadenschaul (captured 2020-10-19, uploaded 2024-08-31). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-rat-terrier-bree-bailey": {
+"wikimedia-rat-terrier-bree-bailey": {
     id: "wikimedia-rat-terrier-bree-bailey",
     name: "Wikimedia Commons - File:Rat Terrier.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Rat_Terrier.jpg",
     type: "other",
     publishedOn: "2007-02-19",
-    accessedOn: "2026-11-26",
+    accessedOn: "2026-12-13",
     note: "High-resolution photograph (1280 x 960 px) of an adult male Rat Terrier by Flickr user Bree Bailey (EXIF capture date 2006-09-28 on Fujifilm FinePix S602 Zoom, uploaded to Wikimedia Commons by Pharaoh Hound on 2007-02-19, license reviewed by FlickreviewR on 2007-04-08). Licensed under CC BY-SA 2.0 Generic.",
     publisher: "Wikimedia Commons"
   },
@@ -31538,6 +31538,386 @@ export const sources = defineSources({
     publishedOn: "2022-06-26",
     accessedOn: "2026-12-11",
     note: "High-resolution photograph (2298 x 1963 px) of an adult black-and-silver Giant Schnauzer (Riesenschnauzer) by Canarian (EXIF capture date and upload date 2022-06-26 on Canon EOS 1100D). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "fci-german-pinscher-official-standard": {
+    id: "fci-german-pinscher-official-standard",
+    name: "FCI - Deutscher Pinscher (German Pinscher) Official Breed Standard No. 184",
+    url: "https://www.fci.be/Nomenclature/Standards/184g02-en.pdf",
+    type: "official_breed_standard",
+    publishedOn: "2007-04-18",
+    accessedOn: "2026-12-11",
+    note: "Official English FCI Standard No. 184 (valid official standard dated 2007-03-06, published 2007-04-18; translated by Mrs. C. Seidler; official authentic language DE). Covers German origin (1880 German Stud Book record; shared ancestry with Schnauzer/rough-coated Pinscher), Group 2 Section 1 Pinscher and Schnauzer type without working trial, medium square smooth-haired build (head length = half topline), lively spirited self-assured evenly tempered nature, flat wrinkle-free parallel skull/muzzle planes, black nose, tight black lips, complete 42-tooth scissor bite (pincer fault; over-/undershot/wry disqualifying), dark oval close-lidded eyes, high-set V-shaped forward-folded drop ears, dry dewlap-free neck, natural sabre/sickle tail, short round dark-nailed cat feet, short dense smooth shiny coat without bald patches, two FCI colour varieties (self-coloured deer red/reddish-brown to dark red-brown; and lacquer black with clearly defined red/brown tan markings including two separated chest triangles), height at withers (45-50 cm for dogs and bitches; >3 cm deviation disqualifying), and weight (14-20 kg for dogs and bitches).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "fci-german-pinscher-nomenclature": {
+    id: "fci-german-pinscher-nomenclature",
+    name: "FCI - Deutscher Pinscher (German Pinscher) Breed Nomenclature (No. 184)",
+    url: "https://www.fci.be/en/nomenclature/GERMAN-PINSCHER-184.html",
+    type: "official_breed_standard",
+    publishedOn: "2007-04-18",
+    accessedOn: "2026-12-11",
+    note: "Official FCI breed nomenclature record confirming Germany as country of origin, Group 2 Section 1 (Subsection Pinscher) classification without working trial, definitive acceptance date (1955-07-14), official authentic German language, valid official standard date (2007-03-06), publication date (2007-04-18), two colour varieties (self-coloured red shades; black and tan), and multilingual names (Deutscher Pinscher, German Pinscher, Pinscher Allemand, Pinscher Alemán).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "rkc-german-pinscher-breed-standard": {
+    id: "rkc-german-pinscher-breed-standard",
+    name: "The Royal Kennel Club - German Pinscher Breed Standard",
+    url: "https://www.royalkennelclub.com/breed-standards/working/german-pinscher/",
+    type: "official_breed_standard",
+    publishedOn: "2026-10-16",
+    accessedOn: "2026-12-11",
+    note: "Official Royal Kennel Club breed standard (Working Group, updated October 16, 2026) confirming 19th-century German stable/vermin-hunting heritage (descendant of Rat Catcher/Rat Pinscher; foundation for Dobermann and Miniature Pinscher), square build, 1:2 head-to-back ratio, complete regular scissor bite, short dense glossy coat, red and black-and-tan colours, and first-stated metric height (45-50 cm).",
+    publisher: "The Royal Kennel Club"
+  },
+  "rkc-german-pinscher-breed-profile": {
+    id: "rkc-german-pinscher-breed-profile",
+    name: "The Royal Kennel Club - German Pinscher Breeds A to Z",
+    url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/german-pinscher/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-11",
+    note: "Official Royal Kennel Club Breeds A to Z profile confirming historical name 'Standard Pinscher', 'pinscher' meaning 'to bite' or 'to grip', medium size, weekly grooming, Sheds Yes, lifespan over 10 years, Colour Watch Category 0, Breed Watch Category 1, and Good Practice pre-breeding priority (prioritising genetic diversity).",
+    publisher: "The Royal Kennel Club"
+  },
+  "akc-german-pinscher-breed-profile": {
+    id: "akc-german-pinscher-breed-profile",
+    name: "American Kennel Club - German Pinscher Dog Breed Information",
+    url: "https://www.akc.org/dog-breeds/german-pinscher/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-11",
+    note: "Official AKC breed profile (Working Group, recognized 2003; German Pinscher Club of America founded 1985) documenting life expectancy (12-14 years), closer relationship to Schnauzer than Doberman, high-energy intelligent willful mischievous character (not ideal for inexperienced first-time owners), strong prey drive, weekly brushing and ear/nail/dental upkeep, overweight awareness, delayed post-vaccine reaction reports, and national club recommended tests (Hip, Cardiac, Ophthalmologist, vWD Type I DNA).",
+    publisher: "American Kennel Club"
+  },
+  "akc-german-pinscher-history-2022": {
+    id: "akc-german-pinscher-history-2022",
+    name: "American Kennel Club - German Pinscher History: A Breed Saved From Extinction (2022)",
+    url: "https://www.akc.org/expert-advice/dog-breeds/german-pinscher-history/",
+    type: "kennel_club",
+    publishedOn: "2022-07-29",
+    accessedOn: "2026-12-11",
+    note: "Official AKC historical feature (published July 29, 2022) documenting the 1884 first Pinscher standard, 1949-1958 absence of West German litters, and Werner Jung's 1958 rescue of the breed using a black-and-red female smuggled from East Germany (Kitti v. Bodestrang) and four oversized Miniature Pinschers (Jutta, Illo, Fürst, Onzo) from which nearly all modern German Pinschers descend.",
+    publisher: "American Kennel Club"
+  },
+  "gpca-german-pinscher-health": {
+    id: "gpca-german-pinscher-health",
+    name: "German Pinscher Club of America (GPCA) - Health & CHIC Testing Requirements",
+    url: "https://germanpinscher.org/health/",
+    type: "breed_club",
+    publishedOn: "2025-05-06",
+    accessedOn: "2026-12-11",
+    note: "Official AKC parent breed club (GPCA) health page (updated May 6, 2025) confirming average ~12-year lifespan, small modern gene pool, required OFA-CHIC tests (annual ACVO Ophthalmologist Eye Exam, Hip Dysplasia radiographs >=2 years via OFA/PennHIP/foreign registry, and Advanced Cardiac Exam including echocardiogram >=1 year), and recommended von Willebrand Disease (vWD) DNA testing.",
+    publisher: "German Pinscher Club of America"
+  },
+  "scc-pinscher-allemand-profile": {
+    id: "scc-pinscher-allemand-profile",
+    name: "Société Centrale Canine (SCC) - Pinscher allemand (Deutscher Pinscher) Fiche de Race",
+    url: "https://www.centrale-canine.fr/le-chien-de-race/pinscher-allemand",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-11",
+    note: "Official French Kennel Club (SCC) breed profile confirming alternate name 'Pinscher moyen', height (45-50 cm), weight (14-20 kg), 1950-1958 post-war decline and European revival, alert discerning watchdog barking only when warranted, firm non-brutal early upbringing, and adaptability to apartments when well exercised.",
+    publisher: "Société Centrale Canine"
+  },
+  "uc-davis-vgl-german-pinscher-diversity-2023": {
+    id: "uc-davis-vgl-german-pinscher-diversity-2023",
+    name: "UC Davis Veterinary Genetics Laboratory - Genetic Diversity Testing for German Pinscher Overview (2023)",
+    url: "https://vgl.ucdavis.edu/sites/g/files/dgvnsk15116/files/media/documents/German_Pinscher_Dec_23.pdf",
+    type: "veterinary",
+    publishedOn: "2023-12-12",
+    accessedOn: "2026-12-11",
+    note: "Official UC Davis VGL population-genetics report (December 2023; n = 97 German Pinschers across 33 STR loci and 7 DLA loci) confirming the extreme 1958 five-founder bottleneck (Kitti + four oversized Miniature Pinschers) and documenting among the lowest allele counts tested at VGL (mean Na = 4.91 alleles/locus — 31.8% of canine diversity; effective alleles Ne = 2.74; Ho = 0.597, He = 0.595), emphasizing DNA diversity tracking for sustainable breeding.",
+    publisher: "UC Davis Veterinary Genetics Laboratory"
+  },
+  "pubmed-pfahler-2015-german-pinscher-cataracts": {
+    id: "pubmed-pfahler-2015-german-pinscher-cataracts",
+    name: "Prevalence and formation of primary cataracts and persistent hyperplastic tunica vasculosa lentis in the German Pinscher population in Germany (Vet Ophthalmol 2015)",
+    url: "https://pubmed.ncbi.nlm.nih.gov/24674602/",
+    type: "scientific",
+    publishedOn: "2014-03-27",
+    accessedOn: "2026-12-11",
+    note: "Peer-reviewed University of Veterinary Medicine Hannover ophthalmology genetics study by Pfahler, Menzel, Brahm, Rosenhagen, Hafemeister, Schmidt, Sinzinger, and Distl (Vet Ophthalmol. 2015 Mar;18(2):135-140, Epub 2014-03-27, PMID 24674602) analyzing 779 DOK eye exams across 409 German Pinschers (born 1993–2010), finding 15.6% (64/409) affected with early-onset primary noncongenital cataracts (monogenic autosomal-recessive segregation traced to a popular stud and close relatives) and 3.2% (13/409) with PHTVL.",
+    publisher: "Veterinary Ophthalmology / PubMed"
+  },
+  "pmc-christen-2021-german-pinscher-g6pc1-gsd1a": {
+    id: "pmc-christen-2021-german-pinscher-g6pc1-gsd1a",
+    name: "Polyadenine insertion disrupting the G6PC1 gene in German Pinschers with glycogen storage disease type Ia (GSD1A) (Animal Genetics 2021)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9293233/",
+    type: "scientific",
+    publishedOn: "2021-10-05",
+    accessedOn: "2026-12-11",
+    note: "Peer-reviewed University of Bern / TiHo Hannover genetics study by Christen, Reineking, Beineke, Jagannathan, Baumgärtner, and Leeb (Anim Genet. 2021 Dec;52(6):900-902, Epub 2021-10-05, PMID 34610166, PMC9293233) identifying a homozygous 76-bp polyadenine insertion in exon 5 of G6PC1 (c.634_635ins76) causing fatal early-life Glycogen Storage Disease Type Ia (GSD1A — severe hepatomegaly, hypoglycemia, poor weight gain, seizures, blindness by 4 weeks) in German Pinscher puppies, with a 12% carrier frequency (24/208) among unrelated German Pinschers and recommending routine breeding DNA testing.",
+    publisher: "Animal Genetics / National Library of Medicine (PMC)"
+  },
+  "wikimedia-pinseri-bt1-canarian": {
+    id: "wikimedia-pinseri-bt1-canarian",
+    name: "Wikimedia Commons - File:Pinseri-b&t1.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Pinseri-b%26t1.jpg",
+    type: "other",
+    publishedOn: "2019-04-18",
+    accessedOn: "2026-12-11",
+    note: "High-resolution photograph (1681 x 1814 px) of an adult black-and-tan male German Pinscher by Canarian (EXIF capture date 2019-03-30 on Sony DSLR-A350, uploaded 2019-04-18). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-pinseri-red3-canarian": {
+    id: "wikimedia-pinseri-red3-canarian",
+    name: "Wikimedia Commons - File:Pinseri-red3.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Pinseri-red3.jpg",
+    type: "other",
+    publishedOn: "2019-04-18",
+    accessedOn: "2026-12-11",
+    note: "High-resolution photograph (1808 x 1646 px) of an adult red male German Pinscher by Canarian (EXIF capture date 2019-03-30 on Sony DSLR-A350, uploaded 2019-04-18). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-pinscher-red1-canarian": {
+    id: "wikimedia-pinscher-red1-canarian",
+    name: "Wikimedia Commons - File:Pinscher-red1.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Pinscher-red1.jpg",
+    type: "other",
+    publishedOn: "2019-01-31",
+    accessedOn: "2026-12-11",
+    note: "High-resolution photograph (1765 x 1752 px) of an adult red female German Pinscher by Canarian (EXIF capture date 2018-12-15 on Sony DSLR-A350, uploaded 2019-01-31). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "rkc-norwich-terrier-breed-standard": {
+    id: "rkc-norwich-terrier-breed-standard",
+    name: "The Royal Kennel Club - Norwich Terrier Breed Standard",
+    url: "https://www.royalkennelclub.com/breed-standards/terrier/norwich-terrier/",
+    type: "official_breed_standard",
+    publishedOn: "2025-04-01",
+    accessedOn: "2026-12-13",
+    note: "Official UK breed standard (Terrier Group, updated 2025-04-01) covering compact low build, honourable scars acceptable, broad skull, 2:3 muzzle-to-skull ratio, erect pointed ears, regular scissor bite, hard wiry coat with ruff, red/wheaten/black-and-tan/grizzle colours, and 25 cm ideal height.",
+    publisher: "The Royal Kennel Club"
+  },
+  "rkc-norwich-terrier-breed-profile": {
+    id: "rkc-norwich-terrier-breed-profile",
+    name: "The Royal Kennel Club - Norwich Terrier Breeds A to Z",
+    url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/norwich-terrier/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-13",
+    note: "Official RKC profile confirming 1932 recognition, 1964 split from Norfolk Terrier, Vulnerable Native Breed status (Yes), flat/apartment suitability, up to 1 hr exercise, >1x/week grooming, Breed Watch Category 2, and Good Practice genetic-diversity priority.",
+    publisher: "The Royal Kennel Club"
+  },
+  "fci-norwich-terrier-official-standard": {
+    id: "fci-norwich-terrier-official-standard",
+    name: "FCI - Norwich Terrier Official Breed Standard No. 72",
+    url: "https://www.fci.be/Nomenclature/Standards/072g03-en.pdf",
+    type: "official_breed_standard",
+    publishedOn: "2026-10-06",
+    accessedOn: "2026-12-13",
+    note: "Official English FCI Standard No. 72 (valid standard 2026-09-08, published 2026-10-06) covering Great Britain / East Anglia origin, Group 3 Section 2 without working trial, 1932 recognition, 1964 split from Norfolk Terrier, 25 cm ideal height, wiry coat, colours, and disqualifying faults.",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "fci-norwich-terrier-nomenclature": {
+    id: "fci-norwich-terrier-nomenclature",
+    name: "FCI - Norwich Terrier Breed Nomenclature (No. 72)",
+    url: "https://www.fci.be/en/nomenclature/NORWICH-TERRIER-72.html",
+    type: "official_breed_standard",
+    publishedOn: "2026-10-06",
+    accessedOn: "2026-12-13",
+    note: "Official FCI nomenclature record confirming Great Britain origin, Group 3 Section 2 classification without working trial, definitive acceptance date (1954-10-16), authentic English language, valid standard (2026-09-08), and publication (2026-10-06).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "akc-norwich-terrier-breed-standard": {
+    id: "akc-norwich-terrier-breed-standard",
+    name: "American Kennel Club - Official Standard of the Norwich Terrier",
+    url: "https://images.akc.org/pdf/breeds/standards/NorwichTerrier.pdf",
+    type: "official_breed_standard",
+    publishedOn: "1990-03-23",
+    accessedOn: "2026-12-13",
+    note: "Official AKC breed standard (approved 1981-10-13, reformatted 1990-03-23) confirming approximately square proportions, slightly foxy expression, black pigment, protective neck mane, natural untrimmed coat, and approximate ideal weight of 12 pounds.",
+    publisher: "American Kennel Club"
+  },
+  "akc-norwich-terrier-breed-profile": {
+    id: "akc-norwich-terrier-breed-profile",
+    name: "American Kennel Club - Norwich Terrier Dog Breed Information",
+    url: "https://www.akc.org/dog-breeds/norwich-terrier/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-13",
+    note: "Official AKC profile (Terrier Group, recognized 1936; separated from Norfolk Terrier in 1979) documenting 'Cantab Terriers' history, 12-15 yr lifespan, ~12 lb weight, hand-stripping vs. clipping, leash/fence safety, dental plaque/tartar care, and health concerns.",
+    publisher: "American Kennel Club"
+  },
+  "ntca-norwich-terrier-health-statement-2014": {
+    id: "ntca-norwich-terrier-health-statement-2014",
+    name: "Norwich Terrier Club of America (NTCA) - Official Health Statement (2014)",
+    url: "http://cdn.akc.org/Marketplace/Health-Statement/Norwich-Terrier.pdf",
+    type: "breed_club",
+    publishedOn: "2014-11-03",
+    accessedOn: "2026-12-13",
+    note: "Official AKC parent breed club (NTCA) health statement dated November 3, 2014 recommending pre-breeding evaluations for Eyes (CERF/CAER), Hip Dysplasia (OFA or PennHIP), and Patellar Luxation (OFA).",
+    publisher: "Norwich Terrier Club of America"
+  },
+  "skk-norwichterrier-profile": {
+    id: "skk-norwichterrier-profile",
+    name: "Svenska Kennelklubben (SKK) - Norwichterrier Rasprofil",
+    url: "https://www.skk.se/hundraser/norwichterrier/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-13",
+    note: "Official Swedish Kennel Club profile confirming British/Norfolk origin, first-time owner suitability, dislike of long hours alone, weekly combing plus hand-stripping 2-4x/year, occasional cataracts, and BSI attention to breathing problems and movement.",
+    publisher: "Svenska Kennelklubben"
+  },
+  "pmc-marchant-2019-norwich-terrier-adamts3-ntuas": {
+    id: "pmc-marchant-2019-norwich-terrier-adamts3-ntuas",
+    name: "An ADAMTS3 missense variant is associated with Norwich Terrier upper airway syndrome (PLOS Genetics 2019)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6521993/",
+    type: "scientific",
+    publishedOn: "2019-05-16",
+    accessedOn: "2026-12-13",
+    note: "Peer-reviewed Edinburgh/Bern/RVC GWAS and laryngoscopy study of 401 Norwich Terriers (Marchant et al., PLoS Genet 2019, PMID 31095560, PMC6521993) linking mesocephalic NTUAS airway oedema to an exon 20 missense variant in ADAMTS3 (c.2786G>A; p=7.79x10^-16).",
+    publisher: "PLOS Genetics / National Library of Medicine (PMC)"
+  },
+  "pubmed-johnson-2021-norwich-terrier-ntuas-outcome": {
+    id: "pubmed-johnson-2021-norwich-terrier-ntuas-outcome",
+    name: "Results of owner questionnaires describing long-term outcome in Norwich terriers with upper airway syndrome: 2011-2018 (J Vet Intern Med 2021)",
+    url: "https://pubmed.ncbi.nlm.nih.gov/34076315/",
+    type: "scientific",
+    publishedOn: "2021-06-02",
+    accessedOn: "2026-12-13",
+    note: "Peer-reviewed UC Davis/MSU clinical follow-up of 34 Norwich Terriers with endoscopically scored NTUAS (Johnson et al., J Vet Intern Med 2021, PMID 34076315; median 4.2 yr follow-up; 15 surgical cases), finding 81% (25/31) owners reported excellent long-term quality of life.",
+    publisher: "Journal of Veterinary Internal Medicine / PubMed"
+  },
+  "pmc-de-risio-2016-norwich-terrier-paroxysmal-dyskinesia": {
+    id: "pmc-de-risio-2016-norwich-terrier-paroxysmal-dyskinesia",
+    name: "Paroxysmal Dyskinesia in Norwich Terrier Dogs (Movement Disorders Clinical Practice 2016)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6353418/",
+    type: "scientific",
+    publishedOn: "2016-05-19",
+    accessedOn: "2026-12-13",
+    note: "Peer-reviewed Animal Health Trust UK study of 198 Norwich Terriers (De Risio et al., Mov Disord Clin Pract 2016, PMID 30838250, PMC6353418) identifying paroxysmal dyskinesia in 26 dogs (13%), with mean onset at 3 yr, 2-5 min episodes without loss of consciousness, stress/excitement triggers in 50%, and familial segregation.",
+    publisher: "Movement Disorders Clinical Practice / National Library of Medicine (PMC)"
+  },
+  "wikimedia-norwich-terrier-elvis-gamma-corvi": {
+    id: "wikimedia-norwich-terrier-elvis-gamma-corvi",
+    name: "Wikimedia Commons - File:NorwichTerrier Elvis.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:NorwichTerrier_Elvis.jpg",
+    type: "other",
+    publishedOn: "2022-03-16",
+    accessedOn: "2026-12-13",
+    note: "High-resolution photograph (4179 x 2778 px) of an adult red male Norwich Terrier by Gamma Corvi (captured and uploaded 2022-03-16). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-norwich-grizzle-canarian": {
+    id: "wikimedia-norwich-grizzle-canarian",
+    name: "Wikimedia Commons - File:Norwich-grizzle.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Norwich-grizzle.jpg",
+    type: "other",
+    publishedOn: "2019-01-31",
+    accessedOn: "2026-12-13",
+    note: "High-resolution photograph (1158 x 1224 px) of an adult grizzle Norwich Terrier by Canarian (EXIF capture date 2018-12-15, uploaded 2019-01-31). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-norwich-grizzle-black-tan-cfulbright": {
+    id: "wikimedia-norwich-grizzle-black-tan-cfulbright",
+    name: "Wikimedia Commons - File:Grizzle and Black and Tan Norwich Terriers.png",
+    url: "https://commons.wikimedia.org/wiki/File:Grizzle_and_Black_and_Tan_Norwich_Terriers.png",
+    type: "other",
+    publishedOn: "2014-01-27",
+    accessedOn: "2026-12-13",
+    note: "High-resolution photograph (2771 x 2315 px) of a grizzle and a black-and-tan Norwich Terrier by Cfulbright (captured 2013-06-06, uploaded 2014-01-27). Licensed under CC BY-SA 3.0 Unported (dual-licensed with GFDL) on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "fci-westphalian-dachsbracke-official-standard": {
+    id: "fci-westphalian-dachsbracke-official-standard",
+    name: "FCI - Westphalian Dachsbracke (Westfälische Dachsbracke) Official Breed Standard No. 100",
+    url: "https://www.fci.be/Nomenclature/Standards/100g06-en.pdf",
+    type: "official_breed_standard",
+    publishedOn: "1997-05-06",
+    accessedOn: "2026-12-13",
+    note: "Official English FCI Standard No. 100 (valid official standard dated 1987-06-24, published 1997-05-06; translated by C. Seidler; official authentic language DE). Establishes German origin as the short-legged variety of the German Hound (Deutsche Bracke), Group 6 Section 1.3 Small-sized Hounds with working trial, compact powerful moderately long hunting build standing 30-38 cm, narrow elongated head with minimal stop, light flesh-coloured central nose stripe with darker wings, strong even level or scissor bite with pronounced canines, dark friendly eyes, medium broad rounded close-fitting ears, dewlap-free neck, chest narrower than Dachshund's and well supported between straight unbowed heavy-boned forelegs, straighter strongly muscled hindquarters, thick-rooted sabre or pendant bristly tail, very dense coarse coat across body including underside, tricolour red-to-yellow with black saddle/mantle and white Bracken markings (bicolour and black on head undesirable; chocolate brown faulted), and disqualifying faults (aggressive or overly shy, physical/behavioural abnormalities). Omits numeric weight.",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "fci-westphalian-dachsbracke-nomenclature": {
+    id: "fci-westphalian-dachsbracke-nomenclature",
+    name: "FCI - Westfälische Dachsbracke Breed Nomenclature (No. 100)",
+    url: "https://www.fci.be/en/nomenclature/WESTFALISCHE-DACHSBRACKE-100.html",
+    type: "official_breed_standard",
+    publishedOn: "1997-05-06",
+    accessedOn: "2026-12-13",
+    note: "Official FCI breed nomenclature record confirming Germany as country of origin, Group 6 Section 1.3 Small-sized Hounds classification subject to a working trial, definitive acceptance date (1954-11-29), official authentic German language, valid official standard date (1987-06-24), publication dates (DE 1994-08-02, FR 1995-01-05, ES 1995-03-28, EN 1997-05-06), and official multilingual names (Westfälische Dachsbracke, Westphalian Dachsbracke, Basset de Westphalie, Perro Tejonero de Westfalia).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "scc-basset-de-westphalie-profile": {
+    id: "scc-basset-de-westphalie-profile",
+    name: "Société Centrale Canine (SCC) - Basset de Westphalie (Westfälische Dachsbracke) Fiche de Race",
+    url: "https://www.centrale-canine.fr/le-chien-de-race/basset-de-westphalie",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-13",
+    note: "Official French Kennel Club (SCC) breed profile confirming Westphalian origin, first breed standard fixed in 1910, height (30-38 cm), unspecified numeric weight (Poids: NP), coarse very dense coat, enduring tenacious scenting on hare, fox, deer, and wild boar (agile enough to enter burrows), affectionate obedient companion requiring firm upbringing, and need for space and ample exercise.",
+    publisher: "Société Centrale Canine"
+  },
+  "scc-club-europe-est-basset-de-westphalie": {
+    id: "scc-club-europe-est-basset-de-westphalie",
+    name: "Club des Chiens Courants de l'Europe de l'Est (SCC) - Le Basset de Westphalie (Westfälische Dachsbracke)",
+    url: "https://www.centrale-canine.fr/club-des-chiens-courants-de-l-europe-de-l-est/articles/basset-de-westphalie-westfalische-dachsbracke-origine-allemagne",
+    type: "breed_club",
+    publishedOn: "2020-09-24",
+    accessedOn: "2026-12-13",
+    note: "Official French breed-club profile (updated September 24, 2020) confirming Westphalian origin from medium-sized Bracken crossed with short-legged Basset/Dachshund-type dogs, enduring obstinate hunting drive on hare, fox, deer, and wild boar across all terrains, height (30-38 cm), and affectionate obedient nature needing firm training.",
+    publisher: "Club des Chiens Courants de l'Europe de l'Est (SCC)"
+  },
+  "royal-canin-westphalian-dachsbracke": {
+    id: "royal-canin-westphalian-dachsbracke",
+    name: "Royal Canin - Westphalian Dachsbracke Breed Profile",
+    url: "https://www.royalcanin.com/in/dogs/breeds/westphalian-dachsbracke",
+    type: "veterinary",
+    publishedOn: null,
+    accessedOn: "2026-12-13",
+    note: "FCI-partner breed profile documenting German origin, 1910 first independent standard, average life expectancy (10-12 years), minimal grooming, active woodland walking needs, and cheerful, loyal, even-tempered family-friendly character (patient with children and other dogs of its kind).",
+    publisher: "Royal Canin"
+  },
+  "skk-drever-westphalian-history": {
+    id: "skk-drever-westphalian-history",
+    name: "Svenska Kennelklubben (SKK) - Drever (Derivation from Westphalian Dachsbracke)",
+    url: "https://www.skk.se/swedish-dog-breeds/drever/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-13",
+    note: "Official Swedish Kennel Club historical record confirming that Sweden's popular Drever (recognized 1947) derives directly from the German Westphalian Dachsbracke adapted to Swedish terrain and game.",
+    publisher: "Svenska Kennelklubben"
+  },
+  "pmc-batcher-2019-fgf4-ivdd": {
+    id: "pmc-batcher-2019-fgf4-ivdd",
+    name: "Phenotypic Effects of FGF4 Retrogenes on Intervertebral Disc Disease in Dogs (Genes 2019)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6627552/",
+    type: "scientific",
+    publishedOn: "2019-06-07",
+    accessedOn: "2026-12-13",
+    note: "Peer-reviewed UC Davis / University of Bern / Animal Health Trust genetics study by Batcher, Dickinson, Giuffrida, Sturges, Vernau, Knipe, Hadji Rasouliha, Drögemüller, Leeb, Maciejczyk, Jenkins, Mellersh, and Bannasch (Genes (Basel). 2019 Jun 7;10(6):435, PMID 31181696, PMC6627552) demonstrating that the CFA12 FGF4 retrogene (12-FGF4RG) causes chondrodystrophy and acts dominantly to predispose short-legged breeds to premature intervertebral disc calcification and Hansen Type I intervertebral disc herniation (OR 18.42).",
+    publisher: "Genes (Basel) / National Library of Medicine (PMC)"
+  },
+  "pmc-bannasch-2022-fgf4-dachsbracke-morphology": {
+    id: "pmc-bannasch-2022-fgf4-dachsbracke-morphology",
+    name: "The Effects of FGF4 Retrogenes on Canine Morphology (Genes 2022)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8872533/",
+    type: "scientific",
+    publishedOn: "2022-02-10",
+    accessedOn: "2026-12-13",
+    note: "Peer-reviewed UC Davis / University of Bern study by Bannasch, Batcher, Leuthard, Bannasch, Hug, Marcellin-Little, Dickinson, Drögemüller, Drögemüller, and Leeb (Genes (Basel). 2022 Feb 10;13(2):325, PMID 35205370, PMC8872533) showing how FGF4L1 (CFA18) and FGF4L2 (CFA12) retrogenes govern short-legged hunting-hound morphology (studied in Alpine Dachsbracke and Schweizer Niederlaufhund) and how selecting for FGF4L1 while reducing FGF4L2 lowers intervertebral disc herniation risk.",
+    publisher: "Genes (Basel) / National Library of Medicine (PMC)"
+  },
+  "wikimedia-westfaelische-dachsbracke-stute": {
+    id: "wikimedia-westfaelische-dachsbracke-stute",
+    name: "Wikimedia Commons - File:Westfälische-dachsbracke.JPG",
+    url: "https://commons.wikimedia.org/wiki/File:Westf%C3%A4lische-dachsbracke.JPG",
+    type: "other",
+    publishedOn: "2012-03-10",
+    accessedOn: "2026-12-13",
+    note: "High-resolution photograph (4592 x 3056 px) of an adult tricolour Westphalian Dachsbracke outdoors by Stute.s (EXIF capture date 2011-07-07 on Sony SLT-A33, uploaded 2012-03-10). Licensed under CC BY-SA 3.0 Unported on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-westfaelische-dachsbracke-volbu1": {
+    id: "wikimedia-westfaelische-dachsbracke-volbu1",
+    name: "Wikimedia Commons - File:Westfälische Dachsbracke.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Westf%C3%A4lische_Dachsbracke.jpg",
+    type: "other",
+    publishedOn: "2009-04-16",
+    accessedOn: "2026-12-13",
+    note: "Photograph (900 x 675 px) of an adult male tricolour Westphalian Dachsbracke by Volbu1 (EXIF capture date 2009-02-03 on Canon Digital IXUS 860 IS, uploaded 2009-04-16). Licensed under CC BY-SA 3.0 Unported (dual-licensed with GFDL) on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
 });

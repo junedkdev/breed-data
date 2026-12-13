@@ -261,14 +261,14 @@
 258:lapponian_herder - CG
 259:australian_kelpie - CG
 260:borzoi - CG
+261:japanese_terrier - CG
+262:fila_brasileiro - CG
+263:field_spaniel - CG
+264:pumi - CG
+265:rat_terrier - CG
 
-261:japanese_terrier - CR
+266:pudelpointer - CR
 
-262:fila_brasileiro - C
-263:field_spaniel - C
-264:pumi - C
-265:rat_terrier - C
-266:pudelpointer - C
 267:miniature_pinscher - C
 268:ariege_pointer - C
 269:munsterlander,_small - C
@@ -318,11 +318,10 @@
 313:german_spaniel - C
 314:tosa - C
 315:giant_schnauzer - C
+316:german_pinscher - C
+317:norwich_terrier - C
+318:westphalian_dachsbracke - C
 
-316:german_pinscher - R
-
-317:norwich_terrier
-318:westphalian_dachsbracke
 319:greek_harehound
 320:maltese
 321:bleu_de_gascogne,_grand
