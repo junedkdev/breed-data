@@ -284,8 +284,7 @@
 281:bosnian_coarse-haired_hound - CG
 282:american_pit_bull_terrier - CG
 283:hanover_hound - CG
-
-284:irish_setter - CR
+284:irish_setter - CG
 
 285:brazilian_terrier - C
 286:hygenhund - C
@@ -328,8 +327,7 @@
 323:alaskan_klee_kai - C
 324:olde_english_bulldogge - C
 325:basenji - C
-
-326:briquet_griffon_vendeen - R
+326:briquet_griffon_vendeen - C
 
 327:bracco_italiano
 328:polish_greyhound

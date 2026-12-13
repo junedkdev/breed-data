@@ -27530,153 +27530,153 @@ export const sources = defineSources({
     note: "Online Mendelian Inheritance in Animals (OMIA) curated genetic record summarizing the autosomal dominant ~133-kb chromosome 18 duplication (FGF3, FGF4, FGF19, ORAOV1), elevated dermoid sinus risk in Ridge homozygotes (Salmon Hillbertz et al., 2007), and diagnostic copy-number testing (Waldo & Diaz, 2015).",
     publisher: "University of Sydney (OMIA)"
   },
-  "fci-irish-red-setter-official-standard": {
+"fci-irish-red-setter-official-standard": {
     id: "fci-irish-red-setter-official-standard",
     name: "FCI - Irish Red Setter Official Breed Standard No. 120",
     url: "https://www.fci.be/Nomenclature/Standards/120g07-en.pdf",
     type: "official_breed_standard",
     publishedOn: "2001-04-02",
-    accessedOn: "2026-12-02",
+    accessedOn: "2026-12-13",
     note: "Official English FCI Standard No. 120 (valid official standard dated 2001-03-13, published 2001-04-02). Covers Irish origin (derived from Irish Red and White Setter and unknown solid red dog; 18th-century type; 1882 Irish Red Setter Club, 1886 standard, 1998 working style), Group 7 Section 2 British and Irish Pointers and Setters classification with working trial, racy athletic build, equal parallel skull and muzzle, dark mahogany/walnut/black nose, non-pendulous flews, scissor bite, dark hazel/brown eyes, low-set neatly folded fine ears, deep narrow front chest, low-set tapering tail carried level or below back, straight flat rich chestnut coat with silky feathering and zero trace of black (minor white markings permitted), and withers height (males 23 ins / 58 cm to 26.5 ins / 67 cm; females 21.5 ins / 55 cm to 24.5 ins / 62 cm). Omits weight.",
     publisher: "Fédération Cynologique Internationale"
   },
-  "fci-irish-red-setter-nomenclature": {
+"fci-irish-red-setter-nomenclature": {
     id: "fci-irish-red-setter-nomenclature",
     name: "FCI - Irish Red Setter Breed Nomenclature (No. 120)",
     url: "https://www.fci.be/en/nomenclature/IRISH-RED-SETTER-120.html",
     type: "official_breed_standard",
     publishedOn: "2001-04-02",
-    accessedOn: "2026-12-02",
+    accessedOn: "2026-12-13",
     note: "Official FCI breed nomenclature record confirming Ireland as country of origin, Group 7 Section 2 British and Irish Pointers and Setters (Subsection Setter) classification with working trial, definitive acceptance date (1954-12-22), valid official standard date (2001-03-13), English publication date (2001-04-02), and official multilingual names (Irish Red Setter, Setter irlandais rouge, Irischer Roter Setter, Setter irlandés rojo).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "rkc-irish-setter-breed-standard": {
+"rkc-irish-setter-breed-standard": {
     id: "rkc-irish-setter-breed-standard",
     name: "The Royal Kennel Club - Irish Setter Breed Standard",
     url: "https://www.royalkennelclub.com/breed-standards/gundog/irish-setter/",
     type: "official_breed_standard",
     publishedOn: "2025-04-01",
-    accessedOn: "2026-12-02",
+    accessedOn: "2026-12-13",
     note: "Official Royal Kennel Club breed standard (Gundog Group, updated April 1, 2025) confirming racy balanced build, demonstrably affectionate temperament, long lean oval skull, unshelled-almond dark hazel/brown level-set eyes, complete regular scissor bite, gently sloping straight topline, deep narrow front chest, flat silky feathered coat, and rich chestnut colour with zero trace of black. Omits height and weight.",
     publisher: "The Royal Kennel Club"
   },
-  "rkc-irish-setter-breed-profile": {
+"rkc-irish-setter-breed-profile": {
     id: "rkc-irish-setter-breed-profile",
     name: "The Royal Kennel Club - Irish Setter Breeds A to Z",
     url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/irish-setter/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-12-02",
+    accessedOn: "2026-12-13",
     note: "Official Royal Kennel Club Breeds A to Z profile confirming mid-19th-century show success overtaking the Irish Red and White Setter, large size, more than 2 hours daily exercise, large house suitability, grooming more than once a week, medium coat length, Sheds Yes, Red as sole standard colour (Colour Watch Category 0), Breed Watch Category 1, Good Practice DNA test (PRA-rcd4), and Best Practice tests (CLAD DNA and PRA-rcd1 DNA—mandatory for overseas/imported breeding stock, BVA/KC Elbow Dysplasia, Eye Scheme, and Hip Dysplasia).",
     publisher: "The Royal Kennel Club"
   },
-  "akc-irish-setter-official-standard": {
+"akc-irish-setter-official-standard": {
     id: "akc-irish-setter-official-standard",
     name: "American Kennel Club - Official Standard for the Irish Setter",
     url: "https://images.akc.org/pdf/breeds/standards/IrishSetter.pdf",
     type: "official_breed_standard",
     publishedOn: "1990-09-30",
-    accessedOn: "2026-12-02",
+    accessedOn: "2026-12-13",
     note: "Official AKC breed standard (Sporting Group; approved August 14, 1990, effective September 30, 1990). Establishes ideal weights (70 pounds for males, 60 pounds for females), ideal US heights (27 inches males, 25 inches females), long lean chiseled head (length at least double ear width), straight glossy mahogany/chestnut red coat with no black, subtle show trimming, big graceful trot, and outgoing rollicking temperament.",
     publisher: "American Kennel Club"
   },
-  "akc-irish-setter-breed-profile": {
+"akc-irish-setter-breed-profile": {
     id: "akc-irish-setter-breed-profile",
     name: "American Kennel Club - Irish Setter Dog Breed Information",
     url: "https://www.akc.org/dog-breeds/irish-setter/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-12-02",
+    accessedOn: "2026-12-13",
     note: "Official AKC breed profile (Sporting Group, recognized 1878; ISCA parent club founded 1891) documenting active/sweet-natured/outgoing personality, ideal weight (70 lb male, 60 lb female), life expectancy (12-15 years), moderate grooming (brush at least twice weekly, monthly nail trims, occasional gentle bath, regular ear checks, frequent toothbrushing), bloat (GDV) awareness (multiple small meals, no vigorous exercise around mealtimes), sensitivity to harsh corrections, and sports/therapy versatility.",
     publisher: "American Kennel Club"
   },
-  "isca-irish-setter-common-concerns": {
+"isca-irish-setter-common-concerns": {
     id: "isca-irish-setter-common-concerns",
     name: "Irish Setter Club of America, Inc. (ISCA) - Common Concerns & Diseases",
     url: "https://irishsetterclub.org/health/common-concerns/",
     type: "breed_club",
     publishedOn: "2026-06-26",
-    accessedOn: "2026-12-02",
+    accessedOn: "2026-12-13",
     note: "Official US parent breed club (ISCA, est. 1891) health guide updated June 26, 2026 covering Bloat/GDV (champion research sponsor), cancers (gastric carcinoma, hemangiosarcoma, lymphoma, osteosarcoma, sarcoma), Canine Leukocyte Adhesion Deficiency (CLAD / CD18; ~12% historical European carrier rate reduced through testing; clinical signs and preventive testing for international matings), PRA (rcd1 and rcd4 DNA testing), and OFA/CHIC certification.",
     publisher: "Irish Setter Club of America, Inc."
   },
-  "isca-irish-setter-breeder-references": {
+"isca-irish-setter-breeder-references": {
     id: "isca-irish-setter-breeder-references",
     name: "Irish Setter Club of America, Inc. (ISCA) - References for Breeders & CHIC Requirements",
     url: "https://irishsetterclub.org/references-for-breeders/",
     type: "breed_club",
     publishedOn: "2026-08-10",
-    accessedOn: "2026-12-02",
+    accessedOn: "2026-12-13",
     note: "Official ISCA breeder portal updated August 10, 2026 detailing OFA-CHIC health screening requirements for Irish Setters: Hip Dysplasia (OFA or PennHIP evaluation), Autoimmune Thyroiditis (OFA approved laboratory), and Progressive Retinal Atrophy DNA test (Paw Print Genetics, Wisdom Health, or Irish Setter Genetic Registry).",
     publisher: "Irish Setter Club of America, Inc."
   },
-  "skk-irlandsk-rod-setter-profile": {
+"skk-irlandsk-rod-setter-profile": {
     id: "skk-irlandsk-rod-setter-profile",
     name: "Svenska Kennelklubben (SKK) - Irländsk röd setter Rasprofil",
     url: "https://www.skk.se/hundraser/irlandsk-rod-setter/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-12-02",
+    accessedOn: "2026-12-13",
     note: "Official Swedish Kennel Club (SKK) breed profile for Irländsk röd setter confirming Irish origin, FCI Group 7 classification, height (58-67 cm males, 55-62 cm females), upland gamebird hunting role, calm indoor / intense outdoor temperament, gentle tidying of ear/neck/paw feathering to prevent tangles, and health notes documenting HD, CLAD, epilepsy, PRA, cryptorchidism, gastric torsion, megaesophagus, and AIHA.",
     publisher: "Svenska Kennelklubben"
   },
-  "pubmed-suber-1993-irish-setter-pde6b-rcd1": {
+"pubmed-suber-1993-irish-setter-pde6b-rcd1": {
     id: "pubmed-suber-1993-irish-setter-pde6b-rcd1",
     name: "Irish setter dogs affected with rod/cone dysplasia contain a nonsense mutation in the rod cGMP phosphodiesterase beta-subunit gene (PNAS 1993)",
     url: "https://pubmed.ncbi.nlm.nih.gov/8387203/",
     type: "scientific",
     publishedOn: "1993-05-01",
-    accessedOn: "2026-12-02",
+    accessedOn: "2026-12-13",
     note: "Landmark peer-reviewed discovery study by Suber, Pittler, Qin, Wright, Holcombe, Lee, Craft, Lolley, Baehr, and Hurwitz (Proc Natl Acad Sci U S A 1993 May 1;90(9):3968-3972, PMID 8387203, PMC46427) identifying the autosomal-recessive PDE6B codon-807 nonsense mutation causing early-onset rod-cone dysplasia 1 (rcd1) in Irish Setters—the first canine retinal degeneration mutation identified.",
     publisher: "Proceedings of the National Academy of Sciences / PubMed"
   },
-  "pubmed-downs-2013-setter-c2orf71-rcd4": {
+"pubmed-downs-2013-setter-c2orf71-rcd4": {
     id: "pubmed-downs-2013-setter-c2orf71-rcd4",
     name: "Late-onset progressive retinal atrophy in the Gordon and Irish Setter breeds is associated with a frameshift mutation in C2orf71 (Animal Genetics 2013)",
     url: "https://pubmed.ncbi.nlm.nih.gov/22686255/",
     type: "scientific",
     publishedOn: "2012-06-12",
-    accessedOn: "2026-12-02",
+    accessedOn: "2026-12-13",
     note: "Peer-reviewed Animal Health Trust study by Downs, Bell, Freeman, Hartley, Hayward, and Mellersh (Anim Genet 2013 Apr;44(2):169-177, Epub 2012-06-12, PMID 22686255) identifying an autosomal-recessive frameshift mutation in C2orf71 on CFA17 associated with late-onset rod-cone degeneration 4 (rcd4) in Gordon Setters and Irish Setters (estimated allele frequency 0.26 in Irish Setters).",
     publisher: "Animal Genetics / PubMed"
   },
-  "pubmed-kijas-2000-irish-setter-itgb2-clad": {
+"pubmed-kijas-2000-irish-setter-itgb2-clad": {
     id: "pubmed-kijas-2000-irish-setter-itgb2-clad",
     name: "Detection of the causal mutation for canine leukocyte adhesion deficiency (CLAD) using pyrosequencing (Animal Genetics 2000)",
     url: "https://pubmed.ncbi.nlm.nih.gov/11105214/",
     type: "scientific",
     publishedOn: "2000-10-01",
-    accessedOn: "2026-12-02",
+    accessedOn: "2026-12-13",
     note: "Peer-reviewed study by Kijas, Juneja, Gäfvert, and Andersson (Anim Genet 2000 Oct;31(5):326-328, PMID 11105214) confirming the causal ITGB2 (CD18) missense mutation underlying autosomal-recessive Canine Leukocyte Adhesion Deficiency (CLAD) in Irish Setters and identifying heterozygous carriers across 10 tested countries (339 dogs screened).",
     publisher: "Animal Genetics / PubMed"
   },
-  "pubmed-biagi-2020-irish-setter-gluten-enteropathy": {
+"pubmed-biagi-2020-irish-setter-gluten-enteropathy": {
     id: "pubmed-biagi-2020-irish-setter-gluten-enteropathy",
     name: "Gluten-sensitive enteropathy of the Irish Setter and similarities with human celiac disease (Minerva Gastroenterol Dietol 2020)",
     url: "https://pubmed.ncbi.nlm.nih.gov/31820885/",
     type: "scientific",
     publishedOn: "2019-12-09",
-    accessedOn: "2026-12-02",
+    accessedOn: "2026-12-13",
     note: "Peer-reviewed comparative gastroenterology review by Biagi, Maimaris, Vecchiato, Costetti, and Biagi (Minerva Gastroenterol Dietol 2020 Jun;66(2):151-156, Epub 2019-12-09, PMID 31820885) characterizing autosomal-recessive gluten-sensitive enteropathy in Irish Setters (intolerance to wheat, barley, rye, and oats gluten causing jejunal villous atrophy, chronic intermittent diarrhea, and weight loss, requiring a strictly gluten-free diet for diagnosis and treatment).",
     publisher: "Minerva Gastroenterologica e Dietologica / PubMed"
   },
-  "wikimedia-irish-red-setter-at-show-canarian": {
+"wikimedia-irish-red-setter-at-show-canarian": {
     id: "wikimedia-irish-red-setter-at-show-canarian",
     name: "Wikimedia Commons - File:Irish Red Setter at show.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Irish_Red_Setter_at_show.jpg",
     type: "other",
     publishedOn: "2020-08-24",
-    accessedOn: "2026-12-02",
+    accessedOn: "2026-12-13",
     note: "High-resolution photograph (2022 x 1499 px) of an adult female Irish Red Setter standing outdoors by Canarian (EXIF capture date 2020-08-23 on Sony DSLR-A350, uploaded 2020-08-24). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-irish-setter-swimming-zeynel-cebeci": {
+"wikimedia-irish-setter-swimming-zeynel-cebeci": {
     id: "wikimedia-irish-setter-swimming-zeynel-cebeci",
     name: "Wikimedia Commons - File:Irish setter - İrlanda setteri, Adana 2016-10-30 01-2.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Irish_setter_-_%C4%B0rlanda_setteri,_Adana_2016-10-30_01-2.jpg",
     type: "other",
     publishedOn: "2016-10-30",
-    accessedOn: "2026-12-02",
+    accessedOn: "2026-12-13",
     note: "High-resolution Wikimedia Commons Quality Image (4050 x 2731 px) of an Irish Setter ('Roko') swimming outdoors in Adana, Turkey by Zeynel Cebeci (EXIF capture date 2016-10-30 on Canon EOS 7D Mark II, uploaded 2016-10-30). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
@@ -32679,6 +32679,76 @@ export const sources = defineSources({
     publishedOn: "2005-08-06",
     accessedOn: "2026-12-13",
     note: "Photograph (600 x 600 px) of a red-and-white male Basenji (Jiving Jasper) standing in profile at the City of Birmingham Championship Dog Show by Sannse (captured 2003-08-29, transferred to Commons by ToB on 2005-08-06). Licensed under CC BY-SA 3.0 Unported (dual-licensed with GFDL) on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "fci-briquet-griffon-vendeen-official-standard": {
+    id: "fci-briquet-griffon-vendeen-official-standard",
+    name: "FCI - Briquet Griffon Vendéen Official Breed Standard No. 19",
+    url: "https://www.fci.be/Nomenclature/Standards/019g06-en.pdf",
+    type: "official_breed_standard",
+    publishedOn: "2000-02-18",
+    accessedOn: "2026-12-13",
+    note: "Official English FCI Standard No. 19 (valid official standard dated 1999-01-09, published 2000-02-18; authentic language French). Covers French Vendée origin, Group 6 Section 1.2 Medium-sized Hounds with working trial, pre-WWI selection by Comte d'Elva as a reduced Grand Griffon Vendéen, sole breed keeping the 'Briquet' ('medium-sized dog') title, 1946 post-WWII revival at Fontenay-le-Comte, 1995 Coupe de France roe-deer victory, gun-hunting large game (roe deer, wild boar), fox, and hare in small packs, rather stocky well-proportioned build, fine nose, pleasant voice, bramble fearlessness, passionate initiative requiring owner obedience, parallel skull/muzzle planes, well-defined stop, black nose (brown tolerated in white-and-orange), scissor bite (prognathism disqualifying), large dark lively eyes with pronounced eyebrows not covering eye (wall eye/heterochromia disqualifying), supple narrow pointed inward-turning long-haired low-set ears not reaching muzzle tip, long elegant neck without dewlap, short solid back, deep elbow-level chest, short high-set sabre tail (kinky tail disqualifying), harsh medium-long bushy coat with furnished undercoat (woolly coat disqualifying), eight accepted spotted/mantled/overlay colour patterns (solid black or white disqualifying; traditional hare, wolf, badger, and wild-boar names), and height at withers (males 50-55 cm, females 48-53 cm, +/- 1 cm tolerance; omits numeric weight).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "fci-briquet-griffon-vendeen-nomenclature": {
+    id: "fci-briquet-griffon-vendeen-nomenclature",
+    name: "FCI - Briquet Griffon Vendéen Breed Nomenclature (No. 19)",
+    url: "https://www.fci.be/en/nomenclature/BRIQUET-GRIFFON-VENDEEN-19.html",
+    type: "official_breed_standard",
+    publishedOn: "2000-02-18",
+    accessedOn: "2026-12-13",
+    note: "Official FCI breed nomenclature record confirming France as country of origin, Group 6 Section 1 (Subsection Medium-sized Hounds) classification subject to a working trial, definitive acceptance date (1954-10-02), official authentic French language, valid official standard date (1999-01-09), English/French publication date (2000-02-18), and multilingual names (Briquet Griffon Vendéen, Briquet Grifón Vendeano).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "scc-briquet-griffon-vendeen-profile": {
+    id: "scc-briquet-griffon-vendeen-profile",
+    name: "Société Centrale Canine (SCC) - Briquet Griffon Vendéen Fiche de Race",
+    url: "https://www.centrale-canine.fr/le-chien-de-race/briquet-griffon-vendeen",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-13",
+    note: "Official French Kennel Club (SCC) breed profile confirming height (48-55 cm), unspecified official weight ('Poids: NP'), harsh long bushy non-woolly coat (white-and-orange most common), all-climate hardiness, early-20th-century farm-kept hunting pack heritage, 1995 Coupe de France roe-deer trophy, firm training requirement for passionate hunting drive, complete absence of human aggression, gentleness and patience with children, strong pack sociability with other dogs, explicit unsuitability for city living ('La vie citadine n'est pas faite pour lui'), and nutrition guidance to adjust portions by activity and avoid excess weight.",
+    publisher: "Société Centrale Canine"
+  },
+  "club-du-griffon-vendeen-briquet": {
+    id: "club-du-griffon-vendeen-briquet",
+    name: "Club du Griffon Vendéen - Briquet Griffon Vendéen",
+    url: "https://www.club-griffon-vendeen.fr/briquet-griffon-vend%C3%A9en/",
+    type: "breed_club",
+    publishedOn: null,
+    accessedOn: "2026-12-13",
+    note: "Official French parent club portal for the four Griffon Vendéen breeds confirming Comte d'Elva's pre-WWI selection, 1946 revival at Fontenay-le-Comte, 1995 Coupe de France roe-deer win, active French wild-boar and roe-deer hunting trials, and breeding quotation framework.",
+    publisher: "Club du Griffon Vendéen"
+  },
+  "royal-canin-briquet-griffon-vendeen": {
+    id: "royal-canin-briquet-griffon-vendeen",
+    name: "Royal Canin - Briquet Griffon Vendéen Breed Profile",
+    url: "https://www.royalcanin.com/in/dogs/breeds/briquet-griffon-vendeen",
+    type: "veterinary",
+    publishedOn: null,
+    accessedOn: "2026-12-13",
+    note: "FCI-partner breed profile confirming French origin, medium size category, average life expectancy (10-12 years), alert/lively/friendly/resilient/independent/intelligent character, early training requirement, high exercise demand, and moderate grooming needs.",
+    publisher: "Royal Canin"
+  },
+  "uc-davis-vgl-briquet-griffon-vendeen": {
+    id: "uc-davis-vgl-briquet-griffon-vendeen",
+    name: "UC Davis Veterinary Genetics Laboratory - Briquet Griffon Vendéen DNA Tests",
+    url: "https://vgl.ucdavis.edu/breed/briquet-griffon-vendeen",
+    type: "veterinary",
+    publishedOn: null,
+    accessedOn: "2026-12-13",
+    note: "University veterinary genetics laboratory breed listing offering Progressive Rod-Cone Degeneration (PRA-prcd) health DNA testing and coat-trait markers (RSPO2 furnishings, FGF5 length, KRT71 curl) for the Briquet Griffon Vendéen.",
+    publisher: "University of California, Davis — Veterinary Genetics Laboratory"
+  },
+  "wikimedia-briquet-griffon-vendeen-alephalpha": {
+    id: "wikimedia-briquet-griffon-vendeen-alephalpha",
+    name: "Wikimedia Commons - File:Briquet Griffon Vendeen.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Briquet_Griffon_Vendeen.jpg",
+    type: "other",
+    publishedOn: "2008-10-20",
+    accessedOn: "2026-12-13",
+    note: "High-resolution photograph (1200 x 800 px) of an adult male Briquet Griffon Vendéen (Unno du Sentier D'Aimeron) standing outdoors by Alephalpha (captured 2005-04-16, uploaded 2008-10-20). Licensed under CC BY-SA 3.0 Unported (dual-licensed with GFDL) on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
 });

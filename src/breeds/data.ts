@@ -330,6 +330,7 @@ import { goldendoodle } from "./goldendoodle";
 import { alaskan_klee_kai } from "./alaskan_klee_kai";
 import { olde_english_bulldogge } from "./olde_english_bulldogge";
 import { basenji } from "./basenji";
+import { briquet_griffon_vendeen } from "./briquet_griffon_vendeen";
 
 
 export const breedData: readonly Breed[] = [
@@ -659,4 +660,5 @@ export const breedData: readonly Breed[] = [
   alaskan_klee_kai,
   olde_english_bulldogge,
   basenji,
+  briquet_griffon_vendeen,
 ];
