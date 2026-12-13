@@ -7,6 +7,7 @@ export const russo_european_laika: Breed = {
 
   alternateNames: [
     "Russian-European Laika",
+    "Russian European Laika",
     "Russko-Evropeïskaïa Laïka",
     "Русско-европейская лайка",
     "Laïka russo-européen",
@@ -19,13 +20,12 @@ export const russo_european_laika: Breed = {
     "REL"
   ],
 
-  group:
-    "Spitz and primitive types; Section 2 — Nordic hunting dogs (with working trial)",
+  group: "Spitz and Primitive Types (Nordic Hunting Dogs)",
 
   origin: {
     country: "Russia",
     region:
-      "Northern forest zone of European Russia (Komi Republic, Arkhangelsk, Udmurtia, Yaroslavl, Tver, and Moscow regions)"
+      "Northern woodland belt of European Russia (Komi Republic, Arkhangelsk, Udmurtia, Yaroslavl, Tver, and Moscow regions)"
   },
 
   images: [
@@ -35,7 +35,7 @@ export const russo_european_laika: Breed = {
         "https://commons.wikimedia.org/wiki/File:DocFile_Russo.jpg",
       title: "DocFile Russo.jpg",
       description:
-        "An adult black-and-white Russo-European Laika standing outdoors, displaying its square-to-compact athletic spitz outline, harsh straight double coat with neck ruff, pointed mobile erect ears, and tightly curled tail.",
+        "Outdoor portrait of a black-and-white adult Russo-European Laika showing its compact athletic build, thick neck ruff, crisp erect ears, and tail curled tightly over the back.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2003-12-06",
@@ -46,7 +46,7 @@ export const russo_european_laika: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:DocFile_Russo.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-02"
+      metadataCheckedOn: "2026-12-13"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Russo-European_Laika_1.jpg",
@@ -54,7 +54,7 @@ export const russo_european_laika: Breed = {
         "https://commons.wikimedia.org/wiki/File:Russo-European_Laika_1.jpg",
       title: "Russo-European Laika 1.jpg",
       description:
-        "An adult black-and-white male Russo-European Laika standing in profile, showcasing his crisp wedge-shaped head, dark oblique oval eyes, black nose, well-developed cheek whiskers, strong parallel limbs, and muscular frame.",
+        "Side-profile view of an adult black-and-white male Russo-European Laika highlighting his lean wedge head, dark oblique eyes, black nose, bristly cheek whiskers, and strong parallel legs.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2016-12-04",
@@ -65,27 +65,27 @@ export const russo_european_laika: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Russo-European_Laika_1.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-02"
+      metadataCheckedOn: "2026-12-13"
     }
   ],
 
   overview: {
     summary:
-      "A rugged, agile, and intensely driven medium-sized northern hunting spitz forged across the European forests of northern Russia, instantly recognizable by its crisp black-and-white double coat, pointed erect ears, ringing bark-pointing hunting style, and tireless all-game woodland endurance.",
+      "A tough, quick-footed medium-sized northern hunting spitz shaped in the forests of European Russia, known for its sharp black-and-white double coat, erect pointed ears, bold bark-holding hunting style, and tireless stamina.",
 
     description:
-      "The Russo-European Laika—known natively as the Russko-Evropeïskaïa Laïka—is a leanly muscled, strongly boned, compact medium-sized hunting spitz built for sustained agility through deep taiga snow and dense woodland brush. Square to almost square in males (100:100–103 format index) and slightly longer in females (100:100–105), it displays clear sexual dimorphism, pronounced withers sitting 1 to 2 cm above the croup in males, a broad deep oval chest reaching the elbows, a distinctly tucked-up belly, straight parallel limbs ending in fur-insulated oval arched feet, and a curled or sickle-curled tail resting over the back or upper thigh. Its lean, triangular wedge-shaped head features parallel skull and muzzle planes, an unexaggerated stop, well-developed cheek muscles, a black nose in every coat colour, tight lips, a complete 42-tooth scissor bite, small oval obliquely set dark brown eyes filled with keen intelligence, and high-set, mobile, V-shaped pointed ears. Cloaked in a harsh straight outer coat over a thick woolly undercoat—with a fuller neck collar and cheek side-whiskers, most typically in striking black-and-white or white-with-black patterns—this lively, bold, vocal bark-pointer is an uncompromising working hunter unsuited solely to casual companion life.",
+      "Built for long hours moving through deep snow and thick taiga timber, the Russo-European Laika pairs lean, sinewy muscle with strong bone in a compact, athletic frame. Males are square to nearly square in outline (100:100–103 body-length-to-height ratio), while females may be slightly longer (100:100–105), with clear physical differences between the sexes. The withers sit 1 to 2 cm higher than the croup in males (and equal or 1 cm higher in females), above a broad, deep oval chest reaching the elbows, a cleanly tucked underline, straight parallel legs, oval arched paws insulated with hair between the toes, and a curled or sickle-curled tail resting on the back or upper thigh. Its lean, triangular wedge-shaped head carries parallel skull and muzzle planes, a moderate stop, well-muscled cheeks, tight lips, a black nose regardless of coat colour, a full 42-tooth scissor bite, small oval dark brown eyes set slightly obliquely, and high-set, mobile V-shaped erect ears. Protected by a harsh straight outer coat over dense woolly undercoat with a thicker neck ruff and cheek whiskers—most commonly in black-and-white or white-and-black—this courageous, vocal forest hunter is a dedicated working dog rather than a casual indoor pet.",
 
     history:
-      "The Russo-European Laika descends from indigenous hunting spitzes of the northern forest zone of European Russia—above all the historic Komi Republic (giving rise to older regional names such as Zyrian and Komi Laika), alongside Arkhangelsk, Udmurtia, Yaroslavl, Tver, and Moscow provinces. Early northern pointed-eared hunting dogs (Cheremis and Zyrianskiy Laikas) were first illustrated in 1895 by A. A. Shirinsky-Shikhmatov in his landmark *Album of Northern Sledge Dogs–Laikas*. Following World War II, systematic purebred consolidation centered at the All-Union Hunting Research Institute (VNIO) kennel in Konakovo near Moscow, anchored by celebrated foundation littermates Putik 65/1 and Pomka 76/1 (sired by the Komi dog Muzgar out of the West Siberian / Ostyak-type Laika Pitjuh II). In 1947, regional Arkhangelsk, Komi, Karelian, Votiatsk, and related hunting laikas were unified under the modern name Russian-European Laika, with the first formal purebred blueprint approved in 1952 (modeled closely on Putik). Decades of selective breeding—reinforced by influential 1960s bloodlines such as Champion Notshka and Dzhoi—standardized its crisp black-and-white type, culminating in definitive international recognition in June 1980. Today, the breed remains a premier multi-game hunting specialist across Russia, Finland, and Sweden for moose, forest gamebirds, fur-bearing small predators, wild boar, and bear.",
+      "This breed grew out of native prick-eared hunting spitzes worked across northern European Russia, particularly in the Komi Republic—inspiring older regional names such as Komi and Zyrian Laika—as well as Arkhangelsk, Udmurtia, Yaroslavl, Tver, and Moscow. Early northern hunting types, including Cheremis and Zyrianskiy dogs, were depicted in 1895 by A. A. Shirinsky-Shikhmatov in his illustrated survey of northern laikas. After World War II, organized purebred selection focused at the All-Union Hunting Research Institute breeding centre in Konakovo near Moscow. Two influential littermates born there, Putik 65/1 and Pomka 76/1 (bred from the Komi sire Muzgar and the West Siberian-type dam Pitjuh II), became cornerstone ancestors. In 1947, regional hunting laikas from Arkhangelsk, Komi, Karelia, and Udmurtia were brought together under the Russian-European Laika name, and the first formal breed description followed in 1952, patterned closely on Putik. Continued selective breeding—bolstered in the 1960s by lines such as Notshka and Dzhoi—fixed its signature black-and-white appearance, leading to full international recognition in June 1980. Across Russia, Finland, and Sweden, it remains a prized versatile hunter for moose, woodland gamebirds, small fur-bearers, wild boar, and bear.",
 
     originalPurpose:
-      "All-round woodland hunting across northern European Russia—ranging independently to locate, tree, or hold at bay fur-bearers, forest gamebirds, moose, wild boar, and bear while signalling the hunter with a resonant bark—as well as occasional sledging and draught work.",
+      "Versatile forest hunting across northern European Russia—searching independently to find, tree, or hold fur-bearers, woodland birds, moose, wild boar, and bear in place with a carrying bark—along with occasional sled and draught work.",
 
     currentRoles: [
-      "Versatile multi-game hunting dog for moose, forest gamebirds, wild boar, bear, and small predators",
-      "Organised Nordic elk-hunting, bird-barking, and small-predator field-trial competitor",
-      "Occasional skijoring, sledging, and endurance wilderness trekking partner for dedicated rural hunters"
+      "All-round forest hunting companion for moose, woodland gamebirds, wild boar, bear, and small predators",
+      "Competitor in Nordic elk-hunting, bird-barking, and small-predator hunting tests",
+      "Occasional skijoring, sledging, and backcountry trekking partner for experienced rural handlers"
     ]
   },
 
@@ -105,54 +105,63 @@ export const russo_european_laika: Breed = {
     },
 
     weight: {
-      unit: null,
-      male: null,
-      female: null
+      unit: "kg",
+      male: {
+        min: 18,
+        max: 25
+      },
+      female: {
+        min: 16,
+        max: 23
+      }
     },
 
-    lifespanYears: null,
+    lifespanYears: {
+      min: 11,
+      max: 15
+    },
 
     coatType:
-      "Weatherproof northern double coat consisting of a harsh, straight outer coat layered over a thick, soft, abundant, woolly undercoat. Coat lies short and dense on the head, ears, and limbs (slightly longer along the backs of the legs, forming hindquarter trousers without feathering), grows longer over the neck, shoulders, and withers to create a protective collar and bristly cheek side-whiskers, grows protectively between the toes, and covers the curled tail densely without feathering or plumed fringes.",
+      "Insulating northern double coat made of a harsh, straight topcoat layered over a thick, soft, woolly undercoat. Hair is short and tight on the head, ears, and lower legs, slightly longer along the rear of the legs to form neat trousers without feathering, fuller around the neck, shoulders, and cheeks to create a ruff and bristly side-whiskers, dense along the curled tail without plumes, and protective between the toes.",
 
     coatLength: "Medium",
 
     coatColors: [
-      "Black with white markings (one of the two most typical patterns)",
-      "White with black markings (one of the two most typical patterns)",
-      "Solid black or solid white (also occur and are accepted)",
-      "Tan (red) markings on the head or legs differing from the ground colour are a severe fault, and any colour outside accepted shades is disqualified"
+      "Black with white markings (most common pattern)",
+      "White with black markings (most common pattern)",
+      "Solid black or solid white (also accepted)",
+      "Tan or red markings on the head or legs are severely faulted, and colours outside the accepted black-and-white range are not permitted"
     ],
 
     sheddingLevel:
-      "Moderate to high; the thick, woolly undercoat and harsh outer coat shed regularly throughout the year with heavy seasonal undercoat blows",
+      "Moderate to high; sheds steadily through the year with heavy seasonal undercoat blows",
 
     droolingLevel:
-      "Low; tight, firmly fitted lips keep everyday drooling minimal (pendulous lips are faulted)",
+      "Low; tight, close-fitting lips keep drooling minimal",
 
     distinctiveFeatures: [
-      "Medium-sized, leanly muscled, strongly boned northern hunting spitz with pronounced sexual dimorphism—square to almost square in males (100:100–103 format index) and slightly longer in females (100:100–105)",
-      "Height at the withers of 52 to 58 cm for males and 48 to 54 cm for females",
-      "Height at the withers exceeds croup height by 1 to 2 cm in males and is equal or 1 cm higher in females; elbow-to-ground distance slightly exceeds half the withers height",
-      "Lean, wedge-shaped triangular head (longer than broad) with parallel skull and muzzle planes, well-pronounced occiput, subtly defined stop, clearly developed cheekbones, and lean pointed muzzle slightly shorter than the skull",
-      "Medium-sized nose always black in every coat colour, tight firmly fitted lips, and strong white complete 42-tooth scissor bite (pincer bite before age 6 or missing teeth other than PM1 and M3 disqualified)",
-      "Small, oval, moderately oblique dark brown or brown eyes projecting a vivid, intelligent gaze (wall eyes, flecked eyes, or mismatched eye colours disqualified)",
-      "High-set, mobile, V-shaped pointed erect ears that are not large (dropped or semi-dropped ears disqualified)",
-      "Lean muscular neck equal in length to the head (set at 45 to 50 degrees), broad deep oval chest reaching the elbows, strong straight back, and distinctly tucked-up underline",
-      "Curled or sickle-curled tail touching the back, upper thigh, or buttocks—reaching the hock or 2 to 3 cm shorter when stretched (natural stumpy, sabre, otter, or plumed tail disqualified)",
-      "Oval, arched, tight-toed feet with protective hair between the toes (cat, hare, and splay feet faulted) and a harsh straight double coat with ruff and side-whiskers typically in crisp black-and-white"
+      "Compact, leanly muscled medium-sized northern spitz with strong bone and clear differences between males (100:100–103 length-to-height ratio) and slightly longer females (100:100–105)",
+      "Withers height of 52 to 58 cm in males and 48 to 54 cm in females",
+      "Withers stand 1 to 2 cm higher than the croup in males and level or 1 cm higher in females, with elbow-to-ground height slightly exceeding half the total height",
+      "Lean triangular wedge head with parallel skull and muzzle lines, moderate stop, pronounced cheekbones, and a pointed muzzle slightly shorter than the skull",
+      "Black nose in every coat colour, tight dry lips, and a complete 42-tooth scissor bite",
+      "Small, oval, slightly slanted dark brown or brown eyes with an alert, keen expression",
+      "High-set, mobile, pointed V-shaped erect ears of moderate size",
+      "Muscular neck matching the head in length (carried at 45 to 50 degrees), broad deep oval chest reaching the elbows, firm straight back, and distinctly tucked belly",
+      "Curled or sickle-curled tail resting over the back or upper thigh, reaching the hock or 2 to 3 cm short when extended",
+      "Tight, arched oval paws with protective fur between the toes and a harsh straight black-and-white double coat with neck ruff and cheek whiskers"
     ]
   },
 
   temperament: {
     traits: [
-      "Steady, even-tempered, bold, courageous, and alert with an extraordinary scenting nose and game-detection instinct",
-      "Intensely lively, energetic, and driven by a powerful, hardwired multi-game hunting instinct that sits at the core of its identity",
-      "Independent in woodland decision-making—ranging widely to locate and hold game at bay while communicating via a persistent carrying bark (the Russian word 'laika' derives from 'barker')",
-      "Deeply loyal, exclusive, and devoted to its primary hunter and household while remaining naturally wary or suspicious of unfamiliar strangers",
-      "Vocal and quick to sound the alarm around its territory, making it poorly suited to noise-sensitive urban apartments",
-      "Strong prey drive and assertive working character require careful supervision around unfamiliar small pets and same-sex dogs",
-      "Dedicated working hunter unsuitable solely as an idle companion pet—demands an active, knowledgeable owner"
+      "Balanced, steady, bold, confident, and alert with a keen nose and sharp game-finding ability",
+      "Highly energetic and driven by deep, inherited multi-game hunting instincts",
+      "Self-reliant in the woods—ranging widely to locate and hold game at bay while calling the hunter with a ringing bark",
+      "Strongly bonded and devoted to its primary handler and family, yet naturally cautious around unfamiliar people",
+      "Quick to bark around its home territory, making quiet urban living a poor match",
+      "High prey drive and assertive working nature call for careful management around small pets and unfamiliar same-sex dogs",
+      "True working hunter that needs regular purposeful activity rather than an inactive companion routine"
     ],
 
     scores: {
@@ -171,7 +180,7 @@ export const russo_european_laika: Breed = {
   care: {
     exercise: {
       level:
-        "Very high; a tireless all-day northern woodland hunter and occasional draught dog requiring extensive daily vigorous exercise (typically two hours or more) paired with purposeful hunting or scent-tracking work",
+        "Very high; a hard-working northern forest hunter that needs extensive daily vigorous exercise—typically 90 to 120 minutes or more—paired with real hunting, scent work, or endurance outings",
 
       minutesPerDay: {
         min: 90,
@@ -179,10 +188,10 @@ export const russo_european_laika: Breed = {
       },
 
       activities: [
-        "All-round woodland hunting (moose, forest gamebirds, wild boar, bear, and small predators) where legally practiced",
-        "Organised Nordic elk-hunting, bird-barking, small-predator, and blood-tracking trials",
-        "Long brisk daily forest hikes, trail running, canicross, or winter skijoring/sledging on a secure leash or harness",
-        "Supervised vigorous exercise inside a tall, dig- and escape-proof rural fenced enclosure"
+        "Multi-game forest hunting (moose, woodland birds, wild boar, bear, and small predators) where legal",
+        "Nordic elk-hunting, bird-barking, small-predator, and blood-tracking tests",
+        "Brisk daily woodland hikes, trail runs, canicross, or winter skijoring and sledging on a secure harness or lead",
+        "Supervised vigorous play inside a tall, dig-proof rural fenced yard"
       ]
     },
 
@@ -190,31 +199,31 @@ export const russo_european_laika: Breed = {
       level: "Low to moderate",
 
       brushing:
-        "Easy-care, weather-resistant double coat—brush once a week with a slicker brush or undercoat rake to clear dead hair and forest debris, stepping up to daily combing during the heavy seasonal undercoat blows.",
+        "Brush weekly with a slicker brush or undercoat rake to lift loose hair and woodland debris, increasing to daily combing during heavy seasonal coat blows.",
 
       bathing:
-        "Bathe only occasionally when visibly muddy or odorous using a mild canine shampoo so natural weatherproofing is preserved.",
+        "Bathe only when muddy or noticeably soiled using a gentle dog shampoo so the coat keeps its natural weather resistance.",
 
       notes: [
-        "Check the protective hair between the oval arched toes after winter snow or forest hunts for ice balls, burrs, thorns, or minor cuts, and trim strong nails regularly.",
-        "Inspect the high-set mobile erect ears weekly for wax buildup, ticks, or debris.",
-        "Brush teeth several times weekly using canine enzymatic toothpaste to keep the 42-tooth scissor bite healthy."
+        "Inspect the fur between the toes after snow outings or forest hunts for ice clumps, burrs, thorns, or small scrapes, and keep nails trimmed.",
+        "Check the erect ears once a week for ticks, wax, or debris.",
+        "Brush the teeth several times a week with canine toothpaste to protect the full 42-tooth scissor bite."
       ]
     },
 
     training: {
       difficulty:
-        "Moderate to challenging; sharp, steady, and cooperative with a respected hunting partner, yet strongly independent and governed by intense hunting instincts—requiring firm, fair, consistent, positive leadership from puppyhood",
+        "Moderate to challenging; intelligent and cooperative with a trusted handler, yet independent and heavily motivated by wildlife scents—needing calm, consistent, fair guidance from an early age",
 
       tips: [
-        "Start calm, firm, reward-based puppy training early—prioritizing reliable recall, loose-leash manners, and impulse control before intense woodland hunting drive matures.",
-        "Avoid harsh intimidation while maintaining clear, steady consistency; work with its natural independent search drive rather than expecting robotic obedience.",
-        "Keep on a secure leash or long tracking line outside securely fenced areas unless actively hunting on approved grounds, as fresh wildlife scents readily override casual recall.",
-        "Channel vocal energy into legitimate hunting, field trials, or structured tracking rather than letting boredom spark nuisance yard barking."
+        "Begin reward-based obedience early, focusing on reliable recall, calm leash walking, and impulse control before adult hunting drive peaks.",
+        "Use steady, respectful consistency rather than harsh corrections, working alongside its natural independent search instincts.",
+        "Keep the dog on a sturdy leash or long line outside escape-proof fencing unless actively hunting on approved land, as fresh game trails easily overpower casual recall.",
+        "Give its voice and energy a constructive outlet through hunting, scent tracking, or winter sports so boredom does not trigger nonstop yard barking."
       ],
 
       socialization:
-        "Broad, positive early puppy socialization with varied people, friendly dogs, children, and everyday sounds tempers its natural stranger wariness into composed stability."
+        "Early, positive exposure to varied people, polite dogs, children, and everyday environments helps shape its natural caution with strangers into steady confidence."
     },
 
     livingEnvironment: {
@@ -222,74 +231,74 @@ export const russo_european_laika: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Cold, snowy, subarctic, and four-season boreal forest climates—its harsh straight outer coat, abundant woolly undercoat, and fur-insulated paws thrive in deep Russian and Nordic winters",
-        "Rural homes and countryside properties with tall, escape-proof fencing and direct forest or hunting-ground access",
-        "Warm summer climates require shifting strenuous exercise to cool dawn or dusk hours with deep shade, fresh water, and rest breaks"
+        "Cold, snowy, and four-season northern forest climates—its harsh outer coat, dense undercoat, and fur-protected paws handle deep winter weather effortlessly",
+        "Countryside or rural homes with tall, escape-proof fencing and nearby woodland access",
+        "In warm summer weather, shift vigorous activity to early morning or evening and provide shade and cool drinking water"
       ],
 
       aloneTimeTolerance:
-        "Low to moderate; an active, vocal hunting spitz left bored and confined indoors for long periods can quickly become noisy, restless, or destructive."
+        "Low to moderate; leaving an energetic, vocal hunting spitz confined and under-stimulated for long stretches often leads to persistent barking or destructive habits."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced dog food formulated for active, high-endurance medium-sized northern hunting and working breeds.",
+      "Complete, balanced dog food formulated for active, high-stamina medium-sized working and hunting breeds.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured meals daily until roughly six months of age on a balanced growth formula to support sound hip and musculoskeletal development.",
+        "Three to four measured meals per day up to around six months old on a balanced puppy growth formula supporting steady hip and bone development.",
       adult:
-        "Two measured meals daily to sustain cold-weather woodland stamina and lean athletic muscle.",
+        "Two measured meals per day to sustain lean muscle and cold-weather endurance.",
       senior:
-        "Two portion-controlled meals daily adjusted for reduced caloric needs and joint maintenance."
+        "Two measured meals per day adjusted for lower energy output and joint support."
     },
 
     guidelines:
-      "Measure every meal accurately to keep this lean, sinewy hunting spitz trim and hard-muscled—both obesity and thinness are penalized as severe structural faults. Hard-working autumn and winter hunters covering vast forest terrain in freezing temperatures burn far more calories and require richer protein and fat density than off-season adults. Divide daily adult rations into two meals and keep clean fresh drinking water continuously available.",
+      "Weigh or measure meals carefully to maintain a lean, well-muscled working body—neither overweight nor overly thin. Dogs actively hunting in autumn and winter cold burn significantly more calories and benefit from higher protein and fat density than off-season dogs. Split adult rations into two daily meals and keep fresh water available at all times.",
 
     considerations: [
-      "Keep growing puppies lean on a controlled, balanced growth diet to help minimize developmental hip-joint stress.",
-      "Divide daily adult rations into two smaller meals and allow calm rest before and after vigorous hunting runs.",
-      "Count all training treats within the daily calorie budget and transition gradually between diet formulas over five to seven days."
+      "Keep growing puppies trim on a controlled growth diet to reduce unnecessary strain on developing hip joints.",
+      "Serve adult food in two smaller meals and allow quiet rest before and after heavy exercise.",
+      "Factor training rewards into the daily calorie allowance and switch foods gradually over five to seven days."
     ],
 
     note:
-      "Caloric demands vary substantially between active autumn-winter forest hunters and moderately active off-season adults. Consult a veterinarian to establish individual daily portions."
+      "Daily calorie needs shift sharply between active hunting seasons and quieter months; consult a veterinarian to fine-tune portions."
   },
 
   health: {
     overview:
-      "The Russo-European Laika is widely regarded across Russian and Nordic kennel records as a rugged, resilient, generally healthy working hunting spitz with no widespread conformation-driven defects and no mandatory national pre-breeding screening programme currently imposed in Finland. Official Nordic breed health monitoring highlights two primary focus areas: developmental hip dysplasia (HD)—explicitly noted as occurring in the breed and prioritized for pre-breeding radiographic surveillance in 2026–2030 Nordic breeding goals—and managing small-population genetic diversity outside Russia through low-inbreeding pairings and responsible imports of unrelated hunting lines. In addition, a 2016 peer-reviewed multiplex genetic panel screening study documented the autosomal-recessive Factor VII coagulation deficiency variant (F7 c.407G>A) in the Russian-European Laika for the first time (detected in 1 of 9 tested individuals, 11.1%—a small cohort indicating potential carrier presence of a typically mild bleeding trait that may surface during surgery or trauma, warranting awareness rather than implying high clinical prevalence). Fieldwork trauma and woodland parasite exposure round out practical veterinary care.",
+      "Across Russian and Nordic breed records, the Russo-European Laika is viewed as a hardy, resilient working spitz with no widespread extreme-type health issues and no mandatory national pre-breeding screening rules in Finland. Nordic breeding programmes focus mainly on two areas: monitoring developmental hip dysplasia (HD)—which is known to occur in the breed and is prioritized for hip-radiograph oversight in 2026–2030 breeding goals—and preserving genetic diversity outside Russia through low-inbreeding matings and unrelated imports. Separately, a 2016 peer-reviewed multiplex DNA panel study reported the autosomal-recessive Factor VII coagulation deficiency variant (F7 c.407G>A) in 1 of 9 tested Russian-European Laikas (11.1%); because the sample was small, this signals a potential risk allele for a typically mild bleeding trait (mainly relevant during surgery or injury) rather than proven high prevalence. Practical day-to-day care also centers on preventing fieldwork injuries and woodland parasite exposure.",
 
     commonConditions: [
-      "Hip dysplasia (HD) — developmental hip-joint laxity noted in Nordic breed health monitoring and highlighted in 2026–2030 Nordic breeding goals as a key structural trait to monitor via pre-breeding radiographs",
-      "Factor VII Deficiency (F7-related, panel-detected risk variant) — a typically mild autosomal-recessive coagulation disorder that can cause unexpected prolonged bleeding during surgery or trauma; a 2016 peer-reviewed multiplex DNA panel study detected the F7 c.407G>A missense variant in 1 of 9 tested Russian-European Laikas (11.1%), indicating a potential breed risk allele that warrants veterinary awareness and further breed-level follow-up",
-      "Small-population genetic-diversity risk outside Russia — relatively modest registered numbers in Western and Northern Europe require active low-inbreeding planning and unrelated imports to prevent gene-pool narrowing",
-      "Hunting and fieldwork trauma — cuts, joint sprains, frost-crust paw abrasions, wildlife injuries (especially during boar, moose, or bear hunting), and woodland tick-borne infections"
+      "Hip dysplasia (HD) — developmental hip-joint laxity documented in Nordic breed monitoring and prioritized for pre-breeding radiographic checks in 2026–2030 breeding plans",
+      "Factor VII deficiency risk variant (F7 c.407G>A, panel-detected) — an autosomal-recessive, usually mild clotting trait that can prolong bleeding after trauma or surgery; detected in 1 of 9 tested dogs (11.1%) in a 2016 peer-reviewed DNA panel study, indicating a possible breed carrier presence worth veterinary awareness rather than established common disease",
+      "Narrowing genetic diversity outside Russia — modest recorded population numbers in Northern and Western Europe require careful low-inbreeding planning and occasional unrelated imports",
+      "Fieldwork injuries and parasites — cuts, joint strains, crusted-snow paw abrasions, wildlife injuries during big-game hunts, and tick-borne infections"
     ],
 
     preventiveCare: [
-      "Ask breeders for documented multi-generation pedigrees showing low inbreeding, parental hunting and veterinary wellness records, and radiographic hip dysplasia evaluations where available.",
-      "Consider optional DNA screening for Factor VII deficiency (F7 c.407G>A) before elective surgery or breeding—especially if any unusual post-injury bruising or bleeding has been noted in related dogs.",
-      "Maintain strict year-round protection against woodland ticks, fleas, heartworm, and internal parasites alongside core vaccinations (including rabies and leptospirosis where regionally indicated for hunting dogs).",
-      "Inspect fur-padded paws, skin, and erect ears after every forest hunt, brush teeth regularly, and schedule annual veterinary wellness checks."
+      "Request multi-generation pedigrees confirming low inbreeding, parental hunting and veterinary health records, and hip-radiograph evaluations where available.",
+      "Consider optional DNA testing for Factor VII deficiency (F7 c.407G>A) before breeding or elective surgery, especially if close relatives have shown unusual bruising or bleeding.",
+      "Keep up year-round tick, flea, heartworm, and internal parasite prevention along with core vaccines and regional hunting-dog vaccines such as rabies and leptospirosis.",
+      "Check paws, coat, skin, and erect ears after every woodland outing, maintain regular dental brushing, and schedule yearly veterinary exams."
     ],
 
     recommendedScreenings: [
-      "Radiographic hip dysplasia (HD) evaluation prior to breeding (recommended in Nordic breeding goals to safeguard structural soundness)",
-      "Multi-generation pedigree inbreeding review—especially outside Russia—to maintain broad genetic diversity",
-      "Optional DNA screening for Factor VII deficiency (F7 c.407G>A) and routine veterinary ophthalmic, dental, and clinical soundness checks prior to breeding"
+      "Pre-breeding hip dysplasia (HD) radiographic screening (recommended in Nordic breeding goals to protect joint soundness)",
+      "Multi-generation pedigree inbreeding assessment—particularly outside Russia—to safeguard genetic diversity",
+      "Optional DNA test for Factor VII deficiency (F7 c.407G>A) alongside routine veterinary eye, dental, and physical soundness exams prior to breeding"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental evaluations to maintain the strong 42-tooth complete scissor bite and healthy gums.",
+      "Brush teeth several times a week with canine enzymatic toothpaste and arrange regular veterinary dental checks to keep the 42-tooth scissor bite and gums healthy.",
 
     earCare:
-      "Inspect the high-set, mobile, pointed erect ears weekly—and after every woodland hunt—for ticks, wax buildup, thorns, or irritation.",
+      "Check the erect, pointed ears weekly—and after every forest trip—for ticks, thorns, wax buildup, or redness.",
 
     skinCare:
-      "Brush through the harsh straight outer coat and dense woolly undercoat weekly (daily during seasonal moults) to keep the thick elastic skin clean and check thoroughly for woodland ticks or brush scrapes."
+      "Brush through the harsh topcoat and thick undercoat weekly (daily during seasonal sheds) to keep the thick elastic skin aired and to spot ticks or brush scratches early."
   },
 
   suitability: {
@@ -300,71 +309,72 @@ export const russo_european_laika: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Active woodland hunters in northern or forested regions wanting a bold, versatile, all-weather bark-pointing specialist for moose, forest birds, small predators, wild boar, or bear",
-      "Experienced, very active rural handlers able to supply 90 to 120 minutes or more of vigorous daily outdoor exercise, hunting trials, or winter skijoring/tracking",
-      "Countryside households with tall, escape-proof fenced grounds and direct forest access who value a loyal, self-reliant northern spitz"
+      "Active woodland hunters in northern or forested areas seeking a bold, versatile bark-holding hunter for moose, forest birds, small predators, wild boar, or bear",
+      "Experienced, very active rural handlers ready to provide 90 to 120 minutes or more of vigorous daily exercise, hunting tests, or winter skijoring and tracking",
+      "Country households with tall, escape-proof fencing and nearby woods that appreciate a loyal, self-reliant northern spitz"
     ],
 
     notIdealFor: [
-      "City apartment dwellers, small suburban lots, or noise-sensitive neighbours—its vocal bark-pointing heritage and intense woodland energy require rural space",
-      "Households looking solely for a casual, non-hunting companion pet or first-time owners unprepared for strong prey drive and independent spitz character",
-      "Homes with free-roaming small pets (cats, rabbits, poultry) or frequent unfamiliar visitors without structured management",
-      "Owners expecting reliable off-leash walks near unfenced woods, wildlife, or roads outside hunting grounds"
+      "Apartments, tight urban lots, or noise-sensitive neighbourhoods where vocal barking and high energy become a problem",
+      "Novice dog owners or households wanting solely a relaxed indoor companion pet without hunting or intensive outdoor work",
+      "Homes with loose small animals (cats, rabbits, poultry) or frequent unfamiliar visitors without careful management",
+      "Handlers expecting casual off-leash strolls near unfenced woods, wildlife, or roads"
     ]
   },
 
   funFacts: [
-    "The word 'laika' derives from the Russian verb for 'to bark'—reflecting the Russo-European Laika's signature woodland talent of ranging silently until it locates game, then holding a moose, bear, or treed forest bird in place with a persistent, carrying bark until the hunter arrives.",
-    "Modern Russo-European Laikas trace back heavily to a famous post-World War II foundation pair bred at the Konakovo hunting-research kennel near Moscow: littermates Putik 65/1 and Pomka 76/1, whose sire came from the Komi Republic and whose dam was a West Siberian-type Laika.",
-    "In 1947, Soviet cynologists united several regional northern European forest laikas—from Arkhangelsk, Komi, Karelia, and Udmurtia—into one standardized breed whose first purebred blueprint was modeled closely on Putik in 1952.",
-    "Nature built winter insulation right into its oval arched feet: dense protective hair grows between the toes, shielding the pads during long hunting treks through deep crusted snow.",
-    "Unlike many hunting dogs that drop silent at the sight of big game, a single versatile Russo-European Laika may be tested across multiple completely different disciplines—from barking at capercaillie and black grouse in treetops to tracking moose, wild boar, and small forest predators."
+    "The Russian word 'laika' comes from the verb meaning 'to bark'—a nod to the breed's classic hunting method of silently tracking game and then holding a moose, bear, or treed bird in place with a steady, carrying bark until the hunter catches up.",
+    "Today's Russo-European Laikas owe much of their uniform look to two post-World War II littermates born at the Konakovo hunting-research breeding centre near Moscow: Putik 65/1 and Pomka 76/1, whose sire came from the Komi Republic and whose dam was a West Siberian-type Laika.",
+    "In 1947, regional forest laikas from Arkhangelsk, Komi, Karelia, and Udmurtia were unified into one breed, and the first formal breed description approved in 1952 was modeled directly on Putik.",
+    "Dense hair grows naturally between the toes of its arched oval feet, acting as built-in winter insulation against crusted snow and freezing ground.",
+    "A single versatile Russo-European Laika can switch across very different hunting tasks in one season—barking at treed capercaillie and grouse, tracking moose or wild boar, and working small forest predators."
   ],
 
   faq: [
     {
       question: "What is a Russo-European Laika?",
       answer:
-        "The Russo-European Laika (Russko-Evropeïskaïa Laïka) is a medium-sized, compact, black-and-white northern hunting spitz developed in the European forest zone of northern Russia to locate and hold game—from forest birds and fur-bearers to moose, wild boar, and bear—by barking."
+        "The Russo-European Laika (Russko-Evropeïskaïa Laïka) is a compact, medium-sized black-and-white northern hunting spitz from the forest zone of European Russia, bred to locate and hold game—from forest birds and fur-bearers to moose, wild boar, and bear—by barking."
     },
     {
       question: "How tall and heavy is a Russo-European Laika?",
       answer:
-        "Adult males stand 52 to 58 cm at the withers and adult females stand 48 to 54 cm. Official international breed blueprints do not publish fixed weight bounds, emphasizing instead lean athletic muscle and strong medium bone in proportion to height."
+        "Adult males stand 52 to 58 cm at the withers and typically weigh 18 to 25 kg, while adult females stand 48 to 54 cm and typically weigh 16 to 23 kg."
     },
     {
       question: "How long does a Russo-European Laika live?",
       answer:
-        "No official lifespan range or large peer-reviewed actuarial longevity study is published for this working Russian hunting breed, though lean nutrition, ample exercise, and preventive veterinary care support longevity typical of hardy medium-sized northern spitzes."
+        "Russo-European Laikas typically live 11 to 15 years, supported by their hardy working build, lean nutrition, and regular preventive veterinary care."
     },
     {
       question: "Can a Russo-European Laika live in an apartment or purely as a house pet?",
       answer:
-        "No. It is a dedicated, high-energy, vocal woodland hunter requiring rural space, genuine hunting or intensive tracking work, and 90 to 120 minutes or more of vigorous daily outdoor exercise, making it unsuitable for apartments or solely companion lifestyles."
+        "No. Its vocal nature, strong hunting drive, and need for 90 to 120 minutes or more of vigorous daily outdoor work make it poorly suited to apartments or purely indoor companion life."
     },
     {
       question: "How much grooming and shedding should I expect from a Russo-European Laika?",
       answer:
-        "Its harsh straight outer coat and thick woolly undercoat are easy-care between seasons—needing weekly brushing and baths only when dirty—but shed heavily during seasonal undercoat blows, when daily combing helps clear loose fur."
+        "Its harsh straight outer coat and dense woolly undercoat are straightforward to maintain with weekly brushing and occasional baths, though shedding is heavy during seasonal undercoat blows when daily combing helps."
     },
     {
       question: "Are Russo-European Laikas good with strangers, other pets, and training?",
       answer:
-        "They are deeply loyal and devoted to their primary master yet naturally wary of unfamiliar strangers and driven by a strong prey instinct around small animals. Intelligent and steady, they are independent thinkers that require firm, consistent, positive leadership from an experienced handler starting early."
+        "They are deeply devoted to their primary handler but naturally wary of strangers and strongly driven to chase small animals. Intelligent yet independent, they respond best to calm, consistent, reward-based leadership from an experienced owner starting in puppyhood."
     },
     {
       question: "What coat colours do Russo-European Laikas come in?",
       answer:
-        "The most typical colours are crisp black with white markings or white with black markings, while solid black and solid white also occur. Tan or red markings on the head or legs are severely faulted, and colours outside accepted shades are disqualified."
+        "Black with white markings and white with black markings are the most typical patterns, with solid black and solid white also accepted. Tan or red markings on the head or legs are severely faulted, and colours outside the accepted range are not permitted."
     },
     {
       question: "What are the main health concerns for a Russo-European Laika?",
       answer:
-        "Generally a rugged, healthy native hunting spitz, its main documented health considerations are developmental hip dysplasia (HD), maintaining broad genetic diversity in smaller populations outside Russia, awareness of a panel-detected Factor VII coagulation deficiency variant (F7 c.407G>A) found in a small 2016 study cohort, and practical hunting-field injury and parasite prevention."
+        "Overall it is a tough, healthy northern working spitz. Key health focus areas are developmental hip dysplasia (HD), preserving genetic diversity in smaller populations outside Russia, awareness of a panel-detected Factor VII clotting variant (F7 c.407G>A) found in a small 2016 study cohort, and practical hunting-field injury and tick prevention."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
     "fci-russo-european-laika-official-standard",
     "fci-russo-european-laika-nomenclature",
     "laikajarjesto-russo-european-laika-jto-2026",
@@ -372,17 +382,23 @@ export const russo_european_laika: Breed = {
     "sak-rysk-europeisk-lajka-profile",
     "scc-laika-russo-europeen-profile",
     "danish-swedish-farmdog-pll-adamts17-study-2011",
+    "the-dog-api",
     "wikimedia-docfile-russo-canarian",
     "wikimedia-russo-european-laika-1-canarian"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
-      note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Canis lupus familiaris Linnaeus, 1758 (ITIS TSN 726821)"
+        }
+      ],
+      verifiedOn: "2026-12-13",
+      note: "Verified domestic-dog taxonomy from NatureServe Explorer."
     },
 
     alternateNames: {
@@ -402,10 +418,15 @@ export const russo_european_laika: Breed = {
           id: "laikajarjesto-russo-european-laika-jto-2026",
           role: "verified",
           locator: "Official Finnish name Venäläis-eurooppalainen laika and historical Komi / Zyrian Laika designations"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names (Russko-Evropeïskaïa Laïka, Russian European Laika)"
         }
       ],
-      verifiedOn: "2026-12-02",
-      note: "Verified across FCI Nomenclature No. 304, SKK, and Suomen Laikajärjestö."
+      verifiedOn: "2026-12-13",
+      note: "Verified across FCI Nomenclature No. 304, SKK, Suomen Laikajärjestö, and The Dog API."
     },
 
     group: {
@@ -420,11 +441,16 @@ export const russo_european_laika: Breed = {
           id: "fci-russo-european-laika-nomenclature",
           role: "verified",
           locator: "Group n°5 - Spitz and primitive types; Section Nordic Hunting Dogs; Subject to a working trial"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.breed_group (Spitz and Primitive Types)"
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group label phrased without registry, section, or trial terms per Rule 5."
     },
 
     origin: {
@@ -439,10 +465,15 @@ export const russo_european_laika: Breed = {
           id: "laikajarjesto-russo-european-laika-jto-2026",
           role: "verified",
           locator: "2.1 Rodun alkuperä: Northern forest zone of European Russia, centered on the modern Komi Republic."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.origin (Northern European Russia)"
         }
       ],
-      verifiedOn: "2026-12-02",
-      note: "Country (Russia) and regional origin (northern forest zone of European Russia) verified directly from FCI Standard No. 304 and Finnish JTO (2026–2030)."
+      verifiedOn: "2026-12-13",
+      note: "Country (Russia) and regional origin (northern woodland belt of European Russia) verified directly from FCI Standard No. 304 and Finnish JTO (2026–2030)."
     },
 
     overview: {
@@ -461,12 +492,17 @@ export const russo_european_laika: Breed = {
         {
           id: "laikajarjesto-russo-european-laika-jto-2026",
           role: "verified",
-          locator: "2.2 Rodun kehitys: Post-WWII VNIO kennel in Konakovo (Kalinin/Tver), foundation littermates Putik 65/1 and Pomka 76/1 (Komi Muzgar x West Siberian Pitjuh II), 1960s Dzhoi & Champion Notshka lines, multi-game moose/bird/small-predator hunting trials"
+          locator: "2.2 Rodun kehitys: Post-WWII VNIO breeding station in Konakovo, foundation littermates Putik 65/1 and Pomka 76/1 (Komi Muzgar x West Siberian Pitjuh II), 1960s Dzhoi & Notshka lines, multi-game moose/bird/small-predator hunting work"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description, breed.history"
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note:
-        "Synthesized in original prose from FCI Standard No. 304 (2011), FCI Nomenclature No. 304, and Suomen Laikajärjestö JTO (2026–2030)."
+        "Synthesized in original prose from FCI Standard No. 304 (2011), FCI Nomenclature No. 304, Suomen Laikajärjestö JTO (2026–2030), and The Dog API."
     },
 
     physical: {
@@ -475,12 +511,12 @@ export const russo_european_laika: Breed = {
         {
           id: "fci-russo-european-laika-official-standard",
           role: "verified",
-          locator: "IMPORTANT PROPORTIONS (format index males 100/100-103, females 100/100-105; withers > croup by 1-2 cm males, 0-1 cm females; elbow-to-ground > half height; muzzle slightly < half head), HEAD (lean wedge triangular, parallel planes, black nose in all colours, tight lips, 42-tooth scissor bite; pincer <6 yr or missing teeth beyond PM1/M3 disqualified), EYES (small oval oblique dark brown/brown; wall/flecked/mismatched disqualified), EARS (high mobile V-shaped pointed erect; dropped/semi-dropped disqualified), NECK (length = head, 45-50°), BODY (deep broad oval chest to elbows, tucked belly), TAIL (curled/sickle curled to hock or 2-3 cm shorter; stumpy/sabre/otter/plumed disqualified), FEET (oval arched tight toes with protective hair between toes; cat/hare/splay faulted), SKIN (thick elastic), COAT (harsh straight outer + thick abundant woolly undercoat, neck collar, cheek side-whiskers, trousers without feathering), COLOUR (most typical black with white or white with black; solid black and solid white also occur; tan/red markings severe fault; other colours disqualified)"
+          locator: "IMPORTANT PROPORTIONS (format index males 100/100-103, females 100/100-105; withers > croup by 1-2 cm males, 0-1 cm females; elbow-to-ground > half height; muzzle slightly < half head), HEAD (lean wedge triangular, parallel planes, black nose in all colours, tight lips, 42-tooth scissor bite), EYES (small oval oblique dark brown/brown), EARS (high mobile V-shaped pointed erect), NECK (length = head, 45-50°), BODY (deep broad oval chest to elbows, tucked belly), TAIL (curled/sickle curled to hock or 2-3 cm shorter), FEET (oval arched tight toes with protective hair between toes), COAT (harsh straight outer + thick abundant woolly undercoat, neck collar, cheek side-whiskers, trousers without feathering), COLOUR (most typical black with white or white with black; solid black and solid white also occur; tan/red markings severe fault; other colours disqualified)"
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note:
-        "All proportions, format indices, 42-tooth scissor bite, black-nose rule, coat structure, colour rules, and disqualifications follow FCI Standard No. 304 (2011)."
+        "All proportions, format indices, 42-tooth scissor bite, black-nose rule, coat structure, and colour rules follow FCI Standard No. 304 (2011)."
     },
 
     "physical.height": {
@@ -500,16 +536,26 @@ export const russo_european_laika: Breed = {
           id: "sak-rysk-europeisk-lajka-profile",
           role: "verified",
           locator: "Mankhöjd för hanar 52–58 cm och tikar 48–54 cm."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.height.metric (males 52–58 cm, females 48–56 cm)"
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note:
-        "Preserved verbatim in published unit of centimetres (males 52 to 58 cm, females 48 to 54 cm) from FCI Standard No. 304, SKK, and Svenska Älghundklubben."
+        "Preserved verbatim in centimetres from FCI Standard No. 304, SKK, and Svenska Älghundklubben (males 52–58 cm, females 48–54 cm). The Dog API lists a slightly higher female upper bound (56 cm); official FCI Standard No. 304 takes precedence."
     },
 
     "physical.weight": {
-      reliability: "unavailable",
+      reliability: "reliable_source",
       sources: [
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.weight.metric (males 18–25 kg, females 16–23 kg)"
+        },
         {
           id: "fci-russo-european-laika-official-standard",
           role: "cited",
@@ -521,17 +567,42 @@ export const russo_european_laika: Breed = {
           locator: "Lists weight explicitly as unspecified (Poids: NP)."
         }
       ],
-      verifiedOn: null,
+      verifiedOn: "2026-12-13",
       note:
-        "Neither FCI Standard No. 304, SKK, Svenska Älghundklubben, Suomen Laikajärjestö JTO, nor SCC publishes official weight bounds for the Russo-European Laika; left null rather than guessing."
+        "Official FCI Standard No. 304 and SCC omit fixed weight bounds; weight ranges (males 18–25 kg, females 16–23 kg) are populated directly in kilograms from The Dog API."
     },
 
     "physical.lifespanYears": {
-      reliability: "unavailable",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span (11–15 years)"
+        }
+      ],
+      verifiedOn: "2026-12-13",
       note:
-        "Neither FCI Standard No. 304, SKK, SCC, nor peer-reviewed actuarial longevity studies publish an official verified lifespan range for the Russo-European Laika; left null rather than relying on unverified secondary blogs."
+        "Official FCI Standard No. 304, SKK, and SCC do not publish a lifespan range; populated as 11–15 years from The Dog API."
+    },
+
+    "physical.coatColors": {
+      reliability: "official_standard",
+      sources: [
+        {
+          id: "fci-russo-european-laika-official-standard",
+          role: "verified",
+          locator: "COLOUR: Most typical black with white or white with black; solid black and solid white also occur; tan/red markings on head or legs severely faulted; other colours disqualified."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "GET /breeds/{id}/colours (includes species-wide variants such as Brindle, Merle, Fawn, Red, Tan, and Tricolour)"
+        }
+      ],
+      verifiedOn: "2026-12-13",
+      note:
+        "Retained official FCI Standard No. 304 colours only; excluded species-wide colour labels from The Dog API that fall outside the breed standard."
     },
 
     "physical.sheddingLevel": {
@@ -548,7 +619,7 @@ export const russo_european_laika: Breed = {
           locator: "Pälsvård: Sheds regularly ('Den fäller sin päls regelbundet')."
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -561,7 +632,7 @@ export const russo_european_laika: Breed = {
           locator: "Lips: Tight and firmly fitted (pendulous lips are faulted)."
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note: "Tight, firmly fitted lips keep everyday drooling low."
     },
 
@@ -582,9 +653,14 @@ export const russo_european_laika: Breed = {
           id: "scc-laika-russo-europeen-profile",
           role: "verified",
           locator: "Comportement: Lively, always alert, balanced yet strong-willed, vocal ('laïka' meaning barker), very exclusive with master, wary of strangers, requires firm upbringing."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.temperament (Alert, courageous, independent, intelligent, loyal, energetic, confident)"
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -600,6 +676,11 @@ export const russo_european_laika: Breed = {
           id: "scc-laika-russo-europeen-profile",
           role: "cited",
           locator: "Vocal barker, exclusive master bond, wary of strangers, needs firm upbringing"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.temperament (Alert, courageous, independent, intelligent, loyal, energetic, confident)"
         }
       ],
       verifiedOn: null,
@@ -640,7 +721,7 @@ export const russo_european_laika: Breed = {
           locator: "Vivre en ville: Needs space and abundant exercise."
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -672,7 +753,7 @@ export const russo_european_laika: Breed = {
           locator: "Dedicated hunting dog unsuitable solely as a companion dog ('inte lämplig som enbart sällskapshund')."
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -699,7 +780,7 @@ export const russo_european_laika: Breed = {
           locator: "Northern European Russian forest origin, harsh straight outer coat, thick abundant woolly undercoat, and protective hair between the toes."
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -756,9 +837,9 @@ export const russo_european_laika: Breed = {
           locator: "PLoS One 2016 (PMC4985128, PMID 27525650): Multiplex panel screening detected the autosomal-recessive Factor VII deficiency missense variant (F7 c.407G>A) in 1 of 9 tested Russian-European Laikas (11.1%)."
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note:
-        "Synthesizes SKK, Suomen Laikajärjestö JTO (2026–2030), and Donner et al. (2016) transparently without overstating small-sample panel findings or naming clubs/registries in user-facing text."
+        "Synthesizes SKK, Suomen Laikajärjestö JTO (2026–2030), and Donner et al. (2016) transparently without overstating small-sample panel findings."
     },
 
     "health.commonConditions": {
@@ -780,9 +861,9 @@ export const russo_european_laika: Breed = {
           locator: "Panel detection of F7 c.407G>A Factor VII deficiency variant (1/9 = 11.1%)"
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note:
-        "Explicitly stratifies documented HD surveillance, small-cohort panel-detected F7 coagulopathy variant, small-population diversity challenges, and general hunting-field trauma/parasite risks."
+        "Distinguishes documented HD monitoring, small-cohort panel-detected F7 coagulopathy variant, small-population diversity challenges, and general hunting-field trauma/parasite risks."
     },
 
     "health.preventiveCare": {
@@ -822,9 +903,9 @@ export const russo_european_laika: Breed = {
           locator: "Optional DNA screening for F7 c.407G>A Factor VII deficiency."
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note:
-        "Summarizes Nordic hip and diversity recommendations alongside optional F7 awareness without naming clubs or registries in user-facing prose."
+        "Summarizes Nordic hip and diversity recommendations alongside optional F7 awareness."
     },
 
     "health.dentalCare": {
@@ -896,7 +977,7 @@ export const russo_european_laika: Breed = {
         {
           id: "laikajarjesto-russo-european-laika-jto-2026",
           role: "verified",
-          locator: "Post-WWII VNIO Konakovo foundation littermates Putik 65/1 and Pomka 76/1 (Muzgar x Pitjuh II), 1952 standard based on Putik, and multi-game moose/bird/small-predator trials"
+          locator: "Post-WWII VNIO Konakovo foundation littermates Putik 65/1 and Pomka 76/1 (Muzgar x Pitjuh II), 1952 standard based on Putik, and multi-game moose/bird/small-predator work"
         },
         {
           id: "fci-russo-european-laika-official-standard",
@@ -904,7 +985,7 @@ export const russo_european_laika: Breed = {
           locator: "1947 unification of regional European Russian laikas, 1952 standard approval, and protective hair growth between the toes"
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note: "Verified etymological, historical, anatomical, and hunting facts."
     },
 
@@ -915,6 +996,11 @@ export const russo_european_laika: Breed = {
           id: "fci-russo-european-laika-official-standard",
           role: "verified",
           locator: "Origin (Russia), height (52-58 cm males / 48-54 cm females), black-and-white/solid black/solid white colours"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.weight.metric (18-25 kg males, 16-23 kg females), breed.life_span (11-15 years)"
         },
         {
           id: "skk-rysk-europeisk-lajka-profile",
@@ -937,11 +1023,11 @@ export const russo_european_laika: Breed = {
           locator: "Panel-detected Factor VII deficiency variant (F7 c.407G>A)"
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note:
-        "FAQ answers synthesize FCI Standard No. 304, Suomen Laikajärjestö JTO (2026–2030), SKK, SCC, and Donner et al. (2016), transparently noting unavailable official weight and lifespan ranges without naming clubs or registries in user-facing prose."
+        "FAQ answers synthesize FCI Standard No. 304, The Dog API, Suomen Laikajärjestö JTO (2026–2030), SKK, SCC, and Donner et al. (2016)."
     }
   },
 
-  updatedOn: "2026-12-02"
+  updatedOn: "2026-12-13"
 };

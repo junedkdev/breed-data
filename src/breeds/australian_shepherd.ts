@@ -12,8 +12,7 @@ export const australian_shepherd: Breed = {
     "Perro Pastor Australiano"
   ],
 
-  group:
-    "Sheepdogs and Cattledogs (except Swiss Cattledogs); Section 1 — Sheepdogs (without working trial; also classified in the Herding and Pastoral groups)",
+  group: "Herding and Pastoral Dogs (Sheepdogs)",
 
   origin: {
     country: "United States",
@@ -27,7 +26,7 @@ export const australian_shepherd: Breed = {
         "https://commons.wikimedia.org/wiki/File:Australian_Shepherd_Blue_Merle.jpg",
       title: "Australian Shepherd Blue Merle.jpg",
       description:
-        "A young adult blue merle Australian Shepherd standing outdoors on grass, displaying its medium weather-resistant double coat with white and copper trim, alert keen eyes, high-set triangular breaking ears, and balanced athletic stance.",
+        "A young adult blue merle Australian Shepherd photographed outdoors on grass, showing its medium-length weatherproof double coat patterned with copper and white accents, alert eyes, folded triangular ears, and athletic posture.",
       creator: "Martin Voss",
       uploader: "File Upload Bot (Magnus Manske)",
       capturedOn: "2008-02-02",
@@ -38,7 +37,7 @@ export const australian_shepherd: Breed = {
       attribution:
         "Photo by Martin Voss, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Australian_Shepherd_Blue_Merle.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-02"
+      metadataCheckedOn: "2026-12-13"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Australian_Shepherd_blue_merle_agility.jpg",
@@ -46,7 +45,7 @@ export const australian_shepherd: Breed = {
         "https://commons.wikimedia.org/wiki/File:Australian_Shepherd_blue_merle_agility.jpg",
       title: "Australian Shepherd blue merle agility.jpg",
       description:
-        "A blue merle Australian Shepherd mid-stride at an agility trial, showcasing its lithe athletic drive, smooth ground-covering gait, feathered legs, and intense focus.",
+        "A blue merle Australian Shepherd running across an agility course, illustrating its quick stride, feathered legs, nimble build, and concentrated gaze.",
       creator: "Ron Armstrong",
       uploader: "Pharaoh Hound",
       capturedOn: "2007-04-27",
@@ -57,28 +56,28 @@ export const australian_shepherd: Breed = {
       attribution:
         "Photo by Ron Armstrong, Wikimedia Commons, CC BY 2.0. Source: https://commons.wikimedia.org/wiki/File:Australian_Shepherd_blue_merle_agility.jpg. License: https://creativecommons.org/licenses/by/2.0/. Changes, if any, must be indicated.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-02"
+      metadataCheckedOn: "2026-12-13"
     }
   ],
 
   overview: {
     summary:
-      "A brainy, agile, and tireless medium-sized American ranch herding dog with an unmistakable individual coat—famous for its merle and tricolour patterns, expressive marbled eyes, all-day working stamina, and fiercely loyal, exuberant partnership.",
+      "An alert, nimble, medium-sized ranch herder shaped in the American West, known for varied merle and solid coats, expressive eyes, tireless working stamina, and deep loyalty to active handlers.",
 
     description:
-      "The Australian Shepherd—fondly nicknamed the 'Aussie'—is a rugged, well-balanced, medium-sized working herder built for split-second agility and all-day ranch endurance rather than heavy bulk. Slightly longer than tall with moderate oval bone, a deep chest reaching the elbows, well-sprung ribs, a firm level topline, and matching front-and-rear right-angle assembly, it glides with a smooth, effortless, ground-covering stride capable of changing direction in an instant. Its clean-cut, dry, proportionate head pairs a flat-to-slightly-domed skull (equal in length and width) and moderate well-defined stop with a parallel rounded-tip muzzle, full scissor or level bite, expressive almond-shaped eyes in brown, blue, amber, or marbled combinations, and high-set triangular ears breaking forward or sideways as a rose ear. Draped in a straight-to-wavy medium-length weatherproof double coat with moderate mane, frill, and leg feathering—coming in blue merle, black, red merle, or red with or without white and copper trim—and carrying either a natural long tail, natural bobtail, or docked tail, the Aussie pairs boundless intelligence and devotion to its family with an intense herding impulse that demands daily physical and mental work.",
+      "Often called the 'Aussie,' the Australian Shepherd is an athletic, solidly built medium-sized herding dog shaped for quick turns and long days on the move rather than heavy mass. Its body is slightly longer than it is tall, supported by moderate oval bone, a deep ribcage reaching the elbow, a straight firm back, and well-matched front and rear angulation that powers an easy, ground-covering trot. The dry, clean-cut head features a flat to gently rounded skull roughly equal in length and width, a moderate stop, parallel skull and muzzle planes, and a scissor or level bite. Almond-shaped eyes may be brown, blue, amber, or speckled and marbled in combination, framed by high-set triangular ears that fold forward or to the side. Its straight-to-wavy medium double coat sheds weather well and comes in blue merle, solid black, red merle, or solid red, with or without white and copper markings; tails may be naturally long, naturally short, or docked where permitted. Sharp-minded and closely bonded to its people, the breed thrives when given purposeful daily physical and mental challenges.",
 
     history:
-      "Despite its misleading name, the Australian Shepherd developed exclusively in the western United States—particularly California—during the nineteenth and twentieth centuries. Its ancestors trace back to versatile sheepdogs kept by Basque herders along the Pyrenees borderland between Spain and France; when Basque shepherds emigrated to Australia and later crossed the Pacific to the American West during the Gold Rush era alongside flocks of sheep (after intermingling with collie-type dogs), American ranchers dubbed the hardy newcomers 'Australian Shepherds.' Western stockmen perfected the breed for managing tough cattle, sheep, and ducks on sprawling ranches. After World War II, the boom in Western horseback riding, rodeos, horse shows, and television catapulted the flashy, intensely trainable ranch dog into national fame. A dedicated American breed society organized in 1957, national American recognition followed in 1991 (with its standard taking effect in January 1993), provisional international recognition arrived in June 1996, and definitive international status was granted in May 2007. Today, the Australian Shepherd remains both an elite ranch herder and one of the world's top canine-sports athletes.",
+      "Although its name points to Australia, this breed was shaped in the western United States—most notably California—during the 1800s and 1900s. Its foundation traces to hardy herding dogs kept by Basque shepherds in the Pyrenees mountains between Spain and France. Many Basque herders migrated to Australia with their flocks and dogs, where their sheepdogs mixed with local collie-type stock, before sailing across the Pacific to California during the Gold Rush era. Ranchers in the American West called these newcomers 'Australian Shepherds' and bred them selectively for stamina, responsiveness, and skill with cattle, sheep, and poultry. After World War II, growing interest in Western horsemanship, rodeos, equestrian events, films, and television introduced the athletic, eye-catching ranch dog to a nationwide audience. A dedicated American breed organization formed in 1957, national American recognition arrived in 1991 (with its written breed profile taking effect in January 1993), provisional international acceptance followed in June 1996, and full international recognition was granted in May 2007. Today, the breed remains both a capable ranch worker and a standout performer in canine sports.",
 
     originalPurpose:
-      "Herding and moving livestock—including sheep, cattle, and poultry—all day across rugged western American ranches while guarding homesteads and gear.",
+      "Moving and managing sheep, cattle, and poultry across expansive western American ranches while watching over the homestead and equipment.",
 
     currentRoles: [
-      "Working farm and ranch livestock herding dog",
-      "Premier canine-sports athlete (agility, obedience, rally, herding trials, flyball, dock diving, tracking, and disc dog)",
-      "Search-and-rescue, service, detection, and therapy dog",
-      "Devoted, high-energy companion for active outdoor families"
+      "Working ranch and farm livestock herder",
+      "Competitive dog-sport partner in agility, obedience, rally, livestock herding tests, flyball, dock diving, tracking, and disc sports",
+      "Search-and-rescue, assistance, scent-detection, and therapy dog",
+      "High-energy companion for outdoor-oriented households"
     ]
   },
 
@@ -115,45 +114,45 @@ export const australian_shepherd: Breed = {
     },
 
     coatType:
-      "Weather-resistant medium-length double coat of medium texture, straight to wavy, over an undercoat whose density varies naturally with climate. Hair lies short and smooth on the head, ears, fronts of the forelegs, and below the hocks, with moderate feathering on the backs of the forelegs and breeches plus a moderate mane and frill (more pronounced in males than females).",
+      "Weatherproof medium-length double coat of moderate texture, lying straight to wavy over an undercoat that thickens or thins with the local climate. Coat hair stays short and smooth on the head, ears, fronts of the forelegs, and below the hocks, while forming moderate feathering on the backs of the forelegs, breeches, and chest frill (typically fuller in males).",
 
     coatLength: "Medium",
 
     coatColors: [
-      "Blue merle (mottled grey-blue and black) with or without white markings and/or copper (tan) points",
-      "Solid black with or without white markings and/or copper (tan) points",
-      "Red merle (mottled reddish-buff and liver) with or without white markings and/or copper (tan) points",
-      "Solid red (liver) with or without white markings and/or copper (tan) points; eyes must be fully surrounded by pigment, white on the head must not predominate, and white body splashes between withers and tail or on the sides are disqualified"
+      "Blue merle (marbled grey-blue and black) with or without white trim and/or copper points",
+      "Solid black with or without white trim and/or copper points",
+      "Red merle (marbled reddish-tan and liver) with or without white trim and/or copper points",
+      "Solid red (liver) with or without white trim and/or copper points; pigment should fully encircle the eyes, white must not dominate the head, and white body patches between the withers and tail or along the sides are not accepted"
     ],
 
     sheddingLevel:
-      "High; the climate-responsive medium double coat sheds moderately year-round and blows its dense undercoat heavily during seasonal changes",
+      "High; the double coat sheds steadily throughout the year and drops heavy amounts of undercoat during seasonal coat blows",
 
     droolingLevel:
-      "Low; clean-cut dry head with neat, well-pigmented lips keeps drooling minimal",
+      "Low; tight, cleanly shaped lips and a dry head keep saliva minimal",
 
     distinctiveFeatures: [
-      "Well-balanced, lithe, agile medium-sized ranch herder slightly longer than tall with moderate oval bone and clear sexual dimorphism without cloddiness",
-      "Preferred height at the withers of 20 to 23 inches for males and 18 to 21 inches for females (quality favoured over size)",
-      "Adult weight typically ranging from 50 to 65 pounds for males and 40 to 55 pounds for females",
-      "Clean-cut dry head with equal skull length and width, parallel skull and muzzle planes, moderate well-defined stop, rounded-tip muzzle, and full scissor or level bite (undershot or overshot >1/8 inch disqualified)",
-      "Almond-shaped eyes in brown, blue, amber, or any flecked or marbled combination—framed by black rims on blue merles/blacks and liver rims on red merles/reds (nose pink spotting over 25% past one year is a serious fault)",
-      "High-set, medium-sized triangular ears breaking forward and over or sideways as a rose ear at full attention (prick ears and hanging ears are severe faults)",
-      "Deep chest reaching the elbow (neither barrel-chested nor slab-sided), firm straight level back, moderately sloping croup, and matching right-angle shoulder and pelvic angulation",
-      "Straight tail—naturally long, naturally bobbed, or docked where legally permitted (naturally short or docked tails not exceeding four inches)",
-      "Oval compact feet with close-knit arched toes and thick resilient pads (no rear dewclaws), supporting an instant-turning ground-covering trot",
-      "Four distinctive colour bases—blue merle, black, red merle, and red (all with optional white and/or copper trim)—with merles naturally darkening as they age"
+      "Balanced, agile medium-sized herding frame slightly longer than tall, with moderate oval bone and clear differences between males and females without heaviness",
+      "Preferred shoulder height of 20 to 23 inches for males and 18 to 21 inches for females, with overall quality prioritized over exact measurement",
+      "Typical adult weight of 50 to 65 pounds for males and 40 to 55 pounds for females",
+      "Clean, proportionate head with matching skull length and width, parallel skull and muzzle planes, moderate stop, rounded-tip muzzle, and a full scissor or level bite",
+      "Almond-shaped eyes in brown, blue, amber, or flecked and marbled mixtures, bordered by black rims on blue merles and blacks or liver rims on red merles and reds",
+      "High-set triangular ears of medium size that fold forward or to the side as a rose ear when alert, rather than standing upright or hanging flat",
+      "Deep chest reaching the elbows, strong level back, gently sloping croup, and balanced shoulder and pelvic angulation",
+      "Straight tail that may be naturally full-length, naturally short (bobtail), or docked where lawful, with short tails measuring up to four inches",
+      "Compact oval paws with tightly arched toes, thick pads, and no rear dewclaws, built for rapid turns and sustained trotting",
+      "Four base coat colours—blue merle, black, red merle, and red, with or without white and copper markings—with merle coats tending to darken with age"
     ]
   },
 
   temperament: {
     traits: [
-      "Exceptionally intelligent, work-oriented, responsive, and quick-thinking—capable of outsmarting passive or unprepared handlers",
-      "Loyal, affectionate, exuberant, and deeply bonded to its family, craving constant involvement in household activity",
-      "Driven by an irrepressible body-herding instinct that may prompt circling or nipping at running children, cyclists, birds, or pets unless constructively channelled",
-      "Good-natured, even-tempered, and seldom quarrelsome, yet naturally watchful, territorial, and somewhat reserved on initial meetings with unfamiliar strangers (shyness, fear, or aggression are penalized)",
-      "Endowed with all-day working stamina and intense need for purposeful mental jobs—turning bored, restless, or destructive if left under-stimulated or isolated",
-      "Highly biddable and eager to work as a close team alongside a fair, engaged human partner across herding and canine sports"
+      "Keenly intelligent, quick to learn, and strongly work-driven—able to outthink passive or inconsistent handlers",
+      "Deeply devoted, lively, and affectionate toward its household, wanting to stay closely involved in daily routines",
+      "Guided by an active herding instinct that can lead to circling or nipping at running children, cyclists, birds, or other animals if not given structured outlets",
+      "Even-tempered and rarely quarrelsome, yet naturally alert, protective of home territory, and somewhat reserved when first meeting strangers",
+      "Built with all-day endurance and a strong craving for mental tasks; becomes restless, noisy, or destructive when bored or left alone too long",
+      "Responsive and eager to collaborate closely with an engaged handler in livestock work or canine sports"
     ],
 
     scores: {
@@ -172,7 +171,7 @@ export const australian_shepherd: Breed = {
   care: {
     exercise: {
       level:
-        "Very high; an indefatigable working ranch herder needing at least one to two hours—and often more than two hours—of vigorous daily physical exercise paired with demanding mental work",
+        "Very high; a tireless working herder requiring at least 90 to 120 minutes—and frequently more—of vigorous daily physical movement combined with challenging mental engagement",
 
       minutesPerDay: {
         min: 90,
@@ -180,10 +179,10 @@ export const australian_shepherd: Breed = {
       },
 
       activities: [
-        "Livestock herding work or organised herding trials",
-        "High-speed canine sports including agility, obedience, rally, flyball, disc dog, dock diving, and scent tracking",
-        "Long daily countryside hikes, trail running (once skeletally mature), and structured fetch inside a large securely fenced yard",
-        "Daily brain-training drills, trick chains, and interactive puzzle games to engage its problem-solving mind"
+        "Ranch livestock herding or organized herding tests",
+        "Fast-paced dog sports such as agility, obedience, rally, flyball, disc catching, dock diving, and scent tracking",
+        "Long trail hikes, jogging once fully grown, and structured retrieval games in a spacious, securely fenced yard",
+        "Daily obedience drills, trick sequences, nosework, and food puzzles to occupy its problem-solving mind"
       ]
     },
 
@@ -191,32 +190,32 @@ export const australian_shepherd: Breed = {
       level: "Moderate",
 
       brushing:
-        "Brush thoroughly once or twice weekly—stepping up to frequent combing during seasonal undercoat blows—using a pin brush, slicker brush, undercoat rake, and metal comb to prevent mats behind the ears, chest frill, foreleg feathering, and hindquarter breeches.",
+        "Brush thoroughly once or twice a week—increasing to several times weekly during heavy seasonal shedding—with a pin brush, slicker brush, undercoat rake, and metal comb, paying close attention behind the ears, along the chest frill, and through the leg feathering.",
 
       bathing:
-        "Bathe only occasionally when genuinely muddy or messy using a mild canine shampoo; its functional waterproof double coat sheds dried trail dirt readily.",
+        "Bathe only when noticeably muddy or soiled using a gentle dog shampoo, as the weather-resistant coat sheds dried dirt easily.",
 
       notes: [
-        "Never shave the weather-resistant double coat short; it insulates against cold rain as well as summer heat.",
-        "Inspect the high-set folded ears regularly for wax buildup, burrs, grass seeds, or irritation.",
-        "Trim strong nails regularly and check between the close-knit arched toes after trail or pasture runs.",
-        "Brush teeth several times weekly using canine enzymatic toothpaste."
+        "Avoid shaving the double coat close to the skin; its layered structure insulates against both cold rain and warm sun.",
+        "Check the folded ears regularly for wax, burrs, grass awns, or signs of irritation.",
+        "Keep nails trimmed neatly and inspect between the toes after outdoor runs.",
+        "Brush the teeth several times a week with dog-safe enzymatic toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Easy to moderate; brilliantly intelligent, eager, and fast-learning in experienced hands, yet inventive and high-drive enough to outwit inconsistent novice owners",
+        "Easy to moderate; learns rapidly and eagerly with an attentive handler, yet its sharp initiative and high drive can overwhelm inconsistent beginners",
 
       tips: [
-        "Begin structured positive reward-based obedience, impulse control, and polite greeting manners in early puppyhood.",
-        "Provide a legitimate daily mental job—agility, herding, rally, nosework, or trick routines—to redirect natural herding instincts away from chasing children, joggers, or cars.",
-        "Use upbeat, consistent, fair training methods; keep sessions fresh and challenging so this sharp mind never gets bored.",
-        "Protect developing medium-large joints by avoiding forced repetitive high jumping or long pavement runs until skeletal maturity."
+        "Start reward-based obedience, impulse control, and calm greeting habits early in puppyhood.",
+        "Channel natural herding instincts into structured work—such as agility, rally, nosework, herding tests, or trick chains—so the dog does not try to herd children, joggers, or passing cars.",
+        "Keep lessons lively, fair, and varied; repetitive drills quickly bore this sharp-minded breed.",
+        "Hold off on repetitive high jumps or long runs on hard pavement until skeletal growth is complete to protect developing joints."
       ],
 
       socialization:
-        "Broad, calm, positive early socialization across unfamiliar people, polite dogs, noisy environments, and children channels its natural initial stranger reserve and protective alertness into poised confidence."
+        "Early, steady, positive exposure to unfamiliar people, calm dogs, children, and busy places helps shape its natural caution around strangers into steady confidence."
     },
 
     livingEnvironment: {
@@ -224,79 +223,79 @@ export const australian_shepherd: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Four-season temperate, mountain, and cool ranch climates—its undercoat adjusts naturally to climate shifts",
-        "Large suburban or rural houses with spacious, securely fenced yards able to support vigorous daily running",
-        "Hot summer climates require scheduling intense exercise for cool dawn or dusk hours with shade, water, and rest breaks"
+        "Four-season temperate, mountain, and cool rural climates where its climate-responsive undercoat performs naturally",
+        "Roomy suburban or country homes with a large, securely fenced yard for daily active play",
+        "Warm summer weather calls for vigorous outings during cool morning or evening hours, along with shade and plenty of fresh water"
       ],
 
       aloneTimeTolerance:
-        "Low; fiercely bonded to its family and craving purposeful teamwork, an Australian Shepherd left alone and under-exercised for long stretches readily develops separation anxiety, excessive barking, or destructive habits."
+        "Low; closely attached to its people and wired for teamwork, an Australian Shepherd left isolated or under-stimulated for long stretches often develops separation distress, nuisance barking, or destructive chewing."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced dog food formulated for active medium-to-large herding and sporting breeds.",
+      "Complete, balanced commercial or veterinarian-formulated diet tailored for active medium-to-large working dogs.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured meals daily until roughly six months of age on a controlled growth formula to support healthy hip and elbow joint development.",
+        "Three to four measured meals per day up to around six months old on a balanced growth formula that supports steady hip and elbow development.",
       adult:
-        "Two measured meals daily to sustain all-day athletic stamina and steady lean conditioning.",
+        "Two measured meals per day to maintain lean muscle and steady energy.",
       senior:
-        "Two portion-controlled meals daily adjusted for slower metabolism and joint maintenance."
+        "Two measured meals per day adjusted for lower calorie burn and joint support."
     },
 
     guidelines:
-      "Measure every meal accurately to keep this muscular 40-to-65-pound herder lean, agile, and hard-conditioned without excess weight stressing its hips and elbows. Hard-working ranch and competitive agility Aussies burn markedly more calories than quieter house companions. Divide adult rations into two smaller meals, count all training treats within the daily calorie budget, and provide cool fresh water continuously.",
+      "Weigh or measure every ration carefully so this athletic 40-to-65-pound dog stays trim and well-muscled without extra weight straining its hips and elbows. Active ranch workers and sport competitors need noticeably more calories than less active family pets. Split adult food into two daily meals, account for training treats within the total daily intake, and keep clean water available at all times.",
 
     considerations: [
-      "Before administering any antiparasitic, anti-diarrheal (such as loperamide), sedative, or chemotherapy medication, know your Australian Shepherd's MDR1 (ABCB1) genetic status—never give off-label or high-dose ivermectin or unprescribed human drugs.",
-      "For young dogs showing unexplained poor growth, anemia, lethargy, or elevated urinary methylmalonic acid, discuss intestinal cobalamin (vitamin B12) malabsorption (IGS) testing with a veterinarian.",
-      "Keep growing puppies lean on a balanced growth diet and transition gradually between formulas over five to seven days."
+      "Confirm your dog's MDR1 (ABCB1) genetic status before using antiparasitics, anti-diarrheals like loperamide, sedatives, or chemotherapy drugs, and never give off-label or high-dose ivermectin.",
+      "If a young Australian Shepherd shows unexplained slow growth, lethargy, anemia, or elevated urinary methylmalonic acid, ask a veterinarian about testing for intestinal cobalamin (vitamin B12) malabsorption (IGS).",
+      "Keep growing puppies lean rather than plump, and switch foods gradually over five to seven days."
     ],
 
     note:
-      "Caloric requirements differ widely between active all-day ranch herders and moderately active suburban pets. Consult a veterinarian to establish individual feeding portions."
+      "Daily calorie needs vary sharply between working ranch dogs and household companions; partner with a veterinarian to set exact portions."
   },
 
   health: {
     overview:
-      "The Australian Shepherd is generally a vigorous, athletic breed with a typical life expectancy of 12 to 15 years, supported by one of the most comprehensive pre-breeding orthopaedic, ocular, and DNA screening toolkits in modern cynology. Critical peer-reviewed genetic priorities include Multidrug Sensitivity (MDR1 / ABCB1-1Δ 4-bp deletion—rendering affected dogs up to 100 times more sensitive to high-dose ivermectin, loperamide, emodepside, acepromazine, and certain chemotherapy drugs), Hereditary Cataracts (HSF4 1-bp deletion—increasing bilateral cataract risk roughly 17-fold in carriers and present at an 11.64% mutant allele incidence in a 2012–2022 European survey), Collie Eye Anomaly (CEA / NHEJ1 7799-bp deletion, 9.71% European allele incidence), Degenerative Myelopathy (DM / SOD1, 11.77%), Progressive Rod-Cone Degeneration (prcd-PRA, 1.58%), Canine Multifocal Retinopathy 1 (CMR1 / BEST1, 0.53%), Hyperuricosuria (HUU / SLC2A9), and Intestinal Cobalamin Malabsorption (IGS). Two breeding rules are equally essential for welfare: never breed merle-to-merle (preventing double-merle deafness and severe ocular defects; formally banned from British registration since January 2013) and never breed natural bobtail-to-bobtail (due to homozygous TBXT:c.189C>G embryonic lethality and spinal defects; 31.74% European allele incidence). Hip dysplasia, elbow dysplasia, idiopathic epilepsy, autoimmune thyroiditis, and certain senior cancers complete proactive health monitoring.",
+      "The Australian Shepherd is generally a hardy, energetic breed living roughly 12 to 15 years, with well-established orthopaedic, eye, and DNA screening options available to guide responsible breeding. Well-documented inherited conditions include Multidrug Sensitivity (MDR1 / ABCB1-1Δ 4-bp deletion, which can make homozygous dogs roughly 100 times more sensitive to high-dose ivermectin and vulnerable to loperamide, emodepside, acepromazine, and select chemotherapy agents), Hereditary Cataracts (HSF4 1-bp deletion, linked to roughly a 17-fold higher risk of bilateral cataracts in carriers and found at an 11.64% mutant allele frequency in a 2012–2022 European survey), Collie Eye Anomaly (CEA / NHEJ1 7799-bp deletion, 9.71% European allele frequency), Progressive Rod-Cone Degeneration (prcd-PRA, 1.58%), and Canine Multifocal Retinopathy 1 (CMR1 / BEST1, 0.53%). Additional DNA-testable conditions tracked in breed panels include Degenerative Myelopathy (DM / SOD1, 11.77% European allele frequency, though clinical expression depends on modifiers), Hyperuricosuria (HUU / SLC2A9), and Intestinal Cobalamin Malabsorption (IGS). Two breeding precautions are critical for welfare: avoiding merle-to-merle matings to prevent double-merle deafness and severe eye defects (officially prohibited in the United Kingdom since January 2013), and avoiding natural bobtail-to-bobtail matings because inheriting two copies of the TBXT:c.189C>G variant (31.74% European allele frequency) causes embryonic death or severe spinal anomalies. Hip dysplasia, elbow dysplasia, and complex multifactorial conditions such as idiopathic epilepsy, autoimmune thyroiditis, and certain senior cancers also warrant ongoing monitoring.",
 
     commonConditions: [
-      "Multidrug Sensitivity (MDR1 / ABCB1-1Δ) — a widespread 4-bp deletion in ABCB1 disabling the blood-brain-barrier P-glycoprotein drug pump (Australian Shepherds rank among the most frequently affected breeds globally); homozygous dogs are highly vulnerable to severe neurotoxicity from high-dose macrocyclic lactones (e.g., high-dose ivermectin), loperamide, emodepside, acepromazine, and certain chemotherapy drugs, while heterozygotes require veterinary dose caution; easily identified via cheek-swab DNA testing",
-      "Hereditary Cataracts (HC, HSF4-related) — a leading inherited eye condition in Australian Shepherds mapped to a single-base deletion in HSF4 (autosomal dominant with incomplete penetrance); a 2009 study of nearly 400 Aussies showed carriers face ~17 times higher risk of developing bilateral cataracts (typically presenting at 2 to 7 years of age), with an 11.64% mutant allele incidence recorded in a 2012–2022 European cohort; additional cataract loci may also segregate, requiring both DNA testing and annual ophthalmologist exams",
-      "Collie Eye Anomaly (CEA / NHEJ1), Progressive Rod-Cone Degeneration (prcd-PRA), and Canine Multifocal Retinopathy 1 (CMR1 / BEST1) — inherited retinal and choroidal eye disorders documented in Australian Shepherds (9.71%, 1.58%, and 0.53% allele incidences respectively in a 2023 European survey) alongside iris/ocular colobomas and persistent pupillary membranes; prevented via DNA tests and board-certified ophthalmologist exams",
-      "Double-merle sensory defects and homozygous bobtail lethality (TBXT) — mating two merle dogs risks severe congenital deafness and microphthalmia/blindness (merle-to-merle litters banned from UK registration since January 2013), while mating two natural bobtail dogs (TBXT:c.189C>G, 31.74% European allele incidence) risks early embryonic death or severe spinal defects",
-      "Hip dysplasia (HD) and elbow dysplasia (ED) — developmental joint disorders forming the core mandatory radiographic screening requirements across North America and Europe",
-      "Degenerative Myelopathy (DM / SOD1), Hyperuricosuria (HUU / SLC2A9), and Intestinal Cobalamin Malabsorption (IGS) — DNA-testable neurological, urinary-stone, and vitamin B12 absorption disorders documented in breed health panels (DM allele incidence 11.77% in 2023 European testing, though expression is modifier-dependent)",
-      "Idiopathic epilepsy, autoimmune thyroiditis, and senior cancers (including hemangiosarcoma and lymphoma) — complex polygenic/multifactorial conditions actively tracked by breed health programmes alongside routine thyroid screening"
+      "Multidrug Sensitivity (MDR1 / ABCB1-1Δ) — an established 4-bp deletion in ABCB1 that impairs the blood-brain-barrier P-glycoprotein pump, placing Australian Shepherds among the most frequently affected breeds worldwide; homozygous dogs risk severe neurotoxicity from high-dose ivermectin, loperamide, emodepside, acepromazine, and certain chemotherapy drugs, while carriers still require careful veterinary dosing",
+      "Hereditary Cataracts (HSF4-associated) — a well-established inherited ocular disorder caused by a 1-bp deletion in HSF4 (autosomal dominant with incomplete penetrance); a 2009 study of nearly 400 Australian Shepherds linked the variant to an approximately 17-fold increased risk of bilateral cataracts (often appearing between 2 and 7 years of age), with an 11.64% mutant allele incidence in a 2012–2022 European cohort; because other genetic factors may also contribute, both DNA testing and annual eye exams remain necessary",
+      "Collie Eye Anomaly (CEA / NHEJ1), Progressive Rod-Cone Degeneration (prcd-PRA), and Canine Multifocal Retinopathy 1 (CMR1 / BEST1) — scientifically documented inherited retinal and choroidal disorders (recorded at 9.71%, 1.58%, and 0.53% allele incidences respectively in a 2023 European survey), alongside iris colobomas and persistent pupillary membranes, managed through DNA screening and specialist eye exams",
+      "Double-merle sensory defects and homozygous bobtail lethality (TBXT) — well-established breeding hazards: mating two merle parents can produce puppies with congenital deafness and severe eye malformations (officially prohibited in the United Kingdom since January 2013), while mating two natural bobtails (TBXT:c.189C>G, 31.74% European allele incidence) risks early embryonic loss or serious spinal defects",
+      "Hip dysplasia and elbow dysplasia — developmental joint conditions targeted by core pre-breeding radiographic evaluations in both North America and Europe",
+      "Degenerative Myelopathy (DM / SOD1), Hyperuricosuria (HUU / SLC2A9), and Intestinal Cobalamin Malabsorption (IGS) — DNA-testable neurological, urinary-stone, and vitamin B12 absorption conditions included in breed panels (DM reached 11.77% allele incidence in 2023 European testing, though clinical disease depends on additional modifiers)",
+      "Idiopathic epilepsy, autoimmune thyroiditis, and senior cancers (such as hemangiosarcoma and lymphoma) — complex polygenic or multifactorial conditions monitored by breed health initiatives and routine veterinary screening"
     ],
 
     preventiveCare: [
-      "Insist on documented public pre-breeding clearances for both parents: official radiographic hip and elbow dysplasia evaluations, annual board-certified veterinary ophthalmologist eye examination, DNA tests for MDR1 (ABCB1), Hereditary Cataracts (HSF4), Collie Eye Anomaly (CEA), prcd-PRA, CMR1, DM, HUU, and IGS, plus verification that neither merle-to-merle nor bobtail-to-bobtail matings occurred.",
-      "Have your dog's MDR1 (ABCB1) status recorded prominently in its veterinary chart so unsafe drug doses (such as loperamide, high-dose ivermectin, or unadjusted chemotherapy/sedatives) are strictly avoided.",
-      "Protect developing joints during puppyhood with lean growth nutrition and moderated impact exercise until skeletal maturity.",
-      "Inspect folded ears weekly, brush the double coat and teeth regularly, and schedule annual veterinary wellness checks (including periodic ophthalmologist exams and senior blood/thyroid panels)."
+      "Verify documented pre-breeding health clearances for both parents: official hip and elbow radiographs, annual veterinary ophthalmologist eye exams, DNA tests for MDR1, HSF4 cataracts, CEA, prcd-PRA, CMR1, DM, HUU, and IGS, and confirmation that neither merle-to-merle nor bobtail-to-bobtail matings took place.",
+      "Record your dog's MDR1 (ABCB1) test result clearly in its veterinary file so risky drugs and unadjusted doses are avoided.",
+      "Support healthy joint formation during puppyhood with controlled growth nutrition and moderated high-impact exercise until full maturity.",
+      "Check folded ears weekly, brush the coat and teeth regularly, and keep up with annual veterinary exams, periodic eye checks, and senior thyroid or blood panels."
     ],
 
     recommendedScreenings: [
-      "Radiographic hip dysplasia and elbow dysplasia evaluations prior to breeding",
-      "Annual ophthalmic examination by a board-certified veterinary ophthalmologist",
-      "DNA test for Multidrug Sensitivity (MDR1 / ABCB1-1Δ) prior to breeding (and for veterinary medication safety)",
-      "DNA tests for Hereditary Cataracts (HSF4), Collie Eye Anomaly (CEA / NHEJ1), Progressive Rod-Cone Degeneration (prcd-PRA), and Canine Multifocal Retinopathy 1 (CMR1 / BEST1)",
-      "Optional/line-relevant DNA tests for Degenerative Myelopathy (DM / SOD1), Hyperuricosuria (HUU / SLC2A9), Intestinal Cobalamin Malabsorption (IGS), natural bobtail status (TBXT), and adult autoimmune thyroiditis panel"
+      "Pre-breeding radiographic evaluations for hip dysplasia and elbow dysplasia",
+      "Annual eye examination by a board-certified veterinary ophthalmologist",
+      "DNA testing for Multidrug Sensitivity (MDR1 / ABCB1-1Δ) for breeding decisions and safe veterinary medication choices",
+      "DNA testing for Hereditary Cataracts (HSF4), Collie Eye Anomaly (CEA / NHEJ1), Progressive Rod-Cone Degeneration (prcd-PRA), and Canine Multifocal Retinopathy 1 (CMR1 / BEST1)",
+      "Additional line-relevant DNA tests for Degenerative Myelopathy (DM / SOD1), Hyperuricosuria (HUU / SLC2A9), Intestinal Cobalamin Malabsorption (IGS), natural bobtail status (TBXT), plus adult autoimmune thyroid screening"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental checks to keep the strong white scissor or level bite and gums healthy.",
+      "Brush the teeth several times weekly with canine enzymatic toothpaste and arrange routine veterinary dental checks to maintain healthy gums and teeth.",
 
     earCare:
-      "Inspect the high-set triangular breaking drop ears weekly—and after outdoor ranch or water play—for wax buildup, grass seeds, burrs, or redness, cleaning gently with a veterinarian-approved solution when needed.",
+      "Check the folded triangular ears weekly—and after outdoor trails or swimming—for wax, burrs, grass seeds, or redness, cleaning gently with a veterinarian-recommended cleanser when needed.",
 
     skinCare:
-      "Line-brush the medium double coat weekly (more often during seasonal moults) to prevent undercoat mats, check for ticks or burrs after hikes, and protect unpigmented pale nose spots from harsh sun."
+      "Brush down to the skin weekly (and more often during seasonal coat blows) to prevent mats, inspect for ticks or burrs after hikes, and shield pale unpigmented nose spots from intense sun."
   },
 
   suitability: {
@@ -307,72 +306,74 @@ export const australian_shepherd: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Very active, experienced handlers and outdoor families committed to 90 to 120 minutes or more of vigorous daily running, hiking, and structured mental training",
-      "Ranchers, farmers, and dog-sports enthusiasts pursuing herding trials, agility, obedience, rally, flyball, disc dog, or search and rescue",
-      "Households in large homes with spacious, securely fenced yards who enjoy close, constant companionship and weekly brushing",
-      "Dog-savvy families with older children who understand how to guide and redirect natural herding energy constructively"
+      "Energetic, experienced handlers and outdoor families ready to dedicate 90 to 120 minutes or more every day to vigorous exercise and mental training",
+      "Ranchers, farmers, and dog-sport enthusiasts interested in livestock herding tests, agility, obedience, rally, flyball, disc sports, or search and rescue",
+      "Households with a roomy home and a large, securely fenced yard who welcome close daily companionship and weekly coat care",
+      "Dog-savvy families with older children who can help redirect natural herding energy into structured games"
     ],
 
     notIdealFor: [
-      "Sedentary owners, small urban apartments, or casual first-time owners unprepared for an intensely brainy, tireless herding dog",
-      "Households leaving a deeply family-bonded working dog alone indoors for long workdays",
-      "Homes with young toddlers unable to cope safely with exuberant chasing or ankle-herding impulses",
-      "Fastidious housekeepers unwilling to manage heavy seasonal double-coat shedding"
+      "Low-activity households, compact city apartments, or unprepared first-time dog owners who underestimate an intensely bright, tireless herder",
+      "Homes where a deeply people-oriented working dog would be left alone indoors for long workdays",
+      "Families with toddlers who could be knocked over or nipped by exuberant herding instincts",
+      "Owners who strongly dislike heavy seasonal shedding from a medium double coat"
     ]
   },
 
   funFacts: [
-    "Despite its name, the Australian Shepherd is 100 percent an American-developed breed—refined on western U.S. ranches (especially in California) and named after Basque sheepherders who arrived in America by way of Australia in the 1800s.",
-    "Thanks to its dazzling merle coats, flash, and trick-learning brilliance, the Australian Shepherd rose to fame across post-World War II American rodeos, horse shows, movies, and television.",
-    "No two merle Australian Shepherds look quite alike—and their striking almond eyes can appear brown, blue, amber, or even split and marbled with multiple colours inside a single iris.",
-    "Some Australian Shepherds are born naturally short-tailed due to an autosomal-dominant T-box gene mutation; responsible breeders never mate two natural bobtails together or two merles together to prevent lethal embryonic or sensory defects.",
-    "Because the MDR1 (ABCB1) multidrug-sensitivity mutation is common in Australian Shepherds, a simple cheek-swab DNA test acts as a lifelong medical safety card helping veterinarians pick safe drug doses."
+    "Despite its name, the Australian Shepherd was developed in the western United States—especially California—and got its name from Basque shepherds who reached America via Australia in the 1800s.",
+    "Its eye-catching merle coats and quick trick-learning ability helped make the breed a familiar sight at post-World War II American rodeos, equestrian events, films, and television programs.",
+    "Merle coat patterns are virtually one of a kind, and an Aussie's almond-shaped eyes can be brown, blue, amber, or even marbled with two or more colours in the same iris.",
+    "Some Australian Shepherds are born with naturally short bobtails due to a dominant T-box gene variant; ethical breeders avoid pairing two bobtails—or two merles—together to prevent lethal embryonic or sensory defects.",
+    "Because the MDR1 (ABCB1) multidrug-sensitivity variant is widespread in the breed, a simple cheek-swab DNA test serves as a lifelong veterinary safety reference for choosing safe medications."
   ],
 
   faq: [
     {
-      question: "What is an Australian Shepherd?",
+      question: "What kind of dog is an Australian Shepherd?",
       answer:
-        "The Australian Shepherd ('Aussie') is an intelligent, agile, medium-sized herding dog developed in the western United States from Basque sheepdogs that arrived via Australia, famous for its merle and tricolour coats, expressive marbled eyes, all-day ranch stamina, and intense devotion to its family."
+        "The Australian Shepherd ('Aussie') is a sharp-minded, nimble, medium-sized herding dog developed in the western United States from Basque sheepdogs that arrived by way of Australia. It is known for varied merle and solid coats, expressive eyes, all-day ranch endurance, and strong loyalty to active owners."
     },
     {
-      question: "How tall and heavy is an Australian Shepherd?",
+      question: "How big does an Australian Shepherd get?",
       answer:
-        "Adult males preferably stand 20 to 23 inches at the withers and weigh 50 to 65 pounds, while adult females preferably stand 18 to 21 inches and weigh 40 to 55 pounds."
+        "Adult males typically stand 20 to 23 inches at the shoulder and weigh 50 to 65 pounds, while adult females typically stand 18 to 21 inches and weigh 40 to 55 pounds."
     },
     {
-      question: "How long does an Australian Shepherd live?",
+      question: "What is the typical lifespan of an Australian Shepherd?",
       answer:
-        "Australian Shepherds are generally vigorous, active dogs with a typical life expectancy of 12 to 15 years with lean nutrition, vigorous exercise, and preventive veterinary care."
+        "With balanced nutrition, plenty of daily exercise, and regular veterinary care, Australian Shepherds commonly live 12 to 15 years."
     },
     {
-      question: "Can an Australian Shepherd live in an apartment or with first-time owners?",
+      question: "Is an Australian Shepherd suited to apartment living or first-time owners?",
       answer:
-        "Generally no. Its relentless work drive, need for 90 to 120 minutes or more of vigorous daily physical and mental activity, and keen intelligence that can easily outsmart passive handlers make a large house with a securely fenced yard and an experienced, active owner a far better fit."
+        "Usually not. Because the breed has intense work drive, needs 90 to 120 minutes or more of vigorous daily physical and mental activity, and can quickly outsmart inconsistent handling, it fits best in a roomy home with a securely fenced yard and an active, experienced owner."
     },
     {
-      question: "Do Australian Shepherds shed a lot, and how much grooming do they need?",
+      question: "How much do Australian Shepherds shed and need grooming?",
       answer:
-        "Yes—they carry a weather-resistant medium double coat that sheds moderately year-round and blows heavily during seasonal moults. Weekly thorough brushing (more frequently while shedding) keeps feathering tangle-free without shaving, paired with occasional baths, regular nail trims, ear checks, and toothbrushing."
+        "They shed moderately all year and heavily during seasonal undercoat blows. Thorough weekly brushing—more often while shedding—keeps the medium double coat tangle-free without shaving, alongside occasional baths, ear checks, nail trims, and toothbrushing."
     },
     {
-      question: "Are Australian Shepherds good with children and strangers?",
+      question: "How do Australian Shepherds behave with children and strangers?",
       answer:
-        "They are deeply loving and playful with their own family and well-suited to active homes with older children, though owners must guide their strong instinct to herd running kids and pets. Around unfamiliar strangers, they are naturally watchful and somewhat reserved until properly socialized."
+        "They are affectionate and energetic with their own family and do well with older, dog-savvy children, provided their strong herding instinct is guided away from chasing or nipping. Around unfamiliar people, they tend to be watchful and somewhat reserved at first until well socialized."
     },
     {
-      question: "Why should merle-to-merle and bobtail-to-bobtail Australian Shepherds never be bred together?",
+      question: "Why should two merles or two natural bobtails never be bred together?",
       answer:
-        "Breeding two merle dogs risks producing double-merle puppies with severe congenital deafness and blinding eye defects, while breeding two natural bobtail dogs risks embryonic lethality or severe spinal abnormalities from inheriting two copies of the bobtail gene."
+        "Pairing two merle dogs risks producing double-merle puppies with severe congenital deafness and blinding eye abnormalities, while pairing two natural bobtails risks early embryonic loss or serious spinal defects from inheriting two copies of the bobtail gene."
     },
     {
-      question: "What are the main health concerns for an Australian Shepherd?",
+      question: "What health issues should Australian Shepherd owners watch for?",
       answer:
-        "Key documented priorities include Multidrug Sensitivity (MDR1 / ABCB1 medication safety), Hereditary Cataracts (HSF4), Collie Eye Anomaly (CEA / NHEJ1), prcd-PRA, CMR1, hip and elbow dysplasia, Degenerative Myelopathy (DM), Hyperuricosuria (HUU), Intestinal Cobalamin Malabsorption (IGS), idiopathic epilepsy, autoimmune thyroiditis, and certain senior cancers."
+        "Primary documented concerns include Multidrug Sensitivity (MDR1 / ABCB1 medication safety), Hereditary Cataracts (HSF4), Collie Eye Anomaly (CEA / NHEJ1), prcd-PRA, CMR1, hip and elbow dysplasia, Degenerative Myelopathy (DM), Hyperuricosuria (HUU), Intestinal Cobalamin Malabsorption (IGS), idiopathic epilepsy, autoimmune thyroiditis, and certain senior cancers."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
+    "the-dog-api",
     "fci-australian-shepherd-official-standard",
     "fci-australian-shepherd-nomenclature",
     "akc-australian-shepherd-official-standard",
@@ -390,11 +391,16 @@ export const australian_shepherd: Breed = {
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
-      note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Canis lupus familiaris (Domestic Dog) taxonomic record"
+        }
+      ],
+      verifiedOn: "2026-12-13",
+      note: "Domestic dog subspecies scientific name verified from NatureServe Explorer."
     },
 
     alternateNames: {
@@ -409,10 +415,15 @@ export const australian_shepherd: Breed = {
           id: "akc-australian-shepherd-breed-profile",
           role: "verified",
           locator: "Common English nickname 'Aussie'"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names: Aussie"
         }
       ],
-      verifiedOn: "2026-12-02",
-      note: "Verified directly across FCI Nomenclature No. 342 and AKC."
+      verifiedOn: "2026-12-13",
+      note: "Verified across FCI Nomenclature No. 342, AKC, and The Dog API."
     },
 
     group: {
@@ -432,9 +443,14 @@ export const australian_shepherd: Breed = {
           id: "rkc-australian-shepherd-breed-profile",
           role: "verified",
           locator: "Royal Kennel Club Pastoral Group"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.breed_group: Herding"
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note:
         "User-facing group classification formulated without prohibited registry names per Rule 5."
     },
@@ -456,10 +472,15 @@ export const australian_shepherd: Breed = {
           id: "pmc-majchrakova-2023-aussie-disease-alleles",
           role: "verified",
           locator: "Developed in western states of the US during the Gold Rush era."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.origin: Western United States"
         }
       ],
-      verifiedOn: "2026-12-02",
-      note: "Country (United States) and regional development (Western United States, especially California) verified from FCI Standard No. 342, AKC, and peer-reviewed literature."
+      verifiedOn: "2026-12-13",
+      note: "Country (United States) and regional development (Western United States, especially California) verified across FCI Standard No. 342, AKC, peer-reviewed literature, and The Dog API."
     },
 
     overview: {
@@ -484,11 +505,16 @@ export const australian_shepherd: Breed = {
           id: "pmc-majchrakova-2023-aussie-disease-alleles",
           role: "verified",
           locator: "ASCA founded 1957; AKC standard effective 1993; Basque Pyrenees/Australia/Gold Rush heritage"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description and breed.history (Basque Pyrenees heritage, 19th-century American West, rodeo and ranching roles)"
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note:
-        "Synthesized in original prose from FCI Standard No. 342, FCI Nomenclature No. 342, AKC, and peer-reviewed historical overview."
+        "Synthesized in original prose from FCI Standard No. 342, FCI Nomenclature No. 342, AKC, peer-reviewed historical literature, and The Dog API."
     },
 
     physical: {
@@ -505,9 +531,33 @@ export const australian_shepherd: Breed = {
           locator: "Confirms naturally long or naturally short tail (docked or naturally short <=10 cm) alongside identical conformation, coat, colour, and disqualification rules"
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note:
         "All proportions, marbled eye-colour range, breaking triangular ears, natural long/bobbed/docked tail rules, four colour bases, and disqualifications follow AKC Official Standard (1993) and FCI Standard No. 342 (2009)."
+    },
+
+    "physical.coatColors": {
+      reliability: "official_standard",
+      sources: [
+        {
+          id: "akc-australian-shepherd-official-standard",
+          role: "verified",
+          locator: "Color: Blue merle, black, red merle, red — all with or without white markings and/or tan (copper) points; white body splashes disqualified."
+        },
+        {
+          id: "fci-australian-shepherd-official-standard",
+          role: "verified",
+          locator: "COLOUR: Blue merle, black, red merle, red — all with or without white markings and/or tan (copper) markings."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "GET /breeds/{id}/colours lists 19 broad species-wide labels (including Brindle, Cream, Fawn, Gold / Yellow, Pied / Piebald, and Sable) that are not accepted breed colours."
+        }
+      ],
+      verifiedOn: "2026-12-13",
+      note:
+        "Official AKC and FCI breed standards govern accepted coat colours; broad species-wide colour labels from The Dog API are excluded."
     },
 
     "physical.height": {
@@ -522,9 +572,14 @@ export const australian_shepherd: Breed = {
           id: "fci-australian-shepherd-official-standard",
           role: "verified",
           locator: "SIZE: Height at the withers: The preferred height for males is 20-23 inches (51-58 cm), females 18-21 inches (46-53 cm)."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.height.metric: males 51-58 cm, females 46-53 cm (metric equivalents of 20-23 in and 18-21 in)"
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note:
         "Preserved verbatim in the first-stated published unit of inches (males 20 to 23 in, females 18 to 21 in) from country-of-origin AKC Official Standard and FCI Standard No. 342."
     },
@@ -536,9 +591,14 @@ export const australian_shepherd: Breed = {
           id: "akc-australian-shepherd-breed-profile",
           role: "verified",
           locator: "Weight: 50-65 pounds (male), 40-55 pounds (female)."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.weight.metric: males 23-29 kg, females 18-25 kg (metric equivalents of 50-65 lb and 40-55 lb)"
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note:
         "Neither AKC Official Standard nor FCI Standard No. 342 publishes numerical weight bounds; preserved verbatim in published unit of pounds (males 50 to 65 lb, females 40 to 55 lb) from the AKC breed profile."
     },
@@ -555,10 +615,15 @@ export const australian_shepherd: Breed = {
           id: "rkc-australian-shepherd-breed-profile",
           role: "verified",
           locator: "Breed characteristics: Lifespan: Over 10 years."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span: 12-15 years"
         }
       ],
-      verifiedOn: "2026-12-02",
-      note: "Verified directly from AKC breed profile and corroborated by The Royal Kennel Club."
+      verifiedOn: "2026-12-13",
+      note: "Verified across AKC breed profile, The Dog API, and The Royal Kennel Club."
     },
 
     "physical.sheddingLevel": {
@@ -580,7 +645,7 @@ export const australian_shepherd: Breed = {
           locator: "Weekly brushing keeps the waterproof double coat at its best."
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -619,9 +684,14 @@ export const australian_shepherd: Breed = {
           id: "skk-australian-shepherd-profile",
           role: "verified",
           locator: "Body-herding dog ('kroppsvallande') using physical presence to move ducks, sheep, and cattle; responsive team player needing physical and mental work."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.temperament: Intelligent, energetic, work-focused, loyal, devoted, athletic"
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -677,7 +747,7 @@ export const australian_shepherd: Breed = {
           locator: "Has stamina to work all day and requires both physical and mental activation."
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -714,7 +784,7 @@ export const australian_shepherd: Breed = {
           locator: "At minimum needs a large fenced yard and vigorous daily exercise; too much dog for a sedentary pet owner."
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -732,7 +802,7 @@ export const australian_shepherd: Breed = {
           locator: "Large fenced-in yard recommended."
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -750,7 +820,7 @@ export const australian_shepherd: Breed = {
           locator: "Weather-resistant medium double coat adapting undercoat density to climate."
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -763,7 +833,7 @@ export const australian_shepherd: Breed = {
           locator: "Bond strongly to their families and can become destructive if left without companionship for long periods too often."
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -822,7 +892,7 @@ export const australian_shepherd: Breed = {
           locator: "Aust Vet J 2020 (PMID 31743433): Australian Shepherd among top 4 breeds most frequently carrying ABCB1-1Δ across 4,842 tested dogs."
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note:
         "Synthesizes USASA/OFA CHIC, Royal Kennel Club, SKK, and four peer-reviewed molecular genetics and pharmacogenetics publications without naming clubs or registries in user-facing text."
     },
@@ -861,7 +931,7 @@ export const australian_shepherd: Breed = {
           locator: "Double-merle vision/hearing risks (2013 merle-to-merle breeding restriction)"
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note:
         "Explicitly stratifies pharmacogenetic MDR1 sensitivity, mapped ocular/neurological/metabolic disorders (HSF4, CEA, prcd-PRA, CMR1, DM, HUU, IGS), double-merle and bobtail breeding hazards, orthopaedic screenings (HD/ED), and polygenic epilepsy/thyroid/cancer concerns."
     },
@@ -908,7 +978,7 @@ export const australian_shepherd: Breed = {
           locator: "Known parental hip dysplasia status required for Swedish registration."
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note:
         "Summarizes USASA/OFA CHIC, Royal Kennel Club, and SKK pre-breeding screening panels without naming clubs or registries in user-facing prose."
     },
@@ -1000,7 +1070,7 @@ export const australian_shepherd: Breed = {
           locator: "MDR1 (ABCB1) medication safety DNA testing"
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note: "Verified historical, anatomical, breeding-safety, and pharmacogenetic facts."
     },
 
@@ -1038,11 +1108,11 @@ export const australian_shepherd: Breed = {
           locator: "HSF4 hereditary cataract risk"
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note:
         "FAQ answers synthesize AKC Official Standard, FCI Standard No. 342, RKC, USASA, SKK, and peer-reviewed genetics studies without naming clubs or registries in user-facing prose."
     }
   },
 
-  updatedOn: "2026-12-02"
+  updatedOn: "2026-12-13"
 };

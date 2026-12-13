@@ -12,8 +12,7 @@ export const otterhound: Breed = {
     "OH"
   ],
 
-  group:
-    "Scenthounds and related breeds; Section 1.1 — Large-sized Hounds (without working trial; also classified in the Hound group)",
+  group: "Scenthounds (Large-sized Hounds)",
 
   origin: {
     country: "Great Britain",
@@ -27,7 +26,7 @@ export const otterhound: Breed = {
         "https://commons.wikimedia.org/wiki/File:Otter-liver%26tan4.jpg",
       title: "Otter-liver&tan4.jpg",
       description:
-        "An adult liver-and-tan male Otterhound standing outdoors, clearly showing his majestic rough-coated head with moustache and beard, long inward-folding draped ears, strong straight forelegs, large webbed feet, and dense waterproof broken coat.",
+        "An adult liver-and-tan male Otterhound standing outdoors, showing his rough-coated bearded head, long inward-folding pendulous ears, sturdy straight forelegs, broad webbed feet, and dense waterproof double coat.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2018-12-15",
@@ -38,7 +37,7 @@ export const otterhound: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Otter-liver%26tan4.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-02"
+      metadataCheckedOn: "2026-12-13"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Otterhound.jpg",
@@ -46,7 +45,7 @@ export const otterhound: Breed = {
         "https://commons.wikimedia.org/wiki/File:Otterhound.jpg",
       title: "Otterhound.jpg",
       description:
-        "An adult black-and-tan female Otterhound photographed in profile outdoors, displaying her strong rectangular frame, level topline, deep oval ribcage, rough shaggy double coat, and feathered high-set sabre stern.",
+        "An adult black-and-tan female Otterhound photographed outdoors in side profile, showing her strong rectangular frame, level back, deep oval ribcage, shaggy waterproof coat, and feathered high-set sabre tail.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2016-11-12",
@@ -57,28 +56,28 @@ export const otterhound: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Otterhound.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-02"
+      metadataCheckedOn: "2026-12-13"
     }
   ],
 
   overview: {
     summary:
-      "One of Great Britain's oldest and rarest vulnerable native scenthounds—a large, shaggy, web-footed aquatic tracker built to swim cold rivers for hours and gallop effortlessly across land, beloved for its deep musical bay, amiable boisterous charm, and imposing bearded head.",
+      "One of Great Britain's oldest and rarest native scenthounds—a large, shaggy, web-footed aquatic tracker shaped to swim cold rivers for hours and gallop steadily on land, known for its deep musical bay, cheerful boisterous charm, and imposing bearded head.",
 
     description:
-      "The Otterhound is a big, powerful, straight-limbed British scenthound engineered for an exhausting day's work in icy rivers while remaining athletic enough to gallop smoothly for miles on land. Slightly rectangular in outline with a level topline, broad back, deep oval ribcage reaching the elbows for vast lung room, heavily muscled hindquarters, and large, round, thick-padded webbed feet that spread like paddles in water, it moves with a famously loose, shambling walk that springs effortlessly into an exceptionally long-striding trot and gallop. Its majestic, deep, clean-cheeked head—clothed in rough hair finishing in a modest moustache and beard—features a nicely domed skull peaking slightly at the occiput, a strong deep muzzle with wide nostrils and generous flews, a regular scissor bite, deeply set open intelligent eyes, and its unmistakable breed hallmark: long, pendulous, heavily fringed ears whose leading edge rolls inward into a curious draped fold. Wrapped in a natural, untrimmed 4 to 8 cm rough, dense, slightly oily waterproof double coat over a woolly undercoat in recognized hound colours (from black-and-tan and grizzle to wheaten, blue-and-tan, and liver-and-tan), this critically scarce hound is a kindly, vocal, affectionate family companion whose size, shaggy wetness, and relentless nose suit dedicated country homes.",
+      "The Otterhound is a substantial, heavily boned, straight-limbed British scenthound built for a full day's work in icy rivers while remaining athletic enough to cover miles at a gallop across land. Slightly rectangular in outline with a level back, broad loin, deep oval ribcage extending to the elbows for lung capacity, muscular hindquarters, and large, round, thick-padded webbed feet that fan out like paddles in water, it moves with a loose, shambling walk that opens smoothly into an unusually long-striding trot and gallop. Its stately, deep, clean-cheeked head—framed by rough hair forming a modest moustache and beard—combines a gently domed skull peaking slightly at the occiput, a deep muzzle with wide nostrils and generous flews, a regular scissor bite, deeply set open eyes, and its signature feature: long, pendulous, richly fringed ears whose front edge rolls inward into a distinctive draped fold. Clad in a natural, untrimmed 4 to 8 cm rough, dense, slightly oily waterproof double coat over a woolly undercoat in recognized hound shades, this critically scarce breed is a warm, vocal, affectionate companion best suited to roomy country homes.",
 
     history:
-      "Among the oldest British scenthound breeds, otter hunting in England is recorded as early as the 1100s during the reign of King Henry II, when packs of water-working hounds protected monastery and estate fishponds from otters. Blending native English hound strains with influential French rough-coated hounds—most famously documented in the 1889 Dumfriesshire pack, where an imported French Griffon Vendéen bitch named Frivole mated to a Bloodhound named Baxter produced the influential black-and-tan foundation sire Boatman, alongside J. C. Carrick's celebrated Carlisle grizzle strain of the 1860s and 1870s—the classic rough-coated Otterhound was well established by 1800 and first exhibited at Leeds in 1861. Early Otterhounds also contributed directly to the creation of the Airedale Terrier. Recognized in the United States in 1909 and granted definitive international recognition in September 1974, the breed faced existential collapse when declining wild otter populations prompted the voluntary end of hunting in 1977 and an official legal ban in England in 1978 (followed by Scotland three years later). Dedicated stewards rescued remaining purebred hounds from the last two pure packs—the Dumfriesshire and the Kendal & District—to preserve the breed as a companion and show hound. Today, with fewer than 800 Otterhounds estimated worldwide and as few as 10 puppies registered in Britain in 2025, it ranks as one of the world's most critically vulnerable native dog breeds.",
+      "Among Britain's oldest scenthound breeds, otter hunting in England appears in records as early as the 1100s during King Henry II's reign, when water-working hound packs guarded monastery and estate fishponds. Blending old English hound types with influential French rough-coated hounds—notably documented in the 1889 Dumfriesshire pack, where an imported French Griffon Vendéen female named Frivole mated with a Bloodhound named Baxter produced the landmark black-and-tan sire Boatman, alongside J. C. Carrick's well-known Carlisle grizzle line of the 1860s and 1870s—the classic rough-coated Otterhound was well established by 1800 and first presented publicly at Leeds in 1861. Early Otterhounds also helped shape the Airedale Terrier. Recognized in the United States in 1909 and granted full international recognition in September 1974, the breed nearly vanished when falling wild otter numbers led to a voluntary end to hunting in 1977 and a legal ban in England in 1978 (followed by Scotland three years later). Dedicated enthusiasts rescued remaining purebred dogs from the final two pure packs—the Dumfriesshire and the Kendal & District—to preserve the breed as a companion and heritage hound. Today, with fewer than 800 Otterhounds estimated worldwide and as few as 10 puppies recorded in Britain in 2025, it stands among the world's most critically vulnerable native dog breeds.",
 
     originalPurpose:
-      "Trailing otters along riverbanks ('drag') for up to twelve hours and swimming cold water trails ('wash') for up to five hours to protect medieval and historic British fisheries.",
+      "Following otter trails along riverbanks ('drag') for up to twelve hours and swimming cold water scents ('wash') for up to five hours to protect medieval and historic British fisheries.",
 
     currentRoles: [
-      "Amiable, boisterous, devoted companion for active rural and country households",
-      "Scent-tracking, nosework, and variable-surface tracking sporting dog",
+      "Friendly, boisterous, devoted companion for active rural and country homes",
+      "Scent-tracking, variable-surface tracking, and nosework sporting dog",
       "Enthusiastic recreational swimmer and countryside hiking partner",
-      "Conformation show dog and living heritage-conservation breed"
+      "Living heritage-conservation breed and ambassador for rare native hounds"
     ]
   },
 
@@ -115,45 +114,45 @@ export const otterhound: Breed = {
     },
 
     coatType:
-      "Essential rough double coat measuring 4 to 8 cm long—dense, coarse, harsh, crisp, and waterproof (never wiry, soft, or woolly) with a broken appearance over an evident, short woolly undercoat. Both top coat and undercoat may carry a slight natural oily texture that repels icy water (and can impart a noticeable hound odour), while hair lies naturally softer on the head and lower legs. Shown strictly natural without trimming, clipping, or scissoring.",
+      "Rough, dense, waterproof double coat measuring 4 to 8 cm long—coarse, harsh, and crisp with a broken look (never wiry, soft, or woolly) over a clear short woolly undercoat. Both layers may carry a light natural oiliness that sheds cold river water (and can bring a noticeable hound scent), with slightly softer hair on the head and lower legs. Kept strictly natural without trimming, clipping, or scissoring.",
 
     coatLength: "Medium",
 
     coatColors: [
-      "Whole-coloured grizzle, sandy, red, wheaten, or blue (permitting slight white markings on the head, chest, feet, and tail tip)",
+      "Solid grizzle, sandy, red, wheaten, or blue (allowing minor white markings on the head, chest, feet, and tail tip)",
       "Black and tan, blue and tan, black and cream, liver, tan and liver, or tan and white",
-      "White hounds with slight lemon, blue, or badger-pied markings",
-      "Harmonizing dark nose and eye-rim pigment (slight butterfly nose permissible); liver-and-white or white-bodied hounds with distinctly separate black patches and tan patches are unacceptable in British and international shows (North American shows accept all colours equally)"
+      "White hounds carrying modest lemon, blue, or badger-pied markings",
+      "Matching dark nose and eye-rim pigment (slight butterfly nose allowed); liver-and-white or white-bodied hounds with distinctly separate black and tan patches are not accepted in British and international guidelines, whereas North American guidelines accept all colours equally"
     ],
 
     sheddingLevel:
-      "Moderate to high; the dense, rough, 4 to 8 cm double coat sheds year-round and drops loose undercoat heavily with seasonal changes",
+      "Moderate to high; the dense, rough 4 to 8 cm double coat sheds steadily year-round and drops heavy undercoat during seasonal changes",
 
     droolingLevel:
-      "Moderate to high; generous lips, deep flews, a permissible slight throat dewlap, and a long bearded muzzle frequently trap water and produce drool after drinking or energetic exercise",
+      "Moderate to high; deep flews, generous lips, a slight throat dewlap, and a long bearded muzzle trap water and cause noticeable drool after drinking or active play",
 
     distinctiveFeatures: [
-      "Large, sound, heavily boned British aquatic scenthound slightly rectangular in body with strong muscling and loose, exceptionally long-striding movement",
-      "Approximate height at the withers of 69 cm for males and 61 cm for females",
+      "Large, sound, heavy-boned British aquatic scenthound slightly rectangular in frame with powerful muscling and loose, long-striding movement",
+      "Approximate shoulder height of 69 cm for males and 61 cm for females",
       "Approximate adult working weight of 115 pounds for males and 80 pounds for females",
-      "Majestic, imposing head deep rather than wide (nose-to-stop slightly shorter than stop-to-occiput) with a nicely domed skull peaking slightly at the occiput, clean cheekbones, strong deep muzzle, wide nostrils, generous flews, and a complete regular scissor bite",
-      "Moderately deep-set intelligent eyes showing only slight haw, complementing coat pigment (yellow eyes undesirable)",
-      "Unique hallmark ears—long, pendulous, set at eye level, easily reaching the nose tip, heavily fringed, with the leading edge rolling or folding inward into a curious draped fold",
-      "Long powerful neck with slight permissible dewlap, level topline, broad back, short strong loin, and deep oval ribcage carried well back for five-hour swimming endurance",
-      "High-set feathered tail (stern) thick at the base and tapering to the hock, carried up sabre-fashion when alert or moving without curling over the back",
-      "Large, round, well-knuckled, thick-padded webbed feet (hind feet only slightly smaller than forefeet)—compact when standing yet spreading wide for powerful swimming",
-      "Natural untrimmed 4 to 8 cm dense, rough, broken waterproof double coat with slight natural oiliness"
+      "Imposing head deep rather than wide (nose-to-stop slightly shorter than stop-to-occiput), with a nicely domed skull peaking slightly at the occiput, clean cheeks, deep muzzle, wide nostrils, generous flews, and a complete regular scissor bite",
+      "Moderately deep-set, intelligent eyes showing only slight haw and harmonizing with coat pigment",
+      "Unmistakable hallmark ears—long, pendulous, set at eye level, reaching the tip of the nose, heavily fringed, with the leading edge rolling inward into a draped fold",
+      "Long strong neck with slight permissible dewlap, level back, broad loin, and deep oval ribcage extending well back for five-hour swimming stamina",
+      "High-set feathered tail (stern) thick at the base and tapering to the hock, carried up sabre-like in motion without curling over the back",
+      "Large, round, well-knuckled, thick-padded webbed paws that sit compactly on land yet spread wide as paddles in water",
+      "Natural untrimmed 4 to 8 cm rough, broken, slightly oily waterproof double coat"
     ]
   },
 
   temperament: {
     traits: [
-      "Amiable, kindly, even-tempered, and boisterous—signs of aggression or nervousness are completely unacceptable",
-      "Deeply affectionate, comical, and sociable with family, visitors, and fellow dogs, reflecting centuries of cooperative pack life",
-      "Famously vocal and expressive—endowed with a deep, carrying baying voice and a fondness for 'singing' and producing a variety of resonant hound sounds",
-      "Possesses an extraordinarily acute nose and relentless curiosity for scents on both land and water, making off-leash wandering near trails or rivers a major risk",
-      "Intelligent yet sensitive and occasionally stubborn, blooming under patient, upbeat food-and-praise training while shutting down under harsh handling",
-      "Passionate, fearless swimmer that enthusiastically dives into rivers, lakes, puddles, or mud at almost any opportunity"
+      "Amiable, kindly, even-tempered, and boisterous—aggression or nervousness is completely out of character",
+      "Deeply affectionate, playful, and sociable with household members, guests, and other dogs, shaped by centuries of pack life",
+      "Famously vocal and expressive, possessing a deep carrying bay and a fondness for 'singing' with varied resonant hound sounds",
+      "Driven by an extraordinary nose and intense curiosity for scents on land and water, making off-leash wandering near trails or rivers a serious risk",
+      "Bright yet sensitive and occasionally headstrong, responding best to patient, upbeat food-and-praise training while shutting down under harsh corrections",
+      "Bold, eager swimmer that happily plunges into rivers, lakes, puddles, or mud whenever given the chance"
     ],
 
     scores: {
@@ -172,7 +171,7 @@ export const otterhound: Breed = {
   care: {
     exercise: {
       level:
-        "Very high; a massive, enduring aquatic and land-galloping scenthound needing generous daily physical and mental outlets—typically up to two hours or more of brisk walks, swimming, and scent tracking for fit adults",
+        "Very high; a large, enduring aquatic and land-running scenthound needing generous daily physical and mental outlets—typically up to two hours or more of brisk walks, swimming, and scent exploration for fit adults",
 
       minutesPerDay: {
         min: 90,
@@ -180,10 +179,10 @@ export const otterhound: Breed = {
       },
 
       activities: [
-        "Long brisk daily countryside walks on a sturdy leash allowing rich sniffing exploration",
-        "Swimming in safe rivers, lakes, or dog-friendly pools (a joint-friendly natural passion)",
-        "Tracking trials, variable-surface tracking, nosework, and obedience or agility classes",
-        "Supervised play and scent games inside a large, tall, securely fenced yard (noting many adults relax outdoors unless actively engaged by their owner)"
+        "Long brisk daily walks on a sturdy leash with ample time for sniffing",
+        "Swimming in safe lakes, rivers, or dog-friendly pools for joint-friendly conditioning",
+        "Scent-tracking events, variable-surface tracking, nosework, and obedience or agility classes",
+        "Owner-engaged play and scent games in a large, tall, securely fenced yard"
       ]
     },
 
@@ -191,32 +190,32 @@ export const otterhound: Breed = {
       level: "Moderate",
 
       brushing:
-        "Shown completely natural without clipping or sculpting, the rough 4 to 8 cm double coat still requires thorough brushing and combing two to three times a week with a slicker brush and medium metal comb to prevent matting behind the ears, chest, belly, legs, and tail.",
+        "Kept completely natural without clipping or sculpting, the rough 4 to 8 cm double coat still needs thorough brushing and combing two to three times weekly with a slicker brush and medium metal comb to prevent mats behind the ears, along the chest, belly, legs, and tail.",
 
       bathing:
-        "Bathe periodically as needed using a mild canine shampoo that does not overly strip the coat's protective natural oils—keeping in mind that the oily waterproof double coat carries a distinct natural hound scent and can stay damp for hours after swimming.",
+        "Bathe occasionally as needed using a mild dog shampoo that preserves the coat's protective natural oils—bearing in mind that the oily waterproof double coat carries a natural hound odour and dries slowly after swims.",
 
       notes: [
-        "Clean and rinse the long facial beard regularly, as Otterhounds readily drag their beards across damp ground and trap food crumbs or muddy water in them.",
-        "Inspect, clean, and gently dry the long, inward-folding, heavily haired pendulous ears weekly—and after every swim—to prevent trapped moisture, wax buildup, and outer ear infections.",
-        "Trim strong nails every one to two weeks and check the large webbed toes and thick pads for burrs, cuts, or mud balls.",
-        "Brush teeth several times weekly using canine enzymatic toothpaste."
+        "Rinse and wipe the long beard regularly, since Otterhounds often drag it through damp grass, mud, and food bowls.",
+        "Check, clean, and gently dry the long, inward-folding, heavily fringed ears weekly—and after every swim—to prevent trapped moisture and ear infections.",
+        "Trim strong nails every one to two weeks and check between the webbed toes for burrs or mud clumps.",
+        "Brush the teeth several times weekly using canine enzymatic toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Moderate; intelligent and eager for approval yet sensitive, scent-distracted, and occasionally stubborn—thriving on patient, cheerful positive reinforcement pairing tasty food rewards with enthusiastic praise",
+        "Moderate; intelligent and eager for approval yet sensitive, scent-distracted, and occasionally stubborn—flourishing with patient, cheerful positive reinforcement using tasty treats and praise",
 
       tips: [
-        "Use upbeat, reward-based training (food plus enthusiastic praise or clicker training) and avoid harsh corrections, which intimidate this big, sensitive hound.",
-        "Begin polite loose-leash walking and calm greeting manners early before a boisterous puppy grows into an 80- to 115-pound adult.",
-        "Always walk on a secure leash outside fenced areas—once an Otterhound locks onto an intriguing scent trail, its nose easily overrides recall.",
-        "Enrol in tracking, nosework, or obedience classes to satisfy its inquisitive scenting mind."
+        "Use upbeat, reward-based training (food rewards paired with praise or clicker work) and avoid harsh reprimands, which discourage this sensitive hound.",
+        "Teach loose-leash manners and calm greetings early before an exuberant puppy grows into an 80- to 115-pound adult.",
+        "Keep the dog on a sturdy leash outside secure fencing, because a compelling scent trail easily overrides recall.",
+        "Try tracking, nosework, or obedience classes to channel its curious scenting drive."
       ],
 
       socialization:
-        "Early, positive exposure to varied people, polite dogs, children, grooming routines, and gentle ear handling channels its boisterous friendliness into relaxed, dependable manners."
+        "Early, positive exposure to varied people, calm dogs, children, grooming sessions, and gentle ear handling shapes its boisterous friendliness into steady everyday manners."
     },
 
     livingEnvironment: {
@@ -224,78 +223,78 @@ export const otterhound: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Cool, wet, four-season British, northern European, and temperate countryside climates—its oily, rough 4 to 8 cm double coat and webbed feet were built for icy water and damp fields",
-        "Large country or suburban houses with spacious, securely fenced gardens and room for a massive, wet, shaggy hound",
-        "Hot, humid summer climates require shifting long walks to cool dawn or evening hours with shade, fresh water, and cooling swims"
+        "Cool, damp, four-season British, northern European, and temperate rural climates—its oily 4 to 8 cm double coat and webbed feet were made for cold water and wet fields",
+        "Large country or suburban homes with spacious, securely fenced gardens suited to a heavy, wet, shaggy hound",
+        "In hot, humid summers, shift long walks to cool morning or evening hours and offer shade, fresh water, and safe swimming"
       ],
 
       aloneTimeTolerance:
-        "Moderate; shaped by pack life and affectionate with its family, an Otterhound appreciates regular companionship and daily structured exercise, turning bored or vocal if neglected indoors."
+        "Moderate; shaped by pack companionship and warmly attached to its family, an Otterhound appreciates steady company and daily exercise, becoming bored or vocal if left alone too long."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced large- or giant-breed dog food, using a controlled-calcium large-breed puppy diet during slow skeletal growth.",
+      "Complete, balanced large- or giant-breed dog food, using a controlled-calcium large-breed puppy formula during slow skeletal growth.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured small meals daily until roughly six months of age on a controlled large-breed growth formula to support healthy hip and elbow joint development.",
+        "Three to four measured small meals daily until around six months old on a controlled large-breed growth diet supporting healthy hip and elbow formation.",
       adult:
         "Two to three smaller measured meals daily to help reduce acute stomach distension and maintain lean working muscle.",
       senior:
-        "Two portion-controlled meals daily tailored for slower metabolism and senior joint comfort."
+        "Two portion-controlled meals daily adjusted for slower metabolism and joint comfort."
     },
 
     guidelines:
-      "Measure every meal carefully to keep this heavy-boned 80-to-115-pound hound lean and well-muscled—excess weight sharply worsens developmental hip and elbow dysplasia. Because the Otterhound's large, deep oval chest places it at serious risk for life-threatening bloat (gastric dilatation-volvulus), divide daily adult rations into two or more smaller meals, prevent frantic gulping, and enforce calm rest before and after eating. Keep cool fresh water continuously available, and wipe the wet beard afterward.",
+      "Measure every meal carefully to keep this heavy-boned 80-to-115-pound hound lean and muscular, as extra weight aggravates hip and elbow stress. Because its deep oval chest puts it at elevated risk for life-threatening bloat (gastric dilatation-volvulus), divide daily adult rations into two or more smaller meals, slow down fast eaters, and ensure calm rest before and after eating. Keep cool water available at all times and wipe the wet beard afterward.",
 
     considerations: [
-      "Divide daily adult meals into two or three smaller portions and avoid vigorous exercise immediately before or after eating to help mitigate gastric dilatation-volvulus (GDV / bloat) risk.",
-      "Feed growing puppies a balanced, controlled-calcium large-breed growth formula to protect developing hips and elbows.",
-      "Store dog food and kitchen counters securely out of reach—tall, scent-driven Otterhounds are resourceful counter-surfers.",
-      "Transition gradually between diet formulas over five to seven days."
+      "Split daily adult food into two or three smaller meals and avoid vigorous activity right before or after eating to help reduce bloat (GDV) risk.",
+      "Feed puppies a controlled-calcium large-breed growth formula to support steady hip and elbow joint development.",
+      "Keep food bags and kitchen counters clear—tall, nose-driven Otterhounds are determined counter-surfers.",
+      "Transition between food formulas gradually over five to seven days."
     ],
 
     note:
-      "Caloric needs differ substantially between an 80-pound female and a 115-pound active male. Consult a veterinarian to establish exact individual meal portions."
+      "Daily calorie needs vary markedly between an 80-pound female and a 115-pound active male; consult a veterinarian to set exact portions."
   },
 
   health: {
     overview:
-      "For a massive 80-to-115-pound scenthound, the Otterhound is generally robust with a typical life expectancy of 10 to 13 years, yet its critically small global population (fewer than 800 dogs worldwide) makes disciplined genetic-diversity preservation and targeted pre-breeding health testing indispensable. Its signature peer-reviewed hereditary condition is Type I Glanzmann's Thrombasthenia (GT), an autosomal-recessive platelet bleeding disorder mapped in 2001 to an exon-12 single-nucleotide missense mutation in ITGA2B (platelet glycoprotein GPIIb, substituting histidine for aspartic acid in the third calcium-binding domain); preventable via DNA testing, it is part of core North American screening and—effective 6 January 2025—strictly required for imported Otterhounds registered in Great Britain to prevent reintroduction into the UK gene pool. Core orthopaedic priorities are radiographic hip dysplasia and elbow dysplasia screening, alongside close monitoring for idiopathic epilepsy (seizures, strictly tracked in international semen-bank and breed health registries), acute deep-chested bloat (GDV), senior cancers (including splenic tumours), drop-ear infections, and rare kidney or pancreatic reports.",
+      "For a massive 80-to-115-pound hound, the Otterhound is generally sturdy with a typical lifespan of 10 to 13 years, though its critically small global population (fewer than 800 dogs worldwide) makes careful genetic-diversity planning and targeted pre-breeding screening vital. Its best-documented peer-reviewed inherited disorder is Type I Glanzmann's Thrombasthenia (GT), an autosomal-recessive platelet bleeding condition mapped in 2001 to an exon-12 missense mutation in ITGA2B (platelet glycoprotein GPIIb, substituting histidine for aspartic acid in the third calcium-binding domain). Completely preventable through DNA testing, it is part of core North American screening and—effective 6 January 2025—required for imported Otterhounds brought into Great Britain to keep the variant out of the UK gene pool. Core joint priorities are radiographic hip dysplasia and elbow dysplasia screening, alongside active tracking of idiopathic epilepsy (seizures, monitored closely in international semen-bank and breed health records), acute deep-chested bloat (GDV), senior cancers (such as splenic tumours), outer ear infections, and rare kidney or pancreatic reports.",
 
     commonConditions: [
-      "Type I Glanzmann's Thrombasthenia (GT, ITGA2B-related) — a severe autosomal-recessive platelet-aggregation bleeding disorder (causing prolonged mucosal, gingival, or surgical haemorrhage) mapped in 2001 to an exon-12 missense variant in ITGA2B (p.Asp398His / GPIIb calcium-binding domain); completely preventable through pre-breeding DNA screening (carriers may only be bred to DNA-clear mates, and testing is mandatory for imported breeding stock in Great Britain effective January 2025)",
-      "Hip dysplasia (HD) and elbow dysplasia (ED) — developmental joint disorders representing primary pre-breeding radiographic screening requirements across Great Britain and North America",
-      "Gastric dilatation-volvulus (GDV / bloat) — acute, life-threatening gas distension and twisting of the stomach requiring emergency surgery; a major clinical hazard in deep-chested 80- to 115-pound Otterhounds",
-      "Idiopathic epilepsy (seizures) — hereditary seizure risk closely monitored across British and North American Otterhound health records and frozen-semen conservation banks (seizing dogs are excluded from semen banking, and unaffected relatives face multi-year holding checks)",
-      "Critically narrow global gene pool — with fewer than 800 dogs worldwide (and only 10 to 44 annual UK registrations in recent years), prioritizing genetic diversity, international breeding exchanges, and frozen-semen banking is vital to curb inbreeding",
-      "Senior cancers (including splenic tumours and leukaemia), otitis externa (ear infections in long, inward-folding, heavily haired water-working drop ears), and isolated reports of kidney dysplasia or exocrine pancreatic insufficiency (EPI)"
+      "Type I Glanzmann's Thrombasthenia (GT, ITGA2B-related) — an established autosomal-recessive platelet-aggregation bleeding disorder (causing prolonged mucosal, gum, or surgical bleeding) mapped in 2001 to an exon-12 missense variant in ITGA2B (p.Asp398His); preventable via pre-breeding DNA screening (carriers may only be paired with clear mates, and testing is required for imported breeding stock in Great Britain effective January 2025)",
+      "Hip dysplasia and elbow dysplasia — developmental joint conditions targeted by core pre-breeding radiographic evaluations in Great Britain and North America",
+      "Gastric dilatation-volvulus (GDV / bloat) — acute, life-threatening stomach gas buildup and twisting requiring emergency veterinary surgery, a major clinical risk in deep-chested 80- to 115-pound Otterhounds",
+      "Idiopathic epilepsy (seizures) — hereditary seizure risk tracked closely in British and North American breed health records and frozen-semen conservation banks (seizing dogs are excluded from semen banking, and unaffected relatives undergo multi-year holding periods)",
+      "Critically narrow global gene pool — with fewer than 800 dogs worldwide (and only 10 to 44 annual UK puppy births recorded in recent years), prioritizing genetic diversity, international breeding exchanges, and frozen-semen banking is essential to limit inbreeding",
+      "Senior cancers (including splenic tumours and leukaemia), outer ear infections (otitis externa in long, inward-folding, heavily fringed water-working ears), and isolated reports of kidney dysplasia or exocrine pancreatic insufficiency (EPI)"
     ],
 
     preventiveCare: [
-      "Insist on documented public pre-breeding health clearances for both parents: DNA test for Glanzmann's Thrombasthenia (ITGA2B), official radiographic hip dysplasia and elbow dysplasia evaluations, DNA repository banking, and transparent multi-generation family seizure and longevity histories.",
-      "Learn emergency bloat (GDV) warning signs (unproductive retching, swollen tight abdomen, restlessness, pale gums), divide adult meals into smaller portions, and enforce calm rest around mealtimes.",
-      "Inspect, clean, and dry the long inward-folding drop ears weekly—and thoroughly after every swim—to prevent trapped moisture and ear infections.",
-      "Keep puppies strictly lean on a controlled large-breed growth diet, protect developing joints from forced repetitive jumping, and schedule annual veterinary wellness checks (semi-annually in senior years, monitoring promptly for sudden weakness or splenic/abdominal signs)."
+      "Request documented pre-breeding health clearances for both parents: DNA test for Glanzmann's Thrombasthenia (ITGA2B), official hip and elbow radiographs, DNA repository banking, and open multi-generation family seizure and longevity records.",
+      "Learn emergency bloat (GDV) symptoms (unproductive retching, tight swollen abdomen, restlessness, pale gums), split adult meals into smaller portions, and enforce calm rest around feeding.",
+      "Inspect, clean, and dry the long inward-folding ears weekly—and thoroughly after every swim—to prevent trapped moisture and ear infections.",
+      "Keep puppies lean on a controlled large-breed growth diet, protect developing joints from repetitive high-impact jumping, and schedule annual veterinary wellness checks (twice yearly in senior years, watching promptly for sudden weakness or abdominal signs)."
     ],
 
     recommendedScreenings: [
-      "Radiographic hip dysplasia (HD) evaluation prior to breeding",
-      "Radiographic elbow dysplasia (ED) evaluation prior to breeding",
-      "DNA test for Type I Glanzmann's Thrombasthenia (ITGA2B) prior to breeding (mandatory for imported breeding dogs in Great Britain since January 2025)",
-      "Genetic DNA repository banking, pedigree inbreeding/genetic-diversity review, and multi-generation seizure-history disclosure prior to breeding"
+      "Pre-breeding radiographic evaluation for hip dysplasia",
+      "Pre-breeding radiographic evaluation for elbow dysplasia",
+      "Pre-breeding DNA test for Type I Glanzmann's Thrombasthenia (ITGA2B) — mandatory for imported breeding stock in Great Britain since January 2025",
+      "DNA repository banking, pedigree genetic-diversity review, and multi-generation seizure-history disclosure prior to breeding"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental evaluations to keep the large teeth, regular scissor bite, and gums healthy.",
+      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental checks to keep the large teeth, regular scissor bite, and gums healthy.",
 
     earCare:
-      "Inspect, clean with a veterinarian-approved solution, and gently dry the long, inward-folding, heavily haired pendulous ears weekly—and after every swim—to prevent ear infections.",
+      "Inspect, clean with a veterinarian-approved cleanser, and gently dry the long, inward-folding, heavily haired pendulous ears weekly—and after every swim—to prevent ear infections.",
 
     skinCare:
-      "Brush and comb the rough, slightly oily 4 to 8 cm double coat two to three times weekly to prevent mats from trapping river moisture against the skin, rinse muddy beards cleanly, and inspect for ticks after trail walks."
+      "Brush and comb the rough, slightly oily 4 to 8 cm double coat two to three times a week so mats do not trap river moisture against the skin, rinse muddy beards cleanly, and check for ticks after walks."
   },
 
   suitability: {
@@ -306,72 +305,74 @@ export const otterhound: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Active country or rural families living in large houses with spacious, securely fenced yards who love outdoor walks, swimming, and shaggy boisterous charm",
-      "Patient, good-humoured owners who do not mind drool, damp muddy beards, hound odour, twice-weekly brushing, and a deep melodic singing voice",
-      "Scent-tracking, nosework, and heritage-breed enthusiasts passionate about helping conserve one of Britain's rarest native hounds",
-      "Multi-dog households wanting a genuinely friendly, pack-sociable giant scenthound"
+      "Active country or rural families in large houses with spacious, securely fenced yards who enjoy outdoor walks, swimming, and shaggy boisterous company",
+      "Patient, easygoing owners who do not mind drool, damp muddy beards, natural hound scent, brushing two to three times weekly, and a deep musical bay",
+      "Scent-tracking, nosework, and heritage-breed enthusiasts keen to help preserve one of Britain's rarest native hounds",
+      "Multi-dog homes wanting an amiable, pack-friendly large scenthound"
     ],
 
     notIdealFor: [
-      "City apartment dwellers, small homes, or noise-sensitive neighbours unable to accommodate a massive, boisterous, baying hound",
-      "House-proud neat freaks bothered by muddy webbed paws, wet shaggy coats, slobber, and food-catching beards",
-      "Sedentary owners or handlers expecting effortless off-leash obedience near rivers, parks, or wildlife trails",
-      "Impatient buyers unwilling to wait on a careful breeder list—fewer than 800 Otterhounds exist worldwide"
+      "City apartments, small houses, or noise-sensitive neighbours unable to accommodate a huge, boisterous, baying hound",
+      "Fastidious housekeepers bothered by muddy webbed paws, wet shaggy fur, slobber, and food-catching beards",
+      "Sedentary owners or handlers expecting effortless off-leash recall near rivers, parks, or wildlife trails",
+      "Buyers unwilling to join a patient breeder waitlist, as fewer than 800 Otterhounds exist worldwide"
     ]
   },
 
   funFacts: [
-    "With fewer than 800 individuals estimated worldwide—and as few as 10 puppies registered in Great Britain in 2025—the Otterhound is far rarer than many endangered wild mammals and ranks among the world's most vulnerable native dog breeds.",
-    "Built like a living wetsuit and scuba gear, the Otterhound combines a naturally oily waterproof double coat with big webbed feet that spread like paddles, historically enabling it to follow an otter's land trail ('drag') for up to twelve hours and swim a water trail ('wash') for five hours.",
-    "One of the breed's unmistakable anatomical quirks is its long, pendulous ears whose front edge rolls inward into a distinctive draped fold—paired with a deep, resonant voice that many owners describe as 'singing.'",
-    "Otterhounds played a foundational role in creating another famous British breed: nineteenth-century Yorkshire breeders crossed Otterhounds with local terriers to develop the Airedale Terrier.",
-    "To safeguard the breed's tiny global gene pool, North American Otterhound stewards operate a dedicated non-profit frozen semen reproduction bank preserving genetic lines from health-tested, seizure-free males for future generations."
+    "With fewer than 800 dogs estimated worldwide—and as few as 10 puppies recorded in Great Britain in 2025—the Otterhound is scarcer than many endangered wild mammals and ranks among the world's most vulnerable native dog breeds.",
+    "Built for cold rivers like a natural wetsuit, the Otterhound pairs a slightly oily waterproof double coat with broad webbed paws, historically enabling it to track an otter's land scent ('drag') for up to twelve hours and swim a water trail ('wash') for five hours.",
+    "One of its signature physical traits is its long, pendulous ears whose front edge rolls inward into a draped fold—matched with a deep, carrying voice that owners affectionately call 'singing.'",
+    "Nineteenth-century Yorkshire breeders crossed Otterhounds with local working terriers to help create the Airedale Terrier.",
+    "To protect the breed's tiny global gene pool, North American Otterhound stewards run a non-profit frozen semen reproduction bank preserving lines from health-tested, seizure-free males for future generations."
   ],
 
   faq: [
     {
-      question: "What is an Otterhound?",
+      question: "What kind of dog is an Otterhound?",
       answer:
-        "The Otterhound is an ancient, critically rare large British scenthound originally bred to hunt otters along rivers—instantly recognizable by its shaggy 4 to 8 cm waterproof double coat, majestic bearded head, long inward-folding ears, webbed feet, deep singing bay, and kindly boisterous nature."
+        "The Otterhound is an ancient, critically rare large British scenthound originally bred to hunt otters along rivers. It is immediately recognizable by its shaggy 4 to 8 cm waterproof double coat, bearded head, long inward-folding ears, webbed paws, deep musical bay, and kindly boisterous nature."
     },
     {
-      question: "How tall and heavy is an Otterhound?",
+      question: "How big does an Otterhound get?",
       answer:
-        "Adult males stand approximately 69 cm at the withers and weigh approximately 115 pounds, while adult females stand approximately 61 cm and weigh approximately 80 pounds."
+        "Adult males stand roughly 69 cm at the shoulder and weigh roughly 115 pounds, while adult females stand roughly 61 cm and weigh roughly 80 pounds."
     },
     {
-      question: "How long does an Otterhound live?",
+      question: "What is the typical lifespan of an Otterhound?",
       answer:
-        "For a large 80- to 115-pound hound, the Otterhound has a typical life expectancy of 10 to 13 years with lean nutrition, bloat precautions, and attentive veterinary care."
+        "For a large 80- to 115-pound hound, the Otterhound typically lives 10 to 13 years with lean nutrition, bloat precautions, and attentive veterinary care."
     },
     {
-      question: "Why is the Otterhound so rare today?",
+      question: "Why is the Otterhound so scarce today?",
       answer:
-        "After otter hunting was banned in England in 1978 (and Scotland three years later), most working packs dispersed and the breed nearly disappeared. Enthusiasts saved remaining hounds from the last two pure packs, yet fewer than 800 Otterhounds exist worldwide today."
+        "When otter hunting ended in England in 1978 (and Scotland three years later), most working packs disbanded and the breed nearly died out. Dedicated stewards rescued dogs from the final two pure packs, yet fewer than 800 Otterhounds exist worldwide today."
     },
     {
       question: "Can an Otterhound live in an apartment?",
       answer:
-        "No. Its massive 80- to 115-pound build, deep carrying voice, high daily exercise needs (90 to 120 minutes or more), and boisterous shaggy habits require a large house with a spacious, securely fenced garden in a suburban or country setting."
+        "No. Its massive 80- to 115-pound frame, carrying baying voice, high daily exercise needs (90 to 120 minutes or more), and boisterous shaggy habits fit best in a large house with a roomy, securely fenced yard in a suburban or country setting."
     },
     {
-      question: "How much grooming, shedding, and drooling should I expect from an Otterhound?",
+      question: "How much grooming, shedding, and drooling does an Otterhound involve?",
       answer:
-        "Expect moderate to high shedding and noticeable drool from its generous flews and water-catching beard. While its rough 4 to 8 cm double coat is never clipped or shaped, it needs thorough brushing and combing two to three times weekly to prevent mats, periodic gentle baths, regular beard rinsing, weekly nail trims, and diligent drop-ear drying after swimming."
+        "Expect moderate to high shedding and noticeable drool from its deep flews and water-catching beard. Although its rough 4 to 8 cm double coat is never clipped or sculpted, it needs thorough brushing and combing two to three times a week to prevent mats, occasional gentle baths, beard rinsing, regular nail trims, and thorough ear drying after swimming."
     },
     {
       question: "Are Otterhounds good with families, children, and training?",
       answer:
-        "Yes—they are famously amiable, good-natured, affectionate family companions that typically get along wonderfully with other dogs (though toddlers need supervision around a bouncy 115-pound hound). They are sensitive and somewhat scent-distracted, responding best to patient, cheerful training using food rewards and praise."
+        "Yes—they are famously amiable, affectionate family dogs that generally get along wonderfully with other dogs, though toddlers need supervision around a bouncy 115-pound hound. Sensitive and easily distracted by scents, they learn best with patient, upbeat food-and-praise training."
     },
     {
-      question: "What are the main health concerns for an Otterhound?",
+      question: "What health concerns should Otterhound owners know about?",
       answer:
-        "Key documented priorities include DNA-testable Type I Glanzmann's Thrombasthenia (an inherited ITGA2B platelet bleeding disorder), hip and elbow dysplasia, acute deep-chested bloat (GDV), idiopathic epilepsy (seizures), critically low global genetic diversity, senior cancers (such as splenic tumours), and outer ear infections in its long folded drop ears."
+        "Primary documented concerns include DNA-testable Type I Glanzmann's Thrombasthenia (an inherited ITGA2B platelet bleeding disorder), hip and elbow dysplasia, acute deep-chested bloat (GDV), idiopathic epilepsy (seizures), critically low global genetic diversity, senior cancers (such as splenic tumours), and outer ear infections in its long folded ears."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
+    "the-dog-api",
     "fci-otterhound-official-standard",
     "fci-otterhound-nomenclature",
     "rkc-otterhound-breed-standard",
@@ -391,11 +392,16 @@ export const otterhound: Breed = {
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
-      note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Canis lupus familiaris (Domestic Dog) taxonomic record"
+        }
+      ],
+      verifiedOn: "2026-12-13",
+      note: "Domestic dog subspecies scientific name verified from NatureServe Explorer."
     },
 
     alternateNames: {
@@ -412,7 +418,7 @@ export const otterhound: Breed = {
           locator: "Uses common breed abbreviation 'OH'"
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note: "Official multilingual names and abbreviation verified directly from FCI Nomenclature No. 294 and AKC."
     },
 
@@ -433,9 +439,14 @@ export const otterhound: Breed = {
           id: "akc-otterhound-breed-profile",
           role: "verified",
           locator: "AKC Hound Group"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.breed_group: Hound"
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note:
         "User-facing group classification formulated without prohibited registry names per Rule 5."
     },
@@ -452,9 +463,14 @@ export const otterhound: Breed = {
           id: "fci-otterhound-nomenclature",
           role: "verified",
           locator: "Country of origin of the breed: GREAT BRITAIN."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.origin: England"
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note: "Country of origin (Great Britain) verified directly from FCI Standard No. 294 and FCI Nomenclature No. 294."
     },
 
@@ -493,11 +509,16 @@ export const otterhound: Breed = {
           id: "rkc-vulnerable-native-breeds",
           role: "verified",
           locator: "UK Vulnerable Native Breed registrations: 10 in 2025 (42 in 2024, 18 in 2023, 30 in 2022)"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description and breed.history (medieval England otter hunting, webbed feet, oily double coat, 1978 ban, rarest British breeds)"
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note:
-        "Synthesized in original prose from FCI Standard No. 294 (2026), FCI Nomenclature No. 294, RKC, Otterhound Club UK, and AKC."
+        "Synthesized in original prose from FCI Standard No. 294 (2026), FCI Nomenclature No. 294, RKC, Otterhound Club UK, AKC, and The Dog API."
     },
 
     physical: {
@@ -519,9 +540,33 @@ export const otterhound: Breed = {
           locator: "Corroborates slightly rectangular proportion, deep flews, natural untrimmed hunting coat, and US acceptance of all coat colours"
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note:
         "All proportions, inward-rolling draped ears, webbed feet, 4 to 8 cm rough oily double coat, and colour rules follow FCI Standard No. 294 (2026), RKC Standard (2025), and AKC Standard (1995)."
+    },
+
+    "physical.coatColors": {
+      reliability: "official_standard",
+      sources: [
+        {
+          id: "fci-otterhound-official-standard",
+          role: "verified",
+          locator: "COLOUR: Whole-coloured grizzle, sandy, red, wheaten, blue; black and tan, blue and tan, black and cream, liver, tan and liver, tan and white; white with slight lemon, blue, or badger-pied markings."
+        },
+        {
+          id: "rkc-otterhound-breed-standard",
+          role: "verified",
+          locator: "Colour: All recognized hound colours, excluding liver-and-white or white with distinctly separate black and tan patches."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "GET /breeds/{id}/colours lists 17 broad species-wide labels (including Brindle and Merle) that are not accepted breed colours."
+        }
+      ],
+      verifiedOn: "2026-12-13",
+      note:
+        "Official FCI and RKC breed standards govern accepted hound colours; broad species-wide labels from The Dog API are excluded."
     },
 
     "physical.height": {
@@ -541,9 +586,14 @@ export const otterhound: Breed = {
           id: "akc-otterhound-official-standard",
           role: "cited",
           locator: "AKC Official Standard lists equivalent imperial values of approximately 27 inches (males) and 24 inches (females)."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.height.metric lists wider ranges of 66-74 cm (males) and 58-69 cm (females) rather than the single approximate target heights published in official standards."
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note:
         "Preserved verbatim in first-stated published unit of centimetres (males approximately 69 cm, females approximately 61 cm) from country-of-origin FCI Standard No. 294 (2026) and The Royal Kennel Club Breed Standard (2025)."
     },
@@ -560,9 +610,14 @@ export const otterhound: Breed = {
           id: "akc-otterhound-breed-profile",
           role: "verified",
           locator: "Weight: 115 pounds (male), 80 pounds (female)."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.weight.metric lists 43-54 kg (males) and 34-45 kg (females)."
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note:
         "Neither FCI Standard No. 294 nor The Royal Kennel Club Breed Standard publishes numerical weight bounds; preserved verbatim in published unit of pounds (males approximately 115 lb, females approximately 80 lb) from the AKC Official Standard and breed profile."
     },
@@ -579,10 +634,15 @@ export const otterhound: Breed = {
           id: "rkc-otterhound-breed-profile",
           role: "verified",
           locator: "Breed characteristics: Lifespan: Over 10 years."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span: 10-13 years"
         }
       ],
-      verifiedOn: "2026-12-02",
-      note: "Verified directly from AKC breed profile and corroborated by The Royal Kennel Club."
+      verifiedOn: "2026-12-13",
+      note: "Verified across AKC breed profile, The Dog API, and The Royal Kennel Club."
     },
 
     "physical.sheddingLevel": {
@@ -599,7 +659,7 @@ export const otterhound: Breed = {
           locator: "Requires brushing 2-3 times weekly to keep dense double coat tangle-free."
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -617,7 +677,7 @@ export const otterhound: Breed = {
           locator: "Jaws are powerful with deep flews."
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note: "Generous deep flews, slight dewlap, and shaggy beard produce moderate-to-high drool."
     },
 
@@ -643,9 +703,14 @@ export const otterhound: Breed = {
           id: "skk-otterhound-profile",
           role: "verified",
           locator: "Famous for 'singing' and vocal range; loves swimming; good-natured friendly family dog that can be stubborn at times."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.temperament: Friendly, gentle, independent, energetic, amiable"
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -711,7 +776,7 @@ export const otterhound: Breed = {
           locator: "Needs both mental and physical exercise via long walks, tracking, obedience, and agility."
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -738,7 +803,7 @@ export const otterhound: Breed = {
           locator: "Breed characteristics: Size of home: Large house; Town or country: Country; Size of garden: Large garden."
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -756,7 +821,7 @@ export const otterhound: Breed = {
           locator: "Large securely fenced yard recommended as a foundation alongside active walks."
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -769,7 +834,7 @@ export const otterhound: Breed = {
           locator: "British origin, long 4-8 cm dense rough waterproof oily double coat, evident woolly undercoat, and webbed feet built for cold river work."
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -841,7 +906,7 @@ export const otterhound: Breed = {
           locator: "Highlights acute bloat (GDV) awareness and fewer than 800 hounds worldwide."
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note:
         "Synthesizes Boudreaux & Catalfamo (2001), RKC health schemes and 2025 import rule, OHCA/OFA CHIC and Reproduction Bank protocols, Otterhound Club UK 2024 Health Report, and AKC without naming clubs or registries in user-facing text."
     },
@@ -875,7 +940,7 @@ export const otterhound: Breed = {
           locator: "Seizures, splenic tumours, leukaemia, and occasional kidney dysplasia / EPI reports"
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note:
         "Explicitly stratifies molecularly mapped Type I Glanzmann's thrombasthenia (ITGA2B), core screened orthopaedic/seizure/bloat concerns, small-population genetic vulnerability, and isolated UK breed health reports."
     },
@@ -917,7 +982,7 @@ export const otterhound: Breed = {
           locator: "Multi-generation seizure-history disclosure and frozen-semen diversity banking."
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note:
         "Summarizes OHCA/OFA CHIC and Royal Kennel Club pre-breeding screening protocols without naming clubs or registries in user-facing prose."
     },
@@ -1009,7 +1074,7 @@ export const otterhound: Breed = {
           locator: "Non-profit frozen semen Reproduction Bank preserving seizure-free, health-tested Otterhound genetics"
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note: "Verified conservation, historical, anatomical, vocal, and genetic-preservation facts."
     },
 
@@ -1047,11 +1112,11 @@ export const otterhound: Breed = {
           locator: "ITGA2B Type I Glanzmann's thrombasthenia"
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note:
         "FAQ answers synthesize FCI Standard No. 294 (2026), RKC, AKC, OHCA, Otterhound Club UK, SKK, and Boudreaux & Catalfamo (2001) without naming clubs or registries in user-facing prose."
     }
   },
 
-  updatedOn: "2026-12-02"
+  updatedOn: "2026-12-13"
 };

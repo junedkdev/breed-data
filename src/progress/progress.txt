@@ -285,14 +285,14 @@
 282:american_pit_bull_terrier - CG
 283:hanover_hound - CG
 284:irish_setter - CG
+285:brazilian_terrier - CG
+286:hygenhund - CG
+287:australian_shepherd - CG
+288:czechoslovak_wolfdog - CG
+289:cesky_terrier - CG
+290:otterhound - CG
+291:russo-european_laika - CG
 
-285:brazilian_terrier - C
-286:hygenhund - C
-287:australian_shepherd - C
-288:czechoslovak_wolfdog - C
-289:cesky_terrier - C
-290:otterhound - C
-291:russo-european_laika - C
 292:border_terrier - C
 293:redbone_coonhound - C
 294:anglo-francais_de_petite_venerie - C
@@ -328,12 +328,13 @@
 324:olde_english_bulldogge - C
 325:basenji - C
 326:briquet_griffon_vendeen - C
+327:bracco_italiano - C
+328:polish_greyhound - C
+329:canaan_dog - C
+330:wirehaired_pointing_griffon - C
 
-327:bracco_italiano
-328:polish_greyhound
-329:canaan_dog
-330:wirehaired_pointing_griffon
-331:tibetan_spaniel
+331:tibetan_spaniel - R
+
 332:spanish_water_dog
 333:serbian_tricolour_hound
 334:bouvier_des_ardennes
