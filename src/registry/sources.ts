@@ -12130,13 +12130,13 @@ export const sources = defineSources({
     note: "Official OFA Canine Health Information Center (CHIC) testing requirements for the American Staffordshire Terrier, mandating hip evaluation, autoimmune thyroiditis panel, cardiac examination by cardiologist, and cerebellar ataxia (NCL-A) DNA test, plus optional eye and elbow evaluations.",
     publisher: "Orthopedic Foundation for Animals"
   },
-  "american-staffordshire-terrier-ataxia-arsg-study-2010": {
+"american-staffordshire-terrier-ataxia-arsg-study-2010": {
     id: "american-staffordshire-terrier-ataxia-arsg-study-2010",
     name: "A Mutation in the Arylsulfatase G Gene Is Associated with Neurovisceral and Canine Ceroid Lipofuscinosis (PNAS 2010)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC2890731/",
     type: "scientific",
     publishedOn: "2010-06-07",
-    accessedOn: "2026-10-24",
+    accessedOn: "2026-12-13",
     note: "Peer-reviewed scientific study (Ablain et al., PNAS 2010;107(26):11904-11909, PMID 20534567) establishing that an autosomal recessive mutation in the ARSG gene on chromosome 9 causes adult-onset cerebellar ataxia / neuronal ceroid lipofuscinosis in the American Staffordshire Terrier.",
     publisher: "Proceedings of the National Academy of Sciences / PubMed Central"
   },
@@ -27330,193 +27330,193 @@ export const sources = defineSources({
     accessedOn: "2026-12-02",
     note: "Official OFA veterinary genetics guide noting incomplete penetrance of the RPGRIP1 risk variant and reporting >5% incidence in a multibreed survey of Bedlington Terriers.",
   },
-  "adba-apbt-heritage-conformation-standard": {
+"adba-apbt-heritage-conformation-standard": {
     id: "adba-apbt-heritage-conformation-standard",
     name: "American Dog Breeders Association (ADBA) - Heritage American Pit Bull Terrier Conformation Standard",
     url: "https://adbadog.com/heritage-american-pit-bull-terrier-conformation-standard/",
     type: "official_breed_standard",
     publishedOn: "2026-07-29",
-    accessedOn: "2026-12-02",
+    accessedOn: "2026-12-13",
     note: "Official ADBA Heritage American Pit Bull Terrier Conformation Standard (copyright 1976, posted 2018-01-27, updated 2026-07-29). Establishes ideal conditioned adult weight of 30 to 75 pounds, height-to-weight proportion without fixed numeric height limits, square athletic non-bulky outline, lean defined musculature, 30° hip slope, deep elliptical ribcage to elbow, 45° laid-back shoulders, wedge-shaped head (2/3 shoulder width, equal nose-to-stop and stop-to-occiput), tight lips, complete scissor bite, small deep-set eyes, natural or cropped ears without preference, thick loose skin with vertical neck/chest folds, short glossy bristled coat, low-set 'pump handle' tail to hock, major faults (merle, albinism, shy/timid), characteristic dog/animal selectivity, and disqualifying human aggression.",
     publisher: "American Dog Breeders Association"
   },
-  "adba-breed-reclassification-2016": {
+"adba-breed-reclassification-2016": {
     id: "adba-breed-reclassification-2016",
     name: "American Dog Breeders Association (ADBA) - Breed Reclassification Process (APBT, AmStaff & American Bully)",
     url: "https://adbadog.com/wp-content/uploads/2016/07/Breed_Reclassification.pdf",
     type: "breed_club",
     publishedOn: "2016-07-01",
-    accessedOn: "2026-12-02",
+    accessedOn: "2026-12-13",
     note: "Official ADBA reclassification document detailing the historic working Bulldog and terrier ancestry of the American Pit Bull Terrier and clarifying breed distinctions among the American Pit Bull Terrier, American Staffordshire Terrier, and American Bully.",
     publisher: "American Dog Breeders Association"
   },
-  "ofa-apbt-dna-tests": {
+"ofa-apbt-dna-tests": {
     id: "ofa-apbt-dna-tests",
     name: "Orthopedic Foundation for Animals (OFA) - Available DNA Tests (American Pit Bull Terrier)",
     url: "https://ofa.org/all-dna-tests/",
     type: "veterinary",
     publishedOn: null,
-    accessedOn: "2026-12-02",
+    accessedOn: "2026-12-13",
     note: "OFA DNA testing matrix listing registered DNA tests for the American Pit Bull Terrier including Cone Rod Dystrophy 2 (crd2), Neuronal Ceroid Lipofuscinosis (NCL-4A), and Hyperuricosuria.",
     publisher: "Orthopedic Foundation for Animals"
   },
-  "ofa-order-ncl4a-dna-test": {
+"ofa-order-ncl4a-dna-test": {
     id: "ofa-order-ncl4a-dna-test",
     name: "Orthopedic Foundation for Animals (OFA) - DNA Testing Kit Catalogue (NCL-4A)",
     url: "https://ofa.org/order-dna-tests/",
     type: "veterinary",
     publishedOn: null,
-    accessedOn: "2026-12-02",
+    accessedOn: "2026-12-13",
     note: "Official OFA/University of Missouri DNA test catalogue confirming that Neuronal Ceroid Lipofuscinosis Type 4A (NCL-4A) testing covers American Staffordshire Terriers, American Pit Bull Terriers, Staffordshire Bull Terriers, and mixes with these breeds.",
     publisher: "Orthopedic Foundation for Animals"
   },
-  "pmc-goldstein-2013-apbt-iqcb1-crd2": {
+"pmc-goldstein-2013-apbt-iqcb1-crd2": {
     id: "pmc-goldstein-2013-apbt-iqcb1-crd2",
     name: "IQCB1 and PDE6B Mutations Cause Similar Early Onset Retinal Degenerations in Two Closely Related Terrier Dog Breeds (IOVS 2013)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3809947/",
     type: "scientific",
     publishedOn: "2013-10-25",
-    accessedOn: "2026-12-02",
+    accessedOn: "2026-12-13",
     note: "Peer-reviewed Cornell University and University of Pennsylvania study by Goldstein, Mezey, Schweitzer, Boyko, Gao, Bustamante, Jordan, Aguirre, and Acland (Invest Ophthalmol Vis Sci 2013 Oct 25;54(10):7005-7019, PMID 24045995, PMC3809947) identifying a cytosine insertion in exon 10 of IQCB1 on CFA33 as the autosomal-recessive cause of early-onset cone-rod dystrophy 2 (crd2) in purebred American Pit Bull Terriers (and PDE6B deletion for crd1 in American Staffordshire Terriers).",
     publisher: "Investigative Ophthalmology & Visual Science / National Library of Medicine (PMC)"
   },
-  "pubmed-rodarte-almeida-2016-apbt-retinal-dysplasia": {
+"pubmed-rodarte-almeida-2016-apbt-retinal-dysplasia": {
     id: "pubmed-rodarte-almeida-2016-apbt-retinal-dysplasia",
     name: "Retinal dysplasia in American pit bull terriers—phenotypic characterization and breeding study (Veterinary Ophthalmology 2016)",
     url: "https://pubmed.ncbi.nlm.nih.gov/25522758/",
     type: "scientific",
     publishedOn: "2014-12-19",
-    accessedOn: "2026-12-02",
+    accessedOn: "2026-12-13",
     note: "Peer-reviewed ophthalmology breeding study by Rodarte-Almeida, Petersen-Jones, Langohr, Occelli, Dornbusch, Shiokawa, and Montiani-Ferreira (Vet Ophthalmol 2016 Jan;19(1):11-21, Epub 2014-12-19, PMID 25522758) documenting a novel autosomal-dominant form of inherited retinal dysplasia (multifocal/geographic lesions, retinal folds/rosettes, occasional retinal detachment, and shorter stature) in purebred American Pit Bull Terriers.",
     publisher: "Veterinary Ophthalmology / PubMed"
   },
-  "pmc-desouza-2021-apbt-kinematics": {
+"pmc-desouza-2021-apbt-kinematics": {
     id: "pmc-desouza-2021-apbt-kinematics",
     name: "Kinematics of healthy American Pit Bull Terrier dogs (Veterinární Medicína 2021)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11927105/",
     type: "scientific",
     publishedOn: "2021-01-31",
-    accessedOn: "2026-12-02",
+    accessedOn: "2026-12-13",
     note: "Peer-reviewed gait-kinematics study by de Souza, Calesso, Cenci, Cardoso, Moura, and Fagnani (Vet Med (Praha) 2021 Jan 31;66(1):8-16, PMID 40124144, PMC11927105) establishing reference walk/trot joint angles in healthy American Pit Bull Terriers and noting musculoskeletal conditions affecting the breed (hip dysplasia, elbow dysplasia, cranial cruciate ligament rupture, and obesity).",
     publisher: "Veterinární Medicína / National Library of Medicine (PMC)"
   },
-  "pubmed-roccaro-2024-italy-dog-longevity": {
+"pubmed-roccaro-2024-italy-dog-longevity": {
     id: "pubmed-roccaro-2024-italy-dog-longevity",
     name: "Factors related to longevity and mortality of dogs in Italy (Preventive Veterinary Medicine 2024)",
     url: "https://pubmed.ncbi.nlm.nih.gov/38394961/",
     type: "scientific",
     publishedOn: "2024-02-17",
-    accessedOn: "2026-12-02",
+    accessedOn: "2026-12-13",
     note: "Peer-reviewed multi-institution Italian veterinary longevity study by Roccaro, Salini, Pietra, Peli et al. (Prev Vet Med 2024 Apr;225:106155, Epub 2024-02-17, PMID 38394961) analyzing 4,957 deceased dogs and noting the American Pit Bull Terrier among breeds with lower median age at death.",
     publisher: "Preventive Veterinary Medicine / PubMed"
   },
-  "wikimedia-000-american-pit-bull-terrier-stacy": {
+"wikimedia-000-american-pit-bull-terrier-stacy": {
     id: "wikimedia-000-american-pit-bull-terrier-stacy",
     name: "Wikimedia Commons - File:000 American Pit Bull Terrier.jpg",
     url: "https://commons.wikimedia.org/wiki/File:000_American_Pit_Bull_Terrier.jpg",
     type: "other",
     publishedOn: "2019-02-21",
-    accessedOn: "2026-12-02",
+    accessedOn: "2026-12-13",
     note: "High-resolution photograph (3059 x 2040 px) of an adult American Pit Bull Terrier ('Ginger') outdoors on grass by Stacy (EXIF capture date 2008-12-25 on Nikon D80, uploaded to Wikimedia Commons by Adventurous36 on 2019-02-21, license verified by FlickreviewR 2 on 2019-02-21). Licensed under CC BY 2.0 Generic.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-005-american-pit-bull-terrier-stacy": {
+"wikimedia-005-american-pit-bull-terrier-stacy": {
     id: "wikimedia-005-american-pit-bull-terrier-stacy",
     name: "Wikimedia Commons - File:005 American Pit Bull Terrier.jpg",
     url: "https://commons.wikimedia.org/wiki/File:005_American_Pit_Bull_Terrier.jpg",
     type: "other",
     publishedOn: "2019-03-10",
-    accessedOn: "2026-12-02",
+    accessedOn: "2026-12-13",
     note: "Photograph (1024 x 682 px) of a female American Pit Bull Terrier running outdoors by Stacy (EXIF capture date 2008-04-06 on Panasonic Lumix DMC-TZ3, uploaded to Wikimedia Commons by Adventurous36 on 2019-03-10, license verified by FlickreviewR 2 on 2019-03-10). Licensed under CC BY 2.0 Generic.",
     publisher: "Wikimedia Commons"
   },
-  "fci-hanover-hound-official-standard": {
+"fci-hanover-hound-official-standard": {
     id: "fci-hanover-hound-official-standard",
     name: "FCI - Hannoverscher Schweißhund (Hanoverian Scent Hound) Official Breed Standard No. 213",
     url: "https://www.fci.be/Nomenclature/Standards/213g06-de.pdf",
     type: "official_breed_standard",
     publishedOn: "2015-05-26",
-    accessedOn: "2026-12-02",
+    accessedOn: "2026-12-13",
     note: "Official authentic German-language FCI Standard No. 213 (valid official standard dated 2015-03-19, published 2015-05-26). Covers German origin (early medieval Leithund ~500 AD, Royal Hanoverian Hunting Court / Hannoverscher Jägerhof refinement, Verein Hirschmann e.V. stewardship since 1894, Dr. Wolf-Eberhardt Barth 1970 dissertation), Group 6 Section 2 Leash/Scent Hounds classification with working trial, proportions (body length:height 1.4:1, chest depth:height 0.5:1, nasal bridge:head 0.5:1), slightly wrinkled forehead, broad overlapping lips, 42-tooth scissor or pincer bite, dark brown eyes free of entropion/ectropion, smooth untwisted rounded drop ears, slight permissible dewlap, >120° stifle angle, short dense harsh deer-red to dark brindle coat (+/- mask, small white chest spots tolerated), withers height (males 50-55 cm, females 48-53 cm), and weight (males 30-40 kg, females 25-35 kg).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "fci-hanover-hound-nomenclature": {
+"fci-hanover-hound-nomenclature": {
     id: "fci-hanover-hound-nomenclature",
     name: "FCI - Hannoverscher Schweisshund (Hanoverian Scent Hound) Breed Nomenclature (No. 213)",
     url: "https://www.fci.be/en/nomenclature/HANNOVERSCHER-SCHWEISSHUND-213.html",
     type: "official_breed_standard",
     publishedOn: "2015-05-26",
-    accessedOn: "2026-12-02",
+    accessedOn: "2026-12-13",
     note: "Official FCI breed nomenclature record confirming Germany as country of origin, Group 6 Section 2 Leash (scent) Hounds classification with working trial, definitive acceptance date (1959-10-06), valid official standard date (2015-03-19), publication date (2015-05-26), and official multilingual names (Hannoverscher Schweisshund, Hanoverian Scent Hound, Chien de recherche au sang de Hanovre, Rastreador de Hannover).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "verein-hirschmann-zuchtziel": {
+"verein-hirschmann-zuchtziel": {
     id: "verein-hirschmann-zuchtziel",
     name: "Verein Hirschmann e.V. - Zuchtziel (Breeding Goals & Mandatory Health Screenings)",
     url: "https://verein-hirschmann.de/unser-hund/zucht/zuchtziel/",
     type: "breed_club",
     publishedOn: null,
-    accessedOn: "2026-12-02",
+    accessedOn: "2026-12-13",
     note: "Official German parent breed club (Verein Hirschmann e.V., standard-holding club since 1894, recognized by JGHV, VDH, and FCI) breeding-goals portal detailing its three breeding pillars: mandatory pre-breeding radiographic screening for hip dysplasia (HD), elbow dysplasia (ED), and lumbosacral transitional vertebra (LÜW / LTV), strict working-trial performance prerequisites (VP/SHP, Hetz- und Stellnachweis, Hauptprüfung), conformation grading, and international stud/puppy exchange via the ISHV.",
     publisher: "Verein Hirschmann e.V."
   },
-  "akc-hanoverian-scenthound-breed-profile": {
+"akc-hanoverian-scenthound-breed-profile": {
     id: "akc-hanoverian-scenthound-breed-profile",
     name: "American Kennel Club - Hanoverian Scenthound Dog Breed Information",
     url: "https://www.akc.org/dog-breeds/hanoverian-scenthound/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-12-02",
+    accessedOn: "2026-12-13",
     note: "Official AKC breed profile (Foundation Stock Service since August 2017, Hound Group designation) documenting calm/loyal/independent temperament, strong one-person attachment, slow maturation (remaining puppy-like for several years), life expectancy (10-14 years), US height (19-21 inches), US weight (79-99 pounds), low grooming (rare brushing/bathing, regular ear checks, nail trims, toothbrushing), high daily exercise/stamina needs, and assured handler leadership.",
     publisher: "American Kennel Club"
   },
-  "skk-hannoveransk-viltsparhund-profile": {
+"skk-hannoveransk-viltsparhund-profile": {
     id: "skk-hannoveransk-viltsparhund-profile",
     name: "Svenska Kennelklubben (SKK) - Hannoveransk viltspårhund Rasprofil",
     url: "https://www.skk.se/hundraser/hannoveransk-viltsparhund/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-12-02",
+    accessedOn: "2026-12-13",
     note: "Official Swedish Kennel Club (SKK) breed profile confirming German origin near Hanover, Verein Hirschmann e.V. breeding responsibility since 1894, height (50-55 cm males, 48-53 cm females), weight (30-40 kg males, 25-35 kg females), short dense harsh coat, calm handler-attached slow-maturing temperament, unsuitability solely as a companion dog, early gentle leash/recall/social/tracking training, and health note confirming no known breed-specific syndromes while HD and ED occur.",
     publisher: "Svenska Kennelklubben"
   },
-  "scc-chien-de-rouge-de-hanovre-profile": {
+"scc-chien-de-rouge-de-hanovre-profile": {
     id: "scc-chien-de-rouge-de-hanovre-profile",
     name: "Société Centrale Canine (SCC) - Chien de rouge de Hanovre",
     url: "https://www.centrale-canine.fr/le-chien-de-race/chien-de-rouge-de-hanovre",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-12-02",
+    accessedOn: "2026-12-13",
     note: "Official French Kennel Club (SCC) breed profile confirming late-19th-century German refinement crossing leash hounds with the now-extinct 'Haidbracke', role as ancestor of the lighter Bavarian Mountain Hound, height (48-55 cm), weight (25-40 kg), unsuitability for confined city living, and rustic feeding guidance (two age-appropriate meals daily).",
     publisher: "Société Centrale Canine"
   },
-  "pubmed-lupke-2004-hanover-hound-inbreeding": {
+"pubmed-lupke-2004-hanover-hound-inbreeding": {
     id: "pubmed-lupke-2004-hanover-hound-inbreeding",
     name: "Development of the population size, contribution of foreign breeds, inbreeding and degree of relationships of the entire Hanoverian scenthound population registered in the stud book of the kennel club Hirschmann e.V. (Berl Münch Tierärztl Wochenschr 2004)",
     url: "https://pubmed.ncbi.nlm.nih.gov/14964126/",
     type: "scientific",
     publishedOn: null,
-    accessedOn: "2026-12-02",
+    accessedOn: "2026-12-13",
     note: "Peer-reviewed University of Veterinary Medicine Hannover study by Lüpke and Distl (Berl Munch Tierarztl Wochenschr. 2004 Jan-Feb;117(1-2):63-71, PMID 14964126) analyzing the complete German stud book of Verein Hirschmann e.V. since 1894: WWI and WWII population bottlenecks, overall mean inbreeding coefficient 6.35% (rising from 8.3% in 1950 to 9.7% in 1990 and easing slightly to 9.2% in 1990-2002; +0.71% per generation over the last 8 generations), and gene contributions from 8 foreign European stud books (Austria 24.4% vs. Germany 67%).",
     publisher: "Berliner und Münchener Tierärztliche Wochenschrift / PubMed"
   },
-  "wikimedia-hanover-hound-tobiashr": {
+"wikimedia-hanover-hound-tobiashr": {
     id: "wikimedia-hanover-hound-tobiashr",
     name: "Wikimedia Commons - File:Hanover Hound.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Hanover_Hound.jpg",
     type: "other",
     publishedOn: "2017-06-14",
-    accessedOn: "2026-12-02",
+    accessedOn: "2026-12-13",
     note: "High-resolution photograph (5472 x 3648 px) of an adult deer-red Hanover Hound (Hannoverscher Schweißhund) outdoors by TobiasHR (EXIF capture date 2016-02-26 on Canon EOS 70D, uploaded 2017-06-14). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-hanoverian-scenthound-canarian": {
+"wikimedia-hanoverian-scenthound-canarian": {
     id: "wikimedia-hanoverian-scenthound-canarian",
     name: "Wikimedia Commons - File:Hanoverian Scenthound.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Hanoverian_Scenthound.jpg",
     type: "other",
     publishedOn: "2016-12-03",
-    accessedOn: "2026-12-02",
+    accessedOn: "2026-12-13",
     note: "Photograph (600 x 548 px) of an adult red-brindle male Hanoverian Scenthound outdoors by Canarian (EXIF capture date 2016-12-03 on Sony DSLR-A350, uploaded 2016-12-03). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
@@ -32559,6 +32559,126 @@ export const sources = defineSources({
     publishedOn: "2007-07-08",
     accessedOn: "2026-12-13",
     note: "Close portrait photograph (677 x 673 px) of an adult male Olde English Bulldogge by Cindy Funk (EXIF capture date 2007-05-13 on Minolta DiMAGE Z1, transferred to Commons via Flickr upload bot on 2007-07-08). Licensed under CC BY 2.0 Generic on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "fci-basenji-official-standard": {
+    id: "fci-basenji-official-standard",
+    name: "FCI - Basenji Official Breed Standard No. 43",
+    url: "https://www.fci.be/Nomenclature/Standards/043g05-en.pdf",
+    type: "official_breed_standard",
+    publishedOn: "2026-10-06",
+    accessedOn: "2026-12-13",
+    note: "Official authentic English FCI Standard No. 43 (valid official standard dated 2026-09-08, published 2026-10-06). Covers Central Africa origin (Great Britain patronage), Group 5 Spitz and primitive types Section 6 Primitive type without working trial, lightly built finely boned gazelle-like aristocratic frame, barkless chortle-and-yodel vocalization, remarkable cleanliness, intelligent independent affectionate yet stranger-aloof temperament, profuse forehead wrinkles when ears pricked, flat tapering skull (top-of-head-to-stop slightly longer than stop-to-nose), slight stop, desirable black nose, complete regular scissor bite, dark oblique almond eyes, small pointed erect slightly hooded forward-set ears, lofty arched neck, short level back, deep brisket to definite waist, tightly curled single- or double-curl tail over spine, straight long-forearmed forelegs, compact deep-padded small feet, swift long tireless swinging gait, very pliant skin, short sleek close very fine coat, accepted colours (pure black and white; red and white; black, tan and white with melon pips and tan muzzle/cheek markings; brindle on red background with black stripes; white on feet, chest, and tail tip; optional white legs, blaze, collar), ideal height (males 43 cm, females 40 cm), ideal weight (males 11 kg, females 9.5 kg), and disqualifying faults (aggressive/overly shy, clear physical/behavioural abnormalities).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "fci-basenji-nomenclature": {
+    id: "fci-basenji-nomenclature",
+    name: "FCI - Basenji Breed Nomenclature (No. 43)",
+    url: "https://www.fci.be/en/nomenclature/Basenji-43.html",
+    type: "official_breed_standard",
+    publishedOn: "2026-10-06",
+    accessedOn: "2026-12-13",
+    note: "Official FCI breed nomenclature record confirming Central Africa as country of origin, Great Britain as country of patronage, Group 5 Section 6 Primitive type classification without working trial, definitive acceptance date (1964-03-26), official authentic English language, valid official standard date (2026-09-08), English publication date (2026-10-06), and universal multilingual name (Basenji).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "rkc-basenji-breed-standard": {
+    id: "rkc-basenji-breed-standard",
+    name: "The Royal Kennel Club - Basenji Breed Standard",
+    url: "https://www.royalkennelclub.com/breed-standards/hound/basenji/",
+    type: "official_breed_standard",
+    publishedOn: "2025-04-01",
+    accessedOn: "2026-12-13",
+    note: "Official Royal Kennel Club breed standard (Hound Group, patronage standard updated April 1, 2025) confirming gazelle-like grace, barkless chortle-and-yodel voice, remarkable cleanliness, wrinkled forehead, small pointed hooded erect ears, complete scissor bite, tightly curled tail, short sleek very fine coat, accepted colours (black & white, red & white, black/tan/white tricolour, brindle & white), ideal height (dogs 43 cm, bitches 40 cm), and ideal weight (dogs 11 kg, bitches 9.5 kg).",
+    publisher: "The Royal Kennel Club"
+  },
+  "rkc-basenji-breed-profile": {
+    id: "rkc-basenji-breed-profile",
+    name: "The Royal Kennel Club - Basenji Breeds A to Z",
+    url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/basenji/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-13",
+    note: "Official Royal Kennel Club Breeds A to Z profile documenting 1936 English establishment from Congo imports (all-purpose sight and scent hunter), ancient Egyptian tomb depictions, small size, up to 1 hour daily exercise, small house and small/medium garden, weekly grooming, Sheds Yes, lifespan over 12 years, Colour Watch Category 0, Breed Watch Category 1, Good Practice screening priority (prioritising genetic diversity), and Best Practice eye testing (BVA/KC/ISDS Eye Scheme).",
+    publisher: "The Royal Kennel Club"
+  },
+  "akc-basenji-breed-profile": {
+    id: "akc-basenji-breed-profile",
+    name: "American Kennel Club - Basenji Dog Breed Information",
+    url: "https://www.akc.org/dog-breeds/basenji/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-13",
+    note: "Official AKC breed profile (Hound Group, recognized 1944; Basenji Club of America founded 1942) confirming life expectancy (13-14 years), Central African origin, 4,500-year-old Egyptian artifact depictions, vertical grassland leaping ('jumping-up-and-down dog'), catlike self-grooming with no doggy odour, yodel vocalization, independent smart poised temperament, stranger aloofness, and low grooming/shedding needs.",
+    publisher: "American Kennel Club"
+  },
+  "pubmed-farias-2024-basenji-fan1-fanconi": {
+    id: "pubmed-farias-2024-basenji-fan1-fanconi",
+    name: "FAN1 Deletion Variant in Basenji Dogs with Fanconi Syndrome (Genes 2024)",
+    url: "https://pubmed.ncbi.nlm.nih.gov/39596669/",
+    type: "scientific",
+    publishedOn: "2024-11-14",
+    accessedOn: "2026-12-13",
+    note: "Peer-reviewed University of Missouri Canine Genetics Laboratory study by Farias, Mhlanga-Mutangadura, Guo, Hansen, Johnson, and Katz (Genes (Basel). 2024 Nov 14;15(11):1469, PMID 39596669, PMC11593659) identifying a homozygous 317-bp deletion in the last exon of FAN1 on CFA3 causing late-onset hereditary renal proximal tubular Fanconi syndrome in Basenjis (first described 1976; metabolic acidosis, aminoaciduria, glucosuria, phosphaturia), validated across 78 Basenjis with near-complete genotype-phenotype concordance.",
+    publisher: "Genes (Basel) / PubMed"
+  },
+  "pubmed-goldstein-2013-basenji-sag-pra": {
+    id: "pubmed-goldstein-2013-basenji-sag-pra",
+    name: "A non-stop S-antigen gene mutation is associated with late onset hereditary retinal degeneration in dogs (Molecular Vision 2013)",
+    url: "https://pubmed.ncbi.nlm.nih.gov/24019744/",
+    type: "scientific",
+    publishedOn: "2013-08-27",
+    accessedOn: "2026-12-13",
+    note: "Peer-reviewed Cornell University Baker Institute study by Goldstein, Jordan, Aguirre, and Acland (Mol Vis. 2013 Aug 27;19:1871-1884, PMID 24019744, PMC3762564) identifying an autosomal-recessive non-stop mutation (c.1216T>C, p.*405Rext*25) in the S-antigen (SAG) gene on CFA25 responsible for adult-onset Basenji Progressive Retinal Atrophy (PRA-BJ1).",
+    publisher: "Molecular Vision / PubMed"
+  },
+  "pubmed-whitney-1994-basenji-pklr": {
+    id: "pubmed-whitney-1994-basenji-pklr",
+    name: "The molecular basis of canine pyruvate kinase deficiency (Experimental Hematology 1994)",
+    url: "https://pubmed.ncbi.nlm.nih.gov/7520391/",
+    type: "scientific",
+    publishedOn: "1994-08-01",
+    accessedOn: "2026-12-13",
+    note: "Peer-reviewed Auburn University study by Whitney, Goodman, Bailey, and Lothrop (Exp Hematol. 1994 Aug;22(9):866-874, PMID 7520391) identifying the autosomal-recessive single-nucleotide deletion (delta C433) in the erythroid R-type pyruvate kinase (PKLR) gene causing congenital hemolytic anemia in Basenjis.",
+    publisher: "Experimental Hematology / PubMed"
+  },
+  "pubmed-debuysscher-1988-basenji-ipsid": {
+    id: "pubmed-debuysscher-1988-basenji-ipsid",
+    name: "Elevated serum IgA associated with immunoproliferative enteropathy of Basenji dogs (Vet Immunol Immunopathol 1988)",
+    url: "https://pubmed.ncbi.nlm.nih.gov/3149068/",
+    type: "scientific",
+    publishedOn: "1988-12-01",
+    accessedOn: "2026-12-13",
+    note: "Peer-reviewed North Carolina State University study by De Buysscher, Breitschwerdt, and MacLachlan (Vet Immunol Immunopathol. 1988 Dec;20(1):41-52, PMID 3149068) characterizing hereditary immunoproliferative small intestinal disease (IPSID / Basenji enteropathy) marked by elevated serum IgA, chronic diarrhea, and malabsorption.",
+    publisher: "Veterinary Immunology and Immunopathology / PubMed"
+  },
+  "wikimedia-basenji-pair-pimienta83": {
+    id: "wikimedia-basenji-pair-pimienta83",
+    name: "Wikimedia Commons - File:Basenji.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Basenji.jpg",
+    type: "other",
+    publishedOn: "2007-11-19",
+    accessedOn: "2026-12-13",
+    note: "High-resolution photograph (3264 x 2448 px) of a black-and-white Basenji and a red-and-white Basenji reclining together by Pimienta 83 (EXIF capture date 2007-08-09 on Sony DSC-H7, uploaded 2007-11-19). Released into the public domain by the copyright holder.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-basenji-tricolor-fugzu": {
+    id: "wikimedia-basenji-tricolor-fugzu",
+    name: "Wikimedia Commons - File:Basenji Image.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Basenji_Image.jpg",
+    type: "other",
+    publishedOn: "2008-03-30",
+    accessedOn: "2026-12-13",
+    note: "Photograph (768 x 1024 px) of a black, tan, and white tricolour Basenji by fugzu (captured 2008-03-25 on Flickr, verified and transferred to Commons via Flickr upload bot by Ltshears on 2008-03-30). Licensed under CC BY 2.0 Generic on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-basenji-600-sannse": {
+    id: "wikimedia-basenji-600-sannse",
+    name: "Wikimedia Commons - File:Basenji 600.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Basenji_600.jpg",
+    type: "other",
+    publishedOn: "2005-08-06",
+    accessedOn: "2026-12-13",
+    note: "Photograph (600 x 600 px) of a red-and-white male Basenji (Jiving Jasper) standing in profile at the City of Birmingham Championship Dog Show by Sannse (captured 2003-08-29, transferred to Commons by ToB on 2005-08-06). Licensed under CC BY-SA 3.0 Unported (dual-licensed with GFDL) on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
 });

@@ -26,7 +26,7 @@ export const american_pit_bull_terrier: Breed = {
         "https://commons.wikimedia.org/wiki/File:000_American_Pit_Bull_Terrier.jpg",
       title: "000 American Pit Bull Terrier.jpg",
       description:
-        "An adult fawn-and-white American Pit Bull Terrier standing outdoors on grass, displaying its lean athletic build, deep chest, short glossy coat, natural ears, and alert expressive face.",
+        "Adult fawn-and-white American Pit Bull Terrier standing on grass outdoors, showing its lean athletic frame, deep chest, short glossy coat, natural ears, and alert expression.",
       creator: "Stacy",
       uploader: "Adventurous36",
       capturedOn: "2008-12-25",
@@ -37,7 +37,7 @@ export const american_pit_bull_terrier: Breed = {
       attribution:
         "Photo by Stacy, Wikimedia Commons, CC BY 2.0. Source: https://commons.wikimedia.org/wiki/File:000_American_Pit_Bull_Terrier.jpg. License: https://creativecommons.org/licenses/by/2.0/. Changes, if any, must be indicated.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-02"
+      metadataCheckedOn: "2026-12-13"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/005_American_Pit_Bull_Terrier.jpg",
@@ -45,7 +45,7 @@ export const american_pit_bull_terrier: Breed = {
         "https://commons.wikimedia.org/wiki/File:005_American_Pit_Bull_Terrier.jpg",
       title: "005 American Pit Bull Terrier.jpg",
       description:
-        "A lean female American Pit Bull Terrier photographed running outdoors, highlighting the breed's smooth defined musculature, balanced agility, and energetic all-around athleticism.",
+        "Lean female American Pit Bull Terrier running outdoors, highlighting smooth defined muscles, springy agility, and all-around athletic balance.",
       creator: "Stacy",
       uploader: "Adventurous36",
       capturedOn: "2008-04-06",
@@ -56,27 +56,27 @@ export const american_pit_bull_terrier: Breed = {
       attribution:
         "Photo by Stacy, Wikimedia Commons, CC BY 2.0. Source: https://commons.wikimedia.org/wiki/File:005_American_Pit_Bull_Terrier.jpg. License: https://creativecommons.org/licenses/by/2.0/. Changes, if any, must be indicated.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-02"
+      metadataCheckedOn: "2026-12-13"
     }
   ],
 
   overview: {
     summary:
-      "A lean, agile, and powerfully proportioned American working terrier descending from nineteenth-century British bull-and-terrier dogs, prized for smooth defined athleticism, confident enthusiasm, affectionate loyalty to people, and high-drive versatility.",
+      "A lean, agile, powerfully built American working terrier rooted in nineteenth-century British bull-and-terrier stock, valued for smooth athleticism, bold confidence, warm loyalty to people, and high-drive versatility.",
 
     description:
-      "The American Pit Bull Terrier—commonly abbreviated as the APBT—is a sturdy, medium-sized, all-around canine athlete built for balanced speed, power, agility, and endurance rather than exaggerated bulk. Appearing square in outline with a solid, well-boned front assembly paired with a light, springy, leveraged rear, a conditioned adult displays smooth, defined musculature over an elliptical deep ribcage reaching at least the elbows, a broad flexible loin, a 30-degree sloping hip, small tight feet with thick pads, and a low-set, tapering 'pump-handle' tail extending to the hock. Its proportionate head—wedge-shaped from above and the side, round from the front—features equal skull-to-stop and stop-to-nose lengths, a straight box-like muzzle with strong fill beneath the eyes, tight lips, a complete scissor bite with wide tapering canines, small deep-set eyes, and natural or cropped ears carried cleanly. Cloaked in a short, glossy, slightly bristled single coat over thick skin that lies loosely in vertical folds around the neck and chest (accepted in almost any colour except genetically linked merle or albinism), the breed combines gentle, enthusiastic devotion toward loved ones with intense working drive and characteristic dog-or-animal selectivity—requiring an experienced, responsible owner.",
+      "Often shortened to APBT, the American Pit Bull Terrier is a sturdy, medium-sized canine athlete shaped for speed, power, agility, and endurance rather than heavy bulk. Square in overall impression, it pairs a solid, well-boned front end with a light, springy rear. In fit working trim, adults show smooth, clear muscle definition over a deep elliptical ribcage reaching at least the elbows, a broad flexible loin, a 30-degree sloping hip, small tight feet with thick pads, and a low-set tapering tail hanging like a pump handle to the hock. Its balanced head looks wedge-shaped from above and the side and rounded from the front, with equal distances from nose to stop and stop to occiput, a straight box-like muzzle well filled beneath the eyes, tight lips, a full scissor bite with strong wide canines, small deep-set eyes, and natural or cropped ears. Covered in a short, glossy, slightly bristled single coat over thick skin that forms loose vertical folds on the neck and chest, the breed comes in nearly any colour except merle or albinism. Affectionate and eager with familiar people yet intensely driven and often selective around other animals, it thrives with an active, knowledgeable owner.",
 
     history:
-      "The American Pit Bull Terrier originated in the United States from nineteenth-century crosses between historic working bulldogs and agile terriers brought across the Atlantic from England and Ireland. Settlers and working families valued these tenacious, athletic dogs not only for blood-sport pits—now universally illegal—but widely as versatile farmstead helpers used to catch and hold semi-wild cattle and hogs, clear vermin, pull loads, and live closely as affectionate family companions. As selective breeding diverged across the twentieth century, heavier, show-oriented lines split off into the closely related American Staffordshire Terrier, while late-twentieth-century crosses aimed at extreme stocky mass and companion temperament gave rise to the separate American Bully. Traditional American Pit Bull Terrier breeders preserved the leaner, lighter-framed, springy athletic type. Today, the breed excels in obedience, weight pulling, agility, dock diving, scent detection, and search-and-rescue work, though prospective owners must also check local housing, insurance, and breed-specific legislation.",
+      "The American Pit Bull Terrier developed in the United States from nineteenth-century crosses of historic working bulldogs and agile terriers brought from England and Ireland. Beyond blood-sport pits—now outlawed—working families relied on these gritty, athletic dogs across farms and homesteads to catch and hold semi-wild cattle and hogs, clear rodents, pull loads, and live closely as devoted household companions. Formal American breed recognition began in 1898. During the twentieth century, breeding paths split: heavier, slightly stockier lines became the separate American Staffordshire Terrier, while late-twentieth-century crosses selecting for much heavier bone and companion traits formed the American Bully. Traditional American Pit Bull Terrier breeders kept the leaner, lighter-framed, springy athletic type. Today, the breed shines in weight pulling, agility, dock diving, obedience, scent detection, and search-and-rescue work, though owners must check local housing, insurance, and breed-specific laws before bringing one home.",
 
     originalPurpose:
-      "Working farmstead catch dog, vermin controller, and all-purpose athletic terrier descending from nineteenth-century bull-and-terrier crosses.",
+      "All-purpose farmstead catch dog, vermin hunter, and agile working terrier descending from nineteenth-century bull-and-terrier crosses.",
 
     currentRoles: [
-      "Canine-sports athlete (weight pulling, agility, dock diving, obedience, rally, and lure coursing)",
+      "Canine-sports athlete in weight pulling, agility, dock diving, obedience, rally, and lure coursing",
       "Scent-detection, tracking, and search-and-rescue working dog",
-      "Devoted, high-energy family companion for experienced, responsible owners"
+      "Loyal, high-energy companion for experienced, responsible households"
     ]
   },
 
@@ -84,9 +84,15 @@ export const american_pit_bull_terrier: Breed = {
     sizeCategory: "Medium",
 
     height: {
-      unit: null,
-      male: null,
-      female: null
+      unit: "cm",
+      male: {
+        min: 46,
+        max: 53
+      },
+      female: {
+        min: 43,
+        max: 51
+      }
     },
 
     weight: {
@@ -101,46 +107,49 @@ export const american_pit_bull_terrier: Breed = {
       }
     },
 
-    lifespanYears: null,
+    lifespanYears: {
+      min: 12,
+      max: 16
+    },
 
     coatType:
-      "Short, smooth, glossy, slightly bristled single coat without undercoat or fringing, covering thick skin that lies loosely with vertical folds around the neck and chest and fits tightly elsewhere over the body (longer or fringed coats are faulted).",
+      "Short, smooth, glossy, slightly bristled single coat with no undercoat or feathering, sitting over thick skin that forms loose vertical folds around the neck and chest while fitting tightly elsewhere. Longer or fringed coats are undesirable.",
 
     coatLength: "Short",
 
     coatColors: [
-      "Any solid colour or combination of colours (including black, white, fawn, red, buckskin, chocolate, blue, seal, brindle, and piebald)",
-      "Merle colour pattern and albinism (unpigmented white dog with blue or pink eyes and pink nose/lips/pads) are major faults due to links with hereditary health issues"
+      "Any solid colour or combination of colours, including black, white, fawn, red, buckskin, chocolate, blue, seal, brindle, and piebald",
+      "Merle patterning and albinism (unpigmented white coat with pink or blue eyes and pink nose, lips, and pads) are major faults because of links to hereditary health problems"
     ],
 
     sheddingLevel:
-      "Moderate; the short, bristled single coat sheds lightly throughout the year with modest seasonal increases",
+      "Moderate; the short bristled single coat sheds lightly all year with modest seasonal increases",
 
     droolingLevel:
-      "Low; tight, clean-fitting lips keep everyday drooling minimal compared with looser-flewed mastiff breeds",
+      "Low; tight, clean-fitting lips keep everyday drooling minimal",
 
     distinctiveFeatures: [
-      "Square-appearing, sturdy, three-dimensional medium-sized athlete built for balanced speed, power, agility, and stamina—never bulky, bunchy, or frail",
-      "Ideal conditioned adult weight between 30 and 75 pounds, showing smooth defined musculature and lean athletic conditioning",
-      "Balanced front and rear angulation with broad laid-back shoulders (45 degrees or less), solid forearms twice the thickness of the rear metatarsals, and a light, springy, leveraged rear assembly with a 30-degree hip slope",
-      "Deep elliptical ribcage reaching at least the elbow joint with prominent prosternum, broad flexible loin, and small tight feet with thick pads (front dewclaws natural; rear dewclaws faulted)",
-      "Proportionate head roughly two-thirds shoulder width—wedge-shaped from above and side, round from the front—with cheeks 25 percent wider than the neck at the skull base and equal lengths from nose to stop and stop to occiput",
-      "Straight box-like muzzle with strong under-eye fill supporting the upper canines, tight lips, and a complete scissor bite with wide tapering canines (missing canines or severe bite misalignment faulted)",
+      "Square-appearing, sturdy medium athlete shaped for speed, power, agility, and stamina rather than heavy bulk",
+      "Typical adult shoulder height of 46 to 53 cm for males and 43 to 51 cm for females, with overall height-to-weight balance prioritized over rigid size cutoffs",
+      "Conditioned adult weight between 30 and 75 lb, displaying lean fitness and smooth defined musculature",
+      "Broad, laid-back shoulders (45 degrees or less), strong forearms twice the thickness of the rear metatarsals, and a springy, leveraged rear with a 30-degree hip slope",
+      "Deep elliptical ribcage reaching at least the elbows, clear prosternum, broad flexible loin, and small tight feet with thick pads",
+      "Balanced head roughly two-thirds of shoulder width—wedge-shaped from above and side, rounded from the front—with equal nose-to-stop and stop-to-occiput lengths",
+      "Straight box-like muzzle with solid under-eye fill, tight lips, and a complete scissor bite with wide tapering canines",
       "Small, deep-set eyes appearing elliptical from the front and triangular from the side",
-      "Ears carried natural (commonly rose or half-prick) or cropped without formal preference",
-      "Long, heavily muscled neck holding two-thirds of the head above the topline in normal upright stance, wrapped in thick loose skin forming vertical neck and chest folds",
-      "Low-set tail thick at the base and tapering cleanly to the hock, hanging like a relaxed pump handle (bobbed or non-straight tails faulted), paired with a short glossy bristled coat (merle and albinism major faults)"
+      "Long, muscular neck holding two-thirds of the head above the topline in an upright stance, wrapped in thick loose skin forming vertical neck and chest folds",
+      "Low-set tail tapering from a thick base to the hock like a relaxed pump handle, paired with a short glossy bristled coat (merle and albinism excluded)"
     ]
   },
 
   temperament: {
     traits: [
-      "Confident, alert, self-assured, and keenly engaged with its surroundings—shyness or timidity is a major fault",
-      "Gentle, deeply affectionate, playful, and eager to bond closely with loved ones and familiar people (human aggression is strictly disqualifying)",
-      "Energetic, athletic, tenacious, and intensely driven to work alongside an active human partner across demanding sports and training",
-      "Intelligent and willing to please, thriving on structured positive leadership and clear daily mental challenges",
-      "Some degree of dog- or animal-directed aggression and high prey drive are characteristic of the breed's heritage, making responsible management, secure containment, and vigilant supervision around other animals essential",
-      "Requires an attentive, knowledgeable owner prepared to prevent unruly excitement and ensure polite public manners"
+      "Confident, alert, curious, and self-assured—timidity or shyness is undesirable",
+      "Gentle, deeply affectionate, playful, and eager to please familiar people and family members (aggression toward humans is strictly unacceptable)",
+      "Energetic, determined, and intensely driven to work alongside an active handler in sports and training",
+      "Clever and responsive to positive, structured leadership and daily mental tasks",
+      "Some degree of dog- or animal-directed aggression and strong prey drive remain characteristic of the breed's background, requiring secure containment, sturdy leashes, and attentive supervision around other animals",
+      "Best suited to a knowledgeable, steady owner who manages excitement and maintains polite public manners"
     ],
 
     scores: {
@@ -159,7 +168,7 @@ export const american_pit_bull_terrier: Breed = {
   care: {
     exercise: {
       level:
-        "Very high; a lean, muscular working athlete engineered for speed, power, agility, and stamina, requiring structured vigorous daily physical exercise and mental outlets to stay calm and well-behaved indoors",
+        "Very high; a lean, muscular athlete built for speed, power, and stamina that needs vigorous daily physical exercise and structured mental work to settle calmly indoors",
 
       minutesPerDay: {
         min: 60,
@@ -167,10 +176,10 @@ export const american_pit_bull_terrier: Breed = {
       },
 
       activities: [
-        "Brisk daily walks, trail hikes, or structured running on a strong, secure leash and well-fitted harness",
-        "Organised canine sports including weight pulling, agility, dock diving, obedience, rally, and flirt-pole play",
-        "Swimming (a low-impact, joint-friendly outlet for high-energy muscular adults)",
-        "Interactive food puzzles, scent-tracking games, and supervised fetch inside a tall, escape-proof fenced yard"
+        "Brisk daily walks, trail hikes, or structured runs on a sturdy leash and secure harness",
+        "Canine sports such as weight pulling, agility, dock diving, obedience, rally, and flirt-pole games",
+        "Swimming as a low-impact, joint-friendly conditioning outlet for muscular adults",
+        "Food puzzles, scent-tracking exercises, and supervised fetch inside a tall, escape-proof fenced yard"
       ]
     },
 
@@ -178,32 +187,32 @@ export const american_pit_bull_terrier: Breed = {
       level: "Low",
 
       brushing:
-        "Minimal coat maintenance—brush once a week with a rubber curry brush or soft hound mitt to lift loose short hairs and keep the bristled single coat glossy.",
+        "Simple coat care: brush once a week with a rubber curry brush or soft grooming mitt to remove loose short hairs and keep the coat glossy.",
 
       bathing:
-        "Bathe occasionally when muddy or dusty using a gentle, hypoallergenic canine shampoo suited to sensitive short-coated skin.",
+        "Bathe only when muddy or dusty using a mild, hypoallergenic dog shampoo suited to sensitive short-coated skin.",
 
       notes: [
-        "Keep strong nails trimmed short and smooth to support tight, arched feet and healthy gait mechanics.",
-        "Inspect ears weekly for excess wax, moisture, or allergy-related redness, cleaning gently with a veterinarian-approved solution when needed.",
-        "Check the short single coat and skin folds around the neck and chest regularly for dry patches, rashes, ticks, or scrapes.",
-        "Brush teeth several times weekly using canine enzymatic toothpaste."
+        "Trim strong nails regularly to keep the tight feet comfortable and protect gait mechanics.",
+        "Check ears weekly for wax, moisture, or allergy redness, cleaning gently with a vet-approved solution when needed.",
+        "Inspect the short coat and loose neck and chest skin folds regularly for rashes, dry spots, ticks, or scrapes.",
+        "Brush teeth several times a week with canine enzymatic toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Moderate; intelligent, enthusiastic, and highly motivated by food, toys, and praise, yet strong, tenacious, and often selective with other animals—requiring consistent, positive, lifelong training from an experienced handler",
+        "Moderate; bright, eager, and strongly motivated by food, toys, and praise, yet powerful, persistent, and often selective with other animals—needing steady, positive, lifelong training from an experienced handler",
 
       tips: [
-        "Begin upbeat, reward-based puppy obedience, impulse-control, and loose-leash manners early so adult physical strength stays effortlessly under voice control.",
-        "Avoid harsh physical punishment or adversarial roughhousing; use fair, calm, consistent positive reinforcement.",
-        "Never assume off-leash reliability around unfamiliar dogs or wildlife—use a sturdy leash in public spaces and tall, secure perimeter fencing at home.",
-        "Channel high athletic drive into structured jobs such as obedience titles, rally, nosework, dock diving, or weight pulling."
+        "Start upbeat, reward-based puppy obedience, impulse control, and loose-leash walking early so adult strength remains easy to guide.",
+        "Skip harsh physical corrections or rough adversarial games; use calm, consistent positive reinforcement.",
+        "Never assume off-leash safety around unfamiliar dogs or wildlife—keep a strong leash on in public and tall, sturdy fencing at home.",
+        "Channel high working drive into structured sports such as obedience, rally, nosework, dock diving, or weight pulling."
       ],
 
       socialization:
-        "Thorough, positive, controlled early socialization across varied people, environments, handling routines, and calm neutral exposure near other dogs fosters steady public composure while respecting individual animal selectivity."
+        "Early, calm, positive exposure to varied people, places, handling routines, and controlled neutral distance around other dogs builds steady public manners while respecting animal selectivity."
     },
 
     livingEnvironment: {
@@ -211,80 +220,80 @@ export const american_pit_bull_terrier: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Temperate four-season climates across active houses with tall, sturdy, securely fenced yards",
-        "Warm sunny weather requires shifting intense running to cooler dawn or dusk hours with shade, water breaks, and sun protection for pale-coated dogs",
-        "Cold winter weather calls for a snug insulated dog jacket on brisk walks and warm indoor bedding, as the short single coat lacks an insulating undercoat"
+        "Temperate four-season climates in houses with tall, sturdy, securely fenced yards",
+        "Hot sunny weather calls for scheduling vigorous running at cool dawn or dusk hours with shade, water breaks, and sun care for pale coats",
+        "Cold winter weather requires a snug insulated coat on walks and warm indoor bedding because the short single coat lacks an undercoat"
       ],
 
       aloneTimeTolerance:
-        "Low to moderate; deeply people-oriented and high-energy, an under-exercised American Pit Bull Terrier left bored and isolated for long hours can turn destructive or anxious."
+        "Low to moderate; closely bonded to people and very energetic, an under-exercised adult left isolated for long hours can become anxious or destructive."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced dog food formulated for active, athletic medium-sized working breeds, prioritizing lean muscle maintenance and skin-barrier support.",
+      "Complete, balanced dog food formulated for active, athletic medium-sized working breeds, supporting lean muscle and healthy skin.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured meals daily until roughly six months of age on a controlled growth formula to support sound hip, elbow, and ligament development.",
+        "Three to four measured meals a day until roughly six months old on a controlled growth diet to protect developing hips, elbows, and ligaments.",
       adult:
-        "Two measured meals daily to sustain athletic stamina, steady weight, and healthy digestion.",
+        "Two measured meals daily to sustain athletic stamina, steady weight, and comfortable digestion.",
       senior:
         "Two portion-controlled meals daily adjusted for slower metabolism and joint comfort."
     },
 
     guidelines:
-      "Measure every meal accurately to keep an adult American Pit Bull Terrier lean, trim, and firmly muscled (showing a subtle hint of rib and defined musculature without hipbones protruding). Carrying excess body weight accelerates hip dysplasia, elbow dysplasia, and cranial cruciate ligament injuries in athletic dogs. Count all training treats inside the daily calorie allowance and keep clean fresh drinking water available continuously.",
+      "Measure every meal carefully to keep an adult lean, trim, and firmly muscled (with a faint hint of rib and defined muscles, never protruding hipbones). Extra weight speeds up hip dysplasia, elbow dysplasia, and cruciate ligament tears in muscular dogs. Count all training treats inside the daily calorie budget and keep clean drinking water available at all times.",
 
     considerations: [
-      "Keep growing puppies lean on a balanced growth formula to avoid rapid excessive weight gain during skeletal development.",
-      "Divide daily adult meals into two portions and allow calm rest before and after vigorous exercise.",
-      "For individuals prone to skin itching or ear flare-ups, work with a veterinarian to evaluate omega-3 supplementation or novel/hydrolysed-protein diets.",
-      "Transition gradually between diet formulas over five to seven days to avoid digestive upset."
+      "Keep growing puppies slim on a balanced growth formula so joints develop smoothly without excess weight.",
+      "Split daily adult food into two meals and allow quiet rest before and after intense exercise.",
+      "If itching or ear flare-ups occur, work with a veterinarian to explore omega-3 supplements or novel/hydrolysed-protein diets.",
+      "Switch food formulas gradually over five to seven days to avoid digestive upset."
     ],
 
     note:
-      "Caloric requirements vary substantially across the breed's wide 30-to-75-pound weight range and between competitive sporting athletes and household companions. Consult a veterinarian to establish exact daily portions."
+      "Calorie needs vary widely across the 30 to 75 lb adult range and between sporting athletes and family companions. Consult a veterinarian to set exact daily portions."
   },
 
   health: {
     overview:
-      "A properly conditioned, lean American Pit Bull Terrier is built for rugged athleticism, yet responsible breeding and veterinary care must address several peer-reviewed hereditary and musculoskeletal priorities. Two severe autosomal-recessive genetic disorders have established DNA tests available for the breed: Cone-Rod Dystrophy 2 (crd2, an early-onset progressive retinal degeneration mapped in 2013 to an exon-10 cytosine insertion in IQCB1, causing photoreceptor abnormalities by 3 weeks and severe outer retinal thinning by 12 weeks) and Adult-Onset Neuronal Ceroid Lipofuscinosis / Cerebellar Ataxia (NCL-4A, mapped to ARSG and shared across closely related American Staffordshire Terrier and bull-and-terrier lines). Peer-reviewed ophthalmology research also documented a novel autosomal-dominant inherited retinal dysplasia in an American Pit Bull Terrier lineage (2016). In addition, gait-kinematics and orthopaedic literature highlights hip dysplasia, elbow dysplasia, cranial cruciate ligament rupture, and obesity-related joint strain alongside conformation-linked avoidance of merle and albinism (major faults associated with hereditary sensory/skin defects), skin allergies, hypothyroidism, and cardiac screening.",
+      "A lean, fit American Pit Bull Terrier is built for tough athleticism with a typical lifespan of 12 to 16 years (though veterinary hospital studies note lower median ages in some clinical cohorts). Conscientious breeders and owners should focus on several peer-reviewed hereditary and joint priorities. Two severe autosomal-recessive conditions have established DNA tests: Cone-Rod Dystrophy 2 (crd2, an early-onset retinal degeneration mapped in 2013 to an exon-10 insertion in IQCB1, causing photoreceptor changes by 3 weeks and marked retinal thinning by 12 weeks) and Adult-Onset Neuronal Ceroid Lipofuscinosis / Cerebellar Ataxia (NCL-4A, mapped to ARSG and shared across related bull-and-terrier lines). A 2016 veterinary ophthalmology study also documented a novel autosomal-dominant inherited retinal dysplasia in an American Pit Bull Terrier lineage. Orthopaedic and gait research further highlights hip dysplasia, elbow dysplasia, cranial cruciate ligament rupture, and weight-related joint strain, alongside avoiding merle and albinism (linked to sensory and skin defects), skin allergies, hypothyroidism, and cardiac checks.",
 
     commonConditions: [
-      "Cone-Rod Dystrophy 2 (crd2, IQCB1-related) — an early-onset autosomal-recessive inherited retinal degeneration causing severe day and night visual impairment in young dogs under 1 year of age progressing to early-adult blindness; mapped in 2013 to a cytosine insertion in exon 10 of IQCB1 in purebred American Pit Bull Terriers and completely preventable via pre-breeding DNA testing",
-      "Neuronal Ceroid Lipofuscinosis Type 4A / Adult-Onset Cerebellar Ataxia (NCL-4A, ARSG-related) — a progressive autosomal-recessive neurodegenerative lysosomal storage disorder causing loss of balance and coordination in adult dogs; shared across American Pit Bull Terrier, American Staffordshire Terrier, and Staffordshire Bull Terrier lines and preventable via pre-breeding DNA screening",
-      "Inherited Retinal Dysplasia (RD) — a novel autosomal-dominant ocular disorder documented in a 2016 peer-reviewed American Pit Bull Terrier breeding study, producing multifocal or geographic retinal folds, rosettes, occasional retinal detachment, and shorter stature; monitored via specialist veterinary ophthalmologist examinations",
-      "Hip dysplasia, elbow dysplasia, and cranial cruciate ligament rupture (CCLR) — developmental and traumatic musculoskeletal disorders noted in veterinary gait literature for muscular working APBTs, worsened by excess body weight and monitored via pre-breeding radiographs",
-      "Hyperuricosuria (SLC2A9-related) — an autosomal-recessive uric-acid metabolism trait predisposing affected dogs to urate bladder or kidney stones, detectable via DNA testing listed for the breed",
-      "Pigment-linked sensory and dermatological risks (merle and albinism) — merle patterning and albinism are explicitly flagged as major faults because they carry heightened risk of hereditary deafness, ocular anomalies, and sun-induced skin injury",
-      "Atopic skin allergies, demodectic mange, hypothyroidism, and congenital cardiac defects — general bull-and-terrier clinical considerations warranting attentive skin care, thyroid monitoring, and pre-breeding veterinary cardiac evaluations"
+      "Cone-Rod Dystrophy 2 (crd2, IQCB1-related) — an early-onset autosomal-recessive inherited retinal degeneration causing severe vision loss before 1 year of age and early-adult blindness; mapped in 2013 in purebred American Pit Bull Terriers and preventable via pre-breeding DNA testing",
+      "Neuronal Ceroid Lipofuscinosis Type 4A / Adult-Onset Cerebellar Ataxia (NCL-4A, ARSG-related) — a progressive autosomal-recessive neurodegenerative storage disorder causing loss of coordination in adults; shared across related bull-and-terrier lines and preventable via pre-breeding DNA screening",
+      "Inherited Retinal Dysplasia (RD) — a novel autosomal-dominant eye disorder documented in a 2016 peer-reviewed American Pit Bull Terrier breeding study, causing retinal folds, rosettes, occasional detachment, and shorter stature; monitored via specialist eye exams",
+      "Hip dysplasia, elbow dysplasia, and cranial cruciate ligament rupture (CCLR) — developmental and injury-related joint problems noted in gait research for muscular APBTs, worsened by excess weight and monitored via pre-breeding X-rays",
+      "Hyperuricosuria (SLC2A9-related) — an autosomal-recessive uric-acid trait raising the risk of urate urinary stones, detectable through breed-listed DNA testing",
+      "Pigment-linked sensory and skin risks (merle and albinism) — merle patterning and albinism are flagged as major faults because they increase risks of hereditary deafness, eye defects, and sun-induced skin damage",
+      "Atopic skin allergies, demodectic mange, hypothyroidism, and congenital heart defects — general bull-and-terrier clinical considerations warranting attentive skin care, thyroid checks, and pre-breeding cardiac exams"
     ],
 
     preventiveCare: [
-      "Ask breeders for documented pre-breeding health clearances for both parents: DNA tests for Cone-Rod Dystrophy 2 (crd2 / IQCB1), Neuronal Ceroid Lipofuscinosis (NCL-4A / ARSG), and Hyperuricosuria, plus radiographic hip and elbow evaluations, specialist veterinary ophthalmologist eye examination, veterinary cardiac examination, and adult thyroid screening.",
-      "Avoid breeding or purchasing merle-patterned or albino individuals due to well-known pigment-linked hereditary health risks.",
-      "Keep puppies and adults strictly lean on measured rations to minimize hip, elbow, and cranial cruciate ligament strain, and warm up gradually before intense athletic sports.",
-      "Monitor skin and ears regularly for allergy-related itching or redness, dress short-coated dogs warmly in freezing weather, brush teeth regularly, and schedule annual veterinary wellness exams with core vaccinations and year-round parasite prevention."
+      "Ask breeders for documented pre-breeding clearances on both parents: DNA tests for Cone-Rod Dystrophy 2 (crd2 / IQCB1), Neuronal Ceroid Lipofuscinosis (NCL-4A / ARSG), and Hyperuricosuria, along with hip and elbow X-rays, specialist eye exams, cardiac exams, and adult thyroid screening.",
+      "Avoid breeding or choosing merle or albino dogs due to well-known pigment-linked hereditary health risks.",
+      "Keep puppies and adults lean on measured portions to ease hip, elbow, and cruciate ligament strain, and warm up before hard athletic activity.",
+      "Check skin and ears regularly for allergic redness or itching, use a warm coat in freezing weather, brush teeth often, and keep up with yearly vet exams, core vaccines, and parasite prevention."
     ],
 
     recommendedScreenings: [
-      "DNA test for Cone-Rod Dystrophy 2 (crd2 / IQCB1) prior to breeding",
-      "DNA test for Neuronal Ceroid Lipofuscinosis Type 4A / Cerebellar Ataxia (NCL-4A / ARSG) prior to breeding",
-      "DNA test for Hyperuricosuria prior to breeding",
-      "Ophthalmic examination by a board-certified veterinary ophthalmologist prior to breeding (screening for retinal dysplasia and progressive retinal atrophy)",
-      "Radiographic hip dysplasia and elbow dysplasia evaluations, veterinary cardiac evaluation, and adult autoimmune thyroiditis panel prior to breeding"
+      "Pre-breeding DNA test for Cone-Rod Dystrophy 2 (crd2 / IQCB1)",
+      "Pre-breeding DNA test for Neuronal Ceroid Lipofuscinosis Type 4A / Cerebellar Ataxia (NCL-4A / ARSG)",
+      "Pre-breeding DNA test for Hyperuricosuria",
+      "Pre-breeding eye exam by a board-certified veterinary ophthalmologist (screening for retinal dysplasia and progressive retinal atrophy)",
+      "Pre-breeding radiographic hip and elbow evaluations, veterinary cardiac exam, and adult autoimmune thyroiditis panel"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental checks to maintain the complete scissor bite, strong wide canines, and healthy gums.",
+      "Brush teeth several times a week with canine enzymatic toothpaste and schedule regular veterinary dental checks to keep the complete scissor bite, wide canines, and gums healthy.",
 
     earCare:
-      "Inspect ears weekly for excess wax, moisture, odour, or allergy-driven redness, cleaning gently with a veterinarian-approved solution when needed.",
+      "Check ears weekly for wax, moisture, odour, or allergy redness, cleaning gently with a vet-approved cleanser when needed.",
 
     skinCare:
-      "Brush the short glossy single coat weekly with a rubber mitt and inspect the skin—especially loose neck and chest folds, paws, and belly—for allergic hives, dryness, parasites, or sunburn on pale areas."
+      "Brush the short single coat weekly with a rubber mitt and inspect the skin—especially loose neck and chest folds, paws, and belly—for hives, dryness, parasites, or sunburn on pale areas."
   },
 
   suitability: {
@@ -295,72 +304,73 @@ export const american_pit_bull_terrier: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Experienced, confident, physically active dog owners committed to positive lifelong training, responsible leash control, and 60 to 120 minutes of vigorous daily exercise",
-      "Canine-sports enthusiasts pursuing weight pulling, agility, dock diving, obedience, rally, tracking, or scent work",
-      "Active, dog-savvy households living in houses with tall, securely fenced yards in jurisdictions without breed restrictions",
-      "Single-dog households (or experienced multi-dog handlers skilled in structured management) seeking a deeply affectionate, athletic, low-grooming companion"
+      "Experienced, confident, physically active owners dedicated to positive lifelong training, strong leash control, and 60 to 120 minutes of vigorous daily exercise",
+      "Dog-sport enthusiasts interested in weight pulling, agility, dock diving, obedience, rally, tracking, or scent work",
+      "Active, dog-savvy households in homes with tall, securely fenced yards in areas without breed restrictions",
+      "Single-dog homes (or skilled multi-dog handlers) seeking a deeply affectionate, athletic, low-grooming companion"
     ],
 
     notIdealFor: [
-      "First-time dog owners, passive handlers, or people unprepared to manage high athletic drive and potential dog- or animal-directed selectivity",
-      "Urban apartments, unenclosed yards, or housing/regions subject to breed-specific legal or insurance restrictions",
-      "Households expecting unsupervised off-leash dog-park visits or casual coexistence with unfamiliar pets and small prey animals",
-      "Sedentary lifestyles leaving a high-energy, people-bonded working terrier isolated indoors for long stretches"
+      "First-time or passive owners unprepared to manage strong athletic drive and potential dog- or animal-directed selectivity",
+      "City flats, unfenced yards, or housing and regions with breed-specific legal or insurance restrictions",
+      "Households expecting unsupervised off-leash dog-park visits or casual mixing with unfamiliar pets and small animals",
+      "Sedentary routines that leave a people-bonded, high-energy working terrier alone indoors for long hours"
     ]
   },
 
   funFacts: [
-    "Unlike heavily built mastiff-crosses, a properly conditioned adult American Pit Bull Terrier is judged as a lean, balanced all-around athlete—showing smooth defined musculature and even a subtle hint of rib rather than bulky mass.",
-    "The breed's skin carries a distinctive structural quirk: it is thick and loose enough to form visible vertical folds around the neck and chest even in a lean, heavily exercised dog, while fitting tightly across the rest of the body.",
-    "Although they share nineteenth-century bull-and-terrier roots, the American Pit Bull Terrier, the heavier show-oriented American Staffordshire Terrier, and the stockier companion-focused American Bully are recognized as distinct breeds with separate conformation priorities.",
-    "Its relaxed tail has earned a classic nickname in breed descriptions—the 'pump handle'—because it starts thick at the base, tapers smoothly to the hock, and hangs straight down with a gentle curve at rest.",
-    "In 2013, veterinary geneticists at Cornell University and the University of Pennsylvania mapped two separate early-onset retinal blindness genes in closely related bull-and-terrier breeds—PDE6B (crd1) in the American Staffordshire Terrier and IQCB1 (crd2) in the American Pit Bull Terrier."
+    "Rather than carrying heavy mastiff-like bulk, a properly conditioned adult American Pit Bull Terrier is lean and athletic, showing smooth defined muscle and even a faint hint of rib.",
+    "Even in lean, heavily exercised adults, the breed's thick skin forms distinctive loose vertical folds around the neck and chest while fitting tightly across the rest of the body.",
+    "Although they share nineteenth-century bull-and-terrier roots, the American Pit Bull Terrier, the heavier American Staffordshire Terrier, and the much stockier American Bully are separate breeds with distinct build goals.",
+    "Its relaxed tail is traditionally nicknamed a 'pump handle' because it starts thick at the base, tapers smoothly to the hock, and hangs straight with a gentle curve at rest.",
+    "In 2013, veterinary geneticists at Cornell University and the University of Pennsylvania mapped two distinct early-onset retinal blindness genes in closely related bull-and-terrier breeds—PDE6B (crd1) in the American Staffordshire Terrier and IQCB1 (crd2) in the American Pit Bull Terrier."
   ],
 
   faq: [
     {
       question: "What is an American Pit Bull Terrier?",
       answer:
-        "The American Pit Bull Terrier (APBT) is a lean, medium-sized, powerfully muscled American working terrier descending from nineteenth-century British bull-and-terrier dogs, valued for balanced athleticism, confident energy, affectionate devotion to people, and versatility in canine sports."
+        "The American Pit Bull Terrier (APBT) is a lean, medium-sized, muscular American working terrier descended from nineteenth-century British bull-and-terrier dogs, valued for balanced athleticism, confident energy, affectionate loyalty to people, and versatility in dog sports."
     },
     {
       question: "How tall and heavy is an American Pit Bull Terrier?",
       answer:
-        "Ideal conditioned adult weight ranges from 30 to 75 pounds. Traditional working conformation guidelines emphasize overall height-to-weight athletic balance rather than imposing rigid numeric height limits."
+        "Adult males typically stand 46 to 53 cm at the shoulder and females 43 to 51 cm, with conditioned adult weights between 30 and 75 lb. Overall height-to-weight balance matters more than rigid size limits."
     },
     {
       question: "How long does an American Pit Bull Terrier live?",
       answer:
-        "No single official lifespan range is established across formal breed blueprints, and veterinary hospital survival studies vary by population and care. Keeping the dog strictly lean, well-exercised, and supported with preventive veterinary care promotes healthy longevity."
+        "The American Pit Bull Terrier has a typical lifespan of 12 to 16 years when kept lean, well-exercised, and supported with preventive veterinary care."
     },
     {
       question: "How is an American Pit Bull Terrier different from an American Staffordshire Terrier or American Bully?",
       answer:
-        "Although all three share nineteenth-century bull-and-terrier ancestry, the American Pit Bull Terrier retains a leaner, more agile, square working-athlete build (30 to 75 pounds) with higher sporting drive; the American Staffordshire Terrier tends toward a slightly heavier, show-oriented silhouette; and the American Bully was developed as a separate, far stockier, heavier-boned companion breed."
+        "While all three share nineteenth-century bull-and-terrier heritage, the American Pit Bull Terrier maintains a leaner, more agile, square working-athlete frame (30 to 75 lb) with higher sporting drive; the American Staffordshire Terrier tends to be slightly heavier; and the American Bully is a separate, far stockier, heavier-boned companion breed."
     },
     {
       question: "Are American Pit Bull Terriers good with families and other dogs?",
       answer:
-        "Properly bred, well-socialized American Pit Bull Terriers are typically gentle, playful, and deeply loving toward familiar people and respectful family members (human aggression is strictly disqualifying). However, some degree of dog- or animal-directed aggression and high prey drive are characteristic of the breed, so responsible owners manage animal interactions carefully and use secure leashes and fencing."
+        "Well-bred, well-socialized adults are typically gentle, playful, and deeply affectionate with familiar people and respectful family members, and human aggression is strictly unacceptable. However, some dog- or animal-directed aggression and strong prey drive are characteristic of the breed, so responsible owners supervise animal interactions closely and use sturdy leashes and fencing."
     },
     {
       question: "Can an American Pit Bull Terrier live in an apartment?",
       answer:
-        "Generally no. Its intense athletic stamina (60 to 120 minutes of vigorous daily exercise), strong physical build, need for secure outdoor outlets, and frequent apartment breed restrictions make a house with a tall, securely fenced yard a far better fit."
+        "Usually no. Its high athletic stamina (60 to 120 minutes of vigorous daily exercise), physical strength, need for secure outdoor space, and common rental breed restrictions make a house with a tall, securely fenced yard a much better fit."
     },
     {
       question: "How much grooming and shedding should I expect from an American Pit Bull Terrier?",
       answer:
-        "Coat care is minimal: weekly brushing with a rubber curry brush or soft mitt manages moderate shedding on its short, glossy, single coat, paired with occasional gentle baths, regular nail trims, weekly ear inspections, frequent toothbrushing, and a warm winter coat in freezing climates."
+        "Grooming is minimal: brush weekly with a rubber curry brush or soft mitt to manage moderate shedding on the short glossy single coat, bathe only when needed, trim nails regularly, check ears weekly, brush teeth often, and use a warm coat in freezing weather."
     },
     {
       question: "What are the main health concerns for an American Pit Bull Terrier?",
       answer:
-        "Key documented priorities include DNA-testable recessive conditions—Cone-Rod Dystrophy 2 (crd2 / IQCB1), Neuronal Ceroid Lipofuscinosis Type 4A (NCL-4A / ARSG), and Hyperuricosuria—alongside inherited retinal dysplasia, hip and elbow dysplasia, cranial cruciate ligament rupture, skin allergies, hypothyroidism, cardiac screening, and avoiding pigment-linked merle or albino lines."
+        "Documented priorities include DNA-testable recessive disorders—Cone-Rod Dystrophy 2 (crd2 / IQCB1), Neuronal Ceroid Lipofuscinosis Type 4A (NCL-4A / ARSG), and Hyperuricosuria—along with inherited retinal dysplasia, hip and elbow dysplasia, cranial cruciate ligament rupture, skin allergies, hypothyroidism, cardiac checks, and avoiding pigment-linked merle or albino lines."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
     "adba-apbt-heritage-conformation-standard",
     "adba-breed-reclassification-2016",
     "ofa-apbt-dna-tests",
@@ -371,16 +381,23 @@ export const american_pit_bull_terrier: Breed = {
     "pmc-desouza-2021-apbt-kinematics",
     "pubmed-roccaro-2024-italy-dog-longevity",
     "wikimedia-000-american-pit-bull-terrier-stacy",
-    "wikimedia-005-american-pit-bull-terrier-stacy"
+    "wikimedia-005-american-pit-bull-terrier-stacy",
+    "the-dog-api"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Domestic dog taxonomy: Canis lupus familiaris Linnaeus, 1758 (ITIS TSN 726821)."
+        }
+      ],
+      verifiedOn: "2026-12-13",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Canis lupus familiaris verified via NatureServe Explorer / ITIS taxonomy."
     },
 
     alternateNames: {
@@ -395,10 +412,15 @@ export const american_pit_bull_terrier: Breed = {
           id: "pmc-goldstein-2013-apbt-iqcb1-crd2",
           role: "verified",
           locator: "Refers to the breed as 'American Pit Bull Terrier' and 'Pit Bull Terrier'."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names: APBT, Pit Bull, Pit."
         }
       ],
-      verifiedOn: "2026-12-02",
-      note: "APBT and Pit Bull Terrier verified directly from ADBA and peer-reviewed veterinary literature; Pit Bull and Yankee Terrier are established colloquial and historical English names."
+      verifiedOn: "2026-12-13",
+      note: "APBT, Pit Bull Terrier, and Pit Bull verified from ADBA, peer-reviewed literature, and The Dog API; Yankee Terrier is an established historical English name."
     },
 
     group: {
@@ -413,9 +435,14 @@ export const american_pit_bull_terrier: Breed = {
           id: "adba-breed-reclassification-2016",
           role: "verified",
           locator: "Documents traditional working terrier / historic English working Bulldog foundation."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.breed_group: Terrier."
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note:
         "User-facing group classification formulated without prohibited registry names per Rule 5."
     },
@@ -427,10 +454,15 @@ export const american_pit_bull_terrier: Breed = {
           id: "adba-breed-reclassification-2016",
           role: "verified",
           locator: "Documents American development from historic working Bulldog and terrier stock tracing back to England."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.origin: United States."
         }
       ],
-      verifiedOn: "2026-12-02",
-      note: "United States origin with historic British bull-and-terrier roots verified from ADBA documentation."
+      verifiedOn: "2026-12-13",
+      note: "United States origin with historic British bull-and-terrier roots verified from ADBA and The Dog API."
     },
 
     "origin.region": {
@@ -438,7 +470,7 @@ export const american_pit_bull_terrier: Breed = {
       sources: [],
       verifiedOn: null,
       note:
-        "Neither the ADBA Heritage Conformation Standard nor historical breed records restrict the American Pit Bull Terrier's origin to a single U.S. state or sub-region."
+        "Neither the ADBA Heritage Conformation Standard, historical breed records, nor The Dog API restrict the American Pit Bull Terrier's origin to a single U.S. state or sub-region."
     },
 
     overview: {
@@ -447,17 +479,22 @@ export const american_pit_bull_terrier: Breed = {
         {
           id: "adba-apbt-heritage-conformation-standard",
           role: "verified",
-          locator: "Overall Appearance (square, sturdy, athletic not bulky, smooth defined musculature, lean conditioned adult), Attitude (confident, alert, gentle with loved ones; dog/animal aggression characteristic; man aggression disqualifying), Head/Neck, Tail/Coat, ideal conditioned show weight 30 to 75 pounds"
+          locator: "Overall Appearance (square, sturdy, athletic not bulky, smooth defined musculature, lean conditioned adult), Attitude (confident, alert, gentle with loved ones; dog/animal aggression characteristic; man aggression disqualifying), Head/Neck, Tail/Coat, ideal conditioned show weight 30 to 75 pounds."
         },
         {
           id: "adba-breed-reclassification-2016",
           role: "verified",
-          locator: "Historical bulldog-and-terrier foundation and breed divergence among American Pit Bull Terrier, American Staffordshire Terrier, and American Bully"
+          locator: "Historical bulldog-and-terrier foundation and breed divergence among American Pit Bull Terrier, American Staffordshire Terrier, and American Bully."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.description and breed.history (late-19th-century US development, 1898 recognition, athletic muscular terrier)."
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note:
-        "Synthesized in original prose from ADBA Heritage APBT Conformation Standard and ADBA breed-reclassification records."
+        "Rewritten in original prose from ADBA Heritage APBT Conformation Standard, ADBA breed-reclassification records, and The Dog API."
     },
 
     physical: {
@@ -466,26 +503,36 @@ export const american_pit_bull_terrier: Breed = {
         {
           id: "adba-apbt-heritage-conformation-standard",
           role: "verified",
-          locator: "Overall Appearance (square, heavy-boned front, light springy rear, smooth defined muscle), Back End (broad loin, 30° hip slope, low tail set), Front End (deep elliptical ribcage to elbow, 45° laid-back scapula, solid forearms twice metatarsal thickness, small tight feet with thick pads, natural front dewclaws), Head & Neck (2/3 shoulder width, wedge from top/side and round from front, cheeks 25% wider than neck, equal nose-to-stop and stop-to-occiput, box-like muzzle, tight lips, complete scissor bite, small deep-set elliptical/triangular eyes, cropped or natural ears without preference), Coat & Skin (thick loose skin with vertical neck/chest folds, short glossy bristled coat, any colour except merle/albinism major faults), Tail (tapering to hock, relaxed 'pump handle')"
+          locator: "Overall Appearance (square, heavy-boned front, light springy rear, smooth defined muscle), Back End (broad loin, 30° hip slope, low tail set), Front End (deep elliptical ribcage to elbow, 45° laid-back scapula, solid forearms twice metatarsal thickness, small tight feet with thick pads), Head & Neck (2/3 shoulder width, wedge from top/side and round from front, equal nose-to-stop and stop-to-occiput, box-like muzzle, tight lips, complete scissor bite, small deep-set elliptical/triangular eyes, cropped or natural ears without preference), Coat & Skin (thick loose skin with vertical neck/chest folds, short glossy bristled coat, any colour except merle/albinism major faults), Tail (tapering to hock, relaxed 'pump handle')."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "GET /breeds/{id}/colours includes Merle in its 17-colour list; official ADBA standard flags merle and albinism as major faults."
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note:
         "All anatomical proportions, skin-fold details, coat texture, colour restrictions, and faults follow the ADBA Heritage American Pit Bull Terrier Conformation Standard."
     },
 
     "physical.height": {
-      reliability: "unavailable",
+      reliability: "reliable_source",
       sources: [
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.height.metric: males 46-53 cm, females 43-51 cm."
+        },
         {
           id: "adba-apbt-heritage-conformation-standard",
           role: "cited",
-          locator: "Balance section specifies height-to-weight ratio ('the tallest dog at a given weight') without publishing fixed numeric height bounds."
+          locator: "Balance section specifies height-to-weight proportion without publishing fixed numeric height bounds."
         }
       ],
-      verifiedOn: null,
+      verifiedOn: "2026-12-13",
       note:
-        "The directly accessed ADBA Heritage APBT Conformation Standard deliberately omits numeric height limits in favour of height-to-weight proportion, and the UKC online standard page was inaccessible for direct live verification; left null rather than guessing or relying on unverified secondary numbers."
+        "Filled from The Dog API (males 46 to 53 cm, females 43 to 51 cm), while noting ADBA emphasizes overall height-to-weight proportion rather than rigid height cutoffs."
     },
 
     "physical.weight": {
@@ -494,26 +541,36 @@ export const american_pit_bull_terrier: Breed = {
         {
           id: "adba-apbt-heritage-conformation-standard",
           role: "verified",
-          locator: "The ADBA APBT Heritage Conformation Standard now includes an ideal conditioned show weight to be between 30 and 75 pounds."
+          locator: "The ADBA APBT Heritage Conformation Standard includes an ideal conditioned show weight between 30 and 75 pounds."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.weight.metric: males 16-27 kg, females 14-23 kg (narrower range in kg); official ADBA standard's 30-75 lb retained per Rule 9."
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note:
-        "Preserved verbatim in published unit of pounds (30 to 75 lb, published unsexed across conditioned adults) from the official ADBA Heritage American Pit Bull Terrier Conformation Standard."
+        "Preserved verbatim in published pounds (30 to 75 lb, published unsexed across conditioned adults) from the official ADBA Heritage American Pit Bull Terrier Conformation Standard."
     },
 
     "physical.lifespanYears": {
-      reliability: "unavailable",
+      reliability: "reliable_source",
       sources: [
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span: 12-16 years."
+        },
         {
           id: "pubmed-roccaro-2024-italy-dog-longevity",
           role: "cited",
-          locator: "Prev Vet Med 2024 (PMID 38394961): Notes APBT among breeds with lower median age at death in an Italian teaching-hospital cohort without publishing a breed-wide standard lifespan range."
+          locator: "Prev Vet Med 2024 (PMID 38394961): Notes APBT among breeds with lower median age at death in an Italian teaching-hospital cohort."
         }
       ],
-      verifiedOn: null,
+      verifiedOn: "2026-12-13",
       note:
-        "Neither the ADBA Heritage Conformation Standard nor directly verified primary veterinary longevity datasets establish a single consensus lifespan range for the American Pit Bull Terrier; left null rather than guessing."
+        "Filled from The Dog API (12 to 16 years), alongside contextual Italian veterinary-hospital mortality data."
     },
 
     "physical.sheddingLevel": {
@@ -539,7 +596,7 @@ export const american_pit_bull_terrier: Breed = {
           locator: "Head (item 9 & Faults): Lips tight; 'lippy' listed as a fault."
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note: "Tight, clean-fitting lips keep everyday drooling low."
     },
 
@@ -550,9 +607,14 @@ export const american_pit_bull_terrier: Breed = {
           id: "adba-apbt-heritage-conformation-standard",
           role: "verified",
           locator: "Attitude (confident, alert, interested in surroundings, gentle with loved ones; shy/timid major fault), Presentation (some degree of dog/animal aggressiveness is characteristic of the breed), Disqualifications (man aggression)."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.temperament: Confident, intelligent, loyal, affectionate, eager to please, energetic."
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -562,7 +624,7 @@ export const american_pit_bull_terrier: Breed = {
         {
           id: "adba-apbt-heritage-conformation-standard",
           role: "cited",
-          locator: "Gentle with loved ones, confident/alert, high athletic energy, characteristic dog/animal selectivity"
+          locator: "Gentle with loved ones, confident/alert, high athletic energy, characteristic dog/animal selectivity."
         }
       ],
       verifiedOn: null,
@@ -576,7 +638,7 @@ export const american_pit_bull_terrier: Breed = {
         {
           id: "adba-apbt-heritage-conformation-standard",
           role: "cited",
-          locator: "Short glossy bristled coat, trimmed nails, lean exercised athletic conditioning, socialization"
+          locator: "Short glossy bristled coat, trimmed nails, lean exercised athletic conditioning, socialization."
         }
       ],
       verifiedOn: null,
@@ -593,7 +655,7 @@ export const american_pit_bull_terrier: Breed = {
           locator: "All-around athlete called upon for speed, power, agility, and stamina; adult presentation requires a lean, exercised animal with firm defined muscles."
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -603,7 +665,7 @@ export const american_pit_bull_terrier: Breed = {
         {
           id: "adba-apbt-heritage-conformation-standard",
           role: "cited",
-          locator: "High-stamina all-around athletic working terrier"
+          locator: "High-stamina all-around athletic working terrier."
         }
       ],
       verifiedOn: null,
@@ -617,7 +679,7 @@ export const american_pit_bull_terrier: Breed = {
         {
           id: "adba-apbt-heritage-conformation-standard",
           role: "cited",
-          locator: "High-stamina athletic build and characteristic animal selectivity requiring controlled space"
+          locator: "High-stamina athletic build and characteristic animal selectivity requiring controlled space."
         }
       ],
       verifiedOn: null,
@@ -631,7 +693,7 @@ export const american_pit_bull_terrier: Breed = {
         {
           id: "adba-apbt-heritage-conformation-standard",
           role: "cited",
-          locator: "Active athletic dog benefitting from secure, fenced outdoor exercise space"
+          locator: "Active athletic dog benefitting from secure, fenced outdoor exercise space."
         }
       ],
       verifiedOn: null,
@@ -645,7 +707,7 @@ export const american_pit_bull_terrier: Breed = {
         {
           id: "adba-apbt-heritage-conformation-standard",
           role: "cited",
-          locator: "Short glossy single coat without undercoat"
+          locator: "Short glossy single coat without undercoat."
         }
       ],
       verifiedOn: null,
@@ -658,7 +720,7 @@ export const american_pit_bull_terrier: Breed = {
         {
           id: "adba-apbt-heritage-conformation-standard",
           role: "cited",
-          locator: "People-bonded, alert, high-energy athletic dog"
+          locator: "People-bonded, alert, high-energy athletic dog."
         }
       ],
       verifiedOn: null,
@@ -723,11 +785,21 @@ export const american_pit_bull_terrier: Breed = {
           id: "adba-apbt-heritage-conformation-standard",
           role: "verified",
           locator: "Flags merle pattern and albinism as major faults genetically linked to health issues."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.life_span: 12-16 years."
+        },
+        {
+          id: "pubmed-roccaro-2024-italy-dog-longevity",
+          role: "cited",
+          locator: "Prev Vet Med 2024 (PMID 38394961): Italian veterinary-hospital mortality cohort notes."
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note:
-        "Synthesizes peer-reviewed molecular genetics and ophthalmology publications, OFA DNA test listings, and ADBA health-fault rules without naming clubs or registries in user-facing text."
+        "Synthesizes peer-reviewed molecular genetics and ophthalmology publications, OFA DNA test listings, ADBA health-fault rules, and The Dog API lifespan without naming clubs or registries in user-facing text."
     },
 
     "health.commonConditions": {
@@ -736,37 +808,37 @@ export const american_pit_bull_terrier: Breed = {
         {
           id: "pmc-goldstein-2013-apbt-iqcb1-crd2",
           role: "verified",
-          locator: "IQCB1 Cone-Rod Dystrophy 2 (crd2) in American Pit Bull Terriers"
+          locator: "IQCB1 Cone-Rod Dystrophy 2 (crd2) in American Pit Bull Terriers."
         },
         {
           id: "ofa-order-ncl4a-dna-test",
           role: "verified",
-          locator: "ARSG Neuronal Ceroid Lipofuscinosis Type 4A (NCL-4A) in American Pit Bull Terriers"
+          locator: "ARSG Neuronal Ceroid Lipofuscinosis Type 4A (NCL-4A) in American Pit Bull Terriers."
         },
         {
           id: "ofa-apbt-dna-tests",
           role: "verified",
-          locator: "Lists Cone Rod Dystrophy 2 (crd2), Neuronal Ceroid Lipofuscinosis (NCL-4A), and Hyperuricosuria DNA tests for American Pit Bull Terrier"
+          locator: "Lists Cone Rod Dystrophy 2 (crd2), Neuronal Ceroid Lipofuscinosis (NCL-4A), and Hyperuricosuria DNA tests for American Pit Bull Terrier."
         },
         {
           id: "pubmed-rodarte-almeida-2016-apbt-retinal-dysplasia",
           role: "verified",
-          locator: "Autosomal-dominant inherited Retinal Dysplasia (RD) in APBTs"
+          locator: "Autosomal-dominant inherited Retinal Dysplasia (RD) in APBTs."
         },
         {
           id: "pmc-desouza-2021-apbt-kinematics",
           role: "verified",
-          locator: "Hip dysplasia, elbow dysplasia, and cranial cruciate ligament rupture in APBTs"
+          locator: "Hip dysplasia, elbow dysplasia, and cranial cruciate ligament rupture in APBTs."
         },
         {
           id: "adba-apbt-heritage-conformation-standard",
           role: "verified",
-          locator: "Pigment-linked merle and albinism health faults"
+          locator: "Pigment-linked merle and albinism health faults."
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note:
-        "Explicitly stratifies peer-reviewed Mendelian ocular/neurological disorders (IQCB1 crd2, ARSG NCL-4A, inherited retinal dysplasia, Hyperuricosuria), orthopaedic risks (HD, ED, CCLR), pigment-linked faults (merle/albinism), and general bull-and-terrier allergy/thyroid/cardiac precautions."
+        "Explicitly distinguishes peer-reviewed Mendelian ocular/neurological disorders (IQCB1 crd2, ARSG NCL-4A, inherited retinal dysplasia, Hyperuricosuria), orthopaedic risks (HD, ED, CCLR), pigment-linked faults (merle/albinism), and general bull-and-terrier allergy/thyroid/cardiac precautions."
     },
 
     "health.preventiveCare": {
@@ -775,12 +847,12 @@ export const american_pit_bull_terrier: Breed = {
         {
           id: "ofa-apbt-dna-tests",
           role: "cited",
-          locator: "DNA tests for crd2, NCL-4A, and Hyperuricosuria"
+          locator: "DNA tests for crd2, NCL-4A, and Hyperuricosuria."
         },
         {
           id: "adba-apbt-heritage-conformation-standard",
           role: "cited",
-          locator: "Avoidance of merle and albinism; lean athletic conditioning"
+          locator: "Avoidance of merle and albinism; lean athletic conditioning."
         }
       ],
       verifiedOn: null,
@@ -811,7 +883,7 @@ export const american_pit_bull_terrier: Breed = {
           locator: "Supports veterinary ophthalmologist screening for inherited retinal dysplasia."
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note:
         "Summarizes DNA-testable conditions and prudent orthopaedic, ophthalmic, cardiac, and thyroid screenings without naming registries in user-facing prose."
     },
@@ -861,7 +933,7 @@ export const american_pit_bull_terrier: Breed = {
         {
           id: "adba-apbt-heritage-conformation-standard",
           role: "cited",
-          locator: "High-stamina athlete, gentle with loved ones, characteristic dog/animal selectivity"
+          locator: "High-stamina athlete, gentle with loved ones, characteristic dog/animal selectivity."
         }
       ],
       verifiedOn: null,
@@ -875,20 +947,20 @@ export const american_pit_bull_terrier: Breed = {
         {
           id: "adba-apbt-heritage-conformation-standard",
           role: "verified",
-          locator: "Lean exercised presentation (hint of rib), thick loose vertical neck/chest skin folds, and relaxed 'pump handle' tail"
+          locator: "Lean exercised presentation (hint of rib), thick loose vertical neck/chest skin folds, and relaxed 'pump handle' tail."
         },
         {
           id: "adba-breed-reclassification-2016",
           role: "verified",
-          locator: "Separate breed distinctions among American Pit Bull Terrier, American Staffordshire Terrier, and American Bully"
+          locator: "Separate breed distinctions among American Pit Bull Terrier, American Staffordshire Terrier, and American Bully."
         },
         {
           id: "pmc-goldstein-2013-apbt-iqcb1-crd2",
           role: "verified",
-          locator: "2013 Cornell/Penn discovery of non-allelic crd1 (PDE6B in AmStaff) vs. crd2 (IQCB1 in APBT)"
+          locator: "2013 Cornell/Penn discovery of non-allelic crd1 (PDE6B in AmStaff) vs. crd2 (IQCB1 in APBT)."
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note: "Verified anatomical, historical, and canine-genetics facts."
     },
 
@@ -898,29 +970,34 @@ export const american_pit_bull_terrier: Breed = {
         {
           id: "adba-apbt-heritage-conformation-standard",
           role: "verified",
-          locator: "Weight (30-75 pounds), height-to-weight proportion focus, gentle with loved ones / man aggression disqualifying / characteristic dog-animal selectivity, merle/albinism faults"
+          locator: "Weight (30-75 pounds), height-to-weight proportion focus, gentle with loved ones / man aggression disqualifying / characteristic dog-animal selectivity, merle/albinism faults."
         },
         {
           id: "adba-breed-reclassification-2016",
           role: "verified",
-          locator: "Differences among APBT, American Staffordshire Terrier, and American Bully"
+          locator: "Differences among APBT, American Staffordshire Terrier, and American Bully."
         },
         {
           id: "pmc-goldstein-2013-apbt-iqcb1-crd2",
           role: "verified",
-          locator: "IQCB1 crd2 retinal degeneration"
+          locator: "IQCB1 crd2 retinal degeneration."
         },
         {
           id: "ofa-order-ncl4a-dna-test",
           role: "verified",
-          locator: "ARSG NCL-4A DNA screening"
+          locator: "ARSG NCL-4A DNA screening."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.height.metric (46-53 cm males, 43-51 cm females) and breed.life_span (12-16 years)."
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note:
-        "FAQ answers synthesize ADBA Heritage APBT Standard, ADBA reclassification records, OFA DNA listings, and peer-reviewed studies—transparently noting unavailable official height/lifespan bounds without naming registries or standards in user-facing prose."
+        "FAQ answers synthesize ADBA Heritage APBT Standard, ADBA reclassification records, OFA DNA listings, peer-reviewed studies, and The Dog API without naming registries or standards in user-facing prose."
     }
   },
 
-  updatedOn: "2026-12-02"
+  updatedOn: "2026-12-13"
 };

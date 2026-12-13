@@ -1,24 +1,22 @@
 import type { Breed } from "../../schema/breed.types";
 
-export const american_pit_bull_terrier: Breed = {
-  slug: "american-pit-bull-terrier",
-  name: "American Pit Bull Terrier",
+export const irish_setter: Breed = {
+  slug: "irish-setter",
+  name: "Irish Setter",
   scientificName: null,
   alternateNames: [
-    "APBT",
-    "Pit Bull",
-    "Pit",
+    "Red Setter",
   ],
-  group: "Terrier",
+  group: "Sporting",
   origin: {
-    country: "United States",
+    country: "Ireland",
     region: null,
   },
   images: [],
   overview: {
     summary: null,
-    description: "Medium-sized, muscular terrier with athletic build and short coat, known for its strength, confidence, intelligence, and affectionate nature towards people. Possesses great strength for its size and is both athletic and agile.",
-    history: "Developed in the late 19th century from English bull-and-terrier breeds brought to America. Originally bred for bull-baiting and later refined as all-around farm dogs and loyal family companions. First recognized by the United Kennel Club in 1898.",
+    description: "Elegant, athletic gundog known for its stunning mahogany or rich chestnut red flowing coat and high-energy, friendly temperament",
+    history: "Developed in 18th-century Ireland as a versatile gundog for setting and retrieving game birds by crossing Irish Water Spaniel, English Setter, and Pointer. The breed's striking mahogany color became a hallmark in the 19th century, distinguishing it from earlier red-and-white setters",
     originalPurpose: null,
     currentRoles: [],
   },
@@ -27,28 +25,28 @@ export const american_pit_bull_terrier: Breed = {
     height: {
       unit: "cm",
       male: {
-        min: 46,
-        max: 53,
+        min: 66,
+        max: 74,
       },
       female: {
-        min: 43,
-        max: 51,
+        min: 61,
+        max: 69,
       },
     },
     weight: {
       unit: "kg",
       male: {
-        min: 16,
-        max: 27,
+        min: 27,
+        max: 34,
       },
       female: {
-        min: 14,
-        max: 23,
+        min: 24,
+        max: 29,
       },
     },
     lifespanYears: {
       min: 12,
-      max: 16,
+      max: 15,
     },
     coatType: null,
     coatLength: null,
@@ -77,12 +75,12 @@ export const american_pit_bull_terrier: Breed = {
   },
   temperament: {
     traits: [
-      "Confident",
-      "intelligent",
-      "loyal",
-      "affectionate",
-      "eager to please",
+      "Friendly",
+      "outgoing",
       "energetic",
+      "intelligent",
+      "playful",
+      "affectionate",
     ],
     scores: {
       affection: null,

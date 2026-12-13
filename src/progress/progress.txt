@@ -282,11 +282,11 @@
 279:porcelaine - CG
 280:pomeranian - CG
 281:bosnian_coarse-haired_hound - CG
+282:american_pit_bull_terrier - CG
+283:hanover_hound - CG
 
-282:american_pit_bull_terrier - CR
+284:irish_setter - CR
 
-283:hanover_hound - C
-284:irish_setter - C
 285:brazilian_terrier - C
 286:hygenhund - C
 287:australian_shepherd - C
@@ -327,10 +327,10 @@
 322:goldendoodle - C
 323:alaskan_klee_kai - C
 324:olde_english_bulldogge - C
+325:basenji - C
 
-325:basenji - R
+326:briquet_griffon_vendeen - R
 
-326:briquet_griffon_vendeen
 327:bracco_italiano
 328:polish_greyhound
 329:canaan_dog
