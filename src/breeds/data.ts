@@ -323,6 +323,9 @@ import { giant_schnauzer } from "./giant_schnauzer";
 import { german_pinscher } from "./german_pinscher";
 import { norwich_terrier } from "./norwich_terrier";
 import { westphalian_dachsbracke } from "./westphalian_dachsbracke";
+import { greek_harehound } from "./greek_harehound";
+import { maltese } from "./maltese";
+import { bleu_de_gascogne_grand } from "./bleu_de_gascogne_grand";
 
 
 export const breedData: readonly Breed[] = [
@@ -645,4 +648,7 @@ export const breedData: readonly Breed[] = [
   german_pinscher,
   norwich_terrier,
   westphalian_dachsbracke,
+  greek_harehound,
+  maltese,
+  bleu_de_gascogne_grand,
 ];

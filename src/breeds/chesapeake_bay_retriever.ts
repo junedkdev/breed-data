@@ -12,8 +12,7 @@ export const chesapeake_bay_retriever: Breed = {
     "Retriever de la Baie de Chesapeake"
   ],
 
-  group:
-    "Retrievers, Flushing Dogs, and Water Dogs; Section 1 — Retrievers (with working trial; also classified in the Sporting and Gundog groups)",
+  group: "Retrievers (Water & Flushing Dogs)",
 
   origin: {
     country: "United States",
@@ -27,7 +26,7 @@ export const chesapeake_bay_retriever: Breed = {
         "https://commons.wikimedia.org/wiki/File:Chesapeake_Bay_Retriever1.jpg",
       title: "Chesapeake Bay Retriever1.jpg",
       description:
-        "An adult Chesapeake Bay Retriever standing alert in a marshland wetland, showcasing its short wavy oily water-resistant coat, broad round skull, clear amber eyes, and powerful swimming build.",
+        "Full-grown Chesapeake Bay Retriever standing alert in wetland reeds, displaying its short wavy oily coat, broad rounded head, bright amber eyes, and sturdy swimming frame.",
       creator: "Keith Rousseau (Roussk)",
       uploader: "Pharaoh Hound",
       capturedOn: "2007-06-16",
@@ -38,7 +37,7 @@ export const chesapeake_bay_retriever: Breed = {
       attribution:
         "Photo by Keith Rousseau (Roussk), Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Chesapeake_Bay_Retriever1.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-26"
+      metadataCheckedOn: "2026-12-13"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Chesapeake_Bay_Retriever_in_the_snow.jpg",
@@ -46,7 +45,7 @@ export const chesapeake_bay_retriever: Breed = {
         "https://commons.wikimedia.org/wiki/File:Chesapeake_Bay_Retriever_in_the_snow.jpg",
       title: "Chesapeake Bay Retriever in the snow.jpg",
       description:
-        "A brown Chesapeake Bay Retriever outdoors in winter snow carrying a branch in its mouth, highlighting its thick insulating double coat, strong deep chest, and rugged cold-weather stamina.",
+        "Brown Chesapeake Bay Retriever carrying a branch across winter snow, highlighting its dense insulating double coat, deep barrel chest, and cold-climate toughness.",
       creator: "Will Thomas",
       uploader: "A11w1ss3nd",
       capturedOn: "2017-03-13",
@@ -57,27 +56,27 @@ export const chesapeake_bay_retriever: Breed = {
       attribution:
         "Photo by Will Thomas, Wikimedia Commons, CC BY 2.0. Source: https://commons.wikimedia.org/wiki/File:Chesapeake_Bay_Retriever_in_the_snow.jpg. License: https://creativecommons.org/licenses/by/2.0/. Changes, if any, must be indicated.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-26"
+      metadataCheckedOn: "2026-12-13"
     }
   ],
 
   overview: {
     summary:
-      "A rugged, powerfully built, and oil-coated American waterfowl retriever forged along the icy marshes of the Chesapeake Bay, combining fearless cold-water stamina and unmatched duck-retrieving grit with deep, protective loyalty to its family.",
+      "A stout, powerfully muscled, oil-coated American waterfowl dog born along the icy marshes of the Chesapeake Bay, pairing relentless cold-water retrieving grit with steadfast, protective loyalty to its household.",
 
     description:
-      "The Chesapeake Bay Retriever—fondly nicknamed the 'Chessie'—is a muscular, heavily boned, and remarkably resilient large sporting retriever engineered to break through ice and haul waterfowl from freezing coastal swells all day long. More substantial than its retriever cousins, it displays a signature topline where the powerful hindquarters stand as high as or a trifle higher than the shoulders, driving an effortless swimming stroke assisted by large, well-webbed hare feet. Its broad, round skull breaks at a medium stop into a tapering muzzle of matching length, set with thin tight lips, small loosely hanging ears, and strikingly clear, wide-set yellowish or amber eyes. No feature defines the breed more unmistakably than its harsh, short, naturally oily double coat—measuring no more than 1.5 inches long over a dense woolly undercoat, tending to wave across the shoulders, neck, back, and loins while shedding freezing water like duck feathers and blending seamlessly into marshland hues of brown, sedge, and deadgrass. Bright, sensitive, and fiercely devoted to its household, the Chessie is notably more independent, strong-minded, and protective of family and territory than more outgoing retrievers, rewarding firm, steady, experienced leadership.",
+      "Affectionately called the 'Chessie,' the Chesapeake Bay Retriever is a heavy-boned, muscular large retriever built to smash through thin ice and haul ducks back across freezing coastal tides hour after hour. Heavier in frame than many other retrievers, it has a distinctive profile where the strong hindquarters stand level with or slightly higher than the shoulders, fueling a commanding swim backed by broad, well-webbed hare feet. A wide, rounded skull meets a medium stop and an equal-length tapering muzzle with thin, neat lips, small loosely hanging ears, and bright, wide-set yellow or amber eyes. Its signature trait is a harsh, short, naturally oily double coat—never exceeding 1.5 inches long over a thick woolly undercoat—that waves gently along the neck, shoulders, back, and loins while shedding freezing spray like duck plumage in marsh-blending shades of brown, sedge, and deadgrass. Clever, sensitive, and deeply devoted to its people, the Chessie is more self-directed, strong-willed, and protective of family and property than easygoing retrievers, thriving under calm, steady, experienced guidance.",
 
     history:
-      "An iconic American original born along the tidal estuaries of Maryland and Virginia, the Chesapeake Bay Retriever traces its famous founding legend to 1807, when an American vessel named the Canton rescued the crew of a shipwrecked English brig off the Maryland coast along with two St. John's Water Dog (Lesser Newfoundland) puppies bound for England. George Law, nephew of the rescuing ship's owner, bought both pups for a guinea each: a dingy-red, short-thick-coated male named Sailor and a black female named Canton. Placed on opposite shores of the Chesapeake Bay—Canton with Dr. James Stewart at Sparrow's Point and Sailor on Maryland's Eastern Shore—both dogs earned legendary reputations among market duck hunters and were crossed with local retrievers, hounds, setters, and water spaniels to forge an unstoppable cold-water retriever that also guarded hunters' boats, gear, and catch from thieves. The breed made its first Baltimore exhibition appearance in 1876, received its earliest written blueprint in 1890, gained its dedicated American society in 1918, earned definitive international recognition in September 1964, and reached Sweden in 1973. Today, it remains America's premier harsh-weather waterfowl dog and a devoted guardian-companion for active outdoor households.",
+      "A true American original shaped along the tidal waters of Maryland and Virginia, the Chesapeake Bay Retriever's story begins in 1807 when an American ship called the Canton rescued the crew of a wrecked English brig off Maryland along with two St. John's Water Dog (Lesser Newfoundland) pups bound for England. George Law, nephew of the Canton's owner, bought both puppies for a guinea apiece: a dingy-red, thick-coated male named Sailor and a black female named Canton. Raised on opposite sides of the Chesapeake Bay—Canton with Dr. James Stewart at Sparrow's Point and Sailor on Maryland's Eastern Shore—both became legendary duck retrievers and were bred with local retrievers, hounds, setters, and water spaniels to produce a fearless cold-water hunter that also guarded hunters' boats, decoys, and game from theft. First exhibited in Baltimore in 1876, the breed received its first written blueprint in 1890, formed its American parent club in 1918, gained full international recognition in September 1964, and arrived in Sweden in 1973. Today it remains North America's premier rough-water duck dog and a loyal guardian-companion for active outdoor families.",
 
     originalPurpose:
-      "Retrieving waterfowl relentlessly through icy coastal waters, rough surf, and frozen marshes of the Chesapeake Bay while guarding hunters' boats, gear, and catch.",
+      "Relentlessly retrieving waterfowl from freezing coastal currents, choppy surf, and ice-crusted marshes of the Chesapeake Bay while watching over hunters' boats, gear, and harvest.",
 
     currentRoles: [
-      "Working waterfowl and upland-bird retrieving gundog",
-      "Hunt-test, field-trial, obedience, rally, agility, and dock-diving competitor",
-      "Devoted rural or active-family companion and vigilant household watchdog"
+      "All-weather waterfowl and upland-bird retrieving partner",
+      "Competitor in hunt tests, retrieving competitions, obedience, rally, agility, and dock diving",
+      "Loyal country or active-family companion and alert home watchdog"
     ]
   },
 
@@ -114,46 +113,46 @@ export const chesapeake_bay_retriever: Breed = {
     },
 
     coatType:
-      "Thick, short, naturally oily, weather-resistant double coat—nowhere exceeding 1.5 inches long—consisting of a harsh outer guard coat over a dense, fine, woolly undercoat. Coat tends to wave on the shoulders, neck, back, and loins only (never curly all over), while hair on the face and legs stays very short and straight and feathering on the tail or legs never exceeds 1.75 inches. Water rolls off readily so the dog resists freezing and shrugs off briars.",
+      "Dense, short, naturally oily, weather-shedding double coat—nowhere longer than 1.5 inches—pairing a harsh outer coat with a thick, fine, woolly undercoat. Waves appear only across the neck, shoulders, back, and loins (never tightly curled all over), while facial and leg hair remains very short and straight and tail or leg feathering stays within 1.75 inches. Freezing water beads right off, protecting the dog from chill and briars.",
 
     coatLength: "Short",
 
     coatColors: [
-      "Brown in all shades from light brown to dark brown",
-      "Sedge (ranging from reddish-gold to bright red-brown)",
-      "Deadgrass (varying from faded tan to dull straw, matching marshland reeds and ash shades)",
-      "Self-coloured with one shade preferred over none; a small white spot on the breast, belly, toes, or back of feet is permissible (black coats and white markings anywhere else on the body are disqualified)"
+      "Brown across every shade from light brown to deep dark brown",
+      "Sedge (spanning reddish-gold through bright red-brown)",
+      "Deadgrass (from pale tan to dull straw, echoing marsh reeds and ash tones)",
+      "Solid self-colour preferred; a small white patch on the chest, belly, toes, or back of the feet is allowed (black coats and white markings elsewhere on the body are disqualified)"
     ],
 
     sheddingLevel:
-      "Moderate; the dense oily double coat sheds moderately throughout the year and blows its woolly undercoat heavily a couple of times a year",
+      "Moderate; the dense oily double coat drops hair steadily all year and sheds its thick woolly undercoat heavily a couple of times each year",
 
     droolingLevel:
-      "Low; thin, clean, non-pendulous lips keep drooling minimal",
+      "Low; thin, tight, non-pendulous lips keep drooling minimal",
 
     distinctiveFeatures: [
-      "Powerful, strongly boned, medium-length large retriever built for icy-water stamina—with hindquarters standing as high as or a trifle higher than the shoulders",
-      "Height at the withers of 23 to 26 inches for males and 21 to 24 inches for females",
-      "Adult working weight of 65 to 80 pounds for males and 55 to 70 pounds for females",
-      "Depth of body extends at least to the elbow (shoulder-to-elbow equals elbow-to-ground), paired with a strong deep barrel-round ribcage, short powerful back, and well-tucked flanks",
-      "Broad, round skull with a medium stop, medium-short nose, tapering non-sharp muzzle matching skull length, thin non-pendulous lips, and scissor bite preferred (level bite acceptable; overshot or undershot disqualified)",
-      "Medium-large, wide-set, very clear yellowish or amber eyes radiating keen intelligence",
-      "Small, medium-leather ears set well up on the head and hanging loosely",
-      "Strong muscular neck tapering cleanly into sloping powerful shoulders, straight muscular limbs, well-angulated stifles, and large well-webbed hare feet with rounded close toes (hind dewclaws must be removed)",
-      "Medium-length tail heavy at the base, carried straight or slightly curved without curling over the back or kinking",
-      "Unique short, harsh, naturally oily double coat (maximum 1.5 inches long) waving only across the neck, shoulders, back, and loins in camouflaging brown, sedge, or deadgrass shades (honourable working scars are never penalized)"
+      "Muscular, sturdy, medium-length large retriever engineered for icy-water endurance—with hindquarters standing as high as or slightly higher than the shoulders",
+      "Height at the withers of 23 to 26 inches in males and 21 to 24 inches in females",
+      "Working adult weight of 65 to 80 pounds in males and 55 to 70 pounds in females",
+      "Body depth reaches at least the elbow (shoulder-to-elbow matches elbow-to-ground), paired with a deep barrel-round chest, short strong back, and well-tucked flanks",
+      "Broad, rounded skull with a moderate stop, medium-short nose, tapering non-pointed muzzle matching skull length, thin tight lips, and scissor bite preferred (level bite allowed; overshot or undershot disqualified)",
+      "Medium-large, wide-set, strikingly clear yellowish or amber eyes expressing keen intelligence",
+      "Small, medium-thick ears placed high on the head and hanging loosely",
+      "Muscular neck flowing cleanly into powerful sloping shoulders, straight strong legs, well-bent stifles, and large webbed hare feet with close rounded toes (rear dewclaws must be removed)",
+      "Medium-length tail stout at the root, held straight or gently curved without curling over the back or kinking",
+      "Signature short, harsh, naturally oily double coat (maximum 1.5 inches long) waving only on the neck, shoulders, back, and loins in brown, sedge, or deadgrass tones (honourable working scars are never faulted)"
     ]
   },
 
   temperament: {
     traits: [
-      "Bright, courageous, tireless, and intensely driven to work—especially in water and marshland",
-      "Deeply affectionate, sensitive, and fiercely loyal to its primary handler and family household",
-      "Notably more independent, strong-willed, and self-directed than more effusive retrievers",
-      "Naturally watchful, territorial, and protective of its family, home, and gear—often polite yet reserved or neutral around unfamiliar strangers",
-      "Calm, settled, and relaxed indoors once its substantial daily physical and mental working needs are met",
-      "Barks primarily to alert rather than noisily without reason",
-      "Extreme shyness or extreme aggression is untypical, though firm early socialization is essential around unfamiliar dogs and visitors"
+      "Clever, bold, tireless, and intensely eager to work—especially in cold water and marsh cover",
+      "Deeply devoted, sensitive, and fiercely protective of its handler and family",
+      "More independent, strong-minded, and self-reliant than more outgoing retriever breeds",
+      "Naturally watchful and territorial around home, vehicles, and gear—typically polite yet reserved or neutral with strangers",
+      "Settles calmly and quietly indoors once its heavy daily physical and mental exercise needs are met",
+      "Generally quiet except when alerting to unusual visitors or activity",
+      "Extreme shyness or extreme aggression is untypical, though thorough early socialization is key around unfamiliar people and dogs"
     ],
 
     scores: {
@@ -172,7 +171,7 @@ export const chesapeake_bay_retriever: Breed = {
   care: {
     exercise: {
       level:
-        "Very high; a powerhouse cold-water retriever with extraordinary endurance that demands vigorous daily outdoor activity, swimming, and structured retrieving work to remain calm and content indoors",
+        "Very high; a rugged cold-water athlete with remarkable stamina that needs demanding daily outdoor workouts, swimming, and structured retrieving jobs to stay relaxed at home",
 
       minutesPerDay: {
         min: 90,
@@ -180,10 +179,10 @@ export const chesapeake_bay_retriever: Breed = {
       },
 
       activities: [
-        "Waterfowl hunting, water-retrieving drills, and vigorous swimming in all safe seasons",
-        "Long brisk daily hikes, trail running, or structured retrieve sessions",
-        "Canine sports including hunt tests, field trials, dock diving, obedience, rally, and agility",
-        "Supervised vigorous play inside a large, securely fenced yard"
+        "Waterfowl hunting, water-retrieve training, and vigorous swimming across safe seasons",
+        "Long brisk trail hikes, running, or structured land-and-water fetch sessions",
+        "Dog sports such as hunt tests, retrieving competitions, dock diving, obedience, rally, and agility",
+        "Supervised energetic play inside a spacious, securely fenced yard"
       ]
     },
 
@@ -191,31 +190,31 @@ export const chesapeake_bay_retriever: Breed = {
       level: "Low",
 
       brushing:
-        "Minimal routine grooming—brush once weekly with a rubber curry brush or firm bristle brush to remove loose hair and distribute natural protective oils, combing more thoroughly during the twice-yearly undercoat sheds.",
+        "Easy routine care—a weekly pass with a rubber curry brush or firm bristle brush lifts loose hair and spreads natural protective oils, with deeper combing during the twice-yearly undercoat sheds.",
 
       bathing:
-        "Shampoo only very rarely when genuinely soiled—frequent bathing strips the natural skin and coat oils that keep the Chessie waterproof and insulated in cold water; rinse muddy coats with plain water instead.",
+        "Use shampoo only rarely when truly dirty—frequent washing strips the natural skin and coat oils that keep the Chessie waterproof and warm in cold water; rinse mud off with plain water instead.",
 
       notes: [
-        "Inspect and gently dry the small, loosely hanging drop ears weekly—and thoroughly after every swim—to prevent trapped moisture, wax buildup, and ear infections.",
-        "Check the large webbed hare feet and tight toes after marsh or woodland work for thorns, ice cuts, or ticks, and trim strong nails regularly.",
-        "Brush teeth several times weekly using canine enzymatic toothpaste."
+        "Check and dry the small, loosely hanging drop ears once a week—and carefully after every swim—to clear trapped moisture, wax, and debris and help prevent ear infections.",
+        "Inspect the large webbed hare feet and toes after marsh or woodland work for thorns, ice cuts, or ticks, and keep sturdy nails trimmed.",
+        "Brush teeth several times a week using a dog-safe enzymatic toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Moderate; bright, eager to work, and capable of top-level retrieving and obedience titles, yet sensitive and noticeably more independent and strong-minded than softer retrievers—requiring firm, fair, consistent leadership",
+        "Moderate; bright, hard-working, and capable of advanced retrieving and obedience work, yet sensitive and noticeably more independent and strong-willed than softer retrievers—rewarding firm, fair, consistent leadership",
 
       tips: [
-        "Begin firm yet upbeat, reward-based training from early puppyhood; Chessies respect calm, unwavering consistency and fair boundaries rather than harshness or indecisiveness.",
-        "Keep training engaging through real retrieving tasks, marking drills, obedience, or dock diving so its active mind stays focused.",
-        "Channel protective watchdog instincts early by teaching polite guest greetings and dependable recall around unfamiliar people and dogs.",
-        "Protect developing large-breed joints by avoiding forced repetitive jumping or long pavement runs until skeletal maturity."
+        "Begin upbeat, reward-based training early in puppyhood; Chessies respect calm, unwavering consistency and fair structure rather than harshness or mixed signals.",
+        "Keep its sharp mind challenged with real retrieving tasks, marking drills, obedience, or dock diving.",
+        "Guide protective watchdog instincts early by teaching polite guest greetings and dependable recall around unfamiliar people and dogs.",
+        "Safeguard growing large-breed joints by avoiding repetitive hard jumping or long pavement runs until skeletal maturity."
       ],
 
       socialization:
-        "Thorough, positive early socialization across varied strangers, visitors, friendly dogs, children, and busy public settings is vital so its natural protective reserve stays poised, neutral, and trustworthy."
+        "Consistent, positive early introductions to diverse people, houseguests, well-mannered dogs, children, and busy public places help ensure its natural protective reserve remains steady, polite, and dependable."
     },
 
     livingEnvironment: {
@@ -223,79 +222,79 @@ export const chesapeake_bay_retriever: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Cold, icy, wet, and coastal four-season climates—engineered to swim through freezing Atlantic marshes without chilling thanks to its oily double coat",
-        "Temperate countryside settings with water, woodland, and trail access",
-        "Hot, humid summer weather requires scheduling vigorous runs and retrieves for cool dawn or evening hours with reliable shade, cool swimming water, and air-conditioned indoor refuge"
+        "Cold, icy, wet, and coastal four-season climates—its oily double coat is tailored for swimming through freezing Atlantic marshes without chilling",
+        "Temperate rural areas offering water, woods, and open trails",
+        "In hot, humid summers, schedule strenuous retrieves and runs for cool early mornings or evenings with shade, cool swimming access, and indoor air conditioning"
       ],
 
       aloneTimeTolerance:
-        "Low to moderate; deeply bonded to its human companions, a Chesapeake Bay Retriever settles calmly indoors when thoroughly exercised and included in family life, rather than being left isolated for long stretches."
+        "Low to moderate; closely attached to its people, a Chesapeake Bay Retriever rests quietly indoors when well-exercised and included in daily life, rather than thriving if left alone all day."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced dog food formulated for large, high-endurance sporting and working breeds, using a controlled large-breed puppy formula during skeletal growth.",
+      "Complete, balanced dog food formulated for large, high-endurance sporting and working breeds, using a controlled large-breed growth diet during puppyhood.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured meals daily until roughly six months of age on a controlled large-breed puppy diet to support steady, lean bone and joint development.",
+        "Three to four measured meals per day up to roughly six months of age on a controlled large-breed puppy formula to support steady bone and joint growth.",
       adult:
-        "Two measured meals daily to sustain cold-water stamina and help reduce acute stomach distension.",
+        "Two measured meals per day to sustain cold-water energy and help limit sudden stomach overfilling.",
       senior:
-        "Two portion-controlled meals daily tailored for reduced caloric demands and joint comfort."
+        "Two portion-controlled meals per day tailored for lower calorie needs and joint comfort."
     },
 
     guidelines:
-      "Measure every meal accurately to preserve a lean, hard-muscled working condition without excess fat over the hips and elbows. Active hunting dogs swimming in freezing winter waters burn substantially more calories than off-season household dogs and require energy-dense nutrition during hunting months. Divide adult food into two daily meals, allow calm rest before and after eating, and provide fresh drinking water continuously.",
+      "Measure every portion carefully to keep the dog lean and hard-muscled without extra fat stressing its hips and elbows. Working waterfowl retrievers swimming in icy winter water burn far more calories than off-season household dogs and need higher-energy nutrition during hunting season. Split adult food into two daily meals, allow quiet rest around mealtimes, and provide constant fresh drinking water.",
 
     considerations: [
-      "Because this large, barrel-chested retriever is vulnerable to gastric dilatation-volvulus (GDV / bloat), divide daily adult rations into two smaller meals and avoid strenuous running right before or after eating.",
-      "Feed growing puppies a balanced large-breed growth diet with controlled calcium and calories to help minimise developmental hip and elbow stress.",
-      "Count all training treats inside the daily calorie allowance and transition gradually between diet formulas over five to seven days."
+      "Because this large, barrel-chested retriever is susceptible to gastric dilatation-volvulus (GDV / bloat), split adult daily rations into two smaller meals and avoid vigorous running right before or after eating.",
+      "Feed growing puppies a balanced large-breed growth formula with controlled calories and calcium to minimize developmental hip and elbow strain.",
+      "Include training treats in the daily calorie count and transition smoothly to any new diet over five to seven days."
     ],
 
     note:
-      "Caloric needs differ markedly between hard-working waterfowl retrievers and moderately active companions. Consult a veterinarian to tailor daily portions."
+      "Calorie requirements differ greatly between active waterfowl retrievers and moderately active companions. Consult your veterinarian to determine exact portions."
   },
 
   health: {
     overview:
-      "The Chesapeake Bay Retriever is generally a robust, athletic, hard-working breed with a typical life expectancy of 10 to 13 years. Responsible breeding programmes across North America, Britain, and Scandinavia emphasize comprehensive pre-breeding screening for both orthopaedic and molecularly mapped hereditary conditions. Core priorities include developmental hip dysplasia (documented as the breed's most frequent orthopaedic issue) and elbow dysplasia, hereditary eye disorders (Progressive Retinal Atrophy prcd-PRA and cataracts), Degenerative Myelopathy (DM / SOD1), Exercise-Induced Collapse (EIC / DNM1, confirmed in peer-reviewed research in Chesapeake Bay Retrievers), and the breed-specific autosomal-recessive Ectodermal Dysplasia–Skin Fragility Syndrome (ED-SFS, mapped in 2012 to a PKP1 splice-site mutation). Chondrodystrophy/IVDD screening, cardiac checks, bloat precautions, and post-swim ear hygiene complete responsible care.",
+      "The Chesapeake Bay Retriever is generally a strong, hardy sporting breed living 10 to 13 years. Responsible breeding programs across North America, Britain, and Scandinavia emphasize thorough pre-breeding screening for both joint and molecularly identified inherited conditions. Top priorities include developmental hip dysplasia (the breed's most frequent joint issue) and elbow dysplasia, hereditary eye disease (Progressive Retinal Atrophy prcd-PRA and cataracts), Degenerative Myelopathy (DM / SOD1), Exercise-Induced Collapse (EIC / DNM1, verified in peer-reviewed research in Chesapeake Bay Retrievers), and the breed-specific autosomal-recessive Ectodermal Dysplasia–Skin Fragility Syndrome (ED-SFS, linked in 2012 to a PKP1 splice-site mutation). Chondrodystrophy/IVDD screening, cardiac checks, bloat precautions, and post-swim ear care round out preventive health management.",
 
     commonConditions: [
-      "Hip dysplasia (HD) and elbow dysplasia (ED) — developmental joint laxity and malformation leading to osteoarthritis; hip dysplasia is documented as the most common orthopaedic concern in the breed, and both hips and elbows are actively screened via pre-breeding radiographs",
-      "Progressive Retinal Atrophy (prcd-PRA) and hereditary cataracts — progressive retinal degeneration and lens opacities monitored through pre-breeding prcd-PRA DNA testing and periodic specialist veterinary ophthalmologist examinations",
-      "Degenerative Myelopathy (DM, SOD1-related) — a late-onset, progressive, painless spinal cord degeneration screened via DNA testing in North American and British breeding programmes",
-      "Exercise-Induced Collapse (EIC, DNM1-related) — an autosomal-recessive neuromuscular disorder with incomplete penetrance causing non-painful hind-limb weakness, incoordination, and collapse after 5 to 20 minutes of intense exercise or excitement (confirmed in peer-reviewed studies in Chesapeake Bay Retrievers); preventable via pre-breeding DNA testing",
-      "Ectodermal Dysplasia–Skin Fragility Syndrome (ED-SFS, PKP1-related) — a severe neonatal autosomal-recessive blistering and skin-fragility disorder first characterized in any animal species in Chesapeake Bay Retrievers in 2012, caused by a PKP1 splice-site mutation (c.202+1G>C) leading to absent plakophilin-1; completely preventable via pre-breeding DNA testing",
+      "Hip dysplasia (HD) and elbow dysplasia (ED) — developmental joint looseness and malformation that can progress to arthritis; hip dysplasia is documented as the breed's most common orthopaedic concern, and both joints are routinely screened via pre-breeding radiographs",
+      "Progressive Retinal Atrophy (prcd-PRA) and hereditary cataracts — progressive retinal loss and lens clouding monitored via pre-breeding prcd-PRA DNA tests and periodic specialist veterinary eye exams",
+      "Degenerative Myelopathy (DM, SOD1-related) — a late-onset, progressive, painless spinal cord disease screened by DNA testing in North American and British breeding programs",
+      "Exercise-Induced Collapse (EIC, DNM1-related) — an autosomal-recessive neuromuscular condition with incomplete penetrance causing non-painful rear-limb weakness, wobbliness, and collapse after 5 to 20 minutes of intense exercise or excitement (confirmed in peer-reviewed studies in Chesapeake Bay Retrievers); preventable through pre-breeding DNA screening",
+      "Ectodermal Dysplasia–Skin Fragility Syndrome (ED-SFS, PKP1-related) — a severe newborn autosomal-recessive blistering and skin-fragility disorder first identified in any animal species in Chesapeake Bay Retrievers in 2012, caused by a PKP1 splice-site mutation (c.202+1G>C) resulting in missing plakophilin-1; completely preventable via pre-breeding DNA testing",
       "Chondrodystrophy (CDDY) / Intervertebral Disc Disease (IVDD) and Chondrodysplasia (CDPA) — skeletal and spinal-disc genetic risk factors tracked in North American breed health guidance",
-      "Gastric dilatation-volvulus (GDV / bloat) and otitis externa (outer ear infections) — conformation- and lifestyle-linked risks tied to its deep barrel-round chest and frequent cold-water swimming with drop ears"
+      "Gastric dilatation-volvulus (GDV / bloat) and outer ear infections (otitis externa) — anatomy- and lifestyle-linked risks tied to its deep barrel-round chest and frequent cold-water swimming with drop ears"
     ],
 
     preventiveCare: [
-      "Insist on documented public pre-breeding health clearances for both parents: official radiographic hip and elbow evaluations, periodic board-certified veterinary ophthalmologist eye examination, and DNA test results for prcd-PRA, Degenerative Myelopathy (DM), Exercise-Induced Collapse (EIC), and Ectodermal Dysplasia–Skin Fragility Syndrome (ED-SFS / PKP1), plus optional CDDY/IVDD and cardiac checks.",
-      "Keep puppies lean on a large-breed growth formula and avoid repetitive high-impact jumping until skeletal growth plates close to protect hips and elbows.",
-      "Divide daily adult rations into two meals, enforce calm rest around mealtimes, and know emergency bloat warning signs (unproductive retching, swollen tight abdomen, restlessness).",
-      "Dry the loosely hanging drop ears thoroughly after every swim, avoid over-shampooing the oily waterproof coat, and schedule annual veterinary wellness exams with consistent vaccinations and parasite prevention."
+      "Verify documented public pre-breeding health clearances for both parents: official hip and elbow radiographs, periodic board-certified veterinary ophthalmologist exam, and DNA tests for prcd-PRA, Degenerative Myelopathy (DM), Exercise-Induced Collapse (EIC), and Ectodermal Dysplasia–Skin Fragility Syndrome (ED-SFS / PKP1), plus optional CDDY/IVDD and cardiac checks.",
+      "Keep growing puppies lean on a large-breed growth diet and hold off on repetitive hard jumping until bone growth plates close to protect hips and elbows.",
+      "Split daily adult food into two meals, keep activity calm before and after eating, and learn emergency signs of bloat (unproductive retching, tight swollen abdomen, restlessness).",
+      "Dry the loosely hanging drop ears thoroughly after every swim, avoid over-shampooing the oily waterproof coat, and maintain annual veterinary exams, vaccines, and parasite control."
     ],
 
     recommendedScreenings: [
-      "Radiographic hip dysplasia evaluation and radiographic elbow dysplasia evaluation prior to breeding",
-      "Periodic ophthalmic examination by a board-certified veterinary ophthalmologist",
+      "Pre-breeding hip dysplasia radiographic evaluation and elbow dysplasia radiographic evaluation",
+      "Periodic eye examination by a board-certified veterinary ophthalmologist",
       "DNA test for Progressive Retinal Atrophy (prcd-PRA)",
       "DNA test for Degenerative Myelopathy (DM / SOD1)",
-      "DNA test for Exercise-Induced Collapse (EIC / DNM1) and DNA test for Ectodermal Dysplasia–Skin Fragility Syndrome (ED-SFS / PKP1), plus elective CDDY/IVDD and cardiac screening"
+      "DNA test for Exercise-Induced Collapse (EIC / DNM1) and DNA test for Ectodermal Dysplasia–Skin Fragility Syndrome (ED-SFS / PKP1), plus elective CDDY/IVDD and cardiac checks"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental checks to keep the scissor or level bite and gums healthy.",
+      "Brush teeth several times a week with canine enzymatic toothpaste and schedule regular veterinary dental checks to keep the scissor or level bite and gums healthy.",
 
     earCare:
-      "Inspect and thoroughly dry the small, loosely hanging drop ears weekly—and after every swimming or wet marsh session—to clear moisture, wax, or debris and help prevent ear infections.",
+      "Check and thoroughly dry the small, loosely hanging drop ears once a week—and after every swim or marsh outing—to clear moisture, wax, or debris and help prevent ear infections.",
 
     skinCare:
-      "Preserve the coat's natural protective oils by rinsing muddy water off cleanly rather than frequent shampooing, and check beneath the dense woolly undercoat after brush hunts for ticks, burrs, hot spots, or minor scrapes."
+      "Protect the coat's natural oils by rinsing mud off with plain water rather than frequent shampooing, and check beneath the thick woolly undercoat after brush outings for ticks, burrs, hot spots, or minor scrapes."
   },
 
   suitability: {
@@ -306,72 +305,73 @@ export const chesapeake_bay_retriever: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Waterfowl and upland hunters seeking an unstoppable, cold-water retrieving partner built for harsh marsh conditions",
-      "Experienced, active outdoor families living in spacious houses with large fenced yards who enjoy daily swimming, hiking, dock diving, or hunt tests",
-      "Handlers who appreciate a deeply devoted, protective, low-grooming retriever and welcome firm, consistent training leadership",
-      "Rural or coastal households wanting both an affectionate indoor companion and a vigilant, discriminating watchdog"
+      "Waterfowl and upland hunters wanting a fearless cold-water retriever built for punishing marsh weather",
+      "Experienced, energetic outdoor families in spacious homes with large fenced yards who enjoy daily swimming, hiking, dock diving, or hunt tests",
+      "Handlers who value a fiercely loyal, protective, low-grooming retriever and welcome steady, consistent leadership",
+      "Country or coastal households seeking both a devoted family companion and a discerning, watchful home guardian"
     ],
 
     notIdealFor: [
-      "First-time dog owners or passive handlers expecting the soft, everybody's-best-friend compliance of less independent retrievers",
-      "City apartment dwellers or sedentary households unable to supply 90 to 120 minutes of vigorous daily outdoor exercise",
-      "Owners bothered by a naturally oily coat texture, seasonal undercoat shedding, or wet-dog marsh outings",
-      "Households leaving a devoted working partner isolated alone all day without mental or physical engagement"
+      "First-time dog owners or passive handlers expecting the soft, instant friendliness of less independent retrievers",
+      "Apartment dwellers or low-activity households unable to provide 90 to 120 minutes of vigorous daily outdoor exercise",
+      "People bothered by an oily coat texture, seasonal undercoat blowing, or muddy marsh outings",
+      "Homes that leave a devoted working partner alone all day without mental or physical outlets"
     ]
   },
 
   funFacts: [
-    "Every modern Chesapeake Bay Retriever traces back to a dramatic 1807 shipwreck off the Maryland coast, when an American vessel named the Canton rescued two Newfoundland-type water-dog puppies—Sailor and Canton—purchased for a single guinea apiece.",
-    "Because nineteenth-century Chesapeake Bay market hunters left their retrievers to watch over boats, decoys, and the day's duck harvest, the breed developed a far stronger protective and independent guarding instinct than other retrievers.",
-    "Its unique short, wavy, naturally oily double coat works much like duck feathers—repelling icy coastal water so effectively that frequent shampooing actually harms its natural insulation.",
-    "The breed's official blueprint explicitly states that 'honourable scars are not to be penalized,' celebrating its rugged working heritage in frozen marshes and dense briars.",
-    "In 2012, veterinary dermatologists studying Chesapeake Bay Retrievers published the first documented animal model of human Ectodermal Dysplasia–Skin Fragility Syndrome, mapping it to a PKP1 gene mutation now easily prevented through DNA screening."
+    "Every modern Chesapeake Bay Retriever traces back to an 1807 shipwreck off Maryland, when an American vessel named the Canton rescued two Newfoundland-type water-dog puppies—Sailor and Canton—bought for a single guinea each.",
+    "Because nineteenth-century Chesapeake Bay market hunters relied on their dogs to watch over boats, decoys, and the day's duck catch, the breed developed a much stronger protective and independent guarding instinct than other retrievers.",
+    "Its short, wavy, naturally oily double coat works much like duck feathers, shedding freezing bay water so effectively that frequent shampooing actually weakens its insulation.",
+    "The breed's formal description notes that 'honourable scars are not to be penalized,' honoring its tough working history in frozen marshes and heavy briars.",
+    "In 2012, veterinary dermatologists studying Chesapeake Bay Retrievers documented the first animal model of human Ectodermal Dysplasia–Skin Fragility Syndrome, tracing it to a PKP1 gene mutation now readily prevented through DNA testing."
   ],
 
   faq: [
     {
       question: "What is a Chesapeake Bay Retriever?",
       answer:
-        "The Chesapeake Bay Retriever ('Chessie') is a large, powerfully built, oil-coated American waterfowl retriever developed in nineteenth-century Maryland and Virginia to retrieve ducks relentlessly from icy coastal waters while guarding hunters' gear and families."
+        "The Chesapeake Bay Retriever ('Chessie') is a large, rugged, oil-coated American waterfowl dog developed in nineteenth-century Maryland and Virginia to retrieve ducks from freezing coastal waters while guarding hunters' gear and families."
     },
     {
       question: "How tall and heavy is a Chesapeake Bay Retriever?",
       answer:
-        "Adult males stand 23 to 26 inches at the withers and weigh 65 to 80 pounds, while adult females stand 21 to 24 inches and weigh 55 to 70 pounds."
+        "Adult males measure 23 to 26 inches at the withers and weigh 65 to 80 pounds, while adult females measure 21 to 24 inches and weigh 55 to 70 pounds."
     },
     {
       question: "How long does a Chesapeake Bay Retriever live?",
       answer:
-        "Generally a rugged, hardy working breed, the Chesapeake Bay Retriever has a typical life expectancy of 10 to 13 years with lean nutrition, vigorous exercise, and routine veterinary care."
+        "Generally a durable, hardy working breed, the Chesapeake Bay Retriever typically lives 10 to 13 years with lean feeding, vigorous daily exercise, and regular veterinary care."
     },
     {
       question: "How is a Chesapeake Bay Retriever different from a Labrador Retriever?",
       answer:
-        "While both share distant St. John's Water Dog roots, the Chesapeake Bay Retriever is generally more substantial with hindquarters as high as or slightly higher than its shoulders, clear yellowish-amber eyes, a uniquely wavy oily coat in brown, sedge, or deadgrass (never black), and a noticeably more independent, reserved, and protective guarding temperament."
+        "Though both share distant St. John's Water Dog ancestry, the Chesapeake Bay Retriever is typically more substantial with hindquarters as high as or slightly higher than its shoulders, clear yellow-amber eyes, a wavy oily coat in brown, sedge, or deadgrass (never black), and a more independent, reserved, and protective guarding nature."
     },
     {
       question: "Can a Chesapeake Bay Retriever live in an apartment or with first-time owners?",
       answer:
-        "Generally no. Its substantial 55- to 80-pound size and need for 90 to 120 minutes of vigorous daily exercise and swimming suit a large house with a yard far better than an apartment, and its strong-minded, protective independence makes it a better match for experienced handlers than first-time owners."
+        "Usually no. Its substantial 55- to 80-pound frame and need for 90 to 120 minutes of vigorous daily exercise and swimming fit a large house with a yard far better than an apartment, and its strong-minded, protective independence suits experienced handlers better than first-time owners."
     },
     {
       question: "How do you care for a Chesapeake Bay Retriever's oily double coat?",
       answer:
-        "Grooming is minimal: brush weekly with a rubber or firm bristle brush (and comb thoroughly during twice-yearly heavy undercoat sheds), and shampoo only rarely—frequent bathing strips the natural oils that make the coat waterproof."
+        "Upkeep is minimal: brush weekly with a rubber or firm bristle brush (with deeper combing during twice-yearly heavy undercoat sheds), and use shampoo only rarely since frequent baths strip the natural waterproofing oils."
     },
     {
       question: "Are Chesapeake Bay Retrievers good family dogs and easy to train?",
       answer:
-        "Yes, in active, consistent homes. They are deeply loyal, sensitive, affectionate with family and children, and very bright workers—provided they receive broad early socialization and firm, fair, positive training to channel their independent and protective streak."
+        "Yes, in active homes with consistent leadership. They are fiercely loyal, sensitive, affectionate with family and children, and sharp workers—provided they get thorough early socialization and firm, fair, positive training to guide their independent, protective streak."
     },
     {
       question: "What are the main health concerns for a Chesapeake Bay Retriever?",
       answer:
-        "Key documented health priorities include hip dysplasia, elbow dysplasia, hereditary eye conditions (prcd-PRA and cataracts), Degenerative Myelopathy (DM), Exercise-Induced Collapse (EIC / DNM1), Ectodermal Dysplasia–Skin Fragility Syndrome (ED-SFS / PKP1), CDDY/IVDD, bloat (GDV) precautions, and post-swim drop-ear infections."
+        "Primary documented health priorities include hip dysplasia, elbow dysplasia, hereditary eye disease (prcd-PRA and cataracts), Degenerative Myelopathy (DM), Exercise-Induced Collapse (EIC / DNM1), Ectodermal Dysplasia–Skin Fragility Syndrome (ED-SFS / PKP1), CDDY/IVDD, bloat (GDV) precautions, and post-swim drop-ear infections."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
     "akc-chesapeake-bay-retriever-official-standard",
     "akc-chesapeake-bay-retriever-breed-profile",
     "akc-chesapeake-bay-retriever-history-2024",
@@ -383,17 +383,24 @@ export const chesapeake_bay_retriever: Breed = {
     "scc-retriever-de-la-baie-de-chesapeake-profile",
     "pmc-olivry-2012-cbr-pkp1-ed-sfs",
     "boykin-spaniel-eic-dnm1-study-2011",
+    "the-dog-api",
     "wikimedia-chesapeake-bay-retriever1-roussk",
     "wikimedia-chesapeake-bay-retriever-snow-thomas"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Taxon: Canis lupus familiaris Linnaeus, 1758 (ITIS TSN 726821)"
+        }
+      ],
+      verifiedOn: "2026-12-13",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Standard domestic-dog subspecies taxonomy verified against NatureServe Explorer (ITIS TSN 726821)."
     },
 
     alternateNames: {
@@ -413,10 +420,15 @@ export const chesapeake_bay_retriever: Breed = {
           id: "acc-chesapeake-bay-retriever-health",
           role: "verified",
           locator: "Uses common nickname 'Chessie' and official abbreviation 'CBR'"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names: Chessie"
         }
       ],
-      verifiedOn: "2026-11-26",
-      note: "Verified across The Royal Kennel Club, FCI Nomenclature No. 263, and American Chesapeake Club."
+      verifiedOn: "2026-12-13",
+      note: "Verified across The Royal Kennel Club, FCI Nomenclature No. 263, American Chesapeake Club, and The Dog API."
     },
 
     group: {
@@ -436,11 +448,16 @@ export const chesapeake_bay_retriever: Breed = {
           id: "rkc-retriever-chesapeake-bay-profile",
           role: "verified",
           locator: "Royal Kennel Club Gundog Group"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.breed_group: Sporting"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group classification follows FCI Group 8 Retrievers without prohibited registry or trial wording per Rule 5; AKC and The Dog API classify the breed in Sporting."
     },
 
     origin: {
@@ -455,10 +472,15 @@ export const chesapeake_bay_retriever: Breed = {
           id: "akc-chesapeake-bay-retriever-history-2024",
           role: "verified",
           locator: "Chesapeake Bay region (Maryland and Virginia; 1807 Canton rescue of Sailor and Canton)"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.origin: Maryland, United States"
         }
       ],
-      verifiedOn: "2026-11-26",
-      note: "Country (United States) and Chesapeake Bay regional heritage (Maryland and Virginia) verified from FCI Standard No. 263 and AKC."
+      verifiedOn: "2026-12-13",
+      note: "Country (United States) and Chesapeake Bay regional heritage (Maryland and Virginia) verified from FCI Standard No. 263, AKC, and The Dog API."
     },
 
     overview: {
@@ -488,11 +510,16 @@ export const chesapeake_bay_retriever: Breed = {
           id: "skk-chesapeake-bay-retriever-profile",
           role: "verified",
           locator: "1973 first Swedish registration; guarding and waterfowl hunting heritage"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.description & breed.history: powerful wavy-coated amber-eyed waterfowl retriever developed from Sailor and Canton along Chesapeake Bay"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note:
-        "Synthesized in original prose from AKC Official Standard (1993), FCI Standard No. 263, FCI Nomenclature, AKC history, SCC, and SKK."
+        "Synthesized in original prose from AKC Official Standard (1993), FCI Standard No. 263, FCI Nomenclature, AKC history, SCC, SKK, and The Dog API."
     },
 
     physical: {
@@ -507,11 +534,16 @@ export const chesapeake_bay_retriever: Breed = {
           id: "fci-chesapeake-bay-retriever-official-standard",
           role: "verified",
           locator: "Identical morphological specifications, coat rules, disqualifications, and approximate measurements in inches"
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "GET /breeds/{id}/colours includes generic species colours disallowed in the breed (black, blue, brindle, merle, tricolour, white) alongside brown, sedge, and deadgrass"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note:
-        "All proportions, clear amber eyes, hindquarters-high topline, webbed hare feet, oily double coat (max 1.5 in), brown/sedge/deadgrass colours, and disqualifications follow the AKC Official Standard (1993) and FCI Standard No. 263 (1999)."
+        "All proportions, clear amber eyes, hindquarters-high topline, webbed hare feet, oily double coat (max 1.5 in), brown/sedge/deadgrass colours, and disqualifications follow the AKC Official Standard (1993) and FCI Standard No. 263 (1999). Disallowed colours from The Dog API's generic species colour list were excluded."
     },
 
     "physical.height": {
@@ -526,11 +558,16 @@ export const chesapeake_bay_retriever: Breed = {
           id: "fci-chesapeake-bay-retriever-official-standard",
           role: "verified",
           locator: "SIZE AND WEIGHT: Height at the withers: Males should measure 23 to 26 inches (58–66 cm). Females should measure 21 to 24 inches (53–61 cm)."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.height.metric: males 58–66 cm, females 53–61 cm (metric equivalents of AKC/FCI inch bounds)"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note:
-        "Preserved verbatim in published unit of inches (males 23 to 26 in, females 21 to 24 in) from the country-of-origin AKC Official Standard and first-stated unit in FCI Standard No. 263."
+        "Preserved verbatim in published unit of inches (males 23 to 26 in, females 21 to 24 in) from the country-of-origin AKC Official Standard and first-stated unit in FCI Standard No. 263; The Dog API reports matching metric equivalents (58–66 cm / 53–61 cm)."
     },
 
     "physical.weight": {
@@ -545,11 +582,16 @@ export const chesapeake_bay_retriever: Breed = {
           id: "fci-chesapeake-bay-retriever-official-standard",
           role: "verified",
           locator: "Weight: Males should weigh 65 to 80 pounds (29.5–36.5 kg); females should weigh 55 to 70 pounds (25–32 kg)."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.weight.metric: males 29–36 kg, females 25–32 kg (rounded metric equivalents of AKC/FCI pound bounds)"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note:
-        "Preserved verbatim in published unit of pounds (males 65 to 80 lb, females 55 to 70 lb) from the country-of-origin AKC Official Standard and first-stated unit in FCI Standard No. 263."
+        "Preserved verbatim in published unit of pounds (males 65 to 80 lb, females 55 to 70 lb) from the country-of-origin AKC Official Standard and first-stated unit in FCI Standard No. 263; The Dog API reports rounded metric equivalents (29–36 kg / 25–32 kg)."
     },
 
     "physical.lifespanYears": {
@@ -559,10 +601,15 @@ export const chesapeake_bay_retriever: Breed = {
           id: "akc-chesapeake-bay-retriever-breed-profile",
           role: "verified",
           locator: "Life Expectancy: 10-13 years."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span: 10-13 years."
         }
       ],
-      verifiedOn: "2026-11-26",
-      note: "Verified from AKC breed profile; AKC Official Standard and FCI Standard No. 263 omit lifespan."
+      verifiedOn: "2026-12-13",
+      note: "Verified from AKC breed profile and corroborated by The Dog API; AKC Official Standard and FCI Standard No. 263 omit lifespan."
     },
 
     "physical.sheddingLevel": {
@@ -584,7 +631,7 @@ export const chesapeake_bay_retriever: Breed = {
           locator: "Breed characteristics: Sheds Yes; Grooming Once a week."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -597,7 +644,7 @@ export const chesapeake_bay_retriever: Breed = {
           locator: "Lips: Thin, not pendulous."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: "Thin, non-pendulous lips keep drooling minimal."
     },
 
@@ -618,9 +665,14 @@ export const chesapeake_bay_retriever: Breed = {
           id: "skk-chesapeake-bay-retriever-profile",
           role: "verified",
           locator: "Egenskaper och mentalitet: Strong will to work, enduring, tough, hunting and guarding instincts intact, commonly neutral or reserved with strangers while fiercely loyal to handler and family."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.temperament: Intelligent, courageous, loyal, protective, confident"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -681,7 +733,7 @@ export const chesapeake_bay_retriever: Breed = {
           locator: "Athletic companion requiring plenty of exercise and outdoor activities."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -708,7 +760,7 @@ export const chesapeake_bay_retriever: Breed = {
           locator: "Breed characteristics: Size of home: Large house; Exercise: More than 2 hours per day."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -721,7 +773,7 @@ export const chesapeake_bay_retriever: Breed = {
           locator: "Size of home: Large house."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -739,7 +791,7 @@ export const chesapeake_bay_retriever: Breed = {
           locator: "Strong retriever bred to work in icy Atlantic waters."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -800,7 +852,7 @@ export const chesapeake_bay_retriever: Breed = {
           locator: "Vet J 2011;189(2):214-219 (PMID 21782486): Confirms DNM1 Exercise-Induced Collapse (EIC) carriers and homozygous affected dogs with collapse phenotype in Chesapeake Bay Retrievers."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note:
         "Synthesizes ACC Health Statement, RKC, SKK, and peer-reviewed genetics studies (PKP1 ED-SFS, DNM1 EIC) without naming clubs or registries in user-facing text."
     },
@@ -829,7 +881,7 @@ export const chesapeake_bay_retriever: Breed = {
           locator: "HD as most common orthopaedic problem, plus ED, cataracts, and rare PRA"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note:
         "Explicitly stratifies screened orthopaedic/ocular conditions and molecularly characterized recessive disorders (PKP1 ED-SFS, DNM1 EIC, PRCD, SOD1 DM, CDDY/IVDD) from barrel-chested GDV and water-working ear precautions."
     },
@@ -876,7 +928,7 @@ export const chesapeake_bay_retriever: Breed = {
           locator: "DNA screening for DNM1 EIC."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note:
         "Summarizes Royal Kennel Club and American Chesapeake Club screening panels alongside peer-reviewed DNA tests without naming registries or clubs in user-facing prose."
     },
@@ -963,7 +1015,7 @@ export const chesapeake_bay_retriever: Breed = {
           locator: "2012 first documented animal model of human ED-SFS caused by PKP1 mutation"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: "Verified historical, grooming, working-tradition, and veterinary-genetics facts."
     },
 
@@ -1001,11 +1053,11 @@ export const chesapeake_bay_retriever: Breed = {
           locator: "DNM1 EIC DNA screening"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note:
         "FAQ answers synthesize AKC Official Standard, FCI Standard No. 263, ACC, RKC, SKK, SCC, and peer-reviewed genetics studies without naming clubs or registries in user-facing prose."
     }
   },
 
-  updatedOn: "2026-11-26"
+  updatedOn: "2026-12-13"
 };

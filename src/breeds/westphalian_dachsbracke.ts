@@ -369,7 +369,7 @@ export const westphalian_dachsbracke: Breed = {
     "scc-club-europe-est-basset-de-westphalie",
     "royal-canin-westphalian-dachsbracke",
     "skk-drever-westphalian-history",
-    "pmc-batcher-2019-fgf4-ivdd",
+    "canine-fgf4-ivdd-batcher-2019",
     "pmc-bannasch-2022-fgf4-dachsbracke-morphology",
     "wikimedia-westfaelische-dachsbracke-stute",
     "wikimedia-westfaelische-dachsbracke-volbu1"
@@ -722,7 +722,7 @@ export const westphalian_dachsbracke: Breed = {
       reliability: "general_guidance",
       sources: [
         {
-          id: "pmc-batcher-2019-fgf4-ivdd",
+          id: "canine-fgf4-ivdd-batcher-2019",
           role: "cited",
           locator: "Supports lean weight management as a sensible spinal precaution in short-legged chondrodystrophic-type hounds."
         }
@@ -752,7 +752,7 @@ export const westphalian_dachsbracke: Breed = {
           locator: "Avg life expectancy: 10-12 years."
         },
         {
-          id: "pmc-batcher-2019-fgf4-ivdd",
+          id: "canine-fgf4-ivdd-batcher-2019",
           role: "cited",
           locator: "Genes 2019 (PMC6627552): CFA12 FGF4 retrogene chondrodystrophy and Hansen Type I IVDD risk across short-legged dog breeds."
         },
@@ -781,7 +781,7 @@ export const westphalian_dachsbracke: Breed = {
           locator: "Medium-length broad close-fitting pendant ears (otitis externa relevance) and moderately long short-legged hunting build."
         },
         {
-          id: "pmc-batcher-2019-fgf4-ivdd",
+          id: "canine-fgf4-ivdd-batcher-2019",
           role: "cited",
           locator: "Short-legged breed IVDD precaution context."
         }
@@ -800,7 +800,7 @@ export const westphalian_dachsbracke: Breed = {
           locator: "DNA parentage, working/conformation approval, low inbreeding, and freedom from excluded hereditary defects"
         },
         {
-          id: "pmc-batcher-2019-fgf4-ivdd",
+          id: "canine-fgf4-ivdd-batcher-2019",
           role: "cited",
           locator: "Lean weight and back-friendly stair/jumping precautions"
         }

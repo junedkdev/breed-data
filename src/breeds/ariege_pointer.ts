@@ -14,8 +14,7 @@ export const ariege_pointer: Breed = {
     "Braque du Midi"
   ],
 
-  group:
-    "Pointing Dogs; Section 1.1 — Continental Pointing Dogs, 'Braque' type (with working trial)",
+  group: "Pointing Dogs (Continental Pointing Dogs)",
 
   origin: {
     country: "France",
@@ -29,7 +28,7 @@ export const ariege_pointer: Breed = {
         "https://commons.wikimedia.org/wiki/File:Ariegepointerbraque1.jpg",
       title: "Ariegepointerbraque1.jpg",
       description:
-        "An adult Ariège Pointer photographed outdoors, displaying its lean, athletic white-and-orange ticked coat, long sculpted head, warm amber-brown eyes, and fine inward-curling drop ears.",
+        "Outdoor portrait of an adult Ariège Pointer showing its lean athletic white-and-orange ticked coat, sculpted long head, warm amber-brown eyes, and fine inward-curling drop ears.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2023-08-25",
@@ -40,7 +39,7 @@ export const ariege_pointer: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Ariegepointerbraque1.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-26"
+      metadataCheckedOn: "2026-12-13"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Ariege.jpg",
@@ -48,7 +47,7 @@ export const ariege_pointer: Breed = {
         "https://commons.wikimedia.org/wiki/File:Ariege.jpg",
       title: "Ariege.jpg",
       description:
-        "An adult orange-and-white male Ariège Pointer standing outdoors, clearly showing its robust yet lean muscular frame, deep oval chest, clean vertical limbs, and short glossy ticked coat.",
+        "Full-body outdoor view of an adult orange-and-white male Ariège Pointer displaying a sturdy yet lean muscular build, deep oval chest, clean vertical legs, and glossy ticked short coat.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2020-01-25",
@@ -59,26 +58,26 @@ export const ariege_pointer: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Ariege.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-26"
+      metadataCheckedOn: "2026-12-13"
     }
   ],
 
   overview: {
     summary:
-      "A rare, noble, and tirelessly agile large French pointing dog from the Ariège region of southwestern France, prized for its lean muscular stamina, bright white-and-orange ticked coat, and stable, sociable, easily trained hunting character.",
+      "A rare, agile, and hard-working large French pointing dog from southwestern France's Ariège region, known for its lean muscular stamina, bright white-and-orange ticked coat, and calm, sociable, trainable nature.",
 
     description:
-      "The Ariège Pointer—known in its French homeland as the Braque de l'Ariège—is a robust, athletic braccoid gun dog that pairs commanding bone and prominent dry musculature with unmistakable elegance and lightness of movement. Slightly longer than tall in balanced medium proportions, it carries a broad, deep oval chest reaching elbow level, a straight muscled back, a powerful slightly convex loin, and straight lean legs propelling an extended, supple, energetic stride. Its long, cleanly sculpted head—narrow across the cheekbones with gently divergent skull and muzzle planes and a pronounced occiput—features an orange-to-pale-brown nose (never black), fine neatly closing lips, gentle frank amber-to-brown eyes, and long, fine, inward-curling drop ears set at eye level and held slightly away from the cheeks. Clad in a short, glossy, well-provided coat predominantly white with extensive pale-to-vivid orangy fawn or light brown patches and ticking over supple skin, the Ariège Pointer adapts seamlessly to every style of upland and woodland hunting—especially partridge and quail—while proving stable, docile, and sociable with humans and other dogs when its vigorous daily exercise needs are met.",
+      "Called the Braque de l'Ariège in France, the Ariège Pointer is a sturdy, energetic continental pointer combining strong bone and crisp dry muscle with graceful, effortless movement. Slightly longer than tall in balanced medium proportions, it has a broad, deep oval chest reaching the elbows, a firm muscular back, a slightly arched loin, and clean straight limbs driving a long, supple stride. Its sculpted long head—narrow across the cheekbones with gently diverging skull and muzzle lines and a clear occiput—carries an orange-to-pale-brown nose (never black), fine neatly closing lips, gentle frank amber-to-brown eyes, and long, thin, inward-curling drop ears set at eye level and held slightly away from the cheeks. Dressed in a short, glossy white coat heavily patched or ticked with pale-to-bright orangy fawn or light brown over supple skin, the Ariège Pointer adapts readily to upland and woodland bird hunting—especially partridge and quail—while remaining even-tempered, docile, and friendly with people and other dogs when well exercised.",
 
     history:
-      "Originating in southwestern France—historically known regionally as the Braque de Toulouse or Braque du Midi before taking the name of the Ariège department where its earliest dedicated breeders lived—the Ariège Pointer descends from old French pointing hounds crossed during the nineteenth century with white-and-orange southern pointers to gain greater lightness, speed, and liveliness. Devastated by both World Wars, the breed dwindled so severely that no puppies were registered in France's national studbook after 1964, surviving solely because a handful of traditional Ariège hunters continued working local lines in the field. Definitive international recognition had already been granted in June 1955, and in 1990 a determined team of enthusiasts met in Toulouse to rescue the breed from oblivion—locating dogs of authentic type, breeding a foundation litter whose first two puppies became the earliest national registrations since 1964, founding a dedicated French preservation society that same year, and implementing a structured breeding recovery plan in 1991. With an updated written blueprint established in August 2023, the Ariège Pointer has steadily rebounded in French field trials and exhibitions while remaining rare outside France.",
+      "Developed in southwestern France—where it was once known regionally as the Braque de Toulouse or Braque du Midi before taking the name of the Ariège department—the Ariège Pointer descends from old French pointing dogs crossed during the nineteenth century with white-and-orange southern pointers to add lightness, speed, and agility. Both World Wars sharply reduced its numbers, and no puppies were entered in France's national studbook after 1964; the breed survived only because a small circle of Ariège hunters kept working local lines afield. International recognition had already been granted in June 1955, and in 1990 a committed group of breeders gathered in Toulouse to revive the breed—locating dogs of authentic type, producing a foundation litter that became the first French registrations since 1964, forming a dedicated parent club that same year, and launching a structured breeding recovery plan in 1991. With an updated breed blueprint adopted in August 2023, the Ariège Pointer has steadily rebuilt its presence in French hunting events while remaining uncommon outside France.",
 
     originalPurpose:
-      "Locating, pointing, and retrieving upland game birds—especially partridge and quail—and small game across the plains, hills, and woodlands of southwestern France.",
+      "Finding, pointing, and retrieving upland game birds—particularly partridge and quail—and small game across the plains, hills, and woods of southwestern France.",
 
     currentRoles: [
       "Versatile upland pointing and retrieving hunting dog (especially on partridge and quail)",
-      "Field-trial and hunting-test sporting competitor",
+      "Hunting-test and continental pointing sporting competitor",
       "Active rural companion for outdoor-oriented hunting households"
     ]
   },
@@ -110,49 +109,52 @@ export const ariege_pointer: Breed = {
       }
     },
 
-    lifespanYears: null,
+    lifespanYears: {
+      min: 12,
+      max: 14
+    },
 
     coatType:
-      "Short, rather thick, dense, well-provided, glossy single-style coat lying smoothly over moderately thick, supple skin (not overly loose, and finer on the head). Hair grows finer and smoother over the head and ear leathers.",
+      "Short, fairly thick, dense, smooth, and glossy single coat over moderately thick, supple skin (never overly loose), growing finer and smoother on the head and ear leathers.",
 
     coatLength: "Short",
 
     coatColors: [
-      "White with very extended or invasive patches of pale to vivid orangy fawn (with or without ticking or mottling)",
-      "White with extended light brown patches (with or without ticking or mottling)",
-      "Predominantly white heavily ticked or mottled with pale orangy fawn or light brown",
-      "Black spots in the coat, black nose pigment, or black patches on mucous membranes are strictly disqualified"
+      "White with large or sweeping patches of pale to vivid orangy fawn, with or without ticking or mottling",
+      "White with extended light brown patches, with or without ticking or mottling",
+      "Mainly white heavily ticked or mottled in pale orangy fawn or light brown",
+      "Black coat spots, black nose pigment, or black patches on mucous membranes are excluded"
     ],
 
     sheddingLevel:
-      "Moderate; the short, thick, glossy coat sheds lightly throughout the year with moderate seasonal increases",
+      "Moderate; the short, dense, glossy coat sheds lightly year-round with moderate seasonal turnover",
 
     droolingLevel:
-      "Low; quite fine lips with a folded, non-droopy corner that close neatly and only a modest neck dewlap keep drooling minimal",
+      "Low; fine, neatly closing non-droopy lips and only a light neck dewlap keep drooling minimal",
 
     distinctiveFeatures: [
-      "Braccoid, robust, vigorous continental pointer preferring lean legs, prominent muscles, and crisp well-defined lines without excessive heaviness (females usually lighter)",
-      "Height at the withers of 58 to 65 cm for males (preferred 61 cm, ± 2 cm tolerance) and 54 to 63 cm for females (preferred 59 cm, ± 2 cm tolerance)",
-      "Working adult weight of 25 to 30 kg",
-      "Medium proportions with body length slightly exceeding height at the withers and skull length closely matching muzzle length (within 1 cm)",
-      "Long, well-sculpted head narrow at the zygomatic arches, slightly rounded skull, gently divergent skull and muzzle planes, quite pronounced occiput, and lightly marked stop",
-      "Orange to pale-brown nose (never black) with wide nostrils, long straight or slightly convex muzzle, fine non-droopy lips closing neatly, and scissor bite (pincer bite and absence of two PM1 or one PM2/PM3 tolerated; bite gap over 1 mm disqualified)",
-      "Well-open, slightly oval amber-to-brown eyes harmonizing with coat colour and projecting a gentle, frank, expressive gaze (excessive eyelid depigmentation disqualified)",
-      "Quite fine, long, inward-curling drop ears set at eye level, held slightly away from the head, reaching the nose without stretching (flat or high-set ears disqualified)",
-      "Medium-length strong neck with a slight dewlap, broad deep oval chest reaching elbow level, straight muscular back, slightly convex loin, and gently rising belly",
-      "Tail continuing the croup line, carried horizontally never above topline (traditionally docked by 6/10 where permitted; natural long tail admitted)",
-      "Straight muscular forelegs, compact slightly slender tight-toed feet with well-cushioned resistant pads, and an extended, supple, energetic gait"
+      "Robust, athletic continental pointer favouring lean legs, crisp visible muscle, and clean lines without heaviness (females typically lighter)",
+      "Height at the withers of 58 to 65 cm in males (preferred 61 cm, ± 2 cm) and 54 to 63 cm in females (preferred 59 cm, ± 2 cm)",
+      "Adult working weight of 25 to 30 kg",
+      "Medium proportions with body length slightly exceeding withers height and skull length closely matching muzzle length (within 1 cm)",
+      "Long, cleanly chiseled head narrow at the cheekbones, slightly rounded skull, gently diverging skull and muzzle planes, clear occiput, and mild stop",
+      "Orange to pale-brown nose (never black) with open nostrils, long straight or slightly arched muzzle, fine neatly closing lips, and scissor bite (pincer bite and absence of two PM1 or one PM2/PM3 tolerated; bite gap over 1 mm excluded)",
+      "Open, slightly oval amber-to-brown eyes matching coat tone with a gentle, frank expression",
+      "Long, thin, inward-curling drop ears set at eye level and held slightly away from the cheeks, reaching the nose without stretching",
+      "Strong medium-length neck with a slight dewlap, broad deep oval chest reaching the elbows, straight muscular back, slightly convex loin, and gently tucked belly",
+      "Tail extending the line of the croup and carried horizontally, never above the topline (traditionally docked by 6/10 where permitted; natural full tail accepted)",
+      "Straight muscular forelegs, compact slightly slender tight-toed feet with resilient pads, and an extended, supple, energetic stride"
     ]
   },
 
   temperament: {
     traits: [
-      "Stable, balanced, and reliably sociable with both humans and other dogs",
-      "Docile, cooperative, and easy to train when given clear, consistent guidance",
-      "Lively, energetic, and lightly independent in the field—adapted to every style of hunting with high physical resistance",
-      "Deeply enthusiastic bird hunter with a strong pointing drive, especially on partridge and quail",
-      "Affectionate and pleasant indoors once its substantial daily physical and scenting energy is spent",
-      "Sensitive to erratic or overly harsh handling, responding best to calm firmness and steady leadership"
+      "Even-tempered, steady, and genuinely sociable with both people and other dogs",
+      "Docile, cooperative, and quick to train under calm, consistent direction",
+      "Lively, tireless, and lightly independent in the field, built for diverse hunting styles",
+      "Passionate bird hunter with strong natural pointing drive, especially on partridge and quail",
+      "Warm and relaxed indoors once its substantial daily physical and scenting needs are satisfied",
+      "Sensitive to harsh or erratic handling, thriving best on calm firmness and steady partnership"
     ],
 
     scores: {
@@ -171,7 +173,7 @@ export const ariege_pointer: Breed = {
   care: {
     exercise: {
       level:
-        "High; an energetic, all-terrain French pointing breed built for sustained upland stamina that demands generous daily countryside running, vigorous walks, and purposeful scent or field work",
+        "High; an athletic, endurance-built French pointer needing abundant daily countryside running, brisk walks, and purposeful scent or field work",
 
       minutesPerDay: {
         min: 60,
@@ -180,9 +182,9 @@ export const ariege_pointer: Breed = {
 
       activities: [
         "Upland bird hunting and pointing fieldwork—especially for partridge and quail",
-        "Organised continental pointing field trials and hunting tests",
-        "Long daily countryside trail hikes, running, or bikejoring in safe rural areas",
-        "Structured scent tracking, retrieve games, and off-leash exploration inside a large, securely fenced rural property"
+        "Continental pointing hunting tests and sporting events",
+        "Long daily rural trail hikes, running, or bikejoring in safe countryside areas",
+        "Structured scent tracking, retrieve work, and supervised running inside a large securely fenced property"
       ]
     },
 
@@ -190,32 +192,32 @@ export const ariege_pointer: Breed = {
       level: "Low",
 
       brushing:
-        "Easy-care short, dense, glossy coat—brush once a week with a rubber grooming mitt or soft bristle brush to clear loose hairs and field dust.",
+        "Simple short-coat care—brush once a week with a rubber grooming glove or soft bristle brush to clear loose hair and field dust.",
 
       bathing:
-        "Bathe only occasionally when visibly muddy or odorous after countryside runs, using a mild canine shampoo.",
+        "Bathe only when muddy or odorous after countryside outings using a gentle canine shampoo.",
 
       notes: [
-        "Because the long, fine, inward-curling drop ears easily collect moisture, grass seeds, and field debris, inspect and dry them weekly—and after every wet outing—to prevent ear infections.",
-        "Check the compact, slightly slender feet, well-cushioned pads, and supple skin after brush hunting for thorns, burrs, cuts, or ticks.",
-        "Trim strong nails regularly whenever rough outdoor terrain does not wear them down naturally.",
-        "Brush teeth several times weekly using canine enzymatic toothpaste."
+        "Check and dry the long, fine, inward-curling drop ears every week—and after wet outings—to clear moisture, wax, or grass seeds and help prevent ear infections.",
+        "Inspect the compact feet, resilient pads, and supple skin after brush hunting for thorns, burrs, scrapes, or ticks.",
+        "Trim strong nails regularly if natural outdoor terrain does not keep them short.",
+        "Brush teeth several times a week with canine enzymatic toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Easy to moderate; docile, intelligent, and readily trained, though its lively energy and lightly independent hunting streak call for firm, calm, consistent leadership started early",
+        "Easy to moderate; docile, smart, and eager to cooperate, though its lively energy and lightly independent hunting streak call for calm, firm consistency started early",
 
       tips: [
-        "Begin obedience, recall, and calm impulse control in early puppyhood using clear, firm, reward-based consistency—combining steady boundaries with positive encouragement.",
-        "Channel its intense upland bird-hunting passion into field training, retrieve games, or structured nosework so pent-up drive does not cause restlessness.",
-        "Proof recall thoroughly on a long line around birds, hares, and open meadows before granting off-leash freedom.",
-        "Acclimate puppies early to everyday noises and calm indoor settling if they will live as household companions."
+        "Begin obedience, recall, and calm impulse control early in puppyhood using steady boundaries paired with positive rewards.",
+        "Channel its intense bird-hunting drive into field training, retrieve games, or structured nosework to prevent restlessness.",
+        "Proof recall carefully on a long line around birds, hares, and open fields before granting off-leash freedom.",
+        "Help puppies learn calm indoor settling alongside daily outdoor exercise if living as a family companion."
       ],
 
       socialization:
-        "Early, positive exposure to varied people, friendly dogs, children, rural and urban environments, and routine ear handling supports its naturally stable, frank, and sociable disposition."
+        "Broad, upbeat early exposure to varied people, friendly dogs, children, rural and town sights, and routine ear handling nurtures its naturally stable, frank, sociable character."
     },
 
     livingEnvironment: {
@@ -223,75 +225,75 @@ export const ariege_pointer: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Temperate, sunny, and four-season southern European countryside climates, matching southwestern France and the Pyrenean foothills",
-        "Warm climates are handled well during active work when strenuous runs are scheduled during cooler morning or evening hours with reliable shade, fresh water, and sun awareness for pale white skin areas",
-        "Cold winter weather is tolerated comfortably during vigorous movement, though its short single-style coat needs warm, dry indoor shelter during freezing rest periods"
+        "Temperate, sunny, and four-season southern European countryside climates reflecting southwestern France and the Pyrenean foothills",
+        "Warm weather is handled well when vigorous runs are scheduled in cooler morning or evening hours with shade, fresh water, and sun protection on pale white skin areas",
+        "Cold winter weather is comfortable during active movement, though the short coat requires warm, dry indoor shelter while resting"
       ],
 
       aloneTimeTolerance:
-        "Low to moderate; sociable with people and other dogs and driven to work actively outdoors, an Ariège Pointer left isolated all day without daily exercise quickly grows restless."
+        "Low to moderate; sociable with people and other dogs and bred for active teamwork, an Ariège Pointer left isolated all day without ample exercise quickly grows restless."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced dog food formulated for large, high-endurance sporting and hunting breeds.",
+      "Complete, balanced dog food formulated for large, high-endurance sporting and hunting breeds.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured small meals daily until roughly six months of age on a controlled large-breed growth formula to support healthy skeletal and joint development.",
+        "Three to four measured small meals per day until about six months old on a controlled large-breed growth formula for steady bone and joint development.",
       adult:
-        "Two measured meals daily to sustain upland hunting endurance and help reduce acute stomach distension.",
+        "Two measured meals per day to fuel upland hunting stamina and help reduce acute stomach distension.",
       senior:
-        "Two portion-controlled meals daily tailored for reduced activity and joint health."
+        "Two portion-controlled meals daily adjusted for lower activity and joint comfort."
     },
 
     guidelines:
-      "Measure every meal accurately to maintain the breed's lean, dry, prominently muscled working frame without excess weight over its joints. Increase caloric and protein density during strenuous autumn and winter hunting seasons and scale back during quieter off-season months. Divide daily adult rations into two smaller meals, allow calm rest before and after eating, and provide cool, fresh drinking water continuously.",
+      "Measure every meal accurately to preserve the breed's lean, dry, prominently muscled frame without excess weight loading its joints. Boost calorie and protein density during demanding autumn and winter hunting seasons and trim portions during quieter off-season months. Divide adult rations into two meals, allow calm rest around mealtimes, and keep fresh water available continuously.",
 
     considerations: [
-      "Because the Ariège Pointer is a large pointer with a broad, deep chest reaching elbow level, divide adult meals into two portions and avoid vigorous sprinting immediately before or after eating as a precaution against gastric dilatation-volvulus (GDV / bloat).",
-      "Feed growing puppies a balanced large-breed growth diet with controlled energy and calcium to support sound hip and elbow development.",
-      "Count all training treats inside the daily calorie budget and transition gradually between diet formulas over five to seven days."
+      "Because the Ariège Pointer is a large pointer with a broad, deep chest reaching elbow level, split adult meals into two portions and avoid vigorous running right before or after eating as a precaution against gastric dilatation-volvulus (GDV / bloat).",
+      "Feed growing puppies a balanced large-breed growth diet with controlled calories and calcium for sound hip and elbow development.",
+      "Count training treats within the daily calorie budget and switch foods gradually over five to seven days."
     ],
 
     note:
-      "Caloric requirements vary substantially between active hunting-season pointers and off-season adults. Consult a veterinarian to establish individual feeding portions."
+      "Daily calorie needs differ considerably between active hunting seasons and quiet off-season months; consult a veterinarian to set exact portions."
   },
 
   health: {
     overview:
-      "Because the Ariège Pointer is a very rare breed whose modern registered population was rebuilt from a tiny founder base starting in 1990, no large peer-reviewed breed-wide epidemiological health surveys, mandatory breed-specific genetic test panels, or verified actuarial lifespan datasets have been published to date. Practical veterinary care therefore focuses on careful multi-generation pedigree management to preserve genetic diversity alongside standard precautions for large, deep-chested, long-eared continental pointers—specifically pre-breeding radiographic hip (and elective elbow) screening, weekly drop-ear hygiene, bloat (GDV) mealtime precautions, and woodland parasite and fieldwork injury protection.",
+      "Because the Ariège Pointer is a very rare breed whose modern population was rebuilt from a tiny founder base starting in 1990, no large peer-reviewed breed-wide disease prevalence surveys or mandatory breed-specific genetic test panels exist to date. Practical veterinary care therefore focuses on careful multi-generation pedigree planning to protect genetic diversity alongside routine precautions for large, deep-chested, long-eared pointers—including pre-breeding hip (and optional elbow) radiographs, weekly drop-ear care, bloat (GDV) mealtime habits, and fieldwork parasite and injury prevention.",
 
     commonConditions: [
-      "Hip dysplasia and elbow dysplasia — general developmental orthopaedic precautions recommended for large, athletic continental pointers standing 54 to 65 cm at the withers (radiographic evaluation protocols are available in France through official reading schemes)",
-      "Otitis externa (outer ear infections) — general conformation-linked precaution associated with long, fine, inward-curling drop ears that can retain moisture, wax, or woodland grass seeds",
-      "Gastric dilatation-volvulus (GDV / bloat) — general acute, life-threatening stomach distension and twisting precaution relevant to large pointers with broad, deep chests reaching elbow level",
-      "Small-population genetic-diversity vulnerability — the 1964–1990 national registration gap and small modern population make thoughtful multi-generation pedigree planning essential to avoid inbreeding depression",
-      "Fieldwork trauma, tick-borne exposure, and sun sensitivity — paw pad wear, brush cuts, ticks from upland cover, and mild sunburn risk on pale white-and-orange skin or lightly pigmented nose leather"
+      "Hip dysplasia and elbow dysplasia — general developmental joint precautions appropriate for large athletic pointers standing 54 to 65 cm at the withers",
+      "Outer ear infections (otitis externa) — practical anatomy-linked risk tied to long, fine, inward-curling drop ears that can trap moisture, wax, or woodland grass seeds",
+      "Gastric dilatation-volvulus (GDV / bloat) — acute, life-threatening stomach distension and twisting precaution relevant to large pointers with broad, deep chests reaching elbow level",
+      "Small-population genetic-diversity sensitivity — the 1964–1990 national registration gap and modest current population make thoughtful multi-generation pedigree planning essential",
+      "Fieldwork trauma, tick exposure, and mild sun sensitivity — paw wear, brush scratches, upland ticks, and sunburn risk on pale white-and-orange skin or lightly pigmented nose leather"
     ],
 
     preventiveCare: [
-      "Ask breeders for documented multi-generation pedigrees, parental veterinary wellness records, and any available radiographic hip and elbow dysplasia evaluations.",
-      "Inspect and dry the long, inward-curling drop ears weekly—and after every damp field outing—to prevent moisture-driven ear infections.",
-      "Divide daily adult meals into two portions, enforce calm rest around mealtimes, and know emergency bloat warning signs (unproductive retching, swollen tight abdomen, severe restlessness).",
-      "Keep the dog lean and well-conditioned, inspect feet and coat for thorns or ticks after every hunt, and maintain consistent vaccinations and year-round parasite prevention alongside annual veterinary exams."
+      "Request multi-generation pedigrees, parental veterinary wellness records, and any available radiographic hip and elbow evaluations from breeders.",
+      "Inspect and dry the long, inward-curling drop ears weekly—and after every wet field outing—to help prevent ear infections.",
+      "Split daily adult food into two meals, allow quiet rest around mealtimes, and learn emergency bloat warning signs such as unproductive retching, a swollen tight abdomen, and severe restlessness.",
+      "Keep the dog lean and well-conditioned, check paws and coat for thorns or ticks after every outing, and maintain vaccinations, year-round parasite control, and annual veterinary exams."
     ],
 
     recommendedScreenings: [
-      "Radiographic hip dysplasia evaluation (and elective radiographic elbow dysplasia evaluation) prior to breeding as a prudent large-pointer orthopaedic precaution",
+      "Radiographic hip dysplasia evaluation (and optional radiographic elbow dysplasia evaluation) prior to breeding as a prudent large-pointer precaution",
       "Careful multi-generation pedigree analysis to maintain genetic diversity within a small global population",
-      "Routine veterinary ophthalmic, dental, and cardiac checks during annual wellness examinations"
+      "Routine veterinary eye, dental, and cardiac checks during annual wellness visits"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental checks to keep the scissor bite (or tolerated pincer bite) and gums healthy.",
+      "Brush teeth several times a week with canine enzymatic toothpaste and schedule regular veterinary dental checks to keep the scissor bite (or tolerated pincer bite) and gums healthy.",
 
     earCare:
-      "Inspect the long, fine, inward-curling drop ears weekly—and after every wet hunting walk—for moisture, wax buildup, grass seeds, odour, or redness, cleaning gently with a veterinarian-approved solution when needed.",
+      "Inspect the long, fine, inward-curling drop ears weekly—and after every wet hunting walk—for moisture, wax, grass seeds, odour, or redness, cleaning gently with a veterinarian-approved solution when needed.",
 
     skinCare:
-      "Check the supple skin and short glossy coat after every countryside outing for ticks, burrs, thorns, minor brush scratches, or sun irritation on pale white areas."
+      "Check the supple skin and short glossy coat after countryside outings for ticks, burrs, thorns, minor brush scratches, or sun irritation on pale white areas."
   },
 
   suitability: {
@@ -302,88 +304,95 @@ export const ariege_pointer: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Upland game hunters (especially partridge and quail hunters) looking for a resistant, agile, biddable French continental pointer",
-      "Very active rural or countryside families with spacious, securely fenced grounds who enjoy long daily trail hikes, running, or scent work",
-      "Multi-dog rural households wanting a stable, sociable pointer that gets along smoothly with other dogs and requires minimal coat grooming",
-      "Conservation-minded sporting-dog enthusiasts supporting a rare heritage French pointing breed"
+      "Upland game hunters (especially partridge and quail hunters) seeking a resilient, agile, cooperative French continental pointer",
+      "Very active rural or countryside families with spacious securely fenced grounds who enjoy long daily hikes, running, or scent work",
+      "Multi-dog rural households wanting a stable, sociable pointer that gets along well with other dogs and needs minimal coat grooming",
+      "Heritage-breed sporting enthusiasts interested in supporting a rare traditional French pointing dog"
     ],
 
     notIdealFor: [
-      "City apartment dwellers or sedentary households unable to provide 60 to 120 minutes of vigorous daily countryside exercise",
-      "First-time or passive owners unwilling to provide firm, consistent training for a lively, lightly independent hunting dog",
-      "Homes with free-roaming pet birds or small prey animals without strict management",
-      "People who leave an active, people-sociable pointer isolated alone all day"
+      "City apartment residents or low-activity households unable to provide 60 to 120 minutes of vigorous daily countryside exercise",
+      "Permissive first-time owners reluctant to offer calm, consistent leadership to a lively, lightly independent hunting dog",
+      "Homes with loose pet birds or small animals without strict supervision",
+      "People who leave a sociable, active pointer alone all day"
     ]
   },
 
   funFacts: [
-    "Before adopting the name of the Ariège department in southwestern France, the breed was historically known regionally as the 'Braque de Toulouse' and the 'Braque du Midi.'",
-    "After World War II, the Ariège Pointer vanished from France's national studbook completely—with zero new registrations between 1964 and 1990—until a small team of enthusiasts met in Toulouse in 1990, tracked down surviving local hunting dogs of true type, and revived the breed from scratch.",
-    "Strict pigmentation rules define the Ariège Pointer's pale-to-vivid orange-and-white look: its nose must range from orange to pale brown matching its coat, while a black nose, black coat spots, or black patches on mucous membranes are strictly disqualified.",
-    "Its long, fine drop ears curl gently inward ('papillotées') and are carried slightly away from the cheeks rather than pressed flat against the head—a signature French braccoid trait.",
-    "Among French hunters in the Pyrenean foothills, the Ariège Pointer is especially prized for its nimble endurance when hunting wild partridge and quail across varied terrain."
+    "Before taking the name of the Ariège department in southwestern France, the breed was known regionally as the 'Braque de Toulouse' and the 'Braque du Midi.'",
+    "After World War II, the Ariège Pointer disappeared completely from France's national studbook—with zero new registrations from 1964 to 1990—until a small group met in Toulouse in 1990, located surviving local hunting dogs of true type, and revived the breed.",
+    "Strict pigment rules define its orange-and-white appearance: the nose must range from orange to pale brown matching the coat, while a black nose, black coat spots, or black patches on mucous membranes are excluded.",
+    "Its long, thin drop ears curl gently inward ('papillotées') and hang slightly away from the cheeks rather than flat against the head—a classic French pointer hallmark.",
+    "Among hunters in the Pyrenean foothills, the Ariège Pointer is especially valued for its nimble endurance on wild partridge and quail across tough terrain."
   ],
 
   faq: [
     {
       question: "What is an Ariège Pointer?",
       answer:
-        "The Ariège Pointer (Braque de l'Ariège) is a rare, lean, muscular large French continental pointing dog from the Ariège department of southwestern France, prized for its glossy white-and-orange ticked coat, tireless upland hunting skill, and stable, sociable nature."
+        "The Ariège Pointer (Braque de l'Ariège) is a rare, lean, muscular large French pointing dog from southwestern France's Ariège department, prized for its glossy white-and-orange ticked coat, enduring upland hunting skill, and stable, sociable nature."
     },
     {
       question: "How tall and heavy is an Ariège Pointer?",
       answer:
-        "Adult males stand 58 to 65 cm at the withers (ideally 61 cm, with a 2 cm tolerance) and adult females stand 54 to 63 cm (ideally 59 cm, with a 2 cm tolerance). Working adults typically weigh 25 to 30 kg, with females usually lighter in build."
+        "Adult males stand 58 to 65 cm at the withers (preferred 61 cm, ± 2 cm) and adult females stand 54 to 63 cm (preferred 59 cm, ± 2 cm). Working adults typically weigh 25 to 30 kg, with females usually lighter in build."
     },
     {
       question: "How long does an Ariège Pointer live?",
       answer:
-        "No official lifespan range or peer-reviewed actuarial longevity study is published for the Ariège Pointer due to its very small global population, though healthy lean care and preventive veterinary attention support longevity typical of large sporting pointers."
+        "Ariège Pointers typically live about 12 to 14 years, though no formal actuarial longevity study has yet been published because of the breed's very small global population."
     },
     {
       question: "Can an Ariège Pointer live in an apartment?",
       answer:
-        "Generally no. Although stable and docile when properly exercised, it is a large, high-energy countryside hunting pointer that needs 60 to 120 minutes of vigorous daily outdoor movement and scent work, thriving best in a rural or spacious home with a securely fenced yard."
+        "Generally no. Although steady and docile when exercised, it is a large, high-energy countryside pointer needing 60 to 120 minutes of vigorous daily outdoor movement and scent work, fitting best in a rural or spacious home with a fenced yard."
     },
     {
       question: "What coat colours do Ariège Pointers come in?",
       answer:
-        "The coat is predominantly white with extensive patches or ticking in shades ranging from pale to vivid orangy fawn and light brown. Black coat spots, black noses, and black pigment patches on mucous membranes are not permitted."
+        "The short glossy coat is mainly white with sweeping patches or ticking in pale-to-vivid orangy fawn or light brown. Black coat spots, black noses, and black pigment patches on mucous membranes are excluded."
     },
     {
       question: "How much grooming does an Ariège Pointer need?",
       answer:
-        "Coat upkeep is minimal: weekly brushing with a rubber mitt or soft brush keeps its short, glossy coat clean, with baths only when muddy. However, its long, fine, inward-curling drop ears need regular weekly inspection and drying to prevent ear infections."
+        "Coat care is easy: weekly brushing with a rubber glove or soft brush keeps the short coat tidy, with baths only when muddy. Its long, fine, inward-curling drop ears do need weekly checks and drying to prevent ear infections."
     },
     {
       question: "Are Ariège Pointers good with families, other dogs, and training?",
       answer:
-        "Yes, in active outdoor homes. They are stable, sociable with both humans and other dogs, docile, and easy to train—though their lively hunting drive and slight independence benefit from firm, consistent, positive training started early."
+        "Yes, in active outdoor households. They are stable, sociable with both humans and other dogs, docile, and straightforward to train, though their lively hunting drive and mild independence call for calm, consistent training started early."
     },
     {
       question: "What health precautions should Ariège Pointer owners keep in mind?",
       answer:
-        "No breed-specific genetic diseases are formally documented due to its small modern population, so practical care focuses on general large drop-eared pointer precautions: pre-breeding hip (and elective elbow) radiographs, careful pedigree diversity planning, weekly drop-ear care, bloat (GDV) mealtime safety, and woodland parasite prevention."
+        "No breed-specific genetic diseases are formally documented due to its small modern population, so practical care focuses on general large drop-eared pointer precautions: pre-breeding hip (and optional elbow) radiographs, careful pedigree diversity planning, weekly drop-ear hygiene, bloat (GDV) mealtime safety, and upland parasite prevention."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
     "fci-ariege-pointer-official-standard",
     "fci-ariege-pointer-nomenclature",
     "scc-braque-de-l-ariege-profile",
     "scc-braque-de-l-ariege-dossier",
     "scc-club-du-braque-de-l-ariege",
+    "the-dog-api",
     "wikimedia-ariegepointerbraque1-canarian",
     "wikimedia-ariege-canarian"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
-      note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Taxon record: Canis familiaris / Canis lupus familiaris (ITIS TSN 726821)"
+        }
+      ],
+      verifiedOn: "2026-12-13",
+      note: "Verified domestic dog taxonomic classification from NatureServe Explorer (ITIS TSN 726821)."
     },
 
     alternateNames: {
@@ -398,10 +407,15 @@ export const ariege_pointer: Breed = {
           id: "fci-ariege-pointer-official-standard",
           role: "verified",
           locator: "Standard heading: BRAQUE DE L'ARIEGE (Ariege Pointing Dog)"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names ('Braque de l'Ariège')"
         }
       ],
-      verifiedOn: "2026-11-26",
-      note: "Official multilingual names verified from FCI Nomenclature No. 177; Braque de Toulouse and Braque du Midi are established historical French regional designations."
+      verifiedOn: "2026-12-13",
+      note: "Verified from FCI Nomenclature No. 177 and The Dog API; Braque de Toulouse and Braque du Midi are established regional historical names."
     },
 
     group: {
@@ -410,17 +424,21 @@ export const ariege_pointer: Breed = {
         {
           id: "fci-ariege-pointer-official-standard",
           role: "verified",
-          locator: "FCI-CLASSIFICATION: Group 7 Pointing Dogs. Section 1.1 Continental Pointing Dogs, type « Braque ». With working trial."
+          locator: "Group 7 Pointing Dogs; Section 1.1 Continental Pointing Dogs, type Braque; with working trial"
         },
         {
           id: "fci-ariege-pointer-nomenclature",
           role: "verified",
-          locator: "Group 7 - Pointing Dogs; Section Continental Pointing Dogs; Subsection Type Braque; Subject to a working trial"
+          locator: "Group 7 - Pointing Dogs; Continental Pointing Dogs; Type Braque"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.breed_group ('Sporting')"
         }
       ],
-      verifiedOn: "2026-11-26",
-      note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+      verifiedOn: "2026-12-13",
+      note: "Classified in FCI Group 7 Section 1.1 Continental Pointing Dogs; The Dog API lists Sporting."
     },
 
     origin: {
@@ -429,16 +447,21 @@ export const ariege_pointer: Breed = {
         {
           id: "fci-ariege-pointer-official-standard",
           role: "verified",
-          locator: "ORIGIN: France; BRIEF HISTORICAL SUMMARY: Ariège hunters preserving the breed"
+          locator: "ORIGIN: France; Ariège hunters preserving the breed"
         },
         {
           id: "scc-braque-de-l-ariege-profile",
           role: "verified",
-          locator: "Historique: Ariège hunters in southwestern France"
+          locator: "Ariège hunters in southwestern France"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.origin ('Ariège, France')"
         }
       ],
-      verifiedOn: "2026-11-26",
-      note: "Country (France) and region (Ariège, Occitanie, southwestern France) verified from FCI Standard No. 177 and SCC."
+      verifiedOn: "2026-12-13",
+      note: "Country (France) and region (Ariège, Occitanie, southwestern France) confirmed across FCI, SCC, and The Dog API."
     },
 
     overview: {
@@ -447,27 +470,31 @@ export const ariege_pointer: Breed = {
         {
           id: "fci-ariege-pointer-official-standard",
           role: "verified",
-          locator: "BRIEF HISTORICAL SUMMARY (issued from old French Braques, World Wars decline, 1990 breeder revival), GENERAL APPEARANCE, IMPORTANT PROPORTIONS, BEHAVIOUR/TEMPERAMENT"
+          locator: "Brief Historical Summary (old French Braques, World Wars decline, 1990 breeder revival), General Appearance, Important Proportions, Temperament"
         },
         {
           id: "fci-ariege-pointer-nomenclature",
           role: "verified",
-          locator: "Date of acceptance on a definitive basis by the FCI: 1955-06-28; valid standard date: 2023-08-10"
+          locator: "Definitive acceptance: 1955-06-28; valid standard: 2023-08-10"
         },
         {
           id: "scc-braque-de-l-ariege-profile",
           role: "verified",
-          locator: "Historique: 19th-century crosses between old Braque Français and white-and-orange southern pointers for lightness and liveliness"
+          locator: "19th-century crosses with white-and-orange southern pointers"
         },
         {
           id: "scc-braque-de-l-ariege-dossier",
           role: "verified",
-          locator: "1964–1990 LOF registration hiatus, 1990 Toulouse meeting (Desmolles, Maestripieri, Nau, Bartolozzi, Abadie, Séguéla), initial-title rebirth, 1990 club creation, 1991 SCC breeding plan, partridge and quail hunting"
+          locator: "1964–1990 LOF registration gap, 1990 Toulouse revival, 1990 club founding, 1991 SCC breeding plan, partridge and quail hunting"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.description; breed.history"
         }
       ],
-      verifiedOn: "2026-11-26",
-      note:
-        "Synthesized in original prose from FCI Standard No. 177 (2023), FCI Nomenclature No. 177, SCC breed profile, and SCC Union Mondiale des Braques dossier."
+      verifiedOn: "2026-12-13",
+      note: "Rewritten in original prose grounded in FCI Standard No. 177 (2023), FCI Nomenclature, SCC profile/dossier, and The Dog API."
     },
 
     physical: {
@@ -476,12 +503,11 @@ export const ariege_pointer: Breed = {
         {
           id: "fci-ariege-pointer-official-standard",
           role: "verified",
-          locator: "GENERAL APPEARANCE, IMPORTANT PROPORTIONS (body slightly longer than height; skull length ~muzzle length +/- 1 cm), HEAD (divergent axes, orange-to-pale-brown nose never black, fine non-droopy lips, scissor bite / pincer & max 2 PM1 or 1 PM2/PM3 tolerated; >1 mm gap disqualified), EYES (amber or brown), EARS (fine long curled in, set at eye level, reaching nose unstretched; flat/high-set disqualified), NECK (slight dewlap), BODY (oval chest to elbows), TAIL (horizontal never above topline; 6/10 docked or natural long admitted), LIMBS/FEET, GAIT (extended energetic supple), SKIN (no black patches), COAT (short thick glossy), COLOUR (white with pale-to-vivid orangy fawn or slight brown patches/ticking; black spots disqualified), SIZE"
+          locator: "General Appearance, Proportions, Head (divergent axes, orange-to-pale-brown nose never black, fine lips, scissor bite), Eyes, Ears (fine long curled in), Neck, Body, Tail (horizontal; 6/10 docked or natural long), Limbs, Coat, Colour, Size"
         }
       ],
-      verifiedOn: "2026-11-26",
-      note:
-        "All conformation details, cranial axes, dental tolerances, ear carriage, coat texture, colour rules, and disqualifying faults follow FCI Standard No. 177 (2023-09-15)."
+      verifiedOn: "2026-12-13",
+      note: "All anatomical details, proportions, ear carriage, coat rules, and disqualifications follow FCI Standard No. 177 (2023-09-15)."
     },
 
     "physical.height": {
@@ -490,12 +516,16 @@ export const ariege_pointer: Breed = {
         {
           id: "fci-ariege-pointer-official-standard",
           role: "verified",
-          locator: "SIZE: Height at the withers: Males: 58 to 65 cm, with a preferred size of 61 cm, + or – 2 cm. Females: 54 to 63 cm, with a preferred size of 59 cm, + or – 2 cm."
+          locator: "SIZE: Males 58-65 cm (preferred 61 cm, +/- 2 cm); Females 54-63 cm (preferred 59 cm, +/- 2 cm)"
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.height.metric (Males 60-67 cm; Females 56-63 cm)"
         }
       ],
-      verifiedOn: "2026-11-26",
-      note:
-        "Preserved verbatim in published unit of centimetres (males 58 to 65 cm, preferred 61 cm; females 54 to 63 cm, preferred 59 cm; ± 2 cm tolerance) from the current 2023 FCI Standard No. 177 (updating the older 1996 bounds of 60–67 cm / 56–65 cm still printed on older SCC summary pages)."
+      verifiedOn: "2026-12-13",
+      note: "Kept verbatim from the current 2023 FCI Standard No. 177 (males 58-65 cm, females 54-63 cm). The Dog API (60-67 cm / 56-63 cm) and older SCC pages (60-67 cm / 56-65 cm) reflect the superseded 1996 standard."
     },
 
     "physical.weight": {
@@ -504,20 +534,47 @@ export const ariege_pointer: Breed = {
         {
           id: "scc-braque-de-l-ariege-profile",
           role: "verified",
-          locator: "Caractéristiques: Poids: De 25 à 30 kg."
+          locator: "Poids: De 25 à 30 kg"
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.weight.metric (Males 25-30 kg; Females 22-27 kg)"
         }
       ],
-      verifiedOn: "2026-11-26",
-      note:
-        "FCI Standard No. 177 omits weight (noting females are usually lighter); preserved verbatim in published unit of kilograms (25 to 30 kg) from the country-of-origin Société Centrale Canine (SCC) breed profile."
+      verifiedOn: "2026-12-13",
+      note: "FCI Standard No. 177 omits weight (noting females are usually lighter); preserved verbatim from country-of-origin SCC (25-30 kg). The Dog API separately lists 25-30 kg for males and 22-27 kg for females."
     },
 
     "physical.lifespanYears": {
-      reliability: "unavailable",
-      sources: [],
-      verifiedOn: null,
-      note:
-        "Neither FCI Standard No. 177, the Société Centrale Canine (SCC), nor peer-reviewed actuarial lifespan studies publish a verified lifespan range for the Ariège Pointer, and secondary websites list conflicting estimates."
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span ('12 - 14 years')"
+        }
+      ],
+      verifiedOn: "2026-12-13",
+      note: "Filled from The Dog API (12-14 years); neither FCI Standard No. 177 nor SCC publishes an official lifespan range for this rare breed."
+    },
+
+    "physical.coatColors": {
+      reliability: "official_standard",
+      sources: [
+        {
+          id: "fci-ariege-pointer-official-standard",
+          role: "verified",
+          locator: "White with pale-to-vivid orangy fawn or light brown patches/ticking; black spots disqualified"
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "GET /breeds/{id}/colours (excluded generic 17-colour species list)"
+        }
+      ],
+      verifiedOn: "2026-12-13",
+      note: "Follows FCI Standard No. 177 colour rules. Excluded The Dog API's generic 17-colour species list because it includes disqualified black, brindle, merle, and blue patterns."
     },
 
     "physical.sheddingLevel": {
@@ -526,12 +583,11 @@ export const ariege_pointer: Breed = {
         {
           id: "fci-ariege-pointer-official-standard",
           role: "cited",
-          locator: "COAT: Short, rather thick and well provided, glossy, finer and smooth on head and leathers."
+          locator: "COAT: Short, rather thick and well provided, glossy"
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial estimate inferred from the short, thick, glossy coat specified in FCI Standard No. 177."
+      note: "Editorial estimate inferred from the short, dense, glossy coat in FCI Standard No. 177."
     },
 
     "physical.droolingLevel": {
@@ -540,12 +596,11 @@ export const ariege_pointer: Breed = {
         {
           id: "fci-ariege-pointer-official-standard",
           role: "cited",
-          locator: "Lips: Quite fine, well let down; corner folded without being droopy; mouth closes finely; NECK: with a little dewlap."
+          locator: "Fine non-droopy lips closing neatly; slight neck dewlap"
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial estimate inferred from fine non-droopy lips closing neatly and only slight neck dewlap in FCI Standard No. 177."
+      note: "Editorial estimate inferred from fine neatly closing lips and light dewlap in FCI Standard No. 177."
     },
 
     "temperament.traits": {
@@ -554,16 +609,21 @@ export const ariege_pointer: Breed = {
         {
           id: "fci-ariege-pointer-official-standard",
           role: "verified",
-          locator: "BEHAVIOUR / TEMPERAMENT: Stable and sociable with humans and other dogs. Adapted to all types of hunting, he is resistant, docile, and easy to train."
+          locator: "Stable and sociable with humans and other dogs; resistant, docile, easy to train"
         },
         {
           id: "scc-braque-de-l-ariege-dossier",
           role: "verified",
-          locator: "Lively, slightly independent character needing firm education and daily exercise; especially used for partridge and quail hunting."
+          locator: "Lively, slightly independent character needing firm education and daily exercise"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.temperament ('Intelligent, gentle, docile, loyal, work-focused, adaptable')"
         }
       ],
-      verifiedOn: "2026-11-26",
-      note: null
+      verifiedOn: "2026-12-13",
+      note: "Consistent across FCI Standard No. 177, SCC dossier, and The Dog API."
     },
 
     "temperament.scores": {
@@ -572,17 +632,16 @@ export const ariege_pointer: Breed = {
         {
           id: "fci-ariege-pointer-official-standard",
           role: "cited",
-          locator: "Stable, sociable with humans and other dogs, docile, easy to train, resistant hunter"
+          locator: "Stable, sociable with humans and dogs, docile, easy to train, resistant hunter"
         },
         {
           id: "scc-braque-de-l-ariege-dossier",
           role: "cited",
-          locator: "Lively, independent hunting spirit requiring daily exercise and firm education"
+          locator: "Lively hunting spirit requiring daily exercise and firm education"
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial 1–5 estimates reflecting documented human and dog sociability, docility, trainability, and high field energy."
+      note: "Editorial 1-5 estimates grounded in FCI and SCC temperament descriptions."
     },
 
     care: {
@@ -591,7 +650,7 @@ export const ariege_pointer: Breed = {
         {
           id: "scc-braque-de-l-ariege-dossier",
           role: "cited",
-          locator: "Daily exercise needs and firm consistent training for lively hunting character"
+          locator: "Daily exercise needs and firm consistent training"
         },
         {
           id: "fci-ariege-pointer-official-standard",
@@ -600,8 +659,7 @@ export const ariege_pointer: Breed = {
         }
       ],
       verifiedOn: null,
-      note:
-        "General continental-pointer care combining high daily countryside exercise and consistent training with simple short-coat grooming and drop-ear hygiene."
+      note: "General continental-pointer care combining high daily countryside exercise with simple short-coat grooming and drop-ear hygiene."
     },
 
     "care.exercise.level": {
@@ -610,15 +668,15 @@ export const ariege_pointer: Breed = {
         {
           id: "fci-ariege-pointer-official-standard",
           role: "verified",
-          locator: "BEHAVIOUR/TEMPERAMENT & GAIT: Adapted to all types of hunting, resistant; extended, energetic, supple gait."
+          locator: "Adapted to all types of hunting, resistant; extended, energetic, supple gait"
         },
         {
           id: "scc-braque-de-l-ariege-dossier",
           role: "verified",
-          locator: "Au quotidien, il a besoin d'exercice (requires daily exercise)."
+          locator: "Requires daily exercise"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -626,8 +684,7 @@ export const ariege_pointer: Breed = {
       reliability: "estimate",
       sources: [],
       verifiedOn: null,
-      note:
-        "Editorial daily activity range (60 to 120 minutes) reflecting a large, athletic continental pointing breed."
+      note: "Editorial daily activity range (60-120 minutes) suited to a large athletic continental pointer."
     },
 
     "care.livingEnvironment.apartmentSuitable": {
@@ -640,8 +697,7 @@ export const ariege_pointer: Breed = {
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial assessment that large size and high countryside hunting energy make rural or suburban houses with yards far better suited than apartments."
+      note: "Editorial assessment that large size and high countryside hunting energy make rural or suburban houses with yards far better suited than apartments."
     },
 
     "care.livingEnvironment.houseWithYardSuitable": {
@@ -654,8 +710,7 @@ export const ariege_pointer: Breed = {
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial assessment that a house with a spacious, securely fenced yard and countryside access suits this breed well."
+      note: "Editorial assessment that a house with a spacious fenced yard and countryside access fits this breed well."
     },
 
     "care.livingEnvironment.climates": {
@@ -664,7 +719,7 @@ export const ariege_pointer: Breed = {
         {
           id: "fci-ariege-pointer-official-standard",
           role: "cited",
-          locator: "Southwestern French origin and short glossy single-style coat"
+          locator: "Southwestern French origin and short glossy single coat"
         }
       ],
       verifiedOn: null,
@@ -682,8 +737,7 @@ export const ariege_pointer: Breed = {
       reliability: "general_guidance",
       sources: [],
       verifiedOn: null,
-      note:
-        "General veterinary nutrition principles for lean, deep-chested, high-endurance large continental pointing breeds."
+      note: "General veterinary nutrition principles for lean, deep-chested, high-endurance large pointing breeds."
     },
 
     "nutrition.feedingFrequency": {
@@ -699,17 +753,16 @@ export const ariege_pointer: Breed = {
         {
           id: "scc-braque-de-l-ariege-dossier",
           role: "cited",
-          locator: "1964–1990 LOF registration gap and post-1990 small-founder recovery underscoring pedigree diversity management"
+          locator: "1964–1990 LOF registration gap and post-1990 small-founder recovery"
         },
         {
           id: "scc-club-du-braque-de-l-ariege",
           role: "cited",
-          locator: "Official French parent breed club overseeing breed conservation and functional soundness"
+          locator: "Official French parent breed club overseeing conservation and soundness"
         }
       ],
       verifiedOn: null,
-      note:
-        "No peer-reviewed breed-specific disease prevalence surveys or mandatory genetic test panels exist for the Ariège Pointer; guidance transparently reflects general large deep-chested drop-eared pointer precautions and post-bottleneck genetic diversity care."
+      note: "No peer-reviewed breed-specific disease prevalence surveys or mandatory DNA panels exist; guidance transparently reflects general large deep-chested drop-eared pointer precautions and post-bottleneck genetic diversity care."
     },
 
     "health.commonConditions": {
@@ -718,19 +771,18 @@ export const ariege_pointer: Breed = {
         {
           id: "fci-ariege-pointer-official-standard",
           role: "cited",
-          locator: "Broad deep chest to elbow level, long curled-in drop ears, and 1990 population revival"
+          locator: "Broad deep chest to elbow level, long curled-in drop ears, 1990 population revival"
         }
       ],
       verifiedOn: null,
-      note:
-        "Lists general large continental-pointer precautions (hip/elbow dysplasia, drop-ear otitis externa, GDV/bloat, small-population diversity, fieldwork trauma) rather than established breed-wide disease prevalences."
+      note: "Lists general large continental-pointer precautions rather than established breed-wide disease prevalences."
     },
 
     "health.preventiveCare": {
       reliability: "general_guidance",
       sources: [],
       verifiedOn: null,
-      note: "General preventive veterinary care protocol tailored to large working French pointers."
+      note: "General preventive veterinary care tailored to large working French pointers."
     },
 
     "health.recommendedScreenings": {
@@ -739,12 +791,11 @@ export const ariege_pointer: Breed = {
         {
           id: "fci-ariege-pointer-official-standard",
           role: "cited",
-          locator: "Breeding clause specifying only functionally and clinically healthy dogs with typical conformation should be bred"
+          locator: "Breeding clause specifying only functionally and clinically healthy dogs should be bred"
         }
       ],
       verifiedOn: null,
-      note:
-        "General large-breed radiographic hip (and elective elbow), pedigree-diversity, and annual wellness precautions; no mandatory breed-specific DNA test panel is established."
+      note: "General large-breed hip/elbow, pedigree-diversity, and annual wellness precautions."
     },
 
     "health.dentalCare": {
@@ -753,11 +804,11 @@ export const ariege_pointer: Breed = {
         {
           id: "fci-ariege-pointer-official-standard",
           role: "cited",
-          locator: "Scissor bite (pincer bite and absence of two PM1 or one PM2/PM3 tolerated; >1 mm over-/undershot gap disqualified)."
+          locator: "Scissor bite (pincer bite and minor premolar absence tolerated)"
         }
       ],
       verifiedOn: null,
-      note: "Standard home and veterinary dental hygiene guidelines."
+      note: "Standard home and veterinary dental care guidelines."
     },
 
     "health.earCare": {
@@ -766,7 +817,7 @@ export const ariege_pointer: Breed = {
         {
           id: "fci-ariege-pointer-official-standard",
           role: "cited",
-          locator: "EARS: Quite fine, long, curled in, set on at eye level line, reaching nose without stretching."
+          locator: "Quite fine, long, curled-in drop ears set at eye level"
         }
       ],
       verifiedOn: null,
@@ -779,11 +830,11 @@ export const ariege_pointer: Breed = {
         {
           id: "fci-ariege-pointer-official-standard",
           role: "cited",
-          locator: "SKIN: Moderately thick, supple; pale-to-vivid orangy fawn and white coat."
+          locator: "Moderately thick supple skin; pale-to-vivid orangy fawn and white coat"
         }
       ],
       verifiedOn: null,
-      note: "General skin, woodland-tick, and pale-coat sun inspection guidelines."
+      note: "General skin, tick, and pale-coat sun inspection guidelines."
     },
 
     suitability: {
@@ -792,7 +843,7 @@ export const ariege_pointer: Breed = {
         {
           id: "fci-ariege-pointer-official-standard",
           role: "cited",
-          locator: "Stable, sociable with humans and other dogs, docile, easy to train, all-terrain hunting pointer"
+          locator: "Stable, sociable with humans and other dogs, docile, easy to train"
         },
         {
           id: "scc-braque-de-l-ariege-dossier",
@@ -801,8 +852,7 @@ export const ariege_pointer: Breed = {
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial suitability evaluations balancing stable sociability and minimal coat care against high countryside hunting energy."
+      note: "Editorial suitability assessment balancing stable sociability and minimal coat care against high countryside hunting energy."
     },
 
     funFacts: {
@@ -811,15 +861,15 @@ export const ariege_pointer: Breed = {
         {
           id: "scc-braque-de-l-ariege-dossier",
           role: "verified",
-          locator: "1964–1990 LOF registration gap, 1990 Toulouse rescue meeting, and partridge/quail hunting specialization"
+          locator: "1964–1990 LOF registration gap, 1990 Toulouse rescue meeting, partridge/quail hunting"
         },
         {
           id: "fci-ariege-pointer-official-standard",
           role: "verified",
-          locator: "Orange-to-pale-brown nose (never black), black coat/skin spots disqualified, and fine long inward-curling ears ('papillotées') carried away from cheeks"
+          locator: "Orange-to-pale-brown nose (never black), black spots disqualified, fine inward-curling ears ('papillotées')"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: "Verified historical, pigmentation, anatomical, and hunting-tradition facts."
     },
 
@@ -829,7 +879,7 @@ export const ariege_pointer: Breed = {
         {
           id: "fci-ariege-pointer-official-standard",
           role: "verified",
-          locator: "Origin (France/Ariège), height (58-65 cm males / 54-63 cm females, +/- 2 cm), coat colours (no black spots/nose), stable sociable docile temperament"
+          locator: "Origin (France/Ariège), height (58-65 cm / 54-63 cm), coat colours, temperament"
         },
         {
           id: "scc-braque-de-l-ariege-profile",
@@ -839,14 +889,18 @@ export const ariege_pointer: Breed = {
         {
           id: "scc-braque-de-l-ariege-dossier",
           role: "verified",
-          locator: "1990 breed revival, daily exercise needs, and firm consistent training"
+          locator: "1990 breed revival, daily exercise, firm consistent training"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span (12-14 years)"
         }
       ],
-      verifiedOn: "2026-11-26",
-      note:
-        "FAQ answers synthesize FCI Standard No. 177 (2023) and SCC records, transparently noting unavailable lifespan and breed-specific health statistics without naming clubs or registries in user-facing prose."
+      verifiedOn: "2026-12-13",
+      note: "All FAQ answers rewritten in original wording and verified against FCI Standard No. 177 (2023), SCC, and The Dog API."
     }
   },
 
-  updatedOn: "2026-11-26"
+  updatedOn: "2026-12-13"
 };

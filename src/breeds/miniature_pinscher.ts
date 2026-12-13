@@ -13,8 +13,7 @@ export const miniature_pinscher: Breed = {
     "Reh Pinscher"
   ],
 
-  group:
-    "Pinscher and Schnauzer Type, Molossoid Breeds, and Swiss Mountain and Cattle Dogs; Section 1.1 — Pinscher (without working trial; also classified in the Toy group)",
+  group: "Pinschers (Toy and Companion Dogs)",
 
   origin: {
     country: "Germany",
@@ -28,7 +27,7 @@ export const miniature_pinscher: Breed = {
         "https://commons.wikimedia.org/wiki/File:Zwergpinscher.Denzo-vom-Reichsgraf-zu-Herrenheim_1500X1500.jpg",
       title: "Zwergpinscher.Denzo-vom-Reichsgraf-zu-Herrenheim 1500X1500.jpg",
       description:
-        "An adult black-and-tan male Miniature Pinscher photographed outdoors in Germany with natural undocked tail and uncropped ears, showing its compact square build, crisp tan markings, and glossy smooth coat.",
+        "Outdoor profile of an adult black-and-tan male Miniature Pinscher with natural ears and tail, showing its square athletic frame, sharp rust-tan points, and glossy smooth coat.",
       creator: "Kpt vernunft",
       uploader: "Kpt vernunft",
       capturedOn: null,
@@ -39,7 +38,7 @@ export const miniature_pinscher: Breed = {
       attribution:
         "Photo by Kpt vernunft, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Zwergpinscher.Denzo-vom-Reichsgraf-zu-Herrenheim_1500X1500.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-26"
+      metadataCheckedOn: "2026-12-13"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Miniature_pinscher.jpg",
@@ -47,7 +46,7 @@ export const miniature_pinscher: Breed = {
         "https://commons.wikimedia.org/wiki/File:Miniature_pinscher.jpg",
       title: "Miniature pinscher.jpg",
       description:
-        "A Miniature Pinscher with natural folded drop ears outdoors, highlighting its clean elongated head, dark oval eyes, taut glossy black-and-tan coat, and alert self-possessed expression.",
+        "Close outdoor view of a black-and-tan Miniature Pinscher with natural V-folded ears, highlighting its sleek elongated head, dark oval eyes, smooth coat, and confident expression.",
       creator: "Sebastian Wallin",
       uploader: "Sebwal",
       capturedOn: "2007-02-18",
@@ -58,27 +57,27 @@ export const miniature_pinscher: Breed = {
       attribution:
         "Photo by Sebastian Wallin, Wikimedia Commons, CC BY 3.0. Source: https://commons.wikimedia.org/wiki/File:Miniature_pinscher.jpg. License: https://creativecommons.org/licenses/by/3.0/. Changes, if any, must be indicated.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-26"
+      metadataCheckedOn: "2026-12-13"
     }
   ],
 
   overview: {
     summary:
-      "A compact, sleek, and fearlessly spirited German small pinscher nicknamed the 'King of Toys,' renowned for its square athletic silhouette, glossy short coat, self-possessed swagger, and sharp ratter-and-watchdog energy.",
+      "A sleek, compact, and fearless small German pinscher nicknamed the 'King of Toys,' prized for its square athletic proportions, gleaming short coat, proud carriage, and energetic ratter-and-watchdog spirit.",
 
     description:
-      "The Miniature Pinscher—known in its German homeland as the Zwergpinscher—is a reduced, finely balanced image of the German Pinscher with zero hint of toy-breed fragility or dwarfism. Standing squarely on straight, well-muscled legs with compact cat feet, a taut short back sloping gently from the withers, and a nobly arched dewlap-free neck, it projects effortless vigour and pride. Its elongated, wrinkle-free head features a flat skull parallel to a straight blunt-wedged muzzle, tight black lips, a complete 42-tooth scissor bite, keen dark oval eyes, and high-set ears carried erect or neatly folded forward in a V. Draped in a short, dense, gleaming coat over tight skin—typically in solid deer-red shades or lacquer black accented with sharply defined rust-red markings (with chocolate-and-tan and blue-and-tan also seen in Anglo-American lines)—it moves with crisp athletic drive, including the celebrated high-stepping hackney gait prized in North America and Britain. Spirited, fearless, and intensely loyal to its household, the Miniature Pinscher thrives on daily engagement, clear early boundaries, and warm indoor companionship.",
+      "Known in Germany as the Zwergpinscher, the Miniature Pinscher is a scaled-down, well-proportioned counterpart of the German Pinscher without any trace of dwarfism or fragility. Standing squarely on straight muscular legs and neat cat feet, with a taut short back sloping gently from the withers and a graceful, dry arched neck, it carries itself with unmistakable poise. Its lean, wrinkle-free head pairs a flat forehead parallel to a blunt-wedged muzzle, tight dark lips, a full 42-tooth scissor bite, bright dark oval eyes, and high-set ears that stand upright or fold neatly forward in a V. Its short, dense, shiny coat lies flat over tight skin in solid deer-red shades or glossy black with crisp rust-red points—along with chocolate-and-tan and blue-and-tan in North American and British lines. Moving with lively drive—including the brisk, high-stepping hackney stride prized in North America and Britain—the Miniature Pinscher is bold, devoted, and happiest when given daily engagement, clear early rules, and close indoor companionship.",
 
     history:
-      "Contrary to widespread myth, the Miniature Pinscher is not a miniature version of the Doberman Pinscher; it is actually the older breed, descending directly from traditional German smooth- and rough-coated barnyard pinschers used for centuries around stables, coach houses, and farms—especially across Bavaria and Württemberg—to hunt rats, mice, and vermin. Its red variety was historically nicknamed the 'Reh Pinscher' for its likeness to the small German roe deer. Organized German preservation began with the formation of the first Pinscher society in 1895, and the breed's popularity soared around the turn of the twentieth century—by 1925, the German studbook already recorded more than 1,300 entries. Miniature Pinschers reached the United States in 1919, gaining formal American recognition and a national club in 1929 (while arriving in Britain during the 1950s and earning definitive international recognition in 1955). While continental European breeding favours a fluid natural trot and uncropped ears and natural sabre or sickle tails, American and British breeders cultivated its famous high-stepping hackney action. Today, the 'King of Toys' remains a beloved, lively urban and suburban companion and spirited dog-sport competitor worldwide.",
+      "Although often mistaken for a scaled-down Doberman Pinscher, the Miniature Pinscher is actually the older, separate breed. It developed in Germany over several centuries from traditional smooth- and rough-coated barnyard pinschers—particularly around farms, stables, and coach houses in Bavaria and Württemberg—where swift little ratters kept rodents away; breed historians also note possible early influence from small German Pinschers, Dachshunds, and Italian Greyhounds. Its red coat variety earned the historic German nickname 'Reh Pinscher' for its resemblance to the nimble roe deer. Formal German organization began in 1895 with the first Pinscher club, and popularity climbed rapidly—by 1925, the German studbook already listed over 1,300 dogs. The breed entered the United States in 1919 and gained a national club in 1929, reached Britain in the 1950s, and earned full international recognition in 1955. Continental European breeders favour a natural fluid trot alongside uncropped ears and natural sabre or sickle tails, whereas American and British lines cultivated the breed's famous high-stepping hackney action. Today, the 'King of Toys' thrives worldwide as a spirited home companion and nimble dog-sports partner.",
 
     originalPurpose:
-      "Exterminating rats, mice, and barnyard vermin around German farms, stables, and coach houses while serving as a sharp-eyed house watchdog.",
+      "Hunting rats, mice, and other vermin in German barns, stables, and coach houses while serving as a sharp-eyed household watchdog.",
 
     currentRoles: [
-      "Spirited, affectionate household and apartment companion",
-      "Alert, vocal home watchdog",
-      "Agile canine-sports competitor (agility, obedience, rally, barn hunt, and scent tracking)"
+      "Lively, devoted home and apartment companion",
+      "Alert, vocal household watchdog",
+      "Nimble canine-sports competitor in agility, rally, obedience, barn hunt, and tracking"
     ]
   },
 
@@ -115,45 +114,45 @@ export const miniature_pinscher: Breed = {
     },
 
     coatType:
-      "Short, dense, smooth, hard, straight, close-lying, and glossy single coat adhering uniformly across tight, fold-free skin with no bald patches or ridges.",
+      "Short, dense, smooth, hard, straight, close-lying, and glossy single coat fitting evenly over tight, wrinkle-free skin with no bald patches.",
 
     coatLength: "Short",
 
     coatColors: [
-      "Self-coloured red ranging from deer red and clear red to reddish-brown and dark stag red-brown",
-      "Lacquer black with rich, sharply defined rust-red or tan markings above the eyes, on the cheeks, throat, twin separated chest triangles, lower legs, feet, inner thighs, and beneath the tail root",
-      "Chocolate (brown) with tan markings and blue with tan markings (accepted in North American and British registries; small white chest marks are undesirable)"
+      "Solid red shades ranging from clear deer red to rich reddish-brown and dark stag red-brown",
+      "Glossy black with sharply defined rust-red or tan markings above the eyes, on the cheeks, throat, twin separated chest triangles, lower legs, paws, inner thighs, and under the tail base",
+      "Chocolate (brown) with tan markings and blue with tan markings (seen in North American and British lines; white chest patches are undesirable)"
     ],
 
     sheddingLevel:
-      "Low to moderate; the ultra-smooth, short single coat sheds lightly throughout the year without heavy undercoat blows",
+      "Low to moderate; the short, sleek single coat sheds lightly year-round without heavy seasonal undercoat blows",
 
     droolingLevel:
-      "Low; smooth, tight-fitting black lips with closed corners and a dry, dewlap-free throat prevent drooling",
+      "Low; tight-fitting closed lips and a dry, dewlap-free throat prevent drooling",
 
     distinctiveFeatures: [
-      "Compact, sturdy, elegant square silhouette (height at the withers matches body length as closely as possible) free of any dwarf-like coarseness",
+      "Compact, square, elegant athletic build (height at the withers closely matching body length) with no sign of dwarfism",
       "Height at the withers of 25 to 30 cm for both males and females",
       "Adult weight of 4 to 6 kg for both males and females",
-      "Head length (nose tip to occiput) equals half the length of the topline (withers to tail set), with a flat wrinkle-free forehead parallel to the straight blunt-wedged muzzle and a slight yet clear stop",
-      "Well-developed black nose (self-coloured permitted in chocolate or blue lines), tight closed lips, strongly developed flat chewing muscles, and a complete 42-tooth scissor bite",
-      "Dark, oval, keen eyes with close-fitting black-pigmented eyelids (lighter rims matching coat in chocolate or blue lines)",
-      "High-set ears carried either erect or neatly folded forward as V-shaped drop ears lying close to the cheeks",
-      "Nobly curved, dry, dewlap-free neck flowing into well-laid-back shoulders (50-degree layback; 95- to 100-degree shoulder-to-upper-arm angle), taut gently sloping topline, oval chest reaching the elbows, and nicely curved underline",
-      "Natural sabre- or sickle-carried tail (traditionally docked where legally practiced, left natural where restricted)",
-      "Short, round, tight-toed cat feet with strong dark nails supporting either a brisk effortless continental trot or the high-stepping hackney action prized in Anglo-American lines"
+      "Head length (nose tip to occiput) equal to half the length of the topline, with a flat wrinkle-free forehead parallel to a blunt-wedged muzzle and a light but clear stop",
+      "Well-developed black nose (matching coat colour in chocolate or blue lines), tight closed lips, flat strong cheek muscles, and a complete 42-tooth scissor bite",
+      "Dark, keen oval eyes framed by tight dark-pigmented eyelids (lighter rims matching coat in chocolate or blue lines)",
+      "High-set ears carried upright or neatly folded forward as V-shaped drop ears resting close to the temples",
+      "Gracefully arched, dry, dewlap-free neck leading into well-laid-back shoulders (50-degree layback; 95- to 100-degree shoulder-to-upper-arm angle), gently sloping taut back, oval chest reaching the elbows, and tucked underline",
+      "Natural sabre- or sickle-shaped tail (docked where legally practiced, kept natural where restricted)",
+      "Small, round, tight-toed cat feet with dark nails supporting either a brisk effortless continental trot or the high-stepping hackney stride prized in Anglo-American lines"
     ]
   },
 
   temperament: {
     traits: [
-      "Lively, spirited, self-possessed, fearless, and brimming with big-dog confidence far beyond its 4 to 6 kg frame",
-      "Loyal, affectionate, and deeply devoted to its family—happily balancing outdoor tracking and play with burrowing snugly under blankets indoors",
-      "Quick-witted, curious, and observant, thriving on being at the centre of household life",
-      "Vigilant, territorial, and prompt to sound an alert when strangers approach, making a sharp little watchdog",
-      "Possesses strong personal integrity and an independent, non-submissive streak—responding well to calm, consistent leadership while resenting harshness",
-      "Notorious escape artist and relentless small-vermin chaser outdoors, demanding secure doors, tight fencing, and reliable leashes",
-      "Sensitive to prolonged isolation and prone to separation anxiety if not gently acclimated to alone time from puppyhood"
+      "Spirited, bold, self-possessed, and energetic, carrying big-dog confidence inside a compact 4 to 6 kg frame",
+      "Affectionate and loyal to its household, shifting happily from active outdoor exploration to burrowing snugly under blankets indoors",
+      "Bright, inquisitive, and attentive, loving to stay right at the centre of family routines",
+      "Watchful and territorial, quick to voice an alert when visitors or unfamiliar noises appear",
+      "Holds strong personal pride and an independent, non-submissive streak—responding well to calm, consistent leadership while pushing back against harshness",
+      "Clever escape artist and determined small-prey chaser outdoors, requiring secure latches, tight fencing, and reliable leashes",
+      "Closely bonded to its owners and vulnerable to separation anxiety unless gently taught alone-time skills from puppyhood"
     ],
 
     scores: {
@@ -172,7 +171,7 @@ export const miniature_pinscher: Breed = {
   care: {
     exercise: {
       level:
-        "Moderate to high; a vigorous, high-spirited small pinscher that enjoys brisk daily walks, indoor or fenced-yard fetch, and engaging brain games—though its compact size keeps total daily time manageable",
+        "Moderate to high; an energetic, agile small pinscher that enjoys brisk daily walks, indoor or yard fetch, and stimulating games, while its compact size keeps daily duration practical",
 
       minutesPerDay: {
         min: 30,
@@ -180,10 +179,10 @@ export const miniature_pinscher: Breed = {
       },
 
       activities: [
-        "Brisk daily neighbourhood walks on a secure harness and leash (always leashed in cities and unfenced areas)",
-        "Interactive indoor fetch, chase, and scent-tracking games",
+        "Brisk daily neighbourhood walks on a secure harness and leash (always leashed in cities and unfenced spaces)",
+        "Lively indoor fetch, chase, and nose-work games",
         "Canine sports including agility, rally, obedience, and barn hunt",
-        "Supervised exploration inside a tightly fenced, escape-proof yard or garden"
+        "Supervised play inside a tightly secured, escape-proof yard"
       ]
     },
 
@@ -191,32 +190,32 @@ export const miniature_pinscher: Breed = {
       level: "Low",
 
       brushing:
-        "Naturally neat, virtually fuss-free coat—brush once a week with a soft bristle brush, rubber hound mitt, or damp chamois cloth to lift loose fine hairs and keep the short coat gleaming.",
+        "Minimal coat care—wipe or brush once a week with a soft bristle brush, rubber hound glove, or damp cloth to lift loose fine hair and keep the sleek coat shining.",
 
       bathing:
-        "Bathe only occasionally when visibly soiled using a mild canine shampoo, drying promptly afterward so this short-coated dog does not chill.",
+        "Bathe only occasionally when dirty using a gentle canine shampoo, drying thoroughly right away so the short single coat does not chill.",
 
       notes: [
-        "Keep strong dark nails neatly trimmed every two to three weeks so the small cat-like feet stay tight and balanced.",
-        "Brush teeth daily or several times weekly using canine enzymatic toothpaste, as small breeds accumulate tartar quickly.",
-        "Inspect the high-set erect or folded drop ears weekly for wax buildup, dirt, or redness.",
-        "Dress the dog in a snug warm sweater or coat during cold winter walks, as its sleek single coat provides minimal cold insulation."
+        "Trim strong dark nails every two to three weeks to keep the compact cat feet neat and comfortable.",
+        "Brush teeth daily or several times a week with canine enzymatic toothpaste to slow small-breed tartar buildup.",
+        "Check high-set erect or V-folded ears weekly for wax, debris, or redness.",
+        "Use a fitted warm sweater or coat for cold winter walks because the short single coat provides very little insulation."
       ]
     },
 
     training: {
       difficulty:
-        "Moderate; sharp, fast-learning, and eager for engaging challenges, yet bold and non-submissive enough to outsmart inconsistent owners if early boundaries are neglected",
+        "Moderate; quick-witted and eager for engaging work, yet bold and independent enough to test permissive owners unless early rules are steady",
 
       tips: [
-        "Establish friendly yet unwavering boundaries from day one of puppyhood—never let tiny 4 to 6 kg stature excuse bossy or reactive habits.",
-        "Use upbeat, reward-based partnership with small treats, play, and patient consistency; brutality or harsh scolding damages trust and triggers defiance.",
-        "Begin gradual alone-time training in early puppyhood to help prevent separation anxiety.",
-        "Never trust off-leash reliability near city streets or open yards, and check gates and doors carefully—Miniature Pinschers are nimble escape artists with a strong chasing drive."
+        "Set warm, consistent boundaries from early puppyhood so tiny 4 to 6 kg size never turns into bossy or reactive behaviour.",
+        "Train with upbeat food rewards, play, and calm structure; harsh scolding erodes trust and invites stubbornness.",
+        "Practice gradual alone-time conditioning early to help prevent separation anxiety.",
+        "Keep doors, gates, and leashes secure outdoors—Miniature Pinschers are nimble escape artists with a fast chasing instinct."
       ],
 
       socialization:
-        "Broad, calm, positive exposure to varied people, friendly dogs, everyday urban sounds, and polite handling throughout puppyhood and adolescence nurtures composed confidence and keeps watchdog barking manageable."
+        "Steady, positive early exposure to diverse people, friendly dogs, everyday city sounds, and calm handling throughout puppyhood and adolescence encourages poised confidence and keeps alert barking in check."
     },
 
     livingEnvironment: {
@@ -224,78 +223,78 @@ export const miniature_pinscher: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Temperate and mild indoor-focused climates—excellently suited to urban apartments and suburban homes",
-        "Warm climates are handled comfortably during moderate walks with shade and cool fresh water",
-        "Cold winter weather requires a well-fitted dog sweater or jacket outdoors and warm indoor bedding, as the short single coat lacks an insulating undercoat"
+        "Temperate and indoor-focused living—well suited to city apartments and suburban houses",
+        "Warm climates are comfortable during moderate walks with shade and fresh water",
+        "Cold winter weather requires a snug dog sweater or coat outdoors and warm indoor bedding, as the short single coat has no insulating undercoat"
       ],
 
       aloneTimeTolerance:
-        "Low to moderate; deeply bonded to its owners and eager to stay close by, a Miniature Pinscher can develop separation anxiety or vocal protest if left alone for long stretches without gradual early conditioning."
+        "Low to moderate; strongly attached to its people, a Miniature Pinscher left alone for long stretches without gradual early conditioning can develop separation anxiety or persistent barking."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced small-breed dog food formulated for active toy and small companions.",
+      "Complete, balanced small-breed dog food formulated for active small companions.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured small meals daily until roughly six months of age to maintain stable blood sugar and steady growth.",
+        "Three to four measured small meals daily until about six months old to keep blood sugar steady and support balanced growth.",
       adult:
-        "Two measured meals daily on a consistent schedule to sustain lively energy without weight gain.",
+        "Two measured meals per day on a regular timetable to fuel lively activity without adding excess weight.",
       senior:
-        "Two portion-controlled meals daily tailored for slower metabolism, dental comfort, and joint wellness."
+        "Two portion-controlled meals daily adjusted for slower metabolism, dental comfort, and joint health."
     },
 
     guidelines:
-      "Measure every meal accurately with a kitchen scale or measuring cup—on a compact 4 to 6 kg frame, even half a kilogram of excess weight puts noticeable strain on the kneecaps, spine, and heart. Keep household floors tidy and free of tiny swallowable objects, count all training treats inside the daily calorie allowance, and provide fresh drinking water continuously.",
+      "Weigh or measure every portion carefully—on a compact 4 to 6 kg body, even slight excess weight places unnecessary load on knees, spine, and heart. Keep floors clear of tiny swallowable objects, count all training treats within daily calories, and keep fresh water available continuously.",
 
     considerations: [
-      "Choose small-breed kibble appropriately sized for compact pinscher jaws.",
-      "Avoid high-fat human table scraps and keep small toys or household items out of reach, as inquisitive Min Pins love investigating everything with their mouths.",
-      "Transition gradually between diet formulas over five to seven days to avoid digestive upset."
+      "Choose small-breed kibble sized appropriately for compact pinscher jaws.",
+      "Avoid rich table scraps and keep small toys or household items out of reach, as curious Miniature Pinschers investigate everything with their mouths.",
+      "Switch foods gradually over five to seven days to avoid stomach upset."
     ],
 
     note:
-      "Caloric requirements vary with age, metabolism, and daily activity. Consult a veterinarian to establish personalized daily portions."
+      "Daily calorie needs vary with age, metabolism, and activity level; ask a veterinarian to tailor exact portions."
   },
 
   health: {
     overview:
-      "The Miniature Pinscher is generally a hardy, vigorous, and long-lived small breed with a typical life expectancy of 12 to 16 years (a 2024 UK longevity study reported a median life expectancy of 13.7 years, surpassing the 12.7-year purebred average). Documented veterinary and breed-screening priorities include clinical patellar luxation, hereditary eye disorders (screened via periodic specialist ophthalmologist exams), developmental Legg-Calvé-Perthes disease, cervical (dry) intervertebral disc disease, epilepsy, cardiac anomalies, and thyroid function. Furthermore, peer-reviewed veterinary genetics research has mapped two DNA-screenable inborn metabolic disorders in the breed: autosomal-recessive Mucopolysaccharidosis Type VI (MPS VI, caused by an ARSB missense variant c.910G>A; p.Gly304Arg) and an autosomal-dominant form of Cystinuria (caused by an SLC7A9 missense variant c.964G>A; p.Gly322Arg in a European pedigree).",
+      "Miniature Pinschers are generally vigorous, long-lived small dogs with a typical lifespan of 12 to 16 years; a 2024 UK longevity study reported a median life expectancy of 13.7 years compared with 12.7 years across purebred dogs overall. Documented health and pre-breeding screening priorities include patellar luxation, hereditary eye disorders (monitored via specialist ophthalmologist exams), Legg-Calvé-Perthes disease, cervical intervertebral disc disease, epilepsy, cardiac murmurs, and thyroid function. Peer-reviewed veterinary genetics research has also identified two DNA-screenable metabolic disorders in the breed: autosomal-recessive Mucopolysaccharidosis Type VI (MPS VI, caused by an ARSB exon 5 variant c.910G>A; p.Gly304Arg, detected at a 0.133 allele frequency in a genotyping survey) and autosomal-dominant Type II-B Cystinuria (caused by an SLC7A9 exon 9 variant c.964G>A; p.Gly322Arg, identified in a European Miniature Pinscher family).",
 
     commonConditions: [
-      "Patellar luxation — intermittent slipping of the kneecap out of the femoral groove, a prominent small-breed orthopaedic concern actively screened prior to breeding across North America and Scandinavia",
-      "Hereditary eye disorders (including cataracts and Progressive Retinal Atrophy / PRA) — ocular conditions actively monitored through pre-breeding specialist veterinary ophthalmologist examinations (including litter screening in UK Best Practice guidance)",
-      "Legg-Calvé-Perthes disease — aseptic necrosis of the femoral head affecting young small-breed dogs (typically under one year of age), causing hind-limb lameness and often treatable surgically",
-      "Mucopolysaccharidosis Type VI (MPS VI, ARSB-related) — an autosomal-recessive lysosomal storage disorder mapped in Miniature Pinschers to an exon 5 missense variant in ARSB (c.910G>A; p.Gly304Arg) causing progressive oculoskeletal signs; completely preventable via pre-breeding DNA testing",
-      "Cystinuria (SLC7A9-related) — an autosomal-dominant renal amino-acid transport defect mapped in a European Miniature Pinscher family to an exon 9 missense variant in SLC7A9 (c.964G>A; p.Gly322Arg), predisposing affected dogs to urinary cystine stones and obstruction; preventable via DNA testing",
-      "Cervical intervertebral disc disease, epilepsy, cardiac murmurs, and hypothyroidism — neurological, spinal, cardiac, and endocrine conditions monitored in breed health oversight",
-      "Small-breed periodontal disease and cold sensitivity — rapid dental tartar buildup and rapid chilling in freezing temperatures due to the short single coat"
+      "Patellar luxation — intermittent slipping of the kneecap out of its groove, a well-documented small-breed orthopaedic concern screened clinically prior to breeding",
+      "Hereditary eye disorders (including cataracts and Progressive Retinal Atrophy / PRA) — monitored through periodic specialist veterinary ophthalmologist exams (including litter screening where regionally recommended)",
+      "Legg-Calvé-Perthes disease — reduced blood flow and degeneration of the femoral head in young small-breed dogs (usually under one year old), causing hind-leg lameness that often responds well to surgery",
+      "Mucopolysaccharidosis Type VI (MPS VI, ARSB-related) — an autosomal-recessive lysosomal storage disease mapped in Miniature Pinschers to ARSB c.910G>A (p.Gly304Arg), causing progressive eye and skeletal signs; preventable in breeding programmes through DNA testing",
+      "Cystinuria Type II-B (SLC7A9-related) — an autosomal-dominant renal amino-acid transport defect mapped in a European Miniature Pinscher pedigree to SLC7A9 c.964G>A (p.Gly322Arg), predisposing affected dogs to urinary cystine stones; preventable via DNA screening",
+      "Cervical intervertebral disc disease, epilepsy, cardiac murmurs, and hypothyroidism — spinal, neurological, cardiac, and endocrine conditions tracked in breed health oversight",
+      "Small-breed periodontal disease and cold sensitivity — rapid tartar buildup on compact jaws and quick chilling in freezing weather due to the short single coat"
     ],
 
     preventiveCare: [
-      "Ask breeders for documented pre-breeding health clearances for both parents: clinical patellar luxation evaluation, board-certified veterinary ophthalmologist eye examination, cardiac evaluation, and elective screenings for thyroid function, Legg-Calvé-Perthes, MPS VI (ARSB DNA), and SLC7A9 cystinuria (especially in European lines).",
-      "Keep the dog strictly lean throughout life to protect kneecaps, hips, and cervical spine, and use a well-fitted chest harness instead of a tight neck collar on walks.",
-      "Brush teeth daily or several times weekly with canine enzymatic toothpaste and schedule regular veterinary dental cleanings.",
-      "Dress the dog warmly in winter weather, keep small swallowable objects off floors, and maintain annual veterinary wellness exams with consistent vaccinations and parasite prevention."
+      "Request documented pre-breeding clearances for both parents: patellar luxation exam, specialist veterinary ophthalmologist eye exam, cardiac evaluation, and elective screening for thyroid function, Legg-Calvé-Perthes disease, MPS VI (ARSB DNA), and SLC7A9 cystinuria (particularly in European lines).",
+      "Keep weight strictly trim throughout life to protect knees, hips, and neck, and use a fitted chest harness rather than a tight collar on walks.",
+      "Brush teeth daily or several times weekly with canine enzymatic toothpaste and arrange periodic professional dental cleanings.",
+      "Provide warm winter coats outdoors, keep tiny swallowable objects off floors, and maintain annual veterinary exams with routine vaccinations and parasite control."
     ],
 
     recommendedScreenings: [
-      "Clinical patellar luxation orthopedic evaluation prior to breeding",
-      "Periodic ophthalmic examination by a board-certified veterinary ophthalmologist (including litter screening where regionally advised)",
+      "Clinical patellar luxation examination prior to breeding",
+      "Periodic eye examination by a board-certified veterinary ophthalmologist (including litter screening where regionally advised)",
       "Cardiac evaluation and thyroid panel prior to breeding",
-      "DNA test for Mucopolysaccharidosis VI (MPS VI / ARSB c.910G>A) and elective DNA test for Cystinuria (SLC7A9 c.964G>A)"
+      "DNA test for Mucopolysaccharidosis VI (MPS VI / ARSB c.910G>A) and elective DNA test for Type II-B Cystinuria (SLC7A9 c.964G>A)"
     ],
 
     dentalCare:
-      "Brush teeth daily or several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental evaluations to keep the complete 42-tooth scissor bite and gums healthy.",
+      "Brush teeth daily or several times a week with canine enzymatic toothpaste and book regular veterinary dental checks to keep the 42-tooth scissor bite and gums healthy.",
 
     earCare:
-      "Inspect the high-set erect or V-shaped drop ears weekly for wax buildup, dirt, or redness, cleaning gently with a veterinarian-approved solution when needed.",
+      "Inspect the high-set erect or V-folded ears once a week for wax, dirt, or redness, cleaning gently with a veterinarian-approved solution when needed.",
 
     skinCare:
-      "Check the tight, smooth skin during weekly brushing for dryness, minor scrapes, ticks, or winter cold irritation."
+      "Check the smooth, tight skin during weekly brushing for dryness, minor scrapes, ticks, or winter cold irritation."
   },
 
   suitability: {
@@ -306,38 +305,38 @@ export const miniature_pinscher: Breed = {
     apartmentLiving: true,
 
     idealFor: [
-      "Apartment or house dwellers wanting a sleek, ultra-clean, low-grooming small companion with big-dog spirit and long lifespan",
-      "Active singles, couples, and energetic seniors able to provide brisk daily walks, warm sweaters in winter, and firm yet cheerful boundaries",
-      "Families with older, respectful children who know how to handle a compact 4 to 6 kg dog gently",
-      "Dog-sport enthusiasts interested in agility, rally, obedience, or barn hunt with a fearless little athlete"
+      "Apartment or house residents seeking a sleek, clean, low-grooming small companion with big-dog spirit and long lifespan",
+      "Active singles, couples, and energetic seniors ready to offer brisk daily walks, winter sweaters, and firm yet cheerful boundaries",
+      "Families with older, respectful children who handle a compact 4 to 6 kg dog gently",
+      "Canine-sports fans interested in agility, rally, obedience, or barn hunt with a bold little athlete"
     ],
 
     notIdealFor: [
-      "Households with very young toddlers who might accidentally drop or roughhouse a small 4 to 6 kg dog",
-      "Passive or overly permissive first-time owners unwilling to enforce early boundaries with a bold, assertive little dog",
-      "People who leave a dog alone for long workdays without early separation-anxiety conditioning, or homes with unlatched doors and loose pet rodents",
-      "Noise-sensitive neighbours if watchdog barking is left untrained"
+      "Homes with very young toddlers who might accidentally drop or roughhouse a small 4 to 6 kg dog",
+      "Permissive first-time owners reluctant to set steady early rules with a confident, assertive little dog",
+      "Households leaving a dog alone all workday without early separation-anxiety training, or homes with unlatched doors and loose pet rodents",
+      "Noise-sensitive apartments if alert watchdog barking is left unmanaged"
     ]
   },
 
   funFacts: [
-    "Despite looking like a tiny Doberman, the Miniature Pinscher is actually the older breed—descending from centuries-old German barnyard ratters well before Karl Friedrich Louis Dobermann developed the Doberman Pinscher in the late 1800s.",
-    "Fondly crowned the 'King of Toys,' the breed was historically nicknamed the 'Reh Pinscher' in Germany because its sleek, high-stepping red variety resembled the graceful little German roe deer.",
-    "The celebrated high-stepping 'hackney gait'—reminiscent of a show harness pony lifting its forelegs crisply—was cultivated mainly by American and British breeders, differing from the more fluid natural trot favoured in Germany.",
-    "Miniature Pinschers were already wildly popular in Germany a century ago, with the 1925 German studbook recording no fewer than 1,300 entries.",
-    "A landmark 2024 UK longevity study found Miniature Pinschers achieved a median life expectancy of 13.7 years—a full year above the 12.7-year average for purebred dogs."
+    "Despite resembling a tiny Doberman, the Miniature Pinscher is actually the older breed—descending from German barnyard ratters well before Karl Friedrich Louis Dobermann developed the Doberman Pinscher in the late nineteenth century.",
+    "Fondly nicknamed the 'King of Toys,' its sleek red variety was historically called the 'Reh Pinscher' in Germany because it recalled the small, graceful roe deer.",
+    "The celebrated high-stepping 'hackney gait'—reminiscent of a high-stepping harness pony lifting its forelegs crisply—was cultivated chiefly in the United States and Britain, differing from the more fluid natural trot favoured in Germany.",
+    "Miniature Pinschers were already widely popular in Germany a century ago, with more than 1,300 entries recorded in the 1925 German studbook.",
+    "A 2024 UK longevity study found Miniature Pinschers achieved a median life expectancy of 13.7 years—a full year above the 12.7-year purebred dog average."
   ],
 
   faq: [
     {
       question: "What is a Miniature Pinscher?",
       answer:
-        "The Miniature Pinscher (Zwergpinscher or 'Min Pin') is a compact, square, smooth-coated small German pinscher originally bred to hunt rats and vermin around farms and stables, famed today as the spirited, self-possessed 'King of Toys.'"
+        "The Miniature Pinscher (Zwergpinscher or Min Pin) is a compact, square, smooth-coated small German pinscher originally bred to hunt rats and vermin around farms and stables, famed today as the bold, energetic 'King of Toys.'"
     },
     {
       question: "Is a Miniature Pinscher a miniature Doberman?",
       answer:
-        "No. Although the two German breeds share distant Pinscher heritage and a similar sleek black-and-tan appearance, the Miniature Pinscher is an older, distinct breed developed independently long before the Doberman Pinscher."
+        "No. Although both German breeds share distant pinscher roots and a sleek black-and-tan look, the Miniature Pinscher is an older, independent breed developed well before the Doberman Pinscher."
     },
     {
       question: "How tall and heavy is a Miniature Pinscher?",
@@ -347,31 +346,32 @@ export const miniature_pinscher: Breed = {
     {
       question: "How long does a Miniature Pinscher live?",
       answer:
-        "Miniature Pinschers are notably long-lived, with a typical life expectancy of 12 to 16 years (and a 2024 UK veterinary study reporting a median lifespan of 13.7 years)."
+        "Miniature Pinschers typically live 12 to 16 years, and a 2024 UK veterinary study recorded a median life expectancy of 13.7 years."
     },
     {
       question: "Can a Miniature Pinscher live in an apartment?",
       answer:
-        "Yes. Its compact 25 to 30 cm size, low-grooming coat, and manageable daily exercise needs (30 to 60 minutes of brisk walks and play) fit apartment life very well—provided it receives early training to curb alert watchdog barking and prevent separation anxiety."
+        "Yes. Its compact 25 to 30 cm frame, low-grooming coat, and practical 30 to 60 minutes of daily brisk walks and play suit apartment living well, provided early training addresses alert barking and alone time."
     },
     {
       question: "Do Miniature Pinschers shed, and how much grooming do they need?",
       answer:
-        "They shed lightly to moderately with minimal grooming needed: weekly brushing or wiping with a soft brush or damp cloth keeps the sleek short coat gleaming, paired with occasional baths, frequent nail trims, regular toothbrushing, and a warm sweater in cold weather."
+        "They shed lightly to moderately and need minimal grooming: weekly brushing or wiping keeps the short coat glossy, along with occasional baths, frequent nail trims, regular toothbrushing, and a warm sweater in cold weather."
     },
     {
       question: "Are Miniature Pinschers easy to train and good with children?",
       answer:
-        "They are intelligent, lively, and quick to learn using calm, firm, positive boundaries—though their fearless, non-submissive streak resists harshness and requires early structure. They do best with older, respectful children rather than roughhousing toddlers who could accidentally injure a 4 to 6 kg dog."
+        "They are smart, lively, and quick to learn with calm, firm, reward-based boundaries, though their independent nature resists harshness and needs early structure. They fit best with older, gentle children rather than roughhousing toddlers who could injure a 4 to 6 kg dog."
     },
     {
       question: "What are the main health concerns for a Miniature Pinscher?",
       answer:
-        "Overall a hardy breed, its main documented health priorities include patellar luxation, hereditary eye disorders (such as cataracts and PRA), Legg-Calvé-Perthes disease, cervical disc disease, epilepsy, cardiac and thyroid checks, and two DNA-screenable metabolic disorders: Mucopolysaccharidosis VI (ARSB) and SLC7A9 Cystinuria."
+        "Generally a hardy small breed, its main documented health priorities include patellar luxation, hereditary eye disorders (such as cataracts and PRA), Legg-Calvé-Perthes disease, cervical disc disease, epilepsy, cardiac and thyroid checks, and two DNA-screenable metabolic disorders: Mucopolysaccharidosis VI (ARSB) and Type II-B Cystinuria (SLC7A9)."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
     "fci-miniature-pinscher-official-standard",
     "fci-miniature-pinscher-nomenclature",
     "rkc-miniature-pinscher-breed-standard",
@@ -383,17 +383,23 @@ export const miniature_pinscher: Breed = {
     "pubmed-penngen-2020-minpin-mps6-arsb",
     "pmc-brons-2013-minpin-slc7a9-cystinuria",
     "pmc-mcmillan-2024-uk-dog-longevity",
+    "the-dog-api",
     "wikimedia-zwergpinscher-denzo-kpt-vernunft",
     "wikimedia-miniature-pinscher-sebastian-wallin"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
-      note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Taxon record: Canis familiaris / Canis lupus familiaris (ITIS TSN 726821)"
+        }
+      ],
+      verifiedOn: "2026-12-13",
+      note: "Verified domestic dog taxonomic classification from NatureServe Explorer (ITIS TSN 726821)."
     },
 
     alternateNames: {
@@ -408,10 +414,15 @@ export const miniature_pinscher: Breed = {
           id: "skk-dvargpinscher-profile",
           role: "verified",
           locator: "Swedish official name: Dvärgpinscher"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names ('Min Pin', 'Zwergpinscher')"
         }
       ],
-      verifiedOn: "2026-11-26",
-      note: "Verified across FCI Nomenclature No. 185 and SKK; Min Pin and historic Reh Pinscher are widely established nicknames."
+      verifiedOn: "2026-12-13",
+      note: "Verified across FCI Nomenclature No. 185, SKK, AKC, and The Dog API; historic 'Reh Pinscher' confirmed in AKC history."
     },
 
     group: {
@@ -420,17 +431,21 @@ export const miniature_pinscher: Breed = {
         {
           id: "fci-miniature-pinscher-official-standard",
           role: "verified",
-          locator: "FCI-CLASSIFICATION: Group 2 Pinscher and Schnauzer - Molossoid breeds - Swiss Mountain and Cattle Dogs. Section 1.1 Pinscher. Without working trial."
+          locator: "Group 2 Pinscher and Schnauzer - Molossoid breeds - Swiss Mountain and Cattle Dogs; Section 1.1 Pinscher; without working trial"
         },
         {
           id: "rkc-miniature-pinscher-breed-standard",
           role: "verified",
-          locator: "Royal Kennel Club Toy Group breed standard"
+          locator: "Toy Group"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.breed_group ('Toy')"
         }
       ],
-      verifiedOn: "2026-11-26",
-      note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+      verifiedOn: "2026-12-13",
+      note: "Classified in FCI Group 2 Section 1.1 (Pinscher) and AKC/RKC/The Dog API Toy Group."
     },
 
     origin: {
@@ -445,18 +460,22 @@ export const miniature_pinscher: Breed = {
           id: "skk-dvargpinscher-profile",
           role: "verified",
           locator: "Ursprungsland/hemland: Tyskland"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.origin ('Germany')"
         }
       ],
-      verifiedOn: "2026-11-26",
-      note: "Country of origin (Germany) verified directly from FCI Standard No. 185 and SKK."
+      verifiedOn: "2026-12-13",
+      note: "German origin confirmed across FCI, SKK, RKC, AKC, SCC, and The Dog API."
     },
 
     "origin.region": {
       reliability: "unavailable",
       sources: [],
       verifiedOn: null,
-      note:
-        "FCI Standard No. 185, SKK, RKC, and AKC specify Germany as a whole without restricting official origin to a single region (SCC historically notes Bavaria and Württemberg)."
+      note: "Official FCI, SKK, RKC, and AKC records specify Germany as a whole without limiting origin to one region (SCC notes Bavaria and Württemberg historically)."
     },
 
     overview: {
@@ -465,27 +484,31 @@ export const miniature_pinscher: Breed = {
         {
           id: "fci-miniature-pinscher-official-standard",
           role: "verified",
-          locator: "GENERAL APPEARANCE (reduced image of German Pinscher without dwarfism), 1925 Stud Book (1,300 entries), HEAD, BODY, TAIL, COAT, COLOUR"
+          locator: "General Appearance, 1925 Stud Book (1,300 entries), Head, Body, Tail, Coat, Colour"
         },
         {
           id: "rkc-miniature-pinscher-breed-profile",
           role: "verified",
-          locator: "1895 first German breed club, 1950s UK arrival, USA/UK hackney gait development differing from German standard"
+          locator: "1895 first German breed club, 1950s UK arrival, USA/UK hackney gait development"
         },
         {
           id: "akc-miniature-pinscher-history-2025",
           role: "verified",
-          locator: "'King of Toys' nickname, 1929 Miniature Pinscher Club of America founding, hackney gait heritage"
+          locator: "'King of Toys', Reh Pinscher, 1929 US club, Dachshund/Italian Greyhound/German Pinscher ancestry"
         },
         {
           id: "scc-pinscher-nain-profile",
           role: "verified",
           locator: "Historic Bavaria and Württemberg coach-house and stable rat-hunting heritage"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.description; breed.history"
         }
       ],
-      verifiedOn: "2026-11-26",
-      note:
-        "Synthesized in original prose from FCI Standard No. 185, RKC, AKC, SKK, and SCC."
+      verifiedOn: "2026-12-13",
+      note: "Rewritten in original prose grounded in FCI Standard No. 185, RKC, AKC, SKK, SCC, and The Dog API."
     },
 
     physical: {
@@ -494,17 +517,16 @@ export const miniature_pinscher: Breed = {
         {
           id: "fci-miniature-pinscher-official-standard",
           role: "verified",
-          locator: "PROPORTIONS (square; head length = 1/2 topline), HEAD (flat wrinkle-free forehead parallel to straight muzzle, blunt wedge, tight black lips, 42-tooth scissor bite), EYES (dark oval, black close-fitting lids), EARS (prick or high-set V-shaped drop), NECK (dry, no dewlap), BODY (sloping topline, oval chest to elbows), TAIL (natural sabre/sickle), LIMBS (50° shoulder layback, 95-100° angle, cat feet), SKIN (tight-fitting), COAT (short dense smooth close shiny without bald patches), COLOUR (deer red to dark red-brown; lacquer black with tan markings and two separated chest triangles), SIZE AND WEIGHT"
+          locator: "Proportions (square; head = 1/2 topline), Head (42-tooth scissor bite, tight black lips), Eyes, Ears, Neck, Body, Tail, Limbs (50° shoulder layback, 95-100° angle, cat feet), Coat, Colour, Size and Weight"
         },
         {
           id: "rkc-miniature-pinscher-breed-standard",
           role: "verified",
-          locator: "Confirms black, blue, and chocolate with tan markings plus solid red, hackneyed action, and cat-like feet"
+          locator: "Black, blue, and chocolate with tan markings plus solid red; hackneyed action; cat-like feet"
         }
       ],
-      verifiedOn: "2026-11-26",
-      note:
-        "All proportions, head-to-topline ratio, shoulder angles, 42-tooth scissor bite, natural tail, coat texture, and colours follow FCI Standard No. 185 and RKC Standard (2025)."
+      verifiedOn: "2026-12-13",
+      note: "All anatomical measurements, proportions, angles, coat rules, and colours follow FCI Standard No. 185 and RKC Standard."
     },
 
     "physical.height": {
@@ -513,27 +535,31 @@ export const miniature_pinscher: Breed = {
         {
           id: "fci-miniature-pinscher-official-standard",
           role: "verified",
-          locator: "SIZE AND WEIGHT: Height at withers: Dogs and bitches: 25 to 30 cm."
+          locator: "Height at withers: Dogs and bitches 25-30 cm"
         },
         {
           id: "rkc-miniature-pinscher-breed-standard",
           role: "verified",
-          locator: "Size: Height from 25-30 cms (10-12 ins) at withers."
+          locator: "Height: 25-30 cm (10-12 in) at withers"
         },
         {
           id: "skk-dvargpinscher-profile",
           role: "verified",
-          locator: "Mankhöjden är 25–30 cm."
+          locator: "Mankhöjden är 25-30 cm"
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.height.metric (25-32 cm)"
         },
         {
           id: "akc-miniature-pinscher-breed-profile",
           role: "cited",
-          locator: "AKC separately publishes 10 to 12.5 inches in its US profile."
+          locator: "AKC publishes 10-12.5 inches in its US profile"
         }
       ],
-      verifiedOn: "2026-11-26",
-      note:
-        "Preserved verbatim in published unit of centimetres (25 to 30 cm for both males and females) from country-of-origin FCI Standard No. 185, RKC, SKK, and SCC."
+      verifiedOn: "2026-12-13",
+      note: "Kept verbatim in official FCI/RKC/SKK/SCC centimetres (25-30 cm for both sexes). The Dog API gives 25-32 cm and AKC gives 10-12.5 inches."
     },
 
     "physical.weight": {
@@ -542,27 +568,31 @@ export const miniature_pinscher: Breed = {
         {
           id: "fci-miniature-pinscher-official-standard",
           role: "verified",
-          locator: "SIZE AND WEIGHT: Weight: Dogs and bitches: 4 to 6 kg."
+          locator: "Weight: Dogs and bitches 4-6 kg"
         },
         {
           id: "skk-dvargpinscher-profile",
           role: "verified",
-          locator: "Vikten 4–6 kg."
+          locator: "Vikten 4-6 kg"
         },
         {
           id: "scc-pinscher-nain-profile",
           role: "verified",
-          locator: "Poids: 4 à 6 kg."
+          locator: "Poids: 4 à 6 kg"
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.weight.metric (3.5-4.5 kg)"
         },
         {
           id: "akc-miniature-pinscher-breed-profile",
           role: "cited",
-          locator: "AKC separately publishes 8 to 10 pounds in its US profile."
+          locator: "AKC publishes 8-10 pounds in its US profile"
         }
       ],
-      verifiedOn: "2026-11-26",
-      note:
-        "Preserved verbatim in published unit of kilograms (4 to 6 kg for both males and females) from country-of-origin FCI Standard No. 185, SKK, and SCC."
+      verifiedOn: "2026-12-13",
+      note: "Kept verbatim in official FCI/SKK/SCC kilograms (4-6 kg for both sexes). The Dog API lists 3.5-4.5 kg and AKC lists 8-10 pounds."
     },
 
     "physical.lifespanYears": {
@@ -571,21 +601,49 @@ export const miniature_pinscher: Breed = {
         {
           id: "akc-miniature-pinscher-breed-profile",
           role: "verified",
-          locator: "Life Expectancy: 12-16 years."
+          locator: "Life Expectancy: 12-16 years"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span ('12 - 16 years')"
         },
         {
           id: "rkc-miniature-pinscher-breed-profile",
           role: "verified",
-          locator: "Breed characteristics: Lifespan: Over 12 years."
+          locator: "Lifespan: Over 12 years"
         },
         {
           id: "pmc-mcmillan-2024-uk-dog-longevity",
           role: "verified",
-          locator: "Sci Rep 2024 (PMC10834484): Median UK life expectancy of 13.7 years for Miniature Pinschers (vs. 12.7 years for purebred dogs overall)."
+          locator: "Sci Rep 2024 (PMC10834484): Median UK life expectancy 13.7 years"
         }
       ],
-      verifiedOn: "2026-11-26",
-      note: "Verified from AKC breed profile and corroborated by RKC and 2024 UK longevity study."
+      verifiedOn: "2026-12-13",
+      note: "AKC and The Dog API both list 12-16 years, corroborated by RKC and McMillan et al. (2024)."
+    },
+
+    "physical.coatColors": {
+      reliability: "official_standard",
+      sources: [
+        {
+          id: "fci-miniature-pinscher-official-standard",
+          role: "verified",
+          locator: "Self-coloured deer red to dark red-brown; black and tan"
+        },
+        {
+          id: "rkc-miniature-pinscher-breed-standard",
+          role: "verified",
+          locator: "Black & Tan, Blue & Tan, Chocolate & Tan, Red"
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "GET /breeds/{id}/colours (excluded generic 17-colour species list)"
+        }
+      ],
+      verifiedOn: "2026-12-13",
+      note: "Follows FCI Standard No. 185 and RKC accepted colours. Excluded The Dog API's generic 17-colour species list because it includes non-breed colours and patterns (brindle, merle, pied, tricolour, white, cream, etc.)."
     },
 
     "physical.sheddingLevel": {
@@ -594,15 +652,15 @@ export const miniature_pinscher: Breed = {
         {
           id: "rkc-miniature-pinscher-breed-profile",
           role: "verified",
-          locator: "Breed characteristics: Sheds Yes; Grooming Once a week; Coat length Short."
+          locator: "Sheds Yes; Grooming Once a week; Coat length Short"
         },
         {
           id: "fci-miniature-pinscher-official-standard",
           role: "verified",
-          locator: "COAT: Short and dense, smooth, close and shiny without bald patches."
+          locator: "Short, dense, smooth, close, shiny single coat"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -612,10 +670,10 @@ export const miniature_pinscher: Breed = {
         {
           id: "fci-miniature-pinscher-official-standard",
           role: "verified",
-          locator: "Lips: Black, smooth and tight-fitting to the jaw. Corners of lips closed; NECK: Dry without dewlap or throatiness."
+          locator: "Tight-fitting closed black lips; dry neck without dewlap"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: "Tight-fitting closed lips and dry throat prevent drooling."
     },
 
@@ -625,21 +683,26 @@ export const miniature_pinscher: Breed = {
         {
           id: "rkc-miniature-pinscher-breed-standard",
           role: "verified",
-          locator: "CHARACTERISTICS & TEMPERAMENT: Fearless animation, complete self-possession, spirited presence, fearless and alert."
+          locator: "Fearless animation, complete self-possession, spirited presence, alert"
         },
         {
           id: "skk-dvargpinscher-profile",
           role: "verified",
-          locator: "Egenskaper och mentalitet: Cheerful, active, loves being at the centre of attention, faithful to family, alerts to strangers, enjoys both forest tracking and burrowing under blankets, intelligent and quick to learn, strong personal integrity, acts with surprising force beyond its size."
+          locator: "Cheerful, active, loyal, alerts to strangers, enjoys tracking and burrowing under blankets, quick to learn, strong integrity"
         },
         {
           id: "scc-pinscher-nain-profile",
           role: "verified",
-          locator: "Comportement: Affectionate, devoted, vigilant, lively; not a submissive dog and does not tolerate brutality, needing calm firmness and understanding."
+          locator: "Affectionate, devoted, vigilant, lively, non-submissive"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.temperament ('Energetic, alert, confident, intelligent, courageous, fearless')"
         }
       ],
-      verifiedOn: "2026-11-26",
-      note: null
+      verifiedOn: "2026-12-13",
+      note: "Consistent across RKC, SKK, SCC, AKC, and The Dog API."
     },
 
     "temperament.scores": {
@@ -648,7 +711,7 @@ export const miniature_pinscher: Breed = {
         {
           id: "skk-dvargpinscher-profile",
           role: "cited",
-          locator: "Active, fearless, loyal, strong integrity, alerts to strangers, high energy and quick learning"
+          locator: "Active, fearless, loyal, strong integrity, alerts to strangers, quick learning"
         },
         {
           id: "scc-pinscher-nain-profile",
@@ -657,8 +720,7 @@ export const miniature_pinscher: Breed = {
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial 1–5 estimates reflecting documented fearless alertness, family devotion, vocal watchdog instinct, and lively energy."
+      note: "Editorial 1-5 estimates grounded in RKC, SKK, SCC, and AKC temperament profiles."
     },
 
     care: {
@@ -667,17 +729,16 @@ export const miniature_pinscher: Breed = {
         {
           id: "skk-dvargpinscher-profile",
           role: "cited",
-          locator: "Easy-care short smooth coat bathed as needed; early clear boundaries, alone-time training, and broad socialization"
+          locator: "Easy-care short smooth coat; early firm friendly boundaries, alone-time training, broad socialization"
         },
         {
           id: "scc-pinscher-nain-profile",
           role: "cited",
-          locator: "Adapts easily to apartments; always keep on leash during urban walks due to liveliness"
+          locator: "Adapts easily to apartments; keep on leash during urban walks"
         }
       ],
       verifiedOn: null,
-      note:
-        "General small-pinscher care combining daily brisk walks, escape-proof safety, and early boundary/alone-time training with minimal smooth-coat grooming."
+      note: "General small-pinscher care combining brisk daily walks, secure containment, early training, and low-maintenance coat care."
     },
 
     "care.exercise.level": {
@@ -686,15 +747,15 @@ export const miniature_pinscher: Breed = {
         {
           id: "rkc-miniature-pinscher-breed-profile",
           role: "verified",
-          locator: "Breed characteristics: Exercise: Up to 30 minutes per day (baseline companion guidance)."
+          locator: "Exercise: Up to 30 minutes per day baseline"
         },
         {
           id: "skk-dvargpinscher-profile",
           role: "verified",
-          locator: "Active, lively little dog that enjoys every kind of activity from woodland tracking to indoor play."
+          locator: "Active, lively little dog enjoying tracking and varied daily activity"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -704,17 +765,16 @@ export const miniature_pinscher: Breed = {
         {
           id: "rkc-miniature-pinscher-breed-profile",
           role: "cited",
-          locator: "Up to 30 minutes per day minimum baseline"
+          locator: "Up to 30 minutes per day baseline"
         },
         {
           id: "skk-dvargpinscher-profile",
           role: "cited",
-          locator: "Active energetic companion thriving on varied daily walks and enrichment"
+          locator: "Active energetic companion thriving on daily walks and enrichment"
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial daily activity range (30 to 60 minutes) combining brisk walks with interactive indoor or yard games."
+      note: "Editorial daily activity range (30-60 minutes) combining brisk walks with interactive games."
     },
 
     "care.livingEnvironment.apartmentSuitable": {
@@ -723,15 +783,15 @@ export const miniature_pinscher: Breed = {
         {
           id: "rkc-miniature-pinscher-breed-profile",
           role: "verified",
-          locator: "Breed characteristics: Size of home: Flat/Apartment."
+          locator: "Size of home: Flat/Apartment"
         },
         {
           id: "scc-pinscher-nain-profile",
           role: "verified",
-          locator: "Vivre en ville: Excellent companion dog that adapts easily to apartment living ('s'adapte facilement à l'appartement')."
+          locator: "Vivre en ville: adapts easily to apartment living"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -741,10 +801,10 @@ export const miniature_pinscher: Breed = {
         {
           id: "rkc-miniature-pinscher-breed-profile",
           role: "verified",
-          locator: "Size of garden: Small/medium garden."
+          locator: "Size of garden: Small/medium garden"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -758,7 +818,7 @@ export const miniature_pinscher: Breed = {
         }
       ],
       verifiedOn: null,
-      note: "General climate guidance inferred from the breed's short single coat lacking an insulating undercoat."
+      note: "General climate guidance inferred from the breed's short single coat without an insulating undercoat."
     },
 
     "care.livingEnvironment.aloneTimeTolerance": {
@@ -767,10 +827,10 @@ export const miniature_pinscher: Breed = {
         {
           id: "skk-dvargpinscher-profile",
           role: "verified",
-          locator: "Om du funderar på dvärgpinscher: Ensamhetsträning/social träning i alla miljöer är viktigt när hunden är valp och unghund (early alone-time training is essential)."
+          locator: "Early alone-time and social training emphasized as essential during puppyhood and adolescence"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -778,8 +838,7 @@ export const miniature_pinscher: Breed = {
       reliability: "general_guidance",
       sources: [],
       verifiedOn: null,
-      note:
-        "General small-breed veterinary nutrition guidance emphasizing strict portion control on a 4 to 6 kg frame."
+      note: "General small-breed veterinary nutrition guidance emphasizing strict portion control on a 4-6 kg frame."
     },
 
     "nutrition.feedingFrequency": {
@@ -795,37 +854,36 @@ export const miniature_pinscher: Breed = {
         {
           id: "skk-dvargpinscher-profile",
           role: "verified",
-          locator: "Hälsa: Relatively healthy breed; eye diseases and patellar luxation (loose kneecaps) occur."
+          locator: "Relatively healthy breed; eye diseases and patellar luxation occur"
         },
         {
           id: "rkc-miniature-pinscher-breed-profile",
           role: "verified",
-          locator: "Best Practice pre-breeding test: BVA/KC/ISDS Eye Scheme (including litter screening); Breed Watch Category 1."
+          locator: "Best Practice: BVA/KC/ISDS Eye Scheme (including litter screening); Breed Watch Category 1"
         },
         {
           id: "akc-miniature-pinscher-breed-profile",
           role: "verified",
-          locator: "Documents patellar luxation, cervical (dry) disc disease, Legg-Calvé-Perthes disease, and epilepsy."
+          locator: "Patellar luxation, cervical disc disease, Legg-Calvé-Perthes disease, epilepsy"
         },
         {
           id: "pubmed-penngen-2020-minpin-mps6-arsb",
           role: "verified",
-          locator: "Anim Genet 2020;51(6):982-986 (PMID 32985704, PMC8008615): ARSB exon 5 missense variant (c.910G>A; p.Gly304Arg) causing Mucopolysaccharidosis VI in Miniature Pinschers."
+          locator: "Anim Genet 2020;51(6):982-986 (PMID 32985704): ARSB c.910G>A (p.Gly304Arg) MPS VI, 0.133 allele frequency in screened Miniature Pinschers"
         },
         {
           id: "pmc-brons-2013-minpin-slc7a9-cystinuria",
           role: "verified",
-          locator: "PMC3946761: Autosomal-dominant SLC7A9 exon 9 missense variant (c.964G>A; p.Gly322Arg) causing cystinuria and cystine stones in a European Miniature Pinscher family."
+          locator: "PMC3946761: SLC7A9 c.964G>A (p.Gly322Arg) autosomal-dominant Type II-B cystinuria in a European Miniature Pinscher family"
         },
         {
           id: "pmc-mcmillan-2024-uk-dog-longevity",
           role: "verified",
-          locator: "Sci Rep 2024 (PMC10834484): Median UK life expectancy of 13.7 years for Miniature Pinschers."
+          locator: "Sci Rep 2024 (PMC10834484): Median UK life expectancy 13.7 years vs 12.7 years purebred average"
         }
       ],
-      verifiedOn: "2026-11-26",
-      note:
-        "Synthesizes SKK, RKC, AKC, and peer-reviewed genetics and longevity publications without naming clubs or registries in user-facing text."
+      verifiedOn: "2026-12-13",
+      note: "Synthesizes SKK, RKC, AKC, and peer-reviewed veterinary genetics and longevity studies."
     },
 
     "health.commonConditions": {
@@ -839,7 +897,7 @@ export const miniature_pinscher: Breed = {
         {
           id: "akc-miniature-pinscher-breed-profile",
           role: "verified",
-          locator: "Patellar luxation, cervical (dry) disc disease, Legg-Calvé-Perthes disease, and epilepsy"
+          locator: "Patellar luxation, cervical disc disease, Legg-Calvé-Perthes disease, epilepsy"
         },
         {
           id: "pubmed-penngen-2020-minpin-mps6-arsb",
@@ -849,12 +907,11 @@ export const miniature_pinscher: Breed = {
         {
           id: "pmc-brons-2013-minpin-slc7a9-cystinuria",
           role: "verified",
-          locator: "SLC7A9 autosomal-dominant cystinuria (c.964G>A; p.Gly322Arg)"
+          locator: "SLC7A9 autosomal-dominant Type II-B cystinuria (c.964G>A; p.Gly322Arg)"
         }
       ],
-      verifiedOn: "2026-11-26",
-      note:
-        "Explicitly stratifies molecularly mapped metabolic disorders (ARSB MPS VI, SLC7A9 cystinuria) and kennel-club-documented orthopaedic/ocular/neurological conditions from general small-breed dental and cold-sensitivity precautions."
+      verifiedOn: "2026-12-13",
+      note: "Distinguishes peer-reviewed molecularly mapped conditions (ARSB MPS VI, family-mapped SLC7A9 cystinuria) and kennel-club screening priorities from general small-breed dental and cold-sensitivity care."
     },
 
     "health.preventiveCare": {
@@ -872,7 +929,7 @@ export const miniature_pinscher: Breed = {
         }
       ],
       verifiedOn: null,
-      note: "General preventive veterinary care protocol tailored to Miniature Pinschers."
+      note: "General preventive veterinary care tailored to Miniature Pinschers."
     },
 
     "health.recommendedScreenings": {
@@ -881,27 +938,26 @@ export const miniature_pinscher: Breed = {
         {
           id: "rkc-miniature-pinscher-breed-profile",
           role: "verified",
-          locator: "Best Practice test: Eye testing using the BVA/KC/ISDS Eye Scheme (including litter screening)."
+          locator: "Best Practice: BVA/KC/ISDS Eye Scheme (including litter screening)"
         },
         {
           id: "skk-dvargpinscher-profile",
           role: "verified",
-          locator: "Highlights patellar luxation and eye-disease screening."
+          locator: "Patellar luxation and eye-disease screening"
         },
         {
           id: "pubmed-penngen-2020-minpin-mps6-arsb",
           role: "verified",
-          locator: "Supports DNA testing for ARSB c.910G>A (MPS VI) in Miniature Pinschers."
+          locator: "ARSB c.910G>A (MPS VI) DNA screening"
         },
         {
           id: "pmc-brons-2013-minpin-slc7a9-cystinuria",
           role: "verified",
-          locator: "Supports elective DNA testing for SLC7A9 c.964G>A cystinuria."
+          locator: "Elective SLC7A9 c.964G>A cystinuria DNA screening"
         }
       ],
-      verifiedOn: "2026-11-26",
-      note:
-        "Summarizes kennel-club and peer-reviewed pre-breeding screening priorities (patella, eye, cardiac/thyroid, ARSB MPS VI, and elective SLC7A9 cystinuria) without naming registries or clubs in user-facing prose."
+      verifiedOn: "2026-12-13",
+      note: "Summarizes kennel-club and peer-reviewed pre-breeding screening priorities."
     },
 
     "health.dentalCare": {
@@ -910,11 +966,11 @@ export const miniature_pinscher: Breed = {
         {
           id: "fci-miniature-pinscher-official-standard",
           role: "cited",
-          locator: "Strong upper and lower jaw; complete scissor bite (42 pure white teeth)."
+          locator: "Complete 42-tooth scissor bite"
         }
       ],
       verifiedOn: null,
-      note: "Standard small-breed home and veterinary dental hygiene guidelines."
+      note: "Standard small-breed home and veterinary dental care guidelines."
     },
 
     "health.earCare": {
@@ -923,7 +979,7 @@ export const miniature_pinscher: Breed = {
         {
           id: "fci-miniature-pinscher-official-standard",
           role: "cited",
-          locator: "Prick ears or high-set V-shaped drop ears turned forward toward temples."
+          locator: "Prick ears or high-set V-shaped drop ears"
         }
       ],
       verifiedOn: null,
@@ -936,11 +992,11 @@ export const miniature_pinscher: Breed = {
         {
           id: "fci-miniature-pinscher-official-standard",
           role: "cited",
-          locator: "Tight-fitting skin over whole body; short dense smooth shiny coat without bald patches."
+          locator: "Tight-fitting skin; short dense smooth single coat"
         }
       ],
       verifiedOn: null,
-      note: "General skin and cold-weather protection guidelines for a short single-coated small dog."
+      note: "General skin and cold-weather care for a short single-coated small dog."
     },
 
     suitability: {
@@ -954,12 +1010,11 @@ export const miniature_pinscher: Breed = {
         {
           id: "skk-dvargpinscher-profile",
           role: "cited",
-          locator: "Needs friendly firm early boundaries, alone-time training, and acts with more force than its size suggests"
+          locator: "Needs friendly firm early boundaries and alone-time training"
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial suitability evaluations balancing apartment adaptability, low grooming, and longevity against bold non-submissive temperament, escape-artist energy, cold sensitivity, and small-dog fragility around rough toddlers."
+      note: "Editorial suitability assessment balancing apartment fit and low grooming against bold temperament, escape risk, cold sensitivity, and small-dog fragility around toddlers."
     },
 
     funFacts: {
@@ -968,7 +1023,7 @@ export const miniature_pinscher: Breed = {
         {
           id: "akc-miniature-pinscher-history-2025",
           role: "verified",
-          locator: "'King of Toys' nickname and hackney gait heritage"
+          locator: "'King of Toys', Reh Pinscher, and hackney gait heritage"
         },
         {
           id: "rkc-miniature-pinscher-breed-profile",
@@ -978,15 +1033,15 @@ export const miniature_pinscher: Breed = {
         {
           id: "fci-miniature-pinscher-official-standard",
           role: "verified",
-          locator: "1925 German Stud Book recording no less than 1,300 entries"
+          locator: "1925 German Stud Book recording more than 1,300 entries"
         },
         {
           id: "pmc-mcmillan-2024-uk-dog-longevity",
           role: "verified",
-          locator: "2024 UK longevity study reporting 13.7-year median life expectancy vs. 12.7-year purebred average"
+          locator: "2024 UK longevity study reporting 13.7-year median life expectancy vs 12.7-year purebred average"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: "Verified historical, gait, studbook, and peer-reviewed longevity facts."
     },
 
@@ -1021,7 +1076,7 @@ export const miniature_pinscher: Breed = {
         {
           id: "pmc-brons-2013-minpin-slc7a9-cystinuria",
           role: "verified",
-          locator: "SLC7A9 Cystinuria DNA testing"
+          locator: "SLC7A9 Type II-B Cystinuria DNA testing"
         },
         {
           id: "pmc-mcmillan-2024-uk-dog-longevity",
@@ -1029,11 +1084,10 @@ export const miniature_pinscher: Breed = {
           locator: "13.7-year UK median lifespan"
         }
       ],
-      verifiedOn: "2026-11-26",
-      note:
-        "FAQ answers synthesize FCI Standard No. 185, RKC, AKC, SKK, SCC, and peer-reviewed veterinary studies without naming clubs or registries in user-facing prose."
+      verifiedOn: "2026-12-13",
+      note: "All FAQ answers rewritten in original wording and verified against official FCI, RKC, AKC, SKK, SCC, and peer-reviewed veterinary sources."
     }
   },
 
-  updatedOn: "2026-11-26"
+  updatedOn: "2026-12-13"
 };

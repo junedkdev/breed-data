@@ -14,8 +14,7 @@ export const dutch_shepherd_dog: Breed = {
     "Dutchie"
   ],
 
-  group:
-    "Sheepdogs and Cattledogs (except Swiss Cattledogs); Section 1 — Sheepdogs (with working trial; also classified in the Herding group)",
+  group: "Sheepdogs (Herding Dogs)",
 
   origin: {
     country: "Netherlands",
@@ -29,7 +28,7 @@ export const dutch_shepherd_dog: Breed = {
         "https://commons.wikimedia.org/wiki/File:2014-03-22-16-28-15.djennarechts.jpg",
       title: "2014-03-22-16-28-15.djennarechts.jpg",
       description:
-        "An adult long-haired Dutch Shepherd Dog ('Djenna') outdoors in profile, clearly displaying its straight harsh brindle coat, distinct neck ruff and hindquarter breeches, short-coated wedge head, and upright ears.",
+        "Side profile of a full-grown long-haired Dutch Shepherd Dog ('Djenna') outdoors, highlighting its straight harsh brindle coat, full neck ruff, feathered hindquarters, short-haired wedge head, and upright ears.",
       creator: "Femkederapper",
       uploader: "Femkederapper",
       capturedOn: "2014-03-22",
@@ -40,7 +39,7 @@ export const dutch_shepherd_dog: Breed = {
       attribution:
         "Photo by Femkederapper, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:2014-03-22-16-28-15.djennarechts.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-26"
+      metadataCheckedOn: "2026-12-13"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Short-haired_Dutch_Shepherd_2.JPG",
@@ -48,7 +47,7 @@ export const dutch_shepherd_dog: Breed = {
         "https://commons.wikimedia.org/wiki/File:Short-haired_Dutch_Shepherd_2.JPG",
       title: "Short-haired Dutch Shepherd 2.JPG",
       description:
-        "An adult short-haired Dutch Shepherd Dog outdoors, showing its close-fitting hard brindle coat, dark mask, athletic 10:9 trotting proportions, and alert high-carried erect ears.",
+        "Outdoor view of a short-haired adult Dutch Shepherd Dog showcasing its close-lying harsh brindle coat, dark facial mask, balanced 10:9 athletic outline, and alert erect ears.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2013-06-29",
@@ -59,7 +58,7 @@ export const dutch_shepherd_dog: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Short-haired_Dutch_Shepherd_2.JPG. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-26"
+      metadataCheckedOn: "2026-12-13"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Hollandse_herder_ruwhaar.jpg",
@@ -67,7 +66,7 @@ export const dutch_shepherd_dog: Breed = {
         "https://commons.wikimedia.org/wiki/File:Hollandse_herder_ruwhaar.jpg",
       title: "Hollandse herder ruwhaar.jpg",
       description:
-        "An adult wire-haired Dutch Shepherd Dog photographed outdoors, highlighting its dense harsh tousled coat, rough beard and eyebrows giving a squarer head illusion, and sturdy working build.",
+        "Outdoor portrait of an adult wire-haired Dutch Shepherd Dog showing its dense, rough tousled coat, coarse beard and brows giving a squarer facial outline, and sturdy working build.",
       creator: "Teunie",
       uploader: "SieBot",
       capturedOn: null,
@@ -78,28 +77,28 @@ export const dutch_shepherd_dog: Breed = {
       attribution:
         "Photo by Teunie, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Hollandse_herder_ruwhaar.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-26"
+      metadataCheckedOn: "2026-12-13"
     }
   ],
 
   overview: {
     summary:
-      "An agile, enduring, and fiercely versatile Dutch sheepdog offered in short-, long-, and wire-haired varieties, instantly distinguished by its golden- or silver-brindle coat, crisp wedge head, and tireless athleticism across herding, police, rescue, and dog sports.",
+      "A nimble, enduring, and highly adaptable Dutch herding dog bred in short-, long-, and wire-haired coat types, recognized at a glance by its golden- or silver-brindle striping, clean wedge head, and tireless drive across herding, police, rescue, and dog sports.",
 
     description:
-      "The Dutch Shepherd Dog—known in its homeland as the Hollandse Herdershond—is a medium-sized, powerfully muscled yet cleanly balanced working trotter crafted for frugal rural endurance. Slightly longer than tall in an approximate 10:9 ratio, it moves with free, supple economy free of exaggerated drive or heavy coarseness. Its dry, wrinkle-free wedge-shaped head pairs a flat skull and straight parallel muzzle of matching 1:1 length with a black nose, tight dark-pigmented lips, a strong complete scissor bite, dark slightly oblique almond eyes, and medium-sized erect ears lifted high when alert. Uniquely, the breed spans three official coat varieties—short-haired, long-haired, and wire-haired (whose coarse beard and eyebrows create a slightly squarer facial outline)—all sharing a dense woolly undercoat and signature brindle patterning over a golden or silver ground, preferably accented by a black mask. Deeply loyal, watchful, and extraordinarily responsive, the Dutch Shepherd Dog pairs genuine independent herding initiative with eager partnership, thriving only in experienced, active homes able to match its high daily physical and mental drive.",
+      "Known in the Netherlands as the Hollandse Herdershond, the Dutch Shepherd Dog is a lean, well-muscled working trotter built for frugal rural stamina rather than bulk. Slightly longer than tall in roughly a 10:9 ratio, it covers ground with an effortless, supple stride free of heaviness. Its dry, wrinkle-free wedge head matches skull and straight parallel muzzle in a 1:1 ratio, finished with a black nose, snug dark lips, a complete scissor bite, dark slightly slanted almond eyes, and medium erect ears pricked high at attention. Remarkably, the breed unites three official coat types—short-haired, long-haired, and wire-haired (whose shaggy beard and eyebrows make the head appear slightly squarer)—all insulated by a thick woolly undercoat and patterned in unmistakable golden or silver brindle, ideally paired with a dark mask. Steadfastly loyal, alert, and fast to learn, the Dutch Shepherd Dog blends self-directed herding initiative with intense handler teamwork, fitting only experienced, active households ready to meet its high daily physical and mental demands.",
 
     history:
-      "Sharing ancient Low Countries pastoral roots with the Belgian Shepherd varieties and the German Shepherd Dog, the Dutch Shepherd Dog developed naturally across the rural countryside of the Netherlands as an undemanding, all-purpose farm helper. Early Dutch shepherds relied on these hardy dogs to patrol field borders and keep grazing sheep out of arable crops, escort flocks along roads to common pastures and markets, keep poultry away from kitchen gardens, gather dairy cows for milking, pull milk carts, and announce visitors approaching the farmyard. Formal conservation began with the founding of the Dutch parent society and the breed's first written blueprint on June 12, 1898. While any coat colour was initially permitted, Dutch breeders decided in 1914 to restrict the breed exclusively to brindle coats to separate it unmistakably from neighbouring Belgian and German shepherds. As twentieth-century land reclamation and industrialization largely replaced Dutch sheep flocks, the breed's intelligence and stamina transitioned seamlessly into police service, tracking, search-and-rescue, and guide-dog work. Definitive international recognition followed on May 11, 1955, and the breed advanced to Miscellaneous competition in the United States on January 1, 2017. Globally still far less numerous than its German and Belgian cousins—with the wire-haired variety especially rare outside the Netherlands—it remains an elite working and sporting shepherd.",
+      "Descending from the same ancient Low Countries pastoral stock as the Belgian and German Shepherd dogs, the Dutch Shepherd Dog evolved organically across the rural Netherlands as a hardy, low-maintenance farm all-rounder. Country shepherds depended on these agile dogs to patrol unfenced crop edges so sheep stayed out of tilled fields, move flocks down country lanes to common pastures and markets, keep chickens out of kitchen gardens, bring dairy cows in for milking, pull milk carts, and announce visitors entering the farmyard. Organized preservation began on June 12, 1898, with the founding of the Dutch parent club and the breed's earliest written blueprint. Although all coat colours were allowed at first, Dutch breeders voted in 1914 to restrict the breed solely to brindle striping to set it clearly apart from neighboring Belgian and German shepherds. When twentieth-century industrialization and land reclamation shrank Dutch sheep flocks—and after numbers dropped sharply during World War II—dedicated breeders preserved the breed as its brains and stamina shifted naturally into police service, tracking, search-and-rescue, and guide-dog work. Full international recognition arrived on May 11, 1955, and it stepped into advanced United States competition on January 1, 2017. Still far rarer worldwide than its German and Belgian cousins—especially the wire-haired variety—it remains a standout working and sporting shepherd.",
 
     originalPurpose:
-      "Herding sheep along Dutch road and crop borders, managing farm livestock, pulling light milk carts, and alerting farmers to approaching strangers.",
+      "Guiding sheep along unfenced Dutch crop and road edges, tending farm livestock, pulling light milk carts, and warning farmers of approaching visitors.",
 
     currentRoles: [
-      "Police, military, scent-detection, and search-and-rescue working dog",
-      "Working sheep-herding and livestock dog",
-      "Elite canine-sports competitor (IGP/IPO, obedience, agility, tracking, and herding trials)",
-      "Active, devoted partner and vigilant watchdog for experienced working-dog households"
+      "Police, military, scent-detection, and search-and-rescue service dog",
+      "Working sheep-herding and farm livestock dog",
+      "High-level dog-sport athlete in IGP/IPO, obedience, agility, tracking, and herding competitions",
+      "Loyal, alert working partner and watchdog for experienced, active households"
     ]
   },
 
@@ -136,45 +135,45 @@ export const dutch_shepherd_dog: Breed = {
     },
 
     coatType:
-      "Three official double-coat varieties, all backed by a dense woolly undercoat: Short-haired (quite hard, close-fitting, not overly short coat with visible ruff, breeches, and tail plume); Long-haired (long, straight, harsh, close-lying coat without curls or waves, distinct ruff, leg feathering, and abundant tail, with short dense hair on head, ears, feet, and below hocks, and no ear fringes); Wire-haired (dense, harsh tousled body coat with coarse beard, whiskers, and rough eyebrows over shorter skull and cheek hair, requiring hand-plucking roughly twice a year).",
+      "Three official double-coated varieties, each backed by a thick woolly undercoat: Short-haired (fairly hard, tight-fitting, not overly short coat showing a visible ruff, breeches, and plumed tail); Long-haired (long, straight, harsh, close-lying coat free of waves or curls, with a clear ruff, leg fringes, and full tail, short dense hair on head, ears, feet, and below the hocks, and no ear feathering); Wire-haired (dense, harsh tousled body coat paired with a coarse beard, whiskers, and rough brows over shorter skull and cheek hair, hand-plucked about twice yearly).",
 
     coatLength: "Medium",
 
     coatColors: [
-      "Gold brindle (golden base ranging from light sand-coloured to chestnut red with clear dark brindle striping across body, ruff, breeches, and tail)",
-      "Silver brindle (silver base with clear dark brindle striping across body, ruff, breeches, and tail)",
-      "Blue-grey and pepper-and-salt tones appear in wire-haired dogs where the tousled coat softens striping; a black mask is preferred, whereas excessive black or heavy white on the chest or feet is undesirable"
+      "Gold brindle (golden ground from light sand to deep chestnut red overlaid with clear dark brindle stripes across body, ruff, breeches, and tail)",
+      "Silver brindle (silver ground overlaid with clear dark brindle stripes across body, ruff, breeches, and tail)",
+      "Blue-grey and pepper-and-salt shades occur in wire-haired dogs where rough coat texture softens striping; a dark facial mask is preferred, while excessive black or heavy white on chest or feet is undesirable"
     ],
 
     sheddingLevel:
-      "Moderate; all three varieties carry a woolly undercoat that sheds lightly between seasons and more heavily during spring and autumn coat blows (wire-haired coats require hand-plucking roughly twice yearly to clear dead hair)",
+      "Moderate; all three varieties have a woolly undercoat that sheds lightly year-round and blows heavily in spring and autumn (wire-haired coats need hand-plucking roughly twice a year to strip dead hair)",
 
     droolingLevel:
-      "Low; dry wedge-shaped head with tight, well-pigmented lips and a dry, fold-free neck prevent drooling",
+      "Low; a clean, wrinkle-free wedge head with tight dark lips and a dry throat keeps drooling minimal",
 
     distinctiveFeatures: [
-      "Medium-sized, well-muscled, powerful yet never coarse working shepherd with a body-length-to-height ratio of approximately 10:9 suited to sustained trotting",
-      "Height at the withers of 57 to 62 cm for males and 55 to 60 cm for females",
-      "Working adult weight of approximately 22 to 32 kg",
-      "Three distinct coat varieties—short-haired, long-haired, and wire-haired—recognized as a single breed differing only in coat type",
-      "Dry, wrinkle-free, elongated wedge-shaped head (1:1 skull-to-muzzle proportion; wire-haired beard and eyebrows create a squarer illusion) with flat skull, slight yet clear stop, straight parallel muzzle, black nose, tight pigmented lips, and complete regular scissor bite",
-      "Medium-sized, dark, slightly oblique almond-shaped eyes neither protruding nor overly wide-set",
-      "Medium-sized ears carried high and erect when alert (drooping or hanging ears are disqualified)",
-      "Dry fold-free neck flowing smoothly into a straight firm back, firm loin, slightly sloping croup, deep long chest with slightly sprung ribs, and slight abdominal tuck-up",
-      "Tail reaching to the hock—hanging straight or gently curved at rest and carried gracefully upward in action, never curled over the back or sideways",
-      "Solid non-heavy limbs with well-sloping shoulders matching upper-arm length, perpendicular hocks, no hind dewclaws, and oval tight-toed feet with black nails and elastic dark pads driving a free, smooth, supple trot"
+      "Well-muscled, athletic, never-coarse working shepherd proportioned roughly 10:9 in body length to height for sustained, effortless trotting",
+      "Height at the withers of 57 to 62 cm in males and 55 to 60 cm in females",
+      "Typical working adult weight of about 22 to 32 kg",
+      "Three distinct coat varieties—short-haired, long-haired, and wire-haired—grouped as one unified breed differing solely in coat texture and length",
+      "Dry, clean, elongated wedge head (1:1 skull-to-muzzle ratio; wire-haired beard and eyebrows give a squarer illusion) with flat skull, mild clear stop, parallel straight muzzle, black nose, snug pigmented lips, and complete scissor bite",
+      "Medium, dark, mildly slanted almond eyes neither bulging nor overly wide-set",
+      "Medium-sized ears held high and erect when alert (hanging or drooping ears are disqualifying)",
+      "Clean fold-free neck blending smoothly into a firm straight back, strong loin, slightly angled croup, deep long chest with moderate rib spring, and mild abdominal tuck",
+      "Tail reaching the hock—hanging straight or gently curved at rest and rising gracefully in motion, never curling sideways or over the back",
+      "Sturdy non-heavy legs with sloping shoulders matching upper-arm length, vertical hocks, no rear dewclaws, and tight oval feet with dark elastic pads and black nails powering a smooth, supple trot"
     ]
   },
 
   temperament: {
     traits: [
-      "Very loyal, reliable, deeply bonded, and eager to partner closely with its owner in every daily activity",
-      "Always alert, watchful, lively, and reactive to its environment, making a naturally vigilant watchdog",
-      "Exceptionally intelligent, fast-learning, and prepared to be obedient across complex working and sporting disciplines",
-      "Retains authentic independent herding initiative and persistence—capable of working tasks on its own and cooperating with other dogs when managing flocks—which can appear mildly obstinate without clear leadership",
-      "Generally distinguishes cleanly between high-drive work, lively play, and calm indoor rest when thoroughly exercised",
-      "Naturally discerning or reserved around unfamiliar strangers without nervous shyness or unprovoked aggression",
-      "High athletic drive and strong prey/chasing instincts require careful supervision around small pets and young children"
+      "Steadfastly loyal, dependable, deeply attached, and eager to join its handler in everyday work and activity",
+      "Constantly alert, observant, lively, and quick to react—making a naturally attentive watchdog",
+      "Sharp-minded, quick to absorb cues, and willing to perform complex obedience and working tasks",
+      "Keeps genuine independent herding initiative and grit—able to tackle assigned tasks solo or cooperate with fellow dogs around livestock—which can feel mildly headstrong without clear direction",
+      "Transitions smoothly between intense work, brisk play, and relaxed indoor downtime once fully exercised",
+      "Naturally selective or reserved with strangers while remaining steady rather than shy or randomly aggressive",
+      "Strong athletic drive and chasing instincts call for attentive supervision around young children and small pets"
     ],
 
     scores: {
@@ -193,7 +192,7 @@ export const dutch_shepherd_dog: Breed = {
   care: {
     exercise: {
       level:
-        "Very high; an enduring working shepherd built for hard all-day pastoral and service work that demands substantial daily physical exertion paired with demanding mental training—never suited to being left idle at home",
+        "Very high; a tireless herding and service athlete built for long working days that needs substantial daily physical exertion plus real mental challenges—never happy left idle",
 
       minutesPerDay: {
         min: 90,
@@ -201,10 +200,10 @@ export const dutch_shepherd_dog: Breed = {
       },
 
       activities: [
-        "Structured working-dog disciplines including IGP/IPO, scent detection, tracking, and search-and-rescue",
-        "High-tempo canine sports such as obedience, agility, rally, and sheep-herding trials",
-        "Long brisk daily hikes, running, or trail work combined with interactive obedience drills",
-        "Supervised vigorous play and scent puzzles inside a tall, securely fenced yard (the breed is an exceptional jumper)"
+        "Structured working-dog programs such as IGP/IPO, scent detection, tracking, and search-and-rescue",
+        "Fast-paced dog sports including obedience, agility, rally, and sheep-herding competitions",
+        "Long brisk trail hikes, running, or conditioning outings paired with interactive obedience drills",
+        "Supervised energetic play and scent games inside a tall, escape-proof fenced yard (the breed is an impressive jumper)"
       ]
     },
 
@@ -212,32 +211,32 @@ export const dutch_shepherd_dog: Breed = {
       level: "Low to moderate",
 
       brushing:
-        "Care depends on coat variety: short-haired coats need only occasional weekly brushing (stepping up to daily brushing during spring and autumn shedding); long-haired coats stay surprisingly tidy with regular brushing once or twice weekly focusing on the ruff, feathering, and breeches; wire-haired coats should be hand-plucked (stripped) on average twice a year while keeping hair on the cheeks, forehead, and ears short.",
+        "Upkeep varies by coat type: short-haired dogs need only light weekly brushing (increasing to daily brushing during spring and autumn sheds); long-haired dogs stay neat with once- or twice-weekly brushing focusing on the ruff, feathering, and breeches; wire-haired dogs should be hand-plucked (stripped) roughly twice a year while keeping hair on the cheeks, forehead, and ears short.",
 
       bathing:
-        "Bathe only occasionally as needed using a mild canine shampoo so harsh weather-resistant outer coat texture stays intact.",
+        "Bathe only occasionally with a mild dog shampoo so the harsh, weather-protecting outer coat stays resilient.",
 
       notes: [
-        "Never clip or shave the wire-haired coat soft—hand-plucking roughly twice yearly maintains its harsh, dense, protective texture.",
-        "Inspect the high-set erect ears regularly for wax buildup, dust, or debris.",
-        "Trim strong black nails regularly with clippers or a grinder to avoid overgrowth, splitting, or cracking.",
-        "Brush teeth several times weekly using canine enzymatic toothpaste."
+        "Avoid clipping or shaving a wire-haired coat, which softens it—hand-plucking roughly twice a year preserves its dense, harsh protective texture.",
+        "Check the upright high-set ears regularly for wax, dust, or field debris.",
+        "Trim strong black nails routinely with clippers or a grinder to avoid overgrowth or splitting.",
+        "Brush teeth several times a week using dog-safe enzymatic toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Moderate to challenging; extraordinarily intelligent, fast-learning, and eager for a challenge, yet strong-minded, quick-reacting, and high-drive enough to overwhelm novice or inconsistent handlers",
+        "Moderate to challenging; extraordinarily bright, fast-learning, and eager for purpose, yet strong-willed, fast-reacting, and high-drive enough to overwhelm inexperienced or inconsistent handlers",
 
       tips: [
-        "Begin structured, fair, upbeat reward-based training from early puppyhood, combining high-value food, toy tug/retrieve rewards, and clear household boundaries.",
-        "Provide genuine daily mental work—tracking, obedience, agility, or herding—so its problem-solving brain stays constructively occupied.",
-        "Avoid repetitive, heavy-handed conflict; calm consistency and purposeful teamwork bring out the Dutch Shepherd's legendary reliability.",
-        "Secure fences thoroughly and supervise around running wildlife or unfamiliar pets, remembering its athletic jumping ability."
+        "Start structured, upbeat, reward-based training early in puppyhood, combining high-value food, toy tug/retrieve rewards, and clear daily boundaries.",
+        "Offer meaningful mental jobs every day—such as tracking, obedience, agility, or herding—so its active problem-solving brain stays channeled constructively.",
+        "Skip harsh, repetitive conflict; fair consistency and purposeful teamwork bring out the breed's standout reliability.",
+        "Check yard fencing carefully and supervise around fleeing wildlife or small pets, keeping its strong jumping ability in mind."
       ],
 
       socialization:
-        "Thorough, calm, positive socialization from early puppyhood across varied strangers, children, friendly dogs, public venues, and everyday sounds channels its watchful protective drive into steady, trustworthy poise."
+        "Calm, consistent early socialization across varied people, children, well-mannered dogs, public settings, and everyday noises guides its watchful protective drive into steady, reliable composure."
     },
 
     livingEnvironment: {
@@ -245,78 +244,78 @@ export const dutch_shepherd_dog: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Cool, damp, and temperate four-season maritime climates, mirroring the rural Netherlands—all three double coats shield reliably against rain, wind, and cold",
-        "Active outdoor four-season homes with tall, secure fencing and direct access to open training areas",
-        "Warm summer weather requires shifting high-drive working sessions to cool early-morning or evening hours with shade and continuous fresh drinking water"
+        "Cool, damp, and temperate four-season maritime climates matching the rural Netherlands—all three double coats shield reliably against wind, rain, and cold",
+        "Active four-season homes with tall, secure fencing and ready access to open training grounds",
+        "In hot summer weather, move strenuous training to cooler early-morning or evening hours with shade and constant fresh water"
       ],
 
       aloneTimeTolerance:
-        "Low; bred to be a full-time working partner rather than a solitary backyard pet, a Dutch Shepherd Dog left alone without daily mental and physical engagement rapidly turns stressed, vocal, or destructive."
+        "Low; bred to work side-by-side with its handler rather than wait alone in a backyard, a Dutch Shepherd Dog left isolated without daily mental and physical outlets quickly becomes stressed, vocal, or destructive."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced dog food formulated for large, high-energy working and herding breeds.",
+      "Complete, balanced dog food formulated for large, high-energy working and herding dogs.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured meals daily until roughly six months of age on a controlled large-breed puppy formula to support steady, lean skeletal development.",
+        "Three to four measured meals per day up to around six months of age on a controlled large-breed growth formula to support steady skeletal development.",
       adult:
-        "Two measured meals daily to sustain working stamina and help reduce acute stomach distension.",
+        "Two measured meals per day to sustain working endurance and help minimize acute stomach distension.",
       senior:
-        "Two portion-controlled meals daily tailored for reduced caloric needs, thyroid wellness, and joint support."
+        "Two portion-controlled meals per day adjusted for lower calorie burn, thyroid health, and joint comfort."
     },
 
     guidelines:
-      "Generally neither a picky eater nor overly gluttonous, the Dutch Shepherd Dog thrives on a well-balanced diet scaled accurately to its real workload—active police, rescue, or competitive sport dogs need higher protein and energy density than moderately active companions. Keep the dog lean and hard-muscled so ribs are easily felt beneath the double coat, divide adult food into two daily meals with calm post-meal rest, and keep clean fresh water available continuously.",
+      "Typically neither fussy nor overly greedy, the Dutch Shepherd Dog thrives on a balanced diet matched to its actual workload—active police, rescue, or competitive sport dogs require richer protein and energy density than moderately active house companions. Maintain a lean, hard-muscled build where ribs are easily felt beneath the double coat, divide adult meals into two daily feedings with calm rest afterward, and keep fresh water available continuously.",
 
     considerations: [
-      "Feed growing puppies a balanced large-breed growth formula with controlled energy and calcium to support healthy hip, elbow, and spinal development.",
-      "Divide daily adult rations into two smaller meals and avoid intense sprinting right before or after eating as a general deep-chested working-breed precaution against bloat (GDV).",
-      "Count all training treats inside the daily calorie allowance and transition gradually between diets over five to seven days."
+      "Feed growing puppies a balanced large-breed puppy formula with controlled calories and calcium to support sound hip, elbow, and spinal growth.",
+      "Split daily adult rations into two smaller meals and avoid hard sprinting right before or after eating as a general deep-chested working-breed precaution against bloat (GDV).",
+      "Count training treats within the daily calorie budget and transition slowly to any new food over five to seven days."
     ],
 
     note:
-      "Caloric demands vary substantially between active service/working Dutch Shepherds and moderately active family dogs. Consult a veterinarian to establish individual feeding quantities."
+      "Daily calorie needs differ sharply between hard-working service/sport Dutch Shepherds and moderately active companions. Consult your veterinarian to set exact portions."
   },
 
   health: {
     overview:
-      "Widely regarded as a hardy, sound, and relatively healthy working breed with a typical life expectancy of 11 to 14 years—helped by strict Dutch breeding and behavioural-testing rules—the Dutch Shepherd Dog still carries important coat-variety-specific and general hereditary screening priorities. Across all three varieties, responsible breeding programmes screen for hip dysplasia (HD), elbow dysplasia (ED), and Degenerative Myelopathy (DM / SOD1), alongside a 2019 peer-reviewed discovery of a breed-specific autosomal-recessive inflammatory myopathy caused by a mitochondrial aspartate-glutamate carrier mutation in SLC25A12 (c.1046T>C; p.L349P, typical onset 3 to 9 months). Variety-targeted screenings further prioritize gonioscopy for pectinate ligament abnormality / goniodysplasia (predisposing to painful glaucoma) in wire-haired dogs, periodic thyroid testing and von Willebrand Disease Type I (vWD1) screening in long-haired dogs, and spinal radiographs plus Spongy Degeneration with Cerebellar Ataxia (SDCA1 / SDCA2) testing in short-haired lines, alongside keratitis evaluation.",
+      "Generally regarded as a durable, sound working breed living 11 to 14 years—supported by strict Dutch breeding and behavioural-testing rules—the Dutch Shepherd Dog still carries key general and coat-variety-specific hereditary screening priorities. Across all three coat types, responsible breeders screen for hip dysplasia (HD), elbow dysplasia (ED), and Degenerative Myelopathy (DM / SOD1), alongside a 2019 peer-reviewed discovery of a breed-specific autosomal-recessive inflammatory myopathy caused by a mitochondrial aspartate-glutamate carrier mutation in SLC25A12 (c.1046T>C; p.L349P, typically appearing at 3 to 9 months of age). Variety-targeted screenings further focus on gonioscopy for pectinate ligament abnormality / goniodysplasia (a risk factor for painful glaucoma) in wire-haired dogs, regular thyroid checks and von Willebrand Disease Type I (vWD1) testing in long-haired dogs, and spinal radiographs plus Spongy Degeneration with Cerebellar Ataxia (SDCA1 / SDCA2) DNA testing in short-haired lines, alongside keratitis evaluation.",
 
     commonConditions: [
-      "Hip dysplasia (HD) and elbow dysplasia (ED) — developmental joint laxity and incongruity monitored across all three coat varieties through pre-breeding radiographic screening (Dutch breeding rules permit HD-C dogs to be mated only with HD-A partners)",
-      "Goniodysplasia / Pectinate Ligament Abnormality (PLA) and secondary glaucoma (wire-haired variety) — congenital malformation of the eye's anterior drainage angle that can trigger painful elevated intraocular pressure and blindness, documented primarily in wire-haired Dutch Shepherds and actively screened via veterinary ophthalmologist gonioscopy",
-      "Inflammatory myopathy (SLC25A12-related) — a rare autosomal-recessive progressive muscle-weakness and myositis disorder first characterized in Dutch Shepherd Dogs in 2019 (caused by a missense variant c.1046T>C; p.L349P in SLC25A12 affecting mitochondrial AGC1 transport, typically presenting between 3 and 9 months of age); preventable through pre-breeding DNA testing",
-      "Hypothyroidism and von Willebrand Disease Type I (vWD1) (long-haired variety) — endocrine thyroid underactivity and mild-to-moderate clotting-factor deficiency specifically prioritized for screening in long-haired breeding stock",
-      "Spongy Degeneration with Cerebellar Ataxia (SDCA1 / KCNJ10 and SDCA2 / ATP1B2) and spinal anomalies (short-haired variety) — autosomal-recessive early-onset cerebellar ataxia variants shared across related Low Countries shepherd populations and spinal conformation issues targeted for DNA and radiographic screening in short-haired lines",
-      "Degenerative Myelopathy (DM / SOD1) and keratitis — late-onset progressive spinal-cord degeneration screened via DNA testing alongside corneal inflammation (keratitis) included in Dutch ophthalmic screening",
-      "Gastric dilatation-volvulus (GDV / bloat) and working-dog musculoskeletal wear — general deep-chested athletic working-shepherd precautions"
+      "Hip dysplasia (HD) and elbow dysplasia (ED) — developmental joint looseness and incongruity tracked across all three coat varieties through pre-breeding radiographs (Dutch breeding rules allow HD-C dogs to be paired only with HD-A mates)",
+      "Goniodysplasia / Pectinate Ligament Abnormality (PLA) and secondary glaucoma (wire-haired variety) — congenital malformation of the eye's drainage angle that can cause painful high eye pressure and vision loss, seen mainly in wire-haired Dutch Shepherds and actively screened via veterinary ophthalmologist gonioscopy",
+      "Inflammatory myopathy (SLC25A12-related) — a rare autosomal-recessive progressive muscle-weakness and myositis condition first documented in Dutch Shepherd Dogs in 2019 (caused by a missense variant c.1046T>C; p.L349P in SLC25A12 impairing mitochondrial AGC1 transport, typically emerging between 3 and 9 months of age); preventable through pre-breeding DNA screening",
+      "Hypothyroidism and von Willebrand Disease Type I (vWD1) (long-haired variety) — underactive thyroid function and mild-to-moderate blood-clotting deficiency prioritized for screening in long-haired breeding dogs",
+      "Spongy Degeneration with Cerebellar Ataxia (SDCA1 / KCNJ10 and SDCA2 / ATP1B2) and spinal anomalies (short-haired variety) — autosomal-recessive early-onset cerebellar ataxia variants shared across related Low Countries shepherd lines alongside spinal structural issues targeted for DNA and radiographic screening in short-haired dogs",
+      "Degenerative Myelopathy (DM / SOD1) and keratitis — late-onset progressive spinal-cord degeneration screened by DNA testing alongside corneal inflammation (keratitis) checked in Dutch eye exams",
+      "Gastric dilatation-volvulus (GDV / bloat) and athletic wear-and-tear — general deep-chested working-shepherd precautions"
     ],
 
     preventiveCare: [
-      "Insist on documented pre-breeding clearances for both parents appropriate to coat variety: official radiographic hip and elbow evaluations, specialist veterinary ophthalmologist eye examination (including gonioscopy for PLA in wire-haired dogs and keratitis checks), Degenerative Myelopathy (SOD1) and SLC25A12 inflammatory myopathy DNA tests, plus variety-specific checks (spine radiographs and SDCA1/SDCA2 DNA for short-haired; annual thyroid and vWD1 DNA for long-haired).",
-      "Keep growing puppies lean on a large-breed growth formula and avoid repetitive high-impact agility or bite-work jumping until skeletal growth plates close around 14 to 18 months.",
-      "Divide daily adult meals into two portions with calm post-meal rest, inspect ears and coat regularly (hand-plucking wire coats twice yearly), and schedule annual veterinary wellness examinations.",
-      "Watch wire-haired Dutch Shepherds promptly for sudden eye redness, squinting, cloudiness, or ocular discomfort—potential urgent signs of acute glaucoma."
+      "Verify documented pre-breeding health clearances for both parents matched to coat variety: official hip and elbow radiographs, specialist veterinary eye exam (including gonioscopy for PLA in wire-haired dogs and keratitis checks), Degenerative Myelopathy (SOD1) and SLC25A12 inflammatory myopathy DNA tests, plus variety-specific screening (spine radiographs and SDCA1/SDCA2 DNA for short-haired; annual thyroid and vWD1 DNA for long-haired).",
+      "Keep growing puppies trim on a large-breed growth formula and hold off on repetitive high-impact agility or bite-work jumping until bone plates close around 14 to 18 months.",
+      "Split daily adult food into two meals with quiet post-meal rest, inspect ears and coat regularly (hand-plucking wire coats twice a year), and book annual veterinary wellness visits.",
+      "Monitor wire-haired Dutch Shepherds closely for sudden eye redness, squinting, cloudiness, or pain—urgent warning signs of acute glaucoma."
     ],
 
     recommendedScreenings: [
-      "Radiographic hip dysplasia (HD) and radiographic elbow dysplasia (ED) evaluations prior to breeding (all varieties)",
-      "Ophthalmic examination by a board-certified veterinary ophthalmologist including keratitis assessment—plus gonioscopy for pectinate ligament abnormality / goniodysplasia in wire-haired dogs",
-      "DNA testing for Degenerative Myelopathy (SOD1) and Inflammatory Myopathy (SLC25A12 c.1046T>C)",
-      "Variety-specific breeding tests: spinal radiographs and SDCA1/SDCA2 DNA tests for short-haired dogs; annual thyroid evaluation and von Willebrand Disease Type I (vWD1) DNA test for long-haired dogs"
+      "Pre-breeding hip dysplasia (HD) and elbow dysplasia (ED) radiographic evaluations (all varieties)",
+      "Ophthalmic examination by a board-certified veterinary ophthalmologist including keratitis screening—plus gonioscopy for pectinate ligament abnormality / goniodysplasia in wire-haired dogs",
+      "DNA tests for Degenerative Myelopathy (SOD1) and Inflammatory Myopathy (SLC25A12 c.1046T>C)",
+      "Variety-specific breeding screens: spinal radiographs and SDCA1/SDCA2 DNA tests for short-haired dogs; annual thyroid testing and von Willebrand Disease Type I (vWD1) DNA test for long-haired dogs"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental checks to keep the strong, complete scissor bite and gums healthy.",
+      "Brush teeth several times a week with canine enzymatic toothpaste and schedule regular veterinary dental exams to keep the strong, complete scissor bite and gums healthy.",
 
     earCare:
-      "Inspect the high-set, medium-sized erect ears regularly for wax buildup, dust, or field debris, cleaning gently with a veterinarian-approved solution when needed.",
+      "Check the high-set, medium-sized erect ears regularly for wax, dust, or field debris, cleaning gently with a vet-approved solution when needed.",
 
     skinCare:
-      "Part the dense double coat during routine brushing (and twice-yearly wire-coat hand-plucking) to inspect for ticks, burrs, skin irritation, or working scrapes."
+      "Part the thick double coat during routine brushing (and twice-yearly wire-coat hand-plucking) to check for ticks, burrs, skin irritation, or minor working scrapes."
   },
 
   suitability: {
@@ -327,72 +326,73 @@ export const dutch_shepherd_dog: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Experienced, proactive working-dog handlers involved in IGP/IPO, tracking, search-and-rescue, agility, obedience, or livestock herding",
-      "Highly active households living in houses with tall, securely fenced yards able to commit 90 to 120 minutes daily to vigorous exercise and brain work",
-      "Police, military, scent-detection, and security professionals needing an agile, resilient, intensely loyal working partner",
-      "Active families with older, dog-savvy children who already have solid herding-breed experience and want an all-weather outdoor partner"
+      "Experienced, proactive working-dog handlers active in IGP/IPO, tracking, search-and-rescue, agility, obedience, or livestock herding",
+      "Very active households in houses with tall, escape-proof fenced yards ready to dedicate 90 to 120 minutes daily to vigorous exercise and brain work",
+      "Police, military, scent-detection, and security teams seeking an agile, tough, fiercely loyal working partner",
+      "Active families with older, dog-savvy children who already have solid herding-breed experience and want an all-weather outdoor companion"
     ],
 
     notIdealFor: [
-      "First-time dog owners, passive handlers, or sedentary households wanting a low-effort casual house pet",
-      "Urban apartments without generous daily access to open training grounds and mental-work outlets",
-      "Households that leave a working partner alone for long workdays expecting it to entertain itself quietly",
-      "Homes with unsupervised young toddlers or free-roaming small pets that may trigger strong herding and chasing instincts"
+      "First-time dog owners, passive handlers, or low-activity households wanting an easygoing casual pet",
+      "City apartments without reliable daily access to spacious training areas and demanding mental outlets",
+      "Households leaving a working dog home alone for long workdays expecting quiet self-entertainment",
+      "Homes with unsupervised toddlers or free-roaming small pets that could trigger strong herding and chasing instincts"
     ]
   },
 
   funFacts: [
-    "When the Dutch Shepherd Dog's very first written blueprint appeared on June 12, 1898, any coat colour was permitted—it was only in 1914 that Dutch breeders restricted the breed strictly to brindle coats to tell it apart from German and Belgian Shepherds.",
-    "Although short-haired, long-haired, and wire-haired Dutch Shepherds look strikingly different—with the wire-haired variety's coarse beard and eyebrows creating the illusion of a squarer head—all three coat types are considered a single unified breed.",
-    "Before Dutch sheep flocks largely vanished around 1900, farm-working Dutch Shepherds acted as true rural jacks-of-all-trades: patrolling crop edges without fences, keeping hens out of kitchen gardens, herding cows to milking, pulling milk carts, and watching farm children.",
-    "In 2019, international veterinary researchers studying a family of Dutch Shepherd Dogs published the first discovery in any species of an inflammatory myopathy caused by a mutation in the mitochondrial SLC25A12 gene—enabling preventive DNA screening for breeders.",
-    "In the Netherlands, breeding dogs under national club regulations must pass a formal behavioural evaluation before mating to safeguard the breed's classic steady, reliable working temperament."
+    "When the Dutch Shepherd Dog's original written blueprint was drawn up on June 12, 1898, any coat colour was allowed—it wasn't until 1914 that Dutch breeders limited the breed strictly to brindle coats to separate it visually from German and Belgian Shepherds.",
+    "Even though short-haired, long-haired, and wire-haired Dutch Shepherds look quite distinct—with the wire-haired variety's coarse beard and eyebrows making its head appear squarer—all three coat types form a single unified breed.",
+    "Before Dutch sheep flocks faded around 1900, farm-working Dutch Shepherds acted as all-purpose rural helpers: patrolling unfenced crop borders, shooing hens out of kitchen gardens, bringing cows to milking, pulling milk carts, and watching farm kids.",
+    "In 2019, veterinary researchers studying a family of Dutch Shepherd Dogs reported the first case in any species of an inflammatory myopathy caused by a mutation in the mitochondrial SLC25A12 gene—making preventive DNA testing possible.",
+    "In the Netherlands, national club breeding rules require prospective breeding dogs to pass a formal behavioural test before mating to protect the breed's classic steady, reliable working character."
   ],
 
   faq: [
     {
       question: "What is a Dutch Shepherd Dog?",
       answer:
-        "The Dutch Shepherd Dog (Hollandse Herdershond) is a medium-sized, athletic, brindle-coated herding and working shepherd from the Netherlands, recognized in short-, long-, and wire-haired varieties and renowned for police, rescue, herding, and dog-sport brilliance."
+        "The Dutch Shepherd Dog (Hollandse Herdershond) is a medium-sized, athletic, brindle-coated herding and working dog from the Netherlands, bred in short-, long-, and wire-haired coat types and prized for police, rescue, herding, and dog-sport versatility."
     },
     {
       question: "How tall and heavy is a Dutch Shepherd Dog?",
       answer:
-        "Adult males stand 57 to 62 cm at the withers and adult females stand 55 to 60 cm, with adults weighing approximately 22 to 32 kg."
+        "Adult males stand 57 to 62 cm at the withers and adult females stand 55 to 60 cm, with typical working adults weighing roughly 22 to 32 kg."
     },
     {
       question: "How long does a Dutch Shepherd Dog live?",
       answer:
-        "Generally a hardy, robust working breed, the Dutch Shepherd Dog has a typical life expectancy of 11 to 14 years with lean nutrition, vigorous exercise, and preventive veterinary care."
+        "Generally a hardy, athletic working breed, the Dutch Shepherd Dog typically lives 11 to 14 years with lean feeding, vigorous daily exercise, and preventive veterinary care."
     },
     {
       question: "What are the three coat types of the Dutch Shepherd Dog, and how do you groom them?",
       answer:
-        "The breed comes in short-haired, long-haired, and wire-haired varieties—all double-coated with a woolly undercoat. Short-haired dogs need occasional weekly brushing (daily during spring and autumn shedding), long-haired dogs need regular brushing once or twice weekly, and wire-haired dogs should be hand-plucked roughly twice a year rather than clipped."
+        "The breed comes in short-haired, long-haired, and wire-haired varieties—each double-coated with a woolly undercoat. Short-haired dogs need light weekly brushing (daily during spring and autumn sheds), long-haired dogs need brushing once or twice a week, and wire-haired dogs should be hand-plucked about twice a year rather than clipped."
     },
     {
       question: "Are Dutch Shepherd Dogs good for first-time owners or apartment living?",
       answer:
-        "No. Their intense daily need for 90 to 120 minutes of vigorous physical and mental work, quick reactions, jumping agility, and independent herding drive make them unsuitable for first-time owners or typical apartment lifestyles."
+        "No. Their daily requirement for 90 to 120 minutes of vigorous physical and mental work, quick reactivity, athletic jumping ability, and independent herding drive make them a poor fit for first-time owners or typical apartments."
     },
     {
       question: "How is a Dutch Shepherd Dog different from a Belgian Malinois or German Shepherd?",
       answer:
-        "Although all three share ancient Northern European herding ancestry and high working drive, the Dutch Shepherd Dog is instantly distinguished by its mandatory golden- or silver-brindle coat across three coat types, its lighter 10:9 trotting silhouette compared with a German Shepherd, and its dry wedge head."
+        "While all three share ancient Northern European herding roots and strong working drive, the Dutch Shepherd Dog stands out for its mandatory golden- or silver-brindle coat across three coat types, its leaner 10:9 trotting build compared with a German Shepherd, and its clean wedge head."
     },
     {
       question: "Are Dutch Shepherd Dogs easy to train and good with families?",
       answer:
-        "They are exceptionally intelligent, fast-learning, and deeply loyal to active, experienced families—excelling in obedience, agility, tracking, and protection sports—though they can show mild herding independence and require attentive supervision around young children and other pets."
+        "They are remarkably sharp, fast-learning, and fiercely loyal to active, experienced families—shining in obedience, agility, tracking, and protection sports—though they keep a mildly independent herding streak and need careful supervision around young children and small pets."
     },
     {
       question: "What are the main health concerns for a Dutch Shepherd Dog?",
       answer:
-        "Overall a healthy breed, its key documented screening priorities include hip and elbow dysplasia, Degenerative Myelopathy (SOD1), and SLC25A12 inflammatory myopathy across the breed, plus variety-specific checks: goniodysplasia/glaucoma (gonioscopy) in wire-haired dogs, thyroid and von Willebrand Disease Type I in long-haired dogs, and spine plus SDCA1/SDCA2 testing in short-haired dogs."
+        "Overall a sturdy breed, its primary documented screening focuses include hip and elbow dysplasia, Degenerative Myelopathy (SOD1), and SLC25A12 inflammatory myopathy across all varieties, plus variety-specific checks: goniodysplasia/glaucoma (gonioscopy) in wire-haired dogs, thyroid and von Willebrand Disease Type I in long-haired dogs, and spine plus SDCA1/SDCA2 testing in short-haired dogs."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
     "fci-dutch-shepherd-dog-official-standard",
     "fci-dutch-shepherd-dog-nomenclature",
     "akc-dutch-shepherd-official-standard",
@@ -404,6 +404,7 @@ export const dutch_shepherd_dog: Breed = {
     "skk-hollandse-herdershond-stravharig-profile",
     "scc-berger-hollandais-profile",
     "pmc-shelton-2019-dutch-shepherd-slc25a12-myopathy",
+    "the-dog-api",
     "wikimedia-hollandse-herder-langhaar-djenna-femkederapper",
     "wikimedia-short-haired-dutch-shepherd-2-canarian",
     "wikimedia-hollandse-herder-ruwhaar-teunie"
@@ -411,11 +412,17 @@ export const dutch_shepherd_dog: Breed = {
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Taxon: Canis lupus familiaris Linnaeus, 1758 (ITIS TSN 726821)"
+        }
+      ],
+      verifiedOn: "2026-12-13",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Standard domestic-dog subspecies taxonomy verified against NatureServe Explorer (ITIS TSN 726821)."
     },
 
     alternateNames: {
@@ -435,10 +442,15 @@ export const dutch_shepherd_dog: Breed = {
           id: "adsa-dutch-shepherd-health",
           role: "verified",
           locator: "Uses common nickname 'Dutchie'"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names: Dutch Shepherd, Hollandse Herder"
         }
       ],
-      verifiedOn: "2026-11-26",
-      note: "Verified across FCI Nomenclature No. 223, AKC, and ADSA; Hollandse Herder is the common Dutch short form."
+      verifiedOn: "2026-12-13",
+      note: "Verified across FCI Nomenclature No. 223, AKC, ADSA, and The Dog API; Hollandse Herder is the common Dutch short form."
     },
 
     group: {
@@ -453,11 +465,16 @@ export const dutch_shepherd_dog: Breed = {
           id: "akc-dutch-shepherd-breed-profile",
           role: "verified",
           locator: "AKC Miscellaneous Class (destined for Herding Group)"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.breed_group: Herding"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group classification follows FCI Group 1 Sheepdogs without prohibited registry or trial wording per Rule 5; AKC and The Dog API classify the breed in Herding."
     },
 
     origin: {
@@ -472,10 +489,15 @@ export const dutch_shepherd_dog: Breed = {
           id: "skk-hollandse-herdershond-kortharig-profile",
           role: "verified",
           locator: "Ursprungsland/hemland: Nederländerna"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.origin: Netherlands"
         }
       ],
-      verifiedOn: "2026-11-26",
-      note: "Country of origin (Netherlands) verified directly from FCI Standard No. 223 and SKK."
+      verifiedOn: "2026-12-13",
+      note: "Country of origin (Netherlands) verified directly from FCI Standard No. 223, SKK, and The Dog API."
     },
 
     "origin.region": {
@@ -508,11 +530,16 @@ export const dutch_shepherd_dog: Breed = {
           id: "scc-berger-hollandais-profile",
           role: "verified",
           locator: "Rarity of the wire-haired variety outside the Netherlands"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.description & breed.history: Dutch all-purpose farm herding dog in short, long, and wire-haired brindle varieties preserved after WWII"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note:
-        "Synthesized in original prose from FCI Standard No. 223 (2020), FCI Nomenclature No. 223, AKC, and SCC."
+        "Synthesized in original prose from FCI Standard No. 223 (2020), FCI Nomenclature No. 223, AKC, SCC, and The Dog API."
     },
 
     physical: {
@@ -532,11 +559,16 @@ export const dutch_shepherd_dog: Breed = {
           id: "skk-hollandse-herdershond-stravharig-profile",
           role: "verified",
           locator: "Wire-haired colours include blue-grey, pepper-and-salt, gold brindle, and silver brindle"
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "GET /breeds/{id}/colours lists a generic 17-colour species catalog including disallowed non-brindle coats (solid black, cream, fawn, merle, white, etc.)"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note:
-        "All proportions, three coat varieties, brindle coloration, and disqualifications follow FCI Standard No. 223 (2020), AKC Official Standard (2017), and SKK."
+        "All proportions, three coat varieties, brindle coloration, and disqualifications follow FCI Standard No. 223 (2020), AKC Official Standard (2017), and SKK. Disallowed non-brindle colours from The Dog API's generic species list were excluded."
     },
 
     "physical.height": {
@@ -556,11 +588,16 @@ export const dutch_shepherd_dog: Breed = {
           id: "akc-dutch-shepherd-official-standard",
           role: "cited",
           locator: "AKC Official Standard separately specifies disqualifications under 21 or over 26 inches (males) and under 20 or over 25 inches (females)."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.height.metric: males 57–64 cm, females 55–61 cm (slightly higher upper bounds than FCI 57–62 cm / 55–60 cm)"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note:
-        "Preserved verbatim in published unit of centimetres (males 57 to 62 cm, females 55 to 60 cm) from country-of-origin FCI Standard No. 223 (2020) and SKK."
+        "Preserved verbatim in published unit of centimetres (males 57 to 62 cm, females 55 to 60 cm) from country-of-origin FCI Standard No. 223 (2020) and SKK; The Dog API reports slightly higher upper limits (64 cm / 61 cm)."
     },
 
     "physical.weight": {
@@ -580,11 +617,16 @@ export const dutch_shepherd_dog: Breed = {
           id: "scc-berger-hollandais-profile",
           role: "cited",
           locator: "SCC lists weight as unspecified (NP), mirroring FCI Standard No. 223."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.weight.metric: males 23–34 kg, females 19–30 kg (sex-split range differing slightly from SKK 22–32 kg)"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note:
-        "FCI Standard No. 223 and SCC omit weight; preserved verbatim in published unit of kilograms (22 to 32 kg) from the FCI-affiliated Swedish Kennel Club (SKK)."
+        "FCI Standard No. 223 and SCC omit weight; preserved verbatim in published unit of kilograms (22 to 32 kg) from the FCI-affiliated Swedish Kennel Club (SKK). The Dog API lists sex-split estimates of 23–34 kg (male) and 19–30 kg (female)."
     },
 
     "physical.lifespanYears": {
@@ -594,10 +636,15 @@ export const dutch_shepherd_dog: Breed = {
           id: "akc-dutch-shepherd-breed-profile",
           role: "verified",
           locator: "Life Expectancy: 11-14 years."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span: 11-14 years."
         }
       ],
-      verifiedOn: "2026-11-26",
-      note: "Verified from AKC breed profile; FCI Standard No. 223 omits lifespan."
+      verifiedOn: "2026-12-13",
+      note: "Verified from AKC breed profile and corroborated by The Dog API; FCI Standard No. 223 omits lifespan."
     },
 
     "physical.sheddingLevel": {
@@ -614,7 +661,7 @@ export const dutch_shepherd_dog: Breed = {
           locator: "All three coat varieties carry a woolly undercoat; wire-haired coat hand-plucked on average twice a year."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -627,7 +674,7 @@ export const dutch_shepherd_dog: Breed = {
           locator: "HEAD: Dry, without wrinkles; Lips: Tight and well pigmented; NECK: Dry, without folds."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: "Tight lips and dry wrinkle-free head and throat keep drooling minimal."
     },
 
@@ -648,9 +695,14 @@ export const dutch_shepherd_dog: Breed = {
           id: "skk-hollandse-herdershond-kortharig-profile",
           role: "verified",
           locator: "Very biddable, watchful, faithful to handler and family, quick reactions, lively, enduring."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.temperament: Intelligent, loyal, alert, energetic, athletic, work-focused, independent"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -706,7 +758,7 @@ export const dutch_shepherd_dog: Breed = {
           locator: "Needs daily physical as well as mental activation ('behöver dagligen såväl fysisk som mental aktivering')."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -765,7 +817,7 @@ export const dutch_shepherd_dog: Breed = {
           locator: "Resistant to fatigue and inclement weather ('résistant à la fatigue et aux intempéries')."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -778,7 +830,7 @@ export const dutch_shepherd_dog: Breed = {
           locator: "Exercise: This breed does not want to be a pet left at home; they want to be your partner in life."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -837,7 +889,7 @@ export const dutch_shepherd_dog: Breed = {
           locator: "J Neuromuscul Dis 2019;6(4):485-501 (PMID 31594244, PMC6918910): Autosomal-recessive SLC25A12 missense variant (c.1046T>C; p.L349P) causing early-onset inflammatory myopathy in Dutch Shepherd Dogs."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note:
         "Synthesizes Dutch NHC VFR regulations, ADSA variety-specific health guidance, SKK, AKC, and peer-reviewed SLC25A12 molecular research without naming clubs or registries in user-facing text."
     },
@@ -866,7 +918,7 @@ export const dutch_shepherd_dog: Breed = {
           locator: "SLC25A12 (c.1046T>C; p.L349P) autosomal-recessive inflammatory myopathy"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note:
         "Explicitly stratifies all-variety orthopaedic/genetic screenings (HD, ED, DM, SLC25A12 myopathy), variety-specific hereditary priorities (wire-haired PLA/glaucoma, long-haired thyroid/vWD1, short-haired spine/SDCA1/SDCA2), and general working-dog precautions."
     },
@@ -913,7 +965,7 @@ export const dutch_shepherd_dog: Breed = {
           locator: "DNA screening for SLC25A12 c.1046T>C inflammatory myopathy."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note:
         "Summarizes NHC, ADSA, AKC, and peer-reviewed variety-specific screening panels without naming registries or clubs in user-facing prose."
     },
@@ -1005,7 +1057,7 @@ export const dutch_shepherd_dog: Breed = {
           locator: "Mandatory pre-breeding behavioural evaluation required for Dutch breeding stock"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: "Verified historical, anatomical, breeding-regulation, and veterinary-genetics facts."
     },
 
@@ -1038,11 +1090,11 @@ export const dutch_shepherd_dog: Breed = {
           locator: "SLC25A12 inflammatory myopathy"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note:
         "FAQ answers synthesize FCI Standard No. 223, AKC, NHC, ADSA, SKK, SCC, and peer-reviewed genetics research without naming clubs or registries in user-facing prose."
     }
   },
 
-  updatedOn: "2026-11-26"
+  updatedOn: "2026-12-13"
 };

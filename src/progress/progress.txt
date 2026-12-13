@@ -266,18 +266,18 @@
 263:field_spaniel - CG
 264:pumi - CG
 265:rat_terrier - CG
+266:pudelpointer - CG
+267:miniature_pinscher - CG
+268:ariege_pointer - CG
+269:munsterlander,_small - CG
+270:american_foxhound - CG
+271:chesapeake_bay_retriever - CG
+272:dutch_shepherd_dog - CG
+273:norwegian_lundehund - CG
+274:chien_francais_blanc_et_orange - CG
 
-266:pudelpointer - CR
+275:polish_tatra_sheepdog - CR
 
-267:miniature_pinscher - C
-268:ariege_pointer - C
-269:munsterlander,_small - C
-270:american_foxhound - C
-271:chesapeake_bay_retriever - C
-272:dutch_shepherd_dog - C
-273:norwegian_lundehund - C
-274:chien_francais_blanc_et_orange - C
-275:polish_tatra_sheepdog - C
 276:german_wirehaired_pointer - C
 277:labrador_retriever - C
 278:rottweiler - C
@@ -321,11 +321,12 @@
 316:german_pinscher - C
 317:norwich_terrier - C
 318:westphalian_dachsbracke - C
+319:greek_harehound - C
+320:maltese - C
+321:bleu_de_gascogne,_grand - C
 
-319:greek_harehound
-320:maltese
-321:bleu_de_gascogne,_grand
-322:goldendoodle
+322:goldendoodle - R
+
 323:alaskan_klee_kai
 324:olde_english_bulldogge
 325:basenji

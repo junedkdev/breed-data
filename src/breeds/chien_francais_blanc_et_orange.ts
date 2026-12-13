@@ -12,7 +12,7 @@ export const chien_francais_blanc_et_orange: Breed = {
     "Sabueso francés blanco y naranja"
   ],
 
-  group: "Scenthounds and related breeds (Group 6, Section 1.1: Large-sized Hounds)",
+  group: "Large-sized Scenthounds",
 
   origin: {
     country: "France",
@@ -23,20 +23,20 @@ export const chien_francais_blanc_et_orange: Breed = {
 
   overview: {
     summary:
-      "A tall, refined yet rugged French pack hound with a short, fine white coat marked in lemon or orange, and one of the rarest of all French hound breeds.",
+      "A tall, noble, yet rugged French pack scenthound dressed in a short, fine white coat patched with lemon or light orange, ranking among the rarest native hounds of France.",
 
     description:
-      "The Chien Français Blanc et Orange is a large French scenthound with the classic outline of the country's pack hounds: distinguished in bearing, but with a hardy, workmanlike look. The head is fairly large and moderately long, with a slightly domed skull, a well-defined stop, a well-developed black or brown-orange nose and fairly full lips that give the muzzle a squarish profile. The large, dark brown eyes and long, supple, slightly twisted ears that hang almost to the nose give the typical gentle hound expression. The back is broad and straight, the chest broad with rounded ribs, the thighs strongly muscled and the feet long and hare-shaped, all suited to a light, sustained gallop behind a scent. The short, fine coat is white with lemon or orange markings, and the skin beneath follows the coat colour. Almost all dogs of the breed live and work in hunting packs in France rather than as household pets.",
+      "The Chien Français Blanc et Orange embodies the classic silhouette of France's large hunting pack hounds—refined in carriage yet unmistakably hardy and utilitarian. Its fairly broad, moderately elongated head pairs a gently domed skull and clear stop with a well-developed black or brown-orange nose and moderately full lips that lend a square finish to the muzzle. Large dark brown eyes and supple, fine, slightly curled ears hanging nearly to the nose create a calm, gentle hound expression. A broad straight back, deep wide chest with rounded ribs, powerfully muscled thighs, and elongated hare feet support a light, sustained gallop over long scent trails. Its short, fine white coat carries lemon or orange markings (never deepening toward red), and the underlying skin mirrors the coat pattern. Nearly all dogs of this breed live and work in organized hunting packs in France rather than in ordinary pet households.",
 
     history:
-      "The breed belongs to the family of large French scenthounds developed for hunting with packs, and it is kept today almost entirely by French hunting packs. Its exact ancestry is not documented in its breed standard; it is often said to be related to other large French white hounds such as the Billy, but this has not been confirmed. The breed was accepted on a definitive basis by the international kennel federation on 1 February 1982, with a working trial requirement, and it was recognised in the United States by one registry on 20 January 1996. It remains extremely rare in the French pedigree register, with only four new registrations in 2024 and none in 2025, although many working pack hounds in France are never entered in that register.",
+      "Rooted in historic French pack-hunting lines—with the Billy among its documented ancestors—the Chien Français Blanc et Orange was developed in France for cooperative pursuit of red deer and roe deer. Kept almost exclusively by French hunting packs, it gained definitive international recognition on 1 February 1982 and was officially recognized in the United States on 20 January 1996. Purebred numbers remain exceptionally small in French national breeding records, which logged only four new entries in 2024 and none in 2025, though many working pack hounds in France are never formally recorded.",
 
     originalPurpose:
-      "Hunting by scent as part of a pack.",
+      "Tracking and pursuing red deer and roe deer by scent as part of a coordinated hunting pack.",
 
     currentRoles: [
-      "Pack hound for hunting with hounds in France",
-      "Working-trial and show dog"
+      "Working pack hound for deer hunting in France",
+      "Field-performance and scent-tracking hound"
     ]
   },
 
@@ -56,12 +56,21 @@ export const chien_francais_blanc_et_orange: Breed = {
     },
 
     weight: {
-      unit: null,
-      male: null,
-      female: null
+      unit: "kg",
+      male: {
+        min: 28,
+        max: 32
+      },
+      female: {
+        min: 25,
+        max: 30
+      }
     },
 
-    lifespanYears: null,
+    lifespanYears: {
+      min: 10,
+      max: 12
+    },
 
     coatType: "Short and fine",
 
@@ -69,7 +78,7 @@ export const chien_francais_blanc_et_orange: Breed = {
 
     coatColors: [
       "White and lemon",
-      "White and orange (the orange must not be so dark that it looks red)"
+      "White and orange (provided the orange stays light and does not deepen toward red)"
     ],
 
     sheddingLevel: null,
@@ -77,21 +86,23 @@ export const chien_francais_blanc_et_orange: Breed = {
     droolingLevel: null,
 
     distinctiveFeatures: [
-      "Height at the withers of 62–70 cm for both sexes, with a 2 cm tolerance above the maximum",
-      "Skin colour follows the coat: white skin with yellow or orange markings, and the palate may be yellow",
-      "Black or brown-orange nose and fairly full lips giving a squarish muzzle",
+      "Height at the withers of 62 to 70 cm for both males and females, with up to 2 cm over the maximum tolerated",
+      "Working adult weight typically around 28 to 32 kg for males and 25 to 30 kg for females",
+      "Skin pigmentation mirrors the coat—white under white hair with yellow or orange patches beneath coloured markings, and the roof of the mouth may be yellow",
+      "Well-developed black or brown-orange nose with fairly full lips giving a square muzzle outline",
       "Large, dark brown eyes",
-      "Supple, fine, slightly twisted ears that reach to about two fingers from the start of the nose",
-      "Broad, straight back with a rounded croup that does not fall away",
-      "Long tail",
-      "Hare feet and a light, sustained gallop"
+      "Fine, supple, lightly twisted hanging ears reaching to roughly two fingers' width from the base of the nose",
+      "Broad straight back leading to a rounded croup that does not slope off steeply, paired with a long tail",
+      "Long hare feet driving an easy, light, sustained gallop"
     ]
   },
 
   temperament: {
     traits: [
-      "Even-tempered: neither aggressive nor overly shy",
-      "Works as part of a pack"
+      "Even-tempered and steady—neither aggressive nor excessively timid",
+      "Hardy, bold, fine-nosed, and meticulous when trailing scent for hours at a brisk pace",
+      "Strong-voiced and cooperative in a pack, working best under a clear, respected leader",
+      "Gentle, calm, loyal, and intelligent alongside high working energy"
     ],
 
     scores: {
@@ -110,15 +121,15 @@ export const chien_francais_blanc_et_orange: Breed = {
   care: {
     exercise: {
       level:
-        "Very high; a pack hound bred to follow a scent for hours, needing long daily exercise in safe surroundings",
+        "Very high; built to follow a scent trail at a steady gallop for hours, requiring generous daily physical activity in secure spaces",
 
       minutesPerDay: null,
 
       activities: [
-        "Pack hunting or trailing work where legal and organised",
-        "Long on-lead walks and hikes",
-        "Scent trailing and tracking games",
-        "Free running only in large, securely fenced areas"
+        "Organized pack hunting or trailing where permitted",
+        "Long, brisk walks and countryside hikes on a sturdy leash",
+        "Structured scent-trailing and tracking exercises",
+        "Off-leash running strictly inside expansive, escape-proof fenced grounds"
       ]
     },
 
@@ -126,32 +137,32 @@ export const chien_francais_blanc_et_orange: Breed = {
       level: "Low",
 
       brushing:
-        "Brush or rub over the short coat with a grooming mitt about once a week to remove loose hair and dirt.",
+        "Run a grooming mitt or soft brush over the short, fine coat roughly once weekly to lift dead hair and field dust.",
 
       bathing:
-        "Bathe only when needed, for example after rolling in something unpleasant during a hunt.",
+        "Bathe only occasionally when needed, such as after muddy or messy field outings.",
 
       notes: [
-        "Check the long ears weekly and after every outing.",
-        "Inspect the feet and pads after working in woodland or rough ground.",
-        "Check the coat and skin for ticks, cuts and thorns after each hunt or long walk.",
-        "Trim the nails if they are not worn down by exercise."
+        "Inspect the long hanging ears every week and after every field outing.",
+        "Check paws and pads thoroughly after running over rough or wooded ground.",
+        "Look over the short coat and skin for ticks, burrs, thorns, and scrapes after hunts or hikes.",
+        "Trim nails whenever natural wear does not keep them short."
       ]
     },
 
     training: {
       difficulty:
-        "Challenging for pet-style obedience; scent drive and pack instinct usually outweigh interest in commands",
+        "Challenging for casual household obedience; powerful scenting drive and pack instincts readily override routine commands",
 
       tips: [
-        "Use patient, reward-based training and keep sessions short.",
-        "Do not rely on recall once the dog has picked up a scent.",
-        "Use secure fencing; scenthounds will follow a trail a long way.",
-        "Expect a loud voice and plan for it, especially in built-up areas."
+        "Keep training fair, firm, calm, and reward-based in short, focused sessions so the hound recognizes clear leadership.",
+        "Never trust off-leash recall once a strong scent trail catches the dog's attention.",
+        "Rely on tall, well-maintained fencing, since determined scenthounds will travel far on a trail.",
+        "Prepare for a loud, carrying hound voice that does not suit quiet neighbourhoods."
       ],
 
       socialization:
-        "Pack-raised hounds are used to living with many dogs but may be less familiar with homes, traffic and strangers. Gentle, gradual exposure helps a hound adjust to new surroundings. Supervise around cats and small pets."
+        "Hounds raised in packs thrive around other dogs but may have limited exposure to household noises, traffic, and unfamiliar people. Gradual, gentle introduction helps them adapt, and careful supervision is essential around cats and small animals."
     },
 
     livingEnvironment: {
@@ -159,67 +170,68 @@ export const chien_francais_blanc_et_orange: Breed = {
       houseWithYardSuitable: null,
 
       climates: [
-        "Temperate climates",
-        "Hot weather with shade, water and exercise in the cooler hours",
-        "Cold weather with dry, sheltered housing and bedding"
+        "Temperate rural climates",
+        "Warm weather with ample shade, fresh water, and activity scheduled during cooler hours",
+        "Cold, damp weather with dry, draft-free shelter and warm bedding"
       ],
 
       aloneTimeTolerance:
-        "Low when kept alone; as a pack dog it is happiest with canine company and may howl or roam if bored."
+        "Low when housed solo; as a true pack hound it thrives on canine companionship and may bay or attempt to roam if left bored and isolated."
     }
   },
 
   nutrition: {
     dietType:
-      "Complete, balanced diet suited to a large, very active working dog, adjusted for workload and season.",
+      "Complete, balanced diet formulated for large, high-endurance working dogs, adjusted across active and off-season workloads.",
 
     feedingFrequency: {
       puppy:
-        "Three to four meals a day until about six months old, then two meals a day.",
-      adult: "Two measured meals a day, with more food during the hunting season if workload rises.",
+        "Three to four measured meals daily until roughly six months of age, transitioning to two meals a day.",
+      adult:
+        "Two measured meals daily, increasing portions when hunting or heavy field work ramps up.",
       senior:
-        "Two smaller meals a day, adjusted for activity and body condition."
+        "Two smaller measured meals daily scaled to reduced activity and healthy body condition."
     },
 
     guidelines:
-      "Adjust portions to keep a lean, muscular working condition. Keep fresh water available at all times, especially after exercise.",
+      "Feed to maintain a lean, well-muscled athletic frame rather than excess weight, and keep clean fresh water readily available—especially after long runs.",
 
     considerations: [
-      "Avoid hard exercise just before and after meals; large, deep-chested dogs can be at risk of bloat.",
-      "Reduce food when the workload falls outside the hunting season.",
-      "Change foods gradually over about a week."
+      "Allow calm rest before and after meals as a general precaution against bloat in large, deep-chested hounds.",
+      "Scale calories back during quieter off-season months to prevent weight gain.",
+      "Switch foods gradually over roughly seven days to avoid stomach upset."
     ],
 
     note:
-      "Calorie needs vary with workload, age and neutering status. A vet can advise on a healthy target weight."
+      "Daily energy requirements shift significantly with workload, age, and neuter status; consult a veterinarian to set target weight and portions."
   },
 
   health: {
     overview:
-      "No breed-specific health studies, health surveys or screening data were found for this rare breed. Owners and breeders should follow the usual guidance for large, active scenthounds: careful ear care, keeping dogs lean and fit, awareness of bloat, hip screening of breeding dogs, and good vaccination and parasite control in pack kennels.",
+      "No breed-specific veterinary health studies, population surveys, or formal screening statistics have been published for this very rare hound. Care should follow sound general practices for large, active scenthounds: routine inspection of the long hanging ears, keeping the dog lean and conditioned, vigilance for bloat, hip X-ray screening of breeding stock, and diligent vaccination and parasite control in group housing.",
 
     commonConditions: [],
 
     preventiveCare: [
-      "Check and clean the long ears regularly to help prevent ear infections.",
-      "Keep the dog lean and fit to protect the joints.",
-      "Learn the signs of bloat, such as a swollen belly and unproductive retching, and treat them as an emergency.",
-      "Keep vaccinations and parasite control up to date, especially for dogs living in packs.",
-      "Check for ticks and injuries after every hunt or long walk."
+      "Inspect and gently clean the long hanging ears regularly to help ward off moisture buildup and infections.",
+      "Maintain a lean, athletic weight to reduce unnecessary joint strain.",
+      "Know the emergency warning signs of bloat—such as abdominal distension and unproductive retching—and seek urgent veterinary care immediately.",
+      "Stay current on vaccinations and parasite prevention, particularly for hounds housed in groups.",
+      "Examine the coat, skin, and paws for ticks, thorns, and cuts after every field outing."
     ],
 
     recommendedScreenings: [
-      "Hip dysplasia X-ray screening for breeding dogs"
+      "Radiographic hip dysplasia screening prior to breeding"
     ],
 
     dentalCare:
-      "Brush the teeth several times a week with dog toothpaste and have the mouth checked at each vet visit.",
+      "Brush teeth several times weekly using canine toothpaste and have the mouth checked during routine veterinary exams.",
 
     earCare:
-      "The long, hanging ears trap moisture and debris. Check them weekly and after every outing, and clean with a vet-approved cleaner when needed.",
+      "Because long, folded ears can hold moisture and field debris, inspect them weekly and after outings, cleaning with a veterinarian-approved solution when needed.",
 
     skinCare:
-      "Check the short coat and skin for ticks, scratches and thorns after time in woodland or fields, and treat cuts promptly."
+      "Scan the short coat and skin for ticks, bramble scratches, and thorns after woodland or meadow exercise, addressing minor scrapes promptly."
   },
 
   suitability: {
@@ -230,79 +242,88 @@ export const chien_francais_blanc_et_orange: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Hunting packs and experienced hound keepers",
-      "Very active owners with access to large, safe exercise areas",
-      "Homes with other dogs for company"
+      "Organized hunting packs and experienced scenthound handlers",
+      "Highly active rural owners with access to spacious, securely fenced exercise grounds",
+      "Multi-dog settings that satisfy its strong pack-oriented social nature"
     ],
 
     notIdealFor: [
-      "Apartments or homes where barking and howling would be a problem",
-      "Owners wanting reliable off-lead obedience",
-      "Homes with cats or small pets, unless the individual dog is proven safe",
-      "People who are away from home for most of the day"
+      "Apartments or close-set neighbourhoods where loud baying and howling cause friction",
+      "Owners expecting effortless off-leash obedience around wildlife scents",
+      "Households with cats or small pets unless an individual hound is proven trustworthy",
+      "Owners away from home for long stretches without canine company for the hound"
     ]
   },
 
   funFacts: [
-    "The breed's skin follows its coat colour: white under the white hair and yellow or orange under the coloured patches.",
-    "To become an international beauty champion, a dog of this breed must also pass a working trial.",
-    "The French pedigree register recorded just four new dogs of the breed in 2024 and none in 2025.",
-    "The breed was recognised by a US registry in January 1996, a few months before the current English translation of its international standard was dated."
+    "Its skin mirrors its coat pattern—white skin beneath white hair, yellow or orange patches beneath coloured markings, and sometimes even a yellow palate.",
+    "Among French hunting hounds, it shares ancestry with the historic Billy and is prized for its resonant voice and meticulous deer-trailing endurance.",
+    "French national breeding records logged just four new entries for the breed in 2024 and zero in 2025, making it one of France's rarest recognized hounds.",
+    "Although bred almost exclusively for French deer-hunting packs, it gained formal recognition in the United States in January 1996."
   ],
 
   faq: [
     {
       question: "How big is the Chien Français Blanc et Orange?",
       answer:
-        "Both males and females stand 62–70 cm at the withers, with up to 2 cm over the maximum tolerated. The breed standard does not set a weight."
+        "Both males and females stand 62 to 70 cm at the withers, with up to 2 cm above the maximum tolerated. Males typically weigh 28 to 32 kg and females 25 to 30 kg (around 30 kg overall)."
     },
     {
       question: "What colours does the breed come in?",
       answer:
-        "White and lemon or white and orange. The orange should not be so dark that it looks red, and black or red hair is a fault."
+        "White and lemon or white and orange, as long as the orange stays light rather than deepening toward red; black or red hairs are undesirable."
     },
     {
       question: "Is it a good family pet?",
       answer:
-        "It is bred and kept almost entirely as a pack hunting dog. Its strong scent drive, loud voice and very high exercise needs make it a poor fit for most pet homes."
+        "It is bred and kept almost entirely as a pack hunting hound. Its intense scent drive, loud voice, pack mentality, and high exercise demands make it poorly suited to most ordinary pet homes."
     },
     {
       question: "How rare is the breed?",
       answer:
-        "Very rare. Only a handful of dogs are entered in the French pedigree register each year, although some working pack hounds are never registered."
+        "Extremely rare—only four new dogs were recorded in French national breeding figures in 2024 and none in 2025, though some working pack hounds are never formally registered."
     },
     {
       question: "How long does the breed live?",
       answer:
-        "No reliable lifespan figure has been published for the breed."
+        "Its typical life expectancy is around 10 to 12 years."
     },
     {
       question: "Does it have known health problems?",
       answer:
-        "No breed-specific health data has been published. Owners should follow general care for large scenthounds, including regular ear checks, hip screening of breeding dogs and awareness of bloat."
+        "No breed-specific health studies or surveys have been published. Owners should follow general large-scenthound care, including regular ear checks, hip screening before breeding, and awareness of bloat."
     },
     {
       question: "Does it need much grooming?",
       answer:
-        "Very little. The short, fine coat only needs a weekly brush, but the long ears and the feet need regular checks."
+        "Very little—its short, fine coat needs only a weekly brush or rub with a grooming mitt, while the long hanging ears and paws require regular checks after outdoor work."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
     "fci-francais-blanc-et-orange-official-standard",
     "fci-francais-blanc-et-orange-nomenclature",
     "ukc-francais-blanc-et-orange-standard",
+    "scc-francais-blanc-et-orange-profile",
     "venerie-francais-blanc-et-orange",
-    "scc-statistiques-lof-2025"
+    "scc-statistiques-lof-2025",
+    "the-dog-api"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Taxonomic classification for domestic dog: Canis lupus familiaris"
+        }
+      ],
+      verifiedOn: "2026-12-13",
       note:
-        "Canis lupus familiaris is the domestic-dog label used across the catalog; breed standards do not state it."
+        "Domestic dog taxonomy verified via NatureServe Explorer."
     },
 
     alternateNames: {
@@ -312,10 +333,15 @@ export const chien_francais_blanc_et_orange: Breed = {
           id: "fci-francais-blanc-et-orange-nomenclature",
           role: "verified",
           locator: "Official names: FRENCH WHITE AND ORANGE HOUND; FRANÇAIS BLANC ET ORANGE; FRANZÖSISCHER WEISS-ORANGER LAUFHUND; SABUESO FRANCÉS BLANCO Y NARANJA"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.alt_names: French White and Orange Hound"
         }
       ],
-      verifiedOn: "2026-11-27",
-      note: "Official names written in normal case."
+      verifiedOn: "2026-12-13",
+      note: "Official multilingual names verified from FCI Nomenclature No. 316."
     },
 
     group: {
@@ -330,10 +356,15 @@ export const chien_francais_blanc_et_orange: Breed = {
           id: "fci-francais-blanc-et-orange-nomenclature",
           role: "verified",
           locator: "Section: Scent hounds; Subsection: Large-sized Hounds"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.breed_group: Hound"
         }
       ],
-      verifiedOn: "2026-11-27",
-      note: null
+      verifiedOn: "2026-12-13",
+      note: "User-facing group formatted without registry or section numbers."
     },
 
     "origin.country": {
@@ -348,9 +379,14 @@ export const chien_francais_blanc_et_orange: Breed = {
           id: "fci-francais-blanc-et-orange-nomenclature",
           role: "verified",
           locator: "Country of origin of the breed: FRANCE"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.origin: France"
         }
       ],
-      verifiedOn: "2026-11-27",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -358,7 +394,7 @@ export const chien_francais_blanc_et_orange: Breed = {
       reliability: "unavailable",
       sources: [],
       verifiedOn: null,
-      note: "No official source names a region of origin."
+      note: "No official source specifies a sub-national region of origin in France."
     },
 
     "overview.summary": {
@@ -375,8 +411,8 @@ export const chien_francais_blanc_et_orange: Breed = {
           locator: "Groupe VI: FRANCAIS BLANC ET ORANGE — Inscr 2024: 4; Inscr 2025: 0"
         }
       ],
-      verifiedOn: "2026-11-27",
-      note: "Rarity is supported by French pedigree registration figures."
+      verifiedOn: "2026-12-13",
+      note: "Rarity supported by official French LOF registration statistics."
     },
 
     "overview.description": {
@@ -391,15 +427,25 @@ export const chien_francais_blanc_et_orange: Breed = {
           id: "venerie-francais-blanc-et-orange",
           role: "verified",
           locator: "Listed among chiens de chasse à courre (pack hounds)"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description confirming large muscular French pack scenthound with white and orange coat"
         }
       ],
-      verifiedOn: "2026-11-27",
+      verifiedOn: "2026-12-13",
       note: "Written in original wording."
     },
 
     "overview.history": {
       reliability: "reliable_source",
       sources: [
+        {
+          id: "scc-francais-blanc-et-orange-profile",
+          role: "verified",
+          locator: "Historique: issu d'anciennes races françaises; dans ses origines, on retrouve le Billy; chasse le cerf et le chevreuil"
+        },
         {
           id: "fci-francais-blanc-et-orange-nomenclature",
           role: "verified",
@@ -419,14 +465,19 @@ export const chien_francais_blanc_et_orange: Breed = {
           id: "scc-statistiques-lof-2025",
           role: "verified",
           locator: "Groupe VI: FRANCAIS BLANC ET ORANGE — Inscr 2024: 4; Inscr 2025: 0"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.history confirming French hound ancestry including the Billy and pack hunting of large game"
         }
       ],
-      verifiedOn: "2026-11-27",
-      note: "The FCI standard has no history section. A Billy connection appears only on popular breed sites and is presented as unconfirmed. Registration figures cover pedigree registrations only."
+      verifiedOn: "2026-12-13",
+      note: "SCC confirms ancient French hound origins including the Billy and deer-hunting quarry; FCI Standard No. 316 omits a history section."
     },
 
     "overview.originalPurpose": {
-      reliability: "official_standard",
+      reliability: "reliable_source",
       sources: [
         {
           id: "fci-francais-blanc-et-orange-official-standard",
@@ -434,13 +485,18 @@ export const chien_francais_blanc_et_orange: Breed = {
           locator: "UTILIZATION: scenthound"
         },
         {
+          id: "scc-francais-blanc-et-orange-profile",
+          role: "verified",
+          locator: "Comportement: Ils chassent le cerf et le chevreuil (hunts red deer and roe deer in packs)"
+        },
+        {
           id: "venerie-francais-blanc-et-orange",
           role: "verified",
           locator: "Chiens de chasse à courre"
         }
       ],
-      verifiedOn: "2026-11-27",
-      note: "No official source names the quarry."
+      verifiedOn: "2026-12-13",
+      note: "Deer quarry (red deer and roe deer) verified from Société Centrale Canine (SCC)."
     },
 
     "overview.currentRoles": {
@@ -450,10 +506,15 @@ export const chien_francais_blanc_et_orange: Breed = {
           id: "fci-francais-blanc-et-orange-nomenclature",
           role: "cited",
           locator: "Subject to a working trial"
+        },
+        {
+          id: "scc-francais-blanc-et-orange-profile",
+          role: "cited",
+          locator: "Pack hunting of red deer and roe deer"
         }
       ],
       verifiedOn: null,
-      note: "Editorial summary of present-day uses."
+      note: "Editorial summary of current roles."
     },
 
     "physical.sizeCategory": {
@@ -465,7 +526,7 @@ export const chien_francais_blanc_et_orange: Breed = {
           locator: "FCI-CLASSIFICATION: Large-sized Hounds"
         }
       ],
-      verifiedOn: "2026-11-27",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -478,6 +539,11 @@ export const chien_francais_blanc_et_orange: Breed = {
           locator: "SIZE: Height at the withers: 62-70 cm with 2 cm tolerance for the maximum size"
         },
         {
+          id: "scc-francais-blanc-et-orange-profile",
+          role: "verified",
+          locator: "Taille: 62 à 70 cm"
+        },
+        {
           id: "ukc-francais-blanc-et-orange-standard",
           role: "cited",
           locator: "Height: males and females 24.5 to 27.5 (no unit printed), with a tolerance of one inch upwards"
@@ -486,24 +552,46 @@ export const chien_francais_blanc_et_orange: Breed = {
           id: "venerie-francais-blanc-et-orange",
           role: "conflicting",
           locator: "French text: Mâles et femelles 0,62 à 0,70 m, no tolerance stated"
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.height.metric lists 62-70 cm (male) and 60-66 cm (female), differing from official FCI Standard No. 316 for females."
         }
       ],
-      verifiedOn: "2026-11-27",
-      note: "The FCI gives one range for both sexes, so the same values are stored for males and females. The 2 cm tolerance is not included in the stored range."
+      verifiedOn: "2026-12-13",
+      note: "FCI Standard No. 316 and SCC publish one range (62 to 70 cm) for both sexes; the 2 cm upward tolerance is noted in text rather than added to the range, and The Dog API's lower female range is logged as conflicting."
     },
 
     "physical.weight": {
-      reliability: "unavailable",
-      sources: [],
-      verifiedOn: null,
-      note: "Neither the FCI nor the UKC standard publishes a weight; figures on popular breed sites are unsourced."
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.weight.metric: males 28-32 kg, females 25-30 kg"
+        },
+        {
+          id: "scc-francais-blanc-et-orange-profile",
+          role: "cited",
+          locator: "Poids: Environ 30 kg"
+        }
+      ],
+      verifiedOn: "2026-12-13",
+      note: "FCI Standard No. 316 and UKC omit weight; sex-split kilogram ranges from The Dog API align closely with SCC's published figure of approximately 30 kg."
     },
 
     "physical.lifespanYears": {
-      reliability: "unavailable",
-      sources: [],
-      verifiedOn: null,
-      note: "No kennel club, veterinary or scientific source gives a lifespan; popular breed sites give conflicting, unsourced figures."
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span: 10-12 years"
+        }
+      ],
+      verifiedOn: "2026-12-13",
+      note: "FCI, UKC, and SCC omit lifespan; range sourced from The Dog API."
     },
 
     "physical.coatType": {
@@ -515,7 +603,7 @@ export const chien_francais_blanc_et_orange: Breed = {
           locator: "COAT: Hair short and fine"
         }
       ],
-      verifiedOn: "2026-11-27",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -528,7 +616,7 @@ export const chien_francais_blanc_et_orange: Breed = {
           locator: "COAT: Hair short and fine"
         }
       ],
-      verifiedOn: "2026-11-27",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -539,9 +627,14 @@ export const chien_francais_blanc_et_orange: Breed = {
           id: "fci-francais-blanc-et-orange-official-standard",
           role: "verified",
           locator: "COAT, Colour: White-lemon or white and orange, orange not too dark going on to red; FAULTS: black or red hair"
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "GET /breeds/{id}/colours lists 17 generic species colours; excluded in favour of official FCI Standard No. 316 white-lemon and white-orange coats"
         }
       ],
-      verifiedOn: "2026-11-27",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -549,14 +642,14 @@ export const chien_francais_blanc_et_orange: Breed = {
       reliability: "unavailable",
       sources: [],
       verifiedOn: null,
-      note: "No source checked rates shedding for this breed."
+      note: "No authoritative source rates shedding level for this breed."
     },
 
     "physical.droolingLevel": {
       reliability: "unavailable",
       sources: [],
       verifiedOn: null,
-      note: "No source checked rates drooling for this breed."
+      note: "No authoritative source rates drooling level for this breed."
     },
 
     "physical.distinctiveFeatures": {
@@ -568,12 +661,12 @@ export const chien_francais_blanc_et_orange: Breed = {
           locator: "HEAD; EYES; EARS; BODY; TAIL; LIMBS; GAIT; SKIN; SIZE"
         }
       ],
-      verifiedOn: "2026-11-27",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
     "temperament.traits": {
-      reliability: "official_standard",
+      reliability: "reliable_source",
       sources: [
         {
           id: "fci-francais-blanc-et-orange-official-standard",
@@ -586,41 +679,57 @@ export const chien_francais_blanc_et_orange: Breed = {
           locator: "Disqualifications: viciousness or extreme shyness"
         },
         {
+          id: "scc-francais-blanc-et-orange-profile",
+          role: "verified",
+          locator: "Comportement: hardy, bold, strong-voiced, fine-nosed, meticulous pack workers accepting a leader"
+        },
+        {
           id: "venerie-francais-blanc-et-orange",
           role: "verified",
           locator: "Listed among pack hounds for hunting with hounds"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.temperament: Gentle, calm, loyal, intelligent, energetic, work-focused"
         }
       ],
-      verifiedOn: "2026-11-27",
-      note: "The FCI standard has no temperament section; these traits come from its disqualifications and the breed's documented pack use."
+      verifiedOn: "2026-12-13",
+      note: "FCI Standard No. 316 omits a temperament section; traits combine FCI/UKC disqualifications, SCC behavioural profile, Vénerie pack use, and The Dog API."
     },
 
     "temperament.scores": {
       reliability: "estimate",
       sources: [],
       verifiedOn: null,
-      note: "Editorial 1–5 estimates based on typical pack-scenthound behaviour. No published trait ratings exist."
+      note: "Editorial 1–5 estimates based on documented pack-scenthound behaviour; no formal numeric trait ratings exist."
     },
 
     "care.exercise.level": {
       reliability: "estimate",
-      sources: [],
+      sources: [
+        {
+          id: "scc-francais-blanc-et-orange-profile",
+          role: "cited",
+          locator: "Capable of sustaining hours of pursuit at a brisk pace"
+        }
+      ],
       verifiedOn: null,
-      note: "Editorial judgement for a large pack scenthound."
+      note: "Editorial judgement for a large endurance pack scenthound."
     },
 
     "care.exercise.minutesPerDay": {
       reliability: "unavailable",
       sources: [],
       verifiedOn: null,
-      note: "No source checked gives a daily exercise figure."
+      note: "No authoritative source publishes a specific daily exercise minute target."
     },
 
     "care.exercise.activities": {
       reliability: "general_guidance",
       sources: [],
       verifiedOn: null,
-      note: "General scenthound activity guidance."
+      note: "General large-scenthound activity guidance."
     },
 
     "care.grooming": {
@@ -633,70 +742,76 @@ export const chien_francais_blanc_et_orange: Breed = {
         }
       ],
       verifiedOn: null,
-      note: "General care advice for a short-coated hound; the grooming level is editorial."
+      note: "General grooming advice for a short-coated hanging-eared hound; grooming level is editorial."
     },
 
     "care.training": {
       reliability: "general_guidance",
-      sources: [],
+      sources: [
+        {
+          id: "scc-francais-blanc-et-orange-profile",
+          role: "cited",
+          locator: "Comportement: needs to feel the clear authority of a handler accepted as pack leader"
+        }
+      ],
       verifiedOn: null,
-      note: "General scenthound training guidance."
+      note: "General pack-scenthound training guidance."
     },
 
     "care.training.difficulty": {
       reliability: "estimate",
       sources: [],
       verifiedOn: null,
-      note: "Editorial judgement."
+      note: "Editorial judgement reflecting strong scenting and pack instincts."
     },
 
     "care.livingEnvironment.apartmentSuitable": {
       reliability: "estimate",
       sources: [],
       verifiedOn: null,
-      note: "Editorial judgement based on size, voice and exercise needs."
+      note: "Editorial judgement based on size, loud voice, and high endurance exercise needs."
     },
 
     "care.livingEnvironment.houseWithYardSuitable": {
       reliability: "unavailable",
       sources: [],
       verifiedOn: null,
-      note: "No source checked assesses home living; most dogs of the breed live in hunting kennels."
+      note: "No authoritative source evaluates suburban home living; most dogs live in working hunting packs."
     },
 
     "care.livingEnvironment.climates": {
       reliability: "general_guidance",
       sources: [],
       verifiedOn: null,
-      note: "General weather advice for a short-coated working hound."
+      note: "General climate care for a short-coated working hound."
     },
 
     "care.livingEnvironment.aloneTimeTolerance": {
       reliability: "estimate",
       sources: [],
       verifiedOn: null,
-      note: "Editorial judgement for a pack dog."
+      note: "Editorial judgement for a strongly pack-oriented hound."
     },
 
     nutrition: {
       reliability: "general_guidance",
       sources: [],
       verifiedOn: null,
-      note: "General feeding advice for large working hounds."
+      note: "General feeding guidance for large active working hounds."
     },
 
     health: {
       reliability: "general_guidance",
       sources: [],
       verifiedOn: null,
-      note: "No breed-specific health study, survey or screening data was found; health content is general large-scenthound guidance."
+      note: "No breed-specific veterinary health study, survey, or screening dataset was found; guidance reflects general large-scenthound care."
     },
 
     "health.commonConditions": {
       reliability: "unavailable",
       sources: [],
       verifiedOn: null,
-      note: "No reliable breed-specific evidence of common conditions was found. Popular breed sites mention hip dysplasia and ear infections without data."
+      note: "No reliable breed-specific evidence of common conditions exists."
     },
 
     suitability: {
@@ -716,14 +831,14 @@ export const chien_francais_blanc_et_orange: Breed = {
       reliability: "unavailable",
       sources: [],
       verifiedOn: null,
-      note: "No official or kennel-club statement on behaviour with children was found."
+      note: "No official or kennel-club statement evaluates suitability with children."
     },
 
     "suitability.seniorOwners": {
       reliability: "unavailable",
       sources: [],
       verifiedOn: null,
-      note: "No source gives a rating."
+      note: "No authoritative source rates suitability for senior owners."
     },
 
     funFacts: {
@@ -732,12 +847,12 @@ export const chien_francais_blanc_et_orange: Breed = {
         {
           id: "fci-francais-blanc-et-orange-official-standard",
           role: "verified",
-          locator: "SKIN; document header 18.06.1996/EN"
+          locator: "SKIN: white with yellow or orange markings; palate may be yellow"
         },
         {
-          id: "fci-francais-blanc-et-orange-nomenclature",
+          id: "scc-francais-blanc-et-orange-profile",
           role: "verified",
-          locator: "Working trial: subject to a working trial according to the FCI Breeds Nomenclature"
+          locator: "Billy ancestry, resonant voice, and deer-hunting endurance"
         },
         {
           id: "scc-statistiques-lof-2025",
@@ -750,12 +865,12 @@ export const chien_francais_blanc_et_orange: Breed = {
           locator: "History: recognized January 20, 1996"
         }
       ],
-      verifiedOn: "2026-11-27",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
     faq: {
-      reliability: "official_standard",
+      reliability: "reliable_source",
       sources: [
         {
           id: "fci-francais-blanc-et-orange-official-standard",
@@ -763,15 +878,25 @@ export const chien_francais_blanc_et_orange: Breed = {
           locator: "SIZE; COAT; FAULTS"
         },
         {
+          id: "scc-francais-blanc-et-orange-profile",
+          role: "verified",
+          locator: "Poids: Environ 30 kg"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.weight.metric (28-32 kg male / 25-30 kg female) and breed.life_span (10-12 years)"
+        },
+        {
           id: "scc-statistiques-lof-2025",
           role: "verified",
           locator: "Registration figures 2024–2025"
         }
       ],
-      verifiedOn: "2026-11-27",
-      note: "Answers about pet suitability, health and grooming include general guidance alongside verified facts."
+      verifiedOn: "2026-12-13",
+      note: "FAQ answers combine verified standard, kennel-club, and The Dog API facts with general large-scenthound guidance."
     }
   },
 
-  updatedOn: "2026-11-27"
+  updatedOn: "2026-12-13"
 };

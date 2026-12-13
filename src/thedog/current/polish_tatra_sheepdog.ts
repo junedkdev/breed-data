@@ -1,20 +1,25 @@
 import type { Breed } from "../../schema/breed.types";
 
-export const pudelpointer: Breed = {
-  slug: "pudelpointer",
-  name: "Pudelpointer",
+export const polish_tatra_sheepdog: Breed = {
+  slug: "polish-tatra-sheepdog",
+  name: "Polish Tatra Sheepdog",
   scientificName: null,
-  alternateNames: [],
-  group: "Sporting",
+  alternateNames: [
+    "Tatra Shepherd Dog",
+    "Polski Owczarek Podhalański",
+    "Polish Tatra Sheepdog",
+    "Podhalan",
+  ],
+  group: "Working",
   origin: {
-    country: "Germany",
+    country: "Tatra Mountains, Poland",
     region: null,
   },
   images: [],
   overview: {
     summary: null,
-    description: "Medium to large versatile hunting dog combining Poodle intelligence with Pointer field abilities, featuring a distinctive dense wiry coat and keen, energetic temperament bred for exceptional performance in both field and water",
-    history: "Developed in Germany in the late 19th century by Baron von Zedlitz, who crossed German Poodles (Pudel) with English Pointers to create the ideal versatile gundog for field and water work",
+    description: "Large, powerful, and purely white livestock guardian dog from the Tatra Mountains with dense double coat, imposing presence, and noble bearing. Ancient flock guardian bred for autonomous work protecting sheep from wolves and bears.",
+    history: "Ancient breed developed for centuries by Goral highlanders in the Polish Tatra Mountains as independent livestock guardian protecting flocks from wolves and bears. White coat helped shepherds distinguish it from predators at night. Recognized by FCI and The Kennel Club (UK).",
     originalPurpose: null,
     currentRoles: [],
   },
@@ -23,28 +28,28 @@ export const pudelpointer: Breed = {
     height: {
       unit: "cm",
       male: {
-        min: 56,
-        max: 69,
+        min: 65,
+        max: 71,
       },
       female: {
-        min: 53,
-        max: 64,
+        min: 60,
+        max: 66,
       },
     },
     weight: {
       unit: "kg",
       male: {
-        min: 25,
-        max: 32,
+        min: 40,
+        max: 59,
       },
       female: {
-        min: 20,
-        max: 29,
+        min: 36,
+        max: 51,
       },
     },
     lifespanYears: {
-      min: 11,
-      max: 14,
+      min: 10,
+      max: 13,
     },
     coatType: null,
     coatLength: null,
@@ -73,12 +78,13 @@ export const pudelpointer: Breed = {
   },
   temperament: {
     traits: [
-      "Intelligent",
+      "Protective",
+      "intelligent",
+      "calm",
+      "confident",
       "loyal",
-      "eager to please",
-      "work-focused",
-      "energetic",
-      "playful",
+      "independent",
+      "courageous",
     ],
     scores: {
       affection: null,
@@ -152,10 +158,16 @@ export const pudelpointer: Breed = {
   ],
   evidence: {
     alternateNames: {
-      reliability: "unavailable",
-      sources: [],
-      verifiedOn: null,
-      note: "The Dog API response did not include this.",
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names",
+        },
+      ],
+      verifiedOn: "2026-12-13",
+      note: null,
     },
     scientificName: {
       reliability: "unavailable",

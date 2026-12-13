@@ -14,8 +14,7 @@ export const munsterlander_small: Breed = {
     "KlM"
   ],
 
-  group:
-    "Pointing Dogs; Section 1.2 — Continental Pointing Dogs, Spaniel type (with working trial; also classified in the Gundog group)",
+  group: "Pointing Dogs (Continental Pointing Dogs)",
 
   origin: {
     country: "Germany",
@@ -29,7 +28,7 @@ export const munsterlander_small: Breed = {
         "https://commons.wikimedia.org/wiki/File:Kleiner_M%C3%BCnsterl%C3%A4nder.jpg",
       title: "Kleiner Münsterländer.jpg",
       description:
-        "An adult Small Münsterländer photographed outdoors in Germany, showing its brown-and-white ticked water-repellent medium coat, feathered forelegs, noble lean head, and high-set tapering drop ears.",
+        "Outdoor portrait of a full-grown Small Münsterländer in Germany displaying its ticked brown-and-white weather-resistant medium coat, fringed front legs, refined lean head, and high-set feathered drop ears.",
       creator: "4028mdk09",
       uploader: "4028mdk09",
       capturedOn: "2009-10-09",
@@ -40,7 +39,7 @@ export const munsterlander_small: Breed = {
       attribution:
         "Photo by 4028mdk09, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Kleiner_M%C3%BCnsterl%C3%A4nder.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-26"
+      metadataCheckedOn: "2026-12-13"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Kleiner_M%C3%BCnsterl%C3%A4nder_aka_Small_Munsterlander_2.JPG",
@@ -48,7 +47,7 @@ export const munsterlander_small: Breed = {
         "https://commons.wikimedia.org/wiki/File:Kleiner_M%C3%BCnsterl%C3%A4nder_aka_Small_Munsterlander_2.JPG",
       title: "Kleiner Münsterländer aka Small Munsterlander 2.JPG",
       description:
-        "An adult brown-and-white male Small Münsterländer standing outdoors in profile, clearly displaying its flowing rectangular proportions, dense glossy coat, well-feathered limbs, and long-flagged tail.",
+        "Side profile of a brown-and-white adult male Small Münsterländer standing outdoors, highlighting its slightly elongated athletic frame, glossy feathered coat, and generously plumed tail.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2013-06-29",
@@ -59,28 +58,28 @@ export const munsterlander_small: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Kleiner_M%C3%BCnsterl%C3%A4nder_aka_Small_Munsterlander_2.JPG. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-26"
+      metadataCheckedOn: "2026-12-13"
     }
   ],
 
   overview: {
     summary:
-      "The smallest of Germany's versatile pointing breeds, uniting graceful spaniel-like feathering, eager water-retrieving passion, and all-terrain hunting versatility across field, forest, and water with a deeply affectionate, team-oriented family character.",
+      "Germany's most compact pointing breed blends spaniel-style feathering, fearless cold-water retrieving, and all-purpose woodland and field capability with a warm, cooperative family nature.",
 
     description:
-      "The Small Münsterländer—known in its homeland as the Kleiner Münsterländer and historically called the Heidewachtel—is a medium-sized, powerfully built yet nobly proportioned German versatile gun dog whose flowing outline balances athletic endurance with effortless elegance. Slightly longer than tall in an ideal 11:10 ratio, it carries a distinguished lean head with equal skull and muzzle lengths, a straight nasal bridge terminating in a solid brown nose, tight brown-pigmented lips, dark brown eyes framed by close-fitting lids, and broad high-set feathered drop ears tapering toward the mouth corners. Wrapped in a dense, glossy, straight-to-slightly-wavy water-repellent medium coat in brown-and-white or brown roan (sometimes accented with traditional tan points), it features rich foreleg feathering, hindquarter breeches down to the hocks, and a horizontally carried tail streaming a long flag. Built to point upland birds, track wounded game after the shot, and retrieve enthusiastically from cold water, the Small Münsterländer works in tight partnership with its handler outdoors before curling happily near its owner's feet indoors—making it a joyful family companion for dedicated hunting or highly active outdoor households.",
+      "Known in Germany as the Kleiner Münsterländer and once nicknamed the Heidewachtel, the Small Münsterländer is a medium-sized all-around bird dog that pairs sturdy athleticism with graceful, flowing lines. Its body is slightly longer than it is tall (ideally an 11:10 ratio) and topped by a lean, expressive head where skull and muzzle match in length. Key hallmarks include a straight nose bridge ending in a solid brown nose, snug brown-edged lips, dark brown eyes with close-fitting rims, and broad, high-set feathered ears that taper gently without reaching past the mouth corners. A thick, shiny, water-shedding medium coat in brown-and-white or brown roan—occasionally touched with traditional tan points—carries soft fringes on the forelegs, feathered breeches down to the hocks, and a full flag along a horizontally held tail. Equally comfortable pointing upland birds, following blood trails in thick timber, or swimming into chilly marshes for waterfowl, this people-focused hunter stays closely tuned to its handler outdoors and loves relaxing right beside its family at home.",
 
     history:
-      "Although spaniel-type bird dogs existed across continental Europe for centuries, systematic documentation of the Small Münsterländer began around 1870 in the Münsterland region of northwestern Germany, drawing on centuries-old flushing and pointing dogs ('Wachtelhunde'). Around the turn of the twentieth century—between 1902 and 1907—German forester and writer Edmund Löns searched out surviving heathland bird dogs prized for pointing and retrieving, naming them 'Heidewachtel' ('heath quail-dog'). In 1912, dedicated German sportsmen established a formal association in Germany to safeguard the breed as a distinct medium-sized versatile hunting dog capable of working equally well in field, forest, and water; in 1921, Dr. Friedrich Jungklaus authored its first written blueprint, which still underpins the modern breed today. Despite sharing a regional name with the Large Münsterländer, the two German breeds developed along separate breeding lines. Definitive international recognition followed in February 1955, and the breed spread steadily to Scandinavia during the 1960s, Britain (joining the imported register in 2005 with an interim standard published in 2026), and North America. Today, the Small Münsterländer remains prized worldwide by versatile hunters for its unmatched cooperation, water passion, and reliable nose.",
+      "Spaniel-like bird dogs worked across continental Europe for generations, but written records specific to the Small Münsterländer trace back to roughly 1870 in northwestern Germany's Münsterland region, rooted in traditional flushing and pointing 'Wachtelhunde.' Between 1902 and 1907, German writer and forester Edmund Löns tracked down surviving heathland bird dogs celebrated for pointing and retrieving, coining the nickname 'Heidewachtel' ('heath quail-dog'). In 1912, German hunters organized a dedicated parent association to preserve this medium-sized versatile hunter for open field, forest, and water work, and in 1921 Dr. Friedrich Jungklaus drafted the breed's first formal description—a blueprint that still shapes it today. Although it shares a regional name with the Large Münsterländer, the two German breeds evolved independently along separate lines. Full international acceptance arrived in February 1955, followed by steady expansion into Scandinavia during the 1960s, Britain (entering the imported listing in 2005, with an interim breed blueprint issued in 2026), and North America. Hunters across Europe and North America continue to prize the breed for its keen nose, eager water work, and close handler teamwork.",
 
     originalPurpose:
-      "Serving as a medium-sized all-purpose German versatile hunting dog—searching, pointing, flushing, tracking wounded game, and retrieving across open fields, dense woodlands, and cold water.",
+      "All-around medium-sized German hunting dog bred to search, point, flush, track wounded game, and retrieve reliably across open fields, thick woodland, and icy water.",
 
     currentRoles: [
-      "Versatile upland pointing, woodland tracking, and waterfowl retrieving hunting dog",
-      "Organised versatile hunting-test and field-trial competitor",
-      "Canine-sports partner in agility, obedience, rally, tracking, and search-and-rescue",
-      "Devoted companion for active hunting and outdoor-oriented families"
+      "All-terrain upland pointing, forest tracking, and cold-water waterfowl retrieving partner",
+      "Competitor in structured versatile hunting tests and sporting-event circuits",
+      "Versatile canine athlete in agility, obedience, rally, tracking, and search-and-rescue",
+      "Affectionate household companion for active hunting and outdoor-focused families"
     ]
   },
 
@@ -117,45 +116,45 @@ export const munsterlander_small: Breed = {
     },
 
     coatType:
-      "Dense, glossy, close-lying, water-repellent medium-length coat that is straight or only slightly wavy, offering durable protection against brush, weather, and cold water without hiding the body's crisp contours. Long feathering drapes the ears, backs of the forelegs, hindquarter breeches down to the hocks, and tail flag, while hair between the toes stays moderate rather than overly profuse.",
+      "Thick, shiny, close-fitting, water-repellent medium coat that lies straight or gently wavy, shielding the body from thorny cover, foul weather, and cold water without masking athletic muscle tone. Longer feathering frames the ears, backs of the front legs, rear breeches to the hocks, and tail flag, while hair between the toes stays neat and moderate.",
 
     coatLength: "Medium",
 
     coatColors: [
-      "Brown and white (with brown patches, brown mantle, or ticking; white blaze permitted)",
-      "Brown roan (intermingled brown and white hairs with brown patches, mantle, or ticking)",
-      "Permissible tan markings ('Jungklaus markings') on the muzzle, above the eyes, around the anus, and on the ears, tail, and legs (black coats are not accepted)"
+      "Brown and white (marked with brown patches, a brown mantle, or ticking; a white blaze is allowed)",
+      "Brown roan (evenly mixed brown and white hairs with brown patches, mantle, or ticking)",
+      "Allowed tan points ('Jungklaus markings') on the muzzle, eyebrows, around the anus, and on the ears, tail, and legs (black coat pigment is not permitted)"
     ],
 
     sheddingLevel:
-      "Moderate; the dense medium-length water-repellent coat sheds steadily throughout the year with moderate seasonal increases",
+      "Moderate; the dense medium-length coat sheds lightly year-round with heavier seasonal coat blows",
 
     droolingLevel:
-      "Low; short, tight-closing brown lips and tight-fitting throat skin completely free of heavy dewlap keep drooling minimal",
+      "Low; tight, short brown lips and snug, dewlap-free throat skin keep slobbering to a minimum",
 
     distinctiveFeatures: [
-      "Strong, harmoniously balanced, upstanding medium pointing dog built on elegant flowing lines slightly longer than tall (ideal length-to-height ratio of 11:10)",
-      "Height at the withers of 52 to 56 cm for males (ideal 54 cm, ± 2 cm tolerance) and 50 to 54 cm for females (ideal 52 cm, ± 2 cm tolerance)",
-      "Adult working weight typically ranging from 40 to 60 pounds",
-      "Elbow-to-ground height approximately equals elbow-to-withers depth, paired with a deep rather than wide chest, well-arched ribs, short muscular loin, and slightly tucked lean underline",
-      "Distinguished, lean head with equal 1:1 skull-to-muzzle length, slight yet distinct stop, straight powerful muzzle, solid brown nose, short tight brown lips, and 42 large white teeth in a regular complete scissor bite (excess or absence of up to two P1 premolars permissible)",
-      "Medium-sized, dark brown eyes neither protruding nor deep-set with tight lids covering the haw (ectropion, entropion, and distichiasis are disqualifying)",
-      "Broad, high-set, close-lying feathered drop ears tapering toward the tip and not extending beyond the corner of the mouth",
-      "Muscular, slightly arched neck with tight throat skin, firm slightly sloping topline, and long broad gently sloping croup",
-      "High-set medium-length tail carrying a long flag (often white-tipped), held down at rest and horizontally with a gentle sweep in action",
-      "Straight parallel limbs with a ~110-degree shoulder-to-upper-arm angle, round arched tight-toed feet with thick tough pads, and harmonious far-reaching parallel movement free of pacing"
+      "Well-balanced, athletic medium pointer with smooth, noble outlines slightly longer than tall (ideal 11:10 body-length-to-height ratio)",
+      "Height at the shoulder of 52 to 56 cm in males (54 cm ideal, ± 2 cm allowed) and 50 to 54 cm in females (52 cm ideal, ± 2 cm allowed)",
+      "Adult working weight generally between 40 and 60 pounds",
+      "Distance from ground to elbow roughly matches chest depth from elbow to withers, paired with a deep rather than barrel-wide ribcage, short strong loin, and gently tucked belly",
+      "Clean, refined head with a 1:1 skull-to-muzzle ratio, mild but clear stop, straight strong muzzle, solid brown nose, snug brown lips, and 42 strong white teeth meeting in a complete scissor bite (up to two extra or missing P1 premolars allowed)",
+      "Medium, dark brown eyes set neither deep nor bulging, framed by close-fitting rims that conceal the third eyelid (outward-rolling, inward-rolling eyelids, and extra eyelashes are disqualifying faults)",
+      "High-set, broad, close-hanging feathered ears tapering toward rounded tips that stop before the corner of the mouth",
+      "Strong, gently arched neck with snug throat skin, firm slightly sloping back, and long, broad, mildly angled croup",
+      "High-set medium tail decorated with a generous flag (often white-tipped), hanging naturally at rest and streaming horizontally with a mild curve in motion",
+      "Straight, parallel legs with an approximately 110-degree shoulder-to-upper-arm angle, compact arched paws with tough pads, and smooth, ground-covering parallel strides without pacing"
     ]
   },
 
   temperament: {
     traits: [
-      "Highly intelligent, quick-learning, alert, and deeply devoted—forming a close, team-oriented bond with its handler",
-      "Full of spirited vitality outdoors yet balanced, steady-nerved, and peaceful indoors once properly worked",
-      "Warm, friendly, and sociable with family members, respectful children, and other dogs (often sleeping happily right at or on its owner's feet)",
-      "Alert and observant around the home, promptly announcing approaching visitors without unprovoked aggression",
-      "Possesses an intense, persistent hunting, pointing, tracking, and water-retrieving passion—frequently wandering or self-hunting if left unsupervised and under-exercised outdoors",
-      "Combines eager willingness to please with a thoughtful, mild stubborn streak, thriving under calm, consistent leadership",
-      "Relatively slow to mature mentally, typically acting like a strong, muscular adolescent until around two years of age"
+      "Sharp-minded, quick to grasp cues, attentive, and deeply bonded—thriving on close two-way teamwork with its person",
+      "Energetic and driven in the field yet calm, steady, and easy to live with indoors once daily exercise needs are met",
+      "Sociable, gentle, and affectionate with family members, considerate children, and compatible dogs, often curling right beside its owner's feet",
+      "Watchful around the home, voicing a timely alert when visitors approach without unprovoked hostility",
+      "Driven by powerful pointing, tracking, and water-retrieving instincts—prone to roaming or hunting on its own if left bored and unsupervised outside",
+      "Balances genuine eagerness to cooperate with a thoughtful touch of independence, responding best to steady, patient leadership",
+      "Matures mentally at a slower pace than its body, frequently keeping playful teenage energy until roughly two years of age"
     ],
 
     scores: {
@@ -174,7 +173,7 @@ export const munsterlander_small: Breed = {
   care: {
     exercise: {
       level:
-        "High; an athletic, tireless versatile hunting dog born to work field, forest, and water that needs generous daily vigorous exercise, swimming, and year-round mental jobs to stay harmonious",
+        "High; a tireless all-around hunting athlete built for field, woods, and water that requires substantial daily vigorous movement, swimming, and year-round mental work",
 
       minutesPerDay: {
         min: 60,
@@ -182,10 +181,10 @@ export const munsterlander_small: Breed = {
       },
 
       activities: [
-        "Upland bird pointing, woodland tracking, and cold-water retrieving fieldwork",
-        "Swimming and water-retrieving drills across seasons",
-        "Long daily countryside hikes, jogging, biking, or trail runs on a secure leash",
-        "Structured canine sports including hunting tests, agility, obedience, rally, nosework, and search-and-rescue"
+        "Upland bird pointing, woodland scent tracking, and cold-water retrieving fieldwork",
+        "Year-round swimming and water-fetch sessions",
+        "Brisk daily trail hikes, running, biking, or countryside walks on a dependable leash",
+        "Organized canine sports such as versatile hunting tests, agility, obedience, rally, scent work, and search-and-rescue"
       ]
     },
 
@@ -193,32 +192,32 @@ export const munsterlander_small: Breed = {
       level: "Low to moderate",
 
       brushing:
-        "Simple routine care—brush and comb once or twice a week with a slicker or pin brush to keep the dense glossy coat clean and prevent tangles in the ear feathering, foreleg fringes, thigh breeches, and tail flag.",
+        "Manageable routine upkeep—brush and comb once or twice weekly using a pin or slicker brush to clear field debris and keep tangles out of the ear fringes, leg feathering, breeches, and tail flag.",
 
       bathing:
-        "Bathe only occasionally when genuinely muddy or odorous after swamp or woodland outings, using a mild canine shampoo.",
+        "Only occasional baths with a gentle dog shampoo are needed after muddy marsh or forest outings.",
 
       notes: [
-        "Keep excess hair neatly trimmed between the paw pads—especially during winter—to prevent snow and ice from balling up between the toes.",
-        "Inspect and thoroughly dry the broad, close-lying drop ears weekly—and after every swim—to prevent wax buildup, moisture, burrs, and ear infections.",
-        "Trim strong nails regularly with clippers or a grinder to avoid overgrowth, splitting, or cracking.",
-        "Brush teeth several times weekly using canine enzymatic toothpaste."
+        "Trim long hair between the paw pads—particularly in winter—so snow and ice do not pack painfully between the toes.",
+        "Check and dry the broad, close-hanging drop ears once a week and after every swim to guard against trapped moisture, burrs, wax, and ear infections.",
+        "Keep sturdy nails clipped or ground down routinely to prevent splitting or splayed toes.",
+        "Brush teeth several times a week using a dog-safe enzymatic toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Easy to moderate; brilliantly intelligent, attentive, and eager to cooperate—yet slow to mature mentally (to roughly age two) and driven by intense hunting instincts that demand consistent, patient, year-round guidance",
+        "Easy to moderate; highly bright, responsive, and willing to work closely—yet mentally slow to grow up (until about age two) and fueled by strong hunting drive that requires steady, consistent year-round guidance",
 
       tips: [
-        "Begin upbeat, consistent reward-based training in early puppyhood and maintain steady boundaries through its energetic teenage phase (up to age two).",
-        "Use calm, clear, positive leadership rather than harshness; this close-working pointer wants to collaborate as a team partner.",
-        "Always supervise outdoors or work on a long line until recall is thoroughly proofed around birds and game—under-stimulated Small Münsterländers readily wander off to self-hunt.",
-        "Include the dog in regular off-season hobbies such as agility, obedience, retrieving, or tracking so its sharp mind stays fulfilled."
+        "Start cheerful, reward-driven training early in puppyhood and hold calm, predictable boundaries through the lively adolescent stretch up to age two.",
+        "Skip heavy-handed corrections in favor of clear, fair direction; this cooperative pointer responds best when treated as a working partner.",
+        "Keep the dog supervised or on a long training line outdoors until recall is rock-solid around birds and wildlife, as an unengaged Small Münsterländer will gladly head off to hunt solo.",
+        "Channel its sharp brain outside hunting season through structured hobbies like retrieving drills, tracking, obedience, or agility."
       ],
 
       socialization:
-        "Early, positive exposure to varied people, children, friendly dogs, household pets, and everyday environments reinforces its naturally sociable, steady-nerved, family-friendly temperament."
+        "Thoughtful early introductions to diverse people, respectful children, well-mannered dogs, household animals, and everyday sights and sounds strengthen its naturally friendly, balanced character."
     },
 
     livingEnvironment: {
@@ -226,79 +225,79 @@ export const munsterlander_small: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Cool, wet, and four-season temperate countryside climates—its dense, close-lying water-repellent coat shields against rain, cold water, and thorny brush",
-        "Snowy winter conditions are enjoyed enthusiastically when hair between the paw pads is kept neatly trimmed",
-        "Warm summer climates require scheduling vigorous field runs for cool morning or evening hours with shade, water breaks, and swimming opportunities"
+        "Cool, damp, and four-season temperate rural climates—its dense, close-lying water-shedding coat guards well against rain, chilly water, and brambles",
+        "Handles snowy winters eagerly as long as excess fur between the paw pads stays trimmed",
+        "In hot summer weather, move strenuous running to cooler dawn or dusk hours and provide shade, drinking water, and swimming breaks"
       ],
 
       aloneTimeTolerance:
-        "Low to moderate; shaped by a strong pack instinct and close handler orientation, a Small Münsterländer thrives in active families that include it in daily life and grows restless or mischievous if isolated and under-stimulated."
+        "Low to moderate; deeply pack-oriented and handler-focused, a Small Münsterländer flourishes when woven into daily family routines and becomes restless or inventive if left alone without enough mental and physical outlets."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced dog food formulated for medium-sized, high-energy sporting and hunting breeds.",
+      "Complete, balanced, nutrient-dense dog food designed for medium-sized, high-activity sporting and working dogs.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured small meals daily until roughly six months of age to support steady musculoskeletal development.",
+        "Three to four measured small meals per day up to around six months of age to promote even bone and joint growth.",
       adult:
-        "Two measured meals daily to sustain field endurance and support healthy digestion.",
+        "Two measured meals per day to fuel sustained outdoor stamina and comfortable digestion.",
       senior:
-        "Two portion-controlled meals daily tailored for reduced activity, thyroid wellness, and joint maintenance."
+        "Two portion-controlled meals per day adjusted for lower calorie burn, healthy thyroid support, and joint comfort."
     },
 
     guidelines:
-      "Measure every meal accurately to keep the Small Münsterländer lean, muscular, and agile—excess body weight places unnecessary strain on its hip and elbow joints during hard fieldwork. Active hunting dogs burning high energy in autumn fields and freezing water need richer protein and fat density than off-season adults. Allow calm rest after meals and keep clean, fresh drinking water available continuously.",
+      "Weigh or measure portions carefully to maintain a lean, athletic silhouette—extra pounds add avoidable stress to hips and elbows during demanding field runs. Dogs working hard through autumn fields and cold water require higher protein and fat density than off-season companions. Pair meals with quiet post-feeding rest and constant access to fresh water.",
 
     considerations: [
-      "Keep growing puppies lean on a balanced medium-breed growth formula to support healthy hip and elbow joint development.",
-      "Count all training treats inside the daily calorie allowance to prevent weight gain.",
-      "Watch for skin itching, recurring ear yeast, or digestive flares that could indicate food allergies (occasionally documented in the breed), consulting a veterinarian if dietary trials are needed.",
-      "Transition gradually between diet formulas over five to seven days to avoid digestive upset."
+      "Keep growing puppies trim on a balanced medium-breed growth diet to support sound hip and elbow development.",
+      "Factor training rewards into the daily calorie budget so weight does not creep up.",
+      "Monitor for itchy skin, recurring ear yeast, or digestive upsets that may point to food sensitivities (documented occasionally in the breed), working with a veterinarian on elimination trials if needed.",
+      "Switch food formulas gradually across five to seven days to protect gut stability."
     ],
 
     note:
-      "Caloric demands vary substantially between active autumn-winter hunting dogs and moderately active off-season adults. Consult a veterinarian to establish individual feeding quantities."
+      "Daily calorie needs shift considerably between peak hunting season and quieter off-season months. Partner with your veterinarian to dial in exact meal portions."
   },
 
   health: {
     overview:
-      "The Small Münsterländer is widely regarded as a robust, hardy, and relatively healthy versatile hunting breed with a typical life expectancy of 12 to 14 years, supported by disciplined working-focused breeding rules in Germany and Scandinavia. Pre-breeding health screening centres foremost on developmental hip dysplasia (mandatory in German, Swedish, and North American breeding oversight; a 2026 Swedish radiographic study of 441 young adult Small Münsterländers found 80.5% graded normal HD A/B and 12.9% mild HD C—a screened cohort rather than random population prevalence) alongside growing elbow dysplasia evaluation. Low-frequency hereditary conditions monitored closely by European and North American breed associations include ectopic ureter (targeted by a dedicated German breed health project), idiopathic epilepsy, hypothyroidism (typically appearing around ages 2 to 3 or after age 8), food or mite allergies, and eyelid conformation faults (entropion, ectropion, and distichiasis).",
+      "Supported by strict working-focused breeding oversight in Germany and Scandinavia, the Small Münsterländer is generally a hardy, durable sporting dog living 12 to 14 years. Pre-breeding health checks prioritize developmental hip dysplasia—mandatory across German, Swedish, and North American breeding programs, with a 2026 Swedish radiographic study of 441 young adult Small Münsterländers reporting 80.5% graded normal hips and 12.9% mild grade C dysplasia (a screened sample rather than random population prevalence)—alongside increasing elbow dysplasia evaluation. Less frequent hereditary concerns tracked by European and North American breed groups include ectopic ureter (addressed by a dedicated German health initiative), idiopathic epilepsy, hypothyroidism (most often emerging around ages 2 to 3 or after age 8), food or mite allergies, and eyelid alignment faults such as entropion, ectropion, and distichiasis.",
 
     commonConditions: [
-      "Hip dysplasia (HD) — developmental laxity and malformation of the hip joints that can progress to osteoarthritis; the primary mandatory radiographic screening across Germany, Sweden, and North America (in a 2026 Swedish study of 441 young screened Small Münsterländers, 80.5% had normal hips and 12.9% had mild grade C dysplasia)",
-      "Elbow dysplasia (ED) — developmental elbow-joint incongruity increasingly monitored through pre-breeding radiographic evaluations in North America and Scandinavia",
-      "Ectopic ureter — a congenital urinary-tract malformation causing urinary incontinence in affected puppies or young adults; documented at low frequency and specifically targeted by a dedicated German breed health project and Swedish breeding exclusions",
-      "Idiopathic epilepsy — seizure disorder occurring at low frequency, with affected dogs strictly excluded from breeding in European and North American oversight",
-      "Hypothyroidism and allergies (food or mite) — endocrine thyroid underactivity (commonly appearing around ages 2 to 3, with occasional late-onset cases after age 8) and allergic skin or recurring ear inflammation (usually beginning before age 3) noted at low frequency in Swedish breed monitoring",
-      "Eyelid conformation disorders (entropion, ectropion, and distichiasis) — inward- or outward-rolling eyelids and extra eyelashes explicitly listed as disqualifying structural faults",
-      "Otitis externa (outer ear infections) and fieldwork trauma — conformation- and lifestyle-linked risks associated with close-lying feathered drop ears, enthusiastic swimming, thorns, and woodland ticks"
+      "Hip dysplasia (HD) — developmental looseness and misshaping of the hip joint that can lead to arthritis; the central mandatory radiographic screen in Germany, Sweden, and North America (in a 2026 Swedish cohort of 441 young screened Small Münsterländers, 80.5% showed normal hips and 12.9% showed mild grade C dysplasia)",
+      "Elbow dysplasia (ED) — developmental incongruity of the elbow joint that is increasingly tracked through pre-breeding radiographs in North America and Scandinavia",
+      "Ectopic ureter — a congenital urinary-tract malformation causing urine leakage in young dogs; recorded at low frequency and targeted by a dedicated German breed health project as well as Swedish breeding exclusions",
+      "Idiopathic epilepsy — inherited seizure disorder seen at low frequency, with affected dogs barred from breeding under European and North American oversight",
+      "Hypothyroidism and allergies (food or mite) — underactive thyroid function (typically appearing around ages 2 to 3, with occasional onset after age 8) and allergic skin or recurring ear inflammation (usually starting before age 3) tracked at low frequency in Swedish breed health monitoring",
+      "Eyelid alignment faults (entropion, ectropion, and distichiasis) — inward- or outward-rolling eyelids and extra eyelashes flagged as disqualifying structural defects",
+      "Outer ear infections (otitis externa) and fieldwork injuries — anatomy- and lifestyle-linked concerns tied to close-hanging feathered drop ears, frequent swimming, thorny cover, and woodland ticks"
     ],
 
     preventiveCare: [
-      "Verify documented pre-breeding health clearances for both parents: official radiographic hip dysplasia (and ideally elbow dysplasia) evaluations, veterinary eye/eyelid checks, and transparent multi-generation family history regarding epilepsy, ectopic ureter, hypothyroidism, and allergies.",
-      "Keep puppies lean and avoid forced endurance running or high jumping until skeletal maturity to protect hip and elbow joints.",
-      "Inspect and dry the close-lying feathered drop ears weekly—and after every swim or wet forest outing—and trim excess hair between the paw pads in winter.",
-      "Check skin and coat after brush hunting for minor scratches, thorns, or ticks, brush teeth regularly, and schedule annual veterinary wellness examinations with consistent vaccinations and parasite prevention."
+      "Confirm documented health clearances for both parents before acquiring a puppy: official hip (and ideally elbow) radiographs, veterinary eye and eyelid exams, and open multi-generation health records covering epilepsy, ectopic ureter, hypothyroidism, and allergies.",
+      "Keep growing puppies trim and hold off on forced distance running or repetitive high jumping until bone plates close to protect developing hips and elbows.",
+      "Examine and thoroughly dry the close-hanging feathered drop ears weekly and after every swim or wet woodland outing, and keep winter paw-pad hair neatly clipped.",
+      "Run hands over the coat and skin after brush work to catch scratches, thorns, or ticks early, maintain regular toothbrushing, and stay current with annual veterinary exams, vaccines, and parasite control."
     ],
 
     recommendedScreenings: [
-      "Radiographic hip dysplasia (HD) evaluation prior to breeding (mandatory in German, Swedish, and North American breeding oversight)",
-      "Radiographic elbow dysplasia (ED) evaluation prior to breeding",
-      "Veterinary ophthalmic/eyelid evaluation (screening for entropion, ectropion, distichiasis, and hereditary eye disease)",
-      "Multi-generation pedigree and clinical history review excluding dogs affected by ectopic ureter, idiopathic epilepsy, hypothyroidism, or chronic allergies"
+      "Pre-breeding hip dysplasia (HD) radiographic screening (mandatory in German, Swedish, and North American breeding oversight)",
+      "Pre-breeding elbow dysplasia (ED) radiographic screening",
+      "Veterinary eye and eyelid examination checking for entropion, ectropion, distichiasis, and inherited eye conditions",
+      "Multi-generation pedigree and health-history screening to exclude dogs affected by ectopic ureter, idiopathic epilepsy, hypothyroidism, or chronic allergies"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental evaluations to keep the 42 large white scissor-bite teeth and gums healthy.",
+      "Brush teeth several times each week with canine enzymatic toothpaste and book regular veterinary dental checks to protect the 42 large white scissor-bite teeth and gums.",
 
     earCare:
-      "Inspect and gently dry the broad, high-set, close-lying feathered drop ears weekly—and after every swimming session—for moisture, wax buildup, burrs, or yeast-related redness.",
+      "Check and gently dry the broad, high-set, close-lying feathered drop ears weekly—and after every water outing—watching for trapped moisture, burrs, wax, or yeasty redness.",
 
     skinCare:
-      "Check the tight, wrinkle-free skin beneath the dense medium coat after woodland hunts for thorn scratches, ticks, burrs, or allergic skin redness, treating minor brush wounds promptly."
+      "Inspect the snug, wrinkle-free skin beneath the dense medium coat after wooded hunts for bramble scratches, ticks, burrs, or signs of allergic irritation, treating minor scrapes promptly."
   },
 
   suitability: {
@@ -309,72 +308,73 @@ export const munsterlander_small: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Active upland and waterfowl hunters wanting a compact, close-working, all-terrain pointing, tracking, and retrieving partner",
-      "Outdoor-oriented rural or suburban families with securely fenced yards able to provide 60 to 120 minutes of daily exercise, swimming, and year-round mental engagement",
-      "Canine-sports enthusiasts competing in versatile hunting tests, agility, obedience, rally, nosework, or search-and-rescue",
-      "Owners seeking a joyful, deeply loyal, easy-care sporting dog that loves being included in every family adventure"
+      "Dedicated upland and waterfowl hunters looking for a compact, close-ranging pointing, tracking, and retrieving teammate",
+      "Active rural or suburban households with securely fenced yards ready to commit 60 to 120 minutes daily to vigorous exercise, swimming, and year-round mental jobs",
+      "Dog-sport handlers keen on versatile hunting tests, agility, obedience, rally, scent work, or search-and-rescue",
+      "Outdoor-loving families wanting an affectionate, manageable-coat sporting dog that thrives on being part of every outing"
     ],
 
     notIdealFor: [
-      "City apartment dwellers or sedentary households expecting a casual companion satisfied with short neighbourhood strolls",
-      "First-time or passive owners unprepared for intense hunting drive, slow mental maturation (until roughly age two), and consistent training",
-      "Unfenced outdoor setups where an unsupervised dog may wander off to self-hunt wildlife",
-      "Homes with free-roaming pet birds, rabbits, or small prey animals without careful management"
+      "Apartment dwellers or low-activity households hoping for a laid-back pet satisfied with brief neighborhood walks",
+      "Inexperienced or hands-off owners unprepared for strong hunting instincts, slow mental maturation (until around age two), and consistent training",
+      "Unfenced yards where an unsupervised dog is likely to roam off to hunt wildlife on its own",
+      "Households with loose pet birds, rabbits, or other small prey animals without strict separation"
     ]
   },
 
   funFacts: [
-    "At 50 to 56 cm tall, the Small Münsterländer is the smallest of all German pointing breeds—yet it competes head-to-head with much larger pointers across open fields, dense forests, and icy waterfowl marshes.",
-    "Despite sharing the Münsterland regional name, the Small Münsterländer and the Large Münsterländer are completely separate breeds developed along independent breeding lines—easily told apart because the Small Münsterländer is always brown-and-white or brown roan, never black-and-white.",
-    "Permissible tan markings on the muzzle, above the eyes, and on the ears, legs, and tail are officially known as 'Jungklaus markings,' honouring Dr. Friedrich Jungklaus, who wrote the breed's first blueprint in 1921.",
-    "Forester Edmund Löns originally nicknamed the breed 'Heidewachtel' ('heath quail-dog') in the early 1900s because these nimble little bird dogs excelled across northern Germany's rolling heathlands.",
-    "Like several versatile hunting breeds, Small Münsterländers mature slowly mentally—often giving their owners roughly a full year of a strong, muscular adult body powered by the playful brain of a teenager before reaching full mental adulthood around age two."
+    "Standing 50 to 56 cm at the shoulder, the Small Münsterländer is Germany's smallest pointing breed—yet it tackles open fields, thick timber, and icy waterfowl marshes alongside much larger bird dogs.",
+    "Even though both breeds take their name from Germany's Münsterland region, the Small Münsterländer and Large Münsterländer are entirely separate breeds from independent lineages: the Small Münsterländer always wears brown-and-white or brown roan (never black-and-white).",
+    "Permitted tan points on the muzzle, eyebrows, ears, legs, and tail are called 'Jungklaus markings' in tribute to Dr. Friedrich Jungklaus, who wrote the breed's original 1921 blueprint.",
+    "In the early 1900s, German forester Edmund Löns called these agile little bird dogs 'Heidewachtel' ('heath quail-dog') for their skill across northern Germany's open heathlands.",
+    "Because the breed grows up slower mentally than physically, owners often spend nearly a full year living with a strong, full-sized adult body run by a playful teenage mind before full mental adulthood arrives around age two."
   ],
 
   faq: [
     {
       question: "What is a Small Münsterländer?",
       answer:
-        "The Small Münsterländer (Kleiner Münsterländer or Heidewachtel) is a medium-sized, brown-and-white German versatile pointing, tracking, and retrieving dog—the smallest of Germany's pointing breeds—known for its water-repellent feathered coat, intense hunting passion, and devoted family personality."
+        "The Small Münsterländer (also called Kleiner Münsterländer or Heidewachtel) is Germany's smallest pointing breed—a medium-sized, brown-and-white versatile bird dog celebrated for its weather-resistant feathered coat, eager water retrieving, tracking skill, and warm family bond."
     },
     {
       question: "How tall and heavy is a Small Münsterländer?",
       answer:
-        "Adult males stand 52 to 56 cm at the withers (ideally 54 cm) and adult females stand 50 to 54 cm (ideally 52 cm), with adults typically weighing between 40 and 60 pounds."
+        "Adult males measure 52 to 56 cm at the withers (54 cm ideal) and adult females measure 50 to 54 cm (52 cm ideal), with typical adult weight falling between 40 and 60 pounds."
     },
     {
       question: "How long does a Small Münsterländer live?",
       answer:
-        "Generally a robust, hardy sporting breed, the Small Münsterländer has a typical life expectancy of 12 to 14 years with lean nutrition, vigorous exercise, and routine veterinary care."
+        "As a hardy, athletic sporting breed, the Small Münsterländer typically lives 12 to 14 years when kept lean, well-exercised, and up to date on veterinary care."
     },
     {
       question: "How is the Small Münsterländer different from the Large Münsterländer?",
       answer:
-        "They are two distinct German breeds from the same region rather than size variants of one breed: the Small Münsterländer is smaller (50 to 56 cm) and always comes in brown-and-white or brown roan (sometimes with tan points), whereas the Large Münsterländer is taller and wears black-and-white."
+        "Rather than two sizes of the same breed, they are separate German breeds from distinct lineages: the Small Münsterländer is more compact (50 to 56 cm) and always brown-and-white or brown roan (sometimes with tan points), while the Large Münsterländer is taller and black-and-white."
     },
     {
       question: "Can a Small Münsterländer live in an apartment or purely as a casual pet?",
       answer:
-        "No. Although affectionate, calm, and joyful indoors once thoroughly exercised, it is a high-energy versatile hunting breed that needs 60 to 120 minutes of vigorous daily countryside exercise and year-round mental jobs, thriving best in an active hunting or outdoor house with a fenced yard."
+        "No. While affectionate and settled indoors after a full day's work, it is a driven hunting breed requiring 60 to 120 minutes of vigorous outdoor exercise plus year-round mental challenges, fitting best in an active hunting or countryside home with a securely fenced yard."
     },
     {
       question: "How much grooming and shedding should I expect from a Small Münsterländer?",
       answer:
-        "They shed moderately year-round with straightforward coat care: brushing once or twice weekly keeps the dense, glossy, water-repellent coat and feathering tangle-free, paired with occasional baths, trimming excess fur between the paw pads in winter, regular nail trims, and weekly drop-ear drying."
+        "Expect moderate year-round shedding and straightforward upkeep: brushing once or twice a week keeps the glossy, water-repellent coat and feathering tangle-free, backed by occasional baths, winter paw-pad fur trims, regular nail care, and weekly drop-ear drying."
     },
     {
       question: "Are Small Münsterländers good with families and easy to train?",
       answer:
-        "Yes, in active, consistent homes. They are smart, friendly, sociable with respectful children and other dogs, and eager to learn in hunting tests, agility, and obedience—though they mature mentally around age two and need firm, calm supervision outdoors so their hunting drive does not trigger wandering."
+        "Yes, in active homes that provide steady guidance. They are bright, friendly with respectful kids and other dogs, and eager learners in hunting work, obedience, and agility—though they mature mentally around age two and require secure outdoor supervision to curb solo hunting."
     },
     {
       question: "What are the main health concerns for a Small Münsterländer?",
       answer:
-        "Generally a very healthy breed, its primary documented screening priority is hip dysplasia (alongside elbow dysplasia), with European and North American oversight also monitoring low-frequency ectopic ureter, idiopathic epilepsy, hypothyroidism, food or mite allergies, eyelid conformation faults (entropion, ectropion, distichiasis), and post-swim ear infections."
+        "Overall a sturdy breed, its top documented screening focus is hip dysplasia (alongside elbow dysplasia), with European and North American programs also monitoring low-frequency ectopic ureter, idiopathic epilepsy, hypothyroidism, food or mite allergies, eyelid alignment faults (entropion, ectropion, distichiasis), and post-swim ear infections."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
     "fci-small-munsterlander-official-standard",
     "fci-small-munsterlander-nomenclature",
     "vklm-zuchtordnung-2019",
@@ -387,17 +387,24 @@ export const munsterlander_small: Breed = {
     "scc-petit-epagneul-de-munster-profile",
     "pmc-sweden-hd-ed-2026-13261803",
     "pmc-body-weight-heritability-10276637",
+    "the-dog-api",
     "wikimedia-kleiner-munsterlander-4028mdk09",
     "wikimedia-kleiner-munsterlander-2-canarian"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Taxon: Canis lupus familiaris Linnaeus, 1758 (ITIS TSN 726821)"
+        }
+      ],
+      verifiedOn: "2026-12-13",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Standard domestic-dog subspecies taxonomy verified against NatureServe Explorer (ITIS TSN 726821)."
     },
 
     alternateNames: {
@@ -422,10 +429,21 @@ export const munsterlander_small: Breed = {
           id: "vklm-zuchtordnung-2019",
           role: "verified",
           locator: "Official German parent-club abbreviation: 'KlM'"
+        },
+        {
+          id: "scc-petit-epagneul-de-munster-profile",
+          role: "verified",
+          locator: "Official French designation: Petit épagneul de Münster"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names: Kleiner Münsterländer, Heidewachtel"
         }
       ],
-      verifiedOn: "2026-11-26",
-      note: "Verified across FCI Nomenclature No. 102, FCI Standard No. 102, AKC, and Verband für Kleine Münsterländer e.V."
+      verifiedOn: "2026-12-13",
+      note:
+        "Verified across FCI Nomenclature No. 102, FCI Standard No. 102, AKC, Verband für Kleine Münsterländer e.V., SCC, and corroborated by The Dog API."
     },
 
     group: {
@@ -440,11 +458,16 @@ export const munsterlander_small: Breed = {
           id: "rkc-small-munsterlander-breed-standard",
           role: "verified",
           locator: "Royal Kennel Club Gundog Group interim breed standard"
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.breed_group: Sporting"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "Follows FCI Group 7 Continental Pointing Dogs classification (formatted without prohibited registry or trial wording per Rule 5); The Dog API uses the North American 'Sporting' group label."
     },
 
     origin: {
@@ -464,10 +487,16 @@ export const munsterlander_small: Breed = {
           id: "skk-kleiner-munsterlander-profile",
           role: "verified",
           locator: "Historik: Münsterland in Germany"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.origin: Münster region, Germany"
         }
       ],
-      verifiedOn: "2026-11-26",
-      note: "Country (Germany) and region (Münsterland, North Rhine-Westphalia) verified from FCI Standard No. 102, RKC, and SKK."
+      verifiedOn: "2026-12-13",
+      note:
+        "Country (Germany) and region (Münsterland, North Rhine-Westphalia) verified from FCI Standard No. 102, RKC, SKK, and The Dog API."
     },
 
     overview: {
@@ -494,14 +523,24 @@ export const munsterlander_small: Breed = {
           locator: "1960s Swedish arrival and versatile hunting roles (field, forest, water, tracking)"
         },
         {
+          id: "scc-petit-epagneul-de-munster-profile",
+          role: "verified",
+          locator: "Continental spaniel-type versatile hunting profile and attentive family character"
+        },
+        {
           id: "akc-small-munsterlander-breed-profile",
           role: "verified",
           locator: "Medium-range versatile hunter, natural retriever, water passion, sleeping near master's feet indoors"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.description & breed.history: medium-sized German versatile hunting dog from Münsterland with feathered brown-and-white/brown roan coat"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note:
-        "Synthesized in original prose from FCI Standard No. 102 (2019), FCI Nomenclature No. 102, RKC (2026), SKK, and AKC."
+        "Synthesized in original prose from FCI Standard No. 102 (2019), FCI Nomenclature No. 102, RKC (2026), SKK, SCC, AKC, and The Dog API."
     },
 
     physical: {
@@ -516,11 +555,16 @@ export const munsterlander_small: Breed = {
           id: "rkc-small-munsterlander-breed-standard",
           role: "verified",
           locator: "11:10 body length-to-height proportion, white tail-tip flag, pacing undesirable"
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "GET /breeds/{id}/colours lists 17 generic canine coat colours including disallowed black, brindle, merle, blue, fawn, and cream"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note:
-        "All proportions, 42-tooth scissor bite, 110° shoulder angle, water-repellent coat, Jungklaus tan markings, and disqualifications follow FCI Standard No. 102 (2019) and RKC Standard (2026)."
+        "All proportions, 42-tooth scissor bite, 110° shoulder angle, water-repellent coat, Jungklaus tan markings, and disqualifications follow FCI Standard No. 102 (2019) and RKC Standard (2026). The Dog API's generic 17-colour species list was excluded in favor of official breed colours."
     },
 
     "physical.height": {
@@ -535,11 +579,16 @@ export const munsterlander_small: Breed = {
           id: "rkc-small-munsterlander-breed-standard",
           role: "verified",
           locator: "Size: Dogs: 52–56 cms (20½–22 ins); Bitches: 50–54 cms (19¾–21¼ ins)."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.height.metric: males 52–56 cm (matches), females 50–53 cm (1 cm lower upper bound than FCI/RKC 50–54 cm)"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note:
-        "Preserved verbatim in published unit of centimetres (males 52 to 56 cm, ideal 54 cm; females 50 to 54 cm, ideal 52 cm) from FCI Standard No. 102 and RKC Standard (2026)."
+        "Preserved verbatim in published unit of centimetres (males 52 to 56 cm, ideal 54 cm; females 50 to 54 cm, ideal 52 cm) from FCI Standard No. 102 and RKC Standard (2026). The Dog API lists a slightly narrower 50–53 cm female upper limit."
     },
 
     "physical.weight": {
@@ -549,11 +598,16 @@ export const munsterlander_small: Breed = {
           id: "akc-small-munsterlander-breed-profile",
           role: "verified",
           locator: "Weight: 40-60 pounds."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.weight.metric: 18–30 kg (unseparated by sex; upper bound ~66 lb exceeds AKC 60 lb)"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note:
-        "FCI Standard No. 102 and RKC omit weight; stored verbatim in published unit of pounds (40 to 60 lb) from the AKC breed profile."
+        "FCI Standard No. 102 and RKC omit weight; stored verbatim in published unit of pounds (40 to 60 lb) from the AKC breed profile. The Dog API reports 18–30 kg across both sexes."
     },
 
     "physical.lifespanYears": {
@@ -563,10 +617,15 @@ export const munsterlander_small: Breed = {
           id: "akc-small-munsterlander-breed-profile",
           role: "verified",
           locator: "Life Expectancy: 12-14 years."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span: 12–14 years."
         }
       ],
-      verifiedOn: "2026-11-26",
-      note: "Verified from AKC breed profile; FCI Standard No. 102 omits lifespan."
+      verifiedOn: "2026-12-13",
+      note: "Verified from AKC breed profile and corroborated by The Dog API; FCI Standard No. 102 omits lifespan."
     },
 
     "physical.sheddingLevel": {
@@ -583,7 +642,7 @@ export const munsterlander_small: Breed = {
           locator: "Breed characteristics: Sheds Yes; Coat length Medium; Grooming Once a week."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -596,8 +655,8 @@ export const munsterlander_small: Breed = {
           locator: "Lips: Short, tight closing, well pigmented; NECK: Tight fitting throat skin (heavy dewlap disqualifying)."
         }
       ],
-      verifiedOn: "2026-11-26",
-      note: "Short, tight-closing lips and tight throat skin prevent drooling."
+      verifiedOn: "2026-12-13",
+      note: "Short, tight-closing lips and tight throat skin keep drooling minimal."
     },
 
     "temperament.traits": {
@@ -617,9 +676,14 @@ export const munsterlander_small: Breed = {
           id: "skk-kleiner-munsterlander-profile",
           role: "verified",
           locator: "Social and friendly with family and other dogs, cooperative yet mildly stubborn requiring a consistent owner, alerts when visitors arrive."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.temperament: Intelligent, eager to please, energetic, loyal, adaptable"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -675,7 +739,7 @@ export const munsterlander_small: Breed = {
           locator: "Requires hunting or demanding year-round physical and mental stimulation to remain harmonious."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -707,7 +771,7 @@ export const munsterlander_small: Breed = {
           locator: "Unsuitable solely as a companion dog ('lämpar sig inte enbart som sällskapshund')—needs hunting/outdoor terrain."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -720,7 +784,7 @@ export const munsterlander_small: Breed = {
           locator: "Country lifestyle with house and garden."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -738,7 +802,7 @@ export const munsterlander_small: Breed = {
           locator: "Trim hair between paw pads especially in winter."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -751,7 +815,7 @@ export const munsterlander_small: Breed = {
           locator: "Strong pack instinct; thrives when included in family pastimes and wanders/self-hunts if left to its own devices without exercise."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -815,7 +879,7 @@ export const munsterlander_small: Breed = {
           locator: "Generally healthy breed; national breed club recommended Hip and Elbow Certification."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note:
         "Synthesizes 2026 peer-reviewed Swedish HD data, Swedish RAS (2024), German KlM breeding rules, KlM-I ectopic-ureter monitoring, FCI eyelid disqualifications, and AKC screening guidance without naming clubs or registries in user-facing text."
     },
@@ -844,7 +908,7 @@ export const munsterlander_small: Breed = {
           locator: "Ectropion, entropion, and distichiasis disqualifications"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note:
         "Explicitly stratifies screened hip/elbow orthopaedic data and low-frequency European breed-monitored conditions (ectopic ureter, epilepsy, hypothyroidism, allergies, eyelid faults) from general water-working drop-ear and fieldwork precautions."
     },
@@ -886,7 +950,7 @@ export const munsterlander_small: Breed = {
           locator: "German HD evaluation (>12 months) and hereditary-defect reporting and exclusion."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note:
         "Summarizes German, Swedish, and North American pre-breeding screening protocols without naming clubs or registries in user-facing prose."
     },
@@ -988,7 +1052,7 @@ export const munsterlander_small: Breed = {
           locator: "Smallest of Germany's pointing breeds (50-56 cm)"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: "Verified historical, colour-nomenclature, anatomical, and developmental facts."
     },
 
@@ -1016,11 +1080,11 @@ export const munsterlander_small: Breed = {
           locator: "HD, ED, ectopic ureter, epilepsy, hypothyroidism, and food/mite allergies"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note:
         "FAQ answers synthesize FCI Standard No. 102, RKC, AKC, SKK, Swedish RAS, German KlM rules, and peer-reviewed studies without naming clubs or registries in user-facing prose."
     }
   },
 
-  updatedOn: "2026-11-26"
+  updatedOn: "2026-12-13"
 };

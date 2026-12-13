@@ -10,8 +10,7 @@ export const pudelpointer: Breed = {
     "PP"
   ],
 
-  group:
-    "Pointing Dogs; Section 1.1 — Continental Pointing Dogs, 'Braque' type (with working trial; also classified in the Sporting group)",
+  group: "Pointing Dogs (Continental Pointing Dogs)",
 
   origin: {
     country: "Germany",
@@ -25,7 +24,7 @@ export const pudelpointer: Breed = {
         "https://commons.wikimedia.org/wiki/File:Pudelpointer-brown1.jpg",
       title: "Pudelpointer-brown1.jpg",
       description:
-        "An adult brown-liver Pudelpointer photographed outdoors, clearly showing its wiry medium-length harsh coat, pronounced eyebrows, bearded muzzle, warm dark amber eyes, and close-lying drop ears.",
+        "Outdoor portrait of an adult brown Pudelpointer highlighting its coarse medium-length coat, bushy eyebrows, bearded muzzle, dark amber eyes, and close-fitting drop ears.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2023-04-22",
@@ -36,7 +35,7 @@ export const pudelpointer: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Pudelpointer-brown1.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-26"
+      metadataCheckedOn: "2026-12-13"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Pudelpointer_2.jpg",
@@ -44,7 +43,7 @@ export const pudelpointer: Breed = {
         "https://commons.wikimedia.org/wiki/File:Pudelpointer_2.jpg",
       title: "Pudelpointer 2.jpg",
       description:
-        "An adult Pudelpointer outdoors in full coat, displaying its sturdy heavy-pointer silhouette, dry muscular frame, weatherproof rough double coat, and attentive sporting expression.",
+        "Full-body outdoor photograph of an adult male Pudelpointer standing alertly in its dense rough coat, displaying a lean muscular build and balanced sporting outline.",
       creator: "Sciencia58",
       uploader: "Sciencia58",
       capturedOn: "2020-11-16",
@@ -55,27 +54,27 @@ export const pudelpointer: Breed = {
       attribution:
         "Photo by Sciencia58, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Pudelpointer_2.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-26"
+      metadataCheckedOn: "2026-12-13"
     }
   ],
 
   overview: {
     summary:
-      "A rugged, rough-coated, and exceptionally versatile German hunting pointer created strictly from hunting Poodles and English Pointers, blending keen open-field pointing speed and fearless cold-water retrieving with a calm, self-controlled, biddable character.",
+      "A rugged, wire-coated German versatile gun dog created strictly from German hunting Poodles and English Pointers, uniting swift open-field pointing and cold-water retrieving with a calm, self-controlled, biddable temperament.",
 
     description:
-      "The Pudelpointer is a dry, powerfully muscled, noble large German versatile gun dog whose conformation resembles a heavier, rough-coated Pointer built to conquer open plains, dense forests, and icy marshes alike. Nearly square in outline with a broad deep chest, short firm muscular back, and clean straight limbs, it moves with effortless range and endurance across demanding terrain. Its harmoniously proportioned head carries a pronounced stop, straight nasal bridge with a dark nose, large dark amber eyes radiating calm intelligence, medium-sized high-set hanging ears lying neatly against the cheeks, and distinctive rough facial furnishings—a strong beard, expressive bushy eyebrows, and a curling forelock. Wrapped in a closed, hard, flat-lying medium-length coat (4 to 6 cm at the withers) backed by a thick woolly undercoat in solid brown, dead-leaf, or black, the Pudelpointer shrugs off freezing water, rain, and thorny cover. Neither shy nor aggressive, it pairs intense upland pointing, tracking, and water-retrieving drive with an unusually calm, self-controlled, and eager-to-please nature—remaining primarily a dedicated hunting partner rather than a sedentary city companion.",
+      "The Pudelpointer is a lean, powerfully muscled large German pointing dog whose overall build resembles a sturdier, rough-coated Pointer engineered for open fields, thick woods, and icy marshes. Nearly square in silhouette with a deep broad chest, firm short back, and clean straight legs, it covers rough ground smoothly and tirelessly. Its balanced head carries a clear stop, straight nasal bridge, dark nose, large dark amber eyes with a composed expression, medium-sized high-set drop ears lying neatly against the cheeks, and distinct facial furnishings: a full beard, heavy eyebrows, and a curling forelock. A closed, harsh, flat-lying coat measuring 4 to 6 cm at the withers sits over a thick woolly undercoat in solid brown, dead-leaf, or black, shielding the dog from thorny brush and freezing water. Calm, steady, and neither timid nor aggressive, the Pudelpointer combines strong upland pointing, tracking, and water-retrieving drive with eager cooperation—thriving best as a working hunting companion rather than an inactive city pet.",
 
     history:
-      "Unlike other rough-coated German pointing breeds, the Pudelpointer was crafted exclusively from two distinct foundation breeds—the traditional German hunting Poodle (Pudel) and the English Pointer—without any infusion from other pointing breeds. Beginning in 1881, German hunter and cynologist Sigismund Freiherr von Zedlitz und Neukirch (widely known by his pen name 'Hegewald') bred a black hunting Poodle bitch named Molly to a renowned English Pointer male named Tell, aiming to combine the Poodle's intelligence, love of water, retrieving passion, and protective coat with the Pointer's sensitive nose, fast ground-covering search, and rock-solid point. Although Poodles were used only during the initial foundation decades alongside a much larger number of Pointers, their water-working and retrieving traits remained permanently anchored in the breed. A dedicated German preservation society was founded in Darmstadt on July 17, 1897, definitive international recognition followed in November 1959, and German breeder Sigbot 'Bodo' Winterhelt introduced the first Pudelpointer to North America in 1956—helping shape modern North American versatile hunting dog testing. Even after targeted Pointer outcrosses in Germany during the 1980s before returning to pure breeding in 1990, the Pudelpointer has stayed comparatively rare and strictly working-focused worldwide.",
+      "Unlike other rough-coated German pointers, the Pudelpointer was developed strictly from two foundation breeds—the traditional German hunting Poodle (Pudel) and the English Pointer—without mixing in other pointing breeds. In 1881, German sportsman and cynologist Sigismund Freiherr von Zedlitz und Neukirch, known by the pen name Hegewald, bred a black hunting Poodle named Molly to an acclaimed English Pointer named Tell to pair the Poodle's intellect, water passion, retrieving drive, and weatherproof coat with the Pointer's sharp nose, wide ground-covering pace, and staunch point. Over roughly three decades, breeders used about 11 Poodles alongside 80 Pointers, yet the Poodle's water-working and retrieving traits remained firmly fixed in the breed. A German parent club formed in Darmstadt on July 17, 1897, and full international recognition followed in November 1959. In 1956, German immigrant Sigbot 'Bodo' Winterhelt brought the first Pudelpointer to North America, playing a major role in shaping North American versatile hunting dog testing. Even after carefully managed Pointer outcrosses in Germany during the 1980s prior to returning to closed breeding in 1990, the Pudelpointer has stayed uncommon and firmly focused on field performance.",
 
     originalPurpose:
-      "Serving as a true all-purpose German versatile hunting dog—pointing upland game birds in open fields, tracking wounded game in forests, and retrieving waterfowl from cold lakes and marshes.",
+      "Working as an all-terrain German versatile hunting dog—pointing upland game birds in open country, tracking wounded game through forests, and retrieving waterfowl from cold lakes and marshes.",
 
     currentRoles: [
-      "Versatile upland pointing, woodland tracking, and waterfowl retrieving gundog",
-      "Organised field-trial and hunting-test competitor",
-      "Active rural companion and dog-sport partner (agility, obedience, rally, and tracking) for outdoor-oriented hunters"
+      "All-around upland pointing, forest tracking, and waterfowl retrieving gun dog",
+      "Versatile hunting-test and sporting-event competitor",
+      "Active rural companion and canine-sports partner in agility, obedience, rally, and tracking for outdoor-focused handlers"
     ]
   },
 
@@ -107,51 +106,51 @@ export const pudelpointer: Breed = {
     },
 
     lifespanYears: {
-      min: 14,
-      max: 14
+      min: 12,
+      max: 16
     },
 
     coatType:
-      "Closed, hard, coarse, flat-lying medium-length outer coat (4 to 6 cm at the withers) backed by a dense, soft, woolly undercoat engineered to shield against freezing water, harsh weather, and thorny cover. Good belly coat coverage is prized, while the head displays a strong beard, pronounced eyebrows, and a curling forelock. Long soft wavy coats, overly short coats, and beardless faces are undesirable.",
+      "Dense, harsh, flat-lying medium-length outer coat measuring 4 to 6 cm at the withers over a thick, soft woolly undercoat built to protect against thorns, cold rain, and icy water. Good belly coverage is valued, along with a pronounced beard, bushy eyebrows, and curling forelock; long soft wavy coats, overly short coats, and beardless faces are undesirable.",
 
     coatLength: "Medium",
 
     coatColors: [
       "Solid dark brown (liver) or medium brown",
-      "Solid dead-leaf / autumn-leaf (faded brownish-tan)",
+      "Solid dead-leaf / autumn-leaf (muted brownish-tan)",
       "Solid black",
-      "Small white markings (such as on the chest or toes) are acceptable without penalty; coloured markings other than white are not accepted"
+      "Small white markings, such as on the chest or toes, are permitted; coloured markings other than white are excluded"
     ],
 
     sheddingLevel:
-      "Moderate; the hard, flat-lying medium-length double coat sheds moderately and seasonally, with regular weekly brushing removing dead hair cleanly",
+      "Moderate; the harsh, flat-lying double coat sheds moderately across the seasons, with weekly brushing lifting loose hair cleanly",
 
     droolingLevel:
-      "Low; dry, lean constitution and close-fitting lips keep drooling minimal",
+      "Low; a dry, lean build and tight-fitting lips keep drooling minimal",
 
     distinctiveFeatures: [
-      "Sturdy, nearly square, powerfully muscled yet dry and noble build resembling a heavier, rough-coated Pointer",
-      "Height at the withers of 60 to 68 cm for males and 55 to 63 cm for females",
-      "Adult working weight typically ranging from 45 to 70 pounds",
-      "Harmoniously long and broad head matching sex type with a pronounced stop, straight nasal bridge, and dark nose",
-      "Rough facial hair forming a pronounced beard, full protective eyebrows, and a curling forelock",
-      "Large, laterally set dark amber eyes with tight, well-haired eyelids (entropion, ectropion, and hairless eyelids are excluded from breeding)",
-      "Medium-sized, high-set hanging drop ears with slightly rounded tips lying close to the head and well covered in hair",
-      "Broad, deep chest with well-sprung (not barrelled) ribs reaching the elbow, short firm muscular back, slightly taut muscular loin, and medium-length gently sloping croup",
-      "Straight tail continuing smoothly from the croup without a break and never carried steeply upright (traditionally docked where permitted, or left natural where docking is restricted)",
-      "Straight, clean-boned, well-angulated forelegs and hindquarters with close-fitting elbows, round tight feet, and a closed 4 to 6 cm harsh double coat"
+      "Nearly square, lean, powerfully muscled large sporting build resembling a heavier rough-coated Pointer",
+      "Height at the withers of 60 to 68 cm in males and 55 to 63 cm in females",
+      "Typical adult working weight of 45 to 70 pounds",
+      "Well-proportioned head with a pronounced stop, straight nasal bridge, and dark nose",
+      "Distinct rough facial hair forming a full beard, heavy protective eyebrows, and a curling forelock",
+      "Large, wide-set dark amber eyes framed by tight, well-haired eyelids",
+      "Medium-sized, high-set hanging drop ears with slightly rounded tips lying close to the cheeks and well covered in hair",
+      "Broad, deep chest with well-sprung ribs reaching the elbow, short firm muscular back, taut loin, and gently sloping croup",
+      "Straight tail continuing smoothly from the croup without a break and never carried upright (docked where legally permitted or left natural where restricted)",
+      "Clean-boned straight limbs, tight round feet, and a closed 4 to 6 cm harsh double coat"
     ]
   },
 
   temperament: {
     traits: [
-      "Calm, balanced, even-tempered, and self-controlled—neither shy nor aggressive",
-      "Intensely driven, fearless, and persistent hunting dog completely free of gun shyness or game shyness",
-      "Remarkably passionate about water and eager to retrieve on land and in freezing marshes",
-      "Intelligent, good-natured, social, and eager to please its handler, retaining training well once learned",
-      "Lively and affectionate with a playful, occasionally humorous streak around its own household, while serious and focused in the field",
-      "Generally barks only occasionally at home, though traditional European hunting lines are selected to give voice on trail or on sight while pursuing game",
-      "Demands purposeful hunting or demanding outdoor work rather than a sedentary companion-only routine"
+      "Calm, even-tempered, balanced, and self-controlled, neither shy nor aggressive",
+      "Driven, bold, and persistent in the field, free of gun shyness or game shyness",
+      "Enthusiastic swimmer with a strong natural urge to retrieve on land and in cold water",
+      "Smart, friendly, handler-oriented, and eager to cooperate, retaining training well",
+      "Warm and occasionally playful at home with its family while focused and serious at work",
+      "Usually barks only occasionally around the house, though traditional European hunting lines are bred to give voice on trail or on sight while pursuing game",
+      "Requires regular hunting or demanding outdoor tasks rather than a quiet companion-only lifestyle"
     ],
 
     scores: {
@@ -170,7 +169,7 @@ export const pudelpointer: Breed = {
   care: {
     exercise: {
       level:
-        "Very high; a tireless, all-terrain versatile hunting pointer requiring abundant daily vigorous outdoor running, swimming, and purposeful scent or retrieving work to remain calm and fulfilled",
+        "Very high; an endurance-built versatile pointer needing generous daily outdoor running, swimming, and purposeful scent or retrieving work to stay settled indoors",
 
       minutesPerDay: {
         min: 60,
@@ -178,10 +177,10 @@ export const pudelpointer: Breed = {
       },
 
       activities: [
-        "Upland bird pointing, woodland tracking, and waterfowl retrieving in field and marsh",
-        "Swimming and water-retrieving drills (an ideal outlet for its intense love of water)",
-        "Long daily countryside trail hikes, running, or retrieving balls and flying discs",
-        "Structured canine sports including hunting tests, agility, obedience, rally, and scent tracking"
+        "Upland bird pointing, woodland tracking, and cold-water waterfowl retrieving",
+        "Swimming and water-retrieve drills that channel its love of water",
+        "Long daily rural trail hikes, off-road running, and vigorous fetch sessions",
+        "Structured sporting work such as versatile hunting tests, agility, obedience, rally, and tracking"
       ]
     },
 
@@ -189,32 +188,32 @@ export const pudelpointer: Breed = {
       level: "Low to moderate",
 
       brushing:
-        "Brush once or twice a week with a firm bristle or slicker brush to lift dead hair, burrs, and field debris from the dense, hard double coat; periodic light hand-stripping keeps harsh wiry coats tidy and protective without clipping them soft.",
+        "Brush once or twice a week with a firm bristle or slicker brush to lift dead hair, burrs, and field debris; occasional light hand-stripping preserves the harsh weatherproof texture without softening the coat.",
 
       bathing:
-        "Bathe only occasionally when visibly muddy or odorous after swamp or field outings, using a mild canine shampoo.",
+        "Bathe only when muddy or odorous after marsh or field work using a gentle canine shampoo.",
 
       notes: [
-        "Inspect and dry the medium-sized, close-lying hairy drop ears weekly—and thoroughly after every swim—to prevent trapped moisture, wax buildup, and ear infections.",
-        "Trim strong, fast-growing nails regularly with clippers or a grinder to prevent overgrowth, splitting, or cracking.",
-        "Check round tight feet, belly hair, and dense rough fur after brush hunting for thorns, burrs, hot spots, or ticks.",
-        "Brush teeth several times weekly using canine enzymatic toothpaste."
+        "Check and dry the close-lying hairy drop ears every week—and after every swim—to prevent trapped moisture and ear infections.",
+        "Trim strong nails regularly to avoid overgrowth or splitting.",
+        "Inspect tight feet, belly hair, and dense rough fur after brush outings for thorns, burrs, ticks, or skin irritation.",
+        "Brush teeth several times a week using canine enzymatic toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Easy to moderate; smart, fearless, and strongly eager to please—making it readily trainable for complex multi-discipline hunting tests, though a thoughtful mild stubborn streak benefits from calm, firm consistency",
+        "Easy to moderate; intelligent, bold, and eager to please, learning complex multi-discipline hunting tasks readily when guided with calm, fair consistency",
 
       tips: [
-        "Start upbeat, consistent obedience and retrieving foundations early in puppyhood, channelling its strong natural pointing and water instincts constructively.",
-        "Balance steady leadership with positive rewards; Pudelpointers remember lessons well with minimal repetitive nagging and respond poorly to erratic handling.",
-        "Proof recall thoroughly on a long tracking line around birds, rabbits, and water before permitting off-leash freedom in safe rural hunting areas.",
-        "Protect young joints by avoiding forced long-distance road running or repetitive high jumping until growth plates close around 14 to 18 months."
+        "Begin upbeat obedience and retrieving foundations early in puppyhood to channel natural pointing and water instincts.",
+        "Pair steady leadership with positive reinforcement; Pudelpointers remember lessons quickly and respond best to calm, clear cues.",
+        "Proof recall thoroughly on a long line around birds, rabbits, and water before allowing off-leash freedom in safe rural areas.",
+        "Protect growing joints by avoiding forced long-distance road running or repetitive high jumping until roughly 14 to 18 months of age."
       ],
 
       socialization:
-        "Early, positive exposure to varied people, friendly dogs, children, gunfire acclimatization (for hunting dogs), and everyday household sights builds steady, calm self-control both in the field and at home."
+        "Early, positive exposure to varied people, friendly dogs, children, household activity, and careful gunfire introduction for hunting dogs builds steady composure at home and afield."
     },
 
     livingEnvironment: {
@@ -222,78 +221,78 @@ export const pudelpointer: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Cold, wet, and four-season temperate climates—its hard flat double coat and dense woolly undercoat excel in icy waterfowl marshes and autumn woodlands",
-        "Rural and countryside four-season settings with direct trail, field, and water access",
-        "Warm summer climates require scheduling vigorous upland runs for cool early-morning or evening hours with reliable shade, water breaks, and swimming opportunities"
+        "Cold, wet, and four-season climates—the harsh flat coat and dense woolly undercoat excel in icy marshes and autumn woods",
+        "Rural and countryside settings offering direct access to fields, trails, and water",
+        "Warm summer weather calls for scheduling vigorous runs during cooler mornings or evenings with shade, drinking water, and swimming breaks"
       ],
 
       aloneTimeTolerance:
-        "Low to moderate; deeply handler-focused and built for active outdoor partnership, an under-exercised Pudelpointer left isolated indoors all day quickly grows restless."
+        "Low to moderate; closely bonded to its handler and built for active teamwork, an under-exercised Pudelpointer left alone indoors all day soon becomes restless."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced dog food formulated for large, high-endurance sporting and working breeds.",
+      "Complete, balanced dog food formulated for large, high-endurance sporting and working breeds.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured meals daily until roughly six months of age on a controlled large-breed puppy diet to support steady skeletal and joint development.",
+        "Three to four measured meals per day until about six months of age on a controlled large-breed growth formula to support healthy bone and joint development.",
       adult:
-        "Two measured meals daily to sustain field stamina and help reduce acute stomach distension.",
+        "Two measured meals per day to fuel fieldwork and help reduce acute stomach distension.",
       senior:
-        "Two portion-controlled meals daily tailored for reduced caloric needs and joint comfort."
+        "Two portion-controlled meals daily adjusted for lower calorie needs and joint support."
     },
 
     guidelines:
-      "Measure every meal accurately to maintain the Pudelpointer's dry, lean, hard-muscled working condition without carrying excess weight over its hips and elbows. Active field-hunting dogs burning high energy in cold autumn and winter marshes need higher fat and protein density than off-season dogs. Divide daily adult rations into two smaller meals, allow calm rest before and after eating, and provide cool, fresh drinking water continuously.",
+      "Measure every meal carefully to keep the Pudelpointer lean and hard-muscled without extra weight straining its hips and elbows. Dogs working hard in cold autumn and winter marshes need denser fat and protein than off-season adults. Split adult rations into two meals, allow quiet rest around mealtimes, and provide fresh water continuously.",
 
     considerations: [
-      "Because this large sporting pointer has a deep chest reaching to the elbow, divide daily adult meals into two portions and avoid vigorous running immediately before or after eating as a precaution against gastric dilatation-volvulus (GDV / bloat).",
-      "Feed growing puppies a balanced large-breed growth formula with controlled energy and calcium to support sound hip, elbow, and shoulder development.",
-      "Count all training treats inside the daily calorie budget to prevent weight gain.",
-      "Transition gradually between diet formulas over five to seven days to avoid digestive upset."
+      "Because this large deep-chested pointer has a chest reaching the elbow, divide daily adult meals into two portions and avoid vigorous exercise right before or after eating as a precaution against gastric dilatation-volvulus (GDV / bloat).",
+      "Feed puppies a balanced large-breed growth diet with controlled calories and calcium for steady hip, elbow, and shoulder development.",
+      "Count training treats within the daily calorie allowance to keep weight trim.",
+      "Transition gradually between foods over five to seven days to avoid digestive upset."
     ],
 
     note:
-      "Caloric requirements differ widely between active waterfowl-and-upland hunting dogs and off-season adults. Consult a veterinarian to establish individual feeding portions."
+      "Energy needs vary sharply between heavy hunting seasons and quiet off-season months; consult a veterinarian to set exact daily portions."
   },
 
   health: {
     overview:
-      "Thanks to strict performance-focused breeding oversight in Germany and North America, the majority of Pudelpointers are hardy, sound, long-lived working dogs with an average life expectancy of 14 years. Because the global population remains small (roughly 120 to 200 puppies registered annually in Germany), large peer-reviewed breed-wide prevalence surveys are scarce. German breeding regulations mandate pre-breeding DNA registration and radiographic evaluations for hip dysplasia (HD), elbow dysplasia (ED), and shoulder osteochondritis dissecans (OCD), while explicitly excluding dogs with epilepsy, chronic skin disorders, entropion or ectropion of any degree, hairless eyelids, dental abnormalities, or cryptorchidism. Practical health management also accounts for deep-chested bloat (GDV) awareness and post-swim drop-ear hygiene.",
+      "Supported by strict working- and health-focused breeding oversight in Germany and North America, most Pudelpointers are sturdy, long-lived dogs with a typical lifespan of 12 to 16 years. Because worldwide registration numbers remain small, large peer-reviewed breed-wide prevalence studies are limited. German breeding rules require pre-breeding DNA registration and radiographic screening for hip dysplasia (HD), elbow dysplasia (ED), and shoulder osteochondritis dissecans (OCD), while excluding dogs with epilepsy, chronic skin disorders, entropion or ectropion of any degree, hairless eyelids, dental faults, or cryptorchidism. Everyday preventive care also includes deep-chested bloat (GDV) precautions and routine post-swim ear drying.",
 
     commonConditions: [
-      "Hip dysplasia (HD), elbow dysplasia (ED), and shoulder osteochondritis dissecans (OCD) — developmental orthopaedic joint disorders actively monitored through mandatory pre-breeding radiographic screening in German breeding regulations",
-      "Epilepsy — idiopathic seizure disorder specifically highlighted as a priority breeding-exclusion health concern in both German and North American breed oversight (no predictive genetic test currently exists, making pedigree transparency essential)",
-      "Eyelid conformation disorders (entropion, ectropion, and hairless eyelids) and chronic skin diseases — explicitly listed as breeding-disqualifying health conditions in German breeding rules alongside general dense-coat fieldwork hot spots",
-      "Cryptorchidism and dental abnormalities — undescended testicles in males and malocclusions or missing teeth monitored during formal pre-breeding physical evaluations",
-      "Gastric dilatation-volvulus (GDV / bloat) — acute, life-threatening stomach distension and twisting; a conformation-linked emergency precaution relevant to large deep-chested pointing breeds",
-      "Otitis externa (outer ear infections) and fieldwork trauma — conformation- and lifestyle-linked risks tied to close-lying hairy drop ears, frequent cold-water swimming, thorns, and woodland ticks"
+      "Hip dysplasia (HD), elbow dysplasia (ED), and shoulder osteochondritis dissecans (OCD) — developmental joint disorders addressed through mandatory pre-breeding radiographic screening in German breeding programmes",
+      "Idiopathic epilepsy — seizure disorder treated as a strict breeding-exclusion priority in German and North American oversight; because no predictive DNA test currently exists, open multi-generation pedigree tracking is essential",
+      "Eyelid alignment faults (entropion, ectropion, and hairless eyelids) and chronic skin conditions — explicitly excluded from breeding under German rules, alongside fieldwork skin irritation or hot spots under dense wet fur",
+      "Cryptorchidism and dental faults — undescended testicles in males and missing teeth or bite faults checked during pre-breeding physical exams",
+      "Gastric dilatation-volvulus (GDV / bloat) — sudden, life-threatening stomach distension and twisting; an important emergency precaution for large deep-chested pointing breeds",
+      "Outer ear infections (otitis externa) and fieldwork injuries — practical lifestyle risks linked to close-lying hairy drop ears, frequent cold-water swimming, brush thorns, and ticks"
     ],
 
     preventiveCare: [
-      "Insist on documented pre-breeding health clearances for both parents: official radiographic evaluations for hip dysplasia (HD), elbow dysplasia (ED), and shoulder OCD, veterinary eye/eyelid checks, dental and physical soundness records, DNA parentage registration, and transparent multi-generation pedigree history regarding epilepsy.",
-      "Protect developing large-breed joints during puppyhood by feeding a controlled large-breed growth diet and avoiding forced repetitive jumping or endurance road running until skeletal maturity.",
-      "Divide daily adult meals into two portions, enforce calm rest around mealtimes, and learn emergency bloat warning signs (unproductive retching, swollen tight abdomen, severe restlessness).",
-      "Inspect and thoroughly dry the hairy drop ears after every swimming or wet field outing, check paws and skin for burrs or ticks, and keep vaccinations and year-round parasite prevention strictly current."
+      "Ask for verified pre-breeding health clearances for both parents: radiographic evaluations for hip dysplasia (HD), elbow dysplasia (ED), and shoulder OCD, veterinary eyelid and dental checks, physical soundness records, DNA parentage registration, and transparent multi-generation pedigree history regarding epilepsy.",
+      "Protect developing large-breed joints during puppyhood with a controlled large-breed growth diet and by avoiding forced endurance running or repetitive jumping until skeletal maturity.",
+      "Split daily adult food into two meals, keep meals calm, and learn emergency bloat warning signs such as unproductive retching, a tight swollen abdomen, and severe restlessness.",
+      "Check and dry the hairy drop ears after every swim or wet field outing, inspect paws and coat for thorns and ticks, and maintain vaccinations and year-round parasite prevention."
     ],
 
     recommendedScreenings: [
-      "Radiographic hip dysplasia (HD) evaluation prior to breeding (mandatory in German breeding regulations)",
-      "Radiographic elbow dysplasia (ED) and shoulder osteochondritis dissecans (OCD) evaluations prior to breeding (mandatory in German breeding regulations)",
-      "DNA parentage registration and thorough multi-generation pedigree review for idiopathic epilepsy history",
-      "Veterinary ophthalmic/eyelid examination (confirming freedom from entropion, ectropion, and hairless eyelids), dental completeness check, and physical soundness examination"
+      "Radiographic hip dysplasia (HD) evaluation prior to breeding",
+      "Radiographic elbow dysplasia (ED) and shoulder osteochondritis dissecans (OCD) evaluations prior to breeding",
+      "DNA parentage registration and careful multi-generation pedigree review for idiopathic epilepsy",
+      "Veterinary eyelid examination (checking for entropion, ectropion, and hairless eyelids), dental completeness check, and general physical soundness exam"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental checks to keep the strong jaws and gums healthy.",
+      "Brush teeth several times a week with canine enzymatic toothpaste and schedule regular veterinary dental exams to keep teeth and gums healthy.",
 
     earCare:
-      "Inspect and gently dry the medium-sized, close-lying hairy drop ears weekly—and after every swimming or wet marsh session—to clear moisture, wax, or debris and prevent ear infections.",
+      "Inspect and gently dry the close-lying hairy drop ears weekly—and after every swimming or wet marsh outing—to clear trapped moisture, wax, or debris and help prevent ear infections.",
 
     skinCare:
-      "Part the dense, hard double coat and thick undercoat after wet hunting outings and during weekly brushing to check for burrs, ticks, thorns, skin irritation, or moist hot spots."
+      "Part the dense double coat after wet hunting trips and during weekly brushing to check for burrs, ticks, thorns, skin irritation, or damp hot spots."
   },
 
   suitability: {
@@ -304,72 +303,73 @@ export const pudelpointer: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Active upland and waterfowl hunters seeking a calm, self-controlled, all-weather versatile pointing, tracking, and retrieving partner",
-      "Outdoor-oriented rural families with spacious fenced properties willing to provide 60 to 120 minutes of daily running, swimming, and hunting or dog-sport training",
-      "Experienced sporting-dog handlers who appreciate a smart, biddable, humorous worker with a practical low-fuss wire double coat",
-      "Handlers competing in versatile hunting tests, agility, obedience, rally, or scent tracking"
+      "Active upland and waterfowl hunters wanting a calm, self-controlled, all-weather pointing, tracking, and retrieving partner",
+      "Outdoor-oriented rural families with roomy fenced property ready to provide 60 to 120 minutes of daily running, swimming, and field or dog-sport training",
+      "Experienced sporting-dog handlers who value a smart, cooperative, hardy worker with a practical low-fuss wire coat",
+      "Handlers taking part in versatile hunting tests, agility, obedience, rally, or scent tracking"
     ],
 
     notIdealFor: [
-      "City apartment dwellers or sedentary households looking solely for a casual, low-energy family pet",
-      "Owners lacking access to rural hunting grounds, water, or vigorous daily outdoor exercise outlets",
-      "Households with free-roaming pet birds, rabbits, or small prey animals given its powerful hunting and retrieving instincts",
-      "People who leave a handler-oriented sporting dog isolated indoors for long workdays"
+      "City apartment dwellers or low-activity households seeking only a casual indoor pet",
+      "Owners without regular access to rural trails, fields, water, or vigorous daily outdoor exercise",
+      "Homes with loose pet birds, rabbits, or small animals given its strong hunting and retrieving instincts",
+      "Households leaving a handler-focused working dog alone indoors for long stretches"
     ]
   },
 
   funFacts: [
-    "The Pudelpointer was built strictly from just two breeds—German hunting Poodles and English Pointers—starting with a single famous 1881 cross between a black hunting Poodle bitch named Molly and an English Pointer named Tell owned by future German Emperor Friedrich III.",
-    "Although Poodles were used only during the breed's earliest founding decades alongside roughly eight times as many Pointers, the Poodle's intense love of cold water and retrieving passion stayed permanently embedded in the Pudelpointer's working character.",
-    "Its signature brown-tan shade is poetically termed 'dead-leaf' (German 'dürrlaubfarben'), providing effortless natural camouflage across autumn European woodlands and marsh reeds.",
-    "In 1956, German immigrant Sigbot 'Bodo' Winterhelt brought the very first Pudelpointer to North America, sparking the creation of modern North American versatile hunting dog performance testing.",
-    "To preserve pure hunting ability above show-ring fashion, German preservation rules allow breeding only from Pudelpointers that pass formal multi-discipline hunting tests, health radiographs, and gun- and game-steadiness evaluations."
+    "The Pudelpointer was created exclusively from two breeds—German hunting Poodles and English Pointers—starting with an 1881 cross between a black hunting Poodle named Molly and an English Pointer named Tell owned by future German Emperor Friedrich III.",
+    "Breeders used roughly 11 Poodles alongside 80 Pointers during the first thirty years, yet the Poodle's intense water love and retrieving drive remained permanently anchored in the breed.",
+    "Its distinctive muted tan-brown coat shade is called 'dead-leaf' (German 'dürrlaubfarben'), offering natural camouflage in autumn woods and marsh reeds.",
+    "In 1956, German immigrant Sigbot 'Bodo' Winterhelt imported North America's first Pudelpointer and helped launch modern North American versatile hunting dog performance testing.",
+    "To preserve pure hunting ability ahead of mere appearance, German breeding rules permit breeding only from Pudelpointers that pass multi-discipline hunting tests, joint radiographs, and gun- and game-steadiness evaluations."
   ],
 
   faq: [
     {
       question: "What is a Pudelpointer?",
       answer:
-        "The Pudelpointer is a rugged, rough-coated large German versatile hunting dog created in 1881 by crossing traditional German hunting Poodles with English Pointers to excel equally at upland pointing, woodland tracking, and cold-water retrieving."
+        "The Pudelpointer is a rugged, rough-coated large German versatile hunting dog created in 1881 by crossing German hunting Poodles with English Pointers to excel at upland pointing, woodland tracking, and cold-water retrieving."
     },
     {
       question: "How tall and heavy is a Pudelpointer?",
       answer:
-        "Adult males stand 60 to 68 cm at the withers and adult females stand 55 to 63 cm, with adults typically weighing between 45 and 70 pounds."
+        "Adult males stand 60 to 68 cm at the withers and adult females stand 55 to 63 cm, with adult working weight typically ranging from 45 to 70 pounds."
     },
     {
       question: "How long does a Pudelpointer live?",
       answer:
-        "Helped by strict performance- and health-focused breeding oversight, the Pudelpointer has an average life expectancy of 14 years with lean nutrition and preventive veterinary care."
+        "With strict working- and health-focused breeding, lean nutrition, and routine veterinary care, Pudelpointers typically live 12 to 16 years."
     },
     {
       question: "Can a Pudelpointer live in a city or apartment?",
       answer:
-        "No. It is a dedicated, high-energy versatile hunting breed that needs abundant daily outdoor exercise, swimming, and hunting or scent work—making a rural or spacious countryside home far better suited than a city apartment."
+        "No. As a high-energy versatile hunting breed needing daily vigorous outdoor exercise, swimming, and purposeful scent or retrieving work, it is much better suited to a rural or spacious countryside home than a city apartment."
     },
     {
       question: "Do Pudelpointers shed, and how much grooming do they need?",
       answer:
-        "They shed moderately and seasonally. Coat upkeep is straightforward: brush once or twice weekly to remove loose hair and field burrs from its hard 4 to 6 cm double coat, hand-strip lightly if needed to maintain wiry texture, bathe only when muddy, and check and dry its hanging ears after every swim."
+        "They shed moderately across the seasons. Weekly or twice-weekly brushing removes loose hair and burrs from the harsh 4 to 6 cm double coat, light hand-stripping keeps wiry texture healthy, baths are needed only when muddy, and drop ears should be checked and dried after every swim."
     },
     {
       question: "Are Pudelpointers good family dogs and easy to train?",
       answer:
-        "Yes, in active hunting or outdoor households. They are calm, good-natured, self-controlled, affectionate with family and respectful children, and very eager to learn—though they need real daily physical and mental jobs and careful management around small pets."
+        "Yes, in active hunting or outdoor households. They are calm, good-natured, self-controlled, affectionate with respectful children, and eager to learn—provided they receive ample daily physical and mental work and careful supervision around small pets."
     },
     {
       question: "What coat colours do Pudelpointers come in?",
       answer:
-        "Accepted colours are solid dark or medium brown (liver), solid dead-leaf (autumn-leaf tan-brown), and solid black, with small white markings permissible."
+        "Accepted coat colours are solid dark or medium brown (liver), solid dead-leaf (autumn-leaf brownish-tan), and solid black, with small white markings permitted."
     },
     {
       question: "What are the main health concerns for a Pudelpointer?",
       answer:
-        "Generally a very healthy working breed, its main documented health priorities are hip dysplasia (HD), elbow dysplasia (ED), shoulder osteochondritis dissecans (OCD), idiopathic epilepsy, eyelid conformation faults (entropion/ectropion), cryptorchidism, deep-chested bloat (GDV) precautions, and post-swim ear infections."
+        "Generally a hardy working breed, its documented health priorities include hip dysplasia (HD), elbow dysplasia (ED), shoulder osteochondritis dissecans (OCD), idiopathic epilepsy, eyelid faults (entropion or ectropion), cryptorchidism, deep-chested bloat (GDV) precautions, and post-swim ear infections."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
     "fci-pudelpointer-official-standard",
     "fci-pudelpointer-nomenclature",
     "vpp-pudelpointer-zuchtordnung",
@@ -378,17 +378,23 @@ export const pudelpointer: Breed = {
     "skk-pudelpointer-profile",
     "scc-pudelpointer-profile",
     "navhda-bodo-winterhelt-2018",
+    "the-dog-api",
     "wikimedia-pudelpointer-brown1-canarian",
     "wikimedia-pudelpointer-2-sciencia58"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
-      note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Taxon record: Canis familiaris / Canis lupus familiaris (ITIS TSN 726821)"
+        }
+      ],
+      verifiedOn: "2026-12-13",
+      note: "Verified domestic dog taxonomic classification from NatureServe Explorer (ITIS TSN 726821)."
     },
 
     alternateNames: {
@@ -397,16 +403,16 @@ export const pudelpointer: Breed = {
         {
           id: "vpp-pudelpointer-zuchtordnung",
           role: "verified",
-          locator: "Uses official German breed club abbreviation 'PP' ('PP-Zucht')"
+          locator: "Official German breed club abbreviation 'PP'"
         },
         {
           id: "fci-pudelpointer-nomenclature",
           role: "verified",
-          locator: "Official multilingual name across EN/FR/DE/ES: PUDELPOINTER"
+          locator: "Official multilingual breed name: PUDELPOINTER"
         }
       ],
-      verifiedOn: "2026-11-26",
-      note: "PP verified directly from Verein Pudelpointer e.V. Zuchtordnung; Pudel-Pointer is a hyphenated North American association variant."
+      verifiedOn: "2026-12-13",
+      note: "Abbreviation 'PP' verified from Verein Pudelpointer e.V. Zuchtordnung; 'Pudel-Pointer' is a hyphenated variant."
     },
 
     group: {
@@ -415,17 +421,21 @@ export const pudelpointer: Breed = {
         {
           id: "fci-pudelpointer-nomenclature",
           role: "verified",
-          locator: "Group n°7 - Pointing Dogs; Section Continental Pointing Dogs; Subsection «Braque» Type; Subject to a working trial"
+          locator: "Group 7 - Pointing Dogs; Section 1.1 Continental Pointing Dogs ('Braque' type); with working trial"
         },
         {
           id: "ckc-pudelpointer-profile",
           role: "verified",
           locator: "CKC Sporting Dogs group"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.breed_group ('Sporting')"
         }
       ],
-      verifiedOn: "2026-11-26",
-      note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+      verifiedOn: "2026-12-13",
+      note: "FCI classifies Pudelpointer in Group 7 Section 1.1 Continental Pointing Dogs; CKC and The Dog API list Sporting."
     },
 
     origin: {
@@ -434,24 +444,28 @@ export const pudelpointer: Breed = {
         {
           id: "fci-pudelpointer-nomenclature",
           role: "verified",
-          locator: "Country of origin of the breed: GERMANY"
+          locator: "Country of origin: GERMANY"
         },
         {
           id: "skk-pudelpointer-profile",
           role: "verified",
           locator: "Ursprungsland/hemland: Tyskland"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.origin ('Germany')"
         }
       ],
-      verifiedOn: "2026-11-26",
-      note: "Country of origin (Germany) verified directly from FCI Nomenclature No. 216 and SKK."
+      verifiedOn: "2026-12-13",
+      note: "German origin confirmed across FCI, SKK, CKC, AKC, and The Dog API."
     },
 
     "origin.region": {
       reliability: "unavailable",
       sources: [],
       verifiedOn: null,
-      note:
-        "FCI Standard No. 216, Verein Pudelpointer e.V., SKK, SCC, and CKC specify Germany as a whole without limiting the breed's official origin to a single German federal state."
+      note: "Official FCI, VPP, SKK, SCC, and CKC records specify Germany as a whole without a single sub-national region."
     },
 
     overview: {
@@ -460,32 +474,36 @@ export const pudelpointer: Breed = {
         {
           id: "fci-pudelpointer-official-standard",
           role: "verified",
-          locator: "FCI Standard No. 216 (2004): Poodle and English Pointer genetic origin without other pointing breeds, versatile hunting utilization, heavy-Pointer conformation, rough coat"
+          locator: "FCI Standard No. 216 (2004): strict Poodle and English Pointer foundation, versatile hunting role, heavy-Pointer build, rough coat"
         },
         {
           id: "fci-pudelpointer-nomenclature",
           role: "verified",
-          locator: "Date of acceptance on a definitive basis by the FCI: 1959-11-13"
+          locator: "Definitive FCI acceptance: 1959-11-13"
         },
         {
           id: "ckc-pudelpointer-profile",
           role: "verified",
-          locator: "1881 first litter by Sigismund Freiherr von Zedlitz und Neukirch crossing black Poodle 'Molly' and Pointer 'Tell' (owned by future Emperor Friedrich III)"
+          locator: "1881 origin by Sigismund Freiherr von Zedlitz und Neukirch ('Hegewald'); 11 Pudels and 80 Pointers over 30 years"
         },
         {
           id: "vpp-pudelpointer-zuchtordnung",
           role: "verified",
-          locator: "Verein Pudelpointer e.V. founded 1897; strict working-trial breeding selection"
+          locator: "Verein Pudelpointer e.V. founded 1897; working-focused breeding"
         },
         {
           id: "navhda-bodo-winterhelt-2018",
           role: "verified",
-          locator: "1956 introduction of the first Pudelpointer ('Cati v. Waldhof') to North America by Sigbot 'Bodo' Winterhelt and role in founding North American versatile hunting dog testing"
+          locator: "1956 introduction to North America by Sigbot 'Bodo' Winterhelt ('Cati v. Waldhof')"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.description; breed.history"
         }
       ],
-      verifiedOn: "2026-11-26",
-      note:
-        "Synthesized in original prose from FCI Standard No. 216, FCI Nomenclature No. 216, Verein Pudelpointer e.V., CKC, and NAVHDA historical records."
+      verifiedOn: "2026-12-13",
+      note: "Rewritten in original prose grounded in FCI Standard No. 216, FCI Nomenclature, VPP, CKC, NAVHDA, and The Dog API."
     },
 
     physical: {
@@ -494,22 +512,21 @@ export const pudelpointer: Breed = {
         {
           id: "fci-pudelpointer-official-standard",
           role: "verified",
-          locator: "Heavy Pointer conformation, high-set medium close-lying rounded drop ears, large dark amber eyes, medium-length hard flat rough coat with dense undercoat, beard/eyebrows/forelock, solid brown/dead-leaf/black coloration"
+          locator: "Heavy-Pointer build, high-set close-lying drop ears, dark amber eyes, harsh flat medium coat with dense undercoat, facial furnishings, solid brown/dead-leaf/black"
         },
         {
           id: "vpp-pudelpointer-zuchtordnung",
           role: "verified",
-          locator: "II. Standard: nearly square muscular dry build, 4-6 cm hard flat coat at withers with dense undercoat and belly cover, dark/medium brown, dead-leaf (dürrlaubfarben) or black with small white markings permissible, pronounced stop, straight nasal bridge, beard/eyebrows/forelock, broad deep chest (not barrelled), straight tail not carried steeply upright"
+          locator: "II. Standard: nearly square muscular dry build, 4-6 cm coat at withers, belly cover, beard/eyebrows/forelock, solid brown/dead-leaf/black with small white marks permitted"
         },
         {
           id: "ckc-pudelpointer-profile",
           role: "verified",
-          locator: "Medium-long dense hard coat with woolly undercoat, pronounced eyebrows and whiskered muzzle, dark liver / autumn leaves / black"
+          locator: "Dense harsh coat with woolly undercoat, eyebrows and bearded muzzle"
         }
       ],
-      verifiedOn: "2026-11-26",
-      note:
-        "All conformation traits, 4 to 6 cm coat length at the withers, facial furnishings, solid colour rules, and faults follow FCI Standard No. 216 and Verein Pudelpointer e.V. Zuchtordnung."
+      verifiedOn: "2026-12-13",
+      note: "Follows official FCI Standard No. 216 and Verein Pudelpointer e.V. coat, build, and colour specifications."
     },
 
     "physical.height": {
@@ -518,27 +535,31 @@ export const pudelpointer: Breed = {
         {
           id: "fci-pudelpointer-official-standard",
           role: "verified",
-          locator: "Height at withers: Males 60 to 68 cm; Females 55 to 63 cm."
+          locator: "Height at withers: Males 60-68 cm; Females 55-63 cm"
         },
         {
           id: "vpp-pudelpointer-zuchtordnung",
           role: "verified",
-          locator: "II. Standard (a): Rüden 60-68 cm, Hündinnen 55-63 cm Stockmaß."
+          locator: "Rüden 60-68 cm; Hündinnen 55-63 cm"
         },
         {
           id: "skk-pudelpointer-profile",
           role: "verified",
-          locator: "Mankhöjd för hanar är 60-68 cm och för tikar 55-63 cm."
+          locator: "Hanar 60-68 cm; tikar 55-63 cm"
         },
         {
           id: "scc-pudelpointer-profile",
           role: "verified",
-          locator: "Hauteur au garrot: Mâles 60 à 68 cm. Femelles 55 à 63 cm."
+          locator: "Mâles 60 à 68 cm; Femelles 55 à 63 cm"
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.height.metric (Males 56-69 cm; Females 53-64 cm)"
         }
       ],
-      verifiedOn: "2026-11-26",
-      note:
-        "Preserved verbatim in published unit of centimetres (males 60 to 68 cm, females 55 to 63 cm) from FCI Standard No. 216, Verein Pudelpointer e.V., SKK, and SCC. (CKC separately lists 24-27 in / 22-25 in; AKC lists 22-26 in overall)."
+      verifiedOn: "2026-12-13",
+      note: "Kept in exact official FCI/VPP/SKK/SCC centimetres (males 60-68 cm, females 55-63 cm). The Dog API gives slightly wider metric spans (56-69 cm / 53-64 cm), CKC gives 24-27 in / 22-25 in, and AKC gives 22-26 in overall."
     },
 
     "physical.weight": {
@@ -547,31 +568,72 @@ export const pudelpointer: Breed = {
         {
           id: "akc-pudelpointer-breed-profile",
           role: "verified",
-          locator: "AKC breed record: Weight 45-70 pounds."
+          locator: "Weight: 45-70 pounds"
+        },
+        {
+          id: "ckc-pudelpointer-profile",
+          role: "conflicting",
+          locator: "Weight: Male 55-75 lbs; Female 45-60 lbs"
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.weight.metric (Males 25-32 kg; Females 20-29 kg)"
         },
         {
           id: "scc-pudelpointer-profile",
           role: "cited",
-          locator: "SCC lists weight explicitly as unspecified (NP), mirroring FCI Standard No. 216."
+          locator: "Weight unspecified (NP), mirroring FCI Standard No. 216"
         }
       ],
-      verifiedOn: "2026-11-26",
-      note:
-        "FCI Standard No. 216, Verein Pudelpointer e.V., and SCC omit weight; stored verbatim in published unit of pounds (45 to 70 lb) from the AKC breed profile."
+      verifiedOn: "2026-12-13",
+      note: "FCI Standard No. 216, VPP, and SCC omit weight. Stored verbatim in published pounds (45-70 lb) from AKC; CKC separately lists 55-75 lb (male) and 45-60 lb (female), and The Dog API lists 25-32 kg / 20-29 kg."
     },
 
     "physical.lifespanYears": {
       reliability: "reliable_source",
       sources: [
         {
-          id: "akc-pudelpointer-breed-profile",
+          id: "ckc-pudelpointer-profile",
           role: "verified",
-          locator: "AKC breed record: Life Expectancy 14 years."
+          locator: "Life expectancy: 12-16 years"
+        },
+        {
+          id: "akc-pudelpointer-breed-profile",
+          role: "cited",
+          locator: "Life Expectancy: 14 years (single-number average)"
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.life_span ('11 - 14 years')"
         }
       ],
-      verifiedOn: "2026-11-26",
-      note:
-        "Stored verbatim as 14 years (min: 14, max: 14) from the AKC breed profile without inventing an unpublished span; FCI Standard No. 216, VPP, SKK, and SCC omit lifespan."
+      verifiedOn: "2026-12-13",
+      note: "Stored as CKC's published 12-16 year range (centered on AKC's published 14-year average); The Dog API lists 11-14 years."
+    },
+
+    "physical.coatColors": {
+      reliability: "official_standard",
+      sources: [
+        {
+          id: "fci-pudelpointer-official-standard",
+          role: "verified",
+          locator: "Solid brown, dead-leaf, or black; small white markings permitted"
+        },
+        {
+          id: "vpp-pudelpointer-zuchtordnung",
+          role: "verified",
+          locator: "Dark/medium brown, dead-leaf (dürrlaubfarben), or black; small white markings permitted"
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "GET /breeds/{id}/colours (excluded generic 17-colour species list)"
+        }
+      ],
+      verifiedOn: "2026-12-13",
+      note: "Follows official FCI/VPP solid colour rules. Excluded The Dog API's generic 17-colour species list because it includes non-breed colours and patterns (brindle, merle, pied, tricolour, cream, blue, red, etc.)."
     },
 
     "physical.sheddingLevel": {
@@ -580,15 +642,15 @@ export const pudelpointer: Breed = {
         {
           id: "akc-pudelpointer-breed-profile",
           role: "verified",
-          locator: "Shedding: Moderate; sheds seasonally due to dense undercoat."
+          locator: "Shedding: Moderate"
         },
         {
           id: "vpp-pudelpointer-zuchtordnung",
           role: "verified",
-          locator: "Hard flat-lying medium-length outer coat with dense undercoat."
+          locator: "Hard flat-lying medium-length outer coat with dense undercoat"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -602,8 +664,7 @@ export const pudelpointer: Breed = {
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial estimate inferred from the dry, clean-headed pointer constitution specified in FCI Standard No. 216 and Verein Pudelpointer e.V."
+      note: "Editorial estimate inferred from the dry, tight-lipped pointer build specified in FCI Standard No. 216 and VPP."
     },
 
     "temperament.traits": {
@@ -612,21 +673,26 @@ export const pudelpointer: Breed = {
         {
           id: "fci-pudelpointer-official-standard",
           role: "verified",
-          locator: "BEHAVIOUR / TEMPERAMENT: Neither shy nor aggressive; balanced, calm, self-controlled, well-developed hunting instinct, neither game-shy nor gun-shy."
+          locator: "BEHAVIOUR / TEMPERAMENT: Neither shy nor aggressive; balanced, calm, self-controlled, strong hunting instinct, neither game-shy nor gun-shy"
         },
         {
           id: "akc-pudelpointer-breed-profile",
           role: "verified",
-          locator: "Calm, self-controlled versatile gun dog; eager to please; occasional barking; loves the water."
+          locator: "Friendly, smart, willing to please; occasional barking; loves water"
         },
         {
           id: "ckc-pudelpointer-profile",
           role: "verified",
-          locator: "Good-natured, calm, self-controlled, even temperament, fearless, readily trained, loves the water."
+          locator: "Confident, hardworking, intelligent, calm, self-controlled, even temperament"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.temperament ('Intelligent, loyal, eager to please, work-focused, energetic, playful')"
         }
       ],
-      verifiedOn: "2026-11-26",
-      note: null
+      verifiedOn: "2026-12-13",
+      note: "Consistent across FCI Standard No. 216, AKC, CKC, and The Dog API."
     },
 
     "temperament.scores": {
@@ -640,12 +706,11 @@ export const pudelpointer: Breed = {
         {
           id: "skk-pudelpointer-profile",
           role: "cited",
-          locator: "Calm, stable, balanced temperament with pronounced hunting instinct and high exercise demands"
+          locator: "Calm, balanced temperament with pronounced hunting instinct and high exercise demands"
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial 1–5 estimates reflecting documented calm handler focus, eager trainability, occasional household barking, and intense field energy."
+      note: "Editorial 1-5 estimates grounded in FCI, AKC, CKC, and SKK temperament descriptions."
     },
 
     care: {
@@ -654,17 +719,16 @@ export const pudelpointer: Breed = {
         {
           id: "akc-pudelpointer-breed-profile",
           role: "cited",
-          locator: "Weekly grooming, occasional baths, regular nail trims, ear checks, toothbrushing, swimming/hiking/retrieving, agility/obedience/rally"
+          locator: "Grooming, nail/ear/dental care, swimming/hiking/retrieving, canine sports"
         },
         {
           id: "ckc-pudelpointer-profile",
           role: "cited",
-          locator: "Weekly brushing plus regular hand-stripping on wiry coats; plenty of outdoor work"
+          locator: "Weekly brushing, hand-stripping wiry coat, 1-2 hours daily exercise, positive training"
         }
       ],
       verifiedOn: null,
-      note:
-        "General versatile-gundog care combining high daily field/water exercise with simple rough-coat grooming and post-swim ear care."
+      note: "General versatile-gundog care combining high outdoor activity with simple rough-coat upkeep and post-swim ear care."
     },
 
     "care.exercise.level": {
@@ -673,24 +737,29 @@ export const pudelpointer: Breed = {
         {
           id: "skk-pudelpointer-profile",
           role: "verified",
-          locator: "Egenskaper och mentalitet: Active breed requiring abundant exercise, training, and stimulation ('kräver mycket motion, träning och stimulans')."
+          locator: "Active breed requiring abundant exercise, training, and stimulation"
         },
         {
           id: "ckc-pudelpointer-profile",
           role: "verified",
-          locator: "Activity Level: Keen hunting dog needing plenty of outdoor exercise and loving to work."
+          locator: "Exercise: Up to 1-2 hours per day; keen hunting dog needing plenty of outdoor work"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
     "care.exercise.minutesPerDay": {
-      reliability: "estimate",
-      sources: [],
-      verifiedOn: null,
-      note:
-        "Editorial daily activity range (60 to 120 minutes) suited to a high-endurance versatile hunting pointer."
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "ckc-pudelpointer-profile",
+          role: "verified",
+          locator: "Exercise: Up to 1-2 hours per day"
+        }
+      ],
+      verifiedOn: "2026-12-13",
+      note: "Matches CKC's published 1 to 2 hours (60 to 120 minutes) daily exercise guidance."
     },
 
     "care.livingEnvironment.apartmentSuitable": {
@@ -699,15 +768,15 @@ export const pudelpointer: Breed = {
         {
           id: "scc-pudelpointer-profile",
           role: "verified",
-          locator: "Vivre en ville: Le Pudelpointer est un chien de chasse, la ville ne lui convient donc pas parfaitement."
+          locator: "Vivre en ville: hunting dog poorly suited to city living"
         },
         {
           id: "skk-pudelpointer-profile",
           role: "verified",
-          locator: "Allmänt: Dedicated hunting dog that does not thrive solely as a companion dog ('trivs inte enbart som sällskapshund') and ideally needs access to hunting grounds."
+          locator: "Dedicated hunting dog unsuitable solely as a companion pet; needs access to hunting grounds"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -721,8 +790,7 @@ export const pudelpointer: Breed = {
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial assessment that a rural or spacious home with a securely fenced yard and field/water access suits this hunting breed."
+      note: "Editorial assessment that a rural or spacious home with fenced yard and field/water access fits this breed."
     },
 
     "care.livingEnvironment.climates": {
@@ -731,15 +799,15 @@ export const pudelpointer: Breed = {
         {
           id: "skk-pudelpointer-profile",
           role: "verified",
-          locator: "Skötsel: Coarse hard outer coat with soft thick undercoat providing optimal protection against weather and field injuries."
+          locator: "Coarse hard outer coat with soft thick undercoat protecting against weather and injuries"
         },
         {
           id: "vpp-pudelpointer-zuchtordnung",
           role: "verified",
-          locator: "Closed hard flat 4-6 cm coat with dense undercoat and belly cover."
+          locator: "Closed hard flat 4-6 cm coat with dense undercoat and belly cover"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -747,7 +815,7 @@ export const pudelpointer: Breed = {
       reliability: "general_guidance",
       sources: [],
       verifiedOn: null,
-      note: "General behavioural guidance for active, handler-bonded versatile hunting breeds."
+      note: "General behavioural guidance for active, handler-bonded versatile hunting dogs."
     },
 
     nutrition: {
@@ -756,12 +824,11 @@ export const pudelpointer: Breed = {
         {
           id: "akc-pudelpointer-breed-profile",
           role: "cited",
-          locator: "Nutrition: Moderate training treats to prevent obesity and provide balanced sporting nutrition."
+          locator: "Balanced sporting nutrition and weight control"
         }
       ],
       verifiedOn: null,
-      note:
-        "General large sporting-breed veterinary nutrition guidance emphasizing lean working condition, controlled puppy growth, and bloat precautions."
+      note: "General large sporting-breed veterinary nutrition guidance emphasizing lean working weight, controlled puppy growth, and bloat precautions."
     },
 
     "nutrition.feedingFrequency": {
@@ -777,22 +844,26 @@ export const pudelpointer: Breed = {
         {
           id: "vpp-pudelpointer-zuchtordnung",
           role: "verified",
-          locator: "III. Zucht: Mandatory DNA registration, HD, ED, and OCD radiographic findings; breeding exclusions for ED, OCD, epilepsy, chronic skin diseases, entropion/ectropion of any degree, hairless eyelids, dental abnormalities, and cryptorchidism."
+          locator: "Mandatory DNA registration, HD, ED, and OCD radiographic evaluations; breeding exclusions for ED, OCD, epilepsy, chronic skin diseases, entropion/ectropion, hairless eyelids, dental abnormalities, and cryptorchidism"
         },
         {
           id: "akc-pudelpointer-breed-profile",
           role: "verified",
-          locator: "Health: Majority of Pudelpointers are healthy dogs; average life expectancy 14 years."
+          locator: "Overall healthy breed; 14-year average life expectancy"
+        },
+        {
+          id: "ckc-pudelpointer-profile",
+          role: "verified",
+          locator: "12-16 year life expectancy; hip dysplasia screening standard practice for breeding stock"
         },
         {
           id: "skk-pudelpointer-profile",
           role: "verified",
-          locator: "Hälsa: Very small numbers in Sweden preclude statistical breed-wide national health assessment."
+          locator: "Small Swedish population precludes statistical breed-wide national health assessment"
         }
       ],
-      verifiedOn: "2026-11-26",
-      note:
-        "Synthesizes Verein Pudelpointer e.V. binding breeding health regulations, AKC profile, and SKK rarity caveats without naming clubs or registries in user-facing text."
+      verifiedOn: "2026-12-13",
+      note: "Synthesizes VPP mandatory breeding health rules alongside AKC, CKC, and SKK notes."
     },
 
     "health.commonConditions": {
@@ -801,12 +872,16 @@ export const pudelpointer: Breed = {
         {
           id: "vpp-pudelpointer-zuchtordnung",
           role: "verified",
-          locator: "Explicit breeding-screening and exclusion priorities: HD, ED, OCD, epilepsy, chronic skin diseases, entropion/ectropion, hairless eyelids, dental abnormalities, and cryptorchidism."
+          locator: "Breeding-screening and exclusion priorities: HD, ED, OCD, epilepsy, chronic skin diseases, entropion/ectropion, hairless eyelids, dental abnormalities, and cryptorchidism"
+        },
+        {
+          id: "ckc-pudelpointer-profile",
+          role: "verified",
+          locator: "Hip dysplasia screening recommended for all breeding dogs"
         }
       ],
-      verifiedOn: "2026-11-26",
-      note:
-        "Explicitly distinguishes parent-club mandatory screening/exclusion priorities (HD, ED, OCD, epilepsy, eyelid/skin/dental/cryptorchidism) from general deep-chested GDV and water-working drop-ear precautions."
+      verifiedOn: "2026-12-13",
+      note: "Distinguishes German/North American breeding-screening priorities from general deep-chested GDV and water-working drop-ear precautions."
     },
 
     "health.preventiveCare": {
@@ -820,11 +895,11 @@ export const pudelpointer: Breed = {
         {
           id: "akc-pudelpointer-breed-profile",
           role: "cited",
-          locator: "Regular ear checks, nail trims, and toothbrushing"
+          locator: "Routine ear checks, nail trims, and toothbrushing"
         }
       ],
       verifiedOn: null,
-      note: "General preventive veterinary care protocol tailored to Pudelpointers."
+      note: "General preventive veterinary care tailored to Pudelpointers."
     },
 
     "health.recommendedScreenings": {
@@ -833,12 +908,16 @@ export const pudelpointer: Breed = {
         {
           id: "vpp-pudelpointer-zuchtordnung",
           role: "verified",
-          locator: "Mandatory German breeding clearances: radiographic HD, ED, and OCD certificates, DNA registration, eyelid/dental/testicular soundness checks, and exclusion of epilepsy."
+          locator: "Mandatory German breeding clearances: radiographic HD, ED, and OCD evaluations, DNA registration, eyelid/dental/testicular soundness checks, and epilepsy exclusion"
+        },
+        {
+          id: "ckc-pudelpointer-profile",
+          role: "verified",
+          locator: "Hip dysplasia clearance for breeding stock"
         }
       ],
-      verifiedOn: "2026-11-26",
-      note:
-        "Summarizes Verein Pudelpointer e.V. mandatory pre-breeding screening requirements without naming clubs or registries in user-facing prose."
+      verifiedOn: "2026-12-13",
+      note: "Summarizes VPP and CKC pre-breeding screening standards."
     },
 
     "health.dentalCare": {
@@ -847,16 +926,16 @@ export const pudelpointer: Breed = {
         {
           id: "akc-pudelpointer-breed-profile",
           role: "cited",
-          locator: "Teeth should be brushed regularly."
+          locator: "Regular toothbrushing"
         },
         {
           id: "vpp-pudelpointer-zuchtordnung",
           role: "cited",
-          locator: "Dental abnormalities checked during pre-breeding evaluation."
+          locator: "Dental abnormalities checked prior to breeding"
         }
       ],
       verifiedOn: null,
-      note: "Standard home and veterinary dental care guidelines."
+      note: "Standard home and veterinary dental hygiene guidance."
     },
 
     "health.earCare": {
@@ -865,11 +944,11 @@ export const pudelpointer: Breed = {
         {
           id: "akc-pudelpointer-breed-profile",
           role: "cited",
-          locator: "Ears should be checked regularly to avoid wax and debris buildup that can lead to infection."
+          locator: "Regular ear checks to prevent wax and debris buildup"
         }
       ],
       verifiedOn: null,
-      note: "Routine drop-ear inspection and post-swim drying protocol."
+      note: "Routine drop-ear inspection and post-swim drying guidance."
     },
 
     "health.skinCare": {
@@ -878,11 +957,11 @@ export const pudelpointer: Breed = {
         {
           id: "vpp-pudelpointer-zuchtordnung",
           role: "cited",
-          locator: "Dense 4-6 cm double coat with undercoat; chronic skin disease exclusion."
+          locator: "Dense 4-6 cm double coat; chronic skin disease breeding exclusion"
         }
       ],
       verifiedOn: null,
-      note: "General skin, tick, burr, and hot-spot inspection guidelines after fieldwork."
+      note: "General skin, tick, burr, and hot-spot inspection guidance after fieldwork."
     },
 
     suitability: {
@@ -891,22 +970,21 @@ export const pudelpointer: Breed = {
         {
           id: "skk-pudelpointer-profile",
           role: "cited",
-          locator: "Dedicated hunting dog unsuitable solely as a companion pet; needs abundant exercise and hunting/working outlets"
+          locator: "Dedicated hunting dog unsuitable solely as a companion pet; needs abundant exercise and hunting outlets"
         },
         {
           id: "scc-pudelpointer-profile",
           role: "cited",
-          locator: "Hunting breed poorly suited to urban/city life"
+          locator: "Hunting breed poorly suited to city life"
         },
         {
           id: "akc-pudelpointer-breed-profile",
           role: "cited",
-          locator: "Calm, self-controlled, eager-to-please water lover thriving in active outdoor sports"
+          locator: "Calm, self-controlled, eager-to-please water lover"
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial suitability evaluations balancing calm biddability and hardy coat against intense hunting drive and high daily outdoor exercise needs."
+      note: "Editorial suitability assessment balancing calm biddability against intense hunting drive and high exercise demands."
     },
 
     funFacts: {
@@ -915,17 +993,17 @@ export const pudelpointer: Breed = {
         {
           id: "ckc-pudelpointer-profile",
           role: "verified",
-          locator: "1881 founding cross of black Poodle 'Molly' and Pointer 'Tell' owned by future Emperor Friedrich III"
+          locator: "1881 origin by Baron von Zedlitz; 11 Pudels and 80 Pointers over 30 years"
         },
         {
           id: "scc-pudelpointer-profile",
           role: "verified",
-          locator: "Poodles used only in founding stock while permanently anchoring water/retrieving qualities"
+          locator: "Poodles used only in founding stock while anchoring water/retrieving drive"
         },
         {
           id: "vpp-pudelpointer-zuchtordnung",
           role: "verified",
-          locator: "'Dürrlaubfarben' (dead-leaf) colour and strict hunting-test + health breeding requirements"
+          locator: "'Dürrlaubfarben' (dead-leaf) colour and hunting-test + health breeding rules"
         },
         {
           id: "navhda-bodo-winterhelt-2018",
@@ -933,7 +1011,7 @@ export const pudelpointer: Breed = {
           locator: "1956 North American introduction by Sigbot 'Bodo' Winterhelt"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: "Verified historical, genetic-foundation, colour, and working-tradition facts."
     },
 
@@ -943,29 +1021,28 @@ export const pudelpointer: Breed = {
         {
           id: "vpp-pudelpointer-zuchtordnung",
           role: "verified",
-          locator: "Height (60-68 cm males / 55-63 cm females), 4-6 cm coat, solid colours (brown, dead-leaf, black), HD/ED/OCD/epilepsy/eyelid/cryptorchidism health oversight"
+          locator: "Height (60-68 cm males / 55-63 cm females), 4-6 cm coat, solid colours, HD/ED/OCD/epilepsy/eyelid/cryptorchidism oversight"
         },
         {
           id: "akc-pudelpointer-breed-profile",
           role: "verified",
-          locator: "Weight (45-70 lb), life expectancy (14 years), moderate seasonal shedding, weekly grooming, ear checks"
+          locator: "Weight (45-70 lb), moderate shedding, weekly grooming, ear checks"
+        },
+        {
+          id: "ckc-pudelpointer-profile",
+          role: "verified",
+          locator: "12-16 year lifespan, 1881 origin, calm trainable temperament, hand-stripping"
         },
         {
           id: "scc-pudelpointer-profile",
           role: "verified",
           locator: "Unsuitability for city/apartment living"
-        },
-        {
-          id: "ckc-pudelpointer-profile",
-          role: "verified",
-          locator: "1881 origin, calm good-natured readily trained temperament, hand-stripping"
         }
       ],
-      verifiedOn: "2026-11-26",
-      note:
-        "FAQ answers synthesize FCI Standard No. 216, Verein Pudelpointer e.V., AKC, CKC, SKK, and SCC records without naming clubs or registries in user-facing prose."
+      verifiedOn: "2026-12-13",
+      note: "All FAQ answers rewritten in original wording and verified against official FCI, VPP, AKC, CKC, SKK, and SCC sources."
     }
   },
 
-  updatedOn: "2026-11-26"
+  updatedOn: "2026-12-13"
 };

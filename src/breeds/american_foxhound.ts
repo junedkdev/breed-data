@@ -8,11 +8,11 @@ export const american_foxhound: Breed = {
   alternateNames: [
     "Foxhound Américain",
     "Amerikanischer Foxhound",
-    "Virginia Hound"
+    "Virginia Hound",
+    "American Hound"
   ],
 
-  group:
-    "Scenthounds and related breeds; Section 1.1 — Large-sized Hounds (with working trial; also classified in the Hound group)",
+  group: "Scenthounds (Large-sized Hounds)",
 
   origin: {
     country: "United States",
@@ -26,7 +26,7 @@ export const american_foxhound: Breed = {
         "https://commons.wikimedia.org/wiki/File:American_Foxhound.jpg",
       title: "American Foxhound.jpg",
       description:
-        "An adult tricolour American Foxhound outdoors, clearly showing its sleek athletic build, long slightly domed head, soft pleading dark eyes, low-set broad drop ears, and close hard medium-length coat.",
+        "Outdoor photo of an adult tricolour American Foxhound showcasing its lean, long-legged athletic frame, slightly domed skull, gentle dark eyes, broad low-set drop ears, and tight medium-length coat.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2017-12-09",
@@ -37,7 +37,7 @@ export const american_foxhound: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:American_Foxhound.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-26"
+      metadataCheckedOn: "2026-12-13"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/AmericanFoxhound.jpg",
@@ -45,7 +45,7 @@ export const american_foxhound: Breed = {
         "https://commons.wikimedia.org/wiki/File:AmericanFoxhound.jpg",
       title: "AmericanFoxhound.jpg",
       description:
-        "A portrait of an American Foxhound named Sobe outdoors, highlighting its gentle houndlike expression, straight square-cut muzzle, fine long drop ears, and clean throat.",
+        "Outdoor head study of an American Foxhound named Sobe showing its soft, soulful hound expression, clean throat, square-cut straight muzzle, and long, fine-textured hanging ears.",
       creator: "Peepe",
       uploader: "Caronna",
       capturedOn: "2005-10-06",
@@ -56,27 +56,27 @@ export const american_foxhound: Breed = {
       attribution:
         "Photo by Peepe, Wikimedia Commons, Public Domain. Source: https://commons.wikimedia.org/wiki/File:AmericanFoxhound.jpg.",
       restrictions: null,
-      metadataCheckedOn: "2026-11-26"
+      metadataCheckedOn: "2026-12-13"
     }
   ],
 
   overview: {
     summary:
-      "A sleek, long-legged, and tirelessly melodic large American scenthound forged in colonial Maryland and Virginia, celebrated for blistering cross-country stamina, a musical hunting cry, and an easygoing, sweet-tempered, independent household nature.",
+      "A tall, rangy, tireless American scenthound born in colonial Maryland and Virginia, prized for sustained cross-country speed, a ringing musical voice, and a mild, affectionate yet independent household character.",
 
     description:
-      "The American Foxhound is a leaner, taller, and slightly lighter-boned cousin of the English Foxhound, crafted specifically for open speed, agility, and relentless endurance across rugged North American terrain. Built on clean, muscular, long-legged lines with a deep chest that is narrower in proportion to its depth than its British forebear, it carries a moderately long strong back, a broad slightly arched loin, and compact foxlike feet designed for hours of galloping. Its fairly long, cleanly sculpted head displays a broad full skull slightly domed at the occiput, a moderately defined stop, a straight square-cut muzzle, a clean throat free of heavy dewlap, large wide-set brown or hazel eyes beaming with a soft, pleading gaze, and long, fine, moderately low-set ears reaching nearly to the nose tip. Dressed in a close, hard, medium-length weather-resistant coat in any hound colour—most famously crisp tricolour—and topped by a gaily carried, slightly curved tail with a light brush, the American Foxhound is a quintessential pack hunter. Raised indoors, it becomes a remarkably sweet, mild-tempered, and amiable companion for children and other dogs, yet its intense exercise demands, resonant baying voice, and single-minded nose require an active, patient, securely fenced home.",
+      "Taller, leaner, and lighter-boned than its English Foxhound cousin, the American Foxhound was shaped for open-country speed, nimble footwork, and hours of steady pursuit over rough North American ground. Its muscular, long-legged silhouette combines a deep chest—narrower relative to its depth than the English hound's—with a strong, moderately long back, a broad slightly arched loin, and compact foxlike paws built for miles of hard running. The clean, fairly long head has a broad skull lightly domed at the occiput, a moderate stop, a straight square-cut muzzle, a tidy throat free of heavy dewlap, wide-set brown or hazel eyes with a gentle, pleading look, and long, fine, moderately low-set ears that reach nearly to the nose tip. Covered in a dense, hard, weather-shedding medium coat in any hound colour—most commonly bold tricolour—and finished with a lively, gently curved tail carrying a light brush, this pack-bred runner makes an unusually sweet, easygoing companion with kids and fellow dogs indoors, provided its serious daily running needs, booming musical voice, and powerful nose are respected in a secure home.",
 
     history:
-      "One of the earliest distinct dog breeds shaped in North America, the American Foxhound traces its roots to 1650, when English gentleman Robert Brooke sailed to colonial Maryland with his family and a pack of British hunting hounds—establishing early colonial lines that spread southward across Maryland and Virginia. Following the Revolutionary War, President George Washington—widely celebrated as the father of the American Foxhound—kept extensive breeding diaries at his Mount Vernon estate in Virginia; in 1785 he crossed his colonial hounds with French staghounds gifted by the Marquis de Lafayette and added imported Irish hounds to forge faster, lighter, keener-nosed 'Virginia hounds' suited to American forests and hills. Over the nineteenth century, regional hunting families refined celebrated field strains such as Walker, Trigg, July, and Birdsong hounds, which also helped shape modern American coonhound breeds. Formally recognized in the United States in 1886—and designated the official state dog of Virginia in 1966—the breed received definitive international recognition in November 1979. Today, American Foxhounds continue to work in traditional mounted hunts and field trials while serving devoted, energetic families as low-maintenance companions.",
+      "Among the oldest homegrown dog breeds in the United States, the American Foxhound began in 1650 when Englishman Robert Brooke brought his family and a pack of British hunting hounds to colonial Maryland, founding lineages that soon spread across Maryland and Virginia. After the American Revolution, George Washington—widely remembered as the father of the breed—recorded detailed hound-breeding notes at Mount Vernon in Virginia; in 1785 he blended his colonial pack with French staghounds sent by the Marquis de Lafayette and later added Irish hounds to develop lighter, swifter, keen-nosed 'Virginia hounds' tailored to American woods and hills. During the 1800s, dedicated hunting families cultivated notable field lines including Walker, Trigg, July, and Birdsong hounds, which also contributed to modern American coonhounds. Officially recognized in the United States in 1886 and named Virginia's official State Dog in 1966, the breed gained full international recognition in November 1979. Today it remains active in mounted hunts and scent-tracking events while living happily as an easy-care companion in athletic households.",
 
     originalPurpose:
-      "Trailing and running foxes (and historically larger game) at sustained speed over rugged North American terrain, both in packs and individually, while announcing the trail with a musical carrying cry.",
+      "Tracking and running foxes—and historically larger game—at high sustained speed across rugged North American country, either solo or in packs, while giving a loud musical cry along the trail.",
 
     currentRoles: [
-      "Working pack-hunting and field-trial scenthound",
-      "Active family companion for runners, hikers, and rural households",
-      "Canine-sports competitor in tracking, rally, and coursing ability tests"
+      "Working pack-hunting and hunting-competition scenthound",
+      "Athletic family companion for distance runners, hikers, and country homes",
+      "Dog-sport competitor in tracking, rally, and coursing ability events"
     ]
   },
 
@@ -113,7 +113,7 @@ export const american_foxhound: Breed = {
     },
 
     coatType:
-      "Close, hard, dense, weather-resistant hound coat of medium length lying smoothly over the body with a softer protective undercoat suited to forest and brush hunting. Thin, overly short, or soft coats are faulted.",
+      "Tight, hard, dense, weather-protecting medium-length hound coat lying close over a softer undercoat built for brush and woodland work. Overly short, thin, or soft coats are considered faults.",
 
     coatLength: "Short",
 
@@ -124,34 +124,34 @@ export const american_foxhound: Breed = {
     ],
 
     sheddingLevel:
-      "Moderate; the close, hard hound coat sheds steadily throughout the year with moderate seasonal increases",
+      "Moderate; the dense, hard coat drops hair steadily all year with heavier seasonal shedding",
 
     droolingLevel:
-      "Low; a clean throat free of folds or heavy dewlap (only a slight wrinkle below the jaw angle is permitted) and tidy hound lips keep drooling minimal",
+      "Low; a tidy throat free of loose folds or heavy dewlap (only a minor wrinkle beneath the jaw angle is allowed) and neat lips keep slobbering minimal",
 
     distinctiveFeatures: [
-      "Lean, athletic, long-legged large scenthound built taller and slightly lighter-framed than the English Foxhound for open speed and stamina",
+      "Sleek, long-legged, athletic large scenthound standing taller and lighter in bone than the English Foxhound for open-country speed and stamina",
       "Height at the withers of 23 to 28 inches for males and 21 to 26 inches for females",
-      "Adult weight typically ranging from 65 to 70 pounds for males and 60 to 65 pounds for females",
-      "Deep chest for generous lung capacity—narrower in proportion to depth than the English Foxhound (a 28-inch girth in a 23-inch hound is considered good)—paired with well-sprung ribs extending far back and a 3-inch flank allowing springiness",
-      "Fairly long head slightly domed at the occiput with a broad full skull, moderately defined stop, and straight square-cut muzzle of fair length",
-      "Large, wide-set brown or hazel eyes conveying a remarkably soft, gentle, pleading hound expression",
-      "Moderately low-set, long, fine-textured, fairly broad drop ears reaching nearly or quite to the tip of the nose when drawn forward",
-      "Medium-length neck rising free and light from sloping muscular shoulders with a clean throat free of dewlap",
-      "Moderately long strong muscular back, broad slightly arched loin, and moderately high-set tail carried gaily with a slight curve and light brush (never curled forward over the back)",
-      "Straight, well-boned muscular forelegs with strong slightly sloping pasterns, powerful muscular hindquarters, and compact foxlike feet with full hard pads, well-arched toes, and strong nails"
+      "Typical adult weight of 65 to 70 pounds in males and 60 to 65 pounds in females",
+      "Deep chest offering ample lung room—narrower relative to depth than the English Foxhound (a 28-inch girth on a 23-inch hound is considered good)—paired with long, well-sprung ribs and a 3-inch springy flank",
+      "Fairly long, clean head lightly domed at the occiput with a broad full skull, moderate stop, and straight square-cut muzzle",
+      "Large, wide-set brown or hazel eyes giving a notably soft, mild, pleading expression",
+      "Moderately low-set, long, fine, fairly broad drop ears reaching nearly or fully to the tip of the nose when drawn forward",
+      "Medium-length neck rising cleanly and lightly from muscular sloping shoulders with a smooth, dewlap-free throat",
+      "Strong, moderately long muscular back, broad lightly arched loin, and moderately high-set tail carried gaily in a gentle curve with a light brush (never curling forward over the back)",
+      "Straight, sturdy forelegs with slightly sloping strong pasterns, muscular hindquarters, and compact foxlike feet with thick hard pads, arched toes, and tough nails"
     ]
   },
 
   temperament: {
     traits: [
-      "Sweet-tempered, kind, mild-mannered, and easygoing indoors when properly exercised",
-      "Remarkably sociable and amiable with children, other dogs, and often even household cats when raised together",
-      "Deeply loyal and devoted to its household yet retains an independent, self-directed scenthound streak",
-      "Possesses an overpowering, single-minded scent-trailing and prey-chasing drive outdoors that overrides casual recall",
-      "Renowned for a loud, carrying, musical baying and howling voice that can be heard for miles on a trail",
-      "Energetic, tireless, and driven—prone to boredom, depression, or destructive behaviour if deprived of vigorous daily exercise",
-      "Can be mildly stubborn during routine obedience, rewarding patient, consistent, upbeat handling"
+      "Gentle, kind, mild-mannered, and relaxed inside the home once thoroughly exercised",
+      "Naturally pack-friendly and warm with children, other dogs, and often indoor cats when raised together",
+      "Affectionate and loyal to its family while keeping a self-reliant, independent hound mindset",
+      "Driven by a fierce, single-minded nose and chase instinct outdoors that easily overrides casual recall",
+      "Famous for a loud, carrying, melodic baying and howling voice audible across long distances",
+      "High-stamina and tireless—apt to grow restless, downhearted, or destructive without serious daily workouts",
+      "Shows a mild stubborn streak during formal obedience, answering best to upbeat, patient consistency"
     ],
 
     scores: {
@@ -170,7 +170,7 @@ export const american_foxhound: Breed = {
   care: {
     exercise: {
       level:
-        "Very high; bred to gallop after game for hours across open country, an adult American Foxhound demands at least one to two hours of vigorous daily exercise and scent work to avoid boredom and destructiveness",
+        "Very high; bred to run game for hours over open countryside, an adult American Foxhound needs at least one to two hours of vigorous daily running and scent engagement to stay balanced",
 
       minutesPerDay: {
         min: 60,
@@ -178,10 +178,10 @@ export const american_foxhound: Breed = {
       },
 
       activities: [
-        "Long daily distance running, brisk trail hikes, or cycling alongside a leashed hound",
-        "Pack hunting, organised field trials, and structured scent-tracking work",
-        "Canine sports including tracking, rally, and coursing ability tests",
-        "Free vigorous running inside a very large, tall, securely fenced rural yard"
+        "Daily distance running, brisk woodland hikes, or leashed cycling outings",
+        "Pack hunting, organized hunting competitions, and structured scent-tracking work",
+        "Canine sports such as tracking, rally, and coursing ability events",
+        "High-speed free play inside a spacious, tall, escape-proof fenced country yard"
       ]
     },
 
@@ -189,32 +189,32 @@ export const american_foxhound: Breed = {
       level: "Low",
 
       brushing:
-        "Virtually fuss-free coat—a brief weekly session with a firm bristle brush, rubber grooming mitt, or hound glove lifts dead hair and keeps the close, hard coat glossy.",
+        "Low-maintenance coat care—a quick weekly pass with a firm bristle brush, rubber mitt, or hound glove clears loose hair and keeps the hard coat sleek.",
 
       bathing:
-        "Bathe only occasionally when the dog gets visibly muddy or into something smelly outdoors, using a mild canine shampoo.",
+        "Bathe only occasionally with a mild dog shampoo after muddy runs or rolling in outdoor odors.",
 
       notes: [
-        "Inspect the long, low-set, broad drop ears weekly—and after every wet woodland outing—to clear wax buildup, moisture, burrs, or grass seeds and help prevent ear infections.",
-        "Check the compact foxlike feet, hard pads, and arched toes after long trails for thorns, cuts, or ticks.",
-        "Trim strong nails regularly whenever rough outdoor surfaces do not wear them down naturally.",
-        "Brush teeth several times weekly using canine enzymatic toothpaste."
+        "Check the long, broad, low-set drop ears once a week—and after wet woodland outings—to remove wax, moisture, burrs, or grass seeds and prevent infections.",
+        "Inspect the compact foxlike paws, hard pads, and toes after trail runs for thorns, cuts, or ticks.",
+        "Trim sturdy nails regularly if natural outdoor wear does not keep them short.",
+        "Brush teeth several times a week using dog-safe enzymatic toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Moderate to challenging; good-natured and intelligent, yet independent, mildly stubborn, and ruled by an acute nose—requiring patience, consistency, and strict on-leash safety",
+        "Moderate to challenging; friendly and clever, yet independent, mildly strong-willed, and ruled by a keen nose—calling for patience, steady routines, and strict leash habits",
 
       tips: [
-        "Enrol in upbeat, reward-based obedience classes early using appealing food treats and steady patience; harshness creates resistance without improving reliability.",
-        "Never trust an American Foxhound off-leash in unfenced parks, roadsides, or open suburbs—once a compelling scent catches its nose, it will follow the trail single-mindedly for miles.",
-        "Channel its intense trailing drive into structured tracking, nosework, or coursing ability tests alongside daily running.",
-        "Teach calm household settling and a polite quiet cue early to help manage its resonant, musical baying."
+        "Start positive, treat-motivated obedience training early with calm patience; harsh corrections trigger resistance without building trust.",
+        "Keep an American Foxhound on a leash whenever outside a tall, secure fence—an interesting scent trail can pull it miles away regardless of recall training.",
+        "Give its tracking drive constructive outlets like organized nosework, scent tracking, or coursing ability tests alongside daily running.",
+        "Practice calm indoor settling and a reliable quiet cue early to help manage its powerful, musical baying."
       ],
 
       socialization:
-        "Early, positive exposure to varied people, friendly dogs, children, and everyday noises builds poised confidence and reinforces its naturally gentle, easygoing temperament."
+        "Positive early exposure to different people, respectful children, friendly dogs, and everyday sounds supports its naturally gentle, confident, easygoing temperament."
     },
 
     livingEnvironment: {
@@ -222,75 +222,75 @@ export const american_foxhound: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Temperate four-season countryside climates, mirroring Maryland, Virginia, and the eastern United States",
-        "Cool autumn and winter hunting seasons are handled enthusiastically during active running, though warm dry indoor shelter is needed when resting in freezing weather",
-        "Hot, humid summer weather requires shifting long runs to cool dawn or evening hours with reliable shade and cool drinking water"
+        "Four-season temperate rural climates similar to Maryland, Virginia, and the eastern United States",
+        "Cool autumn and winter outings are handled eagerly while moving, though a warm, dry indoor resting spot is needed in freezing temperatures",
+        "In hot, humid summers, shift long runs to cooler early mornings or evenings with plenty of shade and fresh water"
       ],
 
       aloneTimeTolerance:
-        "Low to moderate; shaped by centuries of collective pack living, an American Foxhound often thrives with compatible canine company and can become stressed, vocal, or destructive if left isolated and under-exercised for long stretches."
+        "Low to moderate; shaped by generations of pack living, an American Foxhound often does well with friendly canine company and may become vocal, anxious, or destructive if left alone without enough exercise."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced dog food formulated for large, high-endurance sporting and hunting breeds.",
+      "Complete, balanced dog food formulated for large, high-stamina sporting and hunting breeds.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured meals daily until roughly six months of age on a controlled large-breed growth formula to support healthy skeletal and joint development.",
+        "Three to four measured meals per day up to around six months of age on a controlled large-breed growth diet for steady bone and joint development.",
       adult:
-        "Two measured meals daily to sustain running endurance and help reduce acute stomach distension.",
+        "Two measured meals per day to fuel sustained endurance and help avoid acute stomach overfilling.",
       senior:
-        "Two portion-controlled meals daily tailored for reduced caloric needs and joint comfort."
+        "Two portion-controlled meals per day adjusted for lower calorie burn and joint comfort."
     },
 
     guidelines:
-      "Measure every meal accurately to keep the American Foxhound lean, hard-muscled, and light on its feet—carrying excess weight impairs stamina and adds stress to hip joints. Active working pack hounds and daily distance-running partners need richer protein and fat density than lower-activity househounds. Divide daily adult food into two smaller meals, allow calm rest before and after eating, and keep clean fresh water available continuously.",
+      "Measure every meal accurately to keep the American Foxhound lean, hard-muscled, and light on its feet—extra weight cuts stamina and strains hip joints. Working pack hounds and daily running partners need higher protein and fat levels than quieter house pets. Split adult rations into two smaller meals, allow quiet rest before and after eating, and keep clean water available at all times.",
 
     considerations: [
-      "Because this large hound has a deep chest built for generous lung capacity, divide adult rations into two meals and avoid vigorous running immediately before or after eating as a precaution against gastric dilatation-volvulus (GDV / bloat).",
-      "Feed growing puppies a balanced large-breed puppy formula with controlled energy and calcium to support sound hip development.",
-      "Count all training treats inside the daily calorie allowance and transition gradually between diets over five to seven days."
+      "Because this large hound has a deep chest built for lung capacity, split adult daily food into two meals and avoid hard running right before or after eating as a precaution against gastric dilatation-volvulus (GDV / bloat).",
+      "Feed growing puppies a balanced large-breed growth formula with controlled energy and calcium to support sound hip development.",
+      "Count training treats within the daily calorie budget and transition slowly to any new food across five to seven days."
     ],
 
     note:
-      "Caloric demands differ substantially between active pack-hunting hounds and companion dogs. Consult a veterinarian to establish individual feeding portions."
+      "Daily calorie requirements vary sharply between active hunting pack hounds and household companions. Consult your veterinarian to set exact portion sizes."
   },
 
   health: {
     overview:
-      "The American Foxhound is widely regarded as a hardy, sound, athletically built breed with a typical life expectancy of 11 to 13 years and no mandatory national pre-breeding health test panel currently published. Documented breed health considerations include developmental hip dysplasia, thrombocytopathy (an inherited platelet-function bleeding disorder noted in breed health guidance), and conformation-linked drop-ear infections. In North American working kennel lines, veterinary infectious-disease research has also documented endemic canine visceral leishmaniasis (Leishmania infantum)—maintained largely via vertical transplacental transmission from infected dams to puppies rather than being an inherited genetic defect—making Leishmania screening prudent when acquiring or breeding kennel-line hounds. Additionally, peer-reviewed haematology research has documented the benign inherited Pelger-Huët white-blood-cell anomaly in Foxhounds, important for veterinarians to recognize on routine blood smears.",
+      "The American Foxhound is generally a durable, athletic breed with a typical lifespan of 11 to 13 years and no mandatory national pre-breeding health test panel currently published. Documented breed health concerns include developmental hip dysplasia, thrombocytopathy (an inherited platelet-function bleeding tendency noted in breed health guidance), and anatomy-linked drop-ear infections. In North American working pack populations, veterinary infectious-disease studies have also documented endemic canine visceral leishmaniasis (Leishmania infantum)—sustained primarily by vertical mother-to-puppy transmission rather than an inherited genetic defect—making Leishmania screening sensible when breeding or adopting pack-origin hounds. Peer-reviewed blood studies have also described the benign inherited Pelger-Huët white-blood-cell anomaly in Foxhounds, which veterinarians should recognize when reading routine blood smears.",
 
     commonConditions: [
-      "Hip dysplasia — developmental laxity and malformation of the hip joints that can progress to osteoarthritis in active large hounds; monitored through elective pre-breeding radiographic evaluations",
-      "Thrombocytopathy (platelet function disorder) — an inherited bleeding tendency affecting normal blood-platelet clumping noted in breed health guidance, warranting veterinary awareness prior to surgery or after trauma",
-      "Canine Visceral Leishmaniasis (Leishmania infantum — infectious kennel-line concern) — an obligate intracellular protozoal infection documented as endemic in certain North American Foxhound hunting kennels since a 1999 New York outbreak (with a 2000–2003 serosurvey reporting 8.9% seroprevalence and a 2011 study confirming transplacental mother-to-puppy transmission in 10 of 12 pups from an infected dam); not a genetic disorder, though screening is valuable for breeding or imported/kennel-origin Foxhounds",
-      "Pelger-Huët anomaly — an inherited, typically benign white-blood-cell nuclear-segmentation anomaly documented in peer-reviewed Foxhound studies; important for veterinarians to distinguish from severe bacterial infection on blood counts",
-      "Otitis externa (outer ear infections) — conformation-linked risk associated with long, broad, low-set drop ears that can retain moisture, wax, or woodland debris",
-      "Gastric dilatation-volvulus (GDV / bloat) and fieldwork trauma — general large deep-chested hunting-hound precautions alongside paw abrasions, brush scratches, and tick-borne exposure"
+      "Hip dysplasia — developmental looseness and misshaping of the hip joint that can lead to osteoarthritis in active large hounds; assessed through elective pre-breeding radiographs",
+      "Thrombocytopathy (platelet function disorder) — an inherited bleeding tendency affecting normal platelet clumping noted in breed health guidance, important to flag for a veterinarian before surgery or after injury",
+      "Canine Visceral Leishmaniasis (Leishmania infantum — infectious pack-line concern) — a protozoal infection documented as endemic in certain North American Foxhound hunting packs since a 1999 New York outbreak (with a 2000–2003 survey reporting 8.9% seroprevalence and a 2011 study confirming transplacental mother-to-puppy transmission in 10 of 12 pups from an infected dam); this is an infectious rather than genetic condition, though testing is advisable for breeding or pack-origin Foxhounds",
+      "Pelger-Huët anomaly — an inherited, typically benign white-blood-cell nuclear-segmentation trait documented in peer-reviewed Foxhound studies; helpful for veterinarians to distinguish from severe bacterial infection on blood counts",
+      "Outer ear infections (otitis externa) — anatomy-linked risk tied to long, broad, low-set drop ears that easily trap moisture, wax, and woodland debris",
+      "Gastric dilatation-volvulus (GDV / bloat) and trail injuries — general large deep-chested hunting-hound precautions alongside paw scrapes, bramble scratches, and tick exposure"
     ],
 
     preventiveCare: [
-      "Work with responsible breeders who provide documented parental veterinary wellness records, elective radiographic hip evaluations, and—for working kennel lines or breeding stock—serological or PCR screening for Leishmania infantum.",
-      "Inspect and gently dry the long, low-set drop ears weekly—and after every wet outdoor outing—to prevent wax buildup and ear infections.",
-      "Divide daily adult meals into two portions, allow calm rest before and after eating, and know emergency warning signs of bloat (unproductive retching, swollen tight abdomen, restlessness).",
-      "Inform your veterinarian about potential thrombocytopathy or benign Pelger-Huët blood-smear traits prior to surgical procedures or laboratory interpretation, and maintain strict year-round tick, flea, heartworm, and internal parasite protection."
+      "Choose responsible breeders who share parental veterinary wellness records, elective hip radiographs, and—for working pack lines or breeding dogs—serological or PCR testing for Leishmania infantum.",
+      "Check and gently dry the long, low-set drop ears weekly—and after wet outdoor outings—to prevent wax buildup and ear infections.",
+      "Split daily adult food into two meals, keep activity calm around mealtimes, and learn emergency signs of bloat (unproductive retching, tight swollen belly, sudden restlessness).",
+      "Alert your veterinarian to potential thrombocytopathy or benign Pelger-Huët blood-smear traits ahead of surgery or lab interpretation, and maintain strict year-round tick, flea, heartworm, and internal parasite protection."
     ],
 
     recommendedScreenings: [
-      "No mandatory national pre-breeding health test panel is currently established; discuss elective baseline radiographic hip dysplasia evaluation and routine veterinary ophthalmic and cardiac checks for breeding stock",
-      "Serological or PCR screening for Leishmania infantum prior to breeding or adoption from working North American Foxhound kennel populations"
+      "No mandatory national pre-breeding health test panel is currently established; consider elective baseline hip dysplasia radiographs alongside routine veterinary eye and heart checks for breeding stock",
+      "Serological or PCR testing for Leishmania infantum before breeding or adopting from working North American Foxhound pack populations"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental checks to keep teeth and gums healthy.",
+      "Brush teeth several times a week with canine enzymatic toothpaste and schedule regular veterinary dental exams to keep teeth and gums in good shape.",
 
     earCare:
-      "Inspect the long, fine, moderately low-set drop ears weekly for excess wax, trapped moisture, burrs, grass seeds, or redness, cleaning gently with a veterinarian-approved solution when needed.",
+      "Inspect the long, fine, moderately low-set drop ears weekly for wax buildup, trapped moisture, burrs, grass seeds, or redness, cleaning gently with a vet-approved cleanser when needed.",
 
     skinCare:
-      "Run hands over the close, hard medium-length coat after every trail run or forest outing to catch ticks, burrs, thorns, or minor scrapes early."
+      "Check the tight, hard medium-length coat after trail runs and woodland outings to spot ticks, burrs, thorns, or minor scrapes promptly."
   },
 
   suitability: {
@@ -301,33 +301,33 @@ export const american_foxhound: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Distance runners, hikers, and active rural families with large, securely fenced yards able to provide 60 to 120 minutes of vigorous daily exercise",
-      "Traditional foxhunters, field-trial enthusiasts, and scent-tracking sports handlers",
-      "Multi-dog rural households wanting a sweet-tempered, easygoing, pack-friendly hound that gets along smoothly with children and other dogs",
-      "Owners seeking a remarkably low-grooming, hard-coated large dog who enjoy a carrying musical hound voice"
+      "Distance runners, hikers, and energetic rural families with large, tall, securely fenced yards able to commit 60 to 120 minutes to vigorous daily exercise",
+      "Traditional foxhunters, hunting-competition handlers, and scent-tracking enthusiasts",
+      "Multi-dog country households seeking a sweet, easygoing, pack-friendly hound that gets along warmly with kids and other dogs",
+      "Owners who want an easy-care, low-grooming large dog and appreciate a carrying musical hound bay"
     ],
 
     notIdealFor: [
-      "Apartment or dense-city dwellers where a resonant, carrying baying voice and very high exercise demands cause constant friction",
-      "Sedentary households unable to provide one to two hours of vigorous daily activity",
-      "Owners wanting an off-leash park walker or instant, unquestioning obedience around woodland scents",
-      "Homes with free-roaming outdoor small prey animals such as rabbits or poultry"
+      "Apartment or dense-urban households where a booming, musical baying voice and very high exercise needs create daily friction",
+      "Low-activity homes unable to offer one to two hours of vigorous daily running",
+      "Owners expecting reliable off-leash park walks or instant obedience around tempting outdoor scents",
+      "Properties with loose outdoor small prey animals such as rabbits or poultry"
     ]
   },
 
   funFacts: [
-    "President George Washington is celebrated as the father of the American Foxhound—he kept detailed breeding diaries at Mount Vernon, crossed colonial hounds with French staghounds gifted by the Marquis de Lafayette in 1785, and gave his favourite hounds charming names like Sweet Lips, Truelove, Venus, and Music.",
-    "The breed's American story begins in 1650, when Maryland-bound English settler Robert Brooke sailed across the Atlantic with his family and a full pack of hunting hounds.",
-    "In 1966—eight decades after its first national recognition in 1886—Virginia officially designated the American Foxhound as its State Dog.",
-    "Compared with its British cousin the English Foxhound, the American Foxhound is taller on the leg, sleeker, and narrower in the chest—engineered for higher cross-country speed over rugged American terrain.",
-    "Its resonant, musical baying voice—prized by hunters for carrying miles across hills and woods—actually inspired traditional American folk songs and hound-calling lore."
+    "George Washington is celebrated as the father of the American Foxhound—he kept detailed breeding journals at Mount Vernon, crossed colonial hounds with French staghounds gifted by the Marquis de Lafayette in 1785, and gave his hounds lively names like Sweet Lips, Truelove, Venus, and Music.",
+    "The breed's North American roots reach back to 1650, when English settler Robert Brooke sailed to colonial Maryland with his family and a full pack of hunting hounds.",
+    "In 1966—eighty years after its initial national recognition in 1886—Virginia named the American Foxhound its official State Dog.",
+    "Compared with the English Foxhound, the American Foxhound stands taller on the leg with a sleeker frame and narrower chest—bred specifically for faster cross-country running over rugged American terrain.",
+    "Its carrying, musical baying voice—valued by hunters for echoing miles across woods and hills—inspired traditional American folk songs and hunting lore."
   ],
 
   faq: [
     {
       question: "What is an American Foxhound?",
       answer:
-        "The American Foxhound is a tall, sleek, long-legged large scenthound developed in colonial Maryland and Virginia—shaped closely by George Washington—to hunt foxes at sustained speed, known for its musical voice and sweet, easygoing nature."
+        "The American Foxhound is a tall, sleek, long-legged large scenthound developed in colonial Maryland and Virginia—shaped closely by George Washington—to pursue foxes at sustained speed, celebrated for its musical baying voice and sweet, easygoing nature."
     },
     {
       question: "How tall and heavy is an American Foxhound?",
@@ -337,36 +337,37 @@ export const american_foxhound: Breed = {
     {
       question: "How long does an American Foxhound live?",
       answer:
-        "Generally a hardy, athletic scenthound, the American Foxhound has a typical life expectancy of 11 to 13 years with lean nutrition, vigorous daily exercise, and routine veterinary care."
+        "Generally a hardy, athletic hound, the American Foxhound has a typical lifespan of 11 to 13 years with lean feeding, vigorous daily exercise, and regular veterinary care."
     },
     {
       question: "Can an American Foxhound live in an apartment?",
       answer:
-        "No. Although sweet and mild-tempered indoors after hard exercise, its requirement for one to two hours of vigorous daily running and its loud, musical baying voice make a rural or spacious home with a tall, securely fenced yard far more suitable."
+        "No. Although gentle and relaxed indoors after hard exercise, its need for one to two hours of vigorous daily running and its loud, musical baying voice make a rural or spacious home with a tall, securely fenced yard much better suited."
     },
     {
       question: "Are American Foxhounds good with children, other dogs, and cats?",
       answer:
-        "Yes. Bred to live harmoniously in packs, American Foxhounds raised indoors are notably gentle, patient, and friendly with children and other dogs—and many even coexist well with indoor cats when raised together—though small wild animals outdoors will trigger strong chasing instincts."
+        "Yes. Shaped for harmonious pack life, American Foxhounds raised indoors are notably kind, patient, and sociable with kids and other dogs—and many even live peacefully with indoor cats when raised together—though small wildlife outdoors will trigger intense chasing instincts."
     },
     {
       question: "How much grooming and shedding should I expect from an American Foxhound?",
       answer:
-        "Grooming is minimal: a quick weekly brush with a bristle brush or rubber hound mitt manages moderate shedding and keeps its close, hard coat clean, with baths only when messy, paired with regular nail trims, toothbrushing, and weekly checks of its long drop ears."
+        "Grooming is simple: a quick weekly brush with a bristle brush or rubber hound mitt handles moderate shedding and keeps the tight, hard coat clean, with occasional baths, routine nail trims, toothbrushing, and weekly checks of its long drop ears."
     },
     {
       question: "Are American Foxhounds easy to train?",
       answer:
-        "They are amiable and bright, but independent, mildly stubborn, and governed by a powerful nose—making patience, consistency, and positive obedience classes essential. Outside secure fences, they should always remain on a leash because compelling scents easily override recall."
+        "They are friendly and bright, yet independent, mildly stubborn, and led by a strong nose—making patience, consistency, and positive obedience classes important. Outside secure fences, they should always stay leashed because strong scents readily override recall."
     },
     {
       question: "What are the main health concerns for an American Foxhound?",
       answer:
-        "Overall a hardy breed with no mandatory national screening panel, its main documented considerations include hip dysplasia, thrombocytopathy (a platelet bleeding tendency), drop-ear infections, deep-chested bloat precautions, benign Pelger-Huët blood-cell anomaly, and infectious canine visceral leishmaniasis (Leishmania infantum) in certain North American working kennel populations."
+        "Overall a sturdy breed with no mandatory national screening panel, its main documented concerns include hip dysplasia, thrombocytopathy (a platelet bleeding tendency), drop-ear infections, deep-chested bloat precautions, benign Pelger-Huët blood-cell anomaly, and infectious canine visceral leishmaniasis (Leishmania infantum) in certain North American working pack populations."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
     "akc-american-foxhound-official-standard",
     "akc-american-foxhound-breed-profile",
     "akc-hound-group-health-testing-requirements",
@@ -379,17 +380,24 @@ export const american_foxhound: Breed = {
     "pmc-boggiatto-2011-foxhound-leishmania",
     "pmc-mahachi-2021-foxhound-leishmania",
     "pubmed-foxhound-pelger-huet-1979",
+    "the-dog-api",
     "wikimedia-american-foxhound-canarian",
     "wikimedia-americanfoxhound-peepe"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Taxon: Canis lupus familiaris Linnaeus, 1758 (ITIS TSN 726821)"
+        }
+      ],
+      verifiedOn: "2026-12-13",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Standard domestic-dog subspecies taxonomy verified against NatureServe Explorer (ITIS TSN 726821)."
     },
 
     alternateNames: {
@@ -404,10 +412,15 @@ export const american_foxhound: Breed = {
           id: "scc-foxhound-americain-profile",
           role: "verified",
           locator: "Official French Kennel Club name: Foxhound américain"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names: American Hound"
         }
       ],
-      verifiedOn: "2026-11-26",
-      note: "Verified across FCI Nomenclature No. 303 and SCC; Amerikanischer Foxhound and historic Virginia Hound are established German and historical American names."
+      verifiedOn: "2026-12-13",
+      note: "Verified across FCI Nomenclature No. 303, SCC, and The Dog API; Amerikanischer Foxhound and historic Virginia Hound are established German and historical American names."
     },
 
     group: {
@@ -422,11 +435,16 @@ export const american_foxhound: Breed = {
           id: "akc-american-foxhound-official-standard",
           role: "verified",
           locator: "AKC Hound Group official breed standard"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.breed_group: Hound"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group classification follows FCI Group 6 Large-sized Scenthounds without prohibited registry or trial wording per Rule 5; AKC and The Dog API classify the breed in Hound."
     },
 
     origin: {
@@ -441,10 +459,15 @@ export const american_foxhound: Breed = {
           id: "akc-american-foxhound-breed-profile",
           role: "verified",
           locator: "United States origin associated with Revolutionary heroes and old Virginia"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.origin: United States"
         }
       ],
-      verifiedOn: "2026-11-26",
-      note: "Country of origin (United States) verified from FCI Standard No. 303 and AKC."
+      verifiedOn: "2026-12-13",
+      note: "Country of origin (United States) verified from FCI Standard No. 303, AKC, and The Dog API."
     },
 
     "origin.region": {
@@ -461,7 +484,7 @@ export const american_foxhound: Breed = {
           locator: "Closely associated with Revolutionary heroes and the estates of old Virginia"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: "Maryland and Virginia founding regional heritage verified from AKC historical profiles."
     },
 
@@ -492,11 +515,16 @@ export const american_foxhound: Breed = {
           id: "akc-american-foxhound-breed-profile",
           role: "verified",
           locator: "Good-natured mild-tempered home companion requiring vigorous exercise; tracking, rally, and coursing ability tests"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.description & breed.history: sleek powerful American scenthound from 1650s colonial imports, shaped by George Washington for speed and endurance"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note:
-        "Synthesized in original prose from AKC Official Standard (2011), FCI Standard No. 303, FCI Nomenclature, and AKC historical profiles."
+        "Synthesized in original prose from AKC Official Standard (2011), FCI Standard No. 303, FCI Nomenclature, AKC historical profiles, and The Dog API."
     },
 
     physical: {
@@ -511,11 +539,16 @@ export const american_foxhound: Breed = {
           id: "fci-american-foxhound-official-standard",
           role: "verified",
           locator: "Eyes (large, wide apart, soft houndlike, brown or hazel, gentle pleading expression), Neck (clean throat free of folds, slight wrinkle below jaw angle allowable), Chest (28 in girth in a 23 in hound; 3-in flank)"
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "GET /breeds/{id}/colours lists a generic 17-colour species catalog rather than the official 'Any color' standard wording and classic hound patterns"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note:
-        "All anatomical proportions, chest girth and flank benchmarks, foxlike feet, close hard coat, and any-colour allowance follow the AKC Official Standard (2011) and FCI Standard No. 303."
+        "All anatomical proportions, chest girth and flank benchmarks, foxlike feet, close hard coat, and any-colour allowance follow the AKC Official Standard (2011) and FCI Standard No. 303. The Dog API's generic 17-colour species list was replaced by the official any-colour allowance and classic hound patterns."
     },
 
     "physical.height": {
@@ -528,13 +561,18 @@ export const american_foxhound: Breed = {
         },
         {
           id: "fci-american-foxhound-official-standard",
-          role: "cited",
+          role: "conflicting",
           locator: "FCI Standard No. 303 (based on the 1979 US standard) and the AKC web summary box still print the older 22-25 inches (males) and 21-24 inches (females) bounds."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.height.metric: males 56-64 cm, females 53-61 cm (reflecting the older 22-25 in / 21-24 in bounds in metric)"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note:
-        "Preserved verbatim in published unit of inches (males 23 to 28 in, females 21 to 26 in) from the current country-of-origin AKC Official Standard (effective 2011-03-01). FCI Standard No. 303 (1979/1998) and the AKC web overview still display the earlier 22–25 in / 21–24 in range."
+        "Preserved verbatim in published unit of inches (males 23 to 28 in, females 21 to 26 in) from the current country-of-origin AKC Official Standard (effective 2011-03-01). FCI Standard No. 303 (1979/1998), the AKC web summary box, and The Dog API (56–64 cm / 53–61 cm) still display the earlier 22–25 in / 21–24 in bounds."
     },
 
     "physical.weight": {
@@ -544,11 +582,16 @@ export const american_foxhound: Breed = {
           id: "akc-american-foxhound-breed-profile",
           role: "verified",
           locator: "Weight: 65-70 pounds (male), 60-65 pounds (female)."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.weight.metric: 29-32 kg (male), 27-29 kg (female) — metric equivalents of AKC pound ranges"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note:
-        "Neither the AKC Official Standard nor FCI Standard No. 303 publishes weight; preserved verbatim in published unit of pounds (65 to 70 lb males, 60 to 65 lb females) from the AKC breed profile."
+        "Neither the AKC Official Standard nor FCI Standard No. 303 publishes weight; preserved verbatim in published unit of pounds (65 to 70 lb males, 60 to 65 lb females) from the AKC breed profile. The Dog API reports metric equivalents (29–32 kg / 27–29 kg)."
     },
 
     "physical.lifespanYears": {
@@ -558,10 +601,15 @@ export const american_foxhound: Breed = {
           id: "akc-american-foxhound-breed-profile",
           role: "verified",
           locator: "Life Expectancy: 11-13 years."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span: 11-13 years."
         }
       ],
-      verifiedOn: "2026-11-26",
-      note: "Verified from AKC breed profile."
+      verifiedOn: "2026-12-13",
+      note: "Verified from AKC breed profile and corroborated by The Dog API."
     },
 
     "physical.sheddingLevel": {
@@ -578,7 +626,7 @@ export const american_foxhound: Breed = {
           locator: "Skötsel: Short hard outer hairs closing tightly over softer undercoat; easy-care coat bathed as needed."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -591,7 +639,7 @@ export const american_foxhound: Breed = {
           locator: "NECK: The throat clean and free from folds of skin, a slight wrinkle below the angle of the jaw allowable; FAULTS: throat showing dewlap and folds of skin ('throatiness')."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: "Clean, dewlap-free throat and tidy hound lips keep drooling low."
     },
 
@@ -612,9 +660,14 @@ export const american_foxhound: Breed = {
           id: "scc-foxhound-americain-profile",
           role: "verified",
           locator: "Comportement: Musical singing voice ('voix chantante'), keen nose, fast and lighter than English Foxhound, excellent companion."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.temperament: Independent, friendly, gentle, energetic, intelligent"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -670,7 +723,7 @@ export const american_foxhound: Breed = {
           locator: "Requires abundant exercise, training, and stimulation ('kräver mycket motion, träning och stimulans')."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -683,7 +736,7 @@ export const american_foxhound: Breed = {
           locator: "Needs at least a solid hour or two of exercise every day (60 to 120 minutes)."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: "Verified directly from AKC breed profile (1 to 2 hours daily)."
     },
 
@@ -701,7 +754,7 @@ export const american_foxhound: Breed = {
           locator: "Requires 1–2 hours daily exercise and has a loud carrying baying voice."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -776,12 +829,12 @@ export const american_foxhound: Breed = {
         {
           id: "pmc-boggiatto-2011-foxhound-leishmania",
           role: "verified",
-          locator: "PLoS Negl Trop Dis 2011 (PMC3075227): Documents transplacental (vertical) transmission of Leishmania infantum in US Foxhounds (10 of 12 pups positive by kqPCR; Midwest kennel incidence ~12%)."
+          locator: "PLoS Negl Trop Dis 2011 (PMC3075227): Documents transplacental (vertical) transmission of Leishmania infantum in US Foxhounds (10 of 12 pups positive by kqPCR; annual qPCR prevalence >20% in at-risk Foxhound population)."
         },
         {
           id: "pmc-mahachi-2021-foxhound-leishmania",
           role: "verified",
-          locator: "JVIM (PMC7995368): Summarizes US/Canada Foxhound Leishmania infantum epidemiology (8.9% seroprevalence in 2000–2003 survey; 20% average in 9-year hunting-hound PCR survey)."
+          locator: "JVIM (PMC7995368): Summarizes US/Canada Foxhound Leishmania infantum epidemiology (8.9% seroprevalence in 2000–2003 survey; 2006–2019 retrospective cases)."
         },
         {
           id: "pubmed-foxhound-pelger-huet-1979",
@@ -789,9 +842,9 @@ export const american_foxhound: Breed = {
           locator: "Am J Pathol 1979;96(1):237-248 (PMID 464021): Documents inherited Pelger-Huët neutrophil anomaly in Foxhounds."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note:
-        "Synthesizes AKC health guidance, peer-reviewed Leishmania infantum infectious-disease studies (explicitly distinguishing kennel-line vertical transmission from genetic disease), and Pelger-Huët haematology literature without naming clubs or registries in user-facing text."
+        "Synthesizes AKC health guidance, peer-reviewed Leishmania infantum infectious-disease studies (explicitly distinguishing pack-line vertical transmission from genetic disease), and Pelger-Huët haematology literature without naming clubs or registries in user-facing text."
     },
 
     "health.commonConditions": {
@@ -805,12 +858,12 @@ export const american_foxhound: Breed = {
         {
           id: "pmc-boggiatto-2011-foxhound-leishmania",
           role: "verified",
-          locator: "Endemic canine visceral leishmaniasis (Leishmania infantum) via vertical transmission in US Foxhound kennels"
+          locator: "Endemic canine visceral leishmaniasis (Leishmania infantum) via vertical transmission in US Foxhound packs"
         },
         {
           id: "pmc-mahachi-2021-foxhound-leishmania",
           role: "verified",
-          locator: "2000–2003 seroprevalence (8.9%) and 9-year hunting-hound PCR survey (~20%) in US/Canada Foxhounds"
+          locator: "2000–2003 seroprevalence (8.9%) and 2006–2019 US/Canada surveillance"
         },
         {
           id: "pubmed-foxhound-pelger-huet-1979",
@@ -818,9 +871,9 @@ export const american_foxhound: Breed = {
           locator: "Pelger-Huët anomaly in Foxhounds"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note:
-        "Explicitly stratifies documented breed conditions (hip dysplasia, thrombocytopathy, Pelger-Huët anomaly) and infectious kennel-line canine visceral leishmaniasis from general deep-chested GDV and drop-ear precautions."
+        "Explicitly stratifies documented breed conditions (hip dysplasia, thrombocytopathy, Pelger-Huët anomaly) and infectious pack-line canine visceral leishmaniasis from general deep-chested GDV and drop-ear precautions."
     },
 
     "health.preventiveCare": {
@@ -834,7 +887,7 @@ export const american_foxhound: Breed = {
         {
           id: "pmc-mahachi-2021-foxhound-leishmania",
           role: "cited",
-          locator: "Leishmania surveillance in US/Canadian hunting Foxhound kennels"
+          locator: "Leishmania surveillance in US/Canadian hunting Foxhound populations"
         }
       ],
       verifiedOn: null,
@@ -852,12 +905,12 @@ export const american_foxhound: Breed = {
         {
           id: "pmc-boggiatto-2011-foxhound-leishmania",
           role: "verified",
-          locator: "Supports Leishmania infantum screening in breeding or kennel-origin North American Foxhounds."
+          locator: "Supports Leishmania infantum screening in breeding or pack-origin North American Foxhounds."
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note:
-        "Transparently states that no mandatory national screening panel exists while noting elective baseline orthopaedic/wellness checks and Leishmania testing for kennel-origin stock."
+        "Transparently states that no mandatory national screening panel exists while noting elective baseline orthopaedic/wellness checks and Leishmania testing for pack-origin stock."
     },
 
     "health.dentalCare": {
@@ -942,7 +995,7 @@ export const american_foxhound: Breed = {
           locator: "Narrower chest in proportion to depth and longer legs than English Foxhound"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note: "Verified historical, political, anatomical, and cultural facts."
     },
 
@@ -962,7 +1015,7 @@ export const american_foxhound: Breed = {
         {
           id: "pmc-boggiatto-2011-foxhound-leishmania",
           role: "verified",
-          locator: "Canine visceral leishmaniasis in US Foxhound kennels"
+          locator: "Canine visceral leishmaniasis in US Foxhound packs"
         },
         {
           id: "pubmed-foxhound-pelger-huet-1979",
@@ -970,11 +1023,11 @@ export const american_foxhound: Breed = {
           locator: "Benign Pelger-Huët anomaly in Foxhounds"
         }
       ],
-      verifiedOn: "2026-11-26",
+      verifiedOn: "2026-12-13",
       note:
         "FAQ answers synthesize AKC Official Standard (2011), AKC breed profile, FCI Standard No. 303, SKK, SCC, and peer-reviewed veterinary studies without naming clubs or registries in user-facing prose."
     }
   },
 
-  updatedOn: "2026-11-26"
+  updatedOn: "2026-12-13"
 };
