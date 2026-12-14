@@ -342,6 +342,7 @@ import { bouvier_des_ardennes } from "./bouvier_des_ardennes";
 import { boerboel } from "./boerboel";
 import { flat_coated_retriever } from "./flat_coated_retriever";
 import { norwegian_buhund } from "./norwegian_buhund";
+import { braque_du_bourbonnais } from "./braque_du_bourbonnais";
 
 
 export const breedData: readonly Breed[] = [
@@ -683,4 +684,5 @@ export const breedData: readonly Breed[] = [
   boerboel,
   flat_coated_retriever,
   norwegian_buhund,
+  braque_du_bourbonnais,
 ];

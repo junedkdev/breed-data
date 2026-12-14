@@ -1,24 +1,23 @@
 import type { Breed } from "../../schema/breed.types";
 
-export const american_water_spaniel: Breed = {
-  slug: "american-water-spaniel",
-  name: "American Water Spaniel",
+export const tibetan_mastiff: Breed = {
+  slug: "tibetan-mastiff",
+  name: "Tibetan Mastiff",
   scientificName: null,
   alternateNames: [
-    "AWS",
-    "Brown Spaniel",
-    "American Brown Spaniel",
+    "Do-Khyi",
+    "Tsang-Khyi",
   ],
-  group: "Sporting",
+  group: "Working",
   origin: {
-    country: "Wisconsin, United States",
+    country: "Tibet",
     region: null,
   },
   images: [],
   overview: {
     summary: null,
-    description: "Medium-sized versatile sporting dog with distinctive curly or wavy chocolate or liver coat, bred for hunting waterfowl in the icy waters and marshy banks of the Great Lakes region",
-    history: "Developed in the 19th century in the Fox and Wolf River valleys of Wisconsin as a compact, versatile hunter that could work from a skiff or boat. Ancestry likely includes Irish Water Spaniel and Curly-Coated Retriever. Named the state dog of Wisconsin in 1985 and foundation breed for the Boykin Spaniel, recognized by AKC in 1940.",
+    description: "An ancient and imposing guardian breed with massive size, noble bearing, and dense double coat. Known for its independent nature, impressive presence, and deep, powerful bark.",
+    history: "Ancient guardian breed developed in the isolated Himalayas, used by Tibetan nomads and monasteries to protect livestock, villages, and property. Considered a progenitor of many modern mastiff breeds.",
     originalPurpose: null,
     currentRoles: [],
   },
@@ -27,28 +26,28 @@ export const american_water_spaniel: Breed = {
     height: {
       unit: "cm",
       male: {
-        min: 38,
-        max: 46,
+        min: 66,
+        max: 74,
       },
       female: {
-        min: 38,
-        max: 46,
+        min: 61,
+        max: 69,
       },
     },
     weight: {
       unit: "kg",
       male: {
-        min: 14,
-        max: 20,
+        min: 45,
+        max: 73,
       },
       female: {
-        min: 11,
-        max: 18,
+        min: 34,
+        max: 54,
       },
     },
     lifespanYears: {
       min: 10,
-      max: 14,
+      max: 12,
     },
     coatType: null,
     coatLength: null,
@@ -77,11 +76,11 @@ export const american_water_spaniel: Breed = {
   },
   temperament: {
     traits: [
-      "Eager to please",
+      "Independent",
+      "protective",
       "intelligent",
-      "energetic",
-      "alert",
-      "happy",
+      "loyal",
+      "calm",
     ],
     scores: {
       affection: null,
@@ -260,7 +259,7 @@ export const american_water_spaniel: Breed = {
         },
       ],
       verifiedOn: "2026-12-14",
-      note: "The Dog API gave one range for the breed and did not separate males and females.",
+      note: null,
     },
     "physical.height.female.max": {
       reliability: "reliable_source",
@@ -272,7 +271,7 @@ export const american_water_spaniel: Breed = {
         },
       ],
       verifiedOn: "2026-12-14",
-      note: "The Dog API gave one range for the breed and did not separate males and females.",
+      note: null,
     },
     "physical.lifespanYears": {
       reliability: "reliable_source",

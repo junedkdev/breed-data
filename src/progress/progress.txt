@@ -300,12 +300,12 @@
 297:bluetick_coonhound - CG
 298:havanese - CG
 299:bergamasco_shepherd - CG
+300:american_water_spaniel - CG
+301:jagdterrier - CG
+302:vizsla - CG
 
-300:american_water_spaniel - CR
+303:tibetan_mastiff - CR
 
-301:jagdterrier - C
-302:vizsla - C
-303:tibetan_mastiff - C
 304:slovensky_kopov - C
 305:english_mastiff - C
 306:bleu_de_gascogne,_petit - C
@@ -340,10 +340,10 @@
 335:boerboel - C
 336:flat-coated_retriever - C
 337:norwegian_buhund - C
+338:braque_du_bourbonnais - C
 
-338:braque_du_bourbonnais - R
+339:munsterlander,_large - R
 
-339:munsterlander,_large
 340:irish_red_and_white_setter
 341:siberian_husky
 342:chihuahua

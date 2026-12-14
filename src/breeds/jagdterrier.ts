@@ -7,6 +7,7 @@ export const jagdterrier: Breed = {
 
   alternateNames: [
     "Deutscher Jagdterrier",
+    "German Jagdterrier",
     "German Hunting Terrier",
     "German Hunt Terrier",
     "Terrier de Chasse Allemand",
@@ -15,8 +16,7 @@ export const jagdterrier: Breed = {
     "DJT"
   ],
 
-  group:
-    "Terriers; Section 1 — Large and medium-sized Terriers (with working trial; also assigned to the Terrier group)",
+  group: "Large and Medium-Sized Working Terriers",
 
   origin: {
     country: "Germany",
@@ -30,7 +30,7 @@ export const jagdterrier: Breed = {
         "https://commons.wikimedia.org/wiki/File:Deutscher_Jagdterrier_Maxi,_FCI-Standard_Nr._103.jpg",
       title: "Deutscher Jagdterrier Maxi, FCI-Standard Nr. 103.jpg",
       description:
-        "An adult black-and-tan Jagdterrier outdoors, displaying its compact, well-proportioned working frame, slightly wedge-shaped head with clearly defined yellow-red facial markings, dark deep-set resolute eyes, high-set V-shaped semi-drop ears, and dense hard coat.",
+        "Outdoor portrait of an adult black-and-tan Jagdterrier showing its compact working proportions, slightly wedge-shaped head with crisp yellow-red markings, deep-set dark eyes, high-set V-shaped semi-drop ears, and dense hard coat.",
       creator: "Barbara Arand",
       uploader: "Nadar13a",
       capturedOn: "2026-10-05",
@@ -41,7 +41,7 @@ export const jagdterrier: Breed = {
       attribution:
         "Photo by Barbara Arand, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Deutscher_Jagdterrier_Maxi,_FCI-Standard_Nr._103.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-08"
+      metadataCheckedOn: "2026-12-14"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Jagdterrier_223.jpg",
@@ -49,7 +49,7 @@ export const jagdterrier: Breed = {
         "https://commons.wikimedia.org/wiki/File:Jagdterrier_223.jpg",
       title: "Jagdterrier 223.jpg",
       description:
-        "A rough-coated black-and-tan Jagdterrier photographed at a European dog show, showcasing its strong square-muscled jaws, dense weather-resistant wire coat, deep chest, sturdy parallel limbs, and alert, fearless bearing.",
+        "Standing portrait of a rough-coated black-and-tan Jagdterrier highlighting its strong square-muscled jaws, dense weather-resistant wire jacket, deep ribcage, straight parallel legs, and alert, fearless posture.",
       creator: "Pleple2000",
       uploader: "Pleple2000",
       capturedOn: "2007-03-16",
@@ -60,27 +60,27 @@ export const jagdterrier: Breed = {
       attribution:
         "Photo by Pleple2000, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Jagdterrier_223.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-08"
+      metadataCheckedOn: "2026-12-14"
     }
   ],
 
   overview: {
     summary:
-      "Germany's relentless, dark-coated, all-purpose hunting terrier—a compact, fearless, and intensely driven working specialist engineered after World War I to bolt foxes and badgers underground, drive wild boar, track wounded deer, and retrieve from icy water, suited almost exclusively to active hunters and experienced working-dog handlers.",
+      "A compact, dark-coated, fearless all-around hunting terrier forged in Germany after World War I to work underground on fox and badger, drive wild boar, track wounded deer, and retrieve from cold water—suited almost exclusively to active hunters and seasoned working-dog handlers.",
 
     description:
-      "The Jagdterrier—known natively as the Deutscher Jagdterrier and in English as the German Hunting Terrier (pronounced 'Yahk Terrier')—is a smallish, compact, powerfully muscled working terrier built purely for functional versatility above and below ground. Standing 33 to 40 cm at the withers and insignificantly longer than tall, it combines a deep, narrow-enough-for-earths chest (measuring 55 to 60% of withers height in depth and 10 to 12 cm greater than height in circumference), straight strong back, well-muscled loin and flat croup, straight parallel well-boned limbs, thick-padded tight toes, and a horizontal or slightly sabre-formed tail (traditionally docked by roughly a third where legally permitted, or left natural) with free, ground-covering reach and drive. Its elongated, slightly wedge-shaped head pairs a flat skull broad between the ears and slightly marked stop with a powerful deep lower jaw, pronounced chin, big teeth locking in a complete 42-tooth scissor bite, small deep-set dark oval eyes projecting resolute grit, and high-set V-shaped semi-drop ears. Wrapped in thick fold-free skin beneath a plain, dense, hard rough or coarse smooth weatherproof coat in black, dark brown, or greyish-black with crisp yellow-red markings, the Jagdterrier is loyal, vital, trainable, and tireless—yet possesses such formidable hunting passion that it is unsuited to life as a casual, purely companion house pet.",
+      "Known in its homeland as the Deutscher Jagdterrier and in English as the German Hunting Terrier (pronounced 'Yahk Terrier'), the Jagdterrier is a small, tightly muscled specialist shaped strictly for field performance above and below ground. Measuring 33 to 40 cm at the shoulder with a body only slightly longer than its height, it pairs a deep chest narrow enough for burrows (chest depth 55 to 60% of shoulder height and chest girth 10 to 12 cm greater than height) with a straight firm back, strong loin, flat croup, parallel well-boned legs, thick-padded tight paws, and a tail carried level or in a mild sabre curve (left natural or traditionally shortened by about a third where permitted by law). Its elongated, lightly wedge-shaped head features a flat skull broad between the ears, a slight stop, powerful deep jaws, a pronounced chin, large teeth in a full 42-tooth scissor bite, small deep-set dark oval eyes full of grit, and high-set V-shaped semi-drop ears. Protected by thick fold-free skin and a dense, weather-resistant hard rough or coarse smooth coat in black, dark brown, or greyish-black with sharp yellow-red markings, this tireless, devoted hunter carries far too much working intensity for casual house-pet life.",
 
     history:
-      "Following World War I, a dedicated circle of German hunters—Rudolf Frieß, Walter Zangenberg, and Carl-Erich Grünewald—broke away from the dominant show-oriented Fox Terrier movement to forge a dark-coated, purely functional working terrier focused exclusively on hunting utility. Their project gained a crucial breakthrough when zoo director Lutz Heck (Hagenbeck) presented Zangenberg with four black-and-tan terriers said to descend from pure Fox Terrier lines. Joined shortly afterward by Dr. Herbert Lackner, the founders spent years crossing this foundation stock with Old English Wirehaired Terriers and Welsh Terriers (with historical accounts also noting possible Dachshund and Pinscher influence) to lock in a versatile, tough, tongue-giving, water-loving, trainable hunting dog. A dedicated national German society was founded in 1926, and definitive international recognition arrived in December 1954. Today, the breed remains fiercely working-oriented—with German breeding rules still restricting kennel registration to licensed hunters and roughly 99% of French dogs (where about 1,100 births are registered annually since imports began in 1965) serving actively in the hunting field, while U.S. foundation-stock recording opened in June 2014 and Earthdog trial eligibility began in January 2016.",
+      "After World War I, German hunters Rudolf Frieß, Walter Zangenberg, and Carl-Erich Grünewald left the appearance-focused Fox Terrier circle to create a dark-coated terrier bred strictly for hunting utility. A turning point came when zoo director Lutz Heck gave Zangenberg four black-and-tan terriers said to come from pure Fox Terrier ancestry. Soon joined by Dr. Herbert Lackner, the group crossed these foundation dogs with Old English Wirehaired Terriers and Welsh Terriers—with some historical accounts also noting possible Dachshund and Pinscher input—to produce a hardy, water-loving, voice-giving, trainable all-purpose hunter. A German breed society was formed in 1926, and full international recognition followed in December 1954. Its working focus remains strict today: German breeding rules still limit official breeding approval to licensed hunters, and roughly 99% of dogs in France (where imports began in 1965 and about 1,100 puppies are recorded each year) actively hunt, while U.S. foundation-stock recording opened in June 2014 and earthdog event eligibility started in January 2016.",
 
     originalPurpose:
-      "All-around versatile German hunting dog—specializing in underground earthwork on fox and badger, flushing and short-driving wild boar and deer with carrying voice, blood-tracking wounded game, and retrieving from water.",
+      "All-around German hunting specialist bred to bolt fox and badger underground, flush and short-drive wild boar and deer with carrying voice, blood-track wounded game, and retrieve from water.",
 
     currentRoles: [
-      "Working all-purpose hunting terrier for earthwork (fox and badger), wild boar, deer short-driving, blood-tracking wounded game, and water retrieving",
-      "Organised hunting-aptitude, earthdog, and field-trial working dog",
-      "High-drive canine-sports partner (earthdog, tracking, barn hunt, nosework, and agility) for highly experienced handlers"
+      "Versatile working hunting dog for underground earthwork (fox and badger), wild boar, deer short-driving, blood-tracking wounded game, and water retrieving",
+      "Working competitor in hunting-aptitude and earthdog events",
+      "Demanding canine-sports partner (earthdog, tracking, barn hunt, nosework, and agility) strictly for experienced handlers"
     ]
   },
 
@@ -117,44 +117,44 @@ export const jagdterrier: Breed = {
     },
 
     coatType:
-      "Plain, dense, weatherproof coat occurring in two accepted varieties—hard rough (wire) hair or coarse smooth hair—paired with a dense protective undercoat over thick, tight, fold-free skin. Short, woolly, open, or thin coats—or bareness on the belly or inner thighs—are severe faults.",
+      "Dense, plain, weatherproof double coat occurring in two accepted textures—hard rough (wire) hair or coarse smooth hair—layered over a protective undercoat and thick, tight, fold-free skin. Thin, open, woolly, or overly short coats—as well as bare skin on the belly or inner thighs—are serious faults.",
 
     coatLength: "Short",
 
     coatColors: [
-      "Black with clearly defined yellow-red (tan) markings on the eyebrows, muzzle, chest, legs, and base of the tail",
-      "Dark brown with clearly defined yellow-red markings (a brown nose is permitted when the dominant coat colour is brown)",
-      "Greyish-black with clearly defined yellow-red markings (light or dark facial masks are equally permitted, and small white markings on the chest and toes are tolerated; any colour outside these patterns is disqualifying)"
+      "Black with crisp yellow-red (tan) markings on the eyebrows, muzzle, chest, legs, and base of the tail",
+      "Dark brown with crisp yellow-red markings (a brown nose is accepted when brown is the main coat colour)",
+      "Greyish-black with crisp yellow-red markings (light or dark facial masks are equally accepted, and minor white on the chest and toes is tolerated; other colours are not accepted)"
     ],
 
     sheddingLevel:
-      "Moderate; both the dense hard rough coat and coarse smooth coat shed moderately year-round, with rough-coated individuals shedding less when dead outer hair is hand-stripped periodically",
+      "Moderate; both dense rough and coarse smooth coats shed moderately throughout the year, with wire-coated dogs dropping less loose hair indoors when dead coat is hand-stripped periodically",
 
     droolingLevel:
       "Low; tight, well-pigmented lips keep everyday drooling minimal",
 
     distinctiveFeatures: [
-      "Smallish, compact, powerfully built German working hunting terrier whose body is insignificantly longer than its withers height",
-      "Height at the withers strictly 33 to 40 cm for both males and females (oversize or undersize disqualified)",
-      "Working adult weight typically 9 to 10 kg for males and 7.5 to 8.5 kg for females (proportionate to build, neither too light nor too heavy)",
-      "Functional earthdog ribcage proportions: chest depth 55 to 60% of withers height and chest circumference 10 to 12 cm greater than height at the withers",
-      "Elongated, slightly wedge-shaped (never pointed) head with flat broad skull, slightly marked stop, muzzle slightly shorter than skull, pronounced jaw muscles and chin, tight pigmented lips, and black nose (brown nose permitted in predominantly brown dogs)",
-      "Big teeth set vertically in strong jaws with a perfect, regular, complete 42-tooth scissor bite (missing teeth except M3, pincer/cross/wry/over-/undershot bites disqualified)",
-      "Dark, small, oval, deep-set eyes with tight eyelids projecting resolute grit (entropion, ectropion, heterochromia, blue, or spotted eyes disqualified)",
-      "High-set, V-shaped, slightly touching semi-drop ears (never small, erect, flying, or heavy)",
-      "Well-set tail carried horizontally or slightly sabre-formed when natural—or traditionally docked by roughly one-third where legal—never inclining over the back",
-      "Thick, tight, fold-free skin under a dense hard rough or coarse smooth double coat in black, dark brown, or greyish-black with crisp yellow-red markings"
+      "Compact, powerfully built small working terrier whose body length only slightly exceeds its shoulder height",
+      "Shoulder height strictly 33 to 40 cm for both males and females",
+      "Typical working weight of 9 to 10 kg for males and 7.5 to 8.5 kg for females, kept proportionate to frame",
+      "Purpose-built burrow ribcage: chest depth measuring 55 to 60% of shoulder height and chest girth 10 to 12 cm greater than height",
+      "Elongated, slightly wedge-shaped (never snipy) head with a flat broad skull, slight stop, muzzle just shorter than skull, strong jaw muscles and chin, tight dark lips, and black nose (brown allowed in brown-coated dogs)",
+      "Large vertical teeth closing in a complete, regular 42-tooth scissor bite (missing teeth other than M3 or bite misalignment are not accepted)",
+      "Small, dark, deep-set oval eyes with tight rims expressing grit and determination (eyelid roll or blue/spotted eyes are not accepted)",
+      "High-set, V-shaped semi-drop ears resting lightly against the head",
+      "Well-set tail carried horizontally or in a mild sabre curve when natural—or traditionally shortened by about one-third where lawful—never curled over the back",
+      "Thick, tight, fold-free skin beneath a dense hard rough or coarse smooth double coat in black, dark brown, or greyish-black with defined yellow-red markings"
     ]
   },
 
   temperament: {
     traits: [
-      "Courageous, hard, enduring, vital, and overflowing with working drive—approaching underground quarries, wild boar, and cold water with fearless tenacity",
-      "Deeply devoted, loyal, reliable, and affectionate with its own handler and family once firmly and consistently trained from puppyhood",
-      "Intelligent, alert, and highly trainable for purposeful fieldwork and tasks, yet strong-willed and demanding—requiring an energetic, consistent, experienced leader",
-      "Naturally watchful and cautious around unfamiliar strangers, functioning as a keen, vocal watchdog",
-      "Possesses an extraordinarily intense prey and game drive ('viltskärpa')—generally unsafe around cats, rabbits, rodents, poultry, and small pets, and requiring vigilant management around unfamiliar dogs",
-      "Unsuited to purely sedentary pet life; an under-stimulated or under-trained Jagdterrier rapidly becomes frustrated, noisy, and difficult to manage"
+      "Bold, tough, tireless, and intensely driven—tackling underground quarry, wild boar, and cold water with steady courage",
+      "Loyal, dependable, and affectionate toward its own handler and household when given firm, consistent guidance from puppyhood",
+      "Sharp, alert, and eager to train for real tasks, yet strong-willed and demanding—needing a calm, energetic, seasoned leader",
+      "Naturally guarded and watchful with unfamiliar people, making a keen, vocal watchdog",
+      "Driven by extraordinarily strong prey and game instincts ('viltskärpa')—unsafe around cats, rabbits, rodents, poultry, and small pets, and needing careful supervision around unfamiliar dogs",
+      "Unsuited to idle pet life; without demanding daily work and firm structure, frustration quickly turns into noise and unruly behaviour"
     ],
 
     scores: {
@@ -173,7 +173,7 @@ export const jagdterrier: Breed = {
   care: {
     exercise: {
       level:
-        "Very high; an intense, tireless working hunter that must channel massive physical and mental energy daily through hunting, tracking, earthdog work, swimming, or demanding interactive training",
+        "Very high; a relentless working hunter needing substantial daily physical and mental exertion through hunting, tracking, earthdog work, swimming, or demanding interactive training",
 
       minutesPerDay: {
         min: 90,
@@ -181,10 +181,10 @@ export const jagdterrier: Breed = {
       },
 
       activities: [
-        "Active hunting fieldwork (earthwork, flushing, blood-tracking wounded game, and water retrieving where legally practiced)",
-        "Structured scent and earth sports including earthdog trials, tracking, barn hunt, and nosework",
-        "High-intensity canine sports such as agility, obedience, rally, hiking, swimming, and vigorous retrieving",
-        "Supervised energetic play inside a tall, dig-proof, escape-proof fenced yard (never trusted off leash near wildlife or roads)"
+        "Active hunting work (earthwork, flushing, blood-tracking wounded game, and water retrieving where legally practised)",
+        "Organized scent and earth activities such as earthdog events, tracking, barn hunt, and nosework",
+        "High-energy dog sports including agility, obedience, rally, hiking, swimming, and intense fetch",
+        "Supervised vigorous play inside a tall, dig-proof fenced yard (never off leash near wildlife or traffic)"
       ]
     },
 
@@ -192,31 +192,31 @@ export const jagdterrier: Breed = {
       level: "Low to moderate",
 
       brushing:
-        "Brush weekly with a stiff bristle brush or rubber hound mitt to lift loose hair and woodland dust; rough-coated individuals with denser wire jackets benefit from periodic hand-stripping (plucking) to keep the harsh protective coat tidy.",
+        "Brush once a week with a stiff bristle brush or rubber hound mitt to remove loose hair and field dust; rough-coated dogs with thicker wire coats benefit from periodic hand-stripping to keep the weatherproof jacket neat.",
 
       bathing:
-        "Bathe only occasionally when muddy or messy after fieldwork using a mild canine shampoo.",
+        "Bathe only occasionally after muddy fieldwork using a mild canine shampoo.",
 
       notes: [
-        "Inspect the high-set V-shaped semi-drop ears weekly—and after every underground or woodland outing—for dirt, wax buildup, thorns, or ticks.",
-        "Trim strong, fast-growing nails regularly with a clipper or grinder to prevent splitting and cracking.",
-        "Check thick-padded feet, skin, and eyes carefully after brush or earth work, and brush teeth several times weekly using canine enzymatic toothpaste."
+        "Check the high-set V-shaped semi-drop ears weekly—and after every woodland or burrow outing—for soil, wax, thorns, or ticks.",
+        "Trim strong, fast-growing nails regularly with clippers or a grinder so they do not crack or split.",
+        "Examine thick-padded paws, skin, and eyes after brush or earth work, and brush teeth several times weekly with dog-safe enzymatic toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Challenging; sharp, eager to work, and capable of impressive obedience in skilled hands, yet intense, strong-willed, and hardwired for game—demanding firm, fair, calm, consistent leadership from day one",
+        "Challenging; bright, willing, and capable of crisp obedience with skilled coaching, yet intense, independent, and hardwired to hunt—requiring calm, firm, consistent leadership from day one",
 
       tips: [
-        "Begin structured obedience, impulse control, and calm handling the day the puppy arrives—establishing firm, fair boundaries before adolescent drive peaks.",
-        "Channel its relentless hunting passion into legitimate outlets (hunting, tracking, earthdog, barn hunt, or agility) rather than attempting to suppress instincts through idleness.",
-        "Always maintain secure leash control or a dig-proof fenced perimeter outside approved hunting grounds, as fresh wildlife scent overrides casual recall.",
-        "Never skip early, calm exposure to unfamiliar people and controlled neutral dog interactions, which prevents fear- or frustration-driven reactivity."
+        "Start structured obedience, impulse control, and calm handling the day the puppy comes home, setting clear boundaries before teenage drive surges.",
+        "Give its powerful hunting instinct real outlets (hunting, tracking, earthdog, barn hunt, or agility) instead of expecting idleness to quiet it.",
+        "Use a secure leash or a tall, dig-proof fenced area outside approved hunting grounds, since fresh wildlife scent easily overrides casual recall.",
+        "Commit to steady, calm exposure to unfamiliar people and controlled neutral dog interactions early on to prevent reactivity."
       ],
 
       socialization:
-        "Intensive, structured, positive early puppy socialization with diverse people, friendly calm dogs, household routines, and everyday noises is mandatory to prevent the reactivity sometimes misattributed to under-socialized working lines."
+        "Thorough, structured, positive socialization from early puppyhood with varied people, calm dogs, household life, and everyday sounds is essential to keep working-line intensity composed."
     },
 
     livingEnvironment: {
@@ -224,76 +224,76 @@ export const jagdterrier: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Cold, wet, rugged four-season European and northern climates—its thick fold-free skin and dense weatherproof double coat thrive in harsh weather and icy water",
-        "Rural or suburban houses with tall, dig-proof, securely fenced yards and daily access to woods, trails, or hunting grounds",
-        "Not recommended for city apartments; though adaptable in emergencies with intense daily workouts, its vocal drive and relentless working needs belong in active countryside settings"
+        "Cold, damp, rugged four-season northern and European climates where its thick skin and dense weatherproof double coat excel",
+        "Rural or spacious suburban homes with tall, dig-proof fencing and daily access to woods, trails, or hunting grounds",
+        "Poorly suited to city apartments; its vocal intensity and nonstop working drive belong in active country settings"
       ],
 
       aloneTimeTolerance:
-        "Low to moderate; an under-exercised Jagdterrier left idle and alone quickly channels excess drive into loud barking, digging, or destructive household projects."
+        "Low to moderate; left idle and under-exercised for long stretches, excess energy quickly fuels loud barking, digging, or destructive chewing."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced active-working small-breed dog food matched to age and daily hunting or sporting workload.",
+      "Complete, balanced active-working small-breed dog food matched to age and daily hunting or sporting workload.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured small meals daily until roughly six months of age to sustain rapid working-terrier growth.",
+        "Three to four measured small meals daily until about six months of age to support steady working-terrier growth.",
       adult:
-        "Two measured meals daily on a consistent schedule, adjusting upward during heavy autumn-winter hunting seasons.",
+        "Two measured meals daily on a set schedule, scaling portions up during heavy autumn-winter hunting seasons.",
       senior:
-        "Two portion-controlled meals daily calibrated for lower activity and lean joint health."
+        "Two portion-controlled meals daily adjusted for slower metabolism and lean joint support."
     },
 
     guidelines:
-      "Measure every meal accurately to keep this muscular 7.5-to-10-kg working terrier lean, agile, and hard-conditioned—less active companions can gain excess weight if overfed or given too many training treats. Active hunting dogs working cold water and dense cover require substantially higher caloric and protein density than off-season dogs. Provide cool fresh drinking water continuously, and seek immediate veterinary evaluation if exercise triggers stiffness, muscle pain, weakness, or dark-brownish urine (key clinical signs of ACADVL metabolic myopathy).",
+      "Measure every meal carefully to keep this muscular 7.5-to-10-kg hunter lean and agile—less active dogs can gain extra weight if overfed or given too many treats. Hard-working dogs hunting in cold water and heavy cover need much higher calorie and protein intake than off-season adults. Keep clean drinking water available continuously, and see a veterinarian promptly if exercise triggers stiffness, muscle soreness, weakness, or dark-brownish urine (warning signs of ACADVL metabolic myopathy).",
 
     considerations: [
-      "Keep adults strictly lean to preserve earthdog agility and reduce joint wear.",
-      "Avoid vigorous hunting immediately after a large meal; divide adult rations into two portions and adjust calories seasonally.",
-      "In any Jagdterrier diagnosed with Exercise-Induced Metabolic Myopathy (ACADVL deficiency), veterinary follow-up studies show dietary L-carnitine/CoQ10/low-long-chain-fat diets do not resolve episodes—strict exercise restriction and specialist veterinary guidance are essential.",
-      "Transition gradually between diet formulas over five to seven days."
+      "Maintain a lean adult build to protect underground agility and reduce wear on joints.",
+      "Avoid heavy hunting right after a full meal; split daily food into two portions and adjust calories seasonally.",
+      "For any dog diagnosed with exercise-induced metabolic myopathy (ACADVL deficiency), veterinary follow-up research shows dietary changes and supplements such as L-carnitine or CoQ10 do not stop episodes—strict exercise limits and veterinary supervision are critical.",
+      "Change foods gradually over five to seven days to avoid digestive upset."
     ],
 
     note:
-      "Caloric needs differ dramatically between active autumn-winter hunting terriers and off-season adults. Consult a veterinarian to establish exact daily gram portions."
+      "Calorie requirements differ sharply between active autumn-winter hunting dogs and off-season adults. Confirm exact daily portions with a veterinarian."
   },
 
   health: {
     overview:
-      "The Jagdterrier is widely regarded as a tough, hardy, rustic working terrier with a typical life expectancy of 10 to 12 years and relatively few systemic illnesses, though two scientifically well-characterized autosomal-recessive hereditary diseases dominate modern breeding hygiene and DNA screening across Germany and Scandinavia. First, Exercise-Induced Metabolic Myopathy (EIMM / VLCAD deficiency)—mapped in a landmark 2018 study to a breed-specific nonsense mutation in the ACADVL gene (c.1728C>A; p.Tyr576*) impairing mitochondrial very-long-chain fatty-acid oxidation, causing post-exercise severe muscle pain, stiffness, tetraparesis, rhabdomyolysis, and dark-brown urine (myoglobinuria), with a 26.4% carrier rate (29 of 110 controls) in the initial German cohort; a 2019 follow-up study confirmed that dietary and supplement therapy did not resolve clinical signs, making pre-breeding DNA screening essential. Second, Primary Lens Luxation (PLL)—a painful, potentially blinding inherited dislocation of the eye lens caused by the ADAMTS17 c.1473+1G>A splice mutation (detected in 13.6%, or 3 of 22 tested German Hunting Terriers, in a 2016 multiplex study; heterozygous carriers also carry a low elevated clinical risk). Both national German breeding regulations (updated April 2026) and Nordic health guidelines enforce formal DNA control plans for PLL and Myopathy—ensuring affected puppies are never produced—alongside strict fieldwork injury vigilance and routine eye, dentition, and parasite care.",
+      "Widely known as a rugged, hardy working terrier with a typical lifespan of 10 to 12 years and relatively few general illnesses, the Jagdterrier has two scientifically documented autosomal-recessive hereditary conditions that anchor modern pre-breeding DNA screening across Germany and Scandinavia. The first is exercise-induced metabolic myopathy (EIMM / VLCAD deficiency), traced in a 2018 genetic study to a breed-specific nonsense mutation in the ACADVL gene (c.1728C>A; p.Tyr576*) that disrupts mitochondrial very-long-chain fatty-acid breakdown, causing post-exercise muscle pain, stiffness, limb weakness, rhabdomyolysis, and dark-brown urine (myoglobinuria); the initial German cohort found a 26.4% carrier rate (29 of 110 control dogs), and a 2019 follow-up study confirmed that dietary and supplement therapy did not resolve symptoms, making DNA testing before breeding vital. The second is primary lens luxation (PLL), a painful, sight-threatening inherited dislocation of the eye lens linked to the ADAMTS17 c.1473+1G>A splice mutation (found in 3 of 22, or 13.6%, of tested German Hunting Terriers in a 2016 panel study, with carriers also facing a small elevated risk). Formal breeding plans in Germany (updated April 2026) and Nordic countries use DNA testing for both PLL and myopathy to prevent affected puppies, alongside routine fieldwork injury checks, parasite control, and eye and dental care.",
 
     commonConditions: [
-      "Exercise-Induced Metabolic Myopathy (EIMM / VLCAD deficiency; ACADVL:c.1728C>A, p.Tyr576*) — an autosomal-recessive lipid-storage mitochondrial β-oxidation defect discovered in German Hunting Terriers in 2018 (29/110 control dogs = 26.4% heterozygous carriers in the discovery study); triggers post-exercise muscle pain, stiff tetraparetic gait, rhabdomyolysis, and dark-brown urine (myoglobinuria), with a 2019 follow-up showing poor response to L-carnitine/CoQ10/dietary therapy—completely preventable via pre-breeding DNA screening",
-      "Primary Lens Luxation (PLL; ADAMTS17:c.1473+1G>A) — a painful, acute inherited dislocation of the ocular lens that can cause secondary glaucoma and blindness; detected in 13.6% (3/22) of tested German Hunting Terriers in a 2016 panel study (with heterozygous carriers also carrying a small elevated risk); controlled via formal pre-breeding DNA testing plans so two carriers are never mated together",
-      "Hunting and fieldwork trauma — lacerations, puncture wounds, fractured teeth, eye scratches, and earth-collapse or wild-boar injuries inherent to bold underground and big-game hunting work",
-      "Woodland parasite and vector-borne disease exposure — heightened exposure to ticks, fleas, intestinal worms, and rural hunting pathogens (such as leptospirosis or Aujeszky's disease / pseudorabies in regions with wild boar)",
-      "Eyelid conformation faults (entropion and ectropion), dental wear/trauma, ear-canal debris from earthwork, and overweight in under-exercised companions"
+      "Exercise-induced metabolic myopathy (EIMM / VLCAD deficiency; ACADVL:c.1728C>A, p.Tyr576*) — autosomal-recessive mitochondrial fatty-acid metabolism disorder identified in German Hunting Terriers in 2018 (29 of 110 control dogs, or 26.4%, were carriers); causes post-exercise muscle pain, stiff gait, weakness, rhabdomyolysis, and dark-brown urine, with a 2019 follow-up showing poor response to L-carnitine, CoQ10, and low-long-chain-fat diets—preventable through pre-breeding DNA testing",
+      "Primary lens luxation (PLL; ADAMTS17:c.1473+1G>A) — painful inherited eye-lens dislocation that can trigger secondary glaucoma and blindness; detected in 13.6% (3 of 22) of tested German Hunting Terriers in a 2016 multi-breed study (with heterozygous carriers also carrying a slight elevated risk); managed through formal pre-breeding DNA plans so two carriers are never paired",
+      "Fieldwork and hunting injuries — cuts, punctures, broken teeth, eye scratches, and earth-collapse or wild-boar trauma associated with bold underground and big-game hunting",
+      "Woodland parasites and rural infections — elevated exposure to ticks, fleas, intestinal worms, and hunting-area pathogens such as leptospirosis or pseudorabies (Aujeszky's disease) where wild boar are present",
+      "Eyelid faults (entropion and ectropion), tooth wear or fractures, ear-canal debris from digging, and weight gain in under-exercised dogs"
     ],
 
     preventiveCare: [
-      "Insist on documented pre-breeding DNA clearances for both parents covering Exercise-Induced Metabolic Myopathy (ACADVL:c.1728C>A — ideally both parents DNA-clear, and never carrier-to-carrier) and Primary Lens Luxation (ADAMTS17:c.1473+1G>A — if one parent is a carrier, the mate must be DNA-clear).",
-      "Inspect eyes, ears, skin, paws, and teeth carefully after every hunting or woodland outing, seeking prompt emergency ophthalmic care if sudden squinting, cloudiness, or eye redness develops (potential lens luxation).",
-      "Maintain core vaccinations (including rabies and leptospirosis for hunting terriers), diligent deworming two to three times yearly, and year-round tick, flea, and heartworm prevention—strictly avoiding raw wild-boar meat in pseudorabies-endemic regions.",
-      "Keep adults lean on measured rations, trim fast-growing nails regularly, brush teeth several times weekly, and schedule annual veterinary wellness checks."
+      "Verify documented pre-breeding DNA results for both parents covering exercise-induced metabolic myopathy (ACADVL:c.1728C>A — ideally both parents clear, never two carriers) and primary lens luxation (ADAMTS17:c.1473+1G>A — if one parent is a carrier, the other must be clear).",
+      "Check eyes, ears, skin, paws, and teeth after every hunting or woodland trip, seeking urgent veterinary eye care for sudden squinting, redness, or cloudiness (possible lens luxation).",
+      "Stay current on core vaccines (including rabies and leptospirosis for working hunters), deworm two to three times a year, use year-round tick, flea, and heartworm prevention, and never feed raw wild-boar meat in pseudorabies-endemic areas.",
+      "Keep adults trim with measured meals, trim nails regularly, brush teeth several times a week, and schedule yearly veterinary exams."
     ],
 
     recommendedScreenings: [
-      "DNA test for Primary Lens Luxation (PLL; ADAMTS17:c.1473+1G>A) prior to breeding (formal breeding control plan in Germany and Scandinavia—at least one parent must be DNA-clear)",
-      "DNA test for Exercise-Induced Metabolic Myopathy (EIMM / VLCAD deficiency; ACADVL:c.1728C>A) prior to breeding (formal breeding control plan in Germany and Scandinavia—ideally both parents DNA-clear)",
-      "Veterinary ophthalmic examination (checking for eyelid faults, entropion/ectropion, and lens stability) and complete 42-tooth dentition/bite evaluation prior to breeding"
+      "Pre-breeding DNA test for primary lens luxation (PLL; ADAMTS17:c.1473+1G>A — formal breeding control plan in Germany and Scandinavia requiring at least one clear parent)",
+      "Pre-breeding DNA test for exercise-induced metabolic myopathy (EIMM / VLCAD deficiency; ACADVL:c.1728C>A — formal breeding control plan in Germany and Scandinavia, ideally both parents clear)",
+      "Veterinary eye check (eyelid alignment and lens stability) and full 42-tooth scissor-bite check before breeding"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and inspect regularly for field-related tooth wear or fractures to preserve the strong 42-tooth scissor bite.",
+      "Brush teeth several times a week with canine enzymatic toothpaste and check regularly for fieldwork wear or chips to protect the strong 42-tooth scissor bite.",
 
     earCare:
-      "Inspect the high-set V-shaped semi-drop ears weekly—and after every earth or woodland run—to clear soil, burrs, wax buildup, and moisture before outer ear infections develop.",
+      "Inspect the high-set V-shaped semi-drop ears weekly—and after every burrow or woodland outing—to clear dirt, burrs, moisture, and wax before infections start.",
 
     skinCare:
-      "Brush weekly (hand-stripping denser rough wire coats periodically) and inspect the thick, tight fold-free skin thoroughly after outdoor work for ticks, briar cuts, or puncture wounds."
+      "Brush weekly (periodically hand-stripping denser wire coats) and check the thick, tight fold-free skin after outdoor work for ticks, briar scratches, or puncture wounds."
   },
 
   suitability: {
@@ -304,71 +304,72 @@ export const jagdterrier: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Active, licensed hunters needing a fearless, compact 7.5-to-10-kg all-purpose specialist for underground earthwork, wild boar, deer driving, blood-tracking, and water retrieving",
-      "Highly experienced working-dog or terrier handlers living in rural or spacious fenced homes able to commit 90 to 120 minutes or more daily to vigorous field sports, tracking, or earthdog training",
-      "Consistent, energetic, firm-yet-fair leaders who appreciate an intensely devoted, rustic, low-fuss working partner"
+      "Active licensed hunters seeking a fearless, compact 7.5-to-10-kg all-purpose specialist for underground earthwork, wild boar, deer driving, blood-tracking, and water retrieving",
+      "Seasoned working-dog or terrier handlers living in rural or securely fenced homes able to provide 90 to 120 minutes or more of daily fieldwork, tracking, or earthdog training",
+      "Calm, firm, consistent, energetic leaders who want a deeply loyal, rugged, no-nonsense working partner"
     ],
 
     notIdealFor: [
-      "Purely companion pet buyers, first-time dog owners, or sedentary households—national hunting and canine welfare authorities explicitly warn against keeping a Jagdterrier solely as a casual house pet",
-      "City apartments, close noise-sensitive neighbours, or owners unable to supply demanding daily physical and scent-working outlets",
-      "Homes with cats, rabbits, poultry, or small pets, or casual dog-park goers expecting easygoing sociability with strange dogs",
-      "Families with rough or unsupervised young children"
+      "Casual companion pet seekers, first-time dog owners, or low-activity households—working-breed authorities advise against keeping a Jagdterrier purely as a house pet",
+      "City apartments, noise-sensitive neighbours, or busy owners unable to supply demanding daily physical and scent work",
+      "Homes with cats, rabbits, poultry, or small pets, or owners expecting relaxed off-leash dog-park play with strange dogs",
+      "Households with rough or unsupervised young children"
     ]
   },
 
   funFacts: [
-    "Born in Germany after World War I when dedicated hunters split from the show Fox Terrier movement, the Jagdterrier traces its foundation to four black-and-tan terriers gifted by zoo director Lutz Heck to co-founder Walter Zangenberg.",
-    "In German, 'Jagd' literally means 'to hunt' (pronounced 'Yahk Terrier'), and its working devotion remains uncompromising: German breeding regulations still restrict breeder registration strictly to licensed hunters, and roughly 99% of French Jagdterriers work actively in the hunting field.",
-    "To ensure a Jagdterrier can squeeze down tight fox and badger burrows without losing lung power, its ribcage must follow exact working proportions—chest depth 55 to 60% of shoulder height and chest circumference 10 to 12 cm greater than its height.",
-    "In 2018, Swiss and German geneticists solved a puzzling post-exercise muscle-pain syndrome in Jagdterriers by discovering the first known canine ACADVL gene mutation (c.1728C>A)—creating a DNA test that prevents affected puppies and providing a medical model for human VLCAD fatty-acid deficiency.",
-    "France has become the largest breeding hub for the Jagdterrier in Europe since the first dogs arrived from Germany in 1965, registering roughly 1,100 puppies across 200 litters every year."
+    "Created in Germany after World War I when hunters split from appearance-focused Fox Terrier lines, the breed's foundation began with four black-and-tan terriers gifted by zoo director Lutz Heck to co-founder Walter Zangenberg.",
+    "The German word 'Jagd' means 'hunt' (pronounced 'Yahk Terrier'), and its working identity stays strict: German breeding rules still limit official breeding approval to licensed hunters, and roughly 99% of French Jagdterriers hunt actively.",
+    "Built to enter tight fox and badger dens without losing stamina, its ribcage follows precise working proportions: chest depth equals 55 to 60% of shoulder height, and chest girth sits 10 to 12 cm larger than height.",
+    "In 2018, Swiss and German geneticists solved a puzzling post-exercise muscle-pain condition in Jagdterriers by pinpointing the first known canine ACADVL mutation (c.1728C>A), enabling preventive DNA testing and offering a comparative model for human VLCAD deficiency.",
+    "Since the first imports reached France from Germany in 1965, France has grown into Europe's largest breeding centre for the breed, recording roughly 1,100 puppies across 200 litters annually."
   ],
 
   faq: [
     {
       question: "What is a Jagdterrier?",
       answer:
-        "The Jagdterrier (Deutscher Jagdterrier or German Hunting Terrier) is a compact, fearless, dark-coated all-purpose working hunting terrier developed in Germany after World War I for underground earthwork on fox and badger, wild boar, flushing, blood-tracking, and water retrieving."
+        "Also called the Deutscher Jagdterrier or German Hunting Terrier, it is a compact, fearless, dark-coated all-purpose working terrier developed in Germany after World War I for underground earthwork on fox and badger, wild boar, flushing, blood-tracking, and water retrieving."
     },
     {
       question: "How tall and heavy is a Jagdterrier?",
       answer:
-        "Both adult males and females stand strictly 33 to 40 cm at the withers, with working males typically weighing 9 to 10 kg and females weighing 7.5 to 8.5 kg."
+        "Both males and females measure 33 to 40 cm at the shoulder, with working males generally weighing 9 to 10 kg and females weighing 7.5 to 8.5 kg."
     },
     {
       question: "How long does a Jagdterrier live?",
       answer:
-        "A tough, hardy working terrier, the Jagdterrier has a typical life expectancy of 10 to 12 years with preventive veterinary care, genetic screening, and careful fieldwork safety."
+        "A rugged, hardy working terrier, the Jagdterrier typically lives 10 to 12 years with preventive veterinary care, genetic screening, and careful fieldwork safety."
     },
     {
       question: "Is a Jagdterrier a good family pet or apartment dog for first-time owners?",
       answer:
-        "No. While deeply loyal and affectionate with its own handler, its extraordinary hunting drive, high energy (90 to 120 minutes or more daily), vocal alertness, and strong-willed intensity make it unsuitable as a purely companion pet, apartment dog, or choice for first-time owners."
+        "No. Although deeply devoted to its own handler, its extreme hunting drive, very high exercise needs (90 to 120 minutes or more daily), vocal alertness, and strong will make it poorly suited to first-time owners, apartments, or purely companion pet homes."
     },
     {
-      question: "How much grooming and shedding should I expect from a Jagdterrier?",
+      question: "How much grooming and shedding should I expect?",
       answer:
-        "Coat upkeep is straightforward: both the dense hard rough (wire) and coarse smooth varieties shed moderately and need weekly brushing, occasional baths when muddy, regular nail trims, weekly ear checks after woodland runs, and periodic hand-stripping for denser rough coats."
+        "Coat care is simple: both the dense hard rough (wire) and coarse smooth coats shed moderately and stay tidy with weekly brushing, occasional baths when muddy, regular nail trims, ear checks after woodland outings, and periodic hand-stripping for thicker wire coats."
     },
     {
       question: "Are Jagdterriers good with other dogs, cats, and strangers?",
       answer:
-        "Generally they require vigilant management: bred for extreme prey and game drive, they are unsafe with cats, rabbits, rodents, or poultry, naturally cautious with unfamiliar strangers, and can be intense with strange dogs—requiring firm, calm, thorough early puppy socialization."
+        "They require vigilant management: bred for intense prey and game drive, they are unsafe with cats, rabbits, rodents, or poultry, naturally cautious around strangers, and can be intense with unfamiliar dogs—making firm, calm early socialization essential."
     },
     {
       question: "What coat types and colours do Jagdterriers come in?",
       answer:
-        "Two dense weatherproof coat textures exist—hard rough (wire) and coarse smooth—in black, dark brown, or greyish-black with crisp yellow-red (tan) markings on the eyebrows, muzzle, chest, legs, and tail base (with small white markings on the chest and toes tolerated)."
+        "They have two dense weatherproof coat varieties—hard rough (wire) and coarse smooth—in black, dark brown, or greyish-black with sharp yellow-red (tan) markings on the eyebrows, muzzle, chest, legs, and tail base, with minor white on the chest and toes tolerated."
     },
     {
       question: "What are the main health concerns for a Jagdterrier?",
       answer:
-        "Overall a remarkably rustic, hardy breed, its two primary DNA-testable hereditary conditions are Exercise-Induced Metabolic Myopathy (ACADVL:c.1728C>A, causing post-exercise muscle pain, weakness, and dark-brown urine) and Primary Lens Luxation (ADAMTS17:c.1473+1G>A, a painful eye-lens dislocation)—both controlled via formal pre-breeding DNA screening—alongside hunting trauma and woodland parasite vigilance."
+        "Generally a tough, rustic breed, its two main DNA-testable inherited disorders are exercise-induced metabolic myopathy (ACADVL:c.1728C>A, causing post-exercise muscle pain, weakness, and dark-brown urine) and primary lens luxation (ADAMTS17:c.1473+1G>A, a painful eye-lens dislocation)—both managed through pre-breeding DNA screening—alongside fieldwork injuries and woodland parasite risks."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
     "fci-jagdterrier-official-standard",
     "fci-jagdterrier-nomenclature",
     "djt-club-zuchtordnung-2026",
@@ -380,16 +381,23 @@ export const jagdterrier: Breed = {
     "danish-swedish-farmdog-pll-adamts17-study-2011",
     "pubmed-gould-2011-adamts17-lens-luxation",
     "wikimedia-deutscher-jagdterrier-maxi-arand",
-    "wikimedia-jagdterrier-223-pleple2000"
+    "wikimedia-jagdterrier-223-pleple2000",
+    "the-dog-api"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Domestic Dog taxonomic classification: Canis lupus familiaris"
+        }
+      ],
+      verifiedOn: "2026-12-14",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Verified domestic dog scientific name from NatureServe Explorer taxonomic record."
     },
 
     alternateNames: {
@@ -414,10 +422,15 @@ export const jagdterrier: Breed = {
           id: "djt-club-zuchtordnung-2026",
           role: "verified",
           locator: "Uses official German club abbreviation 'DJT'."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names: German Jagdterrier, German Hunt Terrier"
         }
       ],
-      verifiedOn: "2026-12-08",
-      note: "Verified across FCI Nomenclature No. 103, AKC, SKK, and DJT-Club."
+      verifiedOn: "2026-12-14",
+      note: "Verified across FCI Nomenclature No. 103, AKC, SKK, DJT-Club, and The Dog API."
     },
 
     group: {
@@ -432,11 +445,16 @@ export const jagdterrier: Breed = {
           id: "akc-jagdterrier-breed-profile",
           role: "verified",
           locator: "AKC Foundation Stock Service (assigned Terrier Group designation)."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.breed_group: Terrier"
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group classification formulated without prohibited registry, section, or trial terms per Rule 5."
     },
 
     origin: {
@@ -451,10 +469,15 @@ export const jagdterrier: Breed = {
           id: "fci-jagdterrier-nomenclature",
           role: "verified",
           locator: "Country of origin of the breed: GERMANY."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.origin: Germany"
         }
       ],
-      verifiedOn: "2026-12-08",
-      note: "Country of origin (Germany) verified directly from FCI Standard No. 103 and FCI Nomenclature No. 103."
+      verifiedOn: "2026-12-14",
+      note: "Country of origin (Germany) verified directly from FCI Standard No. 103, FCI Nomenclature No. 103, and The Dog API."
     },
 
     "origin.region": {
@@ -462,7 +485,7 @@ export const jagdterrier: Breed = {
       sources: [],
       verifiedOn: null,
       note:
-        "Neither FCI Standard No. 103, DJT-Club, SKK, nor SCC restricts origin to a single German federal state or sub-region."
+        "Neither FCI Standard No. 103, DJT-Club, SKK, SCC, nor The Dog API restricts origin to a single German federal state or sub-region."
     },
 
     overview: {
@@ -492,11 +515,16 @@ export const jagdterrier: Breed = {
           id: "akc-jagdterrier-breed-profile",
           role: "verified",
           locator: "Pronunciation 'Yahk Terrier'; AKC FSS since June 2014; Earthdog eligibility January 1, 2016."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description and breed.history corroborate post-WWI German origin from Fox Terrier and other terrier lines for hunting utility"
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note:
-        "Synthesized in original prose from FCI Standard No. 103 (2015), FCI Nomenclature No. 103, DJT-Club Zuchtordnung (2026), SCC, SKK, and AKC."
+        "Rewritten in original prose from FCI Standard No. 103 (2015), FCI Nomenclature No. 103, DJT-Club Zuchtordnung (2026), SCC, SKK, AKC, and The Dog API."
     },
 
     physical: {
@@ -508,9 +536,28 @@ export const jagdterrier: Breed = {
           locator: "IMPORTANT PROPORTIONS (chest circumference 10-12 cm > height; body insignificantly longer than height; chest depth 55-60% of height), HEAD (elongated slightly wedge-shaped, flat skull broad between ears, slightly marked stop, strong jaw/chin, tight pigmented lips, black nose or brown in brown dogs, big teeth in complete 42-tooth scissor bite; missing teeth except M3 disqualified), EYES (dark small oval deep tight lids; entropion/ectropion/heterochromia/blue/spotted disqualified), EARS (high-set V-shaped semi-drop), TAIL (docked ~1/3 where legal or natural horizontal/slightly sabre, never over back), SKIN (thick tight fold-free), COAT (plain dense; hard rough or coarse smooth), COLOUR (black, dark-brown, or greyish-black with yellow-red markings; light/dark mask; minor chest/toe white tolerated; departures disqualified)"
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note:
         "All anatomical proportions, ribcage metrics, complete 42-tooth dentition, coat textures, colours, and disqualifications follow FCI Standard No. 103 (2015)."
+    },
+
+    "physical.coatColors": {
+      reliability: "official_standard",
+      sources: [
+        {
+          id: "fci-jagdterrier-official-standard",
+          role: "verified",
+          locator: "COLOUR: Black, dark-brown, or greyish-black with clearly defined yellow-red markings; light/dark mask; minor white on chest and toes tolerated; any other colour disqualified."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "GET /breeds/{id}/colours lists a generic 17-colour species-wide array (including Blue, Brindle, Cream, Merle, Pied, White, etc.) that conflicts with FCI Standard No. 103."
+        }
+      ],
+      verifiedOn: "2026-12-14",
+      note:
+        "Official FCI Standard No. 103 coat colours take precedence; The Dog API's generic species-wide colour list was excluded."
     },
 
     "physical.height": {
@@ -535,11 +582,16 @@ export const jagdterrier: Breed = {
           id: "akc-jagdterrier-breed-profile",
           role: "cited",
           locator: "AKC FSS profile separately lists 13-16 inches."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.height.metric lists 33-40 cm for males and 33-39.5 cm for females (slight 0.5 cm female upper-bound difference vs FCI 33-40 cm)."
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note:
-        "Preserved verbatim in published unit of centimetres (33 to 40 cm for both sexes) from country-of-origin FCI Standard No. 103 (2015)."
+        "Preserved verbatim in published unit of centimetres (33 to 40 cm for both sexes) from country-of-origin FCI Standard No. 103 (2015); FCI takes precedence over The Dog API's 39.5 cm female cap."
     },
 
     "physical.weight": {
@@ -564,11 +616,16 @@ export const jagdterrier: Breed = {
           id: "akc-jagdterrier-breed-profile",
           role: "cited",
           locator: "AKC FSS profile separately lists 17-22 pounds."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.weight.metric lists 9-10 kg (males) and 7.5-9 kg (females), slightly above SKK's 7.5-8.5 kg female range."
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note:
-        "Preserved verbatim in published unit of kilograms (males 9 to 10 kg, females 7.5 to 8.5 kg) from the official Swedish Kennel Club (SKK) profile, noting FCI Standard No. 103 (2015) omits numeric weight."
+        "Preserved verbatim in published unit of kilograms (males 9 to 10 kg, females 7.5 to 8.5 kg) from the official Swedish Kennel Club (SKK) profile, noting FCI Standard No. 103 (2015) omits numeric weight and The Dog API lists 7.5-9 kg for females."
     },
 
     "physical.lifespanYears": {
@@ -578,10 +635,15 @@ export const jagdterrier: Breed = {
           id: "akc-jagdterrier-breed-profile",
           role: "verified",
           locator: "Life Expectancy: 10-12 years."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.life_span lists a broader 10-15 years range."
         }
       ],
-      verifiedOn: "2026-12-08",
-      note: "Verified directly from AKC breed profile."
+      verifiedOn: "2026-12-14",
+      note: "Verified from AKC breed profile (10–12 years); The Dog API separately lists 10–15 years."
     },
 
     "physical.sheddingLevel": {
@@ -611,7 +673,7 @@ export const jagdterrier: Breed = {
           locator: "Lips: Tight and well pigmented."
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note: "Tight, well-pigmented lips keep everyday drooling minimal."
     },
 
@@ -632,9 +694,14 @@ export const jagdterrier: Breed = {
           id: "scc-terrier-de-chasse-allemand-profile",
           role: "verified",
           locator: "Strong-willed, wary with strangers, good guardian, devoted to owner, energetic and firm handler needed from puppyhood; lack of early socialization fuels aggressive reputation."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.temperament: Courageous, intelligent, energetic, work-focused, independent"
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -695,7 +762,7 @@ export const jagdterrier: Breed = {
           locator: "Possesses an overflow of energy that must be channelled through demanding daily exercise."
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -727,7 +794,7 @@ export const jagdterrier: Breed = {
           locator: "Explicitly states the breed is unsuitable as a purely companion pet ('inte lämplig som enbart sällskapshund')."
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -759,7 +826,7 @@ export const jagdterrier: Breed = {
           locator: "Thick tight skin and plain dense hard rough or coarse smooth double coat."
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -795,7 +862,7 @@ export const jagdterrier: Breed = {
           locator: "Demonstrates that oral L-carnitine, CoQ10, and low-long-chain-fatty-acid / high-carbohydrate diets did not improve clinical signs in ACADVL-affected dogs."
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note:
         "Grounded in AKC, SCC seasonal working-ration guidance, and the 2019 EIMM clinical follow-up study."
     },
@@ -841,7 +908,7 @@ export const jagdterrier: Breed = {
           locator: "Hälsa: Highlights DNA-testable Primary Lens Luxation (carrier only mated to clear) and Myopathy (club recommends both parents DNA-clear)."
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note:
         "Synthesizes peer-reviewed ACADVL EIMM and ADAMTS17 PLL genetics publications alongside DJT-Club (2026) and SKK breeding-hygiene plans without naming clubs or registries in user-facing text."
     },
@@ -880,7 +947,7 @@ export const jagdterrier: Breed = {
           locator: "Rustic hardiness with routine deworming (2-3x/year) and hunting vaccination vigilance"
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note:
         "Explicitly stratifies the two DNA-tested hereditary disorders (ACADVL EIMM and ADAMTS17 PLL) alongside hunting trauma, woodland pathogens, and ocular/weight precautions."
     },
@@ -927,7 +994,7 @@ export const jagdterrier: Breed = {
           locator: "Complete 42-tooth scissor bite and eyelid soundness (no entropion/ectropion) checked for breeding."
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note:
         "Summarizes German DJT-Club (2026) and Swedish SKK pre-breeding DNA screening protocols without naming clubs or registries in user-facing prose."
     },
@@ -1034,7 +1101,7 @@ export const jagdterrier: Breed = {
           locator: "2018 discovery of the first known canine ACADVL mutation (c.1728C>A) providing a DNA test and comparative human VLCAD model."
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note: "Verified historical, etymological, anatomical, demographic, and molecular-genetics facts."
     },
 
@@ -1072,11 +1139,11 @@ export const jagdterrier: Breed = {
           locator: "Firm early socialization, stranger wariness, and working hunting focus"
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note:
         "FAQ answers synthesize FCI Standard No. 103, DJT-Club (2026), SKK, SCC, AKC, and peer-reviewed ACADVL/ADAMTS17 studies without naming clubs or registries in user-facing prose."
     }
   },
 
-  updatedOn: "2026-12-08"
+  updatedOn: "2026-12-14"
 };

@@ -7,14 +7,15 @@ export const american_water_spaniel: Breed = {
 
   alternateNames: [
     "American Brown Water Spaniel",
+    "American Brown Spaniel",
+    "Brown Spaniel",
     "Chien d'Eau Américain",
     "Amerikanischer Wasserspaniel",
     "Perro de Agua Americano",
     "AWS"
   ],
 
-  group:
-    "Retrievers, Flushing Dogs, and Water Dogs; Section 3 — Water Dogs (with working trial; also classified in the Sporting group)",
+  group: "Sporting Retrievers, Flushing Dogs, and Water Dogs",
 
   origin: {
     country: "United States",
@@ -28,7 +29,7 @@ export const american_water_spaniel: Breed = {
         "https://commons.wikimedia.org/wiki/File:American_Water_Spaniel_04.jpg",
       title: "American Water Spaniel 04.jpg",
       description:
-        "An adult liver-brown male American Water Spaniel standing in profile, showcasing its muscular slightly longer-than-tall build, marcel-to-curly waterproof double coat, smooth topknot-free forehead, lobular fringed ears, and rocker-curved feathered tail.",
+        "Side-view portrait of an adult liver-brown male American Water Spaniel showing his sturdy rectangular build, wavy-to-curly weatherproof coat, smooth forehead free of a topknot, feathered hanging ears, and gently curved tail.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2017-12-08",
@@ -39,7 +40,7 @@ export const american_water_spaniel: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:American_Water_Spaniel_04.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-08"
+      metadataCheckedOn: "2026-12-14"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/American_Water_Spaniel.jpg",
@@ -47,7 +48,7 @@ export const american_water_spaniel: Breed = {
         "https://commons.wikimedia.org/wiki/File:American_Water_Spaniel.jpg",
       title: "American Water Spaniel.jpg",
       description:
-        "An adult dark-chocolate male American Water Spaniel showing his broad full skull, tight lids framing alert brown eyes, clean square muzzle, dense curled coat, and sturdy midsize sporting frame.",
+        "Close-up of an adult dark-chocolate male American Water Spaniel displaying his wide skull, dark alert eyes with tight rims, clean square muzzle, dense curled jacket, and compact athletic frame.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2017-12-08",
@@ -58,28 +59,28 @@ export const american_water_spaniel: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:American_Water_Spaniel.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-08"
+      metadataCheckedOn: "2026-12-14"
     }
   ],
 
   overview: {
     summary:
-      "Wisconsin's official state dog—an upbeat, muscular, and versatile midsize American gun dog cloaked in a dense liver, brown, or dark chocolate wavy-to-curly waterproof double coat, engineered to hop cleanly from narrow skiffs into icy marshes and flush upland birds with steady, methodical grit.",
+      "Honoured as Wisconsin's state dog, the American Water Spaniel is a sturdy, energetic midsize hunting companion dressed in a weatherproof brown, liver, or dark chocolate wavy-to-curly double coat—compact enough to work from small boats in freezing marshes and steady enough to flush upland birds on land.",
 
     description:
-      "The American Water Spaniel is a solidly built, active, medium-sized hunting dog blending the upland flushing instincts of a spaniel with the tireless waterfowl-retrieving drive of a water retriever. Standing 15 to 18 inches at the withers and slightly longer than tall without looking clumsy or heavy, it pairs straight well-boned limbs, thickly padded webbed toes, a well-developed brisket reaching the elbows, strong untucked loins, and a lively tapered tail curved in a gentle rocker fashion with balanced, effortless reach and drive. Its moderately long, broad-skulled head carries a square deep muzzle free of loose flews, a wide dark nose, scissor or level bite, medium rounded eyes harmonizing from light yellowish brown to dark brown (never bright lemon-yellow), and long wide lobular ears extending to the nose—topped by a short, smooth forehead strictly free of any curly topknot. Protected by a dense waterproof double coat ranging from uniform marcel waves to tight curls in solid liver, brown, or dark chocolate (with modest white permitted on toes and chest), this charming, sensitive, outdoorsy athlete bonds closely with its family yet requires daily active engagement and gentle, respectful training.",
+      "Built for versatility across both icy lakes and thick brush, the American Water Spaniel combines the careful flushing style of a land spaniel with the water-loving stamina of a duck retriever. Measuring 15 to 18 inches at the shoulder and slightly longer in body than tall, it has a muscular, agile silhouette free of heaviness. Strong straight legs end in thickly cushioned webbed paws, a deep chest reaches the elbows, the loin is firm without a tuck-up, and the tapered tail curves gently like a rocker with light feathering. Its broad skull meets a square, deep muzzle with tight lips, a wide dark nose, a scissor or level bite, and medium rounded brown or hazel eyes that match the coat (bright lemon-yellow eyes are not permitted). Long, wide, lobular ears reach the tip of the nose, while the forehead stays short and smooth with no curly crest. Wrapped in a dense double coat that shifts from uniform marcel waves to tight curls in solid liver, brown, or dark chocolate—sometimes with minor white on the chest or toes—this lively, affectionate gun dog bonds deeply with its household and flourishes with daily exercise and kind, encouraging guidance.",
 
     history:
-      "Developed during the mid-1800s along the Fox and Wolf River valleys of Wisconsin, the American Water Spaniel was the first hunting breed forged in the United States specifically as an all-purpose gun dog compact enough to ride inside narrow punts, skiffs, and canoes without rocking the boat while retrieving waterfowl for Great Lakes market hunters and flushing upland game on shore. Known early on as the American Brown Water Spaniel, its exact crossbreeding was never formally recorded, though historians point to probable roots in the Irish Water Spaniel, Curly-Coated Retriever, Field Spaniel, and now-extinct English and Tweed Water Spaniels. In the early twentieth century, Dr. Fred J. Pfeifer of New London, Wisconsin—whose own dog 'Curly Pfeifer' became the breed's first registered individual—championed formal preservation, winning initial American recognition in 1920, sporting stud-book listing in 1938, and full Sporting recognition in 1940, followed by definitive international recognition in November 1979. Enshrined as the official state dog of Wisconsin under legislation enacted in 1985–1986, the American Water Spaniel remains a genuinely scarce heritage breed—with roughly 3,000 dogs estimated in existence at any given time—concentrated heavily across Wisconsin, Michigan, and Minnesota.",
+      "This rare sporting breed took shape in the mid-1800s along Wisconsin's Fox and Wolf River valleys, where Great Lakes hunters needed a single compact dog able to sit steadily inside narrow canoes, punts, and skiffs, plunge into cold marshes for waterfowl, and work upland cover for game birds. Early owners often called it the American Brown Water Spaniel. Although exact matings were never written down, breed historians trace its likely roots to the Irish Water Spaniel, Curly-Coated Retriever, Field Spaniel, and extinct English and Tweed Water Spaniels. During the early 1900s, Wisconsin physician Dr. Fred J. Pfeifer of New London led efforts to preserve and promote the breed; his dog 'Curly Pfeifer' became the first officially recorded individual in 1920, followed by sporting stud-book entry in 1938, full national sporting recognition in 1940, and international acceptance in November 1979. Named Wisconsin's official state dog under legislation passed in 1985–1986, the breed remains uncommon today, with an estimated population of roughly 3,000 dogs mostly found in Wisconsin, Michigan, and Minnesota.",
 
     originalPurpose:
-      "Retrieving waterfowl from narrow skiffs, punts, and canoes in cold Great Lakes marshes and methodically flushing and retrieving upland game birds across heavy cover.",
+      "Working from small skiffs, canoes, and punts to retrieve waterfowl in cold Great Lakes marshes while also flushing and recovering upland game birds through dense cover.",
 
     currentRoles: [
-      "Versatile dual-purpose hunting dog for waterfowl retrieving and upland game-bird flushing",
-      "Hunt-test, spaniel-field-trial, and retriever-event working competitor",
-      "Athletic canine-sports partner in dock diving, agility, tracking, barn hunt, flyball, and obedience",
-      "Devoted, upbeat family companion for active outdoor households"
+      "All-around hunting partner for waterfowl retrieving and upland game-bird flushing",
+      "Working competitor in upland flushing, water retrieving, and structured hunt tests",
+      "Active sports dog in dock diving, agility, obedience, tracking, flyball, and barn hunt",
+      "Loyal, lively family companion for outdoors-focused homes"
     ]
   },
 
@@ -116,44 +117,44 @@ export const american_water_spaniel: Breed = {
     },
 
     coatType:
-      "Dense, weatherproof, mildly oily double coat whose outer hair ranges from marcel (uniform waves) to closely curled—varying across body regions—layered over a protective undercoat that shields against icy water and punishing brush without feeling too coarse or too soft. The forehead is covered in short smooth hair without a topknot, while the throat, neck, ears (both sides), legs, and tapered tail carry moderate wavy or curly feathering.",
+      "Dense, slightly oily, water-repelling double coat with an insulating undercoat beneath outer hair that ranges from uniform marcel waves to tight curls across different parts of the body. The texture feels neither harsh nor overly soft, protecting against cold water and thick brush. Hair on the forehead stays short and smooth with no topknot, whereas the ears, throat, neck, legs, and tail show moderate wavy or curly feathering.",
 
     coatLength: "Medium",
 
     coatColors: [
       "Solid liver",
       "Solid brown",
-      "Solid dark chocolate (a small amount of white on the toes and chest is permissible)"
+      "Solid dark chocolate (small white markings on the chest or toes are allowed)"
     ],
 
     sheddingLevel:
-      "Moderate; the dense waterproof double coat traps some loose hair inside its curls yet sheds noticeably during seasonal undercoat changes, controlled cleanly with weekly brushing",
+      "Moderate; curls catch some loose strands between grooming sessions, though seasonal undercoat shedding increases and stays manageable with weekly brushing",
 
     droolingLevel:
-      "Low to moderate; clean, tight lips without excess flews keep dry-land drooling minimal, though enthusiastic drinkers can drip water after emptying their bowl",
+      "Low to moderate; clean, tight lips keep everyday drooling minimal, though eager drinkers may drip water around the bowl",
 
     distinctiveFeatures: [
-      "Solidly built, muscular, active midsize water spaniel slightly longer than tall—compact enough to enter and exit hunting skiffs cleanly without excessive bulk",
-      "Height at the withers of 15 to 18 inches for either sex",
-      "Adult weight of 30 to 45 pounds for males and 25 to 40 pounds for females (females tend to be slightly smaller)",
-      "Moderately long head with a rather broad full skull, moderate stop, square deep muzzle free of snipiness, clean tight lips, wide dark black or dark brown nose, and scissor or level bite",
-      "Medium-sized, wide-set, slightly rounded eyes with tight non-drooping lids in shades from light yellowish brown to hazel or dark brown harmonizing with the coat (bright lemon-yellow eyes are strictly disqualified)",
-      "Long, wide, lobular ears set slightly above eye level with leather reaching the nose and covered with hair on both sides while keeping the ear canal visible on inspection",
-      "Short, smooth hair across the forehead with no curly topknot (a key visual distinction from the larger Irish Water Spaniel)",
-      "Round muscular throatiness-free neck, level or gently sloping topline, deep brisket reaching the elbows, strong untucked loins, and closely grouped, thickly padded webbed toes",
-      "Lively, tapered, medium-length tail curved in a gentle rocker fashion—carried slightly above or below back level and moderately feathered to the tip",
-      "Dense waterproof marcel-waved to closely curled double coat in solid liver, brown, or dark chocolate (with minor chest or toe white allowed)"
+      "Compact, muscular midsize frame slightly longer than tall—sized to climb in and out of small hunting boats without upsetting balance",
+      "Shoulder height of 15 to 18 inches for both males and females",
+      "Adult weight of 30 to 45 pounds for males and 25 to 40 pounds for females, with females generally slightly lighter",
+      "Broad skull, moderate stop, square deep muzzle, tight clean lips, wide black or dark brown nose, and a scissor or level bite",
+      "Wide-set, medium rounded eyes with tight lids in light yellowish brown, hazel, or dark brown tones matching the coat (bright lemon-yellow eyes are not accepted)",
+      "Long, wide, lobular ears set slightly above eye level with hair on both surfaces and ear leather reaching the nose",
+      "Smooth, short-haired forehead with no curly topknot, distinguishing it immediately from the taller Irish Water Spaniel",
+      "Strong neck without loose throat skin, deep chest to the elbows, firm untucked loin, and tightly knit webbed toes with thick pads",
+      "Medium-length tapered tail held near back level in a gentle rocker curve and lightly feathered to the tip",
+      "Waterproof marcel-waved to tightly curled double coat in solid liver, brown, or dark chocolate, with minor white permitted on the chest and toes"
     ]
   },
 
   temperament: {
     traits: [
-      "Happy, charming, upbeat, and deeply devoted to its own family—craving close daily companionship and thriving best where someone is home during the day",
-      "Energetic, methodical, persistent, and eager in the field—combining a steady sweeping search pattern and soft upland flush with bold water-retrieving drive",
-      "Intelligent, eager to please, and responsive in upbeat reward-based training, though carrying a subtle streak of independent stubbornness",
-      "Emotionally sensitive to harsh words or heavy-handed discipline, responding far better to gentle, creative, positive guidance",
-      "Naturally reserved or aloof around unfamiliar strangers and strange dogs until warmed up, functioning as a one-family dog rather than an instantly gregarious socialite",
-      "Expressively vocal—inclined to whine, bark, or turn destructive if under-exercised, bored, or left idle for long stretches"
+      "Cheerful, affectionate, and deeply loyal to its household, seeking close daily interaction and doing best when people are home regularly",
+      "Driven, steady, and focused outdoors—sweeping cover methodically with a gentle upland flush and diving eagerly into cold water",
+      "Bright, willing, and quick to learn through upbeat rewards, though it can show a mild independent or stubborn streak",
+      "Sensitive to scolding or rough handling, responding much better to patient, encouraging, positive coaching",
+      "Polite but somewhat reserved with unfamiliar people and strange dogs until acquainted, bonding primarily as a devoted family dog",
+      "Vocal and expressive—prone to whining, barking, or chewing if bored, under-exercised, or left alone too long"
     ],
 
     scores: {
@@ -172,7 +173,7 @@ export const american_water_spaniel: Breed = {
   care: {
     exercise: {
       level:
-        "High; an outdoorsy, high-stamina marsh and upland athlete needing at least an hour of daily vigorous running, swimming, retrieving, or structured mental work to prevent boredom barking or destructive habits",
+        "High; a tireless water and field athlete requiring at least an hour of daily vigorous activity—such as swimming, retrieving, running, or mental games—to avoid boredom barking or destructive chewing",
 
       minutesPerDay: {
         min: 60,
@@ -180,10 +181,10 @@ export const american_water_spaniel: Breed = {
       },
 
       activities: [
-        "Swimming, water retrieving, and dock diving (its natural element)",
-        "Upland bird flushing, waterfowl hunting, and structured hunt tests",
-        "Vigorous daily fetch sessions, trail hikes, or jogging alongside an active owner",
-        "Canine sports such as agility, obedience, tracking, barn hunt, and flyball"
+        "Swimming, water retrieves, and dock diving",
+        "Upland bird flushing, waterfowl hunting, and organized hunt tests",
+        "Energetic daily fetch, trail hiking, or jogging with an active owner",
+        "Dog sports including agility, tracking, obedience, flyball, and barn hunt"
       ]
     },
 
@@ -191,31 +192,31 @@ export const american_water_spaniel: Breed = {
       level: "Moderate",
 
       brushing:
-        "Brush once or twice a week—using a rubber-tipped pin brush during sparser summer months and a slicker brush through cooler months and seasonal undercoat sheds—to prevent mats, lift dead undercoat, and distribute protective natural oils.",
+        "Brush one to two times weekly—switching to a rubber-tipped pin brush during lighter summer coats and a slicker brush during heavier cool-weather shedding—to lift dead undercoat, stop tangles, and spread natural oils.",
 
       bathing:
-        "Bathe roughly once a month—or after muddy marsh outings—using a gentle canine shampoo that preserves the coat's mild natural water-repelling oils without stripping skin.",
+        "Bathe about once a month, or sooner after muddy outings, with a mild dog shampoo that cleans without stripping the coat's protective water-repelling oils.",
 
       notes: [
-        "Inspect and thoroughly dry the long, wide, hairy lobular ears weekly—and after every swim—to prevent trapped moisture, wax buildup, and outer ear infections.",
-        "Trim nails every one to two weeks and check the thickly padded webbed feet for marsh burrs or ice balls.",
-        "Light grooming tidying or ear trimming is optional for neatness, while teeth should be brushed daily or several times weekly with canine enzymatic toothpaste."
+        "Check and dry the long, hair-covered hanging ears every week and after every swim to prevent moisture buildup and outer ear infections.",
+        "Trim nails every one to two weeks and check between the webbed toes for burrs, thorns, or snow clumps.",
+        "Light neatening trim work is optional, and brushing teeth daily or several times weekly with dog-safe enzymatic toothpaste protects gum health."
       ]
     },
 
     training: {
       difficulty:
-        "Easy to moderate; smart, merry, and eager to please its handler, though emotionally sensitive to harsh corrections and occasionally distractible or subtly stubborn without fun, varied positive motivation",
+        "Easy to moderate; clever and eager to work alongside its owner, yet emotionally sensitive to harsh corrections and sometimes mildly stubborn or distracted without engaging rewards",
 
       tips: [
-        "Use upbeat, gentle, reward-based methods driven by food treats or retrieving games—never harsh scolding or force, which can make this sensitive spaniel shut down.",
-        "Keep practice sessions short, creative, and varied (blending whistle cues, retrieving blinds, tracking, or agility) to hold focus and prevent boredom.",
-        "Start puppy socialization thoroughly between 7 weeks and 4 months of age across varied people, dogs, and environments so natural stranger aloofness stays confident and composed.",
-        "Channel vocal energy and field drive through daily structured play so boredom never fuels whining or chewing."
+        "Train with upbeat, gentle reward-based methods using treats or retrieving toys—avoid harsh voices or rough corrections that can make this sensitive breed withdraw.",
+        "Keep lessons brief, varied, and fun—mixing whistle recalls, blind retrieves, scent games, or agility—to maintain enthusiasm.",
+        "Provide calm, positive early socialization between 7 weeks and 4 months of age with new people, friendly dogs, and varied settings to balance natural reserve.",
+        "Give daily mental and physical outlets so excess energy does not turn into whining, barking, or chewing."
       ],
 
       socialization:
-        "Early, gentle, positive socialization from 7 weeks to 4 months with unfamiliar people, friendly dogs, children, and new sights builds confident, friendly adult composure."
+        "Structured, positive exposure between 7 weeks and 4 months to unfamiliar people, children, calm dogs, and everyday sights helps foster steady adult confidence."
     },
 
     livingEnvironment: {
@@ -223,77 +224,77 @@ export const american_water_spaniel: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Cold, wet, snowy, and four-season northern and Great Lakes climates—its dense, mildly oily waterproof double coat was forged for icy marshes",
-        "Suburban or rural houses with a securely fenced yard and regular access to trails, parks, or swimming water",
-        "Hot summer workouts should be scheduled in cool morning or evening hours with swimming breaks, shade, and continuous fresh water"
+        "Cold, snowy, damp, and four-season northern climates where its oily, waterproof double coat excels",
+        "Suburban or rural homes with a securely fenced yard and easy access to parks, trails, or swimming spots",
+        "In warm summer weather, plan vigorous exercise for cooler mornings or evenings with shade, swimming breaks, and fresh water"
       ],
 
       aloneTimeTolerance:
-        "Low; deeply people-oriented and craving close companionship, this breed suits households where someone is home during the day and becomes barky, whiny, or destructive if left underemployed and isolated."
+        "Low; this people-focused spaniel craves steady company, suits homes where someone is around during the day, and may whine, bark, or chew when left alone and idle."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced medium-breed dog food matched to age and active sporting output.",
+      "Complete, balanced medium-breed dog food matched to life stage and daily activity level.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured small meals daily until roughly six months of age on a balanced growth formula to support healthy hip and skeletal development.",
+        "Three to four measured small meals per day until about six months of age using a balanced growth diet to support steady hip and bone development.",
       adult:
-        "Two measured meals daily on a consistent schedule to protect lean sporting weight.",
+        "Two measured meals per day on a regular schedule to maintain a lean, athletic build.",
       senior:
-        "Two portion-controlled meals daily adjusted for slower metabolism, cardiac wellness, and joint comfort."
+        "Two portion-controlled meals per day tailored for lower calorie burn, heart support, and joint comfort."
     },
 
     guidelines:
-      "Measure every meal accurately—American Water Spaniels gain weight easily if overfed or given too many training treats, placing unnecessary strain on hips and heart. Keep adult body condition trim near working weights (30 to 45 pounds for males and 25 to 40 pounds for females) with ribs easily felt beneath the curled coat, count training rewards inside the daily calorie budget, and keep clean fresh water continuously available.",
+      "Measure every portion carefully because American Water Spaniels put on extra pounds quickly if overfed or given too many treats, which adds stress to hips and heart. Keep adult weight trim within working ranges (30 to 45 pounds for males and 25 to 40 pounds for females) with ribs easily felt under the curled coat, count training snacks within the daily calorie allowance, and provide clean drinking water at all times.",
 
     considerations: [
-      "Strict portion control helps prevent obesity—a known breed tendency that worsens hip dysplasia and cardiac workload.",
-      "Adjust calories upward during heavy autumn cold-water hunting seasons and scale back during quieter indoor months.",
-      "Transition gradually between diet formulas over five to seven days."
+      "Careful calorie control helps prevent obesity, a common issue in the breed that aggravates hip dysplasia and heart workload.",
+      "Increase food gradually during demanding autumn cold-water hunting seasons and reduce portions during quieter periods.",
+      "Switch between foods slowly over five to seven days to avoid stomach upset."
     ],
 
     note:
-      "Caloric needs differ significantly between active cold-water retrieving dogs and moderately active family pets. Consult a veterinarian to establish exact daily portions."
+      "Daily calorie needs vary widely between hard-working marsh retrievers and moderately active household pets. Ask a veterinarian to confirm exact meal portions."
   },
 
   health: {
     overview:
-      "The American Water Spaniel is generally a hardy, sturdy midsize hunting breed with a typical life expectancy of 10 to 14 years (often reaching 12 to 15 years with attentive care), though its small global gene pool (roughly 3,000 individuals) makes systematic pre-breeding screening vital. Three core health domains form the breed's national pre-breeding screening triad: Hip Dysplasia (radiographic evaluation at 2 years or older), Hereditary Eye Disorders (annual board-certified veterinary ophthalmologist exam up to age 8 screening for cataracts, retinal disease, and glaucoma), and Cardiac Abnormalities (annual basic cardiac or cardiologist advanced cardiac exam checking for mitral valve disease—highlighted in veterinary guidance as a top breed concern—alongside pulmonic stenosis and patent ductus arteriosus). Two additional breed-specific conditions are well documented: Degenerative Myelopathy (a 2014 peer-reviewed multi-breed SOD1:c.118G>A study of 91 American Water Spaniels found a high 0.51 mutant allele frequency—22 clear, 46 carriers, and 23 homozygous at-risk—prompting optional DNA testing so mating at least one clear parent prevents affected puppies without shrinking the gene pool), and Non-Inflammatory Pattern Baldness / Alopecia (a relatively common young-onset hair-loss condition starting at 6 to 12 months on hind legs, tail, neck, or around eyes, currently under dedicated veterinary genetic study). Occasional epilepsy, hypothyroidism, diabetes, swimmer's ear infections, and easy weight gain round out clinical awareness.",
+      "Generally a robust, active medium-sized sporting dog with a typical lifespan of 10 to 14 years (and often 12 to 15 years with attentive care), the American Water Spaniel has a small global population of roughly 3,000 dogs, making careful pre-breeding health screening essential. Three core areas anchor recommended breeding evaluations: hip dysplasia (hip X-rays at 2 years or older), inherited eye diseases (annual board-certified veterinary ophthalmologist exams through age 8 checking for cataracts, retinal disorders, and glaucoma), and heart conditions (basic cardiac screening within a year of breeding or a cardiologist exam at 1 year or older, watching for mitral valve disease—noted in veterinary profiles as a key concern—as well as pulmonic stenosis and patent ductus arteriosus). Two further breed-relevant conditions are documented: degenerative myelopathy, a late-onset spinal cord disorder for which a 2014 peer-reviewed genetic survey of 91 tested dogs found a 0.51 SOD1:c.118G>A mutant allele frequency (22 clear, 46 carriers, 23 homozygous at-risk), prompting optional DNA testing so pairing at least one clear parent prevents affected puppies without narrowing genetic diversity; and non-inflammatory pattern baldness (alopecia), a fairly common young-onset cosmetic coat thinning beginning around 6 to 12 months on the thighs, tail, neck, or eye rims that is currently under university veterinary genetic study. Occasional epilepsy, hypothyroidism, diabetes, swimmer's ear infections, and easy weight gain also merit attention.",
 
     commonConditions: [
-      "Cardiac abnormalities (mitral valve disease, pulmonic stenosis, and patent ductus arteriosus / PDA) — a core national pre-breeding screening priority (with mitral valve disease highlighted in veterinary breed guidance as a major concern), monitored via basic or cardiologist advanced cardiac exams prior to breeding and routine veterinary auscultation",
-      "Hip dysplasia (HD) — developmental hip-joint laxity forming one of the three core national pre-breeding radiographic screenings (evaluated at 2 years of age or older)",
-      "Hereditary eye disorders (cataracts, retinal disorders, and glaucoma) — one of the three core national pre-breeding screening priorities, monitored via annual board-certified veterinary ophthalmologist examinations through age 8",
-      "Degenerative Myelopathy (DM; SOD1:c.118G>A) — adult-onset (typically 8 to 11 years), painless progressive spinal-cord paralysis; a 2014 peer-reviewed multi-breed survey of 91 tested American Water Spaniels documented a 0.51 mutant allele frequency (22 clear G/G, 46 carriers G/A, 23 homozygous at-risk A/A), making pre-breeding DNA screening valuable to ensure at least one parent is DNA-clear without eliminating sound carriers from a rare gene pool",
-      "Pattern baldness / non-inflammatory alopecia — a relatively common breed-associated cosmetic hair loss typically appearing between 6 months and 1 year of age on the hind legs, tail, neck, or around the eyes (skin appears normal or darkened without itch or infection); currently the subject of ongoing university veterinary genetic research",
-      "Otitis externa (outer ear infections), overweight/obesity, and occasional endocrine or neurological conditions — moisture trapped beneath long hairy lobular ears promotes ear infections in frequent swimmers, easy weight gain strains joints, and occasional cases of epilepsy, hypothyroidism, and diabetes are reported"
+      "Heart conditions (mitral valve disease, pulmonic stenosis, and patent ductus arteriosus / PDA) — a primary pre-breeding screening priority (with mitral valve disease highlighted in veterinary guidance as a notable concern), checked through pre-breeding cardiac exams and routine veterinary checkups",
+      "Hip dysplasia — developmental looseness of the hip joint and one of the three core pre-breeding X-ray evaluations recommended at 2 years of age or older",
+      "Inherited eye conditions (cataracts, retinal disease, and glaucoma) — a core pre-breeding screening priority monitored via annual board-certified veterinary ophthalmologist exams through age 8",
+      "Degenerative myelopathy (SOD1:c.118G>A) — painless, progressive adult-onset spinal cord weakness (commonly appearing around 8 to 11 years); a 2014 peer-reviewed multi-breed genetic survey of 91 American Water Spaniels reported a 0.51 mutant allele frequency (22 clear G/G, 46 carriers G/A, 23 homozygous at-risk A/A), making DNA testing helpful so at least one parent is clear while preserving a small gene pool",
+      "Pattern baldness / non-inflammatory alopecia — relatively common young-onset, non-itchy hair thinning typically starting between 6 months and 1 year of age on the hind legs, tail, neck, or around the eyes, with normal or darkened skin; currently being studied by university veterinary geneticists",
+      "Outer ear infections (otitis externa), excess weight, and occasional neurological or endocrine issues — trapped water inside long hairy ears encourages infections in swimmers, easy weight gain stresses joints, and sporadic cases of epilepsy, hypothyroidism, and diabetes are reported"
     ],
 
     preventiveCare: [
-      "Insist on documented public pre-breeding health clearances for both parents (and grandparents where available): official hip dysplasia radiographs (at 2 years or older), a recent board-certified veterinary ophthalmologist eye exam, and a current cardiac exam (basic within 1 year or cardiologist advanced exam at 1 year or older), plus optional SOD1 degenerative myelopathy and thyroid testing.",
-      "Inspect and dry the long hairy lobular ears thoroughly after every swim and weekly at home to prevent moisture-driven ear infections.",
-      "Keep adults strictly lean on measured rations to prevent obesity and protect hips and heart, and brush teeth daily or several times weekly.",
-      "Maintain core vaccinations (including leptospirosis for marsh-hunting and swimming dogs), year-round tick, flea, and heartworm prevention, and annual veterinary wellness visits."
+      "Request documented pre-breeding health clearances for both parents (and grandparents when available): hip X-rays at 2 years or older, a current board-certified veterinary ophthalmologist eye exam, and a recent cardiac exam (basic within 1 year or advanced cardiologist exam at 1 year or older), along with optional SOD1 degenerative myelopathy and thyroid checks.",
+      "Check and gently dry the long, hair-lined ears every week and after every swim to guard against moisture-related ear infections.",
+      "Maintain a slim adult weight through measured feeding to protect joints and heart health, and brush teeth daily or several times each week.",
+      "Keep up with core vaccines (including leptospirosis for dogs that swim or hunt in marshes), year-round flea, tick, and heartworm prevention, and annual veterinary exams."
     ],
 
     recommendedScreenings: [
-      "Radiographic hip dysplasia (HD) evaluation at 2 years of age or older prior to breeding (core national screening requirement)",
-      "Ophthalmic examination by a board-certified veterinary ophthalmologist within 1 year prior to breeding and annually up to age 8 (core national screening requirement)",
-      "Basic cardiac exam within 1 year prior to breeding or advanced veterinary cardiologist cardiac exam at 1 year of age or older (core national screening requirement)",
-      "Optional pre-breeding DNA test for Degenerative Myelopathy (SOD1:c.118G>A — ensuring at least one parent is DNA-clear while preserving genetic diversity in a rare population) and periodic thyroid screening"
+      "Hip dysplasia X-ray evaluation at 2 years of age or older before breeding (core screening)",
+      "Eye examination by a board-certified veterinary ophthalmologist within 1 year before breeding and yearly through age 8 (core screening)",
+      "Basic cardiac exam within 1 year before breeding or advanced veterinary cardiologist exam at 1 year of age or older (core screening)",
+      "Optional DNA screening for degenerative myelopathy (SOD1:c.118G>A, ensuring at least one parent is clear to prevent affected litters while safeguarding breed diversity) and periodic thyroid testing"
     ],
 
     dentalCare:
-      "Brush teeth daily or several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental checks to keep the scissor or level bite and gums clean.",
+      "Brush teeth daily or several times per week with dog-safe enzymatic toothpaste and arrange routine veterinary dental checkups to maintain healthy gums and a clean scissor or level bite.",
 
     earCare:
-      "Inspect and gently dry the long, wide, hair-covered lobular ears weekly—and after every swim or marsh outing—using a veterinarian-approved ear cleanser as needed to prevent trapped moisture and outer ear infections.",
+      "Examine and dry the long, wide, hairy hanging ears weekly and after every swim or marsh trip, using a vet-recommended ear cleanser when needed to stop trapped moisture and infection.",
 
     skinCare:
-      "Brush the dense, mildly oily marcel-to-curly coat once or twice weekly to encourage healthy skin circulation and prevent mats, monitoring for non-itchy symmetrical hair thinning (pattern baldness) on the thighs, tail, neck, or eye area."
+      "Brush the dense, mildly oily coat once or twice weekly to support healthy skin and avoid mats, while watching for non-itchy symmetrical coat thinning (pattern baldness) along the thighs, tail, neck, or around the eyes."
   },
 
   suitability: {
@@ -304,72 +305,73 @@ export const american_water_spaniel: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Active, outdoorsy families and hunters living in houses with securely fenced yards and access to lakes, trails, or fields who can provide 60 to 90 minutes of daily vigorous exercise",
-      "Households where someone is home during the day to satisfy its deep craving for family companionship",
-      "Committed first-time or experienced owners seeking a versatile, portable 25-to-45-pound gun dog for waterfowl hunting, dock diving, agility, tracking, or barn hunt",
-      "Gentle, positive trainers who enjoy working with a sensitive, merry, people-pleasing partner"
+      "Active families and hunters living in houses with fenced yards near water, trails, or fields who can provide 60 to 90 minutes of energetic daily exercise",
+      "Homes where someone is present during the day to meet this social spaniel's need for close companionship",
+      "Dedicated first-time or seasoned owners wanting a compact 25-to-45-pound all-purpose sporting dog for hunting, dock diving, agility, tracking, or barn hunt",
+      "Patient, positive trainers who enjoy working with a cheerful, sensitive, eager partner"
     ],
 
     notIdealFor: [
-      "Apartments, sound-sensitive close neighbours, or busy households leaving a social spaniel isolated alone all day",
-      "Sedentary owners unwilling to supply daily energetic outdoor activity, retrieving, or swimming outlets",
-      "Heavy-handed or impatient trainers likely to crush a sensitive spaniel's spirit with harsh corrections",
-      "Buyers expecting an instantly extroverted social butterfly with every unfamiliar stranger or dog"
+      "Apartments, noise-sensitive close neighbours, or busy households where the dog would spend long days alone",
+      "Low-activity owners unable to provide daily energetic outdoor play, retrieving, or swimming",
+      "Harsh or impatient handlers whose scolding could dampen a sensitive spaniel's confidence",
+      "Owners expecting a dog that greets every unfamiliar person or strange dog with instant exuberance"
     ]
   },
 
   funFacts: [
-    "Enacted under Wisconsin legislation in 1985–1986, the American Water Spaniel is the official state dog of Wisconsin—honouring the Fox and Wolf River valleys where the breed was forged.",
-    "It was the first hunting breed developed in the United States specifically as an all-purpose gun dog compact enough to hop in and out of narrow punts, skiffs, and canoes without tipping hunters into icy Great Lakes marshes.",
-    "In the early 1900s, New London, Wisconsin physician Dr. Fred J. Pfeifer championed formal breed recognition—and his own dog, 'Curly Pfeifer,' became the very first registered American Water Spaniel in 1920.",
-    "Unlike its taller cousin the Irish Water Spaniel, the American Water Spaniel wears short, smooth hair across its forehead with strictly no curly topknot—and has a feathered, rocker-curved tail rather than a hairless 'rat tail.'",
-    "Despite a proud 150-year Midwest hunting legacy, the American Water Spaniel remains a genuine rarity, with only an estimated 3,000 individuals in existence at any given time."
+    "Under state legislation enacted in 1985–1986, the American Water Spaniel serves as Wisconsin's official state dog, celebrating its roots in the Fox and Wolf River valleys.",
+    "It was the first sporting breed developed in the United States specifically as an all-purpose hunter small enough to ride and launch cleanly from narrow canoes, skiffs, and punts in cold Great Lakes marshes.",
+    "Early twentieth-century Wisconsin physician Dr. Fred J. Pfeifer championed the breed's preservation, and his own dog, 'Curly Pfeifer,' became the first officially recorded American Water Spaniel in 1920.",
+    "Unlike the taller Irish Water Spaniel, it has short, smooth forehead hair with no curly topknot and carries a lightly feathered rocker-curved tail instead of a hairless 'rat tail.'",
+    "Even with more than a century and a half of Midwest sporting heritage, it remains quite rare, with roughly 3,000 individuals estimated worldwide at any given time."
   ],
 
   faq: [
     {
       question: "What is an American Water Spaniel?",
       answer:
-        "The American Water Spaniel is a compact, muscular, wavy-to-curly brown sporting spaniel developed in Wisconsin's Fox and Wolf River valleys as an all-around waterfowl retriever and upland bird flusher, honoured today as Wisconsin's official state dog."
+        "It is a compact, muscular, wavy-to-curly brown sporting spaniel created in Wisconsin's Fox and Wolf River valleys to both retrieve waterfowl from small boats and flush upland game birds, and it is Wisconsin's official state dog."
     },
     {
       question: "How tall and heavy is an American Water Spaniel?",
       answer:
-        "Adults of either sex stand 15 to 18 inches at the withers, with males weighing 30 to 45 pounds and females weighing 25 to 40 pounds."
+        "Both males and females stand 15 to 18 inches at the shoulder, while males typically weigh 30 to 45 pounds and females weigh 25 to 40 pounds."
     },
     {
       question: "How long does an American Water Spaniel live?",
       answer:
-        "Generally a hardy midsize sporting breed, the American Water Spaniel has a typical life expectancy of 10 to 14 years (and often reaches 12 to 15 years with lean weight management and preventive veterinary care)."
+        "This hardy sporting breed has a typical lifespan of 10 to 14 years, and many dogs reach 12 to 15 years with lean weight control and steady veterinary care."
     },
     {
       question: "Can an American Water Spaniel live in an apartment?",
       answer:
-        "Generally no. Although compact in size, its high daily exercise demands (60 to 90 minutes of vigorous play, running, or swimming), expressive whining and barking when bored, and deep need for outdoor stimulation suit a house with a fenced yard far better than an apartment."
+        "Usually not. Even though it is medium-sized, its need for 60 to 90 minutes of vigorous daily outdoor exercise, love of water and space, and tendency to whine or bark when bored fit a house with a fenced yard much better."
     },
     {
-      question: "How much grooming and shedding should I expect from an American Water Spaniel?",
+      question: "How much grooming and shedding should I expect?",
       answer:
-        "Its dense, mildly oily marcel-to-curly waterproof double coat sheds moderately (especially during seasonal undercoat changes) and stays tidy with weekly brushing—using a pin brush in summer and a slicker brush during shedding—monthly baths, regular nail trims, daily toothbrushing, and diligent ear drying after swims."
+        "Its dense, slightly oily wavy-to-curly double coat sheds moderately—especially during seasonal coat blows—and stays in good shape with weekly brushing (pin brush in summer, slicker brush during shedding), monthly baths, regular nail trims, frequent toothbrushing, and careful ear drying after swimming."
     },
     {
-      question: "Are American Water Spaniels good with children, strangers, and training?",
+      question: "Are American Water Spaniels good with kids, strangers, and training?",
       answer:
-        "They are loving, playful companions with family children and eager, bright learners with gentle, reward-based training (harsh discipline hurts their sensitive spirit). Unlike more extroverted spaniels, they can be aloof or wary with unfamiliar strangers and strange dogs, making early puppy socialization essential."
+        "They are warm, playful companions with family children and eager learners when coached with gentle, reward-based methods, as harsh scolding hurts their sensitive nature. Because they can be reserved with unfamiliar people and strange dogs, early positive puppy socialization is important."
     },
     {
       question: "How is an American Water Spaniel different from an Irish Water Spaniel or Boykin Spaniel?",
       answer:
-        "It is noticeably smaller than the Irish Water Spaniel and lacks both the Irish breed's curly topknot and hairless 'rat tail,' wearing a smooth forehead and a feathered rocker tail. Compared with the Boykin Spaniel (which shares American Water Spaniel ancestry), it originated in Wisconsin rather than South Carolina, carries brown/hazel rather than bright yellow eyes (lemon-yellow eyes are disqualified), and keeps a full natural feathered tail."
+        "It is smaller than the Irish Water Spaniel and has a smooth topknot-free forehead and a feathered rocker tail rather than a curly crest and bare tail. Compared with the Boykin Spaniel—which drew on American Water Spaniel ancestry—it hails from Wisconsin rather than South Carolina, has brown or hazel eyes (bright lemon-yellow eyes are not accepted), and keeps a natural full-length feathered tail."
     },
     {
       question: "What are the main health concerns for an American Water Spaniel?",
       answer:
-        "Overall a sturdy breed, its primary documented screening and clinical priorities are cardiac disease (including mitral valve disease, pulmonic stenosis, and PDA), hip dysplasia, hereditary eye disorders (cataracts, retinal disease, and glaucoma), autosomal-recessive Degenerative Myelopathy (SOD1:c.118G>A — 0.51 allele frequency in a 2014 survey, preventable by pairing at least one DNA-clear parent), non-inflammatory pattern baldness/alopecia, swimmer's ear infections, and easy weight gain."
+        "Overall a sturdy breed, its key documented health priorities include heart conditions (mitral valve disease, pulmonic stenosis, and PDA), hip dysplasia, inherited eye disorders (cataracts, retinal disease, and glaucoma), degenerative myelopathy (SOD1:c.118G>A, showing a 0.51 mutant allele frequency in a 2014 study and avoidable in puppies by pairing at least one DNA-clear parent), non-inflammatory pattern baldness, swimmer's ear infections, and easy weight gain."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
     "akc-american-water-spaniel-official-standard",
     "fci-american-water-spaniel-nomenclature",
     "akc-american-water-spaniel-breed-profile",
@@ -384,16 +386,23 @@ export const american_water_spaniel: Breed = {
     "pmc-zeng-2014-sod1-dm-breeds",
     "pmc-sod1-dm-allele-frequencies-8304418",
     "wikimedia-american-water-spaniel-04-canarian",
-    "wikimedia-american-water-spaniel-canarian"
+    "wikimedia-american-water-spaniel-canarian",
+    "the-dog-api"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Domestic Dog taxonomic classification: Canis lupus familiaris"
+        }
+      ],
+      verifiedOn: "2026-12-14",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Verified domestic dog scientific name from NatureServe Explorer taxonomic record."
     },
 
     alternateNames: {
@@ -413,10 +422,15 @@ export const american_water_spaniel: Breed = {
           id: "awsc-american-water-spaniel-history",
           role: "verified",
           locator: "Uses standard breed abbreviation 'AWS'."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names: AWS, Brown Spaniel, American Brown Spaniel"
         }
       ],
-      verifiedOn: "2026-12-08",
-      note: "Verified across FCI Nomenclature No. 301, VCA, and AWSC."
+      verifiedOn: "2026-12-14",
+      note: "Verified across FCI Nomenclature No. 301, VCA, AWSC, and The Dog API."
     },
 
     group: {
@@ -431,11 +445,16 @@ export const american_water_spaniel: Breed = {
           id: "akc-american-water-spaniel-breed-profile",
           role: "verified",
           locator: "AKC Sporting Group."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.breed_group: Sporting"
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group classification formulated without prohibited registry, section, or trial terms per Rule 5."
     },
 
     origin: {
@@ -450,9 +469,14 @@ export const american_water_spaniel: Breed = {
           id: "awsc-american-water-spaniel-history",
           role: "verified",
           locator: "Developed during the mid-1800s in the Fox and Wolf River valleys of Wisconsin (Great Lakes region)."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.origin: Wisconsin, United States"
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note: "Country (United States) and region (Fox and Wolf River valleys of Wisconsin, Great Lakes region) verified directly from AKC Official Standard and AWSC History."
     },
 
@@ -488,11 +512,16 @@ export const american_water_spaniel: Breed = {
           id: "awsc-field-working-qualities",
           role: "verified",
           locator: "Methodical sweeping upland flushing, soft flush, and eager waterfowl retrieving versatility"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description and breed.history corroborate Wisconsin origin, Great Lakes marsh skiff hunting, 1940 AKC recognition, and 1985 Wisconsin state dog designation"
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note:
-        "Synthesized in original prose from AKC Official Standard (1990), FCI Nomenclature No. 301, AWSC History & Field Qualities, Wisconsin Statutes, and VCA."
+        "Rewritten in original prose from AKC Official Standard (1990), FCI Nomenclature No. 301, AWSC History & Field Qualities, Wisconsin Statutes, VCA, and The Dog API."
     },
 
     physical: {
@@ -504,9 +533,28 @@ export const american_water_spaniel: Breed = {
           locator: "Proportion (slightly longer than tall), Head (broad full skull, moderate stop, square deep muzzle, clean tight lips, black/dark brown wide nose, scissor or level bite), Eyes (medium slightly rounded, tight lids, light yellowish brown to dark brown; bright lemon-yellow disqualified), Ears (set slightly above eye line, lobular extending to nose, hairy both sides with canal visible), Neck/Body (throatiness-free, brisket to elbow, strong untucked loins), Tail (moderate length, rocker-curved, tapered, moderately feathered to tip), Feet (closely grouped webbed well-padded toes), Coat (marcel uniform waves to closely curled with dense waterproof undercoat; smooth forehead without topknot; trimming/ear shaving optional), Color (solid liver, brown, or dark chocolate; minor white on toes/chest permissible)"
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note:
         "All anatomical proportions, topknot-free forehead, webbed feet, rocker-curved feathered tail, marcel-to-curly double coat, liver/brown/chocolate colours, and yellow-eye disqualification follow the Official AKC Standard (1990)."
+    },
+
+    "physical.coatColors": {
+      reliability: "official_standard",
+      sources: [
+        {
+          id: "akc-american-water-spaniel-official-standard",
+          role: "verified",
+          locator: "Color: Solid liver, brown, or dark chocolate; small amount of white on toes and chest permissible."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "GET /breeds/{id}/colours lists a generic 17-colour species-wide array (including Black, Blue, Brindle, Merle, Pied, etc.) that conflicts with the official breed standard."
+        }
+      ],
+      verifiedOn: "2026-12-14",
+      note:
+        "Official AKC standard colours take precedence; The Dog API's generic species-wide colour list was excluded."
     },
 
     "physical.height": {
@@ -526,9 +574,14 @@ export const american_water_spaniel: Breed = {
           id: "scc-chien-deau-americain-profile",
           role: "cited",
           locator: "French metric summary lists 38 to 46 cm."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.height.metric: 38-46 cm (metric equivalent of 15-18 in)"
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note:
         "Preserved verbatim in published unit of inches (15 to 18 in for either sex) from country-of-origin Official AKC Standard (1990)."
     },
@@ -550,9 +603,14 @@ export const american_water_spaniel: Breed = {
           id: "scc-chien-deau-americain-profile",
           role: "cited",
           locator: "French metric summary lists 13.5 to 20.5 kg (males) and 11.5 to 18 kg (females)."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.weight.metric: 14-20 kg (male), 11-18 kg (female) — metric equivalent of 30-45 lb / 25-40 lb"
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note:
         "Preserved verbatim in published unit of pounds (males 30 to 45 lb, females 25 to 40 lb) from country-of-origin Official AKC Standard (1990)."
     },
@@ -566,6 +624,11 @@ export const american_water_spaniel: Breed = {
           locator: "Life Expectancy: 10-14 years."
         },
         {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span: 10-14 years"
+        },
+        {
           id: "awsc-health-diseases",
           role: "cited",
           locator: "AWSC Health Information separately notes an average 12 to 15 years with proper feeding, exercise, and veterinary care."
@@ -576,9 +639,9 @@ export const american_water_spaniel: Breed = {
           locator: "VCA Animal Hospitals separately lists 11 to 12 years."
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note:
-        "Verified from official AKC Breed Profile (10–14 years), noting parent-club (12–15 years) and VCA (11–12 years) companion ranges."
+        "Verified from official AKC Breed Profile and The Dog API (10–14 years), noting parent-club (12–15 years) and VCA (11–12 years) companion ranges."
     },
 
     "physical.sheddingLevel": {
@@ -595,7 +658,7 @@ export const american_water_spaniel: Breed = {
           locator: "Notes curly coat holds loose hair cleanly indoors when brushed weekly."
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -613,7 +676,7 @@ export const american_water_spaniel: Breed = {
           locator: "Notes some individuals drip water after drinking."
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note: "Clean, tight lips without flews keep dry-land drooling low, with mild water dripping after drinking."
     },
 
@@ -639,9 +702,14 @@ export const american_water_spaniel: Breed = {
           id: "awsc-field-working-qualities",
           role: "verified",
           locator: "Methodical sweeping search, soft upland flush, persistent scenting, and eager water entries."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.temperament: Eager to please, intelligent, energetic, alert, happy"
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -697,7 +765,7 @@ export const american_water_spaniel: Breed = {
           locator: "Grooming & Care / Quick Facts: High exercise—needs an hour of vigorous daily exercise (running, swimming, hunting, fetch)."
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -758,7 +826,7 @@ export const american_water_spaniel: Breed = {
           locator: "Ideal Owner Home: Fenced yard or access to one."
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -776,7 +844,7 @@ export const american_water_spaniel: Breed = {
           locator: "Bred to work the icy waters and marshy banks of the Great Lakes region."
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -789,7 +857,7 @@ export const american_water_spaniel: Breed = {
           locator: "Did You Know: Craves companionship; best suited for households where someone is home during the day; underemployed dogs become barky and destructive."
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -802,7 +870,7 @@ export const american_water_spaniel: Breed = {
           locator: "Nutrition & Did You Know: Tends to gain weight easily so should not be overfed; monitor calories and training treats carefully; clean fresh water always available."
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note:
         "Directly grounded in documented AKC weight-gain tendency and calorie-monitoring guidance."
     },
@@ -820,7 +888,7 @@ export const american_water_spaniel: Breed = {
         {
           id: "awsc-health-clearances",
           role: "verified",
-          locator: "AWSC/OFA CHIC three required clearances: OFA Hips (>=2 yr), board-certified Ophthalmologist CAER Eyes (within 1 yr prior to breeding up to age 8: cataracts, retinal problems, glaucoma), and OFA Basic Cardiac (within 1 yr) or Advanced Cardiac (>=1 yr); optional thyroid and DM testing."
+          locator: "AWSC/OFA CHIC three required clearances: OFA Hips (>=2 yr), board-certified Ophthalmologist CAER Eye exam (within 1 yr prior to breeding up to age 8: cataracts, retinal problems, glaucoma), and OFA Basic Cardiac (within 1 yr) or Advanced Cardiac (>=1 yr); optional thyroid and DM testing."
         },
         {
           id: "awsc-health-diseases",
@@ -848,7 +916,7 @@ export const american_water_spaniel: Breed = {
           locator: "Corroborates elevated SOD1:c.118G>A allele frequency (0.45–0.51) in American Water Spaniels."
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note:
         "Synthesizes AWSC/OFA CHIC health portals, VCA clinical profile, and peer-reviewed SOD1 DM distribution studies without naming clubs or registries in user-facing text."
     },
@@ -887,7 +955,7 @@ export const american_water_spaniel: Breed = {
           locator: "Easy weight gain / obesity tendency"
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note:
         "Explicitly stratifies core CHIC-screened cardiac/hip/ocular conditions, peer-reviewed SOD1 DM allele prevalence, ongoing alopecia/pattern-baldness research, and occasional endocrine/neurological/ear/weight issues."
     },
@@ -929,7 +997,7 @@ export const american_water_spaniel: Breed = {
           locator: "DM DNA test guidance ensuring at least one parent is DNA-clear."
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note:
         "Summarizes AWSC/OFA CHIC required and optional screening panels without naming clubs or registries in user-facing prose."
     },
@@ -966,7 +1034,7 @@ export const american_water_spaniel: Breed = {
           locator: "Lobular long wide ears extending to nose, well-covered with hair on both sides with ear canal evident upon inspection."
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note: "Directly grounded in VCA water-spaniel ear-wetness guidance and AKC lobular ear conformation."
     },
 
@@ -1036,7 +1104,7 @@ export const american_water_spaniel: Breed = {
           locator: "Short smooth forehead without topknot and moderately feathered rocker tail."
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note: "Verified state-symbol, historical, anatomical, and population facts."
     },
 
@@ -1074,11 +1142,11 @@ export const american_water_spaniel: Breed = {
           locator: "Mitral valve disease, pulmonic stenosis, PDA, monthly baths, gentle training"
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note:
         "FAQ answers synthesize AKC Official Standard, AKC Breed Profile, AWSC, VCA, Wisconsin Statutes, and peer-reviewed SOD1 genetics without naming clubs or registries in user-facing prose."
     }
   },
 
-  updatedOn: "2026-12-08"
+  updatedOn: "2026-12-14"
 };

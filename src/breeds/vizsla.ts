@@ -16,8 +16,7 @@ export const vizsla: Breed = {
     "Braco Húngaro de Pelo Corto"
   ],
 
-  group:
-    "Pointing Dogs; Section 1.1 — Continental Pointing Dogs, Braque Type (with Field and Water working trial; also classified in the Sporting and Gundog groups)",
+  group: "Continental Pointing Dogs and Sporting Gundogs",
 
   origin: {
     country: "Hungary",
@@ -30,7 +29,7 @@ export const vizsla: Breed = {
       sourcePage: "https://commons.wikimedia.org/wiki/File:Vizsla_Dorl.JPG",
       title: "Vizsla Dorl.JPG",
       description:
-        "An adult russet-gold Vizsla outdoors, showcasing its lean, dry, noble athletic build, short dense glossy coat without undercoat, self-coloured brown nose, matching warm brown eyes, and thin rounded-V pendant ears.",
+        "Outdoor portrait of an adult russet-gold Vizsla displaying its sleek, lean sporting build, short smooth undercoat-free jacket, matching brown nose and eyes, and thin rounded-V hanging ears.",
       creator: "Steffen Heinz (Caronna)",
       uploader: "Caronna",
       capturedOn: "2013-01-12",
@@ -41,14 +40,14 @@ export const vizsla: Breed = {
       attribution:
         "Photo by Steffen Heinz (Caronna), Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Vizsla_Dorl.JPG. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-08"
+      metadataCheckedOn: "2026-12-14"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Magyar_Vizsla.jpg",
       sourcePage: "https://commons.wikimedia.org/wiki/File:Magyar_Vizsla.jpg",
       title: "Magyar Vizsla.jpg",
       description:
-        "A young adult Magyar Vizsla displaying its sleek golden-rust single coat, dry muscular head with moderate stop, tight non-pendulous lips, intelligent brown eyes, and alert sporting carriage.",
+        "Portrait of a young adult Magyar Vizsla showing its gleaming golden-rust single coat, clean muscular head with a moderate stop, tight lips, bright brown eyes, and alert athletic stance.",
       creator: "Bocfoldi fiu",
       uploader: "Bocfoldi fiu",
       capturedOn: "2024-06-02",
@@ -59,28 +58,28 @@ export const vizsla: Breed = {
       attribution:
         "Photo by Bocfoldi fiu, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Magyar_Vizsla.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-08"
+      metadataCheckedOn: "2026-12-14"
     }
   ],
 
   overview: {
     summary:
-      "Hungary's iconic russet-gold versatile pointing and retrieving gun dog—a lean, graceful, and tireless field athlete renowned for its glowing self-coloured coat, feather-light single-tracking trot, uncanny closeness to its handler, and famously affectionate 'velcro' devotion at home.",
+      "A lean, graceful, russet-gold pointing and retrieving sporting dog from Hungary, prized for its sleek single coat, light-footed endurance, close teamwork with its handler in the field, and famously affectionate 'velcro' loyalty at home.",
 
     description:
-      "The Vizsla—known natively as the Rövidszőrű Magyar Vizsla or Hungarian Short-Haired Pointer—is a medium-sized, noble, lightly built continental pointing dog whose dry, sinewy frame embodies effortless harmony between elegance and working power. Slightly longer than tall with brisket depth just under half its height at the withers, it pairs a taut muscular level back, short broad loin, deep chest reaching the elbows, straight parallel well-boned limbs, oval cat-like feet with brown nails and slate-grey pads, and a low-set tapering tail carried horizontally on the move (either natural to the hock or traditionally shortened by a quarter to a third where legally permitted) with an animated, far-reaching trot and tireless field gallop. Its lean, well-proportioned head features a moderately wide slightly domed skull with a median groove, moderate stop, blunt strong straight muzzle slightly shorter than half the head length, tight non-pendulous lips, complete 42-tooth scissor bite, warm slightly oval brown eyes blending harmoniously with the coat, thin silky rounded-V ears hanging close to the cheeks, and a broad self-coloured brown nose (never black or spotted). Clothed in a short, dense, smooth, undercoat-free russet-gold coat—with eyes, rims, lips, nose, and nails all harmonizing in warm brown tones—the Vizsla is bright, gentle, extraordinarily sensitive, and deeply people-bonded, thriving as an all-terrain hunting and endurance partner for energetic households.",
+      "Called the Rövidszőrű Magyar Vizsla or Hungarian Short-Haired Pointer in its homeland, the Vizsla is a medium-sized, dryly muscled continental pointer balancing speed, stamina, and refinement. Slightly longer in body than tall at the shoulder with chest depth just under half its height, it features a firm level back, short strong loin, deep chest reaching the elbows, straight parallel legs, tight oval cat-like paws with brown nails and slate-grey pads, and a low-set tapered tail held level while moving (either full-length to the hock or traditionally shortened by a quarter to a third where permitted by law). Its clean, balanced head combines a moderately wide lightly domed skull with a central furrow, moderate stop, blunt straight muzzle just shorter than half the head length, tight lips, full 42-tooth scissor bite, warm slightly oval brown eyes matching the coat, thin silky rounded-V ears resting close to the cheeks, and a wide self-coloured brown nose. Dressed in a short, smooth, dense russet-gold single coat with matching brown pigment across nose, eye rims, lips, and nails, this clever, gentle, sensitive hunter thrives as an all-terrain outdoor partner for energetic families.",
 
     history:
-      "Ancestors of the Vizsla arrived in the Carpathian Basin alongside nomadic Magyar tribes, with written descriptions and illustrations of golden hunting dogs accompanying Hungarian falconers and horsemen appearing as early as the fourteenth century (in Hungarian, 'vizsla' means pointer or bird dog). Growing steadily in hunting prominence from the eighteenth century onward across Hungary's central plains, Vizslas excelled in late nineteenth-century pointing competitions—likely strengthened during that era by selective crosses with other pointing breeds. Devastated nearly to extinction during World War I and again amid World War II, the breed was rebuilt through organized modern breeding launched in 1920 and preserved internationally by Hungarian refugees who carried prized dogs westward. International recognition arrived in 1936 (with definitive acceptance recorded in August 1954), imports to the United States began in the 1950s, and full American sporting recognition followed in 1960. Today, the Vizsla ranks among the world's most popular versatile hunting, endurance-running, and active family companions.",
+      "Early forebears of the Vizsla accompanied nomadic Magyar tribes into the Carpathian Basin, and written records and artwork depicting golden hunting dogs working alongside Hungarian falconers and riders date back to the fourteenth century (in Hungarian, 'vizsla' means pointer or bird dog). Their hunting reputation expanded across Hungary's central plains from the eighteenth century onward, and late nineteenth-century pointing contests showcased their versatility—likely refined during that era with limited crosses to other pointers. Both World Wars pushed the breed to the edge of disappearance, but organized modern breeding started in 1920 and Hungarian refugees who brought dogs westward helped rebuild it worldwide. International recognition arrived in 1936 (with definitive acceptance recorded in August 1954), U.S. imports began in the 1950s, and full American sporting recognition followed in 1960. Today, the Vizsla is widely loved as a versatile hunter, running partner, and devoted family companion.",
 
     originalPurpose:
-      "All-purpose Hungarian pointing and retrieving gun dog working upland game, rabbits, forest cover, and water in close, responsive contact with a hunter on foot or alongside falconers.",
+      "Versatile Hungarian pointing and retrieving gun dog working upland birds, rabbits, woodland cover, and water in close contact with hunters on foot or alongside falconers.",
 
     currentRoles: [
-      "Versatile hunt-point-retrieve (HPR) gun dog across field, forest, and water",
-      "Endurance jogging, trail-running, canicross, and cycling partner for highly active owners",
-      "Multi-discipline canine-sports athlete (field trials, hunt tests, agility, obedience, rally, dock diving, lure coursing, scent work, barn hunt, and tracking)",
-      "Deeply devoted, demonstrative indoor family companion"
+      "All-purpose hunt-point-retrieve (HPR) sporting dog across open fields, woods, and water",
+      "Endurance running, trail-hiking, canicross, and cycling partner for highly active owners",
+      "Multi-sport canine athlete in hunt tests, agility, obedience, rally, dock diving, lure coursing, scent work, barn hunt, and tracking",
+      "Affectionate, deeply bonded indoor family companion"
     ]
   },
 
@@ -117,43 +116,43 @@ export const vizsla: Breed = {
     },
 
     coatType:
-      "Short, dense, smooth, close-lying single coat feeling slightly coarse and hard (or faintly greasy) to the touch, with thinner silkier hair on the head and ears, lighter coverage on the belly, and strictly no woolly undercoat. Distinctly long coats occur recessively in rare lines and are disqualifying.",
+      "Short, smooth, dense, close-fitting single coat feeling slightly coarse or faintly greasy to the touch, finer and silkier on the head and ears, lighter along the belly, and completely free of a woolly undercoat. Recessive long coats appear rarely in certain lines and are not accepted.",
 
     coatLength: "Short",
 
     coatColors: [
-      "Various shades of russet gold, golden rust, and dark sandy gold ('semmelgelb')—ears may be slightly darker, with lighter neck/shoulder shadings common",
-      "Small white markings limited to the chest/throat (no more than 5 cm in diameter) and toes are tolerated (solid dark mahogany/brown, pale yellow, white feet, excessive white on the body, or parti-colour are disqualifying)"
+      "Shades of russet gold, golden rust, and dark sandy gold ('semmelgelb'), often with slightly darker ears and lighter neck or shoulder shading",
+      "Small white patches restricted to the chest or throat (no wider than 5 cm) and toes are tolerated; dark mahogany, pale yellow, white feet, large white body markings, or parti-colour patterns are not accepted"
     ],
 
     sheddingLevel:
-      "Moderate; the short, sleek, undercoat-free coat sheds lightly year-round with seasonal upticks and cleans up easily with weekly rubber-mitt brushing",
+      "Moderate; the short, sleek, undercoat-free coat sheds steadily year-round with seasonal increases and stays tidy with weekly rubber-brush grooming",
 
     droolingLevel:
-      "Low; tightly fitting lips without pendulous or dribbling flews and a clean, dewlap-free neck keep everyday drooling minimal",
+      "Low; tight, clean lips without loose flews and a dry neck keep everyday drooling minimal",
 
     distinctiveFeatures: [
-      "Medium-sized, lean, dry, noble continental pointing dog slightly longer than tall with brisket depth just under half its withers height",
-      "Height at the withers of 58 to 64 cm for males and 54 to 60 cm for females (deviations exceeding 2 cm disqualified; medium balanced size preferred)",
-      "Lean working adult weight of 20 to 30 kg",
-      "Strikingly uniform self-coloured russet-gold / golden-rust pigmentation: brown nose, lips, eye rims, brown eyes, and brown toenails all harmonizing with the coat (black or butterfly nose and yellow eyes disqualified)",
-      "Dry, well-proportioned head with moderately wide slightly domed skull, median forehead groove, moderate stop, blunt straight muscular muzzle slightly shorter than half the head length, tight non-pendulous lips, and complete 42-tooth scissor bite (missing teeth beyond M3 or <=2 PM1 and over-/undershot bites disqualified)",
-      "Medium-sized, slightly oval brown eyes with tightly fitting eyelids radiating lively intelligence (entropion, ectropion, distichiasis, or light yellow eyes disqualified)",
-      "Thin, silky, rounded-V pendant ears set medium-high slightly rearward and hanging close to the cheeks (~3/4 head length)",
-      "Muscular slightly arched dewlap-free neck, taut straight back, broad well-muscled slightly sloping croup, deep chest reaching elbows, and slightly oval tight cat-like feet with brown nails and slate-grey pads",
-      "Slightly low-set tapering tail carried horizontally when moving (reaching the hock if natural, or shortened by one-quarter to one-third where docking is legally practiced)",
-      "Animated, light-footed, far-reaching trot (single-tracking at speed) and tireless field gallop beneath a short, sleek, undercoat-free single coat"
+      "Medium-sized, lean, dryly muscled continental pointer slightly longer than tall with chest depth just under half its shoulder height",
+      "Shoulder height of 58 to 64 cm for males and 54 to 60 cm for females, favouring balanced medium size",
+      "Trim athletic adult weight of 20 to 30 kg",
+      "Harmonious self-coloured russet-gold pigment throughout: brown nose, lips, eye rims, warm brown eyes, and brown nails matching the coat (black or spotted noses and yellow eyes are not accepted)",
+      "Clean, dry head with moderately wide lightly domed skull, central forehead groove, moderate stop, blunt straight muzzle just under half the head length, tight lips, and full 42-tooth scissor bite",
+      "Medium, slightly oval brown eyes with tight lids showing lively intelligence",
+      "Thin, silky, rounded-V hanging ears set medium-high slightly back and lying close to the cheeks (about three-quarters of head length)",
+      "Slightly arched muscular neck without dewlap, firm straight back, broad gently sloping croup, deep chest to the elbows, and tight oval cat-like feet with brown nails and slate-grey pads",
+      "Slightly low-set tapering tail carried horizontally in motion (reaching the hock when natural, or traditionally shortened by one-quarter to one-third where lawful)",
+      "Light-footed, ground-covering trot (single-tracking at speed) and tireless gallop beneath a short, sleek single coat with no undercoat"
     ]
   },
 
   temperament: {
     traits: [
-      "Lively, gentle-mannered, demonstrably affectionate, and deeply people-oriented—forming an intense 'velcro' bond with its household and disliking solitary isolation",
-      "Highly intelligent, observant, quick to learn, and naturally eager to maintain close contact with its handler in the field—sometimes clever and manipulative without clear household boundaries",
-      "Extraordinarily sensitive emotionally; cannot tolerate rough handling, shouting, or harsh corrections and remembers negative experiences vividly",
-      "Fearless, energetic, and driven in field, forest, and water—combining pointing steadiness with enthusiastic retrieving",
-      "Generally friendly, playful, and even-tempered with family children and compatible dogs, while maintaining an alert, protective watchdog instinct toward its home",
-      "Remains exuberant, bouncy, and puppy-like well into adulthood, turning restless, creative, or hard to live with if under-exercised or bored"
+      "Lively, gentle, openly affectionate, and deeply people-focused—earning its 'velcro dog' nickname by staying close to its family and disliking long stretches alone",
+      "Clever, alert, fast to learn, and naturally inclined to stay in close touch with its handler outdoors, though sharp enough to test weak household rules",
+      "Emotionally very sensitive; reacts poorly to shouting, rough handling, or harsh corrections and remembers unpleasant experiences vividly",
+      "Bold, energetic, and persistent in field, forest, and water—balancing steady pointing with keen retrieving",
+      "Typically warm, playful, and steady with family children and compatible dogs while keeping an alert watchdog eye on the home",
+      "Stays bouncy and puppy-like well into adulthood, becoming restless or mischievous if under-exercised or bored"
     ],
 
     scores: {
@@ -172,7 +171,7 @@ export const vizsla: Breed = {
   care: {
     exercise: {
       level:
-        "Very high; an endurance-bred hunting athlete requiring extensive daily vigorous physical running and structured mental brainwork (typically 60 to 120 minutes or more daily for mature adults, with young dogs avoiding forced long-distance running until 18 to 24 months)",
+        "Very high; an endurance-bred sporting athlete needing substantial daily vigorous running and mental work (typically 90 to 120 minutes or more for mature adults, while avoiding forced long-distance road running until 18 to 24 months)",
 
       minutesPerDay: {
         min: 90,
@@ -180,10 +179,10 @@ export const vizsla: Breed = {
       },
 
       activities: [
-        "Regular vigorous off-leash running in securely fenced areas or safe rural fields with thoroughly proofed recall",
-        "Endurance trail running, jogging, canicross, or biking alongside an active owner (after reaching skeletal maturity at 18 to 24 months)",
-        "Field trials, hunt tests, waterfowl/upland retrieving, scent work, and tracking",
-        "High-tempo canine sports including agility, dock diving, lure coursing, barn hunt, obedience, and rally"
+        "Frequent vigorous off-leash running inside securely fenced spaces or safe rural fields with reliable recall",
+        "Distance trail running, jogging, canicross, or cycling alongside an active owner (once skeletal growth finishes at 18 to 24 months)",
+        "Hunt tests, upland and waterfowl retrieving, scent work, and tracking",
+        "Fast-paced dog sports such as agility, dock diving, lure coursing, barn hunt, obedience, and rally"
       ]
     },
 
@@ -191,32 +190,32 @@ export const vizsla: Breed = {
       level: "Low",
 
       brushing:
-        "Simple, minimal coat upkeep—wipe down and brush weekly with a rubber grooming brush or hound mitt to lift loose short hairs and keep the sleek russet-gold coat gleaming.",
+        "Quick and easy upkeep—wipe and brush weekly with a rubber grooming brush or hound mitt to clear loose short hairs and keep the russet-gold coat glossy.",
 
       bathing:
-        "Bathe only occasionally when muddy or smelly using lukewarm water and a gentle canine shampoo, rinsing thoroughly.",
+        "Bathe only occasionally when muddy or dusty using lukewarm water and a mild dog shampoo, rinsing well.",
 
       notes: [
-        "Inspect the long, thin, close-hanging pendant ears frequently—and dry after every swim—using a mild veterinary ear cleanser to prevent wax buildup, burrs, or outer ear infections.",
-        "Keep strong brown nails clipped or ground short regularly so the tight cat-like feet retain proper arch during hard running.",
-        "Provide an insulated dog coat during freezing winter walks or stationary outdoor waits—lacking a woolly undercoat, Vizslas chill rapidly when not actively moving in cold wind or winter water.",
-        "Brush teeth several times weekly using canine enzymatic toothpaste."
+        "Check the long, thin hanging ears regularly—and dry well after every swim—using a gentle vet-approved ear cleanser to prevent wax buildup, burrs, or ear infections.",
+        "Trim or grind strong brown nails routinely so the tight cat-like paws stay well-arched during hard running.",
+        "Use a warm dog coat during freezing winter walks or stationary pauses outdoors—without an undercoat, Vizslas lose body heat fast when not actively running in cold wind or water.",
+        "Brush teeth several times a week with canine enzymatic toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Easy to moderate; exceptionally bright, eager for attention, and quick to grasp cues—requiring calm, consistent, upbeat reward-based training from early puppyhood without ever resorting to harshness",
+        "Easy to moderate; smart, people-pleasing, and fast to learn cues, needing calm, consistent, upbeat reward-based training from early puppyhood without harshness",
 
       tips: [
-        "Use strictly calm, patient, positive reward-based methods—harsh tones or physical corrections rapidly undermine confidence in this ultra-sensitive pointer.",
-        "Start impulse control, polite greetings, loose-leash walking, and rock-solid recall early, as untrained adult Vizslas are exuberant and difficult to live with.",
-        "Pair physical running with daily mental jobs (scent work, retrieving, trick chains, or agility)—an under-challenged Vizsla invents creative household mischief.",
-        "Practice gradual, calm alone-time conditioning from puppyhood to reduce the risk of separation anxiety."
+        "Rely strictly on calm, patient, positive reinforcement—scolding or rough corrections quickly erode confidence in this sensitive pointer.",
+        "Teach impulse control, polite greetings, loose-leash walking, and strong recall early, since untrained adult Vizslas are boisterous and hard to manage.",
+        "Combine daily running with mental tasks (scent games, retrieving, trick chains, or agility) so boredom does not spark creative mischief.",
+        "Build calm alone-time habits slowly from puppyhood to lower the chance of separation anxiety."
       ],
 
       socialization:
-        "Early and ongoing gentle, positive socialization across diverse people, friendly dogs, children, noises, and environments nurtures steady adult confidence and prevents sensitivity-driven timidity."
+        "Early, ongoing gentle socialization with varied people, friendly dogs, children, noises, and places builds confident adult poise and prevents sensitivity-related shyness."
     },
 
     livingEnvironment: {
@@ -224,79 +223,79 @@ export const vizsla: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Warm, dry, and temperate four-season climates—its fine, slightly greasy undercoat-free coat evolved for hot Hungarian plains",
-        "Spacious suburban or rural houses with a large, securely fenced yard and daily access to open trails or running fields (although easygoing indoors once thoroughly exhausted, high daily running demands make small apartments a tough match for most owners)",
-        "Freezing winter weather and icy water require warm indoor living and a snug dog jacket during walks or pauses, as the lack of undercoat causes rapid chilling when stationary"
+        "Warm, dry, and temperate four-season climates where its fine, undercoat-free single coat excels",
+        "Spacious suburban or rural houses with a large, securely fenced yard and daily access to open trails or running areas (even though calm indoors once exercised, intense daily running needs make small apartments challenging for most owners)",
+        "Cold winters require warm indoor living and an insulated coat during walks or stationary waits, since the lack of undercoat causes rapid chilling"
       ],
 
       aloneTimeTolerance:
-        "Low; famous as a 'velcro' dog deeply dependent on human closeness, a Vizsla left isolated alone for long workdays frequently develops separation anxiety, vocal distress, or destructive restlessness."
+        "Low; as a deeply people-bonded 'velcro' breed, being left alone for full workdays often triggers separation anxiety, vocal stress, or destructive restlessness."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced active-sporting medium-to-large breed dog food matched to age and athletic output, using a controlled large-breed growth diet during puppyhood.",
+      "Complete, balanced active-sporting medium-to-large breed dog food matched to life stage and athletic workload, using a controlled large-breed growth formula for puppies.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured small meals daily until roughly six months of age on a controlled growth diet to protect developing hips and elbows.",
+        "Three to four measured small meals daily until roughly six months of age on a controlled growth diet to support healthy hip and elbow development.",
       adult:
-        "Two measured meals daily on a consistent schedule to fuel endurance and help reduce acute bloat risk.",
+        "Two measured meals daily on a consistent schedule to fuel high activity and help reduce bloat risk.",
       senior:
-        "Two portion-controlled meals daily adjusted for reduced activity and lean joint health."
+        "Two portion-controlled meals daily adjusted for lower activity and lean joint health."
     },
 
     guidelines:
-      "Caloric requirements vary dramatically across life stages and workloads—an intensely active young adult running daily may consume more than double the ration of a quieter or older dog. Measure every meal accurately so this lean, dry 20-to-30-kg athlete stays muscular with a taut underline without creeping overweight, count training treats within the daily budget, allow calm rest around meals, and provide clean fresh water continuously.",
+      "Daily calorie needs shift dramatically with age and workload—a hard-running young adult may need more than twice the food of a calmer or senior dog. Measure portions carefully so this lean 20-to-30-kg athlete stays fit with a trim underline rather than gaining extra weight, count treats within daily calories, allow quiet rest before and after meals, and keep clean water available at all times.",
 
     considerations: [
-      "Because this deep-chested 20-to-30-kg pointer carries general sporting-breed susceptibility to gastric dilatation-volvulus (GDV / bloat), divide adult food into two daily meals and restrict vigorous sprinting right before or after eating.",
-      "Avoid overfeeding young puppies or pushing forced long-distance road running before skeletal maturity (18 to 24 months) to protect developing hip and elbow joints.",
-      "Transition gradually between diet formulas over five to seven days."
+      "As a deep-chested 20-to-30-kg pointer with general sporting-breed risk for gastric dilatation-volvulus (GDV / bloat), split adult food into two daily meals and avoid hard running right before or after eating.",
+      "Avoid overfeeding puppies or forced road running before skeletal maturity (18 to 24 months) to protect growing hips and elbows.",
+      "Switch diets gradually over five to seven days to avoid digestive upset."
     ],
 
     note:
-      "Daily food quantity varies widely between hard-working field/running Vizslas and lower-activity seniors. Consult a veterinarian to establish exact daily gram portions."
+      "Calorie requirements differ greatly between active running or hunting Vizslas and quieter seniors. Confirm exact daily portions with a veterinarian."
   },
 
   health: {
     overview:
-      "The Vizsla is generally a healthy, lean athletic breed with a typical life expectancy of 12 to 14 years (often reaching 15 years), yet peer-reviewed veterinary research highlights several important breed-specific immune, neurological, neoplastic, and orthopaedic priorities alongside proactive pre-breeding screening. Most distinctively, Vizsla Idiopathic Inflammatory Polymyopathy (VIP)—characterized across 77 affected dogs in a 2015 multicenter study (mean onset 2.4 years) by dysphagia (90%), excessive drooling (87%), masticatory muscle atrophy (84%), regurgitation (79%), elevated creatine kinase, and guarded prognosis (mean survival 3.9 years)—was linked in a 2013 immunogenetics study of 212 Vizslas to the MHC Class II haplotype DLA-DRB1*02001/DQA1*00401/DQB1*01303 (4.08-fold higher odds vs. controls without family history) and elevated inbreeding (mean COI 16.3%). Additional peer-reviewed findings include Sebaceous Adenitis (an immune-mediated scaling/alopecia skin disorder for which Vizslas are a recognized predisposed short-coated breed), Familial Idiopathic Epilepsy (a 2003 study of 29 affected Vizslas found 79% had partial-onset seizures, consistent with autosomal-recessive or polygenic inheritance), and Cancer / Behavioural risks linked to early neutering (a 2014 cohort study of 2,505 Vizslas reported higher odds and earlier onset of mast cell tumours, lymphoma, hemangiosarcoma, and storm fear in gonadectomized dogs—especially when neutered at 6 months or younger—warranting individualized veterinary discussion on neuter timing). Core pre-breeding screening covers radiographic hips (and elbows in UK/optional US protocols), annual specialist eye exams (plus gonioscopy for pectinate ligament abnormality in the UK), and biennial autoimmune thyroiditis panels, alongside optional cardiologist exams and DNA testing for long-coat, skeletal dysplasia (SD3), and hyperuricosuria.",
+      "Generally a lean, healthy sporting dog with a typical lifespan of 12 to 14 years (often reaching 15 years), the Vizsla has several well-studied immune, neurological, cancer, and orthopaedic priorities documented in peer-reviewed veterinary research alongside formal pre-breeding screening. Most notably, Vizsla idiopathic inflammatory polymyopathy (VIP)—analyzed across 77 affected dogs in a 2015 multicenter study (mean onset 2.4 years)—presents with swallowing difficulty (90%), heavy drooling (87%), jaw-muscle wasting (84%), regurgitation (79%), high creatine kinase, and a guarded outlook (mean survival 3.9 years); a 2013 immunogenetics study of 212 Vizslas linked it to the MHC Class II haplotype DLA-DRB1*02001/DQA1*00401/DQB1*01303 (4.08-fold higher odds vs. controls without family history) and elevated inbreeding (mean COI 16.3%). Other peer-reviewed findings include sebaceous adenitis (an immune-mediated scaling and hair-loss skin disorder for which Vizslas are a known predisposed short-coated breed), familial idiopathic epilepsy (a 2003 study of 29 affected Vizslas found partial-onset seizures in 79%, pointing to autosomal-recessive or polygenic inheritance), and cancer and behavioural associations with early neutering (a 2014 cohort study of 2,505 Vizslas reported higher odds and earlier onset of mast cell tumours, lymphoma, hemangiosarcoma, and storm fear in neutered dogs—especially when neutered at 6 months or younger—making individualized veterinary discussion on neuter timing worthwhile). Core pre-breeding screenings include hip X-rays (and elbows in British and optional North American protocols), annual specialist eye exams (with gonioscopy for pectinate ligament abnormality in Great Britain), and biennial autoimmune thyroiditis panels, plus optional cardiologist exams and DNA tests for long coat, skeletal dysplasia (SD3), and hyperuricosuria.",
 
     commonConditions: [
-      "Vizsla Idiopathic Inflammatory Polymyopathy / Polymyositis (VIP; DLA Class II-associated) — a breed-specific immune-mediated inflammatory muscle disease predominantly affecting pharyngeal, oesophageal, and masticatory muscles (mean onset 2.4 years across 77 cases in a 2015 study); causes swallowing difficulty (90%), drooling (87%), jaw-muscle wasting (84%), and regurgitation (79%) with risk of aspiration pneumonia; associated with MHC Class II haplotype DLA-DRB1*02001/DQA1*00401/DQB1*01303 (odds ratio 4.08 in a 2013 study) and higher inbreeding",
-      "Cancers (mast cell tumour, lymphoma, and hemangiosarcoma) and gonadectomy-timing associations — neoplastic disease is a major late-life concern; a 2014 retrospective study of 2,505 Vizslas found significantly higher odds and earlier onset of mast cell cancer, lymphoma, hemangiosarcoma, all cancers combined, and storm fear/behavioural disorders in gonadectomized dogs (particularly when neutered at <=6 months) compared with intact Vizslas",
-      "Sebaceous Adenitis (SA) — an uncommon, heritable immune-mediated inflammation destroying skin oil (sebaceous) glands; Vizslas are a recognized predisposed short-coated breed presenting with annular scaling, patchy hair loss, and follicular casts (often starting on head/ears), diagnosed via skin biopsy and requiring lifelong topical/systemic management",
-      "Familial Idiopathic Epilepsy (IE) — a 2003 study of 29 epileptic Vizslas identified familial partial-onset seizures in 79% of cases (limb tremors, staring, dilated pupils, or salivation without loss of consciousness), consistent with autosomal-recessive or polygenic inheritance",
-      "Hip dysplasia (HD), elbow dysplasia (ED), and autoimmune thyroiditis / hypothyroidism — core pre-breeding screening targets (hips and biennial thyroid testing required in North America; hips and elbows recommended in Great Britain), alongside optional skeletal dysplasia (SD3) dwarfism DNA testing",
-      "Hereditary eye disorders (entropion, ectropion, distichiasis, melanosis, cataracts, PRA, and pectinate ligament abnormality / glaucoma risk) — monitored via annual board-certified ophthalmologist exams (including gonioscopy in British schemes)",
-      "Seasonal allergies, outer ear infections (otitis externa), optional DNA-screenable hyperuricosuria (SLC2A9), cardiac concerns, and deep-chested bloat (GDV) precautions"
+      "Vizsla idiopathic inflammatory polymyopathy / polymyositis (VIP; DLA Class II-associated) — breed-specific immune-mediated inflammatory muscle disease primarily affecting throat, oesophageal, and jaw muscles (mean onset 2.4 years across 77 cases in a 2015 study); causes difficulty swallowing (90%), drooling (87%), jaw-muscle wasting (84%), and regurgitation (79%) with aspiration pneumonia risk; linked to MHC Class II haplotype DLA-DRB1*02001/DQA1*00401/DQB1*01303 (odds ratio 4.08 in a 2013 study) and elevated inbreeding",
+      "Cancers (mast cell tumour, lymphoma, and hemangiosarcoma) and neuter-timing associations — cancer is a leading late-life concern; a 2014 retrospective study of 2,505 Vizslas reported higher odds and earlier diagnosis of mast cell cancer, lymphoma, hemangiosarcoma, all cancers combined, and storm fear/behavioural disorders in neutered dogs (especially at 6 months or younger) versus intact dogs",
+      "Sebaceous adenitis (SA) — uncommon inherited immune-mediated inflammation destroying skin oil glands; Vizslas are a recognized predisposed short-coated breed showing circular scaling, patchy hair loss, and follicular casts (often beginning on the head or ears), diagnosed by skin biopsy and managed lifelong",
+      "Familial idiopathic epilepsy — a 2003 study of 29 epileptic Vizslas found familial partial-onset seizures in 79% of cases (limb tremors, staring, dilated pupils, or drooling without losing consciousness), consistent with autosomal-recessive or polygenic inheritance",
+      "Hip dysplasia, elbow dysplasia, and autoimmune thyroiditis / hypothyroidism — core pre-breeding screening targets (hips and biennial thyroid testing in North America; hips and elbows in Great Britain), alongside optional skeletal dysplasia (SD3) dwarfism DNA testing",
+      "Inherited eye conditions (entropion, ectropion, distichiasis, melanosis, cataracts, PRA, and pectinate ligament abnormality / glaucoma risk) — checked through annual board-certified veterinary ophthalmologist exams (plus gonioscopy in British protocols)",
+      "Seasonal allergies, outer ear infections (otitis externa), optional DNA-screenable hyperuricosuria (SLC2A9), heart concerns, and deep-chested bloat (GDV) precautions"
     ],
 
     preventiveCare: [
-      "Insist on documented public pre-breeding health clearances for both parents: official radiographic hip evaluation (at 24 months or older) and elbow evaluation, annual board-certified veterinary ophthalmologist eye exam (plus gonioscopy where practiced), biennial autoimmune thyroiditis panel, optional cardiologist exam and SD3/long-coat/HUU DNA tests, plus careful pedigree review for low inbreeding and absence of polymyositis, epilepsy, and sebaceous adenitis.",
-      "Discuss optimal spay/neuter timing individually with a veterinarian, weighing the 2014 Vizsla cohort evidence on early gonadectomy (<=6 months) against reproductive health and lifestyle needs.",
-      "Avoid forced long-distance road running before skeletal maturity (18 to 24 months), feed two measured meals daily with calm post-meal rest for bloat (GDV) safety, and inspect long pendant ears frequently.",
-      "Seek prompt veterinary investigation for any sudden swallowing difficulty, excessive drooling, jaw-muscle wasting, regurgitation, unexplained patchy scaling/hair loss, or staring/tremor seizure episodes."
+      "Request documented pre-breeding health clearances for both parents: hip X-rays (at 24 months or older) and elbow X-rays, an annual board-certified veterinary ophthalmologist exam (with gonioscopy where used), a biennial autoimmune thyroiditis panel, optional cardiologist exam and SD3/long-coat/HUU DNA tests, plus pedigree checks for low inbreeding and freedom from polymyositis, epilepsy, and sebaceous adenitis.",
+      "Review spay/neuter timing individually with a veterinarian, weighing the 2014 Vizsla cohort findings on early neutering (6 months or younger) alongside lifestyle and reproductive health.",
+      "Skip forced long-distance road running until skeletal maturity (18 to 24 months), feed two measured meals daily with quiet rest around meals for bloat safety, and inspect hanging ears often.",
+      "Arrange prompt veterinary evaluation for sudden swallowing trouble, heavy drooling, jaw-muscle wasting, regurgitation, persistent circular scaling or hair loss, or staring/tremor seizure episodes."
     ],
 
     recommendedScreenings: [
-      "Radiographic hip dysplasia (HD) evaluation at 24 months or older prior to breeding (core requirement across North America and Great Britain)",
-      "Annual ophthalmic examination by a board-certified veterinary ophthalmologist (plus gonioscopy for pectinate ligament abnormality in British schemes) prior to breeding",
-      "Autoimmune thyroiditis laboratory evaluation every other year prior to breeding (core North American screening requirement)",
-      "Radiographic elbow dysplasia (ED) evaluation at 24 months or older (core British recommendation and recommended optional North American test)",
-      "Optional/line-relevant screenings: board-certified veterinary cardiologist cardiac exam (>=12 months), DNA tests for Longhaired coat, Skeletal Dysplasia (SD3) dwarfism, and Hyperuricosuria (SLC2A9), plus pedigree inbreeding/DLA diversity review"
+      "Hip dysplasia X-ray evaluation at 24 months or older before breeding (core North American and British requirement)",
+      "Annual eye exam by a board-certified veterinary ophthalmologist (plus gonioscopy for pectinate ligament abnormality in British protocols) before breeding",
+      "Autoimmune thyroiditis blood panel every two years before breeding (core North American screening)",
+      "Elbow dysplasia X-ray evaluation at 24 months or older (core British recommendation and recommended optional North American test)",
+      "Optional or line-relevant checks: board-certified veterinary cardiologist exam (12 months or older), DNA tests for longhaired coat, skeletal dysplasia (SD3) dwarfism, and hyperuricosuria (SLC2A9), plus pedigree inbreeding and DLA diversity review"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental checks to maintain the complete 42-tooth scissor bite and healthy gums.",
+      "Brush teeth several times weekly with canine enzymatic toothpaste and schedule regular veterinary dental exams to keep the full 42-tooth scissor bite and gums healthy.",
 
     earCare:
-      "Inspect the long, thin, close-hanging pendant ears frequently—and dry thoroughly after every swim—using a mild veterinarian-approved ear cleanser to prevent wax buildup, debris, and ear infections.",
+      "Check the long, thin hanging ears often—and dry carefully after every swim—using a mild vet-approved ear cleanser to prevent wax buildup, burrs, and ear infections.",
 
     skinCare:
-      "Brush the short, sleek, undercoat-free coat weekly with a rubber grooming brush and inspect skin promptly for seasonal allergy flare-ups or circular scaling/hair-loss patches (evaluating for sebaceous adenitis if persistent)."
+      "Brush the short, undercoat-free coat weekly with a rubber grooming brush and inspect skin promptly for seasonal allergy irritation or circular scaling and hair loss (checking for sebaceous adenitis if persistent)."
   },
 
   suitability: {
@@ -307,72 +306,73 @@ export const vizsla: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Highly active runners, hikers, cyclists, and upland/waterfowl hunters able to commit 90 to 120 minutes or more daily to vigorous off-leash exercise, sports, and mental training",
-      "Outdoorsy families living in a house with a large, securely fenced yard where someone is home regularly to satisfy its famous 'velcro' need for human closeness",
-      "Patient, calm, positive trainers excited to partner with an ultra-responsive, sensitive, multi-talented athlete in agility, scent work, hunt tests, or dock diving",
-      "Owners wanting a sleek, low-grooming, virtually odour-free, deeply loving indoor companion once exercised"
+      "Energetic runners, hikers, cyclists, and upland or waterfowl hunters ready to provide 90 to 120 minutes or more of daily vigorous off-leash exercise, sports, and mental training",
+      "Active families in a house with a large, securely fenced yard where someone is around regularly to meet its close 'velcro' companionship needs",
+      "Calm, patient, positive trainers excited to work with a bright, sensitive, versatile athlete in agility, scent work, hunt tests, or dock diving",
+      "Owners seeking a sleek, easy-grooming, deeply affectionate indoor partner once well exercised"
     ],
 
     notIdealFor: [
-      "Busy households leaving a deeply people-dependent dog alone indoors for eight-to-ten-hour workdays",
-      "Sedentary owners, small apartment dwellers without daily access to open running space, or buyers expecting a calm dog satisfied with short leash strolls",
-      "First-time owners unprepared for exuberant, manipulative adolescent energy or harsh trainers who rely on shouting or heavy-handed corrections",
-      "Outdoor-kennel setups or freezing climates without warm indoor living and winter coats"
+      "Busy households leaving a people-dependent dog alone indoors for eight-to-ten-hour workdays",
+      "Low-activity owners, small apartment dwellers without daily open running space, or anyone expecting a dog content with brief leash walks",
+      "First-time owners unprepared for bouncy, clever adolescent energy or impatient trainers who use shouting or harsh corrections",
+      "Outdoor-only housing or freezing climates without warm indoor living and winter coats"
     ]
   },
 
   funFacts: [
-    "In Hungarian, the word 'vizsla' means pointer or bird dog—and written descriptions and illustrations of these golden hunting dogs accompanying Hungarian falconers date back to the fourteenth century.",
-    "Almost wiped out twice during the chaos of World War I and World War II, the modern Vizsla survived only because organized Hungarian breeding resumed in 1920 and fleeing refugees smuggled prized dogs westward after World War II.",
-    "Owners affectionately call the Vizsla a 'velcro dog' because centuries of close-working partnership with hunters on foot produced a breed that wants to stay physically pressed against its favourite humans.",
-    "True to its 'self-coloured' blueprint, every pigment point on a Vizsla—coat, brown nose, eye rims, lips, eyes, and toenails—blends seamlessly into warm russet-gold shades, and even a partially black nose is disqualifying in American rings.",
-    "A landmark 2014 veterinary study tracking 2,505 Vizslas sparked global veterinary debate on optimal spay/neuter timing after uncovering higher cancer and storm-fear rates in Vizslas neutered early (especially at 6 months or younger)."
+    "The Hungarian word 'vizsla' translates to pointer or bird dog, and written accounts and artwork of golden hunting dogs accompanying Hungarian falconers go back to the fourteenth century.",
+    "Nearly wiped out twice by World War I and World War II, the modern breed survived thanks to organized Hungarian breeding launched in 1920 and refugees who carried prized dogs westward after World War II.",
+    "Fans call the Vizsla a 'velcro dog' because centuries of close teamwork with hunters on foot shaped a companion that loves staying physically right beside its favourite people.",
+    "Its signature 'self-coloured' look blends every pigment point—coat, brown nose, eye rims, lips, eyes, and toenails—into warm russet-gold tones, and even a partially black nose is not permitted in North America.",
+    "A widely discussed 2014 veterinary study of 2,505 Vizslas helped reshape conversations around spay/neuter timing after linking early neutering (especially at 6 months or younger) to higher cancer and storm-fear rates."
   ],
 
   faq: [
     {
       question: "What is a Vizsla?",
       answer:
-        "The Vizsla (Rövidszőrű Magyar Vizsla or Hungarian Short-Haired Pointer) is a lean, graceful, russet-gold versatile hunting dog from Hungary—bred to point and retrieve across field, forest, and water and beloved today for its tireless athleticism and deeply affectionate 'velcro' nature."
+        "Also known as the Rövidszőrű Magyar Vizsla or Hungarian Short-Haired Pointer, it is a lean, russet-gold versatile hunting dog from Hungary bred to point and retrieve across fields, woods, and water, prized today for its endurance and deeply affectionate 'velcro' devotion."
     },
     {
       question: "How tall and heavy is a Vizsla?",
       answer:
-        "Adult males stand 58 to 64 cm at the withers and adult females stand 54 to 60 cm, with lean adult weights ranging from 20 to 30 kg."
+        "Adult males stand 58 to 64 cm at the shoulder and adult females stand 54 to 60 cm, with lean adult weights typically ranging from 20 to 30 kg."
     },
     {
       question: "How long does a Vizsla live?",
       answer:
-        "Generally a healthy, athletic sporting breed, the Vizsla has a typical life expectancy of 12 to 14 years (often reaching 15 years with lean nutrition, active exercise, and preventive veterinary care)."
+        "This athletic sporting breed typically lives 12 to 14 years, and many dogs reach 15 years with trim weight control, daily exercise, and preventive veterinary care."
     },
     {
       question: "Can a Vizsla live in an apartment or be left alone all day?",
       answer:
-        "Usually not. Although easygoing indoors once thoroughly tired, its intense daily exercise needs (90 to 120 minutes or more of vigorous running and brainwork) and strong 'velcro' aversion to solitary isolation make a house with a large fenced yard and frequent human presence far more suitable."
+        "Usually not. Even though calm indoors once thoroughly exercised, its high daily running needs (90 to 120 minutes or more) and strong 'velcro' dislike of long isolation fit a house with a large fenced yard and frequent human company much better."
     },
     {
-      question: "How much grooming and shedding should I expect from a Vizsla?",
+      question: "How much grooming and shedding should I expect?",
       answer:
-        "Coat upkeep is effortless: its short, sleek, undercoat-free single coat sheds moderately and needs only weekly brushing with a rubber grooming brush and occasional lukewarm baths. Prioritize frequent pendant-ear checks and cleaning, short nail trims, regular toothbrushing, and a warm winter jacket in freezing weather."
+        "Coat maintenance is minimal: its short, sleek, undercoat-free single coat sheds moderately and stays clean with weekly rubber-brush grooming and occasional lukewarm baths. Focus instead on frequent hanging-ear checks, short nails, regular toothbrushing, and a warm winter jacket in freezing weather."
     },
     {
       question: "Are Vizslas good with children and easy to train?",
       answer:
-        "Yes—they are gentle, playful, demonstrably affectionate family dogs and brilliant, eager learners—provided training starts early using strictly calm, positive rewards (never harshness) and daily mental and physical energy is thoroughly satisfied."
+        "Yes—they are gentle, playful, affectionate family dogs and quick, eager learners when trained early with strictly calm, positive rewards (never harshness) and given plenty of daily physical and mental outlets."
     },
     {
       question: "How is a Vizsla different from a Wirehaired Vizsla?",
       answer:
-        "They are two separate Hungarian breeds: the smooth-coated Vizsla wears a short, sleek, undercoat-free single coat and a slightly lighter, sleeker build, whereas the Wirehaired Vizsla—created in the 1930s by crossing Vizslas with German Wirehaired Pointers—is slightly heavier-boned with a dense, harsh wiry coat, undercoat, and facial beard built for colder weather."
+        "They are two distinct Hungarian breeds: the smooth Vizsla has a short, sleek, undercoat-free coat and a slightly lighter frame, while the Wirehaired Vizsla—developed in the 1930s by crossing Vizslas with German Wirehaired Pointers—has slightly heavier bone and a dense, harsh wiry coat with undercoat and facial furnishings for colder climates."
     },
     {
       question: "What are the main health concerns for a Vizsla?",
       answer:
-        "Overall a sturdy sporting breed, its primary documented screening and clinical priorities are Vizsla Idiopathic Inflammatory Polymyopathy (an immune-mediated swallowing/jaw-muscle myopathy linked to a DLA Class II haplotype), cancers (mast cell tumour, lymphoma, hemangiosarcoma—with timing of neutering shown to influence risk in a 2014 study), sebaceous adenitis, familial partial-onset idiopathic epilepsy, hip and elbow dysplasia, autoimmune thyroiditis, hereditary eye disorders, and ear infections."
+        "Overall a sturdy sporting breed, its main documented clinical and screening priorities include Vizsla idiopathic inflammatory polymyopathy (an immune-mediated swallowing and jaw-muscle myopathy linked to a DLA Class II haplotype), cancers (mast cell tumour, lymphoma, and hemangiosarcoma—with neuter timing linked to risk in a 2014 study), sebaceous adenitis, familial partial-onset idiopathic epilepsy, hip and elbow dysplasia, autoimmune thyroiditis, inherited eye disorders, and ear infections."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
     "fci-vizsla-official-standard",
     "fci-vizsla-nomenclature",
     "rkc-hungarian-vizsla-breed-standard",
@@ -388,16 +388,23 @@ export const vizsla: Breed = {
     "pmc-canine-sebaceous-adenitis-7877684",
     "canine-hyperuricosuria-slc2a9-study",
     "wikimedia-vizsla-dorl-caronna",
-    "wikimedia-magyar-vizsla-bocfoldi-fiu"
+    "wikimedia-magyar-vizsla-bocfoldi-fiu",
+    "the-dog-api"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Domestic Dog taxonomic classification: Canis lupus familiaris"
+        }
+      ],
+      verifiedOn: "2026-12-14",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Verified domestic dog scientific name from NatureServe Explorer taxonomic record."
     },
 
     alternateNames: {
@@ -417,10 +424,15 @@ export const vizsla: Breed = {
           id: "akc-vizsla-breed-profile",
           role: "verified",
           locator: "Also called Hungarian Pointer."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names: Hungarian Pointer, Hungarian Vizsla, Magyar Vizsla"
         }
       ],
-      verifiedOn: "2026-12-08",
-      note: "Verified across FCI Nomenclature No. 57, Royal Kennel Club, and AKC."
+      verifiedOn: "2026-12-14",
+      note: "Verified across FCI Nomenclature No. 57, Royal Kennel Club, AKC, and The Dog API."
     },
 
     group: {
@@ -445,11 +457,16 @@ export const vizsla: Breed = {
           id: "rkc-hungarian-vizsla-breed-profile",
           role: "verified",
           locator: "Royal Kennel Club Gundog Group."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.breed_group: Sporting"
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group classification formulated without prohibited registry, section, or trial terms per Rule 5."
     },
 
     origin: {
@@ -464,10 +481,15 @@ export const vizsla: Breed = {
           id: "rkc-hungarian-vizsla-breed-profile",
           role: "verified",
           locator: "About this breed: Used in falconry as far back as the 14th century on the central plains of Hungary."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.origin: Hungary"
         }
       ],
-      verifiedOn: "2026-12-08",
-      note: "Country (Hungary) and region (Carpathian Basin and central plains of Hungary) verified directly from FCI Standard No. 57 and The Royal Kennel Club."
+      verifiedOn: "2026-12-14",
+      note: "Country (Hungary) and region (Carpathian Basin and central plains of Hungary) verified directly from FCI Standard No. 57, The Royal Kennel Club, and The Dog API."
     },
 
     overview: {
@@ -497,11 +519,16 @@ export const vizsla: Breed = {
           id: "skk-ungersk-vizsla-kortharig-profile",
           role: "verified",
           locator: "Hungarian word 'vizsla' means bird dog / pointer."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description and breed.history corroborate Hungarian Magyar heritage, versatile pointer-retriever role, and post-WWII preservation"
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note:
-        "Synthesized in original prose from FCI Standard No. 57 (2000), FCI Nomenclature No. 57, RKC, AKC, and SKK."
+        "Rewritten in original prose from FCI Standard No. 57 (2000), FCI Nomenclature No. 57, RKC, AKC, SKK, and The Dog API."
     },
 
     physical: {
@@ -518,9 +545,28 @@ export const vizsla: Breed = {
           locator: "Confirms self-coloured golden rust pigment (partially or completely black nose and distinctly long coat disqualified), single-tracking fast trot, and cat-like feet."
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note:
         "All anatomical proportions, self-coloured pigment rules, undercoat-free single coat, tail carriage, and disqualifications follow FCI Standard No. 57 (2000), RKC Standard (2025), and AKC Standard (2009)."
+    },
+
+    "physical.coatColors": {
+      reliability: "official_standard",
+      sources: [
+        {
+          id: "fci-vizsla-official-standard",
+          role: "verified",
+          locator: "COLOUR: Various shades of russet gold and dark sandy gold ('semmelgelb'); minor chest white <=5 cm and toe white tolerated; other colours disqualified."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "GET /breeds/{id}/colours lists a generic 18-colour species-wide array (including Black, Blue, Brindle, Merle, Pied, White, etc.) that conflicts with FCI Standard No. 57."
+        }
+      ],
+      verifiedOn: "2026-12-14",
+      note:
+        "Official FCI Standard No. 57 coat colours take precedence; The Dog API's generic species-wide colour list was excluded."
     },
 
     "physical.height": {
@@ -545,11 +591,16 @@ export const vizsla: Breed = {
           id: "akc-vizsla-official-standard",
           role: "cited",
           locator: "AKC Official Standard separately lists ideal 22-24 inches (male) and 21-23 inches (female)."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.height.metric lists 56-61 cm (males) and 53-58 cm (females), reflecting US/AKC conversion rather than FCI Standard No. 57 (58-64 cm / 54-60 cm)."
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note:
-        "Preserved verbatim in published unit of centimetres (males 58 to 64 cm, females 54 to 60 cm) from country-of-origin FCI Standard No. 57 (2000) and SKK."
+        "Preserved verbatim in published unit of centimetres (males 58 to 64 cm, females 54 to 60 cm) from country-of-origin FCI Standard No. 57 (2000) and SKK; FCI takes precedence over The Dog API's 56-61 / 53-58 cm range."
     },
 
     "physical.weight": {
@@ -569,9 +620,14 @@ export const vizsla: Breed = {
           id: "akc-vizsla-breed-profile",
           role: "cited",
           locator: "AKC Breed Profile separately lists 55-60 pounds (male) and 44-55 pounds (female)."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.weight.metric lists 25-27 kg (male) and 20-25 kg (female), falling within RKC's 20-30 kg overall range."
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note:
         "FCI Standard No. 57 omits weight; preserved verbatim in first-stated published unit of kilograms (20 to 30 kg unsexed) from The Royal Kennel Club Breed Standard (2025)."
     },
@@ -588,11 +644,16 @@ export const vizsla: Breed = {
           id: "rkc-hungarian-vizsla-breed-profile",
           role: "verified",
           locator: "Breed characteristics: Lifespan: Over 12 years."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span: 12-14 years"
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note:
-        "Verified from AKC breed profile (12–14 years in vital statistics; 12–15 years in health prose) and corroborated by The Royal Kennel Club."
+        "Verified from AKC breed profile and The Dog API (12–14 years; 12–15 years in AKC health prose) and corroborated by The Royal Kennel Club."
     },
 
     "physical.sheddingLevel": {
@@ -609,7 +670,7 @@ export const vizsla: Breed = {
           locator: "Breed characteristics: Sheds Yes; Grooming Once a week."
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -622,7 +683,7 @@ export const vizsla: Breed = {
           locator: "Lips: Tightly fitting, no pendulous flews; DISQUALIFYING FAULTS: Pendulous or dribbling flews; pronounced dewlap."
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note: "Tightly fitting non-pendulous lips and dewlap-free neck keep everyday drooling minimal."
     },
 
@@ -648,9 +709,14 @@ export const vizsla: Breed = {
           id: "skk-ungersk-vizsla-kortharig-profile",
           role: "verified",
           locator: "Forms strong mental impressions rapidly, requiring calm positive learning; strong owner bond and slight guarding instinct."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.temperament: Energetic, affectionate, gentle, intelligent, athletic"
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -711,7 +777,7 @@ export const vizsla: Breed = {
           locator: "Energetic versatile hunting dog requiring extensive exercise and nosework; unsuitable solely as a casual companion pet."
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -762,7 +828,7 @@ export const vizsla: Breed = {
           locator: "Size of home: Large house; Size of garden: Large garden."
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -780,7 +846,7 @@ export const vizsla: Breed = {
           locator: "Explicitly notes lack of warming undercoat causes rapid chilling when sitting still in cold wind or winter water."
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -793,7 +859,7 @@ export const vizsla: Breed = {
           locator: "About the Breed: Vizslas form a tight bond with their owners and hate to be left alone."
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -806,7 +872,7 @@ export const vizsla: Breed = {
           locator: "Nutrition: Quality age-appropriate diet; wide caloric variation between active young adults and quieter/older dogs; monitor calories and treats to prevent overweight; fresh water always available."
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note:
         "Grounded in AKC nutrition guidance plus standard deep-chested sporting-breed bloat precautions."
     },
@@ -857,7 +923,7 @@ export const vizsla: Breed = {
           locator: "Good Practice schemes: BVA/KC Hip Dysplasia Scheme, BVA/KC Elbow Dysplasia Scheme, and BVA/KC/ISDS Eye Scheme (with gonioscopy for PLA)."
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note:
         "Synthesizes five peer-reviewed veterinary genetics/epidemiology studies alongside VCA (2024) and Royal Kennel Club health guidelines without naming clubs or registries in user-facing text."
     },
@@ -906,7 +972,7 @@ export const vizsla: Breed = {
           locator: "Seasonal allergies, melanosis, entropion, ear infections"
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note:
         "Explicitly stratifies peer-reviewed breed-defining conditions (VIP polymyositis, cancers/gonadectomy timing, sebaceous adenitis, familial partial-onset epilepsy) alongside CHIC/RKC-screened orthopaedic, thyroid, and ocular disorders."
     },
@@ -953,7 +1019,7 @@ export const vizsla: Breed = {
           locator: "Supports inbreeding/DLA diversity vigilance against Vizsla polymyopathy."
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note:
         "Summarizes VCA (2024) CHIC and Royal Kennel Club pre-breeding screening panels without naming clubs or registries in user-facing prose."
     },
@@ -990,7 +1056,7 @@ export const vizsla: Breed = {
           locator: "Thin, rounded-V pendant ears hanging close to the cheeks (~3/4 head length)."
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note: "Directly grounded in AKC frequent ear-check guidance and pendant-ear anatomy."
     },
 
@@ -1065,7 +1131,7 @@ export const vizsla: Breed = {
           locator: "2014 study of 2,505 Vizslas on gonadectomy timing, cancer, and storm fear."
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note: "Verified etymological, historical, pigment, behavioural, and veterinary-research facts."
     },
 
@@ -1113,11 +1179,11 @@ export const vizsla: Breed = {
           locator: "Familial partial-onset idiopathic epilepsy"
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note:
         "FAQ answers synthesize FCI Standard No. 57, RKC, AKC, VCA, SKK, and peer-reviewed veterinary studies without naming clubs or registries in user-facing prose."
     }
   },
 
-  updatedOn: "2026-12-08"
+  updatedOn: "2026-12-14"
 };
