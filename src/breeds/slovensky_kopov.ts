@@ -9,6 +9,7 @@ export const slovensky_kopov: Breed = {
     "Slovensky Kopov",
     "Slovakian Hound",
     "Slovak Hound",
+    "Slovakian Black Forest Hound",
     "Black Forest Hound",
     "Chien Courant Slovaque",
     "Slowakischer Laufhund",
@@ -18,8 +19,7 @@ export const slovensky_kopov: Breed = {
     "Kopov"
   ],
 
-  group:
-    "Scenthounds and related breeds; Section 1.2 — Medium-sized Hounds (with working trial; also assigned to the Hound group)",
+  group: "Medium-sized Scenthounds and Mountain Hunting Hounds",
 
   origin: {
     country: "Slovakia",
@@ -32,7 +32,7 @@ export const slovensky_kopov: Breed = {
       sourcePage: "https://commons.wikimedia.org/wiki/File:Slovakianhound.jpg",
       title: "Slovakianhound.jpg",
       description:
-        "An adult Slovenský kopov showing its unmistakable solid black coat with crisp brown-to-mahogany tan markings on the limbs, muzzle, chest, and above dark deep-set almond eyes, along with flat-lying rounded pendant ears and a lean, agile build.",
+        "Portrait of a grown Slovenský kopov displaying its jet-black coat accented with warm reddish-brown markings over the brows, cheeks, chest, and legs, set off by deep-set dark almond eyes and flat-hanging rounded ears.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2022-04-24",
@@ -43,7 +43,7 @@ export const slovensky_kopov: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Slovakianhound.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-10"
+      metadataCheckedOn: "2026-12-14"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Go%C5%84czy_s%C5%82owacki_profil_33.jpg",
@@ -51,7 +51,7 @@ export const slovensky_kopov: Breed = {
         "https://commons.wikimedia.org/wiki/File:Go%C5%84czy_s%C5%82owacki_profil_33.jpg",
       title: "Gończy słowacki profil 33.jpg",
       description:
-        "An adult Slovenský kopov standing in profile, highlighting its longish rectangular outline, lightish yet solid-boned mountain hound frame, straight back, moderately tucked-up underline, dewlap-free muscular neck, and tapering tail.",
+        "Side profile of an adult Slovenský kopov showing its slightly elongated rectangular silhouette, athletic yet sturdy bone, level topline, clean throat without loose skin, moderately tucked belly, and hock-length tapering tail.",
       creator: "Pleple2000",
       uploader: "Pleple2000",
       capturedOn: "2007-03-16",
@@ -62,28 +62,28 @@ export const slovensky_kopov: Breed = {
       attribution:
         "Photo by Pleple2000, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Go%C5%84czy_s%C5%82owacki_profil_33.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-10"
+      metadataCheckedOn: "2026-12-14"
     }
   ],
 
   overview: {
     summary:
-      "Slovakia's oldest national hunting breed—a sleek, black-and-mahogany medium-sized Carpathian scenthound celebrated for fearless solo wild-boar work, tireless hours-long voice-giving tracking, and an uncanny sense of direction, built strictly for active hunters and dedicated tracking handlers.",
+      "A nimble, black-and-tan Carpathian scenthound and Slovakia's oldest national hunting dog, prized for bold solo wild-boar tracking, persistent vocal trailing over rugged mountain forests, and a remarkable instinct for navigation.",
 
     description:
-      "The Slovenský kopov—known internationally as the Slovakian Hound and pronounced 'Slovensky Cop-of'—is a nimble, medium-sized Central European scenthound combining a relatively light, agile body with solid bone structure for rugged mountain forestry. Built in a longish rectangular frame (ideal body length 55 cm against 46 cm ideal male height and 43 cm ideal female height), it pairs a straight medium-long back, broad muscular loin, medium-deep arched slanting ribcage (ideal chest depth 31.5 cm, girth 54 cm), oval black-nailed tight feet without rear dewclaws, and a somewhat low-set tapering tail reaching the hock (pendant at rest, rising in a sabre curve up to 150 degrees when alert) with lively, balanced endurance. Its clean rectangular head features parallel skull and muzzle axes meeting at a 45-degree stop, a straight nasal bridge ending in a solid black nose, thin close-fitting non-overlapping lips, firm regular jaws with a complete bite, a rather short muscular dewlap-free neck carried at 135 degrees, dark deep-set almond eyes gleaming with courage, and medium-length rounded pendant ears lying flat against the cheeks. Always solid black with crisp brown-to-mahogany tan markings and a dense 2 to 5 cm weather-resistant coat backed by a year-round undercoat, this spirited, devoted, strong-willed specialist thrives on wild-boar hunting and wounded-game blood-tracking rather than idle city pet life.",
+      "Known internationally as the Slovakian Hound and pronounced 'Slovensky Cop-of', the Slovenský kopov is a lean, sure-footed mountain scenthound that blends a lighter athletic silhouette with sturdy bone for steep woodland terrain. Its proportions form a slightly elongated rectangle—ideally 55 cm in body length against 46 cm ideal male height and 43 cm ideal female height—combining a level back, strong muscled loin, well-sprung slanting ribs (31.5 cm ideal chest depth and 54 cm girth), tight oval black-nailed feet free of hind dewclaws, and a low-set tapering tail reaching the hock that hangs down at rest and lifts into a sabre curve up to 150 degrees in motion. The clean rectangular head has parallel skull and muzzle planes joined by a 45-degree stop, a straight bridge ending in a black nose, tight thin lips without overhang, strong regular jaws with a full bite, a muscular short neck free of loose throat skin, dark deep-set almond eyes full of grit, and rounded medium-length ears resting flat against the head. Dressed in a weather-tight 2 to 5 cm black coat with mahogany-to-brown tan points and a permanent undercoat, this determined working hound belongs with active hunters and serious tracking handlers rather than in a quiet urban home.",
 
     history:
-      "Slovakia's sole native driving scenthound and oldest national hunting breed, the Slovenský kopov descends from ancient Celtic-type Central European black-and-tan mountain hounds spread from the Tatra Mountains across the forested Carpathian arc—where written records from the seventeenth and eighteenth centuries already prohibited crossbreeding it with other dogs to preserve its prized stamina, farm-guarding loyalty, and sharpness on wild boar and predators. Organized modern breeding began after World War I under Slovak hunting pioneer Koloman Slimák, marked by the first breeding inspection held in Banská Bystrica on September 12–13, 1936, and sustained post-World War II refinement by dedicated breeders in Central Slovakia and the Spiš region. Definitive international recognition followed in April 1963, and U.S. foundation-stock recording opened in October 2015. Today, the Slovenský kopov is esteemed across Slovakia, Germany, the Czech Republic, France, and Scandinavia as a premier wild-boar hunting and blood-tracking specialist.",
+      "As Slovakia's sole native driving scenthound and oldest national hunting breed, the Slovenský kopov traces its lineage to early Central European Celtic-type black-and-tan mountain hounds found from the Tatra peaks throughout the forested Carpathian arc. Surviving documents from the 1600s and 1700s already barred crossing these dogs with outside types so their endurance, home-guarding devotion, and tenacity on wild boar and predators would remain intact. Formal selective breeding took shape after World War I under Slovak hunting advocate Koloman Slimák, highlighted by the breed's first organized breeding evaluation in Banská Bystrica on September 12–13, 1936, followed by steady post-World War II consolidation among breeders in Central Slovakia and Spiš. Full international recognition arrived in April 1963, and U.S. foundation recording opened in October 2015. Across Slovakia, Germany, the Czech Republic, France, and the Nordic countries, the breed remains a top specialist for wild-boar hunting and wounded-game recovery.",
 
     originalPurpose:
-      "Tracking, flushing, and holding wild boar and predators—often working solo for hours across steep, wooded Carpathian mountains—while giving carrying voice, recovering wounded big game, and guarding rural mountain farmsteads.",
+      "Finding, driving, and baying wild boar and forest predators—frequently working alone for hours across steep, wooded Carpathian slopes—while giving carrying voice, trailing wounded game, and keeping watch over mountain farms.",
 
     currentRoles: [
-      "Working specialist for wild-boar hunting and predator tracking across forested mountainous terrain",
-      "Precision blood-tracking and wounded-game recovery hound",
-      "Working field-trial and hunting-aptitude competitor",
-      "Active, loyal family hunting companion for dedicated rural hunters"
+      "Solo and small-team wild-boar hunting and predator-tracking specialist in wooded mountain country",
+      "Blood-tracking and wounded-game recovery hound",
+      "Structured scent-tracking and hunting-aptitude partner",
+      "Devoted outdoor companion for active rural hunting households"
     ]
   },
 
@@ -120,42 +120,42 @@ export const slovensky_kopov: Breed = {
     },
 
     coatType:
-      "Close-fitting, dense, medium-coarse outer coat measuring 2 to 5 cm long—slightly longer along the back, neck, and tail—layered over a dense protective undercoat that thickens in winter and must never be absent even in summer. Coats that are too short, lack undercoat, or grow overly long or wavy are faulted.",
+      "Tight-lying, thick, medium-coarse outer hair 2 to 5 cm in length—slightly fuller over the neck, back, and tail—paired with a dense undercoat that grows heavier in winter and stays present year-round. Excessively short, wavy, overly long, or undercoat-deficient coats are undesirable.",
 
     coatLength: "Short",
 
     coatColors: [
-      "Always solid black with clearly defined brown to mahogany-coloured tan markings on the limbs, muzzle, cheeks, chest, and above the eyes (any base colour other than black, white markings, or blurred tan boundaries are faulted)"
+      "Solid black with sharp brown to mahogany tan markings on the legs, muzzle, cheeks, chest, and over the eyes; white patches, blurred markings, or any base coat other than black are undesirable"
     ],
 
     sheddingLevel:
-      "Moderate; the dense 2 to 5 cm double coat sheds lightly year-round and more heavily during seasonal undercoat changes, easily managed with regular brushing",
+      "Moderate; the 2 to 5 cm double coat drops light hair throughout the year and sheds more heavily during seasonal undercoat blowouts, staying tidy with regular brushing",
 
     droolingLevel:
-      "Low; thin, close-fitting, non-overlapping lips and a clean, dewlap-free neck keep everyday drooling minimal",
+      "Low; tight, thin, non-overlapping lips and a dry, fold-free throat keep slobber to a minimum",
 
     distinctiveFeatures: [
-      "Longish rectangular, relatively light yet solid-boned medium mountain scenthound with notable sexual size dimorphism (ideal body length 55 cm, chest depth 31.5 cm, chest girth 54 cm)",
-      "Height at the withers of 45 to 50 cm for males (ideal 46 cm) and 40 to 45 cm for females (ideal 43 cm; oversize faulted)",
-      "Adult working weight of 15 to 20 kg (ideal 16 kg)",
-      "Flat-domed rectangular skull with marked brow ridges and frontal furrow, hardly marked occiput, parallel skull and muzzle axes, and ~45-degree stop (ideal head length 22 cm: 13 cm skull, 9 cm nasal bridge, 10.5 cm skull width)",
-      "Always-black moderately tapering nose, straight nasal bridge, thin close-fitting non-overlapping lips with noticeable open corner, and firm regular jaws with a complete bite (incomplete, over-, or undershot bites faulted)",
-      "Dark, somewhat deep-set almond-shaped eyes framed by always-black eyelids projecting liveliness and fearless courage",
-      "Medium-length rounded pendant ears set slightly above eye level and lying flat against the cheeks",
-      "Rather short, muscular, dewlap-free neck carried at 135 degrees, straight medium-long back, broad muscular loin, rounded croup, broad forechest, and moderately tucked-up belly",
-      "Low-set tapering tail reaching the hock (pendant at rest, rising in a sabre curve to 150 degrees when alert), oval tight arched feet with always-black nails and dark pads, and no rear dewclaws (ideal angles: 110° shoulder, 140° elbow, 130° hip and stifle, 145° hock)",
-      "Dense 2 to 5 cm medium-coarse coat with year-round undercoat over dark fold-free skin, always solid black with crisp brown-to-mahogany tan points"
+      "Slightly elongated rectangular mountain scenthound combining a relatively light agile build with solid bone and pronounced male-female height difference (ideal body length 55 cm, chest depth 31.5 cm, chest girth 54 cm)",
+      "Shoulder height of 45 to 50 cm in males (ideal 46 cm) and 40 to 45 cm in females (ideal 43 cm)",
+      "Working weight of 15 to 20 kg (ideal 16 kg)",
+      "Flat-crowned rectangular skull with distinct brow ridges and frontal groove, minimal occiput, parallel skull and muzzle axes, and a roughly 45-degree stop (ideal head length 22 cm)",
+      "Solid black tapering nose, straight nasal bridge, thin tight lips with a clear open corner, and strong regular jaws with a complete bite",
+      "Dark, fairly deep-set almond eyes rimmed in black skin conveying alertness and fearless resolve",
+      "Medium-length rounded ears set just above eye level and lying flat along the cheeks",
+      "Short, well-muscled neck carried at roughly 135 degrees without loose skin, straight back, muscled broad loin, rounded croup, broad forechest, and moderately tucked belly",
+      "Low-set tapering tail reaching the hock (hanging down at rest and rising in a sabre curve up to 150 degrees when alert), tight arched oval feet with dark pads and black nails, no hind dewclaws, and balanced angulation (roughly 110-degree shoulder and 150-degree hock)",
+      "Weatherproof 2 to 5 cm double coat over dark, tight-fitting skin, always solid black with crisp brown-to-mahogany tan points"
     ]
   },
 
   temperament: {
     traits: [
-      "Spirited, bold, fearless, and enduring on a warm scent trail—capable of hunting wild boar solo for hours with carrying voice and remarkable game sharpness",
-      "Endowed with an extraordinarily developed sense of direction and acute, methodical nose prized for wounded-game blood-tracking",
-      "Social, affectionate, child-friendly, loyal, and trainable within its own family once properly guided, while acting as a vigilant, territorial watchdog",
-      "Strong-willed, independent, and spirited—young dogs (especially adolescent males) can be fiery, headstrong, and cheeky unless led consistently by an experienced handler",
-      "Unsuitable solely as a sedentary house companion; requires an active hunter or dedicated working-scent lifestyle to remain balanced and fulfilled",
-      "Intense prey and trail drive makes casual off-leash walks around non-hunting wildlife risky without strict training"
+      "Bold, spirited, and tireless on a warm trail—able to pursue wild boar alone for hours with a carrying voice and sharp game instinct",
+      "Gifted with a sharp, methodical nose and an exceptional built-in sense of direction valued in wounded-game blood-tracking",
+      "Warm, social, loyal, and child-friendly with its own household when properly led, while remaining an alert watchdog on home ground",
+      "Independent and strong-willed; adolescent hounds—especially young males—can be fiery and push boundaries without calm, consistent leadership",
+      "Poorly suited to an inactive pet routine; needs genuine hunting, tracking, or demanding scent work to stay settled",
+      "Powerful hunting and trailing instincts make casual off-leash outings around wild game unsafe without thorough control"
     ],
 
     scores: {
@@ -174,7 +174,7 @@ export const slovensky_kopov: Breed = {
   care: {
     exercise: {
       level:
-        "Very high; a tireless mountain wild-boar and blood-tracking hound requiring vast space, vigorous daily endurance runs, and purposeful scent work—unsuited to brief casual walks",
+        "Very high; a tireless mountain wild-boar and tracking hound that needs open ground, vigorous daily endurance activity, and meaningful scent jobs rather than short neighbourhood strolls",
 
       minutesPerDay: {
         min: 90,
@@ -182,10 +182,10 @@ export const slovensky_kopov: Breed = {
       },
 
       activities: [
-        "Active wild-boar hunting, driving, and wounded-game blood-tracking where legally practiced",
-        "Structured tracking trials, scent work, nosework, and long-line woodland trailing",
-        "Long brisk countryside hikes, trail running, swimming, or vigorous retrieving sessions",
-        "Structured canine sports including agility, rally, and obedience alongside active outdoor fieldwork"
+        "Legal wild-boar hunting, driving, and wounded-game blood-tracking",
+        "Structured scent-tracking tests, nosework, and long-line woodland trailing",
+        "Brisk countryside hikes, trail running, swimming, or energetic retrieving",
+        "Focused canine sports such as agility, rally, and obedience paired with outdoor fieldwork"
       ]
     },
 
@@ -193,31 +193,31 @@ export const slovensky_kopov: Breed = {
       level: "Low",
 
       brushing:
-        "Very easy-care 2 to 5 cm coat—brush once a week with a rubber grooming mitt or bristle brush, stepping up brushing frequency during seasonal undercoat sheds to remove dead hair.",
+        "Low-maintenance 2 to 5 cm coat—go over it weekly with a rubber curry glove or bristle brush, increasing sessions during spring and autumn undercoat sheds.",
 
       bathing:
-        "Bathe only occasionally when genuinely muddy or messy after woodland hunting outings using a mild canine shampoo.",
+        "Bathe only when truly muddy or soiled after forest outings using a gentle dog shampoo.",
 
       notes: [
-        "Inspect the medium-length flat-lying pendant ears weekly—and after every forest run—for burrs, wax buildup, or debris to prevent outer ear infections.",
-        "Trim strong black nails regularly with a clipper or grinder to prevent overgrowth, splitting, and cracking.",
-        "Check oval feet, pads, and dark skin after rugged terrain or boar hunts for thorns, ticks, or cuts, and brush teeth several times weekly using canine enzymatic toothpaste."
+        "Check the flat-hanging pendant ears every week—and after every woodland outing—for burrs, moisture, or wax buildup to help prevent ear infections.",
+        "Keep the hard black nails trimmed regularly so they do not overgrow or split.",
+        "Examine the oval paws, pads, and dark skin after rough ground or boar hunts for thorns, ticks, or scrapes, and brush teeth several times a week with enzymatic dog toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Moderate to challenging; intelligent, observant, and responsive to a respected leader, yet fiery, independent, and strong-willed (particularly young males)—demanding firm, calm, consistent upbringing from puppyhood",
+        "Moderate to challenging; clever, observant, and eager to work for a trusted handler, yet fiery and independent—especially in young males—requiring steady, fair guidance from the start",
 
       tips: [
-        "Start firm, fair, consistent reward-based obedience, impulse control, and recall practice from early puppyhood before fiery adolescent independence peaks.",
-        "Provide regular legitimate scenting and tracking jobs—an under-employed Kopov quickly channels frustration into noisy barking, digging, or stubbornness.",
-        "Keep on a secure leash or long tracking line outside securely fenced yards or approved hunting grounds, as fresh boar or deer scents trigger intense pursuit.",
-        "Maintain steady, calm authority without harsh intimidation so its natural courage pairs with reliable handler cooperation."
+        "Begin calm, consistent reward-based obedience, impulse control, and recall work in early puppyhood before adolescent stubbornness sets in.",
+        "Give the hound regular scenting and tracking outlets—boredom quickly turns into loud barking, digging, or testing limits.",
+        "Use a sturdy leash or long tracking line outside securely fenced ground or legal hunting areas, as fresh wildlife scent triggers immediate pursuit.",
+        "Lead with quiet firmness rather than harsh corrections so natural courage stays paired with reliable teamwork."
       ],
 
       socialization:
-        "Early, broad, positive puppy socialization with varied people, friendly dogs, children, and everyday noises builds composed adult stability alongside its bold working confidence."
+        "Broad, positive early exposure to different people, children, calm dogs, and everyday sights and sounds fosters steady adult composure alongside bold field confidence."
     },
 
     livingEnvironment: {
@@ -225,77 +225,77 @@ export const slovensky_kopov: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Cold, snowy, forested mountainous and temperate four-season European climates—its dense 2 to 5 cm coat with year-round undercoat protects well against harsh weather and brush",
-        "Rural or spacious suburban houses with a tall, securely fenced yard and immediate access to woods, trails, or hunting grounds",
-        "Not suited to city apartments or quiet urban flats due to intense daily exercise demands and carrying, voice-giving hound nature"
+        "Cool, snowy, wooded mountain and four-season temperate climates—its dense 2 to 5 cm coat and year-round undercoat shield it well from cold, wet weather and thick brush",
+        "Rural or spacious suburban homes with a tall, escape-proof fenced yard and easy access to forests, trails, or hunting territory",
+        "Poor fit for city flats or dense urban neighbourhoods because of its high endurance needs and carrying hound voice"
       ],
 
       aloneTimeTolerance:
-        "Low to moderate; deeply loyal to its household and high in working drive, an under-exercised Slovenský kopov left idle for long periods quickly turns vocal, restless, or mischievous."
+        "Low to moderate; closely bonded to its people and driven to work, an under-exercised Slovenský kopov left alone for long stretches easily becomes noisy, restless, or destructive."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced active-working medium-breed dog food matched to age and seasonal hunting output.",
+      "Complete, balanced medium-breed working dog food tailored to life stage and seasonal hunting workload.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured small meals daily until roughly six months of age on a balanced growth formula to support sound hip and skeletal development.",
+        "Three to four measured small meals daily until about six months of age on a balanced puppy diet to support steady hip and bone development.",
       adult:
-        "Two measured meals daily on a consistent schedule, increasing energy density during heavy autumn-winter hunting seasons.",
+        "Two measured meals a day on a regular routine, raising calorie and protein density during heavy autumn and winter hunting seasons.",
       senior:
-        "Two portion-controlled meals daily calibrated for lower activity and lean joint health."
+        "Two portion-controlled meals daily adjusted for lower output and lean joint support."
     },
 
     guidelines:
-      "Measure every meal accurately to keep this lean, athletic 15-to-20-kg mountain hound hard-muscled and trim—some less-active dogs gain weight easily if overfed or given too many training treats, straining hip joints. Active hunting hounds covering steep Carpathian terrain for hours need significantly higher caloric and protein density than off-season dogs. Divide adult rations into two meals, enforce calm rest around feeding, and keep clean fresh water continuously available.",
+      "Weigh or measure portions carefully so this athletic 15 to 20 kg hound stays lean and hard-muscled—less active individuals can put on excess weight quickly if overfed or given too many treats, putting extra load on the hips. Active hunting hounds covering steep terrain for hours burn far more energy than off-season dogs. Split adult food into two meals, allow quiet rest around mealtimes, and provide fresh water at all times.",
 
     considerations: [
-      "Keep growing puppies strictly lean and avoid excessive high-impact ball-chasing or over-exertion during early bone maturation (4 to 12 months) to protect developing hip joints.",
-      "Adjust calories seasonally between strenuous autumn-winter hunting days and quieter rest periods.",
-      "Transition gradually between diet formulas over five to seven days."
+      "Keep growing puppies lean and avoid repetitive high-impact jumping or over-exertion between 4 and 12 months while hip joints mature.",
+      "Adjust daily calories between demanding autumn-winter hunting schedules and quieter off-season months.",
+      "Switch food formulas gradually over five to seven days."
     ],
 
     note:
-      "Caloric needs differ dramatically between active wild-boar hunting hounds and off-season adults. Consult a veterinarian to establish exact daily gram portions."
+      "Daily energy requirements vary sharply between active boar-hunting hounds and off-season adults; ask a veterinarian to set exact daily portions."
   },
 
   health: {
     overview:
-      "The Slovenský kopov is widely regarded across Slovakia, Germany, France, Scandinavia, and North America as a tough, rustic, relatively healthy medium-sized working scenthound with a typical life expectancy of 12 to 13 years and no high-prevalence breed-specific genetic disease currently documented in peer-reviewed literature. Formally mandated European pre-breeding screenings focus on two key domains: Hip Dysplasia (mandatory official radiographic evaluation from 12 months in native Slovakia permitting only grades A/A, A/B, B/A, or B/B, and from 15 months in Germany permitting A to C1 with C1 mated only to A) and Cardiac Soundness (mandatory specialist veterinary cardiology examination required for German breeding approval), alongside mandatory Slovak DNA profiling and working/conformation certification. Practical lifelong veterinary care centers on hip-joint stewardship, weekly drop-ear checks (preventing moisture- and debris-linked otitis externa), fieldwork trauma vigilance (especially wild-boar tusk injuries and woodland cuts), and regional hunting-dog parasite and infectious-disease prevention.",
+      "Across Slovakia, Germany, France, Scandinavia, and North America, the Slovenský kopov is regarded as a hardy, rustic, generally healthy medium scenthound with a typical lifespan of 12 to 13 years and no widespread breed-specific inherited disorder currently documented in peer-reviewed veterinary literature. Formal European pre-breeding checks concentrate on two areas: hip dysplasia (mandatory radiographic hip scoring from 12 months in Slovakia, admitting only grades A/A, A/B, B/A, or B/B, and from 15 months in Germany, permitting A through C1 with C1 paired only to A) and heart health (mandatory specialist veterinary cardiology examination in German breeding rules), alongside Slovak DNA identification and working-aptitude and physical soundness evaluations. Everyday veterinary care focuses on keeping joints lean, checking pendant ears weekly against moisture- and debris-driven outer ear infections, managing fieldwork injuries (especially wild-boar tusk wounds), and keeping up with hunting-dog parasite and infectious-disease protection.",
 
     commonConditions: [
-      "Hip dysplasia (HD / DBK) — the primary recognized orthopaedic screening priority across Slovak, German, and Swedish breed health guidance; actively controlled in Slovakia via mandatory radiographic evaluation from 12 months (only A/A, A/B, B/A, and B/B grades eligible) and in Germany from 15 months",
-      "Cardiac screening awareness — routine specialist veterinary cardiology screening is mandated in German breeding regulations prior to breeding approval to protect cardiovascular soundness",
-      "Hunting and fieldwork trauma — lacerations, brush wounds, paw injuries, and potentially severe wild-boar tusk trauma inherent to fearless solo boar hunting",
-      "Otitis externa (outer ear infections) — practical conformation-linked risk from medium-length flat-lying pendant ears trapping woodland dust, burrs, or moisture",
-      "Woodland parasite and vector-borne disease exposure — heightened exposure to ticks, fleas, intestinal worms, and hunting-region pathogens (such as leptospirosis or Aujeszky's disease / pseudorabies in wild-boar areas)",
-      "Overweight/obesity in under-exercised companions and general medium-breed precautions (routine dental hygiene and periodic ophthalmic awareness)"
+      "Hip dysplasia (HD / DBK) — the main recognized orthopaedic screening priority across Slovak, German, and Swedish health guidance; managed in Slovakia via mandatory hip radiographs from 12 months (grades A/A, A/B, B/A, and B/B only) and in Germany from 15 months",
+      "Cardiac screening priority — specialist veterinary cardiology clearance is required before breeding in Germany to guard heart health",
+      "Hunting and fieldwork injuries — cuts, brush punctures, paw tears, and potentially serious wild-boar tusk trauma linked to fearless solo boar work",
+      "Outer ear infections (otitis externa) — practical risk from medium-length flat-hanging ears trapping forest debris, burrs, or dampness",
+      "Woodland parasites and infectious risks — elevated exposure to ticks, fleas, internal worms, and regional hunting-area pathogens such as leptospirosis or Aujeszky's disease (pseudorabies) in wild-boar zones",
+      "Weight gain in under-exercised homes, along with routine medium-breed dental and periodic eye care"
     ],
 
     preventiveCare: [
-      "Insist on documented pre-breeding health clearances for both parents—above all official radiographic hip dysplasia (HD) grades (ideally A or B), specialist cardiac examination where practiced, proven working soundness, and DNA parentage verification.",
-      "Protect developing puppy hips through lean nutrition and controlled exercise before 12 months of age, and keep adults strictly trim at 15 to 20 kg.",
-      "Inspect the medium-length pendant ears, oval paws, eyes, and dark coat after every woodland or hunting outing, and seek immediate veterinary care for any wild-boar contact injuries.",
-      "Maintain core vaccinations (including rabies and leptospirosis where advised for hunting dogs), year-round tick, flea, and internal parasite prevention—strictly avoiding raw wild-boar meat in pseudorabies-endemic regions—plus nail trims and regular toothbrushing."
+      "Ask for documented health clearances on both parents—especially official hip dysplasia radiographs (ideally A or B grades), specialist cardiac evaluation where practiced, proven field soundness, and DNA parentage verification.",
+      "Support developing puppy hips with lean feeding and controlled exercise during the first year, and keep adults trim at 15 to 20 kg.",
+      "Check the hanging ears, oval feet, eyes, and dark coat after every woodland or hunting trip, and get prompt veterinary attention for any wild-boar injuries.",
+      "Keep core vaccinations current (including rabies and leptospirosis where advised for hunting dogs), maintain year-round tick, flea, and worm control, never feed raw wild-boar meat in pseudorabies-endemic regions, and stay consistent with nail trims and toothbrushing."
     ],
 
     recommendedScreenings: [
-      "Radiographic hip dysplasia (HD / DBK) evaluation prior to breeding (mandatory from 12 months in Slovakia—grades A/B only—and from 15 months in Germany)",
-      "Specialist veterinary cardiology examination prior to breeding (mandatory in German breeding regulations)",
-      "DNA genetic identification profile prior to breeding (mandatory in native Slovak breeding approval)",
-      "Routine veterinary ophthalmic, dental, and general orthopaedic soundness evaluations prior to breeding"
+      "Radiographic hip dysplasia (HD / DBK) scoring before breeding (mandatory from 12 months in Slovakia—grades A/B only—and from 15 months in Germany)",
+      "Specialist veterinary cardiology examination before breeding (mandatory under German breeding rules)",
+      "DNA genetic identification profile before breeding (mandatory in Slovak breeding approval)",
+      "Routine veterinary eye, dental, and general orthopaedic evaluations before breeding"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental checks to keep the strong complete bite and gums healthy.",
+      "Brush teeth several times a week with enzymatic dog toothpaste and book routine veterinary dental checks to maintain healthy gums and a strong full bite.",
 
     earCare:
-      "Inspect the medium-length flat-lying pendant ears weekly—and after every forest run—removing burrs, dirt, moisture, or wax buildup gently with a veterinarian-approved ear cleanser to prevent infection.",
+      "Inspect the flat-lying pendant ears weekly and after every forest outing, gently clearing burrs, moisture, or wax with a vet-approved ear cleaner to help prevent infection.",
 
     skinCare:
-      "Brush the dense 2 to 5 cm double coat weekly (more frequently during seasonal undercoat sheds) and inspect the dark, fold-free skin thoroughly after woodland hunts for ticks, thorns, or scratches."
+      "Brush the dense 2 to 5 cm double coat weekly (more often during seasonal sheds) and check the dark, fold-free skin closely after woodland hunts for ticks, thorns, or cuts."
   },
 
   suitability: {
@@ -306,71 +306,73 @@ export const slovensky_kopov: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Active hunters needing a fearless, enduring, medium-sized 15-to-20-kg specialist for wild-boar hunting, predator work, and wounded-game blood-tracking",
-      "Experienced rural handlers with a large securely fenced property able to commit 90 to 120 minutes or more daily to structured tracking, scent work, and vigorous outdoor exercise",
-      "Active hunting families wanting a loyal, social, low-grooming hound that bonds warmly at home once its demanding fieldwork instincts are satisfied"
+      "Active hunters seeking a fearless, tireless 15 to 20 kg specialist for wild-boar hunting, predator work, and wounded-game blood-tracking",
+      "Experienced rural owners with a spacious, securely fenced yard who can provide 90 to 120 minutes or more of daily tracking, scent work, and vigorous outdoor exercise",
+      "Active hunting families wanting an affectionate, low-grooming hound that settles warmly indoors once its strong working needs are met"
     ],
 
     notIdealFor: [
-      "Purely sedentary companion pet buyers or first-time dog owners—European hunting and canine welfare authorities explicitly advise that a Slovenský kopov does not thrive solely as a casual family pet",
-      "City apartments, noise-sensitive close neighbours, or owners unable to manage a resonant, carrying trailing voice and massive outdoor energy",
-      "Owners wanting effortless off-leash park strolls near deer or wildlife, or households with free-roaming small prey pets",
-      "Inconsistent handlers unprepared for fiery, headstrong adolescent energy (especially in young males)"
+      "Sedentary companion homes or first-time dog owners—European hunting and canine health bodies note that this breed does not flourish purely as a casual house pet",
+      "City apartments, close noise-sensitive neighbours, or owners unready for a resonant trailing voice and intense daily exercise needs",
+      "People wanting relaxed off-leash walks around deer or wildlife, or households keeping free-roaming small pets",
+      "Inconsistent handlers unprepared for fiery, headstrong adolescent energy, particularly in young males"
     ]
   },
 
   funFacts: [
-    "Historical records from the seventeenth and eighteenth centuries in Slovakia already prohibited crossing the Slovenský kopov with other dogs—an early conservation measure protecting the stamina and courage of Slovakia's oldest national hunting breed.",
-    "In a 2012 peer-reviewed morphometric study measuring 6,221 dogs across 74 breeds, the Slovenský kopov ranked at the very top for male-larger shoulder-height sexual size dimorphism (Lovich-Gibbons ratio 1.099), mirroring its crisp 45–50 cm male vs. 40–45 cm female height gap.",
-    "Organized purebred development began under Slovak hunting pioneer Koloman Slimák, with the breed's very first formal breeding inspection taking place in Banská Bystrica on September 12–13, 1936.",
-    "Its sense of direction is so legendary that hunters across Central Europe trust a solo Slovenský kopov to trail wild boar for hours across dense Carpathian mountain ridges and still navigate straight back to its starting point.",
-    "In Germany, the breed is widely known as the 'Slowakische Schwarzwildbracke'—literally 'Slovak Wild-Boar Hound'—reflecting its unmatched reputation for tracking and holding wild boar."
+    "Written records from 17th- and 18th-century Slovakia already forbade crossbreeding the Slovenský kopov with outside dogs, acting as an early safeguard for the stamina and grit of Slovakia's oldest national hunting breed.",
+    "In a 2012 peer-reviewed study measuring 6,221 dogs across 74 breeds, the Slovakian Hound recorded the highest male-over-female shoulder-height dimorphism ratio in the dataset (Lovich-Gibbons ratio 1.099), reflecting its clear 45 to 50 cm male versus 40 to 45 cm female height gap.",
+    "Modern purebred selection was spearheaded by Slovak hunting pioneer Koloman Slimák, with the breed's first organized breeding evaluation held in Banská Bystrica on September 12–13, 1936.",
+    "Central European hunters rely on its remarkable sense of direction—a solo Slovenský kopov can trail wild boar for hours across dense Carpathian ridges and still return straight to where it started.",
+    "In Germany, the breed is popularly called the 'Slowakische Schwarzwildbracke'—literally 'Slovak Wild-Boar Hound'—highlighting its specialist reputation on boar."
   ],
 
   faq: [
     {
       question: "What is a Slovenský kopov?",
       answer:
-        "The Slovenský kopov (Slovakian Hound) is a sleek, solid black-and-mahogany medium-sized scenthound and Slovakia's oldest national hunting breed, famed for fearless solo wild-boar hunting, hours-long voice-giving tracking, blood-tracking wounded game, and an extraordinary sense of direction."
+        "The Slovenský kopov (Slovakian Hound) is a sleek, black-and-mahogany medium-sized scenthound and Slovakia's oldest national hunting breed, valued for courageous solo wild-boar hunting, hours-long vocal trailing, wounded-game blood-tracking, and an uncanny sense of direction."
     },
     {
-      question: "How tall and heavy is a Slovenský kopov?",
+      question: "How big is a Slovenský kopov?",
       answer:
-        "Adult males stand 45 to 50 cm at the withers (ideally 46 cm) and adult females stand 40 to 45 cm (ideally 43 cm), with adult weights ranging from 15 to 20 kg (ideally 16 kg)."
+        "Adult males measure 45 to 50 cm at the shoulder (ideally 46 cm) and adult females measure 40 to 45 cm (ideally 43 cm), with adult working weight ranging from 15 to 20 kg (ideally 16 kg)."
     },
     {
       question: "How long does a Slovenský kopov live?",
       answer:
-        "Generally a tough, hardy medium-sized hunting breed, the Slovenský kopov has a typical life expectancy of 12 to 13 years with lean nutrition, preventive veterinary care, and fieldwork safety."
+        "A tough, rustic medium hunting breed, the Slovenský kopov typically lives 12 to 13 years when kept lean, healthy, and safe during fieldwork."
     },
     {
-      question: "Is a Slovenský kopov a good apartment dog or pet for first-time owners?",
+      question: "Is a Slovenský kopov suited to apartment living or first-time owners?",
       answer:
-        "No. Although affectionate and social within a family, its intense wild-boar hunting drive, high daily exercise needs (90 to 120 minutes or more), carrying trailing voice, and fiery adolescent willpower make it unsuitable for apartments, purely sedentary pet homes, or novice owners."
+        "No. Although warm and social with its family, its intense wild-boar hunting drive, heavy daily exercise needs (90 to 120 minutes or more), carrying voice, and strong-willed youth make it a poor match for apartments, inactive homes, or novice owners."
     },
     {
-      question: "How much grooming and shedding should I expect from a Slovenský kopov?",
+      question: "How much grooming does a Slovenský kopov need?",
       answer:
-        "Coat maintenance is minimal: its dense 2 to 5 cm medium-coarse double coat sheds moderately (with heavier seasonal undercoat shedding) and stays tidy with weekly brushing and occasional baths, paired with weekly pendant-ear checks, regular nail trims, and toothbrushing."
+        "Coat care is straightforward: its dense 2 to 5 cm double coat sheds moderately (more heavily during seasonal undercoat changes) and needs only weekly brushing and occasional baths, along with weekly ear checks, regular nail trims, and toothbrushing."
     },
     {
       question: "Are Slovenský kopov dogs good with families and easy to train?",
       answer:
-        "They are loyal, affectionate, and trainable with their own family, yet young hounds—especially males—can be fiery, headstrong, and cheeky. Consistent, firm, positive training from early puppyhood and genuine hunting or scent-tracking outlets are essential."
+        "They are loyal, affectionate, and willing to learn with their own family, though young hounds—especially males—can be fiery and headstrong. Calm, firm, positive training from early puppyhood and real hunting or scent-tracking work are vital."
     },
     {
-      question: "What coat colours does the Slovenský kopov come in?",
+      question: "What colours can a Slovenský kopov be?",
       answer:
-        "Only one colour pattern is accepted: always solid black with clearly defined brown-to-mahogany tan markings on the limbs, muzzle, cheeks, chest, and above the eyes. White markings or any other base colour are faulted."
+        "Only one coat pattern is accepted: solid black with crisp brown-to-mahogany tan markings on the legs, muzzle, cheeks, chest, and above the eyes. White patches or any other base colour are undesirable."
     },
     {
-      question: "What are the main health concerns for a Slovenský kopov?",
+      question: "What health issues should Slovenský kopov owners watch for?",
       answer:
-        "Overall a relatively healthy, rustic breed with no widespread breed-specific genetic disease documented, its primary managed screening priorities are hip dysplasia (mandatory radiographic screening from 12 months in Slovakia, admitting only A or B grades) and specialist cardiac screening (mandatory in Germany), alongside wild-boar hunting trauma, drop-ear infections, and woodland parasite prevention."
+        "Generally a tough, healthy breed with no widespread inherited genetic disorder documented, its main formal screening priorities are hip dysplasia (mandatory hip radiographs from 12 months in Slovakia, admitting only A or B grades) and specialist cardiac screening (mandatory in Germany), alongside wild-boar hunting injuries, pendant-ear infections, and woodland parasite prevention."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
+    "the-dog-api",
     "fci-slovensky-kopov-official-standard",
     "fci-slovensky-kopov-nomenclature",
     "kchsk-slovensky-kopov-breeding-rules",
@@ -386,11 +388,16 @@ export const slovensky_kopov: Breed = {
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
-      note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Scientific Name: Canis lupus familiaris (Domestic Dog)"
+        }
+      ],
+      verifiedOn: "2026-12-14",
+      note: "Domestic dog taxonomic name verified via NatureServe Explorer."
     },
 
     alternateNames: {
@@ -410,11 +417,16 @@ export const slovensky_kopov: Breed = {
           id: "sbv-schwarzwildbracke-geschichte",
           role: "verified",
           locator: "German breed-club name: Slowakische Schwarzwildbracke (short name: Kopov)."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names: Slovakian Hound, Slovakian Black Forest Hound, Black Forest Hound."
         }
       ],
-      verifiedOn: "2026-12-10",
+      verifiedOn: "2026-12-14",
       note:
-        "Verified across FCI Nomenclature No. 244, AKC, SBV (VDH), and Central European usage."
+        "Verified across FCI Nomenclature No. 244, AKC, SBV (VDH), Central European usage, and The Dog API."
     },
 
     group: {
@@ -429,11 +441,16 @@ export const slovensky_kopov: Breed = {
           id: "akc-slovensky-kopov-breed-profile",
           role: "verified",
           locator: "AKC Foundation Stock Service (assigned Hound Group designation)."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.breed_group: Hound."
         }
       ],
-      verifiedOn: "2026-12-10",
+      verifiedOn: "2026-12-14",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group label kept free of registry, section, and trial terms per Rule 5."
     },
 
     origin: {
@@ -448,10 +465,15 @@ export const slovensky_kopov: Breed = {
           id: "sbv-schwarzwildbracke-geschichte",
           role: "verified",
           locator: "Native to the mountainous regions of Slovakia from the Tatra Mountains across the Carpathian arc."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.origin: Slovakia."
         }
       ],
-      verifiedOn: "2026-12-10",
-      note: "Country (Slovakia) and Carpathian/Tatra mountainous regional origin verified from FCI Standard No. 244, SBV, and SKK."
+      verifiedOn: "2026-12-14",
+      note: "Country (Slovakia) and Carpathian/Tatra mountainous regional origin verified from FCI Standard No. 244, SBV, SKK, and The Dog API."
     },
 
     overview: {
@@ -476,11 +498,16 @@ export const slovensky_kopov: Breed = {
           id: "akc-slovensky-kopov-breed-profile",
           role: "verified",
           locator: "17th- and 18th-century written references forbidding crossbreeding; pronunciation 'Slovensky Cop-of'; AKC FSS since October 2015."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.description / breed.history: Matches Slovak mountainous wild-boar hunting role and 1963 milestone, but describes 1950s crossbreeding development rather than post-WWI purebred selection and 1936 Banská Bystrica review."
         }
       ],
-      verifiedOn: "2026-12-10",
+      verifiedOn: "2026-12-14",
       note:
-        "Synthesized in original prose from FCI Standard No. 244, FCI Nomenclature No. 244, SBV, SKK, SCC, and AKC."
+        "Rewritten in original prose from FCI Standard No. 244, FCI Nomenclature No. 244, SBV, SKK, SCC, and AKC; official/historical record kept over The Dog API's 1950s crossbreeding summary."
     },
 
     physical: {
@@ -489,12 +516,17 @@ export const slovensky_kopov: Breed = {
         {
           id: "fci-slovensky-kopov-official-standard",
           role: "verified",
-          locator: "GENERAL APPEARANCE (lightish solid-boned longish rectangle), HEAD (flat-domed rectangular skull, parallel axes, 45° stop, always black nose, close-fitting non-overlapping lips with open corner, complete firm bite), EYES (dark deep-set almond, black lids), EARS (above eye line, flat rounded medium), NECK (135°, dewlap-free), BODY (straight back, arched slanting ribs, moderately tucked-up underline), TAIL (low-set to hock, sabre up to 150° when alert), LIMBS/FEET (oval tight feet, black nails, dark pads, no rear dewclaws; ideal angles 110° shoulder, 140° elbow, 130° hip/stifle, 145° hock), SKIN (dark brown to black, fold-free), COAT (2-5 cm medium coarse close-fitting dense, year-round undercoat), COLOUR (always solid black with brown-to-mahogany tan; white markings faulted), IMPORTANT MEASURES (16 kg, 46/43 cm, 55 cm body, 54 cm girth, 31.5 cm depth, 22 cm head)"
+          locator: "GENERAL APPEARANCE (lightish solid-boned longish rectangle), HEAD (flat-domed rectangular skull, parallel axes, 45° stop, always black nose, close-fitting non-overlapping lips with open corner, complete firm bite), EYES (dark deep-set almond, black lids), EARS (above eye line, flat rounded medium), NECK (135°, dewlap-free), BODY (straight back, arched slanting ribs, moderately tucked-up underline), TAIL (low-set to hock, sabre up to 150° when alert), LIMBS/FEET (oval tight feet, black nails, dark pads, no rear dewclaws; shoulder ~110°, hock ~150°), SKIN (dark brown to black, fold-free), COAT (2-5 cm medium coarse close-fitting dense, year-round undercoat), COLOUR (always solid black with brown-to-mahogany tan; white markings faulted), IMPORTANT MEASURES (16 kg, 46/43 cm, 55 cm body, 54 cm girth, 31.5 cm depth, 22 cm head)"
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "GET /breeds/{id}/colours lists 17 generic species-wide colours (including Blue, Brindle, Cream, Merle, White, etc.) that conflict with FCI Standard No. 244's strict solid black-and-tan-only coat rule."
         }
       ],
-      verifiedOn: "2026-12-10",
+      verifiedOn: "2026-12-14",
       note:
-        "All anatomical proportions, exact ideal centimetre dimensions, joint angulations, coat length (2-5 cm), and strict black-and-tan colour rules follow FCI Standard No. 244 (1996)."
+        "All anatomical details, coat length (2-5 cm), and strict solid black with brown-to-mahogany tan colour rule follow FCI Standard No. 244 (1996); generic species-wide colours from The Dog API are excluded."
     },
 
     "physical.height": {
@@ -519,11 +551,16 @@ export const slovensky_kopov: Breed = {
           id: "akc-slovensky-kopov-breed-profile",
           role: "cited",
           locator: "AKC FSS profile separately lists 16-20 inches."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.height.metric lists 45-50 cm for males (matches) but 40-48 cm for females (conflicts with FCI/SKK/SCC 40-45 cm)."
         }
       ],
-      verifiedOn: "2026-12-10",
+      verifiedOn: "2026-12-14",
       note:
-        "Preserved verbatim in published unit of centimetres (males 45 to 50 cm, ideal 46 cm; females 40 to 45 cm, ideal 43 cm) from country-of-origin FCI Standard No. 244."
+        "Preserved verbatim in published centimetres (males 45 to 50 cm, ideal 46 cm; females 40 to 45 cm, ideal 43 cm) from country-of-origin FCI Standard No. 244; official female upper limit (45 cm) kept over The Dog API's 48 cm."
     },
 
     "physical.weight": {
@@ -545,14 +582,19 @@ export const slovensky_kopov: Breed = {
           locator: "Poids: 15-20 kg."
         },
         {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.weight.metric: 15-20 kg."
+        },
+        {
           id: "akc-slovensky-kopov-breed-profile",
           role: "cited",
           locator: "AKC FSS profile separately lists 33-44 pounds."
         }
       ],
-      verifiedOn: "2026-12-10",
+      verifiedOn: "2026-12-14",
       note:
-        "Preserved verbatim in published unit of kilograms (15 to 20 kg, ideal 16 kg) from country-of-origin FCI Standard No. 244."
+        "Preserved verbatim in published kilograms (15 to 20 kg, ideal 16 kg) from country-of-origin FCI Standard No. 244, corroborated by SKK, SCC, and The Dog API."
     },
 
     "physical.lifespanYears": {
@@ -562,10 +604,15 @@ export const slovensky_kopov: Breed = {
           id: "akc-slovensky-kopov-breed-profile",
           role: "verified",
           locator: "Average sizes and life expectancy: Life Expectancy: 12-13 years."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.life_span: 12-14 years."
         }
       ],
-      verifiedOn: "2026-12-10",
-      note: "Verified directly from AKC breed profile."
+      verifiedOn: "2026-12-14",
+      note: "Kept AKC's 12 to 13 years; The Dog API lists a slightly wider 12 to 14 year range."
     },
 
     "physical.sheddingLevel": {
@@ -582,7 +629,7 @@ export const slovensky_kopov: Breed = {
           locator: "Undercoat dense especially in winter, must not be lacking in summer."
         }
       ],
-      verifiedOn: "2026-12-10",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -595,7 +642,7 @@ export const slovensky_kopov: Breed = {
           locator: "Lips: Not overlapping, close fitting; NECK: without loose skin; FAULTS: Lips overlapping, throatiness."
         }
       ],
-      verifiedOn: "2026-12-10",
+      verifiedOn: "2026-12-14",
       note: "Close-fitting non-overlapping lips and clean dewlap-free neck keep everyday drooling minimal."
     },
 
@@ -621,9 +668,14 @@ export const slovensky_kopov: Breed = {
           id: "sbv-schwarzwildbracke-geschichte",
           role: "verified",
           locator: "Affectionate and child-friendly despite spirited hunting temperament."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.temperament: Courageous, energetic, intelligent, loyal, alert, work-focused."
         }
       ],
-      verifiedOn: "2026-12-10",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -684,7 +736,7 @@ export const slovensky_kopov: Breed = {
           locator: "Vivre en ville: Needs space and abundant exercise ('beaucoup d'exercice')."
         }
       ],
-      verifiedOn: "2026-12-10",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -716,7 +768,7 @@ export const slovensky_kopov: Breed = {
           locator: "Vivre en ville: Needs wide space and abundant exercise; poorly suited as a purely companion dog."
         }
       ],
-      verifiedOn: "2026-12-10",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -734,7 +786,7 @@ export const slovensky_kopov: Breed = {
           locator: "Recommends fenced backyard space alongside vigorous outdoor outings."
         }
       ],
-      verifiedOn: "2026-12-10",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -747,7 +799,7 @@ export const slovensky_kopov: Breed = {
           locator: "2-5 cm dense medium-coarse coat with dense winter undercoat that must not be lacking in summer; Slovak Carpathian mountain heritage."
         }
       ],
-      verifiedOn: "2026-12-10",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -773,7 +825,7 @@ export const slovensky_kopov: Breed = {
           locator: "Nutrition: Quality age-appropriate food; some dogs are prone to getting overweight so watch calories and treats carefully; clean fresh water always available."
         }
       ],
-      verifiedOn: "2026-12-10",
+      verifiedOn: "2026-12-14",
       note: "Grounded in AKC weight-monitoring guidance and standard working-hound seasonal ration principles."
     },
 
@@ -808,7 +860,7 @@ export const slovensky_kopov: Breed = {
           locator: "Health: Majority of Slovakian Hounds are healthy dogs; notes ear-infection checks and weight management."
         }
       ],
-      verifiedOn: "2026-12-10",
+      verifiedOn: "2026-12-14",
       note:
         "Synthesizes Slovak KCHSK mandatory DBK/DNA rules, German SBV HD/cardiology rules, SKK, and AKC without naming clubs or registries in user-facing text."
     },
@@ -837,9 +889,9 @@ export const slovensky_kopov: Breed = {
           locator: "Ear infections from wax/debris buildup and overweight tendency"
         }
       ],
-      verifiedOn: "2026-12-10",
+      verifiedOn: "2026-12-14",
       note:
-        "Explicitly stratifies formally screened hip dysplasia and cardiac soundness against practical wild-boar hunting trauma, drop-ear otitis externa, woodland pathogens, and weight care."
+        "Distinguishes formally screened hip dysplasia and cardiac soundness from practical wild-boar hunting trauma, drop-ear otitis externa, woodland pathogens, and weight care."
     },
 
     "health.preventiveCare": {
@@ -879,7 +931,7 @@ export const slovensky_kopov: Breed = {
           locator: "Mandatory HD radiographs (>=15 months) and specialist veterinary cardiology examination (Collegium Cardiologicum e.V.) for German breeding approval."
         }
       ],
-      verifiedOn: "2026-12-10",
+      verifiedOn: "2026-12-14",
       note:
         "Summarizes native Slovak KCHSK and German SBV mandatory pre-breeding requirements alongside routine clinical wellness evaluations without naming clubs or registries in user-facing prose."
     },
@@ -976,7 +1028,7 @@ export const slovensky_kopov: Breed = {
           locator: "Extraordinarily developed sense of direction and hours-long trailing endurance."
         }
       ],
-      verifiedOn: "2026-12-10",
+      verifiedOn: "2026-12-14",
       note: "Verified historical, morphometric, navigation, and naming facts."
     },
 
@@ -1009,11 +1061,11 @@ export const slovensky_kopov: Breed = {
           locator: "Mandatory specialist veterinary cardiology screening in Germany"
         }
       ],
-      verifiedOn: "2026-12-10",
+      verifiedOn: "2026-12-14",
       note:
         "FAQ answers synthesize FCI Standard No. 244, KCHSK, SBV, SKK, SCC, AKC, and Frynta et al. (2012) without naming clubs or registries in user-facing prose."
     }
   },
 
-  updatedOn: "2026-12-10"
+  updatedOn: "2026-12-14"
 };

@@ -29990,133 +29990,133 @@ export const sources = defineSources({
     note: "High-resolution photograph (1356 x 1078 px) of a 13-month-old Hungarian Short-Haired Pointer (Magyar Vizsla) by Bocfoldi fiu (EXIF capture date 2024-06-02, uploaded 2024-06-06). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "fci-tibetan-mastiff-official-standard": {
+"fci-tibetan-mastiff-official-standard": {
     id: "fci-tibetan-mastiff-official-standard",
     name: "FCI - Do-Khyi (Tibetan Mastiff) Official Breed Standard No. 230",
     url: "https://www.fci.be/Nomenclature/Standards/230g02-en.pdf",
     type: "official_breed_standard",
     publishedOn: "2026-10-06",
-    accessedOn: "2026-12-08",
+    accessedOn: "2026-12-14",
     note: "Official English FCI Standard No. 230 (valid official standard dated 2026-09-08, published 2026-10-06). Covers Tibet (China) origin (FCI patronage), Group 2 Section 2.2 Molossoid breeds Mountain type classification without working trial, ancient Himalayan nomadic herder and Tibetan monastery guardian history (Aristotle, Marco Polo 1271, 1847 Lord Hardinge gift to Queen Victoria, 1880s Edward VII, 1898 Berlin Zoo litter), slow maturation (females 2-3 yr, males >=4 yr), body slightly longer than height, 1:1 skull:muzzle (muzzle slightly shorter allowed), complete scissor bite (level acceptable; over-/undershot eliminating), thick upstanding mane, high-set loosely curled feathered tail, harsh straight off-standing double coat with seasonal woolly undercoat, accepted colours (rich black +/- tan, blue +/- tan, gold from rich fawn to deep red, sable; white breast star and minimal foot white allowed; white/cream/grey/brown-liver/lilac/brindle/particolours eliminating), and minimum withers height (males 66 cm minimum, females 61 cm minimum; 2 cm under tolerance). Omits upper height limit and weight.",
     publisher: "Fédération Cynologique Internationale"
   },
-  "fci-tibetan-mastiff-nomenclature": {
+"fci-tibetan-mastiff-nomenclature": {
     id: "fci-tibetan-mastiff-nomenclature",
     name: "FCI - Do-Khyi (Tibetan Mastiff) Breed Nomenclature (No. 230)",
     url: "https://www.fci.be/en/nomenclature/TIBETAN-MASTIFF-230.html",
     type: "official_breed_standard",
     publishedOn: "2026-10-06",
-    accessedOn: "2026-12-08",
+    accessedOn: "2026-12-14",
     note: "Official FCI breed nomenclature record confirming Tibet (China) as country of origin, FCI patronage, Group 2 Section 2 (Subsection Mountain type) classification without working trial, definitive acceptance date (1961-08-22), valid official standard date (2026-09-08), English publication date (2026-10-06), and official multilingual names (Do-Khyi, Tibetan Mastiff, Dogue du Tibet, Dogo del Tíbet).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "rkc-tibetan-mastiff-breed-standard": {
+"rkc-tibetan-mastiff-breed-standard": {
     id: "rkc-tibetan-mastiff-breed-standard",
     name: "The Royal Kennel Club - Tibetan Mastiff Breed Standard",
     url: "https://www.royalkennelclub.com/breed-standards/working/tibetan-mastiff/",
     type: "official_breed_standard",
     publishedOn: "2025-04-01",
-    accessedOn: "2026-12-08",
+    accessedOn: "2026-12-14",
     note: "Official Royal Kennel Club breed standard (Working Group, updated April 1, 2025) confirming 10:9 body-length-to-height proportion, broad heavy head, slow maturation, independently minded aloof protective calm temperament, harsh straight double coat with seasonal woolly undercoat, mane, feathered tail loosely curled to one side, and desirable minimum height (66 cm / 26 in dogs; 61 cm / 24 in bitches). Omits weight.",
     publisher: "The Royal Kennel Club"
   },
-  "rkc-tibetan-mastiff-breed-profile": {
+"rkc-tibetan-mastiff-breed-profile": {
     id: "rkc-tibetan-mastiff-breed-profile",
     name: "The Royal Kennel Club - Tibetan Mastiff Breeds A to Z",
     url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/tibetan-mastiff/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-12-08",
+    accessedOn: "2026-12-14",
     note: "Official Royal Kennel Club Breeds A to Z profile confirming 1828 King George IV presentation to London Zoo, post-1950 survival in remote areas, large size, up to 1 hour daily exercise, large house, grooming more than once a week, Sheds Yes, Colour Watch Category 0, Breed Watch Category 1, and Good Practice pre-breeding schemes (BVA/KC Hip Dysplasia Scheme and BVA/KC Elbow Dysplasia Scheme).",
     publisher: "The Royal Kennel Club"
   },
-  "akc-tibetan-mastiff-official-standard": {
+"akc-tibetan-mastiff-official-standard": {
     id: "akc-tibetan-mastiff-official-standard",
     name: "American Kennel Club - Official Standard of the Tibetan Mastiff",
     url: "https://images.akc.org/pdf/breeds/standards/TibetanMastiff.pdf",
     type: "official_breed_standard",
     publishedOn: "2012-02-29",
-    accessedOn: "2026-12-08",
+    accessedOn: "2026-12-14",
     note: "Official AKC breed standard (Working Group; approved February 10, 2012, effective February 29, 2012). Details US preferred height (26-29 in dogs, 24-27 in bitches; disqualifying <25 in dogs / <23 in bitches at >=18 mo), 10:9 slightly longer-than-tall proportion, broad head with heavy brow ridges, high-set V-shaped pendant ears, scissor or level bite (over-/undershot disqualified), single-curl feathered tail, stand-off double coat with heavy winter undercoat and mane, single-tracking agile gait, and reserved, independent, protective guardian temperament.",
     publisher: "American Kennel Club"
   },
-  "akc-tibetan-mastiff-breed-profile": {
+"akc-tibetan-mastiff-breed-profile": {
     id: "akc-tibetan-mastiff-breed-profile",
     name: "American Kennel Club - Tibetan Mastiff Dog Breed Information",
     url: "https://www.akc.org/dog-breeds/tibetan-mastiff/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-12-08",
+    accessedOn: "2026-12-14",
     note: "Official AKC breed profile (Working Group, recognized 2006; American Tibetan Mastiff Association formed 1974) documenting reserved/independent/intelligent character, mellow calm indoor demeanour vs. territorial vigilance with strangers, US height (min 26 in male, min 24 in female), weight (90-150 pounds male, 70-120 pounds female), life expectancy (10-12 years), and national parent-club recommended health tests (Hip Evaluation, Elbow Evaluation, Ophthalmologist Evaluation, Thyroid Evaluation) plus entropion/ectropion and occasional seizure awareness.",
     publisher: "American Kennel Club"
   },
-  "atma-tibetan-mastiff-code-of-ethics": {
+"atma-tibetan-mastiff-code-of-ethics": {
     id: "atma-tibetan-mastiff-code-of-ethics",
     name: "American Tibetan Mastiff Association (ATMA) - Code of Ethics & Breeder Health Requirements",
     url: "https://www.tibetanmastiff.org/docs/codeofethics.pdf",
     type: "breed_club",
     publishedOn: null,
-    accessedOn: "2026-12-08",
+    accessedOn: "2026-12-14",
     note: "Official AKC parent breed club (ATMA) Code of Ethics requiring minimum breeding age of 2 years (females not bred after age 8, max 2 litters in 3 years), mandatory OFA hip dysplasia evaluation after 24 months (Excellent/Good/Fair) or PennHIP at/below large-breed average, mandatory normal thyroid panel (T3, T4, Free T4) within 12 months prior to each breeding, AKC DNA identification, and strongly recommended OFA elbow dysplasia and veterinary ophthalmologist eye clearances.",
     publisher: "American Tibetan Mastiff Association"
   },
-  "skk-tibetansk-mastiff-profile": {
+"skk-tibetansk-mastiff-profile": {
     id: "skk-tibetansk-mastiff-profile",
     name: "Svenska Kennelklubben (SKK) - Tibetansk mastiff Rasprofil",
     url: "https://www.skk.se/hundraser/tibetansk-mastiff/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-12-08",
+    accessedOn: "2026-12-14",
     note: "Official Swedish Kennel Club (SKK) breed profile confirming Tibetan origin (lighter livestock-guarding type vs. heavier village-guarding type), slow maturation (2-3 yr females, >=4 yr males), height (>=66 cm males, >=61 cm females), annual single estrus cycle in females (puppies typically born Dec-Feb), dirt-repelling double coat needing heavy spring-moult brushing, escape-prone nature requiring dig/jump/chew-proof fencing, unsuitability for apartments, prolonged solitude, or first-time owners, and health notes covering hip dysplasia (HD), epilepsy, progressive retinal atrophy (PRA), and demodicosis.",
     publisher: "Svenska Kennelklubben"
   },
-  "pubmed-cummings-1981-tm-hypertrophic-neuropathy": {
+"pubmed-cummings-1981-tm-hypertrophic-neuropathy": {
     id: "pubmed-cummings-1981-tm-hypertrophic-neuropathy",
     name: "Canine inherited hypertrophic neuropathy (Acta Neuropathologica 1981)",
     url: "https://pubmed.ncbi.nlm.nih.gov/6259873/",
     type: "scientific",
     publishedOn: null,
-    accessedOn: "2026-12-08",
+    accessedOn: "2026-12-14",
     note: "Peer-reviewed Cornell University veterinary neuropathology study by Cummings, Cooper, de Lahunta, and van Winkle (Acta Neuropathol. 1981;53(2):137-143, PMID 6259873) describing autosomal-recessive Canine Inherited Demyelinating / Hypertrophic Neuropathy (CIDN) discovered in Tibetan Mastiff puppies—presenting shortly after weaning (10-18 weeks) with generalized weakness, hyporeflexia, reduced nerve conduction velocities, and widespread peripheral Schwann-cell demyelination.",
     publisher: "Acta Neuropathologica / PubMed"
   },
-  "pmc-gou-2014-tibetan-mastiff-epas1-hypoxia": {
+"pmc-gou-2014-tibetan-mastiff-epas1-hypoxia": {
     id: "pmc-gou-2014-tibetan-mastiff-epas1-hypoxia",
     name: "Whole-genome sequencing of six dog breeds from continuous altitudes reveals adaptation to high-altitude hypoxia (Genome Research 2014)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4120084/",
     type: "scientific",
     publishedOn: "2014-08-01",
-    accessedOn: "2026-12-08",
+    accessedOn: "2026-12-14",
     note: "Peer-reviewed whole-genome sequencing study by Gou, Wang, Li, Qiu, Mao, Zhang, Ding, Li et al. (Genome Res. 2014 Aug;24(8):1308-1315, PMID 24721644, PMC4120084) analyzing 60 dogs across continuous Tibetan Plateau altitudes (800-5,100 m) including Tibetan Mastiffs—identifying strong positive selection and four novel coding variants in EPAS1 (including conserved PAS-domain G305S) plus the beta-hemoglobin cluster associated with reduced blood-flow resistance, paralleling human Tibetan adaptation.",
     publisher: "Genome Research / National Library of Medicine (PMC)"
   },
-  "pmc-vonholdt-2017-epas1-wolf-introgression": {
+"pmc-vonholdt-2017-epas1-wolf-introgression": {
     id: "pmc-vonholdt-2017-epas1-wolf-introgression",
     name: "EPAS1 variants in high altitude Tibetan wolves were selectively introgressed into highland dogs (PeerJ 2017)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5510585/",
     type: "scientific",
     publishedOn: "2017-07-12",
-    accessedOn: "2026-12-08",
+    accessedOn: "2026-12-14",
     note: "Peer-reviewed Princeton / Sichuan / UC Berkeley / UCLA evolutionary genomics study by vonHoldt, Fan, Ortega-Del Vecchyo, and Wayne (PeerJ 2017 Jul 12;5:e3522, PMID 28717592, PMC5510585) demonstrating that the high-altitude hypoxia-adapted 60-kb EPAS1 haplotype on canine chromosome 10 in highland Tibetan Mastiffs and highland dogs originated in high-altitude Tibetan gray wolves and entered dogs through adaptive introgression.",
     publisher: "PeerJ / National Library of Medicine (PMC)"
   },
-  "wikimedia-black-tan-tibetan-mastiff-canarian": {
+"wikimedia-black-tan-tibetan-mastiff-canarian": {
     id: "wikimedia-black-tan-tibetan-mastiff-canarian",
     name: "Wikimedia Commons - File:Black & Tan Tibetan Mastiff.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Black_%26_Tan_Tibetan_Mastiff.jpg",
     type: "other",
     publishedOn: "2018-01-30",
-    accessedOn: "2026-12-08",
+    accessedOn: "2026-12-14",
     note: "High-resolution photograph (2168 x 1947 px) of an adult black-and-tan Tibetan Mastiff by Canarian (EXIF capture date 2017-12-08 on Sony DSLR-A350, uploaded 2018-01-30). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-tibetan-mastiff-sable1-canarian": {
+"wikimedia-tibetan-mastiff-sable1-canarian": {
     id: "wikimedia-tibetan-mastiff-sable1-canarian",
     name: "Wikimedia Commons - File:Tibetanmastiff-sable1.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Tibetanmastiff-sable1.jpg",
     type: "other",
     publishedOn: "2023-10-08",
-    accessedOn: "2026-12-08",
+    accessedOn: "2026-12-14",
     note: "High-resolution photograph (2147 x 1985 px) of an adult sable/golden Tibetan Mastiff (Do-Khyi) by Canarian (captured and uploaded 2023-10-08). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
@@ -30130,243 +30130,243 @@ export const sources = defineSources({
     note: "Peer-reviewed whole-genome sequencing study by Letko et al. (Genes 2020 Feb 4;11(2):163, PMID 32033218, PMC7074049) reporting an isolated case of craniomandibular osteopathy (CMO) in an Australian Terrier associated with a heterozygous COL1A1 missense variant (c.1786G>A; p.Val596Ile).",
     publisher: "Genes (MDPI) / PubMed"
   },
-  "fci-slovensky-kopov-official-standard": {
+"fci-slovensky-kopov-official-standard": {
     id: "fci-slovensky-kopov-official-standard",
     name: "FCI - Slovenský kopov (Slovakian Hound) Official Breed Standard No. 244",
     url: "https://www.fci.be/Nomenclature/Standards/244g06-en.pdf",
     type: "official_breed_standard",
     publishedOn: "1996-08-19",
-    accessedOn: "2026-12-10",
-    note: "Official English FCI Standard No. 244 (valid official standard dated 1963-04-16, published 1996-08-19; translated by Mrs. C. Seidler). Covers Slovak origin, Group 6 Section 1.2 Medium-sized Hounds classification with working trial, hours-long voice-giving wild-boar and predator trailing utilization, lightish yet solid rectangular build, spirited temperament and extraordinary sense of direction, parallel skull/muzzle axes with ~45° stop, complete firm bite, dark deep-set almond eyes with black lids, flat-lying rounded medium ears, dewlap-free neck at 135°, sabre tail reaching hock (curving up to 150° when alert), exact ideal measurements (16 kg, 46 cm male / 43 cm female, 55 cm body length, 54 cm chest girth, 31.5 cm chest depth, 22 cm head) and joint angulations (shoulder 110°, elbow 140°, hip 130°, stifle 130°, hock 145°), 2-5 cm dense medium-coarse coat with year-round undercoat, solid black with brown-to-mahogany tan markings (white markings faulted), height (males 45-50 cm, females 40-45 cm), and weight (15-20 kg).",
+    accessedOn: "2026-12-14",
+    note: "Official English FCI Standard No. 244 (valid official standard dated 1963-04-16, published 1996-08-19; translated by Mrs. C. Seidler). Covers Slovak origin, Group 6 Section 1.2 Medium-sized Hounds classification with working trial, hours-long voice-giving wild-boar and predator trailing utilization, lightish yet solid rectangular build, spirited temperament and extraordinary sense of direction, parallel skull/muzzle axes with ~45° stop, complete firm bite, dark deep-set almond eyes with black lids, flat-lying rounded medium ears, dewlap-free neck at 135°, sabre tail reaching hock (curving up to 150° when alert), exact ideal measurements (16 kg, 46 cm male / 43 cm female, 55 cm body length, 54 cm chest girth, 31.5 cm chest depth, 22 cm head) and joint angulations (shoulder 110°, elbow 140°, hip 130°, stifle 130°, hock 150°), 2-5 cm dense medium-coarse coat with year-round undercoat, solid black with brown-to-mahogany tan markings (white markings faulted), height (males 45-50 cm, females 40-45 cm), and weight (15-20 kg).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "fci-slovensky-kopov-nomenclature": {
+"fci-slovensky-kopov-nomenclature": {
     id: "fci-slovensky-kopov-nomenclature",
     name: "FCI - Slovenský kopov Breed Nomenclature (No. 244)",
     url: "https://www.fci.be/en/nomenclature/SLOVAKIAN-HOUND-244.html",
     type: "official_breed_standard",
     publishedOn: "1996-08-19",
-    accessedOn: "2026-12-10",
+    accessedOn: "2026-12-14",
     note: "Official FCI breed nomenclature record confirming Slovakia as country of origin, Group 6 Section 1.2 Medium-sized Hounds classification subject to a working trial, definitive acceptance date (1963-04-16), valid official standard date (1963-04-16), publication date (1996-08-19), and official multilingual names (Slovenský kopov, Slovakian Hound, Chien Courant Slovaque, Slowakischer Laufhund, Sabueso Eslovaco).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "kchsk-slovensky-kopov-breeding-rules": {
+"kchsk-slovensky-kopov-breeding-rules": {
     id: "kchsk-slovensky-kopov-breeding-rules",
     name: "Klub chovateľov slovenských kopovov (KCHSK) - Podmienky chovnosti",
     url: "https://slovensky-kopov.sk/?page_id=33445",
     type: "breed_club",
     publishedOn: null,
-    accessedOn: "2026-12-10",
+    accessedOn: "2026-12-14",
     note: "Official Slovak national parent breed club (KCHSK) breeding eligibility rules: mandatory radiographic hip dysplasia (DBK) screening at minimum age 12 months (only grades A/A, A/B, B/A, B/B eligible), SKJ conformation show rating and exterior bonitation (>=12 months), hunting driving or wild-boar working trials (SD), 10-minute wild-boar enclosure courage test, and mandatory DNA profile.",
     publisher: "Klub chovateľov slovenských kopovov (Slovenský poľovnícky zväz)"
   },
-  "sbv-schwarzwildbracke-zucht": {
+"sbv-schwarzwildbracke-zucht": {
     id: "sbv-schwarzwildbracke-zucht",
     name: "Schwarzwildbrackenverein (Slovenský Kopov) e.V. (VDH) - Zuchtvoraussetzungen",
     url: "https://schwarzwildbracke.de/zucht/allgemeine-infos/",
     type: "breed_club",
     publishedOn: null,
-    accessedOn: "2026-12-10",
+    accessedOn: "2026-12-14",
     note: "Official German VDH Slovenský kopov breed club (SBV) breeding requirements mandating minimum breeding age 18 months, radiographic hip dysplasia (HD) screening at >=15 months (grades A to C1; C1 may only be mated to A), mandatory veterinary cardiology examination by a Collegium Cardiologicum e.V. specialist, working aptitude score (>=118 points), and conformation evaluation.",
     publisher: "Schwarzwildbrackenverein (Slovenský Kopov) e.V."
   },
-  "sbv-schwarzwildbracke-geschichte": {
+"sbv-schwarzwildbracke-geschichte": {
     id: "sbv-schwarzwildbracke-geschichte",
     name: "Schwarzwildbrackenverein (Slovenský Kopov) e.V. (VDH) - Rassegeschichte",
     url: "https://schwarzwildbracke.de/rasse/geschichte/",
     type: "breed_club",
     publishedOn: null,
-    accessedOn: "2026-12-10",
+    accessedOn: "2026-12-14",
     note: "Official German VDH Slovenský kopov breed club history confirming mountainous Slovak origin (Tatra Mountains to Carpathian arc), ancient Keltenbracke roots, farm-guarding and boar-hunting heritage, Koloman Slimák's purebred leadership after WWI, the first breeding review on September 12–13, 1936 in Banská Bystrica, post-WWII refinement in Central Slovakia and Spiš, and affectionate child-friendly character.",
     publisher: "Schwarzwildbrackenverein (Slovenský Kopov) e.V."
   },
-  "skk-slovensky-kopov-profile": {
+"skk-slovensky-kopov-profile": {
     id: "skk-slovensky-kopov-profile",
     name: "Svenska Kennelklubben (SKK) - Slovenský kopov Rasprofil",
     url: "https://www.skk.se/hundraser/slovensky-kopov/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-12-10",
+    accessedOn: "2026-12-14",
     note: "Official Swedish Kennel Club (SKK) breed profile confirming Slovak national hound heritage in mountainous terrain, height (45-50 cm males, 40-45 cm females), weight (15-20 kg), easy-care short double coat, high activity, specialized wild-boar hunting and wounded-game blood-tracking roles, unsuitability solely as a companion family pet, social/loyal/trainable family nature vs. fiery headstrong youth (especially males) needing experienced consistent owners, and relatively healthy status noting occurrence of hip dysplasia (HD).",
     publisher: "Svenska Kennelklubben"
   },
-  "scc-chien-courant-slovaque-profile": {
+"scc-chien-courant-slovaque-profile": {
     id: "scc-chien-courant-slovaque-profile",
     name: "Société Centrale Canine (SCC) - Chien courant slovaque (Slovenský kopov)",
     url: "https://www.centrale-canine.fr/le-chien-de-race/chien-courant-slovaque",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-12-10",
+    accessedOn: "2026-12-14",
     note: "Official French Kennel Club (SCC) breed profile confirming height (45-50 cm males, 40-45 cm females), weight (15-20 kg), 2-5 cm dense coat with year-round undercoat, solo wild-boar hunting tenacity, keen scenting and extraordinary sense of direction, spirited independent strong character, good watchdog vigilance, need for firm upbringing, wide space, and abundant exercise, and poor suitability as a purely companion dog.",
     publisher: "Société Centrale Canine"
   },
-  "akc-slovensky-kopov-breed-profile": {
+"akc-slovensky-kopov-breed-profile": {
     id: "akc-slovensky-kopov-breed-profile",
     name: "American Kennel Club - Slovensky Kopov Dog Breed Information",
     url: "https://www.akc.org/dog-breeds/slovensky-kopov/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-12-10",
+    accessedOn: "2026-12-14",
     note: "Official AKC breed profile (Foundation Stock Service since October 2015, assigned Hound Group designation) documenting pronunciation ('Slovensky Cop-of'), life expectancy (12-13 years), 17th- and 18th-century written references forbidding crossbreeding, US measurements (16-20 in, 33-44 lb), seasonal undercoat shedding, regular nail/ear/dental upkeep, overweight prevention, and active outdoor exercise outlets.",
     publisher: "American Kennel Club"
   },
-  "pmc-frynta-2012-canine-sexual-dimorphism": {
+"pmc-frynta-2012-canine-sexual-dimorphism": {
     id: "pmc-frynta-2012-canine-sexual-dimorphism",
     name: "Allometry of Sexual Size Dimorphism in Domestic Dog (PLOS ONE 2012)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3458007/",
     type: "scientific",
     publishedOn: "2012-09-25",
-    accessedOn: "2026-12-10",
+    accessedOn: "2026-12-14",
     note: "Peer-reviewed Charles University in Prague morphometric study by Frynta, Baudyšová, Hradcová, Faltusová, and Kratochvíl (PLoS One. 2012;7(9):e46125, Epub 2012-09-25, PMID 23049956, PMC3458007) analyzing 6,221 dogs across 74 breeds and finding the Slovakian Hound exhibited the highest measured male-larger shoulder-height sexual size dimorphism ratio in the dataset (Lovich-Gibbons ratio 1.099).",
     publisher: "PLOS ONE / National Library of Medicine (PMC)"
   },
-  "wikimedia-slovakianhound-canarian": {
+"wikimedia-slovakianhound-canarian": {
     id: "wikimedia-slovakianhound-canarian",
     name: "Wikimedia Commons - File:Slovakianhound.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Slovakianhound.jpg",
     type: "other",
     publishedOn: "2022-04-27",
-    accessedOn: "2026-12-10",
+    accessedOn: "2026-12-14",
     note: "High-resolution photograph (1573 x 1408 px) of an adult black-and-tan Slovakian Hound (Slovenský kopov) by Canarian (EXIF capture date 2022-04-24 on Canon EOS 1100D, uploaded 2022-04-27). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-gonczy-slowacki-profil-33-pleple2000": {
+"wikimedia-gonczy-slowacki-profil-33-pleple2000": {
     id: "wikimedia-gonczy-slowacki-profil-33-pleple2000",
     name: "Wikimedia Commons - File:Gończy słowacki profil 33.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Go%C5%84czy_s%C5%82owacki_profil_33.jpg",
     type: "other",
     publishedOn: "2007-03-27",
-    accessedOn: "2026-12-10",
+    accessedOn: "2026-12-14",
     note: "High-resolution profile photograph (1815 x 1419 px) of an adult Slovakian Hound (Slovenský kopov) at the Katowice dog show in Poland by Pleple2000 (captured 2007-03-16, uploaded 2007-03-27). Licensed under CC BY-SA 3.0 Unported (and GFDL) on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "rkc-mastiff-breed-standard": {
+"rkc-mastiff-breed-standard": {
     id: "rkc-mastiff-breed-standard",
     name: "The Royal Kennel Club - Mastiff Breed Standard",
     url: "https://www.royalkennelclub.com/breed-standards/working/mastiff/",
     type: "official_breed_standard",
     publishedOn: "2024-12-01",
-    accessedOn: "2026-12-10",
+    accessedOn: "2026-12-14",
     note: "Official country-of-origin Royal Kennel Club breed standard (Working Group, updated December 2024). Establishes square head outline (breadth:length 2:3), truncated muzzle (1:3 head length, 3:5 circumference ratio), level or slightly undershot bite (teeth never visible when closed), small wide-set high thin V-ears, hazel-brown dark eyes without haw or loose lids, unacceptable excess wrinkle/skin in repose, rectangular broad deep body, high-set tapering tail to hocks, short close-lying coat coarser over neck/shoulders, accepted colours (apricot, fawn, brindle with black mask, ears, nose, and eye rims; excessive white highly undesirable), and calm, affectionate, dignified guarding temperament. Omits numeric height and weight.",
     publisher: "The Royal Kennel Club"
   },
-  "rkc-mastiff-breed-profile": {
+"rkc-mastiff-breed-profile": {
     id: "rkc-mastiff-breed-profile",
     name: "The Royal Kennel Club - Mastiff Breeds A to Z",
     url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/mastiff/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-12-10",
+    accessedOn: "2026-12-14",
     note: "Official Royal Kennel Club Breeds A to Z profile confirming ancient British roots (Old English Mastiff), 1835 baiting ban, WWII near-extinction (only one bitch, Nydia of Frithend, remaining in Britain, revived via North American stock), Vulnerable Native Breed status, large house and large garden suitability, up to 1 hour daily exercise, weekly grooming, Sheds Yes, lifespan under 10 years, Colour Watch Category 0, Breed Watch Category 3 (conformational vigilance), Good Practice schemes (prioritising genetic diversity, BVA/KC Hip Dysplasia Scheme, BVA/KC Elbow Dysplasia Scheme), and Best Practice scheme (BVA/KC/ISDS Eye Scheme).",
     publisher: "The Royal Kennel Club"
   },
-  "fci-mastiff-official-standard": {
+"fci-mastiff-official-standard": {
     id: "fci-mastiff-official-standard",
     name: "FCI - Mastiff Official Breed Standard No. 264",
     url: "https://www.fci.be/Nomenclature/Standards/264g02-en.pdf",
     type: "official_breed_standard",
     publishedOn: "2026-10-06",
-    accessedOn: "2026-12-10",
+    accessedOn: "2026-12-14",
     note: "Official English FCI Standard No. 264 (valid official standard dated 2026-09-08, published 2026-10-06). Covers Great Britain origin, Group 2 Section 2.1 Molossoid breeds Mastiff Type without working trial, pre-Agincourt and Roman invasion history, Norman 'dogue' etymology, post-WWII British near-extinction and re-importation, square head proportions (2:3 breadth:length, 1:3 muzzle, 3:5 circumference), level or reversed scissor bite, short close-lying coat, apricot/fawn/brindle colours with black mask, and calm, courageous, dignified character. Omits numeric height and weight.",
     publisher: "Fédération Cynologique Internationale"
   },
-  "fci-mastiff-nomenclature": {
+"fci-mastiff-nomenclature": {
     id: "fci-mastiff-nomenclature",
     name: "FCI - Mastiff Breed Nomenclature (No. 264)",
     url: "https://www.fci.be/en/nomenclature/MASTIFF-264.html",
     type: "official_breed_standard",
     publishedOn: "2026-10-06",
-    accessedOn: "2026-12-10",
+    accessedOn: "2026-12-14",
     note: "Official FCI breed nomenclature record confirming Great Britain as country of origin, Group 2 Section 2 (Subsection Mastiff type) classification without working trial, definitive acceptance date (1964-11-05), valid official standard date (2026-09-08), and English publication date (2026-10-06).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "akc-mastiff-official-standard": {
+"akc-mastiff-official-standard": {
     id: "akc-mastiff-official-standard",
     name: "American Kennel Club - Official Standard of the Mastiff",
     url: "https://images.akc.org/pdf/breeds/standards/Mastiff.pdf",
     type: "official_breed_standard",
     publishedOn: "1991-12-31",
-    accessedOn: "2026-12-10",
+    accessedOn: "2026-12-14",
     note: "Official AKC breed standard (Working Group; approved November 12, 1991, effective December 31, 1991). Establishes minimum withers height (dogs minimum 30 inches, bitches minimum 27.5 inches; below-minimum faulted), rectangular proportion, heavy bone and depth of body, square massive head (1:2 muzzle:skull, 3:5 circumference), scissor bite preferred (moderately undershot acceptable if teeth hidden), short coarse outer coat with dense close-lying undercoat, fawn/apricot/brindle colours with dark mask and small chest white permitted, and grandeur, good nature, courage, and docility.",
     publisher: "American Kennel Club"
   },
-  "akc-mastiff-breed-profile": {
+"akc-mastiff-breed-profile": {
     id: "akc-mastiff-breed-profile",
     name: "American Kennel Club - Mastiff Dog Breed Information",
     url: "https://www.akc.org/dog-breeds/mastiff/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-12-10",
+    accessedOn: "2026-12-14",
     note: "Official AKC breed profile (Working Group, recognized 1885; Mastiff Club of America established 1929) documenting height (30 inches & up male, 27.5 inches & up female), weight (160-230 pounds male, 120-170 pounds female), life expectancy (6-10 years), dignified/good-natured/courageous temperament, patient family devotion with natural wariness toward strangers, gentle training needs, elbow hygroma awareness, and breed health considerations.",
     publisher: "American Kennel Club"
   },
-  "mcoa-mastiff-health-testing": {
+"mcoa-mastiff-health-testing": {
     id: "mcoa-mastiff-health-testing",
     name: "Mastiff Club of America (MCOA) - Mastiff Health Testing & CHIC Requirements",
     url: "https://www.mastiffhealth.org/testing.html",
     type: "breed_club",
     publishedOn: null,
-    accessedOn: "2026-12-10",
+    accessedOn: "2026-12-14",
     note: "Official AKC parent breed club (MCOA) Health Committee testing guide detailing OFA-CHIC required screenings (Hip Dysplasia >=24 mo, Elbow Dysplasia >=24 mo, ACVO board-certified Ophthalmologist Eye Exam >=24 mo, and Basic or Advanced Cardiac Exam by cardiologist) plus recommended optional screenings (Autoimmune Thyroiditis, Type III Cystinuria DNA susceptibility marker and annual UPenn nitroprusside urine testing in intact males from 18 mo, Patellar Luxation, CMR1 DNA, Degenerative Myelopathy DNA, and Dominant PRA DNA).",
     publisher: "Mastiff Club of America, Inc."
   },
-  "skk-mastiff-profile": {
+"skk-mastiff-profile": {
     id: "skk-mastiff-profile",
     name: "Svenska Kennelklubben (SKK) - Mastiff Rasprofil",
     url: "https://www.skk.se/hundraser/mastiff/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-12-10",
+    accessedOn: "2026-12-14",
     note: "Official Swedish Kennel Club (SKK) breed profile noting 55 BCE Roman Britain encounters, first 1251 English record of word 'mastiff' (Anglo-Saxon 'masty'), European weight estimates (90-110 kg males, 75-90 kg females), prolonged skeletal growth requiring sparse controlled puppy exercise, vital early socialization, overweight avoidance, and health/BSI awareness (hip dysplasia, elbow dysplasia, stifle/knee problems, gastric torsion/GDV, loose eyelids, irritated skin folds, breathing, and rear angulation).",
     publisher: "Svenska Kennelklubben"
   },
-  "pubmed-kijas-2002-mastiff-rho-dominant-pra": {
+"pubmed-kijas-2002-mastiff-rho-dominant-pra": {
     id: "pubmed-kijas-2002-mastiff-rho-dominant-pra",
     name: "Naturally occurring rhodopsin mutation in the dog causes retinal dysfunction and degeneration mimicking human dominant retinitis pigmentosa (PNAS 2002)",
     url: "https://pubmed.ncbi.nlm.nih.gov/11972042/",
     type: "scientific",
     publishedOn: "2002-04-23",
-    accessedOn: "2026-12-10",
+    accessedOn: "2026-12-14",
     note: "Peer-reviewed Cornell University / University of Pennsylvania landmark study by Kijas, Cideciyan, Aleman, Pianta, Pearce-Kelling, Miller, Jacobson, Aguirre, and Acland (Proc Natl Acad Sci U S A. 2002 Apr 30;99(9):6328-6333, Epub 2002-04-23, PMID 11972042, PMC122948) identifying the autosomal-dominant RHO (Thr4Arg / T4R) point mutation causing Dominant Progressive Retinal Atrophy (D-PRA) in English Mastiffs—providing a genetic test and large-animal model for human autosomal-dominant retinitis pigmentosa.",
     publisher: "Proceedings of the National Academy of Sciences (PNAS) / PubMed"
   },
-  "pubmed-guziewicz-2011-cmr1-best1": {
+"pubmed-guziewicz-2011-cmr1-best1": {
     id: "pubmed-guziewicz-2011-cmr1-best1",
     name: "Molecular consequences of BEST1 gene mutations in canine multifocal retinopathy predict functional implications for human bestrophinopathies (IOVS 2011)",
     url: "https://pubmed.ncbi.nlm.nih.gov/21498618/",
     type: "scientific",
     publishedOn: "2011-06-23",
-    accessedOn: "2026-12-10",
+    accessedOn: "2026-12-14",
     note: "Peer-reviewed University of Pennsylvania ophthalmology genetics study by Guziewicz, Slavik, Lindauer, Aguirre, and Zangerl (Invest Ophthalmol Vis Sci. 2011 Jun 23;52(7):4497-4505, PMID 21498618, PMC3175949) characterizing the molecular loss-of-function consequences of the autosomal-recessive BEST1 c.73C>T (p.Arg25*) premature stop mutation causing Canine Multifocal Retinopathy Type 1 (CMR1) in Mastiff-related breeds.",
     publisher: "Investigative Ophthalmology & Visual Science / PubMed"
   },
-  "pmc-kovarikova-2021-canine-cystinuria-review": {
+"pmc-kovarikova-2021-canine-cystinuria-review": {
     id: "pmc-kovarikova-2021-canine-cystinuria-review",
     name: "Cystinuria in Dogs and Cats: What Do We Know after Almost 200 Years? (Animals 2021)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8388795/",
     type: "scientific",
     publishedOn: "2021-08-19",
-    accessedOn: "2026-12-10",
+    accessedOn: "2026-12-14",
     note: "Peer-reviewed veterinary review by Kovaříková, Maršálek, and Vrbová (Animals (Basel) 2021 Aug 19;11(8):2437, PMID 34438894, PMC8388795) summarizing COLA amino-acid transport defects, cystine urolithiasis pathophysiology, and androgen-dependent Type III cystinuria in Mastiff and related breeds—including how castration resolves or prevents stone recurrence in affected intact males.",
     publisher: "Animals (MDPI) / National Library of Medicine (PMC)"
   },
-  "wikimedia-english-mastiff-fawn-male-4-canarian": {
+"wikimedia-english-mastiff-fawn-male-4-canarian": {
     id: "wikimedia-english-mastiff-fawn-male-4-canarian",
     name: "Wikimedia Commons - File:English Mastiff fawn male 4.jpg",
     url: "https://commons.wikimedia.org/wiki/File:English_Mastiff_fawn_male_4.jpg",
     type: "other",
     publishedOn: "2020-08-15",
-    accessedOn: "2026-12-10",
+    accessedOn: "2026-12-14",
     note: "High-resolution photograph (1627 x 1302 px) of an adult fawn male English Mastiff by Canarian (EXIF capture date 2020-08-15 on Sony DSLR-A350, uploaded 2020-08-15). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-english-mastiff-brindle-male-1-canarian": {
+"wikimedia-english-mastiff-brindle-male-1-canarian": {
     id: "wikimedia-english-mastiff-brindle-male-1-canarian",
     name: "Wikimedia Commons - File:English Mastiff brindle male 1.jpg",
     url: "https://commons.wikimedia.org/wiki/File:English_Mastiff_brindle_male_1.jpg",
     type: "other",
     publishedOn: "2020-08-15",
-    accessedOn: "2026-12-10",
+    accessedOn: "2026-12-14",
     note: "High-resolution photograph (2017 x 1442 px) of an adult brindle male English Mastiff by Canarian (EXIF capture date 2020-08-15 on Sony DSLR-A350, uploaded 2020-08-15). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
@@ -34129,6 +34129,256 @@ export const sources = defineSources({
     publishedOn: "2006-10-28",
     accessedOn: "2026-12-14",
     note: "Field photograph (549 x 478 px) of an adult male Braque du Bourbonnais ('Vrac du Rocher des Jastres') pointing a partridge by Mic comte (originally uploaded to en.wikipedia 2006-08-04, transferred to Commons by Caronna on 2006-10-28). Licensed under CC BY-SA 3.0 Unported (dual-licensed with GFDL) on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "fci-large-munsterlander-official-standard": {
+    id: "fci-large-munsterlander-official-standard",
+    name: "FCI - Großer Münsterländer Vorstehhund (Large Münsterländer) Official Breed Standard No. 118",
+    url: "https://www.centrale-canine.fr/sites/default/files/fci_race/118.pdf?1795771162",
+    type: "official_breed_standard",
+    publishedOn: "2018-10-16",
+    accessedOn: "2026-12-14",
+    note: "Official French FCI Standard No. 118 (valid official standard dated 2013-10-29, French edition published 2018-10-16; authentic language German). Covers German origin (western Münsterland and Lower Saxony), medieval hawking-dog and 19th-century German longhaired pointer roots, 1909 German Longhaired Pointer ban on black coats, 1919 founding of the Large Münsterländer club, 1922 start of methodical breeding from 83 primary-register dogs, Group 7 Section 1.2 Continental Pointing Dogs Spaniel Type with working trial, muscular noble square build (body length ideally equal to height, up to +2 cm), elongated head with slight stop, black nose, non-pendulous lips, complete 42-tooth scissor bite, dark tight-lidded eyes (entropion/ectropion DQ), broad high-set rounded feathered ears, horizontal or slightly raised well-feathered tail, dewclaw-free paws, long dense smooth feathered coat (short on head, never curly or open), strictly black-and-white or blue-roan colour with black head (optional white blaze/snip/star; non-standard colours, gun-shyness, game-shyness, stranger-fear, or depigmented nose DQ), withers height (males 60–65 cm, females 58–63 cm, +2 cm upper tolerance), and approximate target weight (~30 kg).",
+    publisher: "Fédération Cynologique Internationale (via Société Centrale Canine)"
+  },
+  "fci-large-munsterlander-nomenclature": {
+    id: "fci-large-munsterlander-nomenclature",
+    name: "FCI - Großer Münsterländer Vorstehhund (Large Münsterländer) Breed Nomenclature (No. 118)",
+    url: "https://www.fci.be/en/nomenclature/GROSSER-MUNSTERLANDER-VORSTEHHUND-118.html",
+    type: "official_breed_standard",
+    publishedOn: "2018-10-16",
+    accessedOn: "2026-12-14",
+    note: "Official FCI breed nomenclature record confirming Germany as country of origin, Group 7 Section 1.2 Continental Pointing Dogs (Spaniel Type) classification subject to a working trial, definitive acceptance date (1954-12-20), official authentic German language, valid official standard date (2013-10-29), publication dates (English/German/Spanish 2014-03-05, French 2018-10-16), and multilingual names (Großer Münsterländer Vorstehhund, Large Munsterlander, Grand Epagneul de Münster, Gran Munsterlander).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "rkc-large-munsterlander-breed-standard": {
+    id: "rkc-large-munsterlander-breed-standard",
+    name: "The Royal Kennel Club - Large Munsterlander Breed Standard",
+    url: "https://www.royalkennelclub.com/breed-standards/gundog/large-munsterlander/",
+    type: "official_breed_standard",
+    publishedOn: "2025-04-01",
+    accessedOn: "2026-12-14",
+    note: "Official Royal Kennel Club breed standard (Gundog Group, updated April 1, 2025) confirming alert muscular build, multi-purpose land-and-water gundog ability, loyal affectionate trustworthy temperament, elongated head with slight rise and no pronounced stop, complete scissor bite, dark-brown medium eyes, broad high-set feathered ears, square body (length equal to height or +2 cm), long dense sleek feathered coat (short on head), strictly black head and white/blue-roan body with black patches/ticking, and height (dogs 60–65 cm, bitches 58–63 cm).",
+    publisher: "The Royal Kennel Club"
+  },
+  "rkc-large-munsterlander-breed-profile": {
+    id: "rkc-large-munsterlander-breed-profile",
+    name: "The Royal Kennel Club - Large Munsterlander Breeds A to Z",
+    url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/large-munsterlander/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-14",
+    note: "Official Royal Kennel Club Breeds A to Z profile confirming shared root stock with the German Longhaired Pointer, 1919 German club founding, 1971 UK Kennel Club recognition, large size, >2 hours daily exercise, large house and large garden, grooming more than once weekly, Sheds Yes, lifespan over 10 years, Colour Watch Category 0, Breed Watch Category 1, Good Practice screening (Prioritising genetic diversity, BVA/KC Elbow Dysplasia Scheme, BVA/KC Hip Dysplasia Scheme), Best Practice screening (Hyperuricosuria [HUU] DNA test, BVA/KC/ISDS Eye Scheme), and mandatory January 6, 2025 UK registration restriction requiring HUU DNA clearance/carrier-to-clear status for imported dogs and litters from overseas sires.",
+    publisher: "The Royal Kennel Club"
+  },
+  "akc-large-munsterlander-breed-profile": {
+    id: "akc-large-munsterlander-breed-profile",
+    name: "American Kennel Club - Large Munsterlander Breed Information (FSS)",
+    url: "https://www.akc.org/dog-breeds/large-munsterlander/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-14",
+    note: "Official AKC Foundation Stock Service breed profile (approved July 2023 AKC Board Meeting) confirming adult weight (50–70 lbs), life expectancy (12–14 years), versatile before-and-after-shot hunting drive (field, forest, water), calm loving loyal home character, seasonal late-spring and early-fall shedding, regular nail/ear/dental checks, wandering/self-hunting risk if under-exercised, and 1922 separate-breed milestone.",
+    publisher: "American Kennel Club"
+  },
+  "skk-grosser-munsterlander-profile": {
+    id: "skk-grosser-munsterlander-profile",
+    name: "Svenska Kennelklubben (SKK) - Grosser Münsterländer Rasprofil",
+    url: "https://www.skk.se/hundraser/grosser-munsterlander/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-14",
+    note: "Official Swedish Kennel Club (SKK) breed profile confirming height (60–65 cm males, 58–63 cm females), approximate weight (~30 kg), 1909/1919/1922 German history, early-1980s arrival in Sweden (~10 registrations/year), dense feathered coat care including keeping hair between paw pads trimmed especially in winter, strong hunting and after-shot tracking drive unsuited to purely sedentary companion homes, sociability paired with noticeable guarding instinct, and sound health with occasional hip dysplasia.",
+    publisher: "Svenska Kennelklubben"
+  },
+  "scc-grand-epagneul-de-munster-profile": {
+    id: "scc-grand-epagneul-de-munster-profile",
+    name: "Société Centrale Canine (SCC) - Grand Épagneul de Münster Fiche de Race",
+    url: "https://www.centrale-canine.fr/le-chien-de-race/grand-epagneul-de-munster",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-14",
+    note: "Official French Kennel Club (SCC) breed profile confirming height (58–65 cm), approximate weight (~30 kg), shared origins with Small Münsterländer and Deutsch-Langhaar, medium head carriage ideal for wounded-game blood tracking in plain and woodland after the shot, courageous lively yet calm loyal guardian temperament, countryside preference with multiple daily long walks if kept in town, and balanced activity-matched diet.",
+    publisher: "Société Centrale Canine"
+  },
+  "pmc-karmi-2010-canine-huu-slc2a9": {
+    id: "pmc-karmi-2010-canine-huu-slc2a9",
+    name: "Estimated Frequency of the Canine Hyperuricosuria Mutation in Different Dog Breeds (JVIM 2010)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5535792/",
+    type: "scientific",
+    publishedOn: "2010-11-01",
+    accessedOn: "2026-12-14",
+    note: "Peer-reviewed UC Davis / Animal Health Trust / Royal Canin study by Karmi, Brown, Hughes, McLaughlin, Mellersh, Biourge, and Bannasch (J Vet Intern Med. 2010 Nov-Dec;24(6):1337–1342, PMID 21054540, PMC5535792) screening 3,530 dogs across 127 breeds (including 40 Large Münsterländers genotyped at the Animal Health Trust) and confirming segregation of the autosomal-recessive SLC2A9 hyperuricosuria (HUU) mutation predisposing dogs to urate urolithiasis in Large Münsterländers.",
+    publisher: "Journal of Veterinary Internal Medicine / National Library of Medicine (PMC)"
+  },
+  "pmc-philipp-2005-mlph-bhfd-large-munsterlander": {
+    id: "pmc-philipp-2005-mlph-bhfd-large-munsterlander",
+    name: "Polymorphisms within the canine MLPH gene are associated with dilute coat color in dogs (BMC Genetics 2005)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC1183202/",
+    type: "scientific",
+    publishedOn: "2005-06-16",
+    accessedOn: "2026-12-14",
+    note: "Peer-reviewed University of Veterinary Medicine Hannover / Texas A&M / Stanford / University of Saskatchewan study by Philipp, Hamann, Mecklenburg, Nishino, Mignot, Günzel-Apel, Schmutz, and Leeb (BMC Genet. 2005 Jun 16;6:34, PMID 15960853, PMC1183202) identifying SNPs around exon 2 of the melanophilin (MLPH) gene strongly associated with autosomal-recessive coat dilution and Black Hair Follicular Dysplasia (BHFD — alopecia, brittle hair shafts, dry scaly skin, and recurrent folliculitis restricted to black hair zones) in Large Münsterländers.",
+    publisher: "BMC Genetics / National Library of Medicine (PMC)"
+  },
+  "wikimedia-grosser-munsterlander-pm16-delicaat": {
+    id: "wikimedia-grosser-munsterlander-pm16-delicaat",
+    name: "Wikimedia Commons - File:Großer Münsterländer PM16 1.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fer_M%C3%BCnsterl%C3%A4nder_PM16_1.jpg",
+    type: "other",
+    publishedOn: "2016-11-30",
+    accessedOn: "2026-12-14",
+    note: "High-resolution photograph (4896 x 3672 px) of an adult Large Münsterländer in Kalkar-Grieth, Germany by Pieter Delicaat (EXIF capture date 2016-04-03 on Sony DSC-WX350, uploaded by Pelikana on 2016-11-30). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-grote-munsterlander-wds2010-klaver": {
+    id: "wikimedia-grote-munsterlander-wds2010-klaver",
+    name: "Wikimedia Commons - File:Grote Münsterländer - world dog show 2010.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Grote_M%C3%BCnsterl%C3%A4nder_-_world_dog_show_2010.jpg",
+    type: "other",
+    publishedOn: "2012-09-16",
+    accessedOn: "2026-12-14",
+    note: "High-resolution photograph (1200 x 1364 px) of an adult Large Münsterländer at the World Dog Show Herning 2010 by MJ Klaver / mjk23 (EXIF capture date 2010-06-26 on Canon EOS 1000D, imported from Flickr 2012-09-16, full-res updated 2017-10-20). Licensed under CC BY 2.0 Generic on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-grosser-muensterlaender-groening": {
+    id: "wikimedia-grosser-muensterlaender-groening",
+    name: "Wikimedia Commons - File:GrosserMuensterlaender.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:GrosserMuensterlaender.jpg",
+    type: "other",
+    publishedOn: "2006-03-14",
+    accessedOn: "2026-12-14",
+    note: "Photograph (462 x 388 px) of an adult Large Münsterländer by Pia C. Groening (originally uploaded with permission to de.wikipedia by Caronna on 2005-02-13, transferred to Commons by MU on 2006-03-14). Licensed under CC BY-SA 3.0 Unported (dual-licensed with GFDL) on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "fci-irish-red-and-white-setter-official-standard": {
+    id: "fci-irish-red-and-white-setter-official-standard",
+    name: "FCI - Irish Red and White Setter Official Breed Standard No. 330 (KUSA English Reprint)",
+    url: "https://www.kusa.co.za/images/GUNDOG%20GROUP%202025/Irish%20Red%20and%20White%20Setter%20-%20FCI%20%5B03-2016%5D.pdf",
+    type: "official_breed_standard",
+    publishedOn: "2016-03-31",
+    accessedOn: "2026-12-14",
+    note: "Official English text of FCI Standard No. 330 (Group 7 Pointing Dogs, Section 2.2 British and Irish Pointers and Setters — Setter type, with working trial; KUSA reprint effective 2016-03-31). Covers Irish origin, late-17th-century heritage as the older of the two Irish Setter breeds, late-19th-century eclipse by the solid Red Setter, 1920s revival, 1944 first club, 1981 Irish Red and White Setter Field & Show Society founding, strong balanced athletic-rather-than-racy build, aristocratic keen kindly determined temperament, broad domed skull without occipital protuberance, good stop, clean square muzzle, scissor or acceptable edge-to-edge bite, dark hazel/brown oval eyes without haw, eye-level close-lying ears, deep ribbed chest, hock-length tapering feathered tail carried level or below back, silky straight/slightly wavy feathering on ears/legs/flank/chest/tail with short flat body coat, pearl-white base with solid clear red patches (flecking but not roaning permitted on face/feet/forelegs to elbow/hindlegs to hock; visible excessive roaning/flecking/mottling elsewhere disqualifying), and withers height (males 62–66 cm, females 57–61 cm; omits numeric weight).",
+    publisher: "Fédération Cynologique Internationale / Kennel Union of Southern Africa"
+  },
+  "fci-irish-red-and-white-setter-nomenclature": {
+    id: "fci-irish-red-and-white-setter-nomenclature",
+    name: "FCI - Irish Red and White Setter Breed Nomenclature (No. 330)",
+    url: "https://www.fci.be/en/nomenclature/IRISH-RED-AND-WHITE-SETTER-330.html",
+    type: "official_breed_standard",
+    publishedOn: "2005-06-15",
+    accessedOn: "2026-12-14",
+    note: "Official FCI breed nomenclature record confirming Ireland as country of origin, Group 7 Section 2 British and Irish Pointers and Setters (Setter subsection) classification subject to a working trial, definitive acceptance date (1989-06-06), official authentic English language, valid official standard date (2005-04-19), publication date (2005-06-15), and multilingual names (Irish Red and White Setter, Setter Irlandais Rouge et Blanc, Irischer Rot-Weisser Setter, Setter Irlandés Rojo y Blanco).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "rkc-irish-red-and-white-setter-breed-standard": {
+    id: "rkc-irish-red-and-white-setter-breed-standard",
+    name: "The Royal Kennel Club - Irish Red & White Setter Breed Standard",
+    url: "https://www.royalkennelclub.com/breed-standards/gundog/irish-red-white-setter/",
+    type: "official_breed_standard",
+    publishedOn: "2025-11-01",
+    accessedOn: "2026-12-14",
+    note: "Official Royal Kennel Club breed standard (Gundog Group, updated November 1, 2025) confirming strong athletic-rather-than-racy build, biddable highly intelligent happy affectionate character, domed skull without occipital protuberance, level non-sloping back, close-knit feathered feet, finely textured feathered coat (never curly), and pearl-white base with solid red patches.",
+    publisher: "The Royal Kennel Club"
+  },
+  "rkc-irish-red-and-white-setter-breed-profile": {
+    id: "rkc-irish-red-and-white-setter-breed-profile",
+    name: "The Royal Kennel Club - Irish Red & White Setter Breeds A to Z",
+    url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/irish-red-white-setter/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-14",
+    note: "Official Royal Kennel Club Breeds A to Z profile confirming original pre-gunpowder falconry and net-hunting setter heritage (red-and-white coat chosen for visibility at a distance), Vulnerable Native Breed status (Yes), large size, >2 hours daily exercise, large house and large garden, grooming more than once weekly, Sheds Yes, lifespan over 10 years, Colour Watch Category 0, Breed Watch Category 1, Good Practice priority (Prioritising genetic diversity), Best Practice tests (CLAD DNA test, BVA/KC/ISDS Eye Scheme, BVA/KC Hip Dysplasia Scheme), and mandatory January 6, 2025 UK registration restriction requiring CLAD DNA clear/carrier-to-clear status for imported dogs and litters from overseas sires.",
+    publisher: "The Royal Kennel Club"
+  },
+  "akc-irish-red-and-white-setter-official-standard": {
+    id: "akc-irish-red-and-white-setter-official-standard",
+    name: "American Kennel Club - Official Standard for the Irish Red & White Setter",
+    url: "https://images.akc.org/pdf/breeds/standards/IrishRedWhiteSetter.pdf",
+    type: "official_breed_standard",
+    publishedOn: "2019-10-01",
+    accessedOn: "2026-12-14",
+    note: "Official AKC Sporting Group breed standard (approved July 9, 2019; effective October 1, 2019) establishing body length equal to or up to 10:9 over height, equal muzzle-to-skull length with parallel planes, level topline, minimal natural grooming (never shaved with clippers; light thinning-shear neatening allowed under ears, tail, pasterns, hocks, and foot edges leaving inter-toe feathering; whiskers must remain intact), and kindly, determined, courageous, high-spirited temperament.",
+    publisher: "American Kennel Club"
+  },
+  "akc-irish-red-and-white-setter-breed-profile": {
+    id: "akc-irish-red-and-white-setter-breed-profile",
+    name: "American Kennel Club - Irish Red and White Setter Dog Breed Information",
+    url: "https://www.akc.org/dog-breeds/irish-red-and-white-setter/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-14",
+    note: "Official AKC Sporting Group breed profile (recognized 2009; Irish Red and White Setter Association of America established 1997) confirming sex-specific adult weight (males 42–60 pounds, females 35–50 pounds), life expectancy (11–15 years), shorter stockier build than the solid red Irish Setter, vivid red islands on pearl white for field visibility, and fun-loving, courageous, spirited, determined field character.",
+    publisher: "American Kennel Club"
+  },
+  "skk-irlandsk-rod-och-vit-setter-profile": {
+    id: "skk-irlandsk-rod-och-vit-setter-profile",
+    name: "Svenska Kennelklubben (SKK) - Irländsk Röd och Vit Setter Rasprofil",
+    url: "https://www.skk.se/hundraser/irlandsk-rod-och-vit-setter/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-14",
+    note: "Official Swedish Kennel Club (SKK) breed profile confirming height (62–66 cm males, 57–61 cm females), easy-care untrimmed feathered coat with characteristic throat/chest ruff, high daily physical and mental hunting demands, friendly biddable nature (occasionally slightly reserved with strangers), 1920s western Ireland rediscovery and 1944 club founding, and noted breed health concerns (hip dysplasia, CLAD, thyroid disorders, PRA, epilepsy, and cryptorchidism).",
+    publisher: "Svenska Kennelklubben"
+  },
+  "irwsc-gb-health-history": {
+    id: "irwsc-gb-health-history",
+    name: "Irish Red and White Setter Club of Great Britain - Health History of the Breed",
+    url: "https://irishredandwhitesetterclub.com/health-history/",
+    type: "breed_club",
+    publishedOn: null,
+    accessedOn: "2026-12-14",
+    note: "Official UK breed club health overview (club promoting the breed since 1982) documenting UK 2023 BVA/KC breed average hip score of 4.29 across 230 scored dogs, ongoing annual specialist monitoring for Posterior Polar Cataract (PPC), successful near-elimination of CLAD via DNA testing, and historical screening for von Willebrand disease (vWD).",
+    publisher: "Irish Red and White Setter Club of Great Britain"
+  },
+  "royal-canin-irish-red-and-white-setter": {
+    id: "royal-canin-irish-red-and-white-setter",
+    name: "Royal Canin - Irish Red and White Setter Breed Profile",
+    url: "https://www.royalcanin.com/in/dogs/breeds/irish-red-and-white-setter",
+    type: "veterinary",
+    publishedOn: null,
+    accessedOn: "2026-12-14",
+    note: "FCI-partner breed profile confirming Irish origin, average life expectancy (11–15 years), loving/alert/friendly/confident/enthusiastic/lively/gentle/intelligent temperament, and high training, exercise, and outdoor space requirements.",
+    publisher: "Royal Canin"
+  },
+  "pubmed-foureman-2002-irws-clad-itgb2": {
+    id: "pubmed-foureman-2002-irws-clad-itgb2",
+    name: "Canine leukocyte adhesion deficiency: presence of the Cys36Ser beta-2 integrin mutation in an affected US Irish Setter cross-breed dog and in US Irish Red and White Setters (JVIM 2002)",
+    url: "https://pubmed.ncbi.nlm.nih.gov/12322699/",
+    type: "scientific",
+    publishedOn: "2002-09-01",
+    accessedOn: "2026-12-14",
+    note: "Peer-reviewed University of Pennsylvania study by Foureman, Whiteley, and Giger (J Vet Intern Med. 2002 Sep-Oct;16(5):518–523, PMID 12322699) identifying the autosomal-recessive ITGB2 (CD18) c.107G>C (Cys36Ser) Canine Leukocyte Adhesion Deficiency (CLAD) mutation in 7 of 54 screened US Irish Red and White Setters (13% carrier rate, with 5 linked to a UK sire), establishing international DNA screening across the breed.",
+    publisher: "Journal of Veterinary Internal Medicine / PubMed"
+  },
+  "wikimedia-irish-red-and-white-setter-ezlens": {
+    id: "wikimedia-irish-red-and-white-setter-ezlens",
+    name: "Wikimedia Commons - File:Irish Red and White Setter.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Irish_Red_and_White_Setter.jpg",
+    type: "other",
+    publishedOn: "2009-03-11",
+    accessedOn: "2026-12-14",
+    note: "High-resolution photograph (2816 x 2112 px) of an adult Irish Red and White Setter by Ordinary Guy / ezlens (EXIF capture date 2007-09-13 on Canon Digital IXUS 800 IS, Flickr-reviewed and uploaded to Commons by MU on 2009-03-11). Licensed under CC BY 2.0 Generic on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-irish-red-and-white-setter-tallinn-tomasina": {
+    id: "wikimedia-irish-red-and-white-setter-tallinn-tomasina",
+    name: "Wikimedia Commons - File:Irish Red And White Setter in Tallinn 5.JPG",
+    url: "https://commons.wikimedia.org/wiki/File:Irish_Red_And_White_Setter_in_Tallinn_5.JPG",
+    type: "other",
+    publishedOn: "2013-10-16",
+    accessedOn: "2026-12-14",
+    note: "High-resolution photograph (2081 x 1503 px) of an adult Irish Red and White Setter at Tallinn duo CACIB by Томасина (EXIF capture date 2013-08-17 on Canon PowerShot SX50 HS, uploaded 2013-10-16). Licensed under CC BY-SA 3.0 Unported on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-rzeszow-irish-red-and-white-setter-pleple2000": {
+    id: "wikimedia-rzeszow-irish-red-and-white-setter-pleple2000",
+    name: "Wikimedia Commons - File:Rzeszów Irish Red and White Setter 1pl.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Rzesz%C3%B3w_Irish_Red_and_White_Setter_1pl.jpg",
+    type: "other",
+    publishedOn: "2011-02-27",
+    accessedOn: "2026-12-14",
+    note: "High-resolution photograph (1940 x 1648 px) of an adult Irish Red and White Setter at the Rzeszów International Dog Show in Poland by Pleple2000 (captured 2011-02-19, uploaded 2011-02-27). Licensed under CC BY-SA 3.0 Unported (dual-licensed with GFDL) on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
 });

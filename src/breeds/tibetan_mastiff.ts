@@ -8,6 +8,7 @@ export const tibetan_mastiff: Breed = {
   alternateNames: [
     "Do-Khyi",
     "Do Khyi",
+    "Tsang-Khyi",
     "Dogue du Tibet",
     "Dogo del Tíbet",
     "Tibetansk Mastiff",
@@ -15,8 +16,7 @@ export const tibetan_mastiff: Breed = {
     "TM"
   ],
 
-  group:
-    "Pinscher and Schnauzer, Molossoid Breeds, and Swiss Mountain and Cattle Dogs; Section 2.2 — Molossoid breeds, Mountain type (without working trial; also classified in the Working group)",
+  group: "Mountain-Type Molossoids and Working Livestock Guardians",
 
   origin: {
     country: "Tibet (China)",
@@ -30,7 +30,7 @@ export const tibetan_mastiff: Breed = {
         "https://commons.wikimedia.org/wiki/File:Black_%26_Tan_Tibetan_Mastiff.jpg",
       title: "Black & Tan Tibetan Mastiff.jpg",
       description:
-        "An adult black-and-tan Tibetan Mastiff displaying its broad heavy skull, classic tan eyebrow spots, triangular close-hanging pendant ears, thick upstanding lion-like mane, straight heavy-boned forelegs, and solemn watchful dignity.",
+        "Portrait of an adult black-and-tan Tibetan Mastiff showing its wide heavy skull, distinct tan eyebrow marks, triangular hanging ears, full lion-like mane, straight heavy-boned forelegs, and calm watchful expression.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2017-12-08",
@@ -41,7 +41,7 @@ export const tibetan_mastiff: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Black_%26_Tan_Tibetan_Mastiff.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-08"
+      metadataCheckedOn: "2026-12-14"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Tibetanmastiff-sable1.jpg",
@@ -49,7 +49,7 @@ export const tibetan_mastiff: Breed = {
         "https://commons.wikimedia.org/wiki/File:Tibetanmastiff-sable1.jpg",
       title: "Tibetanmastiff-sable1.jpg",
       description:
-        "An adult sable-gold Tibetan Mastiff (Do-Khyi) showcasing its powerful slightly rectangular mountain-molossoid build, abundant off-standing double coat and mane, feathered breeches, and bushy high-set tail curled loosely over the back.",
+        "Side profile of an adult sable-gold Tibetan Mastiff (Do-Khyi) highlighting its massive slightly rectangular mountain-guardian frame, thick off-standing double coat and mane, feathered hind legs, and bushy high-set tail curled over the back.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2023-10-08",
@@ -60,27 +60,27 @@ export const tibetan_mastiff: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Tibetanmastiff-sable1.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-08"
+      metadataCheckedOn: "2026-12-14"
     }
   ],
 
   overview: {
     summary:
-      "An ancient, lion-maned Himalayan flock and monastery guardian from the Tibetan Plateau—a powerful, solemn, and deeply territorial mountain molossoid famed for its booming nocturnal voice, slow maturation, annual single heat cycle, and fiercely loyal yet intensely independent guardianship.",
+      "An ancient, lion-maned Himalayan flock and monastery guardian from the Tibetan Plateau, known for its massive presence, deep night-time bark, slow multi-year maturation, once-yearly heat cycle, and fiercely loyal yet highly independent protective nature.",
 
     description:
-      "The Tibetan Mastiff—known natively as the Do-Khyi—is a heavy-boned, powerfully muscled, noble mountain guardian radiating solemn strength, endurance, and quiet watchfulness without sacrificing surprising light-footed agility. Slightly longer than tall in a balanced 10:9 outline, it pairs a straight muscular back, heart-shaped deep chest extending below the elbows, straight sturdy limbs, compact feathered cat feet, and a high-set bushy feathered tail curled loosely over the back with a measured deliberate walk and an elastic, single-tracking trot. Its unmistakable hallmark is a broad, heavy, strong head crowned by a strongly pronounced occiput, well-defined stop framed by heavy brow ridges, square deep blunt muzzle, well-developed lips, complete regular scissor or level bite, medium-sized oval slightly slanting dark brown eyes radiating aloof intelligence, and triangular soft-furred pendant ears hanging close to the cheeks—all framed by a thick upstanding lion-like mane most dramatic in mature males. Protected by a harsh, straight, off-standing double coat with a heavy woolly winter undercoat (dropping dramatically each spring) in rich black, blue/slate, gold, or sable with or without rich tan points, this slow-maturing guardian is calm and devoted indoors with its own family yet fiercely territorial, nocturnal by instinct, and strictly suited to experienced giant-guardian owners.",
+      "Called the Do-Khyi in its homeland, the Tibetan Mastiff is a heavy-boned, powerfully built mountain guardian combining solemn dignity and endurance with surprising agility on its feet. Slightly longer in body than tall (around a 10:9 ratio), it features a straight strong back, deep heart-shaped chest dropping below the elbows, straight sturdy legs, compact feathered cat-like paws, and a high-set bushy feathered tail curled loosely over the back, moving with a deliberate walk and an elastic single-tracking trot. Its broad, massive head shows a pronounced occiput, clear stop under heavy brow ridges, square deep blunt muzzle, well-developed lips, full regular scissor or level bite, medium oval slightly slanting dark brown eyes full of aloof awareness, and triangular soft-furred pendant ears resting close to the cheeks—all framed by a thick upstanding lion-like mane most dramatic in adult males. Clad in a harsh, straight, off-standing double coat over a dense woolly winter undercoat (which sheds heavily each spring) in rich black, blue/slate, gold, or sable with or without tan markings, this slow-maturing guardian is calm indoors with its family yet intensely territorial and suited strictly to experienced giant-guardian owners.",
 
     history:
-      "An ancient guardian forged across the thin-air high altitudes of the Tibetan Plateau and Himalayas, the Tibetan Mastiff (Do-Khyi—meaning 'tied dog' or 'gate dog' in reference to guarding encampments by night) protected nomadic sheep and yak herds, mountain villages, and Tibetan Buddhist monasteries for millennia against wolves, bears, snow leopards, and human intruders. Historically, two functional regional forms existed: a somewhat lighter, faster herd-guarding type and a heavier village-guarding type. Modern whole-genome studies revealed a striking evolutionary twist behind its survival on the Tibetan Plateau—the breed carries high-altitude hypoxia-adapted variants of the EPAS1 gene acquired through ancient adaptive introgression from highland Tibetan gray wolves. Celebrated in Western accounts from Aristotle (384–322 BCE) to Marco Polo's 1271 journeys, early imports reached Europe when King George IV presented a dog to the London Zoo in 1828 and Lord Hardinge sent a male to Queen Victoria in 1847, followed by two dogs brought to England by the future King Edward VII in the 1880s and an early recorded European litter at the Berlin Zoo in 1898. Surviving mid-twentieth-century upheaval in remote Himalayan valleys, the breed received definitive international recognition in August 1961, gained an American national society in 1974, and achieved full American Working recognition in 2006.",
+      "Shaped across the thin-air high altitudes of the Tibetan Plateau and Himalayas, the Tibetan Mastiff (Do-Khyi, meaning 'tied dog' or 'gate dog' for its habit of guarding settlements at night) protected nomadic sheep and yak herds, mountain villages, and Buddhist monasteries for centuries against wolves, bears, snow leopards, and intruders. Traditionally, two working types developed: a somewhat lighter, nimbler flock guardian and a heavier village guardian. Modern whole-genome research uncovered a remarkable biological adaptation behind its highland survival—the breed carries hypoxia-adapted EPAS1 gene variants acquired through ancient interbreeding with high-altitude Tibetan gray wolves. Noted in historical accounts from Aristotle (384–322 BCE) to Marco Polo's 1271 travels, early examples reached Europe when King George IV gave one to the London Zoo in 1828 and Lord Hardinge sent a male to Queen Victoria in 1847, followed by two dogs brought to England by the future King Edward VII in the 1880s and an early European litter at the Berlin Zoo in 1898. Preserved in remote Himalayan valleys through mid-twentieth-century upheaval, the breed received definitive international acceptance in August 1961, gained an American breed society in 1974, and achieved full American working recognition in 2006.",
 
     originalPurpose:
-      "Independently guarding nomadic Tibetan herds, mountain villages, and Buddhist monasteries—especially at night—against wolves, bears, snow leopards, and intruders across extreme Himalayan climates.",
+      "Independently protecting nomadic Tibetan herds, mountain villages, and Buddhist monasteries—primarily at night—from wolves, bears, snow leopards, and human intruders in harsh Himalayan climates.",
 
     currentRoles: [
-      "Devoted, formidable family estate and property guardian for experienced rural and suburban owners",
-      "Working livestock guardian dog protecting flocks on large, securely fenced acreage",
-      "Conformation show dog and rare ancient cultural-heritage breed"
+      "Formidable, deeply loyal estate and property guardian for experienced rural and spacious suburban owners",
+      "Working livestock guardian protecting herds on large, securely fenced acreage",
+      "Rare ancient cultural-heritage breed and calm indoor family companion for seasoned guardian handlers"
     ]
   },
 
@@ -117,45 +117,45 @@ export const tibetan_mastiff: Breed = {
     },
 
     coatType:
-      "Weatherproof, dirt-repelling double coat consisting of a fine yet harsh, thick, straight, off-standing outer coat (never silky, curly, or wavy) layered over a heavy, dense, woolly winter undercoat that thins dramatically during warmer months. Males carry noticeably heavier coats and a thick, dramatic upstanding mane across the neck and shoulders, paired with bushy tail feathering and richly feathered hindquarters.",
+      "Weather-resistant, dirt-repelling double coat made of a fine yet harsh, thick, straight, off-standing outer coat (never curly, wavy, or silky) over a heavy woolly winter undercoat that thins noticeably in warm weather. Adult males grow heavier coats with a thick, prominent upstanding mane over the neck and shoulders, along with bushy tail feathering and heavily feathered hindquarters.",
 
     coatLength: "Medium",
 
     coatColors: [
-      "Rich black, with or without rich chestnut-to-light tan markings above the eyes, on the muzzle, lower legs, and underside of the tail (spectacle markings tolerated)",
+      "Rich black, with or without chestnut-to-light tan markings above the eyes, on the muzzle, lower legs, and underside of the tail (spectacle markings tolerated)",
       "Blue / slate grey, with or without tan markings",
-      "Gold, ranging from rich fawn and pure golden to deep red-gold",
-      "Sable (a white star on the breast and minimal white on the feet are permissible; white, cream, liver/brown in European rings, lilac, brindle, and particolours are unacceptable/eliminating under international rules)"
+      "Gold, spanning rich fawn and pure golden to deep red-gold",
+      "Sable (a white chest star and minimal white on the feet are allowed; white, cream, lilac, brindle, particolours, and brown or liver coats are not accepted internationally)"
     ],
 
     sheddingLevel:
-      "Moderate year-round with one massive seasonal coat blow each spring; the dirt-repelling double coat sheds lightly through autumn and winter before dropping its dense woolly undercoat heavily in spring",
+      "Moderate through autumn and winter with one massive seasonal coat blow each spring when the thick woolly undercoat drops heavily",
 
     droolingLevel:
-      "Low to moderate; well-developed lips cover the underjaw without extreme mastiff jowls (pendulous flews and pronounced dewlap are penalized as severe faults), keeping everyday drooling lighter than heavier European mastiffs",
+      "Low to moderate; well-developed lips cover the lower jaw without extreme loose jowls, keeping everyday drooling lighter than in heavier European mastiff breeds",
 
     distinctiveFeatures: [
-      "Powerful, heavy-boned, solemn mountain molossoid slightly longer than tall (10:9 body-length-to-height ratio), slow to mature—females reach their best at 2 to 3 years and males at least 4 years",
-      "Minimum height at the withers of 66 cm for males and 61 cm for females (no upper height cap published internationally; under-minimum tolerance 2 cm)",
+      "Massive, heavy-boned, solemn mountain molossoid slightly longer than tall (10:9 ratio) that matures slowly—females reach full form around 2 to 3 years and males at 4 years or older",
+      "Minimum shoulder height of 66 cm for males and 61 cm for females, with no published international upper height limit",
       "Adult weight of 90 to 150 pounds for males and 70 to 120 pounds for females",
-      "Broad, heavy, strong head with strongly pronounced occiput, prominent brow ridges creating a well-defined stop, square deep blunt muzzle equal to or slightly shorter than skull, single adult brow-to-mouth wrinkle acceptable (heavy wrinkling severely faulted), broad dark nose, and strong complete scissor or level bite (undershot or overshot bite disqualified)",
-      "Medium-sized, oval, slightly slanting dark brown eyes set well apart with tight-fitting rims projecting calm, aloof dignity",
-      "Medium-sized, triangular, soft-furred pendant ears set between skull and eye level, dropping forward close to the cheeks and rising alertly when attentive",
-      "Strong arched muscular neck with modest dewlap shrouded in a thick upstanding lion-like mane (more pronounced in males)",
-      "Deep heart-shaped ribcage reaching below the elbows (never barrelled), straight muscular back, broad flat croup, strong straight limbs, and fairly large round compact feathered cat feet (rear single or double dewclaws optional)",
-      "High-set, medium-length, heavily feathered bushy tail carried loosely curled over the back when alert or moving (tight double curl over hips faulted)",
-      "Straight, harsh, off-standing weatherproof double coat in rich black, blue/slate, gold, or sable (with or without tan points)"
+      "Broad, heavy head with prominent occiput, heavy brow ridges forming a clear stop, square deep blunt muzzle equal to or slightly shorter than the skull, modest adult wrinkle only, wide dark nose, and full scissor or level bite",
+      "Medium, oval, slightly slanting dark brown eyes set wide apart with tight rims conveying calm, aloof dignity",
+      "Medium triangular soft-furred hanging ears set between skull and eye level, resting close to the cheeks and lifting forward when alert",
+      "Arched muscular neck with modest dewlap framed by a thick upstanding lion-like mane (heaviest in males)",
+      "Deep heart-shaped chest extending below the elbows (never barrelled), straight muscular back, broad flat croup, strong straight legs, and compact round feathered cat feet (optional single or double rear dewclaws)",
+      "High-set, heavily feathered bushy tail carried in a loose curl over the back when moving or alert",
+      "Harsh, straight, off-standing double coat in rich black, blue/slate, gold, or sable, with or without tan markings"
     ]
   },
 
   temperament: {
     traits: [
-      "Calm, mellow, patient, and deeply devoted indoors with its own household—offering quiet, dignified affection to trusted family members",
-      "Strongly independent, self-willed, and bred for millennia to assess threats and make autonomous decisions without waiting for human commands",
-      "Naturally aloof, reserved, and fiercely territorial toward unfamiliar strangers—acting as a commanding, intimidating property guardian that takes perimeter patrol seriously",
-      "Nocturnally vigilant by ancient Himalayan instinct, often resting serenely by day and waking alertly at night to patrol and sound its famously deep, resonant booming bark",
-      "Notoriously determined escape artist unless contained by tall, sturdy, dig-proof and chew-proof fencing",
-      "Slow to mature mentally and physically (2 to 3 years in females, 4+ years in males) and unsuitable for novice owners, dog parks, or casual off-leash socializing with unfamiliar dogs"
+      "Calm, steady, patient, and deeply loyal indoors with its own household, showing quiet, dignified devotion to trusted family members",
+      "Highly independent and strong-willed, shaped over centuries to evaluate threats and make autonomous guardian decisions without waiting for directions",
+      "Naturally reserved, aloof, and fiercely territorial around unfamiliar people, taking property and perimeter watch seriously",
+      "Instinctively alert at night—often resting peacefully during the day before waking after dusk to patrol and sound a deep, resonant booming bark",
+      "Determined escape artist unless enclosed by tall, reinforced, dig-proof and chew-proof perimeter fencing",
+      "Slow to mature both physically and mentally (2 to 3 years in females, 4+ years in males) and unsuited to novice owners, dog parks, or casual off-leash mixing with unfamiliar dogs"
     ],
 
     scores: {
@@ -174,7 +174,7 @@ export const tibetan_mastiff: Breed = {
   care: {
     exercise: {
       level:
-        "Moderate; calm and deliberate indoors, an adult Tibetan Mastiff is satisfied by roughly 45 to 60 minutes of daily structured brisk leashed walks and secure yard patrolling—avoiding strenuous forced running during prolonged 2-to-4-year skeletal growth",
+        "Moderate; composed and unhurried indoors, an adult typically needs 45 to 60 minutes of daily brisk leashed walks and secure yard patrolling—avoiding forced strenuous running during its long 2-to-4-year growth period",
 
       minutesPerDay: {
         min: 45,
@@ -182,10 +182,10 @@ export const tibetan_mastiff: Breed = {
       },
 
       activities: [
-        "Calm, structured daily leashed walks in low-stress rural or suburban routes",
-        "Secure yard patrolling and perimeter observation inside a tall, dig-proof, chew-proof fenced property",
-        "Cool-weather hiking and steady countryside strolls once fully skeletally mature",
-        "Brief, thoughtful obedience and polite-visitor-management exercises"
+        "Calm, structured daily leashed walks along quiet suburban or rural routes",
+        "Secure perimeter patrolling inside a tall, dig-proof, chew-proof fenced yard",
+        "Steady cool-weather countryside hikes once fully grown",
+        "Short, purposeful obedience and calm visitor-greeting practice"
       ]
     },
 
@@ -193,32 +193,32 @@ export const tibetan_mastiff: Breed = {
       level: "Moderate",
 
       brushing:
-        "Despite its massive mane, the dirt-repelling harsh double coat is surprisingly manageable most of the year—brush thoroughly twice weekly with a slicker brush, pin brush, and long-toothed metal comb (focusing behind the ears, mane, and feathered breeches), increasing to daily heavy undercoat combing during the massive four-to-six-week spring coat blow.",
+        "For most of the year, the dirt-repelling double coat stays surprisingly tidy with thorough twice-weekly brushing using a slicker brush, pin brush, and long-toothed metal comb (especially behind the ears, mane, and breeches), stepping up to daily heavy combing during the four-to-six-week spring coat blow.",
 
       bathing:
-        "Bathe only occasionally when truly dirty or during the spring blow using a gentle canine shampoo, rinsing and drying thoroughly down to the skin.",
+        "Bathe only occasionally when muddy or during the spring moult with a gentle dog shampoo, rinsing and drying thoroughly down to the skin.",
 
       notes: [
-        "Inspect the thick triangular pendant ears weekly for wax buildup, debris, or irritation.",
-        "Trim strong nails regularly and check feathered toes and thick pads for burrs or packed snow.",
-        "Never shave the double coat—its layered guard hair and seasonal undercoat insulate against both winter cold and summer sun.",
-        "Brush teeth several times weekly using canine enzymatic toothpaste."
+        "Check the thick triangular pendant ears weekly for wax buildup, dirt, or redness.",
+        "Keep heavy nails trimmed routinely and check feathered toes and thick pads for burrs or packed snow.",
+        "Never shave the double coat—its guard hair and seasonal undercoat insulate against both freezing cold and summer heat.",
+        "Brush teeth several times a week with canine enzymatic toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Challenging; highly intelligent yet profoundly independent, stubborn, and uninterested in mindless repetitive obedience drills—requiring a calm, knowledgeable, consistently firm, and respectful experienced giant-breed leader",
+        "Challenging; sharp yet intensely independent, strong-willed, and uninterested in repetitive obedience drills—requiring a calm, knowledgeable, consistently firm, and respectful experienced giant-breed handler",
 
       tips: [
-        "Invest early in rock-solid leash manners, impulse control, and calm visitor-introduction protocols while the puppy is still manageable in weight.",
-        "Use calm, fair, consistent, reward-based leadership—never harsh intimidation or physical force, which can trigger defensive mistrust in a powerful guardian.",
-        "Install tall, reinforced, dig-proof, jump-proof, and chew-proof perimeter fencing; never trust a territorial guardian off leash in unfenced areas.",
-        "Keep training sessions brief, respectful, and purposeful, understanding that a Tibetan Mastiff evaluates whether a request makes sense before complying."
+        "Build solid leash manners, impulse control, and calm visitor routines early while the puppy is still easy to handle physically.",
+        "Lead with calm, fair, consistent reward-based structure—never harsh force or intimidation, which breeds defensive distrust in a powerful guardian.",
+        "Invest in tall, heavy-duty, dig-proof, jump-proof, and chew-proof perimeter fencing, and never allow a territorial guardian off leash in unfenced spaces.",
+        "Keep sessions short, respectful, and purposeful, recognizing that this breed weighs whether a cue makes sense before obeying."
       ],
 
       socialization:
-        "Extensive, carefully controlled, positive early puppy socialization with varied polite people, sights, noises, and calm veterinary handling is essential—remembering that natural adult guardian aloofness will still emerge with maturity."
+        "Carefully managed, positive early puppy socialization with polite unfamiliar people, everyday noises, new places, and calm veterinary handling is essential, while accepting that natural adult guardian aloofness will still develop."
     },
 
     livingEnvironment: {
@@ -226,77 +226,77 @@ export const tibetan_mastiff: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Cold, snowy, mountainous, and cool four-season rural climates—engineered across the Tibetan Plateau to thrive outdoors in harsh winter cold",
-        "Large rural or spacious suburban houses with a substantial, tall, escape-proof fenced yard (unsuitable for apartments or close noise-sensitive urban neighbours due to booming nocturnal guardian barking)",
-        "Hot humid summer weather calls for cool shaded indoor air conditioning, fresh water, and shifting walks to early dawn or late evening"
+        "Cold, snowy, mountainous, and cool four-season rural climates—evolved on the Tibetan Plateau to handle severe winter cold outdoors",
+        "Large rural or spacious suburban homes with substantial, tall, escape-proof fencing (unsuitable for apartments or close noise-sensitive neighbourhoods due to booming night-time barking)",
+        "Hot humid summers require cool air-conditioned indoor rest, fresh water, and shifting walks to dawn or late evening"
       ],
 
       aloneTimeTolerance:
-        "Low to moderate; despite aloof independence toward strangers, Tibetan Mastiffs bond deeply with their family and do poorly left isolated for long stretches without structured inclusion and perimeter purpose."
+        "Low to moderate; though aloof with outsiders, Tibetan Mastiffs bond closely with their household and do poorly when left isolated for long periods without inclusion and purpose."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced giant- or large-breed dog food formulated with controlled calcium and phosphorus during prolonged puppy growth.",
+      "Complete, balanced large- or giant-breed dog food with controlled calcium and phosphorus levels throughout prolonged puppy growth.",
 
     feedingFrequency: {
       puppy:
-        "Three measured meals daily until roughly six months of age on a controlled large-/giant-breed growth diet to support slow, sound hip and elbow maturation.",
+        "Three measured meals daily until about six months of age on a controlled large- or giant-breed growth diet to promote slow, healthy hip and elbow maturation.",
       adult:
-        "Two measured meals daily (many frugal Tibetan Mastiffs naturally eat less than expected for their 70-to-150-pound frame and may skip occasional meals in warm weather).",
+        "Two measured meals daily (many frugal adults eat less than expected for a 70-to-150-pound frame and may skip occasional meals in hot weather).",
       senior:
-        "Two portion-controlled meals daily adjusted for slower senior metabolism and joint comfort."
+        "Two portion-controlled meals daily calibrated for slower senior metabolism and joint comfort."
     },
 
     guidelines:
-      "Feed a controlled-growth large-/giant-breed puppy formula—never overfeeding or pushing rapid weight gain during the breed's unusually slow 2-to-4-year maturation, as excess puppy weight accelerates hip and elbow dysplasia. Adult Tibetan Mastiffs often have surprisingly modest, frugal appetites relative to their size; keep adults lean and muscular rather than heavy, divide adult food into two daily portions with calm post-meal rest for bloat safety, and provide cool fresh water continuously.",
+      "Use a controlled-growth large- or giant-breed puppy diet and never push fast weight gain during the breed's slow 2-to-4-year maturation, as excess puppy weight worsens hip and elbow dysplasia. Adult Tibetan Mastiffs frequently have modest appetites for their size; keep them trim and muscular rather than heavy, split adult rations into two meals with calm post-meal rest for bloat safety, and keep cool fresh water available continuously.",
 
     considerations: [
-      "Strict lean growth during the first 18 to 24 months is critical for lowering hip and elbow dysplasia severity.",
-      "Because this deep-chested 70-to-150-pound guardian carries general giant-breed susceptibility to gastric dilatation-volvulus (GDV / bloat), divide daily adult rations into two smaller meals and avoid vigorous exertion right before or after eating.",
-      "Transition gradually between diet formulas over five to seven days."
+      "Keeping puppies lean through the first 18 to 24 months helps reduce hip and elbow dysplasia severity.",
+      "Because deep-chested 70-to-150-pound guardians carry general giant-breed risk for gastric dilatation-volvulus (GDV / bloat), divide adult food into two daily portions and avoid vigorous activity right before or after meals.",
+      "Change foods gradually over five to seven days."
     ],
 
     note:
-      "Many Tibetan Mastiffs eat noticeably less per pound than fast-metabolism sporting breeds, especially in warm weather. Consult a veterinarian to set exact daily portions."
+      "Many Tibetan Mastiffs eat noticeably less per pound than high-metabolism sporting breeds, particularly in warm weather. Confirm exact daily portions with a veterinarian."
   },
 
   health: {
     overview:
-      "The Tibetan Mastiff is widely regarded as a relatively hardy, naturally evolved ancient mountain breed with a typical life expectancy of 10 to 12 years (often living longer in well-screened, outcrossed lines) and a fascinating evolutionary biology—including high-altitude hypoxia adaptation via wolf-introgressed EPAS1 variants and a primitive once-yearly estrus cycle in females. Primary pre-breeding health screening across North America and Great Britain targets four core domains: Hip Dysplasia (official radiographs after 24 months or distraction-index evaluation), Elbow Dysplasia (radiographic screening at 24 months or older), Autoimmune Thyroiditis / Hypothyroidism (mandatory normal T3, T4, and Free T4 panel within 12 months of each breeding under American breeder ethics), and Hereditary Eye Disorders (specialist veterinary ophthalmologist exams screening for entropion, ectropion, and progressive retinal atrophy). A rare, severe breed-specific neurological disorder—Canine Inherited Demyelinating / Hypertrophic Neuropathy (CIDN), an autosomal-recessive peripheral Schwann-cell myelin defect discovered in Tibetan Mastiff puppies in 1981 causing post-weaning weakness and hyporeflexia at 10 to 18 weeks—remains carefully tracked through pedigree transparency. Occasional seizures/epilepsy, demodicosis, outer ear infections, and general deep-chested giant-breed bloat (GDV) precautions round out clinical care.",
+      "Widely regarded as a relatively hardy ancient mountain breed with a typical lifespan of 10 to 12 years (often longer in well-screened lines), the Tibetan Mastiff also displays distinctive evolutionary biology—including high-altitude hypoxia adaptation via wolf-introgressed EPAS1 variants and a once-yearly heat cycle in females. Core pre-breeding health screening across North America and Great Britain focuses on four areas: hip dysplasia (hip X-rays after 24 months or distraction-index evaluation), elbow dysplasia (X-ray evaluation at 24 months or older), autoimmune thyroiditis / hypothyroidism (normal T3, T4, and Free T4 panel within 12 months of each breeding under American breeder ethics), and inherited eye disorders (specialist veterinary ophthalmologist exams checking for entropion, ectropion, and progressive retinal atrophy). A rare, severe autosomal-recessive neurological condition—canine inherited demyelinating / hypertrophic neuropathy (CIDN), first identified in Tibetan Mastiff puppies in 1981 and causing post-weaning weakness and low reflexes at 10 to 18 weeks—is tracked closely through open pedigree transparency. Occasional seizures/epilepsy, demodicosis, outer ear infections, and general deep-chested giant-breed bloat (GDV) precautions round out clinical care.",
 
     commonConditions: [
-      "Hip dysplasia (HD) and elbow dysplasia (ED) — the primary orthopaedic health priorities in this 70- to 150-pound slow-maturing mountain breed, forming the core mandatory/recommended radiographic pre-breeding screenings in both Great Britain and North America",
-      "Hypothyroidism / autoimmune thyroiditis — an endocrine priority requiring a normal thyroid panel (T3, T4, and Free T4) within 12 months prior to each breeding under American breeder ethics",
-      "Hereditary eye anomalies (entropion, ectropion, and progressive retinal atrophy / PRA) — eyelid rolling and retinal degeneration monitored via specialist veterinary ophthalmologist examinations",
-      "Canine Inherited Demyelinating / Hypertrophic Neuropathy (CIDN) — a rare, severe autosomal-recessive peripheral nerve Schwann-cell myelin disorder classically discovered in Tibetan Mastiffs in 1981, causing generalized weakness, reduced reflexes, and delayed nerve conduction shortly after weaning (10 to 18 weeks); actively monitored through open pedigree health tracking",
-      "Occasional idiopathic epilepsy / seizures and demodicosis — seizures have been reported in the breed (though not broadly prevalent), and demodectic mange is noted in Nordic breed health guidance",
-      "Gastric dilatation-volvulus (GDV / bloat) and outer ear infections — general deep-chested giant-breed emergency risk and drop-ear moisture/wax vigilance"
+      "Hip dysplasia and elbow dysplasia — primary orthopaedic concerns in this 70- to 150-pound slow-maturing guardian, forming the core X-ray pre-breeding screenings in both Great Britain and North America",
+      "Hypothyroidism / autoimmune thyroiditis — endocrine priority requiring a normal thyroid panel (T3, T4, and Free T4) within 12 months before each breeding under American breeder ethics",
+      "Inherited eye conditions (entropion, ectropion, and progressive retinal atrophy / PRA) — eyelid rolling and retinal degeneration checked through specialist veterinary ophthalmologist exams",
+      "Canine inherited demyelinating / hypertrophic neuropathy (CIDN) — rare, severe autosomal-recessive peripheral nerve Schwann-cell myelin disorder originally discovered in Tibetan Mastiffs in 1981, causing generalized weakness, weak reflexes, and slowed nerve conduction shortly after weaning (10 to 18 weeks); monitored via transparent pedigree tracking",
+      "Occasional idiopathic epilepsy / seizures and demodicosis — seizures are reported in the breed (though not widespread), and demodectic mange is noted in Nordic breed health profiles",
+      "Gastric dilatation-volvulus (GDV / bloat) and outer ear infections — general deep-chested giant-breed emergency risk and drop-ear wax or moisture care"
     ],
 
     preventiveCare: [
-      "Insist on documented public pre-breeding health clearances for both parents: official radiographic hip dysplasia evaluation (at 24 months or older) and elbow dysplasia evaluation, a recent specialist veterinary ophthalmologist eye exam, and a normal thyroid panel within 12 months of breeding—plus open pedigree verification regarding CIDN and seizures.",
-      "Keep growing puppies strictly lean on controlled giant-breed nutrition and avoid forced jumping or running during the breed's prolonged 2-to-4-year maturation.",
-      "Divide daily adult meals into two smaller portions with calm post-meal rest as a bloat (GDV) precaution, and learn emergency bloat warning signs.",
-      "Maintain core vaccinations, year-round parasite prevention, weekly pendant-ear checks, toothbrushing, and annual veterinary wellness exams."
+      "Request documented pre-breeding health clearances for both parents: hip X-rays (at 24 months or older) and elbow X-rays, a current specialist veterinary ophthalmologist eye exam, and a normal thyroid panel within 12 months of breeding, along with open pedigree checks regarding CIDN and seizures.",
+      "Maintain slow, lean puppy growth on controlled giant-breed nutrition and avoid forced jumping or hard running during the prolonged 2-to-4-year maturation window.",
+      "Split daily adult food into two smaller meals with quiet rest afterward to lower bloat (GDV) risk, and recognize emergency bloat symptoms.",
+      "Stay current on core vaccines, year-round parasite prevention, weekly hanging-ear checks, toothbrushing, and annual veterinary checkups."
     ],
 
     recommendedScreenings: [
-      "Radiographic hip dysplasia (HD) evaluation at 24 months or older prior to breeding (core requirement in both North America and Great Britain)",
-      "Radiographic elbow dysplasia (ED) evaluation at 24 months or older prior to breeding (core British scheme and strongly recommended North American screening)",
-      "Laboratory thyroid function and autoimmune thyroiditis panel (T3, T4, Free T4 within 12 months prior to each breeding)",
-      "Ophthalmic examination by a board-certified veterinary ophthalmologist prior to breeding (monitoring entropion, ectropion, and PRA), alongside pedigree transparency for CIDN"
+      "Hip dysplasia X-ray evaluation at 24 months or older before breeding (core requirement in North America and Great Britain)",
+      "Elbow dysplasia X-ray evaluation at 24 months or older before breeding (core British scheme and strongly recommended North American screening)",
+      "Thyroid function and autoimmune thyroiditis blood panel (T3, T4, Free T4 within 12 months before each breeding)",
+      "Eye examination by a board-certified veterinary ophthalmologist before breeding (checking entropion, ectropion, and PRA), plus pedigree transparency for CIDN"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental checks to preserve the strong complete scissor or level bite and healthy gums.",
+      "Brush teeth several times weekly with dog-safe enzymatic toothpaste and schedule regular veterinary dental exams to keep the strong scissor or level bite and gums clean.",
 
     earCare:
-      "Inspect the thick, soft-furred triangular pendant ears weekly for wax buildup, dust, or early irritation, cleaning gently with a veterinarian-approved solution as needed.",
+      "Check the thick, soft-furred triangular hanging ears weekly for wax buildup, dust, or irritation, cleaning gently with a vet-approved cleanser when needed.",
 
     skinCare:
-      "Brush twice weekly (daily during the heavy spring undercoat blow) to keep dense skin ventilated beneath the mane and breeches, watching for hot spots or localized hair loss (demodicosis)."
+      "Brush twice weekly (daily during the heavy spring coat blow) to keep skin ventilated beneath the mane and breeches, watching for hot spots or localized hair thinning (demodicosis)."
   },
 
   suitability: {
@@ -308,70 +308,71 @@ export const tibetan_mastiff: Breed = {
 
     idealFor: [
       "Experienced giant-breed or livestock-guardian owners living on rural acreage or spacious homes with tall, dig-proof, chew-proof fencing",
-      "Calm, consistent, confident households seeking a solemn, fiercely territorial estate or flock guardian that stays mellow indoors with its own family",
-      "Cold-climate owners who appreciate a majestic, self-reliant ancient mountain breed with moderate daily exercise demands and one heavy spring shed"
+      "Calm, consistent, confident households seeking a solemn, fiercely territorial property or flock guardian that stays quiet and mellow indoors with its family",
+      "Cool-climate owners who appreciate a majestic, self-reliant ancient mountain breed with moderate daily walk needs and one heavy spring shed"
     ],
 
     notIdealFor: [
-      "First-time dog owners, apartments, urban townhouses, or noise-sensitive neighbourhoods where deep nocturnal guardian barking causes conflict",
-      "Busy homes with frequent unannounced visitors, children's playdates, or owners expecting an outgoing dog-park companion",
-      "Owners wanting snappy competition obedience, reliable off-leash park recall, or a dog left isolated alone for long hours",
-      "Homes lacking tall, escape-proof perimeter fencing or living in sweltering humid climates without cool indoor retreat"
+      "First-time dog owners, apartments, urban townhouses, or close noise-sensitive neighbourhoods where deep night-time barking causes complaints",
+      "Busy homes with constant unannounced visitors, children's playdates, or owners wanting an outgoing dog-park pet",
+      "Handlers expecting snappy competition obedience, off-leash park recall, or a dog left isolated alone for long stretches",
+      "Properties without tall, escape-proof perimeter fencing or hot humid climates without cool indoor air conditioning"
     ]
   },
 
   funFacts: [
-    "Whole-genome sequencing studies (2014 and 2017) revealed that Tibetan Mastiffs thrive in thin Himalayan air thanks to hypoxia-adapted EPAS1 gene variants acquired through ancient interbreeding with high-altitude Tibetan gray wolves—mirroring parallel EPAS1 adaptation in native Tibetan people.",
-    "Unlike nearly all other domestic dog breeds, which come into season twice a year, female Tibetan Mastiffs retain a primitive wolf-like annual cycle—coming into heat only once a year and typically giving birth in winter between December and February.",
-    "The Tibetan name 'Do-Khyi' translates roughly to 'tied dog' or 'gate dog,' reflecting the ancient practice of keeping these guardians tethered by day and releasing them at dusk to patrol villages, herds, and monasteries through the night.",
-    "Famed since antiquity in the writings of Aristotle and Marco Polo (1271), early Tibetan Mastiffs reached royal Europe when King George IV presented one to the London Zoo in 1828 and Lord Hardinge gifted a male to Queen Victoria in 1847.",
-    "Tibetan Mastiffs mature at a remarkably unhurried pace—females do not reach full physical and coat maturity until 2 to 3 years of age, and males require at least 4 years to develop their full solemn head and majestic lion-like mane."
+    "Whole-genome studies (2014 and 2017) showed that Tibetan Mastiffs handle thin Himalayan air thanks to hypoxia-adapted EPAS1 gene variants acquired via ancient interbreeding with high-altitude Tibetan gray wolves—paralleling EPAS1 adaptation in native Tibetan people.",
+    "Unlike most domestic dog breeds that come into season twice yearly, female Tibetan Mastiffs retain a primitive annual cycle—entering heat only once per year and typically whelping in winter between December and February.",
+    "The Tibetan name 'Do-Khyi' roughly means 'tied dog' or 'gate dog,' recalling the traditional habit of tethering guardians by day and releasing them at dusk to patrol villages, herds, and monasteries overnight.",
+    "Praised in historical texts from Aristotle to Marco Polo (1271), early Tibetan Mastiffs arrived in royal Europe when King George IV gave one to the London Zoo in 1828 and Lord Hardinge gifted a male to Queen Victoria in 1847.",
+    "Their maturation is unusually slow: females do not reach full physical and coat development until 2 to 3 years of age, while males need at least 4 years to grow into their full head and dramatic lion-like mane."
   ],
 
   faq: [
     {
       question: "What is a Tibetan Mastiff?",
       answer:
-        "The Tibetan Mastiff (Do-Khyi) is an ancient, heavy-boned, lion-maned mountain guardian from the Tibetan Plateau and Himalayas, bred for millennia to protect nomadic herds, villages, and monasteries against predators and intruders."
+        "Also called the Do-Khyi, it is an ancient, heavy-boned, lion-maned mountain guardian from the Tibetan Plateau and Himalayas, developed over centuries to protect nomadic herds, mountain villages, and monasteries from predators and intruders."
     },
     {
       question: "How tall and heavy is a Tibetan Mastiff?",
       answer:
-        "Adult males stand at least 66 cm at the withers and typically weigh 90 to 150 pounds, while adult females stand at least 61 cm and typically weigh 70 to 120 pounds."
+        "Adult males stand at least 66 cm at the shoulder and typically weigh 90 to 150 pounds, while adult females stand at least 61 cm and typically weigh 70 to 120 pounds."
     },
     {
       question: "How long does a Tibetan Mastiff live?",
       answer:
-        "Relatively hardy for a massive guardian breed, the Tibetan Mastiff has a typical life expectancy of 10 to 12 years with lean controlled growth, routine veterinary care, and conscientious health screening."
+        "Fairly hardy for a giant guardian breed, the Tibetan Mastiff typically lives 10 to 12 years with lean controlled growth, routine veterinary care, and sound health screening."
     },
     {
       question: "Can a Tibetan Mastiff live in an apartment or with first-time owners?",
       answer:
-        "No. Its 70- to 150-pound protective power, fiercely independent decision-making, escape-artist determination, and resonant nocturnal barking make a large house with tall, reinforced, dig-proof fencing and an experienced guardian-breed owner essential."
+        "No. Its 70- to 150-pound protective strength, strong-willed independent judgment, escape-artist habits, and booming night-time barking require a large house with tall, dig-proof fencing and an experienced guardian-breed owner."
     },
     {
-      question: "How much grooming and shedding should I expect from a Tibetan Mastiff?",
+      question: "How much grooming and shedding should I expect?",
       answer:
-        "Through autumn and winter, its dirt-repelling harsh double coat needs brushing roughly twice a week and only occasional baths. Each spring, however, it blows its thick woolly undercoat dramatically over several weeks, requiring daily thorough combing—and it should never be shaved."
+        "During autumn and winter, its dirt-repelling harsh double coat needs thorough brushing roughly twice weekly and only occasional baths. Each spring, however, it blows its thick woolly undercoat heavily over several weeks, needing daily combing—and it should never be shaved."
     },
     {
       question: "Are Tibetan Mastiffs good with children, strangers, and other dogs?",
       answer:
-        "They are calm, patient, and deeply loyal with their own family members, yet their strong territorial instincts mean unfamiliar visiting children, unannounced guests, and strange dogs require strict adult management and never casual dog-park mingling."
+        "They are calm, patient, and deeply loyal with their own household, yet strong territorial instincts mean visiting children, unfamiliar guests, and strange dogs require strict adult supervision and never casual dog-park mingling."
     },
     {
       question: "Why do female Tibetan Mastiffs only go into heat once a year?",
       answer:
-        "Preserving a primitive seasonal reproductive rhythm adapted to harsh Himalayan winters, female Tibetan Mastiffs typically experience only one estrus cycle per year rather than two, with litters most commonly born between December and February."
+        "Retaining a primitive seasonal reproductive rhythm suited to harsh Himalayan winters, females typically experience just one estrus cycle per year rather than two, with litters most often born between December and February."
     },
     {
       question: "What are the main health concerns for a Tibetan Mastiff?",
       answer:
-        "Overall a fairly hardy ancient breed, its primary documented screening and clinical priorities are hip dysplasia, elbow dysplasia, autoimmune thyroiditis/hypothyroidism, hereditary eye anomalies (entropion, ectropion, and PRA), rare autosomal-recessive Canine Inherited Demyelinating Neuropathy (CIDN), occasional seizures or demodicosis, and deep-chested bloat (GDV) precautions."
+        "Overall a fairly hardy ancient breed, its main documented clinical and screening priorities are hip dysplasia, elbow dysplasia, autoimmune thyroiditis/hypothyroidism, inherited eye anomalies (entropion, ectropion, and PRA), rare autosomal-recessive canine inherited demyelinating neuropathy (CIDN), occasional seizures or demodicosis, and deep-chested bloat (GDV) precautions."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
     "fci-tibetan-mastiff-official-standard",
     "fci-tibetan-mastiff-nomenclature",
     "rkc-tibetan-mastiff-breed-standard",
@@ -384,16 +385,23 @@ export const tibetan_mastiff: Breed = {
     "pmc-gou-2014-tibetan-mastiff-epas1-hypoxia",
     "pmc-vonholdt-2017-epas1-wolf-introgression",
     "wikimedia-black-tan-tibetan-mastiff-canarian",
-    "wikimedia-tibetan-mastiff-sable1-canarian"
+    "wikimedia-tibetan-mastiff-sable1-canarian",
+    "the-dog-api"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Domestic Dog taxonomic classification: Canis lupus familiaris"
+        }
+      ],
+      verifiedOn: "2026-12-14",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Verified domestic dog scientific name from NatureServe Explorer taxonomic record."
     },
 
     alternateNames: {
@@ -413,10 +421,15 @@ export const tibetan_mastiff: Breed = {
           id: "atma-tibetan-mastiff-code-of-ethics",
           role: "verified",
           locator: "Uses standard breed abbreviation 'TM'."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names: Do-Khyi, Tsang-Khyi"
         }
       ],
-      verifiedOn: "2026-12-08",
-      note: "Verified across FCI Nomenclature No. 230, SKK, AKC, and ATMA."
+      verifiedOn: "2026-12-14",
+      note: "Verified across FCI Nomenclature No. 230, SKK, AKC, ATMA, and The Dog API."
     },
 
     group: {
@@ -436,11 +449,16 @@ export const tibetan_mastiff: Breed = {
           id: "rkc-tibetan-mastiff-breed-profile",
           role: "verified",
           locator: "Royal Kennel Club Working Group."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.breed_group: Working"
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group classification formulated without prohibited registry, section, or trial terms per Rule 5."
     },
 
     origin: {
@@ -455,10 +473,15 @@ export const tibetan_mastiff: Breed = {
           id: "pmc-gou-2014-tibetan-mastiff-epas1-hypoxia",
           role: "verified",
           locator: "Native highland dog of the Tibetan Plateau."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.origin: Tibet"
         }
       ],
-      verifiedOn: "2026-12-08",
-      note: "Country (Tibet (China)) and region (Tibetan Plateau and Himalayan mountain regions) verified from FCI Standard No. 230 and genomics literature."
+      verifiedOn: "2026-12-14",
+      note: "Country (Tibet (China)) and region (Tibetan Plateau and Himalayan mountain regions) verified from FCI Standard No. 230, genomics literature, and The Dog API."
     },
 
     overview: {
@@ -493,11 +516,16 @@ export const tibetan_mastiff: Breed = {
           id: "pmc-vonholdt-2017-epas1-wolf-introgression",
           role: "verified",
           locator: "Adaptive introgression of high-altitude EPAS1 haplotype from Tibetan gray wolves into highland Tibetan Mastiffs."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description and breed.history corroborate Himalayan nomadic and monastery guardian heritage"
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note:
-        "Synthesized in original prose from FCI Standard No. 230 (2026), FCI Nomenclature No. 230, RKC, AKC, SKK, and peer-reviewed genomics literature."
+        "Rewritten in original prose from FCI Standard No. 230 (2026), FCI Nomenclature No. 230, RKC, AKC, SKK, peer-reviewed genomics literature, and The Dog API."
     },
 
     physical: {
@@ -514,9 +542,28 @@ export const tibetan_mastiff: Breed = {
           locator: "Confirms 10:9 body-length-to-height ratio, cat feet, single-tracking agile gait, and optional single/double rear dewclaws."
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note:
         "All anatomical proportions, slow-maturation milestones, lion-like mane, straight off-standing double coat, colour rules, and faults follow FCI Standard No. 230 (2026), RKC Standard (2025), and AKC Standard (2012)."
+    },
+
+    "physical.coatColors": {
+      reliability: "official_standard",
+      sources: [
+        {
+          id: "fci-tibetan-mastiff-official-standard",
+          role: "verified",
+          locator: "Colour: Rich black (+/- tan), blue (+/- tan), gold (fawn to deep red), sable; white breast star and minimal foot white acceptable; any other colour or combination unacceptable."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "GET /breeds/{id}/colours lists a generic 17-colour species-wide array (including Brindle, Cream, Liver, Merle, Pied, White, etc.) that conflicts with FCI Standard No. 230."
+        }
+      ],
+      verifiedOn: "2026-12-14",
+      note:
+        "Official FCI Standard No. 230 coat colours take precedence; The Dog API's generic species-wide colour list was excluded."
     },
 
     "physical.height": {
@@ -541,11 +588,16 @@ export const tibetan_mastiff: Breed = {
           id: "akc-tibetan-mastiff-official-standard",
           role: "cited",
           locator: "AKC Official Standard separately lists preferred US ranges of 26 to 29 inches (dogs) and 24 to 27 inches (bitches)."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.height.metric lists upper caps (66-74 cm males, 61-69 cm females) reflecting AKC ranges rather than FCI Standard No. 230's open-ended minimum."
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note:
-        "Preserved verbatim in published unit of centimetres (males 66 cm minimum, females 61 cm minimum) from FCI Standard No. 230 (2026), RKC Standard (2025), and SKK."
+        "Preserved verbatim in published unit of centimetres (males 66 cm minimum, females 61 cm minimum) from FCI Standard No. 230 (2026), RKC Standard (2025), and SKK; FCI omits upper height limits."
     },
 
     "physical.height.male.max": {
@@ -586,9 +638,14 @@ export const tibetan_mastiff: Breed = {
           id: "fci-tibetan-mastiff-official-standard",
           role: "cited",
           locator: "FCI Standard No. 230 and RKC Standard omit numeric weight bounds."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.weight.metric lists 45-73 kg (male) and 34-54 kg (female)."
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note:
         "Neither FCI Standard No. 230 nor RKC Standard publishes numeric weights; preserved verbatim in published unit of pounds (males 90 to 150 lb, females 70 to 120 lb) from the AKC Breed Profile."
     },
@@ -600,10 +657,15 @@ export const tibetan_mastiff: Breed = {
           id: "akc-tibetan-mastiff-breed-profile",
           role: "verified",
           locator: "Life Expectancy: 10-12 years."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span: 10-12 years"
         }
       ],
-      verifiedOn: "2026-12-08",
-      note: "Verified directly from AKC breed profile."
+      verifiedOn: "2026-12-14",
+      note: "Verified from AKC breed profile and The Dog API (10–12 years)."
     },
 
     "physical.sheddingLevel": {
@@ -625,7 +687,7 @@ export const tibetan_mastiff: Breed = {
           locator: "Dense woolly undercoat in cold weather becoming sparse in warmer months."
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -638,7 +700,7 @@ export const tibetan_mastiff: Breed = {
           locator: "SEVERE FAULTS: Pendulous flews; pronounced dewlap."
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note: "Penalization of pendulous flews and pronounced dewlap keeps everyday drooling lower than heavier European mastiff breeds."
     },
 
@@ -664,9 +726,14 @@ export const tibetan_mastiff: Breed = {
           id: "skk-tibetansk-mastiff-profile",
           role: "verified",
           locator: "Brave, stubborn, independent decision-maker, escape-prone requiring dig/jump/chew-proof fencing, unsuitable for novice owners."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.temperament: Independent, protective, intelligent, loyal, calm"
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -722,7 +789,7 @@ export const tibetan_mastiff: Breed = {
           locator: "Egenskaper: Aktivitet Medelhög (moderate); thrives with ample outdoor yard access year-round."
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -753,7 +820,7 @@ export const tibetan_mastiff: Breed = {
           locator: "Size of home: Large house."
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -771,7 +838,7 @@ export const tibetan_mastiff: Breed = {
           locator: "Thrives in the countryside with ample securely fenced outdoor space."
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -789,7 +856,7 @@ export const tibetan_mastiff: Breed = {
           locator: "High-altitude Tibetan Plateau evolutionary heritage."
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -802,7 +869,7 @@ export const tibetan_mastiff: Breed = {
           locator: "Om du funderar på tibetansk mastiff: Does not thrive left alone for long periods ('trivs inte att vara ensamma i långa stunder')."
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -861,7 +928,7 @@ export const tibetan_mastiff: Breed = {
           locator: "High-altitude EPAS1 adaptive introgression from Tibetan wolves."
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note:
         "Synthesizes AKC, ATMA Code of Ethics, Royal Kennel Club, SKK, and peer-reviewed neuropathology and genomics studies without naming clubs or registries in user-facing text."
     },
@@ -895,7 +962,7 @@ export const tibetan_mastiff: Breed = {
           locator: "Rare autosomal-recessive Canine Inherited Demyelinating / Hypertrophic Neuropathy (CIDN)"
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note:
         "Explicitly stratifies core screened orthopaedic/endocrine/ocular conditions (HD, ED, hypothyroidism, entropion/ectropion/PRA), rare breed-specific CIDN, occasional epilepsy/demodicosis, and general giant-breed GDV awareness."
     },
@@ -937,7 +1004,7 @@ export const tibetan_mastiff: Breed = {
           locator: "Good Practice: BVA/KC Hip Dysplasia Scheme and BVA/KC Elbow Dysplasia Scheme."
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note:
         "Summarizes ATMA Code of Ethics, AKC, and Royal Kennel Club pre-breeding screening panels without naming clubs or registries in user-facing prose."
     },
@@ -1034,7 +1101,7 @@ export const tibetan_mastiff: Breed = {
           locator: "1828 King George IV gift to London Zoo."
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note: "Verified genomic, reproductive, etymological, historical, and developmental facts."
     },
 
@@ -1062,11 +1129,11 @@ export const tibetan_mastiff: Breed = {
           locator: "Rare autosomal-recessive CIDN"
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note:
         "FAQ answers synthesize FCI Standard No. 230 (2026), RKC, AKC, ATMA, SKK, and peer-reviewed neuropathology and genomics studies without naming clubs or registries in user-facing prose."
     }
   },
 
-  updatedOn: "2026-12-08"
+  updatedOn: "2026-12-14"
 };

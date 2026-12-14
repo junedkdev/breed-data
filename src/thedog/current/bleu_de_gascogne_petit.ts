@@ -1,23 +1,22 @@
 import type { Breed } from "../../schema/breed.types";
 
-export const tibetan_mastiff: Breed = {
-  slug: "tibetan-mastiff",
-  name: "Tibetan Mastiff",
+export const bleu_de_gascogne_petit: Breed = {
+  slug: "bleu-de-gascogne-petit",
+  name: "Petit Bleu de Gascogne",
   scientificName: null,
   alternateNames: [
-    "Do-Khyi",
-    "Tsang-Khyi",
+    "Small Blue Gascony Hound",
   ],
-  group: "Working",
+  group: "Hound",
   origin: {
-    country: "Tibet",
+    country: "Gascony, France",
     region: null,
   },
   images: [],
   overview: {
     summary: null,
-    description: "An ancient and imposing guardian breed with massive size, noble bearing, and dense double coat. Known for its independent nature, impressive presence, and deep, powerful bark.",
-    history: "Ancient guardian breed developed in the isolated Himalayas, used by Tibetan nomads and monasteries to protect livestock, villages, and property. Considered a progenitor of many modern mastiff breeds.",
+    description: "Medium-sized, noble French scent hound distinguished by its distinctive mottled 'blue' coat, long drooping ears, and exceptional sense of smell. Originally developed as a smaller version of the Grand Bleu de Gascogne, this diligent and determined hunter excels at tracking small game.",
+    history: "Originating from the Gascogne province of southwestern France, the Petit Bleu de Gascogne is a direct descendant of the Grand Bleu de Gascogne. Developed as a smaller version specifically for hunting small game such as hare and rabbit, recognized and standardized by the FCI.",
     originalPurpose: null,
     currentRoles: [],
   },
@@ -26,28 +25,28 @@ export const tibetan_mastiff: Breed = {
     height: {
       unit: "cm",
       male: {
-        min: 66,
-        max: 74,
+        min: 50,
+        max: 58,
       },
       female: {
-        min: 61,
-        max: 69,
+        min: 50,
+        max: 56,
       },
     },
     weight: {
       unit: "kg",
       male: {
-        min: 45,
-        max: 73,
+        min: 18,
+        max: 25,
       },
       female: {
-        min: 34,
-        max: 54,
+        min: 16,
+        max: 22,
       },
     },
     lifespanYears: {
       min: 10,
-      max: 12,
+      max: 13,
     },
     coatType: null,
     coatLength: null,
@@ -76,11 +75,12 @@ export const tibetan_mastiff: Breed = {
   },
   temperament: {
     traits: [
-      "Independent",
-      "protective",
+      "Gentle",
+      "calm",
       "intelligent",
       "loyal",
-      "calm",
+      "affectionate",
+      "alert",
     ],
     scores: {
       affection: null,

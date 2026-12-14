@@ -303,12 +303,12 @@
 300:american_water_spaniel - CG
 301:jagdterrier - CG
 302:vizsla - CG
+303:tibetan_mastiff - CG
+304:slovensky_kopov - CG
+305:english_mastiff - CG
 
-303:tibetan_mastiff - CR
+306:bleu_de_gascogne,_petit - CR
 
-304:slovensky_kopov - C
-305:english_mastiff - C
-306:bleu_de_gascogne,_petit - C
 307:dunker - C
 308:portuguese_podengo - C
 309:collie,_smooth - C
@@ -341,11 +341,11 @@
 336:flat-coated_retriever - C
 337:norwegian_buhund - C
 338:braque_du_bourbonnais - C
+339:munsterlander,_large - C
+340:irish_red_and_white_setter - C
 
-339:munsterlander,_large - R
+341:siberian_husky - R
 
-340:irish_red_and_white_setter
-341:siberian_husky
 342:chihuahua
 343:neapolitan_mastiff
 344:french_bulldog
