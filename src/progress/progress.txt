@@ -314,15 +314,14 @@
 311:catahoula_cur - CG
 312:dogue_de_bordeaux - CG
 313:german_spaniel - CG
+314:tosa - CG
+315:giant_schnauzer - CG
+316:german_pinscher - CG
+317:norwich_terrier - CG
+318:westphalian_dachsbracke - CG
+319:greek_harehound - CG
+320:maltese - CG
 
-314:tosa - CR
-
-315:giant_schnauzer - C
-316:german_pinscher - C
-317:norwich_terrier - C
-318:westphalian_dachsbracke - C
-319:greek_harehound - C
-320:maltese - C
 321:bleu_de_gascogne,_grand - C
 322:goldendoodle - C
 323:alaskan_klee_kai - C
@@ -349,13 +348,12 @@
 344:french_bulldog - C
 345:grand_griffon_vendeen - C
 346:bichon_frise - C
+347:black_russian_terrier - C
+348:finnish_lapphund - C
+349:sloughi - C
+350:pointer - C
+351:karst_shepherd - C
 
-347:black_russian_terrier - R
-
-348:finnish_lapphund
-349:sloughi
-350:pointer
-351:karst_shepherd
 352:swedish_vallhund
 353:bearded_collie
 354:beagle

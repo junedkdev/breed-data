@@ -16,7 +16,7 @@ export const tosa: Breed = {
   ],
 
   group:
-    "Pinscher and Schnauzer, Molossoid Breeds, and Swiss Mountain and Cattle Dogs; Section 2.1 — Molossoid breeds, Mastiff type (without working trial; also assigned to the Working group)",
+    "Molossoid and Mastiff-type Working Guardian (Pinscher, Schnauzer, Molossoid, and Swiss Mountain/Cattle group)",
 
   origin: {
     country: "Japan",
@@ -29,7 +29,7 @@ export const tosa: Breed = {
       sourcePage: "https://commons.wikimedia.org/wiki/File:Red_Tosa.jpg",
       title: "Red Tosa.jpg",
       description:
-        "An adult red male Tosa standing in profile, showcasing its stately, robust giant-molossoid build, broad skull, square muzzle, small high-set cheek-hugging drop ears, muscular dewlap-framed neck, short dense red coat, and tapering tail.",
+        "Side profile of a mature red male Tosa standing alertly, showing its stately giant mastiff outline, broad skull, square snout, small high-set cheek-hugging drop ears, dewlap-framed muscular neck, dense short red coat, and tapering tail.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2017-12-09",
@@ -40,14 +40,14 @@ export const tosa: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Red_Tosa.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-11"
+      metadataCheckedOn: "2026-12-14"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Red_Tosa_2.jpg",
       sourcePage: "https://commons.wikimedia.org/wiki/File:Red_Tosa_2.jpg",
       title: "Red Tosa 2.jpg",
       description:
-        "An adult red male Tosa highlighting its dignified composed expression, small dark brown eyes, straight nasal bridge, deep broad chest, muscular hindquarters, and thick-padded tightly closed feet.",
+        "A mature red male Tosa displaying its calm, dignified expression, small dark brown eyes, straight nasal bridge, deep wide brisket, strong hindquarters, and compact dark-nailed paws.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2017-12-09",
@@ -58,14 +58,14 @@ export const tosa: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Red_Tosa_2.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-11"
+      metadataCheckedOn: "2026-12-14"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Brindle_Tosa.jpg",
       sourcePage: "https://commons.wikimedia.org/wiki/File:Brindle_Tosa.jpg",
       title: "Brindle Tosa.jpg",
       description:
-        "An adult brindle male Tosa displaying the breed's short, hard, dense brindle coat with small white chest markings, level back, high withers, well-drawn-up underline, and powerful stance.",
+        "An adult brindle male Tosa showcasing its short, hard, dense brindle coat with small white chest flashes, high withers, straight level back, tucked underline, and commanding stance.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2017-12-09",
@@ -76,27 +76,27 @@ export const tosa: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Brindle_Tosa.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-11"
+      metadataCheckedOn: "2026-12-14"
     }
   ],
 
   overview: {
     summary:
-      "Japan's largest and most imposing native mastiff—a stately, quiet, deeply composed guardian from Shikoku Island renowned for patience, fearless courage, and silent family devotion, demanding an experienced owner and strict attention to breed-specific ownership laws across many countries.",
+      "The largest of Japan's native breeds, the Tosa is a stately, quiet giant mastiff from Shikoku Island valued for calm composure, fearless courage, and silent loyalty to its household—requiring seasoned ownership and strict checks on breed-specific laws in many countries.",
 
     description:
-      "The Tosa—known widely as the Tosa Inu, Tosa Ken, or Japanese Mastiff—is the largest of all Japanese dog breeds, combining stately presence and immense muscular power with calm, quiet restraint. Standing at least 60 cm at the withers in males and at least 55 cm in females and weighing roughly 100 to 200 pounds depending on Japanese or larger Western lines, it presents a robust, balanced silhouette: high withers, a level straight back, broad muscular loins, a slightly arched croup, a broad deep chest with moderately sprung ribs, a well-drawn-up belly, straight sturdy limbs on tightly closed elastic-padded dark-nailed feet, well-muscled hindquarters, and a thick-rooted tapering tail reaching the hocks—moving with a robust, powerful stride. Its noble head pairs a broad skull and rather abrupt stop with a moderately long square muzzle, straight nasal bridge, large black nose, strong jaws with a scissor bite (extreme over- or undershot bites disqualifying), small dark brown dignified eyes, relatively small thin high-set drop ears hugging the cheeks, and a muscular dewlap-framed neck. Clad in a short, hard, dense coat of red, fawn, apricot, black, or brindle (with slight white permitted on chest and feet), the Tosa is tranquil, quietly affectionate, and obedient with its family yet aloof toward strangers and naturally watchful or assertive toward unfamiliar dogs—requiring seasoned, responsible stewardship and full compliance with local breed regulations.",
+      "Also called the Tosa Inu, Tosa Ken, or Japanese Mastiff, the Tosa is Japan's biggest native dog, uniting imposing giant-breed power with unruffled, quiet dignity. Adult males stand at least 60 cm tall at the shoulder and females stand at least 55 cm, while weights typically span 100 to 200 pounds across traditional Japanese and larger Western lines. Its sturdy, well-balanced frame features high withers, a straight level topline, broad muscular loins, a slightly arched croup, a deep wide ribcage with moderate spring, a neatly tucked belly, strong straight limbs over tight elastic-padded dark-nailed paws, heavily muscled hindquarters, and a thick-based tapering tail reaching the hocks—supporting a smooth, forceful stride. The impressive head pairs a wide skull and fairly abrupt stop with a moderately long square muzzle, straight bridge, large black nose, strong scissor bite (extreme overshot or undershot bites disqualifying), small dark brown composed eyes, thin relatively small high-set drop ears hugging the cheeks, and a muscular neck framed by a dewlap. Dressed in a short, hard, dense coat of red, fawn, apricot, black, or brindle (small white markings on chest and feet permitted), the Tosa is peaceful, quietly devoted, and obedient with its family yet reserved toward strangers and strongly watchful around unfamiliar dogs—calling for confident, experienced leadership and full legal compliance.",
 
     history:
-      "Originating in former Tosa Province (modern Kōchi Prefecture) on Japan's Shikoku Island, the Tosa emerged against a Japanese dog-fighting tradition stretching back to the fourteenth century. Following Japan's opening to Western trade in the mid-nineteenth century, breeders on Shikoku systematically crossed native Shikoku-ken dogs with large Western breeds to forge a heavier, more enduring mastiff-type hound—recorded sequential infusions included Bulldogs (1872), Mastiffs (1874), German Pointers (1876), and Great Danes (1924), alongside undated contributions from St. Bernards and Bull Terriers. Valued in Japan as a ceremonial sumo-like champion often depicted in ornate regalia, the breed was driven close to extinction during World War II before surviving through dedicated Japanese breeders. Definitively recognized internationally in April 1964 and recorded in American foundation-stock registries since 1997 (eligible for companion events since January 2010), the Tosa today serves primarily as a quiet, dignified watchdog and companion—though ownership, breeding, or importation is banned or strictly regulated under breed-specific legislation in several countries, including Great Britain (under the Dangerous Dogs Act 1991), Australia, Denmark, and parts of Europe.",
+      "Developed in former Tosa Province (today's Kōchi Prefecture) on Japan's Shikoku Island, the Tosa grew out of a Japanese dog-fighting heritage reaching back to the fourteenth century. After Japan opened to Western trade in the mid-1800s, Shikoku breeders crossed native Shikoku-ken dogs with large Western breeds to add size, strength, and endurance—documented sequential crosses included Bulldogs (1872), Mastiffs (1874), German Pointers (1876), and Great Danes (1924), along with undated infusions from St. Bernards and Bull Terriers. Celebrated in Japan like a ceremonial sumo champion often photographed in ornate regalia, the breed nearly vanished during World War II before dedicated Japanese breeders preserved it. Internationally recognised in April 1964 and entered into American foundation-stock recording in 1997 (eligible for companion events since January 2010), the Tosa serves today mainly as a quiet, dignified estate watchdog and companion—though ownership, breeding, or import is prohibited or tightly controlled under breed-specific laws in several countries, including Great Britain (Dangerous Dogs Act 1991), Australia, Denmark, and parts of Europe.",
 
     originalPurpose:
-      "Originally developed in nineteenth-century Tosa Province, Japan for traditional Japanese dog-fighting contests; today kept primarily as a calm, courageous estate watchdog and dignified guardian.",
+      "Bred in nineteenth-century Tosa Province, Japan for traditional Japanese dog-fighting matches; kept today primarily as a composed, fearless property watchdog and dignified guardian.",
 
     currentRoles: [
-      "Quiet, vigilant home and property watchdog for experienced, legally compliant owners",
-      "Devoted, tranquil family companion in adult or structured households",
-      "Obedience, rally, and conformation participant where legally permitted"
+      "Quiet, alert home and estate watchdog for seasoned, legally compliant owners",
+      "Calm, devoted companion in structured adult households",
+      "Obedience, rally, and structured companion-event participant where legally allowed"
     ]
   },
 
@@ -133,44 +133,44 @@ export const tosa: Breed = {
     },
 
     coatType:
-      "Short, hard, and dense single-layered weather-practical coat lying close over sturdy, somewhat loose neck and facial skin.",
+      "Short, hard, dense single coat lying tightly over sturdy, moderately loose neck and facial skin.",
 
     coatLength: "Short",
 
     coatColors: [
-      "Red (rich warm red is the signature classic shade)",
+      "Red (rich warm red is the classic signature shade)",
       "Fawn",
       "Apricot",
       "Black",
-      "Brindle (slight white markings on the chest and feet are permitted across all colours)"
+      "Brindle (small white markings on the chest and feet are allowed across all shades)"
     ],
 
     sheddingLevel:
-      "Moderate; the short, hard, dense coat sheds steadily at a modest rate year-round and stays tidy with occasional brushing",
+      "Moderate; the short, hard, dense coat sheds steadily at a modest pace year-round and stays neat with occasional brushing",
 
     droolingLevel:
-      "Moderate to high; broad square jaws, sturdy flews, and a prominent throat dewlap produce noticeable drooling after drinking, eating, or warm-weather exertion",
+      "Moderate to high; square mastiff jaws, sturdy upper lips, and a prominent throat dewlap cause noticeable drooling after drinking, eating, or warm-weather activity",
 
     distinctiveFeatures: [
-      "Largest of all Japanese dog breeds—a stately, robust giant molossoid with a powerful frame and slow maturation (often not reaching full prime until 3 to 4 years of age)",
-      "Minimum height at the withers of 60 cm for males and 55 cm for females (no upper height limit published)",
-      "Adult weight typically spanning 100 to 200 pounds (smaller in traditional Japanese lines, heavier in Western mastiff-type lines)",
-      "Broad skull with rather abrupt stop, large black nose, moderately long square muzzle with straight nasal bridge, and strong jaws with a scissor bite (slightly over-/undershot faulted; extremely over-/undershot disqualifying)",
-      "Rather small, dark brown eyes conveying quiet dignity and composed vigilance",
+      "Largest native Japanese dog breed—a stately, heavy-boned giant molossoid that matures slowly, often reaching full prime at 3 to 4 years old",
+      "Minimum shoulder height of 60 cm in males and 55 cm in females (no official upper height cap published)",
+      "Adult working weight spanning 100 to 200 pounds (lighter in traditional Japanese lines, heavier in Western mastiff-type lines)",
+      "Broad skull with a fairly abrupt stop, large black nose, moderately long square muzzle with straight bridge, and strong jaws meeting in a scissor bite (extreme over- or undershot bites disqualifying)",
+      "Rather small dark brown eyes projecting quiet dignity and steady alertness",
       "Relatively small, thin pendant ears set high on the sides of the skull and lying close against the cheeks",
-      "Muscular neck with a well-defined dewlap, high withers, straight level back, broad muscular loins, slightly arched croup, broad deep chest, and well-drawn-up belly",
-      "Thick-rooted tapering hanging tail reaching the hocks, straight sturdy limbs, tightly closed elastic-padded dark-nailed feet, and short hard dense coat in red, fawn, apricot, black, or brindle"
+      "Muscular dewlap-framed neck, high withers, straight level back, broad muscular loins, slightly arched croup, broad deep chest, and well-tucked belly",
+      "Thick-rooted tapering tail reaching the hocks, straight sturdy limbs, tightly closed elastic-padded dark-nailed feet, and short hard dense coat in red, fawn, apricot, black, or brindle"
     ]
   },
 
   temperament: {
     traits: [
-      "Remarkably calm, tranquil, quiet, patient, and composed indoors—rarely barking needlessly and carrying itself with dignified stillness",
-      "Bold, fearless, and intensely protective as a natural territorial watchdog, staying quietly affectionate and deeply obedient toward its own family",
-      "Aloof and wary with unfamiliar strangers (though unprovoked overt human aggression is uncharacteristic of well-bred, socialized Tosas)",
-      "Strongly watchful and often assertive or intolerant toward unfamiliar dogs—especially same-sex dogs viewed as intruders—requiring strict lifelong leash and boundary management",
-      "Independent and slow-maturing (taking up to 4 years to reach full adulthood), demanding a confident, calm, experienced handler",
-      "Ownership, import, or public handling is legally prohibited or tightly regulated in several jurisdictions (such as Great Britain under the Dangerous Dogs Act 1991); prospective owners must verify local laws first"
+      "Unusually calm, quiet, patient, and composed indoors—seldom barking without cause and carrying itself with dignified restraint",
+      "Bold, fearless, and strongly protective as a natural territory guardian while staying quietly affectionate and obedient with its own family",
+      "Aloof and reserved around unfamiliar people, though unprovoked aggression toward humans is untypical in well-bred, properly socialised dogs",
+      "Highly watchful and often assertive or intolerant toward unfamiliar dogs—especially same-sex dogs perceived as intruders—making lifelong leash control and secure boundaries essential",
+      "Independent and slow-maturing (up to 4 years to full adulthood), requiring a calm, confident, experienced handler",
+      "Legally banned or strictly restricted in several countries (including Great Britain under the Dangerous Dogs Act 1991); prospective owners must confirm local regulations before acquiring one"
     ],
 
     scores: {
@@ -189,7 +189,7 @@ export const tosa: Breed = {
   care: {
     exercise: {
       level:
-        "Low to moderate; naturally calm and measured indoors, mature adults do well with roughly 45 to 60 minutes daily of structured leashed walks and fenced yard activity, while growing puppies need low-impact exercise to protect massive developing joints",
+        "Low to moderate; naturally calm and measured indoors, mature adults thrive on roughly 45 to 60 minutes daily of structured leashed walks and fenced yard activity, while growing puppies need low-impact exercise to protect developing giant joints",
 
       minutesPerDay: {
         min: 45,
@@ -197,10 +197,10 @@ export const tosa: Breed = {
       },
 
       activities: [
-        "Calm, structured daily leashed walks (always securely controlled around unfamiliar dogs and wildlife)",
-        "Supervised play and patrolling inside a tall, sturdy, securely fenced private yard",
-        "Focused obedience, rally, scent-finding games, and mental trick training",
-        "Low-impact conditioning during prolonged giant-breed growth (first 18 to 24 months), avoiding forced jogging or repetitive jumping"
+        "Calm, structured daily leashed walks with steady control around unfamiliar dogs and wildlife",
+        "Supervised patrolling and light play inside a tall, sturdy, securely fenced private yard",
+        "Focused obedience, rally, scent-search games, and calm mental training",
+        "Low-impact conditioning through the long 18-to-24-month giant-breed growth phase, avoiding forced running or repetitive jumping"
       ]
     },
 
@@ -208,31 +208,31 @@ export const tosa: Breed = {
       level: "Low",
 
       brushing:
-        "Very easy-care short, hard, dense coat—occasional weekly brushing with a rubber hound mitt or soft bristle brush removes dead hair and keeps the coat glossy.",
+        "Minimal coat upkeep: occasional weekly brushing with a rubber hound mitt or soft bristle brush lifts loose hair and keeps the short, hard coat glossy.",
 
       bathing:
-        "Bathe occasionally as needed using a mild canine shampoo.",
+        "Bathe only occasionally as needed using a mild dog shampoo.",
 
       notes: [
-        "Wipe drool from the muzzle and throat dewlap as needed to keep skin dry and fresh.",
-        "Check the relatively small cheek-hugging drop ears regularly for wax buildup, moisture, or debris to prevent ear infections.",
-        "Trim strong, fast-growing dark nails regularly with a clipper or grinder, and brush teeth regularly using canine enzymatic toothpaste."
+        "Wipe drool from the muzzle and throat dewlap as needed to keep skin clean and dry.",
+        "Inspect the small cheek-hugging drop ears regularly for wax, moisture, or debris to help prevent ear infections.",
+        "Trim sturdy, fast-growing dark nails regularly with clippers or a grinder, and brush teeth regularly with canine enzymatic toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Moderate to challenging; intelligent and genuinely eager to please its respected owner via positive reinforcement, yet powerful, independent, and dog-watchful—requiring calm, firm, consistent, experienced leadership from puppyhood",
+        "Moderate to challenging; smart and genuinely eager to cooperate with a respected owner through positive reinforcement, yet immense, independent, and dog-watchful—calling for calm, consistent, experienced leadership from puppyhood",
 
       tips: [
-        "Train rock-solid loose-leash walking, calm heelwork, reliable recall, and muzzle comfort early while the puppy is physically easy to guide.",
-        "Use calm, clear, positive-reinforcement methods—leveraging its quiet desire to please its owner rather than harsh physical confrontation.",
-        "Never visit crowded off-leash dog parks; manage encounters with unfamiliar dogs proactively and calmly on a sturdy leash.",
-        "Maintain steady, predictable routines through its prolonged maturation (up to 4 years of age)."
+        "Build dependable loose-leash walking, calm heelwork, reliable recall, and comfortable muzzle acceptance early while the puppy is still manageable.",
+        "Use calm, clear positive reinforcement that taps into its quiet willingness to please rather than harsh confrontation.",
+        "Skip crowded off-leash dog parks; manage encounters with strange dogs proactively on a sturdy leash.",
+        "Keep daily routines steady and predictable throughout its slow maturation (up to 4 years old)."
       ],
 
       socialization:
-        "Extensive, carefully controlled early puppy socialization with polite strangers, household visitors, children, and everyday urban/rural sights keeps adult guardian reserve composed and trustworthy rather than shy or reactive."
+        "Broad, carefully guided puppy socialisation with polite strangers, invited household guests, children, and everyday environments keeps adult guardian reserve steady and composed rather than shy or reactive."
     },
 
     livingEnvironment: {
@@ -240,76 +240,76 @@ export const tosa: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Temperate four-season climates—its short dense coat handles mild to cool weather comfortably, while heavy giant-breed mass warrants shade, cool water, and air conditioning during hot humid summers",
-        "Spacious country or suburban house with minimal stairs and a tall, escape-proof securely fenced yard (not suited to cramped city apartments or off-leash urban parks)",
-        "Must verify local national, municipal, insurance, and housing breed-specific laws before acquisition, as Tosa ownership is banned or strictly regulated in multiple countries"
+        "Temperate four-season climates—its short dense coat handles mild to cool weather well, while giant body mass calls for shade, cool water, and air conditioning in hot humid summers",
+        "Spacious country or suburban house with minimal stairs and tall, escape-proof fencing (unsuited to cramped apartments or off-leash urban parks)",
+        "Check all national, local, insurance, and housing breed-specific laws before acquisition, since Tosa ownership is banned or heavily restricted in multiple countries"
       ],
 
       aloneTimeTolerance:
-        "Moderate; naturally tranquil, quiet, and composed indoors once exercised, though deeply loyal to its household and happiest with daily human leadership and presence."
+        "Moderate; naturally quiet and composed indoors once exercised, though deeply loyal to its household and happiest with regular human presence and leadership."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced giant-breed dog food formulated for slow, controlled skeletal growth in puppies and lean muscular maintenance in adults.",
+      "Complete, balanced giant-breed dog food designed for slow, controlled skeletal growth in puppies and lean muscular maintenance in adults.",
 
     feedingFrequency: {
       puppy:
-        "Three measured meals daily until roughly six months of age on a controlled giant-breed puppy formula to protect developing hips and elbows.",
+        "Three measured daily meals until about six months of age on a controlled giant-breed puppy recipe to support healthy hip and elbow development.",
       adult:
-        "Two to three smaller measured meals daily (never one huge meal) to help reduce acute life-threatening bloat (GDV) risk.",
+        "Two to three smaller measured meals per day (never one huge meal) to help lower acute bloat (GDV) risk.",
       senior:
-        "Two portion-controlled meals daily calibrated for senior giant-breed mobility and joint comfort."
+        "Two portion-controlled daily meals adjusted for senior giant-breed mobility and joint health."
     },
 
     guidelines:
-      "Because Tosas grow slowly over several years into a 100-to-200-pound frame and some adults gain weight easily, measure every meal accurately and keep training treats modest so excess weight does not strain hips, elbows, or knees. Divide adult rations into two or three smaller meals with at least an hour of calm rest before and after exercise to lower gastric dilatation-volvulus (GDV) risk, and keep clean fresh water continuously available.",
+      "Because Tosas mature slowly over several years into a 100-to-200-pound frame and some adults put on weight easily, measure every portion accurately and keep treats modest so extra weight does not strain hips, elbows, or knees. Split adult food into two or three smaller meals with at least an hour of quiet rest before and after exercise to reduce gastric dilatation-volvulus (GDV) risk, and keep fresh water available at all times.",
 
     considerations: [
-      "Because this deep-chested 100-to-200-pound giant mastiff carries heightened susceptibility to gastric dilatation-volvulus (GDV / bloat), split daily rations into multiple smaller meals and discuss preventive gastropexy with your veterinarian.",
-      "Keep growing puppies strictly lean on balanced giant-breed nutrition through 18 to 24 months to minimize orthopaedic strain.",
-      "Transition gradually between diet formulas over five to seven days."
+      "As a deep-chested 100-to-200-pound giant mastiff carrying heightened risk of gastric dilatation-volvulus (GDV / bloat), divide daily food into multiple smaller meals and discuss preventive gastropexy with your veterinarian.",
+      "Keep growing puppies slim on balanced giant-breed nutrition through 18 to 24 months to limit joint stress.",
+      "Switch dog foods gradually over five to seven days."
     ],
 
     note:
-      "Daily rations differ dramatically between 100-pound Japanese-line females and 180-to-200-pound Western males. Consult a veterinarian to establish exact daily portions."
+      "Portion sizes vary dramatically between 100-pound Japanese-line females and 180-to-200-pound Western males. Ask your veterinarian to set exact daily amounts."
   },
 
   health: {
     overview:
-      "Because the Tosa is a rare breed worldwide (and legally restricted in several Western countries), breed-specific epidemiological datasets are smaller than for common mastiffs (Nordic kennel guidance explicitly notes that very small local populations preclude formal breed-wide statistics). Overall, Tosas are regarded as relatively hardy giant mastiffs with a longer typical life expectancy of 10 to 12 years compared with several heavier brachycephalic mastiffs. Key documented and giant-molossoid clinical priorities include: (1) Gastric Dilatation-Volvulus (GDV / Bloat) — an acute, life-threatening stomach twist highlighted across Mastiff-group mortality research (7% of deaths across Mastiff breeds); (2) Orthopaedic Joint Disease — hip dysplasia, elbow dysplasia, and cruciate-ligament strain inherent to a 100-to-200-pound slow-maturing giant; (3) Cancer and Cardiac Disease — leading late-life causes of death across the global Mastiff breed group (47% cancer, notably osteosarcoma, and 8% cardiac problems in a 2021 survey of 1,036 deceased Mastiff-group dogs); (4) Canine Babesia gibsoni Infection (in endemic or fighting-history lines) — peer-reviewed 2004 Japanese veterinary research in Aomori Prefecture documented high subclinical B. gibsoni carriage (29.8% of 141 tested Tosas; 47.1% among dogs with fighting histories vs. 1.9% without) transmitted via bite wounds and causing chronic immune-mediated thrombocytopenia and anemia, making PCR screening vital for imported Japanese-line or bite-exposed dogs; and (5) Eyelid/Ocular Care (entropion/ectropion) and routine drop-ear hygiene.",
+      "Because the Tosa is uncommon worldwide and legally restricted in several Western nations, breed-specific epidemiological datasets are smaller than for mainstream mastiffs (Nordic breed guidance explicitly notes that tiny local populations prevent formal breed-wide statistics). Overall, Tosas are considered relatively hardy giant mastiffs with a typical lifespan of 10 to 12 years—longer than several heavier short-muzzled mastiffs. Five key documented and giant-mastiff health priorities stand out: (1) Gastric dilatation-volvulus (GDV / bloat), an acute, life-threatening stomach twist recorded as 7% of deaths across the broader Mastiff breed group; (2) Orthopaedic joint disease—hip dysplasia, elbow dysplasia, and cruciate-ligament strain inherent to a 100-to-200-pound slow-growing giant; (3) Cancers and cardiac disease—leading late-life causes of death in a 2021 mortality study of 1,036 Mastiff-group dogs (47% cancer, notably osteosarcoma, and 8% cardiac disease); (4) Canine Babesia gibsoni infection in endemic or fighting-history lines—a 2004 peer-reviewed Japanese study in Aomori Prefecture found 29.8% (42 of 141) of tested Tosas PCR-positive (47.1% among dogs with fighting histories versus 1.9% without), spread through bite wounds and causing acute anemia or chronic subclinical immune-mediated thrombocytopenia, making PCR screening essential for Japanese-line imports or bite-exposed dogs; and (5) Eyelid structure issues (entropion or ectropion) and routine drop-ear hygiene.",
 
     commonConditions: [
-      "Gastric dilatation-volvulus (GDV / bloat) — an acute, rapidly life-threatening twisting of the stomach common across deep-chested 100-to-200-pound Mastiff breeds requiring immediate emergency veterinary surgery and preventive meal/gastropexy planning",
-      "Hip dysplasia (HD), elbow dysplasia (ED), and cruciate-ligament injuries — primary orthopaedic screening concerns in this heavy, slow-maturing giant mastiff, worsened by rapid puppy growth or overweight",
-      "Cancers (such as osteosarcoma and lymphoma) and cardiac disease — leading late-life mortality drivers documented across the global Mastiff breed group (47% cancer and 8% cardiac disease in a 2021 survey of 1,036 Mastiff-group dogs)",
-      "Babesia gibsoni infection (blood-borne piroplasmosis; endemic/imported-line risk) — a 2004 peer-reviewed Japanese study of 141 Tosas found 29.8% PCR-positive overall (47.1% in dogs with fighting histories vs. 1.9% without), causing acute hemolytic anemia or chronic subclinical immune-mediated thrombocytopenia; relevant for Tosas imported from Japan/East Asia or exposed to dog bites or ticks",
-      "Eyelid conformation issues (entropion/ectropion), otitis externa (outer ear infections) from cheek-hugging drop ears, and overweight/obesity in under-exercised companions"
+      "Gastric dilatation-volvulus (GDV / bloat) — sudden, life-threatening stomach twisting well documented across deep-chested 100-to-200-pound Mastiff breeds (7% of deaths in a 2021 Mastiff-group study), requiring immediate emergency surgery and preventive meal/gastropexy planning",
+      "Hip dysplasia (HD), elbow dysplasia (ED), and cruciate-ligament strain — key giant-breed orthopaedic priorities in this heavy, slow-maturing mastiff, worsened by rapid puppy growth or excess weight",
+      "Cancers (notably osteosarcoma and lymphoma) and cardiac disease — leading late-life mortality causes reported across the global Mastiff breed group (47% cancer and 8% cardiac disease among 1,036 deceased Mastiff-group dogs in 2021)",
+      "Babesia gibsoni blood-parasite infection (endemic/imported-line risk) — scientifically documented in a 2004 Japanese study of 141 Tosas (29.8% PCR-positive overall; 47.1% with fighting histories vs. 1.9% without), causing acute hemolytic anemia or chronic subclinical immune-mediated thrombocytopenia; relevant for dogs imported from Japan/East Asia or exposed to dog bites or ticks",
+      "Eyelid structure issues (entropion or ectropion), outer ear infections (otitis externa) from cheek-hugging drop ears, and weight gain in under-exercised companions"
     ],
 
     preventiveCare: [
-      "Insist on documented pre-breeding clearances for both parents: official radiographic hip dysplasia (HD) and elbow dysplasia (ED) evaluations (at 24 months or older), a veterinary cardiologist cardiac exam, and a specialist veterinary ophthalmologist eye examination (checking for entropion/ectropion and hereditary eye disease).",
-      "For Tosas imported from Japan or East Asia—or any Tosa with a history of bite wounds or tick exposure—request PCR blood screening for Babesia gibsoni (even if clinically normal) to rule out subclinical infection and thrombocytopenia.",
-      "Feed a controlled giant-breed puppy diet, restrict high-impact stairs/jumping during growth, split adult meals into two or three smaller daily feedings with calm post-meal rest for bloat (GDV) safety, and discuss prophylactic gastropexy.",
-      "Inspect drop ears weekly, keep nails trimmed, brush teeth regularly, and schedule regular senior veterinary wellness and cardiac checkups starting around age six."
+      "Verify documented pre-breeding clearances for both parents: veterinary radiographic hip dysplasia (HD) and elbow dysplasia (ED) evaluations (at 24 months or older), a veterinary cardiac exam, and a specialist veterinary ophthalmologist eye exam (checking for entropion, ectropion, and inherited eye disease).",
+      "For Tosas imported from Japan or East Asia—or any Tosa exposed to dog bites or ticks—request PCR blood testing for Babesia gibsoni (even if healthy-looking) to rule out subclinical infection and low platelets.",
+      "Feed a controlled giant-breed puppy recipe, avoid high-impact stairs and jumping during growth, split adult meals into two or three smaller daily servings with calm post-meal rest for bloat (GDV) safety, and discuss preventive gastropexy.",
+      "Check drop ears weekly, trim nails regularly, brush teeth often, and schedule regular senior veterinary wellness and cardiac check-ups starting around age six."
     ],
 
     recommendedScreenings: [
-      "Radiographic hip dysplasia (HD) and elbow dysplasia (ED) evaluations at 24 months or older prior to breeding",
-      "Veterinary cardiac evaluation (auscultation / echocardiogram) prior to breeding",
-      "Specialist veterinary ophthalmologist eye examination prior to breeding (screening for entropion, ectropion, and hereditary eye conditions)",
-      "PCR blood screening for Babesia gibsoni in dogs imported from endemic regions or with any history of bite wounds, plus routine thyroid and patella awareness"
+      "Veterinary radiographic hip dysplasia (HD) and elbow dysplasia (ED) evaluations at 24 months or older prior to breeding",
+      "Veterinary cardiac evaluation (auscultation or echocardiogram) prior to breeding",
+      "Specialist veterinary ophthalmologist eye examination prior to breeding to screen for entropion, ectropion, and hereditary eye conditions",
+      "PCR blood screening for Babesia gibsoni in dogs imported from endemic regions or with any bite-wound history, plus routine thyroid and patella awareness"
     ],
 
     dentalCare:
-      "Brush teeth regularly using canine enzymatic toothpaste and schedule regular veterinary dental checks to keep the strong scissor bite and gums healthy.",
+      "Brush teeth regularly with canine enzymatic toothpaste and schedule routine veterinary dental checks to keep the strong scissor bite and gums healthy.",
 
     earCare:
-      "Inspect the relatively small cheek-hugging drop ears weekly for wax buildup, moisture, or debris, cleaning gently with a veterinarian-approved solution to prevent infection.",
+      "Inspect the small cheek-hugging drop ears weekly for wax buildup, moisture, or debris, cleaning gently with a vet-approved cleanser to prevent outer ear infections.",
 
     skinCare:
-      "Brush the short, hard, dense coat weekly, wipe drool from the muzzle and throat dewlap as needed, and inspect skin folds and thick paw pads routinely."
+      "Brush the short, hard, dense coat weekly, wipe drool from the muzzle and throat dewlap as needed, and check skin folds and thick paw pads routinely."
   },
 
   suitability: {
@@ -320,68 +320,68 @@ export const tosa: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Highly experienced, calm, responsible giant-guardian owners living in jurisdictions where Tosa ownership is legally unrestricted or properly permitted",
-      "Spacious rural or large-property suburban households with tall, secure fencing seeking a quiet, composed, fearless watchdog",
-      "Dedicated owners committed to lifelong positive obedience, careful stranger/dog management, and giant-breed veterinary budgeting"
+      "Highly experienced, calm, responsible giant-guardian owners living where Tosa ownership is legally unrestricted or properly permitted",
+      "Spacious rural or large-lot suburban homes with tall, secure fencing seeking a quiet, steady, fearless estate watchdog",
+      "Dedicated owners committed to lifelong positive obedience, careful stranger and dog management, and giant-breed veterinary budgets"
     ],
 
     notIdealFor: [
-      "First-time dog owners, timid handlers, or anyone unwilling to manage a 100-to-200-pound dog with strong same-sex and unfamiliar-dog vigilance",
-      "Multi-dog households, off-leash dog parks, city apartments, or homes with frequent unsupervised visitors and small toddlers",
-      "Residents of countries, states, or insurance zones where Tosa ownership or importation is legally prohibited or heavily restricted"
+      "First-time dog owners, hesitant handlers, or anyone unprepared to manage a 100-to-200-pound guardian with strong same-sex and strange-dog vigilance",
+      "Multi-dog homes, off-leash dog parks, city apartments, or households with frequent unsupervised guests and young toddlers",
+      "Residents of countries, regions, or insurance zones where Tosa ownership or import is banned or strictly regulated"
     ]
   },
 
   funFacts: [
-    "Standing at least 60 cm tall and weighing up to 200 pounds, the Tosa is by far the largest of all Japanese dog breeds—created in nineteenth-century Tosa Province (modern Kōchi Prefecture) by crossing native Shikoku-ken dogs with Bulldogs (1872), Mastiffs (1874), German Pointers (1876), and Great Danes (1924).",
-    "In traditional Japanese culture, champion Tosas have long been likened to sumo wrestlers and are famously photographed wearing ornate ceremonial *keshō-mawashi* aprons and braided ropes.",
-    "Unlike many high-energy guarding breeds that bark constantly, the Tosa is renowned for an almost stoic, silent calm indoors—watching its territory with quiet vigilance rather than noisy agitation.",
-    "Tosas mature extraordinarily slowly, often not reaching full physical and mental adulthood until 3 to 4 years of age.",
-    "Because of its historical fighting-dog roots and immense strength, the Tosa is one of the most widely breed-restricted dogs globally—regulated or prohibited without court exemption in countries including Great Britain (Dangerous Dogs Act 1991), Australia, and Denmark."
+    "Measuring at least 60 cm tall in males and weighing up to 200 pounds, the Tosa is by far Japan's largest native dog—forged in nineteenth-century Tosa Province (modern Kōchi Prefecture) by crossing native Shikoku-ken dogs with Bulldogs (1872), Mastiffs (1874), German Pointers (1876), and Great Danes (1924).",
+    "In Japanese tradition, champion Tosas have long been compared to sumo wrestlers and are famously pictured wearing ornate ceremonial *keshō-mawashi* aprons and braided ropes.",
+    "Unlike vocal guard breeds that bark constantly, the Tosa is famed for near-silent calm indoors—monitoring its home with quiet, dignified vigilance.",
+    "Tosas mature unusually slowly, often taking 3 to 4 years to reach full physical and mental adulthood.",
+    "Because of its fighting-dog history and immense strength, the Tosa is one of the most widely breed-restricted dogs in the world—prohibited or tightly regulated without exemption in countries including Great Britain (Dangerous Dogs Act 1991), Australia, and Denmark."
   ],
 
   faq: [
     {
       question: "What is a Tosa (Tosa Inu)?",
       answer:
-        "The Tosa—also called the Tosa Inu, Tosa Ken, or Japanese Mastiff—is Japan's largest native dog breed, created in nineteenth-century Tosa Province on Shikoku Island by crossing native Shikoku-ken dogs with Western mastiff and hunting breeds; today it is a quiet, dignified, courageous watchdog and companion."
+        "Also called the Tosa Inu, Tosa Ken, or Japanese Mastiff, the Tosa is Japan's largest native dog breed, created in nineteenth-century Tosa Province on Shikoku Island from native Shikoku-ken dogs crossed with Western mastiff and hunting breeds; today it serves mainly as a quiet, dignified, fearless watchdog and companion."
     },
     {
-      question: "How tall and heavy is a Tosa?",
+      question: "How tall and heavy does a Tosa get?",
       answer:
-        "Adult males stand at least 60 cm at the withers and adult females stand at least 55 cm (with no upper height limit published), while adult weights typically span 100 to 200 pounds depending on Japanese or larger Western lines."
+        "Adult males stand at least 60 cm at the shoulder and females stand at least 55 cm (with no upper height cap published), while adult weights generally range from 100 to 200 pounds across smaller Japanese and heavier Western lines."
     },
     {
-      question: "How long does a Tosa live?",
+      question: "How long does a Tosa typically live?",
       answer:
-        "For a giant mastiff-type breed, the Tosa has a comparatively solid typical life expectancy of 10 to 12 years with lean nutrition, preventive veterinary care, and bloat (GDV) precautions."
-    },
-    {
-      question:
-        "Is a Tosa legal to own everywhere, and is it good for apartments or first-time owners?",
-      answer:
-        "No. Tosa ownership or importation is banned or strictly regulated in several countries (including Great Britain under the Dangerous Dogs Act 1991, Australia, and Denmark), so always verify local laws first. Even where legal, its 100-to-200-pound power, strong territoriality, and watchfulness toward other dogs make it unsuitable for apartments or first-time owners."
+        "For a giant mastiff-type dog, the Tosa has a relatively solid average lifespan of 10 to 12 years with lean nutrition, preventive veterinary care, and bloat (GDV) precautions."
     },
     {
       question:
-        "How much grooming, shedding, and drooling should I expect from a Tosa?",
+        "Is a Tosa legal everywhere, and can it live in an apartment or with first-time owners?",
       answer:
-        "Coat maintenance is minimal: its short, hard, dense coat sheds moderately and needs only occasional weekly brushing and bathing. Expect moderate-to-high drooling from its broad jaws and dewlap, weekly drop-ear checks, regular nail trims, and toothbrushing."
+        "No. Tosa ownership or import is banned or strictly regulated in several countries (including Great Britain under the Dangerous Dogs Act 1991, Australia, and Denmark), so check local laws first. Even where legal, its 100-to-200-pound strength, territoriality, and watchfulness toward other dogs make it unsuitable for apartments or first-time owners."
     },
     {
-      question: "Are Tosas good with families, strangers, and other dogs?",
+      question:
+        "How much grooming, shedding, and drooling does a Tosa have?",
       answer:
-        "With their own family, Tosas are quiet, patient, obedient, and calmly affectionate—though massive strength warrants careful supervision around children. They are naturally aloof with strangers and strongly watchful or potentially aggressive toward unfamiliar dogs, making early positive training and strict leash control essential."
+        "Coat care is easy: its short, hard, dense coat sheds moderately and needs only occasional weekly brushing and bathing. Expect moderate-to-high drooling from its broad jaws and dewlap, weekly drop-ear checks, regular nail trims, and toothbrushing."
     },
     {
-      question: "What coat colours does the Tosa come in?",
+      question: "How do Tosas behave with families, strangers, and other dogs?",
       answer:
-        "Recognized colours are red (the classic signature shade), fawn, apricot, black, and brindle, with slight white markings permitted on the chest and feet."
+        "With their own household, Tosas are quiet, patient, obedient, and calmly affectionate, though their huge size calls for close supervision around children. They are aloof with strangers and strongly watchful or potentially aggressive toward unfamiliar dogs, requiring early positive training and strict leash control."
     },
     {
-      question: "What are the main health concerns for a Tosa?",
+      question: "What coat colours are seen in the Tosa?",
       answer:
-        "Key documented and giant-mastiff priorities include acute life-threatening bloat (GDV), hip and elbow dysplasia, cancers (notably osteosarcoma) and cardiac disease, eyelid issues (entropion/ectropion), drop-ear infections, and—particularly in Japanese-line imports or bite-exposed dogs—Babesia gibsoni blood-parasite infection (which can cause anemia or chronic subclinical thrombocytopenia)."
+        "Accepted colours are red (the classic signature hue), fawn, apricot, black, and brindle, with small white markings permitted on the chest and feet."
+    },
+    {
+      question: "What are the main health risks in a Tosa?",
+      answer:
+        "Key documented and giant-mastiff priorities include acute life-threatening bloat (GDV), hip and elbow dysplasia, cancers (notably osteosarcoma) and cardiac disease, eyelid issues (entropion or ectropion), drop-ear infections, and—especially in Japanese-line imports or bite-exposed dogs—Babesia gibsoni blood-parasite infection (which can cause anemia or chronic subclinical low platelets)."
     }
   ],
 
@@ -398,16 +398,24 @@ export const tosa: Breed = {
     "uk-gov-dangerous-dogs-act-2026",
     "wikimedia-red-tosa-canarian",
     "wikimedia-red-tosa-2-canarian",
-    "wikimedia-brindle-tosa-canarian"
+    "wikimedia-brindle-tosa-canarian",
+    "natureserve-canis-lupus-familiaris",
+    "the-dog-api"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Domestic Dog taxonomic classification: Canis lupus familiaris."
+        }
+      ],
+      verifiedOn: "2026-12-14",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Verified domestic dog subspecies taxonomy via NatureServe Explorer."
     },
 
     alternateNames: {
@@ -427,10 +435,15 @@ export const tosa: Breed = {
           id: "scc-tosa-profile",
           role: "verified",
           locator: "Lists Tosa / Tosa Inu."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names: Tosa Inu, Japanese Mastiff, Japanese Fighting Dog, Tosa Ken."
         }
       ],
-      verifiedOn: "2026-12-11",
-      note: "Verified across FCI Standard No. 260, JKC, AKC, and SCC."
+      verifiedOn: "2026-12-14",
+      note: "Verified across FCI Standard No. 260, JKC, AKC, SCC, and The Dog API."
     },
 
     group: {
@@ -445,11 +458,16 @@ export const tosa: Breed = {
           id: "akc-tosa-breed-profile",
           role: "verified",
           locator: "Assigned AKC Working Group designation (Foundation Stock Service since 1997)."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.breed_group: Working."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group label written without prohibited registry or section/trial terms per Rule 5."
     },
 
     origin: {
@@ -469,11 +487,16 @@ export const tosa: Breed = {
           id: "skk-tosa-profile",
           role: "verified",
           locator: "Confirms Tosa region on the island of Shikoku, Japan."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.origin: Tosa Province, Japan."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
-        "Country (Japan) and regional origin (Tosa Province / modern Kōchi Prefecture, Shikoku Island) verified from FCI Standard No. 260, JKC, and SKK."
+        "Country (Japan) and regional origin (Tosa Province / modern Kōchi Prefecture, Shikoku Island) verified from FCI Standard No. 260, JKC, SKK, and The Dog API."
     },
 
     overview: {
@@ -503,11 +526,16 @@ export const tosa: Breed = {
           id: "uk-gov-dangerous-dogs-act-2026",
           role: "verified",
           locator: "UK government publication confirming statutory restrictions under the Dangerous Dogs Act 1991."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.description & breed.history: Mid-to-late 19th-century Japan cross of Shikoku dogs with Mastiffs, Bulldogs, Bull Terriers, and Great Danes; calm, dignified, quiet mastiff."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
-        "Synthesized in original prose from FCI Standard No. 260, JKC, AKC, SCC, SKK, Bell & Hesketh (2021), and UK statutory documentation."
+        "Rewritten in 100% original prose from FCI Standard No. 260, JKC, AKC, SCC, SKK, Bell & Hesketh (2021), UK statutory documentation, and The Dog API."
     },
 
     physical: {
@@ -524,9 +552,28 @@ export const tosa: Breed = {
           locator: "Corroborates identical Japanese country-of-origin conformation, colours, and minimum heights."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
         "All anatomical features, coat texture, colours, and disqualifications follow FCI Standard No. 260 (1997) and JKC (2025)."
+    },
+
+    "physical.coatColors": {
+      reliability: "official_standard",
+      sources: [
+        {
+          id: "fci-tosa-official-standard",
+          role: "verified",
+          locator: "COLOUR: Red, fawn, apricot, black, brindle; slight white markings on chest and feet permitted."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "GET /breeds/{id}/colours lists a generic 17-colour species-wide set (including Blue, Cream, Grey, Merle, Pied/Piebald, Sable, Tricolour, White); excluded in favour of FCI Standard No. 260."
+        }
+      ],
+      verifiedOn: "2026-12-14",
+      note:
+        "Follows FCI Standard No. 260 and JKC; The Dog API's generic 17-colour species-wide list is excluded."
     },
 
     "physical.height": {
@@ -551,11 +598,16 @@ export const tosa: Breed = {
           id: "skk-tosa-profile",
           role: "verified",
           locator: "Mankhöjden för hanar är minimum 60 cm och för tikar minimum 55 cm."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.height.metric lists 60-66 cm (male) and 55-61 cm (female); country-of-origin FCI Standard No. 260 and JKC set minimums only (60 cm / 55 cm) with no upper cap."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
-        "Preserved verbatim in published unit of centimetres (males 60 cm minimum, females 55 cm minimum) from country-of-origin FCI Standard No. 260 and JKC."
+        "Preserved verbatim in published unit of centimetres (males 60 cm minimum, females 55 cm minimum, no upper cap) from country-of-origin FCI Standard No. 260 and JKC."
     },
 
     "physical.height.male.max": {
@@ -570,6 +622,11 @@ export const tosa: Breed = {
           id: "jkc-tosa-breed-standard",
           role: "cited",
           locator: "Specifies 60 cm minimum without an upper height limit."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.height.metric estimates 66 cm male maximum; omitted because official FCI/JKC/SCC/SKK standards set no upper height cap."
         }
       ],
       verifiedOn: null,
@@ -588,6 +645,11 @@ export const tosa: Breed = {
           id: "jkc-tosa-breed-standard",
           role: "cited",
           locator: "Specifies 55 cm minimum without an upper height limit."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.height.metric estimates 61 cm female maximum; omitted because official FCI/JKC/SCC/SKK standards set no upper height cap."
         }
       ],
       verifiedOn: null,
@@ -606,9 +668,14 @@ export const tosa: Breed = {
           id: "fci-tosa-official-standard",
           role: "cited",
           locator: "FCI Standard No. 260 and JKC omit numeric weight bounds."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.weight.metric lists 45-91 kg (male) and 36-73 kg (female); official AKC published unit of pounds (100-200 lb unsexed) is retained per Rule 9."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
         "FCI Standard No. 260 and JKC omit numeric weight; preserved verbatim in published unit of pounds (100 to 200 lb) from the official AKC Breed Profile."
     },
@@ -620,10 +687,15 @@ export const tosa: Breed = {
           id: "akc-tosa-breed-profile",
           role: "verified",
           locator: "Average sizes and life expectancy: Life Expectancy: 10-12 years."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span: 10-12 years."
         }
       ],
-      verifiedOn: "2026-12-11",
-      note: "Verified directly from AKC breed profile (10–12 years)."
+      verifiedOn: "2026-12-14",
+      note: "Exact 10 to 12 year lifespan confirmed by both AKC breed profile and The Dog API."
     },
 
     "physical.sheddingLevel": {
@@ -640,7 +712,7 @@ export const tosa: Breed = {
           locator: "Skötsel: Short easy-care coat requiring minimal maintenance."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -653,7 +725,7 @@ export const tosa: Breed = {
           locator: "Square mastiff muzzle and muscular neck with prominent dewlap."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: "Broad square mastiff jaws and prominent dewlap produce moderate-to-heavy drooling."
     },
 
@@ -679,9 +751,14 @@ export const tosa: Breed = {
           id: "uk-gov-dangerous-dogs-act-2026",
           role: "verified",
           locator: "Statutory breed-specific restrictions in Great Britain under the Dangerous Dogs Act 1991."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.temperament: Calm, courageous, loyal, protective, confident."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -742,7 +819,7 @@ export const tosa: Breed = {
           locator: "Vivre en ville: Needs space and exercise."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -773,7 +850,7 @@ export const tosa: Breed = {
           locator: "Recommends a fenced backyard and careful space management for a 100-to-200-pound dog-watchful giant."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -791,7 +868,7 @@ export const tosa: Breed = {
           locator: "Requires open space."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -840,7 +917,7 @@ export const tosa: Breed = {
           locator: "Giant-breed GDV risk factors supporting multiple smaller daily meals and calm post-meal rest."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: "Grounded in AKC weight-control guidance and giant-breed GDV epidemiology."
     },
 
@@ -848,7 +925,7 @@ export const tosa: Breed = {
       reliability: "general_guidance",
       sources: [],
       verifiedOn: null,
-      note: "Standard giant deep-chested breed life-stage feeding schedule dividing adult rations into two to three smaller meals."
+      note: "General giant deep-chested breed life-stage feeding schedule dividing adult rations into two to three smaller meals."
     },
 
     "health.overview": {
@@ -880,7 +957,7 @@ export const tosa: Breed = {
           locator: "Giant-breed GDV risk factors."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
         "Transparently combines limited Tosa-specific epidemiological data with Mastiff-group mortality research (Bell & Hesketh 2021), peer-reviewed Japanese Tosa Babesia gibsoni findings (Matsuu et al. 2004), and giant-breed GDV/orthopaedic vigilance."
     },
@@ -909,7 +986,7 @@ export const tosa: Breed = {
           locator: "Ear infections from wax/debris buildup and overweight tendency"
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
         "Explicitly distinguishes peer-reviewed Japanese Tosa Babesia gibsoni epidemiology from Mastiff-group GDV, orthopaedic, cancer, and cardiac risks."
     },
@@ -965,7 +1042,7 @@ export const tosa: Breed = {
           locator: "Strong jaws and teeth with a scissor bite."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: "Directly grounded in AKC dental hygiene guidance and FCI standard."
     },
 
@@ -983,7 +1060,7 @@ export const tosa: Breed = {
           locator: "Relatively small, rather thin drop ears hanging close to the cheeks."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: "Directly grounded in AKC ear-check guidance."
     },
 
@@ -1048,7 +1125,7 @@ export const tosa: Breed = {
           locator: "Confirms statutory Dangerous Dogs Act 1991 restrictions."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: "Verified historical, cultural, developmental, and legal facts."
     },
 
@@ -1086,11 +1163,11 @@ export const tosa: Breed = {
           locator: "Mastiff-group cancer, cardiac, and GDV mortality"
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
         "FAQ answers synthesize FCI Standard No. 260, JKC, AKC, SCC, SKK, Matsuu et al. (2004), Bell & Hesketh (2021), and UK statutory records without naming clubs or registries in user-facing prose."
     }
   },
 
-  updatedOn: "2026-12-11"
+  updatedOn: "2026-12-14"
 };

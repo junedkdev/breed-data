@@ -14,8 +14,7 @@ export const westphalian_dachsbracke: Breed = {
     "Westfaalse Dasbrak"
   ],
 
-  group:
-    "Scenthounds and related breeds; Section 1.3 — Small-sized Hounds (with working trial)",
+  group: "Scenthounds and related breeds — Small-sized Hounds",
 
   origin: {
     country: "Germany",
@@ -29,7 +28,7 @@ export const westphalian_dachsbracke: Breed = {
         "https://commons.wikimedia.org/wiki/File:Westf%C3%A4lische-dachsbracke.JPG",
       title: "Westfälische-dachsbracke.JPG",
       description:
-        "An adult tricolour Westphalian Dachsbracke outdoors, showcasing its compact, powerful short-legged hunting frame, straight unbowed heavy-boned forelegs, red-to-yellow coat with black saddle and classic white Bracken markings (blaze, white muzzle, collar, chest, legs, and tail tip), and broad rounded close-fitting pendant ears.",
+        "A mature tricolour Westphalian Dachsbracke standing outside, showing its sturdy low-set hunting build, straight heavy-boned forelegs, red-to-yellow coat with a black saddle and white Bracken markings across the face, collar, chest, legs, and tail tip, and rounded drop ears.",
       creator: "Stute.s",
       uploader: "Stute.s",
       capturedOn: "2011-07-07",
@@ -40,7 +39,7 @@ export const westphalian_dachsbracke: Breed = {
       attribution:
         "Photo by Stute.s, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Westf%C3%A4lische-dachsbracke.JPG. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-13"
+      metadataCheckedOn: "2026-12-14"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Westf%C3%A4lische_Dachsbracke.jpg",
@@ -48,7 +47,7 @@ export const westphalian_dachsbracke: Breed = {
         "https://commons.wikimedia.org/wiki/File:Westf%C3%A4lische_Dachsbracke.jpg",
       title: "Westfälische Dachsbracke.jpg",
       description:
-        "An adult male tricolour Westphalian Dachsbracke displaying its elongated noble head with minimal stop, friendly alert dark eyes, coarse dense weatherproof coat, muscular hindquarters, and thick-rooted bristly tail.",
+        "A mature male tricolour Westphalian Dachsbracke showing its narrow elongated head with slight stop, alert dark eyes, coarse weather-resistant coat, muscular hindquarters, and thick-rooted bristly tail.",
       creator: "Volbu1",
       uploader: "Volbu1",
       capturedOn: "2009-02-03",
@@ -59,28 +58,28 @@ export const westphalian_dachsbracke: Breed = {
       attribution:
         "Photo by Volbu1, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Westf%C3%A4lische_Dachsbracke.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-13"
+      metadataCheckedOn: "2026-12-14"
     }
   ],
 
   overview: {
     summary:
-      "Westphalia's compact, short-legged counterpart to the Deutsche Bracke—a rare, sturdy 30-to-38-cm German scenthound famed as the ancestor of Sweden's Drever, blending tireless slow-driving scenting on hare, fox, deer, and wild boar with a cheerful, calm, affectionate family nature for active hunters.",
+      "A compact, short-legged German scenthound from Westphalia standing 30 to 38 cm tall and famed as the ancestor of Sweden's Drever—combining steady, slow-driving scent work on hare, fox, deer, and wild boar with a calm, cheerful family nature for active hunters.",
 
     description:
-      "The Westphalian Dachsbracke—known natively as the Westfälische Dachsbracke and in French as the Basset de Westphalie—is the short-legged variety of the German Hound (*Deutsche Bracke*), mirroring its taller cousin in essential type while presenting a more compact, powerful silhouette standing 30 to 38 cm at the withers. Built with sturdy, clean, heavy-boned straight forelegs (never bowed), a long ribcage narrower than a Dachshund's and well supported between the forelegs rather than hanging low, a medium-length slightly arched back with broad strongly developed loins, strongly muscled comparatively straight hindquarters, tight short-toed sturdy feet, and a relatively high-set thick-rooted bristly tail carried upward like a sabre or hanging with a gentle tip curve, it traverses dense forest brush and rough ground with surprising agility. Its noble, narrow, elongated head features a minimal stop, slightly arched nasal bridge ending in the trademark Bracken nose (a light, almost flesh-coloured central stripe framed by darker nasal wings), extremely strong regular level or scissor dentition with pronounced canines, clear dark friendly eyes conveying loyal alertness, and medium-length broad close-fitting bluntly rounded pendant ears over a dewlap-free neck. Clothed in a very dense, coarse coat covering even the underside in red to yellow with a black saddle or mantle and crisp white Bracken markings, the Westphalian Dachsbracke is obstinate and tireless on game yet calm, cheerful, and deeply affectionate inside a hunting family's home.",
+      "Known in Germany as the Westfälische Dachsbracke and in French as the Basset de Westphalie, the Westphalian Dachsbracke is the short-legged counterpart of the German Hound (*Deutsche Bracke*), keeping the same fundamental hound character in a lower, compact 30 to 38 cm frame. It has straight, unbowed, heavy-boned forelegs, a long ribcage narrower than a Dachshund's and well supported between the front legs rather than sagging low, a medium-length gently arched back with broad loins, muscular comparatively straight hindquarters, tight short-toed feet, and a high-set thick-rooted bristly tail carried upward like a sabre or hanging with a slight curve at the tip. Its narrow, elongated head shows a slight stop, gently arched nasal bridge, and the signature Bracken nose—a pale, nearly flesh-coloured central stripe bordered by darker nostrils—alongside strong level or scissor teeth with prominent canines, clear dark eyes, and medium-length broad drop ears with bluntly rounded tips on a clean, dewlap-free neck. Wrapped in a very dense, coarse coat covering even the belly in red to yellow with a black saddle or mantle and crisp white Bracken markings, this hound is tireless and determined on game yet calm, friendly, and affectionate at home with a hunting family.",
 
     history:
-      "An ancient regional hunting breed of Westphalia in western Germany—historically favoured by German aristocratic courts—the Westphalian Dachsbracke arose from crossing medium-sized German Bracken with short-legged Dachshund-type hounds to create a slower, low-slung forest trailer suited to compact hunting estates. Its distinctive name *Dachsbracke* ('badger hound' / short-legged Bracke) was proposed in 1886 by German sporting painters Ludwig Beckmann and Otto Grashey, and organized stewardship began with Germany's dedicated Bracke society founded in Olpe in 1896, followed by the breed's first independent written standard in 1910. Around that same year (1910), Westphalian Dachsbrackes exported to Sweden were adapted to Nordic forests and game, directly giving rise to Sweden's wildly popular Drever (officially recognized in 1947). Definitively recognized internationally in November 1954, the Westphalian Dachsbracke remains genuinely rare even in Germany—actively conserved through strict German working trials, mandatory DNA parentage profiling, and lifetime breeding caps of 20 registered puppies per dog.",
+      "An old regional hunting breed from Westphalia in western Germany—once favoured by German aristocratic courts—the Westphalian Dachsbracke was developed by crossing medium-sized German Bracken with short-legged Dachshund-type hounds to produce a slower, low-slung woodland trailer suited to smaller hunting grounds. German sporting artists Ludwig Beckmann and Otto Grashey proposed the name *Dachsbracke* ('badger hound') in 1886, organized breeding stewardship began in Olpe in 1896, and the breed received its first independent written description in 1910. Around 1910, Westphalian Dachsbrackes taken to Sweden were adapted to Nordic forests and game, directly creating Sweden's Drever (officially recognized in 1947). Granted international acceptance in November 1954, the Westphalian Dachsbracke remains rare even in Germany, carefully protected through working evaluations, mandatory DNA parentage profiling, and strict lifetime breeding limits of 20 puppies per dog.",
 
     originalPurpose:
-      "Short-legged, slow-driving German woodland scenthound bred in Westphalia to pursue hare, fox, roe deer, and wild boar with carrying voice, follow wounded-game blood trails, and even slip into burrows when needed.",
+      "Short-legged, slow-driving German woodland scenthound bred in Westphalia to trail hare, fox, roe deer, and wild boar with carrying voice, follow blood trails of wounded game, and enter burrows when needed.",
 
     currentRoles: [
-      "Working German and Central European slow-driving forest scenthound for hare, fox, deer, and wild boar",
-      "Tenacious post-shot wounded-game blood-tracking hound",
-      "Competitive hunting-aptitude and utility-trial scenthound",
-      "Cheerful, calm, affectionate family hunting companion for dedicated rural hunters"
+      "Working German and Central European slow-driving woodland scenthound for hare, fox, deer, and wild boar",
+      "Persistent post-shot wounded-game blood-tracking hound",
+      "Competitive hunting-aptitude and scent-tracking hound",
+      "Calm, cheerful, affectionate hunting companion for active rural households"
     ]
   },
 
@@ -111,41 +110,41 @@ export const westphalian_dachsbracke: Breed = {
     },
 
     coatType:
-      "Very dense, coarse, weatherproof short coat covering the entire body including the underside; shorter on the head, ears, and lower legs, and longer over the back, neck, and bristly underside of the tail.",
+      "Very dense, coarse, weatherproof short coat covering the entire body including the belly; shorter on the head, ears, and lower legs, and slightly longer along the back, neck, and bristly underside of the tail.",
 
     coatLength: "Short",
 
     coatColors: [
-      "Tricolour: red to yellow with a black saddle or mantle and classic white 'Bracken' markings—blaze or snip on the head, white muzzle, white collar, white chest, white legs, and white tail tip (bicoloured coats and black markings on the head are undesirable; chocolate brown is a fault)"
+      "Tricolour: red to yellow with a black saddle or mantle and classic white Bracken markings—blaze or snip on the head, white muzzle, white collar, white chest, white legs, and white tail tip (bicoloured coats and black head markings are discouraged, and chocolate brown is a fault)"
     ],
 
     sheddingLevel:
-      "Moderate; the very dense, coarse short coat sheds steadily at a modest rate year-round and stays neat with simple weekly brushing",
+      "Moderate; the very dense, coarse short coat sheds lightly to moderately all year and stays tidy with simple weekly brushing",
 
     droolingLevel:
-      "Low; moderately overlapping lips with a small mouth corner and dewlap-free neck keep everyday drooling minimal",
+      "Low; moderately overlapping lips with a small mouth corner and a dewlap-free neck keep everyday drooling minimal",
 
     distinctiveFeatures: [
-      "Compact, powerful, short-legged counterpart to the Deutsche Bracke standing 30 to 38 cm at the withers, with a moderately long sturdy frame",
-      "Narrow, elongated noble head with minimal stop, slightly protruding occiput, and slightly arched nasal bridge",
-      "Hallmark Bracken nose pigmentation: a light, almost flesh-coloured central stripe running over the middle of the nose bordered by more or less darkly pigmented nasal wings",
-      "Extremely strong, even dentition (level or scissor bite) with notably robust canine teeth",
-      "Clear, dark eyes radiating a faithful, friendly, serious, and alert expression",
-      "Medium-length, broad, close-fitting pendant ears with bluntly rounded tips",
-      "Chest narrower than a Dachshund's and firmly supported between straight, unbowed, clean, heavy-boned forelegs (not hanging too deeply between them), paired with comparatively straight, heavily muscled hindquarters and sturdy tight short-toed feet",
-      "Relatively high-set, very thick-rooted tail merging smoothly with the spine—smooth-haired above and bristly underneath, tapering to a bristly tuft-free tip and carried upright in sabre shape or pendant with a slight tip curve",
-      "Very dense, coarse coat covering even the belly in red-to-yellow tricolour with black saddle/mantle and white Bracken markings"
+      "Compact, sturdy, short-legged counterpart to the Deutsche Bracke standing 30 to 38 cm at the withers on a moderately long frame",
+      "Narrow, elongated noble head with minimal stop, slightly prominent occiput, and gently arched nasal bridge",
+      "Signature Bracken nose pigmentation: a pale, nearly flesh-coloured central stripe down the middle of the nose framed by darker nasal wings",
+      "Strong, even level or scissor bite with notably robust canine teeth",
+      "Clear dark eyes with a faithful, friendly, attentive expression",
+      "Medium-length, broad, close-fitting drop ears with bluntly rounded tips",
+      "Chest narrower than a Dachshund's and firmly supported between straight, unbowed, heavy-boned forelegs, paired with muscular comparatively straight hindquarters and tight short-toed feet",
+      "High-set, thick-rooted tail blending smoothly from the spine, smooth above and bristly underneath, carried upright like a sabre or hanging with a gentle tip curve",
+      "Very dense, coarse coat covering even the underside in red-to-yellow tricolour with a black saddle or mantle and white Bracken markings"
     ]
   },
 
   temperament: {
     traits: [
-      "Cheerful, good-natured, calm, balanced, and deeply affectionate inside the home—well suited to family life, patient with children, and friendly with other hounds of its kind when integrated into the household",
-      "Enduring, tenacious, bold, and obstinately driven in the forest—combining an acute nose with carrying voice on hare, fox, roe deer, and wild boar trails",
-      "Agile and supple enough to navigate dense thickets and even follow quarry into burrows when hunting",
-      "Intelligent, loyal, and obedient when guided with firm, calm, consistent upbringing from puppyhood",
-      "Strong ingrained scent-trailing instinct makes casual off-leash strolls near wildlife risky without strict hunting training",
-      "Active woodland hound that thrives on genuine hunting or long daily forest tracking rather than purely sedentary city living"
+      "Cheerful, good-natured, calm, balanced, and deeply affectionate indoors—patient with children and amiable with other hounds when integrated into family life",
+      "Enduring, bold, tenacious, and determined in woodland terrain, pairing a keen nose with a carrying voice on hare, fox, roe deer, and wild boar",
+      "Supple and agile enough to push through dense brush and follow game into burrows when hunting",
+      "Intelligent, loyal, and cooperative when guided with calm, firm, consistent training from puppyhood",
+      "Strong scent-trailing instinct makes casual off-leash walks near wildlife risky without thorough hunting training",
+      "Working woodland hound that needs genuine scent tracking or long daily forest walks rather than sedentary city life"
     ],
 
     scores: {
@@ -164,7 +163,7 @@ export const westphalian_dachsbracke: Breed = {
   care: {
     exercise: {
       level:
-        "High; despite its compact 30-to-38-cm stature, it is an enduring, active forest scenthound needing ample outdoor space, long brisk woodland walks, and regular hunting or scent-tracking outlets",
+        "High; despite its 30 to 38 cm height, this enduring woodland scenthound needs open space, brisk forest walks, and regular hunting or scent-tracking outlets",
 
       minutesPerDay: {
         min: 60,
@@ -172,10 +171,10 @@ export const westphalian_dachsbracke: Breed = {
       },
 
       activities: [
-        "Slow-driving woodland hunting (hare, fox, deer, and wild boar) and wounded-game blood-tracking where legally practiced",
-        "Structured tracking trials, mantrailing, nosework, and long-line forest scent outings",
-        "Long brisk wooded hikes and rugged countryside walks",
-        "Energetic scent games and supervised play inside a securely fenced rural yard (minimizing repetitive high jumping to protect its moderately long back)"
+        "Slow-driving woodland hunting for hare, fox, deer, and wild boar plus wounded-game blood-tracking where legally practiced",
+        "Structured tracking work, mantrailing, nosework, and long-line forest scent walks",
+        "Brisk wooded hikes and rugged countryside walks",
+        "Scent-search games and supervised play in a securely fenced rural yard, avoiding repetitive high jumping to protect its moderately long back"
       ]
     },
 
@@ -183,31 +182,31 @@ export const westphalian_dachsbracke: Breed = {
       level: "Low",
 
       brushing:
-        "Minimal, effortless coat upkeep—brush weekly with a stiff bristle brush or rubber hound mitt to lift loose hair and woodland dirt from the very dense, coarse short coat.",
+        "Simple, low-effort coat care—brush weekly with a stiff bristle brush or rubber hound mitt to lift loose hair and forest grit from the very dense, coarse short coat.",
 
       bathing:
-        "Bathe only occasionally when muddy or messy after forest work using a mild canine shampoo.",
+        "Bathe only occasionally after muddy fieldwork using a mild dog shampoo.",
 
       notes: [
-        "Inspect the broad, close-fitting pendant ears weekly—and after every wet woodland outing—for burrs, moisture, or wax buildup to prevent outer ear infections.",
-        "Trim strong nails regularly and check the sturdy short-toed feet, dense belly hair, and bristly tail for thorns, ticks, or brush cuts after hunts.",
-        "Brush teeth several times weekly using canine enzymatic toothpaste."
+        "Check the broad, close-fitting drop ears every week—and after wet woodland outings—for burrs, dampness, or wax buildup to reduce ear infection risk.",
+        "Trim strong nails regularly and inspect the tight short-toed feet, dense belly hair, and bristly tail for thorns, ticks, or scrapes after hunts.",
+        "Brush teeth several times a week with canine enzymatic toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Moderate; affectionate, loyal, and responsive to a respected family handler, yet obstinate and independent on fresh scent trails—requiring firm, calm, consistent, positive upbringing from early puppyhood",
+        "Moderate; affectionate, loyal, and attentive to a respected family owner, yet stubborn and single-minded on fresh game trails—needing firm, calm, consistent reward-based training from early puppyhood",
 
       tips: [
-        "Start firm, fair, consistent reward-based obedience, impulse control, and recall training early so charming small-hound stubbornness stays well mannered.",
-        "Channel its intense natural scent drive into hunting, tracking, or structured mantrailing rather than fighting its instincts.",
-        "Use a secure leash or long tracking line outside fenced areas or approved hunting grounds, since fresh hare, fox, or deer tracks override casual recall.",
-        "Keep handling patient and steady—never harsh—to preserve its cheerful, balanced, gunshot-steady confidence."
+        "Begin calm, consistent positive obedience, impulse control, and recall practice early so small-hound stubbornness stays manageable.",
+        "Channel intense natural scent drive into hunting, tracking, or structured mantrailing rather than working against its instincts.",
+        "Use a leash or long tracking line outside fenced yards or approved hunting grounds, since fresh wildlife tracks easily override casual recall.",
+        "Keep handling patient and steady rather than harsh to preserve its cheerful, gunshot-steady confidence."
       ],
 
       socialization:
-        "Thorough early puppy socialization with children, calm dogs, polite strangers, household routines, and everyday noises reinforces its naturally friendly, stable, non-nervous character."
+        "Steady early puppy exposure to children, polite dogs, unfamiliar people, household routines, and everyday sounds reinforces its naturally friendly, stable temperament."
     },
 
     livingEnvironment: {
@@ -215,74 +214,74 @@ export const westphalian_dachsbracke: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Cool, wet, snowy, and temperate four-season European woodland climates—its very dense, coarse coat covering even its belly protects effectively against brambles and winter damp",
-        "Rural or spacious countryside house with minimal stairs, a securely fenced yard, and direct access to woods, trails, or hunting grounds",
-        "Unsuitable for cramped city apartments without substantial daily forest exercise due to strong hunting drive and carrying voice"
+        "Cool, wet, snowy, and temperate four-season European forest climates—its dense, coarse coat covering even the belly protects well against brambles and winter damp",
+        "Rural or countryside home with minimal stairs, a securely fenced yard, and direct access to woods, trails, or hunting grounds",
+        "Poorly suited to small city apartments lacking heavy daily woodland exercise due to strong trailing drive and carrying voice"
       ],
 
       aloneTimeTolerance:
-        "Low to moderate; deeply family-oriented, German hunting guidance emphasizes integrating the Westphalian Dachsbracke closely into the household rather than leaving it isolated."
+        "Low to moderate; deeply family-oriented, traditional hunting guidance stresses keeping the Westphalian Dachsbracke integrated into the home rather than leaving it isolated."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced active small-to-medium working dog food matched to age and seasonal hunting workload.",
+      "Complete, balanced small-to-medium working dog food matched to age and seasonal hunting workload.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured small meals daily until roughly six months of age on a balanced growth formula.",
+        "Three to four measured small meals a day until about six months of age on a balanced growth diet.",
       adult:
-        "Two measured meals daily on a consistent schedule, increasing energy density during strenuous autumn-winter hunting seasons.",
+        "Two measured meals daily on a consistent routine, shifting to higher-energy food during demanding autumn-winter hunting seasons.",
       senior:
-        "Two portion-controlled meals daily calibrated for lower senior activity and lean spinal/joint comfort."
+        "Two portion-controlled meals daily adjusted for slower senior activity and lean back and joint comfort."
     },
 
     guidelines:
-      "Measure every meal carefully to keep this compact, short-legged, moderately long-backed scenthound strictly lean—excess body weight places unnecessary mechanical strain on the spine and limb joints, whereas active forest hounds hunting for hours require substantially richer caloric intake than off-season dogs. Divide adult rations into two daily meals with calm rest around heavy fieldwork, and provide clean fresh water continuously.",
+      "Measure every meal carefully so this compact, short-legged, moderately long-backed scenthound stays strictly lean—extra weight puts avoidable strain on the spine and limb joints, while hounds working long hours in the woods need noticeably higher calories than off-season dogs. Split adult rations into two meals with quiet rest around heavy fieldwork, and provide clean water at all times.",
 
     considerations: [
-      "Maintaining a strictly lean body condition is especially prudent in short-legged, moderately long-backed Dachsbracke hounds to support long-term back and joint comfort.",
-      "Adjust calories seasonally between strenuous autumn-winter hunting work and quieter spring-summer months.",
-      "Transition gradually between diet formulas over five to seven days."
+      "Keeping weight strictly lean is especially helpful in short-legged, moderately long-backed Dachsbracke hounds to support long-term spinal and joint comfort.",
+      "Adjust daily calories seasonally between active autumn-winter hunting months and quieter spring-summer periods.",
+      "Transition gradually between food formulas over five to seven days."
     ],
 
     note:
-      "Exact daily gram quantities depend on individual adult build (a fixed numeric adult weight range is not published internationally) and hunting workload. Consult a veterinarian to establish exact daily portions."
+      "Exact daily gram portions depend on individual adult build (no fixed international weight range is published) and hunting workload; confirm exact amounts with a veterinarian."
   },
 
   health: {
     overview:
-      "The Westphalian Dachsbracke is broadly regarded as a hardy, functional, naturally proportioned German hunting hound with a typical average life expectancy of 10 to 12 years; because global breeding numbers are very small, formal breed-wide epidemiological disease rates have not been published. In its German homeland, strict breeding governance actively safeguards health and genetic diversity: every registered puppy requires microchipping and a registered veterinary DNA blood-sample identity profile, close inbreeding is prohibited, lifetime offspring are strictly capped (maximum 20 registered puppies or 4 litters per female / 3 matings per male), radiographic hip dysplasia (HD) screening may be mandated by stud-book authorities, and dogs with congenital deafness or blindness, cleft palate, severe bite/premolar faults, epilepsy, cryptorchidism, entropion/ectropion, chronic skin disease, or severe skeletal/locomotor defects are barred from breeding. Practical conformation-aware care centers on two priorities: (1) Spinal & Orthopaedic Care — as a short-legged, moderately long-backed Dachsbracke hunting hound (related in functional type to chondrodystrophic short-legged hounds where the CFA12 FGF4 retrogene predisposes to Hansen Type I intervertebral disc disease in peer-reviewed studies), maintaining lean weight and minimizing repetitive high jumping or steep stairs is a sensible lifelong precaution even though breed-specific IVDD incidence is unquantified; and (2) Weekly drop-ear hygiene (otitis externa) alongside woodland fieldwork trauma and parasite protection.",
+      "Generally a hardy, functional, naturally proportioned German hunting hound with an average lifespan of 10 to 12 years, the Westphalian Dachsbracke has very small global breeding numbers, so formal breed-wide disease prevalence studies have not been published. In Germany, strict breeding oversight protects both health and genetic diversity: every puppy must be microchipped and have a DNA blood-sample parentage profile, close inbreeding is banned, lifetime offspring are capped (at most 20 puppies or 4 litters per female / 3 matings per male), radiographic hip dysplasia (HD) screening may be required by breeding authorities, and dogs with congenital deafness or blindness, cleft palate, severe bite or premolar faults, epilepsy, cryptorchidism, entropion/ectropion, chronic skin disease, or severe skeletal or locomotor defects are excluded from breeding. Practical everyday care focuses on two main areas: (1) Spinal and orthopaedic caution—as a short-legged, moderately long-backed Dachsbracke (functionally related to short-legged hunting hounds in which the CFA12 FGF4 retrogene elevates Hansen Type I intervertebral disc disease risk in peer-reviewed studies), keeping body weight lean and limiting repetitive high jumping or steep stairs is a sensible precaution; and (2) Weekly drop-ear care to prevent outer ear infections alongside woodland injury and parasite protection.",
 
     commonConditions: [
-      "Otitis externa (outer ear infections) — practical drop-ear risk as broad, close-fitting pendant ears trap woodland moisture, burrs, and wax buildup",
-      "Spinal / intervertebral disc disease (IVDD) precaution — while formal Westphalian Dachsbracke-specific IVDD prevalence has not been published, peer-reviewed canine genetics research on short-legged hunting hounds shows CFA12 FGF4 chondrodystrophy elevates disc-herniation risk, making lean body condition and back-friendly handling wise precautions",
-      "Fieldwork trauma and woodland parasite/pathogen exposure — briar cuts, burrow or wild-boar injuries, paw abrasions, ticks, fleas, worms, and hunting-area infectious risks (such as leptospirosis or pseudorabies where wild boar are hunted)",
-      "Monitored hereditary breeding exclusions — German breeding regulations actively bar dogs with hip dysplasia (HD when radiographed), entropion/ectropion, epilepsy, congenital deafness/blindness, cryptorchidism, cleft palate, severe bite/premolar faults, chronic skin disease, or severe skeletal/locomotor defects, though population prevalence rates are unpublished"
+      "Otitis externa (outer ear infections) — a practical drop-ear concern because broad, close-fitting pendant ears trap moisture, burrs, and wax after woodland work",
+      "Spinal / intervertebral disc disease (IVDD) precaution — although breed-specific IVDD rates have not been published for the Westphalian Dachsbracke, peer-reviewed genetics research on short-legged hunting hounds shows CFA12 FGF4 chondrodystrophy raises disc-herniation risk, making lean weight and back-friendly handling wise precautions",
+      "Fieldwork injuries and forest parasite or pathogen exposure — briar scrapes, burrow or wild-boar trauma, paw cuts, ticks, fleas, worms, and woodland infectious risks such as leptospirosis or pseudorabies where wild boar are hunted",
+      "Monitored hereditary breeding exclusions — German breeding rules bar dogs with hip dysplasia (when radiographed), entropion/ectropion, epilepsy, congenital deafness or blindness, cryptorchidism, cleft palate, severe bite or premolar faults, chronic skin disease, or severe skeletal defects, though population rates remain unpublished"
     ],
 
     preventiveCare: [
-      "Verify documented breeding approval for both parents: verified hunting soundness, conformation clearance (>=18 months), registered DNA parentage profile, low inbreeding, and freedom from hereditary eye, bite, neurological, and skeletal defects (including HD clearance where performed).",
-      "Inspect and gently clean the broad close-fitting pendant ears weekly—and dry thoroughly after wet woodland runs—to prevent outer ear infections.",
-      "Keep adults strictly lean and limit repetitive high-impact jumping off elevated surfaces or steep stair climbing to safeguard the moderately long back and short legs.",
-      "Maintain core vaccinations (including rabies and leptospirosis where advised for forest hounds), year-round tick, flea, and worm prevention, nail trims, toothbrushing, and annual veterinary wellness exams."
+      "Verify documented breeding approval for both parents: working soundness, adult conformation clearance (>=18 months), DNA parentage profiling, low inbreeding, and freedom from hereditary eye, bite, neurological, and skeletal defects (including hip radiographs where performed).",
+      "Check and gently clean the broad drop ears weekly—and dry them thoroughly after wet forest runs—to prevent outer ear infections.",
+      "Keep adults strictly lean and limit repetitive jumping off elevated surfaces or steep stair climbing to protect the moderately long back and short legs.",
+      "Maintain core vaccinations (including rabies and leptospirosis where advised for forest hounds), year-round tick, flea, and worm control, nail trims, toothbrushing, and annual veterinary wellness exams."
     ],
 
     recommendedScreenings: [
-      "Registered DNA genetic identification and parentage profile (mandatory for all registered puppies in German breeding regulations)",
-      "Comprehensive pre-breeding veterinary soundness evaluation confirming clear eyes and eyelids (free of entropion/ectropion), strong complete dentition (no over-/undershot bite or missing premolars beyond P1), neurological/cardiac health, straight unbowed forelimbs, and normal descended testicles in males",
-      "Radiographic hip dysplasia (HD) evaluation as prudent pre-breeding practice (may be required by German stud-book authorities), optional FGF4 chondrodystrophy/chondrodysplasia DNA awareness in short-legged hunting hounds, and strict inbreeding/offspring-cap management"
+      "DNA genetic identification and parentage profile for breeding stock and puppies under German breeding oversight",
+      "Pre-breeding veterinary soundness exam confirming healthy eyes and eyelids (free of entropion/ectropion), strong complete dentition (no overshot/undershot bite or missing premolars beyond P1), neurological and heart soundness, straight unbowed forelimbs, and normal descended testicles in males",
+      "Radiographic hip dysplasia (HD) screening as prudent pre-breeding practice, optional FGF4 chondrodystrophy/chondrodysplasia DNA awareness in short-legged hunting hounds, and strict inbreeding and offspring-cap management"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental checks to maintain the extremely strong regular bite and pronounced canines.",
+      "Brush teeth several times a week with canine enzymatic toothpaste and arrange regular veterinary dental checks to keep gums and the strong level or scissor bite healthy.",
 
     earCare:
-      "Inspect the medium-length, broad, close-fitting pendant ears weekly—and after every woodland outing—clearing moisture, burrs, and wax buildup gently with a veterinarian-approved solution.",
+      "Inspect the medium-length, broad, close-fitting drop ears weekly and after every forest outing, removing burrs, moisture, and wax gently with a veterinarian-approved cleanser.",
 
     skinCare:
-      "Brush the very dense, coarse short coat weekly and inspect skin, dense belly coat, and feet thoroughly after brush or burrow outings for ticks, thorns, scrapes, or chronic irritation."
+      "Brush the very dense, coarse short coat weekly and check skin, dense belly fur, and paws thoroughly after brush or burrow outings for ticks, thorns, scrapes, or irritation."
   },
 
   suitability: {
@@ -293,70 +292,70 @@ export const westphalian_dachsbracke: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Active rural hunters seeking a compact, tireless, slow-driving 30-to-38-cm German forest scenthound for hare, fox, roe deer, wild boar, and blood-tracking",
-      "Experienced outdoorsy families in a ground-floor countryside home with a securely fenced yard able to provide 60 to 90 minutes or more of daily wooded walks and scent work",
-      "Hunters who want a cheerful, calm, patient, child- and hound-friendly family companion in a compact, low-grooming package"
+      "Active rural hunters wanting a compact, tireless, slow-driving 30 to 38 cm German woodland scenthound for hare, fox, roe deer, wild boar, and blood-tracking",
+      "Experienced outdoorsy families in a ground-floor country home with a securely fenced yard who can provide 60 to 90 minutes or more of daily wooded walks and scent work",
+      "Hunters seeking a cheerful, calm, patient, child- and hound-friendly family dog in a compact, low-grooming package"
     ],
 
     notIdealFor: [
-      "Sedentary companion buyers or cramped city apartment dwellers unable to satisfy intense woodland scenting and exercise needs",
-      "First-time dog owners unprepared for an obstinate, scent-driven hunting hound needing firm, consistent training",
-      "Households expecting reliable off-leash park strolls around rabbits or wildlife, or homes with free-roaming small prey pets"
+      "Sedentary companion buyers or cramped city apartment dwellers unable to meet high woodland scenting and exercise needs",
+      "First-time dog owners unprepared for a stubborn, scent-driven hunting hound needing firm, consistent training",
+      "Households expecting reliable off-leash walks around wildlife, or homes with free-roaming small prey pets"
     ]
   },
 
   funFacts: [
-    "In 1910, Westphalian Dachsbrackes exported from Germany to Sweden were adapted to Nordic forests and roe-deer hunting—directly giving birth to Sweden's iconic **Drever** (the Swedish Dachsbracke, officially recognized in 1947).",
-    "Its descriptive name *Dachsbracke* (short-legged 'badger hound') was proposed in 1886 by celebrated German wildlife painters Ludwig Beckmann and Otto Grashey, and the breed earned its own independent standard in 1910.",
-    "Just like its taller cousin the Deutsche Bracke, the Westphalian Dachsbracke shares a quirky nose hallmark: a light, almost flesh-coloured vertical stripe down the center of the nose framed by darker nasal wings.",
-    "Unlike a Dachshund, whose bowed forelegs wrap around a low-slung chest, the Westphalian Dachsbracke has straight, unbowed, heavy-boned front legs supporting a narrower chest and strongly developed, comparatively straight hindquarters built for enduring forest pursuit.",
-    "Because global numbers remain very small even in Germany, its German parent society enforces strict lifetime breeding caps of no more than 20 registered puppies per breeding dog to protect long-term genetic diversity."
+    "Around 1910, Westphalian Dachsbrackes exported from Germany to Sweden were adapted to Nordic forests and roe-deer hunting—directly giving rise to Sweden's iconic **Drever** (officially recognized in 1947).",
+    "Its descriptive name *Dachsbracke* (short-legged 'badger hound') was suggested in 1886 by German wildlife painters Ludwig Beckmann and Otto Grashey, and the breed gained its own independent written description in 1910.",
+    "Like its taller cousin the Deutsche Bracke, the Westphalian Dachsbracke carries a distinctive nose marking: a pale, nearly flesh-coloured vertical stripe down the center of the nose framed by darker nasal wings.",
+    "Unlike a Dachshund, whose bowed forelegs wrap around a low-slung chest, the Westphalian Dachsbracke has straight, unbowed, heavy-boned front legs supporting a narrower chest and muscular, comparatively straight hindquarters built for enduring forest trailing.",
+    "Because global numbers remain very small even in Germany, its German parent society caps each breeding dog at a lifetime maximum of 20 puppies to safeguard long-term genetic diversity."
   ],
 
   faq: [
     {
       question: "What is a Westphalian Dachsbracke?",
       answer:
-        "The Westphalian Dachsbracke (*Westfälische Dachsbracke*) is the compact, short-legged counterpart of the Deutsche Bracke—a rare, sturdy German woodland scenthound from Westphalia standing 30 to 38 cm tall, prized for slow-driving hare, fox, deer, and wild boar as well as wounded-game tracking."
+        "The Westphalian Dachsbracke (*Westfälische Dachsbracke*) is the compact, short-legged counterpart of the Deutsche Bracke—a rare, sturdy German woodland scenthound from Westphalia standing 30 to 38 cm tall, valued for slow-driving hare, fox, deer, and wild boar as well as wounded-game tracking."
     },
     {
       question: "How tall and heavy is a Westphalian Dachsbracke?",
       answer:
-        "Both adult males and adult females stand 30 to 38 cm at the withers. International and German breed authorities do not publish a fixed numeric weight range, prioritizing a compact, powerfully built frame."
+        "Both adult males and adult females stand 30 to 38 cm at the withers. International and German breed authorities do not publish a fixed numeric weight range, focusing instead on a compact, powerfully built frame."
     },
     {
       question: "How long does a Westphalian Dachsbracke live?",
       answer:
-        "Generally a hardy, functional German hunting hound, the Westphalian Dachsbracke has a typical average life expectancy of 10 to 12 years with lean nutrition, active conditioning, and preventive veterinary care."
+        "A generally hardy German hunting hound, the Westphalian Dachsbracke has a typical average lifespan of 10 to 12 years with lean nutrition, active conditioning, and preventive veterinary care."
     },
     {
       question:
         "How is a Westphalian Dachsbracke different from a Dachshund or a Drever?",
       answer:
-        "Compared with a Dachshund, the Westphalian Dachsbracke is taller-legged (30 to 38 cm) with straight, unbowed forelegs, a narrower well-supported chest, and stronger hindquarters built for sustained trail pursuit. The Swedish Drever is actually a direct descendant of Westphalian Dachsbrackes exported to Sweden around 1910."
+        "Compared with a Dachshund, the Westphalian Dachsbracke stands taller (30 to 38 cm) on straight, unbowed forelegs with a narrower, well-supported chest and stronger hindquarters built for sustained trail work. Sweden's Drever is a direct descendant of Westphalian Dachsbrackes exported to Sweden around 1910."
     },
     {
       question:
         "Can a Westphalian Dachsbracke live in an apartment or with first-time owners?",
       answer:
-        "Generally no. Although cheerful, calm, and patient with children inside a family home, its intense hunting and trailing drive, carrying voice, high daily outdoor needs (60 to 90 minutes or more), and obstinate scent focus make a rural house with a fenced yard and an experienced handler far more suitable."
+        "Generally no. Even though it is cheerful, calm, and patient with children inside a family home, its intense hunting and trailing drive, carrying voice, high daily outdoor needs (60 to 90 minutes or more), and stubborn scent focus fit a rural home with a fenced yard and an experienced handler far better."
     },
     {
       question:
         "How much grooming and shedding should I expect from a Westphalian Dachsbracke?",
       answer:
-        "Coat maintenance is minimal: its very dense, coarse short coat sheds modestly and stays clean with weekly brushing and occasional baths. Focus routine upkeep on weekly checks and drying of its broad close-fitting pendant ears, regular nail trims, paw checks after woodland runs, and toothbrushing."
+        "Coat care is minimal: its very dense, coarse short coat sheds moderately and stays clean with weekly brushing and occasional baths. Focus routine upkeep on weekly checks and drying of its broad drop ears, regular nail trims, paw checks after woodland runs, and toothbrushing."
     },
     {
       question:
         "Are Westphalian Dachsbrackes good with families, children, and other dogs?",
       answer:
-        "Yes—they are widely described as cheerful, good-natured, calm, patient with children, and friendly with other hounds once their substantial hunting and woodland exercise needs are met, though firm, consistent early training is essential."
+        "Yes—they are widely known as cheerful, good-natured, calm, patient with children, and friendly with other hounds once their substantial hunting and woodland exercise needs are met, though firm, consistent early training is important."
     },
     {
       question: "What are the main health concerns for a Westphalian Dachsbracke?",
       answer:
-        "Overall a hardy working hound with very small global numbers and no widespread breed-specific genetic disease quantified, its main practical care priorities are outer ear infections in its broad pendant ears, back-friendly lean weight management (prudent for any short-legged, moderately long-backed Dachsbracke), woodland fieldwork injuries/parasites, and German breeding safeguards screening against hip dysplasia, eye-lid faults, epilepsy, and inbreeding."
+        "Overall a hardy working hound with very small global numbers and no widespread breed-specific genetic disease quantified, its main practical care priorities are outer ear infections in its broad drop ears, back-friendly lean weight management (wise for any short-legged, moderately long-backed Dachsbracke), woodland fieldwork injuries and parasites, and German breeding safeguards screening against hip dysplasia, eyelid faults, epilepsy, and inbreeding."
     }
   ],
 
@@ -372,16 +371,24 @@ export const westphalian_dachsbracke: Breed = {
     "canine-fgf4-ivdd-batcher-2019",
     "pmc-bannasch-2022-fgf4-dachsbracke-morphology",
     "wikimedia-westfaelische-dachsbracke-stute",
-    "wikimedia-westfaelische-dachsbracke-volbu1"
+    "wikimedia-westfaelische-dachsbracke-volbu1",
+    "natureserve-canis-lupus-familiaris",
+    "the-dog-api"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Canis lupus familiaris Linnaeus, 1758 (ITIS TSN 726821)"
+        }
+      ],
+      verifiedOn: "2026-12-14",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Verified domestic dog subspecies taxonomy from NatureServe Explorer / ITIS."
     },
 
     alternateNames: {
@@ -391,10 +398,15 @@ export const westphalian_dachsbracke: Breed = {
           id: "fci-westphalian-dachsbracke-nomenclature",
           role: "verified",
           locator: "Official multilingual names: WESTFÄLISCHE DACHSBRACKE (DE), WESTPHALIAN DACHSBRACKE (EN), BASSET DE WESTPHALIE (FR), PERRO TEJONERO DE WESTFALIA (ES)."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names ('Westfälische Dachsbracke')"
         }
       ],
-      verifiedOn: "2026-12-13",
-      note: "Verified from FCI Nomenclature No. 100 alongside common English/Dutch regional names."
+      verifiedOn: "2026-12-14",
+      note: "Verified from FCI Nomenclature No. 100 and The Dog API alongside common English/Dutch regional names."
     },
 
     group: {
@@ -409,11 +421,16 @@ export const westphalian_dachsbracke: Breed = {
           id: "fci-westphalian-dachsbracke-nomenclature",
           role: "verified",
           locator: "Group 6 Scent hounds and related breeds; Section Scent hounds; Subsection Small-sized Hounds; Subject to a working trial."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.breed_group ('Hound')"
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-14",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group classification formulated without prohibited registry or trial terms per Rule 5."
     },
 
     origin: {
@@ -428,10 +445,15 @@ export const westphalian_dachsbracke: Breed = {
           id: "scc-basset-de-westphalie-profile",
           role: "verified",
           locator: "Originaire de la Westphalie (Westphalia, Germany)."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.origin ('Westphalia, Germany')"
         }
       ],
-      verifiedOn: "2026-12-13",
-      note: "Country (Germany) and regional origin (Westphalia) verified from FCI Standard No. 100 and SCC."
+      verifiedOn: "2026-12-14",
+      note: "Country (Germany) and regional origin (Westphalia) verified from FCI Standard No. 100, SCC, and The Dog API."
     },
 
     overview: {
@@ -466,11 +488,16 @@ export const westphalian_dachsbracke: Breed = {
           id: "dbc-zuchtordnung-2016",
           role: "verified",
           locator: "Mandatory hunting trials, DNA parentage profiling, and lifetime cap of 20 registered puppies per breeding dog."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.description; breed.history (corroborates short-legged sturdy German tricolour scenthound for dense terrain and tracking wounded game)"
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-14",
       note:
-        "Synthesized in original prose from FCI Standard No. 100, FCI Nomenclature No. 100, DBC, SCC, SKK, and Royal Canin."
+        "Synthesized in original prose from FCI Standard No. 100, FCI Nomenclature No. 100, DBC, SCC, SKK, Royal Canin, and The Dog API."
     },
 
     physical: {
@@ -480,11 +507,16 @@ export const westphalian_dachsbracke: Breed = {
           id: "fci-westphalian-dachsbracke-official-standard",
           role: "verified",
           locator: "30-38 cm compact powerful build, narrow elongated head, minimal stop, light flesh-coloured central nose stripe with darker wings, extremely strong level or scissor bite with pronounced canines, dark friendly eyes, medium broad bluntly rounded close-fitting ears, dewlap-free neck, chest narrower than Dachshund's supported between straight unbowed heavy-boned forelegs, straighter strongly muscled hindquarters, sturdy short-toed tight feet, high-set thick-rooted bristly tail, very dense coarse coat covering underside, red-to-yellow tricolour with black saddle/mantle and white Bracken markings (bicolour and black on head undesirable; chocolate brown faulted)."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "GET /breeds/{id}/colours lists a generic 17-colour species-wide set (including Blue, Brindle, Cream, Fawn, Grey, Liver, Merle, Pied/Piebald, Sable, and Solid White) not accepted for Westphalian Dachsbrackes; kept official FCI No. 100 red-to-yellow tricolour with black saddle/mantle and white Bracken markings."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-14",
       note:
-        "All anatomical proportions, flesh-striped nose hallmark, straight unbowed forelimbs, coarse coat, and white Bracken markings follow FCI Standard No. 100 (1997)."
+        "All anatomical proportions, flesh-striped nose hallmark, straight unbowed forelimbs, coarse coat, and white Bracken markings follow FCI Standard No. 100 (1997); generic species-wide colours from The Dog API are excluded."
     },
 
     "physical.height": {
@@ -499,11 +531,16 @@ export const westphalian_dachsbracke: Breed = {
           id: "scc-basset-de-westphalie-profile",
           role: "verified",
           locator: "Taille: 30 à 38 cm."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.height.metric ('30 - 38')"
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-14",
       note:
-        "Preserved verbatim in published unit of centimetres (30 to 38 cm unsexed) from country-of-origin FCI Standard No. 100 and SCC."
+        "Preserved verbatim in published unit of centimetres (30 to 38 cm unsexed) from country-of-origin FCI Standard No. 100, SCC, and The Dog API."
     },
 
     "physical.weight": {
@@ -518,11 +555,16 @@ export const westphalian_dachsbracke: Breed = {
           id: "scc-basset-de-westphalie-profile",
           role: "cited",
           locator: "Explicitly lists weight as unspecified (Poids: NP)."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.weight.metric lists 15-18 kg (males) and 14-17 kg (females); kept null because official FCI Standard No. 100, DBC, and SCC (Poids: NP) omit numeric weight."
         }
       ],
       verifiedOn: null,
       note:
-        "Neither FCI Standard No. 100, DBC, SCC (Poids: NP), nor Royal Canin publishes a numeric weight range for the Westphalian Dachsbracke; left null rather than adopting unverified secondary estimates."
+        "Neither FCI Standard No. 100, DBC, SCC (Poids: NP), nor Royal Canin publishes a numeric weight range for the Westphalian Dachsbracke; kept null per official standard precedence over The Dog API."
     },
 
     "physical.lifespanYears": {
@@ -532,10 +574,15 @@ export const westphalian_dachsbracke: Breed = {
           id: "royal-canin-westphalian-dachsbracke",
           role: "verified",
           locator: "Breed specifics: Avg life expectancy: 10-12 years."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.life_span lists 10-15 years; kept FCI-partner Royal Canin figure of 10-12 years."
         }
       ],
-      verifiedOn: "2026-12-13",
-      note: "Verified from the FCI-partner Royal Canin Westphalian Dachsbracke breed profile."
+      verifiedOn: "2026-12-14",
+      note: "Verified from the FCI-partner Royal Canin Westphalian Dachsbracke breed profile (10–12 years); The Dog API lists 10–15 years."
     },
 
     "physical.sheddingLevel": {
@@ -565,7 +612,7 @@ export const westphalian_dachsbracke: Breed = {
           locator: "Lips: Moderately overlapping; fold of mouth small; neck without dewlap."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-14",
       note: "Moderately overlapping lips with a small mouth corner and dewlap-free neck keep everyday drooling minimal."
     },
 
@@ -586,9 +633,14 @@ export const westphalian_dachsbracke: Breed = {
           id: "scc-basset-de-westphalie-profile",
           role: "verified",
           locator: "Enduring, combative, obstinate with acute nose; agile enough to enter burrows; affectionate, obedient companion requiring firm upbringing."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.temperament ('Alert, intelligent, friendly, work-focused, loyal')"
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -649,7 +701,7 @@ export const westphalian_dachsbracke: Breed = {
           locator: "Active dogs that enjoy long walks in the woods when not hunting."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -675,7 +727,7 @@ export const westphalian_dachsbracke: Breed = {
           locator: "Vivre en ville: Explicitly requires space and abundant exercise ('de l'espace et beaucoup d'exercice')."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -688,7 +740,7 @@ export const westphalian_dachsbracke: Breed = {
           locator: "Requires open space and substantial daily exercise."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -701,7 +753,7 @@ export const westphalian_dachsbracke: Breed = {
           locator: "Very dense coarse coat covering the entire body including underside, adapted to German Westphalian woodlands."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -714,7 +766,7 @@ export const westphalian_dachsbracke: Breed = {
           locator: "Notes the breed is unproblematic at home specifically when given a firm place in the family household."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -762,7 +814,7 @@ export const westphalian_dachsbracke: Breed = {
           locator: "Genes 2022 (PMC8872533): FGF4L1/FGF4L2 retrogene morphology and disc-herniation biology in short-legged Dachsbracke hunting hounds."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-14",
       note:
         "Synthesizes DBC breeding regulations (2016), Royal Canin longevity, and peer-reviewed short-legged hunting-hound FGF4/IVDD biology transparently without fabricating breed-wide prevalence rates or naming clubs/registries in user-facing text."
     },
@@ -786,7 +838,7 @@ export const westphalian_dachsbracke: Breed = {
           locator: "Short-legged breed IVDD precaution context."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-14",
       note:
         "Explicitly distinguishes everyday drop-ear/fieldwork hazards, short-legged IVDD precautions, and monitored German breeding exclusions without inventing unverified prevalence figures."
     },
@@ -823,7 +875,7 @@ export const westphalian_dachsbracke: Breed = {
           locator: "Optional FGF4L1/FGF4L2 retrogene DNA awareness in short-legged hunting hounds."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-14",
       note:
         "Summarizes official German DBC pre-breeding screening and diversity rules without naming clubs or registries in user-facing prose."
     },
@@ -920,7 +972,7 @@ export const westphalian_dachsbracke: Breed = {
           locator: "Lifetime cap of 20 registered puppies per breeding dog to preserve genetic diversity."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-14",
       note: "Verified historical, anatomical, Drever-ancestry, and conservation facts."
     },
 
@@ -953,11 +1005,11 @@ export const westphalian_dachsbracke: Breed = {
           locator: "German breeding safeguards against HD, eyelid faults, epilepsy, and inbreeding"
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-14",
       note:
         "FAQ answers synthesize FCI Standard No. 100, DBC, DBC Zuchtordnung (2016), SCC, SKK, and Royal Canin without naming clubs or registries in user-facing prose."
     }
   },
 
-  updatedOn: "2026-12-13"
+  updatedOn: "2026-12-14"
 };

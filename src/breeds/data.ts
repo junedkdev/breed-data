@@ -351,6 +351,11 @@ import { neapolitan_mastiff } from "./neapolitan_mastiff";
 import { french_bulldog } from "./french_bulldog";
 import { grand_griffon_vendeen } from "./grand_griffon_vendeen";
 import { bichon_frise } from "./bichon_frise";
+import { black_russian_terrier } from "./black_russian_terrier";
+import { finnish_lapphund } from "./finnish_lapphund";
+import { sloughi } from "./sloughi";
+import { pointer } from "./pointer";
+import { karst_shepherd } from "./karst_shepherd";
 
 
 export const breedData: readonly Breed[] = [
@@ -701,4 +706,9 @@ export const breedData: readonly Breed[] = [
   french_bulldog,
   grand_griffon_vendeen,
   bichon_frise,
+  black_russian_terrier,
+  finnish_lapphund,
+  sloughi,
+  pointer,
+  karst_shepherd,
 ];

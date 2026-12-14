@@ -9,13 +9,13 @@ export const maltese: Breed = {
     "Bichon Maltais",
     "Malteser",
     "Maltese Bichon",
+    "Maltese Lion Dog",
     "Melitaie Dog",
     "Ye Ancient Dogge of Malta",
     "Roman Ladies' Dog"
   ],
 
-  group:
-    "Companion and Toy Dogs; Section 1 — Bichons and related breeds (without working trial; also classified in the Toy group)",
+  group: "Companion and Toy Dogs (Bichons and related breeds)",
 
   origin: {
     country: "Central Mediterranean Basin",
@@ -30,7 +30,7 @@ export const maltese: Breed = {
         "https://commons.wikimedia.org/wiki/File:01_AKC_Maltese_Dog_Show_2013.jpg",
       title: "01 AKC Maltese Dog Show 2013.jpg",
       description:
-        "An adult Maltese in full floor-length pure white silky straight coat, showcasing its proud head carriage, dark expressive eyes framed by black eye rims, glossy black nose, and flowing cape-like single coat.",
+        "A mature Maltese wearing a full, straight, floor-length white silky coat, displaying an upright head carriage, dark eyes with black rims, a black nose, and an undercoat-free flowing mantle.",
       creator: "Ron Armstrong (SheltieBoy)",
       uploader: "Flickr upload bot (requested by Frei sein)",
       capturedOn: "2013-09-20",
@@ -41,14 +41,14 @@ export const maltese: Breed = {
       attribution:
         "Photo by Ron Armstrong (SheltieBoy), Wikimedia Commons, CC BY 2.0. Source: https://commons.wikimedia.org/wiki/File:01_AKC_Maltese_Dog_Show_2013.jpg. License: https://creativecommons.org/licenses/by/2.0/. Changes, if any, must be indicated.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-13"
+      metadataCheckedOn: "2026-12-14"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Maltese_Dog_1.jpg",
       sourcePage: "https://commons.wikimedia.org/wiki/File:Maltese_Dog_1.jpg",
       title: "Maltese Dog 1.jpg",
       description:
-        "An adult female Maltese highlighting its gentle, attentive dark-eyed expression, black nose and lip pigmentation, drop ears mingling with silky white hair, and delicate toy-breed charm.",
+        "Close portrait of a female Maltese highlighting its dark, gentle eyes, black nose and lip edges, feathered hanging ears blending into white hair, and fine-boned toy appearance.",
       creator: "Alfredo Borba",
       uploader: "Alfredo Borba",
       capturedOn: "2013-10-05",
@@ -59,7 +59,7 @@ export const maltese: Breed = {
       attribution:
         "Photo by Alfredo Borba, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Maltese_Dog_1.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-13"
+      metadataCheckedOn: "2026-12-14"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Bich%C3%B3n_Malt%C3%A9s.jpg",
@@ -67,7 +67,7 @@ export const maltese: Breed = {
         "https://commons.wikimedia.org/wiki/File:Bich%C3%B3n_Malt%C3%A9s.jpg",
       title: "Bichón Maltés.jpg",
       description:
-        "An adult Maltese styled in a practical medium pet clip ('puppy cut'), displaying its compact slightly elongated toy build, dark round button eyes, black gumdrop nose, and bright cheerful demeanor.",
+        "A companion Maltese clipped in a neat medium pet trim, showing its compact slightly elongated toy proportions, dark rounded eyes, black nose, and cheerful expression.",
       creator: "Julieta Boschiazzo",
       uploader: "Julieta Boschiazzo",
       capturedOn: "2019-05-31",
@@ -78,27 +78,27 @@ export const maltese: Breed = {
       attribution:
         "Photo by Julieta Boschiazzo, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Bich%C3%B3n_Malt%C3%A9s.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-13"
+      metadataCheckedOn: "2026-12-14"
     }
   ],
 
   overview: {
     summary:
-      "One of the world's most ancient toy companions—a delicate yet surprisingly hardy 3-to-4-kg Central Mediterranean aristocrat draped in a floor-length, non-shedding mantle of straight silky pure white hair, adored for its lively charm, gentle devotion, and fearless little-dog spirit.",
+      "An ancient 3-to-4-kg Central Mediterranean toy companion draped in a straight, silky, pure white single coat with very low shedding, cherished for its playful charm, gentle affection, and fearless little-dog spirit.",
 
     description:
-      "The Maltese—known in French as the Bichon Maltais and historically nicknamed 'Ye Ancient Dogge of Malta'—is an iconic small companion dog recognized instantly by its cascading, pure white silky coat, proud upright head carriage, and sparkling dark-eyed expression. Standing 21 to 25 cm in males and 20 to 23 cm in females and weighing 3 to 4 kg, it is built on a slightly elongated, well-proportioned frame whose body length exceeds withers height by roughly one-third. Beneath its heavy cape-like single coat (devoid of woolly undercoat) lie a straight topline, deep well-developed chest reaching below the elbows, straight sturdy little limbs ending in black-padded round feet, and a feathered tail curving gracefully in a single arch onto the croup, moving with an even, ground-skimming, brisk-stepped trot. Its finely chiselled head pairs a gently flat skull and pronounced 90-degree stop with a slightly shorter tapered muzzle, voluminous pure black nose, tight black-edged lips over a complete white scissor bite (overshot jaws disqualifying), large dark ochre frontal eyes framed by black rims and dark haloes showing no white sclera, and high-set triangular hanging ears blending seamlessly into shoulder hair. Playful, calm, clever, and intensely people-loving, the Maltese thrives in apartments and homes of all sizes—demanding daily coat and dental care alongside conscientious screening for patellar luxation, congenital liver shunts, and toy-breed neurological conditions.",
+      "Known in French as the Bichon Maltais and historically nicknamed 'Ye Ancient Dogge of Malta,' the Maltese is a classic small companion recognized by its flowing white silky coat, proud head carriage, and dark, lively eyes. Males stand 21 to 25 cm at the withers and females 20 to 23 cm, with adults weighing 3 to 4 kg on a slightly elongated frame roughly one-third longer than it is tall. Under its heavy, straight, undercoat-free hair lie a level back, deep chest extending past the elbows, straight sturdy little legs ending in round black-padded paws, and a feathered tail curving gracefully in a single arch over the croup; in motion, it covers ground with an even, brisk, skimming trot. The finely sculpted head combines a gently flat skull and crisp 90-degree stop with a slightly shorter tapered muzzle, prominent jet-black nose, tight black-rimmed lips over a full white scissor bite, large rounded dark ochre eyes framed by black rims and dark haloes without visible white sclera, and high-set triangular hanging ears merging into the shoulder hair. Bright, gentle, calm, and deeply attached to its people, the Maltese adapts smoothly to apartments and larger homes alike, though it requires daily coat and tooth care along with attentive screening for patellar luxation, liver shunts, and toy-breed neurological issues.",
 
     history:
-      "Among the oldest toy dog lineages on earth, the Maltese takes its name not exclusively from the island of Malta, but from the ancient Semitic root *màlat*, meaning 'harbour' or 'refuge'—echoed across historic Central Mediterranean ports such as the Adriatic island of Mljet (*Méléda*), Sicilian *Melita*, and Malta itself. Its tiny forebears first earned their keep hunting rats and mice in busy Mediterranean dock warehouses and ship holds before becoming treasured lap companions of Greek and Roman aristocracy: Aristotle's era (384–322 BC) catalogued little *canes melitenses*, first-century writer Strabo praised them, Renaissance masters painted them beside noblewomen in European salons, a Knight of Malta documented their silky hair in 1805, and an 1833 portrait in the Royal Library of Malta depicts a dog nearly indistinguishable from today's breed. Recognized in the United States as early as 1888 and granted definitive international recognition under Italian patronage on April 13, 1955, the Maltese remains one of the world's most enduringly popular companion breeds.",
+      "Tracing back more than two millennia, the Maltese takes its name from the ancient Semitic root *màlat*—meaning 'harbour' or 'refuge'—preserved in Central Mediterranean place names such as the Adriatic island of Mljet (*Méléda*), Sicilian *Melita*, and Malta itself. Its small ancestors initially cleared rodents from Mediterranean port warehouses and trading vessels before winning favour as prized lapdogs among Greek and Roman elites. Tiny *canes melitenses* were noted in the era of Aristotle (384–322 BC) and praised by the first-century writer Strabo; Renaissance painters later depicted them alongside European noblewomen, a Knight of Malta described their silky coat in 1805, and an 1833 portrait housed in the Royal Library of Malta shows a dog closely matching today's breed. Formally recognized in the United States in 1888 and granted definitive international recognition under Italian patronage on April 13, 1955, the Maltese remains a beloved indoor companion worldwide.",
 
     originalPurpose:
-      "Ancient Central Mediterranean harbour ratter and aristocratic lap companion prized for elegance, cleanliness, and devoted indoor companionship.",
+      "Ancient Central Mediterranean port rodent-hunter turned aristocratic indoor lapdog valued for cleanliness, elegance, and devoted companionship.",
 
     currentRoles: [
-      "Devoted, low-shedding apartment and family lap companion",
-      "Therapy dog and lively small-dog competitor in obedience, rally, and agility",
-      "Classic glamour conformation show dog"
+      "Affectionate, very low-shedding apartment and household companion",
+      "Therapy dog and nimble small-breed competitor in obedience, rally, and agility",
+      "Classic long-coated companion admired for its flowing pure white mantle"
     ]
   },
 
@@ -135,39 +135,38 @@ export const maltese: Breed = {
     },
 
     coatType:
-      "Dense, shiny, glossy, heavy-falling silky straight single coat with no undercoat—growing longer than withers height on the trunk to drape cleanly to the ground like a cape without waves, curls, or frizz (frizzy coat disqualifying).",
+      "Dense, glossy, heavy-falling, straight silky single coat with no undercoat—growing longer than withers height along the body to hang smoothly to the floor like a cape without curls, waves, or frizz.",
 
     coatLength: "Long",
 
     coatColors: [
-      "Pure white (a pale ivory tinge is permitted; slight traces of pale orange/lemon shading are tolerated but undesirable; any other colour or coloured patches are disqualifying)"
+      "Pure white (a pale ivory tint is allowed; faint pale orange or lemon shading is tolerated though not preferred)"
     ],
 
     sheddingLevel:
-      "Very low; lacking a woolly undercoat, the continuous-growth silky single coat traps loose hairs rather than shedding around the home, making daily brushing essential to prevent mats",
+      "Very low; without a woolly undercoat, the continuously growing silky single coat holds loose hairs in the coat rather than dropping them around the house, so daily brushing is needed to avoid mats",
 
     droolingLevel:
-      "Low; tight, clean black-edged lips keep everyday drooling minimal, though long facial whiskers dampen around water bowls",
+      "Low; tight, clean black-edged lips prevent everyday drooling, though long beard hair can stay damp after drinking",
 
     distinctiveFeatures: [
-      "Tiny, slightly elongated elegant toy companion (body length roughly one-third longer than height at withers) carried with a proud, erect neck and brisk ground-skimming trot",
-      "Height at the withers of 21 to 25 cm for males and 20 to 23 cm for females (severe fault over 26 / 25 cm or under 19 / 18 cm)",
-      "Delicate adult weight of 3 to 4 kg",
-      "Well-chiselled head (6/11 of withers height) with pronounced 90-degree stop, muzzle 4/11 of head length, voluminous absolutely black nose, black lip margins, and complete white scissor bite (overshot mouth or total nose/eyelid depigmentation disqualifying)",
-      "Expressive, lively, large rounded dark ochre/brown eyes set almost frontally with black rims, dark haloes, and no visible white sclera (wall eye disqualifying)",
-      "High-set triangular close-hanging drop ears blending into the shoulder coat, tight pigmented skin (often showing dark or wine-red patches underneath the white coat), black-padded round feet, and a feathered tail curving gracefully onto the croup (tailless/shortened tail disqualifying)",
-      "Show-stopping pure white (or permitted pale ivory), straight, silky, undercoat-free floor-length single coat"
+      "Slightly elongated small toy outline (body roughly one-third longer than height at withers) paired with an upright neck and smooth, quick-stepped trot",
+      "Height at the withers of 21 to 25 cm in males and 20 to 23 cm in females, with a delicate working weight of 3 to 4 kg",
+      "Finely chiselled head (6/11 of withers height) featuring a 90-degree stop, muzzle 4/11 of head length, full black nose, black lip margins, and complete white scissor bite",
+      "Large rounded dark ochre or brown eyes set nearly forward with black rims, dark haloes, and no exposed white sclera",
+      "High-set triangular drop ears blending into the shoulder coat, tight skin that often carries dark or wine-red pigment spots beneath the white hair, black-padded round paws, and a feathered tail arched over the croup",
+      "Straight, silky, undercoat-free floor-length single coat in pure white or permitted pale ivory"
     ]
   },
 
   temperament: {
     traits: [
-      "Lively, playful, gentle, charming, and deeply affectionate—forming an intense bond with its favourite humans and thriving on close lap contact",
-      "Surprisingly fearless, alert, and spunky watchdog despite its 3-to-4-kg size, quick to announce visitors yet typically warm and friendly toward polite guests of all ages",
-      "Very intelligent, trick-loving, and adaptable—equally happy curling up on a sofa or zipping enthusiastically through agility and obedience courses",
-      "Clever enough to develop mild stubborn streaks or 'spoiled' habits if owners skip consistent, gentle boundaries",
-      "Prone to separation anxiety and vocal protest if left alone for long stretches, having been bred for millennia strictly as a human companion",
-      "Tiny 3-to-4-kg frame is fragile around roughhousing toddlers or boisterous large dogs, making calm supervision essential"
+      "Cheerful, playful, gentle, and deeply affectionate, forming an intense attachment to its owners and enjoying frequent lap time",
+      "Bold, alert, and vocal little watchdog despite weighing only 3 to 4 kg, quick to signal arrivals yet generally warm and sociable with polite visitors",
+      "Bright, adaptable, and eager to learn tricks, happily moving between sofa cuddles and upbeat small-dog agility or obedience games",
+      "Clever enough to test limits or grow mildly willful if owners skip gentle, steady household boundaries",
+      "Vulnerable to separation anxiety and lonely barking when left on its own for long workdays, reflecting millennia of close human companionship",
+      "Small 3-to-4-kg frame is easily injured during rough play with toddlers or boisterous large dogs, requiring calm supervision"
     ],
 
     scores: {
@@ -186,7 +185,7 @@ export const maltese: Breed = {
   care: {
     exercise: {
       level:
-        "Low to moderate; lively and playful indoors yet easily satisfied by roughly 20 to 30 minutes daily of brisk little walks and indoor/yard games",
+        "Low to moderate; lively and playful around the home, easily kept fit with about 20 to 30 minutes daily of brisk short walks and indoor or yard play",
 
       minutesPerDay: {
         min: 20,
@@ -194,10 +193,10 @@ export const maltese: Breed = {
       },
 
       activities: [
-        "Short, brisk daily leashed walks (using a soft chest harness to protect the delicate toy trachea)",
-        "Playful indoor fetch, gentle tug, and trick-training games",
-        "Toy-breed canine sports such as agility, obedience, and rally",
-        "Supervised outdoor exploration in a securely fenced small yard (protecting fragile bones from jumping off high beds or sofas)"
+        "Short daily walks on a soft chest harness to protect the small, delicate trachea",
+        "Indoor fetch, gentle tug, and fun trick-training sessions",
+        "Small-dog sports including agility, rally, and obedience",
+        "Supervised exploration in a small securely fenced yard, using pet steps indoors to prevent risky jumps off tall furniture"
       ]
     },
 
@@ -205,31 +204,31 @@ export const maltese: Breed = {
       level: "High",
 
       brushing:
-        "Very high-maintenance coat if kept long: gently brush and comb down to the skin every single day (or at least every other day) using a pin brush and steel comb to prevent painful mats and skin infections; many companion owners keep the coat trimmed in a shorter 'puppy cut' every 4 to 6 weeks, which still requires regular brushing.",
+        "A full-length coat demands gentle daily brushing and steel-combing right down to the skin (or at least every second day) to prevent painful mats and skin irritation; many pet owners opt for a shorter 'puppy cut' trimmed every 4 to 6 weeks, which still needs regular brushing.",
 
       bathing:
-        "Bathe regularly (often weekly or every 1 to 2 weeks for long coats) with gentle whitening/moisturizing canine shampoo and conditioner, blow-drying thoroughly while brushing straight.",
+        "Bathe weekly or every 1 to 2 weeks for long coats using a gentle conditioning dog shampoo, then blow-dry completely while brushing straight.",
 
       notes: [
-        "Wipe around the dark eyes daily to keep facial hair clean and dry, consulting a veterinarian if heavy reddish-brown tear staining appears (which can signal blocked tear ducts, eye irritation, or dental infection).",
-        "Brush teeth daily with canine enzymatic toothpaste—Maltese are strongly predisposed to rapid small-breed dental plaque, tartar, and premature tooth loss.",
-        "Check drop ears weekly (gently removing excess ear-canal hair as advised) and trim fast-growing nails regularly, starting positive grooming handling in early puppyhood."
+        "Clean around the eyes every day to keep white facial hair dry; have a veterinarian check heavy reddish-brown tear staining to rule out blocked tear ducts, eye irritation, or dental issues.",
+        "Brush teeth every day with canine enzymatic toothpaste, as tiny Maltese jaws accumulate plaque and tartar quickly.",
+        "Inspect drop ears weekly, trim fast-growing nails regularly, and introduce calm grooming routines early in puppyhood."
       ]
     },
 
     training: {
       difficulty:
-        "Low to moderate; quick-witted, eager to please, and enthusiastic trick learners, yet sensitive to harshness and occasionally willful—best guided with short, consistent, upbeat reward-based sessions",
+        "Low to moderate; quick to learn tricks and eager for approval, though sensitive to scolding and occasionally stubborn—thrives on short, upbeat, reward-based sessions",
 
       tips: [
-        "Establish gentle, consistent house rules early—even a 3-to-4-kg lapdog benefits from polite manners and calm quiet cues rather than constant carrying.",
-        "Start structured, frequent-outing housetraining right away, taking puppies outside promptly after every meal and nap (small bladders require patient consistency).",
-        "Use warm, tiny food rewards and upbeat praise; a gentle voice tone is all the correction needed.",
-        "Practice gradual, positive independence training from puppyhood to reduce separation anxiety."
+        "Set calm, consistent manners early so even a 3-to-4-kg lapdog learns polite greetings and quiet cues rather than constant carrying.",
+        "Use a strict, frequent-outing housetraining schedule right after meals and naps to match a tiny puppy's small bladder.",
+        "Motivate with tiny treats and warm praise; a soft, steady voice is far more effective than harsh corrections.",
+        "Build gradual solo-time confidence early in puppyhood to reduce the risk of separation anxiety."
       ],
 
       socialization:
-        "Early, positive puppy socialization with polite strangers, gentle children, calm vaccinated dogs, grooming tools, blow dryers, and everyday city noises fosters a confident, non-yappy adult companion."
+        "Early positive introductions to polite strangers, gentle children, calm vaccinated dogs, grooming tools, dryers, and city sounds help nurture a relaxed, confident adult."
     },
 
     livingEnvironment: {
@@ -237,77 +236,77 @@ export const maltese: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Indoor home climates worldwide—as an undercoat-free 3-to-4-kg toy breed, the Maltese must live strictly indoors and wear a warm sweater in cold or wet weather",
-        "Exceptionally well suited to flats, city apartments, and small homes with or without a garden, provided it receives regular daily outings",
-        "Provide low pet steps or ramps beside sofas and beds to protect delicate kneecaps and bones from jumping injuries"
+        "Strictly an indoor companion in every climate—with no insulating undercoat and a 3-to-4-kg frame, it needs a warm coat outdoors in chilly or wet weather",
+        "Ideal for apartments, flats, and smaller homes with or without a garden when given regular daily walks",
+        "Low ramps or pet steps next to beds and couches help protect fragile kneecaps and bones from jumping injuries"
       ],
 
       aloneTimeTolerance:
-        "Low; deeply devoted to human companionship, Maltese frequently struggle with separation anxiety and barking when left alone for full workdays."
+        "Low; bred for close human company, Maltese often develop separation anxiety and persistent barking if left alone for full workdays."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced toy- or small-breed dog food matched to life stage, with tiny kibbles easy for small jaws to chew.",
+      "Complete, balanced toy- or small-breed formula suited to life stage, with small kibble pieces comfortable for tiny jaws.",
 
     feedingFrequency: {
       puppy:
-        "Three to four small frequent meals daily until at least six months of age to guard against dangerous toy-breed juvenile hypoglycemia (low blood sugar).",
+        "Three to four small, well-spaced meals daily until at least six months of age to protect against toy-breed juvenile hypoglycemia (low blood sugar).",
       adult:
-        "Two measured small meals daily on a consistent schedule to sustain lean body weight and steady blood sugar.",
+        "Two measured small meals daily on a regular schedule to maintain lean condition and steady energy.",
       senior:
-        "Two small, easily digestible meals daily supporting senior dental, cardiac, and joint wellness."
+        "Two small, easily digested meals daily supporting senior dental, heart, and joint health."
     },
 
     guidelines:
-      "Measure every tiny meal carefully—because a Maltese weighs only 3 to 4 kg, even a handful of extra treats rapidly adds unhealthy weight that strains luxating patellas and airways. Some Maltese can be finicky eaters, so avoid free-feeding table scraps that worsen dental tartar and picky habits. Divide adult rations into two small daily meals, watch young puppies closely for skipped meals (hypoglycemia risk), and provide clean fresh water continuously (using a narrow bowl or water bottle if needed to reduce beard dampness).",
+      "Measure every portion carefully: on a 3-to-4-kg body, just a few extra treats can quickly trigger weight gain that stresses kneecaps and airways. Because some Maltese can be selective eaters, avoid table scraps that encourage pickiness and worsen dental tartar. Feed adults two measured meals daily, monitor young puppies closely for skipped meals, and keep clean water available at all times.",
 
     considerations: [
-      "Very small Maltese puppies are vulnerable to acute juvenile hypoglycemia if meals are skipped or delayed—feed frequent small meals and consult a veterinarian immediately for lethargy or trembling.",
-      "Keep adults strictly trim to minimize strain on patellas, trachea, and mitral heart valves.",
-      "Transition gradually between diet formulas over five to seven days."
+      "Tiny Maltese puppies are prone to dangerous drops in blood sugar (juvenile hypoglycemia) if meals are missed—feed small meals frequently and seek urgent veterinary care for weakness or trembling.",
+      "Keep adults trim to reduce strain on patellas, the trachea, and heart valves.",
+      "Switch foods gradually over five to seven days."
     ],
 
     note:
-      "Daily portions are very small for a 3-to-4-kg adult and must be calibrated closely with a veterinarian to avoid obesity or underfeeding."
+      "Exact daily gram amounts are very small for a 3-to-4-kg adult; work with a veterinarian to set accurate portions."
   },
 
   health: {
     overview:
-      "The Maltese is a remarkably long-lived toy breed with a typical life expectancy of 12 to 15 years (often exceeding 12 to 14 years with diligent care), yet several well-documented congenital, orthopaedic, neurological, and dental conditions define lifelong veterinary management and pre-breeding screening: (1) Congenital Portosystemic Shunts (PSS) & Hepatic Microvascular Dysplasia (MVD) — abnormal liver blood vessels bypassing detoxification, causing stunted growth, dullness, circling, or neurological signs; paired Serum Bile Acids (SBA) testing is a core North American pre-breeding requirement (validated in 2023 clinical research showing dramatically elevated preoperative SBA in affected Maltese vs. healthy controls); (2) Patellar Luxation — slipping kneecaps (Grades I–IV, most often Grades I–II in Maltese), a core North American pre-breeding requirement and noted Nordic concern; (3) Cardiac Disease (especially Myxomatous Mitral Valve Disease / MMVD and Patent Ductus Arteriosus) — core North American cardiac screening target and major senior toy-breed priority; (4) Toy-Breed Neurological Disorders — including Idiopathic Generalized Tremor Syndrome (IGTS, historically 'little white shaker dog syndrome,' an acute corticosteroid-responsive cerebellar tremor syndrome in young small dogs highlighted in a 2025 198-dog veterinary study) and rare immune-mediated Necrotizing Meningoencephalitis (NME, documented in young Maltese aged 9 months to 4 years); (5) Glycogen Storage Disease Type Ia (GSD-Ia; G6PC1 p.Met121Ile) — a rare autosomal-recessive neonatal metabolic disorder originally mapped in Maltese puppies in 1997 (DNA-testable); and (6) Severe Small-Breed Periodontal/Dental Disease, Hereditary Eye Conditions (core British eye screening) & Tear Staining, Collapsed Trachea, Umbilical Hernia, and Juvenile Hypoglycemia.",
+      "The Maltese is a long-lived toy companion with a typical lifespan of 12 to 15 years, though responsible ownership and pre-breeding screening focus on several documented conditions: (1) Congenital Portosystemic Shunts (PSS) and Hepatic Microvascular Dysplasia (MVD)—abnormal liver blood vessels that bypass normal detoxification and can cause poor growth or neurological signs, screened via paired Serum Bile Acids (SBA) testing (supported by a 2023 clinical study showing markedly higher preoperative SBA in affected Maltese than in healthy controls); (2) Patellar Luxation—slipping kneecaps (Grades I–IV, most often Grades I–II in this breed), a core pre-breeding orthopaedic check; (3) Heart Disease—especially senior myxomatous mitral valve disease (MMVD) and congenital patent ductus arteriosus (PDA), making veterinary cardiac checks essential; (4) Toy-Breed Neurological Syndromes—including Idiopathic Generalized Tremor Syndrome (IGTS, often called 'white shaker dog syndrome,' an acute corticosteroid-responsive cerebellar tremor disorder highlighted in a 2025 198-dog clinical study) and rare immune-mediated Necrotizing Meningoencephalitis (NME, reported in young Maltese aged 9 months to 4 years); (5) Glycogen Storage Disease Type Ia (GSD-Ia; G6PC1 p.Met121Ile)—a rare autosomal-recessive neonatal metabolic disorder identified in Maltese puppies in 1997 with DNA testing available; and (6) Severe Small-Breed Dental Disease, Hereditary Eye Disorders and Tear Staining, Collapsing Trachea, Umbilical Hernia, and Juvenile Hypoglycemia.",
 
     commonConditions: [
-      "Patellar luxation (slipping kneecaps, Grades I–IV) — one of the most frequent inherited orthopaedic conditions in Maltese (core North American pre-breeding clearance and noted Nordic health concern)",
-      "Congenital portosystemic shunt (PSS) and hepatic microvascular dysplasia (MVD) — inherited liver-circulation anomalies screened via pre-breeding Serum Bile Acids (SBA) testing (validated in 2023 Maltese clinical research)",
-      "Severe periodontal / dental disease and retained deciduous teeth — toy-breed jaw crowding causes rapid plaque and tartar buildup, requiring daily home brushing and routine veterinary cleanings",
-      "Cardiac disease (myxomatous mitral valve disease [MMVD] in middle-aged/senior dogs and congenital patent ductus arteriosus [PDA]) — core North American pre-breeding cardiac screening priority",
-      "Neurological conditions: Idiopathic Generalized Tremor Syndrome (IGTS / 'white shaker dog syndrome' — acute corticosteroid-responsive whole-body tremors in young Maltese) and rare Necrotizing Meningoencephalitis (NME — immune-mediated brain inflammation reported in young Maltese)",
-      "Hereditary eye disorders (progressive retinal atrophy, cataracts, distichiasis/entropion, blocked tear ducts causing epiphora/tear staining — core British eye screening), collapsing trachea, umbilical hernia, juvenile hypoglycemia, and rare DNA-testable autosomal-recessive Glycogen Storage Disease Type Ia (GSD-Ia; G6PC1 p.Met121Ile)"
+      "Patellar luxation (slipping kneecaps, Grades I–IV) — one of the most frequent orthopaedic issues in Maltese and a core pre-breeding check",
+      "Congenital portosystemic shunt (PSS) and hepatic microvascular dysplasia (MVD) — inherited liver-vessel anomalies evaluated with pre-breeding Serum Bile Acids (SBA) testing (corroborated in 2023 Maltese clinical research)",
+      "Severe periodontal disease and retained baby teeth — crowded toy jaws build plaque and tartar rapidly without daily brushing and routine veterinary cleanings",
+      "Heart disease (myxomatous mitral valve disease [MMVD] in older dogs and congenital patent ductus arteriosus [PDA]) — key pre-breeding cardiac screening target and senior care priority",
+      "Neurological disorders: Idiopathic Generalized Tremor Syndrome (IGTS / 'white shaker dog syndrome' — acute corticosteroid-responsive tremors in young small dogs) and rare Necrotizing Meningoencephalitis (NME — immune-mediated brain inflammation documented in young Maltese)",
+      "Hereditary eye conditions (progressive retinal atrophy, cataracts, eyelid or tear-duct issues causing tear staining), collapsing trachea, umbilical hernia, juvenile hypoglycemia, and rare DNA-testable autosomal-recessive Glycogen Storage Disease Type Ia (GSD-Ia; G6PC1 p.Met121Ile)"
     ],
 
     preventiveCare: [
-      "Insist on documented public pre-breeding clearances for both parents: patellar luxation evaluation, veterinary cardiac evaluation, paired Serum Bile Acids (SBA) liver screening, and specialist veterinary ophthalmologist eye examination (plus G6PC1 GSD-Ia DNA awareness where lines warrant testing).",
-      "Brush teeth daily using canine enzymatic toothpaste and schedule regular veterinary dental scaling to prevent painful periodontal disease and tooth loss.",
-      "Always use a soft, well-fitted chest harness rather than a neck collar to protect the delicate trachea, provide pet steps for high furniture to safeguard kneecaps, and feed young puppies frequent small meals to prevent hypoglycemia.",
-      "Brush daily to prevent painful skin-trapping mats, wipe around eyes daily, check ears weekly, and schedule annual (twice-yearly for seniors) veterinary cardiac and wellness exams."
+      "Verify documented pre-breeding health clearances for both parents: patellar luxation evaluation, veterinary cardiac exam, paired Serum Bile Acids (SBA) liver screening, and specialist eye examination (plus G6PC1 GSD-Ia DNA testing where relevant).",
+      "Brush teeth daily with canine enzymatic toothpaste and schedule regular veterinary dental cleanings to prevent painful gum disease and tooth loss.",
+      "Walk on a soft chest harness instead of a neck collar to protect the delicate trachea, use pet steps by tall furniture to safeguard kneecaps, and feed young puppies frequent small meals to prevent hypoglycemia.",
+      "Brush daily to stop skin-trapping mats, wipe eye corners daily, check ears weekly, and keep up annual (or twice-yearly senior) veterinary heart and wellness checkups."
     ],
 
     recommendedScreenings: [
-      "Patellar luxation evaluation prior to breeding (core North American pre-breeding requirement)",
-      "Veterinary cardiac evaluation prior to breeding (core North American pre-breeding requirement)",
-      "Serum Bile Acids (SBA) testing for congenital portosystemic shunt / microvascular dysplasia (core North American pre-breeding requirement)",
-      "Specialist veterinary ophthalmologist eye examination prior to breeding (British Best Practice screening), plus optional DNA test for Maltese Glycogen Storage Disease Type Ia (G6PC1 p.Met121Ile)"
+      "Patellar luxation evaluation prior to breeding",
+      "Veterinary cardiac examination prior to breeding",
+      "Paired Serum Bile Acids (SBA) testing for congenital portosystemic shunt and microvascular dysplasia prior to breeding",
+      "Specialist veterinary ophthalmologist eye examination prior to breeding, plus optional DNA screening for Glycogen Storage Disease Type Ia (G6PC1 p.Met121Ile)"
     ],
 
     dentalCare:
-      "Brush teeth daily using canine enzymatic toothpaste (ideally paired with daily coat brushing) and schedule routine veterinary dental exams and professional cleanings, as Maltese are highly prone to age-related periodontal disease and tartar buildup.",
+      "Brush teeth every day with canine enzymatic toothpaste and schedule periodic veterinary dental cleanings, because Maltese are highly prone to early tartar buildup and periodontal disease.",
 
     earCare:
-      "Inspect the long feathered drop ears weekly for wax buildup, moisture, or debris, keeping the ear canal cleanly aerated (gently managing excess ear hair as advised by your veterinarian or groomer).",
+      "Check the feathered drop ears weekly for wax, moisture, or debris, and keep the ear canals cleanly ventilated with gentle grooming as advised by a veterinarian.",
 
     skinCare:
-      "Brush and comb the silky single coat down to the skin daily (or maintain a neat trimmed pet cut) to prevent painful mats and skin infections, bathe regularly with gentle conditioning products, and keep eye corners clean and dry."
+      "Brush and comb the silky single coat down to the skin daily (or keep a neat trimmed pet cut) to avoid mats and skin infections, bathe regularly with mild conditioning products, and keep eye areas clean and dry."
   },
 
   suitability: {
@@ -318,73 +317,71 @@ export const maltese: Breed = {
     apartmentLiving: true,
 
     idealFor: [
-      "Apartment dwellers, retirees, active seniors, and work-from-home owners wanting a devoted, low-shedding, long-lived 3-to-4-kg lap companion",
-      "First-time dog owners prepared to commit to daily brushing (or regular professional pet-trim grooming) and daily toothbrushing",
-      "Households with older, gentle children who handle a tiny toy dog respectfully, or owners interested in fun toy-breed trick training and agility"
+      "Apartment residents, retirees, seniors, and work-from-home owners looking for a devoted, very low-shedding, long-lived 3-to-4-kg lap companion",
+      "First-time dog owners ready for daily coat brushing (or scheduled professional trims) and daily toothbrushing",
+      "Homes with older, gentle children who handle a tiny dog carefully, or owners who enjoy fun trick training and small-dog agility"
     ],
 
     notIdealFor: [
-      "Households with rambunctious toddlers or very young children who might accidentally drop or injure a fragile 3-to-4-kg toy dog",
-      "Busy owners away from home for long daily workdays (prone to separation anxiety and lonely barking)",
-      "People unwilling to budget daily brushing time or recurring professional grooming and veterinary dental costs"
+      "Families with energetic toddlers or very young children who could accidentally drop or injure a fragile 3-to-4-kg dog",
+      "Households away from home for long workdays every day, as the breed is prone to separation anxiety and lonely barking",
+      "Owners unwilling to commit to daily brushing, regular professional grooming, and proactive veterinary dental care"
     ]
   },
 
   funFacts: [
-    "Contrary to popular assumption, the name *Maltese* does not refer exclusively to the island of Malta—it derives from the ancient Semitic root *màlat*, meaning 'harbour' or 'refuge,' reflecting tiny ancestors that hunted rats in Central Mediterranean port warehouses and ship holds before charming Greek and Roman nobles.",
-    "Its history spans more than two millennia: small white *canes melitenses* were recorded around the time of Aristotle (384–322 BC), praised by first-century writer Strabo, painted by Renaissance masters, and immortalized in an 1833 portrait still preserved in the Royal Library of Malta.",
-    "Despite its snowy pure white silky coat, look beneath the hair and you will often find tight skin dotted with dark or reddish wine-coloured pigment patches—especially along the back.",
-    "Unlike shedding double-coated dogs, a Maltese has no woolly undercoat at all: its single silky coat grows continuously to floor length like human hair, resulting in minimal household shedding in exchange for serious daily combing.",
-    "In 1997, medical geneticists mapped a naturally occurring *G6PC1* (`p.Met121Ile`) mutation causing Glycogen Storage Disease Type Ia directly in Maltese puppies—providing veterinary breeders a DNA screening tool while creating the first natural canine model that later advanced human gene-therapy research."
+    "The breed's name traces to the ancient Semitic root *màlat*, meaning 'harbour' or 'refuge,' pointing to tiny ancestors that hunted rats in Central Mediterranean port warehouses and ship holds long before becoming noble lapdogs.",
+    "Small white *canes melitenses* appeared in writings from Aristotle's time (384–322 BC), were praised by the first-century author Strabo, featured in Renaissance portraits, and appear in an 1833 painting still kept in the Royal Library of Malta.",
+    "Beneath its snowy white coat, the Maltese's tight skin often displays dark or reddish wine-coloured pigment patches, especially along the back.",
+    "Because it has no woolly undercoat, its silky single coat grows continuously to floor length like human hair—keeping household shedding very low in exchange for daily combing.",
+    "In 1997, researchers identified a naturally occurring *G6PC1* (`p.Met121Ile`) mutation causing Glycogen Storage Disease Type Ia in Maltese puppies, providing a DNA screening test for breeders and the first natural canine model used to advance human gene-therapy research."
   ],
 
   faq: [
     {
-      question: "What is a Maltese?",
+      question: "What kind of dog is a Maltese?",
       answer:
-        "The Maltese (also called the Bichon Maltais) is an ancient Central Mediterranean toy companion dog famous for its flowing, floor-length, pure white silky single coat, dark button eyes, black nose, and cheerful, gentle, devoted personality."
+        "The Maltese (also known as the Bichon Maltais) is an ancient Central Mediterranean toy companion celebrated for its straight, floor-length, pure white silky single coat, dark eyes, black nose, and affectionate, playful nature."
     },
     {
-      question: "How tall and heavy is a Maltese?",
+      question: "How big does a Maltese grow?",
       answer:
-        "Adult males stand 21 to 25 cm at the withers and adult females stand 20 to 23 cm, with both sexes weighing 3 to 4 kg."
+        "Adult males measure 21 to 25 cm at the withers and females measure 20 to 23 cm, with both sexes weighing 3 to 4 kg."
     },
     {
-      question: "How long does a Maltese live?",
+      question: "What is the typical lifespan of a Maltese?",
       answer:
-        "One of the longer-lived toy breeds, the Maltese has a typical life expectancy of 12 to 15 years with attentive dental care, lean weight management, and health-screened parentage."
+        "Maltese are a long-lived toy breed, typically living 12 to 15 years with attentive dental care, lean body condition, and health-screened parents."
     },
     {
-      question:
-        "Is a Maltese good for apartments, seniors, and first-time owners?",
+      question: "Are Maltese a good fit for apartments, seniors, and first-time owners?",
       answer:
-        "Yes. Its tiny 3-to-4-kg size, modest exercise needs (20 to 30 minutes daily), very low shedding, and affectionate adaptable character make it a classic match for apartments, seniors, and first-time owners—provided someone is home regularly and committed to daily coat and dental upkeep."
+        "Yes. Their 3-to-4-kg size, modest daily exercise needs (20 to 30 minutes), very low shedding, and loving indoor temperament suit apartments, seniors, and first-time owners well—as long as someone is home regularly and committed to daily grooming and toothbrushing."
     },
     {
-      question:
-        "How much grooming and shedding should I expect from a Maltese?",
+      question: "How much grooming and shedding does a Maltese have?",
       answer:
-        "Shedding is minimal because the Maltese has a single silky coat with no undercoat, but grooming demands are high: a full-length coat requires gentle daily brushing and combing down to the skin plus regular conditioning baths, while a shorter 'puppy cut' trimmed every 4 to 6 weeks eases maintenance. Daily eye wiping and daily toothbrushing are also essential."
+        "Shedding is very low because there is no undercoat, but grooming effort is high: a long coat needs gentle daily brushing and combing down to the skin plus regular conditioning baths, while a trimmed 'puppy cut' every 4 to 6 weeks simplifies daily upkeep. Daily eye wiping and daily toothbrushing are also important."
     },
     {
-      question: "Are Maltese good with children and easy to train?",
+      question: "How do Maltese do with children and training?",
       answer:
-        "Maltese are warm, playful, and affectionate with older, gentle children, though their tiny 3-to-4-kg frame is too fragile for roughhandling toddlers. Bright and eager to learn tricks, they respond wonderfully to consistent, gentle, reward-based training—though patient routines are needed for small-bladder housetraining and preventing separation anxiety."
+        "They are warm and playful with older, gentle children, but their tiny 3-to-4-kg frame is too delicate for roughhousing toddlers. Smart and eager to learn tricks, they respond best to gentle, reward-based training, consistent small-bladder housetraining, and early alone-time practice."
     },
     {
-      question:
-        "Why do Maltese get reddish-brown tear stains around their eyes?",
+      question: "What causes reddish-brown tear stains under a Maltese's eyes?",
       answer:
-        "Excess moisture from shallow tear drainage, blocked tear ducts, irritating facial hairs, or even underlying dental/ear irritation leaves porphyrin-rich tears on pure white fur. Wiping the eye area clean and dry daily helps, and persistent or heavy tear staining warrants a veterinary check."
+        "Moisture from shallow eye sockets, blocked tear ducts, stray facial hairs, or ear and dental irritation deposits porphyrins onto white fur. Wiping the eye area dry daily helps, and persistent staining should be checked by a veterinarian."
     },
     {
-      question: "What are the main health concerns for a Maltese?",
+      question: "What health problems are Maltese prone to?",
       answer:
-        "Major documented priorities include patellar luxation (slipping kneecaps), congenital portosystemic liver shunts / microvascular dysplasia (screened via Serum Bile Acids), severe periodontal/dental disease, heart disease (mitral valve disease), idiopathic generalized tremor syndrome ('white shaker dog syndrome') and rare necrotizing meningoencephalitis, hereditary eye disorders, collapsing trachea, juvenile hypoglycemia, and rare DNA-testable Glycogen Storage Disease Type Ia (G6PC1)."
+        "Documented priorities include patellar luxation (slipping kneecaps), congenital portosystemic liver shunts and microvascular dysplasia (screened via Serum Bile Acids), severe dental disease, heart disease (mitral valve disease), idiopathic generalized tremor syndrome ('white shaker dog syndrome') and rare necrotizing meningoencephalitis, hereditary eye conditions, collapsing trachea, juvenile hypoglycemia, and rare DNA-testable Glycogen Storage Disease Type Ia (G6PC1)."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
     "fci-maltese-official-standard",
     "fci-maltese-nomenclature",
     "rkc-maltese-breed-standard",
@@ -397,6 +394,7 @@ export const maltese: Breed = {
     "pmc-liatis-2025-generalized-tremors-igts",
     "pubmed-stalis-1995-maltese-nme",
     "pubmed-kishnani-1997-maltese-gsd1a",
+    "the-dog-api",
     "wikimedia-maltese-dog-show-2013-armstrong",
     "wikimedia-maltese-dog-1-borba",
     "wikimedia-bichon-maltes-boschiazzo"
@@ -404,11 +402,16 @@ export const maltese: Breed = {
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
-      note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Taxonomy: Canis lupus familiaris (domestic dog)."
+        }
+      ],
+      verifiedOn: "2026-12-14",
+      note: "Domestic dog scientific classification verified via NatureServe."
     },
 
     alternateNames: {
@@ -423,10 +426,15 @@ export const maltese: Breed = {
           id: "akc-maltese-breed-profile",
           role: "verified",
           locator: "Notes historical nickname 'Ye Ancient Dogge of Malta'."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.alt_names: Maltese Lion Dog, Ancient Dog of Malta, Roman Ladies' Dog, Melitaie Dog."
         }
       ],
-      verifiedOn: "2026-12-13",
-      note: "Verified across FCI Nomenclature No. 65, AKC, and historical European nomenclature."
+      verifiedOn: "2026-12-14",
+      note: "Verified across FCI Nomenclature No. 65, AKC, and historical European nomenclature; corroborated by The Dog API."
     },
 
     group: {
@@ -446,11 +454,16 @@ export const maltese: Breed = {
           id: "akc-maltese-breed-profile",
           role: "verified",
           locator: "AKC Toy Group."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.breed_group: Toy."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-14",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group label phrased without registry, section, or working-trial terminology per Rule 5."
     },
 
     origin: {
@@ -470,9 +483,14 @@ export const maltese: Breed = {
           id: "skk-malteser-profile",
           role: "verified",
           locator: "Ursprungsland: Centrala Medelhavsområdet; Hemland: Italien."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.origin: Malta, Mediterranean Basin."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-14",
       note:
         "Origin (Central Mediterranean Basin) and patronage (Italy) verified directly from FCI Standard No. 65, FCI Nomenclature No. 65, and SKK."
     },
@@ -499,9 +517,14 @@ export const maltese: Breed = {
           id: "akc-maltese-breed-profile",
           role: "verified",
           locator: "AKC recognition 1888; 'Ye Ancient Dogge of Malta'; low-shedding floor-length silky coat."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description and breed.history corroborate ancient Mediterranean toy companion with long silky white coat."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-14",
       note:
         "Synthesized in original prose from FCI Standard No. 65, FCI Nomenclature No. 65, RKC, AKC, SKK, and SCC."
     },
@@ -518,11 +541,16 @@ export const maltese: Breed = {
           id: "rkc-maltese-breed-standard",
           role: "verified",
           locator: "Corroborates straight silky coat without woolly undercoat, dark oval eyes with black rims/haloes, black nose/pads, and pure white colour."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "GET /breeds/{id}/colours lists a generic 17-colour species-wide array (Black, Blue, Brindle, Merle, Red, Tricolour, etc.); excluded non-breed colours in favour of FCI Standard No. 65 pure white (pale ivory permitted) specification."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-14",
       note:
-        "All anatomical proportions, single silky coat texture, pigment requirements, and disqualifications follow FCI Standard No. 65 (2015) and RKC Standard (2025)."
+        "All anatomical proportions, single silky coat texture, pigment requirements, and colour rules follow FCI Standard No. 65 (2015) and RKC Standard."
     },
 
     "physical.height": {
@@ -547,11 +575,16 @@ export const maltese: Breed = {
           id: "rkc-maltese-breed-standard",
           role: "cited",
           locator: "RKC Standard specifies height not exceeding 25 cm."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.height.metric: 18-23 cm (unsexed, derived from AKC 7-9 in); retained official FCI Standard No. 65 centimetre ranges (21-25 cm males, 20-23 cm females)."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-14",
       note:
-        "Preserved verbatim in published unit of centimetres (males 21 to 25 cm, females 20 to 23 cm) from FCI Standard No. 65, SKK, and SCC."
+        "Preserved verbatim in published unit of centimetres (males 21 to 25 cm, females 20 to 23 cm) from FCI Standard No. 65, SKK, and SCC; The Dog API's smaller 18-23 cm range recorded as conflicting."
     },
 
     "physical.weight": {
@@ -571,11 +604,16 @@ export const maltese: Breed = {
           id: "scc-bichon-maltais-profile",
           role: "verified",
           locator: "Poids: 3 à 4 kg."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.weight.metric: 1.8-3.2 kg (derived from AKC under-7-lb range); retained official FCI Standard No. 65 kilogram range (3-4 kg)."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-14",
       note:
-        "Preserved verbatim in published unit of kilograms (3 to 4 kg for both sexes) from FCI Standard No. 65, SKK, and SCC."
+        "Preserved verbatim in published unit of kilograms (3 to 4 kg for both sexes) from FCI Standard No. 65, SKK, and SCC; The Dog API's lighter 1.8-3.2 kg range recorded as conflicting."
     },
 
     "physical.lifespanYears": {
@@ -590,11 +628,16 @@ export const maltese: Breed = {
           id: "rkc-maltese-breed-profile",
           role: "cited",
           locator: "Breed characteristics: Lifespan: Over 12 years."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.life_span: 12-15 years."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-14",
       note:
-        "Verified directly from AKC breed profile (12–15 years) and corroborated by RKC (>12 years)."
+        "Verified directly from AKC breed profile (12–15 years) and corroborated by RKC (>12 years) and The Dog API."
     },
 
     "physical.sheddingLevel": {
@@ -616,7 +659,7 @@ export const maltese: Breed = {
           locator: "Explicitly describes Maltese as low-shedding."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -629,7 +672,7 @@ export const maltese: Breed = {
           locator: "Lips slightly developed in depth, labial commissure not visible, upper lips adapt closely to lower lips."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-14",
       note: "Tight, clean lips keep everyday drooling minimal."
     },
 
@@ -655,9 +698,14 @@ export const maltese: Breed = {
           id: "scc-bichon-maltais-profile",
           role: "verified",
           locator: "Calm, thoughtful companion prone to anxiety when owners are absent."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.temperament: Playful, gentle, affectionate, charming, fearless, alert, adaptable."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -667,7 +715,7 @@ export const maltese: Breed = {
         {
           id: "akc-maltese-breed-profile",
           role: "cited",
-          locator: "Lovey-dovey affection, friendly with strangers, alert watchdog, playful, reward-trainable, low alone-time tolerance"
+          locator: "High affection, friendly with strangers, alert watchdog, playful, reward-trainable, low alone-time tolerance"
         },
         {
           id: "skk-malteser-profile",
@@ -718,7 +766,7 @@ export const maltese: Breed = {
           locator: "Exercise: Daily walks or indoor/yard play usually suffice to keep them fit."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -749,7 +797,7 @@ export const maltese: Breed = {
           locator: "Well suited to apartment living with regular daily outings."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -762,7 +810,7 @@ export const maltese: Breed = {
           locator: "Size of garden: Small/medium garden; Town or country: Either."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -775,7 +823,7 @@ export const maltese: Breed = {
           locator: "Single silky coat with no undercoat; strictly indoor toy companion."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -793,7 +841,7 @@ export const maltese: Breed = {
           locator: "Companionship-focused toy breed struggling when left alone for long periods."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -811,7 +859,7 @@ export const maltese: Breed = {
           locator: "Notes toy breeds can be finicky eaters."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-14",
       note: "Grounded in AKC weight-management guidance and standard toy-breed puppy hypoglycemia precautions."
     },
 
@@ -853,7 +901,7 @@ export const maltese: Breed = {
         {
           id: "pmc-liatis-2025-generalized-tremors-igts",
           role: "verified",
-          locator: "J Vet Intern Med 2025 (PMC11951301, PMID 40152656): 198 canine tremor cases—IGTS ('white shaker dog syndrome', 24.7%) presenting acutely in young small dogs and responding to corticosteroids."
+          locator: "J Vet Intern Med 2025 (PMC11951301, PMID 40152656): 198 canine tremor cases—IGTS ('white shaker dog syndrome', 49/198, 24.7%) presenting acutely in young small dogs and responding to corticosteroids."
         },
         {
           id: "pubmed-stalis-1995-maltese-nme",
@@ -866,7 +914,7 @@ export const maltese: Breed = {
           locator: "Biochem Mol Med 1997 (PMID 9259982): Autosomal-recessive G6PC (G6PC1) p.Met121Ile mutation causing neonatal GSD-Ia in Maltese puppies."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-14",
       note:
         "Synthesizes AMA CHIC, RKC, SKK, AKC, and four peer-reviewed Maltese veterinary studies (PSS/SBA, IGTS, NME, GSD-Ia) without naming clubs or registries in user-facing text."
     },
@@ -910,7 +958,7 @@ export const maltese: Breed = {
           locator: "Patellar luxation and umbilical hernia"
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-14",
       note: "Stratifies core orthopaedic, hepatic-vascular, dental, cardiac, neurological, ocular, and rare metabolic disorders."
     },
 
@@ -956,7 +1004,7 @@ export const maltese: Breed = {
           locator: "Optional G6PC1 p.Met121Ile GSD-Ia DNA testing."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-14",
       note:
         "Summarizes AMA CHIC, Royal Kennel Club, and peer-reviewed screening frameworks without naming clubs or registries in user-facing prose."
     },
@@ -970,7 +1018,7 @@ export const maltese: Breed = {
           locator: "Health & Grooming: Prone to dental disease; brush daily with canine toothpaste plus routine veterinary cleanings."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-14",
       note: "Directly grounded in AKC daily dental-care guidance."
     },
 
@@ -988,7 +1036,7 @@ export const maltese: Breed = {
           locator: "Keep ears clean and free of excess hair."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-14",
       note: "Directly grounded in AKC and SKK drop-ear care guidance."
     },
 
@@ -1006,7 +1054,7 @@ export const maltese: Breed = {
           locator: "Daily gentle brushing/combing to skin and regular conditioning baths."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-14",
       note: "Directly grounded in SCC and AKC silky-coat skin hygiene guidance."
     },
 
@@ -1048,7 +1096,7 @@ export const maltese: Breed = {
           locator: "1997 identification of Maltese G6PC1 p.Met121Ile GSD-Ia mutation as the first natural canine model for gene therapy."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-14",
       note: "Verified etymological, historical, anatomical, and biomedical facts."
     },
 
@@ -1091,11 +1139,11 @@ export const maltese: Breed = {
           locator: "G6PC1 GSD-Ia"
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-14",
       note:
         "FAQ answers synthesize FCI Standard No. 65, RKC, AKC, AMA, SKK, SCC, and peer-reviewed studies without naming clubs or registries in user-facing prose."
     }
   },
 
-  updatedOn: "2026-12-13"
+  updatedOn: "2026-12-14"
 };
