@@ -295,13 +295,14 @@
 292:border_terrier - CG
 293:redbone_coonhound - CG
 294:anglo-francais_de_petite_venerie - CG
+295:korean_jindo - CG
+296:welsh_corgi,_pembroke - CG
+297:bluetick_coonhound - CG
+298:havanese - CG
+299:bergamasco_shepherd - CG
 
-295:korean_jindo - C
-296:welsh_corgi,_pembroke - C
-297:bluetick_coonhound - C
-298:havanese - C
-299:bergamasco_shepherd - C
-300:american_water_spaniel - C
+300:american_water_spaniel - CR
+
 301:jagdterrier - C
 302:vizsla - C
 303:tibetan_mastiff - C
@@ -334,14 +335,14 @@
 330:wirehaired_pointing_griffon - C
 331:tibetan_spaniel - C
 332:spanish_water_dog - C
+333:serbian_tricolour_hound - C
+334:bouvier_des_ardennes - C
+335:boerboel - C
+336:flat-coated_retriever - C
+337:norwegian_buhund - C
 
-333:serbian_tricolour_hound - R
+338:braque_du_bourbonnais - R
 
-334:bouvier_des_ardennes
-335:boerboel
-336:flat-coated_retriever
-337:norwegian_buhund
-338:braque_du_bourbonnais
 339:munsterlander,_large
 340:irish_red_and_white_setter
 341:siberian_husky

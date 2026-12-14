@@ -16,8 +16,7 @@ export const bergamasco_shepherd: Breed = {
     "Bergamasco"
   ],
 
-  group:
-    "Sheepdogs and Cattledogs (except Swiss Cattledogs); Section 1 — Sheepdogs (with working trial; also classified in the Herding and Pastoral groups)",
+  group: "Herding and Pastoral Sheepdogs",
 
   origin: {
     country: "Italy",
@@ -31,7 +30,7 @@ export const bergamasco_shepherd: Breed = {
         "https://commons.wikimedia.org/wiki/File:Pastore_bergamasco.jpg",
       title: "Pastore bergamasco.jpg",
       description:
-        "An adult grey-patched Bergamasco Shepherd outdoors, displaying its unmistakable rustic felted flocks ('taccole' or 'bioccoli') falling from the topline down the flanks and legs, abundant facial hair shadowing its calm eyes, and sturdy alpine build.",
+        "Outdoor view of an adult grey-patched Bergamasco Shepherd showing its rustic felted flocks ('taccole' or 'bioccoli') draping from the back down the sides and legs, shaggy facial hair shading calm eyes, and solid mountain build.",
       creator: "CT M",
       uploader: "Flickr upload bot",
       capturedOn: "2008-01-11",
@@ -42,7 +41,7 @@ export const bergamasco_shepherd: Breed = {
       attribution:
         "Photo by CT M, Wikimedia Commons, CC BY 2.0. Source: https://commons.wikimedia.org/wiki/File:Pastore_bergamasco.jpg. License: https://creativecommons.org/licenses/by/2.0/. Changes, if any, must be indicated.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-08"
+      metadataCheckedOn: "2026-12-14"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Bergamascomusta1.jpg",
@@ -50,7 +49,7 @@ export const bergamasco_shepherd: Breed = {
         "https://commons.wikimedia.org/wiki/File:Bergamascomusta1.jpg",
       title: "Bergamascomusta1.jpg",
       description:
-        "An adult opaque-black Bergamasco Shepherd showcasing its square, powerfully built rustic silhouette, heavy protective flocks covering body and limbs, high-set semi-drop fringed ears, and serene, attentive mountain-dog poise.",
+        "Adult matte-black Bergamasco Shepherd standing outdoors, highlighting its square muscular alpine outline, thick weatherproof flocks along the torso and legs, fringed semi-drop ears, and composed, watchful bearing.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2026-06-07",
@@ -61,27 +60,27 @@ export const bergamasco_shepherd: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY 4.0. Source: https://commons.wikimedia.org/wiki/File:Bergamascomusta1.jpg. License: https://creativecommons.org/licenses/by/4.0/. Changes, if any, must be indicated.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-08"
+      metadataCheckedOn: "2026-12-14"
     }
   ],
 
   overview: {
     summary:
-      "An ancient, serene, and remarkably self-possessed mountain sheepdog from the Italian Alps of Bergamo, instantly recognizable by its unique triple-textured coat that weaves naturally into flat, weatherproof, virtually non-shedding felted flocks—paired with patient family devotion and quiet protective vigilance.",
+      "An ancient, composed, and deeply devoted alpine sheepdog from northern Italy, famed for its triple-textured coat that naturally felts into flat, weatherproof, virtually non-shedding flocks and for its patient, discerning protective nature.",
 
     description:
-      "The Bergamasco Shepherd—known natively as the Cane da Pastore Bergamasco—is a powerfully constructed, well-proportioned, rustic medium-to-large mountain herder engineered for tireless endurance over steep alpine passes rather than flashy flatland speed. Square in outline (with body length equal to withers height and chest depth reaching 50% of height), it pairs a straight muscular back, short convex loin, broad 30-degree sloping croup, straight sturdy limbs, oval tight dark-padded feet, and a low-set thick tapering sabre tail (carried laterally like a flag when moving) with a free, steady, low-reaching extended trot built to conserve energy over rough slopes. Beneath abundant disheveled facial hair lies a refined, wrinkle-free head with parallel skull and muzzle planes (1:1 skull-to-muzzle ratio), a truncated blunt muzzle, solid black nose, tight black dewlap-free lips, strong white teeth in a regular scissor bite, high-set triangular semi-drop ears (11 to 13 cm long), and large chestnut eyes shaded by extraordinarily long eyelashes that lift forehead hair like a natural alpine sun visor. Its crowning marvel is a complex three-texture coat of dense fine undercoat, harsh 'goat hair' across the forequarters, and non-moulting wool across the middle and rear that naturally interweaves into broad, flat, boiled-wool mats ('flocks', 'taccole', or 'bioccoli') in shades of grey, merle-patched grey, or opaque black—shielding a calm, deeply bonded, discerning guardian that thinks like an equal partner rather than a blind subordinate.",
+      "The Bergamasco Shepherd (Cane da Pastore Bergamasco) is a sturdy, square-proportioned rustic mountain herder built for steady endurance over steep alpine slopes rather than brief bursts of speed. With body length matching shoulder height and chest depth reaching half the height at the withers, it combines a straight muscular back, short convex loin, broad sloping croup, solid straight limbs, tight dark-padded oval feet, and a low-set thick sabre tail that waves sideways like a flag in motion. Its free, economical extended trot covers rough ground with minimal wasted energy. Under abundant shaggy facial hair sits a clean, wrinkle-free head with parallel skull and muzzle planes of equal length, a blunt truncated muzzle, black nose, tight black lips without dewlap, a complete scissor bite, high-set triangular semi-drop ears (11 to 13 cm long), and large chestnut eyes protected by unusually long eyelashes that lift forehead hair like a natural sun visor. Its defining feature is a three-texture coat—dense fine undercoat, harsh goat-like hair over the front, and non-moulting wool across the middle and hindquarters—that weaves naturally into broad, flat felted mats ('flocks', 'taccole', or 'bioccoli') in shades of grey, merle-patched grey, or matte black. Calm, observant, and fiercely loyal, the Bergamasco acts like a thoughtful partner rather than a blind follower.",
 
     history:
-      "An ancient pastoral breed of the Italian Alps and pre-Alpine valleys—especially concentrated around Bergamo in Lombardy—the Bergamasco Shepherd worked alongside shepherds for centuries, guiding massive flocks of up to a thousand sheep and cattle during seasonal transhumance between high mountain pastures and the winter plains of the Po Valley (and across alpine passes into neighbouring Swiss valleys such as Graubünden). Historical proof of its deep antiquity includes a sixteenth-century painting attributed to Renaissance master Lorenzo Lotto, eighteenth-century literary praise noting that despite its gentle nature the dog feared no wolf, and the breed's first entries in the Italian stud book in 1891. As post-World War II pastoralism declined, the breed came dangerously close to extinction until Italian geneticist Dr. Maria Andreoli—breeding more than 500 dogs under her celebrated Dell'Albera kennel—and dedicated Italian fanciers preserved and re-established healthy bloodlines, introducing the breed across Europe and North America. Definitive international recognition followed in February 1956, with full American recognition arriving in 2015; today the Bergamasco remains a scarce, treasured heritage sheepdog respected as a serene family guardian, therapy dog, and working herder.",
+      "Originating centuries ago across the Italian Alps and pre-Alpine valleys—above all around Bergamo in Lombardy—the Bergamasco Shepherd helped shepherds move and guard large flocks of up to a thousand sheep and cattle during seasonal migrations between high summer pastures and the winter plains of the Po Valley, as well as into neighbouring Swiss valleys such as Graubünden. Its long lineage is echoed in a sixteenth-century painting attributed to Lorenzo Lotto, eighteenth-century accounts remarking that despite a gentle disposition the dog feared no wolf, and the breed's earliest Italian stud-book entries in 1891. As traditional alpine herding shrank after World War II, numbers fell perilously low until Italian geneticist Dr. Maria Andreoli—who bred over 500 dogs through her Dell'Albera breeding line—and dedicated Italian fanciers revived sound bloodlines and shared them across Europe and North America. Definitive international recognition arrived in February 1956, followed by full American recognition in 2015. Still uncommon worldwide, the Bergamasco is prized today as a serene family guardian, working sheepdog, and steady therapy partner.",
 
     originalPurpose:
-      "Driving, gathering, and independently guarding large flocks of sheep and cattle against wolves and harsh weather across the steep Italian Alps and Po Valley.",
+      "Moving, gathering, and independently guarding large flocks of sheep and cattle against wolves and harsh alpine weather across northern Italy and the Po Valley.",
 
     currentRoles: [
-      "Calm, fiercely loyal, protective family companion and household guardian",
-      "Working alpine sheepdog and livestock-herding trial competitor",
-      "Patient, steady partner in therapy, assistance, civil-protection, rally, and agility work"
+      "Serene, deeply loyal family companion and protective household guardian",
+      "Working mountain sheepdog and livestock-herding competition partner",
+      "Patient, steady partner in therapy, assistance, civil-protection, rally, and agility activities"
     ]
   },
 
@@ -118,45 +117,45 @@ export const bergamasco_shepherd: Breed = {
     },
 
     coatType:
-      "Unique, non-moulting, triple-textured protective coat made of a short, dense, fine waterproof undercoat, harsh wavy 'goat hair' predominating over the front half of the body, and abundant woolly hair from the mid-chest to the hindquarters and legs. Beginning around 10 to 15 months of age, the goat and woolly hairs naturally felt together into broad, flat, irregular strands called 'flocks' ('taccole' or 'bioccoli')—distinct from round Puli or Komondor cords—that fall from the topline down the flanks, mature around age 3, and may reach the ground by 5 to 6 years. Never brushed out or shaved down (trimming is reserved for foot/sanitary hygiene or relieving excessively heavy ground-dragging length in older dogs).",
+      "Distinctive, non-moulting triple-textured coat pairing a short, dense, fine water-resistant undercoat, harsh wavy 'goat hair' mainly over the front half of the body, and abundant woolly hair across the mid-chest, hindquarters, and legs. Starting around 10 to 15 months of age, the goat and woolly hairs naturally weave into broad, flat, irregular felt strands called 'flocks' ('taccole' or 'bioccoli')—quite different from round Puli or Komondor cords—that hang from the topline down the flanks, mature by about age 3, and can reach the ground by 5 to 6 years. Never brushed out or shaved down; trimming is limited to paw and sanitary tidiness or shortening heavy ground-dragging length in older dogs.",
 
     coatLength: "Long",
 
     coatColors: [
-      "Solid grey across all gradations from pale silver-grey to deep charcoal (often lightening from black puppy coats)",
-      "Patched grey / merle-patterned shades ranging from softest light grey to dark grey and black (with sun- and age-induced warm isabella or light fawn tinges permitted on older flock ends)",
-      "Solid opaque black",
-      "White patches are tolerated only if covering no more than one-fifth of the total body area (solid white or white exceeding one-fifth of the body is disqualifying)"
+      "Solid grey in every shade from light silver-grey to deep charcoal (often lightening from darker puppy coats)",
+      "Merle-patched grey blending light grey, dark grey, and black (with warm isabella or light fawn sun-tinging allowed on older flock tips)",
+      "Solid matte (opaque) black",
+      "White markings are allowed only if covering no more than one-fifth of the body (solid white or white over one-fifth of the body is disqualifying)"
     ],
 
     sheddingLevel:
-      "Very low to virtually non-shedding once adult flocks form; the woolly coat does not moult seasonally and traps loose undercoat hairs inside the felted flocks (though pollen, leaves, and environmental allergens can still cling to the coat)",
+      "Very low to virtually non-shedding once mature flocks form; the woolly coat does not shed seasonally and locks loose undercoat inside the felted flocks (though leaves, pollen, and outdoor allergens can still cling to the coat).",
 
     droolingLevel:
-      "Low; thin, tight, black-pigmented lips without pendulous flews and a clean, dewlap-free neck keep everyday drooling minimal (though long beard hair can hold water after drinking)",
+      "Low; thin, tight black lips without loose flews and a dry, dewlap-free neck keep drooling minimal, though long beard hair can drip after drinking.",
 
     distinctiveFeatures: [
-      "Powerfully built, rustic, square-proportioned alpine sheepdog (body length equal to withers height; chest depth 50% of withers height; head length 40% of withers height)",
-      "Height at the withers of 58 to 62 cm for males (ideal 60 cm) and 54 to 58 cm for females (ideal 56 cm)",
-      "Adult working weight of 32 to 38 kg for males and 26 to 32 kg for females",
-      "Parallel skull and muzzle planes (1:1 skull-to-muzzle ratio), tight wrinkle-free skin, marked median frontal furrow and pronounced occipital crest, blunt truncated muzzle, large black nose, tight black lips, and complete white scissor bite (overshot or undershot bite and more than one missing tooth beyond PM1/M3 penalized/disqualified)",
-      "Large, slightly oval chestnut eyes (dark or light brown harmonizing with coat) with tight black-pigmented rims and exceptionally long eyelashes designed to hold falling forehead hair clear of the eyes like an alpine sun visor (wall-eye, microphthalmia, strabismus, or depigmented rims disqualified)",
-      "High-set, wide-based triangular semi-drop ears measuring 11 to 13 cm long and 6.5 to 8 cm wide, covered in soft wavy hair forming pointed fringes and lifting lightly at the base when alert",
-      "Strong, dewlap-free neck slightly shorter than the head, straight muscular back, short convex loin, broad 30-degree sloping croup, and oval dark-nailed tight feet",
-      "Low-set thick tapering sabre tail covered in wavy goat-like hair reaching near the hock at rest and waving laterally like a flag in action (anury, brachyury, or tail rolled over the back disqualified)",
-      "Unique three-texture coat (fine undercoat, harsh goat hair in front, non-moulting wool over mid-chest/rear/legs) naturally felting into flat broad 'flocks' ('taccole' / 'bioccoli') rather than round cords",
-      "Grey, grey-patched/merle, or solid opaque black coat colour with permitted isabella/light-fawn tinges (solid white or white over one-fifth of body disqualified)"
+      "Square, powerfully built rustic alpine sheepdog (body length equals shoulder height; chest depth is 50% of height; head length is 40% of height)",
+      "Shoulder height of 58 to 62 cm for males (ideal 60 cm) and 54 to 58 cm for females (ideal 56 cm)",
+      "Adult weight of 32 to 38 kg for males and 26 to 32 kg for females",
+      "Parallel skull and muzzle planes of equal length (1:1 ratio), tight wrinkle-free skin, clear frontal furrow and occipital crest, blunt truncated muzzle, black nose, tight black lips, and complete white scissor bite",
+      "Large, slightly oval chestnut eyes with tight black rims and extraordinarily long eyelashes that prop forehead hair upward like a natural sun visor",
+      "High-set, wide-based triangular semi-drop ears measuring 11 to 13 cm long and 6.5 to 8 cm wide, covered in soft wavy fringed hair that lifts slightly when alert",
+      "Strong dewlap-free neck, level muscular back, short convex loin, broad 30-degree sloping croup, and tight oval feet with dark pads and nails",
+      "Low-set thick tapering sabre tail clothed in wavy goat-like hair, hanging near the hock at rest and waving sideways like a flag in action",
+      "Triple-textured coat (undercoat, harsh goat hair in front, non-moulting wool behind) felting naturally into broad flat 'flocks' ('taccole' / 'bioccoli') rather than round cords",
+      "Grey, grey-patched/merle, or solid matte black colour with optional isabella or light fawn tones (white over one-fifth of the body is not accepted)"
     ]
   },
 
   temperament: {
     traits: [
-      "Calm, serene, patient, observant, and even-tempered—displaying thoughtful mountain-dog poise rather than frantic hyperactivity",
-      "Deeply devoted, affectionate, and eager to build a close partnership with its human family, preferring to stay near its people and quietly monitor everyone's whereabouts",
-      "Highly intelligent and bred to make independent decisions on alpine slopes—often viewing itself as an equal partner rather than a blind subordinate, which can look like stubbornness until it understands why a task matters",
-      "Naturally vigilant, courageous, and protective guardian that assesses unfamiliar visitors calmly before warming up, intervening decisively only as a last resort (may herd unwelcome guests away if unchecked)",
-      "Generally gentle, patient, and reassuring with respectful family children and seniors, though natural herding instincts require supervision around very young children and small pets",
-      "Usually wonderful with puppies, though some mature adults can be selective or aloof around unfamiliar adult dogs"
+      "Serene, patient, observant, and level-headed—projecting calm alpine poise rather than restless hyperactivity",
+      "Deeply devoted and affectionate with family, preferring to stay close by and quietly keep track of everyone",
+      "Clever and bred for independent judgment in the mountains, acting more like an equal partner than a blind follower",
+      "Watchful, brave, and discerning guardian that evaluates strangers calmly before warming up and intervenes only when truly needed",
+      "Gentle and steady with respectful children and seniors, though natural herding urges call for supervision around toddlers and small pets",
+      "Generally warm with puppies, while mature adults may be selective or aloof with unfamiliar adult dogs"
     ],
 
     scores: {
@@ -175,7 +174,7 @@ export const bergamasco_shepherd: Breed = {
   care: {
     exercise: {
       level:
-        "Moderate; a steady, enduring mountain trotter built for resistance rather than frantic sprinting—content with roughly 45 to 60 minutes of daily brisk walks, trail hikes, interactive games, or herding/agility work alongside calm indoor companionship",
+        "Moderate; a steady, enduring mountain trotter satisfied by roughly 45 to 60 minutes of daily brisk walks, trail hikes, yard games, or herding and agility work alongside relaxed indoor family time.",
 
       minutesPerDay: {
         min: 45,
@@ -183,10 +182,10 @@ export const bergamasco_shepherd: Breed = {
       },
 
       activities: [
-        "Steady daily neighbourhood walks and scenic hillside or woodland hikes",
-        "Interactive backyard games such as ball retrieving, scent searches, and calm romping in a securely fenced garden",
-        "Structured mental-engagement sports including herding trials, rally, obedience, agility, or therapy visits",
-        "Avoid frequent deep swimming or heavy water sports—saturated flocks become extremely heavy and take a very long time to dry thoroughly"
+        "Daily brisk neighbourhood walks and steady hillside or woodland hikes",
+        "Interactive backyard ball games, scent searches, and relaxed play in a securely fenced yard",
+        "Mental-engagement activities such as herding competitions, rally, obedience, agility, or therapy visits",
+        "Avoid frequent deep swimming or water sports—soaked flocks get very heavy and take a long time to dry completely"
       ]
     },
 
@@ -194,31 +193,31 @@ export const bergamasco_shepherd: Breed = {
       level: "Moderate",
 
       brushing:
-        "Distinctive two-phase lifetime routine: brush the soft puppy coat gently until roughly 10 to 15 months of age when goat and woolly hairs emerge, then perform a thorough one-time manual 'ripping' (separating) of the mats from the skin outward into flat flocks over several hours or evenings (maintaining separation briefly as structures set). Once mature flocks are established around age 2 to 3, the coat is never brushed out and becomes remarkably low-maintenance—requiring only weekly inspection to pick out twigs/leaves and keep beard, muzzle, and ear flaps free of tight tangles.",
+        "Unique two-stage lifetime routine: brush the soft puppy coat gently until about 10 to 15 months of age when goat and woolly hairs arrive, then spend several focused hours doing a one-time manual 'ripping' to separate emerging mats from the skin outward into flat flocks (checking briefly as they set). Once mature flocks form around age 2 to 3, the coat is never brushed out and stays remarkably easy to manage—needing only weekly checks to pull out twigs or leaves and keep the beard, muzzle, and ear flaps tangle-free.",
 
       bathing:
-        "Bathe the full flocked adult coat only two to three times a year (comparable to cleaning a heavy wool coat), rinsing thoroughly and drying completely down to the skin to prevent dampness—washing the beard, belly, and sanitary areas more frequently as needed.",
+        "Bathe the full adult flocked coat only two or three times a year (similar to washing a heavy wool garment), rinsing cleanly and drying completely down to the skin, while washing the beard, belly, and sanitary areas more often as needed.",
 
       notes: [
-        "Never shave down a Bergamasco's natural coat, as its layered flocks regulate body temperature and shield skin from UV sun and cold.",
-        "Trim excess hair around the feet, pads, and sanitary areas for cleanliness and traction, and trim overly long ground-dragging flocks in older dogs if they impede comfortable movement.",
-        "Inspect the semi-drop fringed ears weekly for trapped debris or moisture, trim curved dark nails regularly, and brush teeth several times weekly using canine enzymatic toothpaste."
+        "Never shave down the natural flocked coat; its layers insulate against both alpine cold and strong sun.",
+        "Keep paw pads and sanitary areas neatly trimmed for grip and hygiene, and shorten heavy ground-dragging flocks in older dogs if they hinder comfortable walking.",
+        "Inspect the fringed semi-drop ears weekly for burrs, wax, or trapped moisture, trim dark nails routinely, and brush teeth several times a week with dog toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Moderate; bright, observant, and eager to cooperate once mutual trust and respect are established, yet too independent and thoughtful for rigid repetitive drill or harsh corrections",
+        "Moderate; smart, observant, and happy to work once trust and mutual respect are built, but too independent for rigid repetitive drills or harsh corrections.",
 
       tips: [
-        "Build clear, calm, respectful partnership using positive reinforcement and logical varied sessions—a Bergamasco happily complies once it understands what is asked and why.",
-        "Begin early puppy socialization and calm guest-greeting protocols so natural guarding vigilance stays composed and discerning rather than over-territorial.",
-        "Keep walks and yard outings engaging while accepting that independent thinkers may prefer practical cooperation, herding, or rally over ultra-robotic competition obedience.",
-        "Habituate puppies early to gentle paw, beard, ear, and coat handling before the one-year flock-ripping stage arrives."
+        "Use calm, respectful positive reinforcement and varied, logical lessons—a Bergamasco cooperates willingly once it grasps the point of a task.",
+        "Start early socialization and calm visitor routines so natural guarding vigilance stays balanced and discerning rather than overly territorial.",
+        "Appreciate that an independent mountain thinker often shines more in practical partnership, herding, rally, or therapy work than robotic drill obedience.",
+        "Get puppies comfortable early with gentle paw, ear, beard, and coat handling well before the one-year flock-separation stage."
       ],
 
       socialization:
-        "Broad, positive early puppy exposure to diverse people, calm visitors, friendly adult dogs, children, and everyday noises ensures its natural slight sheepdog reserve matures into confident, serene judgement."
+        "Consistent, positive early exposure to diverse people, calm visitors, polite adult dogs, children, and everyday sounds helps its natural sheepdog reserve grow into steady, confident judgment."
     },
 
     livingEnvironment: {
@@ -226,77 +225,77 @@ export const bergamasco_shepherd: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Cool, alpine, snowy, and temperate four-season climates—its layered wool-and-goat-hair flocks evolved for harsh Italian mountain winters and crisp summer pastures",
-        "Spacious suburban or country houses with a securely fenced garden where the dog lives indoors alongside its family (never kept isolated outdoors in a kennel)",
-        "Very hot, persistently humid tropical climates are a poor fit, as heavy flocks trap humidity and frequent wetting complicates coat drying"
+        "Cool, snowy, alpine, and four-season temperate climates—its layered wool-and-goat-hair flocks evolved for rugged northern Italian mountains",
+        "Spacious suburban or rural homes with a securely fenced yard where the dog lives indoors with its family (never kept isolated outdoors in an enclosure)",
+        "Very hot, persistently humid tropical climates are unsuitable because thick flocks trap humidity and frequent wetting makes thorough drying difficult"
       ],
 
       aloneTimeTolerance:
-        "Low; deeply people-oriented and happiest sharing daily family life indoors, a Bergamasco Shepherd does poorly left isolated without human companionship."
+        "Low; deeply bonded to its people and happiest sharing indoor daily life, a Bergamasco Shepherd struggles when left isolated for long stretches."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced large-breed dog food matched to age and moderate activity level, using a controlled-calcium large-breed puppy diet during skeletal growth.",
+      "Complete, balanced large-breed dog food matched to age and moderate activity level, using a controlled-calcium large-breed puppy diet during skeletal growth.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured small meals daily until roughly six months of age on a controlled large-breed growth formula to protect developing hips and elbows.",
+        "Three to four measured small meals daily until about six months of age on a controlled large-breed puppy diet to support steady hip and elbow growth.",
       adult:
-        "Two measured meals daily to maintain lean muscular conditioning and help lower acute bloat risk.",
+        "Two measured meals daily to keep a lean muscular build and help lower acute bloat risk.",
       senior:
         "Two portion-controlled meals daily adjusted for slower senior metabolism and joint comfort."
     },
 
     guidelines:
-      "Measure every meal accurately—historically a frugal alpine working dog, modern pet Bergamascos can easily hide excess weight beneath thick flocks unless ribs and waist are checked regularly by hand. Keep adults strictly lean near working weights (32 to 38 kg for males and 26 to 32 kg for females) to protect hip and elbow joints, divide adult rations into two smaller meals with calm post-meal rest, wipe beard hair after meals, and keep cool fresh water continuously available.",
+      "Measure every meal carefully—historically a frugal mountain worker, a pet Bergamasco can quietly gain weight beneath thick flocks unless ribs and waist are checked by hand. Keep adults lean near 32 to 38 kg for males and 26 to 32 kg for females to protect hips and elbows, split daily food into two meals with quiet rest afterward, wipe the beard after eating, and keep fresh water available at all times.",
 
     considerations: [
-      "Palpate ribs and body condition regularly through the dense flocks so gradual weight gain never goes unnoticed.",
-      "Because this 26-to-38-kg deep-chested dog carries general large-breed susceptibility to gastric dilatation-volvulus (GDV / bloat), divide adult meals into two portions and avoid vigorous romping immediately before or after eating.",
-      "Feed growing puppies a balanced large-breed formula rather than overly rich high-calorie diets to support sound hip and elbow maturation, transitioning gradually over five to seven days."
+      "Feel ribs and waistline regularly through the dense flocks so gradual weight gain is caught early.",
+      "Because a 26-to-38-kg deep-chested dog carries general large-breed risk for gastric dilatation-volvulus (GDV / bloat), feed two daily meals and avoid vigorous play right before or after eating.",
+      "Feed growing puppies a balanced large-breed formula rather than overly rich high-calorie diets to protect developing joints, switching foods gradually over five to seven days."
     ],
 
     note:
-      "Caloric needs differ substantially between working alpine herding dogs and calm household companions. Consult a veterinarian to establish exact daily gram portions."
+      "Daily calorie needs differ greatly between active mountain herding dogs and calm house pets; confirm exact gram portions with a veterinarian."
   },
 
   health: {
     overview:
-      "The Bergamasco Shepherd is widely regarded as a robustly healthy, rustic, long-lived large herding breed with a typical life expectancy of 13 to 15 years and no widespread breed-specific genetic disease currently established in DNA-tested lines—a 2015 Italian microsatellite study confirmed that native Italian shepherds including the Bergamasco retain higher within-breed genetic diversity than many closed cosmopolitan breeds, though small global population numbers make careful pedigree conservation essential. Practical pre-breeding screening centers primarily on orthopaedic soundness: Italian national selected-breeding rules require official radiographic evaluations for both Hip Dysplasia (HD: A, B, or C) and Elbow Dysplasia (ED: 0, BL, or 1), while North American breed groups prioritize hip radiographs (including distraction-index screening), specialist veterinary ophthalmologist eye exams, and cardiac murmur evaluations after 4 months of age. Breeders must also guard against merle-linked ocular faults (heterochromia, wall-eye, microphthalmia) by avoiding merle-to-merle matings; an isolated historical case of dystrophin-deficient muscular dystrophy has been noted in veterinary literature without evidence of breed-wide prevalence. Standard large deep-chested bloat awareness and hygienic flock care complete lifelong preventive health.",
+      "The Bergamasco Shepherd is generally a sturdy, rustic, long-lived large breed with a typical life expectancy of 13 to 15 years and no widespread breed-specific genetic disease established in DNA-tested lines. A 2015 Italian microsatellite study found that native Italian shepherds including the Bergamasco maintain higher within-breed genetic diversity than many closed cosmopolitan breeds, though small global numbers make thoughtful pedigree management essential. Core pre-breeding screening centers on joint soundness—official radiographic hip dysplasia (HD) and elbow dysplasia (ED) evaluations—alongside specialist veterinary ophthalmologist eye exams and cardiac murmur checks after 4 months of age. Because the grey-patched coat comes from the merle gene, breeders must avoid merle-to-merle matings to prevent blue-eye, heterochromia, and microphthalmia faults. An isolated historical case of dystrophin-deficient muscular dystrophy has been noted in veterinary review literature without evidence of breed-wide prevalence. Deep-chested bloat awareness and keeping heavy flocks clean and dry round out everyday care.",
 
     commonConditions: [
-      "Hip dysplasia (HD) and elbow dysplasia (ED) — primary orthopaedic screening priorities for this 26- to 38-kg mountain breed (both HD and ED radiographs are mandatory for Italian national selected breeding, and hip radiography is the core recommended test in North America)",
-      "Hereditary ocular considerations and merle-associated eye anomalies — routine specialist eye exams screen for cataracts or retinal issues; because the patched grey coat derives from the merle gene, iris heterochromia, wall-eye (blue iris), and microphthalmia occur as serious/disqualifying traits if merle-to-merle matings are not avoided",
-      "Congenital heart murmurs — monitored via veterinary cardiac auscultation (recommended after 4 months of age in breeding stock and puppies)",
-      "Gastric dilatation-volvulus (GDV / bloat) — general deep-chested large-breed emergency risk mitigated via split daily meals and calm post-meal rest",
-      "Coat-moisture skin irritation (hot spots) and mobility impairment in seniors — preventable care risks if heavy wet flocks are not dried thoroughly down to the skin, if beard/ear mats trap dampness, or if ground-dragging flocks in aged dogs are left untrimmed",
-      "Small global gene-pool conservation — modest international registration numbers require open multi-generation health sharing and thoughtful mate selection to preserve genetic diversity (an isolated case of dystrophin-deficient muscular dystrophy has also been logged historically in veterinary review literature without established breed-wide frequency)"
+      "Hip dysplasia (HD) and elbow dysplasia (ED) — primary orthopaedic screening priorities for this 26- to 38-kg mountain breed (both HD and ED X-rays are required in Italian selected-breeding programs, and hip radiography is the core recommended screening in North America)",
+      "Hereditary eye concerns and merle-linked ocular anomalies — specialist eye exams screen for cataracts or retinal issues; because patched grey coats stem from the merle gene, iris heterochromia, blue eyes, and microphthalmia can appear if merle-to-merle matings are not avoided",
+      "Congenital heart murmurs — checked via veterinary cardiac auscultation, recommended after 4 months of age in puppies and breeding stock",
+      "Gastric dilatation-volvulus (GDV / bloat) — general deep-chested large-breed emergency risk reduced through split daily meals and post-meal rest",
+      "Moisture-related skin irritation (hot spots) and senior coat heaviness — preventable care issues if wet flocks are not dried completely down to the skin, if beard or ear mats trap dampness, or if ground-dragging flocks in older dogs are left untrimmed",
+      "Small global gene-pool conservation — modest global population numbers call for open multi-generation health records and careful mate selection to protect diversity (an isolated case of dystrophin-deficient muscular dystrophy has also been documented historically without established breed-wide frequency)"
     ],
 
     preventiveCare: [
-      "Choose conscientious breeders who openly share multi-generation health histories and documented pre-breeding clearances: official hip dysplasia radiographs (and elbow radiographs where practiced), a recent board-certified veterinary ophthalmologist eye exam, and a veterinary cardiac exam (checking for murmurs after 4 months of age), while avoiding merle-to-merle matings.",
-      "Palpate body condition regularly beneath the dense flocks to keep adults lean, divide meals into two daily portions with calm post-meal rest as a bloat (GDV) precaution, and feed controlled large-breed growth nutrition during puppyhood.",
-      "Keep beard, muzzle, sanitary areas, and ear flaps clean and dry thoroughly after rare baths or rainstorms to prevent hidden skin irritation beneath the flocks.",
-      "Maintain core vaccinations, year-round parasite prevention (checking flocks after woodland walks for ticks and burrs), regular toothbrushing, nail trims, and annual veterinary wellness visits."
+      "Work with responsible breeders who share multi-generation health histories and documented pre-breeding clearances: hip dysplasia radiographs (and elbow radiographs where practiced), a recent board-certified veterinary ophthalmologist eye exam, and a veterinary cardiac murmur check after 4 months of age, while avoiding merle-to-merle matings.",
+      "Check body condition by hand beneath the thick flocks to keep adults lean, feed two measured daily meals with post-meal rest as a bloat (GDV) precaution, and use controlled large-breed puppy nutrition during growth.",
+      "Keep beard, muzzle, sanitary areas, and ear flaps clean, and dry flocks thoroughly down to the skin after occasional baths or heavy rain to prevent hidden skin irritation.",
+      "Stay current on core vaccinations, year-round parasite control (inspecting flocks for ticks and burrs after woodland walks), routine toothbrushing, nail trims, and yearly veterinary wellness checks."
     ],
 
     recommendedScreenings: [
-      "Radiographic hip dysplasia (HD) evaluation prior to breeding (required for Italian selected breeding and the primary recommended screening in North America)",
-      "Radiographic elbow dysplasia (ED) evaluation prior to breeding (required alongside HD in Italian selected breeding protocols)",
-      "Ophthalmic examination by a board-certified veterinary ophthalmologist prior to breeding",
-      "Veterinary cardiac examination (auscultation for heart murmurs after 4 months of age) prior to breeding, alongside pedigree genetic-diversity tracking"
+      "Radiographic hip dysplasia (HD) evaluation before breeding (required in Italian selected-breeding rules and the primary recommended screening in North America)",
+      "Radiographic elbow dysplasia (ED) evaluation before breeding (required alongside HD in Italian selected-breeding programs)",
+      "Eye examination by a board-certified veterinary ophthalmologist before breeding",
+      "Veterinary cardiac auscultation (checking for heart murmurs after 4 months of age) before breeding, paired with multi-generation pedigree diversity tracking"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental checks to keep the strong complete white scissor bite and gums healthy.",
+      "Brush teeth several times a week with canine enzymatic toothpaste and schedule regular veterinary dental checks to maintain the strong complete scissor bite and healthy gums.",
 
     earCare:
-      "Inspect the high-set semi-drop fringed ears weekly for trapped burrs, wax buildup, moisture, or tight mats along the ear leather, cleaning gently with a veterinarian-approved solution when needed.",
+      "Check the high-set fringed semi-drop ears weekly for burrs, wax, moisture, or tight mats on the ear leather, cleaning gently with a vet-approved cleanser as needed.",
 
     skinCare:
-      "Check beneath the felted flocks weekly for twigs, burrs, ticks, or trapped moisture, keep beard and muzzle hair tidy, never shave the thermoregulatory coat, and dry flocks completely down to the skin after bathing."
+      "Part and inspect beneath the flocks weekly for twigs, burrs, ticks, or trapped dampness, keep beard and muzzle tidy, never shave the insulating coat, and dry flocks completely down to the skin after bathing."
   },
 
   suitability: {
@@ -307,33 +306,33 @@ export const bergamasco_shepherd: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Patient, calm families living in cool or temperate climates with a house and fenced garden where someone is home regularly to share daily companionship",
-      "Experienced or well-researched dog lovers who appreciate a thoughtful, independent, serene guardian that acts like an equal partner and sheds virtually nothing once adult flocks set",
-      "Outdoor walkers, hikers, and herding or therapy-dog enthusiasts wanting a steady, enduring 26-to-38-kg mountain companion",
-      "Owners willing to invest several focused hours during the one-year coat-ripping phase and embrace a rustic, magnet-for-twigs coat that draws curious questions on every walk"
+      "Calm, patient families in cool or temperate climates with a house and securely fenced yard where someone is regularly home",
+      "Experienced or well-prepared owners who value a thoughtful, independent, serene guardian that acts as an equal partner and sheds virtually nothing once adult flocks mature",
+      "Walkers, hikers, and herding or therapy-dog enthusiasts seeking a steady, enduring 26-to-38-kg mountain companion",
+      "Owners ready to spend several hours on the one-year coat-ripping stage and comfortable with a rustic coat that collects twigs and attracts curiosity on walks"
     ],
 
     notIdealFor: [
-      "Households in very hot, persistently humid climates or owners wanting a frequent swimming and water-sports companion",
-      "Busy owners leaving a deeply family-bonded sheepdog isolated alone all day or expecting it to live outdoors",
-      "Neat freaks bothered by leaves, mud, and sticks clinging to long flocks, or owners who want to shave the coat short",
-      "Small urban apartments or rigid trainers seeking instant, mechanical obedience without mutual negotiation"
+      "Homes in very hot, persistently humid climates or owners hoping for a frequent swimming and water-sports dog",
+      "Busy households where a deeply family-bonded sheepdog would be left alone all day or expected to live outdoors",
+      "Neat households bothered by leaves, sticks, and mud clinging to long flocks, or owners who want to shave the coat short",
+      "Small city apartments or strict trainers expecting instant mechanical obedience without mutual respect"
     ]
   },
 
   funFacts: [
-    "Unlike the round, rope-like cords of a Puli or Komondor, a Bergamasco's coat weaves three distinct hair types—fine undercoat, harsh 'goat hair,' and non-moulting 'wool'—into flat, wide, boiled-wool mats called 'flocks' (*taccole* or *bioccoli*).",
-    "To keep forehead flocks from blocking its sight on bright snowy alpine slopes, the Bergamasco evolved extraordinarily long eyelashes that naturally lift falling hair away from its eyes like a built-in sun visor.",
-    "Despite its dramatic hairdo, an adult Bergamasco's coat is famously low-maintenance: after a one-time manual 'ripping' of the emerging mats around one year of age, the mature coat never needs brushing, practically never sheds, and needs bathing only two or three times a year.",
-    "After World War II nearly wiped out the breed in Italy, Italian geneticist Dr. Maria Andreoli helped rescue the Bergamasco from extinction—breeding more than 500 dogs under her Dell'Albera kennel and re-establishing lines across Europe, North America, and Australia.",
-    "The breed's ancient alpine roots appear in a sixteenth-century painting attributed to Renaissance master Lorenzo Lotto, and eighteenth-century writers praised the Bergamasco by observing that despite its gentle disposition it showed no fear of wolves."
+    "Unlike the round rope-like cords of a Puli or Komondor, a Bergamasco's coat blends three hair types—fine undercoat, harsh 'goat hair,' and non-moulting wool—into broad, flat felt mats known as 'flocks' (taccole or bioccoli).",
+    "To keep forehead hair out of its eyes on bright snowy mountain slopes, the Bergamasco has extraordinarily long eyelashes that prop falling hair upward like a built-in sun visor.",
+    "Despite its dramatic look, an adult Bergamasco coat is remarkably low-maintenance: after a one-time manual 'ripping' of emerging mats around one year of age, mature flocks never need brushing, virtually never shed, and only need bathing two or three times a year.",
+    "After World War II left the breed near extinction in Italy, Italian geneticist Dr. Maria Andreoli helped save the Bergamasco—breeding more than 500 dogs in her Dell'Albera breeding program and sharing lines across Europe, North America, and Australia.",
+    "The breed's alpine heritage appears in a sixteenth-century painting attributed to Renaissance artist Lorenzo Lotto, and eighteenth-century writers noted that despite its gentle nature the Bergamasco showed no fear of wolves."
   ],
 
   faq: [
     {
       question: "What is a Bergamasco Shepherd?",
       answer:
-        "The Bergamasco Shepherd (Cane da Pastore Bergamasco) is an ancient, calm, powerfully built sheepdog from the Italian Alps of Bergamo, famed for its unique triple-textured coat that naturally felts into flat, protective, virtually non-shedding flocks and for its patient, fiercely loyal guarding temperament."
+        "The Bergamasco Shepherd (Cane da Pastore Bergamasco) is an ancient, calm, powerfully built sheepdog from the Italian Alps around Bergamo, celebrated for its triple-textured coat that naturally felts into flat, weatherproof, virtually non-shedding flocks and for its patient, loyal guarding nature."
     },
     {
       question: "How tall and heavy is a Bergamasco Shepherd?",
@@ -343,32 +342,32 @@ export const bergamasco_shepherd: Breed = {
     {
       question: "How long does a Bergamasco Shepherd live?",
       answer:
-        "A remarkably robust, rustic mountain breed, the Bergamasco Shepherd has a typical life expectancy of 13 to 15 years with lean weight management, moderate daily exercise, and routine veterinary care."
+        "A hardy, rustic mountain breed, the Bergamasco Shepherd typically lives 13 to 15 years with lean weight control, steady daily exercise, and regular veterinary care."
     },
     {
-      question: "How hard is it to groom a Bergamasco Shepherd's flocked coat, and do they shed?",
+      question: "How hard is it to care for a Bergamasco Shepherd's flocked coat, and do they shed?",
       answer:
-        "Surprisingly easy once mature: puppies wear a soft coat until about 10 to 15 months of age, when the owner spends several hours performing a one-time manual 'ripping' to separate emerging goat and wool hair into flat flocks. Once mature flocks set around age 2 to 3, the coat practically never sheds, is never brushed out or shaved, and needs bathing only two or three times a year (with weekly checks for twigs and clean beard/ear care)."
+        "It is much easier than it looks once mature. Puppies keep a soft coat until about 10 to 15 months of age, when the owner spends several hours doing a one-time manual 'ripping' to separate emerging goat and wool hairs into flat flocks. Once mature flocks form around age 2 to 3, the coat practically never sheds, is never brushed out or shaved, and needs bathing only two or three times a year alongside weekly twig checks and beard/ear upkeep."
     },
     {
       question: "Can a Bergamasco Shepherd live in an apartment or a hot humid climate?",
       answer:
-        "Usually no. While calm indoors, its 26- to 38-kg size, watchful territorial guarding instincts, and preference for cool open spaces suit a house with a fenced garden far better than a small apartment—and very hot, persistently humid climates or frequent swimming work poorly with its heavy felted flocks."
+        "Generally no. Although calm indoors, its 26- to 38-kg frame, watchful guarding instincts, and preference for cool outdoor space fit a house with a fenced yard much better than a small apartment—and very hot, persistently humid climates or frequent swimming do not suit its heavy felted flocks."
     },
     {
       question: "Are Bergamasco Shepherds good with children, other dogs, and strangers?",
       answer:
-        "They are famously patient, gentle, and protective with family children and seniors (with sensible supervision around toddlers due to herding instincts). They are discerning and reserved with strangers until properly introduced, wonderful with puppies, and sometimes selective around unfamiliar adult dogs."
+        "They are patient, gentle, and protective with family children and seniors, with sensible supervision around toddlers due to herding instincts. They tend to be reserved and observant with strangers until introduced, warm with puppies, and sometimes selective with unfamiliar adult dogs."
     },
     {
       question: "How much exercise and training does a Bergamasco Shepherd need?",
       answer:
-        "Built for steady alpine endurance rather than frantic speed, adults thrive on 45 to 60 minutes of daily brisk walks, hikes, or interactive herding/agility games. Highly intelligent and independent, they train best with calm, respectful, reward-based partnership rather than harsh repetitive drills."
+        "Built for steady alpine endurance rather than frantic speed, adults do well with 45 to 60 minutes of daily brisk walks, hikes, or interactive herding and agility games. Intelligent and independent, they respond best to calm, respectful, reward-based partnership rather than harsh repetitive drills."
     },
     {
       question: "What are the main health concerns for a Bergamasco Shepherd?",
       answer:
-        "Overall a robustly healthy breed with no widespread breed-specific genetic disease currently established, its primary documented screening and care priorities are hip dysplasia and elbow dysplasia radiographs, specialist eye exams (plus avoiding merle-to-merle matings to prevent blue-eye/microphthalmia faults), heart-murmur checks, deep-chested bloat (GDV) precautions, and keeping heavy flocks clean and dry."
+        "Generally a robust, long-lived breed with no widespread breed-specific genetic disease established, its key screening and care priorities are hip and elbow dysplasia X-rays, specialist eye exams (plus avoiding merle-to-merle matings to prevent ocular faults), heart-murmur checks, deep-chested bloat (GDV) precautions, and keeping heavy flocks clean and dry."
     }
   ],
 
@@ -386,17 +385,24 @@ export const bergamasco_shepherd: Breed = {
     "nbsa-bergamasco-health",
     "pubmed-bigi-2015-italian-shepherds-genetics",
     "pmc-mcgreevy-2015-dystrophin-models",
+    "natureserve-canis-lupus-familiaris",
+    "the-dog-api",
     "wikimedia-pastore-bergamasco-ctm",
     "wikimedia-bergamascomusta1-canarian"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
-      note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Taxonomy / Scientific Name (Canis lupus familiaris)"
+        }
+      ],
+      verifiedOn: "2026-12-14",
+      note: "Domestic dog subspecies scientific name."
     },
 
     alternateNames: {
@@ -410,11 +416,16 @@ export const bergamasco_shepherd: Breed = {
         {
           id: "akc-bergamasco-sheepdog-official-standard",
           role: "verified",
-          locator: "Official AKC name: Bergamasco Sheepdog (short name: Bergamasco)."
+          locator: "Official AKC name: Bergamasco Sheepdog (short name: Bergamasco)"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names ('Bergamasco Sheepdog', 'Bergamasco', 'Cane da Pastore Bergamasco')"
         }
       ],
-      verifiedOn: "2026-12-08",
-      note: "Verified across FCI Nomenclature No. 194, AKC Official Standard, and French/Italian kennel clubs."
+      verifiedOn: "2026-12-14",
+      note: "Verified across FCI Nomenclature No. 194, AKC Official Standard, and The Dog API."
     },
 
     group: {
@@ -423,22 +434,26 @@ export const bergamasco_shepherd: Breed = {
         {
           id: "fci-bergamasco-shepherd-official-standard",
           role: "verified",
-          locator: "FCI-CLASSIFICATION: Group 1 Sheepdogs and cattledogs, except Swiss cattledogs. Section 1 Sheepdogs. With working trial."
+          locator: "Group 1 Sheepdogs and cattledogs, except Swiss cattledogs; Section 1 Sheepdogs; with working trial"
         },
         {
           id: "akc-bergamasco-sheepdog-breed-profile",
           role: "verified",
-          locator: "AKC Herding Group."
+          locator: "AKC Herding Group"
         },
         {
           id: "rkc-bergamasco-breed-profile",
           role: "verified",
-          locator: "Royal Kennel Club Pastoral Group (Imported Breed Register)."
+          locator: "Royal Kennel Club Pastoral Group (Imported Breed Register)"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.breed_group ('Herding')"
         }
       ],
-      verifiedOn: "2026-12-08",
-      note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+      verifiedOn: "2026-12-14",
+      note: "User-facing group label phrased without registry names or trial terminology."
     },
 
     origin: {
@@ -447,16 +462,21 @@ export const bergamasco_shepherd: Breed = {
         {
           id: "fci-bergamasco-shepherd-official-standard",
           role: "verified",
-          locator: "ORIGIN: Italy; BRIEF HISTORICAL SUMMARY: Italian Alpine and pre-Alpine regions, particularly the valleys of the Bergamo region."
+          locator: "ORIGIN: Italy; Italian Alpine and pre-Alpine regions, particularly the valleys of the Bergamo region"
         },
         {
           id: "enci-cane-da-pastore-bergamasco-profile",
           role: "verified",
-          locator: "Storia & Origini: Alpine and pre-Alpine arc with particular concentration in the Bergamo valleys (Lombardy) and seasonal transhumance to the Po Valley."
+          locator: "Alpine and pre-Alpine arc concentrated in the Bergamo valleys (Lombardy) and Po Valley transhumance"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.origin ('Italian Alps')"
         }
       ],
-      verifiedOn: "2026-12-08",
-      note: "Country (Italy) and region (Italian Alps and pre-Alpine valleys of Bergamo, Lombardy) verified directly from FCI Standard No. 194 and ENCI."
+      verifiedOn: "2026-12-14",
+      note: "Country (Italy) and region (Bergamo valleys, Italian Alps) verified from FCI Standard No. 194 and ENCI."
     },
 
     overview: {
@@ -465,37 +485,41 @@ export const bergamasco_shepherd: Breed = {
         {
           id: "fci-bergamasco-shepherd-official-standard",
           role: "verified",
-          locator: "BRIEF HISTORICAL SUMMARY (Italian Alpine/Bergamo valleys, Po Valley transhumance, 16th-century painting, 1891 Italian Stud Book registration), GENERAL APPEARANCE (square mesomorphic rustic sheepdog), IMPORTANT PROPORTIONS, COAT (goat hair + non-moulting wool flocks)"
+          locator: "Brief Historical Summary, General Appearance, Important Proportions, Coat"
         },
         {
           id: "fci-bergamasco-shepherd-nomenclature",
           role: "verified",
-          locator: "Date of acceptance on a definitive basis by the FCI: 1956-02-23"
+          locator: "Definitive acceptance date: 1956-02-23"
         },
         {
           id: "enci-cane-da-pastore-bergamasco-profile",
           role: "verified",
-          locator: "16th-century painting attributed to Lorenzo Lotto; flocks of 800-1,000 sheep; transhumance into Graubünden (Switzerland); post-WWII recovery; Italian flock terms 'taccole' and 'bioccoli'; obedience/agility/civil-protection/assistance versatility"
+          locator: "Lorenzo Lotto painting, Po Valley and Graubünden transhumance, 'taccole'/'bioccoli' terms, post-WWII recovery"
         },
         {
           id: "akc-bergamasco-flocked-coat-2024",
           role: "verified",
-          locator: "Dr. Maria Andreoli's rescue and re-establishment of the Bergamasco (Dell'Albera kennel) and introduction to the United States."
+          locator: "Dr. Maria Andreoli's rescue and re-establishment of the breed"
         },
         {
           id: "akc-bergamasco-sheepdog-breed-profile",
           role: "verified",
-          locator: "AKC recognition 2015; BSCA official parent club February 2010."
+          locator: "AKC recognition 2015; BSCA parent club"
         },
         {
           id: "skk-bergamasco-profile",
           role: "verified",
-          locator: "18th-century literary quote noting that despite its friendly nature the dog does not fear wolves."
+          locator: "18th-century literary praise for wolf fearlessness"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description and breed.history"
         }
       ],
-      verifiedOn: "2026-12-08",
-      note:
-        "Synthesized in original prose from FCI Standard No. 194 (2020), FCI Nomenclature No. 194, ENCI, AKC, and SKK."
+      verifiedOn: "2026-12-14",
+      note: "Synthesized in original prose from FCI Standard No. 194 (2020), ENCI, AKC, SKK, and The Dog API."
     },
 
     physical: {
@@ -504,17 +528,21 @@ export const bergamasco_shepherd: Breed = {
         {
           id: "fci-bergamasco-shepherd-official-standard",
           role: "verified",
-          locator: "IMPORTANT PROPORTIONS (square body length = height; head 4/10 height; chest depth 50% height), HEAD (parallel planes, 1:1 skull:muzzle, tight wrinkle-free skin, marked median furrow, pronounced occiput, truncated blunt muzzle, black nose, thin tight black lips without pendulous commissure, complete white scissor bite), EYES (rather large, chestnut, tight black rims, long eyelashes lifting forehead hair), EARS (high-set semi-drop triangular 11-13 cm x 6.5-8 cm with pointed fringes), NECK (dewlap-free), BODY (straight back, short convex loin, ~30° sloping croup, oval dark-nailed feet), TAIL (low-set sabre tail covered in goat hair, flagging laterally in action; anury/brachyury/rolled tail disqualified), COAT (harsh goat hair front + non-moulting wool mid-chest/rear forming protective flocks starting 12-15 mo), COLOUR (solid grey, grey patches, opaque black, isabella/light fawn tinges; white >1/5 body disqualified)"
+          locator: "Important Proportions, Head, Eyes, Ears, Neck, Body, Tail, Coat (goat hair + non-moulting wool flocks), Colour"
         },
         {
           id: "akc-bergamasco-sheepdog-official-standard",
           role: "verified",
-          locator: "Details three hair types (undercoat, goat hair, woolly hair), flocks reaching ground by 5-6 years, eumelanin/fading black & merle genetics, slow extended elastic mountain trot, and disqualifications (Dudley nose, blue eyes, depigmented rims, white >1/5 body)."
+          locator: "Three hair types (undercoat, goat hair, woolly hair), ground-length flocks by 5-6 yr, merle/eumelanin notes, disqualifications"
+        },
+        {
+          id: "rkc-bergamasco-breed-standard",
+          role: "verified",
+          locator: "Square build, loose flat mats rather than cords, colour limits"
         }
       ],
-      verifiedOn: "2026-12-08",
-      note:
-        "All proportions, 11–13 cm semi-drop ears, long-eyelash sun visor, triple-textured flocked coat, grey/merle/black colour rules, and disqualifications follow FCI Standard No. 194 (2020), RKC Standard (2025), and AKC Standard (2022)."
+      verifiedOn: "2026-12-14",
+      note: "Proportions, 11-13 cm semi-drop ears, long eyelashes, triple-textured flocked coat, and colour rules verified across FCI, RKC, and AKC standards."
     },
 
     "physical.height": {
@@ -523,22 +551,26 @@ export const bergamasco_shepherd: Breed = {
         {
           id: "fci-bergamasco-shepherd-official-standard",
           role: "verified",
-          locator: "SIZE AND WEIGHT: Height at the withers: Males: Ideal 60 cm; Females: Ideal 56 cm; With a tolerance of 2 cm over or under ideal height (i.e., 58-62 cm males, 54-58 cm females)."
+          locator: "Males: ideal 60 cm (+/- 2 cm, i.e. 58-62 cm); Females: ideal 56 cm (+/- 2 cm, i.e. 54-58 cm)"
         },
         {
           id: "rkc-bergamasco-breed-standard",
           role: "verified",
-          locator: "Size: Height: dogs: 58-62 cms (23-24.5 ins); bitches: 54-58 cms (21-23 ins)."
+          locator: "Dogs: 58-62 cm; Bitches: 54-58 cm"
         },
         {
           id: "akc-bergamasco-sheepdog-official-standard",
           role: "cited",
-          locator: "AKC Official Standard separately lists ideal 23.5 in (male) and 22 in (female) within an accepted 21 to 25 inch range."
+          locator: "Ideal 23.5 in (male) and 22 in (female) within 21-25 in range"
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "physical.height (60-62 cm males; 56-60 cm females)"
         }
       ],
-      verifiedOn: "2026-12-08",
-      note:
-        "Preserved verbatim in published unit of centimetres (males 58 to 62 cm, ideal 60 cm; females 54 to 58 cm, ideal 56 cm) from country-of-origin FCI Standard No. 194 (2020) and The Royal Kennel Club Breed Standard (2025)."
+      verifiedOn: "2026-12-14",
+      note: "Preserved verbatim in centimetres (58-62 cm males, 54-58 cm females) from FCI Standard No. 194 and RKC; The Dog API lists a slightly shifted range (60-62 cm M / 56-60 cm F)."
     },
 
     "physical.weight": {
@@ -547,22 +579,49 @@ export const bergamasco_shepherd: Breed = {
         {
           id: "fci-bergamasco-shepherd-official-standard",
           role: "verified",
-          locator: "SIZE AND WEIGHT: Weight: Males: 32 – 38 kg. Females: 26 – 32 kg."
+          locator: "Males: 32-38 kg; Females: 26-32 kg"
         },
         {
           id: "rkc-bergamasco-breed-standard",
           role: "verified",
-          locator: "Size: Weight: dogs: 32-38 kgs (70-84 lbs); bitches: 26-32 kgs (56-70 lbs)."
+          locator: "Dogs: 32-38 kg; Bitches: 26-32 kg"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "physical.weight (32-38 kg males; 26-32 kg females)"
         },
         {
           id: "akc-bergamasco-sheepdog-official-standard",
           role: "cited",
-          locator: "AKC Official Standard separately lists 70 to 84 pounds (males) and 57 to 71 pounds (females)."
+          locator: "70-84 lb males; 57-71 lb females"
         }
       ],
-      verifiedOn: "2026-12-08",
-      note:
-        "Preserved verbatim in published unit of kilograms (males 32 to 38 kg, females 26 to 32 kg) from country-of-origin FCI Standard No. 194 (2020) and The Royal Kennel Club Breed Standard (2025)."
+      verifiedOn: "2026-12-14",
+      note: "Preserved verbatim in kilograms (32-38 kg males, 26-32 kg females) matching FCI Standard No. 194, RKC, and The Dog API."
+    },
+
+    "physical.coatColors": {
+      reliability: "official_standard",
+      sources: [
+        {
+          id: "fci-bergamasco-shepherd-official-standard",
+          role: "verified",
+          locator: "Solid grey, grey patches/merle, opaque black, isabella/light fawn tinges; white >1/5 body disqualified"
+        },
+        {
+          id: "rkc-bergamasco-breed-standard",
+          role: "verified",
+          locator: "Solid grey, grey patches, black, isabella, light fawn; white <=1/5 coat"
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "physical.coatColors (generic 17-colour list excluded)"
+        }
+      ],
+      verifiedOn: "2026-12-14",
+      note: "Official FCI and RKC breed-standard colours take precedence over The Dog API's generic 17-colour list."
     },
 
     "physical.lifespanYears": {
@@ -571,16 +630,16 @@ export const bergamasco_shepherd: Breed = {
         {
           id: "akc-bergamasco-sheepdog-breed-profile",
           role: "verified",
-          locator: "Average sizes and life expectancy: Life Expectancy: 13-15 years."
+          locator: "Life Expectancy: 13-15 years"
         },
         {
           id: "rkc-bergamasco-breed-profile",
           role: "verified",
-          locator: "Breed characteristics: Lifespan: Over 12 years."
+          locator: "Lifespan: Over 12 years"
         }
       ],
-      verifiedOn: "2026-12-08",
-      note: "Verified directly from AKC breed profile and corroborated by The Royal Kennel Club."
+      verifiedOn: "2026-12-14",
+      note: "Verified from AKC breed profile and corroborated by RKC."
     },
 
     "physical.sheddingLevel": {
@@ -589,26 +648,26 @@ export const bergamasco_shepherd: Breed = {
         {
           id: "fci-bergamasco-shepherd-official-standard",
           role: "verified",
-          locator: "COAT: The woolly coat does not moult and traps the undercoat forming protective mats of felted hair."
+          locator: "Woolly coat does not moult and traps undercoat inside felted flocks"
         },
         {
           id: "akc-bergamasco-sheepdog-breed-profile",
           role: "verified",
-          locator: "Grooming: Once flocked, a Bergamasco does not shed."
+          locator: "Once flocked, a Bergamasco does not shed"
         },
         {
           id: "skk-bergamasco-profile",
           role: "verified",
-          locator: "Skötsel: A fully flocked Bergamasco does not shed ('fäller ingen päls')."
+          locator: "Fully flocked Bergamasco does not shed ('fäller ingen päls')"
         },
         {
           id: "bsca-bergamasco-considerations",
           role: "cited",
-          locator: "Notes pollen, dander, and environmental allergens can still adhere to the coat."
+          locator: "Pollen and outdoor allergens can still adhere to the coat"
         }
       ],
-      verifiedOn: "2026-12-08",
-      note: "Verified non-moulting flocked wool structure trapping loose undercoat hairs."
+      verifiedOn: "2026-12-14",
+      note: "Verified non-moulting flocked wool structure."
     },
 
     "physical.droolingLevel": {
@@ -617,11 +676,11 @@ export const bergamasco_shepherd: Breed = {
         {
           id: "fci-bergamasco-shepherd-official-standard",
           role: "verified",
-          locator: "Muzzle, Lips & Neck: Lip commissure is not pendulous; lips thin and tight; neck always without dewlap."
+          locator: "Thin, tight lips without pendulous flews; dewlap-free neck"
         }
       ],
-      verifiedOn: "2026-12-08",
-      note: "Tight, non-pendulous lips and dewlap-free neck keep everyday drooling minimal."
+      verifiedOn: "2026-12-14",
+      note: "Tight lips and clean neck keep drooling minimal."
     },
 
     "temperament.traits": {
@@ -630,25 +689,30 @@ export const bergamasco_shepherd: Breed = {
         {
           id: "fci-bergamasco-shepherd-official-standard",
           role: "verified",
-          locator: "BEHAVIOUR/TEMPERAMENT: Vigilant, concentrated, capacity for learning, determination combined with moderation and patience; close bond with humans; never aggressive or fearful, with slight natural sheepdog diffidence."
+          locator: "Vigilant, concentrated, patient, moderate, close bond with humans, slight natural sheepdog reserve"
         },
         {
           id: "akc-bergamasco-sheepdog-official-standard",
           role: "verified",
-          locator: "Temperament: Calm, patient, independent thinker that sizes people up, eager-to-please close human bond, subtle stubbornness, watchful even when eyes are hidden."
+          locator: "Calm, patient, independent thinker, eager-to-please family bond, watchful"
         },
         {
           id: "bsca-bergamasco-considerations",
           role: "verified",
-          locator: "Wonderful with puppies though adults may not always get along with unfamiliar adult dogs; herding caution around small children and other animals."
+          locator: "Warm with puppies, sometimes selective with unfamiliar adult dogs; herding caution around toddlers/small pets"
         },
         {
           id: "skk-bergamasco-profile",
           role: "verified",
-          locator: "Likes staying near its people and keeping track of everyone; guards territory by herding unwelcome guests away."
+          locator: "Stays near family and tracks everyone; guards territory calmly"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "temperament.traits (Intelligent, independent, loyal, alert, gentle, calm)"
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -658,17 +722,16 @@ export const bergamasco_shepherd: Breed = {
         {
           id: "akc-bergamasco-sheepdog-breed-profile",
           role: "cited",
-          locator: "Independent, intelligent, sociable, patient, protective, calm moderate energy, wary of strangers until introduced"
+          locator: "Independent, intelligent, sociable, patient, protective, calm moderate energy"
         },
         {
           id: "bsca-bergamasco-considerations",
           role: "cited",
-          locator: "Selective around unfamiliar adult dogs, devoted family companion"
+          locator: "Selective around unfamiliar adult dogs; devoted family companion"
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial 1–5 estimates reflecting documented family devotion, high protective vigilance, thoughtful independence, calm moderate energy, and adult dog selectivity."
+      note: "Editorial 1-5 summary scores reflecting family devotion, strong guarding instinct, independence, calm moderate energy, and adult-dog selectivity."
     },
 
     care: {
@@ -677,27 +740,26 @@ export const bergamasco_shepherd: Breed = {
         {
           id: "akc-bergamasco-sheepdog-breed-profile",
           role: "cited",
-          locator: "One-time ripping of mats around 1 year of age, essentially maintenance-free adult coat (no brushing, bathe 2-3 times/year, never shave), moderate daily exercise, respectful equal-partner training"
+          locator: "One-time ripping around 1 year, low-maintenance adult coat (no brushing, 2-3 baths/year, never shave), moderate exercise, respectful training"
         },
         {
           id: "skk-bergamasco-profile",
           role: "cited",
-          locator: "Early ripping of bioccoli around 1 year, adult coat washed sparingly like a wool coat with more frequent washing around mouth/belly/rear"
+          locator: "Early ripping of bioccoli around 1 year; wash sparingly like a wool coat"
         },
         {
           id: "bsca-bergamasco-considerations",
           role: "cited",
-          locator: "Unsuited for water sports/swimming due to wet coat weight; brings in sticks/leaves; never shaved"
+          locator: "Unsuited to frequent swimming due to wet coat weight; collects twigs/leaves; never shaved"
         },
         {
           id: "fci-bergamasco-shepherd-official-standard",
           role: "cited",
-          locator: "Keep beard, muzzle, and ear flaps free of tight mats; avoid excessively thick/long coats impeding movement in old dogs."
+          locator: "Keep beard, muzzle, and ear flaps tangle-free; avoid movement-impeding length in older dogs"
         }
       ],
       verifiedOn: null,
-      note:
-        "General Bergamasco care combining the unique one-time flock-ripping and low-maintenance adult coat routine with moderate daily exercise and respectful positive training."
+      note: "General Bergamasco care combining the one-time flock-ripping stage and low-maintenance adult coat with moderate exercise and respectful training."
     },
 
     "care.exercise.level": {
@@ -706,20 +768,20 @@ export const bergamasco_shepherd: Breed = {
         {
           id: "akc-bergamasco-sheepdog-breed-profile",
           role: "verified",
-          locator: "Exercise: Requires only a moderate amount of daily exercise (brisk walks, hikes, ball retrieving, open-field romps) while remaining generally calm."
+          locator: "Moderate daily exercise while remaining generally calm"
         },
         {
           id: "rkc-bergamasco-breed-profile",
           role: "verified",
-          locator: "Breed characteristics: Exercise: Up to 1 hour per day."
+          locator: "Exercise: Up to 1 hour per day"
         },
         {
           id: "skk-bergamasco-profile",
           role: "verified",
-          locator: "Egenskaper: Aktivitet Medel (moderate)."
+          locator: "Activity level: Moderate"
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -738,8 +800,7 @@ export const bergamasco_shepherd: Breed = {
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial daily activity range (45 to 60 minutes) matching a steady, calm alpine herding dog."
+      note: "Editorial daily range (45 to 60 minutes) matching a calm, enduring alpine sheepdog."
     },
 
     "care.livingEnvironment.apartmentSuitable": {
@@ -748,17 +809,16 @@ export const bergamasco_shepherd: Breed = {
         {
           id: "rkc-bergamasco-breed-profile",
           role: "cited",
-          locator: "Lists Size of home: Large house, Town or country: Country, and Size of garden: Small/medium garden."
+          locator: "Large house, country setting, small/medium garden"
         },
         {
           id: "enci-cane-da-pastore-bergamasco-profile",
           role: "cited",
-          locator: "Notes Bergamascos live serenely indoors alongside their owners despite outdoor alpine heritage."
+          locator: "Calm indoors alongside owners despite alpine outdoor heritage"
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial assessment that 26 to 38 kg size, protective territorial instincts, and rural alpine heritage make a house with a yard much more suitable than a small apartment."
+      note: "Editorial assessment that 26 to 38 kg size, guarding nature, and alpine heritage suit a house with a yard far better than a small apartment."
     },
 
     "care.livingEnvironment.houseWithYardSuitable": {
@@ -767,10 +827,10 @@ export const bergamasco_shepherd: Breed = {
         {
           id: "rkc-bergamasco-breed-profile",
           role: "verified",
-          locator: "Size of home: Large house; Size of garden: Small/medium garden."
+          locator: "Large house; small/medium garden"
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -780,15 +840,15 @@ export const bergamasco_shepherd: Breed = {
         {
           id: "bsca-bergamasco-considerations",
           role: "verified",
-          locator: "Explicitly states the Bergamasco should not be shaved down or live in a very hot and humid climate, and should not live outdoors without human companionship."
+          locator: "Should not be shaved or live in very hot, humid climates; should not live isolated outdoors"
         },
         {
           id: "rkc-bergamasco-breed-profile",
           role: "verified",
-          locator: "Matted coat insulates against extreme Alpine pasture climates."
+          locator: "Matted coat insulates against extreme Alpine pasture climates"
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -798,15 +858,15 @@ export const bergamasco_shepherd: Breed = {
         {
           id: "bsca-bergamasco-considerations",
           role: "verified",
-          locator: "Does not do well without human companionship; should not live outdoors or without a family atmosphere."
+          locator: "Does not do well without human companionship or family atmosphere"
         },
         {
           id: "skk-bergamasco-profile",
           role: "verified",
-          locator: "Does not thrive away from its family ('trivs inte att vara utan sin familj')."
+          locator: "Does not thrive apart from its family"
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -816,19 +876,18 @@ export const bergamasco_shepherd: Breed = {
         {
           id: "enci-cane-da-pastore-bergamasco-profile",
           role: "cited",
-          locator: "Notes rustic heritage accustomed to frugal diets rather than overly rich modern rations."
+          locator: "Rustic heritage accustomed to modest rations rather than overly rich diets"
         }
       ],
       verifiedOn: null,
-      note:
-        "General large-breed veterinary nutrition guidance prioritizing lean weight palpation beneath heavy flocks and deep-chested bloat precautions."
+      note: "General large-breed veterinary nutrition guidance emphasizing hands-on rib checks beneath heavy flocks and bloat precautions."
     },
 
     "nutrition.feedingFrequency": {
       reliability: "general_guidance",
       sources: [],
       verifiedOn: null,
-      note: "Standard large deep-chested breed life-stage feeding schedule dividing adult rations into two measured meals."
+      note: "Standard large deep-chested breed life-stage meal schedule."
     },
 
     "health.overview": {
@@ -837,32 +896,31 @@ export const bergamasco_shepherd: Breed = {
         {
           id: "enci-cane-da-pastore-bergamasco-profile",
           role: "verified",
-          locator: "Riproduzione Selezionata: Requires Hip Dysplasia (HD: A, B, C), Elbow Dysplasia (ED: 0, BL, 1), and NHAT working test; notes merle-linked eye faults (heterochromia and disqualifying blue iris)."
+          locator: "Selected breeding requires HD (A/B/C) and ED (0/BL/1); notes merle eye faults"
         },
         {
           id: "bsca-bergamasco-considerations",
           role: "verified",
-          locator: "States PennHIP hip testing is currently the primary recommended test, with no testable breed-specific genetic defects noted in genetically tested lines."
+          locator: "PennHIP hip testing recommended; no testable breed-specific genetic defects noted in tested lines"
         },
         {
           id: "nbsa-bergamasco-health",
           role: "verified",
-          locator: "Generally healthy and long-lived yet rare with a limited gene pool; recommends OFA hip evaluation, recent veterinary ophthalmologist eye exam, and heart murmur check after 4 months of age."
+          locator: "Generally healthy yet rare limited gene pool; recommends hip, specialist eye, and >4-month cardiac murmur checks"
         },
         {
           id: "pubmed-bigi-2015-italian-shepherds-genetics",
           role: "verified",
-          locator: "Animal 2015 (PMID 26245492): Native Italian shepherd breeds (including Bergamasco) are genetically distinct and show higher genetic diversity than older cosmopolitan breeds, supporting conservation breeding to minimize inbreeding."
+          locator: "Animal 2015 (PMID 26245492): Higher genetic diversity in native Italian shepherds vs. cosmopolitan breeds; supports conservation breeding"
         },
         {
           id: "pmc-mcgreevy-2015-dystrophin-models",
           role: "verified",
-          locator: "Review (PMC4568789) records an isolated case of dystrophin-deficient muscular dystrophy in a female Bergamasco with truncated dystrophin protein."
+          locator: "PMC4568789 catalogs an isolated case of dystrophin-deficient muscular dystrophy in a female Bergamasco"
         }
       ],
-      verifiedOn: "2026-12-08",
-      note:
-        "Synthesizes ENCI selected-breeding rules, BSCA, NBSA, Bigi et al. (2015), and isolated literature review transparently without overstating rare reports or naming clubs/registries in user-facing text."
+      verifiedOn: "2026-12-14",
+      note: "Synthesizes ENCI, BSCA, NBSA, Bigi et al. (2015), and isolated literature transparently without naming clubs or registries in user-facing prose."
     },
 
     "health.commonConditions": {
@@ -871,27 +929,26 @@ export const bergamasco_shepherd: Breed = {
         {
           id: "enci-cane-da-pastore-bergamasco-profile",
           role: "verified",
-          locator: "Hip dysplasia (HD), elbow dysplasia (ED), and merle-linked eye defects (heterochromia / blue iris)"
+          locator: "Hip dysplasia (HD), elbow dysplasia (ED), and merle-linked eye faults"
         },
         {
           id: "nbsa-bergamasco-health",
           role: "verified",
-          locator: "Hip dysplasia, eye screening, heart murmurs (>4 mo), and rare-breed limited gene pool"
+          locator: "Hip dysplasia, eye screening, heart murmurs (>4 mo), and small gene pool"
         },
         {
           id: "fci-bergamasco-shepherd-official-standard",
           role: "cited",
-          locator: "Coat welfare in senior dogs (avoiding movement-hampering overly thick/long coats) and merle ocular disqualifications (wall-eye, microphthalmia)"
+          locator: "Senior coat welfare and merle ocular disqualifications"
         },
         {
           id: "pmc-mcgreevy-2015-dystrophin-models",
           role: "verified",
-          locator: "Isolated historical case report of dystrophin-deficient muscular dystrophy in a female Bergamasco"
+          locator: "Isolated historical case of dystrophin-deficient muscular dystrophy"
         }
       ],
-      verifiedOn: "2026-12-08",
-      note:
-        "Explicitly distinguishes primary screened orthopaedic/ocular/cardiac priorities (HD, ED, merle eye anomalies, heart murmurs) from general large-breed bloat/coat-moisture precautions and an isolated muscular dystrophy case report."
+      verifiedOn: "2026-12-14",
+      note: "Distinguishes primary screened orthopaedic/ocular/cardiac priorities from general bloat/coat-moisture care and an isolated muscular dystrophy case report."
     },
 
     "health.preventiveCare": {
@@ -905,7 +962,7 @@ export const bergamasco_shepherd: Breed = {
         {
           id: "nbsa-bergamasco-health",
           role: "cited",
-          locator: "Hip, veterinary ophthalmologist eye, and >4-month cardiac screening plus multi-generation health tracking"
+          locator: "Hip, ophthalmologist eye, and >4-month cardiac checks plus multi-generation tracking"
         },
         {
           id: "bsca-bergamasco-considerations",
@@ -914,7 +971,7 @@ export const bergamasco_shepherd: Breed = {
         }
       ],
       verifiedOn: null,
-      note: "General preventive veterinary care protocol tailored to Bergamasco Shepherds."
+      note: "General preventive veterinary care tailored to Bergamasco Shepherds."
     },
 
     "health.recommendedScreenings": {
@@ -923,22 +980,21 @@ export const bergamasco_shepherd: Breed = {
         {
           id: "enci-cane-da-pastore-bergamasco-profile",
           role: "verified",
-          locator: "ENCI Riproduzione Selezionata requires HD (A, B, or C) and ED (0, BL, or 1) radiographs."
+          locator: "Selected breeding requires HD (A/B/C) and ED (0/BL/1) radiographs"
         },
         {
           id: "bsca-bergamasco-considerations",
           role: "verified",
-          locator: "BSCA recommends PennHIP hip dysplasia screening."
+          locator: "Recommends PennHIP hip dysplasia testing"
         },
         {
           id: "nbsa-bergamasco-health",
           role: "verified",
-          locator: "NBSA recommends OFA hip evaluation, recent veterinary ophthalmologist eye exam, and cardiac murmur check after 4 months of age."
+          locator: "Recommends OFA hip evaluation, recent veterinary ophthalmologist eye exam, and cardiac murmur check after 4 months"
         }
       ],
-      verifiedOn: "2026-12-08",
-      note:
-        "Summarizes ENCI, BSCA, and NBSA pre-breeding screening panels without naming clubs or registries in user-facing prose."
+      verifiedOn: "2026-12-14",
+      note: "Summarizes ENCI, BSCA, and NBSA pre-breeding screening panels without naming clubs or registries in user-facing text."
     },
 
     "health.dentalCare": {
@@ -947,11 +1003,11 @@ export const bergamasco_shepherd: Breed = {
         {
           id: "fci-bergamasco-shepherd-official-standard",
           role: "cited",
-          locator: "Complete, white, well-developed teeth in a scissor bite."
+          locator: "Complete, white, well-developed teeth in a scissor bite"
         }
       ],
       verifiedOn: null,
-      note: "Standard home and veterinary dental hygiene guidelines."
+      note: "Standard home and veterinary dental care."
     },
 
     "health.earCare": {
@@ -960,11 +1016,11 @@ export const bergamasco_shepherd: Breed = {
         {
           id: "fci-bergamasco-shepherd-official-standard",
           role: "cited",
-          locator: "High-set semi-drop ears (11-13 cm); explicitly advises avoiding matted flocks on ear flaps."
+          locator: "High-set semi-drop ears (11-13 cm); avoid matted flocks on ear flaps"
         }
       ],
       verifiedOn: null,
-      note: "Routine semi-drop ear inspection and mat-prevention guidance."
+      note: "Routine semi-drop ear inspection and mat prevention."
     },
 
     "health.skinCare": {
@@ -973,16 +1029,16 @@ export const bergamasco_shepherd: Breed = {
         {
           id: "fci-bergamasco-shepherd-official-standard",
           role: "cited",
-          locator: "Keep coat clean and avoid matted flocks on beard, muzzle, and ear flaps."
+          locator: "Keep coat clean and avoid tight mats on beard, muzzle, and ear flaps"
         },
         {
           id: "bsca-bergamasco-considerations",
           role: "cited",
-          locator: "Never shave coat; keep flocks from staying wet too often."
+          locator: "Never shave coat; keep flocks from staying wet too often"
         }
       ],
       verifiedOn: null,
-      note: "General skin and flocked-coat dryness and hygiene guidelines."
+      note: "General skin and flocked-coat hygiene and dryness guidance."
     },
 
     suitability: {
@@ -991,7 +1047,7 @@ export const bergamasco_shepherd: Breed = {
         {
           id: "bsca-bergamasco-considerations",
           role: "cited",
-          locator: "Not suited to hot humid climates, water sports, outdoor-only living, or prolonged solitude; brings in twigs/leaves; herding caution with toddlers"
+          locator: "Not suited to hot humid climates, frequent swimming, outdoor-only living, or prolonged solitude; collects twigs; herding caution with toddlers"
         },
         {
           id: "rkc-bergamasco-breed-profile",
@@ -1001,12 +1057,11 @@ export const bergamasco_shepherd: Breed = {
         {
           id: "skk-bergamasco-profile",
           role: "cited",
-          locator: "Independent guardian requiring committed owner; dislikes being apart from family; draws public attention on walks"
+          locator: "Independent guardian needing a committed owner; dislikes being apart from family"
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial suitability evaluations balancing serene family devotion, moderate exercise needs, and virtually non-shedding adult flocks against independent guarding instincts, low alone-time tolerance, climate/water limits, and one-year flock ripping."
+      note: "Editorial suitability assessment weighing serene family devotion and virtually non-shedding adult flocks against independent guarding instincts, low alone-time tolerance, climate/water limits, and one-year flock ripping."
     },
 
     funFacts: {
@@ -1015,26 +1070,26 @@ export const bergamasco_shepherd: Breed = {
         {
           id: "akc-bergamasco-flocked-coat-2024",
           role: "verified",
-          locator: "Flat 'flocks' distinct from Puli/Komondor cords, one-time ripping around 1 year, and Dr. Maria Andreoli's rescue of the breed."
+          locator: "Flat flocks distinct from Puli/Komondor cords, one-time ripping around 1 year, and Dr. Maria Andreoli's rescue"
         },
         {
           id: "fci-bergamasco-shepherd-official-standard",
           role: "verified",
-          locator: "Extraordinarily long eyelashes lifting forehead hair away from eyes; triple-textured non-moulting wool/goat coat; 16th-century painting."
+          locator: "Long eyelashes lifting forehead hair, triple-textured non-moulting coat, 16th-century painting"
         },
         {
           id: "enci-cane-da-pastore-bergamasco-profile",
           role: "verified",
-          locator: "Painting attributed to Lorenzo Lotto; Italian flock terms 'taccole' and 'bioccoli'."
+          locator: "Lorenzo Lotto painting; Italian flock terms 'taccole' and 'bioccoli'"
         },
         {
           id: "skk-bergamasco-profile",
           role: "verified",
-          locator: "18th-century literary note praising its fearlessness toward wolves despite gentle character."
+          locator: "18th-century praise for fearlessness toward wolves"
         }
       ],
-      verifiedOn: "2026-12-08",
-      note: "Verified coat-structure, anatomical, art-historical, and breed-rescue facts."
+      verifiedOn: "2026-12-14",
+      note: "Verified coat, anatomical, art-historical, and breed-rescue facts."
     },
 
     faq: {
@@ -1043,17 +1098,17 @@ export const bergamasco_shepherd: Breed = {
         {
           id: "fci-bergamasco-shepherd-official-standard",
           role: "verified",
-          locator: "Origin (Italy / Bergamo Alps), height (58-62 cm males / 54-58 cm females), weight (32-38 kg males / 26-32 kg females), non-moulting flocked coat"
+          locator: "Bergamo Alpine origin, 58-62 cm / 32-38 kg males, 54-58 cm / 26-32 kg females, non-moulting flocked coat"
         },
         {
           id: "akc-bergamasco-sheepdog-breed-profile",
           role: "verified",
-          locator: "Lifespan (13-15 years), one-time ripping around 1 year, 2-3 baths/year, never shave, moderate exercise, calm equal-partner training"
+          locator: "13-15 yr lifespan, one-time ripping around 1 year, 2-3 baths/year, never shave, moderate exercise, respectful training"
         },
         {
           id: "bsca-bergamasco-considerations",
           role: "verified",
-          locator: "Unsuited to very hot humid climates or frequent swimming; adult dog selectivity; PennHIP hip testing"
+          locator: "Unsuited to very hot humid climates or frequent swimming; adult-dog selectivity; PennHIP hip testing"
         },
         {
           id: "enci-cane-da-pastore-bergamasco-profile",
@@ -1063,14 +1118,13 @@ export const bergamasco_shepherd: Breed = {
         {
           id: "nbsa-bergamasco-health",
           role: "verified",
-          locator: "Hip, eye, and >4-month cardiac health checks"
+          locator: "Hip, eye, and >4-month cardiac checks"
         }
       ],
-      verifiedOn: "2026-12-08",
-      note:
-        "FAQ answers synthesize FCI Standard No. 194 (2020), ENCI, AKC, RKC, SKK, BSCA, NBSA, and peer-reviewed Italian genetics research without naming clubs or registries in user-facing prose."
+      verifiedOn: "2026-12-14",
+      note: "FAQ answers synthesize FCI, ENCI, AKC, RKC, SKK, BSCA, NBSA, and peer-reviewed Italian genetics research without naming clubs or registries in user-facing prose."
     }
   },
 
-  updatedOn: "2026-12-08"
+  updatedOn: "2026-12-14"
 };

@@ -12,17 +12,18 @@ export const korean_jindo: Breed = {
     "Jindo-kae",
     "Jindo-kyon",
     "Jindotgae",
+    "Chindo",
     "진돗개",
     "Jindo Coréen",
     "Koreanischer Jindo"
   ],
 
   group:
-    "Spitz and primitive types; Section 5 — Asian Spitz and related breeds (without working trial; also assigned to the Non-Sporting and Utility groups)",
+    "Asian Spitz and primitive types (also grouped as Non-Sporting and Utility)",
 
   origin: {
     country: "South Korea",
-    region: "Jindo Island (South Jeolla Province, southwestern Korea)"
+    region: "Jindo Island, South Jeolla Province"
   },
 
   images: [
@@ -32,7 +33,7 @@ export const korean_jindo: Breed = {
         "https://commons.wikimedia.org/wiki/File:White_Korea_Jindo_Dog.jpg",
       title: "White Korea Jindo Dog.jpg",
       description:
-        "An adult white Korean Jindo female outdoors, displaying her balanced athletic spitz frame, blunt-triangle head with almond-shaped dark brown eyes, thick forward-angled erect triangular ears, plush weather-resistant double coat, and high-set feathered tail.",
+        "Outdoor side view of an adult white Korean Jindo showing its compact, agile spitz build, triangular forward-angled ears, dark almond eyes, dense double coat, and high-carried feathered tail.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2017-12-08",
@@ -43,7 +44,7 @@ export const korean_jindo: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:White_Korea_Jindo_Dog.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-08"
+      metadataCheckedOn: "2026-12-14"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Korean_Jindo_dog.jpg",
@@ -51,7 +52,7 @@ export const korean_jindo: Breed = {
         "https://commons.wikimedia.org/wiki/File:Korean_Jindo_dog.jpg",
       title: "Korean Jindo dog.jpg",
       description:
-        "An adult red-fawn Korean Jindo outdoors, highlighting the breed's stiff stand-off double coat, well-developed dry cheeks, forward-inclined triangular erect ears, keen alert expression, and taut muscular outline.",
+        "Outdoor view of a red-fawn Korean Jindo displaying its stand-off outer coat, clean dry cheeks, upright triangular ears tilted slightly forward, and alert, poised expression.",
       creator: "bein_korean",
       uploader: "Flickr upload bot",
       capturedOn: "2010-10-17",
@@ -62,27 +63,27 @@ export const korean_jindo: Breed = {
       attribution:
         "Photo by bein_korean, Wikimedia Commons, CC BY 2.0. Source: https://commons.wikimedia.org/wiki/File:Korean_Jindo_dog.jpg. License: https://creativecommons.org/licenses/by/2.0/. Changes, if any, must be indicated.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-08"
+      metadataCheckedOn: "2026-12-14"
     }
   ],
 
   overview: {
     summary:
-      "South Korea's treasured national hunting and guarding spitz from remote Jindo Island—a poised, clean, athletic medium-sized dog revered for fierce one-person loyalty, sharp problem-solving independence, uncanny homing instincts, and fastidious house manners.",
+      "An ancient, agile medium-sized hunting and guarding spitz from South Korea's Jindo Island, celebrated for steadfast devotion to its family, sharp independent judgment, spotless indoor habits, and keen scenting and homing instincts.",
 
     description:
-      "The Korean Jindo—known natively as Jindo-kae or Jindotgae—is a well-proportioned, agile, medium-sized Asian spitz radiating alertness, quiet strength, and unmistakable dignity. Slightly longer than tall in a balanced 10:10.5 height-to-length ratio, it pairs a straight strong back, taut lean loin, moderately deep chest reaching just above or level with the elbows, drawn-up underline, straight parallel limbs, compact cat feet with thick pads, and a high-set profusely feathered tail carried curled or curved like a sickle without swaying in motion. Viewed from above, its clean wrinkle-free head forms a refined blunt triangle with a slightly rounded skull, defined yet unexaggerated stop with a faint forehead furrow, dry well-developed cheeks, straight unbulky muzzle (2:3 muzzle-to-skull ratio), tight black lips, strong scissor bite, small obliquely slanted lively dark brown almond eyes, and thick medium-sized triangular erect ears angled slightly forward along the neck line. Clothed in a stiff stand-off weatherproof outer coat over a soft dense light-coloured undercoat—coming in red fawn, white, black, black-and-tan, wolf grey, or brindle—this bold, self-cleaning, deeply faithful hunter is remarkably polite indoors yet demands a knowledgeable, respectful owner prepared for intense prey drive and strong same-sex dog selectivity.",
+      "Known in Korea as Jindo-kae or Jindotgae, the Korean Jindo is a lean, well-balanced Asian spitz that moves with quiet power and poise. Measuring slightly longer than tall (10:10.5 height-to-length), it combines a firm straight back, trim loin, moderately deep chest near elbow level, taut belly, straight legs, tight cat-like feet, and a thickly feathered tail carried high in a sickle curve or loose roll. Its wrinkle-free head forms a clean blunt triangle from above, featuring dry cheeks, a straight muzzle in a 2:3 muzzle-to-skull ratio, tight black lips, strong scissor teeth, small slanted dark brown eyes, and thick upright triangular ears angled slightly forward. Protected by a stiff stand-off outer coat over a dense, soft undercoat in six traditional colours, the Jindo is calm, clean, and polite indoors, yet requires an experienced handler who respects its intense hunting drive, stranger reserve, and low tolerance for unfamiliar dogs.",
 
     history:
-      "Originating on Jindo Island off the southwestern tip of the Korean peninsula in South Jeolla Province, the Korean Jindo has existed alongside islanders for thousands of years, its ancient indigenous lineage preserved naturally by sea isolation until Jindo Bridge linked the island to the mainland in 1984. Modern whole-genome studies show the Jindo descends from ancient Southeast and East Asian canine lineages that diverged roughly 2,000 to 11,000 years ago, sharing close ancestry with Korea's Donggyeongi as well as Japanese Shiba and Southern Chinese and Vietnamese indigenous dogs. Living largely unrestrained on the island, Jindos served as fearless solo and pack hunters of small and large game and discerning homestead guardians. Designated a protected national treasure in 1938—helping spare the breed during World War II—and officially enshrined as South Korea's Natural Monument No. 53 in December 1962 under national cultural-heritage law, the Jindo marched proudly in the Opening Ceremonies of the 1988 Seoul Olympic Games. Provisional international recognition arrived in March 1995, North American multi-breed recognition followed in January 1998, definitive international recognition was granted in July 2005, and U.S. foundation-stock recording opened in January 2008.",
+      "The Korean Jindo developed over millennia on Jindo Island off the southwestern coast of South Korea, where sea isolation preserved its indigenous traits until a bridge connected the island to the mainland in 1984. Whole-genome analysis links the breed to ancient East and Southeast Asian dog lineages that diverged roughly 2,000 to 11,000 years ago, closely related to Korea's Donggyeongi and indigenous dogs of Japan, southern China, and Vietnam. Roaming freely on the island, Jindos hunted both small and large wildlife and guarded rural homes. Protected as a national treasure in 1938—helping safeguard the population during World War II—the breed was named South Korea's Natural Monument No. 53 in December 1962 and appeared in the Opening Ceremonies of the 1988 Seoul Olympics. International recognition progressed from provisional status in March 1995 to full recognition in July 2005, alongside North American recognition in 1998 and 2008.",
 
     originalPurpose:
-      "Independent hunting of small and large woodland game—ranging miles across rugged island terrain—and vigilant guarding of rural Korean homesteads.",
+      "Independent hunting of small and large wildlife across rugged island terrain and watchful guarding of rural Korean households.",
 
     currentRoles: [
-      "Devoted, discerning family guardian and quiet household companion for experienced owners",
-      "Athletic sporting partner in lure coursing, agility, hiking, and occasional sled-dog teams",
-      "Conformation show dog and living cultural-heritage breed of South Korea"
+      "Loyal, discerning home guardian and quiet companion for experienced owners",
+      "Athletic participant in lure coursing, agility, hiking, tracking, and occasional sledding",
+      "Living cultural-heritage breed of South Korea"
     ]
   },
 
@@ -119,47 +120,47 @@ export const korean_jindo: Breed = {
     },
 
     coatType:
-      "Dirt- and water-repelling, naturally odourless double coat consisting of a stiff, straight outer coat standing somewhat off the body over a soft, dense, light-coloured supporting undercoat. Hair lies shorter on the head, ears, and legs, grows slightly longer across the neck, withers, back, and rump, and is longest and most profuse along the backs of the thighs and the feathered tail (overly long or overly short coats are faulted).",
+      "Weatherproof, naturally low-odour double coat with a stiff, straight outer layer standing slightly away from the body over a dense, soft, light-coloured undercoat. Hair is shorter on the head, ears, and lower legs, slightly longer on the neck, withers, back, and rump, and fullest along the rear thighs and feathered tail.",
 
     coatLength: "Medium",
 
     coatColors: [
-      "Red fawn (spanning deepest rich red to pale fawn, often with lighter shading on the muzzle, cheeks, chest, belly, and underside)",
-      "White (may show pale gold or biscuit tinges on the ears and legs; flesh-coloured nose and lips permissible on white dogs)",
+      "Red fawn (deep rich red to pale fawn, often with lighter shading on the muzzle, cheeks, chest, belly, and underside)",
+      "White (may show pale biscuit or gold tinting on the ears and legs; flesh-coloured nose and lips permitted on white coats)",
       "Black",
-      "Black and tan (tan points positioned over each eye, on the cheeks, inside the ears, and on the lower legs and tail)",
+      "Black and tan (tan markings above each eye, on the cheeks, inside the ears, and on the lower legs and tail)",
       "Wolf grey",
-      "Brindle (any colour or combination outside these six accepted colours, lack of pigment, or albinism is unacceptable)"
+      "Brindle"
     ],
 
     sheddingLevel:
-      "High seasonally; minimal everyday shedding throughout most of the year thanks to its tidy double coat, followed by two massive month-long seasonal undercoat blows annually",
+      "Light for most of the year with routine weekly brushing, followed by two heavy month-long seasonal undercoat blows each year.",
 
     droolingLevel:
-      "Low; tight, thin, non-pendulous lips and a clean, dewlap-free muscular neck keep drooling virtually nonexistent",
+      "Minimal; thin, tight lips and a clean, dewlap-free throat keep drooling virtually absent.",
 
     distinctiveFeatures: [
-      "Well-proportioned, agile, medium-sized Asian spitz with a 10:10.5 height-to-body-length ratio and crisp sexual dimorphism (masculine males, feminine females)",
-      "Height at the withers of 50 to 55 cm for males (ideal 53 to 54 cm) and 45 to 50 cm for females (ideal 48 to 49 cm; oversize or undersize disqualified)",
-      "Adult working weight of 18 to 23 kg for males and 15 to 19 kg for females",
-      "Blunt-triangle head viewed from above—clean, wrinkle-free, slightly rounded skull tapering smoothly to the eyes, defined unexaggerated stop with a slight forehead furrow, and 2:3 muzzle-to-skull ratio",
-      "Dry, moderately rounded cheeks, straight unbulky muzzle, black nose (flesh-coloured permitted in white dogs), tight thin black lips, and strong scissor bite (undershot, overshot, or more than 3 missing teeth disqualified)",
-      "Relatively small, lively, dark brown almond-shaped eyes set well apart with outer corners slanted sharply toward the ears",
-      "Thick, medium-sized triangular ears held perfectly erect—set neither high nor low, pointing slightly forward in line with the back of the neck, with fine dense hair inside",
-      "Strong, arched, dewlap-free muscular neck carried proudly at a trot (lowering near shoulder level as speed increases), level back, taut lean loin, moderately deep chest near elbow level, and drawn-up belly",
-      "High-set, profusely feathered tail reaching the hock when let down, carried firmly in a sickle curve or loose roll touching the back or flank without swaying or curling too tightly",
-      "Compact, tight cat feet with thick cushioned pads and strong preferably black nails beneath a stiff stand-off double coat in six accepted colours"
+      "Medium-sized, balanced Asian spitz with a 10:10.5 height-to-body-length proportion and clear sex distinction",
+      "Height of 50 to 55 cm for males (ideal 53 to 54 cm) and 45 to 50 cm for females (ideal 48 to 49 cm)",
+      "Adult weight of 18 to 23 kg for males and 15 to 19 kg for females",
+      "Clean, wrinkle-free head forming a blunt triangle from above, with a gentle forehead furrow and 2:3 muzzle-to-skull ratio",
+      "Dry, lightly rounded cheeks, straight muzzle, black nose (flesh-coloured allowed in white dogs), tight thin lips, and strong scissor bite",
+      "Small, bright, dark brown almond eyes set well apart and angled upward toward the ears",
+      "Thick, medium triangular erect ears pointing slightly forward in line with the neck and lined with fine dense hair",
+      "Muscular arched neck without dewlap, level back, lean taut loin, chest reaching near elbow depth, and tucked-up belly",
+      "High-set, thickly feathered tail reaching the hock when lowered and carried firmly in a sickle curve or loose roll",
+      "Compact, tight cat feet with thick pads and strong dark nails under a stand-off double coat in six accepted colours"
     ]
   },
 
   temperament: {
     traits: [
-      "Profoundly faithful, devoted, and deeply attached to its primary owner and family—a true one-person dog that may accept a new handler yet never forgets the master who raised it from puppyhood",
-      "Bold, brave, keen, alert, and quietly watchful—serving as a discerning, calm guardian that rarely barks needlessly or reacts without genuine cause",
-      "Exceptionally intelligent, thoughtful, independent, and inventive—famed for sharp problem-solving skills, a strong sense of direction, and legendary escape artistry (including opening crates and scaling fences)",
-      "Fastidiously clean, virtually odourless, and naturally housebroken at a remarkably young age; calm, polite, and non-destructive indoors when given daily active outlets",
-      "Naturally reserved with unfamiliar strangers and strongly dislikes being forcibly grabbed or restrained by people it does not know",
-      "Driven by a powerful hunting prey drive and low tolerance for rude or unfamiliar dogs—same-sex aggression (especially between males) is common, and opposite-sex pairings or single-dog homes are strongly advised"
+      "Deeply loyal and devoted to its primary owner and household, forming lasting bonds with the person who raised it",
+      "Courageous, watchful, and discriminating, acting as a calm guardian that rarely barks without reason",
+      "Sharp, independent, and resourceful, known for strong navigational sense and clever escape skills around gates and crates",
+      "Meticulously clean, virtually odourless, and quick to adopt tidy indoor habits when given steady daily exercise",
+      "Aloof with unfamiliar people and strongly opposed to being grabbed or restrained by strangers",
+      "Carries a strong hunting drive and low tolerance for pushy or unfamiliar dogs, with same-sex friction (especially between males) common"
     ],
 
     scores: {
@@ -178,7 +179,7 @@ export const korean_jindo: Breed = {
   care: {
     exercise: {
       level:
-        "High; an athletic island hunter built to cover miles over rugged ground—requiring consistent daily brisk walks, hikes, or structured sporting outlets alongside mental challenges, while relaxing politely indoors afterward",
+        "High; an enduring island hunter that needs brisk daily walks, hikes, or structured dog sports plus mental work, then settles quietly indoors",
 
       minutesPerDay: {
         min: 60,
@@ -186,10 +187,10 @@ export const korean_jindo: Breed = {
       },
 
       activities: [
-        "Long brisk daily walks and rugged trail hikes on a sturdy escape-proof leash or harness",
-        "High-speed sight-and-scent dog sports including lure coursing, agility, tracking, and even recreational sledging",
-        "Structured obedience, trick chains, and interactive puzzle games challenging its sharp problem-solving mind",
-        "Supervised play inside a very tall, dig-proof, escape-proof fenced yard (never left unmonitored outdoors due to climbing and latch-opening ingenuity)"
+        "Brisk daily walks and trail hikes on a secure, escape-proof leash or harness",
+        "High-focus sports such as lure coursing, agility, scent tracking, and recreational sledding",
+        "Short obedience, trick, and problem-solving puzzle sessions",
+        "Supervised outdoor time in a tall, dig-proof, securely latched yard"
       ]
     },
 
@@ -197,31 +198,31 @@ export const korean_jindo: Breed = {
       level: "Low to moderate",
 
       brushing:
-        "Extremely clean, self-maintaining, virtually odourless double coat—brush once a week with a slicker or pin brush through most of the year, stepping up to daily thorough brushing and undercoat combing during the two massive month-long seasonal coat blows.",
+        "Brush once a week with a slicker or pin brush through most of the year, shifting to daily brushing and undercoat combing during the two heavy seasonal coat blows.",
 
       bathing:
-        "Bathe only occasionally when truly necessary using a mild canine shampoo—the stiff outer coat naturally repels dirt and water (many Jindos also dislike deep water or getting wet).",
+        "Bathe only when genuinely dirty using a gentle dog shampoo; the coarse outer coat naturally sheds grime and stays low-odour, and many Jindos dislike getting wet.",
 
       notes: [
-        "Trim strong nails regularly and inspect the tight cat feet and thick pads after rocky hikes.",
-        "Check the thick, finely furred triangular erect ears weekly for wax buildup or debris.",
-        "Brush teeth several times weekly using canine enzymatic toothpaste to protect the strong scissor bite."
+        "Trim nails regularly and inspect the tight cat feet and pads after rough trails.",
+        "Check the upright triangular ears weekly for wax buildup or debris.",
+        "Brush teeth several times a week with canine enzymatic toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Challenging; brilliantly intelligent and naturally housebroken early, yet strongly independent, primitive, and sensitive to heavy-handedness—demanding a calm, consistent, patient, respectful owner who builds mutual trust",
+        "Challenging; bright and quick to housebreak, yet strongly independent and sensitive to harsh methods—requiring calm, patient, consistent leadership built on trust",
 
       tips: [
-        "Start positive, reward-based puppy training and calm handling exercises early; never rely on harsh intimidation or physical force, which damages trust in a proud, discerning spitz.",
-        "Secure every gate, crate latch, and perimeter fence carefully—Jindos are renowned escape artists capable of unlocking crates and clearing tall barriers.",
-        "Keep strictly on a secure leash outside enclosed areas due to intense prey drive toward squirrels, cats, and wildlife and low tolerance for unfamiliar dogs.",
-        "Respect its quiet indoor dignity—short, varied, intellectually engaging sessions yield far better cooperation than monotonous drilling."
+        "Use upbeat, reward-based training and gentle handling practice from puppyhood; forceful corrections erode trust in this proud, discerning breed.",
+        "Double-check crate latches, gates, and perimeter fencing—Jindos are skilled climbers and latch-openers.",
+        "Keep strictly leashed outside securely enclosed spaces due to intense wildlife prey drive and selectivity around unfamiliar dogs.",
+        "Keep lessons short, varied, and mentally engaging rather than repetitive."
       ],
 
       socialization:
-        "Thorough, positive early puppy socialization across unfamiliar people, veterinary handling (gently desensitizing against fear of stranger restraint), varied urban noises, and controlled neutral exposure around other dogs is indispensable."
+        "Early, positive exposure to unfamiliar people, calm veterinary handling (reducing discomfort with stranger restraint), everyday city sounds, and neutral distance around other dogs is essential."
     },
 
     livingEnvironment: {
@@ -229,78 +230,78 @@ export const korean_jindo: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Temperate and cool four-season climates—its dense, weatherproof double coat insulates cleanly against chilly coastal winds and snow",
-        "Small to medium houses with securely enclosed, tall, escape-proof yards in either suburban or countryside settings",
-        "Bright, high-UV sunny summer climates warrant limiting midday sun exposure for dogs prone to nasal UV sensitivity (discoid lupus) and scheduling runs in cooler morning or evening hours"
+        "Cool and temperate four-season regions, where the dense double coat shields well against wind and snow",
+        "Houses with tall, escape-proof fenced yards in suburban or rural areas",
+        "Bright, high-UV sunny regions require limiting midday sun for dogs sensitive to nasal UV irritation and exercising during cooler hours"
       ],
 
       aloneTimeTolerance:
-        "Moderate; generally quiet, polite, and non-destructive indoors when thoroughly exercised—preferring to watch over its family from a calm corner rather than being clingy—though prolonged isolation does not suit a deeply loyal guardian."
+        "Moderate; typically quiet and non-destructive indoors once exercised, preferring to keep calm watch rather than cling, though long daily isolation does not suit its loyal nature."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced medium-breed dog food matched to age and activity level.",
+      "Complete, balanced medium-breed commercial dog food suited to life stage and activity level.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured small meals daily until roughly six months of age on a balanced growth formula.",
+        "Three to four small, measured meals per day until about six months of age on a balanced growth diet.",
       adult:
-        "Two scheduled, portioned meals daily—removing uneaten food promptly so this naturally frugal eater does not become finicky.",
+        "Two scheduled, measured meals per day, lifting uneaten bowls promptly to discourage picky habits.",
       senior:
-        "Two scheduled meals daily adjusted for senior metabolism, dental health, and thyroid/skin support."
+        "Two measured daily meals adjusted for slower metabolism, dental health, and coat support."
     },
 
     guidelines:
-      "Korean Jindos are famously light, sparing eaters with a naturally lean, athletic physique that often worries unfamiliar owners unnecessarily. Feed measured, scheduled meals twice daily rather than leaving food bowls down all day or coaxing with rich toppers, which rapidly teaches pickiness. Keep clean fresh water continuously available, and consult a veterinarian if unexplained weight gain, lethargy, coat thinning, or skin darkening appears—potential warning signs of hypothyroidism.",
+      "Korean Jindos are naturally sparing eaters and keep a lean, athletic build that can look slim to owners used to heavier breeds. Serve two scheduled, measured meals daily instead of leaving food out all day or coaxing with rich toppers, which can quickly create fussy eating. Keep fresh water available at all times, and consult a veterinarian if sudden weight gain, sluggishness, coat thinning, or skin darkening develops, as these can signal hypothyroidism.",
 
     considerations: [
-      "Avoid free-feeding or adding constant tasty toppers to entice a naturally frugal Jindo, as this quickly fosters stubborn pickiness.",
-      "Monitor body condition, coat density, and behaviour over time—sudden weight gain, dull thinning coat, darkened skin, or uncharacteristic irritability should prompt a veterinary thyroid panel.",
-      "Transition gradually between diet formulas over five to seven days."
+      "Avoid free-feeding or constantly adding tasty toppers to encourage a naturally light eater, as this fosters pickiness.",
+      "Watch for unexplained weight gain, thinning coat, darkened skin, or sudden irritability, and request a veterinary thyroid check if they appear.",
+      "Switch between foods gradually over five to seven days."
     ],
 
     note:
-      "Caloric intake is often lower than owners expect for a 15-to-23-kg athletic dog because Jindos are naturally sparing eaters. Consult a veterinarian to establish individual feeding portions."
+      "Because Jindos eat sparingly for a 15-to-23 kg athletic dog, portions are often smaller than expected; consult a veterinarian for individualized daily amounts."
   },
 
   health: {
     overview:
-      "Forged through thousands of years of natural selection on remote Jindo Island, the Korean Jindo is widely recognized as a remarkably hardy, long-lived breed with a typical life expectancy of 14 to 15 years and relatively few widespread inherited disorders—though systematic pre-breeding screening only gained traction outside Korea in recent decades. Two immune and endocrine conditions stand out as primary breed awareness priorities: Hypothyroidism (noted in Jindos to manifest with thinning coat, darkened exposed skin, and uncharacteristic behavioural aggression, responding well to thyroid medication) and Discoid Lupus Erythematosus (DLE—a UV-sensitive autoimmune skin condition causing nasal crusting, depigmentation, and ulceration). Isolated case reports in pedigreed Jindos include pemphigus erythematosus (documented in a 2008 Korean veterinary case study), pemphigus foliaceus, senior cataracts, corneal dystrophy, grade-1 patellar luxation, cystinuria, seizures, and spondylosis, while multi-breed DNA panels have flagged unvalidated carrier results for BEST1 (cmr1) and SOD1 (DM) with no confirmed affected pedigreed dogs. Proactive pre-breeding screening covers hips, eyes, patellas, cardiac health, and autoimmune thyroiditis, alongside prioritizing broad genetic diversity.",
+      "Shaped by centuries of natural selection on Jindo Island, the Korean Jindo is widely considered a resilient, long-lived breed with a typical lifespan of 14 to 15 years and relatively few widespread inherited diseases, though formal pre-breeding health testing outside Korea has expanded only in recent decades. Two immune and endocrine conditions stand out as primary breed awareness priorities: hypothyroidism—which in Jindos may present with coat thinning, darkened skin, and uncharacteristic irritability and typically responds well to daily medication—and discoid lupus erythematosus (DLE), a sunlight-aggravated autoimmune condition affecting the nose. Isolated clinical cases reported in pedigreed Jindos include pemphigus erythematosus (documented in a 2008 Korean veterinary case report), pemphigus foliaceus, late-onset cataracts, corneal dystrophy, patellar luxation, cystinuria, seizures, and spondylosis. Commercial multi-breed DNA panels have also flagged unvalidated carrier results for BEST1 (cmr1) and SOD1 (DM) without confirmed affected pedigreed Jindos to date. Recommended pre-breeding checks cover hips, eyes, patellas, heart, and thyroid function alongside careful attention to genetic diversity.",
 
     commonConditions: [
-      "Hypothyroidism — autoimmune or idiopathic underactive thyroid gland recognized as a primary breed health priority in Korean Jindos; characteristically linked to thinning coat, hyperpigmented darkened skin, and uncharacteristic behavioural irritability or aggression, generally managed effectively with daily veterinary thyroid hormone replacement",
-      "Discoid Lupus Erythematosus (DLE) — a localized autoimmune mucocutaneous disorder recognized in the breed that causes depigmentation, redness, crusting, and ulceration of the nose (and occasionally eye rims or ears), exacerbated by ultraviolet sunlight",
-      "Autoimmune blistering skin disorders (isolated reports) — pemphigus erythematosus (reported in a 2008 peer-reviewed Korean veterinary study of a 6-year-old female Korea Jindo Dog treated with topical tacrolimus) and isolated biopsy-confirmed pemphigus foliaceus",
-      "Sporadic ocular, orthopaedic, urinary, and neurological reports — isolated documented occurrences in pedigreed Jindos include senior cataracts, corneal dystrophy, patellar luxation, spondylosis, cystinuria, seizures, and suspected Cushing's disease (with true breed-wide prevalence still being established as screening expands)",
-      "Unvalidated multi-breed DNA panel findings — carrier status for Canine Multifocal Retinopathy 1 (BEST1) and Degenerative Myelopathy (SOD1) has been reported on commercial linkage panels without confirmed affected pedigreed Korean Jindos to date, requiring breed-specific clinical validation",
-      "Small-population genetic-diversity considerations outside Korea — modest export numbers in Europe and North America require thoughtful pedigree diversity planning to prevent inbreeding"
+      "Hypothyroidism — recognized breed priority involving an underactive thyroid gland; in Jindos it is associated with thinning coat, darkened skin, and uncharacteristic irritability or aggression, and is usually managed well with daily veterinary thyroid replacement",
+      "Discoid Lupus Erythematosus (DLE) — localized autoimmune skin condition recognized in the breed that causes nasal depigmentation, redness, crusting, and sores worsened by ultraviolet sunlight",
+      "Autoimmune blistering skin disorders (isolated reports) — pemphigus erythematosus (documented in a 2008 peer-reviewed Korean veterinary case report of a 6-year-old female treated with topical tacrolimus) and isolated biopsy-confirmed pemphigus foliaceus",
+      "Sporadic ocular, joint, urinary, and neurological reports — isolated cases in pedigreed Jindos include senior cataracts, corneal dystrophy, patellar luxation, spondylosis, cystinuria, seizures, and suspected Cushing's disease, with true breed-wide rates not yet established",
+      "Unvalidated multi-breed DNA panel flags — carrier results for canine multifocal retinopathy 1 (BEST1) and degenerative myelopathy (SOD1) have appeared on multi-breed panels without confirmed clinically affected pedigreed Jindos to date",
+      "Limited population size outside Korea — modest export numbers in North America and Europe make thoughtful pedigree diversity planning important"
     ],
 
     preventiveCare: [
-      "Choose conscientious breeders who follow official pre-breeding health screening protocols covering radiographic hip evaluation, specialist veterinary eye exam, patellar luxation exam, basic cardiac exam, and adult thyroid panel, while prioritizing genetic diversity.",
-      "Schedule periodic adult veterinary thyroid checks—and request a full thyroid panel promptly if coat thinning, skin darkening, unexplained weight gain, or sudden irritability develops.",
-      "Protect sun-sensitive noses in bright summer climates and consult a veterinarian promptly if persistent nasal depigmentation, crusting, or ulceration appears (evaluating for DLE or pemphigus).",
-      "Maintain core vaccinations, year-round parasite prevention, regular toothbrushing, weekly ear and paw checks, and annual veterinary wellness examinations."
+      "Select responsible breeders who perform pre-breeding hip, eye, patella, cardiac, and thyroid screenings while prioritizing genetic diversity.",
+      "Ask your veterinarian for a full thyroid panel promptly if unexplained coat thinning, skin darkening, weight gain, or sudden irritability develops.",
+      "Limit harsh midday sun exposure for dogs with sensitive noses and seek prompt veterinary care for persistent nasal crusting, colour loss, or sores.",
+      "Keep up with core vaccinations, year-round parasite control, regular toothbrushing, weekly ear and paw checks, and annual veterinary wellness visits."
     ],
 
     recommendedScreenings: [
-      "Radiographic hip dysplasia evaluation prior to breeding (official scoring at 1 to 2 years of age depending on registry protocol)",
-      "Ophthalmic examination by a board-certified veterinary ophthalmologist prior to breeding (repeated periodically for variable-onset eye conditions)",
-      "Clinical veterinary patellar luxation evaluation (at 1 year of age or older) prior to breeding",
-      "Veterinary basic cardiac evaluation prior to breeding",
-      "Laboratory thyroid function and autoantibody panel (at 1 year of age or older, with periodic re-testing) prior to breeding, alongside pedigree genetic-diversity review"
+      "Radiographic hip dysplasia evaluation prior to breeding (typically at 1 to 2 years of age depending on veterinary scoring protocol)",
+      "Specialist veterinary ophthalmologist eye examination prior to breeding and periodically thereafter",
+      "Clinical veterinary patellar luxation examination at 1 year of age or older prior to breeding",
+      "Basic veterinary cardiac examination prior to breeding",
+      "Laboratory thyroid function and autoantibody panel at 1 year of age or older (with periodic re-testing) prior to breeding, alongside pedigree diversity review"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental checks to keep the strong complete scissor bite and gums healthy.",
+      "Brush teeth several times a week with canine enzymatic toothpaste and schedule regular veterinary dental exams to maintain the strong scissor bite and healthy gums.",
 
     earCare:
-      "Inspect the thick, finely furred triangular erect ears weekly for wax buildup, ticks, or debris, cleaning gently only when needed.",
+      "Check the thick, finely furred upright ears weekly for wax buildup, ticks, or dirt, cleaning gently only when needed.",
 
     skinCare:
-      "Brush the stiff double coat weekly (daily during the two heavy seasonal undercoat blows) and monitor the nose, ear margins, and coat closely for UV-triggered crusting, depigmentation, or unexplained thinning and skin darkening."
+      "Brush the stand-off double coat weekly (daily during the two heavy seasonal blows) and inspect the nose, ear edges, and skin regularly for sun-aggravated crusting, pigment loss, or unexplained hair thinning."
   },
 
   suitability: {
@@ -311,67 +312,67 @@ export const korean_jindo: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Experienced, patient, respectful dog owners knowledgeable in primitive Asian spitzes who value quiet loyalty, sharp intelligence, and a naturally clean, odourless housemate",
-      "Active households with a tall, dig-proof, escape-proof fenced yard able to provide 60 to 90 minutes of daily leashed walks, hikes, lure coursing, or agility",
-      "Single-dog homes—or experienced owners keeping a carefully matched opposite-sex pair—seeking a discerning, calm, fiercely devoted family guardian"
+      "Experienced, patient handlers familiar with primitive Asian spitzes who appreciate quiet devotion, keen intelligence, and a clean, low-odour housemate",
+      "Active households with a tall, dig-proof, escape-proof fenced yard ready for 60 to 90 minutes of daily leashed walks, hikes, or dog sports",
+      "Single-dog homes—or experienced owners managing a well-matched opposite-sex pair—looking for a calm, watchful family guardian"
     ],
 
     notIdealFor: [
-      "First-time dog owners, casual buyers expecting an outgoing dog-park butterfly, or owners wanting a dog that welcomes hugs from unfamiliar strangers",
-      "Multi-dog homes with same-sex dogs or households keeping free-roaming cats, rabbits, or small prey pets",
-      "Apartments, unenclosed yards, or owners unprepared to manage legendary crate-opening and fence-jumping escape skills",
-      "Families with rough, unsupervised young children or frequent boisterous strangers visiting the home"
+      "First-time dog owners or anyone expecting an outgoing dog-park companion that welcomes hugs from strangers",
+      "Households with same-sex dogs or free-roaming cats, rabbits, and small prey pets",
+      "Apartments, unfenced yards, or owners unprepared for creative climbing and latch-opening escape skills",
+      "Homes with rough, unsupervised young children or constant noisy guest traffic"
     ]
   },
 
   funFacts: [
-    "In December 1962, South Korea officially designated the Korean Jindo as Natural Monument No. 53—after earlier national-treasure protection in 1938 helped spare the island breed during World War II—and Jindos marched proudly in the 1988 Seoul Olympic Opening Ceremonies.",
-    "Until Jindo Bridge connected Jindo Island to the Korean mainland in 1984, centuries of sea isolation naturally shielded the breed's ancient indigenous lineage, which 2023 whole-genome sequencing linked to East and Southeast Asian dog populations diverging 2,000 to 11,000 years ago.",
-    "A 2012 whole-genome sequencing study of the Korean Jindo identified two unique olfactory receptor genes and 236 olfactory genes carrying distinctive coding variants—offering a molecular clue to its legendary hunting nose and uncanny homing ability.",
-    "Jindos are famously meticulous and cat-like in personal hygiene: their stiff double coat naturally repels dirt and produces virtually no doggy odour, and puppies are often naturally housebroken at a remarkably young age.",
-    "Owners joke that Jindos come with built-in engineering degrees—they are notorious escape artists capable of figuring out crate latches, door handles, and tall fences if bored or tempted by a passing squirrel."
+    "South Korea named the Korean Jindo Natural Monument No. 53 in December 1962—building on 1938 national-treasure protection that helped preserve the breed during World War II—and Jindos walked in the 1988 Seoul Olympic Opening Ceremonies.",
+    "Sea isolation preserved the breed naturally on Jindo Island until Jindo Bridge opened in 1984; a 2023 whole-genome study traced its roots to East and Southeast Asian dog lineages diverging roughly 2,000 to 11,000 years ago.",
+    "A 2012 Korean Jindo genome study discovered two previously unreported olfactory receptor genes (cOR5AS1 and cOR14C36) and 236 olfactory genes carrying distinctive coding variants, offering genetic insight into its keen nose and homing sense.",
+    "Jindos are famously tidy and low-odour: their stiff double coat naturally sheds dirt, and puppies often pick up clean house habits remarkably early.",
+    "Their sharp problem-solving mind makes them notorious escape artists capable of working out crate latches, door handles, and tall fences when bored or chasing wildlife."
   ],
 
   faq: [
     {
       question: "What is a Korean Jindo?",
       answer:
-        "The Korean Jindo (Jindo-kae or Jindotgae) is an ancient, medium-sized, athletic hunting and guarding spitz indigenous to Jindo Island off the southwest coast of South Korea—honoured as South Korea's Natural Monument No. 53 and famed for fierce loyalty, keen intelligence, and spotless indoor cleanliness."
+        "The Korean Jindo (Jindo-kae or Jindotgae) is an ancient, medium-sized hunting and guarding spitz native to Jindo Island in South Korea, protected as Natural Monument No. 53 and admired for deep loyalty, sharp intelligence, and clean indoor manners."
     },
     {
       question: "How tall and heavy is a Korean Jindo?",
       answer:
-        "Adult males stand 50 to 55 cm at the withers (ideally 53 to 54 cm) and weigh 18 to 23 kg, while adult females stand 45 to 50 cm (ideally 48 to 49 cm) and weigh 15 to 19 kg."
+        "Adult males stand 50 to 55 cm at the withers (ideally 53 to 54 cm) and weigh 18 to 23 kg; adult females stand 45 to 50 cm (ideally 48 to 49 cm) and weigh 15 to 19 kg."
     },
     {
       question: "How long does a Korean Jindo live?",
       answer:
-        "A remarkably hardy, naturally evolved island breed, the Korean Jindo has a typical life expectancy of 14 to 15 years with measured nutrition, regular exercise, and preventive veterinary care."
+        "This hardy island breed typically lives 14 to 15 years with measured nutrition, steady daily exercise, and routine veterinary care."
     },
     {
-      question: "Can a Korean Jindo live in an apartment or with first-time owners?",
+      question: "Is a Korean Jindo suited to apartment living or first-time owners?",
       answer:
-        "Generally no. Although quiet, clean, and polite indoors when exercised, its intense hunting prey drive, escape-artist ingenuity, stranger reserve, and low tolerance for unfamiliar or same-sex dogs make a securely fenced house and an experienced spitz handler a far better fit."
+        "Generally no. Even though it is quiet and tidy indoors when exercised, its intense hunting drive, clever escape habits, reserve with strangers, and selectivity with other dogs fit an experienced handler in a securely fenced house much better."
     },
     {
-      question: "How much grooming and shedding should I expect from a Korean Jindo?",
+      question: "How much does a Korean Jindo shed?",
       answer:
-        "Through most of the year, its dirt-repelling, virtually odourless double coat requires only weekly brushing and occasional baths. Twice a year, however, it blows its entire thick undercoat over a month or more, demanding daily brushing and frequent vacuuming."
+        "For most of the year, shedding is light and weekly brushing keeps its dirt-repelling, low-odour coat tidy. Twice a year, however, it blows its dense undercoat over a month or more, requiring daily brushing."
     },
     {
-      question: "Are Korean Jindos good with other dogs, cats, and strangers?",
+      question: "Do Korean Jindos get along with other dogs, cats, and strangers?",
       answer:
-        "Usually not without careful management. Jindos have a high prey drive toward small animals and cats, are reserved and wary of being restrained by unfamiliar strangers, and commonly show same-sex dog aggression—making single-dog homes or opposite-sex pairs and strict on-leash control outdoors strongly recommended."
+        "Usually not without careful management. They carry strong prey drive toward cats and small pets, prefer not to be restrained by unfamiliar people, and frequently show same-sex dog aggression, so single-dog homes or opposite-sex pairs and leashed walks are strongly recommended."
     },
     {
-      question: "What coat colours do Korean Jindos come in?",
+      question: "What coat colours are accepted in the Korean Jindo?",
       answer:
-        "Six traditional colours are accepted: red fawn (deepest red to pale fawn), white, black, black and tan, wolf grey, and brindle—red fawn and white being the most widely seen."
+        "Six traditional colours are accepted: red fawn (deepest red to pale fawn), white, black, black and tan, wolf grey, and brindle—with red fawn and white seen most often."
     },
     {
-      question: "What are the main health concerns for a Korean Jindo?",
+      question: "What are the main health priorities for a Korean Jindo?",
       answer:
-        "Overall an unusually hardy, long-lived breed, its two main documented health awareness priorities are hypothyroidism (which can cause thinning coat, darkened skin, and uncharacteristic irritability) and UV-sensitive discoid lupus erythematosus (DLE) affecting the nose, alongside pre-breeding screenings for hips, eyes, patellas, cardiac health, and thyroid function."
+        "Generally a tough, long-lived breed, its two main recognized health awareness areas are hypothyroidism (linked to thinning coat, darkened skin, and uncharacteristic irritability) and UV-sensitive discoid lupus erythematosus (DLE) on the nose, alongside pre-breeding checks for hips, eyes, patellas, heart, and thyroid function."
     }
   ],
 
@@ -387,40 +388,52 @@ export const korean_jindo: Breed = {
     "pmc-kim-2012-jindo-genome",
     "pmc-ahn-2023-korean-native-dogs-wgs",
     "pubmed-bhang-2008-jindo-pemphigus-erythematosus",
+    "natureserve-canis-lupus-familiaris",
+    "the-dog-api",
     "wikimedia-white-korea-jindo-dog-canarian",
     "wikimedia-korean-jindo-dog-bein-korean"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
-      note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Taxon record: Canis lupus familiaris (domestic dog)"
+        }
+      ],
+      verifiedOn: "2026-12-14",
+      note: "Standard zoological subspecies name for all domestic dog breeds."
     },
 
     alternateNames: {
       reliability: "official_standard",
       sources: [
         {
+          id: "fci-korea-jindo-dog-official-standard",
+          role: "verified",
+          locator: "Brief Historical Summary: Jindo-kae, Jindo-kyon; Header: Korea Jindo Dog"
+        },
+        {
           id: "fci-korea-jindo-dog-nomenclature",
           role: "verified",
           locator: "Official multilingual names: KOREA JINDO DOG (EN/ES), JINDO COREEN (FR), KOREANISCHER JINDO (DE)"
         },
         {
-          id: "fci-korea-jindo-dog-official-standard",
-          role: "verified",
-          locator: "BRIEF HISTORICAL SUMMARY: In Korea, Korea Jindo Dogs are called Jindo-kae or Jindo-kyon."
-        },
-        {
           id: "pmc-kim-2012-jindo-genome",
           role: "verified",
-          locator: "Uses native romanization 'Jindotgae' and English 'Korean Jindo Dog'."
+          locator: "Uses native romanization 'Jindotgae' and English 'Korean Jindo Dog'"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names (Jindo, Korean Jindo, Jindo-kae, Chindo)"
         }
       ],
-      verifiedOn: "2026-12-08",
-      note: "Verified across FCI Nomenclature No. 334, FCI Standard No. 334, AKC, and Korean genomics literature."
+      verifiedOn: "2026-12-14",
+      note: "Verified across FCI Standard No. 334, FCI Nomenclature No. 334, Kim et al. (2012), and The Dog API."
     },
 
     group: {
@@ -429,22 +442,26 @@ export const korean_jindo: Breed = {
         {
           id: "fci-korea-jindo-dog-official-standard",
           role: "verified",
-          locator: "FCI-CLASSIFICATION: Group 5 Spitz and primitive types. Section 5 Asian Spitz and related breeds. Without working trial."
+          locator: "FCI-Classification: Group 5 Spitz and primitive types, Section 5 Asian Spitz and related breeds"
         },
         {
           id: "akc-korean-jindo-dog-breed-profile",
           role: "verified",
-          locator: "AKC Foundation Stock Service (Non-Sporting Group designation)."
+          locator: "AKC Foundation Stock Service (Non-Sporting Group designation)"
         },
         {
           id: "rkc-korean-jindo-breed-profile",
           role: "verified",
-          locator: "Royal Kennel Club Utility Group (Imported Breed Register)."
+          locator: "Royal Kennel Club Utility Group (Imported Breed Register)"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.breed_group: Foundation Stock Service"
         }
       ],
-      verifiedOn: "2026-12-08",
-      note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+      verifiedOn: "2026-12-14",
+      note: "User-facing group label phrased without registry or trial terminology."
     },
 
     origin: {
@@ -453,21 +470,26 @@ export const korean_jindo: Breed = {
         {
           id: "fci-korea-jindo-dog-official-standard",
           role: "verified",
-          locator: "ORIGIN: Korea; BRIEF HISTORICAL SUMMARY: Island of Jindo, located at the South-West end of the Korean peninsula."
+          locator: "Origin: Korea; Brief Historical Summary: Island of Jindo at the South-West end of the Korean peninsula"
         },
         {
           id: "fci-korea-jindo-dog-nomenclature",
           role: "verified",
-          locator: "Country of origin of the breed: KOREA (REPUBLIC OF)."
+          locator: "Country of origin: KOREA (REPUBLIC OF)"
         },
         {
           id: "akc-korean-jindo-dog-breed-profile",
           role: "verified",
-          locator: "Originates from Jindo Island off the southwest coast of South Korea."
+          locator: "Originates from Jindo Island off the southwest coast of South Korea"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.origin: Jindo Island, South Korea"
         }
       ],
-      verifiedOn: "2026-12-08",
-      note: "Country (South Korea / Republic of Korea) and island region (Jindo Island, South Jeolla Province) verified directly from FCI Standard No. 334, FCI Nomenclature No. 334, and AKC."
+      verifiedOn: "2026-12-14",
+      note: "Country (South Korea) and region (Jindo Island, South Jeolla Province) verified from FCI Standard No. 334, FCI Nomenclature No. 334, and AKC."
     },
 
     overview: {
@@ -476,7 +498,7 @@ export const korean_jindo: Breed = {
         {
           id: "fci-korea-jindo-dog-official-standard",
           role: "verified",
-          locator: "UTILIZATION (hunting dog), BRIEF HISTORICAL SUMMARY (several thousands of years on Jindo Island, preserved by isolation, Jindo-kae/Jindo-kyon), GENERAL APPEARANCE, IMPORTANT PROPORTIONS (10:10.5), COAT, COLOUR"
+          locator: "Utilization (hunting dog), Brief Historical Summary, General Appearance, Important Proportions (10:10.5), Coat, Colour"
         },
         {
           id: "fci-korea-jindo-dog-nomenclature",
@@ -486,27 +508,31 @@ export const korean_jindo: Breed = {
         {
           id: "rkc-korean-jindo-breed-profile",
           role: "verified",
-          locator: "Island separated from mainland until 1984; declared National Treasure in 1938 and spared during WWII."
+          locator: "Island separated from mainland until 1984; declared National Treasure in 1938"
         },
         {
           id: "akc-korean-jindo-dog-breed-profile",
           role: "verified",
-          locator: "Recorded in AKC FSS since January 2008; marched in 1988 Seoul Olympic Opening Ceremonies; lure coursing, agility, and sled dog roles."
+          locator: "AKC FSS since January 2008; 1988 Seoul Olympic Opening Ceremonies; lure coursing, agility, and sledding roles"
         },
         {
           id: "pmc-ahn-2023-korean-native-dogs-wgs",
           role: "verified",
-          locator: "iScience 2023 (PMC10291505): Jindo maintained as a Korean natural monument; shares Southeast and East Asian ancestry with Donggyeongi, Shiba, Southern Chinese, and Vietnamese indigenous dogs, diverging ~2,000-11,000 years ago."
+          locator: "iScience 2023 (PMC10291505): Southeast/East Asian ancestry shared with Donggyeongi, Shiba, Southern Chinese, and Vietnamese indigenous dogs, diverging ~2,000-11,000 years ago"
         },
         {
           id: "pmc-kim-2012-jindo-genome",
           role: "verified",
-          locator: "UKC recognition 1 January 1998 and FCI recognition 2005."
+          locator: "UKC recognition 1998 and FCI recognition 2005"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.history (Natural Treasure #53 in 1962)"
         }
       ],
-      verifiedOn: "2026-12-08",
-      note:
-        "Synthesized in original prose from FCI Standard No. 334, FCI Nomenclature No. 334, RKC, AKC, and peer-reviewed Korean genomics publications."
+      verifiedOn: "2026-12-14",
+      note: "Synthesized in original wording from FCI Standard No. 334, FCI Nomenclature No. 334, RKC, AKC, The Dog API, and peer-reviewed Korean canine genomics studies."
     },
 
     physical: {
@@ -515,17 +541,16 @@ export const korean_jindo: Breed = {
         {
           id: "fci-korea-jindo-dog-official-standard",
           role: "verified",
-          locator: "IMPORTANT PROPORTIONS (height:length 10:10.5), HEAD (blunt triangle from above, slightly rounded skull, defined non-abrupt stop with slight forehead furrow, black nose / flesh permitted in white, unbulky straight muzzle, tight thin black lips, strong scissor bite; over/undershot or >3 missing teeth disqualified), EYES (dark brown, rather small, almond-shaped, obliquely slanted), EARS (medium triangular thick perfectly erect, angled slightly forward, fine dense hair inside), NECK (thick muscular dewlap-free), BODY (strong straight back, taut lean loin, moderately deep chest just above or level with elbow, drawn-up belly), TAIL (high-set thick profusely feathered reaching hock when down, sickle or rolled without swaying or curling too tightly), LIMBS/FEET (straight parallel forelegs, cat feet with tight toes, thick pads, preferably black nails), GAIT (head carried high at trot, lowering near shoulders at speed), COAT (stiff stand-off outer coat over soft dense light undercoat, longer on neck/withers/rump/thighs/tail), COLOUR (red fawn, white, black, black and tan, wolf grey, brindle)"
+          locator: "Important Proportions (10:10.5), Head, Eyes, Ears, Neck, Body, Tail, Limbs/Feet, Gait, Coat, Colour"
         },
         {
           id: "rkc-korean-jindo-breed-standard",
           role: "verified",
-          locator: "Confirms 2:3 nose-to-stop vs. stop-to-occiput ratio, wrinkle-free blunt-triangle head, and six accepted colour varieties with detailed tan-point placement."
+          locator: "2:3 nose-to-stop vs. stop-to-occiput ratio, wrinkle-free blunt-triangle head, six accepted colours"
         }
       ],
-      verifiedOn: "2026-12-08",
-      note:
-        "All anatomical proportions, blunt-triangle head, forward-angled erect ears, sickle/rolled feathered tail, stand-off double coat, six accepted colours, and disqualifications follow FCI Standard No. 334 (2005) and RKC Standard (2025)."
+      verifiedOn: "2026-12-14",
+      note: "Anatomical proportions, head, ears, tail, coat, and colours follow FCI Standard No. 334 (2005) and RKC Standard (2025)."
     },
 
     "physical.height": {
@@ -534,27 +559,31 @@ export const korean_jindo: Breed = {
         {
           id: "fci-korea-jindo-dog-official-standard",
           role: "verified",
-          locator: "SIZE AND WEIGHT: Height at withers: Males: 50-55 cm, ideal 53-54 cm. Bitches: 45-50 cm, ideal 48-49 cm."
+          locator: "Size and Weight: Males 50-55 cm (ideal 53-54 cm); Bitches 45-50 cm (ideal 48-49 cm)"
         },
         {
           id: "skk-korea-jindo-dog-profile",
           role: "verified",
-          locator: "Mankhöjd för hanar är 50–55 cm och tikar 45–50 cm."
+          locator: "Mankhöjd: hanar 50-55 cm, tikar 45-50 cm"
         },
         {
           id: "rkc-korean-jindo-breed-standard",
           role: "cited",
-          locator: "RKC Imported Breed Standard lists slightly lower UK range (dogs 48-53 cm, ideal 51 cm; bitches 46-51 cm, ideal 48 cm)."
+          locator: "RKC lists dogs 48-53 cm (ideal 51 cm) and bitches 46-51 cm (ideal 48 cm)"
         },
         {
           id: "akc-korean-jindo-dog-breed-profile",
           role: "cited",
-          locator: "AKC FSS profile separately lists 19-22 inches (males) and 17-20 inches (females)."
+          locator: "AKC lists 19-22 in (males) and 17-20 in (females)"
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.height.metric lists 50-56 cm (males) and 46-53 cm (females), slightly differing from FCI Standard No. 334"
         }
       ],
-      verifiedOn: "2026-12-08",
-      note:
-        "Preserved verbatim in published unit of centimetres (males 50 to 55 cm, ideal 53–54 cm; females 45 to 50 cm, ideal 48–49 cm) from the official FCI Standard No. 334 and SKK."
+      verifiedOn: "2026-12-14",
+      note: "Preserved verbatim in centimetres from FCI Standard No. 334 (males 50-55 cm, females 45-50 cm)."
     },
 
     "physical.weight": {
@@ -563,22 +592,26 @@ export const korean_jindo: Breed = {
         {
           id: "fci-korea-jindo-dog-official-standard",
           role: "verified",
-          locator: "SIZE AND WEIGHT: Weight: Males: 18 - 23 kg. Bitches: 15 - 19 kg."
+          locator: "Size and Weight: Males 18-23 kg; Bitches 15-19 kg"
         },
         {
           id: "skk-korea-jindo-dog-profile",
           role: "verified",
-          locator: "Vikt för hanar är 18–23 kg och tikar 15–19 kg."
+          locator: "Vikt: hanar 18-23 kg, tikar 15-19 kg"
         },
         {
           id: "akc-korean-jindo-dog-breed-profile",
           role: "cited",
-          locator: "AKC FSS profile separately lists 40-50 pounds (males) and 30-40 pounds (females)."
+          locator: "AKC lists 40-50 lb (males) and 30-40 lb (females)"
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.weight.metric lists 18-23 kg (males) and 14-19 kg (females); female minimum differs by 1 kg from FCI Standard No. 334"
         }
       ],
-      verifiedOn: "2026-12-08",
-      note:
-        "Preserved verbatim in published unit of kilograms (males 18 to 23 kg, females 15 to 19 kg) from the official FCI Standard No. 334 and SKK."
+      verifiedOn: "2026-12-14",
+      note: "Preserved verbatim in kilograms from FCI Standard No. 334 (males 18-23 kg, females 15-19 kg)."
     },
 
     "physical.lifespanYears": {
@@ -587,16 +620,44 @@ export const korean_jindo: Breed = {
         {
           id: "akc-korean-jindo-dog-breed-profile",
           role: "verified",
-          locator: "Life Expectancy: 14-15 years (Health section notes lifespan is often 14 years or more)."
+          locator: "Life Expectancy: 14-15 years"
         },
         {
           id: "rkc-korean-jindo-breed-profile",
           role: "verified",
-          locator: "Breed characteristics: Lifespan: Over 10 years."
+          locator: "Lifespan: Over 10 years"
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.life_span lists a slightly broader 12-15 years range"
         }
       ],
-      verifiedOn: "2026-12-08",
-      note: "Verified directly from AKC breed profile and corroborated by The Royal Kennel Club."
+      verifiedOn: "2026-12-14",
+      note: "Uses AKC's 14-15 years range while noting The Dog API's broader 12-15 years span."
+    },
+
+    "physical.coatColors": {
+      reliability: "official_standard",
+      sources: [
+        {
+          id: "fci-korea-jindo-dog-official-standard",
+          role: "verified",
+          locator: "Colour: Red fawn, white, black, black and tan, wolf grey, brindle"
+        },
+        {
+          id: "rkc-korean-jindo-breed-standard",
+          role: "verified",
+          locator: "Confirms the same six accepted colours and tan-point placement"
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "GET /breeds/{id}/colours lists generic species-wide colours (e.g., Blue, Liver, Merle, Sable) not accepted by FCI or RKC standards"
+        }
+      ],
+      verifiedOn: "2026-12-14",
+      note: "Retains only the six official FCI/RKC coat colours; generic species-wide variants in The Dog API are excluded."
     },
 
     "physical.sheddingLevel": {
@@ -605,15 +666,15 @@ export const korean_jindo: Breed = {
         {
           id: "akc-korean-jindo-dog-breed-profile",
           role: "verified",
-          locator: "Grooming: Minimal shedding most of the year with weekly brushing, followed by blowing the entire undercoat twice a year over a month or more."
+          locator: "Grooming: Light shedding most of the year, blowing entire undercoat twice a year over a month or more"
         },
         {
           id: "rkc-korean-jindo-breed-profile",
           role: "verified",
-          locator: "Breed characteristics: Sheds Yes."
+          locator: "Sheds: Yes"
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -623,11 +684,11 @@ export const korean_jindo: Breed = {
         {
           id: "fci-korea-jindo-dog-official-standard",
           role: "verified",
-          locator: "Lips: Black, closing tightly, thin and not pendulous; NECK: without dewlap."
+          locator: "Lips: Black, closing tightly, thin and not pendulous; Neck: without dewlap"
         }
       ],
-      verifiedOn: "2026-12-08",
-      note: "Tight, thin, non-pendulous lips and dewlap-free neck keep drooling minimal."
+      verifiedOn: "2026-12-14",
+      note: "Tight, thin lips and dewlap-free neck keep drooling minimal."
     },
 
     "temperament.traits": {
@@ -636,20 +697,25 @@ export const korean_jindo: Breed = {
         {
           id: "fci-korea-jindo-dog-official-standard",
           role: "verified",
-          locator: "BEHAVIOUR / TEMPERAMENT: Very strong hunting instinct, bold, brave, alert, careful, not tempted easily, extremely faithful one-man dog never forgetting original master, not fond of other animals (especially males), good sense of direction, keeps clean and eats sparingly."
+          locator: "Behaviour / Temperament: Strong hunting instinct, bold, brave, alert, faithful one-man dog, not fond of other animals (especially males), good sense of direction, clean, eats sparingly"
         },
         {
           id: "akc-korean-jindo-dog-breed-profile",
           role: "verified",
-          locator: "Intelligent, independent problem-solver; calm thoughtful discerning watchdog; reserved with strangers and uncomfortable being forcibly restrained by strangers; high prey drive; same-sex dog aggression often the norm (opposite-sex pairs recommended); naturally housebroken early; renowned escape artists; polite and non-destructive indoors."
+          locator: "Intelligent, independent, calm watchdog, reserved with strangers, dislikes stranger restraint, high prey drive, same-sex aggression, escape artist, tidy indoors"
         },
         {
           id: "skk-korea-jindo-dog-profile",
           role: "verified",
-          locator: "Demanding primitive hunting instincts requiring an experienced dog owner."
+          locator: "Strong primitive hunting instincts requiring an experienced owner"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.temperament (Loyal, independent, intelligent, alert, courageous, protective)"
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -659,12 +725,11 @@ export const korean_jindo: Breed = {
         {
           id: "akc-korean-jindo-dog-breed-profile",
           role: "cited",
-          locator: "Fiercely faithful to owner/family, reserved with strangers, keen protective guardian, same-sex dog intolerance, high independence, quiet unless necessary, high athletic energy"
+          locator: "High owner loyalty, stranger reserve, strong guarding instinct, same-sex dog selectivity, high independence, low nuisance barking, high energy"
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial 1–5 estimates reflecting documented one-person devotion, protective vigilance, low nuisance barking, strong primitive independence, stranger reserve, and low same-sex dog tolerance."
+      note: "Editorial 1-5 scores reflecting documented temperament characteristics."
     },
 
     care: {
@@ -673,12 +738,11 @@ export const korean_jindo: Breed = {
         {
           id: "akc-korean-jindo-dog-breed-profile",
           role: "cited",
-          locator: "Weekly slicker/pin brushing (daily during twice-yearly month-long blows), occasional baths, dirt-repelling odourless coat, athletic daily walks/lure coursing/agility, early socialization and puppy classes, escape-proof fencing/crates"
+          locator: "Weekly slicker/pin brushing (daily during seasonal blows), occasional baths, daily athletic exercise, escape-proof containment, early socialization"
         }
       ],
       verifiedOn: null,
-      note:
-        "General primitive-spitz care combining daily vigorous leashed exercise, escape-proof containment, and respectful socialization with weekly coat care and heavy seasonal undercoat brushing."
+      note: "General primitive-spitz care combining daily leashed exercise, secure fencing, respectful socialization, and seasonal coat brushing."
     },
 
     "care.exercise.level": {
@@ -687,20 +751,20 @@ export const korean_jindo: Breed = {
         {
           id: "akc-korean-jindo-dog-breed-profile",
           role: "verified",
-          locator: "Exercise: High-energy athletic hunting and guard dog capable of travelling many miles; enjoys long walks, lure coursing, agility, and sled teams while remaining polite indoors."
+          locator: "High-energy athletic hunting dog enjoying long walks, lure coursing, agility, and sledding"
         },
         {
           id: "skk-korea-jindo-dog-profile",
           role: "verified",
-          locator: "Egenskaper: Aktivitet Hög (high)."
+          locator: "High activity level"
         },
         {
           id: "rkc-korean-jindo-breed-profile",
           role: "cited",
-          locator: "RKC lists minimum baseline of up to 1 hour per day."
+          locator: "Baseline exercise: up to 1 hour per day"
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -710,17 +774,16 @@ export const korean_jindo: Breed = {
         {
           id: "akc-korean-jindo-dog-breed-profile",
           role: "cited",
-          locator: "High-energy athletic hunting dog needing daily physical and mental stimulation"
+          locator: "Athletic daily physical and mental exercise needs"
         },
         {
           id: "rkc-korean-jindo-breed-profile",
           role: "cited",
-          locator: "Up to 1 hour per day minimum baseline"
+          locator: "Up to 1 hour per day baseline"
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial daily activity range (60 to 90 minutes) suitable for an athletic adult Korean Jindo."
+      note: "Editorial 60-90 minute daily activity estimate for an athletic adult Korean Jindo."
     },
 
     "care.livingEnvironment.apartmentSuitable": {
@@ -729,17 +792,16 @@ export const korean_jindo: Breed = {
         {
           id: "rkc-korean-jindo-breed-profile",
           role: "cited",
-          locator: "Lists Size of home: Small house and Size of garden: Small/medium garden (not flat/apartment)."
+          locator: "Size of home: Small house; Size of garden: Small/medium garden"
         },
         {
           id: "akc-korean-jindo-dog-breed-profile",
           role: "cited",
-          locator: "High prey drive, low tolerance for unfamiliar dogs, stranger reserve, and escape-artist athleticism"
+          locator: "High prey drive, dog selectivity, stranger reserve, and escape athleticism"
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial assessment that strong guarding instincts, dog selectivity in shared hallways, and high outdoor athleticism make a fenced house far more suitable than an apartment."
+      note: "Editorial assessment favouring a securely fenced house over apartment living."
     },
 
     "care.livingEnvironment.houseWithYardSuitable": {
@@ -748,10 +810,10 @@ export const korean_jindo: Breed = {
         {
           id: "rkc-korean-jindo-breed-profile",
           role: "verified",
-          locator: "Size of home: Small house; Size of garden: Small/medium garden."
+          locator: "Size of home: Small house; Size of garden: Small/medium garden"
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -761,15 +823,15 @@ export const korean_jindo: Breed = {
         {
           id: "fci-korea-jindo-dog-official-standard",
           role: "verified",
-          locator: "Korean Jindo Island origin and stiff stand-off weatherproof double coat with soft dense undercoat."
+          locator: "Korean Jindo Island origin and stiff stand-off double coat with soft dense undercoat"
         },
         {
           id: "kjdaa-korean-jindo-health",
           role: "cited",
-          locator: "Notes UV sunlight exacerbates Discoid Lupus Erythematosus (DLE) in affected dogs."
+          locator: "UV sunlight aggravates Discoid Lupus Erythematosus (DLE) in affected dogs"
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -779,7 +841,7 @@ export const korean_jindo: Breed = {
         {
           id: "akc-korean-jindo-dog-breed-profile",
           role: "cited",
-          locator: "Polite, non-destructive indoors when given active outlets; prefers watching over its owner calmly from a corner rather than being clingy."
+          locator: "Calm, non-destructive indoors once exercised; watchful rather than clingy"
         }
       ],
       verifiedOn: null,
@@ -792,17 +854,16 @@ export const korean_jindo: Breed = {
         {
           id: "fci-korea-jindo-dog-official-standard",
           role: "verified",
-          locator: "BEHAVIOUR / TEMPERAMENT: Eats sparingly."
+          locator: "Behaviour / Temperament: Eats sparingly"
         },
         {
           id: "akc-korean-jindo-dog-breed-profile",
           role: "verified",
-          locator: "Nutrition: Light eaters with naturally lean appearance; leaving food down all day or adding toppers easily creates picky eaters; clean fresh water always available."
+          locator: "Light eaters with lean build; free-feeding or rich toppers encourage pickiness"
         }
       ],
-      verifiedOn: "2026-12-08",
-      note:
-        "Directly grounded in documented sparing appetite and scheduled-feeding guidance to prevent pickiness."
+      verifiedOn: "2026-12-14",
+      note: "Grounded in documented sparing appetite and scheduled-feeding guidance."
     },
 
     "nutrition.feedingFrequency": {
@@ -811,7 +872,7 @@ export const korean_jindo: Breed = {
         {
           id: "akc-korean-jindo-dog-breed-profile",
           role: "cited",
-          locator: "Advises against free-feeding all day to prevent pickiness."
+          locator: "Advises scheduled meals rather than leaving food down all day"
         }
       ],
       verifiedOn: null,
@@ -824,32 +885,31 @@ export const korean_jindo: Breed = {
         {
           id: "akc-korean-jindo-dog-breed-profile",
           role: "verified",
-          locator: "Health: Generally healthy and long-lived (often 14+ years) with few reported issues; highlights hypothyroidism and discoid lupus as issues to be aware of; systematic orthopaedic/eye testing only recently becoming common."
+          locator: "Generally healthy and long-lived (14-15 years); highlights hypothyroidism and discoid lupus; systematic testing only recently becoming common"
         },
         {
           id: "kjdaa-korean-jindo-health",
           role: "verified",
-          locator: "Lists Discoid Lupus Erythematosus (DLE, UV-exacerbated) and Hypothyroidism (manifesting with aggression and poor skin/coat) as present in the breed; documents sporadic cases (cataracts, corneal dystrophy, patella, cystinuria, pemphigus, seizures, spondylosis) and unvalidated Embark carrier flags for cmr1 (BEST1) and DM (SOD1)."
+          locator: "Recognizes DLE and hypothyroidism; notes sporadic cases and unvalidated multi-breed DNA panel carrier flags"
         },
         {
           id: "kjdaa-korean-jindo-code-of-ethics-2024",
           role: "verified",
-          locator: "Requires breeders to officially screen breeding stock for hip, eye, patella, cardiac, and thyroid health before breeding."
+          locator: "Requires official pre-breeding screening for hip, eye, patella, cardiac, and thyroid health"
         },
         {
           id: "pubmed-bhang-2008-jindo-pemphigus-erythematosus",
           role: "verified",
-          locator: "J Vet Med Sci 2008 (PMID 18460840): Clinical case report of pemphigus erythematosus in a 6-year-old female Korea Jindo Dog treated with topical 0.03% tacrolimus."
+          locator: "J Vet Med Sci 2008 (PMID 18460840): Case report of pemphigus erythematosus in a 6-year-old female Korea Jindo Dog treated with topical 0.03% tacrolimus"
         },
         {
           id: "rkc-korean-jindo-breed-profile",
           role: "verified",
-          locator: "Good Practice breeding priority: Prioritising genetic diversity."
+          locator: "Good Practice breeding priority: genetic diversity"
         }
       ],
-      verifiedOn: "2026-12-08",
-      note:
-        "Synthesizes AKC, KJDAA health records and 2024 Code of Ethics, Royal Kennel Club diversity priority, and Bhang et al. (2008) transparently without overstating isolated case reports or naming clubs/registries in user-facing text."
+      verifiedOn: "2026-12-14",
+      note: "Distinguishes recognized breed health priorities from isolated clinical reports and unvalidated DNA panel flags."
     },
 
     "health.commonConditions": {
@@ -863,7 +923,7 @@ export const korean_jindo: Breed = {
         {
           id: "kjdaa-korean-jindo-health",
           role: "verified",
-          locator: "Hypothyroidism (coat thinning, darkened skin, aggression), UV-triggered DLE, isolated reports (cataracts, corneal dystrophy, patella, cystinuria, pemphigus foliaceus, seizures, spondylosis), and unvalidated cmr1/DM carrier reports"
+          locator: "Hypothyroidism, DLE, sporadic case reports, and unvalidated cmr1/DM panel carrier flags"
         },
         {
           id: "pubmed-bhang-2008-jindo-pemphigus-erythematosus",
@@ -873,12 +933,11 @@ export const korean_jindo: Breed = {
         {
           id: "rkc-korean-jindo-breed-profile",
           role: "verified",
-          locator: "Genetic-diversity priority in small populations outside Korea"
+          locator: "Small-population genetic diversity priority"
         }
       ],
-      verifiedOn: "2026-12-08",
-      note:
-        "Explicitly distinguishes parent-club recognized breed priorities (hypothyroidism, DLE) from isolated case reports (pemphigus, ocular/orthopaedic/urinary/seizure cases) and unvalidated linkage-panel carrier findings."
+      verifiedOn: "2026-12-14",
+      note: "Separates recognized breed priorities from isolated reports and unvalidated DNA linkage flags."
     },
 
     "health.preventiveCare": {
@@ -892,11 +951,11 @@ export const korean_jindo: Breed = {
         {
           id: "kjdaa-korean-jindo-health",
           role: "cited",
-          locator: "Monitoring for hypothyroidism signs and UV-triggered nasal DLE lesions"
+          locator: "Monitoring for thyroid signs and UV-triggered nasal DLE"
         }
       ],
       verifiedOn: null,
-      note: "General preventive veterinary care protocol tailored to Korean Jindos."
+      note: "General preventive veterinary care tailored to Korean Jindos."
     },
 
     "health.recommendedScreenings": {
@@ -905,17 +964,16 @@ export const korean_jindo: Breed = {
         {
           id: "kjdaa-korean-jindo-code-of-ethics-2024",
           role: "verified",
-          locator: "KJDAA Code of Ethics (Feb 11, 2024) & Health Screening Schedule: Official pre-breeding screening for Hip Dysplasia (OFA/PennHIP/FCI/BVA), Eyes (CAER/ECVO/BVA), Patellar Luxation (>=1 yr), Basic Cardiac, and Thyroid (>=1 yr, with periodic re-testing)."
+          locator: "Code of Ethics (Feb 11, 2024): Official pre-breeding screening for hip, eye, patella, cardiac, and thyroid health"
         },
         {
           id: "rkc-korean-jindo-breed-profile",
           role: "verified",
-          locator: "Good Practice priority: Prioritising genetic diversity."
+          locator: "Good Practice priority: genetic diversity"
         }
       ],
-      verifiedOn: "2026-12-08",
-      note:
-        "Summarizes KJDAA 2024 Code of Ethics screening schedule and RKC genetic-diversity guidance without naming clubs or registries in user-facing prose."
+      verifiedOn: "2026-12-14",
+      note: "Summarizes KJDAA 2024 Code of Ethics screening schedule and RKC diversity guidance."
     },
 
     "health.dentalCare": {
@@ -924,11 +982,11 @@ export const korean_jindo: Breed = {
         {
           id: "fci-korea-jindo-dog-official-standard",
           role: "cited",
-          locator: "Very strong teeth in a scissors bite (more than 3 missing teeth disqualified)."
+          locator: "Strong teeth in a scissor bite"
         }
       ],
       verifiedOn: null,
-      note: "Standard home and veterinary dental hygiene guidelines."
+      note: "Standard home and veterinary dental care guidelines."
     },
 
     "health.earCare": {
@@ -937,7 +995,7 @@ export const korean_jindo: Breed = {
         {
           id: "fci-korea-jindo-dog-official-standard",
           role: "cited",
-          locator: "Thick triangular erect ears with fine dense hair inside."
+          locator: "Thick triangular erect ears with fine dense hair inside"
         }
       ],
       verifiedOn: null,
@@ -950,7 +1008,7 @@ export const korean_jindo: Breed = {
         {
           id: "kjdaa-korean-jindo-health",
           role: "cited",
-          locator: "Monitoring for UV-exacerbated nasal DLE lesions and hypothyroidism-linked coat thinning/skin darkening."
+          locator: "Monitoring for UV-aggravated nasal DLE and thyroid-linked coat/skin changes"
         }
       ],
       verifiedOn: null,
@@ -963,22 +1021,21 @@ export const korean_jindo: Breed = {
         {
           id: "rkc-korean-jindo-breed-profile",
           role: "cited",
-          locator: "Needs a specialist owner; retains dominance toward other dogs; small house with garden."
+          locator: "Requires a specialist owner; small house with garden"
         },
         {
           id: "skk-korea-jindo-dog-profile",
           role: "cited",
-          locator: "Demanding primitive hunting instincts requiring an experienced dog owner."
+          locator: "Demanding primitive hunting instincts requiring an experienced owner"
         },
         {
           id: "akc-korean-jindo-dog-breed-profile",
           role: "cited",
-          locator: "One-person loyalty, stranger restraint aversion, high prey drive, same-sex aggression, escape-artist intelligence, polite indoors."
+          locator: "One-person loyalty, stranger reserve, high prey drive, same-sex aggression, escape skills"
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial suitability evaluations reflecting specialist primitive-spitz handling demands, strong prey drive, same-sex dog intolerance, escape artistry, and unsuitability for novice owners or apartments."
+      note: "Editorial suitability ratings reflecting specialist primitive-spitz handling and containment requirements."
     },
 
     funFacts: {
@@ -987,25 +1044,25 @@ export const korean_jindo: Breed = {
         {
           id: "rkc-korean-jindo-breed-profile",
           role: "verified",
-          locator: "1938 National Treasure status sparing the breed in WWII; Jindo Island isolated from mainland until 1984."
+          locator: "1938 National Treasure status and island isolation until 1984"
         },
         {
           id: "akc-korean-jindo-dog-breed-profile",
           role: "verified",
-          locator: "1988 Seoul Olympic Opening Ceremonies, escape-artist crate/yard ingenuity, odourless dirt-repelling coat, and early natural housebreaking."
+          locator: "1988 Seoul Olympic Opening Ceremonies, escape-artist skills, low-odour coat, early housebreaking"
         },
         {
           id: "pmc-kim-2012-jindo-genome",
           role: "verified",
-          locator: "45x Jindo genome sequencing identifying 2 unique olfactory receptor genes and 236 olfactory genes with non-synonymous homozygous SNPs."
+          locator: "DNA Res 2012 (PMC3372376): Discovery of two unique olfactory receptor genes (cOR5AS1, cOR14C36) and 236 olfactory genes with non-synonymous homozygous SNPs"
         },
         {
           id: "pmc-ahn-2023-korean-native-dogs-wgs",
           role: "verified",
-          locator: "Korean Natural Monument status and 2,000-11,000 year East/Southeast Asian divergence."
+          locator: "iScience 2023 (PMC10291505): 2,000-11,000 year East/Southeast Asian divergence"
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note: "Verified cultural-heritage, historical, genomic, hygiene, and behavioural facts."
     },
 
@@ -1015,12 +1072,12 @@ export const korean_jindo: Breed = {
         {
           id: "fci-korea-jindo-dog-official-standard",
           role: "verified",
-          locator: "Origin (Jindo Island, Korea), height (50-55 cm males / 45-50 cm females), weight (18-23 kg males / 15-19 kg females), six accepted colours"
+          locator: "Jindo Island origin, height (50-55 cm males / 45-50 cm females), weight (18-23 kg males / 15-19 kg females), six accepted colours"
         },
         {
           id: "akc-korean-jindo-dog-breed-profile",
           role: "verified",
-          locator: "Lifespan (14-15 years), weekly brushing vs. twice-yearly month-long blows, same-sex aggression, high prey drive, stranger restraint aversion, hypothyroidism and DLE"
+          locator: "Lifespan (14-15 years), seasonal undercoat blows, same-sex aggression, high prey drive, hypothyroidism and DLE"
         },
         {
           id: "kjdaa-korean-jindo-code-of-ethics-2024",
@@ -1030,14 +1087,13 @@ export const korean_jindo: Breed = {
         {
           id: "rkc-korean-jindo-breed-profile",
           role: "verified",
-          locator: "Specialist owner requirement and house-with-garden suitability"
+          locator: "Specialist owner and house-with-garden suitability"
         }
       ],
-      verifiedOn: "2026-12-08",
-      note:
-        "FAQ answers synthesize FCI Standard No. 334, RKC, AKC, SKK, KJDAA, and peer-reviewed Korean canine genomics studies without naming clubs or registries in user-facing prose."
+      verifiedOn: "2026-12-14",
+      note: "FAQ answers synthesize FCI Standard No. 334, RKC, AKC, SKK, KJDAA, and peer-reviewed Korean canine genomics studies."
     }
   },
 
-  updatedOn: "2026-12-08"
+  updatedOn: "2026-12-14"
 };

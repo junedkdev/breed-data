@@ -337,6 +337,11 @@ import { canaan_dog } from "./canaan_dog";
 import { wirehaired_pointing_griffon } from "./wirehaired_pointing_griffon";
 import { tibetan_spaniel } from "./tibetan_spaniel";
 import { spanish_water_dog } from "./spanish_water_dog";
+import { serbian_tricolour_hound } from "./serbian_tricolour_hound";
+import { bouvier_des_ardennes } from "./bouvier_des_ardennes";
+import { boerboel } from "./boerboel";
+import { flat_coated_retriever } from "./flat_coated_retriever";
+import { norwegian_buhund } from "./norwegian_buhund";
 
 
 export const breedData: readonly Breed[] = [
@@ -673,4 +678,9 @@ export const breedData: readonly Breed[] = [
   wirehaired_pointing_griffon,
   tibetan_spaniel,
   spanish_water_dog,
+  serbian_tricolour_hound,
+  bouvier_des_ardennes,
+  boerboel,
+  flat_coated_retriever,
+  norwegian_buhund,
 ];

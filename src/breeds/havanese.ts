@@ -7,6 +7,7 @@ export const havanese: Breed = {
 
   alternateNames: [
     "Bichon Havanais",
+    "Bichon Havanese",
     "Bichón Habanero",
     "Havaneser",
     "Havana Silk Dog",
@@ -14,8 +15,7 @@ export const havanese: Breed = {
     "Havannankoira"
   ],
 
-  group:
-    "Companion and Toy Dogs; Section 1.1 — Bichons and related breeds, Bichons (without working trial; also classified in the Toy group)",
+  group: "Companion and Toy Dogs (Bichon and Toy companion family)",
 
   origin: {
     country: "Cuba",
@@ -29,7 +29,7 @@ export const havanese: Breed = {
         "https://commons.wikimedia.org/wiki/File:Havanese_Image_1.jpg",
       title: "Havanese Image 1.jpg",
       description:
-        "An adult white Havanese outdoors, clearly displaying its long silky wavy untrimmed coat, large dark almond-shaped eyes with black rims, solid black nose, dropped fringed ears, and cheerful expressive charm.",
+        "Outdoor portrait of an adult white Havanese showing its flowing silky wavy coat, dark almond-shaped eyes framed by black rims, black nose, fringed drop ears, and bright friendly expression.",
       creator: "Brent Soderberg",
       uploader: "Flickr upload bot",
       capturedOn: "2006-07-20",
@@ -40,7 +40,7 @@ export const havanese: Breed = {
       attribution:
         "Photo by Brent Soderberg, Wikimedia Commons, CC BY 2.0. Source: https://commons.wikimedia.org/wiki/File:Havanese_Image_1.jpg. License: https://creativecommons.org/licenses/by/2.0/. Changes, if any, must be indicated.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-08"
+      metadataCheckedOn: "2026-12-14"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Jazzy_Havanezer.JPG",
@@ -48,7 +48,7 @@ export const havanese: Breed = {
         "https://commons.wikimedia.org/wiki/File:Jazzy_Havanezer.JPG",
       title: "Jazzy Havanezer.JPG",
       description:
-        "An adult female Havanese photographed outdoors, showcasing her sturdy slightly rectangular small frame, abundant soft flowing double coat, feathered high-set tail, and lively alert stance.",
+        "Adult female Havanese photographed outdoors, highlighting her compact rectangular build, abundant silky coat, high-set plumed tail, and alert, cheerful posture.",
       creator: "Scheepers100",
       uploader: "Scheepers100",
       capturedOn: "2011-10-16",
@@ -59,27 +59,27 @@ export const havanese: Breed = {
       attribution:
         "Photo by Scheepers100, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Jazzy_Havanezer.JPG. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-08"
+      metadataCheckedOn: "2026-12-14"
     }
   ],
 
   overview: {
     summary:
-      "The national dog of Cuba—a sturdy, low-set, and vivacious little bichon celebrated for its long silky wavy coat in a rainbow of colours, buoyant springy gait, minimal shedding, quick trick-learning wit, and irresistibly affectionate clownish charm.",
+      "Cuba's native companion dog—a sturdy, low-set small bichon admired for its long, feather-light silky coat in a wide spectrum of colours, springy elastic stride, minimal shedding, quick wit, and playful, people-loving temperament.",
 
     description:
-      "The Havanese—known across Europe as the Bichon Havanais—is a small, sturdy, moderately boned companion dog brimming with lively charm and athletic agility without ever appearing coarse or fragile. Slightly longer than tall in a crisp rectangular outline (4:3 body-length-to-height ratio), it features a straight topline that rises subtly over a short muscular loin to a gently inclined croup, a deep well-sprung ribcage, straight parallel medium-boned legs with a short upper arm that drives its hallmark elastic, springy gait, small tight slightly elongated feet, and a high-set silky plumed tail curving gracefully over the back. Its broad, slightly rounded skull (with a moderate stop and flat cheeks) pairs with a clean tapering muzzle, solid black pigment on the nose, lips, and eye rims (brown permitted on chocolate dogs), a regular scissor bite, large warm dark brown almond eyes radiating mischievous kindness, and high-set dropped ears covered in long fringes that lift lightly at the base when alert. Wrapped in an abundant, feather-light, silky 12 to 18 cm flat or wavy untrimmed coat—which can also form natural tassel-like cords and appears across rich fawns, blacks, chocolates, sables, reds, creams, whites, and particolours—the Havanese is a bright, sociable, adaptable extrovert equally content entertaining city apartment dwellers or shining in obedience and agility.",
+      "The Havanese (widely called the Bichon Havanais across Europe) is a sturdy, lively small companion built with solid moderate bone rather than fragility. Slightly longer than tall in a balanced 4:3 rectangular silhouette, it has a straight topline that rises gently over a short muscular loin to a noticeably inclined croup, well-sprung ribs, straight parallel legs, and small tight slightly elongated feet. A short upper arm paired with brisk rear drive gives the breed its unmistakable elastic, springy step, while a high-set tail dressed in long silky feathering arches over the back. Its broad, gently rounded skull, moderate stop, flat cheeks, and smoothly tapering muzzle carry a regular scissor bite, large dark brown almond eyes with warm expression, solid black nose, lip, and eye-rim pigment (brown on chocolate-shaded dogs), and high-set fringed drop ears that lift slightly at the fold. Draped in a soft, lightweight 12 to 18 cm coat that falls flat, wavy, or in natural cords across shades of fawn, chocolate, black, red, cream, white, sable, and multi-coloured patterns, the Havanese is an outgoing, adaptable extrovert suited to city flats and family homes alike.",
 
     history:
-      "The only dog breed native to Cuba, the Havanese descends from the ancient bichon family that evolved along the Spanish and Italian coasts of the Western Mediterranean—making it a close historical cousin of the Bolognese, Bichon Frise, Maltese, and Coton de Tulear. Carried across the Atlantic to Cuba during the colonial era by Spanish settlers and ocean-going Italian captains, these silky lapdogs became treasured companions of aristocratic Havana families (with their characteristic warm tobacco-brown shade reinforcing the breed's link to Havana). When political upheaval swept Cuba in the mid-twentieth century, the original island lines nearly vanished; however, a small handful of dogs brought out by families fleeing to the United States—and later shared with European enthusiasts via the Netherlands—saved the breed from extinction. Granted definitive international recognition in September 1963 and full American recognition in 1996 (after a dedicated U.S. society formed in 1979), the Havanese has surged in popularity worldwide as a cheerful, long-lived, city-friendly family companion.",
+      "The Havanese is the sole dog breed native to Cuba, tracing its roots to the small coastal bichon dogs that took shape along the Spanish and Italian shores of the Western Mediterranean—the same family behind the Maltese, Bolognese, Bichon Frise, and Coton de Tulear. Spanish colonists and Italian seafaring captains brought these silky lapdogs to Cuba early in the colonial period, where wealthy families prized them as lively household companions (with the breed's warm tobacco-brown shade reinforcing its link to Havana). Mid-twentieth-century political upheaval nearly wiped out the Cuban population, but a small group of dogs carried out by emigrating families to the United States—and later introduced into Europe through the Netherlands—preserved the breed. Definitive international recognition followed in September 1963, a dedicated U.S. parent club formed in 1979, and full American recognition arrived in 1996. Today, the Havanese is cherished globally as a cheerful, long-lived companion and adaptable city dog.",
 
     originalPurpose:
-      "Devoted aristocratic lapdog, lively household companion, and alert family alarm dog in colonial Cuba.",
+      "Affectionate household lapdog, playful family companion, and attentive indoor alarm dog in colonial Cuba.",
 
     currentRoles: [
-      "Cheerful, adaptable urban and suburban family companion",
-      "Natural trick dog and canine-sports competitor (agility, obedience, rally, musical freestyle, and tracking)",
-      "Sensitive, people-loving therapy and assistance companion"
+      "Sociable, adaptable companion for city apartments, suburban homes, and families",
+      "Enthusiastic trick dog and canine-sport partner in agility, obedience, rally, musical freestyle, and tracking",
+      "Gentle, people-focused therapy and emotional-support companion"
     ]
   },
 
@@ -116,45 +116,45 @@ export const havanese: Breed = {
     },
 
     coatType:
-      "Abundant, soft, silky, lightweight coat measuring 12 to 18 cm long in adults—lying flat or in soft waves (or naturally separating into tassel-like cords) over a light, undeveloped, or occasionally absent woolly undercoat. Naturally shown untrimmed (aside from tidying hair on the feet and sanitary areas, though many household pets wear a shorter clip for ease); harsh, wiry, or short smooth coats are disqualifying.",
+      "Abundant, soft, silky, lightweight topcoat reaching 12 to 18 cm in adults, falling flat or in gentle waves (or separating naturally into tassel-like cords) over a sparse, woolly, or sometimes absent undercoat. Kept naturally long and untrimmed aside from neatening foot and sanitary hair, though many companion pets wear a shorter clip for easier daily care; harsh, wiry, or short smooth coats are serious faults.",
 
     coatLength: "Long",
 
     coatColors: [
-      "Fawn in all shades (from pale cream and gold to deep red and sable, with or without slight black overlay)",
-      "Havana-brown, chocolate, tobacco, and reddish-brown (chocolate dogs carry solid brown pigment on nose, lips, and eye rims)",
-      "Black, silver, black-and-tan, and rarely pure white",
-      "Particolour, Irish pied, tricolour, and patched or tan-marked combinations across accepted colours (merle is unacceptable in British rings; complete lack of pigment on nose or eye rims is disqualifying)"
+      "Fawn across all tones—from cream and pale gold to deep red and sable, with or without light black tipping",
+      "Havana-brown, chocolate, tobacco, and reddish-brown (brown/chocolate dogs carry solid brown pigment on the nose, lips, and eye rims)",
+      "Black, silver, black-and-tan, and occasionally pure white",
+      "Particolour, Irish pied, tricolour, patched, and tan-marked patterns across accepted shades (merle is not accepted; unpigmented nose or eye rims are disqualifying)"
     ],
 
     sheddingLevel:
-      "Low; the long silky coat sheds minimally compared with dense double-coated breeds, trapping loose hairs inside the coat until brushed out",
+      "Low; the long silky coat sheds very lightly compared with heavy double-coated breeds, holding loose hairs inside the coat until brushed out.",
 
     droolingLevel:
-      "Low; fine, lean, tight-fitting lips keep everyday drooling virtually absent",
+      "Low; fine, lean, close-fitting lips keep drooling minimal.",
 
     distinctiveFeatures: [
-      "Sturdy, low-set, moderately boned little bichon with a rectangular 4:3 body-length-to-withers-height ratio—neither coarse nor fragile",
-      "Height at the withers of 23 to 27 cm (tolerance of 21 to 29 cm; outside limits disqualified)",
-      "Adult weight typically 7 to 13 pounds in proportion to bone and frame",
-      "Signature straight topline rising slightly over a short muscular loin to a higher, noticeably inclined croup, paired with a short upper arm producing a uniquely buoyant, springy gait",
-      "Medium-length head (3:7 ratio to trunk length) with broad flat-to-slightly-rounded skull, moderate stop, flat cheeks, progressive slightly tapering muzzle, and regular scissor bite (complete dentition desirable; missing PM1/M3 tolerated; over-/undershot bite disqualified)",
-      "Solid black nose, lips, and eye rims across all colours except chocolate/brown dogs, which carry solid brown pigment (depigmented nose or eye rims disqualified)",
-      "Large, dark brown, almond-shaped eyes projecting a soft, kind, slightly mischievous gaze (entropion and ectropion disqualified)",
-      "Relatively high-set, broad-based dropped ears covered in long silky fringes, folding neatly along the cheeks without sticking sideways ('propeller ears') or lying plastered flat",
-      "High-set tail profusely plumed with long silky hair, carried arched forward over the back in a crozier or loose roll (never docked)",
-      "Very long (12 to 18 cm), soft, silky, wavy untrimmed coat—also able to cord naturally—occurring across a wide spectrum of colours and patterns"
+      "Sturdy, low-set small bichon with moderate bone and a 4:3 body-length-to-height outline—never coarse or delicate",
+      "Withers height of 23 to 27 cm (with an accepted tolerance of 21 to 29 cm)",
+      "Typical adult weight of 7 to 13 pounds in proportion to frame and bone",
+      "Straight topline rising subtly over a short muscular loin to a noticeably inclined croup, paired with a short upper arm that creates a lively, springy gait",
+      "Medium-length head (3:7 ratio to trunk length) with a broad flat-to-slightly-rounded skull, moderate stop, flat cheeks, gently tapering muzzle, and regular scissor bite (complete teeth preferred; missing PM1/M3 tolerated)",
+      "Solid black nose, lips, and eye rims on all colours except chocolate/brown dogs, which have solid brown pigment",
+      "Large, dark brown, almond-shaped eyes with a gentle, slightly mischievous look",
+      "Relatively high-set, fringed drop ears folding neatly along the cheeks without flaring sideways or lying plastered flat",
+      "High-set tail generously plumed with silky hair, carried arched over the back in a crozier curve or loose roll (never docked)",
+      "Long (12 to 18 cm), silky, flat or wavy coat that can also cord naturally and appears in a rich variety of colours and markings"
     ]
   },
 
   temperament: {
     traits: [
-      "Cheerful, outgoing, vivacious, and irresistibly affectionate—a born charmer with the playful comic timing of a natural clown",
-      "Deeply people-oriented and devoted to its household, thriving on close companionship with children, adults, and seniors alike",
-      "Exceptionally bright, observant, and eager to please—one of the easiest toy breeds to train for tricks, obedience, and agility",
-      "Sociable, sweet, and non-quarrelsome with friendly dogs, household pets, and welcomed visitors",
-      "Attentive and conscientious alarm watchdog that alerts its family to unusual sounds yet typically keeps nuisance barking to a minimum",
-      "Sensitive to prolonged solitary isolation; happiest tucked closely into daily family routines rather than left alone all day"
+      "Upbeat, affectionate, outgoing, and playfully clownish—quick to entertain its household",
+      "Deeply people-oriented and happiest staying close to children, adults, and older companions",
+      "Bright, observant, and eager to win praise, making it quick to learn tricks, obedience, and agility",
+      "Friendly and non-quarrelsome with polite dogs, household pets, and welcomed guests",
+      "Alert indoor alarm dog that announces unusual sounds without typically becoming a constant nuisance barker",
+      "Sensitive to long stretches of isolation and best suited to homes where someone is around much of the day"
     ],
 
     scores: {
@@ -173,7 +173,7 @@ export const havanese: Breed = {
   care: {
     exercise: {
       level:
-        "Low to moderate; an adaptable, spirited toy companion easily satisfied by 30 to 45 minutes of daily brisk walks, interactive indoor play, and trick training—yet sturdy enough to shine in agility and lively outdoor strolls",
+        "Low to moderate; well-matched to 30 to 45 minutes of daily walks, indoor games, and training sessions, yet agile enough for lively outdoor outings and dog sports.",
 
       minutesPerDay: {
         min: 30,
@@ -181,10 +181,10 @@ export const havanese: Breed = {
       },
 
       activities: [
-        "Daily neighbourhood walks and relaxed park outings on a light harness and leash",
-        "Playful indoor fetch, trick-training sessions, and interactive puzzle games",
-        "Beginner-friendly dog sports including agility, obedience, rally, musical freestyle, and tracking",
-        "Supervised yard romps inside a securely fenced garden"
+        "Daily neighbourhood strolls and park walks on a lightweight harness and leash",
+        "Interactive indoor fetch, trick training, and scent or puzzle toys",
+        "Dog sports such as agility, obedience, rally, musical freestyle, and tracking",
+        "Supervised play inside a safely fenced yard"
       ]
     },
 
@@ -192,32 +192,32 @@ export const havanese: Breed = {
       level: "High",
 
       brushing:
-        "A full-length 12 to 18 cm silky coat demands consistent upkeep—comb and brush thoroughly several times a week (and daily during the 12-to-18-month puppy-to-adult coat transition when heavy tangling peaks) using a pin brush and metal comb to prevent painful mats; many pet owners opt for a shorter puppy trim to simplify daily brushing, while corded coats require careful cord separation and thorough drying.",
+        "A full-length 12 to 18 cm coat needs thorough brushing and combing several times a week—and daily during the 12-to-18-month transition from puppy to adult coat, when tangling peaks—using a pin brush and metal comb to stop mats before they tighten. Many family pets wear a shorter trim for simpler upkeep, while corded coats need regular cord separation and complete drying.",
 
       bathing:
-        "Bathe every two weeks—or as needed—using a gentle moisturizing canine shampoo and conditioner, rinsing thoroughly and drying completely while combing to prevent tight skin mats.",
+        "Bathe roughly every two weeks (or when dirty) with a gentle moisturizing dog shampoo and conditioner, rinsing clean and blow-drying while combing so damp hair does not mat.",
 
       notes: [
-        "Wipe the eye corners gently each day to minimize tear staining and keep long forehead hair neat or lightly tied away from the large almond eyes.",
-        "Inspect the dropped fringed ears weekly for excess hair, trapped moisture, or wax buildup, cleaning gently with a veterinarian-approved solution when needed.",
-        "Trim nails regularly and neaten hair between the foot pads for safe indoor traction.",
-        "Brush teeth daily or several times weekly using canine enzymatic toothpaste, as toy breeds readily accumulate tartar."
+        "Wipe the inner corners of the eyes daily to reduce tear staining, and keep forehead hair tidy or loosely tied back from the eyes.",
+        "Check the long fringed drop ears weekly for excess hair, moisture, or wax, cleaning gently with a vet-approved cleanser when needed.",
+        "Trim nails routinely and neaten hair between paw pads for steady footing indoors.",
+        "Brush teeth daily or several times a week with canine toothpaste to help slow toy-breed tartar buildup."
       ]
     },
 
     training: {
       difficulty:
-        "Easy; exceptionally intelligent, attentive, and eager to win praise, responding enthusiastically to gentle, fun, reward-based training from early puppyhood",
+        "Easy; clever, attentive, and eager to please, responding quickly to upbeat, gentle reward-based lessons from puppyhood.",
 
       tips: [
-        "Start upbeat, gentle, reward-based puppy training and early house-training immediately (small toy bladders benefit from frequent scheduled outdoor breaks).",
-        "Keep lessons playful and varied—Havanese love learning creative tricks, rally cues, and agility obstacles.",
-        "Begin calm brushing, combing, and drying habits from early puppyhood so lifelong coat care becomes a relaxing bonding ritual.",
-        "Use gentle crate and gradual alone-time practice early to help prevent separation anxiety."
+        "Begin gentle, positive-reinforcement training and consistent house-training right away, offering frequent outdoor breaks for small toy bladders.",
+        "Keep sessions short, playful, and varied—Havanese thrive on learning fun tricks, rally cues, and agility obstacles.",
+        "Introduce brushing, combing, bathing, and blow-drying calmly during puppyhood so regular grooming feels relaxing.",
+        "Practice gradual, low-stress alone-time and crate routines early to help prevent separation anxiety."
       ],
 
       socialization:
-        "Early, positive exposure to varied people, polite dogs, children, noises, and grooming tables nurtures its naturally bold, outgoing, non-shy charm."
+        "Steady, positive early exposure to friendly people, polite dogs, gentle children, everyday noises, and grooming handling supports its naturally confident, sociable nature."
     },
 
     livingEnvironment: {
@@ -225,78 +225,78 @@ export const havanese: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Adaptable to city apartments, small houses, and suburban or country homes across warm and temperate climates—its lightweight silky coat was bred to shade against tropical Cuban sun without overheating",
-        "Chilly, wet winter walks benefit from a light waterproof sweater or coat (especially if clipped short) and drying long wet belly and leg hair afterward",
-        "Hot humid summer walks belong in cooler morning or evening hours with fresh drinking water"
+        "Well suited to apartments, small homes, and suburban or rural houses in warm and temperate climates; its airy silky coat helps shield against warm sun",
+        "In cold or wet weather, use a light waterproof sweater or coat (especially for shorter trims) and dry damp belly and leg hair after walks",
+        "Schedule summer walks during cooler morning or evening hours and keep fresh water handy"
       ],
 
       aloneTimeTolerance:
-        "Low; bred exclusively as a close human companion, a Havanese left alone for long workdays quickly grows lonely and may develop separation anxiety or vocal restlessness."
+        "Low; bred as a close human companion, a Havanese left alone for full workdays often grows lonely and may develop separation anxiety or vocal distress."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced small- or toy-breed dog food formulated with tiny kibble sizes and omega fatty acids for silky coat and skin health.",
+      "Complete, balanced small- or toy-breed dog food with small kibble and omega fatty acids to support silky coat and skin health.",
 
     feedingFrequency: {
       puppy:
-        "Three to four small measured meals daily until roughly six months of age to maintain steady blood sugar and support healthy growth.",
+        "Three to four small measured meals daily until about six months of age to keep blood sugar steady and support healthy growth.",
       adult:
-        "Two measured meals daily at consistent times in a quiet spot to maintain lean conditioning.",
+        "Two measured meals daily at regular times in a quiet spot to maintain a lean, healthy frame.",
       senior:
-        "Two portion-controlled meals daily tailored for slower senior metabolism, dental health, and cardiac/joint comfort."
+        "Two portion-controlled meals daily adjusted for slower metabolism, dental comfort, and heart and joint support."
     },
 
     guidelines:
-      "Measure every meal accurately for a compact 7-to-13-pound toy dog—even a single extra pound noticeably burdens its patellas, elbows, hips, and spine. Keep tiny training treats counted inside the daily calorie budget, avoid rich table scraps, and keep cool fresh water continuously available (consulting a veterinarian promptly if unexplained excessive thirst appears).",
+      "Weigh or measure each meal carefully for a 7-to-13-pound dog—even one extra pound places added strain on kneecaps, elbows, hips, and back. Count small training treats inside the daily calorie allowance, skip rich table scraps, and provide clean water at all times (checking with a vet if sudden excessive thirst develops).",
 
     considerations: [
-      "Keep adults strictly lean to reduce mechanical stress on kneecaps (patellas), elbows, and hips.",
-      "Tiny puppies require frequent small meals to guard against toy-breed hypoglycemia.",
-      "Transition gradually between diet formulas over five to seven days to avoid digestive upset."
+      "Keep adults lean to protect patellas, elbows, hips, and spine from excess mechanical load.",
+      "Small puppies need frequent meals to help prevent toy-breed low blood sugar (hypoglycemia).",
+      "Switch diets gradually over five to seven days to avoid digestive upset."
     ],
 
     note:
-      "Caloric needs differ between active agility Havanese and quieter lap companions. Consult a veterinarian to establish exact gram portions."
+      "Daily calorie targets vary between active sport Havanese and quieter indoor companions; confirm exact portions with a veterinarian."
   },
 
   health: {
     overview:
-      "The Havanese is widely regarded as a hardy, long-lived toy breed with a typical life expectancy of 14 to 16 years and relatively few severe hereditary conditions, supported by proactive international eye and orthopaedic screening. Two peer-reviewed genetic priorities merit special attention. First, Hereditary Cataracts—documented in 5.0% of 2,581 Norwegian ECVO exams (11.57% in a North American survey), with a 2023 genome-wide association study identifying two significant loci on CFA20 and CFA21 linked to posterior polar cataract (alongside cortical and anterior suture-line cataracts, average onset 4.8 years, underscoring why annual ophthalmologist exams must continue well into maturity). Second, Foreleg Conformational Abnormalities / Chondrodystrophy—a 2020 study of 355 Havanese revealed that the chromosome-18 FGF4 retrogene segregates at a 0.975 allele frequency (vs. 0.025 taller non-chondrodystrophic wild type), contributing to shortened/bowed forelegs, short ulna syndrome, and 3.5-fold higher elbow-incongruity risk. Core pre-breeding screening covers radiographic hips, clinical patellar luxation, and annual board-certified ophthalmologist exams (plus British elbow screening), alongside optional BAER hearing (congenital deafness is very rare), congenital and adult-onset cardiac auscultation, thyroid panels, Legg-Calvé-Perthes disease, rare portosystemic liver shunts, and low-incidence sebaceous adenitis (0.8±0.2% in a 2014 breed survey).",
+      "The Havanese is generally a sturdy, long-lived toy breed with a typical lifespan of 14 to 16 years and a manageable list of well-studied hereditary priorities. Peer-reviewed research highlights two main genetic areas. First, hereditary cataracts—recorded in 5.0% of 2,581 Norwegian veterinary eye exams (and 11.57% in a North American cohort), with a 2023 genome-wide association study mapping two significant loci on CFA20 and CFA21 linked to posterior polar cataract alongside cortical and anterior suture-line forms (average onset 4.8 years, showing why annual ophthalmologist exams should continue well into adulthood). Second, chondrodystrophy and foreleg structural abnormalities—a 2020 study of 355 Havanese found the chromosome-18 FGF4 retrogene at a 0.975 allele frequency (vs. 0.025 taller wild type), contributing to shortened or bowed forelegs, short ulna syndrome, and a 3.5-fold higher risk of elbow incongruity. Core pre-breeding screening focuses on hip X-rays, clinical patellar luxation checks, annual specialist eye exams, and elbow radiographs, alongside optional hearing (BAER), heart, and thyroid checks; Legg-Calvé-Perthes disease, rare portosystemic liver shunts, and low-incidence sebaceous adenitis (0.8±0.2% in a 2014 breed survey) are also monitored.",
 
     commonConditions: [
-      "Hereditary Cataracts (cortical, anterior suture-line, and posterior polar) — a leading documented ocular priority in Havanese (5.0% prevalence across 2,581 Norwegian ECVO exams; 11.57% in a North American cohort; average onset 4.8 years); a 2023 GWAS mapped two significant loci on CFA20 and CFA21 associated with posterior polar cataract; monitored via mandatory annual board-certified veterinary ophthalmologist exams (alongside lower-incidence cherry eye, retinal atrophy, distichia, and persistent pupillary membranes)",
-      "Chondrodysplasia / FGF4-linked Foreleg Abnormalities & Elbow Incongruity ('short ulna') — uneven premature forelimb growth-plate closure causing shortened or bowed forelegs and elbow joint wear; a 2020 study of 355 Havanese found the CFA18 FGF4 retrogene at 0.975 frequency (linked to 3.5x higher elbow-disease risk vs. non-chondrodystrophic dogs), and a 2007 U.S. study noted osteochondrodysplasia as the most frequently observed skeletal anomaly; monitored via careful conformation selection and elbow radiographs",
-      "Patellar luxation (slipped kneecaps) — medial or lateral kneecap displacement common in toy breeds, screened via mandatory pre-breeding veterinary clinical patella evaluations (after 1 year of age)",
-      "Hip dysplasia (HD) and Legg-Calvé-Perthes Disease (LCPD) — developmental hip-joint laxity (screened via mandatory pre-breeding hip radiographs after age 2 in North American protocols) and juvenile avascular necrosis of the femoral head (onset typically 4 to 12 months, also detected on hip X-rays)",
-      "Congenital and adult-onset cardiac disease (heart murmurs / valve disease) and portosystemic liver shunts — developmental and aging-related internal conditions noted in a 2007 breed genetics study and breed club health guidance; annual veterinary cardiac auscultation is strongly advised after age 5 to 6",
-      "Autoimmune thyroiditis / hypothyroidism, sebaceous adenitis (low incidence: 0.8±0.2% in a 2014 health survey), rare congenital deafness (screened via optional BAER testing), back pain / intervertebral disc herniation, missing incisors, and toy-breed periodontal disease"
+      "Hereditary cataracts (cortical, anterior suture-line, and posterior polar) — a documented ocular priority in Havanese (5.0% across 2,581 Norwegian eye exams; 11.57% in a North American cohort; average onset 4.8 years), with a 2023 GWAS linking CFA20 and CFA21 loci to posterior polar cataract; monitored via annual board-certified veterinary ophthalmologist exams (alongside less frequent cherry eye, retinal atrophy, distichia, and persistent pupillary membranes)",
+      "Chondrodysplasia / FGF4-linked foreleg bowing and elbow incongruity ('short ulna') — premature forelimb growth-plate closure causing shortened or bowed front legs and elbow joint wear; a 2020 study of 355 Havanese found the CFA18 FGF4 retrogene at 0.975 frequency (linked to 3.5x higher elbow-disease risk), and a 2007 U.S. study identified osteochondrodysplasia as the most frequent skeletal anomaly; managed through careful structural selection and elbow X-rays",
+      "Patellar luxation (slipping kneecaps) — medial or lateral kneecap displacement common in toy breeds, checked via pre-breeding clinical veterinary patella exams after 1 year of age",
+      "Hip dysplasia and Legg-Calvé-Perthes disease (LCPD) — developmental hip-joint laxity (screened by hip X-rays after age 2) and juvenile femoral-head blood-supply loss (typically appearing between 4 and 12 months, also visible on hip X-rays)",
+      "Congenital and adult-onset heart murmurs / valve disease and portosystemic liver shunts — internal developmental and age-related findings reported in a 2007 genetic study and parent-club health guidance; yearly veterinary heart auscultation is advised after age 5 to 6",
+      "Autoimmune thyroiditis / hypothyroidism, low-incidence sebaceous adenitis (0.8±0.2% in a 2014 breed survey), rare congenital deafness (screened via optional BAER testing), back pain / intervertebral disc herniation, missing incisors, and toy-breed periodontal disease"
     ],
 
     preventiveCare: [
-      "Insist on documented public pre-breeding health clearances for both parents: official radiographic hip evaluation (plus elbow evaluation where recommended), veterinary patellar luxation evaluation, and current annual board-certified veterinary ophthalmologist eye examination (ideally backed by repeat eye exams in mature breeding dogs), alongside optional BAER hearing, cardiac, and thyroid clearances.",
-      "Avoid breeding dogs exhibiting bowed or shortened chondrodysplastic forelegs or missing dentition, and keep adults strictly lean on measured rations to protect kneecaps, elbows, hips, and back.",
-      "Brush teeth daily or several times weekly, comb the long silky coat frequently to prevent skin mats, wipe eye corners daily, and check dropped ears weekly.",
-      "Schedule annual veterinary wellness exams—including careful cardiac auscultation each year after age 5 to 6—and maintain core vaccinations and year-round parasite prevention."
+      "Ask breeders for documented public pre-breeding health clearances on both parents: hip radiographs (plus elbow radiographs where advised), clinical patellar luxation checks, and up-to-date annual veterinary ophthalmologist eye exams (ideally repeated into mature adulthood), along with optional hearing, cardiac, and thyroid results.",
+      "Avoid breeding dogs with visibly bowed or shortened forelegs or missing teeth, and maintain a lean adult weight to protect joints and spine.",
+      "Brush teeth daily or several times weekly, comb the long silky coat regularly to prevent skin mats, wipe eye corners daily, and inspect drop ears weekly.",
+      "Book yearly veterinary wellness visits—including thorough heart auscultation every year past age 5 to 6—alongside core vaccinations and year-round parasite control."
     ],
 
     recommendedScreenings: [
-      "Annual ophthalmic examination by a board-certified veterinary ophthalmologist prior to breeding (continuing into mature adulthood due to typical 3-to-5-year cataract onset)",
-      "Clinical veterinary patellar luxation evaluation (at 1 year of age or older) prior to breeding",
-      "Radiographic hip dysplasia evaluation (at 2 years of age or older, also screening for Legg-Calvé-Perthes changes) prior to breeding",
-      "Recommended/best-practice radiographic elbow dysplasia evaluation (monitoring FGF4-linked foreleg/elbow incongruity) prior to breeding",
-      "Optional pre-breeding screenings: congenital and adult-onset veterinary cardiologist cardiac evaluation, periodic autoimmune thyroiditis laboratory panel, and BAER hearing evaluation (at 6 weeks or older)"
+      "Annual eye examination by a board-certified veterinary ophthalmologist before breeding, continuing into mature adulthood given typical 3-to-5-year cataract onset",
+      "Clinical veterinary patellar luxation evaluation at 1 year of age or older before breeding",
+      "Radiographic hip dysplasia evaluation at 2 years of age or older (which also checks for Legg-Calvé-Perthes changes) before breeding",
+      "Recommended radiographic elbow dysplasia evaluation to monitor FGF4-linked foreleg and elbow incongruity before breeding",
+      "Optional pre-breeding checks: congenital and annual adult-onset veterinary cardiologist exams, periodic autoimmune thyroiditis blood panels, and BAER hearing screening at 6 weeks or older"
     ],
 
     dentalCare:
-      "Brush teeth daily or several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental cleanings to protect the scissor bite and prevent toy-breed periodontal disease.",
+      "Brush teeth daily or several times a week with enzymatic dog toothpaste and arrange routine veterinary dental cleanings to safeguard the scissor bite and reduce toy-breed periodontal disease.",
 
     earCare:
-      "Inspect the high-set, fringed drop ears weekly for trapped moisture, excess ear-canal hair, wax buildup, or redness, cleaning gently with a veterinarian-approved solution when needed.",
+      "Check the fringed drop ears weekly for moisture, excess hair in the canal, wax, or redness, and clean gently using a vet-approved ear cleanser when needed.",
 
     skinCare:
-      "Comb the long, silky coat several times weekly (daily during the 12-to-18-month adult-coat transition) and bathe every couple of weeks with gentle moisturizing products, watching for any unexplained dorsal hair thinning or crusting (evaluating common allergies first and rare sebaceous adenitis if persistent)."
+      "Comb the silky coat several times a week (daily during the 12-to-18-month adult-coat change) and bathe every two weeks with mild moisturizing shampoo, watching for any persistent scaling or back hair thinning (checking common allergies first and rare sebaceous adenitis if signs continue)."
   },
 
   suitability: {
@@ -307,68 +307,68 @@ export const havanese: Breed = {
     apartmentLiving: true,
 
     idealFor: [
-      "First-time dog owners, city apartment dwellers, active seniors, and families with gentle children wanting a cheerful, affectionate, low-shedding 7-to-13-pound companion",
-      "Work-from-home or retiree households able to provide close daily company, 30 to 45 minutes of walks/play, and upbeat trick training",
-      "Owners who enjoy regular coat brushing and bathing—or visiting a professional groomer for a neat shorter trim",
-      "Multi-pet homes and canine-sports beginners looking for a sociable, clownish, highly trainable little dog"
+      "First-time dog owners, apartment residents, active seniors, and families with gentle children looking for a cheerful, low-shedding 7-to-13-pound companion",
+      "Work-from-home or retired households able to offer close daily company, 30 to 45 minutes of walks and play, and fun training",
+      "Owners comfortable with regular coat brushing and bathing—or routine groomer visits for a neat shorter clip",
+      "Multi-pet homes and dog-sport beginners wanting an outgoing, clever, highly trainable little partner"
     ],
 
     notIdealFor: [
-      "Households leaving a deeply people-bonded companion alone indoors for long eight-to-ten-hour workdays",
-      "Owners unwilling to commit to frequent brushing/combing or routine professional grooming for a fast-tangling silky coat",
-      "Endurance runners or extreme outdoor sports enthusiasts wanting a long-distance jogging partner",
-      "Homes with rough, unsupervised toddlers who could accidentally injure a delicate 7-to-13-pound toy dog"
+      "Households where a deeply people-bonded companion would be left alone indoors for eight-to-ten-hour workdays",
+      "Owners who do not want frequent coat combing or routine professional grooming for a silky coat that tangles easily",
+      "Long-distance runners or intense outdoor athletes seeking a high-mileage jogging dog",
+      "Homes with rough, unsupervised toddlers who could accidentally hurt a small 7-to-13-pound dog"
     ]
   },
 
   funFacts: [
-    "The Havanese is the only dog breed native to Cuba—descended from Mediterranean bichons carried across the ocean by Spanish and Italian seafarers, and rescued from near-extinction in the mid-twentieth century by a tiny handful of dogs brought to the United States.",
-    "Thanks to its uniquely short upper arm combined with lively rear drive, a moving Havanese displays a hallmark elastic, springy bounce in its step that sets its gait apart from other toy breeds.",
-    "Although most people picture the Havanese in a flowing brushed silky coat (12 to 18 cm long), the breed's wavy hair can also be allowed to cord naturally into tassel-like cords similar to a miniature Puli.",
-    "Historically nicknamed the 'Havana Silk Dog' (*Chien de soie de la Havane*), its lightweight, airy double coat actually evolved to insulate against tropical Cuban sunshine rather than heavy Arctic snow.",
-    "Naturally comedic, outgoing, and wickedly smart, Havanese were historically popular circus trick performers and remain standout stars in modern dog agility, rally, musical freestyle, and therapy work."
+    "The Havanese is the only dog breed native to Cuba—descended from Mediterranean coastal bichons carried across the Atlantic by Spanish and Italian seafarers and saved from near-extinction in the mid-twentieth century by a handful of dogs brought to the United States.",
+    "A short upper arm paired with brisk rear drive gives the Havanese a hallmark elastic, springy bounce when it trots, setting its movement apart from other toy breeds.",
+    "While most people picture a brushed flowing 12 to 18 cm silky coat, the Havanese's wavy hair can also separate naturally into tassel-like cords.",
+    "Once nicknamed the 'Havana Silk Dog' (Chien de soie de la Havane), its lightweight, airy coat evolved to insulate against warm tropical Cuban sunshine rather than harsh winter cold.",
+    "Naturally comedic, outgoing, and quick to learn, Havanese were historically popular circus trick performers and remain standout companions in agility, rally, musical freestyle, and therapy work."
   ],
 
   faq: [
     {
       question: "What is a Havanese?",
       answer:
-        "The Havanese (Bichon Havanais) is a small, sturdy, silky-coated bichon-type toy dog and the national breed of Cuba, prized worldwide for its cheerful clownish charm, springy gait, minimal shedding, quick trainability, and affectionate family devotion."
+        "The Havanese (Bichon Havanais) is a sturdy, silky-coated small bichon and Cuba's native dog breed, admired for its playful clownish charm, springy stride, minimal shedding, quick trainability, and close devotion to family."
     },
     {
       question: "How tall and heavy is a Havanese?",
       answer:
-        "Adults stand 23 to 27 cm at the withers (with a tolerance of 21 to 29 cm) and typically weigh between 7 and 13 pounds."
+        "Adults measure 23 to 27 cm at the withers (with an accepted tolerance of 21 to 29 cm) and typically weigh 7 to 13 pounds."
     },
     {
       question: "How long does a Havanese live?",
       answer:
-        "A generally robust, long-lived toy breed, the Havanese has a typical life expectancy of 14 to 16 years with lean nutrition, daily dental hygiene, and routine veterinary care."
+        "The Havanese is a long-lived toy breed with a typical life expectancy of 14 to 16 years when kept lean and given consistent dental and veterinary care."
     },
     {
-      question: "Can a Havanese live in an apartment and with first-time owners?",
+      question: "Is a Havanese good for apartments and first-time owners?",
       answer:
-        "Yes—its compact 7-to-13-pound frame, adaptable disposition, low-to-moderate exercise needs (30 to 45 minutes daily), typically restrained watchdog barking, and eager trainability make it one of the finest breeds for apartments, seniors, and first-time owners—provided it is not left alone all day."
+        "Yes. Its compact 7-to-13-pound size, adaptable nature, modest 30-to-45-minute daily exercise needs, generally restrained alarm barking, and easy trainability make it an excellent fit for apartments, seniors, and first-time owners—as long as it is not left alone all day."
     },
     {
       question: "Do Havanese shed, and how much grooming do they need?",
       answer:
-        "They shed minimally, making them tidy indoor companions, but their long 12 to 18 cm silky coat requires high grooming commitment: comb several times a week (daily during the 12-to-18-month adult-coat change) and bathe roughly every two weeks to prevent painful mats—or keep the coat in a shorter pet trim."
+        "They shed very little, making them clean indoor pets, but their 12 to 18 cm silky coat requires high grooming effort: comb several times a week (daily during the 12-to-18-month adult-coat change) and bathe about every two weeks to prevent painful mats—or keep a shorter pet clip."
     },
     {
       question: "Are Havanese good with children, other dogs, and training?",
       answer:
-        "Yes—they are famously gentle, playful, sociable, and non-quarrelsome with respectful children and other dogs, and their eager-to-please intelligence makes them easy to train for obedience, tricks, agility, and therapy work."
+        "Yes. They are gentle, playful, and sociable with respectful children and polite dogs, and their bright, people-pleasing attitude makes them easy to train for obedience, tricks, agility, and therapy work."
     },
     {
-      question: "What coat colours do Havanese come in?",
+      question: "What colours do Havanese come in?",
       answer:
-        "Unlike pure-white bichon cousins, Havanese appear across an extraordinary palette including fawn, cream, gold, red, sable, havana-brown/chocolate, tobacco, black, silver, rare pure white, and endless patched, pied, or tricolour combinations (always with solid black pigment—or solid brown on chocolate dogs)."
+        "Unlike pure-white bichon relatives, Havanese appear in a broad range of colours including fawn, cream, gold, red, sable, havana-brown, chocolate, tobacco, black, silver, rare pure white, and varied patched, pied, or tricolour markings (always with solid black pigment, or solid brown on chocolate dogs; merle is not accepted)."
     },
     {
       question: "What are the main health concerns for a Havanese?",
       answer:
-        "Overall a sturdy long-lived toy breed, its main documented screening and clinical priorities are hereditary cataracts (requiring annual veterinary ophthalmologist exams into maturity), chondrodysplasia / FGF4-linked foreleg bowing and elbow incongruity, patellar luxation, hip dysplasia and Legg-Calvé-Perthes disease, congenital or senior heart murmurs, autoimmune thyroiditis, rare liver shunts or sebaceous adenitis, and toy-breed dental tartar."
+        "While generally hardy and long-lived, the main documented health and screening priorities are hereditary cataracts (checked by annual veterinary ophthalmologist exams into mature adulthood), FGF4-linked foreleg bowing and elbow incongruity, patellar luxation, hip dysplasia and Legg-Calvé-Perthes disease, congenital or senior heart murmurs, autoimmune thyroiditis, rare liver shunts or sebaceous adenitis, and toy-breed dental tartar."
     }
   ],
 
@@ -385,17 +385,24 @@ export const havanese: Breed = {
     "pmc-bellamy-2023-havanese-cataracts",
     "pmc-bellamy-2020-havanese-fgf4-forelegs",
     "pubmed-starr-2007-havanese-abnormalities",
+    "natureserve-canis-lupus-familiaris",
+    "the-dog-api",
     "wikimedia-havanese-image-1-soderberg",
     "wikimedia-jazzy-havanezer-scheepers100"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
-      note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Taxonomy / Scientific Name (Canis lupus familiaris)"
+        }
+      ],
+      verifiedOn: "2026-12-14",
+      note: "Domestic dog subspecies scientific name."
     },
 
     alternateNames: {
@@ -409,11 +416,16 @@ export const havanese: Breed = {
         {
           id: "scc-bichon-havanais-profile",
           role: "verified",
-          locator: "Historical French name: 'Chien de soie de la Havane' (Havana Silk Dog)."
+          locator: "Historical French name: 'Chien de soie de la Havane' (Havana Silk Dog)"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.alt_names ('Bichon Havanese', 'Havana Silk Dog')"
         }
       ],
-      verifiedOn: "2026-12-08",
-      note: "Official multilingual and historical names verified from FCI Nomenclature No. 250 and SCC."
+      verifiedOn: "2026-12-14",
+      note: "Official multilingual and historical names verified from FCI Nomenclature No. 250 and SCC; 'Bichon Havanese' corroborated by The Dog API."
     },
 
     group: {
@@ -422,22 +434,26 @@ export const havanese: Breed = {
         {
           id: "fci-havanese-nomenclature",
           role: "verified",
-          locator: "Group n°9 - Companion and Toy Dogs; Section Bichons and related breeds; Subsection Bichons; Not subject to a working trial."
+          locator: "Group 9 Companion and Toy Dogs; Section 1 Bichons and related breeds; Subsection Bichons; not subject to a working trial"
         },
         {
           id: "akc-havanese-breed-profile",
           role: "verified",
-          locator: "AKC Toy Group."
+          locator: "AKC Toy Group"
         },
         {
           id: "rkc-havanese-breed-profile",
           role: "verified",
-          locator: "Royal Kennel Club Toy Group."
+          locator: "Royal Kennel Club Toy Group"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.breed_group ('Toy')"
         }
       ],
-      verifiedOn: "2026-12-08",
-      note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+      verifiedOn: "2026-12-14",
+      note: "User-facing group label phrased without registry names or trial terminology."
     },
 
     origin: {
@@ -446,16 +462,21 @@ export const havanese: Breed = {
         {
           id: "fci-havanese-official-standard",
           role: "verified",
-          locator: "ORIGIN: Cuba; PATRONAGE: FCI; BRIEF HISTORICAL SUMMARY: Developed from Western Mediterranean coastal bichons imported early to Cuba."
+          locator: "ORIGIN: Cuba; PATRONAGE: FCI; Western Mediterranean coastal bichon ancestry imported early to Cuba"
         },
         {
           id: "fci-havanese-nomenclature",
           role: "verified",
-          locator: "Country of origin of the breed: CUBA; Country of development: WESTERN MEDITERRANEAN BASIN."
+          locator: "Country of origin: CUBA; Country of development: WESTERN MEDITERRANEAN BASIN"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.origin ('Cuba')"
         }
       ],
-      verifiedOn: "2026-12-08",
-      note: "Country of origin (Cuba) and Mediterranean development lineage verified directly from FCI Standard No. 250 and FCI Nomenclature No. 250."
+      verifiedOn: "2026-12-14",
+      note: "Country of origin (Cuba) verified from FCI Standard No. 250, FCI Nomenclature No. 250, and The Dog API."
     },
 
     "origin.region": {
@@ -464,12 +485,11 @@ export const havanese: Breed = {
         {
           id: "fci-havanese-official-standard",
           role: "cited",
-          locator: "Explicitly notes Havana's origin attribution arose erroneously as a legend from the tobacco-brown coat colour, without restricting official breed origin to a single Cuban province."
+          locator: "Notes that attributing origin strictly to Havana city arose as a legend from the tobacco-brown coat shade"
         }
       ],
       verifiedOn: null,
-      note:
-        "FCI Standard No. 250 designates Cuba as country of origin (with Western Mediterranean Basin development) and cautions that linking origin strictly to Havana city arose as a legend; left null rather than guessing."
+      note: "FCI Standard No. 250 lists Cuba as country of origin without restricting origin to a single Cuban region; kept null."
     },
 
     overview: {
@@ -478,17 +498,17 @@ export const havanese: Breed = {
         {
           id: "fci-havanese-official-standard",
           role: "verified",
-          locator: "BRIEF HISTORICAL SUMMARY (Western Mediterranean Spanish/Italian coastal origin, early import to Cuba by Italian captains, disappearance in Cuba after political events, survival in the U.S.A.), GENERAL APPEARANCE, IMPORTANT PROPORTIONS (4/3 body length to height)"
+          locator: "Brief Historical Summary, General Appearance, Important Proportions (4:3 body length to height)"
         },
         {
           id: "fci-havanese-nomenclature",
           role: "verified",
-          locator: "Date of acceptance on a definitive basis by the FCI: 1963-09-24"
+          locator: "Definitive acceptance date: 1963-09-24"
         },
         {
           id: "akc-havanese-official-standard",
           role: "verified",
-          locator: "Native dog of Cuba, short upper arm producing characteristic springy gait, untrimmed brushed or corded double coat, slight topline rise from withers to croup"
+          locator: "Native dog of Cuba, short upper arm driving springy gait, brushed or corded coat, slight topline rise"
         },
         {
           id: "akc-havanese-breed-profile",
@@ -498,12 +518,16 @@ export const havanese: Breed = {
         {
           id: "scc-bichon-havanais-profile",
           role: "verified",
-          locator: "Survival via U.S.A. and reintroduction to Europe via the Netherlands; cousin of Coton de Tulear"
+          locator: "Survival via the U.S.A. and reintroduction to Europe via the Netherlands"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description and breed.history"
         }
       ],
-      verifiedOn: "2026-12-08",
-      note:
-        "Synthesized in original prose from FCI Standard No. 250 (2016), FCI Nomenclature No. 250, AKC Standard (2011), AKC Profile, RKC, and SCC."
+      verifiedOn: "2026-12-14",
+      note: "Synthesized in original prose from FCI Standard No. 250 (2016), AKC, RKC, SCC, and The Dog API."
     },
 
     physical: {
@@ -512,22 +536,21 @@ export const havanese: Breed = {
         {
           id: "fci-havanese-official-standard",
           role: "verified",
-          locator: "IMPORTANT PROPORTIONS (4/3 body length:height; muzzle = skull; head:trunk 3/7), HEAD (flat-to-slightly-rounded broad skull, moderate stop, black or brown nose, fine lean tight lips, scissor bite tolerating missing PM1/M3, flat cheeks), EYES (quite big almond dark brown, dark brown/black rims; entropion/ectropion/depigmented rims disqualified), EARS (relatively high, discreet fold, long fringes, neither propeller nor flat), BODY (straight topline slightly arched over loin, inclined croup, well-sprung ribs, well tucked up), TAIL (high crozier or rolled over back, long silky plume), LIMBS/FEET (straight parallel forelegs, ground-to-elbow <= elbow-to-withers, small tight slightly elongated feet), COAT (very long 12-18 cm soft flat/wavy topcoat, undeveloped/absent woolly undercoat; untrimmed except minor feet/forehead/muzzle tidying), COLOUR (rarely pure white, fawn, black, havana-brown, tobacco, reddish-brown, patches, tan markings)"
+          locator: "Important Proportions, Head, Eyes, Ears, Body, Tail, Limbs/Feet, Coat (12-18 cm), Colour, Faults/Disqualifications"
         },
         {
           id: "akc-havanese-official-standard",
           role: "verified",
-          locator: "Confirms short upper arm and rear drive creating springy gait, natural corded coat option, undocked plumed tail, solid black pigment (solid brown in chocolate dogs), and disqualifications for coarse/wiry or short/smooth coats and depigmented rims/nose/lips."
+          locator: "Short upper arm and springy gait, natural corded coat option, solid black/brown pigment rules, coat disqualifications"
         },
         {
           id: "rkc-havanese-breed-standard",
           role: "verified",
-          locator: "Confirms merle colour is unacceptable in British rings."
+          locator: "Confirms merle colour is unacceptable"
         }
       ],
-      verifiedOn: "2026-12-08",
-      note:
-        "All proportions, 12 to 18 cm silky untrimmed/corded coat, springy gait mechanics, pigmentation rules, colour variety, and disqualifications follow FCI Standard No. 250 (2016), AKC Standard (2011), and RKC Standard (2025)."
+      verifiedOn: "2026-12-14",
+      note: "Physical traits, 12 to 18 cm coat length, gait mechanics, pigmentation, and coat colours verified across FCI, AKC, and RKC official standards."
     },
 
     "physical.height": {
@@ -541,27 +564,31 @@ export const havanese: Breed = {
         {
           id: "skk-bichon-havanais-profile",
           role: "verified",
-          locator: "Mankhöjd är 23–27 cm."
+          locator: "Mankhöjd 23-27 cm"
         },
         {
           id: "scc-bichon-havanais-profile",
           role: "verified",
-          locator: "Taille: 23 à 27 cm."
+          locator: "Taille: 23 à 27 cm"
         },
         {
           id: "rkc-havanese-breed-standard",
           role: "cited",
-          locator: "RKC Standard lists ideal height 23-28 cm (9-11 in)."
+          locator: "Ideal height 23-28 cm (9-11 in)"
         },
         {
           id: "akc-havanese-official-standard",
           role: "cited",
-          locator: "AKC Official Standard separately lists 8.5 to 11.5 inches (ideal 9 to 10.5 in)."
+          locator: "8.5 to 11.5 inches (ideal 9 to 10.5 in)"
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "physical.height (22-29 cm)"
         }
       ],
-      verifiedOn: "2026-12-08",
-      note:
-        "Preserved verbatim in published unit of centimetres (23 to 27 cm; tolerance 21 to 29 cm) from FCI Standard No. 250, SKK, and SCC."
+      verifiedOn: "2026-12-14",
+      note: "Preserved verbatim in published centimetres (23 to 27 cm; tolerance 21 to 29 cm) from FCI Standard No. 250; The Dog API lists a wider 22-29 cm range."
     },
 
     "physical.weight": {
@@ -570,17 +597,44 @@ export const havanese: Breed = {
         {
           id: "akc-havanese-breed-profile",
           role: "verified",
-          locator: "Average sizes: Weight: 7-13 pounds."
+          locator: "Weight: 7-13 pounds"
         },
         {
           id: "scc-bichon-havanais-profile",
           role: "cited",
-          locator: "SCC notes approximately 5 kg for females and 6 kg for males."
+          locator: "Approximately 5 kg female and 6 kg male"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "physical.weight (3-6 kg)"
         }
       ],
-      verifiedOn: "2026-12-08",
-      note:
-        "Neither FCI Standard No. 250, RKC Standard, nor AKC Official Standard publishes formal weight bounds; preserved verbatim in published unit of pounds (7 to 13 lb) from the AKC breed profile."
+      verifiedOn: "2026-12-14",
+      note: "Official FCI, RKC, and AKC standards omit weight limits; preserved verbatim in pounds (7 to 13 lb) from the AKC breed profile (The Dog API lists 3-6 kg)."
+    },
+
+    "physical.coatColors": {
+      reliability: "official_standard",
+      sources: [
+        {
+          id: "fci-havanese-official-standard",
+          role: "verified",
+          locator: "Colour (rarely pure white, fawn, black, havana-brown, tobacco, reddish-brown, patches, tan markings)"
+        },
+        {
+          id: "rkc-havanese-breed-standard",
+          role: "verified",
+          locator: "All colours and combinations permissible except merle"
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "physical.coatColors (generic 18-colour list includes merle; excluded)"
+        }
+      ],
+      verifiedOn: "2026-12-14",
+      note: "Official breed standards take precedence over The Dog API's broad species-wide colour list, which included unacceptable merle."
     },
 
     "physical.lifespanYears": {
@@ -589,16 +643,16 @@ export const havanese: Breed = {
         {
           id: "akc-havanese-breed-profile",
           role: "verified",
-          locator: "Life Expectancy: 14-16 years."
+          locator: "Life Expectancy: 14-16 years"
         },
         {
           id: "rkc-havanese-breed-profile",
           role: "verified",
-          locator: "Breed characteristics: Lifespan: Over 12 years."
+          locator: "Lifespan: Over 12 years"
         }
       ],
-      verifiedOn: "2026-12-08",
-      note: "Verified directly from AKC breed profile and corroborated by RKC, SKK, and SCC."
+      verifiedOn: "2026-12-14",
+      note: "Verified from AKC breed profile and supported by RKC, SKK, and SCC."
     },
 
     "physical.sheddingLevel": {
@@ -607,16 +661,16 @@ export const havanese: Breed = {
         {
           id: "rkc-havanese-breed-profile",
           role: "verified",
-          locator: "Breed characteristics: Sheds No; Grooming Every day."
+          locator: "Sheds: No; Grooming: Every day"
         },
         {
           id: "skk-bichon-havanais-profile",
           role: "verified",
-          locator: "Om du funderar på bichon havanais: Coat requires heavy grooming but does not shed ('fäller inte')."
+          locator: "Coat requires heavy grooming but does not shed ('fäller inte')"
         }
       ],
-      verifiedOn: "2026-12-08",
-      note: "Low-shedding long silky coat trapping loose hair until combed out."
+      verifiedOn: "2026-12-14",
+      note: "Low-shedding long silky coat that traps loose hair until combed out."
     },
 
     "physical.droolingLevel": {
@@ -625,11 +679,11 @@ export const havanese: Breed = {
         {
           id: "fci-havanese-official-standard",
           role: "verified",
-          locator: "Lips: Fine, lean, tight."
+          locator: "Lips: Fine, lean, tight"
         }
       ],
-      verifiedOn: "2026-12-08",
-      note: "Fine, lean, tight-fitting lips keep drooling minimal."
+      verifiedOn: "2026-12-14",
+      note: "Tight, fine, lean lips keep drooling minimal."
     },
 
     "temperament.traits": {
@@ -638,25 +692,30 @@ export const havanese: Breed = {
         {
           id: "fci-havanese-official-standard",
           role: "verified",
-          locator: "BEHAVIOUR / TEMPERAMENT: Exceptionally bright, easy to train as alarm dog; affectionate, happy, amiable, charmer, playful, bit of a clown; loves children and plays endlessly with them; aggressive or overly shy disqualified."
+          locator: "Behaviour / Temperament (bright, easy to train as alarm dog, affectionate, happy, playful, loves children)"
         },
         {
           id: "akc-havanese-official-standard",
           role: "verified",
-          locator: "Temperament: Friendly, playful, alert, intelligent, sweet non-quarrelsome disposition."
+          locator: "Friendly, playful, alert, intelligent, sweet non-quarrelsome disposition"
         },
         {
           id: "akc-havanese-breed-profile",
           role: "verified",
-          locator: "Natural trick dog, attentive watchdog keeping barking to a minimum, vivacious sociable extrovert."
+          locator: "Natural trick dog, attentive watchdog keeping barking restrained"
         },
         {
           id: "scc-bichon-havanais-profile",
           role: "verified",
-          locator: "Very sociable with humans and other dogs, little barker by nature yet alerts when needed, eager to please."
+          locator: "Very sociable with humans and other dogs, little barker by nature"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "temperament.traits (Outgoing, intelligent, friendly, playful, affectionate, adaptable)"
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -666,12 +725,11 @@ export const havanese: Breed = {
         {
           id: "akc-havanese-breed-profile",
           role: "cited",
-          locator: "Intelligent, outgoing, funny, affectionate with family, great with children and dogs, easy to train, restrained alarm barking"
+          locator: "Affectionate, sociable with children and dogs, easy to train, restrained barking"
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial 1–5 estimates reflecting documented maximum family affection, child and dog sociability, high trainability, low independence, and moderate energy."
+      note: "Editorial 1-5 summary scores reflecting documented family affection, sociability, high trainability, low independence, and moderate energy."
     },
 
     care: {
@@ -680,22 +738,21 @@ export const havanese: Breed = {
         {
           id: "skk-bichon-havanais-profile",
           role: "cited",
-          locator: "Heavy coat care: regular combing (daily at 1-1.5 years adult-coat transition to prevent painful mats), bath every 14 days; agility/obedience/tracking/tricks"
+          locator: "Regular combing (daily at 1-1.5 years adult-coat transition), bathing every 14 days, dog sports"
         },
         {
           id: "scc-bichon-havanais-profile",
           role: "cited",
-          locator: "Comb several times weekly, bathe twice monthly with thorough drying; early grooming habituation; adapts to apartments and houses"
+          locator: "Comb several times weekly, bathe twice monthly with thorough drying, early grooming habituation"
         },
         {
           id: "akc-havanese-breed-profile",
           role: "cited",
-          locator: "Option to brush full coat, cord naturally, or clip short for pets; moderate daily walks and interactive play"
+          locator: "Brushed, corded, or short-clipped pet coat options; moderate daily walks and play"
         }
       ],
       verifiedOn: null,
-      note:
-        "General companion toy-breed care pairing high silky-coat combing/bathing upkeep and close daily family time with gentle positive training and moderate exercise."
+      note: "General toy companion care combining high silky-coat grooming with gentle training and moderate exercise."
     },
 
     "care.exercise.level": {
@@ -704,15 +761,15 @@ export const havanese: Breed = {
         {
           id: "rkc-havanese-breed-profile",
           role: "verified",
-          locator: "Breed characteristics: Exercise: Up to 30 minutes per day."
+          locator: "Exercise: Up to 30 minutes per day"
         },
         {
           id: "skk-bichon-havanais-profile",
           role: "verified",
-          locator: "Egenskaper: Aktivitet Låg (low-to-moderate), yet enjoys agility, obedience, tracking, and tricks."
+          locator: "Low-to-moderate baseline activity yet enjoys agility, obedience, tracking, and tricks"
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -726,8 +783,7 @@ export const havanese: Breed = {
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial daily activity range (30 to 45 minutes) suited to a sturdy, playful small companion."
+      note: "Editorial daily range (30 to 45 minutes) suited to a sturdy, playful toy companion."
     },
 
     "care.livingEnvironment.apartmentSuitable": {
@@ -736,20 +792,20 @@ export const havanese: Breed = {
         {
           id: "rkc-havanese-breed-profile",
           role: "verified",
-          locator: "Breed characteristics: Size of home: Flat/Apartment."
+          locator: "Size of home: Flat/Apartment"
         },
         {
           id: "scc-bichon-havanais-profile",
           role: "verified",
-          locator: "Vivre en ville: Happy in both apartment and house, city and country."
+          locator: "Happy in both apartment and house, city and country"
         },
         {
           id: "akc-havanese-breed-profile",
           role: "verified",
-          locator: "Ideal city dog adapting smoothly to urban living."
+          locator: "Ideal city dog adapting smoothly to urban living"
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -759,15 +815,15 @@ export const havanese: Breed = {
         {
           id: "rkc-havanese-breed-profile",
           role: "verified",
-          locator: "Size of garden: Small/medium garden."
+          locator: "Size of garden: Small/medium garden"
         },
         {
           id: "scc-bichon-havanais-profile",
           role: "verified",
-          locator: "Adapts equally well to houses and countryside."
+          locator: "Adapts well to houses and countryside"
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -777,10 +833,10 @@ export const havanese: Breed = {
         {
           id: "fci-havanese-official-standard",
           role: "verified",
-          locator: "Cuban and Western Mediterranean origin with lightweight silky long coat and undeveloped/absent undercoat."
+          locator: "Cuban and Western Mediterranean heritage with lightweight silky coat and sparse/absent undercoat"
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -790,11 +846,11 @@ export const havanese: Breed = {
         {
           id: "akc-havanese-breed-profile",
           role: "cited",
-          locator: "Bred specifically as a close human companion craving attention and togetherness."
+          locator: "Close human companion craving daily togetherness"
         }
       ],
       verifiedOn: null,
-      note: "General toy companion-breed behavioural guidance regarding prolonged solitary hours."
+      note: "General toy companion-breed guidance regarding prolonged solitude."
     },
 
     nutrition: {
@@ -803,12 +859,11 @@ export const havanese: Breed = {
         {
           id: "scc-bichon-havanais-profile",
           role: "cited",
-          locator: "Alimentation: Age- and weight-appropriate complete food fed in one or two quiet scheduled meals with continuous fresh water (consult vet for excessive thirst)."
+          locator: "Age- and weight-appropriate complete diet in quiet scheduled meals with continuous fresh water"
         }
       ],
       verifiedOn: null,
-      note:
-        "General toy-breed veterinary nutrition guidance emphasizing lean portion control and frequent puppy meals."
+      note: "General toy-breed veterinary nutrition guidance emphasizing lean portions and frequent puppy meals."
     },
 
     "nutrition.feedingFrequency": {
@@ -817,7 +872,7 @@ export const havanese: Breed = {
         {
           id: "scc-bichon-havanais-profile",
           role: "cited",
-          locator: "Recommends scheduled adult feeding at consistent times."
+          locator: "Scheduled adult feeding at consistent times"
         }
       ],
       verifiedOn: null,
@@ -830,37 +885,36 @@ export const havanese: Breed = {
         {
           id: "hca-havanese-health-testing-2024",
           role: "verified",
-          locator: "HCA/OFA CHIC requirements (Hips >=2 yr, Patellas >=1 yr, annual CAER Eye exams); optional TOP PAW tests (BAER hearing, congenital & adult-onset Cardiac, Thyroid); documents LCPD, Chondrodysplasia (CD), and Sebaceous Adenitis (0.8+/-0.2% in 2014 Health Survey)."
+          locator: "HCA/OFA CHIC required tests (hips, patellas, annual CAER eye exams); optional BAER, cardiac, thyroid; LCPD, chondrodysplasia, sebaceous adenitis (0.8+/-0.2%)"
         },
         {
           id: "rkc-havanese-breed-profile",
           role: "verified",
-          locator: "Good Practice (BVA/KC/ISDS Eye Scheme) and Best Practice (BVA/KC Elbow Dysplasia Scheme)."
+          locator: "Good Practice Eye Scheme and Best Practice Elbow Dysplasia Scheme"
         },
         {
           id: "pmc-bellamy-2023-havanese-cataracts",
           role: "verified",
-          locator: "Canine Med Genet 2023 (PMC10142750, PMID 37118843): 5.0% cataract prevalence in 2,581 Norwegian ECVO exams (11.57% in North American study); average onset 4.8 yr; two significant GWAS loci on CFA20 and CFA21 for posterior polar cataract; stresses repeat eye exams in older breeding dogs."
+          locator: "Canine Med Genet 2023 (PMC10142750): 5.0% prevalence in 2,581 Norwegian ECVO exams (11.57% North America), onset 4.8 yr, CFA20 & CFA21 loci"
         },
         {
           id: "pmc-bellamy-2020-havanese-fgf4-forelegs",
           role: "verified",
-          locator: "Canine Med Genet 2020 (PMC7720493, PMID 33372642): 355 Havanese tested for CFA18 FGF4 retrogene (allele frequency 0.975 mutant vs. 0.025 wild type); wild-type carriers taller (31.3 vs. 26.4 cm); links chondrodystrophy to bowed forelegs, short ulna, and 3.5x elbow disease risk."
+          locator: "Canine Med Genet 2020 (PMC7720493): 355 Havanese, CFA18 FGF4 retrogene 0.975 frequency, bowed forelegs/short ulna, 3.5x elbow risk"
         },
         {
           id: "pubmed-starr-2007-havanese-abnormalities",
           role: "verified",
-          locator: "J Hered 2007 (PMID 17621585): Documents osteochondrodysplasia (OCD), cataracts, portosystemic liver shunts, heart murmurs, and missing incisors in Havanese."
+          locator: "J Hered 2007 (PMID 17621585): OCD, cataracts, liver shunts, heart murmurs, missing incisors"
         },
         {
           id: "skk-bichon-havanais-profile",
           role: "verified",
-          locator: "Notes patellar luxation, back pain, and intervertebral disc herniation alongside long lifespan."
+          locator: "Patellar luxation, back pain, and disc herniation"
         }
       ],
-      verifiedOn: "2026-12-08",
-      note:
-        "Synthesizes HCA/OFA CHIC (2024), Royal Kennel Club, SKK, and three peer-reviewed Havanese genetics publications without naming clubs or registries in user-facing text."
+      verifiedOn: "2026-12-14",
+      note: "Synthesizes HCA/OFA CHIC (2024), RKC, SKK, and three peer-reviewed Havanese studies without club/registry names in user-facing text."
     },
 
     "health.commonConditions": {
@@ -869,32 +923,31 @@ export const havanese: Breed = {
         {
           id: "pmc-bellamy-2023-havanese-cataracts",
           role: "verified",
-          locator: "Hereditary cataracts (5.0% Norway ECVO / 11.57% North America; CFA20 & CFA21 loci for posterior polar cataract)"
+          locator: "Hereditary cataracts (5.0% Norway / 11.57% North America; CFA20 & CFA21 loci)"
         },
         {
           id: "pmc-bellamy-2020-havanese-fgf4-forelegs",
           role: "verified",
-          locator: "CFA18 FGF4 retrogene (0.975 frequency) and bowed forelegs / short ulna / elbow incongruity"
+          locator: "CFA18 FGF4 retrogene (0.975) and foreleg bowing / elbow incongruity"
         },
         {
           id: "hca-havanese-health-testing-2024",
           role: "verified",
-          locator: "Patellar luxation, hip dysplasia, LCPD, chondrodysplasia, congenital/adult-onset cardiac disease, autoimmune thyroiditis, sebaceous adenitis (0.8+/-0.2%), and rare congenital deafness"
+          locator: "Patellar luxation, hip dysplasia, LCPD, chondrodysplasia, cardiac disease, thyroiditis, sebaceous adenitis (0.8+/-0.2%), rare deafness"
         },
         {
           id: "pubmed-starr-2007-havanese-abnormalities",
           role: "verified",
-          locator: "OCD, cataracts, liver shunts, heart murmurs, and missing incisors"
+          locator: "OCD, cataracts, liver shunts, heart murmurs, missing incisors"
         },
         {
           id: "skk-bichon-havanais-profile",
           role: "verified",
-          locator: "Patellar luxation, back pain, and disc herniation"
+          locator: "Patellar luxation, back pain, disc herniation"
         }
       ],
-      verifiedOn: "2026-12-08",
-      note:
-        "Explicitly stratifies peer-reviewed cataract and CFA18 FGF4 foreleg/elbow findings, CHIC-screened orthopaedic and ocular priorities, developmental cardiac/liver-shunt reports, and low-incidence thyroid/SA/BAER conditions."
+      verifiedOn: "2026-12-14",
+      note: "Distinguishes peer-reviewed cataract and FGF4 foreleg/elbow findings from orthopaedic, internal, and low-incidence conditions."
     },
 
     "health.preventiveCare": {
@@ -903,16 +956,16 @@ export const havanese: Breed = {
         {
           id: "hca-havanese-health-testing-2024",
           role: "cited",
-          locator: "CHIC hip, patella, annual eye clearances; annual cardiac auscultation after age 5-6; avoiding chondrodysplastic breeding stock"
+          locator: "Pre-breeding clearances, annual cardiac auscultation after age 5-6, avoiding bowed-foreleg breeding stock"
         },
         {
           id: "pmc-bellamy-2023-havanese-cataracts",
           role: "cited",
-          locator: "Repeat eye exams into mature adulthood"
+          locator: "Repeat specialist eye exams into mature adulthood"
         }
       ],
       verifiedOn: null,
-      note: "General preventive veterinary care protocol tailored to Havanese."
+      note: "General preventive veterinary care tailored to Havanese."
     },
 
     "health.recommendedScreenings": {
@@ -921,22 +974,21 @@ export const havanese: Breed = {
         {
           id: "hca-havanese-health-testing-2024",
           role: "verified",
-          locator: "CHIC required: OFA Hips (>=2 yr), OFA Patellas (>=1 yr), annual CAER Eye exams; Recommended TOP PAW additional tests: BAER hearing (>=6 wk), Congenital & Annual Adult-Onset Cardiologist Cardiac exams, and periodic Thyroid panels."
+          locator: "CHIC required: hips (>=2 yr), patellas (>=1 yr), annual CAER eye exams; optional BAER, cardiac, thyroid"
         },
         {
           id: "rkc-havanese-breed-profile",
           role: "verified",
-          locator: "Good Practice (BVA/KC/ISDS Eye Scheme) and Best Practice (BVA/KC Elbow Dysplasia Scheme)."
+          locator: "Good Practice Eye Scheme and Best Practice Elbow Dysplasia Scheme"
         },
         {
           id: "pmc-bellamy-2023-havanese-cataracts",
           role: "verified",
-          locator: "Supports repeat eye screenings in older breeding Havanese due to 4.8-year average cataract onset."
+          locator: "Supports repeat eye screening in older breeding dogs due to 4.8-year average cataract onset"
         }
       ],
-      verifiedOn: "2026-12-08",
-      note:
-        "Summarizes HCA/OFA CHIC and Royal Kennel Club pre-breeding screening panels without naming clubs or registries in user-facing prose."
+      verifiedOn: "2026-12-14",
+      note: "Summarizes HCA/CHIC and RKC pre-breeding screening panels without naming clubs or registries in user-facing text."
     },
 
     "health.dentalCare": {
@@ -945,16 +997,16 @@ export const havanese: Breed = {
         {
           id: "fci-havanese-official-standard",
           role: "cited",
-          locator: "Scissor bite; complete dentition desirable."
+          locator: "Scissor bite; complete dentition desirable"
         },
         {
           id: "pubmed-starr-2007-havanese-abnormalities",
           role: "cited",
-          locator: "Notes missing incisors among developmental traits in Havanese."
+          locator: "Missing incisors noted among developmental traits"
         }
       ],
       verifiedOn: null,
-      note: "Standard toy-breed home and veterinary dental hygiene guidelines."
+      note: "Standard toy-breed home and veterinary dental care."
     },
 
     "health.earCare": {
@@ -963,7 +1015,7 @@ export const havanese: Breed = {
         {
           id: "fci-havanese-official-standard",
           role: "cited",
-          locator: "Dropped fringed ears falling along the cheeks with a discreet fold."
+          locator: "Fringed drop ears folding along the cheeks"
         }
       ],
       verifiedOn: null,
@@ -976,16 +1028,16 @@ export const havanese: Breed = {
         {
           id: "hca-havanese-health-testing-2024",
           role: "cited",
-          locator: "Notes allergies and low-incidence sebaceous adenitis (0.8+/-0.2% in 2014 survey) as dermatological considerations."
+          locator: "Allergies and low-incidence sebaceous adenitis (0.8+/-0.2%)"
         },
         {
           id: "skk-bichon-havanais-profile",
           role: "cited",
-          locator: "Daily combing during 12-to-18-month adult-coat transition prevents painful matting."
+          locator: "Daily combing during 12-to-18-month adult-coat change prevents painful matting"
         }
       ],
       verifiedOn: null,
-      note: "General silky-coat mat-prevention and skin-monitoring guidelines."
+      note: "General silky-coat mat-prevention and skin-monitoring guidance."
     },
 
     suitability: {
@@ -1004,12 +1056,11 @@ export const havanese: Breed = {
         {
           id: "skk-bichon-havanais-profile",
           role: "cited",
-          locator: "Ideal family companion requiring substantial coat upkeep"
+          locator: "Ideal family companion needing regular coat upkeep"
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial suitability evaluations balancing apartment adaptability, minimal shedding, child/dog friendliness, and easy trainability against high coat-grooming demands and low alone-time tolerance."
+      note: "Editorial suitability assessment balancing apartment ease, low shedding, and friendliness against high grooming demands and low alone-time tolerance."
     },
 
     funFacts: {
@@ -1018,12 +1069,12 @@ export const havanese: Breed = {
         {
           id: "fci-havanese-official-standard",
           role: "verified",
-          locator: "Only breed native to Cuba, Western Mediterranean coastal bichon ancestry, rescue of lines via the U.S.A., 12-18 cm silky coat"
+          locator: "Only breed native to Cuba, Western Mediterranean bichon roots, U.S. preservation, 12-18 cm silky coat"
         },
         {
           id: "akc-havanese-official-standard",
           role: "verified",
-          locator: "Short upper arm producing hallmark springy gait, and natural corded-coat option"
+          locator: "Short upper arm producing springy gait, natural corded-coat option"
         },
         {
           id: "scc-bichon-havanais-profile",
@@ -1036,8 +1087,8 @@ export const havanese: Breed = {
           locator: "Natural trick-dog instincts and agility/therapy versatility"
         }
       ],
-      verifiedOn: "2026-12-08",
-      note: "Verified historical, biomechanical, coat, and performance facts."
+      verifiedOn: "2026-12-14",
+      note: "Verified historical, gait, coat, and performance facts."
     },
 
     faq: {
@@ -1046,22 +1097,22 @@ export const havanese: Breed = {
         {
           id: "fci-havanese-official-standard",
           role: "verified",
-          locator: "Origin (Cuba), height (23-27 cm; 21-29 cm tolerance), 12-18 cm silky coat, wide colour range"
+          locator: "Cuba origin, 23-27 cm height (21-29 cm tolerance), 12-18 cm silky coat, wide colour range"
         },
         {
           id: "akc-havanese-breed-profile",
           role: "verified",
-          locator: "Weight (7-13 lb), lifespan (14-16 years), apartment/city suitability, restrained barking, corded/clipped pet coat options"
+          locator: "7-13 lb weight, 14-16 yr lifespan, apartment/city fit, restrained barking, coat care options"
         },
         {
           id: "rkc-havanese-breed-profile",
           role: "verified",
-          locator: "Low shedding, daily grooming, up to 30 min daily exercise, eye/elbow screenings"
+          locator: "Low shedding, daily grooming, up to 30 min daily exercise, eye/elbow screening"
         },
         {
           id: "hca-havanese-health-testing-2024",
           role: "verified",
-          locator: "CHIC hip/patella/annual eye clearances, cardiac, thyroid, LCPD, CD, SA"
+          locator: "Hips, patellas, annual eye exams, cardiac, thyroid, LCPD, chondrodysplasia, sebaceous adenitis"
         },
         {
           id: "pmc-bellamy-2023-havanese-cataracts",
@@ -1071,14 +1122,13 @@ export const havanese: Breed = {
         {
           id: "pmc-bellamy-2020-havanese-fgf4-forelegs",
           role: "verified",
-          locator: "CFA18 FGF4 foreleg bowing / elbow incongruity"
+          locator: "CFA18 FGF4 foreleg bowing and elbow incongruity"
         }
       ],
-      verifiedOn: "2026-12-08",
-      note:
-        "FAQ answers synthesize FCI Standard No. 250, AKC, RKC, HCA, SKK, SCC, and peer-reviewed genetics studies without naming clubs or registries in user-facing prose."
+      verifiedOn: "2026-12-14",
+      note: "FAQ answers synthesize FCI, AKC, RKC, HCA, SKK, SCC, and peer-reviewed studies without naming clubs or registries in user-facing prose."
     }
   },
 
-  updatedOn: "2026-12-08"
+  updatedOn: "2026-12-14"
 };
