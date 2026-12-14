@@ -292,10 +292,10 @@
 289:cesky_terrier - CG
 290:otterhound - CG
 291:russo-european_laika - CG
+292:border_terrier - CG
+293:redbone_coonhound - CG
+294:anglo-francais_de_petite_venerie - CG
 
-292:border_terrier - C
-293:redbone_coonhound - C
-294:anglo-francais_de_petite_venerie - C
 295:korean_jindo - C
 296:welsh_corgi,_pembroke - C
 297:bluetick_coonhound - C
@@ -332,11 +332,11 @@
 328:polish_greyhound - C
 329:canaan_dog - C
 330:wirehaired_pointing_griffon - C
+331:tibetan_spaniel - C
+332:spanish_water_dog - C
 
-331:tibetan_spaniel - R
+333:serbian_tricolour_hound - R
 
-332:spanish_water_dog
-333:serbian_tricolour_hound
 334:bouvier_des_ardennes
 335:boerboel
 336:flat-coated_retriever

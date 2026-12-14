@@ -20296,7 +20296,7 @@ export const sources = defineSources({
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5945203/",
     type: "scientific",
     publishedOn: "2018-04-30",
-    accessedOn: "2026-12-08",
+    accessedOn: "2026-12-14",
     note: "Peer-reviewed large-scale canine genetic screening study (PLOS Genetics, PMC5945203) documenting the ADAMTS17 Primary Lens Luxation variant in 7.7% (2/26) of tested Volpino Italiano dogs.",
     publisher: "PLOS Genetics / National Library of Medicine (PMC)"
   },
@@ -28550,224 +28550,224 @@ export const sources = defineSources({
     note: "Peer-reviewed population genomics study of Portuguese native dog breeds (Table 1) documenting the Saint Miguel Cattle Dog (SMCD), definitive 2007 FCI recognition, herding function, and approximate 2025 census size of 1,742 dogs.",
     publisher: "National Library of Medicine (PMC)"
   },
-  "fci-border-terrier-official-standard": {
+"fci-border-terrier-official-standard": {
     id: "fci-border-terrier-official-standard",
     name: "FCI - Border Terrier Official Breed Standard No. 10",
     url: "https://www.fci.be/Nomenclature/Standards/010g03-en.pdf",
     type: "official_breed_standard",
     publishedOn: "2026-10-06",
-    accessedOn: "2026-12-02",
-    note: "Official English FCI Standard No. 10 (valid official standard dated 2026-09-08, published 2026-10-06). Covers Great Britain origin, Group 3 Section 1 Large and medium-sized terriers classification without working trial, working terrier capable of following a horse, otter-like head, moderately broad skull, short strong muzzle, black/liver/flesh nose tolerance, scissor or level bite (undershot/overshot major fault), dark keen eyes, small V-shaped close-dropping ears, deep narrow fairly long spannable body, high-set tapering tail never curled over back, straight medium-boned forelegs, racy hindquarters, thick skin, harsh dense coat with close undercoat, four colours (red, wheaten, grizzle and tan, blue and tan; any other unacceptable), and weight (males 5.9-7.1 kg, females 5.1-6.4 kg). Omits height.",
+    accessedOn: "2026-12-13",
+    note: "Official English FCI Standard No. 10 (valid official standard dated 2026-09-08, published 2026-10-06). Covers Great Britain origin, Group 3 Section 1 Large and medium-sized terriers classification without working trial, essential working terrier able to follow a horse, otter-like head, moderately broad skull, short strong muzzle, black/liver/flesh nose, scissor or level bite, dark keen eyes, small V-shaped drop ears, deep narrow fairly long spannable body, moderately short tapering carrot tail carried gaily, thick skin, harsh dense coat with close undercoat, four accepted colours (red, wheaten, grizzle and tan, blue and tan), and weight (males 5.9-7.1 kg, females 5.1-6.4 kg). Omits numeric height bounds.",
     publisher: "Fédération Cynologique Internationale"
   },
-  "fci-border-terrier-nomenclature": {
+"fci-border-terrier-nomenclature": {
     id: "fci-border-terrier-nomenclature",
     name: "FCI - Border Terrier Breed Nomenclature (No. 10)",
     url: "https://www.fci.be/en/nomenclature/BORDER-TERRIER-10.html",
     type: "official_breed_standard",
     publishedOn: "2026-10-06",
-    accessedOn: "2026-12-02",
-    note: "Official FCI breed nomenclature record confirming Great Britain as country of origin, Group 3 Section 1 Large and medium-sized Terriers classification (subject to a working trial for some countries), definitive acceptance date (1963-06-26), valid official standard date (2026-09-08), English publication date (2026-10-06), and official multilingual name (Border Terrier).",
+    accessedOn: "2026-12-13",
+    note: "Official FCI breed nomenclature record confirming Great Britain as country of origin, Group 3 Section 1 Large and medium-sized Terriers classification (subject to a working trial in some countries), definitive acceptance date (1963-06-26), and English publication date (2026-10-06).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "rkc-border-terrier-breed-standard": {
+"rkc-border-terrier-breed-standard": {
     id: "rkc-border-terrier-breed-standard",
     name: "The Royal Kennel Club - Border Terrier Breed Standard",
     url: "https://www.royalkennelclub.com/breed-standards/terrier/border-terrier/",
     type: "official_breed_standard",
     publishedOn: "2026-04-01",
-    accessedOn: "2026-12-02",
-    note: "Official country-of-origin Royal Kennel Club breed standard (Terrier Group, updated April 1, 2026) confirming otter-like head, spannable narrow deep body, thick skin, harsh dense double coat, four colours (red, wheaten, grizzle and tan, blue and tan), and weight (dogs 6-7 kg / 13-15.5 lb; bitches 5-6.5 kg / 11.5-14 lb). Omits height.",
+    accessedOn: "2026-12-13",
+    note: "Official country-of-origin Royal Kennel Club breed standard (Terrier Group, updated April 1, 2026) specifying otter-like head, spannable deep narrow body, soundness to follow a horse, thick skin, harsh dense double coat, four accepted colours (red, wheaten, grizzle and tan, blue and tan), and weight (dogs 6-7 kg / 13-15.5 lb, bitches 5-6.5 kg / 11.5-14 lb). Omits numeric height bounds.",
     publisher: "The Royal Kennel Club"
   },
-  "rkc-border-terrier-breed-profile": {
+"rkc-border-terrier-breed-profile": {
     id: "rkc-border-terrier-breed-profile",
     name: "The Royal Kennel Club - Border Terrier Breeds A to Z",
     url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/border-terrier/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-12-02",
-    note: "Official Royal Kennel Club Breeds A to Z profile confirming Northumberland/Scotland borders naming (~1880), Border Foxhounds history, local Reedwater and Coquetdale Terrier names, small size, at least 1 hour daily exercise, flat/apartment and small/medium garden suitability, grooming more than once a week, Sheds Yes, lifespan over 12 years, working vs. show line alignment, non-recognition of solid black, Breed Watch Category 1, and Good Practice DNA test for spongiform leucoencephalomyelopathy (SLEM).",
+    accessedOn: "2026-12-13",
+    note: "Official Royal Kennel Club Breeds A to Z profile documenting 1880 Border Foxhounds naming, local historical names Reedwater Terrier and Coquetdale Terrier, flat/apartment and town-or-country adaptability, at least 1 hour daily exercise, grooming more than once a week, shedding, lifespan over 12 years, non-acceptance of solid black, dog-sociability, strong prey drive, and Good Practice DNA test for spongiform leucoencephalomyelopathy (SLEM).",
     publisher: "The Royal Kennel Club"
   },
-  "akc-border-terrier-official-standard": {
+"akc-border-terrier-official-standard": {
     id: "akc-border-terrier-official-standard",
     name: "American Kennel Club - Official Standard of the Border Terrier",
     url: "https://images.akc.org/pdf/breeds/standards/BorderTerrier.pdf",
     type: "official_breed_standard",
-    publishedOn: "1990-07-13",
-    accessedOn: "2026-12-02",
-    note: "Official AKC breed standard (Terrier Group; approved March 14, 1950, reformatted July 13, 1990). Establishes hardworking weights (13-15.5 pounds dogs, 11.5-14 pounds bitches), height-to-length proportion (withers height slightly greater than withers-to-tail by 1-1.5 in), dark hazel eyes, dark muzzle, thick loose-fitting hide, intensely wiry close-fitting broken topcoat, minor chest white tolerated (white on feet penalized), and good-tempered affectionate yet game temperament.",
+    publishedOn: "1990-07-01",
+    accessedOn: "2026-12-13",
+    note: "Official AKC breed standard (Terrier Group) establishing hardworking weights (dogs 13-15.5 lb, bitches 11.5-14 lb), withers height slightly greater than withers-to-tail length by 1-1.5 inches, otter head with dark hazel eyes and dark muzzle, thick loose hide, close-fitting broken wiry jacket, and good-tempered, affectionate, easily trained yet game disposition.",
     publisher: "American Kennel Club"
   },
-  "akc-border-terrier-breed-profile": {
+"akc-border-terrier-breed-profile": {
     id: "akc-border-terrier-breed-profile",
     name: "American Kennel Club - Border Terrier Dog Breed Information",
     url: "https://www.akc.org/dog-breeds/border-terrier/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-12-02",
-    note: "Official AKC breed profile (Terrier Group, recognized 1930) documenting affectionate/happy/plucky personality, height (12-15 inches), weight (13-15.5 lb male, 11.5-14 lb female), life expectancy (12-15 years), otter head, longer legs than other small terriers, city and country adaptability, childhood playmate friendliness, and strong chase instinct around cats and squirrels.",
+    accessedOn: "2026-12-13",
+    note: "Official AKC breed profile (Terrier Group, recognized 1930) confirming height (12-15 inches), weight (13-15.5 lb male, 11.5-14 lb female), life expectancy (12-15 years), affectionate happy plucky temperament, city adaptability, and strong chase instinct.",
     publisher: "American Kennel Club"
   },
-  "btca-border-terrier-breed-health": {
+"btca-border-terrier-breed-health": {
     id: "btca-border-terrier-breed-health",
     name: "Border Terrier Club of America (BTCA) - Breed Health & CHIC Requirements",
     url: "https://btcoa.org/breed-health/",
     type: "breed_club",
-    publishedOn: "2023-04-03",
-    accessedOn: "2026-12-02",
-    note: "Official AKC parent breed club (BTCA) health portal detailing OFA/CHIC requirements (Hip Dysplasia X-rays, Patellar Luxation exam, yearly boarded Ophthalmologist Eye exam to at least age 8, Cardiologist Basic or Advanced Cardiac exam, and SLEM DNA test available since Oct 2017 or one-generation clear by parentage), alongside detailed discussions of Gallbladder Mucocele (GBM), CECS / Paroxysmal Gluten-Sensitive Dyskinesia (PGSD), Idiopathic Epilepsy, Cranial Cruciate Ligament (CCL) injury, Congenital Cardiac Disease (VSD and mitral valve dysplasia), Juvenile Cataracts (onset 2-4 years), and toxic wild mushrooms.",
+    publishedOn: null,
+    accessedOn: "2026-12-13",
+    note: "Official US parent breed club (BTCA) health portal detailing OFA/CHIC requirements (hip dysplasia X-rays, patellar luxation exam, annual boarded ophthalmologist eye exams, cardiologist cardiac exam, and SLEM DNA test or one-generation clear by parentage) and breed health topics including GBM, CECS/PGSD, SLEM, juvenile cataracts, VSD, mitral valve dysplasia, epilepsy, and CCL injury.",
     publisher: "Border Terrier Club of America, Inc."
   },
-  "skk-borderterrier-profile": {
+"skk-borderterrier-profile": {
     id: "skk-borderterrier-profile",
     name: "Svenska Kennelklubben (SKK) - Borderterrier Rasprofil",
     url: "https://www.skk.se/hundraser/borderterrier/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-12-02",
-    note: "Official Swedish Kennel Club (SKK) breed profile for Borderterrier confirming Border District origin (18th-century pedigrees, kinship with Dandie Dinmont Terrier and Bedlington Terrier, 1921 UK Kennel Club recognition), weight (~6-7 kg males, ~5-6.5 kg females), hand-stripping (plucking) harsh coat at least twice a year with regular combing, earthdog/flushing/agility/tracking versatility, family-friendly social character, and health notes covering cramps, allergies, ear/eye/stomach issues, and pyometra.",
+    accessedOn: "2026-12-13",
+    note: "Official Swedish Kennel Club (SKK) breed profile for Borderterrier confirming Border District origin, weight (~6-7 kg males, ~5-6.5 kg females), earthdog and flushing hunting heritage, hand-stripping at least twice yearly with regular combing, sociable active temperament, and health notes covering cramps, allergic skin/ear/eye/stomach issues, and pyometra.",
     publisher: "Svenska Kennelklubben"
   },
-  "pmc-oneill-2017-uk-border-terrier-epidemiology": {
+"pmc-oneill-2017-uk-border-terrier-epidemiology": {
     id: "pmc-oneill-2017-uk-border-terrier-epidemiology",
-    name: "Border Terriers under primary veterinary care in England: demography and disorders (Canine Genetics and Epidemiology 2017)",
+    name: "Border Terriers under primary veterinary care in England: demography and disorders (Canine Genet Epidemiol 2017)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5702187/",
     type: "scientific",
     publishedOn: "2017-11-25",
-    accessedOn: "2026-12-02",
-    note: "Peer-reviewed VetCompass primary-care epidemiological study by O'Neill, Darwent, Church, and Brodbelt (Canine Genet Epidemiol 2017 Nov 25;4:15, PMID 29209506, PMC5702187) analyzing 2,841 Border Terriers in England: median longevity 12.7 years (IQR 9.3-14.3, range 1.0-17.5); median adult pet bodyweight 10.9 kg males and 9.1 kg females; top fine-level disorders periodontal disease (17.63%), overweight/obesity (7.01%), and otitis externa (6.71%); top grouped disorders dental (18.54%), enteropathy (11.68%), skin (10.17%), ear (9.04%), and ocular (7.91%).",
-    publisher: "Canine Genetics and Epidemiology / National Library of Medicine (PMC)"
+    accessedOn: "2026-12-13",
+    note: "Peer-reviewed VetCompass study (O'Neill et al., Canine Genet Epidemiol 2017; PMC5702187, PMID 29209506) of 2,841 Border Terriers in England reporting median longevity of 12.7 years (IQR 9.3-14.3), median adult pet weights (10.9 kg males, 9.1 kg females), and top fine-level disorders: periodontal disease (17.63%), overweight/obesity (7.01%), and otitis externa (6.71%).",
+    publisher: "Canine Genetics and Epidemiology / PubMed Central"
   },
-  "pmc-allerton-2018-border-terrier-gbm": {
+"pmc-allerton-2018-border-terrier-gbm": {
     id: "pmc-allerton-2018-border-terrier-gbm",
-    name: "Gall bladder mucoceles in Border terriers (JVIM 2018)",
+    name: "Gall bladder mucoceles in Border terriers (J Vet Intern Med 2018)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6189338/",
     type: "scientific",
     publishedOn: "2018-08-05",
-    accessedOn: "2026-12-02",
-    note: "Peer-reviewed UK multicenter case-control study by Allerton, Swinbourne, Barker, Black, Kathrani, Tivers, Henriques, Kisielewicz, Dunning, and Kent (J Vet Intern Med 2018 Sep-Oct;32(5):1618-1628, Epub 2018-08-05, PMID 30079451, PMC6189338) evaluating 99 dogs with gallbladder mucocele (including 51 Border Terriers vs. 87 control Border Terriers) and establishing an 85-fold higher odds of GBM in Border Terriers compared with all other hospital breeds (95% CI 56.9-126.8), without evidence of association with endocrinopathies.",
-    publisher: "Journal of Veterinary Internal Medicine / National Library of Medicine (PMC)"
+    accessedOn: "2026-12-13",
+    note: "Peer-reviewed UK multicenter case-control study (Allerton et al., J Vet Intern Med 2018;32(5):1618-1628; PMC6189338, PMID 30079451) analyzing 51 Border Terriers with gallbladder mucocele (GBM) and establishing 85-fold higher odds of GBM compared with other referral hospital breeds.",
+    publisher: "Journal of Veterinary Internal Medicine / PubMed Central"
   },
-  "pmc-lowrie-2018-border-terrier-pgsd": {
+"pmc-lowrie-2018-border-terrier-pgsd": {
     id: "pmc-lowrie-2018-border-terrier-pgsd",
-    name: "Characterization of Paroxysmal Gluten-Sensitive Dyskinesia in Border Terriers Using Serological Markers (JVIM 2018)",
+    name: "Characterization of Paroxysmal Gluten-Sensitive Dyskinesia in Border Terriers Using Serological Markers (J Vet Intern Med 2018)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5866963/",
     type: "scientific",
     publishedOn: "2018-02-09",
-    accessedOn: "2026-12-02",
-    note: "Peer-reviewed prospective study by Lowrie, Garden, Hadjivassiliou, Sanders, Powell, and Garosi (J Vet Intern Med 2018 Mar-Apr;32(2):775-781, Epub 2018-02-09, PMID 29424456, PMC5866963) evaluating 128 Border Terriers (45 PD, 28 IE, 35 other, 20 controls), confirming that CECS / Paroxysmal Gluten-Sensitive Dyskinesia (PGSD) is an immune-mediated gluten intolerance marked by elevated anti-canine TG2-IgA and AGA-IgG antibodies overlapping dyskinesia (onset 6 weeks to 7 years, conscious episodes), GI signs (~50%), and dermatopathy, responsive to a strict gluten-free diet.",
-    publisher: "Journal of Veterinary Internal Medicine / National Library of Medicine (PMC)"
+    accessedOn: "2026-12-13",
+    note: "Peer-reviewed prospective study (Lowrie et al., J Vet Intern Med 2018; PMC5866963, PMID 29424456) of 128 Border Terriers demonstrating that Paroxysmal Gluten-Sensitive Dyskinesia (PGSD / CECS) is part of an immune-mediated gluten intolerance marked by elevated serum TG2-IgA and AGA-IgG antibodies overlapping dyskinesia, GI signs, and dermatopathy.",
+    publisher: "Journal of Veterinary Internal Medicine / PubMed Central"
   },
-  "pubmed-martin-vaquero-2012-border-terrier-slem": {
+"pubmed-martin-vaquero-2012-border-terrier-slem": {
     id: "pubmed-martin-vaquero-2012-border-terrier-slem",
-    name: "A novel spongiform leukoencephalomyelopathy in Border Terrier puppies (JVIM 2012)",
+    name: "A novel spongiform leukoencephalomyelopathy in Border Terrier puppies (J Vet Intern Med 2012)",
     url: "https://pubmed.ncbi.nlm.nih.gov/22269031/",
     type: "scientific",
     publishedOn: "2012-01-23",
-    accessedOn: "2026-12-02",
-    note: "Peer-reviewed Ohio State University clinical and pathological study by Martin-Vaquero, da Costa, Simmons, Beamer, Jäderlund, and Oglesbee (J Vet Intern Med 2012 Mar-Apr;26(2):402-406, Epub 2012-01-23, PMID 22269031) characterizing neonatal-onset spongiform leukoencephalomyelopathy (SLEM / 'Shaking Puppy Syndrome') in Border Terrier puppies.",
+    accessedOn: "2026-12-13",
+    note: "Peer-reviewed case report (Martin-Vaquero et al., J Vet Intern Med 2012;26(2):402-406; PMID 22269031) characterizing neonatal spongiform leukoencephalomyelopathy (SLEM / Shaking Puppy Syndrome) in Border Terrier puppies.",
     publisher: "Journal of Veterinary Internal Medicine / PubMed"
   },
-  "wikimedia-border-terrier-image-001-blanshard": {
+"wikimedia-border-terrier-image-001-blanshard": {
     id: "wikimedia-border-terrier-image-001-blanshard",
     name: "Wikimedia Commons - File:Border Terrier Image 001.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Border_Terrier_Image_001.jpg",
     type: "other",
     publishedOn: "2007-02-12",
-    accessedOn: "2026-12-02",
-    note: "High-resolution photograph (3504 x 2336 px) of an adult grizzle-and-tan Border Terrier outdoors by Neil Blanshard (captured 2006-11-18, uploaded to Wikimedia Commons by Ltshears on 2007-02-12, Flickr CC BY 2.0 license verified by Coelacan on 2007-02-21). Licensed under CC BY 2.0 Generic.",
+    accessedOn: "2026-12-13",
+    note: "High-resolution photograph (3504 x 2336 px) of an adult grizzle-and-tan Border Terrier outdoors by Neil Blanshard (captured 2006-11-18, uploaded to Commons by Ltshears on 2007-02-12). Licensed under CC BY 2.0 Generic on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-buster-red-grizzle-border-terrier-chadwest": {
+"wikimedia-buster-red-grizzle-border-terrier-chadwest": {
     id: "wikimedia-buster-red-grizzle-border-terrier-chadwest",
     name: "Wikimedia Commons - File:Buster the red grizzle border terrier (2006).jpg",
     url: "https://commons.wikimedia.org/wiki/File:Buster_the_red_grizzle_border_terrier_(2006).jpg",
     type: "other",
     publishedOn: "2008-01-04",
-    accessedOn: "2026-12-02",
-    note: "High-resolution photograph (3872 x 2592 px) of a groomed red-grizzle Border Terrier ('Buster') by Chadwest (EXIF capture date 2006-10-21 on Nikon D200, uploaded to Wikimedia Commons by Prskavka on 2008-01-04). Licensed under CC BY-SA 3.0 Unported (and GFDL).",
+    accessedOn: "2026-12-13",
+    note: "High-resolution photograph (3872 x 2592 px) of a groomed adult red-grizzle Border Terrier by Chadwest (captured 2006-10-21 on Nikon D200, uploaded to Commons by Prskavka~commonswiki on 2008-01-04). Licensed under CC BY-SA 3.0 Unported on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "akc-redbone-coonhound-official-standard": {
+"akc-redbone-coonhound-official-standard": {
     id: "akc-redbone-coonhound-official-standard",
     name: "American Kennel Club - Official Standard of the Redbone Coonhound",
     url: "https://images.akc.org/pdf/breeds/standards/RedboneCoonhound.pdf",
     type: "official_breed_standard",
-    publishedOn: "2009-12-30",
-    accessedOn: "2026-12-08",
-    note: "Official AKC breed standard (Hound Group; approved February 6, 2009, effective December 30, 2009). Establishes height (males 22 to 27 inches, females 21 to 26 inches; mid-range preferred), square shoulder-height-to-body-length proportion (slightly taller at withers than hips), proportional working weight, pleading expression, round dark brown to hazel eyes without drooping eyelids, moderately low fine-textured ears reaching near nose tip, flat moderately broad skull, square muzzle, black nose, scissors bite preferred (even acceptable), ~90° shoulder and matching rear angulation, cat-paw feet, short smooth protective coat, solid red colour (minor white on toes/brisket permissible), saber-like tail with slight brush, and even-tempered at home / aggressive hunter temperament.",
+    publishedOn: "2009-01-01",
+    accessedOn: "2026-12-14",
+    note: "Official AKC breed standard (Hound Group) covering square proportion (slightly taller at shoulder than hips), height (males 22-27 in, females 21-26 in; mid-range preferred), weight proportionate to height/bone, pleading dark brown to hazel eyes without drooping lids, moderately low fine-textured pendulous ears reaching near nose tip, flat skull, square muzzle, black nose, scissors/even bite, ~90-degree angulation, cat-paw feet, short smooth protective solid-red coat (minor white on toes/brisket permissible), cold nose, and even-tempered home / aggressive hunting temperament.",
     publisher: "American Kennel Club"
   },
-  "akc-redbone-coonhound-breed-profile": {
+"akc-redbone-coonhound-breed-profile": {
     id: "akc-redbone-coonhound-breed-profile",
     name: "American Kennel Club - Redbone Coonhound Dog Breed Information",
     url: "https://www.akc.org/dog-breeds/redbone-coonhound/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-12-08",
-    note: "Official AKC breed profile (Hound Group, recognized 2009) documenting eager-to-please/even-tempered/amiable character, height (22-27 in male, 21-26 in female), weight (45-70 pounds), life expectancy (12-15 years), Scottish late-1700s red foxhound and pre-Civil War Red Irish Foxhound ancestry, weekly shedding-tool/mitt brushing, bath every 4-6 weeks, monthly nail trims, weekly ear checks, frequent toothbrushing, high daily physical activity (running, biking, hiking, swimming), strict leash safety, overweight awareness, and confirmation of no mandatory national parent-club recommended health tests.",
+    accessedOn: "2026-12-14",
+    note: "Official AKC breed profile (Hound Group, recognized 2009) confirming height (22-27 in male, 21-26 in female), weight (45-70 pounds), life expectancy (12-15 years), eager-to-please even-tempered amiable temperament, weekly grooming mitt brushing, bath every 4-6 weeks, weekly ear checks, high physical activity, strict leash control, weight monitoring, and absence of mandatory national club health tests.",
     publisher: "American Kennel Club"
   },
-  "akc-redbone-coonhound-history-2021": {
+"akc-redbone-coonhound-history-2021": {
     id: "akc-redbone-coonhound-history-2021",
     name: "American Kennel Club - Redbone Coonhound History: Beyond 'Where the Red Fern Grows'",
     url: "https://www.akc.org/expert-advice/dog-breeds/redbone-coonhound-history/",
     type: "kennel_club",
     publishedOn: "2021-09-23",
-    accessedOn: "2026-12-08",
-    note: "Official AKC breed history article (updated September 23, 2021) documenting Georgia plantation owner L.F.W. Birdsong's pre-Civil War foundation using Dr. Thomas Y. Henry's pack, possible Peter Redbone naming, 1902 UKC recognition (second coonhound recognized), 1948 World Championship winner Dan, 1961 Wilson Rawls novel 'Where the Red Fern Grows' (Old Dan & Little Ann), 2010 AKC competition eligibility, cold-nosed trailing endurance, and modern search-and-rescue / land and water cadaver detection versatility.",
+    accessedOn: "2026-12-14",
+    note: "AKC historical feature (updated September 23, 2021) documenting Georgia planter L.F.W. Birdsong's breeding from Dr. Thomas Y. Henry's pack, Peter Redbone naming, 1902 UKC recognition, 1948 World Championship winner Dan, Wilson Rawls's 1961 novel 'Where the Red Fern Grows', cold-nose trailing capability, 2010 AKC competition eligibility, and modern search-and-rescue / cadaver-detection roles.",
     publisher: "American Kennel Club"
   },
-  "nrcc-redbone-coonhound-about-and-health": {
+"nrcc-redbone-coonhound-about-and-health": {
     id: "nrcc-redbone-coonhound-about-and-health",
-    name: "National Redbone Coonhound Club (NRCC) - About the Breed & Health Testing Policy",
-    url: "https://nationalredboneclu.wixsite.com/nrcc/about-the-breed",
+    name: "National Redbone Coonhound Club (NRCC) - Breed History & Health Policy",
+    url: "https://nationalredboneclu.wixsite.com/nrcc",
     type: "breed_club",
     publishedOn: null,
-    accessedOn: "2026-12-08",
-    note: "Official AKC parent breed club (National Redbone Coonhound Club) portal detailing 1840s Georgia Birdsong foundation, foxhound/Bloodhound/Irish hound crosses, early 'saddlebacks' selectively bred into solid red, 1902 UKC and 2010 AKC competition milestones, sweet hound voice, water-dog strength, and official NRCC Health Testing Policy confirming the breed is regarded as extremely healthy with voluntary (non-mandatory) health testing.",
+    accessedOn: "2026-12-14",
+    note: "Official US parent breed club (NRCC) portal documenting 1840s Georgia Birdsong foundation stock, early 'saddlebacks' bred into solid red, sweet voice, water-dog aptitude, and voluntary health-testing policy noting the breed's overall hardiness.",
     publisher: "National Redbone Coonhound Club"
   },
-  "pmc-clark-2022-canine-f7-bleeding": {
+"pmc-clark-2022-canine-f7-bleeding": {
     id: "pmc-clark-2022-canine-f7-bleeding",
-    name: "Investigation of a common canine factor VII deficiency variant in dogs with unexplained bleeding on autopsy (JVDI 2022)",
+    name: "Investigation of a common canine factor VII deficiency variant in dogs with unexplained bleeding on autopsy (J Vet Diagn Invest 2022)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9446296/",
     type: "scientific",
-    publishedOn: "2022-08-10",
-    accessedOn: "2026-12-08",
-    note: "Peer-reviewed Purdue University study by Clark, Hooser, Dreger, Burcham, and Ekenstedt (J Vet Diagn Invest 2022 Sep;34(5):806-812, Epub 2022-08-10, PMID 35949113, PMC9446296) detailing the autosomal-recessive canine F7 exon-5 missense variant (c.407G>A; p.Gly136Glu) across 24 affected breeds including the Redbone Coonhound, noting a clinical spectrum ranging from subclinical/mild bruising to prolonged bleeding with elevated prothrombin time (PT).",
-    publisher: "Journal of Veterinary Diagnostic Investigation / National Library of Medicine (PMC)"
+    publishedOn: "2022-09-01",
+    accessedOn: "2026-12-14",
+    note: "Peer-reviewed study (Clark et al., J Vet Diagn Invest 2022; PMC9446296, PMID 35949113) documenting the autosomal-recessive F7 c.407G>A (p.Gly136Glu) Factor VII deficiency variant across breeds including the Redbone Coonhound, noting clinical presentation ranging from asymptomatic/mild to prolonged bleeding.",
+    publisher: "Journal of Veterinary Diagnostic Investigation / PubMed Central"
   },
-  "pubmed-cummings-1982-coonhound-paralysis": {
+"pubmed-cummings-1982-coonhound-paralysis": {
     id: "pubmed-cummings-1982-coonhound-paralysis",
-    name: "Coonhound paralysis. Further clinical studies and electron microscopic observations (Acta Neuropathologica 1982)",
+    name: "Coonhound paralysis. Further clinical studies and electron microscopic observations (Acta Neuropathol 1982)",
     url: "https://pubmed.ncbi.nlm.nih.gov/7072488/",
     type: "scientific",
-    publishedOn: null,
-    accessedOn: "2026-12-08",
-    note: "Peer-reviewed Cornell University veterinary neurology study by Cummings, de Lahunta, Holmes, and Schultz (Acta Neuropathol. 1982;56(3):167-178, PMID 7072488) characterizing Coonhound Paralysis (CHP), an acute canine polyradiculoneuritis occurring in raccoon-hunting dogs with clinical, electrodiagnostic, CSF, and pathologic parallels to human Guillain-Barré syndrome.",
+    publishedOn: "1982-01-01",
+    accessedOn: "2026-12-14",
+    note: "Peer-reviewed neurology study (Cummings et al., Acta Neuropathol 1982;56(3):167-178; PMID 7072488) characterizing Coonhound Paralysis (acute canine polyradiculoneuritis resembling Guillain-Barré syndrome) in raccoon-hunting dogs.",
     publisher: "Acta Neuropathologica / PubMed"
   },
-  "wikimedia-redbone-coonhound-daisy-hoard": {
+"wikimedia-redbone-coonhound-daisy-hoard": {
     id: "wikimedia-redbone-coonhound-daisy-hoard",
     name: "Wikimedia Commons - File:My Redbone Coonhound, Daisy (4004720379).jpg",
     url: "https://commons.wikimedia.org/wiki/File:My_Redbone_Coonhound,_Daisy_(4004720379).jpg",
     type: "other",
     publishedOn: "2018-07-18",
-    accessedOn: "2026-12-08",
-    note: "High-resolution photograph (3456 x 2304 px) of an adult female Redbone Coonhound ('Daisy') by Brent Hoard (EXIF capture date 2009-10-02 on Canon EOS Digital Rebel XT, transferred from Flickr to Wikimedia Commons by Ser Amantio di Nicolao on 2018-07-18, CC BY 2.0 license verified by FlickreviewR 2 on 2018-07-18). Licensed under CC BY 2.0 Generic.",
+    accessedOn: "2026-12-14",
+    note: "High-resolution photograph (3456 x 2304 px) of an adult female Redbone Coonhound by Brent Hoard (captured 2009-10-02, transferred from Flickr to Commons by Ser Amantio di Nicolao on 2018-07-18). Licensed under CC BY 2.0 Generic on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-lena-redbone-coonhound-dmdir84": {
+"wikimedia-lena-redbone-coonhound-dmdir84": {
     id: "wikimedia-lena-redbone-coonhound-dmdir84",
     name: "Wikimedia Commons - File:Lena the Redbone Coonhound.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Lena_the_Redbone_Coonhound.jpg",
     type: "other",
     publishedOn: "2008-04-09",
-    accessedOn: "2026-12-08",
-    note: "High-resolution photograph (2560 x 1706 px) of an adult Redbone Coonhound ('Lena') outdoors by Dmdir84 (EXIF capture date 2007-07-10 on Kodak EasyShare CX7530, uploaded to Wikimedia Commons on 2008-04-09). Released into the public domain worldwide by the copyright holder.",
+    accessedOn: "2026-12-14",
+    note: "High-resolution photograph (2560 x 1706 px) of an adult Redbone Coonhound outdoors by Dmdir84 (EXIF capture date 2007-07-10 on Kodak CX7530, uploaded 2008-04-09). Released into the public domain by the copyright holder on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
   "rkc-anatolian-shepherd-dog-breed-standard": {
@@ -28780,74 +28780,74 @@ export const sources = defineSources({
     note: "Official UK Royal Kennel Club Pastoral Group breed standard for the Anatolian Shepherd Dog (updated 2025-04-01) confirming height (dogs 74-81 cm / 29-32 in, bitches 71-79 cm / 28-31 in), weight (dogs 50-64 kg / 110-141 lb, bitches 41-59 kg / 90-130 lb), short dense double coat, all colours except merle, supple gait, and BVA/KC hip dysplasia screening.",
     publisher: "The Royal Kennel Club"
   },
-  "fci-anglo-francais-de-petite-venerie-official-standard": {
+"fci-anglo-francais-de-petite-venerie-official-standard": {
     id: "fci-anglo-francais-de-petite-venerie-official-standard",
-    name: "FCI - Anglo-Français de Petite Vénerie (Medium-Sized Anglo-French Hound) Official Breed Standard No. 325",
+    name: "FCI-Standard N° 325 — Anglo-Français de Petite Vénerie (Medium-Sized Anglo-French Hound)",
     url: "https://www.fci.be/Nomenclature/Standards/325g06-en.pdf",
     type: "official_breed_standard",
     publishedOn: "1997-04-28",
-    accessedOn: "2026-12-08",
-    note: "Official English FCI Standard No. 325 (valid official standard dated 1983-01-26, English publication dated 1997-04-28, translated by Mrs. Peggy Davis). Covers French origin, Group 6 Section 1.2 Medium-sized Hounds classification with working trial, small-game hunting utilization, balanced solid non-heavy French-hound profile, elongated head with slightly convex non-domed skull and barely marked stop, slightly pointed muzzle, big lively brown eyes, flexible slightly turned low-set pendulous ears, clean dewlap-free neck, deep chest reaching elbow, fine medium-length tail free of coarse tip hairs, fine tight fold-free skin, short dense smooth coat, three colour/nose patterns (tricolour white/black + bright tan with black nose; white/black + pale tan with black nose; bicolour white/orange with tobacco-brown nose), and withers height (48-56 cm, +/- 2 cm tolerance for exceptional subjects). Omits weight.",
-    publisher: "Fédération Cynologique Internationale"
+    accessedOn: "2026-12-14",
+    note: "Official FCI breed standard No. 325 (valid standard published 1983-01-26; English translation by Mrs. Peggy Davis published 1997-04-28). Covers Group 6 Section 1.2 classification, 48-56 cm height (+/- 2 cm tolerance), short dense smooth coat, three accepted colour combinations with nose pigmentation, and full anatomical description.",
+    publisher: "Fédération Cynologique Internationale (FCI)"
   },
-  "fci-anglo-francais-de-petite-venerie-nomenclature": {
+"fci-anglo-francais-de-petite-venerie-nomenclature": {
     id: "fci-anglo-francais-de-petite-venerie-nomenclature",
-    name: "FCI - Anglo-Français de Petite Vénerie Breed Nomenclature (No. 325)",
+    name: "FCI Breeds Nomenclature — Anglo-Français de Petite Vénerie (325)",
     url: "https://www.fci.be/en/nomenclature/ANGLO-FRANCAIS-DE-PETITE-VENERIE-325.html",
-    type: "official_breed_standard",
+    type: "kennel_club",
     publishedOn: "1997-04-28",
-    accessedOn: "2026-12-08",
-    note: "Official FCI breed nomenclature record confirming France as country of origin, Group 6 Section 1.2 Medium-sized Hounds classification with working trial, definitive acceptance date (1983-01-26), valid official standard date (1983-01-26), publication date (1997-04-28), and official multilingual names (Anglo-Français de Petite Vénerie, Medium-Sized Anglo-French Hound, Mittelgrosser Anglo-Französischer Laufhund, Sabueso Anglo-Francés de Tamaño Mediano).",
-    publisher: "Fédération Cynologique Internationale"
+    accessedOn: "2026-12-14",
+    note: "Official FCI nomenclature page for breed No. 325 listing Group 6 classification and multilingual official names (Medium-Sized Anglo-French Hound; Anglo-Français de Petite Vénerie; Mittelgrosser Anglo-Französischer Laufhund).",
+    publisher: "Fédération Cynologique Internationale (FCI)"
   },
-  "scc-anglo-francais-de-petite-venerie-profile": {
+"scc-anglo-francais-de-petite-venerie-profile": {
     id: "scc-anglo-francais-de-petite-venerie-profile",
-    name: "Société Centrale Canine (SCC) - Anglo-Français de Petite Vénerie",
+    name: "Centrale Canine — Anglo-Français de Petite Vénerie",
     url: "https://www.centrale-canine.fr/le-chien-de-race/anglo-francais-de-petite-venerie",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-12-08",
-    note: "Official country-of-origin French Kennel Club (SCC) breed profile confirming height (48-56 cm), unspecified weight (NP), short dense smooth coat, Franco-British hunting hound history, 1978 SCC standard recognition led by Dr. Émile Guillet, modern hunting use on hare and wild boar, energetic adaptable yet obedient-and-shy temperament requiring firm upbringing, sociability with children and non-game animals, unsuitability for apartments/cities due to space needs and loud pack voice, and health overview confirming no particular breed-specific health problems while advising post-hunt eye and ear checks.",
-    publisher: "Société Centrale Canine"
+    accessedOn: "2026-12-14",
+    note: "Official Société Centrale Canine breed profile detailing 1978 national recognition led by Dr. Émile Guillet, 48-56 cm height, unspecified weight (NP), coat and colours, pack character, and hunting versatility on hare, fox, roe deer, and wild boar.",
+    publisher: "Société Centrale Canine (SCC)"
   },
-  "scc-afpv-grille-selection-2007": {
+"scc-afpv-grille-selection-2007": {
     id: "scc-afpv-grille-selection-2007",
-    name: "Club de l'Anglo-Français de Petite Vénerie (SCC) - Grille de Sélection",
+    name: "Grille de Sélection — Club de l'Anglo-Français de Petite Vénerie (SCC)",
     url: "https://www.centrale-canine.fr/sites/default/files/inline-files/06%20GRILLE%20ANGLO%20FRANCAIS%20DE%20PETITE%20VENERIE.pdf",
     type: "breed_club",
     publishedOn: "2007-07-17",
-    accessedOn: "2026-12-08",
-    note: "Official French parent breed club (Club de l'Anglo-Français de Petite Vénerie) selection grid adopted by the SCC Breeding Commission on 18 April 2007 and approved by the SCC Committee on 17 July 2007. Details Cotation 1–6 breeding criteria requiring conformation confirmation, hunting aptitude/working trial results (TAN, BAC, BC), and SCC-registered DNA genetic identification and parentage compatibility, without mandatory disease-gene or hip/elbow radiographic tests.",
-    publisher: "Club de l'Anglo-Français de Petite Vénerie / Société Centrale Canine"
+    accessedOn: "2026-12-14",
+    note: "Official SCC-approved parent club selection grid (approved 17/07/2007) specifying confirmation, hunting-aptitude tests (TAN, BAC, BC), and DNA genetic identification criteria.",
+    publisher: "Société Centrale Canine (SCC) / Club de l'Anglo-Français de Petite Vénerie"
   },
-  "scc-races-francaises-naissances-2025": {
+"scc-races-francaises-naissances-2025": {
     id: "scc-races-francaises-naissances-2025",
-    name: "Société Centrale Canine (SCC) - Liste des races canines françaises (Naissances LOF 2025)",
+    name: "Centrale Canine — Liste des races canines françaises (naissances 2025)",
     url: "https://www.centrale-canine.fr/sites/default/files/inline-files/Liste%20des%20races%20canines%20fran%C3%A7aises.pdf",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-12-08",
-    note: "Official Société Centrale Canine list of native French dog breeds documenting 65 LOF-registered births for the Anglo-Français de Petite Vénerie in France in 2025.",
-    publisher: "Société Centrale Canine"
+    accessedOn: "2026-12-14",
+    note: "Official Société Centrale Canine list of French dog breeds recording 65 births in France in 2025 for the Anglo-Français de Petite Vénerie.",
+    publisher: "Société Centrale Canine (SCC)"
   },
-  "wikimedia-afpv-englantilaisranskalainenpien1-canarian": {
+"wikimedia-afpv-englantilaisranskalainenpien1-canarian": {
     id: "wikimedia-afpv-englantilaisranskalainenpien1-canarian",
     name: "Wikimedia Commons - File:Englantilaisranskalainenpien1.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Englantilaisranskalainenpien1.jpg",
     type: "other",
     publishedOn: "2026-06-04",
-    accessedOn: "2026-12-08",
-    note: "High-resolution photograph (1204 x 1118 px) of an adult tricolour Medium-Sized Anglo-French Hound (Anglo-Français de Petite Vénerie) standing in profile by Canarian (EXIF capture date 2026-06-04 on Sony ILCE-7M2, uploaded 2026-06-04). Licensed under CC BY 4.0 International on Wikimedia Commons.",
+    accessedOn: "2026-12-14",
+    note: "Photograph (1204 x 1118 px) of an adult Anglo-Français de Petite Vénerie in side profile by Canarian (captured and uploaded 2026-06-04). Licensed under CC BY 4.0 on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-afpv-englantilaisranskalainenpien2-canarian": {
+"wikimedia-afpv-englantilaisranskalainenpien2-canarian": {
     id: "wikimedia-afpv-englantilaisranskalainenpien2-canarian",
     name: "Wikimedia Commons - File:Englantilaisranskalainenpien2.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Englantilaisranskalainenpien2.jpg",
     type: "other",
     publishedOn: "2026-06-04",
-    accessedOn: "2026-12-08",
-    note: "High-resolution photograph (1764 x 2601 px) of a Medium-Sized Anglo-French Hound (Anglo-Français de Petite Vénerie) front portrait by Canarian (captured and uploaded 2026-06-04). Licensed under CC BY 4.0 International on Wikimedia Commons.",
+    accessedOn: "2026-12-14",
+    note: "Vertical photograph (1764 x 2601 px) of an Anglo-Français de Petite Vénerie by Canarian (captured and uploaded 2026-06-04). Licensed under CC BY 4.0 on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
   "rkc-soft-coated-wheaten-terrier-breed-standard": {
@@ -33219,6 +33219,256 @@ export const sources = defineSources({
     publishedOn: "2006-05-08",
     accessedOn: "2026-12-13",
     note: "Photograph (500 x 375 px) of a working adult Wirehaired Pointing Griffon (Ch. Stonepoints Belovite 'Touche') by Elf (captured 2004-05-02 in Sunnyvale, CA; originally uploaded to en.wikipedia 2004-05-03, transferred to Commons by Vonvon on 2006-05-08). Licensed under CC BY-SA 3.0 Unported (dual-licensed with GFDL) on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "fci-tibetan-spaniel-official-standard": {
+    id: "fci-tibetan-spaniel-official-standard",
+    name: "FCI - Tibetan Spaniel Official Breed Standard No. 231",
+    url: "https://www.fci.be/Nomenclature/Standards/231g09-en.pdf",
+    type: "official_breed_standard",
+    publishedOn: "2026-10-06",
+    accessedOn: "2026-12-13",
+    note: "Official authentic English FCI Standard No. 231 (valid official standard dated 2026-09-08, published 2026-10-06). Covers Tibet (China) origin, Great Britain patronage, Group 9 Companion and Toy Dogs Section 5 Tibetan breeds without working trial, small active balanced slightly rectangular outline, gay assertive intelligent loyal independent stranger-aloof temperament, small proud head, slightly domed skull, slight defined stop, medium blunt cushioned wrinkle-free muzzle, preferred black nose, slightly undershot bite (wide lower jaw, teeth/tongue hidden when mouth closed), dark-brown oval forward-looking medium eyes with black rims, fairly high-set medium pendant feathered ears with slight lift, moderately short neck with lion-like mane/shawl (more pronounced in males), slightly bowed forelegs firm at shoulder, small neat feathered harefeet (cat-feet undesirable), high-set plumed tail curled over back when moving, quick free gait, flat silky moderate double coat with fine dense undercoat, all colours and mixtures permissible except merle (explicitly unacceptable), height about 25.4 cm, and ideal weight 4.1 to 6.8 kg.",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "fci-tibetan-spaniel-nomenclature": {
+    id: "fci-tibetan-spaniel-nomenclature",
+    name: "FCI - Tibetan Spaniel Breed Nomenclature (No. 231)",
+    url: "https://www.fci.be/en/nomenclature/tibetan-spaniel-231.html",
+    type: "official_breed_standard",
+    publishedOn: "2026-10-06",
+    accessedOn: "2026-12-13",
+    note: "Official FCI breed nomenclature record confirming Tibet (China) as country of origin, Great Britain as country of patronage, Group 9 Section 5 Tibetan breeds classification without working trial, definitive acceptance date (1961-08-22), official authentic English language, valid official standard date (2026-09-08), English publication date (2026-10-06), and multilingual names (Tibetan Spaniel, Épagneul Tibétain, Tibet-Spaniel, Spaniel Tibetano).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "rkc-tibetan-spaniel-breed-standard": {
+    id: "rkc-tibetan-spaniel-breed-standard",
+    name: "The Royal Kennel Club - Tibetan Spaniel Breed Standard",
+    url: "https://www.royalkennelclub.com/breed-standards/utility/tibetan-spaniel/",
+    type: "official_breed_standard",
+    publishedOn: "2025-04-01",
+    accessedOn: "2026-12-13",
+    note: "Official Royal Kennel Club breed standard (Utility Group, Great Britain patronage standard updated April 2025) matching FCI 231 conformation, slightly undershot bite, harefeet, lion's mane/shawl, flat silky double coat, all colours except merle (unacceptable), and whole-number metric measurements published first: height about 25 cm (10 in) and ideal weight 4 to 7 kg (9 to 15 lb).",
+    publisher: "The Royal Kennel Club"
+  },
+  "rkc-tibetan-spaniel-breed-profile": {
+    id: "rkc-tibetan-spaniel-breed-profile",
+    name: "The Royal Kennel Club - Tibetan Spaniel Breeds A to Z",
+    url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/tibetan-spaniel/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-13",
+    note: "Official Royal Kennel Club Breeds A to Z profile documenting monastery heritage alongside Lhasa Apsos, late-Victorian UK arrival, post-WWII establishment via Lord and Lady Wakefield and Colonel and Mrs Hawkins, 1957 Tibetan Spaniel Association founding, small size, up to 1 hour daily exercise, flat/apartment suitability, grooming more than once a week, Sheds Yes, lifespan over 12 years, Colour Watch Category 0, Breed Watch Category 1, Good Practice priority (prioritising genetic diversity), and Best Practice tests (PRA3 DNA test and BVA/KC/ISDS Eye Scheme).",
+    publisher: "The Royal Kennel Club"
+  },
+  "akc-tibetan-spaniel-breed-profile": {
+    id: "akc-tibetan-spaniel-breed-profile",
+    name: "American Kennel Club - Tibetan Spaniel Dog Breed Information",
+    url: "https://www.akc.org/dog-breeds/tibetan-spaniel/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-13",
+    note: "Official AKC Non-Sporting Group breed profile (recognized 1983; Tibetan Spaniel Club of America formed 1971) confirming life expectancy (12-15 years), Himalayan monastery wall sentinel heritage, non-gun-dog Asian companion ancestry (related to Pekingese, Pug, Lhasa Apso traditions rather than Western spaniels), playful/bright/self-confident character, and key health screening priorities (PRA, cherry eye, and patellar luxation).",
+    publisher: "American Kennel Club"
+  },
+  "skk-tibetansk-spaniel-profile": {
+    id: "skk-tibetansk-spaniel-profile",
+    name: "Svenska Kennelklubben (SKK) - Tibetansk Spaniel Rasprofil",
+    url: "https://www.skk.se/hundraser/tibetansk-spaniel/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-13",
+    note: "Official Swedish Kennel Club (SKK) breed profile confirming height (~25 cm), weight (~4-7 kg), weekly brushing plus daily brushing during 1-2 seasonal undercoat sheds, independent humorous temperament, exceptional longevity (15 years not uncommon and active into old age), SKK PRA eye-health program, and isolated cases of PRA and renal dysplasia (PNP).",
+    publisher: "Svenska Kennelklubben"
+  },
+  "petmd-tibetan-spaniel-health-care-2024": {
+    id: "petmd-tibetan-spaniel-health-care-2024",
+    name: "PetMD - Tibetan Spaniel Dog Breed Health and Care (Veterinary-Reviewed, 2024)",
+    url: "https://www.petmd.com/dog/breeds/tibetan-spaniel",
+    type: "veterinary",
+    publishedOn: "2024-04-12",
+    accessedOn: "2026-12-13",
+    note: "Veterinarian-reviewed care guide (reviewed by Veronica Higgs, DVM; updated April 12, 2024) documenting >2,000-year Himalayan monastery history, 1898 English arrival and 1960s US arrival, 12-15 year average lifespan, elevated lookout perching (windowsills/sofa backs), alert watchdog barking, 2 daily adult meals (at least 3 puppy meals to prevent small-breed hypoglycemia), coat care (never trim body coat; trim paw-pad underside hair only to prevent slipping; check behind ears, tail, and armpits for mats; comb ear fringes weekly), and clinical signs of patellar luxation and PRA.",
+    publisher: "PetMD"
+  },
+  "pmc-downs-2014-tibetan-spaniel-fam161a-pra3": {
+    id: "pmc-downs-2014-tibetan-spaniel-fam161a-pra3",
+    name: "An Intronic SINE Insertion in FAM161A that Causes Exon-Skipping Is Associated with Progressive Retinal Atrophy in Tibetan Spaniels and Tibetan Terriers (PLoS One 2014)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3976383/",
+    type: "scientific",
+    publishedOn: "2014-04-04",
+    accessedOn: "2026-12-13",
+    note: "Peer-reviewed Animal Health Trust study by Downs and Mellersh (PLoS One. 2014 Apr 4;9(4):e93990, PMID 24705771, PMC3976383) identifying an autosomal-recessive intronic SINE insertion in FAM161A (c.1758-15_1758-16ins238 on CFA10) causing exon-skipping and late-onset PRA3 (typical diagnosis around 5 years) in Tibetan Spaniels and Tibetan Terriers: segregated in 22/35 (63%) tested Tibetan Spaniel PRA cases with 15% carriers among controls, while discordant cases averaged 7.01 years at diagnosis—proving genetic heterogeneity and why both PRA3 DNA testing and ongoing clinical eye exams are needed.",
+    publisher: "PLoS One / National Library of Medicine (PMC)"
+  },
+  "wikimedia-tibetan-spaniel-appearance-docter-nick": {
+    id: "wikimedia-tibetan-spaniel-appearance-docter-nick",
+    name: "Wikimedia Commons - File:Tibetan Spaniel in appearance.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Tibetan_Spaniel_in_appearance.jpg",
+    type: "other",
+    publishedOn: "2016-12-02",
+    accessedOn: "2026-12-13",
+    note: "High-resolution photograph (3264 x 1836 px) of an adult Tibetan Spaniel by Docter Nick (EXIF capture date 2016-12-02 on Samsung SM-J320FN, uploaded 2016-12-02). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-tibetan-spaniel-tashi-angelica": {
+    id: "wikimedia-tibetan-spaniel-tashi-angelica",
+    name: "Wikimedia Commons - File:Tibetan Spaniel.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Tibetan_Spaniel.jpg",
+    type: "other",
+    publishedOn: "2012-07-18",
+    accessedOn: "2026-12-13",
+    note: "Photograph (720 x 473 px) of an adult Tibetan Spaniel ('Tashi') by Angelica (EXIF capture date 2011-08-23, transferred from Flickr via Flickr upload bot by Ltshears on 2012-07-18). Licensed under CC BY 2.0 Generic on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-tibetansk-spaniel-wolfman1": {
+    id: "wikimedia-tibetansk-spaniel-wolfman1",
+    name: "Wikimedia Commons - File:Tibetansk spaniel.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Tibetansk_spaniel.jpg",
+    type: "other",
+    publishedOn: "2006-05-22",
+    accessedOn: "2026-12-13",
+    note: "Photograph (550 x 372 px) of an adult Tibetan Spaniel in standing profile by Wolfman1 (uploaded 2006-05-22). Licensed under CC BY-SA 3.0 Unported (dual-licensed with GFDL and CC BY-SA 2.5/2.0/1.0) on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "fci-spanish-water-dog-official-standard": {
+    id: "fci-spanish-water-dog-official-standard",
+    name: "FCI - Perro de Agua Español (Spanish Water Dog) Official Breed Standard No. 336",
+    url: "http://www.fci.be/nomenclature/Standards/336g08-en.pdf",
+    type: "official_breed_standard",
+    publishedOn: "2019-10-11",
+    accessedOn: "2026-12-14",
+    note: "Official English FCI Standard No. 336 (valid official standard dated 2019-10-01, published 2019-10-11; authentic language Spanish). Covers Spanish origin (Andalusia densest population; historic 'Turkish dog' name; shared ancestry with old Barbet), Group 8 Section 3 Water Dogs (working trial optional), shepherd/hunting/fisherman's-assistant utilization, rustic dolichocephalic athletic build, proportions (body length:height 9:8, chest depth:height 4:8, muzzle:skull 2:3), parallel skull/muzzle planes, nose matching or darker than darkest coat tone, hazel-to-chestnut slightly oblique eyes, triangular drooping ears, dewlap-free short muscular neck, straight topline, congenital brachyury (natural bobtail) or medium-set tail, trot preferred gait, curly woolly coat forming cords when long (born curly; clipped evenly all over, never aesthetic grooming; show length 3–12 cm / 15 cm extended), solid white/black/chestnut or bicoloured white-and-black/white-and-brown colours (tricolour, black-and-tan, hazelnut-and-tan, spotty/flecked, albinism, smooth/wavy coat, dewclaws, and prognathism disqualifying), height at withers (males 44–50 cm, females 40–46 cm, ± 2 cm deviation admitted if balanced), and weight (males 18–22 kg, females 14–18 kg).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "fci-spanish-water-dog-nomenclature": {
+    id: "fci-spanish-water-dog-nomenclature",
+    name: "FCI - Perro de Agua Español (Spanish Water Dog) Breed Nomenclature (No. 336)",
+    url: "https://www.fci.be/EN/nomenclature/CHIEN-D-EAU-ESPAGNOL-336.html",
+    type: "official_breed_standard",
+    publishedOn: "2019-10-11",
+    accessedOn: "2026-12-14",
+    note: "Official FCI breed nomenclature record confirming Spain as country of origin, Group 8 Section 3 Water Dogs classification (working trial optional for countries requesting it), definitive acceptance date (1999-05-30), official authentic Spanish language, valid official standard date (2019-10-01), publication date (2019-10-11), and multilingual names (Perro de Agua Español, Spanish Water Dog, Chien d'Eau Espagnol, Spanischer Wasserhund).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "rkc-spanish-water-dog-breed-standard": {
+    id: "rkc-spanish-water-dog-breed-standard",
+    name: "The Royal Kennel Club - Spanish Water Dog Breed Standard",
+    url: "https://www.royalkennelclub.com/breed-standards/gundog/spanish-water-dog/",
+    type: "official_breed_standard",
+    publishedOn: "2025-04-01",
+    accessedOn: "2026-12-14",
+    note: "Official Royal Kennel Club breed standard (Gundog Group, updated April 1, 2025) confirming 9:8 length-to-height and 3:2 skull-to-muzzle ratios, complete scissor bite with full dentition, undocked scimitar-like tail barely reaching hock (never curled) or natural bobtail, curly woolly corded coat clipped evenly with no aesthetic trim, solid or bicolour patterns never tricoloured, height (dogs 44–50 cm, bitches 40–46 cm), and weight (dogs 18–22 kg, bitches 14–18 kg).",
+    publisher: "The Royal Kennel Club"
+  },
+  "rkc-spanish-water-dog-breed-profile": {
+    id: "rkc-spanish-water-dog-breed-profile",
+    name: "The Royal Kennel Club - Spanish Water Dog Breeds A to Z",
+    url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/spanish-water-dog/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-14",
+    note: "Official Royal Kennel Club Breeds A to Z profile confirming Iberian herding/waterfowl heritage, webbed feet, Sheds No, coat clipped 1–2 times yearly, country home preference, Lifespan Over 10 years, Colour Watch Category 0, Breed Watch Category 1, October 2008 veterinary-certified natural bobtail registration policy, Good Practice pre-breeding tests (Prioritising genetic diversity, prcd-PRA DNA test, BVA/KC/ISDS Eye Scheme with gonioscopy for PLA), and Best Practice tests (CHG DNA test, NAD-TECPR2 DNA test, BVA/KC Hip Dysplasia Scheme).",
+    publisher: "The Royal Kennel Club"
+  },
+  "akc-spanish-water-dog-breed-profile": {
+    id: "akc-spanish-water-dog-breed-profile",
+    name: "American Kennel Club - Spanish Water Dog Breed Information",
+    url: "https://www.akc.org/dog-breeds/spanish-water-dog/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-14",
+    note: "Official AKC Herding Group breed profile (recognized January 1, 2015; Spanish Water Dog Club of America parent club since April 2011; moved from Sporting to Herding designation in October 2011) confirming life expectancy (12–14 years), never-brushed evenly clipped curly woolly coat, strong swimming ability, clicker/positive training biddability, stranger wariness requiring early socialization, high prey/herding drive, and dental chewing/brushing care.",
+    publisher: "American Kennel Club"
+  },
+  "skk-perro-de-agua-espanol-profile": {
+    id: "skk-perro-de-agua-espanol-profile",
+    name: "Svenska Kennelklubben (SKK) - Perro de Agua Español Rasprofil",
+    url: "https://www.skk.se/hundraser/perro-de-agua-espanol/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-14",
+    note: "Official Swedish Kennel Club (SKK) breed profile confirming 1975 formal Spanish selection and standard compilation across three regional bloodlines, 1999 international recognition, height (40–50 cm), weight (14–22 kg), loud sharp watchdog bark, non-shedding curly coat that must NOT be brushed or combed (causes dense felting; separate long mats with fingers), keeping ear canals free of excess hair, checking paw pads for felted grit, stranger indifference needing puppy environmental socialization, and sound general health with occasional hip dysplasia.",
+    publisher: "Svenska Kennelklubben"
+  },
+  "petmd-spanish-water-dog-health-care-2024": {
+    id: "petmd-spanish-water-dog-health-care-2024",
+    name: "PetMD - Spanish Water Dog Breed Health and Care (Veterinary-Reviewed, 2024)",
+    url: "https://www.petmd.com/dog/breeds/spanish-water-dog",
+    type: "veterinary",
+    publishedOn: "2024-03-25",
+    accessedOn: "2026-12-14",
+    note: "Veterinarian-reviewed care guide (reviewed by Barri J. Morrison, DVM; updated March 25, 2024) confirming 12–14 year average lifespan, 2 daily adult meals, washing the coat gently like a wool sweater without scrubbing or towel rubbing and letting it air dry, even clipping 1–3 times yearly without brushing/combing, drop-ear infection risk from swimming, and clinical signs of hip dysplasia, PRA, adult hypothyroidism, and congenital hypothyroidism with goiter (CHG detectable within first 2 weeks of life).",
+    publisher: "PetMD"
+  },
+  "pmc-hahn-2015-swd-tecpr2-nad": {
+    id: "pmc-hahn-2015-swd-tecpr2-nad",
+    name: "TECPR2 Associated Neuroaxonal Dystrophy in Spanish Water Dogs (PLoS One 2015)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4640708/",
+    type: "scientific",
+    publishedOn: "2015-11-10",
+    accessedOn: "2026-12-14",
+    note: "Peer-reviewed study by Hahn, Rohdin, Jagannathan, Wohlsein, Baumgärtner, Seehusen, Spitzbarth, Grandon, Drögemüller, and Hultin Jäderlund (PLoS One. 2015 Nov 10;10(11):e0141824, PMID 26555167, PMC4640708) identifying an autosomal-recessive missense mutation in TECPR2 (c.4009C>T; p.R1337W) on CFA8 causing juvenile-onset neuroaxonal dystrophy (NAD) in Spanish Water Dogs (signs starting 6–11 months: gait abnormalities, cerebellar ataxia, behavioral deficits, incontinence; euthanasia 12–23 months), perfectly associated with NAD across >300 Spanish Water Dogs.",
+    publisher: "PLoS One / National Library of Medicine (PMC)"
+  },
+  "pubmed-fyfe-2013-swd-tpo-chg": {
+    id: "pubmed-fyfe-2013-swd-tpo-chg",
+    name: "A thyroid peroxidase (TPO) mutation in dogs reveals a canid-specific gene structure (Mammalian Genome 2013)",
+    url: "https://pubmed.ncbi.nlm.nih.gov/23223904/",
+    type: "scientific",
+    publishedOn: "2013-04-01",
+    accessedOn: "2026-12-14",
+    note: "Peer-reviewed Michigan State University study by Fyfe, Lynch, Olsen, and Louër (Mamm Genome. 2013 Apr;24(3-4):127-133, epub 2012-12-08, PMID 23223904) identifying an autosomal-recessive single-guanosine insertion in exon 1 of the thyroid peroxidase (TPO) gene causing congenital hypothyroidism with goiter (CHG) in Spanish Water Dogs.",
+    publisher: "Mammalian Genome / PubMed"
+  },
+  "pmc-clark-2023-prcd-pra-global-frequencies": {
+    id: "pmc-clark-2023-prcd-pra-global-frequencies",
+    name: "Global Frequency Analyses of Canine Progressive Rod-Cone Degeneration–Progressive Retinal Atrophy and Collie Eye Anomaly Using Commercial Genetic Testing Data (Genes 2023)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10671078/",
+    type: "scientific",
+    publishedOn: "2023-11-17",
+    accessedOn: "2026-12-14",
+    note: "Peer-reviewed Purdue University / Wisdom Panel 15-year global genetic testing analysis (n = 86,667 dogs across 82 countries) by Clark, Anderson, Donner, Pearce-Kelling, and Ekenstedt (Genes (Basel). 2023 Nov 17;14(11):2093, PMID 38003037, PMC10671078) confirming PRCD:c.5G>A (prcd-PRA) segregation in Spanish Water Dogs and emphasizing ongoing DNA screening to prevent affected matings.",
+    publisher: "Genes (Basel) / National Library of Medicine (PMC)"
+  },
+  "pmc-dreger-2019-true-colors-morphological-genotypes": {
+    id: "pmc-dreger-2019-true-colors-morphological-genotypes",
+    name: "True Colors: Commercially-acquired morphological genotypes reveal hidden allele variation among dog breeds (PLoS One 2019)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6816562/",
+    type: "scientific",
+    publishedOn: "2019-10-28",
+    accessedOn: "2026-12-14",
+    note: "Peer-reviewed Purdue University / Wisdom Health morphological genotyping study (11,790 dogs across 212 breeds) by Dreger, Hooser, Hughes, Ganesan, Donner, Anderson, Holtvoigt, and Ekenstedt (PLoS One. 2019 Oct 28;14(10):e0223995, PMID 31658272, PMC6816562) documenting a 14% allele frequency for the dominant homozygous-lethal brachyury (T gene) natural bobtail variant in Spanish Water Dogs.",
+    publisher: "PLoS One / National Library of Medicine (PMC)"
+  },
+  "wikimedia-spanish-water-dog-tallinn-tomasina": {
+    id: "wikimedia-spanish-water-dog-tallinn-tomasina",
+    name: "Wikimedia Commons - File:Spanish Water dog.JPG",
+    url: "https://commons.wikimedia.org/wiki/File:Spanish_Water_dog.JPG",
+    type: "other",
+    publishedOn: "2013-10-16",
+    accessedOn: "2026-12-14",
+    note: "High-resolution photograph (1416 x 1133 px) of an adult Spanish Water Dog in Tallinn by Томасина (EXIF capture date 2013-08-17 on Canon PowerShot SX50 HS, uploaded 2013-10-16). Licensed under CC BY-SA 3.0 Unported on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-perro-agua-brindis320": {
+    id: "wikimedia-perro-agua-brindis320",
+    name: "Wikimedia Commons - File:Perro agua.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Perro_agua.jpg",
+    type: "other",
+    publishedOn: "2007-02-28",
+    accessedOn: "2026-12-14",
+    note: "Photograph (600 x 666 px) of a Spanish Water Dog by Brindis320~commonswiki (EXIF capture date 2005-03-20 on Canon PowerShot G5, uploaded 2007-02-28). Released into the public domain worldwide by the copyright holder.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-spanish-water-dog-nerja-canarian": {
+    id: "wikimedia-spanish-water-dog-nerja-canarian",
+    name: "Wikimedia Commons - File:Perro de Agua Español aka Spanish Waterdog.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Perro_de_Agua_Espa%C3%B1ol_aka_Spanish_Waterdog.jpg",
+    type: "other",
+    publishedOn: "2014-05-11",
+    accessedOn: "2026-12-14",
+    note: "Photograph (389 x 525 px) of a Spanish Water Dog in Nerja, Andalusia, Spain by Canarian (EXIF capture date 2004-03-24 on Konica Minolta DiMAGE E40, uploaded 2014-05-11). Licensed under CC BY-SA 3.0 Unported on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
 });

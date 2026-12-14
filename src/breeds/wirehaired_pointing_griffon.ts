@@ -397,7 +397,7 @@ export const wirehaired_pointing_griffon: Breed = {
     "scc-griffon-poil-dur-korthals-profile",
     "skk-korthals-griffon-profile",
     "awpga-wirehaired-pointing-griffon-grooming",
-    "akc-sporting-group-health-testing-requirements",
+    "american-kennel-club-sporting-group-health-testing",
     "petmd-wirehaired-pointing-griffon-2023",
     "royal-canin-wirehaired-pointing-griffon",
     "pmc-rudd-garces-2022-wpg-fyco1-cataract",
@@ -876,7 +876,7 @@ export const wirehaired_pointing_griffon: Breed = {
       reliability: "reliable_source",
       sources: [
         {
-          id: "akc-sporting-group-health-testing-requirements",
+          id: "american-kennel-club-sporting-group-health-testing",
           role: "verified",
           locator: "Wirehaired Pointing Griffon National Breed Club recommended tests: Hip Evaluation, Elbow Evaluation, Ophthalmologist Evaluation."
         },
@@ -910,7 +910,7 @@ export const wirehaired_pointing_griffon: Breed = {
       reliability: "reliable_source",
       sources: [
         {
-          id: "akc-sporting-group-health-testing-requirements",
+          id: "american-kennel-club-sporting-group-health-testing",
           role: "verified",
           locator: "Hip dysplasia, elbow dysplasia, and ocular conditions"
         },
@@ -944,7 +944,7 @@ export const wirehaired_pointing_griffon: Breed = {
       reliability: "general_guidance",
       sources: [
         {
-          id: "akc-sporting-group-health-testing-requirements",
+          id: "american-kennel-club-sporting-group-health-testing",
           role: "cited",
           locator: "Hip, elbow, and ophthalmologist pre-breeding clearances"
         },
@@ -967,7 +967,7 @@ export const wirehaired_pointing_griffon: Breed = {
       reliability: "reliable_source",
       sources: [
         {
-          id: "akc-sporting-group-health-testing-requirements",
+          id: "american-kennel-club-sporting-group-health-testing",
           role: "verified",
           locator: "Recommended Health Tests: Hip Evaluation, Elbow Evaluation, Ophthalmologist Evaluation."
         },

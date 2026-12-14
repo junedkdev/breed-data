@@ -12,8 +12,7 @@ export const border_terrier: Breed = {
     "BT"
   ],
 
-  group:
-    "Terriers; Section 1 — Large and medium-sized Terriers (without working trial; subject to a working trial in some countries; also classified in the Terrier group)",
+  group: "Terriers (Large and Medium-Sized Terriers)",
 
   origin: {
     country: "Great Britain",
@@ -27,7 +26,7 @@ export const border_terrier: Breed = {
         "https://commons.wikimedia.org/wiki/File:Border_Terrier_Image_001.jpg",
       title: "Border Terrier Image 001.jpg",
       description:
-        "An adult grizzle-and-tan Border Terrier outdoors, clearly showing its distinctive otter-like head, moderately broad flat skull, dark keen eyes, small V-shaped ears dropping close to the cheeks, dark muzzle, and harsh close-fitting wire coat.",
+        "Outdoor view of an adult grizzle-and-tan Border Terrier highlighting its broad flat otter-shaped skull, dark keen eyes, small V-shaped ears folded close to the cheeks, dark muzzle, and tight harsh wire coat.",
       creator: "Neil Blanshard",
       uploader: "Ltshears",
       capturedOn: "2006-11-18",
@@ -38,7 +37,7 @@ export const border_terrier: Breed = {
       attribution:
         "Photo by Neil Blanshard, Wikimedia Commons, CC BY 2.0. Source: https://commons.wikimedia.org/wiki/File:Border_Terrier_Image_001.jpg. License: https://creativecommons.org/licenses/by/2.0/. Changes, if any, must be indicated.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-02"
+      metadataCheckedOn: "2026-12-13"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Buster_the_red_grizzle_border_terrier_(2006).jpg",
@@ -46,7 +45,7 @@ export const border_terrier: Breed = {
         "https://commons.wikimedia.org/wiki/File:Buster_the_red_grizzle_border_terrier_(2006).jpg",
       title: "Buster the red grizzle border terrier (2006).jpg",
       description:
-        "A groomed adult red-grizzle Border Terrier showing its narrow, deep, spannable working body, longer straight legs, racy hindquarters, harsh weather-resistant double coat, and alert, cheerful expression.",
+        "Tidy adult red-grizzle Border Terrier displaying its narrow, deep, hand-spannable frame, longer straight legs, racy hindquarters, harsh weatherproof double coat, and bright friendly expression.",
       creator: "Chadwest",
       uploader: "Prskavka~commonswiki",
       capturedOn: "2006-10-21",
@@ -57,27 +56,27 @@ export const border_terrier: Breed = {
       attribution:
         "Photo by Chadwest, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Buster_the_red_grizzle_border_terrier_(2006).jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-02"
+      metadataCheckedOn: "2026-12-13"
     }
   ],
 
   overview: {
     summary:
-      "An unspoiled, narrow-chested, and remarkably good-natured British working earthdog from the Anglo-Scottish border hills, instantly recognizable by its 'otter' head, longer agile legs built to keep pace with horses, thick loose pelt under a harsh wire jacket, and cheerful, affectionate family spirit.",
+      "A tough, narrow-bodied, and unusually friendly British working terrier from the hills between England and Scotland, famed for its otter-shaped head, agile legs built to keep up with horses, thick loose skin beneath a harsh wire coat, and warm family nature.",
 
     description:
-      "The Border Terrier is a hardy, no-frills small working terrier whose unexaggerated athleticism reflects centuries of chasing hill foxes across rocky moorland and bolting them from tight underground dens. Longer in leg than most short-legged earthdogs so it can follow mounted huntsmen across open country, it pairs straight medium-boned forelegs, racy muscular hindquarters, and small thick-padded feet with a deep, narrow, fairly long body—engineered so a person's two hands can span cleanly around the ribcage behind the shoulders. Its unmistakable hallmark is a head shaped like that of an otter: moderately broad and flat across the skull with a short, strong, well-filled dark muzzle, large teeth meeting in a scissor or level bite, dark hazel eyes brimming with keen intelligence, and small V-shaped ears dropping forward neatly against the cheeks. Protected by a remarkably thick, loose-fitting pelt beneath a harsh, dense, close-fitting wiry double coat in red, wheaten, grizzle-and-tan, or blue-and-tan, the Border Terrier is 'hard as nails' on a trail yet notably affectionate, outgoing, dog-sociable, and eager to please inside the family home.",
+      "The Border Terrier is a rugged, unexaggerated small working dog shaped by generations of pursuing hill foxes across rocky moorland and bolting them from narrow underground burrows. Standing taller on the leg than most short-legged earthdogs so it could travel alongside mounted riders, it combines straight medium-boned forelegs, racy muscular hindquarters, and small thick-padded paws with a deep, narrow, moderately long body designed to be spanned cleanly by two hands behind the shoulders. Its defining feature is a head shaped like an otter's: moderately broad and flat on top with a short, sturdy dark muzzle, strong teeth meeting in a scissor or level bite, dark expressive eyes full of alertness, and small V-shaped ears folded neatly against the cheeks. Clad in a notably thick, loose-fitting protective hide beneath a harsh, dense, close-lying wiry double coat in red, wheaten, grizzle-and-tan, or blue-and-tan, the Border Terrier pairs fearless determination outdoors with affectionate, cheerful, dog-friendly warmth at home.",
 
     history:
-      "Developed along the rugged Cheviot Hills straddling Northumberland in England and the Scottish Borders, the Border Terrier ranks among Great Britain's oldest unspoiled working terrier types, with local pedigrees traced back to the eighteenth century and close historical kinship to the Dandie Dinmont Terrier and Bedlington Terrier. Known regionally as the Coquetdale Terrier and the Reedwater Terrier before adopting the name Border Terrier around 1880 from its service running alongside the Border Foxhounds, it was bred strictly for practical hill-farming work: long-legged enough to follow horses over steep heather, narrow-chested enough to squeeze into fox earths, thick-skinned enough to shrug off bites and weather, and good-tempered enough to run peaceably amid packs of hounds. British recognition arrived in 1920–1921, American recognition followed in 1930, and definitive international recognition was granted in June 1963. Remarkably, working and show lines remain closer in type than in most terrier breeds, and the Border Terrier today thrives equally as a cheerful town-or-country family dog, agility and earthdog athlete, and active working terrier.",
+      "Rooted in the Cheviot Hills straddling Northumberland and the Scottish Borders, the Border Terrier is one of Great Britain's oldest unchanged working terrier breeds, with local lineages traced to the 1700s and historic ties to the Dandie Dinmont and Bedlington Terriers. Early regional names included Coquetdale Terrier and Reedwater Terrier before the breed took the Border Terrier name around 1880 from its work running alongside the Border Foxhounds. Hill farmers bred it strictly for utility: enough leg to follow horses across rough country, a narrow ribcage able to slip into fox earths, thick skin to resist bites and harsh rain, and an even temper suited to running peaceably with packs of hounds. Formal British recognition arrived in 1920–1921, American recognition followed in 1930, and definitive international recognition was granted in June 1963. Working and companion lines have stayed remarkably close in form, allowing the Border Terrier to shine today as a family pet, dog-sports athlete, and practical small-game hunter.",
 
     originalPurpose:
-      "Running alongside foxhound packs and mounted hunters across the Anglo-Scottish Borders, squeezing into narrow underground dens to bolt foxes, and clearing farms of badgers, rabbits, and rats.",
+      "Running alongside foxhound packs and mounted hunters across the English-Scottish Borders, going underground into narrow dens to bolt foxes, and keeping farms clear of badgers, rabbits, and rats.",
 
     currentRoles: [
-      "Affectionate, adaptable family companion in both town and country homes",
-      "Versatile canine-sports competitor (agility, obedience, rally, earthdog, barn hunt, flyball, and scent tracking)",
-      "Working earthdog and flushing/small-game hunting terrier in Britain and Scandinavia"
+      "Cheerful, adaptable family dog suited to both city and countryside homes",
+      "All-round dog-sports competitor in agility, obedience, rally, earthdog, barn hunt, flyball, and scent tracking",
+      "Active earthdog and small-game flushing terrier in Britain and Northern Europe"
     ]
   },
 
@@ -114,45 +113,45 @@ export const border_terrier: Breed = {
     },
 
     coatType:
-      "Weatherproof, intensely wiry double coat consisting of a harsh, dense, somewhat broken close-lying outer jacket (never curling or waving) over a short, close, dense undercoat—covering a notably thick, loose-fitting protective hide. Naturally low-fuss and traditionally hand-stripped (plucked) at least twice a year rather than clipped soft.",
+      "Weather-resistant double coat made of a harsh, dense, close-lying wiry topcoat (never curly or wavy) over a short, thick undercoat, sitting atop notably thick, loose-fitting skin. Naturally dirt-repelling and traditionally hand-stripped at least twice a year rather than clipped.",
 
     coatLength: "Short",
 
     coatColors: [
-      "Red (including warm coppery shades, typically with a characteristic dark muzzle)",
+      "Red (including warm coppery tones, often with a dark muzzle)",
       "Wheaten",
-      "Grizzle and tan (spanning light grizzle, red grizzle, and dark grizzle with tan points)",
-      "Blue and tan (a small amount of white on the chest is tolerated, whereas solid black or any colour outside these four bases is unacceptable)"
+      "Grizzle and tan (light, red, or dark grizzle with tan markings)",
+      "Blue and tan (a small touch of white on the chest is allowed; solid black or colours outside these four bases are not accepted)"
     ],
 
     sheddingLevel:
-      "Low to moderate; the harsh close-lying wire double coat sheds minimally when dead outer hairs are hand-stripped regularly at least twice a year",
+      "Low to moderate; the tight wiry double coat sheds lightly when dead outer hair is hand-stripped at least twice a year",
 
     droolingLevel:
-      "Low; a short, strong, clean-fitting otter-like muzzle without loose flews keeps drooling minimal",
+      "Low; the short, clean-fitting muzzle without loose lips keeps drooling minimal",
 
     distinctiveFeatures: [
-      "Essential working terrier built with longer straight legs than many small terriers so it possesses the soundness and stride to follow a horse",
-      "Height at the withers typically 12 to 15 inches (slightly taller at the withers than distance from withers to tail)",
-      "Hardworking adult weight of 5.9 to 7.1 kg for males and 5.1 to 6.4 kg for females",
-      "Deep, narrow, fairly long, laterally supple body with ribs carried well back but never oversprung—capable of being spanned cleanly by two hands behind the shoulders",
-      "Signature 'otter' head: moderately broad flat skull, slight broad stop, short strong well-filled dark muzzle with a few natural short whiskers, black nose preferred (liver or flesh nose tolerated), and large teeth in a scissor or level bite (undershot or overshot bite is a major fault)",
-      "Dark, keen, intelligent eyes of moderate size—neither prominent nor small and beady",
-      "Small, V-shaped ears of moderate thickness (dark preferred) set slightly on the side and dropping forward close to the cheeks without breaking above skull level",
-      "Moderately short, carrot-like tail fairly thick at the base and tapering cleanly, set high and carried gaily without curling over the back",
-      "Straight medium-boned forelegs, racy muscular hindquarters, and small compact arched feet with thick pads",
-      "Notably thick, loose-fitting protective skin under a harsh, dense, close-fitting wiry double coat in red, wheaten, grizzle-and-tan, or blue-and-tan"
+      "Practical working terrier with longer straight legs than most earthdogs, built with the soundness to keep pace with a horse",
+      "Typical height of 12 to 15 inches at the withers (slightly taller at the shoulder than long from withers to tail)",
+      "Working adult weight of 5.9 to 7.1 kg for males and 5.1 to 6.4 kg for females",
+      "Deep, narrow, fairly long, supple body with ribs carried well back so two hands can span cleanly behind the shoulders",
+      "Distinctive otter-like head: moderately broad flat skull, slight stop, short strong dark muzzle with light whiskers, black nose preferred (liver or flesh tolerated), and large teeth in a scissor or level bite",
+      "Dark, keen, medium-sized eyes—neither bulging nor small and beady",
+      "Small, moderately thick V-shaped ears (dark preferred) dropping forward close to the cheeks",
+      "Moderately short, carrot-shaped tail thick at the base and tapering to the tip, set high and carried briskly without curling over the back",
+      "Straight medium-boned forelegs, racy muscular hindquarters, and compact arched paws with thick pads",
+      "Notably thick, loose protective hide covered by a harsh, dense, close-lying wiry double coat in red, wheaten, grizzle-and-tan, or blue-and-tan"
     ]
   },
 
   temperament: {
     traits: [
-      "Affectionate, cheerful, good-tempered, and plucky—balancing 'hard as nails' field gameness with warm, lap-loving gentleness indoors",
-      "Noticeably more dog-sociable and less quarrelsome with other dogs than many terrier breeds, reflecting centuries of running alongside foxhound packs",
-      "Intelligent, alert, responsive, and eager to please—widely considered one of the easiest terrier breeds to train with upbeat positive consistency",
-      "Lively, adventurous, and deeply engaged with its family—an excellent playmate for respectful children, though unsuited to living purely outdoors or isolated for long hours",
-      "Retains a strong, hardwired prey drive and natural instinct to dig and bolt after squirrels, cats, rabbits, or rodents unless securely fenced and carefully managed",
-      "Working-bred lines tend to be leaner, more independent, and higher in prey drive than calmer show-bred family lines, though both preserve vigorous working stamina"
+      "Warm, cheerful, plucky, and affectionate—tough and determined on a trail yet gentle and lap-loving inside the house",
+      "Far more sociable with other dogs than many terrier breeds thanks to generations spent running alongside foxhound packs",
+      "Bright, alert, adaptable, and eager to please, ranking among the most responsive terriers to upbeat, consistent training",
+      "Lively, people-focused companion that enjoys active play with respectful children and dislikes being shut away outdoors or left alone all day",
+      "Carries a strong, inherited prey drive and urge to dig or chase squirrels, rodents, rabbits, or unfamiliar cats without secure fencing and supervision",
+      "Working-bred lines are often leaner, more independent, and higher in drive than calmer companion-bred family lines, though both keep sturdy outdoor stamina"
     ],
 
     scores: {
@@ -171,7 +170,7 @@ export const border_terrier: Breed = {
   care: {
     exercise: {
       level:
-        "Moderate to high; an active, agile working terrier needing at least an hour of daily vigorous walks, interactive play, and mental enrichment to prevent boredom digging or chewing",
+        "Moderate to high; an agile working terrier that needs at least 60 to 90 minutes of daily brisk walks, games, and mental work to stay content and avoid boredom digging",
 
       minutesPerDay: {
         min: 60,
@@ -179,10 +178,10 @@ export const border_terrier: Breed = {
       },
 
       activities: [
-        "Brisk daily town or country walks on a secure leash (or thoroughly proofed recall in safe areas)",
-        "High-energy canine sports including agility, obedience, rally, earthdog, barn hunt, flyball, and scent tracking",
-        "Interactive backyard games and scent searches inside a tightly secured, dig-proof fenced yard",
-        "Countryside hikes and trail adventures suited to its horse-following endurance"
+        "Brisk daily city or country walks on a secure leash (or reliable recall in safe fenced areas)",
+        "Dog sports such as agility, obedience, rally, earthdog, barn hunt, flyball, and scent tracking",
+        "Interactive yard games and nosework inside a well-secured, dig-proof fenced garden",
+        "Countryside hikes and trail walks matching its horse-following endurance"
       ]
     },
 
@@ -190,31 +189,31 @@ export const border_terrier: Breed = {
       level: "Moderate",
 
       brushing:
-        "Comb and brush through the harsh wire coat once or twice a week with a stiff bristle brush and medium metal comb to keep it tidy and clear of debris, and hand-strip (pluck) the dead blown outer coat at least twice a year (roughly every 4 to 6 months) to maintain its weatherproof, harsh, dirt-repelling texture—avoid clipping, which softens the coat and dulls its rich colour.",
+        "Brush and comb through the wiry coat once or twice a week with a stiff brush and medium metal comb to remove loose hair and debris, and hand-strip the blown outer coat at least twice a year (roughly every 4 to 6 months) to preserve its harsh, weatherproof texture—skip clipping, which softens the coat and fades colour.",
 
       bathing:
-        "Bathe only occasionally when genuinely muddy or odorous using a mild canine shampoo formulated for wire coats, as dried dirt brushes easily out of a properly stripped harsh jacket.",
+        "Bathe only when truly muddy or smelly using a gentle wire-coat shampoo, since dried mud brushes right out of a properly stripped jacket.",
 
       notes: [
-        "Brush teeth daily or several times weekly using canine enzymatic toothpaste—periodontal disease is the single most frequently diagnosed clinical issue in primary-care Border Terriers.",
-        "Inspect and gently clean the small, close-folding V-shaped drop ears weekly to prevent wax buildup and outer ear infections.",
-        "Trim strong nails regularly and check the small thick-padded feet after woodland runs."
+        "Brush teeth daily or several times a week with canine toothpaste—periodontal disease is the top primary-care health issue recorded in Border Terriers.",
+        "Check and wipe the small folded V-shaped ears weekly to help prevent wax buildup and outer ear infections.",
+        "Keep nails neatly trimmed and check the small thick-padded paws after rough trail outings."
       ]
     },
 
     training: {
       difficulty:
-        "Easy to moderate; intelligent, sensitive to owner approval, and notably more biddable than many terriers, though an independent hunting streak and intense chase instinct require consistent lifelong recall work",
+        "Easy to moderate; smart, eager for owner approval, and more cooperative than many terriers, though an independent streak and high chase instinct call for ongoing recall practice",
 
       tips: [
-        "Begin upbeat, reward-based puppy obedience and recall training early—practising on a long line around wildlife before ever trusting off-leash freedom.",
-        "Channel digging, scenting, and chasing instincts constructively through earthdog, barn hunt, agility, or nosework rather than harsh corrections.",
-        "Verify secure, dig-proof perimeter fencing at home; narrow-bodied Border Terriers are agile climbers and determined burrowers.",
-        "Condition athletic dogs gradually before sharp-turning agility competitions to protect knee ligaments."
+        "Start cheerful, reward-based puppy training and recall work early, using a long line around wildlife before ever allowing off-leash freedom.",
+        "Give natural digging, scenting, and chasing instincts a safe outlet through earthdog, barn hunt, agility, or nosework rather than relying on harsh corrections.",
+        "Check yard fencing along the ground—narrow-bodied Border Terriers can slip through small gaps, climb, and dig quickly.",
+        "Build fitness gradually before fast-turning agility work to help protect knee ligaments."
       ],
 
       socialization:
-        "Early, positive exposure to varied people, friendly dogs, children, and—if living in a multi-pet home—carefully supervised puppy introductions around household cats keeps its naturally amiable temperament reliable."
+        "Broad, positive puppy introductions to varied people, friendly dogs, children, and—in multi-pet homes—carefully supervised resident cats keep its naturally outgoing temperament steady."
     },
 
     livingEnvironment: {
@@ -222,78 +221,78 @@ export const border_terrier: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Cool, wet, windy, and four-season northern and temperate climates—its thick loose hide and harsh waterproof wire double coat were engineered for British border hills",
-        "Adaptable to both urban flats/apartments and rural houses with small or medium securely fenced gardens when given at least an hour of daily exercise",
-        "Hot summer weather calls for scheduling vigorous walks during cool morning or evening hours with shade and fresh drinking water"
+        "Cool, rainy, windy, and four-season temperate climates—its thick loose hide and harsh weatherproof wire coat were built for northern British hills",
+        "Equally comfortable in city flats/apartments or country homes with securely fenced yards when given at least an hour of daily activity",
+        "During hot summer spells, shift brisk exercise to cooler mornings or evenings with shade and fresh water"
       ],
 
       aloneTimeTolerance:
-        "Low to moderate; deeply people-oriented and happiest in the heart of family life, a Border Terrier does poorly left isolated all day or kept purely as an outdoor kennel dog."
+        "Low to moderate; deeply attached to family routines, a Border Terrier struggles if left alone all day or kept purely as an outdoor yard dog."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced small-breed dog food tailored to lean working condition (or a strictly gluten-free veterinary diet for individuals diagnosed with Paroxysmal Gluten-Sensitive Dyskinesia / CECS).",
+      "Complete, balanced small-breed dog food supporting lean working muscle (or a strict veterinary gluten-free diet for dogs diagnosed with Paroxysmal Gluten-Sensitive Dyskinesia / CECS).",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured small meals daily until roughly six months of age to support steady musculoskeletal development.",
+        "Three to four measured small meals per day until about six months old to support steady growth.",
       adult:
-        "Two measured meals daily on a consistent schedule to protect lean working weight and metabolic health.",
+        "Two measured meals per day on a regular routine to maintain lean working weight.",
       senior:
-        "Two portion-controlled meals daily adjusted for slower metabolism, dental wellness, and biliary/liver health."
+        "Two portion-controlled meals per day tailored to lower calorie needs, dental health, and liver/gallbladder wellness."
     },
 
     guidelines:
-      "Measure every meal accurately—primary-care veterinary data shows companion Border Terriers frequently weigh substantially more than lean working weights (5.9 to 7.1 kg for males and 5.1 to 6.4 kg for females), with overweight/obesity ranked as the breed's second most common clinical diagnosis (7.01%). Keep ribs easily felt beneath the thick skin, count all training treats within the daily budget, and keep clean fresh water continuously available. In any Border Terrier experiencing episodic conscious cramping/tremor episodes (CECS / PGSD) or overlapping chronic gastrointestinal or skin flare-ups, discuss serological gluten-antibody testing and a strict gluten-free diet trial with a veterinarian.",
+      "Measure every portion carefully—primary-care veterinary studies show companion Border Terriers often exceed lean working weights (5.9 to 7.1 kg for males and 5.1 to 6.4 kg for females), making overweight/obesity the breed's second most common diagnosis (7.01%). Keep ribs easy to feel beneath the thick skin, count treats within the daily calorie limit, and keep fresh water out at all times. If a Border Terrier develops conscious episodic cramping (CECS / PGSD) or recurring gut or skin flare-ups, discuss gluten-antibody blood testing and a strict gluten-free elimination diet with a veterinarian.",
 
     considerations: [
-      "Keep adults strictly lean to reduce strain on kneecaps, cruciate ligaments, and hips and lower obesity-linked metabolic risk.",
-      "Do not switch randomly to unverified boutique diets without veterinary input, but if gluten-sensitive dyskinesia (CECS / PGSD) is confirmed or strongly suspected, eliminate all gluten-containing foods and treats completely.",
-      "Store wild mushrooms and toxic garden plants away from inquisitive foraging terriers, and transition gradually between diet formulas over five to seven days."
+      "Keep adults lean to reduce stress on knees, cruciate ligaments, and hips and lower obesity-related risks.",
+      "If gluten-sensitive dyskinesia (CECS / PGSD) is diagnosed or strongly suspected, remove all gluten-containing foods and treats completely under veterinary guidance.",
+      "Keep foraging terriers away from wild mushrooms and toxic garden plants, and transition new foods gradually over five to seven days."
     ],
 
     note:
-      "Caloric needs differ markedly between active working/agility Border Terriers and quieter household companions. Consult a veterinarian to establish exact gram portions."
+      "Daily calorie needs vary widely between active working or agility dogs and quieter family pets; ask a veterinarian for exact portion sizes."
   },
 
   health: {
     overview:
-      "The Border Terrier is widely regarded as a hardy, relatively long-lived small working breed with a typical life expectancy of 12 to 15 years—a landmark 2017 primary-care veterinary study of 2,841 Border Terriers in England recorded a median longevity of 12.7 years (IQR 9.3–14.3), with periodontal disease (17.63%), overweight/obesity (7.01%), and otitis externa (6.71%) as the most common clinical diagnoses. Beyond everyday dental and ear care, peer-reviewed veterinary research highlights three breed-defining conditions that conscientious breeders and owners must know: Spongiform Leukoencephalomyelopathy (SLEM / 'Shaking Puppy Syndrome'—a severe autosomal-recessive neonatal white-matter tremor disorder characterized in 2012 and completely preventable via pre-breeding DNA testing available since October 2017), Paroxysmal Gluten-Sensitive Dyskinesia (PGSD, historically Canine Epileptoid Cramping Syndrome / Spike's Disease—an immune-mediated gluten intolerance linked in 2018 research to anti-transglutaminase-2 IgA and anti-gliadin IgG antibodies, causing conscious cramping episodes alongside gastrointestinal or skin signs and responding to a strict gluten-free diet), and Gallbladder Mucocele (GBM—for which a 2018 UK multicenter study established an extraordinary 85-fold higher odds in Border Terriers vs. other breeds). Pre-breeding hip, patella, cardiologist, and annual ophthalmologist screenings (monitoring juvenile cataracts, VSD, and mitral valve dysplasia), Cushing's syndrome awareness, and diligent dental hygiene complete proactive care.",
+      "The Border Terrier is generally a tough, long-lived small breed with a typical lifespan of 12 to 15 years. A 2017 primary-care veterinary study of 2,841 Border Terriers in England found a median lifespan of 12.7 years (IQR 9.3–14.3), with periodontal disease (17.63%), overweight/obesity (7.01%), and otitis externa (6.71%) as the top clinical diagnoses. Beyond everyday dental, weight, and ear care, peer-reviewed research points to three key breed-specific conditions: Spongiform Leukoencephalomyelopathy (SLEM, or 'Shaking Puppy Syndrome'—a severe autosomal-recessive neonatal white-matter tremor disorder described in 2012 and fully preventable through DNA testing available since October 2017), Paroxysmal Gluten-Sensitive Dyskinesia (PGSD, formerly Canine Epileptoid Cramping Syndrome / 'Spike's Disease'—an immune-mediated gluten intolerance linked in 2018 research to anti-transglutaminase-2 IgA and anti-gliadin IgG antibodies that triggers conscious cramping episodes often alongside gut or skin signs and typically improves on a strict gluten-free diet), and Gallbladder Mucocele (GBM—for which a 2018 UK multicenter study found 85-fold higher odds in Border Terriers than in other hospital breeds). Pre-breeding hip, patella, cardiologist, and annual ophthalmologist screenings (monitoring juvenile cataracts, VSD, and mitral valve dysplasia) plus Cushing's syndrome awareness round out proactive health care.",
 
     commonConditions: [
-      "Periodontal / dental disease, overweight/obesity, and otitis externa — the three most prevalent fine-level primary-care diagnoses in a 2017 study of 2,841 Border Terriers in England (periodontal disease 17.63%, overweight/obesity 7.01%, otitis externa 6.71%; grouped dental disorders 18.54%, enteropathy 11.68%, skin disorders 10.17%)",
-      "Gallbladder Mucocele (GBM) — accumulation of thick, immobile bile and mucus inside the gallbladder that can cause biliary obstruction or life-threatening rupture; a 2018 UK multicenter case-control study (51 affected Border Terriers) established a robust breed predisposition with 85 times the odds of GBM compared with other hospital breeds (without a clear link to endocrinopathies in Border Terriers), warranting prompt veterinary abdominal ultrasound if vomiting, abdominal pain, inappetence, or jaundice arises",
-      "Paroxysmal Gluten-Sensitive Dyskinesia (PGSD / Canine Epileptoid Cramping Syndrome / 'Spike's Disease') — an immune-mediated gluten intolerance characterized in a 2018 prospective study of 128 Border Terriers by elevated serum TG2-IgA and AGA-IgG antibodies; triggers episodic non-painful limb cramping/dyskinesia (onset 6 weeks to 7 years, lasting minutes to hours with full consciousness and no postictal phase) often overlapping with gastrointestinal signs (~50%) or skin hypersensitivity, and typically improving or resolving on a strictly gluten-free diet",
-      "Spongiform Leukoencephalomyelopathy (SLEM / 'Shaking Puppy Syndrome') — a severe autosomal-recessive neonatal white-matter myelin disorder clinically described in 2012, causing uncontrollable hind-limb tremors as puppies begin to stand and walk and progressing to full-body tremors with poor prognosis; completely preventable via pre-breeding DNA screening (available since October 2017; carriers must only be bred to DNA-clear dogs)",
-      "Congenital cardiac defects (ventricular septal defects / VSD and mitral valve dysplasia), juvenile cataracts (onset 2 to 4 years), and idiopathic epilepsy — actively monitored via pre-breeding cardiologist exams, annual veterinary ophthalmologist exams (until at least age 8), and careful pedigree tracking",
-      "Hip dysplasia (HD), patellar luxation, cranial cruciate ligament (CCL) injury, Cushing's syndrome (hyperadrenocorticism), and pyometra in intact females — orthopaedic and endocrine/reproductive conditions monitored via pre-breeding radiographs/exams and routine senior veterinary screening"
+      "Periodontal disease, overweight/obesity, and otitis externa — the top three primary-care diagnoses in a 2017 English study of 2,841 Border Terriers (periodontal disease 17.63%, overweight/obesity 7.01%, otitis externa 6.71%; grouped dental 18.54%, enteropathy 11.68%, skin 10.17%)",
+      "Gallbladder Mucocele (GBM) — buildup of thick, immobile bile and mucus inside the gallbladder that can cause bile-duct blockage or rupture; a 2018 UK multicenter study (51 affected Border Terriers) found 85 times higher odds of GBM compared with other breeds (without a clear link to endocrine disease in this breed), making prompt abdominal ultrasound vital if vomiting, belly pain, poor appetite, or jaundice appears",
+      "Paroxysmal Gluten-Sensitive Dyskinesia (PGSD / Canine Epileptoid Cramping Syndrome / 'Spike's Disease') — an immune-mediated gluten intolerance documented in a 2018 prospective study of 128 Border Terriers with elevated TG2-IgA and AGA-IgG antibodies; causes episodic conscious limb cramping (onset 6 weeks to 7 years, lasting minutes to hours with no post-seizure daze) often paired with gut signs (~50%) or skin sensitivity, and usually improves or resolves on a strict gluten-free diet",
+      "Spongiform Leukoencephalomyelopathy (SLEM / 'Shaking Puppy Syndrome') — a severe autosomal-recessive neonatal white-matter disorder first described in 2012, causing severe tremors as puppies start walking and carrying a poor outlook; fully preventable through pre-breeding DNA screening (available since October 2017; carriers must only be paired with DNA-clear mates)",
+      "Congenital heart defects (ventricular septal defect / VSD and mitral valve dysplasia), juvenile cataracts (typically ages 2 to 4), and idiopathic epilepsy — monitored via pre-breeding cardiologist exams, annual veterinary ophthalmologist checks (at least through age 8), and careful pedigree tracking",
+      "Hip dysplasia (HD), patellar luxation, cranial cruciate ligament (CCL) tears, Cushing's syndrome (hyperadrenocorticism), and pyometra in unspayed females — orthopaedic, endocrine, and reproductive conditions managed through pre-breeding screenings and regular senior checkups"
     ],
 
     preventiveCare: [
-      "Insist on documented public pre-breeding health clearances for both parents: DNA test for Spongiform Leukoencephalomyelopathy (SLEM) ensuring two carriers are never mated together, official radiographic hip dysplasia evaluation, clinical patellar luxation exam, board-certified veterinary cardiologist heart exam (with pediatric puppy murmur checks), and annual board-certified veterinary ophthalmologist eye examination.",
-      "Brush teeth daily or several times weekly and schedule routine veterinary dental assessments to prevent periodontal disease—the breed's #1 primary-care diagnosis.",
-      "Keep adults strictly lean near working weight (5.1 to 7.1 kg) on measured rations, check drop ears weekly, and condition agility dogs carefully before intense jumping or sharp turns.",
-      "Seek prompt veterinary investigation—including abdominal ultrasound—for unexplained vomiting, lethargy, abdominal discomfort, or jaundice (given strong GBM predisposition), and film any unusual conscious cramping episodes to help distinguish PGSD from epilepsy."
+      "Ask breeders for documented public health clearances on both parents: SLEM DNA testing so two carriers are never mated, hip dysplasia radiographs, patellar luxation exam, board-certified veterinary cardiologist heart exam (with puppy murmur checks), and annual board-certified ophthalmologist eye exams.",
+      "Brush teeth daily or several times weekly and schedule regular veterinary dental care to prevent periodontal disease, the breed's most common primary-care issue.",
+      "Keep adults lean near working weight (5.1 to 7.1 kg) on measured meals, check folded ears weekly, and condition active dogs gradually before intense agility work.",
+      "Seek prompt veterinary care—including abdominal ultrasound—for unexplained vomiting, lethargy, abdominal pain, or jaundice (given strong GBM risk), and record video of any conscious cramping episodes to help distinguish PGSD from epilepsy."
     ],
 
     recommendedScreenings: [
-      "DNA test for Spongiform Leukoencephalomyelopathy (SLEM / Shaking Puppy Syndrome) prior to breeding (or verified one-generation clear by parentage)",
-      "Radiographic hip dysplasia (HD) evaluation prior to breeding",
-      "Clinical veterinary patellar luxation evaluation prior to breeding",
-      "Annual ophthalmic examination by a board-certified veterinary ophthalmologist (continuing to at least age 8 in breeding dogs to monitor for juvenile/late-onset cataracts)",
-      "Cardiac examination by a board-certified veterinary cardiologist (basic or echocardiogram if any murmur is detected) prior to breeding"
+      "Pre-breeding DNA test for Spongiform Leukoencephalomyelopathy (SLEM / Shaking Puppy Syndrome), or verified one-generation clear by parentage",
+      "Pre-breeding hip dysplasia (HD) radiographic evaluation",
+      "Pre-breeding clinical veterinary patellar luxation check",
+      "Annual eye exam by a board-certified veterinary ophthalmologist (continuing at least to age 8 in breeding dogs for juvenile and later-onset cataracts)",
+      "Pre-breeding cardiac exam by a board-certified veterinary cardiologist (basic exam, or echocardiogram if any murmur is heard)"
     ],
 
     dentalCare:
-      "Brush teeth daily or several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental cleanings—periodontal disease was recorded in 17.63% of primary-care Border Terriers in England.",
+      "Brush teeth daily or several times a week with canine enzymatic toothpaste and schedule regular veterinary dental cleanings—periodontal disease affected 17.63% of primary-care Border Terriers in England.",
 
     earCare:
-      "Inspect and gently clean the small, close-folding V-shaped drop ears weekly—and after wet woodland outings—to prevent wax buildup, burrs, and outer ear infections (recorded in 6.71% of primary-care Border Terriers).",
+      "Check and gently clean the small, close-folding V-shaped ears every week—and after wet woodland walks—to reduce wax buildup, burrs, and outer ear infections (6.71% in English primary-care data).",
 
     skinCare:
-      "Hand-strip dead outer wire hair at least twice a year (rather than clipping) and comb weekly to keep the thick, loose protective skin healthy, watching for allergic dermatitis or gluten-linked skin flare-ups."
+      "Hand-strip dead outer wire hair at least twice a year (avoiding clipping) and comb weekly to keep the thick, loose skin clean, watching for allergic itching or gluten-related skin flare-ups."
   },
 
   suitability: {
@@ -304,72 +303,73 @@ export const border_terrier: Breed = {
     apartmentLiving: true,
 
     idealFor: [
-      "Active families with respectful children, committed first-time owners, and active seniors wanting a cheerful, affectionate, portable 5.1 to 7.1 kg terrier",
-      "Town, apartment, or country dwellers able to commit 60 to 90 minutes daily to brisk leashed walks, games, and mental enrichment",
-      "Multi-dog homes seeking a terrier that generally gets along far more amiably with other dogs than more scrappy earthdogs",
-      "Dog-sports enthusiasts wanting a plucky, responsive partner for agility, obedience, rally, earthdog, barn hunt, or tracking"
+      "Active families with respectful children, dedicated first-time owners, and active seniors looking for a cheerful, affectionate, portable 5.1 to 7.1 kg terrier",
+      "City, apartment, or country households able to provide 60 to 90 minutes of daily brisk walks, games, and mental enrichment",
+      "Multi-dog households wanting a terrier that is typically much more sociable with other dogs than scrappier earthdogs",
+      "Dog-sports fans wanting a plucky, biddable partner for agility, obedience, rally, earthdog, barn hunt, or tracking"
     ],
 
     notIdealFor: [
-      "Sedentary owners expecting a low-activity lapdog satisfied with brief toilet breaks",
-      "Households leaving a deeply family-oriented terrier alone indoors all day or confined outdoors in a kennel",
-      "Homes with free-roaming small pets (pet rats, hamsters, rabbits, or unintroduced cats) given its intense vermin-hunting prey drive",
-      "Owners unwilling to maintain secure dig-proof fencing, lifelong recall work, or twice-yearly hand-stripping coat care"
+      "Low-activity households expecting a couch companion satisfied with short backyard breaks",
+      "Owners who leave a deeply people-oriented terrier alone all day or housed outdoors alone",
+      "Homes with loose small pets (hamsters, rats, rabbits, or unintroduced cats) due to its strong vermin-hunting instinct",
+      "Owners unwilling to maintain dig-proof fencing, ongoing recall practice, or twice-yearly hand-stripping coat care"
     ]
   },
 
   funFacts: [
-    "The Border Terrier's signature broad, flat, short-muzzled face is universally described as an 'otter head'—an unmistakable hallmark that immediately sets it apart from narrower-faced British terriers.",
-    "To prove a Border Terrier is narrow enough to squeeze down rocky fox earths, judges and working huntsmen check that the hound is 'spannable'—meaning a person's two hands can reach cleanly around its ribcage behind the shoulders.",
-    "Bred to run alongside packs of Border Foxhounds and follow mounted huntsmen across the Anglo-Scottish hills, Border Terriers have noticeably longer legs and a far more dog-friendly temperament than most traditional earthdogs.",
-    "A remarkable veterinary neurology breakthrough revealed that 'Spike's Disease' (Canine Epileptoid Cramping Syndrome) in Border Terriers is actually an immune-mediated gluten sensitivity—meaning affected dogs often stop cramping completely on a strictly gluten-free diet.",
-    "Despite its tough working-terrier grit, a 2018 UK hospital study uncovered a surprising internal vulnerability: Border Terriers showed 85 times higher odds of developing gallbladder mucoceles than other breeds, making early ultrasound vigilance vital for middle-aged and senior dogs."
+    "The Border Terrier's broad, flat, short-muzzled face is famously nicknamed an 'otter head'—an instant giveaway that sets it apart from longer-headed British terriers.",
+    "To make sure a Border Terrier is narrow enough to slip into rocky fox earths, evaluators check that it is 'spannable'—meaning two hands can wrap cleanly around its ribcage behind the shoulders.",
+    "Because it was bred to run alongside packs of Border Foxhounds and keep pace with mounted riders across the hills, it has longer legs and a noticeably friendlier attitude toward other dogs than most traditional earthdogs.",
+    "Veterinary neurology research discovered that 'Spike's Disease' (Canine Epileptoid Cramping Syndrome) in Border Terriers is actually an immune-mediated gluten intolerance—meaning many affected dogs improve dramatically or stop cramping on a strict gluten-free diet.",
+    "A 2018 UK referral-hospital study uncovered a striking internal risk in this otherwise rugged breed: Border Terriers had 85 times higher odds of developing gallbladder mucoceles than other breeds, making early ultrasound checks valuable for middle-aged and older dogs."
   ],
 
   faq: [
     {
       question: "What is a Border Terrier?",
       answer:
-        "The Border Terrier is a small, narrow-chested, longer-legged British working terrier from the Anglo-Scottish Borders, famed for its distinctive otter-like head, thick loose hide, harsh weatherproof wire double coat, and cheerful, affectionate, dog-sociable nature."
+        "The Border Terrier is a small, narrow-chested, longer-legged British working terrier from the English-Scottish Borders, known for its otter-like head, thick loose hide, harsh wire double coat, and cheerful, affectionate, dog-sociable temperament."
     },
     {
       question: "How tall and heavy is a Border Terrier?",
       answer:
-        "Adult Border Terriers typically stand 12 to 15 inches at the withers, with hardworking adult weights of 5.9 to 7.1 kg for males and 5.1 to 6.4 kg for females."
+        "Adult Border Terriers typically stand 12 to 15 inches at the withers, with working adult weights of 5.9 to 7.1 kg for males and 5.1 to 6.4 kg for females."
     },
     {
       question: "How long does a Border Terrier live?",
       answer:
-        "Border Terriers are hardy, relatively long-lived small terriers with a typical life expectancy of 12 to 15 years (a large primary-care veterinary study in England recorded a median lifespan of 12.7 years)."
+        "Border Terriers typically live 12 to 15 years, supported by their sturdy working build (a large primary-care veterinary study in England recorded a median lifespan of 12.7 years)."
     },
     {
       question: "Can a Border Terrier live in an apartment and with first-time owners?",
       answer:
-        "Yes—their compact 5.1 to 7.1 kg size, cheerful affectionate disposition, and eager-to-please trainability make them great companions for apartments, active seniors, and committed first-time owners, provided they receive 60 to 90 minutes of daily brisk walks, mental games, and consistent recall training."
+        "Yes—their compact 5.1 to 7.1 kg size, warm personality, and eager-to-please nature suit apartments, active seniors, and committed first-time owners, as long as they get 60 to 90 minutes of daily exercise, mental stimulation, and steady recall training."
     },
     {
       question: "How much grooming and shedding should I expect from a Border Terrier?",
       answer:
-        "When properly maintained, their harsh wire double coat sheds minimally and resists dirt: comb once or twice a week, bathe only when needed, and hand-strip (pluck) the dead outer coat at least twice a year rather than clipping it soft—paired with daily toothbrushing and weekly drop-ear checks."
+        "Their harsh wiry double coat sheds lightly and shrugs off dirt when properly cared for: comb once or twice a week, bathe only when muddy, and hand-strip dead outer hair at least twice a year rather than clipping it soft—paired with daily toothbrushing and weekly ear checks."
     },
     {
       question: "Are Border Terriers good with children, other dogs, and cats?",
       answer:
-        "They are famously loving, playful companions with respectful children and—having been bred to run alongside packs of foxhounds—generally get along well with other dogs. However, their strong earthdog prey drive means small pets (like rodents or rabbits) are unsafe and cats require careful puppy-stage introductions."
+        "They are famously affectionate, playful companions for respectful children and—having run alongside foxhound packs—usually get along well with other dogs. Still, their strong earthdog prey drive makes small pets like rodents or rabbits unsafe, and cats need careful early introductions."
     },
     {
       question: "What coat colours do Border Terriers come in?",
       answer:
-        "Four base colours are accepted: red, wheaten, grizzle and tan (light, red, or dark grizzle), and blue and tan—often featuring a characteristic dark muzzle. Solid black is not an accepted colour."
+        "Four base colours are accepted: red, wheaten, grizzle and tan (light, red, or dark grizzle), and blue and tan—often paired with a dark muzzle. Solid black is not an accepted colour."
     },
     {
       question: "What are the main health concerns for a Border Terrier?",
       answer:
-        "Overall a sturdy, long-lived breed, its main documented clinical and screening priorities are periodontal disease (17.63% in UK primary-care data), overweight/obesity, outer ear infections, gallbladder mucocele (GBM, 85-fold higher odds in a UK referral study), Paroxysmal Gluten-Sensitive Dyskinesia (CECS / PGSD, responsive to a gluten-free diet), DNA-testable neonatal Spongiform Leukoencephalomyelopathy (SLEM), juvenile cataracts, congenital heart defects, hip dysplasia, patellar luxation, and Cushing's syndrome."
+        "Overall a sturdy, long-lived terrier, its main documented health priorities are periodontal disease (17.63% in UK primary-care data), overweight/obesity, outer ear infections, gallbladder mucocele (GBM, 85-fold higher odds in a UK referral study), Paroxysmal Gluten-Sensitive Dyskinesia (CECS / PGSD, responsive to a gluten-free diet), DNA-testable neonatal Spongiform Leukoencephalomyelopathy (SLEM), juvenile cataracts, congenital heart defects, hip dysplasia, patellar luxation, and Cushing's syndrome."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
     "fci-border-terrier-official-standard",
     "fci-border-terrier-nomenclature",
     "rkc-border-terrier-breed-standard",
@@ -382,17 +382,23 @@ export const border_terrier: Breed = {
     "pmc-allerton-2018-border-terrier-gbm",
     "pmc-lowrie-2018-border-terrier-pgsd",
     "pubmed-martin-vaquero-2012-border-terrier-slem",
+    "the-dog-api",
     "wikimedia-border-terrier-image-001-blanshard",
     "wikimedia-buster-red-grizzle-border-terrier-chadwest"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
-      note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Canis lupus familiaris Linnaeus, 1758 (ITIS TSN 726821)"
+        }
+      ],
+      verifiedOn: "2026-12-13",
+      note: "Verified domestic-dog taxonomy from NatureServe Explorer."
     },
 
     alternateNames: {
@@ -412,10 +418,15 @@ export const border_terrier: Breed = {
           id: "btca-border-terrier-breed-health",
           role: "verified",
           locator: "Uses common breed abbreviation 'BT'."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names (Coquetdale Terrier, Reedwater Terrier)"
         }
       ],
-      verifiedOn: "2026-12-02",
-      note: "Verified across The Royal Kennel Club, SKK, BTCA, and veterinary literature."
+      verifiedOn: "2026-12-13",
+      note: "Verified across The Royal Kennel Club, SKK, BTCA, and The Dog API."
     },
 
     group: {
@@ -440,11 +451,16 @@ export const border_terrier: Breed = {
           id: "akc-border-terrier-breed-profile",
           role: "verified",
           locator: "AKC Terrier Group"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.breed_group (Terrier)"
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group label phrased without registry, section, or trial terms per Rule 5."
     },
 
     origin: {
@@ -464,10 +480,15 @@ export const border_terrier: Breed = {
           id: "skk-borderterrier-profile",
           role: "verified",
           locator: "Historik: Originated where England and Scotland meet ('The Border District')."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.origin (Border regions between England and Scotland)"
         }
       ],
-      verifiedOn: "2026-12-02",
-      note: "Country (Great Britain) and borderland regional origin verified directly from FCI Standard No. 10, RKC, and SKK."
+      verifiedOn: "2026-12-13",
+      note: "Country (Great Britain) and borderland regional origin verified directly from FCI Standard No. 10, RKC, SKK, and The Dog API."
     },
 
     overview: {
@@ -486,7 +507,7 @@ export const border_terrier: Breed = {
         {
           id: "rkc-border-terrier-breed-profile",
           role: "verified",
-          locator: "Border Foxhounds / 1880 naming / Northumberland and Scotland / Reedwater & Coquetdale names / close alignment between working and show lines"
+          locator: "Border Foxhounds / 1880 naming / Northumberland and Scotland / Reedwater & Coquetdale names / close alignment between working and companion lines"
         },
         {
           id: "skk-borderterrier-profile",
@@ -497,11 +518,16 @@ export const border_terrier: Breed = {
           id: "akc-border-terrier-breed-profile",
           role: "verified",
           locator: "Recognized by AKC in 1930; town-and-country adaptability; longer legs than other small terriers"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description, breed.history"
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note:
-        "Synthesized in original prose from FCI Standard No. 10 (2026), FCI Nomenclature No. 10, RKC, AKC, and SKK."
+        "Synthesized in original prose from FCI Standard No. 10 (2026), FCI Nomenclature No. 10, RKC, AKC, SKK, and The Dog API."
     },
 
     physical: {
@@ -518,7 +544,7 @@ export const border_terrier: Breed = {
           locator: "Confirms withers height slightly > withers-to-tail by 1-1.5 in, dark hazel eyes, dark muzzle desirable, loose-fitting thick hide, non-curling/non-waving broken topcoat, minor white on chest tolerated while white on feet penalized"
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note:
         "All proportions, otter head, spannable narrow body, thick loose skin, harsh double coat, and four colour bases follow FCI Standard No. 10 (2026), RKC Standard (2026), and AKC Standard (1990)."
     },
@@ -535,11 +561,16 @@ export const border_terrier: Breed = {
           id: "fci-border-terrier-official-standard",
           role: "cited",
           locator: "FCI Standard No. 10 and RKC Standard omit numeric height bounds, specifying weight and spannable working proportion instead."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.height.metric (males 33–41 cm, females 28–36 cm)"
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note:
-        "Neither FCI Standard No. 10 nor The Royal Kennel Club Breed Standard publishes numeric height bounds; preserved verbatim in published unit of inches (12 to 15 in) from the AKC breed profile."
+        "Neither FCI Standard No. 10 nor The Royal Kennel Club Breed Standard publishes numeric height bounds; preserved verbatim in inches (12 to 15 in) from the AKC breed profile. The Dog API lists sex-specific metric ranges (33–41 cm males, 28–36 cm females)."
     },
 
     "physical.weight": {
@@ -559,11 +590,16 @@ export const border_terrier: Breed = {
           id: "akc-border-terrier-official-standard",
           role: "cited",
           locator: "AKC Official Standard publishes hardworking weights of 13-15.5 pounds (dogs) and 11.5-14 pounds (bitches)."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.weight.metric (males 6–7 kg, females 5–6.5 kg)"
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note:
-        "Preserved verbatim in published unit of kilograms (males 5.9 to 7.1 kg, females 5.1 to 6.4 kg) from the current FCI Standard No. 10 (2026-10-06)."
+        "Preserved verbatim in kilograms (males 5.9 to 7.1 kg, females 5.1 to 6.4 kg) from the current FCI Standard No. 10 (2026-10-06), with rounded RKC/The Dog API figures (6–7 kg / 5–6.5 kg) and AKC pound bounds noted."
     },
 
     "physical.lifespanYears": {
@@ -583,10 +619,39 @@ export const border_terrier: Breed = {
           id: "pmc-oneill-2017-uk-border-terrier-epidemiology",
           role: "verified",
           locator: "Canine Genet Epidemiol 2017 (PMC5702187): Median longevity 12.7 years (IQR 9.3-14.3, range 1.0-17.5)."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span (12–15 years)"
         }
       ],
-      verifiedOn: "2026-12-02",
-      note: "Verified from AKC breed profile and corroborated by RKC and UK primary-care longevity data."
+      verifiedOn: "2026-12-13",
+      note: "Verified from AKC breed profile and The Dog API, corroborated by RKC and UK primary-care longevity data."
+    },
+
+    "physical.coatColors": {
+      reliability: "official_standard",
+      sources: [
+        {
+          id: "fci-border-terrier-official-standard",
+          role: "verified",
+          locator: "COLOUR: Red, wheaten, grizzle and tan, or blue and tan. Any other colour or combination of colours unacceptable."
+        },
+        {
+          id: "rkc-border-terrier-breed-standard",
+          role: "verified",
+          locator: "Colour: Red, wheaten, grizzle and tan, or blue and tan."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "GET /breeds/{id}/colours (includes species-wide variants such as Black, Brindle, Merle, Cream, Fawn, Liver, Tricolour, and White)"
+        }
+      ],
+      verifiedOn: "2026-12-13",
+      note:
+        "Retained only the four official base colours from FCI Standard No. 10 and RKC; excluded species-wide colour labels from The Dog API."
     },
 
     "physical.sheddingLevel": {
@@ -603,7 +668,7 @@ export const border_terrier: Breed = {
           locator: "Skötsel: Harsh outer coat must be hand-stripped (plucked) at least twice a year with regular combing between strips."
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -617,7 +682,7 @@ export const border_terrier: Breed = {
         }
       ],
       verifiedOn: null,
-      note: "Editorial estimate inferred from clean-fitting terrier muzzle conformation."
+      note: "Editorial estimate inferred from clean-fitting terrier muzzle structure."
     },
 
     "temperament.traits": {
@@ -636,10 +701,15 @@ export const border_terrier: Breed = {
         {
           id: "rkc-border-terrier-breed-profile",
           role: "verified",
-          locator: "Less dog-aggressive than many terriers due to running with foxhounds; strong prey drive and digging instinct; eager to please and one of the easier terriers to train; working vs. show line differences; dislikes prolonged alone time."
+          locator: "Less dog-aggressive than many terriers due to running with foxhounds; strong prey drive and digging instinct; eager to please and one of the easier terriers to train; working vs. companion line differences; dislikes prolonged alone time."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.temperament (Affectionate, intelligent, alert, energetic, courageous, adaptable)"
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -655,6 +725,11 @@ export const border_terrier: Breed = {
           id: "rkc-border-terrier-breed-profile",
           role: "cited",
           locator: "Less dog-aggressive than many terriers, strong prey drive, lively active companion"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.temperament (Affectionate, intelligent, alert, energetic, courageous, adaptable)"
         }
       ],
       verifiedOn: null,
@@ -695,7 +770,7 @@ export const border_terrier: Breed = {
           locator: "Egenskaper: Aktivitet Medelhög (moderate-high); active hunting terrier enjoying laps indoors after thorough exercise."
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -727,7 +802,7 @@ export const border_terrier: Breed = {
           locator: "Adapts well to city life as long as it gets plenty of daily exercise."
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -740,7 +815,7 @@ export const border_terrier: Breed = {
           locator: "Size of garden: Small/medium garden; secure fencing essential due to digging and chasing instincts."
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -753,7 +828,7 @@ export const border_terrier: Breed = {
           locator: "British border-hill origin, thick protective skin, and harsh dense double coat with close undercoat."
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -766,7 +841,7 @@ export const border_terrier: Breed = {
           locator: "Temperament: Thrive on being part of family life and do not do well left alone for long periods or kept purely as an outdoor dog."
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note: null
     },
 
@@ -789,7 +864,7 @@ export const border_terrier: Breed = {
           locator: "Notes toxic wild mushroom awareness for foraging Border Terriers."
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note:
         "Feeding guidance is directly grounded in UK primary-care obesity data and peer-reviewed PGSD gluten-free dietary management."
     },
@@ -835,9 +910,9 @@ export const border_terrier: Breed = {
           locator: "Good Practice pre-breeding test: DNA test for spongiform leucoencephalomyelopathy (SLEM)."
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note:
-        "Synthesizes four peer-reviewed veterinary studies alongside BTCA/OFA CHIC and Royal Kennel Club health guidelines without naming clubs or registries in user-facing text."
+        "Synthesizes four peer-reviewed veterinary studies alongside BTCA/OFA CHIC and Royal Kennel Club health guidelines."
     },
 
     "health.commonConditions": {
@@ -874,9 +949,9 @@ export const border_terrier: Breed = {
           locator: "Notes cramps, allergic skin/ear/eye/stomach issues, and pyometra in intact females"
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note:
-        "Explicitly stratifies primary-care population prevalences (periodontal disease, obesity, ear infections), strongly established breed predispositions (GBM, PGSD/CECS, SLEM), and CHIC-screened cardiac/ocular/orthopaedic conditions."
+        "Distinguishes primary-care population prevalences (periodontal disease, obesity, ear infections), strongly established breed predispositions (GBM, PGSD/CECS, SLEM), and screened cardiac/ocular/orthopaedic conditions."
     },
 
     "health.preventiveCare": {
@@ -911,9 +986,9 @@ export const border_terrier: Breed = {
           locator: "Good Practice test: DNA test for spongiform leucoencephalomyelopathy (SLEM)."
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note:
-        "Summarizes BTCA/OFA CHIC and Royal Kennel Club pre-breeding screening panels without naming clubs or registries in user-facing prose."
+        "Summarizes BTCA/OFA CHIC and Royal Kennel Club pre-breeding screening panels."
     },
 
     "health.dentalCare": {
@@ -925,7 +1000,7 @@ export const border_terrier: Breed = {
           locator: "Periodontal disease is the most common fine-level disorder in English primary-care Border Terriers (17.63%; grouped dental disorders 18.54%)."
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note: "Directly grounded in primary-care epidemiological prevalence of periodontal disease."
     },
 
@@ -938,7 +1013,7 @@ export const border_terrier: Breed = {
           locator: "Otitis externa is the third most common fine-level disorder in English primary-care Border Terriers (6.71%; grouped ear disorders 9.04%)."
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note: "Directly grounded in primary-care epidemiological prevalence of otitis externa."
     },
 
@@ -1003,7 +1078,7 @@ export const border_terrier: Breed = {
           locator: "85-fold higher odds of gallbladder mucocele in Border Terriers in UK referral centres"
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note: "Verified anatomical, historical, neurological, and internal-medicine facts."
     },
 
@@ -1044,13 +1119,18 @@ export const border_terrier: Breed = {
           id: "pmc-lowrie-2018-border-terrier-pgsd",
           role: "verified",
           locator: "PGSD / CECS gluten-free diet response"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.life_span (12-15 years)"
         }
       ],
-      verifiedOn: "2026-12-02",
+      verifiedOn: "2026-12-13",
       note:
-        "FAQ answers synthesize FCI Standard No. 10 (2026), RKC, AKC, BTCA, SKK, and peer-reviewed veterinary studies without naming clubs or registries in user-facing prose."
+        "FAQ answers synthesize FCI Standard No. 10 (2026), RKC, AKC, BTCA, SKK, The Dog API, and peer-reviewed veterinary studies."
     }
   },
 
-  updatedOn: "2026-12-02"
+  updatedOn: "2026-12-13"
 };

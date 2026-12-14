@@ -335,6 +335,8 @@ import { bracco_italiano } from "./bracco_italiano";
 import { polish_greyhound } from "./polish_greyhound";
 import { canaan_dog } from "./canaan_dog";
 import { wirehaired_pointing_griffon } from "./wirehaired_pointing_griffon";
+import { tibetan_spaniel } from "./tibetan_spaniel";
+import { spanish_water_dog } from "./spanish_water_dog";
 
 
 export const breedData: readonly Breed[] = [
@@ -669,4 +671,6 @@ export const breedData: readonly Breed[] = [
   polish_greyhound,
   canaan_dog,
   wirehaired_pointing_griffon,
+  tibetan_spaniel,
+  spanish_water_dog,
 ];

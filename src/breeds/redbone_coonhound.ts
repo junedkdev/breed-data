@@ -24,7 +24,7 @@ export const redbone_coonhound: Breed = {
         "https://commons.wikimedia.org/wiki/File:My_Redbone_Coonhound,_Daisy_(4004720379).jpg",
       title: "My Redbone Coonhound, Daisy (4004720379).jpg",
       description:
-        "An adult female Redbone Coonhound showcasing her rich solid mahogany-red short smooth coat, classically sculpted hound head with pleading dark eyes, black nose, and long fine-textured pendulous ears.",
+        "Portrait of an adult female Redbone Coonhound displaying her glossy solid mahogany-red short coat, sculpted hound head with soft dark eyes, black nose, and long fine-textured hanging ears.",
       creator: "Brent Hoard",
       uploader: "Ser Amantio di Nicolao",
       capturedOn: "2009-10-02",
@@ -35,7 +35,7 @@ export const redbone_coonhound: Breed = {
       attribution:
         "Photo by Brent Hoard, Wikimedia Commons, CC BY 2.0. Source: https://commons.wikimedia.org/wiki/File:My_Redbone_Coonhound,_Daisy_(4004720379).jpg. License: https://creativecommons.org/licenses/by/2.0/. Changes, if any, must be indicated.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-08"
+      metadataCheckedOn: "2026-12-14"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Lena_the_Redbone_Coonhound.jpg",
@@ -43,7 +43,7 @@ export const redbone_coonhound: Breed = {
         "https://commons.wikimedia.org/wiki/File:Lena_the_Redbone_Coonhound.jpg",
       title: "Lena the Redbone Coonhound.jpg",
       description:
-        "An adult Redbone Coonhound outdoors, highlighting the breed's sleek muscular build, glossy rich red coat, deep chest, strong straight limbs, and alert, gentle expression.",
+        "Outdoor view of an adult Redbone Coonhound highlighting its sleek muscular frame, deep chest, rich red coat, straight sturdy legs, and calm, alert expression.",
       creator: "Dmdir84",
       uploader: "Dmdir84~commonswiki",
       capturedOn: "2007-07-10",
@@ -54,28 +54,28 @@ export const redbone_coonhound: Breed = {
       attribution:
         "Photo by Dmdir84, Wikimedia Commons, released into the public domain by the copyright holder. Source: https://commons.wikimedia.org/wiki/File:Lena_the_Redbone_Coonhound.jpg.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-08"
+      metadataCheckedOn: "2026-12-14"
     }
   ],
 
   overview: {
     summary:
-      "A streamlined, surefooted, and richly mahogany-red American coonhound crafted for tireless trailing from lowlands to rocky mountains, uniting a sweet ringing voice and relentless treeing drive outdoors with a mellow, affectionate, eager-to-please heart indoors.",
+      "A sleek, surefooted, solid mahogany-red American scenthound built to trail game across swamps and rocky ridges, pairing a ringing musical bay and tireless treeing drive outdoors with a calm, loving, eager-to-please nature at home.",
 
     description:
-      "The Redbone Coonhound is a medium-to-large, powerfully muscled American scenthound whose sleek, glossy red coat and clean athletic contours look almost sculpted from polished mahogany. Balanced and square in proportion—with shoulder-to-ground height matching sternum-to-buttock length and withers rising slightly above the hips—it combines a deep broad chest, well-sprung ribs, strong slightly arched loins, straight well-boned limbs angled near 90 degrees at the shoulders, compact cat-paw feet, and a medium-length saber-like tail carrying a very slight brush. Its classic hound head features a moderately broad flat skull, a well-balanced square muzzle ending in a large open black nose, a scissors or even bite, round dark brown to hazel eyes projecting a famously 'pleading' expression without drooping eyelids, and moderately low-set, fine-textured pendulous ears stretching nearly to the nose tip. Draped in a short, smooth, protective solid-red coat (allowing a dark muzzle and minor white on the toes or brisket), the Redbone shifts effortlessly from a calm, kindly, lounging family companion indoors to a swift, fearless, cold-nosed hunter and enthusiastic swimmer in the woods.",
+      "The Redbone Coonhound is a medium-to-large, leanly muscled American hound whose glossy crimson-to-mahogany coat highlights its clean, athletic build. Square in outline—with shoulder height matching sternum-to-buttock length and withers slightly higher than the hips—it combines a broad deep chest, well-sprung ribs, strong slightly arched loins, straight well-boned legs with matched ~90-degree angulation, compact cat-like paws, and a medium-length saber tail carrying a light brush. Its balanced hound head features a moderately broad flat skull, a square muzzle ending in a large open black nose, a scissors or even bite, wide-set round dark brown to hazel eyes with a gentle pleading look (free of sagging lids), and moderately low-set, fine-textured hanging ears reaching nearly to the nose tip. Wearing a short, smooth, protective solid-red coat (allowing a dark muzzle and minor white on the toes or brisket), the Redbone moves smoothly from a relaxed, affectionate house companion to a swift, cold-nosed tracker and eager swimmer outdoors.",
 
     history:
-      "One of six distinct American coonhound breeds forged by early settlers expanding south and west, the Redbone Coonhound traces its roots to red foxhounds brought from Scotland in the late 1700s, later enriched with Red Irish Foxhound and Bloodhound lines. In the 1840s, Georgia planter George F. L. (L.F.W.) Birdsong—seeking a faster, keener hound capable of running wily red foxes and treeing raccoons—acquired the renowned hunting pack of Dr. Thomas Y. Henry (a grandson of Patrick Henry) and began systematic selection; the breed's enduring name likely honours an influential early breeder, Peter Redbone. Early hounds often carried black saddles over red coats ('saddlebacks'), until dedicated breeders bred out the dark saddle to fix today's uniform, flashy solid-red coat alongside swift treeing certainty and an exceptional cold nose. Becoming the second coonhound breed granted formal American registry status in 1902, the Redbone rose to world championship prominence after World War II—winning the inaugural 1948 World Championship—and captured the public imagination through Wilson Rawls's beloved 1961 classic *Where the Red Fern Grows*. Full major-registry sporting recognition in the United States followed in 2009–2010, and today the Redbone thrives not only in coonhound field trials and big-game treeing but also as a tenacious search-and-rescue, trailing, and family dog.",
+      "One of six distinct American coonhound breeds shaped by settlers expanding through the South, the Redbone Coonhound descends from red foxhounds brought from Scotland in the late 1700s, later blended with Red Irish Foxhound and Bloodhound lines. In the 1840s, Georgia planter George F. L. (L.F.W.) Birdsong—wanting a swifter, sharper hound for red foxes and treeing raccoons—acquired the hunting pack of Dr. Thomas Y. Henry (grandson of Patrick Henry) and began focused selection; the breed's name likely honours early breeder Peter Redbone. Early hounds often showed black saddles over red coats ('saddlebacks') until breeders selected out the dark saddle to establish today's uniform solid-red jacket alongside reliable treeing and an outstanding cold nose. Granted formal American breed recognition in 1902 as only the second coonhound recognized, the Redbone won the first Coonhound World Championship in 1948 and gained lasting fame in Wilson Rawls's 1961 novel *Where the Red Fern Grows*. Full national sporting recognition in the United States followed in 2009–2010, and modern Redbones excel in coonhound hunting events, big-game treeing, search-and-rescue, tracking, and active family life.",
 
     originalPurpose:
-      "Trailing and treeing raccoons—as well as hunting larger quarry such as bear and cougar—across terrain ranging from southern swamplands to steep rocky mountains.",
+      "Tracking and treeing raccoons—as well as hunting larger quarry such as bear and cougar—across varied terrain from southern swamps to steep rocky mountains.",
 
     currentRoles: [
-      "Working raccoon-treeing and multi-terrain big-game scenthound",
-      "Organised coonhound field-trial, night-hunt, and water-race competitor",
-      "Search-and-rescue, land/water cadaver detection, and wilderness trailing partner",
-      "Mellow, devoted, athletic companion for active outdoor families"
+      "Working raccoon-treeing and all-terrain big-game scenthound",
+      "Competitor in coonhound hunting events, night hunts, and water races",
+      "Search-and-rescue, land and water cadaver detection, and wilderness tracking dog",
+      "Relaxed, devoted, athletic companion for active outdoor families"
     ]
   },
 
@@ -112,43 +112,43 @@ export const redbone_coonhound: Breed = {
     },
 
     coatType:
-      "Short, smooth, glossy single coat that is coarse enough to shield the skin from briars, thorny brush, and cold water while lying sleekly over lean muscle.",
+      "Short, smooth, glossy single coat that lies close over lean muscle while remaining coarse enough to shield the skin from briars, dense brush, and cold water.",
 
     coatLength: "Short",
 
     coatColors: [
-      "Solid rich red (preferred—ranging from deep crimson to polished mahogany)",
-      "Solid red with a dark muzzle and/or a small amount of white limited to the toes or an area on the brisket no larger than an open hand (white extending past the toes, excessive chest white, or white leg stockings are faulted)"
+      "Solid rich red (preferred, ranging from deep crimson to polished mahogany)",
+      "Solid red with a dark muzzle and/or minor white limited to the toes or a brisket patch no larger than an open hand (white extending past the toes, heavy chest white, or white leg stockings are faulted)"
     ],
 
     sheddingLevel:
-      "Moderate; the short, smooth single coat sheds lightly to moderately throughout the year and stays gleaming with weekly hound-mitt brushing",
+      "Moderate; the short smooth single coat sheds steadily at a light-to-moderate level and keeps a rich shine with weekly hound-mitt brushing",
 
     droolingLevel:
-      "Low to moderate; cleaner in throat and lip than heavier mastiff-type hounds (allowing only a slight fold of skin below the jaw angle), though drinking or heavy trail excitement can produce mild drool",
+      "Low to moderate; cleaner in throat and lip than heavier mastiff-type hounds (allowing only a slight fold of skin beneath the jaw angle), though drinking or trail excitement may cause light drool",
 
     distinctiveFeatures: [
-      "Powerfully built, streamlined, square-proportioned American coonhound whose shoulder height matches its sternum-to-buttock body length, standing slightly taller at the withers than at the hips",
-      "Height at the withers of 22 to 27 inches for males and 21 to 26 inches for females (mid-range preferred)",
-      "Adult working weight typically 45 to 70 pounds, proportionate to height and bone structure",
-      "Clean, proud medium-length slightly arched neck (permitting only a slight throat fold below the jaw angle), deep broad chest with well-sprung ribs, strong back, and slightly arched loin",
-      "Classic hound head with a moderately broad flat skull, square balanced muzzle (never dished or upturned), large open always-black nose, and scissors bite preferred (even bite acceptable; overshot or undershot faulted)",
-      "Round, wide-set dark brown to hazel eyes (dark preferred) free of drooping eyelids, producing the breed's hallmark gentle 'pleading' expression",
-      "Moderately low-set, fine-textured pendulous ears firmly attached to the head and stretching nearly to the tip of the nose",
-      "Medium-length saber-like tail with a very slight brush (strong at the root; heavy plume or curled tail faulted)",
-      "Matched ~90-degree front and rear angulation, straight well-boned forelegs placed directly under the withers, and compact well-padded cat-paw feet with stout arched toes (hind dewclaws faulted)",
-      "Flashy, short, smooth, protective solid-red coat with minimal white tolerated only on the toes or brisket"
+      "Streamlined, muscular, square-proportioned American coonhound whose height at the shoulder equals its sternum-to-buttock body length, standing slightly taller at the withers than at the hips",
+      "Height at the withers of 22 to 27 inches in males and 21 to 26 inches in females (mid-range preferred)",
+      "Adult working weight typically 45 to 70 pounds in proportion to height and bone",
+      "Strong, clean, slightly arched medium-length neck (with at most a slight throat fold below the jaw angle), broad deep chest with well-sprung ribs, firm back, and slightly arched loin",
+      "Balanced hound head with a moderately broad flat skull, square muzzle (never dished or upturned), large open black nose, and scissors bite preferred (even bite acceptable)",
+      "Wide-set, round dark brown to hazel eyes (dark preferred) free of drooping lids, creating a gentle pleading expression",
+      "Moderately low-set, fine-textured hanging ears firmly attached to the head and stretching nearly to the tip of the nose",
+      "Medium-length saber-shaped tail with a slight brush, strong at the base",
+      "Matched ~90-degree front and rear angulation, straight well-boned forelegs beneath the withers, and compact cat-like paws with stout arched toes",
+      "Glossy, short, smooth protective solid-red coat allowing minimal white only on the toes or brisket"
     ]
   },
 
   temperament: {
     traits: [
-      "Even-tempered, mellow, kindly, and deeply loving indoors—enjoying long peaceful naps beside its family after vigorous outdoor exercise",
-      "Amiable, sociable, and eager to please, making it noticeably more amenable to formal training than more aloof scenthounds",
-      "Bold, swift, tenacious, and all-business on a scent trail, possessing an extraordinary cold nose and strong natural treeing instinct",
-      "Famously vocal on a trail or when excited, equipped with a sweet, resonant carrying bay and chop voice",
-      "Playful, exuberant, and enthusiastic about swimming and outdoor adventures—especially boisterous during puppyhood and adolescence",
-      "Generally friendly with other dogs and family children when properly socialized, though an intense nose-driven prey instinct requires strict leash control outdoors and careful guidance around small household pets"
+      "Calm, kindly, even-tempered, and deeply affectionate indoors—happy to lounge peacefully near its family once well exercised",
+      "Friendly, loyal, and eager to please, making it noticeably more responsive to formal obedience than more aloof scenthounds",
+      "Swift, bold, determined, and laser-focused on a scent trail with a remarkably cold nose and strong natural treeing drive",
+      "Very vocal when trailing or excited, carrying a sweet, resonant bay and chop voice",
+      "Energetic, playful, and enthusiastic about swimming and outdoor adventures—especially lively through puppyhood and adolescence",
+      "Generally good with children and other dogs when well socialized, though an intense hunting nose calls for secure leashes outdoors and careful supervision around small pets"
     ],
 
     scores: {
@@ -167,7 +167,7 @@ export const redbone_coonhound: Breed = {
   care: {
     exercise: {
       level:
-        "High; an athletic, high-stamina working scenthound built for punishing hills and cold rivers that thrives on vigorous daily running, swimming, or hiking between long indoor rest periods",
+        "High; an athletic, high-stamina working scenthound built for steep hills and cold rivers that needs vigorous daily running, hiking, or swimming between calm indoor rest periods",
 
       minutesPerDay: {
         min: 60,
@@ -175,10 +175,10 @@ export const redbone_coonhound: Breed = {
       },
 
       activities: [
-        "Brisk daily countryside hikes, jogging, or biking alongside an active owner on a sturdy leash",
-        "Swimming and water retrieving (a natural favourite for agile Redbones)",
-        "Coonhound field trials, scent tracking, search-and-rescue work, nosework, agility, and obedience",
-        "Supervised vigorous fetch and scent-search games inside a tall, securely fenced yard"
+        "Brisk daily trail hikes, jogging, or biking alongside an active handler on a sturdy leash",
+        "Swimming and water retrieving, which agile Redbones naturally enjoy",
+        "Coonhound hunting events, scent tracking, search-and-rescue, nosework, agility, and obedience",
+        "Supervised fetch and scent-search games inside a tall, securely fenced yard"
       ]
     },
 
@@ -186,32 +186,32 @@ export const redbone_coonhound: Breed = {
       level: "Low",
 
       brushing:
-        "Minimal, effortless coat upkeep—brush at least once a week with a rubber grooming mitt or gentle shedding blade to lift loose short hairs and distribute natural oils for a deep mahogany sheen.",
+        "Simple, low-effort coat care—go over the coat at least once a week with a rubber grooming mitt or soft shedding blade to clear loose short hairs and bring out its natural mahogany shine.",
 
       bathing:
-        "Bathe every four to six weeks—or sooner after muddy woodland or river outings—using a mild canine shampoo.",
+        "Bathe every four to six weeks, or earlier after muddy forest or river outings, using a gentle dog shampoo.",
 
       notes: [
-        "Inspect, clean, and gently dry the long, fine-textured pendulous ears weekly—and thoroughly after every swim—to prevent trapped moisture, wax buildup, and ear infections.",
-        "Trim stout nails roughly once a month so the compact cat-paw feet maintain proper arch and traction.",
-        "Provide a snug insulated coat during freezing winter walks, as the short smooth single coat lacks a dense woolly undercoat.",
-        "Brush teeth several times weekly using canine enzymatic toothpaste."
+        "Check, clean, and thoroughly dry the long, fine-textured hanging ears every week—and after every swim—to help prevent trapped moisture, wax buildup, and ear infections.",
+        "Trim strong nails about once a month so the compact cat-like paws keep healthy arch and footing.",
+        "Use a snug insulated dog coat on freezing winter walks, as the short smooth single coat offers little cold-weather undercoat insulation.",
+        "Brush teeth several times a week with canine enzymatic toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Moderate; intelligent, devoted, and noticeably more responsive to formal obedience than many hounds, yet endowed with an independent, laser-focused nose that requires patient, consistent, reward-based leadership",
+        "Moderate; bright, devoted, and more agreeable in training than many hounds, yet guided by an independent, single-minded nose that needs patient, consistent, reward-based leadership",
 
       tips: [
-        "Start upbeat, reward-based puppy socialization, impulse control, and loose-leash manners early before adolescent strength peaks.",
-        "Never allow a Redbone Coonhound off leash in unfenced or uncontrolled areas—a fresh raccoon, squirrel, or deer scent can instantly override recall.",
-        "Channel its natural treeing tenacity and scenting brilliance into nosework, tracking, agility, or hunting trials so boredom never fuels howling or household mischief.",
-        "Use calm, consistent patience paired with high-value food rewards rather than harsh corrections."
+        "Begin upbeat, reward-based puppy socialization, impulse control, and loose-leash walking early before adolescent power sets in.",
+        "Never trust a Redbone Coonhound off leash in unfenced or uncontrolled areas—a fresh raccoon, deer, or squirrel scent can override recall instantly.",
+        "Give its natural scenting drive and treeing stamina a productive outlet through nosework, tracking, agility, or hunting tests so boredom does not trigger nonstop baying or mischief.",
+        "Pair calm, steady consistency with high-value food rewards rather than harsh corrections."
       ],
 
       socialization:
-        "Broad, positive early puppy exposure to varied people, friendly dogs, children, indoor household rules, and gentle ear handling builds steady, mellow indoor manners."
+        "Broad, positive puppy exposure to varied people, polite dogs, children, household boundaries, and routine ear handling fosters calm, dependable indoor manners."
     },
 
     livingEnvironment: {
@@ -219,77 +219,77 @@ export const redbone_coonhound: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Temperate and warm four-season climates across suburban or rural houses with tall, securely fenced yards",
-        "Hot summer workouts should be scheduled for cool morning or evening hours with shade, water, and swimming breaks",
-        "Cold freezing winters require warm indoor bedding and a well-fitted dog coat during long walks, since the sleek short coat has minimal undercoat insulation"
+        "Temperate and warm four-season climates in suburban or rural houses with tall, securely fenced yards",
+        "During hot summer days, schedule brisk workouts for cooler mornings or evenings with shade, drinking water, and swimming breaks",
+        "In freezing winter weather, provide warm indoor bedding and a fitted winter coat on long walks since the short single coat lacks dense undercoat"
       ],
 
       aloneTimeTolerance:
-        "Low to moderate; deeply bonded to its household and happiest resting near its people after exercise, an under-exercised Redbone left alone for long hours can turn vocal, bored, or mischievous."
+        "Low to moderate; closely attached to its family and happiest resting nearby after exercise, an under-exercised Redbone left alone for long stretches can become vocal, restless, or destructive."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced large-breed dog food tailored to age and athletic output, using a controlled-calcium large-breed puppy formula during growth.",
+      "Complete, balanced large-breed dog food matched to age and activity level, using a controlled-calcium large-breed growth diet for puppies.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured small meals daily until roughly six months of age on a controlled large-breed growth formula to support healthy hip and skeletal development.",
+        "Three to four measured small meals per day until about six months old on a balanced large-breed growth formula supporting steady hip and bone development.",
       adult:
-        "Two measured meals daily to sustain trailing endurance and help reduce acute stomach distension.",
+        "Two measured meals per day to fuel endurance while helping limit acute stomach distension.",
       senior:
-        "Two portion-controlled meals daily adjusted for slower metabolism and joint comfort."
+        "Two portion-controlled meals per day adjusted for slower metabolism and joint comfort."
     },
 
     guidelines:
-      "Measure every meal accurately to keep this muscular 45-to-70-pound hound lean, trim, and agile—some house companions gain excess weight readily if overfed or given too many training treats, which accelerates hip and joint wear. Hard-working hunting dogs running steep trails burn markedly more calories than quieter pets. Divide daily adult rations into two smaller meals, allow calm rest before and after eating, and provide cool fresh water continuously.",
+      "Measure every meal carefully to keep this muscular 45-to-70-pound hound trim and athletic—some house companions gain excess weight easily if overfed or given too many treats, adding stress to hips and joints. Hard-working hunting dogs covering steep ground need far more calories than quieter pets. Split adult rations into two daily meals, allow calm rest before and after eating, and keep fresh water available at all times.",
 
     considerations: [
-      "Because this deep-chested, broad-ribbed hound carries general large-breed susceptibility to gastric dilatation-volvulus (GDV / bloat), divide daily adult food into two portions and avoid strenuous running right before or after meals.",
-      "Keep growing puppies lean on a balanced large-breed growth diet to help protect developing hip joints.",
-      "Keep kitchen counters and rubbish bins secure—curious, food-loving hounds follow enticing kitchen scents readily.",
-      "Transition gradually between diet formulas over five to seven days."
+      "As a deep-chested, broad-ribbed large hound with general susceptibility to gastric dilatation-volvulus (GDV / bloat), divide daily adult meals into two portions and avoid vigorous running right before or after eating.",
+      "Keep growing puppies lean on a controlled large-breed growth formula to help protect developing hip joints.",
+      "Keep kitchen counters and trash cans secured—food-motivated hounds follow tempting aromas quickly.",
+      "Switch between diet formulas gradually over five to seven days."
     ],
 
     note:
-      "Caloric requirements differ widely between active night-hunting or endurance running Redbones and moderately active family pets. Consult a veterinarian to establish exact daily portions."
+      "Calorie needs vary sharply between active hunting or endurance-running Redbones and moderately active family pets; ask a veterinarian for tailored daily portions."
   },
 
   health: {
     overview:
-      "The Redbone Coonhound is widely regarded as a hardy, long-lived American working hound with a typical life expectancy of 12 to 15 years and no mandatory national pre-breeding genetic test panel currently established (breeders are encouraged to pursue elective testing voluntarily). Peer-reviewed genetics and veterinary literature highlights two notable breed-relevant considerations alongside standard large drop-eared hound care: Factor VII Deficiency—a typically mild autosomal-recessive coagulation disorder caused by the F7 exon-5 missense variant (c.407G>A; p.Gly136Glu), detected in 33.3% (3 of 9) of tested Redbone Coonhounds in a 2018 multiplex screening study and catalogued across 24 breeds in 2022 research, which can occasionally cause prolonged surgical or traumatic bleeding—and Coonhound Paralysis (acute canine polyradiculoneuritis), a classic immune-mediated peripheral nerve disorder resembling Guillain-Barré syndrome triggered most often 7 to 14 days after a raccoon bite in hunting dogs, usually resolving with supportive veterinary nursing over several weeks. Prudent elective hip dysplasia radiographs, periodic eye exams (monitoring progressive retinal atrophy and eyelid conformation), deep-chested bloat precautions, and weekly drop-ear hygiene complete proactive lifelong care.",
+      "The Redbone Coonhound is broadly regarded as a tough, long-lived American working hound with a typical life expectancy of 12 to 15 years and no mandatory national pre-breeding genetic test panel currently required (breeders are encouraged to test voluntarily). Peer-reviewed veterinary and genetics research highlights two breed-relevant topics alongside routine large drop-eared hound care: Factor VII Deficiency—a usually mild autosomal-recessive clotting disorder caused by the F7 exon-5 missense variant (c.407G>A; p.Gly136Glu), detected in 33.3% (3 of 9) of tested Redbone Coonhounds in a 2018 multiplex screening study and listed among 24 affected breeds in 2022 research, which can occasionally trigger prolonged surgical or injury bleeding—and Coonhound Paralysis (acute canine polyradiculoneuritis), an immune-mediated peripheral nerve disorder resembling human Guillain-Barré syndrome most often triggered 7 to 14 days after a raccoon bite in hunting dogs, with most patients recovering over several weeks of supportive nursing. Elective hip dysplasia radiographs, routine eye exams (monitoring progressive retinal atrophy and eyelid shape), deep-chested bloat precautions, and weekly ear care round out lifelong health management.",
 
     commonConditions: [
-      "Factor VII Deficiency (F7-related, panel-detected risk variant) — an autosomal-recessive clotting factor deficiency caused by F7 c.407G>A (p.Gly136Glu) that is often mild or subclinical yet can cause prolonged surgical or post-trauma bleeding; a 2018 peer-reviewed multiplex DNA survey detected this variant in 3 of 9 tested Redbone Coonhounds (33.3% — a small cohort warranting elective DNA or pre-surgical coagulation screening awareness rather than implying uniform clinical severity)",
-      "Coonhound Paralysis (Acute Canine Polyradiculoneuritis) — an acute immune-mediated peripheral nerve root and nerve inflammation resembling human Guillain-Barré syndrome, historically described in raccoon-hunting coonhounds 7 to 14 days after a raccoon bite (and occasionally without raccoon exposure), causing ascending hind-to-front limb weakness and paralysis from which most dogs recover over several weeks with dedicated supportive nursing care",
-      "Otitis externa (outer ear infections) — conformation-linked risk from long, fine-textured pendulous drop ears reaching nearly to the nose tip, particularly in dogs that swim frequently",
-      "Hip dysplasia (HD) — developmental hip-joint laxity noted as a prudent orthopaedic precaution for active 45- to 70-pound hounds, monitored via elective pre-breeding radiographs and lean weight control",
-      "Hereditary eye concerns (including progressive retinal atrophy / PRA and eyelid droop/entropion) — occasional ocular risks monitored through routine veterinary ophthalmic examinations",
-      "Gastric dilatation-volvulus (GDV / bloat) and obesity — general large deep-chested hound risks mitigated through measured meals divided into two daily portions and calm post-meal rest"
+      "Factor VII Deficiency (F7-related, panel-detected risk variant) — an autosomal-recessive clotting factor deficiency caused by F7 c.407G>A (p.Gly136Glu) that is often mild or unnoticed but can cause prolonged bleeding during surgery or trauma; a 2018 peer-reviewed multiplex DNA study detected the variant in 3 of 9 tested Redbone Coonhounds (33.3% — a small cohort warranting elective DNA or pre-surgical clotting awareness rather than implying uniform severe disease)",
+      "Coonhound Paralysis (Acute Canine Polyradiculoneuritis) — an acute immune-mediated inflammation of peripheral nerves and nerve roots resembling Guillain-Barré syndrome, classically seen in raccoon-hunting hounds 7 to 14 days after a raccoon bite (and occasionally without raccoon contact), causing ascending limb weakness and paralysis that typically resolves over several weeks with supportive veterinary nursing",
+      "Otitis externa (outer ear infections) — ear-shape risk linked to long, fine-textured hanging ears reaching nearly to the nose tip, especially in hounds that swim often",
+      "Hip dysplasia (HD) — developmental hip-joint laxity noted as a sensible orthopaedic precaution for active 45- to 70-pound hounds, managed through elective pre-breeding radiographs and lean body weight",
+      "Hereditary eye concerns (including progressive retinal atrophy / PRA and eyelid droop or entropion) — occasional ocular risks checked during routine veterinary eye exams",
+      "Gastric dilatation-volvulus (GDV / bloat) and obesity — general large deep-chested hound risks reduced through two measured daily meals and calm post-meal rest"
     ],
 
     preventiveCare: [
-      "Work with conscientious breeders who share multi-generation health histories and discuss elective pre-breeding hip radiographs, ophthalmic exams, and optional Factor VII deficiency (F7 c.407G>A) DNA screening.",
-      "Inspect, clean, and thoroughly dry the long pendulous drop ears weekly—and after every swim—to prevent trapped moisture, wax buildup, and ear infections.",
-      "Keep adults strictly lean on measured rations divided into two daily meals with calm post-meal rest as a bloat (GDV) precaution, and brush teeth several times weekly.",
-      "Maintain core vaccinations (including rabies and leptospirosis for rural/hunting hounds), year-round tick, flea, and heartworm prevention, and annual veterinary wellness exams."
+      "Choose conscientious breeders who share multi-generation health records and discuss elective pre-breeding hip radiographs, eye exams, and optional Factor VII deficiency (F7 c.407G>A) DNA testing.",
+      "Check, clean, and thoroughly dry the long hanging ears weekly—and after every swim—to prevent trapped moisture, wax buildup, and ear infections.",
+      "Keep adults lean on measured rations split into two daily meals with calm post-meal rest as a bloat (GDV) precaution, and brush teeth several times a week.",
+      "Stay current on core vaccinations (including rabies and leptospirosis for rural or hunting dogs), year-round tick, flea, and heartworm prevention, and annual veterinary checkups."
     ],
 
     recommendedScreenings: [
-      "No mandatory national pre-breeding health test panel is currently established; elective radiographic hip dysplasia (HD) evaluation prior to breeding is a prudent large-hound precaution",
-      "Optional DNA screening for Factor VII Deficiency (F7 c.407G>A) prior to breeding or elective surgery",
-      "Routine veterinary ophthalmic (checking eye health and tight eyelids), dental, and cardiac wellness examinations"
+      "No mandatory national pre-breeding health test panel is currently established; elective pre-breeding hip dysplasia (HD) radiographs are a sensible large-hound precaution",
+      "Optional DNA testing for Factor VII Deficiency (F7 c.407G>A) prior to breeding or elective surgery",
+      "Routine veterinary eye (checking retina and eyelid fit), dental, and cardiac wellness exams"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental checks to keep the scissors or even bite and gums clean and healthy.",
+      "Brush teeth several times a week with canine enzymatic toothpaste and schedule regular veterinary dental checks to keep the scissors or even bite and gums in top shape.",
 
     earCare:
-      "Inspect the long, moderately low-set pendulous ears weekly—and dry them thoroughly after every swim or damp trail outing—cleaning gently with a veterinarian-approved solution to prevent wax buildup and ear infections.",
+      "Check the long, moderately low-set hanging ears weekly—and dry them carefully after every swim or wet forest walk—using a veterinarian-approved cleaner to prevent wax buildup and ear infections.",
 
     skinCare:
-      "Brush the short, smooth glossy red coat weekly with a rubber grooming mitt to distribute protective skin oils and check thoroughly for woodland ticks, briar scratches, or dry patches."
+      "Go over the short, glossy red coat weekly with a rubber grooming mitt to spread natural skin oils and inspect closely for woodland ticks, briar scrapes, or dry spots."
   },
 
   suitability: {
@@ -300,72 +300,73 @@ export const redbone_coonhound: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Active runners, hikers, swimmers, and outdoor families living in houses with tall, securely fenced yards able to supply 60 to 120 minutes of vigorous daily exercise",
-      "Coonhunters, field-trial competitors, and search-and-rescue or nosework handlers wanting a bold, surefooted, cold-nosed treeing specialist",
-      "Dog-loving families wanting a mellow, affectionate, low-grooming, handsome red companion that relaxes peacefully indoors after a strong workout",
-      "Multi-dog rural or suburban households prepared to embrace a resonant, musical hound voice"
+      "Active runners, hikers, swimmers, and outdoor families in houses with tall, securely fenced yards who can provide 60 to 120 minutes of vigorous daily exercise",
+      "Coonhunters, hunting-event competitors, and search-and-rescue or nosework handlers looking for a bold, surefooted, cold-nosed treeing hound",
+      "Dog-loving families wanting a mellow, affectionate, low-grooming solid-red companion that settles calmly indoors after exercise",
+      "Rural or suburban multi-dog households comfortable with a carrying, musical hound voice"
     ],
 
     notIdealFor: [
-      "Urban apartments, noise-sensitive close neighbours, or small homes unable to handle a carrying hound bay and high daily athletic needs",
-      "Sedentary owners expecting a quiet, low-exercise couch companion without daily running or scenting outlets",
-      "Owners expecting reliable off-leash walks in unfenced woods or parks around wildlife",
-      "Households with free-roaming small pets (such as rabbits or rodents) given its strong, generational hunting instinct"
+      "Apartments, close noise-sensitive neighbours, or small spaces unable to accommodate a carrying bay and high daily athletic needs",
+      "Low-activity households expecting a quiet couch dog without daily running or scenting outlets",
+      "Handlers expecting casual off-leash walks in unfenced parks or woods around wildlife",
+      "Homes with loose small pets (such as rabbits or rodents) given its deep, generational hunting drive"
     ]
   },
 
   funFacts: [
-    "Wilson Rawls's beloved 1961 classic novel *Where the Red Fern Grows*—starring two devoted Redbone Coonhounds named Old Dan and Little Ann—introduced millions of readers worldwide to the breed's legendary loyalty and hunting grit.",
-    "The breed's earliest nineteenth-century ancestors in Georgia were often called 'saddlebacks' because they wore black saddle patches over red coats; selective breeding gradually removed the black saddle to create today's unmistakable mahogany-red coat.",
-    "In 1902, the Redbone became only the second coonhound breed to gain formal American registry status, and in 1948 a Mississippi Redbone named Dan won the very first organized Coonhound World Championship.",
-    "Redbone Coonhounds are prized for having a remarkably 'cold nose'—meaning they can detect and faithfully follow faint scent trails that are hours or even days old across both rocky hills and water.",
-    "Thanks to their tireless tenacity and acute scent discrimination, modern Redbone Coonhounds have expanded well beyond raccoon hunting into certified wilderness search-and-rescue and both land and water cadaver detection."
+    "Wilson Rawls's classic 1961 novel *Where the Red Fern Grows*—following two devoted Redbone Coonhounds named Old Dan and Little Ann—introduced readers around the world to the breed's loyalty and hunting grit.",
+    "Nineteenth-century ancestors in Georgia were often called 'saddlebacks' because they carried black saddle markings over red coats; selective breeding gradually removed the black saddle to create today's solid mahogany-red coat.",
+    "In 1902, the Redbone became just the second coonhound breed granted formal American breed recognition, and in 1948 a Mississippi Redbone named Dan won the inaugural Coonhound World Championship.",
+    "Redbone Coonhounds are famous for having an exceptional 'cold nose'—able to pick up and follow faint scent trails that are hours or even days old across hills and water.",
+    "Their endurance and acute scenting skill have carried modern Redbone Coonhounds beyond raccoon hunting into certified wilderness search-and-rescue and both land and water cadaver detection."
   ],
 
   faq: [
     {
       question: "What is a Redbone Coonhound?",
       answer:
-        "The Redbone Coonhound is a sleek, muscular, solid mahogany-red American treeing scenthound developed in the southeastern United States (notably Georgia) to trail and tree raccoons and larger game across swamps and mountains, famed for its pleading dark eyes, sweet carrying voice, and mellow, loving home temperament."
+        "The Redbone Coonhound is a sleek, muscular, solid mahogany-red American treeing scenthound developed in the southeastern United States (especially Georgia) to track and tree raccoons and larger game across swamps and mountains, known for its soft pleading eyes, musical voice, and calm, loving indoor temperament."
     },
     {
       question: "How tall and heavy is a Redbone Coonhound?",
       answer:
-        "Adult males stand 22 to 27 inches at the withers and adult females stand 21 to 26 inches, with adults typically weighing between 45 and 70 pounds."
+        "Adult males stand 22 to 27 inches at the withers and adult females stand 21 to 26 inches, with adults typically weighing 45 to 70 pounds."
     },
     {
       question: "How long does a Redbone Coonhound live?",
       answer:
-        "Generally a hardy, healthy American hound, the Redbone Coonhound has a typical life expectancy of 12 to 15 years with lean nutrition, vigorous exercise, and routine veterinary care."
+        "Generally a hardy, resilient American hound, the Redbone Coonhound typically lives 12 to 15 years with lean nutrition, daily exercise, and regular veterinary care."
     },
     {
       question: "Can a Redbone Coonhound live in an apartment?",
       answer:
-        "Generally no. Although mellow and calm indoors once exercised, its 45- to 70-pound athletic frame, need for 60 to 120 minutes of vigorous daily exercise, strong nose-driven roaming instinct, and loud musical hound voice suit a house with a securely fenced yard far better than an apartment."
+        "Usually no. While calm indoors once exercised, its 45- to 70-pound athletic frame, need for 60 to 120 minutes of vigorous daily activity, strong nose-driven roaming urge, and carrying hound voice suit a house with a securely fenced yard much better than an apartment."
     },
     {
       question: "How much grooming and shedding should I expect from a Redbone Coonhound?",
       answer:
-        "Coat care is minimal: weekly brushing with a rubber hound mitt manages moderate shedding and keeps its short, smooth red coat gleaming, paired with a bath every four to six weeks, monthly nail trims, regular toothbrushing, and diligent weekly ear cleaning and drying."
+        "Coat upkeep is easy: weekly brushing with a rubber hound mitt handles moderate shedding and keeps the short, smooth red coat shining, paired with a bath every four to six weeks, monthly nail trims, regular toothbrushing, and weekly ear cleaning and drying."
     },
     {
       question: "Are Redbone Coonhounds good with families, children, and training?",
       answer:
-        "Yes—they are even-tempered, loving, patient family companions that generally get along well with children and other dogs, and are noticeably more eager to please in training than many scenthounds. However, their powerful hunting nose means they must stay on a leash or inside secure fencing outdoors and be supervised around small pets."
+        "Yes—they are even-tempered, affectionate family dogs that generally get along well with children and other dogs, and are more eager to please in training than many scenthounds. However, their strong hunting nose means they must stay leashed or inside secure fencing outdoors and be supervised around small pets."
     },
     {
       question: "Do Redbone Coonhounds bark or howl a lot?",
       answer:
-        "Yes—like all coonhounds, they were bred to announce trails and treed game with a loud, resonant, melodious baying voice, so they can be quite vocal if excited, bored, or catching an outdoor scent."
+        "Yes—like other coonhounds, they were bred to announce trails and treed game with a loud, resonant, musical bay, so they can be quite vocal when excited, bored, or picking up an outdoor scent."
     },
     {
       question: "What are the main health concerns for a Redbone Coonhound?",
       answer:
-        "Overall an extremely hardy breed with no mandatory national genetic test panel, its main documented health considerations are a panel-detected Factor VII coagulation deficiency variant (F7 c.407G>A), Coonhound Paralysis (immune-mediated nerve inflammation after raccoon bites in hunting hounds), drop-ear infections, elective hip dysplasia and eye screening, obesity prevention, and deep-chested bloat precautions."
+        "Overall a very hardy breed with no mandatory national genetic test panel, its main documented health considerations are a panel-detected Factor VII clotting variant (F7 c.407G>A), Coonhound Paralysis (immune-mediated nerve inflammation after raccoon bites in hunting dogs), hanging-ear infections, elective hip dysplasia and eye checks, weight management, and deep-chested bloat precautions."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
     "akc-redbone-coonhound-official-standard",
     "akc-redbone-coonhound-breed-profile",
     "akc-redbone-coonhound-history-2021",
@@ -373,17 +374,23 @@ export const redbone_coonhound: Breed = {
     "donner-2018-canine-genetic-variants-study",
     "pmc-clark-2022-canine-f7-bleeding",
     "pubmed-cummings-1982-coonhound-paralysis",
+    "the-dog-api",
     "wikimedia-redbone-coonhound-daisy-hoard",
     "wikimedia-lena-redbone-coonhound-dmdir84"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
-      note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Canis lupus familiaris Linnaeus, 1758 (ITIS TSN 726821)"
+        }
+      ],
+      verifiedOn: "2026-12-14",
+      note: "Verified domestic-dog taxonomy from NatureServe Explorer."
     },
 
     alternateNames: {
@@ -398,10 +405,15 @@ export const redbone_coonhound: Breed = {
           id: "nrcc-redbone-coonhound-about-and-health",
           role: "verified",
           locator: "Refers to the breed commonly as 'Redbone'."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names (Redbone)"
         }
       ],
-      verifiedOn: "2026-12-08",
-      note: "Verified from AKC Official Standard and National Redbone Coonhound Club; Redbone Hound is an established colloquial English form."
+      verifiedOn: "2026-12-14",
+      note: "Verified from AKC Official Standard, National Redbone Coonhound Club, and The Dog API; Redbone Hound is an established colloquial English form."
     },
 
     group: {
@@ -416,11 +428,16 @@ export const redbone_coonhound: Breed = {
           id: "akc-redbone-coonhound-breed-profile",
           role: "verified",
           locator: "AKC Hound Group; one of six American coonhounds."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.breed_group (Hound)"
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group label phrased without registry names per Rule 5."
     },
 
     origin: {
@@ -435,10 +452,15 @@ export const redbone_coonhound: Breed = {
           id: "nrcc-redbone-coonhound-about-and-health",
           role: "verified",
           locator: "HISTORY OF THE REDBONE: Foundation stock came from George F. L. Birdsong of Georgia in the 1840s."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.origin (United States)"
         }
       ],
-      verifiedOn: "2026-12-08",
-      note: "Country (United States) and regional origin (Southeastern United States, especially Georgia) verified from AKC history records and NRCC."
+      verifiedOn: "2026-12-14",
+      note: "Country (United States) and regional origin (Southeastern United States, especially Georgia) verified from AKC history records, NRCC, and The Dog API."
     },
 
     overview: {
@@ -463,11 +485,16 @@ export const redbone_coonhound: Breed = {
           id: "akc-redbone-coonhound-breed-profile",
           role: "verified",
           locator: "AKC recognition 2009; Scottish late-1700s red foxhounds and pre-Civil War Red Irish Foxhounds; swimming and hunting rhythm"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description, breed.history (note: API refers to 'hot-nosed', whereas Official AKC Standard and AKC History confirm 'excellent cold nose')"
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note:
-        "Synthesized in original prose from AKC Official Standard (2009), AKC Breed Profile, AKC History (2021), and National Redbone Coonhound Club."
+        "Synthesized in original prose from AKC Official Standard (2009), AKC Breed Profile, AKC History (2021), National Redbone Coonhound Club, and The Dog API (retaining AKC's 'cold nose' over API's 'hot-nosed')."
     },
 
     physical: {
@@ -479,7 +506,7 @@ export const redbone_coonhound: Breed = {
           locator: "Proportion (equal height from shoulder blade to ground and length from sternum to buttocks; slightly taller at withers than hips), Head (pleading expression, round dark brown to hazel eyes without drooping eyelids, moderately low fine ears reaching near nose tip, moderately broad flat skull, square muzzle, large open black nose never pink, scissors bite preferred / even acceptable), Neck (medium strong slightly arched erect, slight throat fold permissible), Body (deep broad chest, well-sprung ribs, strong back, slightly arched loin, medium saber-like tail with very slight brush), Forequarters/Hindquarters (~90° shoulder angulation matching rear, straight well-boned legs under withers, compact cat-paw feet with stout arched toes; hind dewclaws faulted), Coat (short smooth coarse enough to protect), Color (solid red preferred; dark muzzle and small white on toes/brisket permissible)"
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note:
         "All proportions, head details, ear set, 90-degree angulation, cat-paw feet, short protective coat, and solid-red colour rules follow the Official AKC Standard of the Redbone Coonhound (2009)."
     },
@@ -496,11 +523,16 @@ export const redbone_coonhound: Breed = {
           id: "akc-redbone-coonhound-breed-profile",
           role: "verified",
           locator: "Height: 22-27 inches (male), 21-26 inches (female)."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.height.metric (males 56–69 cm, females 53–66 cm; metric equivalent of 22–27 in / 21–26 in)"
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note:
-        "Preserved verbatim in published unit of inches (males 22 to 27 in, females 21 to 26 in) from the Official AKC Standard and AKC Breed Profile."
+        "Preserved verbatim in inches (males 22 to 27 in, females 21 to 26 in) from the Official AKC Standard and AKC Breed Profile."
     },
 
     "physical.weight": {
@@ -515,11 +547,16 @@ export const redbone_coonhound: Breed = {
           id: "akc-redbone-coonhound-official-standard",
           role: "cited",
           locator: "States weight should be in proportion with height and bone structure (working dogs not penalized for being slightly underweight) without specifying numeric pounds."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.weight.metric (20–32 kg unsexed; metric equivalent of 45–70 lb)"
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note:
-        "Preserved verbatim in published unit of pounds (45 to 70 lb, published unsexed) from the official AKC Breed Profile."
+        "Preserved verbatim in pounds (45 to 70 lb, published unsexed) from the official AKC Breed Profile."
     },
 
     "physical.lifespanYears": {
@@ -529,10 +566,34 @@ export const redbone_coonhound: Breed = {
           id: "akc-redbone-coonhound-breed-profile",
           role: "verified",
           locator: "Life Expectancy: 12-15 years."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span (12–15 years)"
         }
       ],
-      verifiedOn: "2026-12-08",
-      note: "Verified directly from AKC Breed Profile."
+      verifiedOn: "2026-12-14",
+      note: "Verified from AKC Breed Profile and The Dog API."
+    },
+
+    "physical.coatColors": {
+      reliability: "official_standard",
+      sources: [
+        {
+          id: "akc-redbone-coonhound-official-standard",
+          role: "verified",
+          locator: "Color: Solid red preferred; dark muzzle and small white on toes or brisket permissible."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "GET /breeds/{id}/colours (includes species-wide variants such as Black, Black and Tan, Blue, Brindle, Cream, Merle, Tricolour, and White)"
+        }
+      ],
+      verifiedOn: "2026-12-14",
+      note:
+        "Retained official AKC solid-red coat colour rules only; excluded species-wide colour labels from The Dog API."
     },
 
     "physical.sheddingLevel": {
@@ -544,7 +605,7 @@ export const redbone_coonhound: Breed = {
           locator: "Grooming: Short, smooth protective coat; using a shedding tool or grooming mitt at least weekly keeps shedding to a minimum."
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -557,7 +618,7 @@ export const redbone_coonhound: Breed = {
           locator: "Throat: Slight fold of skin below the angle of jaw, clean throat is permissible."
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note: "Cleaner throat and lip profile than heavier mastiff/bloodhound types keeps everyday drooling low to moderate."
     },
 
@@ -578,9 +639,14 @@ export const redbone_coonhound: Breed = {
           id: "nrcc-redbone-coonhound-about-and-health",
           role: "verified",
           locator: "Distinguished by a 'sweet' voice, adaptability across terrains, and water-dog aptitude."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.temperament (Friendly, loyal, eager to please, energetic, affectionate)"
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -591,6 +657,11 @@ export const redbone_coonhound: Breed = {
           id: "akc-redbone-coonhound-breed-profile",
           role: "cited",
           locator: "Eager to please, even-tempered, amiable, loving family dog, strong hunting/scent drive, vocal baying, energetic"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.temperament (Friendly, loyal, eager to please, energetic, affectionate)"
         }
       ],
       verifiedOn: null,
@@ -621,7 +692,7 @@ export const redbone_coonhound: Breed = {
           locator: "Exercise: Friendly, energetic canine athlete needing a lot of physical activity (running, biking, hiking, swimming); never off leash in uncontrolled areas."
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -676,7 +747,7 @@ export const redbone_coonhound: Breed = {
           locator: "Hunted from swamplands to mountains; short, smooth protective coat."
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -702,7 +773,7 @@ export const redbone_coonhound: Breed = {
           locator: "Nutrition: High-quality age-appropriate diet; some dogs are prone to getting overweight, so monitor calorie consumption and treats carefully; clean fresh water always available."
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note:
         "Grounded in AKC nutrition guidance plus standard deep-chested large-hound bloat precautions."
     },
@@ -743,9 +814,9 @@ export const redbone_coonhound: Breed = {
           locator: "Acta Neuropathol 1982 (PMID 7072488): Characterizes Coonhound Paralysis (acute canine polyradiculoneuritis resembling Guillain-Barré syndrome) in raccoon-hunting dogs."
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note:
-        "Synthesizes NRCC health policy, AKC overview, and three peer-reviewed veterinary genetics and neurology studies without naming clubs or registries in user-facing text."
+        "Synthesizes NRCC health policy, AKC overview, and three peer-reviewed veterinary genetics and neurology studies."
     },
 
     "health.commonConditions": {
@@ -774,12 +845,12 @@ export const redbone_coonhound: Breed = {
         {
           id: "akc-redbone-coonhound-official-standard",
           role: "cited",
-          locator: "Drooping eyelids listed as a conformation fault"
+          locator: "Drooping eyelids listed as a structural fault"
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note:
-        "Explicitly stratifies small-cohort panel-detected F7 coagulopathy, hunting-associated Coonhound Paralysis, drop-ear otitis externa, and prudent large deep-chested hound hip/eye/GDV/obesity precautions."
+        "Distinguishes small-cohort panel-detected F7 coagulopathy, hunting-associated Coonhound Paralysis, drop-ear otitis externa, and prudent large deep-chested hound hip/eye/GDV/obesity precautions."
     },
 
     "health.preventiveCare": {
@@ -819,7 +890,7 @@ export const redbone_coonhound: Breed = {
           locator: "Supports optional Factor VII deficiency (F7 c.407G>A) DNA awareness."
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note:
         "Transparently notes the absence of a mandatory national screening panel alongside prudent elective hip radiographs, optional F7 DNA testing, and routine ophthalmic/cardiac exams."
     },
@@ -901,7 +972,7 @@ export const redbone_coonhound: Breed = {
           locator: "Early 'saddlebacks' with black saddle markings selectively bred into solid red"
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note: "Verified literary, historical, scenting, and working-role facts."
     },
 
@@ -932,13 +1003,18 @@ export const redbone_coonhound: Breed = {
           id: "pubmed-cummings-1982-coonhound-paralysis",
           role: "verified",
           locator: "Coonhound Paralysis (acute polyradiculoneuritis)"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.life_span (12-15 years)"
         }
       ],
-      verifiedOn: "2026-12-08",
+      verifiedOn: "2026-12-14",
       note:
-        "FAQ answers synthesize AKC Official Standard, AKC Breed Profile, AKC History (2021), NRCC, and peer-reviewed veterinary studies without naming clubs or registries in user-facing prose."
+        "FAQ answers synthesize AKC Official Standard, AKC Breed Profile, AKC History (2021), NRCC, The Dog API, and peer-reviewed veterinary studies."
     }
   },
 
-  updatedOn: "2026-12-08"
+  updatedOn: "2026-12-14"
 };
