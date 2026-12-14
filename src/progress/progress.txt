@@ -306,17 +306,17 @@
 303:tibetan_mastiff - CG
 304:slovensky_kopov - CG
 305:english_mastiff - CG
+306:bleu_de_gascogne,_petit - CG
+307:dunker - CG
+308:portuguese_podengo - CG
+309:collie,_smooth - CG
+310:deutsche_bracke - CG
+311:catahoula_cur - CG
+312:dogue_de_bordeaux - CG
+313:german_spaniel - CG
 
-306:bleu_de_gascogne,_petit - CR
+314:tosa - CR
 
-307:dunker - C
-308:portuguese_podengo - C
-309:collie,_smooth - C
-310:deutsche_bracke - C
-311:catahoula_cur - C
-312:dogue_de_bordeaux - C
-313:german_spaniel - C
-314:tosa - C
 315:giant_schnauzer - C
 316:german_pinscher - C
 317:norwich_terrier - C
@@ -343,15 +343,15 @@
 338:braque_du_bourbonnais - C
 339:munsterlander,_large - C
 340:irish_red_and_white_setter - C
+341:siberian_husky - C
+342:chihuahua - C
+343:neapolitan_mastiff - C
+344:french_bulldog - C
+345:grand_griffon_vendeen - C
+346:bichon_frise - C
 
-341:siberian_husky - R
+347:black_russian_terrier - R
 
-342:chihuahua
-343:neapolitan_mastiff
-344:french_bulldog
-345:grand_griffon_vendeen
-346:bichon_frise
-347:black_russian_terrier
 348:finnish_lapphund
 349:sloughi
 350:pointer

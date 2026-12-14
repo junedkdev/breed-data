@@ -15,8 +15,7 @@ export const dunker: Breed = {
     "Sabueso Noruego"
   ],
 
-  group:
-    "Scenthounds and related breeds; Section 1.2 — Medium-sized Hounds (with working trial)",
+  group: "Medium-sized Scenthounds and Nordic Hunting Hounds",
 
   origin: {
     country: "Norway",
@@ -30,7 +29,7 @@ export const dunker: Breed = {
         "https://commons.wikimedia.org/wiki/File:Norwegian_Hound_Dunker.jpg",
       title: "Norwegian Hound Dunker.jpg",
       description:
-        "An adult male Dunker (Norwegian Hound) showing its classic rectangular endurance build, clean parallel-planed head with flat close-hanging pendant ears, blue-merle ('droplet') coat with pale fawn and white markings, and sturdy furred paws.",
+        "Adult male Dunker standing in profile, highlighting its elongated rectangular silhouette, clean-lined head with flat hanging ears, marbled blue-merle coat accented by pale fawn and white markings, and compact furred feet.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2017-12-09",
@@ -41,14 +40,14 @@ export const dunker: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Norwegian_Hound_Dunker.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-11"
+      metadataCheckedOn: "2026-12-14"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/DunkerSto1.jpg",
       sourcePage: "https://commons.wikimedia.org/wiki/File:DunkerSto1.jpg",
       title: "DunkerSto1.jpg",
       description:
-        "An adult Dunker outdoors displaying its straight, hard, dense weatherproof coat, deep spacious ribcage, dry muscular limbs built for rugged snow and crust, and calm, steady expression.",
+        "Outdoor portrait of an adult Dunker showing its dense, weather-resistant straight coat, deep ribcage, lean muscular limbs suited to snowy ground, and composed, attentive expression.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2021-07-04",
@@ -59,27 +58,27 @@ export const dunker: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:DunkerSto1.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-11"
+      metadataCheckedOn: "2026-12-14"
     }
   ],
 
   overview: {
     summary:
-      "Norway's iconic blue-merle hare-hunting scenthound—one of Norway's seven national dog breeds, prized by Nordic hunters for its extraordinarily tough ice-and-crust-resistant paws, clear trailing voice, steady nerves, and warm, easygoing family nature once its vigorous fieldwork needs are met.",
+      "One of Norway's seven national dog breeds, the Dunker is a hardy blue-merle or black-and-tan hare hound admired across Scandinavia for its snow-proof paws, resonant trailing voice, calm nerves, and affectionate home manner once its daily fieldwork is satisfied.",
 
     description:
-      "The Dunker—known internationally as the Norwegian Hound—is a medium-sized, distinctly rectangular Scandinavian scenthound engineered for tireless endurance over frozen snow, slush, and rugged northern woodlands without ever appearing heavy. Standing 50 to 58 cm in males (ideally 52 to 54 cm) and 47 to 54 cm in females (ideally 49 to 51 cm), with chest depth approximately half its withers height and never less, it pairs a horizontal firm back, broad muscular loin, long spacious ribcage, sturdy dry sinewy legs, tightly arched well-furred paws famous for resisting ice and crust, and a low-carried tapering tail reaching the hock in a gentle upward curve with free, ground-covering movement. Its noble, clean-lined head—never carried high—features parallel skull and muzzle planes (muzzle equal to or slightly longer than skull), a slightly domed skull with prominent occiput, mild defined stop, square-cut straight nasal bridge, black nose, complete scissor bite, dark expressive round eyes (with blue 'glass' or wall eyes uniquely permitted in blue-merle dogs), and soft flat uncreased pendant ears reaching halfway down the muzzle over a long, dewlap-free neck. Clothed in a straight, hard, dense coat in signature blue-merle ('droplet') or black with pale fawn and white markings, the Dunker blends extraordinary hunting stamina and close forest cooperation with a trusting, sociable, easily trained disposition.",
+      "Known outside Norway as the Norwegian Hound, the Dunker is a medium-sized, noticeably rectangular scenthound built to cover frozen snow, slush, and rough northern forest for hours without looking bulky. Males measure 50 to 58 cm at the withers (ideally 52 to 54 cm) and females measure 47 to 54 cm (ideally 49 to 51 cm), with adults commonly weighing around 16 to 22 kg. Its chest drops to roughly half the height at the withers and never shallower, supporting a level, solid back, muscular loin, roomy ribcage, lean sinewy legs, tightly arched furred feet that hold up on icy crust, and a low-carried tapering tail that reaches the hock with a slight upward sweep. The refined, unhurried head is never held high and shows parallel skull and muzzle lines, a muzzle at least as long as the slightly rounded skull, a clear occiput, a gentle stop, a straight square-cut nose bridge, a black nose, a complete scissor bite, and soft flat pendant ears that reach halfway along the muzzle over a long throat free of loose skin. Dark round eyes are typical, while pale blue 'glass' eyes or mismatched eyes are uniquely accepted in blue-merle dogs. Wrapped in a straight, dense, harsh coat in marbled blue-merle ('droplet') or black with pale fawn and white markings, the Dunker combines relentless winter stamina and close teamwork in the woods with a warm, open, trainable temperament.",
 
     history:
-      "Named after Norwegian army captain Wilhelm Conrad Dunker, who developed the breed starting around 1830 by crossing several European and Russian-type scent-trailing hound varieties with local Norwegian hare-hunting strains, the Dunker is one of Norway's seven official national dog breeds. When the Special Club for Norwegian Hare Hounds formed in 1902, Norway's regional hare hounds were organized into two principal lineages—the Dunker and the Hygenhund—with the Dunker drawing from widespread local populations across the country and becoming famous for its marbled blue-merle coat and occasional glass-blue eyes. After declining during World War II, booming into the 1970s, and dipping again amid competition from imported hounds, the breed achieved remarkable hunting homogeneity in the 1980s at the cost of rising inbreeding. Following an initial 1987 refusal, Norwegian authorities approved carefully managed crossbreeding in 1989—introducing selected Hamiltonstövare, Hygenhund, and Finnish Hound genetics alongside a frozen semen gene bank launched in 1992—which noticeably improved fertility, litter sizes (averaging 8.4 registered puppies in 2019–2023), and genetic health while preserving classic Dunker type. Definitively recognized internationally in February 1956, the Dunker remains rare outside Norway (typically registering roughly 130 to 180 puppies annually in recent Norwegian figures) and is actively safeguarded through a dedicated national breeding program.",
+      "The Dunker takes its name from Norwegian army captain Wilhelm Conrad Dunker, who began shaping the breed around 1830 by blending local Norwegian hare-hunting hounds with selected European and Russian-type scent-trailing stock. Recognized as one of Norway's seven national dog breeds, the country's native hare hounds were organized in 1902 into two distinct lineages—the Dunker and the Hygenhund—with the Dunker drawing broadly from regional populations across Norway and gaining fame for its dappled blue-merle coat and occasional glass-blue eyes. Numbers fell during World War II, rebounded through the 1970s, and then narrowed again as imported hounds gained popularity; by the 1980s, strong hunting uniformity came alongside rising inbreeding. After an initial 1987 rejection, Norwegian authorities approved a carefully supervised outcrossing initiative in 1989 that introduced selected Hamiltonstövare, Hygenhund, and Finnish Hound bloodlines, followed by a national frozen-semen gene bank in 1992. Those conservation measures strengthened fertility, lifted recent litter averages to 8.4 puppies (2019–2023), and improved genetic diversity while keeping traditional Dunker type intact. Internationally accepted since February 1956, the Dunker remains uncommon outside Norway—typically producing roughly 130 to 180 puppies per year in recent Norwegian tallies—and continues under an active national breeding plan.",
 
     originalPurpose:
-      "Enduring Nordic driving scenthound bred primarily for hunting hare (and fox) by scent across ice, crusty snow, and dense Norwegian forest in close, responsive cooperation with a hunter on foot.",
+      "Stamina-focused Scandinavian driving scenthound developed mainly to trail hare and fox by scent over crusty snow, ice, and rugged Norwegian woodland in close partnership with a hunter on foot.",
 
     currentRoles: [
-      "Specialist Nordic driving scenthound for hare and fox hunting across rugged winter terrain",
-      "Competitive hunting-trial and scent-tracking working hound",
-      "Devoted, sociable family hunting dog for active rural Nordic households"
+      "Dedicated Scandinavian driving scenthound for hare and fox hunting in demanding winter terrain",
+      "Scent-tracking and outdoor working-hound partner",
+      "Warm, sociable family hunting companion for active countryside households"
     ]
   },
 
@@ -99,9 +98,15 @@ export const dunker: Breed = {
     },
 
     weight: {
-      unit: null,
-      male: null,
-      female: null
+      unit: "kg",
+      male: {
+        min: 16,
+        max: 22
+      },
+      female: {
+        min: 16,
+        max: 22
+      }
     },
 
     lifespanYears: {
@@ -110,41 +115,41 @@ export const dunker: Breed = {
     },
 
     coatType:
-      "Straight, hard, dense, weatherproof coat that is not too short, lying cleanly over tight well-pigmented skin; slightly fuller coat on the backs of the thighs and underside of the tail is permitted provided overall coat texture is particularly strong.",
+      "Straight, firm, dense weather-resistant coat that is never overly short, resting flat over tight, well-pigmented skin; slightly longer hair on the rear of the thighs and underside of the tail is acceptable when the overall coat texture is notably strong.",
 
     coatLength: "Short",
 
     coatColors: [
-      "Blue merle ('droplet' / harlequin-mottled grey-blue and black) with pale fawn ('blakk') and white markings",
-      "Black (or diluted black) with pale fawn ('blakk') and white markings (predominantly white exceeding 50%, warm brown or reddish tones, jet-black over-marked masks with dark-tan points extending below the hocks, or missing nose/eyelid pigment are serious faults)"
+      "Blue merle ('droplet' / marbled grey-blue and black) with pale fawn ('blakk') and white markings",
+      "Black (or diluted black) with pale fawn ('blakk') and white markings (white exceeding 50% of the coat, warm brown or reddish shading, heavy black masks with dark-tan points extending below the hocks, or incomplete nose and eyelid pigment are serious faults)"
     ],
 
     sheddingLevel:
-      "Moderate; the dense, straight, harsh coat sheds steadily year-round with seasonal changes, staying clean easily with simple weekly brushing",
+      "Moderate; the dense, straight, firm coat sheds evenly across the year with heavier seasonal drops, yet stays tidy with simple weekly brushing",
 
     droolingLevel:
-      "Low; dry cheeks, clean lips, and a long dewlap-free neck keep everyday drooling minimal",
+      "Low; clean cheeks, dry lips, and a long throat free of loose dewlap keep everyday saliva minimal",
 
     distinctiveFeatures: [
-      "Medium-sized, slightly low-set, distinctly rectangular Norwegian hare hound built for tireless winter endurance without heaviness (chest depth roughly half withers height, never less)",
-      "Height at the withers of 50 to 58 cm for males (ideal 52 to 54 cm) and 47 to 54 cm for females (ideal 49 to 51 cm; outside limits seriously faulted)",
-      "Dry, noble, parallel-planed head (never wedge-shaped or carried high) with slightly domed skull, prominent occiput, defined mild stop, long square-ended straight muzzle equal to or slightly longer than skull, black nose, and complete scissor bite (over-/undershot bite disqualifying)",
-      "Large, calm, dark round eyes with tight eyelids—while blue/whitish 'glass' (wall) eyes or heterochromia are uniquely permitted on blue-merle dogs (disqualifying on black-and-tan dogs)",
-      "Medium-to-low-set, soft, flat, uncreased pendant ears hanging close to the cheeks and reaching midway down the muzzle when drawn forward",
-      "Long dewlap-free neck, horizontal firm back, broad muscular loin, long spacious ribcage with well-developed back ribs, and low-carried tapering tail reaching the hock in a gentle upward curve (never over the back)",
-      "Famously tough, tightly arched paws with firm pads and abundant protective hair between the toes—prized by hunters for withstanding ice, slush, and crusty snow where other hounds fail",
-      "Straight, hard, dense weatherproof coat in signature blue-merle ('droplet') or black with pale fawn ('blakk') and white markings"
+      "Medium-sized, slightly low-set, distinctly rectangular Norwegian hare hound engineered for sustained winter work without coarseness (chest depth at least half the height at the withers)",
+      "Height at the withers of 50 to 58 cm in males (ideal 52 to 54 cm) and 47 to 54 cm in females (ideal 49 to 51 cm), with adults typically weighing 16 to 22 kg",
+      "Clean, noble head with parallel skull and muzzle planes (never wedge-shaped or carried high), slightly domed cranium, prominent occiput, mild stop, straight square-cut muzzle at least equal to skull length, black nose, and complete scissor bite",
+      "Large, calm, dark round eyes with tight lids, while pale blue 'glass' eyes or mismatched eyes are uniquely accepted in blue-merle dogs (disqualifying in black-and-tan dogs)",
+      "Medium-to-low-set, soft, flat pendant ears without folds, hanging close to the cheeks and reaching midway down the muzzle when drawn forward",
+      "Long neck free of dewlap, level solid back, broad muscular loin, deep lengthy ribcage with well-sprung back ribs, and low-carried tapering tail reaching the hock in a slight upward curve",
+      "Renowned tightly arched paws with firm pads and thick protective hair between the toes, built to withstand sharp ice, slush, and crusty snow",
+      "Straight, dense, harsh weatherproof coat in signature blue-merle ('droplet') or black paired with pale fawn ('blakk') and white markings"
     ]
   },
 
   temperament: {
     traits: [
-      "Steady-nerved, extraordinarily sociable, open, and trusting—widely celebrated in Norway as an ideal bridge between dedicated hunting dog and gentle family companion (94% of owners rated behaviour good or very good in a 2022 Norwegian survey)",
-      "Cooperative, closely bonded worker in the forest that stays attuned to its handler while driving hare or fox with a clear, carrying voice",
-      "Hardy, resilient, and tireless outdoors, maintaining stamina over difficult snowy and icy terrain",
-      "Affectionate, calm, and friendly around household members and children indoors once thoroughly exercised",
-      "Easy to train thanks to its open, willing nature—yet driven by a powerful scenting instinct that overrides casual off-leash recall when fresh hare tracks cross its path",
-      "Unsuitable solely as a sedentary house pet; needs an active hunting or intensive scent-working lifestyle to thrive"
+      "Calm-nerved, open, friendly, and deeply trusting—valued in Norway for bridging serious hunting drive with a gentle, easygoing family nature (94% of owners rated behaviour good or very good in a 2022 Norwegian survey)",
+      "Closely cooperative forest partner that stays tuned to its handler while driving hare or fox with a clear, carrying voice",
+      "Tough, determined, and tireless outdoors, holding steady stamina across snow, ice, and rough woodland",
+      "Warm, relaxed, and affectionate with family members and children indoors after thorough daily exercise",
+      "Intelligent and responsive to positive training, though a powerful scenting drive can override casual off-leash recall whenever fresh hare tracks appear",
+      "Unfit for a purely sedentary indoor routine; thrives only with regular hunting or structured scent-based outdoor work"
     ],
 
     scores: {
@@ -163,7 +168,7 @@ export const dunker: Breed = {
   care: {
     exercise: {
       level:
-        "High; an endurance-bred Nordic hare hound requiring extensive daily physical running, wooded hikes, and regular hunting or structured scent tracking—not suited to short city strolls",
+        "High; an endurance-bred Scandinavian hare hound that needs substantial daily running, woodland hikes, and regular hunting or structured scent work rather than brief neighbourhood walks",
 
       minutesPerDay: {
         min: 90,
@@ -171,10 +176,10 @@ export const dunker: Breed = {
       },
 
       activities: [
-        "Active hare and fox hunting fieldwork across northern woods and snowy terrain where legally practiced",
-        "Structured tracking, mantrailing, nosework, and long-line countryside scent outings",
-        "Long brisk trail hikes, ski-joring, trail running, and rugged winter countryside walks",
-        "Energetic play and scent games inside a large, securely fenced rural yard"
+        "Active hare and fox hunting in northern forests and snowy country where legally permitted",
+        "Structured tracking, mantrailing, nosework, and long-line rural scent sessions",
+        "Extended brisk trail hikes, ski-joring, trail running, and rugged winter countryside outings",
+        "Vigorous play and scent-search games inside a large, securely fenced rural yard"
       ]
     },
 
@@ -182,31 +187,31 @@ export const dunker: Breed = {
       level: "Low",
 
       brushing:
-        "Simple, minimal upkeep—brush weekly with a stiff bristle brush or rubber hound mitt to lift loose hair and woodland dirt from the straight, harsh, dense coat, brushing more frequently during seasonal sheds.",
+        "Low-maintenance care—brush once a week with a stiff bristle brush or rubber hound mitt to lift dead hair and forest debris from the straight, dense coat, adding extra sessions during seasonal sheds.",
 
       bathing:
-        "Bathe only as needed when muddy or smelly using a mild canine shampoo.",
+        "Bathe only when muddy or odorous using a gentle canine shampoo.",
 
       notes: [
-        "Inspect the flat, close-hanging pendant ears weekly—and after every snowy or wet woodland run—to clear moisture, wax buildup, or burrs and prevent occasional outer ear infections.",
-        "Trim strong nails regularly and check the famously hardy, well-furred paws after crust-snow hunting for ice balls or rare pad abrasions.",
-        "Brush teeth several times weekly using canine enzymatic toothpaste."
+        "Check the flat, close-hanging pendant ears weekly—and after wet or snowy forest outings—to remove moisture, wax, or plant burrs and reduce the chance of ear irritation.",
+        "Keep sturdy nails trimmed short and inspect the thickly furred paws after icy-crust runs for packed snow or minor pad scrapes.",
+        "Brush teeth several times a week with enzymatic dog toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Easy to moderate; notably more cooperative, responsive, and easy to train than many independent scenthounds, thriving on calm positive teamwork and early recall proofing",
+        "Easy to moderate; noticeably more handler-oriented and willing to cooperate than many independent scenthounds, responding best to calm reward-based guidance and early recall practice",
 
       tips: [
-        "Leverage its open, handler-oriented disposition with upbeat, reward-based recall, whistle, and impulse-control training starting in early puppyhood.",
-        "Give it regular hunting, tracking, or nosework jobs so strong natural hare-driving instincts have a healthy, structured outlet.",
-        "Use a secure leash or long tracking line outside securely fenced yards or approved hunting grounds, since fresh hare or fox scent triggers determined trailing.",
-        "Keep training calm and consistent without harsh corrections to protect its naturally trusting, steady nerves."
+        "Build on its open, trusting attitude with upbeat, reward-driven recall, whistle cues, and impulse-control lessons from early puppyhood.",
+        "Provide steady hunting, tracking, or nosework outlets so strong hare-trailing instincts are channelled productively.",
+        "Keep the dog on a sturdy leash or long tracking line outside securely fenced yards or legal hunting areas, as fresh game scent quickly triggers focused trailing.",
+        "Use patient, consistent methods without harsh corrections to preserve its steady, confident nerves."
       ],
 
       socialization:
-        "Early positive exposure to diverse people, calm dogs, household routines, and everyday sounds reinforces its naturally open, confident, low-stress character."
+        "Early, positive introductions to varied people, polite dogs, household sounds, and outdoor settings support its naturally relaxed, sociable outlook."
     },
 
     livingEnvironment: {
@@ -214,77 +219,77 @@ export const dunker: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Cold, snowy, icy Nordic and temperate four-season climates—its straight harsh weatherproof coat and thick-furred ice-resistant paws are purpose-built for winter hunting",
-        "Rural houses or spacious countryside homes with a large securely fenced yard and direct access to forests, trails, or hunting grounds",
-        "Unsuitable for city apartments or purely companion urban living due to high daily exercise requirements, strong hunting drive, and clear trailing voice"
+        "Cold, snowy, icy Nordic and four-season temperate regions—its harsh weatherproof coat and well-furred paws are tailored for winter fieldwork",
+        "Countryside or spacious rural homes with a large securely fenced yard and direct access to woodland trails or hunting terrain",
+        "Poorly suited to city apartments or purely urban companion living because of high daily exercise demands, strong hunting drive, and a carrying trailing voice"
       ],
 
       aloneTimeTolerance:
-        "Low to moderate; deeply sociable and trusting with its family, it does best with active daily engagement and companionship rather than prolonged solitary kennel confinement."
+        "Low to moderate; closely bonded and sociable with its household, it fares far better with regular daily interaction and outdoor work than long stretches left alone."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced active-working medium-breed dog food matched to age and seasonal hunting workload.",
+      "Complete, balanced active-working medium-breed dog food matched to life stage and seasonal hunting intensity.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured small meals daily until roughly six months of age on a balanced medium-breed growth formula to support healthy hip and skeletal maturation.",
+        "Three to four measured small meals per day until about six months of age on a balanced medium-breed growth diet supporting steady hip and skeletal development.",
       adult:
-        "Two measured meals daily on a consistent schedule, increasing energy and fat density during strenuous cold-weather autumn-winter hunting seasons.",
+        "Two measured daily meals on a steady routine, raising calorie and fat levels during demanding cold-weather autumn and winter hunting months.",
       senior:
-        "Two portion-controlled meals daily calibrated for lower activity, lean joint health, and thyroid/metabolic monitoring."
+        "Two portion-controlled daily meals adjusted for lighter activity, lean joint support, and thyroid or metabolic checks."
     },
 
     guidelines:
-      "Measure every meal carefully to keep this athletic medium-sized hound lean and hard-muscled—active winter hare hounds running for hours in snow demand substantially higher caloric density than off-season dogs, whereas sudden unexplained weight gain, lethargy, or cold intolerance in an adult Dunker warrants prompt veterinary thyroid screening (hypothyroidism). Divide adult rations into two daily meals with calm rest around heavy exercise, and provide fresh water continuously.",
+      "Measure every portion carefully to maintain lean, hard muscle on this medium athletic hound. Working winter hounds running for hours in snow require noticeably more calories than off-season dogs, while sudden unexplained weight gain, sluggishness, or cold sensitivity in an adult Dunker should prompt a veterinary thyroid check for hypothyroidism. Split adult food into two meals with quiet rest around intense exercise, and keep fresh water available at all times.",
 
     considerations: [
-      "Keep growing puppies strictly lean and watch for any juvenile lameness (5 to 12 months) to protect developing joints and rule out rare epiphyseal dysplasia.",
-      "Adjust calories seasonally between heavy winter hunting work and quieter spring-summer months.",
-      "Transition gradually between diet formulas over five to seven days."
+      "Keep growing puppies lean and check promptly for any juvenile lameness (5 to 12 months) to protect developing joints and rule out rare epiphyseal dysplasia.",
+      "Scale daily calories up for heavy winter fieldwork and down during quieter spring and summer months.",
+      "Switch food formulas gradually over five to seven days."
     ],
 
     note:
-      "Exact daily gram quantities depend on individual adult build (a fixed numeric adult weight range is not published internationally) and winter hunting workload. Consult a veterinarian to set exact portions."
+      "Exact daily portions depend on individual adult build (typically around 16 to 22 kg) and seasonal hunting workload; ask a veterinarian to tailor exact amounts."
   },
 
   health: {
     overview:
-      "The Dunker is broadly regarded as a hardy, functional Norwegian working hound with an average life expectancy of 11 to 14 years—in a 2022 Norwegian veterinary-faculty survey of 380 Dunkers, 92% of owners rated their dog's overall health as good or very good. Nevertheless, its small global gene pool (effective population size estimated at 57 in 2023) and merle coat genetics create several clearly documented health priorities actively managed under Norway's national breeding program (effective July 2026). First, Primary Hypothyroidism (autoimmune lymphocytic thyroiditis)—a 2022 peer-reviewed Norwegian epidemiological study ranked the Dunker among Norway's top four highest-risk breeds, and 22 of 380 surveyed Dunkers (5.8%) were diagnosed. Second, Idiopathic Epilepsy—16 of 380 surveyed Dunkers (4.2%) had epilepsy or seizure episodes (typical onset around 3 years), prompting strict breeding exclusions for affected dogs and closely related pairs. Third, Multiple Epiphyseal Dysplasia (MED / epifysedysplasi)—a severe suspected autosomal-recessive juvenile skeletal disorder (onset typically 5 to 8 months) historically shared with the Hygenhund that has been substantially reduced through careful breeding while whole-genome research for a DNA test continues. Fourth, Merle-gene (PMEL/SILV) breeding safety—because homozygous double-merle (MM) puppies carry markedly elevated congenital deafness (10% unilateral, 15% bilateral in a 2009 study) and ocular defects, merle-to-merle matings must never be performed. Hip dysplasia (radiographic grades A/B/C recommended, with C bred only to HD-free), birthing/caesarean monitoring (14.5% caesarean rate in 2019–2024 Norwegian records; average litter size 8.4), occasional skin itching/ear irritation, and controlled F1 outcrossing (targeting 5% of litters) round out proactive stewardship.",
+      "The Dunker is widely viewed as a sturdy, functional Norwegian hunting hound with a typical lifespan of 11 to 14 years, and in a 2022 Norwegian veterinary-faculty survey of 380 Dunkers, 92% of owners rated their dog's overall health as good or very good. Still, its small global gene pool (estimated effective population size of 57 in 2023) and merle coat genetics create several well-documented priorities managed under Norway's national breeding plan (effective July 2026). Primary hypothyroidism (autoimmune lymphocytic thyroiditis) is a leading concern: a 2022 peer-reviewed Norwegian epidemiological study placed the Dunker among Norway's four highest-risk breeds, and 22 of 380 surveyed dogs (5.8%) were diagnosed. Idiopathic epilepsy is a second major priority, reported in 16 of 380 surveyed dogs (4.2%, typically appearing around 3 years of age), leading to strict breeding exclusions for affected dogs and closely related pairings. Multiple Epiphyseal Dysplasia (MED / epifysedysplasi)—a severe suspected autosomal-recessive juvenile skeletal condition typically surfacing at 5 to 8 months and historically shared with the Hygenhund—has been greatly reduced through strict selection while whole-genome research toward a DNA test continues. Because blue merle involves the PMEL/SILV gene, mating two merle parents produces homozygous double-merle puppies with sharply elevated risks of congenital deafness (10% unilateral, 15% bilateral in a 2009 study) and eye defects, so merle-to-merle pairings must never occur. Recommended radiographic hip screening (grades A, B, or C, with C bred only to HD-free), birthing and caesarean monitoring (14.5% caesarean rate in 2019–2024 Norwegian records; average litter size 8.4), occasional skin itching or ear irritation, and controlled F1 outcrossing (targeting 5% of litters) complete ongoing health stewardship.",
 
     commonConditions: [
-      "Primary hypothyroidism (autoimmune lymphocytic thyroiditis) — a top documented health priority in the Dunker; a 2022 peer-reviewed Norwegian study ranked the Dunker among Norway's four highest-risk breeds, and 22 of 380 dogs (5.8%) in the 2022 Norwegian health survey were diagnosed; affected dogs are excluded from breeding",
-      "Idiopathic epilepsy — a top documented health priority alongside hypothyroidism; 16 of 380 dogs (4.2%) in the 2022 Norwegian survey had epilepsy/seizure reports (typical onset around 3 years); affected dogs, repeat affected matings, and litters with two or more cases are barred from breeding",
-      "Double-merle (homozygous PMEL / SILV) congenital deafness and ocular defects — because blue merle ('droplet') is a signature Dunker coat, mating two merle parents produces homozygous double-merle offspring at high risk of deafness (10% unilateral, 15% bilateral in a 2009 study) and severe eye malformations; completely preventable by never mating merle to merle",
-      "Multiple Epiphyseal Dysplasia (MED / epifysedysplasi) — a severe suspected autosomal-recessive juvenile skeletal disorder causing progressive lameness (typically at 5 to 8 months, occasionally up to 12 to 24 months) historically seen in Dunker and Hygenhund; markedly reduced today through strict exclusions of affected dogs, parents, and full siblings while researchers seek a DNA test",
-      "Hip dysplasia (HD) and occasional forelimb lameness — monitored via recommended pre-breeding radiographic hip screening (only grades A, B, or C bred, with C mated only to HD-free)",
-      "Dystocia / caesarean deliveries, skin itching, infrequent ear infections, sore paws, and anal-gland irritation — the 2022 survey noted birthing difficulties in 17% of litters (14.5% caesarean rate in 2019–2024 Norwegian registry data; mating two caesarean-born dogs is discouraged) alongside minor skin, ear, and paw complaints"
+      "Primary hypothyroidism (autoimmune lymphocytic thyroiditis) — a top documented priority in the breed; a 2022 peer-reviewed Norwegian study ranked the Dunker among Norway's four highest-risk breeds, and 22 of 380 dogs (5.8%) in the 2022 Norwegian survey were diagnosed; affected dogs are excluded from breeding",
+      "Idiopathic epilepsy — a second top documented priority; 16 of 380 dogs (4.2%) in the 2022 Norwegian survey had epilepsy or seizure reports (typical onset near 3 years); affected dogs, repeat affected matings, and litters with two or more cases are barred from breeding",
+      "Double-merle (homozygous PMEL / SILV) congenital deafness and ocular defects — because blue merle ('droplet') is a hallmark Dunker coat, breeding two merle parents produces homozygous double-merle puppies at high risk of deafness (10% unilateral, 15% bilateral in a 2009 study) and serious eye malformations; fully preventable by never pairing merle with merle",
+      "Multiple Epiphyseal Dysplasia (MED / epifysedysplasi) — a severe suspected autosomal-recessive juvenile skeletal disorder causing progressive lameness (usually at 5 to 8 months, occasionally up to 12 to 24 months) historically documented in Dunker and Hygenhund; substantially reduced through strict exclusion of affected dogs, parents, and full siblings while researchers pursue a DNA test",
+      "Hip dysplasia (HD) and occasional forelimb lameness — tracked via recommended pre-breeding hip radiographs (only grades A, B, or C bred, with C paired strictly to HD-free)",
+      "Birthing difficulties / caesarean deliveries, skin itching, infrequent ear infections, sore paws, and anal-gland irritation — the 2022 survey reported whelping difficulties in 17% of litters (14.5% caesarean rate in 2019–2024 Norwegian records; pairing two caesarean-born dogs is discouraged) alongside minor skin, ear, and paw complaints"
     ],
 
     preventiveCare: [
-      "Insist on transparent national breeding-program compliance: official radiographic hip dysplasia (HD) clearances for both parents (grades A or B, or C mated strictly to HD-free), strict verification that two blue-merle ('droplet') dogs are never mated together (or PMEL DNA testing if merle status is ambiguous), low 5-generation inbreeding (<=6.25%), and pedigree screening clear of hypothyroidism, epilepsy, and epiphyseal dysplasia.",
-      "Watch adult Dunkers for subtle signs of hypothyroidism (unexplained weight gain, fatigue, coat thinning, or cold intolerance) and discuss periodic thyroid hormone screening with your veterinarian.",
-      "Inspect flat pendant ears weekly for early irritation, keep nails short, check well-furred paws after winter crust-snow runs, and seek prompt veterinary assessment for any juvenile lameness or seizure episodes.",
-      "Maintain core vaccinations, year-round parasite control, regular toothbrushing, and annual veterinary wellness examinations."
+      "Choose breeders following Norway's national breeding plan: official radiographic hip dysplasia clearances for both parents (grades A or B, or C bred only to HD-free), strict confirmation that two blue-merle ('droplet') dogs are never paired (plus PMEL DNA testing if merle status is unclear), 5-generation inbreeding at or below 6.25%, and pedigrees clear of hypothyroidism, epilepsy, and epiphyseal dysplasia.",
+      "Watch adult Dunkers for early signs of hypothyroidism (unexplained weight gain, low energy, coat thinning, or cold intolerance) and discuss routine thyroid blood panels with your veterinarian.",
+      "Check the flat pendant ears weekly for redness or wax, keep nails trim, inspect the furred paws after icy-snow outings, and seek prompt veterinary care for any juvenile lameness or seizure activity.",
+      "Stay current on core vaccinations, year-round parasite prevention, regular toothbrushing, and annual veterinary wellness exams."
     ],
 
     recommendedScreenings: [
-      "Radiographic hip dysplasia (HD) evaluation prior to breeding (recommended under Norway's 2026 national hare-hound program: only grades A, B, or C bred, with C mated strictly to HD-free)",
-      "Merle-coat breeding verification (strictly avoiding merle-to-merle matings—plus PMEL DNA testing where cryptic merle status is uncertain—to prevent double-merle deafness and eye defects)",
-      "Pedigree health and genetic-diversity review prior to breeding (5-generation inbreeding <=6.25%, maximum 35 lifetime offspring, and strict exclusions for epilepsy, hypothyroidism, and epiphyseal dysplasia)",
-      "Veterinary thyroid function screening (TT4, FT4, TSH, TgAA) for breeding stock or symptomatic adults, plus routine ophthalmic and general soundness exams"
+      "Radiographic hip dysplasia (HD) screening before breeding (recommended under Norway's 2026 national hare-hound plan: only grades A, B, or C bred, with C paired strictly to HD-free)",
+      "Merle-coat pairing verification (strictly preventing merle-to-merle matings—plus PMEL DNA testing whenever cryptic merle status is uncertain—to avoid double-merle deafness and eye malformations)",
+      "Pre-breeding pedigree health and genetic-diversity review (5-generation inbreeding <=6.25%, maximum 35 lifetime offspring, and strict exclusions for epilepsy, hypothyroidism, and epiphyseal dysplasia)",
+      "Veterinary thyroid panel screening (TT4, FT4, TSH, TgAA) for breeding adults or symptomatic dogs, alongside routine eye and musculoskeletal checks"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental checks to maintain the complete scissor bite and healthy gums.",
+      "Brush teeth several times a week with canine enzymatic toothpaste and arrange regular veterinary dental exams to keep the complete scissor bite and gums healthy.",
 
     earCare:
-      "Inspect the soft, flat, close-hanging pendant ears weekly—and dry thoroughly after snowy or wet forest runs—cleaning gently with a veterinarian-approved solution if wax or redness develops.",
+      "Inspect the soft, flat pendant ears every week—and dry them well after snowy or wet woodland runs—using a veterinarian-recommended cleanser gently if wax or mild irritation appears.",
 
     skinCare:
-      "Brush the straight, hard, dense coat weekly and monitor for occasional skin itching, irritation, or coat thinning (which can also signal hypothyroidism in adults)."
+      "Brush the straight, dense coat weekly and watch for occasional skin itching, irritation, or unexplained coat thinning, which can sometimes point to adult hypothyroidism."
   },
 
   suitability: {
@@ -295,70 +300,71 @@ export const dunker: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Active Nordic or rural hunters seeking a tireless, steady-nerved hare and fox driving hound with famously ice-resistant paws and close forest cooperation",
-      "Outdoorsy countryside families with a large securely fenced property able to commit 90 to 120 minutes or more daily to vigorous hiking, hunting, or structured scent tracking",
-      "Experienced active owners who want an unusually sociable, trusting, easy-to-train, low-grooming hound that transitions smoothly from tough winter fieldwork to gentle indoor family life"
+      "Active Nordic or rural hunters wanting a tireless, calm-nerved hare and fox driving hound with tough snow-ready paws and close woodland cooperation",
+      "Outdoors-focused countryside families with a large securely fenced property ready to provide 90 to 120 minutes or more of daily hiking, hunting, or structured scent tracking",
+      "Experienced active owners seeking an unusually sociable, trusting, easy-to-train, low-grooming hound that shifts comfortably from winter fieldwork to relaxed indoor family life"
     ],
 
     notIdealFor: [
-      "Purely sedentary companion households or urban apartment dwellers—Nordic canine authorities explicitly advise that the Dunker is not suited solely as a casual house pet",
-      "Noise-sensitive close urban neighbours or owners unable to channel a clear trailing voice and strong hare-chasing instinct",
-      "First-time owners unfamiliar with high-energy hunting scenthounds or unwilling to maintain secure fencing and long-line recall management"
+      "Sedentary companion homes or city apartment dwellers—Scandinavian canine authorities clearly advise against keeping the Dunker solely as an inactive house pet",
+      "Noise-sensitive close urban neighbours or owners unable to manage a carrying trailing voice and strong hare-chasing instinct",
+      "First-time dog owners unfamiliar with high-drive hunting scenthounds or unable to provide secure fencing and long-line recall discipline"
     ]
   },
 
   funFacts: [
-    "Nordic hunters prize the Dunker above almost all other scenthounds in harsh winter conditions for its extraordinarily tough, tightly arched, well-furred paws—capable of running over sharp ice and crusty snow where other hare hounds give up.",
-    "Named after Norwegian army captain Wilhelm Conrad Dunker, who developed the breed around 1830, the Dunker is one of Norway's seven official national dog breeds and has been backed by a national frozen-semen gene bank since 1992.",
-    "Unlike most black-and-tan scenthounds, the Dunker is famous for its marbled blue-merle ('droplet') coat—and blue or whitish 'glass' eyes are uniquely permitted in merle Dunkers, though disqualifying in black-and-tan individuals.",
-    "When severe 1980s inbreeding threatened the breed's future, Norwegian geneticists and breeders launched an approved controlled outcrossing program in 1989 (introducing Hamiltonstövare, Hygenhund, and Finnish Hound lines), boosting average Dunker litter sizes to 8.4 registered puppies while preserving classic breed type.",
-    "In a 2022 Norwegian veterinary-faculty survey of 380 Dunkers, 94% of owners rated their dog's overall behaviour as good or very good and 92% rated its health as good or very good."
+    "Scandinavian hunters value the Dunker above most other scenthounds in harsh winters because its tightly arched, thickly furred paws hold up over sharp ice and crusty snow where other hounds develop sore feet.",
+    "Named after Norwegian army captain Wilhelm Conrad Dunker, who began developing the breed around 1830, the Dunker is one of Norway's seven national dog breeds and has been supported by a national frozen-semen gene bank since 1992.",
+    "Unlike most black-and-tan scenthounds, the Dunker is celebrated for its marbled blue-merle ('droplet') coat—and pale blue or whitish 'glass' eyes are uniquely permitted in merle Dunkers, though disqualifying in black-and-tan dogs.",
+    "When severe 1980s inbreeding endangered the breed, Norwegian geneticists and breeders launched a controlled outcrossing program in 1989 using Hamiltonstövare, Hygenhund, and Finnish Hound lines, lifting average Dunker litter sizes to 8.4 puppies while preserving classic breed type.",
+    "In a 2022 Norwegian veterinary-faculty survey of 380 Dunkers, 94% of owners rated their dog's overall behaviour as good or very good and 92% rated its overall health as good or very good."
   ],
 
   faq: [
     {
       question: "What is a Dunker?",
       answer:
-        "The Dunker (Norwegian Hound) is a medium-sized, distinctly rectangular Norwegian hare-hunting scenthound created around 1830 by Captain Wilhelm Conrad Dunker—one of Norway's seven national breeds, celebrated for its signature blue-merle ('droplet') or black-and-tan coat, tough winter paws, clear trailing voice, and trusting family nature."
+        "The Dunker, also called the Norwegian Hound, is a medium-sized, rectangular Norwegian hare-hunting scenthound developed around 1830 by Captain Wilhelm Conrad Dunker. One of Norway's seven national breeds, it is known for its marbled blue-merle ('droplet') or black-and-tan coat, tough winter paws, clear trailing voice, and trusting family manner."
     },
     {
       question: "How tall and heavy is a Dunker?",
       answer:
-        "Adult males stand 50 to 58 cm at the withers (ideally 52 to 54 cm) and adult females stand 47 to 54 cm (ideally 49 to 51 cm). Official international and Norwegian breed authorities do not publish a fixed numeric weight range, prioritizing balanced medium-hound strength without heaviness."
+        "Adult males stand 50 to 58 cm at the withers (ideally 52 to 54 cm) and adult females stand 47 to 54 cm (ideally 49 to 51 cm). Although official Norwegian and international breed descriptions omit a fixed weight bracket, adults typically weigh about 16 to 22 kg."
     },
     {
       question: "How long does a Dunker live?",
       answer:
-        "Generally a robust, functional Nordic hunting hound, the Dunker has a typical average life expectancy of 11 to 14 years with lean nutrition, active outdoor conditioning, and regular veterinary care."
+        "A sturdy Nordic hunting hound overall, the Dunker has a typical average lifespan of 11 to 14 years when kept lean, active, and supported with regular veterinary care."
     },
     {
       question: "Can a Dunker live in an apartment or as a purely companion pet?",
       answer:
-        "No. Although calm, sociable, and warmly affectionate inside a family home, its high daily energy (90 to 120 minutes or more), intense hare-hunting drive, and clear trailing voice make a rural house with a securely fenced yard and regular hunting or tracking outlets essential."
+        "No. Even though it is calm, friendly, and affectionate inside the home, its high daily exercise needs (90 to 120 minutes or more), strong hare-hunting drive, and clear trailing voice require a rural house with a securely fenced yard and regular hunting or scent-tracking outlets."
     },
     {
       question: "How much grooming and shedding should I expect from a Dunker?",
       answer:
-        "Grooming is minimal: its straight, hard, dense weatherproof coat sheds moderately and stays clean with weekly brushing and occasional baths. Pair simple coat care with weekly flat pendant-ear checks, nail trims, winter paw checks, and regular toothbrushing."
+        "Coat upkeep is simple: the straight, firm, dense weatherproof coat sheds moderately and stays clean with weekly brushing and occasional baths. Pair basic coat care with weekly flat-ear checks, nail trims, winter paw checks, and regular toothbrushing."
     },
     {
       question: "Are Dunkers good with children and easy to train?",
       answer:
-        "Yes—unlike some more aloof scenthounds, Dunkers are renowned for steady nerves, open sociability, family gentleness, and willing trainability (94% owner behaviour satisfaction in a 2022 Norwegian survey), though strong hunting instincts still require early positive recall training and secure fencing outdoors."
+        "Yes. Compared with many independent scenthounds, Dunkers are prized for steady nerves, open sociability, gentle family behaviour, and willing trainability (94% owner behaviour satisfaction in a 2022 Norwegian survey), though strong game-trailing instincts still demand early positive recall work and secure fencing."
     },
     {
       question: "Why are blue eyes allowed in some Dunkers and not others?",
       answer:
-        "The pale blue or whitish 'glass' eye (or odd eyes) is linked to the merle pigment gene; consequently, glass eyes are uniquely accepted in blue-merle ('droplet') Dunkers, whereas blue eyes in non-merle black-and-tan Dunkers are disqualifying. To prevent double-merle deafness and eye defects, two merle Dunkers must never be bred together."
+        "Pale blue or whitish 'glass' eyes (or mismatched eyes) are tied to the merle pigment gene, so they are uniquely accepted in blue-merle ('droplet') Dunkers but disqualifying in non-merle black-and-tan dogs. To prevent double-merle deafness and eye defects, two merle Dunkers must never be mated together."
     },
     {
       question: "What are the main health concerns for a Dunker?",
       answer:
-        "Overall a hardy breed (92% of owners rated health good or very good in a 2022 Norwegian survey), its top documented priorities are primary hypothyroidism (Dunkers ranked among Norway's four highest-risk breeds in a 2022 study) and idiopathic epilepsy—alongside strict avoidance of merle-to-merle matings (preventing congenital deafness/eye defects), recommended hip dysplasia screening, historical recessive Multiple Epiphyseal Dysplasia (now greatly reduced), and monitoring for birthing/caesarean difficulties."
+        "Generally a hardy breed (92% of owners rated health good or very good in a 2022 Norwegian survey), its primary documented priorities are primary hypothyroidism (ranking among Norway's four highest-risk breeds in a 2022 study) and idiopathic epilepsy, alongside strict avoidance of merle-to-merle matings (preventing congenital deafness and eye defects), recommended hip dysplasia screening, historical recessive Multiple Epiphyseal Dysplasia (now greatly reduced), and monitoring for birthing or caesarean difficulties."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
     "fci-dunker-official-standard",
     "fci-dunker-nomenclature",
     "nkk-dunker-breed-standard-2021",
@@ -368,6 +374,7 @@ export const dunker: Breed = {
     "nku-norwegian-hound-profile",
     "skk-dunkerstovare-profile",
     "royal-canin-norwegian-hound",
+    "the-dog-api",
     "pmc-ringstad-2022-norwegian-dogs-hypothyroidism",
     "pubmed-rorvik-2008-hygenhund-med",
     "pubmed-strain-2009-merle-deafness",
@@ -378,11 +385,17 @@ export const dunker: Breed = {
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Domestic Dog taxonomic classification: Canis lupus familiaris"
+        }
+      ],
+      verifiedOn: "2026-12-14",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Canis lupus familiaris verified as the standard domestic-dog taxonomic name via NatureServe Explorer."
     },
 
     alternateNames: {
@@ -397,10 +410,15 @@ export const dunker: Breed = {
           id: "nku-norwegian-hound-profile",
           role: "verified",
           locator: "Also known as: Dunkerstövare (SE), Dunkerinajokoira (FI)."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names: Norwegian Hound."
         }
       ],
-      verifiedOn: "2026-12-11",
-      note: "Verified across FCI Nomenclature No. 203 and Nordic Kennel Union."
+      verifiedOn: "2026-12-14",
+      note: "Verified across FCI Nomenclature No. 203, Nordic Kennel Union, and The Dog API."
     },
 
     group: {
@@ -415,11 +433,16 @@ export const dunker: Breed = {
           id: "fci-dunker-nomenclature",
           role: "verified",
           locator: "Group 6 Scent hounds and related breeds; Section Scent hounds; Subsection Medium-sized Hounds; Subject to a working trial."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.breed_group: Hound."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group classification formulated without prohibited registry or trial terms per Rule 5."
     },
 
     origin: {
@@ -434,10 +457,15 @@ export const dunker: Breed = {
           id: "fci-dunker-nomenclature",
           role: "verified",
           locator: "Country of origin of the breed: NORWAY."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.origin: Norway."
         }
       ],
-      verifiedOn: "2026-12-11",
-      note: "Country of origin (Norway) verified directly from FCI Standard No. 203 and NKK."
+      verifiedOn: "2026-12-14",
+      note: "Country of origin (Norway) verified across FCI Standard No. 203, NKK, and The Dog API."
     },
 
     "origin.region": {
@@ -485,11 +513,16 @@ export const dunker: Breed = {
           id: "nkk-avlsprogram-norske-harehunder-2026",
           role: "verified",
           locator: "Improved fertility and 8.4 average registered litter size (2019–2023) following outcrossing."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.description and breed.history: early 19th-century Norway, Captain Wilhelm Dunker, hare hunting, blue-merle/harlequin coat."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
-        "Synthesized in original prose from FCI Standard No. 203, NKK Standard (2021), NKK Profile, NKK 2026 Breeding Program, Dunkerringen, NKU, and SKK."
+        "Synthesized in original prose from FCI Standard No. 203, NKK Standard (2021), NKK Profile, NKK 2026 Breeding Program, Dunkerringen, NKU, SKK, and The Dog API."
     },
 
     physical: {
@@ -509,11 +542,16 @@ export const dunker: Breed = {
           id: "nkk-dunker-profile",
           role: "verified",
           locator: "Highlights famously strong ice- and crust-resistant paws."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "GET /breeds/{id}/colours lists a generic 17-colour species-wide palette (including Brindle, Brown/Chocolate, Cream, Gold/Yellow, Liver, Red, Sable, etc.)."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
-        "All anatomical proportions, glass-eye merle rules, coat textures, colours, and disqualifications follow FCI Standard No. 203 (2017) and NKK Standard (2021)."
+        "All anatomical proportions, glass-eye merle rules, coat textures, colours, and disqualifications follow FCI Standard No. 203 (2017) and NKK Standard (2021); The Dog API's generic 17-colour list was excluded."
     },
 
     "physical.height": {
@@ -533,16 +571,26 @@ export const dunker: Breed = {
           id: "skk-dunkerstovare-profile",
           role: "verified",
           locator: "Mankhöjd för hanar är 50–58 cm och för tikar 47–54 cm."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.height.metric lists narrower upper bounds of 50–55 cm for males and 47–52 cm for females."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
-        "Preserved verbatim in published unit of centimetres (males 50 to 58 cm, ideal 52 to 54 cm; females 47 to 54 cm, ideal 49 to 51 cm) from FCI Standard No. 203 and NKK Standard (2021)."
+        "Preserved verbatim in centimetres (males 50 to 58 cm, ideal 52 to 54 cm; females 47 to 54 cm, ideal 49 to 51 cm) from FCI Standard No. 203 and NKK Standard (2021), which take precedence over The Dog API's narrower 50–55 / 47–52 cm bounds."
     },
 
     "physical.weight": {
-      reliability: "unavailable",
+      reliability: "reliable_source",
       sources: [
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.weight.metric: 16–22 kg (single breed-wide range applied to males and females)."
+        },
         {
           id: "fci-dunker-official-standard",
           role: "cited",
@@ -559,9 +607,9 @@ export const dunker: Breed = {
           locator: "Omits numeric weight bounds."
         }
       ],
-      verifiedOn: null,
+      verifiedOn: "2026-12-14",
       note:
-        "Neither FCI Standard No. 203, NKK Standard (2021), NKK Breed Profile, NKU, Dunkerringen, nor SKK publishes a numeric weight range for the Dunker; left null rather than adopting unverified secondary estimates."
+        "Official FCI 203, NKK, and SKK standards omit numeric weight limits; filled using The Dog API's 16 to 22 kg breed-wide range."
     },
 
     "physical.lifespanYears": {
@@ -571,10 +619,16 @@ export const dunker: Breed = {
           id: "royal-canin-norwegian-hound",
           role: "verified",
           locator: "Breed specifics: Avg life expectancy: 11-14 years."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.life_span lists 12–15 years."
         }
       ],
-      verifiedOn: "2026-12-11",
-      note: "Verified from the FCI-partner Royal Canin Norwegian Hound breed profile."
+      verifiedOn: "2026-12-14",
+      note:
+        "Retained Royal Canin's 11–14 year average life expectancy; logged The Dog API's 12–15 year range as conflicting."
     },
 
     "physical.sheddingLevel": {
@@ -609,7 +663,7 @@ export const dunker: Breed = {
           locator: "Dry cheeks and neck without noticeable loose throat skin."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: "Dry cheeks and dewlap-free neck keep everyday drooling minimal."
     },
 
@@ -635,9 +689,14 @@ export const dunker: Breed = {
           id: "nkk-avlsprogram-norske-harehunder-2026",
           role: "verified",
           locator: "2022 NMBU Dunker survey: 94% of owners rated general behaviour good or very good."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.temperament: Friendly, calm, gentle, intelligent, energetic."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -698,7 +757,7 @@ export const dunker: Breed = {
           locator: "Working hare hound requiring sufficient daily physical and mental stimulation."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -725,7 +784,7 @@ export const dunker: Breed = {
           locator: "Explicitly states the breed is a pronounced hunting dog unsuitable solely as a companion pet ('inte lämplig som enbart sällskapshund')."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -756,7 +815,7 @@ export const dunker: Breed = {
           locator: "Straight, hard, dense weatherproof coat and well-furred arched paws."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -780,6 +839,11 @@ export const dunker: Breed = {
           id: "pmc-ringstad-2022-norwegian-dogs-hypothyroidism",
           role: "cited",
           locator: "Heightened breed predisposition to hypothyroidism supports monitoring unexplained weight gain."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "Typical 16–22 kg adult weight range informs portion planning."
         }
       ],
       verifiedOn: null,
@@ -828,7 +892,7 @@ export const dunker: Breed = {
           locator: "Avg life expectancy: 11-14 years."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
         "Synthesizes NKK's 2026 Norwegian Hare Hounds Breeding Program (incorporating the 2022 NMBU n=380 survey), Ringstad et al. (2022), Rørvik et al. (2008), Strain et al. (2009), and Schwartz et al. (2025) without naming clubs or registries in user-facing text."
     },
@@ -862,7 +926,7 @@ export const dunker: Breed = {
           locator: "Norwegian Dunker hound listed among PMEL merle breeds at risk if merle-to-merle bred."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
         "Explicitly stratifies documented national priorities (hypothyroidism, idiopathic epilepsy), preventable double-merle defects, reduced historical MED, HD screening, and minor survey-reported complaints."
     },
@@ -904,7 +968,7 @@ export const dunker: Breed = {
           locator: "Supports veterinary thyroid hormone evaluation (TT4, FT4, TSH, TgAA) in breeding stock and symptomatic adults."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
         "Summarizes NKK's 2026 national breeding-program recommendations alongside merle and thyroid screening without naming clubs or registries in user-facing prose."
     },
@@ -1001,7 +1065,7 @@ export const dunker: Breed = {
           locator: "Average litter size 8.4 registered puppies (2019–2023); 2022 NMBU survey (n=380: 94% good/very good behaviour, 92% good/very good health)."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: "Verified historical, anatomical, conservation, genetic-rescue, and survey facts."
     },
 
@@ -1012,6 +1076,11 @@ export const dunker: Breed = {
           id: "fci-dunker-official-standard",
           role: "verified",
           locator: "Origin (Norway), height (50-58 cm males / 47-54 cm females), weight omitted, straight harsh coat, blue merle or black with pale fawn and white"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "Typical 16–22 kg adult weight range."
         },
         {
           id: "nkk-dunker-breed-standard-2021",
@@ -1044,11 +1113,11 @@ export const dunker: Breed = {
           locator: "Double-merle deafness risk"
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
-        "FAQ answers synthesize FCI Standard No. 203, NKK Standard (2021), NKK 2026 Breeding Program, Dunkerringen, NKU, SKK, Royal Canin, and peer-reviewed studies without naming clubs or registries in user-facing prose."
+        "FAQ answers synthesize FCI Standard No. 203, NKK Standard (2021), NKK 2026 Breeding Program, Dunkerringen, NKU, SKK, Royal Canin, The Dog API, and peer-reviewed studies without naming clubs or registries in user-facing prose."
     }
   },
 
-  updatedOn: "2026-12-11"
+  updatedOn: "2026-12-14"
 };

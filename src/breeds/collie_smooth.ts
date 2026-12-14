@@ -9,6 +9,7 @@ export const collie_smooth: Breed = {
     "Collie (Smooth)",
     "Collie Smooth",
     "Smooth-Coated Collie",
+    "Smooth-Haired Collie",
     "Short-Haired Collie",
     "Collie à Poil Court",
     "Kurzhaariger Schottischer Schäferhund",
@@ -16,8 +17,7 @@ export const collie_smooth: Breed = {
     "Korthårig Collie"
   ],
 
-  group:
-    "Sheepdogs and Cattle Dogs (except Swiss Cattle Dogs); Section 1 — Sheepdogs (without working trial; also classified in the Pastoral and Herding groups)",
+  group: "Herding Sheepdogs and Pastoral Working Dogs",
 
   origin: {
     country: "United Kingdom (Great Britain)",
@@ -30,7 +30,7 @@ export const collie_smooth: Breed = {
       sourcePage: "https://commons.wikimedia.org/wiki/File:Skcollie-soopeli1.jpg",
       title: "Skcollie-soopeli1.jpg",
       description:
-        "An adult Sable and White Smooth Collie displaying its athletic, dignified herding silhouette, smooth flat weatherproof short double coat, clean well-blunted wedge head, sweet almond dark brown eyes, and semi-erect tipped ears.",
+        "Adult Sable and White Smooth Collie showing its balanced, athletic sheepdog outline, sleek flat weather-resistant double coat, clean blunted wedge head, gentle almond dark eyes, and semi-erect tipped ears.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2024-12-08",
@@ -41,7 +41,7 @@ export const collie_smooth: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY 4.0. Source: https://commons.wikimedia.org/wiki/File:Skcollie-soopeli1.jpg. License: https://creativecommons.org/licenses/by/4.0/. Changes, if any, must be indicated.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-11"
+      metadataCheckedOn: "2026-12-14"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Skcollie-tricolor1.jpg",
@@ -49,7 +49,7 @@ export const collie_smooth: Breed = {
         "https://commons.wikimedia.org/wiki/File:Skcollie-tricolor1.jpg",
       title: "Skcollie-tricolor1.jpg",
       description:
-        "An adult Tricolour Smooth Collie showcasing its glossy black, rich tan, and white markings, straight muscular forelegs, deep chest, level firm back, and alert, intelligent bearing.",
+        "Adult Tricolour Smooth Collie highlighting its crisp black, tan, and white coat pattern, straight well-muscled forelegs, deep chest, solid level back, and attentive, confident stance.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2024-12-08",
@@ -60,7 +60,7 @@ export const collie_smooth: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY 4.0. Source: https://commons.wikimedia.org/wiki/File:Skcollie-tricolor1.jpg. License: https://creativecommons.org/licenses/by/4.0/. Changes, if any, must be indicated.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-11"
+      metadataCheckedOn: "2026-12-14"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Skcollie-bluemerle1.jpg",
@@ -68,7 +68,7 @@ export const collie_smooth: Breed = {
         "https://commons.wikimedia.org/wiki/File:Skcollie-bluemerle1.jpg",
       title: "Skcollie-bluemerle1.jpg",
       description:
-        "An adult Blue Merle Smooth Collie displaying its silvery-blue coat splashed and marbled with black, white collie collar and legs, lean sinewy hindquarters, and graceful, effortless balance.",
+        "Adult Blue Merle Smooth Collie displaying its clear silvery-blue marbled coat with black patches, classic white collie collar and legs, lean muscular hindquarters, and light, agile proportions.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2024-12-08",
@@ -79,28 +79,28 @@ export const collie_smooth: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY 4.0. Source: https://commons.wikimedia.org/wiki/File:Skcollie-bluemerle1.jpg. License: https://creativecommons.org/licenses/by/4.0/. Changes, if any, must be indicated.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-11"
+      metadataCheckedOn: "2026-12-14"
     }
   ],
 
   overview: {
     summary:
-      "Scotland's sleek, athletic short-coated herding collie—sharing the Rough Collie's sweet wedge-shaped expression, legendary loyalty, and effortless intelligence inside an easy-care, weatherproof flat double coat built for brisk working capability, active dog sports, and warm family devotion.",
+      "Scotland's sleek, agile short-coated herding collie, pairing the Rough Collie's gentle wedge-shaped expression, keen intellect, and loyal heart with a low-maintenance, weatherproof flat double coat suited to active dog sports and warm family life.",
 
     description:
-      "The Smooth Collie—known formally in Great Britain and internationally as the Collie (Smooth)—is an elegant, dignified, medium-to-large Scottish pastoral dog whose clean short double coat reveals every line of its balanced, athletic working frame without cloddiness or coarseness. Standing 56 to 61 cm and weighing 20.5 to 29.5 kg in males, and 51 to 56 cm and 18 to 25 kg in females, it has a slightly elongated level-backed body with a gentle rise over the loins, deep well-sprung chest, well-laid shoulders, straight muscular forelegs, powerful sinewy hindquarters, oval well-padded feet, and a long tail reaching at least to the hock (carried low with a slight upward tip swirl at rest, never over the back)—moving with a famously light, smooth, effortless ground-covering stride. Its hallmark expression comes from a smooth, well-blunted clean wedge head whose flat skull and rounded blunt muzzle form two equal-length parallel planes divided by a slight perceptible stop right between the inner eye corners, paired with a black nose, complete regular scissor bite, sweet medium-sized obliquely set almond dark brown eyes (frequently blue or blue-flecked in blue merles), and semi-erect ears standing two-thirds upright with the top third tipping forward naturally when alert. Clothed in a short, flat, harsh-textured untrimmed topcoat over a very dense weatherproof undercoat in Sable and White, Tricolour, or Blue Merle, the Smooth Collie is friendly, responsive, outgoing, and easy to groom—combining versatile working-dog energy with gentle household devotion.",
+      "Formally called the Collie (Smooth) in Great Britain and across Europe, the Smooth Collie is a graceful, dignified medium-to-large Scottish sheepdog whose short double coat highlights every line of its lean, athletic working build without heaviness or coarseness. Males measure 56 to 61 cm at the shoulder and weigh 20.5 to 29.5 kg, while females measure 51 to 56 cm and weigh 18 to 25 kg. Its slightly longer-than-tall body features a level back with a gentle rise over the loins, a deep well-ribbed chest, smoothly laid shoulders, straight muscular forelegs, strong sinewy hindquarters, oval well-padded paws, and a long tail reaching at least to the hock—carried low with a slight upward tip at rest and never over the back—supporting a light, smooth, ground-covering stride. Its signature gentle expression comes from a clean, well-blunted wedge head whose flat skull and rounded blunt muzzle form two equal parallel planes separated by a slight stop between the inner eye corners, paired with a black nose, complete scissor bite, medium oblique almond dark brown eyes (often blue or blue-flecked in blue merles), and semi-erect ears rising two-thirds upright with the top third tipping naturally forward when alert. Wearing a short, flat, harsh untrimmed topcoat over a dense insulating undercoat in Sable and White, Tricolour, or Blue Merle, the Smooth Collie blends lively working eagerness with affectionate, easygoing family devotion.",
 
     history:
-      "Sharing ancient Scottish herding roots with the Rough Collie—emerging alongside Scotland's pastoral flock guardians and first exhibited in England in 1861—the Smooth Collie historically worked beside its more heavily coated cousin while often living in its glamorous shadow. Nineteenth-century smooth sheepdogs were thought to be somewhat shorter-legged and thicker-set, leading early breeders to infuse Greyhound blood for added speed and elegance before mating back to Rough Collies, producing two dogs nearly identical apart from coat length. Royal patronage boosted the breed's fame when Queen Victoria brought her beloved Smooth Collie, Sharp, from Balmoral to Windsor Castle, and Collies later gained renown as early military ambulance dogs (forerunners of modern search-and-rescue dogs). Because smooth coat is genetically dominant over recessive rough coat, Smooth and Rough Collies were interbred in Britain until 1994 (and Smooth parents can still occasionally whelp a Rough puppy), while in North America they remain two coat varieties of a single Collie breed. Definitively recognized internationally as a separate breed in December 1974 and awarded separate British Challenge Certificates in 1979, the Smooth Collie is conserved today in Great Britain as a Vulnerable Native Breed while enjoying devoted followings in Scandinavia and Europe for tracking, search, obedience, and agility.",
+      "Rooted in the same Scottish sheep-herding heritage as the Rough Collie—developing alongside Scotland's pastoral flock dogs and first presented publicly in England in 1861—the Smooth Collie worked beside its long-coated cousin while often receiving less attention. Early nineteenth-century smooth-coated sheepdogs tended to be somewhat heavier and shorter-legged, prompting breeders to introduce Greyhound lines for extra speed and refinement before breeding back to Rough Collies, creating two varieties nearly identical aside from coat length. Royal enthusiasm lifted the breed's profile when Queen Victoria brought her cherished Smooth Collie, Sharp, from Balmoral to Windsor Castle, and Collies later served as early military ambulance dogs, paving the way for modern search-and-rescue work. Because the smooth coat gene is dominant over the recessive rough coat, Smooth and Rough Collies were interbred in Britain until 1994—and Smooth parents can still occasionally produce a Rough puppy—while in North America they remain two coat varieties of one Collie breed. Internationally recognized as a separate breed in December 1974 and granted separate full national status in Britain in 1979, the Smooth Collie is conserved today in Great Britain as a Vulnerable Native Breed while remaining popular in Scandinavia and Europe for tracking, search, obedience, and agility.",
 
     originalPurpose:
-      "Agile, weatherproof Scottish sheepdog and pastoral droving dog bred to herd and drive flocks across rugged terrain in all weathers without a heavy coat collecting burrs or mud.",
+      "Weatherproof, agile Scottish herding and droving sheepdog developed to move flocks across rough terrain in harsh weather without a long coat picking up mud or burrs.",
 
     currentRoles: [
-      "Versatile working-trials and dog-sports athlete excelling in tracking, search, obedience, rally, agility, herding, and game-tracking",
-      "Devoted, outgoing, low-grooming family companion",
+      "Versatile dog-sports athlete excelling in tracking, search, obedience, rally, agility, herding, and game-tracking",
+      "Outgoing, loyal, low-grooming family companion",
       "Service, assistance, and therapy dog",
-      "Conformation show dog and conserved British Vulnerable Native Breed"
+      "Conserved British Vulnerable Native Breed"
     ]
   },
 
@@ -137,44 +137,44 @@ export const collie_smooth: Breed = {
     },
 
     coatType:
-      "Short, flat, harsh-textured untrimmed outer coat layered over a very dense, weatherproof insulating undercoat; never clipped or trimmed.",
+      "Short, flat, harsh-textured untrimmed outer coat backed by a very dense, weatherproof insulating undercoat; never clipped or shaved.",
 
     coatLength: "Short",
 
     coatColors: [
-      "Sable and white — any shade from light gold to rich mahogany or shaded sable with typical white collie markings (light straw or cream highly undesirable)",
-      "Tricolour — predominantly black with rich tan markings on the head and legs plus typical white markings (rusty tinge in topcoat highly undesirable)",
-      "Blue merle — predominantly clear silvery blue splashed and marbled with black, preferably with rich tan markings and typical white markings (large black patches, slate tone, or rusty tinge highly undesirable)",
-      "Favourable white collie markings include full or partial white collar, white front, legs, feet, tail tip, and skull/muzzle blaze (white should not extend behind withers or above hocks; all-white or predominantly white is highly undesirable under British and European rules)"
+      "Sable and white — any shade from pale gold to rich mahogany or shaded sable paired with classic white collie markings (very pale straw or cream is undesirable)",
+      "Tricolour — mostly black with rich tan points on the head and legs plus classic white markings (rusty shading in the black topcoat is undesirable)",
+      "Blue merle — mostly clear silvery blue splashed and marbled with black, ideally with rich tan markings and classic white markings (large solid black patches, slate tones, or rusty shading are undesirable)",
+      "Classic white markings include a full or partial collar, white chest, legs, feet, tail tip, and skull or muzzle blaze (white extending behind the withers or above the hocks, or an all-white or mostly white coat, is undesirable under British and European rules)"
     ],
 
     sheddingLevel:
-      "Moderate to high; despite the sleek short topcoat, the very dense undercoat sheds steadily year-round and blows heavily once or twice a year, requiring thorough seasonal deshedding",
+      "Moderate to high; despite the sleek short outer coat, the dense undercoat sheds steadily year-round and blows heavily once or twice annually, calling for thorough seasonal brushing",
 
     droolingLevel:
-      "Low; clean, tight lips over a well-blunted wedge muzzle keep everyday drooling minimal",
+      "Low; clean, tight lips along a smooth blunted wedge muzzle keep everyday drooling minimal",
 
     distinctiveFeatures: [
-      "Clean, athletic, dignified pastoral silhouette slightly longer than tall, free from cloddiness or coarseness—identical in structure to the Rough Collie beneath a short flat double coat",
-      "Height at the shoulder of 56 to 61 cm for males and 51 to 56 cm for females",
-      "Adult weight of 20.5 to 29.5 kg for males and 18 to 25 kg for females",
-      "Smooth, clean, well-blunted wedge-shaped head whose flat skull and rounded blunt (never square) muzzle lie in two equal-length parallel planes divided by a slight perceptible stop right between the inner eye corners, with a black nose and complete regular scissor bite",
-      "Sweet, intelligent, medium-sized almond eyes set somewhat obliquely—dark brown in sable and tricolour dogs, and frequently blue or blue-flecked (one, both, or partial) in blue merles",
-      "Moderately large ears carried thrown back at rest and brought forward semi-erect when alert—two-thirds standing upright with the top third tipping forward naturally below horizontal",
-      "Muscular arched neck, level firm back with slight rise over loins, deep well-sprung chest, oval tight well-padded feet, and long tail reaching at least to the hock (carried low with a slight upward tip swirl, never over the back)",
-      "Short, flat, harsh untrimmed topcoat backed by a very dense weatherproof undercoat in Sable and White, Tricolour, or Blue Merle",
-      "Light, smooth, effortless ground-covering gait moving with comparatively close front feet and parallel driving hindlegs (plaiting, crossing, or rolling highly undesirable)"
+      "Sleek, athletic, dignified pastoral frame slightly longer than tall without cloddiness or coarseness—virtually identical to the Rough Collie beneath a short flat double coat",
+      "Height at the shoulder of 56 to 61 cm in males and 51 to 56 cm in females",
+      "Adult weight of 20.5 to 29.5 kg in males and 18 to 25 kg in females",
+      "Clean, smoothly blunted wedge head whose flat skull and rounded blunt muzzle (never square) form equal parallel planes divided by a slight stop between the inner eye corners, with a black nose and complete scissor bite",
+      "Gentle, intelligent medium-sized almond eyes set slightly obliquely—dark brown in sable and tricolour dogs, and often blue or blue-flecked (one, both, or partial) in blue merles",
+      "Moderately large ears folded back at rest and brought forward semi-erect when attentive—two-thirds upright with the upper third tipping forward naturally below horizontal",
+      "Muscular arched neck, firm level back with a gentle loin rise, deep well-sprung chest, compact oval well-padded paws, and long tail reaching at least the hock (carried low with a slight upward tip swirl, never over the back)",
+      "Short, flat, harsh untrimmed topcoat over a very dense weatherproof undercoat in Sable and White, Tricolour, or Blue Merle",
+      "Light, smooth, effortless ground-covering gait with fairly close front footfalls and parallel driving hindquarters (crossing, plaiting, or rolling is undesirable)"
     ]
   },
 
   temperament: {
     traits: [
-      "Friendly, cheerful, outgoing, and deeply devoted to its family—widely noted for combining the Rough Collie's gentle sensitivity with a slightly brisker, sportier zest for work",
-      "Highly intelligent, alert, responsive, and eager to learn—excelling across tracking, search, obedience, rally, agility, herding, and assistance work",
-      "Naturally low in prey drive and generally easygoing and sociable with other dogs, household pets, and gentle children",
-      "Watchful, communicative, and inclined to alert-bark at visitors or activity without showing nervousness or aggression",
-      "Emotionally attuned and sensitive to human tone; thrives on calm, upbeat, reward-based partnership and dislikes harshness or isolation from its household",
-      "Because shyness or noise sensitivity can occur in poorly socialized lines, confident puppy socialization and mental-soundness selection are prized"
+      "Friendly, cheerful, outgoing, and deeply attached to its family—often described as pairing the Rough Collie's gentle sensitivity with a slightly brisker, sportier eagerness to work",
+      "Bright, observant, responsive, and quick to learn, shining in tracking, search, obedience, rally, agility, herding, and assistance roles",
+      "Naturally low in prey drive and typically sociable and easygoing around other dogs, household pets, and considerate children",
+      "Alert, expressive, and inclined to voice-alert at visitors or movement without nervousness or aggression",
+      "Emotionally tuned in to human tone; flourishes with calm, upbeat, reward-based partnership and dislikes harsh handling or long isolation from family life",
+      "Because timidity or noise sensitivity can surface in poorly socialized lines, thorough early socialization and steady-nerve breeding selection are highly valued"
     ],
 
     scores: {
@@ -193,7 +193,7 @@ export const collie_smooth: Breed = {
   care: {
     exercise: {
       level:
-        "Moderate to high; an active, athletic working sheepdog happy with roughly 60 to 90 minutes daily of brisk walks, off-leash field play, and stimulating brainwork such as tracking, agility, or obedience",
+        "Moderate to high; an athletic working sheepdog well suited to roughly 60 to 90 minutes per day of brisk walks, fenced running, and mental engagement such as tracking, agility, or obedience",
 
       minutesPerDay: {
         min: 60,
@@ -201,9 +201,9 @@ export const collie_smooth: Breed = {
       },
 
       activities: [
-        "Structured working dog sports including tracking, search, obedience, rally, agility, and herding trials",
-        "Brisk daily countryside hikes, jogging alongside active adults (once skeletally mature), and vigorous games of fetch",
-        "Scent games, nosework, trick training, and therapy-dog visiting",
+        "Structured canine sports including tracking, search, obedience, rally, agility, and herding work",
+        "Brisk daily countryside hikes, jogging alongside active adults once mature, and energetic fetch sessions",
+        "Nosework, scent games, trick training, and therapy-dog visiting",
         "Active play inside a securely fenced garden or yard"
       ]
     },
@@ -212,31 +212,31 @@ export const collie_smooth: Breed = {
       level: "Low",
 
       brushing:
-        "Far easier to maintain than the Rough Collie—brush once a week with a rubber grooming brush, bristle brush, or slicker (and polish with a chamois cloth if desired), increasing to daily undercoat raking during seasonal spring and autumn coat blows. Never clip or shave the double coat.",
+        "Much quicker to maintain than the Rough Collie—brush weekly with a rubber grooming mitt, bristle brush, or slicker (and buff with a chamois cloth if desired), stepping up to daily undercoat raking during spring and autumn coat blows. Never clip or shave the double coat.",
 
       bathing:
-        "Bathe only as needed when muddy or during heavy seasonal sheds using a mild canine shampoo.",
+        "Bathe only when muddy or during heavy seasonal sheds using a mild dog shampoo.",
 
       notes: [
-        "Inspect the semi-erect tipped ears weekly for wax buildup or debris, and keep oval paws and strong nails trimmed regularly.",
-        "Brush teeth several times weekly using canine enzymatic toothpaste to preserve the complete regular scissor bite and healthy gums.",
-        "Always confirm MDR1 (ABCB1) genetic status before applying or administering any topical or oral antiparasitic medications."
+        "Check the semi-erect tipped ears every week for wax or debris, and keep the oval paws and strong nails trimmed neatly.",
+        "Brush teeth several times a week with canine enzymatic toothpaste to protect the complete scissor bite and gums.",
+        "Always confirm MDR1 (ABCB1) genetic status before using any oral or topical antiparasitic products."
       ]
     },
 
     training: {
       difficulty:
-        "Easy; bright, eager to participate, and remarkably quick to learn across obedience, tracking, and agility—excelling under calm, consistent, upbeat reward-based training",
+        "Easy; sharp-minded, eager to cooperate, and fast to learn across obedience, tracking, and agility, responding best to calm, consistent, reward-based guidance",
 
       tips: [
-        "Use strictly positive, encouraging, reward-based methods—harsh scolding or heavy corrections quickly erode trust in sensitive collies.",
-        "Teach a polite 'quiet' cue early to channel its alert, communicative herding voice constructively.",
-        "Keep training engaging and varied (tracking, rally, tricks, or agility) so this quick-witted sheepdog stays mentally fulfilled rather than bored.",
-        "Practice calm exposure to sudden noises, slippery floors, and unfamiliar environments during puppyhood to reinforce steady adult nerves."
+        "Rely strictly on positive, encouraging training—harsh scolding or heavy corrections quickly undermine confidence in sensitive collies.",
+        "Teach a calm 'quiet' cue early so its alert, communicative herding voice stays polite.",
+        "Offer varied mental challenges (tracking, rally, tricks, or agility) to keep this clever sheepdog happily engaged.",
+        "Introduce sudden everyday noises, slick flooring, and unfamiliar places calmly during puppyhood to foster steady adult nerves."
       ],
 
       socialization:
-        "Thorough, positive early socialization across diverse people, friendly dogs, everyday noises, and novel surfaces supports the confident, outgoing, non-nervous adult temperament prized in working and companion Smooth Collies."
+        "Consistent, positive early exposure to varied people, friendly dogs, everyday sounds, and new surfaces builds the outgoing, self-assured, non-nervous adult character valued in Smooth Collies."
     },
 
     livingEnvironment: {
@@ -244,78 +244,78 @@ export const collie_smooth: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Cool, wet, snowy, and temperate four-season climates—its flat harsh topcoat and very dense undercoat provide remarkable weatherproofing without collecting mud or snowballs",
-        "Adapts well to either town or country homes—including spacious apartments or smaller houses—provided it receives generous daily outdoor exercise and mental engagement, though a house with a large fenced garden is ideal",
-        "Provide cool shade and fresh water during hot summer weather, and avoid midday heat for dogs with DMS skin sensitivity (UV light can flare dermatomyositis lesions)"
+        "Cool, damp, snowy, and temperate four-season climates—its flat harsh outer coat and dense undercoat repel weather cleanly without trapping mud or snowballs",
+        "Adapts comfortably to town or country living, including spacious apartments or smaller houses when given daily outdoor exercise and mental work, though a home with a large fenced garden is ideal",
+        "Offer cool shade and fresh water in summer heat, and limit strong midday sun for dogs carrying DMS skin sensitivity (UV light can worsen dermatomyositis flare-ups)"
       ],
 
       aloneTimeTolerance:
-        "Low to moderate; deeply people-oriented and happiest feeling involved with its family, a Smooth Collie left idle alone for long stretches may bark out of boredom or loneliness."
+        "Low to moderate; deeply people-focused and happiest included in daily household routines, a Smooth Collie left alone for long stretches may bark from boredom or loneliness."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced active medium-to-large breed dog food matched to age and daily sporting or companion workload.",
+      "Complete, balanced active medium-to-large breed dog food matched to life stage and daily sporting or companion workload.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured meals daily until roughly six months of age on a balanced large-breed growth formula.",
+        "Three to four measured meals daily until about six months of age on a balanced large-breed growth diet.",
       adult:
-        "Two measured meals daily on a consistent schedule to sustain athletic muscle and help reduce deep-chested bloat risk.",
+        "Two measured daily meals on a regular schedule to support lean muscle and help lower deep-chested bloat risk.",
       senior:
-        "Two portion-controlled meals daily adjusted for lower senior activity and lean joint comfort."
+        "Two portion-controlled daily meals tailored to lighter senior activity and joint comfort."
     },
 
     guidelines:
-      "Measure every meal accurately so this lean, athletic 18-to-29.5-kg pastoral dog maintains crisp muscle tone without excess weight stressing hip joints. Divide adult rations into two daily meals with calm rest before and after vigorous exercise as a sensible deep-chested breed precaution, count training treats within daily calories, and keep clean fresh water continuously available.",
+      "Measure every meal accurately so this lean 18 to 29.5 kg pastoral dog stays well-muscled without excess weight straining its hips. Split adult rations into two daily meals with quiet rest before and after vigorous exercise as a sensible deep-chested breed precaution, include training treats in the daily calorie budget, and keep fresh water available at all times.",
 
     considerations: [
-      "Keep adults strictly lean to preserve the light, effortless gait and protect developing and aging hip joints.",
-      "Because deep-chested collies carry general large-breed susceptibility to gastric dilatation-volvulus (GDV / bloat), feed two smaller daily meals and avoid strenuous running right around mealtimes.",
-      "Transition gradually between diet formulas over five to seven days."
+      "Keep adults lean to preserve the light, effortless stride and protect developing and aging hip joints.",
+      "Because deep-chested collies share general large-breed vulnerability to gastric dilatation-volvulus (GDV / bloat), serve two smaller daily meals and avoid hard running immediately around mealtimes.",
+      "Switch food formulas gradually over five to seven days."
     ],
 
     note:
-      "Daily portions vary significantly between competitive working-trial Smooth Collies and lower-activity seniors. Consult a veterinarian to establish exact daily gram portions."
+      "Daily amounts differ substantially between active sporting Smooth Collies and quieter seniors; consult a veterinarian to determine exact daily portions."
   },
 
   health: {
     overview:
-      "The Smooth Collie is generally a robust, long-lived pastoral breed with a typical life expectancy of 12 to 14 years (often reaching 15+ years), yet it shares the Collie family's exceptionally well-mapped suite of DNA-testable hereditary conditions and requires proactive genetic diversity stewardship (conserved as a British Vulnerable Native Breed). Five major genetic/clinical priorities dominate pre-breeding screening and veterinary care: (1) Multidrug Sensitivity (MDR1 / ABCB1 c.296_299del4)—a 2020 peer-reviewed survey found a striking 75% mutant allele frequency in Smooth Collies, causing potentially fatal neurotoxicity to common P-glycoprotein substrate drugs (high-dose ivermectin, loperamide, certain antiparasitics, sedatives, and chemotherapeutics) and making MDR1 DNA testing vital for every Smooth Collie; (2) Collie Eye Anomaly / Choroidal Hypoplasia (CEA/CH; NHEJ1)—monitored via both DNA testing and specialist puppy eye exams at 5 to 8 weeks before retinal pigmentation masks mild lesions; (3) Rod-Cone Dysplasia Type 2 (PRA-rcd2; RD3)—an autosomal-recessive early-onset retinal degeneration unique to Rough and Smooth Collies (blindness by 6 to 8 months), completely preventable via DNA screening; (4) Canine Dermatomyositis (DMS)—an immune-mediated skin-and-muscle vasculopathy mapped in 2017 to a three-locus genetic risk model (PAN2, MAP3K7CL, and DLA-DRB1*002:01 explaining 93% of cases) enabling low-risk matings; and (5) Degenerative Myelopathy (DM; SOD1) alongside radiographic Hip Dysplasia (HD) screening, rare autosomal-recessive Cyclic Neutropenia (Gray Collie Syndrome), and strict prohibition of merle-to-merle matings (barred from British registration since January 2013 to prevent double-merle deafness and severe eye defects).",
+      "The Smooth Collie is generally a sturdy, long-lived sheepdog with a typical life expectancy of 12 to 14 years (often living 15 years or more), yet it shares the Collie family's well-mapped set of DNA-testable hereditary conditions and benefits from careful genetic-diversity stewardship as a British Vulnerable Native Breed. Five primary genetic and clinical priorities guide pre-breeding screening and veterinary care: (1) Multidrug Sensitivity (MDR1 / ABCB1 c.296_299del4)—a 2020 peer-reviewed survey found a 75% mutant allele frequency in Smooth Collies, impairing the blood-brain barrier P-glycoprotein pump so routine doses of loperamide, high-dose ivermectin, certain antiparasitics, sedatives, and chemotherapy drugs can cause severe or fatal neurotoxicity, making MDR1 DNA testing essential for every Smooth Collie; (2) Collie Eye Anomaly / Choroidal Hypoplasia (CEA/CH; NHEJ1)—screened via DNA testing plus specialist puppy eye exams at 5 to 8 weeks before retinal pigment masks mild defects; (3) Rod-Cone Dysplasia Type 2 (PRA-rcd2; RD3)—an autosomal-recessive early-onset retinal degeneration unique to Rough and Smooth Collies (causing blindness by 6 to 8 months), fully preventable through DNA screening; (4) Canine Dermatomyositis (DMS)—an immune-mediated skin-and-muscle vasculopathy mapped in 2017 to a three-locus genetic model (PAN2, MAP3K7CL, and DLA-DRB1*002:01 explaining 93% of cases) that lets breeders plan low-risk pairings; and (5) Degenerative Myelopathy (DM; SOD1), radiographic Hip Dysplasia (HD) screening, rare recessive Cyclic Neutropenia (Gray Collie Syndrome), and strict avoidance of merle-to-merle matings (prohibited in Britain since January 2013 to prevent double-merle deafness and severe eye defects).",
 
     commonConditions: [
-      "Multidrug Sensitivity (MDR1 / ABCB1:c.296_299del4) — extraordinarily prevalent in Smooth Collies (75% mutant allele frequency in a 2020 peer-reviewed study); impairs the blood-brain barrier P-glycoprotein pump so standard doses of loperamide, certain antiparasitics (non-heartworm ivermectin, moxidectin, milbemycin), sedatives (acepromazine, butorphanol), and chemotherapy drugs can cause severe or fatal neurotoxicity—requiring routine DNA testing and strict veterinary medication adjustments",
-      "Collie Eye Anomaly / Choroidal Hypoplasia (CEA/CH; NHEJ1) — congenital inherited defect of ocular choroidal vessels ranging from mild subclinical lesions to optic-nerve coloboma or retinal detachment; best detected by specialist veterinary ophthalmologist exam at 5 to 8 weeks of age alongside DNA testing",
-      "Progressive Retinal Atrophy — Rod-Cone Dysplasia Type 2 (PRA-rcd2; RD3) — autosomal-recessive early-onset photoreceptor degeneration unique to Rough and Smooth Collies (ophthalmoscopic signs at 3.5 to 4 months, functional blindness by 6 to 8 months); completely preventable via pre-breeding DNA screening",
-      "Canine Dermatomyositis (DMS; PAN2 / MAP3K7CL / DLA-DRB1*002:01) — an immune-mediated inflammatory vasculopathy of skin and muscle triggered by stressors or UV light in Collies and Shetland Sheepdogs; a 2017 three-locus DNA test identifies high- and moderate-risk genotypes (explaining 93% of cases) so breeders can plan low-risk litters",
-      "Degenerative Myelopathy (DM; SOD1), Hip Dysplasia (HD), and Cyclic Neutropenia (Gray Collie Syndrome) — adult-onset spinal-cord degeneration (SOD1 DNA-testable), radiographic hip-joint screening, and a rare severe recessive blood disorder screened via modern collie DNA panels",
-      "Double-merle (MM) congenital deafness and ocular malformations (completely preventable by never mating two blue merles—barred from British registration since January 2013) plus general deep-chested bloat (GDV) precautions"
+      "Multidrug Sensitivity (MDR1 / ABCB1:c.296_299del4) — extremely common in Smooth Collies (75% mutant allele frequency in a 2020 peer-reviewed study); disrupts the blood-brain barrier P-glycoprotein pump so routine doses of loperamide, certain antiparasitics (non-heartworm ivermectin, moxidectin, milbemycin), sedatives (acepromazine, butorphanol), and chemotherapy agents can trigger severe or fatal neurotoxicity—making DNA testing and tailored veterinary dosing vital",
+      "Collie Eye Anomaly / Choroidal Hypoplasia (CEA/CH; NHEJ1) — congenital inherited defect of ocular choroidal vessels ranging from mild subclinical changes to optic-nerve coloboma or retinal detachment; best detected via specialist veterinary ophthalmologist exam at 5 to 8 weeks alongside DNA testing",
+      "Progressive Retinal Atrophy — Rod-Cone Dysplasia Type 2 (PRA-rcd2; RD3) — autosomal-recessive early-onset photoreceptor degeneration specific to Rough and Smooth Collies (ophthalmoscopic signs at 3.5 to 4 months, blindness by 6 to 8 months); completely preventable via pre-breeding DNA screening",
+      "Canine Dermatomyositis (DMS; PAN2 / MAP3K7CL / DLA-DRB1*002:01) — immune-mediated inflammatory vasculopathy affecting skin and muscle, often triggered by stressors or UV light in Collies and Shetland Sheepdogs; a 2017 three-locus DNA test identifies high- and moderate-risk genotypes (explaining 93% of cases) to support low-risk matings",
+      "Degenerative Myelopathy (DM; SOD1), Hip Dysplasia (HD), and Cyclic Neutropenia (Gray Collie Syndrome) — adult-onset spinal-cord degeneration (SOD1 DNA-testable), radiographic hip-joint screening, and a rare severe recessive blood disorder covered by modern collie DNA panels",
+      "Double-merle (MM) congenital deafness and ocular malformations (completely preventable by never mating two blue merles—strictly prohibited in Britain since January 2013) plus general deep-chested bloat (GDV) precautions"
     ],
 
     preventiveCare: [
-      "Test every Smooth Collie for MDR1 (ABCB1) status and record the result prominently in its veterinary chart so P-glycoprotein substrate medications (such as loperamide, high-dose ivermectin, acepromazine, and certain chemotherapeutics) are strictly avoided or dose-adjusted.",
-      "Insist on documented pre-breeding clearances for both parents: DNA testing for CEA/CH, MDR1, PRA-rcd2, 3-locus DMS, and DM (plus Cyclic Neutropenia where applicable), specialist veterinary ophthalmologist puppy eye examination (5 to 8 weeks) and adult eye exam, radiographic hip dysplasia (HD) evaluation, strict avoidance of merle-to-merle matings, and low-inbreeding genetic-diversity planning.",
-      "Protect sensitive dogs carrying DMS risk alleles from intense UV sun exposure and unnecessary stressors, and consult a veterinarian on tailored vaccination protocols.",
-      "Feed two measured meals daily with calm post-meal rest for bloat (GDV) safety, keep adults lean, brush teeth regularly, and maintain annual veterinary wellness checks."
+      "DNA-test every Smooth Collie for MDR1 (ABCB1) status and record the result prominently in its veterinary file so P-glycoprotein substrate drugs (including loperamide, high-dose ivermectin, acepromazine, and specific chemotherapeutics) are strictly avoided or dose-adjusted.",
+      "Confirm documented pre-breeding clearances for both parents: DNA testing for CEA/CH, MDR1, PRA-rcd2, three-locus DMS, and DM (plus Cyclic Neutropenia where relevant), specialist veterinary ophthalmologist puppy eye exam (5 to 8 weeks) and adult eye exam, radiographic hip dysplasia screening, strict avoidance of merle-to-merle pairings, and low-inbreeding diversity planning.",
+      "Shield dogs carrying DMS risk alleles from intense UV sun exposure and unnecessary stressors, and discuss tailored vaccination plans with your veterinarian.",
+      "Serve two measured meals daily with calm post-meal rest for bloat (GDV) safety, keep adults lean, brush teeth regularly, and schedule annual veterinary wellness checks."
     ],
 
     recommendedScreenings: [
-      "DNA test for Multidrug Sensitivity (MDR1 / ABCB1) prior to breeding and for lifelong veterinary drug safety",
+      "DNA test for Multidrug Sensitivity (MDR1 / ABCB1) prior to breeding and for lifelong veterinary medication safety",
       "DNA test for Collie Eye Anomaly (CEA/CH; NHEJ1) plus specialist veterinary ophthalmologist eye examination (puppies at 5–8 weeks and breeding adults)",
       "DNA test for Progressive Retinal Atrophy (PRA-rcd2; RD3) and Degenerative Myelopathy (DM; SOD1) prior to breeding",
-      "Three-locus DNA risk assessment for Dermatomyositis (DMS: PAN2, MAP3K7CL, DLA-DRB1) and optional Cyclic Neutropenia DNA test prior to breeding",
+      "Three-locus DNA risk evaluation for Dermatomyositis (DMS: PAN2, MAP3K7CL, DLA-DRB1) and optional Cyclic Neutropenia DNA test prior to breeding",
       "Radiographic hip dysplasia (HD) evaluation prior to breeding, strict avoidance of merle-to-merle matings, and genetic-diversity / inbreeding monitoring"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental checks to keep the complete regular scissor bite and gums healthy.",
+      "Brush teeth several times a week with canine enzymatic toothpaste and arrange regular veterinary dental exams to maintain the complete scissor bite and healthy gums.",
 
     earCare:
-      "Inspect the semi-erect tipped ears weekly for wax buildup or redness, cleaning gently with a veterinarian-approved solution as needed.",
+      "Inspect the semi-erect tipped ears weekly for wax buildup or mild redness, cleaning gently with a veterinarian-approved solution when needed.",
 
     skinCare:
-      "Brush the short flat harsh double coat weekly (daily during heavy seasonal undercoat blows) without ever clipping or shaving, and inspect facial skin, ear tips, and tail tip promptly for scaling or crusting (evaluating for dermatomyositis if persistent)."
+      "Brush the short flat harsh double coat weekly (daily during heavy seasonal undercoat sheds) without ever clipping or shaving, and check facial skin, ear tips, and tail tip promptly for crusting or scaling that could warrant dermatomyositis evaluation."
   },
 
   suitability: {
@@ -326,70 +326,71 @@ export const collie_smooth: Breed = {
     apartmentLiving: true,
 
     idealFor: [
-      "Active families and first-time owners willing to provide 60 to 90 minutes daily of brisk exercise, training, and affectionate household inclusion",
-      "Dog-sport enthusiasts wanting a joyful, eager, low-grooming partner for tracking, obedience, rally, agility, herding, or therapy work",
-      "Collie admirers who love the Rough Collie's gentle devotion and classic wedge expression without daily long-coat brushing"
+      "Active families and prepared first-time owners ready to provide 60 to 90 minutes daily of brisk exercise, training, and close household inclusion",
+      "Canine-sport enthusiasts seeking an eager, responsive, low-grooming partner for tracking, obedience, rally, agility, herding, or therapy work",
+      "Collie fans who appreciate the Rough Collie's gentle loyalty and classic wedge expression without heavy daily long-coat brushing"
     ],
 
     notIdealFor: [
-      "Fastidious households unwilling to manage heavy seasonal double-coat undercoat shedding twice a year",
+      "Households unwilling to handle heavy seasonal double-coat shedding twice a year",
       "Noise-sensitive close-quarter neighbours if alert barking is not guided early",
-      "Busy homes leaving a deeply people-bonded sheepdog isolated alone all day, or heavy-handed trainers using harsh corrections"
+      "Busy homes leaving a deeply people-oriented sheepdog alone all day, or rough trainers relying on harsh corrections"
     ]
   },
 
   funFacts: [
-    "Queen Victoria's devoted favourite dog—Sharp, who accompanied her from Balmoral to Windsor Castle—was a Smooth Collie, helping spark Victorian Britain's lasting affection for Scottish collies.",
-    "Because the short smooth coat is genetically dominant over the long rough coat, two Smooth Collie parents who both carry the recessive rough gene can still occasionally produce a fluffy Rough Collie puppy in the very same litter.",
-    "Until 1994, Smooth and Rough Collies could be interbred in Great Britain—and in North America they are still registered as two coat varieties of a single breed—whereas internationally they have been recognized separately since December 1974 (with the Smooth conserved in Britain as a Vulnerable Native Breed).",
-    "Although its flat short coat takes minutes a week to groom compared with the Rough Collie's profuse mane, the Smooth Collie wears a remarkably dense double undercoat that sheds heavily twice a year and should never be clipped or shaved.",
-    "A 2020 peer-reviewed genetics survey found a 75% frequency of the MDR1 (ABCB1) multidrug-sensitivity mutation in Smooth Collies—making a simple DNA cheek swab one of the most important safety steps any Smooth Collie owner can take."
+    "Queen Victoria's beloved companion Sharp—who travelled with her from Balmoral to Windsor Castle—was a Smooth Collie, helping inspire Victorian Britain's enduring fondness for Scottish collies.",
+    "Because the short smooth coat gene is dominant over the recessive long rough coat, two Smooth Collie parents who both carry the recessive rough gene can occasionally welcome a fluffy Rough Collie puppy in the same litter.",
+    "Smooth and Rough Collies were interbred in Great Britain until 1994—and remain classified as two coat varieties of a single breed in North America—whereas internationally they have been recognized separately since December 1974, with the Smooth conserved in Britain as a Vulnerable Native Breed.",
+    "Even though its sleek short topcoat takes only minutes a week to brush compared with the Rough Collie's heavy mane, the Smooth Collie carries a remarkably dense insulating undercoat that blows heavily twice a year and should never be shaved.",
+    "A 2020 peer-reviewed genetics study recorded a 75% frequency of the MDR1 (ABCB1) multidrug-sensitivity mutation in Smooth Collies, making a simple DNA cheek swab one of the most valuable safety steps any owner can take."
   ],
 
   faq: [
     {
       question: "What is a Smooth Collie?",
       answer:
-        "The Smooth Collie (Collie Smooth) is an athletic, dignified, short-coated Scottish herding dog closely related to the Rough Collie—sharing its clean wedge-shaped head, sweet almond eyes, semi-erect tipped ears, gentle loyalty, and high trainability inside a sleek, easy-care flat double coat."
+        "The Smooth Collie (Collie Smooth) is a sleek, athletic, short-coated Scottish herding dog closely linked to the Rough Collie, sharing its clean wedge-shaped head, gentle almond eyes, semi-erect tipped ears, affectionate loyalty, and high trainability inside an easy-care flat double coat."
     },
     {
       question: "How tall and heavy is a Smooth Collie?",
       answer:
-        "Adult males stand 56 to 61 cm at the shoulder and weigh 20.5 to 29.5 kg, while adult females stand 51 to 56 cm and weigh 18 to 25 kg."
+        "Adult males measure 56 to 61 cm at the shoulder and weigh 20.5 to 29.5 kg, while adult females measure 51 to 56 cm and weigh 18 to 25 kg."
     },
     {
       question: "How long does a Smooth Collie live?",
       answer:
-        "Generally a robust, active pastoral breed, the Smooth Collie has a typical life expectancy of 12 to 14 years (often living longer with lean nutrition, MDR1 medication safety, and conscientious health screening)."
+        "Generally a hardy, active pastoral breed, the Smooth Collie has a typical lifespan of 12 to 14 years, often living longer with lean nutrition, MDR1 medication safety, and conscientious health screening."
     },
     {
       question: "Are Smooth Collies good family dogs and suitable for apartments or first-time owners?",
       answer:
-        "Yes—their friendly, gentle, responsive, low-prey-drive temperament makes them wonderful companions for active families and prepared first-time owners. They can adapt to spacious apartments or smaller houses if given 60 to 90 minutes of daily exercise, mental training, and early guidance for alert barking."
+        "Yes. Their friendly, gentle, trainable, low-prey-drive nature makes them strong companions for active families and prepared first-time owners. They adapt well to spacious apartments or smaller houses if given 60 to 90 minutes of daily exercise, mental stimulation, and early polite-barking guidance."
     },
     {
       question: "How much grooming and shedding should I expect from a Smooth Collie?",
       answer:
-        "Everyday brushing is minimal—once a week keeps the flat harsh topcoat tidy and it should never be clipped or shaved. However, its very dense weatherproof undercoat still sheds moderately year-round and blows heavily once or twice a year, requiring thorough seasonal brushing."
+        "Weekly brushing easily keeps the short flat outer coat neat, and it should never be clipped or shaved. Still, its dense weatherproof undercoat sheds steadily year-round and blows heavily once or twice a year, requiring extra seasonal brushing."
     },
     {
       question: "How is a Smooth Collie different from a Rough Collie?",
       answer:
-        "Structurally they are virtually identical; the defining difference is the coat—short, flat, harsh, and dense on the Smooth versus long, abundant, and full-maned on the Rough. Many handlers also note Smooth Collies are effortless to keep clean in wet or muddy fieldwork and often feel slightly brisker and sportier."
+        "Underneath the coat they share virtually identical structure; the main difference is the short, flat, harsh double coat of the Smooth versus the long, profuse mane of the Rough. Many owners find Smooth Collies much easier to keep clean in wet or muddy weather and slightly brisker in sporting work."
     },
     {
       question: "Can two Smooth Collies have Rough Collie puppies?",
       answer:
-        "Yes. Because the smooth coat gene is dominant over the recessive rough coat gene, two Smooth Collies that both carry the recessive rough allele can occasionally produce one or more long-coated Rough Collie puppies in a litter."
+        "Yes. Since the smooth coat gene is dominant over the recessive rough coat gene, two Smooth Collies that both carry the recessive rough allele can occasionally produce long-coated Rough Collie puppies in a litter."
     },
     {
       question: "What are the main health concerns for a Smooth Collie?",
       answer:
-        "Key documented priorities include MDR1 (ABCB1) multidrug sensitivity (affecting a very high proportion of Smooth Collies—essential to DNA-test for safe veterinary prescriptions), Collie Eye Anomaly (CEA/CH), Collie-specific Progressive Retinal Atrophy (PRA-rcd2), three-locus Dermatomyositis (DMS), Degenerative Myelopathy (DM), hip dysplasia, strict avoidance of merle-to-merle matings (deafness/blindness risk), and deep-chested bloat (GDV) precautions."
+        "Key documented priorities include MDR1 (ABCB1) multidrug sensitivity (very prevalent in Smooth Collies—essential to DNA-test for safe veterinary prescribing), Collie Eye Anomaly (CEA/CH), Collie-specific Progressive Retinal Atrophy (PRA-rcd2), three-locus Dermatomyositis (DMS), Degenerative Myelopathy (DM), hip dysplasia, strict avoidance of merle-to-merle matings (deafness and eye defects), and deep-chested bloat (GDV) precautions."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
     "rkc-collie-smooth-breed-standard",
     "rkc-collie-smooth-breed-profile",
     "fci-collie-smooth-official-standard",
@@ -399,6 +400,7 @@ export const collie_smooth: Breed = {
     "skk-collie-kortharig-profile",
     "collie-club-of-america-health",
     "collie-health-foundation-statement",
+    "the-dog-api",
     "pubmed-mdr1-collie-32617164",
     "pmc-mealey-2023-pglycoprotein-abcb1",
     "pubmed-cea-collie-19946851",
@@ -412,11 +414,17 @@ export const collie_smooth: Breed = {
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Domestic Dog taxonomic classification: Canis lupus familiaris"
+        }
+      ],
+      verifiedOn: "2026-12-14",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Canis lupus familiaris verified as the standard domestic-dog taxonomic name via NatureServe Explorer."
     },
 
     alternateNames: {
@@ -436,10 +444,15 @@ export const collie_smooth: Breed = {
           id: "skk-collie-kortharig-profile",
           role: "verified",
           locator: "Official Swedish name: Collie, korthårig (korthårig collie)."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names: Smooth-haired Collie."
         }
       ],
-      verifiedOn: "2026-12-11",
-      note: "Verified across Royal Kennel Club, FCI Nomenclature No. 296, and SKK."
+      verifiedOn: "2026-12-14",
+      note: "Verified across Royal Kennel Club, FCI Nomenclature No. 296, SKK, and The Dog API."
     },
 
     group: {
@@ -459,11 +472,16 @@ export const collie_smooth: Breed = {
           id: "american-kennel-club-collie",
           role: "verified",
           locator: "AKC Herding Group."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.breed_group: Herding."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group classification formulated without prohibited registry, section, or trial terms per Rule 5."
     },
 
     origin: {
@@ -483,11 +501,16 @@ export const collie_smooth: Breed = {
           id: "american-kennel-club-collie",
           role: "verified",
           locator: "Scottish Highland and Lowland pastoral origin."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.origin: Scotland and Northern England."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
-        "Country (United Kingdom / Great Britain) and Scottish regional origin verified across FCI Standard No. 296, RKC, SKK, and AKC."
+        "Country (United Kingdom / Great Britain) and Scottish regional origin verified across FCI Standard No. 296, RKC, SKK, AKC, and The Dog API."
     },
 
     overview: {
@@ -512,11 +535,16 @@ export const collie_smooth: Breed = {
           id: "skk-collie-kortharig-profile",
           role: "verified",
           locator: "First exhibited in England 1861; military ambulance-dog history; active roles in tracking, search, obedience, agility, rally, and service work."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.description and breed.history: Scottish herding ancestry shared with Rough Collie, short dense smooth coat, Queen Victoria popularity."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
-        "Synthesized in original prose from RKC Standard (2025), FCI Standard No. 296 (2026), RKC Profile, SKK, and AKC."
+        "Synthesized in original prose from RKC Standard (2025), FCI Standard No. 296 (2026), RKC Profile, SKK, AKC, and The Dog API."
     },
 
     physical: {
@@ -531,11 +559,16 @@ export const collie_smooth: Breed = {
           id: "fci-collie-smooth-official-standard",
           role: "verified",
           locator: "Identical anatomical proportions, coat, colour, and metric size specifications."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "GET /breeds/{id}/colours lists a generic 17-colour species-wide palette including non-breed colours such as Brindle, Brown/Chocolate, Cream, Liver, Red, etc."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
-        "All anatomical proportions, wedge-head geometry, ear carriage, coat texture, colour rules, and gait criteria follow RKC Standard (2025) and FCI Standard No. 296 (2026)."
+        "All anatomical proportions, wedge-head geometry, ear carriage, coat texture, colour rules, and gait criteria follow RKC Standard (2025) and FCI Standard No. 296 (2026); The Dog API's generic 17-colour list was excluded."
     },
 
     "physical.height": {
@@ -560,11 +593,16 @@ export const collie_smooth: Breed = {
           id: "akc-collie-official-standard",
           role: "cited",
           locator: "AKC Collie standard separately lists taller US heights (24-26 in males, 22-24 in females)."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.height.metric lists 61–66 cm for males and 56–61 cm for females (matching taller US AKC heights rather than country-of-origin RKC/FCI)."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
-        "Preserved verbatim in first-stated published unit of centimetres (males 56 to 61 cm, females 51 to 56 cm) from country-of-origin RKC Standard (2025) and FCI Standard No. 296 (2026)."
+        "Preserved verbatim in first-stated published unit of centimetres (males 56 to 61 cm, females 51 to 56 cm) from country-of-origin RKC Standard (2025) and FCI Standard No. 296 (2026), taking precedence over The Dog API's taller 61–66 / 56–61 cm bounds."
     },
 
     "physical.weight": {
@@ -584,11 +622,16 @@ export const collie_smooth: Breed = {
           id: "akc-collie-official-standard",
           role: "cited",
           locator: "AKC Collie standard separately lists US weights (60-75 lb males, 50-65 lb females)."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.weight.metric lists 27–34 kg for males and 23–29 kg for females (matching heavier US AKC weights rather than country-of-origin RKC/FCI)."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
-        "Preserved verbatim in first-stated published unit of kilograms (males 20.5 to 29.5 kg, females 18 to 25 kg) from country-of-origin RKC Standard (2025) and FCI Standard No. 296 (2026)."
+        "Preserved verbatim in first-stated published unit of kilograms (males 20.5 to 29.5 kg, females 18 to 25 kg) from country-of-origin RKC Standard (2025) and FCI Standard No. 296 (2026), taking precedence over The Dog API's heavier 27–34 / 23–29 kg bounds."
     },
 
     "physical.lifespanYears": {
@@ -608,11 +651,16 @@ export const collie_smooth: Breed = {
           id: "rkc-collie-smooth-breed-profile",
           role: "verified",
           locator: "Breed characteristics: Lifespan: Over 10 years."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span: 12–14 years."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
-        "Verified from AKC Collie profile (12–14 years) and corroborated by Collie Club of America and The Royal Kennel Club."
+        "Verified from AKC Collie profile (12–14 years) and corroborated by Collie Club of America, The Royal Kennel Club, and The Dog API."
     },
 
     "physical.sheddingLevel": {
@@ -634,7 +682,7 @@ export const collie_smooth: Breed = {
           locator: "Easy-care short coat brushed when shedding."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -647,7 +695,7 @@ export const collie_smooth: Breed = {
           locator: "Clean-cut, smooth, well-blunted wedge head without coarseness or loose flews."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: "Clean-cut muzzle without heavy flews keeps everyday drooling minimal."
     },
 
@@ -668,9 +716,14 @@ export const collie_smooth: Breed = {
           id: "skk-collie-kortharig-profile",
           role: "verified",
           locator: "Friendly, trainable, responsive, low hunting drive, gets along easily with other dogs and animals, active working-dog eagerness; highlights mental-soundness breeding initiatives."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.temperament: Intelligent, loyal, gentle, friendly, devoted."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -731,7 +784,7 @@ export const collie_smooth: Breed = {
           locator: "Egenskaper: Aktivitet Medelhög (moderate-to-high); active working dog needing an active life and training."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -762,7 +815,7 @@ export const collie_smooth: Breed = {
           locator: "Size of home: Small house; Town or country: Either."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -775,7 +828,7 @@ export const collie_smooth: Breed = {
           locator: "Size of garden: Large garden; Town or country: Either."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -793,7 +846,7 @@ export const collie_smooth: Breed = {
           locator: "Notes UV light exposure can exacerbate dermatomyositis (DMS) lesions in affected Collies."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -864,7 +917,7 @@ export const collie_smooth: Breed = {
           locator: "PLoS Genet 2017 (PMC5315411, PMID 28158183): Three-locus DMS risk model (PAN2, MAP3K7CL, DLA-DRB1*002:01) explaining 93% of cases."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
         "Synthesizes Royal Kennel Club Best/Good Practice schemes, Collie Health Foundation policy, SKK, and peer-reviewed MDR1, CEA, RD3 PRA-rcd2, DMS, and DM studies without naming clubs or registries in user-facing text."
     },
@@ -913,7 +966,7 @@ export const collie_smooth: Breed = {
           locator: "Includes Cyclic Neutropenia (Gray Collie Syndrome) and double-merle prohibition"
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
         "Explicitly details the five DNA-screenable Collie genetic conditions (MDR1, CEA, PRA-rcd2, DMS, DM) alongside HD, Cyclic Neutropenia, merle-to-merle risk, and GDV."
     },
@@ -955,7 +1008,7 @@ export const collie_smooth: Breed = {
           locator: "Minimum genetic screening (CEA, MDR1, PRA-rcd2, 3-locus DMS), DM, Cyclic Neutropenia, 6-8 week puppy ophthalmic exam, and hip/elbow radiographs."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
         "Summarizes Royal Kennel Club and Collie Health Foundation pre-breeding screening protocols without naming clubs or registries in user-facing prose."
     },
@@ -1047,7 +1100,7 @@ export const collie_smooth: Breed = {
           locator: "75% MDR1 (ABCB1) mutant allele frequency in Smooth Collies."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: "Verified royal-history, coat-genetics, conservation, and pharmacogenetics facts."
     },
 
@@ -1085,11 +1138,11 @@ export const collie_smooth: Breed = {
           locator: "Three-locus Dermatomyositis (DMS)"
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
         "FAQ answers synthesize RKC Standard & Profile, FCI Standard No. 296, AKC, SKK, CHF, and peer-reviewed genetics studies without naming clubs or registries in user-facing prose."
     }
   },
 
-  updatedOn: "2026-12-11"
+  updatedOn: "2026-12-14"
 };

@@ -15,7 +15,7 @@ export const dogue_de_bordeaux: Breed = {
   ],
 
   group:
-    "Pinscher and Schnauzer, Molossoid Breeds, and Swiss Mountain and Cattle Dogs; Section 2.1 — Molossoid breeds, Mastiff type (without working trial; also classified in the Working group)",
+    "Molossoid and Mastiff-type Working Guardian (Pinscher, Schnauzer, Molossoid, and Swiss Mountain/Cattle group)",
 
   origin: {
     country: "France",
@@ -29,7 +29,7 @@ export const dogue_de_bordeaux: Breed = {
         "https://commons.wikimedia.org/wiki/File:Dogue_de_Bordeaux_standing_original.jpg",
       title: "Dogue de Bordeaux standing original.jpg",
       description:
-        "An adult male Dogue de Bordeaux standing outdoors, showcasing its stocky, low-slung, heavily muscled giant molossoid frame, massive furrowed trapezoid head, deep dewlap, broad forechest, and rich fawn coat with reddish-brown mask.",
+        "A mature male Dogue de Bordeaux standing outside, displaying its heavy-boned, low-set giant molossoid physique, wide wrinkled trapezoidal head, pronounced throat dewlap, deep forechest, and warm fawn coat with a reddish-brown mask.",
       creator: "StBrecht",
       uploader:
         "Pharaoh Hound (transferred from de.wikipedia; original uploader StBrecht)",
@@ -41,14 +41,14 @@ export const dogue_de_bordeaux: Breed = {
       attribution:
         "Photo by StBrecht, via Wikimedia Commons, Public Domain. Source: https://commons.wikimedia.org/wiki/File:Dogue_de_Bordeaux_standing_original.jpg.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-11"
+      metadataCheckedOn: "2026-12-14"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Bordeaux1.jpg",
       sourcePage: "https://commons.wikimedia.org/wiki/File:Bordeaux1.jpg",
       title: "Bordeaux1.jpg",
       description:
-        "An adult female Dogue de Bordeaux displaying its slightly elongated 11:10 muscular silhouette, fine short soft fawn coat, high-set small dark-tipped drop ears, and thick tapering low-carried tail.",
+        "An adult female Dogue de Bordeaux showing her compact 11:10 muscular outline, soft short fawn coat, small high-set darker drop ears, and thick tapering tail carried low.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2018-12-16",
@@ -59,7 +59,7 @@ export const dogue_de_bordeaux: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Bordeaux1.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-11"
+      metadataCheckedOn: "2026-12-14"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Black_masked_Dogue_de_Bordeaux.jpg",
@@ -67,7 +67,7 @@ export const dogue_de_bordeaux: Breed = {
         "https://commons.wikimedia.org/wiki/File:Black_masked_Dogue_de_Bordeaux.jpg",
       title: "Black masked Dogue de Bordeaux.jpg",
       description:
-        "A black-masked Dogue de Bordeaux highlighting its voluminous symmetrical facial wrinkles, pronounced stop, broad square upturned muzzle, dark oval wide-set eyes, and thick inverted-V upper lips.",
+        "Close portrait of a black-masked Dogue de Bordeaux showing its deep symmetrical forehead folds, sharp stop, broad square upturned snout, wide-set dark oval eyes, and heavy inverted-V upper lips.",
       creator: "Pixabay user 947051",
       uploader: "Trigueiro martins (updated to original resolution by Tulsi)",
       capturedOn: "2015-05-30",
@@ -78,26 +78,26 @@ export const dogue_de_bordeaux: Breed = {
       attribution:
         "Photo by Pixabay user 947051, via Wikimedia Commons, CC0 1.0 Universal. Source: https://commons.wikimedia.org/wiki/File:Black_masked_Dogue_de_Bordeaux.jpg. License: https://creativecommons.org/publicdomain/zero/1.0/.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-11"
+      metadataCheckedOn: "2026-12-14"
     }
   ],
 
   overview: {
     summary:
-      "France's most ancient giant molossoid—a stocky, lion-hearted fawn guardian from Aquitaine famous for possessing proportionately the largest, most deeply furrowed head in the canine world, a trademark undershot jaw, heavy drooling, and calm, intensely devoted affection toward its family.",
+      "France's oldest giant molossoid, the Dogue de Bordeaux is a low-slung, fawn-coated guardian from Aquitaine renowned for carrying proportionately the largest, most deeply wrinkled head in the dog world, a defining undershot bite, generous drooling, and serene, deeply loyal affection for its household.",
 
     description:
-      "The Dogue de Bordeaux—known in English as the French Mastiff and pronounced 'Dog de Bor-doe'—is an imposing, stocky, athletic brachycephalic molossoid built relatively close to the ground yet remarkably supple in movement. Standing 60 to 68 cm and weighing at least 50 kg in males, and 58 to 66 cm and at least 45 kg in females, it has an 11:10 slightly rectangular muscular frame with chest depth greater than half its height, chest circumference 25 to 35 cm greater than its withers height, a broad solid back, powerful muscular limbs on tight arched toes, and a very thick tapering tail reaching the hock (carried low at rest and rising 90 to 120 degrees in motion without curling over the back). Its defining signature is an immense, angular, trapezoid head whose skull perimeter in males roughly equals the dog's shoulder height: deeply furrowed by symmetrical mobile wrinkles flanking a frontal groove, marked by a pronounced 95-to-100-degree stop, broad square short muzzle (between one-quarter and one-third of head length), thick moderately pendulous upper lips forming an inverted wide V in front, powerful upward-curving undershot jaw (a mandatory breed trait whose teeth and tongue must remain hidden when closed), wide-set oval hazel-to-dark-brown eyes free of visible haw, and high-set small darker drop ears over a nearly cylindrical, dewlap-framed muscular neck. Clad in a fine, short, soft self-coloured fawn coat (from deep mahogany to light isabella) with a black mask, brown mask, or no mask, the Dogue de Bordeaux pairs fearless, high-threshold guarding with deeply loving, sensitive household devotion—demanding experienced handling and serious attention to brachycephalic, cardiac, orthopaedic, and bloat health.",
+      "Often called the French Mastiff—and pronounced 'Dog de Bor-doe'—the Dogue de Bordeaux is a brawny, compact, short-muzzled giant built relatively close to the ground yet surprisingly agile on the move. Adult males stand 60 to 68 cm tall and weigh at least 50 kg, while females measure 58 to 66 cm and weigh at least 45 kg. Its slightly rectangular 11:10 muscular frame pairs a deep brisket reaching past the halfway mark of shoulder height, a ribcage girth 25 to 35 cm wider than its withers height, a broad solid topline, thick-boned limbs on tight arched paws, and a heavy tapering tail extending to the hock (hanging low at rest and lifting 90 to 120 degrees in motion without curling over the back). Most unmistakable is its huge, angular trapezoidal head—whose circumference in mature males roughly matches shoulder height—sculpted with mobile symmetrical wrinkles bordering a central furrow, a sharp 95-to-100-degree stop, a broad square muzzle (one-quarter to one-third of head length), thick drooping upper lips forming a wide inverted V in front, and an upward-curving undershot jaw (a required breed feature whose teeth and tongue stay concealed when the mouth is shut). Wide-set oval eyes (hazel to dark brown without visible inner-lid redness) and small, slightly darker high-set drop ears frame a thick, dewlap-draped neck. Its fine, short, soft coat appears in self-coloured fawn shades from rich mahogany to pale isabella, with a black mask, brown mask, or no mask. Calm and deeply devoted indoors yet fearless when guarding, the breed needs experienced guidance and proactive attention to airway, heart, joint, and bloat health.",
 
     history:
-      "One of France's oldest dog breeds, the Dogue de Bordeaux traces its ancestry to medieval Aquitaine and the formidable *Alan vautre* praised in the fourteenth century by Gaston Phébus, Count of Foix, in his *Livre de Chasse*—around the time the word 'dogue' first entered French. For centuries across southwestern France, these brawny dogs hunted wild boar, guarded vineyards, estates, and cattle, pulled heavy carts, assisted butchers, and fought in staged arenas, suffering heavy losses during the French Revolution in the 1780s. At France's inaugural dog show in Paris in 1863, dogs from three regional lineages—Toulouse, Paris, and Bordeaux—appeared, with the Aquitaine Bordeaux type forming the modern blueprint codified in Pierre Mégnin's 1896 description and J. Kunstler's 1910 monograph. Brought near extinction by both World Wars, the breed was rescued during the 1960s through the tireless leadership of French stewards Maurice Van Cappel and Professor Raymond Triquet (who authored the landmark 1971, 1993, and 2007 refinements). Definitively recognized internationally in January 1954, propelled to global fame by the 1989 film *Turner & Hooch*, admitted to full American Working competition in 2008, and awarded British Championship status in 2016, the Dogue de Bordeaux thrives today primarily as a devoted family guardian.",
+      "Among France's oldest native dogs, the Dogue de Bordeaux descends from medieval Aquitaine stock linked to the formidable *Alan vautre* praised in the fourteenth century by Gaston Phébus, Count of Foix, in his *Livre de Chasse*—around the period the word 'dogue' first appeared in French. Over the centuries across southwestern France, these powerful dogs guarded estates, vineyards, and herds, hunted wild boar, hauled heavy carts, worked alongside butchers, and fought in historical arenas, suffering steep population losses during the French Revolution in the 1780s. At France's first major canine event in Paris in 1863, dogs representing three regional types—Toulouse, Paris, and Bordeaux—were presented, with the Aquitaine Bordeaux lineage establishing the modern template documented by Pierre Mégnin in 1896 and J. Kunstler in 1910. Nearly wiped out by the two World Wars, the breed was rebuilt during the 1960s through dedicated French stewardship led by Maurice Van Cappel and Professor Raymond Triquet, who shaped the 1971, 1993, and 2007 breed descriptions. Internationally recognised in January 1954 and propelled to worldwide fame by the 1989 film *Turner & Hooch*, the Dogue de Bordeaux gained full American Working recognition in 2008 and British Championship status in 2016, serving today mainly as a calm, loyal family guardian.",
 
     originalPurpose:
-      "Ancient French giant molossoid bred in Aquitaine for guarding estates, vineyards, and livestock, hunting wild boar, hauling carts, assisting butchers, and historical arena combat.",
+      "Historic giant molossoid of southwestern France used to protect estates, vineyards, and cattle, hunt wild boar, haul carts, assist butchers, and fight in early arenas.",
 
     currentRoles: [
-      "Devoted, calm, dissuasive family companion and home guardian",
-      "Carting/drafting, obedience, nosework/search games, and conformation participant"
+      "Calm, imposing, deeply loyal household companion and property guardian",
+      "Drafting and carting, obedience, and relaxed scent-search partner"
     ]
   },
 
@@ -134,44 +134,44 @@ export const dogue_de_bordeaux: Breed = {
     },
 
     coatType:
-      "Fine, short, and soft to the touch over thick, supple, loose-fitting skin (without excessive body wrinkling; folds on ribs or limbs are highly undesirable).",
+      "Fine, short, soft hair lying over thick, supple, moderately loose skin (heavy folds over the ribs or legs are strongly discouraged).",
 
     coatLength: "Short",
 
     coatColors: [
-      "Self-coloured in all shades of fawn, from deep mahogany to light isabella (solid chocolate brown, brindle, or white on the head or body are disqualifying)",
-      "Three accepted facial masks: black mask (black nose, dark eye rims), brown mask (formerly red/bistre; brown nose, eye rims, and lip edges), or no mask (fawn coat with reddish skin/nose)",
-      "Limited white patches are permitted only on the forechest and the extremities of the limbs (white on tail tip, above wrist/hock, or unbroken from forechest to throat is severely faulted)"
+      "Solid self-coloured fawn across all tones from deep mahogany to light isabella (solid chocolate brown, brindle, or white on the head or torso are disqualifying)",
+      "Three permitted facial masks: black mask (black nose and dark eye rims), brown mask (historically called red or bistre, with brown nose, eye rims, and lip edges), or no mask (fawn hair with reddish skin and nose)",
+      "Small white markings are allowed only on the forechest and lower paw tips (white on the tail tip, above the wrist or hock, or extending unbroken from chest to throat is severely faulted)"
     ],
 
     sheddingLevel:
-      "Moderate; the fine, short coat sheds steadily year-round with seasonal increases and cleans up easily with weekly rubber-curry brushing",
+      "Moderate; the fine short coat sheds steadily all year with seasonal upticks and stays tidy with weekly rubber-brush grooming",
 
     droolingLevel:
-      "Very high; thick, moderately pendulous upper lips forming an inverted wide V and a brachycephalic undershot jaw produce copious drool and wet slinging—keep clean towels handy daily",
+      "Very high; heavy pendulous upper lips shaped like an inverted V over a short undershot muzzle create abundant drool and slinging, so keep clean cloths nearby daily",
 
     distinctiveFeatures: [
-      "Stocky, low-slung, heavily muscled brachycephalic French molossoid built in an 11:10 slightly rectangular outline, with chest depth exceeding half its height and chest girth 25 to 35 cm greater than its height at the withers",
-      "Height at the withers of 60 to 68 cm for males and 58 to 66 cm for females (1 cm under and 2 cm over tolerated)",
-      "Minimum adult weight of 50 kg for males and 45 kg for females (no upper weight cap published internationally, though avoiding excess weight is critical for joint and airway health)",
-      "Proportionately massive, angular, broad trapezoid head—male skull perimeter roughly equals height at the withers—with symmetrical mobile wrinkles flanking a deep median groove, pronounced 95-to-100-degree stop, and prominent muscular cheeks (bulldoggy hypertype with muzzle under one-quarter head length or swollen nose roll severely faulted)",
-      "Short, broad, thick square-viewed muzzle (one-quarter to one-third of head length; roughly two-thirds head perimeter), broad open nostrils, and thick moderately pendulous upper lips forming an inverted wide V",
-      "Characteristic powerful upward-curving undershot jaw with wide-set curved lower canines—a non-undershot mouth, twisted jaw, or constantly visible canines/tongue when closed are disqualifying",
-      "Wide-set oval eyes (spaced roughly twice eye length apart) free of visible haw, hazel to dark brown with black mask (lighter tolerated with brown/no mask; blue or bulging eyes disqualifying)",
-      "Relatively small, slightly darker high-set drop ears falling forward close to cheeks with rounded tips not reaching past the eye",
-      "Nearly cylindrical muscular neck with circumference nearly equal to the head and a well-defined dewlap, thick tapering low-carried tail reaching the hock (kinked/screw/atrophied tail disqualifying), and strong tight-toed feet",
-      "Fine, short, soft self-coloured fawn coat (mahogany to isabella) with black mask, brown mask, or no mask"
+      "Compact, low-slung, heavily muscled short-muzzled giant with an 11:10 rectangular outline, chest depth exceeding half its shoulder height, and chest circumference 25 to 35 cm greater than height at the withers",
+      "Shoulder height of 60 to 68 cm in adult males and 58 to 66 cm in adult females (1 cm under and 2 cm over tolerated)",
+      "Minimum adult weight of 50 kg in males and 45 kg in females (no official upper weight limit is set internationally, though staying lean is essential for joints and breathing)",
+      "Proportionately immense, angular trapezoidal head—male skull perimeter roughly equals shoulder height—with mobile symmetrical wrinkles flanking a deep central furrow, a pronounced 95-to-100-degree stop, and muscular cheeks",
+      "Broad, thick, square-set short muzzle measuring one-quarter to one-third of head length, with wide open nostrils and thick drooping upper lips forming an inverted V",
+      "Mandatory upward-curving undershot jaw with wide-set curved lower canines; a non-undershot bite, wry jaw, or constantly exposed teeth or tongue when closed are disqualifying",
+      "Wide-set oval eyes (roughly twice eye length apart) without visible inner haw, hazel to dark brown in black-masked dogs and slightly lighter permitted with brown or no mask (blue or bulging eyes disqualifying)",
+      "Relatively small, slightly darker high-set drop ears hanging forward close to the cheeks with rounded tips stopping short of the eye",
+      "Thick, nearly cylindrical muscular neck framed by a well-marked dewlap, heavy tapering tail reaching the hock (kinked, screw, or atrophied tails disqualifying), and strong compact paws",
+      "Fine, short, soft self-coloured fawn coat (mahogany to isabella) paired with a black mask, brown mask, or no mask"
     ]
   },
 
   temperament: {
     traits: [
-      "Calm, balanced, steady-nerved, and deeply affectionate with its own household—possessing a high stimulus threshold and extraordinary patience and tolerance toward family members",
-      "Natural, fearless, and imposing territorial guardian that watches its perimeter vigilantly, distinguishes invited guests from intruders, and deters threats without gratuitous aggression",
-      "Intensely human-bonded and dislikes prolonged solitude—strongly preferring indoor life beside attentive owners over isolated kennel living",
-      "Emotionally sensitive yet strong-willed (males in particular often display a dominant character)—requiring firm, calm, patient, non-violent leadership starting in early puppyhood",
-      "Quick to learn when respectfully motivated and endowed with a keen nose well suited to calm search and scent games",
-      "Generally calm and deliberate indoors, yet capable of explosive short-distance bursts when roused"
+      "Steady, balanced, calm, and deeply devoted to its family, combining a high threshold for provocation with remarkable patience and gentleness at home",
+      "Courageous, watchful territorial protector that monitors its surroundings quietly, tells invited guests from intruders, and deters threats without gratuitous aggression",
+      "Strongly bonded to human company and unhappy with long stretches alone—best suited to indoor life alongside present owners rather than isolated outdoor pen living",
+      "Sensitive yet strong-willed (males in particular tend to have a dominant streak), needing calm, patient, consistent, non-harsh guidance from early puppyhood",
+      "Receptive to respectful training and gifted with a sharp nose well suited to relaxed scent-finding games",
+      "Unrushed and composed indoors, though capable of powerful short bursts of speed when alerted"
     ],
 
     scores: {
@@ -190,7 +190,7 @@ export const dogue_de_bordeaux: Breed = {
   care: {
     exercise: {
       level:
-        "Low to moderate; calm indoors, mature adults are satisfied by roughly 45 to 60 minutes daily of unhurried cool-weather walks and yard play, while fast-growing puppies must stick strictly to low-impact exercise until at least 18 months to protect massive developing joints",
+        "Low to moderate; calm indoors, mature adults do well with about 45 to 60 minutes daily of unhurried cool-weather walks and yard time, while growing puppies must stick strictly to low-impact play until at least 18 months to safeguard developing giant joints",
 
       minutesPerDay: {
         min: 45,
@@ -198,10 +198,10 @@ export const dogue_de_bordeaux: Breed = {
       },
 
       activities: [
-        "Unhurried daily leashed walks scheduled during cool morning or evening hours to prevent brachycephalic overheating",
-        "Swimming (an outstanding low-impact, joint-friendly exercise at any age, always supervised with a sturdy giant-breed life vest if needed)",
-        "Relaxed scent-search games, calm obedience, rally, or carting/drafting once fully skeletally mature (after 18 to 20 months)",
-        "Strict avoidance of stairs, repetitive jumping off surfaces higher than back height, or forced running during the first 18 months of growth"
+        "Unhurried daily leashed walks during cool morning or evening hours to avoid heat stress",
+        "Supervised swimming (an ideal low-impact, joint-safe workout at any age, with a giant-breed flotation vest if helpful)",
+        "Calm scent-search games, obedience, rally, or light carting and drafting once fully grown (after 18 to 20 months)",
+        "Strict avoidance of stairs, repeated jumping off surfaces above back height, or forced jogging during the first 18 months of skeletal growth"
       ]
     },
 
@@ -209,32 +209,32 @@ export const dogue_de_bordeaux: Breed = {
       level: "Moderate",
 
       brushing:
-        "Brush weekly with a rubber curry brush or hound mitt to lift loose short hairs and keep the fine fawn coat glossy, wiping down with a damp cloth between monthly baths.",
+        "Weekly brushing with a rubber curry brush or hound mitt lifts loose short hairs and keeps the fine fawn coat clean, with a damp cloth wipe-down between monthly baths.",
 
       bathing:
-        "Bathe roughly every four weeks or as needed using a gentle canine shampoo, drying the coat and every skin fold thoroughly afterward.",
+        "Bathe about once a month or as needed with a mild dog shampoo, drying both the coat and every skin fold thoroughly afterward.",
 
       notes: [
-        "Clean and dry deep facial wrinkles and lip folds at least weekly—and often daily—to prevent moisture-trapped skin-fold dermatitis and odour, keeping drool towels within easy reach.",
-        "Inspect and gently clean the small drop ears weekly to prevent wax buildup and outer ear infections, and trim thick curved nails every few weeks.",
-        "Inspect footpads routinely for abnormal thickening or painful cracking (evaluating for hereditary KRT16 footpad hyperkeratosis if noted in young dogs).",
-        "Brush teeth frequently using canine enzymatic toothpaste, starting daily handling from early puppyhood."
+        "Wipe and dry deep facial wrinkles and lip creases weekly—and often daily—to prevent trapped moisture, odour, and skin-fold infections, keeping drool cloths close at hand.",
+        "Check and clean the small drop ears once a week to prevent wax buildup and outer ear infections, and trim sturdy nails every few weeks.",
+        "Examine paw pads regularly for unusual thickening or painful cracks (have a veterinarian check for hereditary KRT16 footpad hyperkeratosis if seen in young dogs).",
+        "Brush teeth often with canine enzymatic toothpaste, beginning gentle mouth handling early in puppyhood."
       ]
     },
 
     training: {
       difficulty:
-        "Moderate; willing to follow rules once understood and sensitive to trust, yet strong-willed (especially dominant males)—demanding firm, patient, calm, consistent, non-harsh training from early puppyhood",
+        "Moderate; eager to cooperate once rules are clear and sensitive to trust, yet strong-willed (especially dominant males), calling for calm, patient, consistent, reward-based leadership from early puppyhood",
 
       tips: [
-        "Master polite loose-leash walking, calm sit-stays, and visitor manners early while the puppy is still physically manageable.",
-        "Use patient, consistent, reward-based firmness—never rough physical punishment or shouting, which damages trust in this sensitive giant.",
-        "Establish clear household boundaries early, especially with confident young males prone to testing leadership.",
-        "Practice calm daily handling of facial wrinkles, ears, paws, and mouth from the very first week home."
+        "Teach polite loose-leash walking, calm settles, and visitor manners early while the puppy is still easy to guide physically.",
+        "Rely on steady, upbeat, reward-based firmness—avoid harsh physical corrections or yelling, which erode trust in this sensitive giant.",
+        "Set clear everyday household boundaries early, especially with confident young males that may test limits.",
+        "Practice calm daily handling of facial folds, ears, paws, and mouth from the first week home."
       ],
 
       socialization:
-        "Thorough, positive early puppy socialization with varied polite visitors, calm dogs, children, and everyday sounds channels natural territorial vigilance into composed, reliable adult judgment."
+        "Consistent, positive puppy socialisation across polite guests, calm dogs, children, and routine sounds helps turn natural guarding instincts into composed, dependable adult judgement."
     },
 
     livingEnvironment: {
@@ -242,78 +242,78 @@ export const dogue_de_bordeaux: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Cool and mild temperate climates—as a heavy, short-muzzled brachycephalic giant, the Dogue de Bordeaux is highly vulnerable to heatstroke and respiratory distress in hot humid weather",
-        "Large country or spacious suburban houses with minimal stairs and a large, securely fenced yard (although quiet indoors, managing a 45-to-65+ kg giant up apartment stairs is impractical)",
-        "Indoor family living with strong summer air conditioning, shaded rest spots, and constant cool fresh water—never an outdoor-kennel dog"
+        "Cool to mild temperate weather—as a heavy, short-muzzled giant, this breed is highly sensitive to heatstroke and breathing strain in hot, humid conditions",
+        "Spacious country or suburban homes with minimal stairs and a large, securely fenced yard (despite calm indoor manners, managing a 45-to-50+ kg giant up apartment stairs is impractical)",
+        "Indoor family living with dependable summer air conditioning, cool shaded resting spots, and constant fresh water—never suited to isolated outdoor living"
       ],
 
       aloneTimeTolerance:
-        "Low; deeply attached to its people, a Dogue de Bordeaux dislikes prolonged daily solitude and thrives in households where family members are present regularly."
+        "Low; deeply attached to its household, the Dogue de Bordeaux dislikes long daily solitude and thrives where people are home regularly."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced commercial giant-breed dog food specifically formulated for controlled slow skeletal growth during the crucial 18-to-20-month puppy growth phase (unbalanced homemade diets are strongly discouraged).",
+      "Complete, balanced commercial giant-breed dog food designed for slow, controlled skeletal growth across the 18-to-20-month puppy maturation window (unbalanced homemade diets are strongly discouraged).",
 
     feedingFrequency: {
       puppy:
-        "Three measured meals daily until roughly six months of age on a controlled giant-breed puppy formula to prevent overly rapid bone growth.",
+        "Three measured meals per day until about six months of age on a controlled giant-breed puppy recipe to prevent overly fast bone growth.",
       adult:
-        "Two to three smaller measured meals daily (never one huge meal) to help reduce acute life-threatening bloat (GDV) risk.",
+        "Two to three smaller measured meals daily (never a single oversized meal) to help lower the risk of acute bloat (GDV).",
       senior:
-        "Two smaller portion-controlled meals daily calibrated for senior mobility and cardiac wellness."
+        "Two smaller portion-controlled meals daily tailored to senior mobility and heart health."
     },
 
     guidelines:
-      "Because Dogue de Bordeaux puppies grow explosively during their first year and continue maturing for 18 to 20 months, strict controlled-calorie giant-breed nutrition is vital to reduce hip, elbow, and shoulder dysplasia severity. Many modern adults trend overly heavy—measure every meal accurately to keep your dog lean and muscular (never overweight), avoid high-fat table scraps and cooked bones, split adult food into multiple smaller daily meals with calm post-meal rest for bloat (GDV) safety, and keep cool fresh water continuously available.",
+      "Because Dogue de Bordeaux puppies grow rapidly through their first year and continue developing for 18 to 20 months, controlled-calorie giant-breed nutrition is essential to limit hip, elbow, and shoulder dysplasia severity. Many adults easily become overweight—measure every portion carefully to preserve a lean, muscular frame, skip high-fat table scraps and cooked bones, divide adult food into two or three smaller meals with quiet rest around mealtimes for bloat safety, and keep cool fresh water continuously available.",
 
     considerations: [
-      "Because this massive, deep-chested giant carries high risk of gastric dilatation-volvulus (GDV / bloat), divide daily food into two or three smaller meals, avoid strenuous activity around mealtimes, and discuss prophylactic gastropexy with your veterinarian.",
-      "Excess weight sharply worsens brachycephalic breathing strain (BOAS), heat intolerance, and orthopaedic joint disease.",
-      "Transition gradually between diet formulas over five to seven days."
+      "As a massive, deep-chested giant facing serious risk of gastric dilatation-volvulus (GDV / bloat), feed two or three smaller meals daily, prevent vigorous exercise around meals, and ask your veterinarian about preventive gastropexy.",
+      "Carrying extra weight sharply aggravates short-muzzled breathing strain (BOAS), heat sensitivity, and joint wear.",
+      "Switch dog foods gradually over five to seven days to avoid digestive upset."
     ],
 
     note:
-      "Daily rations are substantial for a giant weighing 45 to 50+ kg yet must be strictly portion-controlled to avoid obesity. Consult a veterinarian to establish exact daily gram portions."
+      "Food volumes are large for a 45-to-50+ kg giant yet must stay tightly portion-controlled to prevent excess weight. Consult your veterinarian to determine exact daily gram amounts."
   },
 
   health: {
     overview:
-      "As a heavily built, brachycephalic giant molossoid, the Dogue de Bordeaux has one of the shortest typical life expectancies among purebred dogs—commonly 5 to 8 years (with UK veterinary cohort analyses confirming heavy early mortality from cardiac disease, cancer, and bloat)—making rigorous pre-breeding health screening and moderate, non-exaggerated conformation indispensable. Six major health domains dominate veterinary care and breeding ethics: (1) Congenital & Acquired Cardiac Disease (especially Subaortic / Aortic Stenosis and Dilated Cardiomyopathy) — a 2008 prospective Danish echocardiography study of 53 Dogues de Bordeaux detected heart murmurs in 72% and aortic stenosis in 17%, linked to a narrowed aortic annulus and decreased aortoseptal angle; board-certified veterinary cardiologist echocardiograms are a core American pre-breeding requirement; (2) Orthopaedic Disease (Hip Dysplasia, Elbow Dysplasia, and Shoulder Dysplasia/OCD) — hips, elbows, and shoulders form the core North American radiographic screening panel (hips and elbows in Britain), alongside optional patellar luxation exams; (3) Gastric Dilatation-Volvulus (GDV / Bloat) — an acute, rapidly fatal stomach twist requiring emergency vigilance and preventive meal/gastropexy planning; (4) Brachycephalic Obstructive Airway Syndrome (BOAS) & Conformational Health — excessive wrinkling, loose eyelids (entropion/ectropion), narrow nostrils, and rasping breathing prompt Category 3 conformational oversight in Britain and mandatory RFG-S respiratory screening in Sweden; (5) Hereditary Footpad Hyperkeratosis (HFH / focal non-epidermolytic palmoplantar keratoderma) — an autosomal-recessive KRT16 frameshift mutation discovered in Dogues de Bordeaux in 2015 causing painful cracking, thickened pads, and lameness by 6 months of age, preventable via DNA testing; and (6) Cancers (such as lymphoma and hemangiosarcoma), autoimmune thyroiditis, hereditary eye disorders, epilepsy, and facial-fold dermatitis.",
+      "Because of its heavy, short-muzzled giant build, the Dogue de Bordeaux has one of the shortest typical lifespans among purebred dogs—commonly 5 to 8 years—making thorough pre-breeding health screening and a moderate, non-exaggerated build critical. Six documented health priorities stand out in veterinary studies and breeding programs: (1) Congenital and acquired heart disease, especially subaortic/aortic stenosis and dilated cardiomyopathy—in a 2008 prospective Danish echocardiography study of 53 Dogues de Bordeaux, 72% had heart murmurs and 17% had aortic stenosis linked to a narrowed aortic annulus and reduced aortoseptal angle, making board-certified cardiologist echocardiograms a core North American pre-breeding requirement; (2) Multi-joint orthopaedic disease—hip dysplasia, elbow dysplasia, and shoulder dysplasia/OCD form the core North American radiographic screening panel (hips and elbows in Britain), alongside optional patellar luxation checks; (3) Gastric dilatation-volvulus (GDV / bloat)—a sudden, life-threatening stomach twist requiring emergency readiness and preventive feeding/gastropexy planning; (4) Brachycephalic Obstructive Airway Syndrome (BOAS) and physical-type health—heavy wrinkling, loose eyelids (entropion/ectropion), narrow nostrils, and laboured breathing have prompted heightened physical-type oversight in Britain and official RFG-S respiratory screening in Sweden; (5) Hereditary Footpad Hyperkeratosis (HFH), a breed-specific autosomal-recessive KRT16 frameshift mutation mapped in 2015 that causes painful paw-pad thickening, deep cracks, and lameness by about 6 months of age and is fully preventable with DNA testing; and (6) Cancers (such as lymphoma and hemangiosarcoma), autoimmune thyroiditis, inherited eye disorders, epilepsy, and facial-fold skin infections.",
 
     commonConditions: [
-      "Subaortic / Aortic Stenosis (SAS) and Dilated Cardiomyopathy (DCM) — major life-limiting cardiac priorities; a 2008 prospective echocardiography study of 53 Dogues de Bordeaux found heart murmurs in 72% and aortic stenosis in 17%, linked to a small aortic annulus and decreased aortoseptal angle; board-certified cardiologist echocardiography is a core pre-breeding requirement",
-      "Gastric dilatation-volvulus (GDV / bloat) — an acute, rapidly life-threatening twisting of the stomach highlighted as a top emergency concern in this deep-chested giant requiring immediate veterinary surgery",
-      "Hip dysplasia (HD), elbow dysplasia (ED), and shoulder dysplasia / osteochondritis dissecans (OCD) — core orthopaedic priorities across both North America (hips, elbows, shoulders) and Great Britain (hips, elbows), worsened by rapid puppy growth, stairs, or excess weight, alongside optional patellar luxation awareness",
-      "Brachycephalic Obstructive Airway Syndrome (BOAS), heatstroke, loose eyelids (entropion/ectropion), and facial-fold skin infections — conformation-linked risks from a short muzzle, heavy skull, and deep facial wrinkles; addressed via British conformational vigilance and Swedish RFG-S respiratory screening",
-      "Hereditary Footpad Hyperkeratosis (HFH; KRT16) — a breed-specific autosomal-recessive frameshift mutation in the KRT16 gene (mapped in 2015) causing severe painful footpad thickening, deep fissures, secondary infection, and lameness starting around 6 months of age; completely preventable via pre-breeding DNA screening",
-      "Cancers (lymphoma, osteosarcoma, hemangiosarcoma), autoimmune thyroiditis, epilepsy, immune-system disorders, and outer ear infections — leading late-life mortality drivers and optional screening targets"
+      "Subaortic / Aortic Stenosis (SAS) and Dilated Cardiomyopathy (DCM) — scientifically established cardiac priorities; a 2008 Danish echocardiography study of 53 Dogues de Bordeaux detected heart murmurs in 72% and aortic stenosis in 17%, linked to a smaller aortic annulus and narrower aortoseptal angle; screened via board-certified cardiologist echocardiography",
+      "Gastric dilatation-volvulus (GDV / bloat) — sudden, life-threatening stomach twisting highlighted as a leading acute emergency in this deep-chested giant requiring immediate veterinary surgery",
+      "Hip dysplasia (HD), elbow dysplasia (ED), and shoulder dysplasia / osteochondritis dissecans (OCD) — core documented orthopaedic risks in North America (hips, elbows, shoulders) and Great Britain (hips, elbows), aggravated by rapid puppy growth, stairs, or excess weight, alongside optional patellar luxation checks",
+      "Brachycephalic Obstructive Airway Syndrome (BOAS), heatstroke, loose eyelids (entropion/ectropion), and facial-fold dermatitis — anatomy-linked risks stemming from a short muzzle, heavy skull, and deep wrinkles, addressed by British physical-type vigilance and Swedish RFG-S respiratory screening",
+      "Hereditary Footpad Hyperkeratosis (HFH; KRT16) — scientifically proven autosomal-recessive KRT16 frameshift mutation (mapped in 2015) causing severe painful paw-pad thickening, fissures, secondary infection, and lameness in young dogs; completely preventable via pre-breeding DNA testing",
+      "Cancers (lymphoma, osteosarcoma, hemangiosarcoma), autoimmune thyroiditis, epilepsy, immune-system disorders, and outer ear infections — major late-life mortality causes and optional screening targets"
     ],
 
     preventiveCare: [
-      "Insist on documented public pre-breeding health clearances for both parents: official radiographic hip, elbow, and shoulder evaluations, a board-certified veterinary cardiologist echocardiogram, KRT16 Footpad Hyperkeratosis DNA clearance, respiratory function (BOAS) evaluation where practiced, specialist veterinary ophthalmologist eye exam, and optional annual thyroid and patella clearances—plus verified multi-generation pedigree longevity.",
-      "Feed a controlled commercial giant-breed puppy diet through 18 to 20 months, avoid stairs and high-impact jumping during growth, and keep adults strictly lean.",
-      "Split daily adult food into two or three smaller meals with calm post-meal rest, know emergency bloat (GDV) signs, and discuss prophylactic gastropexy with your veterinarian.",
-      "Clean and dry facial wrinkles daily/weekly, inspect drop ears weekly, prevent hot-weather overheating strictly, and schedule twice-yearly veterinary cardiac and wellness checks from age four."
+      "Verify documented pre-breeding clearances for both parents: veterinary radiographic hip, elbow, and shoulder evaluations, a board-certified veterinary cardiologist echocardiogram, KRT16 Footpad Hyperkeratosis DNA clearance, respiratory function (BOAS) grading where practiced, a specialist veterinary eye exam, and optional annual thyroid and patella checks—alongside strong multi-generation family longevity.",
+      "Feed a controlled commercial giant-breed puppy diet through 18 to 20 months, avoid stairs and high-impact jumping during growth, and keep adult dogs strictly lean.",
+      "Split daily adult rations into two or three smaller meals with calm post-meal rest, learn emergency bloat (GDV) warning signs, and discuss prophylactic gastropexy with your veterinarian.",
+      "Wipe and dry facial wrinkles weekly or daily, clean drop ears weekly, guard strictly against hot-weather overheating, and schedule twice-yearly veterinary cardiac and wellness exams from age four."
     ],
 
     recommendedScreenings: [
       "Board-certified veterinary cardiologist echocardiogram prior to breeding (core North American screening targeting aortic stenosis and DCM)",
-      "Radiographic hip dysplasia (HD), elbow dysplasia (ED), and shoulder dysplasia/OCD evaluations prior to breeding (hips/elbows core in Britain; hips/elbows/shoulders core in North America)",
+      "Veterinary radiographic hip dysplasia (HD), elbow dysplasia (ED), and shoulder dysplasia/OCD evaluations prior to breeding (hips and elbows core in Britain; hips, elbows, and shoulders core in North America)",
       "DNA test for Hereditary Footpad Hyperkeratosis (HFH; KRT16) prior to breeding",
-      "Specialist veterinary ophthalmologist eye examination (core British scheme; highly recommended in North America) and Respiratory Function Grading (BOAS / RFG-S) assessment where available",
-      "Highly recommended optional screenings: patellar luxation evaluation and annual autoimmune thyroiditis blood panel"
+      "Specialist veterinary ophthalmologist eye exam (core British scheme; strongly recommended in North America) and Respiratory Function Grading (BOAS / RFG-S) where available",
+      "Recommended optional screenings: patellar luxation exam and annual autoimmune thyroiditis blood panel"
     ],
 
     dentalCare:
-      "Brush teeth frequently using canine enzymatic toothpaste—beginning daily mouth handling in early puppyhood—and schedule regular veterinary dental checks to keep the broad undershot jaws and gums healthy.",
+      "Brush teeth often with canine enzymatic toothpaste—starting calm daily mouth handling in early puppyhood—and schedule routine veterinary dental checks to keep the broad undershot jaws and gums healthy.",
 
     earCare:
-      "Inspect and gently clean the small drop ears at least once a week—and after every swim—to remove wax buildup and debris and prevent outer ear infections.",
+      "Inspect and gently clean the small drop ears at least once a week—and after swimming—to clear wax buildup and debris and help prevent outer ear infections.",
 
     skinCare:
-      "Wipe and dry deep facial wrinkles and lip folds at least weekly (often daily) to prevent skin-fold dermatitis, brush weekly with a rubber curry brush, dry thoroughly after baths, and check footpads for abnormal cracking."
+      "Wipe and dry deep facial wrinkles and lip creases at least weekly (often daily) to prevent skin-fold dermatitis, brush weekly with a rubber curry brush, dry thoroughly after bathing, and monitor paw pads for abnormal cracking."
   },
 
   suitability: {
@@ -324,67 +324,67 @@ export const dogue_de_bordeaux: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Experienced giant-breed owners living in spacious, ground-floor country or large-yard suburban homes where family members are present most of the day",
-      "Calm, affectionate households seeking a deeply loyal, patient, low-energy indoor companion and imposing natural perimeter guardian",
-      "Dedicated owners prepared for heavy daily drooling, wrinkle hygiene, generous giant-breed food and veterinary insurance budgets, and a shorter giant-breed lifespan"
+      "Seasoned giant-breed owners in spacious, ground-floor country or large-yard suburban homes where people are present much of the day",
+      "Calm, affectionate families wanting a deeply loyal, patient, low-energy indoor companion and imposing natural home protector",
+      "Committed owners ready for heavy daily drooling, regular wrinkle care, substantial giant-breed food and veterinary budgets, and a shorter giant-breed lifespan"
     ],
 
     notIdealFor: [
-      "First-time dog owners, timid handlers, or busy households leaving a deeply people-dependent dog alone for long workdays",
-      "Fastidious housekeepers unwilling to live with copious drooling and regular wrinkle wiping",
-      "Apartments with stairs, hot humid climates without reliable air conditioning, or owners wanting a high-mileage jogging partner or dog-park socialite",
-      "Households unprepared for high giant-breed cardiac, orthopaedic, and emergency bloat veterinary costs"
+      "First-time dog owners, hesitant handlers, or busy households leaving a people-focused dog alone for long workdays",
+      "Neat-freak householders unwilling to manage constant drool and routine facial-fold wiping",
+      "Walk-up apartments, hot humid regions without reliable air conditioning, or owners seeking a long-distance running partner or off-leash dog-park regular",
+      "Households unprepared for significant giant-breed heart, joint, and emergency bloat veterinary expenses"
     ]
   },
 
   funFacts: [
-    "Relative to its body size, the Dogue de Bordeaux boasts the largest head in the entire canine kingdom—in mature males, the circumference of the skull roughly equals the dog's full height at the shoulder (60 to 68 cm).",
-    "Its history stretches back to medieval France before the modern nation took shape: in the fourteenth century, Gaston Phébus, Count of Foix, praised its *Alan vautre* forebears in his *Livre de Chasse*, and the word 'dogue' entered French around the same era.",
-    "International popularity soared after a Dogue de Bordeaux named Beasley starred alongside Tom Hanks in the 1989 comedy-drama *Turner & Hooch*, showcasing the breed's trademark drool, giant heart, and devotion.",
-    "Unlike almost all non-bulldog giant mastiffs, an undershot jaw is an obligatory hallmark of the Dogue de Bordeaux—a dog without an undershot bite is disqualified from breeding and competition under international rules.",
-    "In 2015, French veterinary geneticists identified a breed-specific spontaneous mutation in the *KRT16* gene causing Hereditary Footpad Hyperkeratosis in Dogues de Bordeaux, giving both dog breeders a DNA test and doctors a rare natural model for human focal palmoplantar keratoderma."
+    "In proportion to body size, the Dogue de Bordeaux carries the largest head of any dog breed—in mature males, skull circumference roughly matches full shoulder height (60 to 68 cm).",
+    "Its roots reach back to medieval France: in the fourteenth century, Gaston Phébus, Count of Foix, praised its *Alan vautre* ancestors in his *Livre de Chasse*, right around the era the word 'dogue' entered French.",
+    "Global awareness jumped after a Dogue de Bordeaux named Beasley starred opposite Tom Hanks in the 1989 movie *Turner & Hooch*, highlighting the breed's copious drool and huge devotion.",
+    "Unlike most giant mastiffs outside the bulldog family, an undershot jaw is a required hallmark of the Dogue de Bordeaux; dogs lacking an undershot bite are disqualified under international breed rules.",
+    "In 2015, French veterinary geneticists discovered a breed-specific spontaneous *KRT16* mutation behind Hereditary Footpad Hyperkeratosis in Dogues de Bordeaux, yielding both a preventive canine DNA test and a natural research model for a rare human palmoplantar skin disorder."
   ],
 
   faq: [
     {
       question: "What is a Dogue de Bordeaux?",
       answer:
-        "The Dogue de Bordeaux (French Mastiff) is France's oldest giant molossoid—a stocky, fawn-coated guardian from Aquitaine famous for its massive deeply wrinkled head, mandatory undershot jaw, heavy drooling, fearless perimeter guarding, and tender devotion to its family."
+        "Also known as the French Mastiff, the Dogue de Bordeaux is France's oldest giant molossoid—a stocky, fawn-coated guardian from Aquitaine famous for its massive deeply wrinkled head, mandatory undershot jaw, heavy drooling, steady guarding instincts, and warm loyalty to its family."
     },
     {
-      question: "How tall and heavy is a Dogue de Bordeaux?",
+      question: "How tall and heavy does a Dogue de Bordeaux get?",
       answer:
-        "Adult males stand 60 to 68 cm at the withers and weigh at least 50 kg, while adult females stand 58 to 66 cm and weigh at least 45 kg (international breed authorities set no upper weight cap, though keeping adults lean is vital for health)."
+        "Adult males stand 60 to 68 cm at the shoulder and weigh at least 50 kg, while females measure 58 to 66 cm and weigh at least 45 kg (international breed guidelines set no upper weight cap, though keeping adults lean is vital for joint and airway health)."
     },
     {
-      question: "How long does a Dogue de Bordeaux live?",
+      question: "How long does a Dogue de Bordeaux typically live?",
       answer:
-        "Sadly, the Dogue de Bordeaux has one of the shortest typical life expectancies among dog breeds at roughly 5 to 8 years, making health-screened parentage (especially cardiac and orthopaedic clearances), lean weight control, and attentive veterinary care essential."
+        "Unfortunately, the Dogue de Bordeaux has one of the shortest average lifespans among dog breeds at roughly 5 to 8 years, making health-screened parents (especially cardiac and joint clearances), lean weight control, and regular veterinary care essential."
     },
     {
-      question: "Can a Dogue de Bordeaux live in an apartment or with first-time owners?",
+      question: "Is a Dogue de Bordeaux suited to apartments or first-time owners?",
       answer:
-        "Generally no. Although calm indoors, its 45-to-50+ kg bulk, stair-unfriendly giant joints, strong-willed sensitivity (especially in males), intense dislike of prolonged solitude, and heavy drooling suit a spacious ground-floor house with a large fenced yard and an experienced giant-breed owner."
+        "Usually no. Although relaxed indoors, its 45-to-50+ kg weight, joint-sensitive giant frame on stairs, strong-willed yet sensitive temperament (especially in males), low tolerance for solitude, and heavy drooling fit a spacious ground-floor house with a fenced yard and an experienced giant-breed owner."
     },
     {
-      question: "How much grooming, shedding, and drooling should I expect from a Dogue de Bordeaux?",
+      question: "How much grooming, shedding, and drooling does a Dogue de Bordeaux have?",
       answer:
-        "Coat brushing is simple—weekly rubber-curry brushing handles moderate year-round shedding, paired with monthly baths. However, expect very heavy drooling, daily or weekly cleaning and drying of deep facial wrinkles, weekly drop-ear cleaning, and frequent toothbrushing."
+        "Brushing is straightforward—weekly rubber-curry grooming manages moderate year-round shedding alongside monthly baths. Plan on very heavy drooling, weekly or daily cleaning and drying of deep facial folds, weekly ear checks, and frequent toothbrushing."
     },
     {
-      question: "Are Dogues de Bordeaux good with children, strangers, and training?",
+      question: "How do Dogues de Bordeaux do with children, strangers, and training?",
       answer:
-        "They are famously patient, gentle, and deeply affectionate with their own family and children (always supervised around small toddlers due to sheer bulk) while staying vigilant and reserved toward unfamiliar strangers. Sensitive yet sometimes stubborn, they thrive on firm, calm, patient, non-harsh training started early."
+        "They are typically patient, gentle, and deeply affectionate with their own family and children (always supervise around small toddlers because of sheer size) while remaining watchful and reserved with unfamiliar visitors. Sensitive yet occasionally stubborn, they respond best to calm, patient, consistent, non-harsh training started early."
     },
     {
-      question: "Why does a Dogue de Bordeaux need restricted exercise as a puppy?",
+      question: "Why should a Dogue de Bordeaux puppy avoid strenuous exercise?",
       answer:
-        "Because Dogue de Bordeaux puppies grow explosively over an 18-to-20-month period into a 45-to-50+ kg frame, forced running, stairs, or jumping off high surfaces before 18 months puts severe stress on developing hips, elbows, and shoulders—stick to low-impact play and supervised swimming."
+        "Dogue de Bordeaux puppies grow rapidly across an 18-to-20-month maturation window into a 45-to-50+ kg body, so forced running, stairs, or jumping off high surfaces before 18 months puts heavy strain on developing hips, elbows, and shoulders—stick to low-impact play and supervised swimming."
     },
     {
-      question: "What are the main health concerns for a Dogue de Bordeaux?",
+      question: "What are the main health risks in a Dogue de Bordeaux?",
       answer:
-        "Major documented priorities include subaortic/aortic stenosis (found in 17% of dogs in a 2008 Danish echocardiography study) and dilated cardiomyopathy, acute life-threatening bloat (GDV), hip/elbow/shoulder dysplasia, brachycephalic airway syndrome (BOAS) and heat intolerance, autosomal-recessive KRT16 hereditary footpad hyperkeratosis (DNA-testable), cancers, loose eyelids (entropion/ectropion), epilepsy, and facial-fold infections."
+        "Key documented priorities include subaortic/aortic stenosis (detected in 17% of 53 dogs in a 2008 Danish echocardiography study) and dilated cardiomyopathy, acute life-threatening bloat (GDV), hip, elbow, and shoulder dysplasia, brachycephalic airway syndrome (BOAS) and heat sensitivity, DNA-testable autosomal-recessive KRT16 hereditary footpad hyperkeratosis, cancers, loose eyelids (entropion/ectropion), epilepsy, and facial-fold infections."
     }
   ],
 
@@ -402,16 +402,24 @@ export const dogue_de_bordeaux: Breed = {
     "pubmed-great-dane-gdv-risk-factors-2000",
     "wikimedia-ddb-standing-original-stbrecht",
     "wikimedia-bordeaux1-canarian",
-    "wikimedia-black-masked-ddb-pixabay"
+    "wikimedia-black-masked-ddb-pixabay",
+    "natureserve-canis-lupus-familiaris",
+    "the-dog-api"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Domestic Dog taxonomic classification: Canis lupus familiaris."
+        }
+      ],
+      verifiedOn: "2026-12-14",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Verified domestic dog subspecies taxonomy via NatureServe Explorer."
     },
 
     alternateNames: {
@@ -436,10 +444,15 @@ export const dogue_de_bordeaux: Breed = {
           id: "akc-dogue-de-bordeaux-breed-profile",
           role: "verified",
           locator: "Uses common abbreviation 'DDB' (also known as Bordeaux Mastiff)."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names: French Mastiff, Bordeaux Mastiff."
         }
       ],
-      verifiedOn: "2026-12-11",
-      note: "Verified across FCI Nomenclature No. 116, SCC, Royal Kennel Club, and AKC."
+      verifiedOn: "2026-12-14",
+      note: "Verified across FCI Nomenclature No. 116, SCC, Royal Kennel Club, AKC, and The Dog API."
     },
 
     group: {
@@ -459,11 +472,16 @@ export const dogue_de_bordeaux: Breed = {
           id: "akc-dogue-de-bordeaux-breed-profile",
           role: "verified",
           locator: "AKC Working Group."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.breed_group: Working."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group label written without prohibited registry or section/trial terms per Rule 5."
     },
 
     origin: {
@@ -478,10 +496,15 @@ export const dogue_de_bordeaux: Breed = {
           id: "scc-dogue-de-bordeaux-profile",
           role: "verified",
           locator: "Originated in Aquitaine / Bordeaux, southwestern France."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.origin: Bordeaux, France."
         }
       ],
-      verifiedOn: "2026-12-11",
-      note: "Country (France) and region (Aquitaine / Bordeaux) verified from FCI Standard No. 116 and SCC."
+      verifiedOn: "2026-12-14",
+      note: "Country (France) and region (Aquitaine / Bordeaux) verified from FCI Standard No. 116, SCC, and The Dog API."
     },
 
     overview: {
@@ -511,11 +534,16 @@ export const dogue_de_bordeaux: Breed = {
           id: "akc-dogue-de-bordeaux-breed-profile",
           role: "verified",
           locator: "Pronunciation 'Dog de Bor-doe'; proportionately largest head in canine kingdom; AKC Working Group recognition 2008."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.description & breed.history: Ancient 14th-century French molossoid used for guarding, cart pulling, and big-game hunting; post-WWII restoration; calm, loyal, protective."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
-        "Synthesized in original prose from FCI Standard No. 116, FCI Nomenclature No. 116, SCC, RKC, and AKC."
+        "Rewritten in 100% original prose from FCI Standard No. 116, FCI Nomenclature No. 116, SCC, RKC, AKC, and The Dog API."
     },
 
     physical: {
@@ -532,9 +560,28 @@ export const dogue_de_bordeaux: Breed = {
           locator: "Corroborates 11:10 proportion, undershot jaw with hidden teeth, three mask options, and metric size bounds."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
         "All anatomical ratios, mandatory undershot jaw, three mask varieties, coat texture, and disqualifications follow FCI Standard No. 116 (2009) and RKC Standard (2025)."
+    },
+
+    "physical.coatColors": {
+      reliability: "official_standard",
+      sources: [
+        {
+          id: "fci-dogue-de-bordeaux-official-standard",
+          role: "verified",
+          locator: "COLOUR: Self-coloured in all shades of fawn from mahogany to isabella; black mask, brown mask, or no mask; limited white on forechest and limb extremities; chocolate, brindle, or head/body white disqualifying."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "GET /breeds/{id}/colours lists a generic 17-colour species-wide set (including Black, Blue, Brindle, Merle, Pied/Piebald, Tricolour, White); excluded in favour of FCI Standard No. 116 self-coloured fawn."
+        }
+      ],
+      verifiedOn: "2026-12-14",
+      note:
+        "Follows FCI Standard No. 116; The Dog API's generic 17-colour species-wide list is excluded."
     },
 
     "physical.height": {
@@ -559,9 +606,14 @@ export const dogue_de_bordeaux: Breed = {
           id: "skk-dogue-de-bordeaux-profile",
           role: "verified",
           locator: "Mankhöjd för hanar är 60–68 cm och tikar 58–66 cm."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.height.metric lists 60-69 cm (male) and 58-66 cm (female); official FCI Standard No. 116 male upper bound of 68 cm is retained."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
         "Preserved verbatim in published unit of centimetres (males 60 to 68 cm, females 58 to 66 cm) from country-of-origin FCI Standard No. 116, SCC, RKC, and SKK."
     },
@@ -588,11 +640,16 @@ export const dogue_de_bordeaux: Breed = {
           id: "skk-dogue-de-bordeaux-profile",
           role: "verified",
           locator: "Vikt för hanar är minst 50 kg och tikar minst 45 kg. Någon maxvikt finns ej."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.weight.metric lists 50-64 kg (male) and 45-55 kg (female); official FCI Standard No. 116 sets minimums only (50 kg / 45 kg) with no upper cap."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
-        "Preserved verbatim in published unit of kilograms (males at least 50 kg, females at least 45 kg) from country-of-origin FCI Standard No. 116, SCC, RKC, and SKK."
+        "Preserved verbatim in published unit of kilograms (males at least 50 kg, females at least 45 kg, no maximum cap) from country-of-origin FCI Standard No. 116, SCC, RKC, and SKK."
     },
 
     "physical.weight.male.max": {
@@ -607,6 +664,11 @@ export const dogue_de_bordeaux: Breed = {
           id: "skk-dogue-de-bordeaux-profile",
           role: "cited",
           locator: "Explicitly confirms no maximum weight exists ('Någon maxvikt finns ej')."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.weight.metric estimates 64 kg male maximum; omitted because official FCI/SCC/RKC/SKK standards set no upper weight cap."
         }
       ],
       verifiedOn: null,
@@ -625,6 +687,11 @@ export const dogue_de_bordeaux: Breed = {
           id: "skk-dogue-de-bordeaux-profile",
           role: "cited",
           locator: "Explicitly confirms no maximum weight exists ('Någon maxvikt finns ej')."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.weight.metric estimates 55 kg female maximum; omitted because official FCI/SCC/RKC/SKK standards set no upper weight cap."
         }
       ],
       verifiedOn: null,
@@ -638,11 +705,16 @@ export const dogue_de_bordeaux: Breed = {
           id: "akc-dogue-de-bordeaux-breed-profile",
           role: "verified",
           locator: "Average sizes and life expectancy: Life Expectancy: 5-8 years."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span: 5-8 years."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
-        "Verified directly from AKC breed profile (reflecting the breed's well-documented shorter giant-molossoid longevity)."
+        "Exact 5 to 8 year lifespan confirmed by both AKC breed profile and The Dog API."
     },
 
     "physical.sheddingLevel": {
@@ -659,7 +731,7 @@ export const dogue_de_bordeaux: Breed = {
           locator: "Breed characteristics: Sheds Yes; Grooming Once a week."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -677,7 +749,7 @@ export const dogue_de_bordeaux: Breed = {
           locator: "Thick, moderately pendulous upper lip forming inverted wide V over undershot jaw."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: "Copious drooling is a well-documented signature trait of this thick-lipped brachycephalic giant."
     },
 
@@ -703,9 +775,14 @@ export const dogue_de_bordeaux: Breed = {
           id: "skk-dogue-de-bordeaux-profile",
           role: "verified",
           locator: "Loyal to family, reserved with strangers, keen scenting nose suited to search activities."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.temperament: Loyal, affectionate, courageous, calm, protective, devoted."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -766,7 +843,7 @@ export const dogue_de_bordeaux: Breed = {
           locator: "Exercise: Low-impact exercise until at least 18 months (avoid stairs and jumping off high surfaces); swimming ideal; mature adults can handle carting."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -797,7 +874,7 @@ export const dogue_de_bordeaux: Breed = {
           locator: "Notes apartment living is considerably more constraining for a dog of this giant size than a house with garden."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -815,7 +892,7 @@ export const dogue_de_bordeaux: Breed = {
           locator: "Ideal setting is a home with garden, play, walks, and present owners."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -833,7 +910,7 @@ export const dogue_de_bordeaux: Breed = {
           locator: "Includes Dogue de Bordeaux in BOAS respiratory-assessment health program due to short-muzzled brachycephalic anatomy."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -846,7 +923,7 @@ export const dogue_de_bordeaux: Breed = {
           locator: "Vivre en ville: Explicitly states the Dogue de Bordeaux dislikes solitude ('n'aime pas la solitude') and prefers present owners."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -869,7 +946,7 @@ export const dogue_de_bordeaux: Breed = {
           locator: "Giant-breed GDV risk factors supporting multiple smaller daily meals and calm post-meal rest."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
         "Grounded in SCC 18–20 month growth guidance, AKC nutrition/GDV guidance, and giant-breed GDV epidemiology."
     },
@@ -878,7 +955,7 @@ export const dogue_de_bordeaux: Breed = {
       reliability: "general_guidance",
       sources: [],
       verifiedOn: null,
-      note: "Standard giant deep-chested breed life-stage feeding schedule dividing adult rations into two to three smaller meals."
+      note: "General giant deep-chested breed life-stage feeding schedule dividing adult rations into two to three smaller meals."
     },
 
     "health.overview": {
@@ -915,7 +992,7 @@ export const dogue_de_bordeaux: Breed = {
           locator: "Life expectancy 5-8 years; GDV/bloat highlighted as a serious concern alongside heart disease, cancer, orthopaedics, and epilepsy."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
         "Synthesizes DDBSA CHIC guidelines, Royal Kennel Club, SKK BOAS/RFG-S program, AKC, and peer-reviewed aortic stenosis and KRT16 footpad hyperkeratosis studies without naming clubs or registries in user-facing text."
     },
@@ -954,9 +1031,9 @@ export const dogue_de_bordeaux: Breed = {
           locator: "Giant-breed GDV risk factors"
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
-        "Explicitly stratifies cardiac (SAS/DCM), GDV emergency risk, multi-joint orthopaedics (HD/ED/shoulder), BOAS/conformation, DNA-testable KRT16 footpad hyperkeratosis, and late-life cancers."
+        "Explicitly stratifies cardiac (SAS/DCM), GDV emergency risk, multi-joint orthopaedics (HD/ED/shoulder), BOAS/anatomy, DNA-testable KRT16 footpad hyperkeratosis, and late-life cancers."
     },
 
     "health.preventiveCare": {
@@ -1006,7 +1083,7 @@ export const dogue_de_bordeaux: Breed = {
           locator: "KRT16 DNA test for Hereditary Footpad Hyperkeratosis."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
         "Summarizes DDBSA CHIC, Royal Kennel Club, SKK BOAS/RFG-S, and KRT16 DNA screening panels without naming clubs or registries in user-facing prose."
     },
@@ -1025,7 +1102,7 @@ export const dogue_de_bordeaux: Breed = {
           locator: "Recommends daily early puppy ear and dental checks to build cooperative handling."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: "Directly grounded in AKC and SCC dental care recommendations."
     },
 
@@ -1043,7 +1120,7 @@ export const dogue_de_bordeaux: Breed = {
           locator: "Skötsel: Weekly nail and ear care."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: "Directly grounded in AKC and SKK weekly ear-care guidance."
     },
 
@@ -1061,7 +1138,7 @@ export const dogue_de_bordeaux: Breed = {
           locator: "Monitor footpads for abnormal thickening or fissures linked to KRT16 hyperkeratosis."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: "Directly grounded in AKC wrinkle-hygiene and KRT16 footpad monitoring guidance."
     },
 
@@ -1108,7 +1185,7 @@ export const dogue_de_bordeaux: Breed = {
           locator: "2015 discovery of spontaneous KRT16 footpad hyperkeratosis mutation as a model for human FNEPPK."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: "Verified anatomical, historical, pop-culture, and biomedical facts."
     },
 
@@ -1146,11 +1223,11 @@ export const dogue_de_bordeaux: Breed = {
           locator: "BOAS respiratory screening and no maximum weight"
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
         "FAQ answers synthesize FCI Standard No. 116, SCC, RKC, AKC, DDBSA, SKK, and peer-reviewed cardiac and dermatogenetics studies without naming clubs or registries in user-facing prose."
     }
   },
 
-  updatedOn: "2026-12-11"
+  updatedOn: "2026-12-14"
 };

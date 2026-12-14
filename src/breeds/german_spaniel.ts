@@ -16,7 +16,7 @@ export const german_spaniel: Breed = {
   ],
 
   group:
-    "Retrievers, Flushing Dogs, and Water Dogs; Section 2 — Flushing Dogs (with working trial; also assigned to the Sporting group)",
+    "Flushing and Water-Working Sporting Gundog (Retrievers, Flushing Dogs, and Water Dogs group)",
 
   origin: {
     country: "Germany",
@@ -29,7 +29,7 @@ export const german_spaniel: Breed = {
       sourcePage: "https://commons.wikimedia.org/wiki/File:German_Spaniel.jpg",
       title: "German Spaniel.jpg",
       description:
-        "An adult solid brown female German Spaniel (Deutscher Wachtelhund) showing its rectangular muscular flushing-dog build, strong bone, thick wavy feathered brown coat, noble head, and flat close-hanging curly-coated drop ears.",
+        "A mature solid-brown female German Spaniel standing outdoors, displaying her strong-boned rectangular flushing build, dense wavy feathered brown coat, dry sculpted head, and flat curly-haired drop ears.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2017-12-09",
@@ -40,7 +40,7 @@ export const german_spaniel: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:German_Spaniel.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-11"
+      metadataCheckedOn: "2026-12-14"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Deutscher_Wachtelhund%2C_Braunschimmel_%2CFCI-Standard_Nr._104.jpg",
@@ -48,7 +48,7 @@ export const german_spaniel: Breed = {
         "https://commons.wikimedia.org/wiki/File:Deutscher_Wachtelhund,_Braunschimmel_,FCI-Standard_Nr._104.jpg",
       title: "Deutscher Wachtelhund, Braunschimmel ,FCI-Standard Nr. 104.jpg",
       description:
-        "An adult brown-roan (Braunschimmel) German Spaniel displaying the breed's second classic colour variety—intimately mixed brown and white roan coat with brown head and patches, deep oval ribcage, feathered limbs, and alert hunting focus.",
+        "An adult brown-roan (Braunschimmel) German Spaniel illustrating the breed's roan colour line—finely blended brown and white hair with brown head and patches, deep oval ribcage, feathered limbs, and keen hunting alertness.",
       creator: "Barbara Arand",
       uploader: "Nadar13a",
       capturedOn: "2026-10-07",
@@ -59,7 +59,7 @@ export const german_spaniel: Breed = {
       attribution:
         "Photo by Barbara Arand, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Deutscher_Wachtelhund,_Braunschimmel_,FCI-Standard_Nr._104.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-11"
+      metadataCheckedOn: "2026-12-14"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Viiri%C3%A4iskoi1.jpg",
@@ -67,7 +67,7 @@ export const german_spaniel: Breed = {
         "https://commons.wikimedia.org/wiki/File:Viiri%C3%A4iskoi1.jpg",
       title: "Viiriäiskoi1.jpg",
       description:
-        "An adult German Spaniel standing in three-quarter view, highlighting its 1.2:1 slightly rectangular athletic silhouette, dark expressive oblique eyes, dense weatherproof wavy coat, and spoon-shaped tight feet.",
+        "Three-quarter view of an adult German Spaniel showing its slightly elongated 1.2:1 athletic silhouette, dark slightly slanted eyes, thick weatherproof wavy double coat, and compact spoon-shaped feet.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2021-12-18",
@@ -78,28 +78,28 @@ export const german_spaniel: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Viiri%C3%A4iskoi1.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-11"
+      metadataCheckedOn: "2026-12-14"
     }
   ],
 
   overview: {
     summary:
-      "Germany's versatile, forest-bred 'quail dog'—a muscular, wavy-coated medium flushing and blood-tracking spaniel bred strictly by hunters for hunters, uniting tireless short-driving woodland voice, fierce water-retrieving passion, and 40-hour blood-tracking scenting with a calm, affectionate nature inside a hunter's home.",
+      "Known natively as the Deutscher Wachtelhund ('German quail dog'), this muscular, wavy-coated medium forest flusher was shaped strictly by hunters for hunters—pairing carrying woodland trail voice, eager cold-water retrieving, and 40-hour blood-tracking scenting with a calm, warm personality inside a hunter's home.",
 
     description:
-      "The German Spaniel—known natively as the Deutscher Wachtelhund (literally 'German quail dog', pronounced 'Doy-cher Walk-tel-hund')—is a medium-sized, powerfully muscled, heavy-boned versatile German gundog and forest flusher never appearing leggy or fragile. Built on a rectangular 1.2:1 body-length-to-height frame standing 48 to 54 cm in males and 45 to 52 cm in females and weighing 18 to 25 kg (females slightly lighter), it pairs an oval deep chest reaching below the elbows (half its withers height), short firm straight back, broad muscular loin, slightly sloping croup, sturdy parallel limbs ending in spoon-shaped tight-toed feet, and a straight feathered tail (left natural where docking is prohibited) with fluid, ground-covering movement. Its noble dry head features a 1:1 skull-to-muzzle ratio, flat moderately broad skull with minimal stop, large dark wide-nostrilled nose (a slight Roman nose prized), dry tight lips, complete 42-tooth scissor bite (level tolerated; over-/undershot/wry bite disqualifying), dark medium-brown slightly oblique tight-lidded eyes (entropion/ectropion disqualifying), and high-set broad flat curly-coated pendant ears reaching to the nose tip. Clothed in a strong, close-fitting, wavy, curly, or long flat coat backed by a dense undercoat—bred in two distinct colour lines (solid brown/red and brown/red roan, with black coat disqualifying)—the German Spaniel is calm, friendly, and deeply loyal indoors yet overwhelmingly driven to hunt dense woods, marshes, and water.",
+      "Pronounced 'Doy-cher Walk-tel-hund,' the German Spaniel is a sturdy, heavy-boned, powerfully muscled medium gundog and forest flusher that never looks delicate or leggy. Built on a slightly elongated 1.2:1 body-length-to-height outline, adult males stand 48 to 54 cm tall and females measure 45 to 52 cm, weighing between 18 and 25 kg (females slightly lighter). Its athletic frame combines a deep oval ribcage reaching below the elbows (half of shoulder height), a short firm level back, broad muscular loins, a gently sloping croup, straight sturdy limbs ending in tight spoon-shaped paws, and a straight feathered tail (kept natural where docking is banned) powering smooth, ground-covering movement. Its clean, dry head shows equal skull and muzzle lengths, a flat moderately wide skull with a subtle stop, a large dark open-nostrilled nose (a slight Roman bridge is prized), tight dry lips, a complete 42-tooth scissor bite (level tolerated; overshot, undershot, or wry bites disqualifying), dark medium-brown slightly oblique tight-lidded eyes (inward- or outward-rolled eyelids disqualifying), and high, broad-set flat drop ears draped in curls that reach the nose tip. Dressed in a dense, weatherproof wavy, curly, or long flat double coat across two separate colour lines—solid brown or red, and brown or red roan (black coats disqualifying)—the German Spaniel is relaxed and deeply loyal at home yet relentlessly driven in woods, brush, and water.",
 
     history:
-      "Descended from the versatile German *Stöber* flushing hounds documented in hunting literature as early as 1719, the modern German Spaniel emerged in the late nineteenth century when German foresters and hunters set out to revive this ancient bloodhound-nosed, voice-giving forest dog from surviving Bavarian stock. Stud-book breeding began around 1900 with the landmark foundation male *Lord Augusta 1834 L* from Staufenberg in Upper Bavaria and the roan foundation female *Baby auf der Schanze 1838 L*, formalized by the founding of Germany's national Wachtelhund society in 1903. Over subsequent decades, legendary German forester and cynologist Rudolf Frieß shaped the breed from eleven geographically separated foundation dogs and instituted separate breeding of its two colour lines—solid brown (*Braune*) and brown roan (*Braunschimmel*)—maintaining a vital internal genetic reserve to prevent inbreeding depression. Introduced to Sweden in the 1940s, definitively recognized internationally in December 1954, and recorded in American foundation-stock registries since October 2011, the Deutscher Wachtelhund remains almost exclusively in the hands of active hunters and gamekeepers across Germany, Scandinavia, and Central Europe.",
+      "Rooted in the versatile German *Stöber* flushing dogs recorded in hunting texts as early as 1719, the modern German Spaniel took shape in the late 1800s when German foresters and hunters set out to revive this keen-nosed, voice-giving woodland dog from remaining Bavarian stock. Formal stud-book breeding began around 1900 with the foundation male *Lord Augusta 1834 L* from Staufenberg in Upper Bavaria and the roan foundation female *Baby auf der Schanze 1838 L*, cemented by the creation of Germany's national Wachtelhund society in 1903. Over the following decades, renowned German forester and canine authority Rudolf Frieß rebuilt the breed from eleven geographically separated foundation dogs and established separate breeding of its two colour lines—solid brown (*Braune*) and brown roan (*Braunschimmel*)—to preserve internal genetic diversity and guard against inbreeding. Brought to Sweden in the 1940s, internationally recognised in December 1954, and entered into American foundation-stock recording in October 2011, the Deutscher Wachtelhund remains almost exclusively in the hands of active hunters and gamekeepers across Germany, Scandinavia, and Central Europe.",
 
     originalPurpose:
-      "All-around German forest and marsh flushing dog (*Stöberhund*) bred for hunters and gamekeepers to flush upland birds and small game, short-drive deer and wild boar with carrying voice (5 to 30 minutes), retrieve eagerly from dense brush and icy water, dispatch vermin, and blood-track wounded big game (never selected for pointing).",
+      "All-purpose German forest and marsh flushing dog (*Stöberhund*) developed for foresters and hunters to flush upland birds and small game, short-drive deer and wild boar with carrying voice (5 to 30 minutes), retrieve eagerly from thick cover and cold water, dispatch vermin, and blood-track wounded big game (never bred to point).",
 
     currentRoles: [
-      "Versatile German and Nordic forest hunting dog for short-driving hoofed game and wild boar, flushing small game, and waterfowl retrieving",
-      "Specialist wounded-game blood-tracking dog (capable of following trails up to 40 hours old)",
-      "Competitive hunting-aptitude, youth, and utility-trial working gundog",
-      "Affectionate, steady family hunting companion strictly for active hunters"
+      "Versatile German and Nordic woodland hunting dog for short-driving hoofed game and wild boar, flushing small game, and retrieving waterfowl",
+      "Specialist wounded-game blood-tracking dog able to work scent trails up to 40 hours old",
+      "Competitive hunting-aptitude, youth, and utility-tested working gundog",
+      "Calm, devoted family hunting companion strictly for active hunters"
     ]
   },
 
@@ -136,41 +136,41 @@ export const german_spaniel: Breed = {
     },
 
     coatType:
-      "Strong, close-fitting, mostly wavy—occasionally curly (Astrakhan) or long flat—weatherproof outer coat backed by a dense insulating undercoat; short and dense on head and muzzle, curly/wavy across the ears, feathered on the back of legs and tail, well-haired on belly and between toes, and often showing a chest frill (jabot). Thin, sparse, or silky hair is faulted.",
+      "Strong, close-lying, mostly wavy—sometimes curly (Astrakhan) or long flat—weatherproof outer coat over a thick insulating undercoat; short and dense on the head and snout, wavy or curly on the ears, feathered along the back of legs and tail, thickly haired on the belly and between toes, and often sporting a chest frill. Thin, sparse, or silky hair is faulted.",
 
     coatLength: "Medium",
 
     coatColors: [
-      "Solid brown (more rarely red — including fox, roe, or stag red shades), often with white or ticked markings on the chest and toes, with or without red/tan markings ('Brand') above the eyes, on the muzzle, legs, and vent",
-      "Brown roan (more rarely red roan) — brown or red hairs intimately mixed with white, often with a solid brown/red head and patches or mantle, plus white-based parti-coloured ('Schecken') and speckled/ticked ('Tiger') patterns, with or without red/tan points (black coat colour is disqualifying)"
+      "Solid brown (more rarely red — including fox, roe, or stag red tones), often with white or ticked chest and toe markings, with or without red/tan points ('Brand') above the eyes, on the muzzle, legs, and hindquarters",
+      "Brown roan (more rarely red roan) — brown or red hairs finely blended with white, typically with a solid brown or red head and patches or mantle, as well as white-based parti-coloured ('Schecken') and speckled/ticked ('Tiger') patterns, with or without red/tan trim (black coat colour is disqualifying)"
     ],
 
     sheddingLevel:
-      "Moderate; the dense wavy double coat sheds steadily year-round with heavier seasonal sheds, manageable with regular weekly brushing",
+      "Moderate; the thick wavy double coat drops hair steadily year-round with heavier seasonal sheds, easily handled by weekly brushing",
 
     droolingLevel:
-      "Low; dry, straight, tight-fitting lips and dry cheeks keep everyday drooling minimal",
+      "Low; clean, straight, tight-fitting lips and dry cheeks keep slobbering to a minimum",
 
     distinctiveFeatures: [
-      "Medium-sized, strongly boned, heavily muscled rectangular flushing dog (1.2:1 body-length-to-height ratio; 0.5:1 chest-depth-to-height ratio) never appearing leggy",
-      "Height at the withers of 48 to 54 cm for males and 45 to 52 cm for females",
-      "Adult working weight of 18 to 25 kg according to height (females slightly lighter than males)",
-      "Noble dry head with 1:1 skull-to-muzzle length, flat moderately broad skull without prominent occiput, minimal stop, large dark wide-nostrilled nose (slight Roman nose prized), dry tight lips, and complete 42-tooth scissor bite (level tolerated; overshot/undershot/wry bite disqualifying)",
-      "Medium-brown, as dark as possible, slightly oblique medium eyes with tight-fitting haired eyelids and no visible haw (entropion/ectropion disqualifying)",
-      "High- and broad-set flat uncreased pendant ears hanging close behind the eyes and reaching the tip of the nose when drawn forward, draped in curls or dense waves (overly narrow ear canals faulted)",
-      "Muscular dewlap-free neck, pronounced withers, short firm back, broad muscular loin, deep oval chest below elbows, spoon-shaped tight-toed feet (cat or hare feet undesirable), and straight feathered tail (left natural where docking is banned)",
-      "Strong, dense, mostly wavy (or curly/flat) double coat in two separately bred colour lines—solid brown/red or brown/red roan (including parti and tiger; black coat disqualifying)"
+      "Medium-sized, heavy-boned, muscular rectangular flushing build (1.2:1 body length to height; 0.5:1 chest depth to height) never looking leggy",
+      "Shoulder height of 48 to 54 cm in adult males and 45 to 52 cm in adult females",
+      "Adult working weight of 18 to 25 kg proportionate to height (females slightly lighter than males)",
+      "Clean dry head with equal skull and muzzle lengths, flat moderately broad skull without a prominent occiput, subtle stop, large dark open-nostrilled nose (slight Roman nose valued), tight dry lips, and complete 42-tooth scissor bite",
+      "Dark medium-brown, slightly oblique medium eyes framed by tight haired eyelids with no visible haw (entropion or ectropion disqualifying)",
+      "High, broad-set flat uncreased pendant ears hanging close behind the eyes and reaching the nose tip when drawn forward, covered in curls or waves (overly narrow ear canals faulted)",
+      "Muscular dewlap-free neck, well-defined withers, short solid back, broad muscular loin, deep oval brisket below the elbows, tight spoon-shaped feet, and straight feathered tail (left natural where docking is prohibited)",
+      "Dense weatherproof wavy (or curly/flat) double coat bred in two distinct colour lines—solid brown/red and brown/red roan, including parti and tiger (black disqualifying)"
     ]
   },
 
   temperament: {
     traits: [
-      "Lively, bold, self-assured, and intensely passionate in forest, thicket, and water—uniting bloodhound-calibre scenting, relentless 5-to-30-minute voice-giving short drives, keen water retrieving, and game sharpness on predators or wounded big game",
-      "Calm, friendly, open, affectionate, and steady-nerved inside the family home once its heavy hunting drive has regular outlets",
-      "Intelligent, cooperative, adaptable, and eager to learn—yet endowed with notable independent willpower requiring a firm, experienced handler",
-      "Never timid, gun-shy, or human-aggressive (temperament weakness and gun- or game-shyness are disqualifying traits)",
-      "Strictly a hunter's dog—European hunting authorities explicitly advise against keeping the German Spaniel solely as a casual companion pet",
-      "Intense instinct to flush, pursue, and give voice on fresh trails restricts casual off-leash walks around non-hunting wildlife"
+      "Lively, bold, confident, and intensely driven in woods, brush, and water—combining deep scenting talent, persistent 5-to-30-minute vocal short drives, enthusiastic water retrieving, and game sharpness on predators or wounded big game",
+      "Relaxed, warm, open, affectionate, and steady-nerved inside the household once its heavy hunting drive has regular real-world outlets",
+      "Smart, adaptable, cooperative, and eager to work alongside its handler, yet paired with independent hunting willpower that calls for calm, consistent, experienced leadership",
+      "Never timid, gun-shy, or aggressive toward people (shyness, weakness of nerve, and gun- or game-shyness are disqualifying traits)",
+      "Dedicated hunter's partner—European hunting authorities explicitly caution against keeping this breed solely as a casual pet",
+      "Powerful instinct to flush, chase, and give voice on fresh game trails makes casual off-leash walks around wildlife impractical"
     ],
 
     scores: {
@@ -189,7 +189,7 @@ export const german_spaniel: Breed = {
   care: {
     exercise: {
       level:
-        "Very high; an exuberant, tireless woodland and water gundog requiring vast outdoor space, vigorous daily endurance work, swimming, and intensive hunting or tracking stimulation—unsuitable for idle urban life",
+        "Very high; an energetic, tireless forest and water gundog needing wide outdoor space, vigorous daily endurance activity, swimming, and intensive hunting or tracking work—unsuited to idle city living",
 
       minutesPerDay: {
         min: 90,
@@ -197,10 +197,10 @@ export const german_spaniel: Breed = {
       },
 
       activities: [
-        "Active forest hunting (short-driving deer and wild boar, flushing upland birds, waterfowl retrieving, and wounded-game blood-tracking) where legally practiced",
-        "Swimming, water retrieving, and marsh fieldwork—leveraging its legendary innate water passion",
-        "Structured tracking trials, nosework, retrieving, agility, rally, and obedience",
-        "Long brisk countryside hikes and trail running with a dedicated outdoor handler"
+        "Active woodland hunting—short-driving deer and wild boar, flushing upland birds, waterfowl retrieving, and wounded-game blood-tracking—where legally practiced",
+        "Swimming, water retrieves, and marsh fieldwork that tap into its strong natural water passion",
+        "Structured tracking tests, nosework, retrieving drills, agility, rally, and obedience",
+        "Long brisk countryside hikes and trail runs with a committed outdoor handler"
       ]
     },
 
@@ -208,31 +208,31 @@ export const german_spaniel: Breed = {
       level: "Moderate",
 
       brushing:
-        "Simple, practical double-coat care without cosmetic clipping—brush thoroughly once or twice weekly (especially feathered ears, legs, chest frill, and belly) with a pin brush and metal comb to remove burrs, brambles, and loose undercoat, increasing frequency during seasonal sheds.",
+        "Practical double-coat upkeep without cosmetic clipping: brush thoroughly once or twice a week (focusing on feathered ears, chest frill, belly, and legs) using a pin brush and metal comb to clear burrs, twigs, and loose undercoat, brushing more often during seasonal sheds.",
 
       bathing:
-        "Bathe only as needed when muddy or smelly after marsh and water hunts using a mild canine shampoo.",
+        "Bathe only when muddy or odorous after marsh and water hunts using a gentle dog shampoo.",
 
       notes: [
-        "Inspect and dry the long, densely curly-haired pendant ears weekly—and after every swim or wet forest run—as ear problems are the breed's single most common clinical issue (reported in 28.4% of dogs in a major German health survey).",
-        "Trim excess hair between the toes occasionally to prevent mud, ice balls, or burr mats, and trim strong nails regularly (monitoring for brittle or damaged claws).",
-        "Check feathered belly, legs, and skin after brush hunts for ticks, thorns, or allergic itching, and brush teeth regularly using canine enzymatic toothpaste."
+        "Check and dry the long, densely curly pendant ears weekly—and after every swim or wet woodland outing—since ear problems are the breed's most frequent clinical complaint (reported in 28.4% of dogs in a large German health survey).",
+        "Trim excess fur between the toes as needed to prevent mud, snowballs, or burr tangles, and trim sturdy nails regularly (watching for brittle or split claws).",
+        "Inspect the feathered belly, legs, and skin after brush outings for ticks, thorns, or allergic irritation, and brush teeth regularly with canine enzymatic toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Moderate; bright, adaptable, biddable, and responsive to a respected hunting partner, yet possessed of strong independent hunting drive—requiring firm, calm, consistent, knowledgeable training from puppyhood",
+        "Moderate; intelligent, adaptable, and eager to cooperate with a respected hunting partner, yet equipped with strong independent hunting drive—requiring calm, consistent, knowledgeable guidance from puppyhood",
 
       tips: [
-        "Begin firm, fair, consistent obedience, steadiness, whistle recall, and retrieving drills early before intense adolescent hunting drive surges.",
-        "Channel its natural flushing, retrieving, and blood-tracking brilliance into legitimate hunting or advanced scent/retrieving work every week.",
-        "Keep securely leashed or on a long tracking line outside fenced areas or approved hunting grounds, since fresh game scents trigger eager vocal pursuit.",
-        "Balance firm structure with warm partnership—its friendly, self-assured character thrives under clear, non-abusive leadership."
+        "Start steady, fair obedience, whistle recall, steadiness, and retrieving lessons early before adolescent hunting drive surges.",
+        "Channel its natural flushing, retrieving, and blood-tracking talent into active hunting or advanced scent and retrieve work every week.",
+        "Use a sturdy leash or long tracking line outside fenced areas or approved hunting land, as fresh game scents spark enthusiastic vocal pursuit.",
+        "Pair clear structure with warm partnership—this friendly, self-assured breed responds best to steady, non-harsh leadership."
       ],
 
       socialization:
-        "Broad, positive early puppy socialization with varied people, friendly dogs, household life, gunfire/environmental sounds, and water builds calm indoor manners alongside fearless field confidence."
+        "Early, positive puppy socialisation across varied people, friendly dogs, household routines, gunfire or outdoor noises, and water builds relaxed indoor manners alongside bold field confidence."
     },
 
     livingEnvironment: {
@@ -240,77 +240,77 @@ export const german_spaniel: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Cold, wet, forested, and four-season European climates—its dense wavy water-repelling double coat and thick belly hair excel in cold marshes and winter woods",
-        "Rural homes or spacious countryside properties with a tall, securely fenced yard and immediate access to forests, water, and hunting grounds",
-        "Not suited to city apartments or purely sedentary urban lifestyles due to intense hunting drive, carrying trail voice, and massive daily exercise needs"
+        "Cold, wet, forested, and four-season European environments—its thick wavy water-shedding double coat and well-haired belly are built for icy marshes and winter woods",
+        "Rural homes or spacious countryside properties with sturdy fencing and ready access to forests, water, and hunting grounds",
+        "Not suited to city apartments or sedentary urban homes because of intense hunting drive, carrying trail voice, and heavy daily exercise needs"
       ],
 
       aloneTimeTolerance:
-        "Low to moderate; friendly and closely bonded with its hunting household, an under-exercised German Spaniel left idle for long stretches quickly becomes restless and vocal."
+        "Low to moderate; sociable and tightly bonded to its hunting household, an under-exercised German Spaniel left idle for long hours soon grows restless and vocal."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced active-working medium-breed dog food matched to age and seasonal hunting workload (with careful monitoring for food sensitivities/intolerances).",
+      "Complete, balanced active-working medium-breed dog food matched to life stage and seasonal hunting output, with attentive monitoring for food intolerances.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured meals daily until roughly six months of age on a controlled medium-breed growth formula to support sound hip and elbow development.",
+        "Three to four measured meals per day until about six months of age on a controlled medium-breed growth recipe to support healthy hip and elbow development.",
       adult:
-        "Two measured meals daily on a consistent schedule, scaling caloric and fat density upward during strenuous autumn-winter forest hunting.",
+        "Two measured daily meals on a steady schedule, raising calorie and fat density during heavy autumn and winter forest hunting.",
       senior:
-        "Two portion-controlled meals daily calibrated for lower activity and lean joint health."
+        "Two portion-controlled daily meals tailored to lighter activity and lean joint health."
     },
 
     guidelines:
-      "Measure every meal accurately to keep this muscular 18-to-25-kg flushing gundog lean and hard-conditioned—excess weight accelerates hip and elbow dysplasia, while active cold-water hunting dogs need substantially richer energy rations than off-season dogs. Because food intolerances and skin/ear allergies occur in a notable subset of dogs, work with a veterinarian if chronic itching or recurrent ear infections appear. Divide adult food into two daily meals with calm rest around vigorous work, and keep clean fresh water continuously available.",
+      "Measure every meal accurately to keep this muscular 18-to-25-kg gundog lean and hard-conditioned—excess weight adds stress to hips and elbows, while active cold-water hunting dogs need considerably richer energy rations than off-season dogs. Because food intolerances and allergic skin or ear flare-ups occur in a notable share of dogs, consult a veterinarian if persistent itching or recurrent ear infections develop. Split adult rations into two daily meals with calm rest around hard work, and keep clean fresh water available at all times.",
 
     considerations: [
-      "Keep growing puppies strictly lean during the first 12 to 18 months to help lower hip dysplasia, elbow dysplasia, and humeral-condyle (IOCH) joint strain.",
-      "Monitor for signs of food intolerance (chronic ear inflammation, paw licking, or skin dermatitis) and transition gradually between formulas over five to seven days.",
-      "In dogs carrying or affected by rare PFK deficiency (preventable via DNA testing), avoid excessive panting/hyperventilation triggers and consult a veterinarian promptly if dark urine or sudden weakness follows exertion."
+      "Keep growing puppies slim through the first 12 to 18 months to help lower hip dysplasia, elbow dysplasia, and humeral-condyle (IOCH) joint strain.",
+      "Watch for signs of food intolerance (chronic ear inflammation, paw chewing, or skin irritation) and switch foods gradually over five to seven days.",
+      "For dogs carrying or affected by rare PFK deficiency (preventable via DNA screening), avoid heavy panting or hyperventilation triggers and see a veterinarian promptly if dark urine or sudden weakness follows exertion."
     ],
 
     note:
-      "Daily caloric needs differ markedly between active forest/waterfowl hunting hounds and off-season adults. Consult a veterinarian to establish exact daily gram portions."
+      "Daily calorie needs shift sharply between active forest/waterfowl hunting seasons and quieter off-season periods. Ask your veterinarian to set exact daily gram rations."
   },
 
   health: {
     overview:
-      "The German Spaniel is broadly regarded as a tough, hardy hunting breed with a typical life expectancy of 12 to 14 years—in Germany's landmark 2014 breed health survey of 2,143 German Spaniels (published May 2016), 90% of owners reported they would choose the breed again—yet rigorous German and Swedish breeding programs actively target several clearly documented health priorities. First, Orthopaedic Joint Health (Hip Dysplasia, Elbow Dysplasia, and Incomplete Ossification of the Humeral Condyle / IOCH): German breeding regulations mandate official radiographic screening for both hips (grades A, B, or C only; HD breeding value limits) and elbows (mandatory since birth year 2010; ED-free or ED 1 only) plus a strict 30% litter X-ray compliance quota between 18 and 36 months, while Sweden runs formal HD, ED, and eye health programs. Second, Ear, Skin, Claw & Allergic Problems: the 2014 survey of 2,143 dogs identified ear problems (28.4%), skin changes (12.6%), claw issues (10.5%), skin allergies (10.3%), and food intolerance (5.7%) as the most frequent everyday clinical complaints—mirroring explicit conformation penalties against narrow ear canals and atopic dermatitis. Third, Idiopathic Epilepsy: reported in 2.8% (61/2,143) of surveyed dogs, prompting automatic German breeding bans for affected dogs and closely related lines (>=2 affected among parents, full siblings, or direct offspring). Fourth, Hereditary Eye Disorders (10.9% eye problems in the 2014 survey; entropion and ectropion disqualifying). Fifth, a rare breed-specific autosomal-recessive metabolic disorder—Muscle-Type Phosphofructokinase (PFK) Deficiency caused by a Wachtelhund-specific PFKM c.550C>T (p.Arg184Trp) missense mutation discovered in 2012, causing intermittent hemolytic anemia crises and exertional myopathy, preventable via DNA testing. Cancers/mammary tumours in older dogs and fieldwork trauma round out clinical care.",
+      "Generally a resilient, hard-working hunting dog with a typical lifespan of 12 to 14 years—in Germany's large 2014 breed health survey of 2,143 German Spaniels (published May 2016), 90% of owners said they would choose the breed again—strict German and Swedish breeding programs actively manage five documented health areas. First, orthopaedic joint health (hip dysplasia, elbow dysplasia, and Incomplete Ossification of the Humeral Condyle / IOCH): German breeding rules require official veterinary radiographs for both hips (grades A, B, or C only, with strict breeding-value limits) and elbows (mandatory since birth year 2010; ED-free or ED 1 only) plus a 30% litter X-ray compliance quota between 18 and 36 months, while Sweden operates formal HD, ED, and eye screening programs. Second, ear, skin, claw, and allergic complaints: the 2014 survey of 2,143 dogs recorded ear problems (28.4%), skin changes (12.6%), claw issues (10.5%), skin allergies (10.3%), and food intolerance (5.7%) as the most common everyday clinical findings, matching explicit breed-guideline penalties against narrow ear canals and atopic dermatitis. Third, idiopathic epilepsy was reported in 2.8% (61/2,143) of surveyed dogs, leading to strict German breeding bans on affected dogs and close relatives with two or more cases. Fourth, eye issues appeared in 10.9% of surveyed dogs, with entropion and ectropion disqualifying. Fifth, a rare, scientifically proven breed-specific autosomal-recessive metabolic disorder—Muscle-Type Phosphofructokinase (PFK) Deficiency caused by the Wachtelhund-specific PFKM c.550C>T (p.Arg184Trp) missense mutation mapped in 2012—causes intermittent hemolytic anemia crises and exertional myopathy and is fully preventable via DNA testing. Late-life cancers (including mammary tumours) and hunting trauma round out lifelong veterinary care.",
 
     commonConditions: [
-      "Otitis externa (ear infections), skin allergies / atopic dermatitis, food intolerances, and claw disorders — the highest-frequency everyday clinical issues documented in Germany's 2014 survey of 2,143 German Spaniels (28.4% ear problems, 12.6% skin changes, 10.5% claw problems, 10.3% skin allergies, 5.7% food intolerance) and Swedish breed guidance; aggravated by long curly-haired pendant ears, frequent swimming, and narrow ear canals",
-      "Hip dysplasia (HD) and elbow dysplasia (ED, including Incomplete Ossification of the Humeral Condyle / IOCH) — core mandatory radiographic pre-breeding screenings in Germany (HD A–C and ED-free/ED 1 since 2010, with a 30% litter X-ray quota) and Sweden; 66 elbow surgeries (including ~15 suspected/confirmed IOCH cases) were reported among 2,143 surveyed dogs",
-      "Idiopathic epilepsy — reported in 2.8% (61/2,143) of dogs in the 2014 German health survey; strictly managed in German breeding regulations via breeding bans on affected dogs and close relatives with two or more cases",
-      "Hereditary eye anomalies (entropion, ectropion, and other ocular findings) — eye problems occurred in 10.9% of surveyed dogs; entropion and ectropion are disqualifying conformation faults and eye exams are part of Nordic health screening",
-      "Muscle-Type Phosphofructokinase (PFK) Deficiency (PFKM c.550C>T; p.Arg184Trp) — a rare, breed-specific autosomal-recessive enzymatic defect mapped in Wachtelhunds in 2012 causing intermittent hemolytic anemia crises (dark urine, pale gums, weakness after exertion/panting) and exertional myopathy; preventable via pre-breeding DNA screening",
-      "Late-life cancers (including mammary tumours in intact females) and woodland/wild-boar hunting trauma"
+      "Outer ear infections (otitis externa), skin allergies / atopic dermatitis, food intolerances, and claw disorders — the most frequent everyday clinical complaints documented in Germany's 2014 health survey of 2,143 dogs (28.4% ear problems, 12.6% skin changes, 10.5% claw problems, 10.3% skin allergies, 5.7% food intolerance) and Swedish breed guidance, worsened by long curly drop ears, frequent swimming, and narrow ear canals",
+      "Hip dysplasia (HD) and elbow dysplasia (ED, including Incomplete Ossification of the Humeral Condyle / IOCH) — core mandatory pre-breeding radiographic priorities in Germany (HD A–C and ED-free/ED 1 since 2010, with a 30% litter X-ray quota) and Sweden; 66 elbow surgeries (including ~15 suspected/confirmed IOCH cases) were reported among 2,143 surveyed dogs",
+      "Idiopathic epilepsy — reported in 2.8% (61/2,143) of dogs in the 2014 German health survey and strictly restricted in German breeding rules via exclusions of affected dogs and close family lines with two or more cases",
+      "Hereditary eye disorders (entropion, ectropion, and other ocular conditions) — eye complaints occurred in 10.9% of surveyed dogs; entropion and ectropion are disqualifying physical faults and eye exams are part of Nordic screening",
+      "Muscle-Type Phosphofructokinase (PFK) Deficiency (PFKM c.550C>T; p.Arg184Trp) — rare, scientifically proven breed-specific autosomal-recessive enzymatic defect mapped in Wachtelhunds in 2012 causing intermittent hemolytic anemia crises (dark urine, pale gums, weakness after exertion or panting) and exertional myopathy; preventable via DNA testing",
+      "Late-life cancers (including mammary tumours in intact females) and woodland or wild-boar hunting injuries"
     ],
 
     preventiveCare: [
-      "Insist on documented pre-breeding health clearances for both parents: official radiographic hip dysplasia (HD: grades A, B, or C with favourable breeding values) and elbow dysplasia (ED-free or ED 1) evaluations, specialist veterinary ophthalmologist eye examination (free of entropion/ectropion), PFKM c.550C>T DNA clearance where lines warrant screening, and pedigree transparency free of epilepsy and chronic atopy.",
-      "Inspect, clean, and dry the long curly-coated pendant ears weekly—and after every swim or wet forest outing—to prevent recurrent otitis externa.",
-      "Keep growing puppies lean during the first 18 months to protect hips and elbows, monitor for early signs of food or skin allergies, and check paws and claws regularly.",
-      "Maintain core vaccinations (including rabies and leptospirosis for marsh/hunting dogs), year-round tick, flea, and worm prevention—avoiding raw wild-boar meat in pseudorabies-endemic regions—and routine toothbrushing."
+      "Verify documented pre-breeding clearances for both parents: veterinary radiographic hip (grades A, B, or C with favourable breeding values) and elbow (ED-free or ED 1) evaluations, specialist veterinary eye exam (free of entropion/ectropion), PFKM c.550C>T DNA clearance where lines warrant testing, and pedigree transparency free of epilepsy and chronic atopy.",
+      "Inspect, clean, and dry the long curly-haired pendant ears weekly—and after every swim or wet forest run—to prevent recurrent outer ear infections.",
+      "Keep growing puppies lean through 18 months to safeguard hips and elbows, watch early for food or skin allergies, and inspect paws and claws regularly.",
+      "Maintain core vaccinations (including rabies and leptospirosis for marsh and hunting dogs), year-round tick, flea, and parasite protection—never feeding raw wild-boar meat in pseudorabies-endemic areas—and routine toothbrushing."
     ],
 
     recommendedScreenings: [
-      "Radiographic hip dysplasia (HD) evaluation prior to breeding (mandatory in German breeding regulations: grades A, B, or C only with strict HD breeding-value caps; active Nordic health program)",
-      "Radiographic elbow dysplasia (ED) evaluation prior to breeding (mandatory in Germany since birth year 2010: ED-free or ED 1 only; active Nordic health program)",
-      "Specialist veterinary ophthalmologist eye examination prior to breeding (active Nordic health program; screening against entropion, ectropion, and hereditary eye disease)",
-      "DNA test for Wachtelhund-specific Muscle-Type Phosphofructokinase Deficiency (PFKM c.550C>T) prior to breeding, alongside pedigree epilepsy risk evaluation and genetic-diversity management across the two colour lines"
+      "Veterinary radiographic hip dysplasia (HD) evaluation prior to breeding (mandatory in German breeding rules: grades A, B, or C only with breeding-value caps; active Nordic screening program)",
+      "Veterinary radiographic elbow dysplasia (ED) evaluation prior to breeding (mandatory in Germany since birth year 2010: ED-free or ED 1 only; active Nordic screening program)",
+      "Specialist veterinary ophthalmologist eye examination prior to breeding (active Nordic screening program, checking for entropion, ectropion, and inherited eye disease)",
+      "DNA test for Wachtelhund-specific Muscle-Type Phosphofructokinase Deficiency (PFKM c.550C>T) prior to breeding, paired with pedigree epilepsy review and genetic-diversity planning across the two colour lines"
     ],
 
     dentalCare:
-      "Brush teeth regularly using canine enzymatic toothpaste and schedule regular veterinary dental checks to maintain the complete 42-tooth scissor bite and healthy gums.",
+      "Brush teeth regularly with canine enzymatic toothpaste and pair home care with routine veterinary dental checks to maintain the complete 42-tooth scissor bite and healthy gums.",
 
     earCare:
-      "Inspect the long, broad, curly-haired pendant ears weekly—and dry thoroughly after every swim or marsh hunt—cleaning gently with a veterinarian-approved solution to prevent wax buildup, debris, and recurrent ear infections.",
+      "Inspect the long, broad, curly-coated pendant ears weekly—and dry them thoroughly after swimming or marsh hunts—using a mild vet-approved ear cleaner to prevent wax buildup, debris, and recurrent infections.",
 
     skinCare:
-      "Brush the dense wavy double coat weekly (especially feathered ears, chest, belly, and legs), trim excess hair between the toes as needed, and monitor closely for itching, food-allergy flare-ups, skin dermatitis, or brittle claws."
+      "Brush the dense wavy double coat weekly (especially feathered ears, chest, belly, and legs), trim excess fur between the toes as needed, and watch closely for itching, food-allergy flare-ups, skin irritation, or brittle claws."
   },
 
   suitability: {
@@ -321,66 +321,66 @@ export const german_spaniel: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Active forest and waterfowl hunters needing a tireless, versatile 18-to-25-kg flushing, short-driving, water-retrieving, and blood-tracking gundog",
-      "Experienced rural hunting families with spacious securely fenced land and immediate woodland/water access able to supply 90 to 120 minutes or more of daily fieldwork and mental training",
-      "Hunters wanting a calm, warm, patient family dog indoors that transforms into a fearless, voice-giving powerhouse in dense brush and cold marshes"
+      "Active woodland and waterfowl hunters seeking a tireless, all-around 18-to-25-kg flushing, short-driving, water-retrieving, and blood-tracking gundog",
+      "Experienced rural hunting households with spacious securely fenced land and immediate forest/water access able to commit 90 to 120 minutes or more daily to fieldwork and training",
+      "Hunters wanting a relaxed, patient, affectionate indoor family dog that turns into a fearless, voice-giving powerhouse in dense brush and cold water"
     ],
 
     notIdealFor: [
-      "Purely sedentary companion households or first-time dog owners—in Germany and Sweden, hunting authorities explicitly reserve the breed for active hunters rather than casual pet homes",
-      "City apartments, urban townhouses, or owners lacking access to woods, water, and structured hunting or tracking outlets",
-      "Owners unwilling to stay on top of weekly drop-ear hygiene or manage a powerful, vocal woodland prey drive"
+      "Sedentary companion homes or first-time dog owners—European hunting authorities explicitly reserve this breed for active hunters rather than casual pet households",
+      "City apartments, urban townhouses, or owners without regular access to woods, water, and genuine hunting or tracking work",
+      "Households unwilling to maintain weekly drop-ear care or manage an intense, vocal woodland prey drive"
     ]
   },
 
   funFacts: [
-    "In its native Germany, the Deutscher Wachtelhund ('German quail dog') is almost unknown to the non-hunting public—for over a century it has been bred almost exclusively by foresters, gamekeepers, and active hunters.",
-    "Early twentieth-century breed architect Rudolf Frieß split the German Spaniel into two separately bred colour lines—solid brown (*Braune*) and brown roan (*Braunschimmel*)—from eleven geographically separated foundation dogs to safeguard genetic diversity from inbreeding, a dual-line system still practiced today.",
-    "Despite its spaniel-like looks, its nose rivals a Bloodhound's: a trained German Spaniel can work wounded-game blood trails up to 40 hours old while also retrieving waterfowl from icy marshes and short-driving deer or wild boar.",
-    "In 2012, veterinary geneticists discovered a brand-new, Wachtelhund-specific mutation in the *PFKM* gene (`c.550C>T`) causing phosphofructokinase deficiency—completely independent of the mutation found in English Springer and American Cocker Spaniels, confirming the breed's distinct genetic heritage.",
-    "In Germany's massive 2014 breed health survey covering 2,143 German Spaniels, an overwhelming 90% of owners declared they would acquire another German Spaniel."
+    "In its native Germany, the Deutscher Wachtelhund ('German quail dog') is rarely seen outside hunting circles—for more than a century it has been bred almost exclusively by foresters, gamekeepers, and active hunters.",
+    "Early twentieth-century breed steward Rudolf Frieß divided the German Spaniel into two separately bred colour lines—solid brown (*Braune*) and brown roan (*Braunschimmel*)—from eleven geographically separated foundation dogs to protect genetic diversity, a dual-line system still used today.",
+    "Beneath its spaniel build lies a Bloodhound-calibre nose: a seasoned German Spaniel can follow wounded-game blood trails up to 40 hours old while also retrieving waterfowl from icy water and short-driving deer or wild boar.",
+    "In 2012, veterinary geneticists identified a distinct, Wachtelhund-specific *PFKM* mutation (`c.550C>T`) causing phosphofructokinase deficiency—completely separate from the mutation found in English Springer and American Cocker Spaniels.",
+    "In Germany's 2014 breed health survey of 2,143 German Spaniels, 90% of responding owners said they would choose the breed again."
   ],
 
   faq: [
     {
       question: "What is a German Spaniel (Deutscher Wachtelhund)?",
       answer:
-        "The German Spaniel—known natively as the Deutscher Wachtelhund ('German quail dog')—is a medium-sized, wavy-coated German flushing and versatile woodland hunting dog bred strictly for hunters to flush small game, short-drive deer and wild boar with voice, retrieve from brush and water, and blood-track wounded big game."
+        "Also called the Deutscher Wachtelhund ('German quail dog'), the German Spaniel is a medium-sized, wavy-coated German flushing and versatile woodland hunting dog bred strictly for hunters to flush small game, short-drive deer and wild boar with voice, retrieve from brush and water, and blood-track wounded big game."
     },
     {
-      question: "How tall and heavy is a German Spaniel?",
+      question: "How tall and heavy does a German Spaniel get?",
       answer:
-        "Adult males stand 48 to 54 cm at the withers and adult females stand 45 to 52 cm, with adult weights ranging from 18 to 25 kg according to height (females slightly lighter than males)."
+        "Adult males measure 48 to 54 cm at the shoulder and females stand 45 to 52 cm, with adult weights generally between 18 and 25 kg according to height (females slightly lighter than males)."
     },
     {
-      question: "How long does a German Spaniel live?",
+      question: "What is the typical lifespan of a German Spaniel?",
       answer:
-        "Generally a robust, active working gundog, the German Spaniel has a typical life expectancy of 12 to 14 years with lean nutrition, attentive ear care, and conscientious pre-breeding health screening."
+        "Generally a rugged, active hunting gundog, the German Spaniel typically lives 12 to 14 years with lean nutrition, consistent ear care, and conscientious pre-breeding health screening."
     },
     {
-      question: "Can a German Spaniel live in an apartment or solely as a family pet?",
+      question: "Is a German Spaniel suited to apartments or solely as a family pet?",
       answer:
-        "No. Although calm, friendly, and deeply affectionate inside the home, its intense woodland hunting drive, water passion, vocal trail pursuit, and high daily exercise needs (90 to 120 minutes or more) make it unsuitable for apartments or non-hunting companion homes."
+        "No. Although relaxed, warm, and deeply loyal inside the home, its powerful woodland hunting drive, water passion, vocal trail pursuit, and heavy daily exercise requirements (90 to 120 minutes or more) make it unsuitable for apartments or purely companion households."
     },
     {
-      question: "How much grooming and shedding should I expect from a German Spaniel?",
+      question: "How much grooming and shedding does a German Spaniel have?",
       answer:
-        "Coat maintenance is moderate and requires no cosmetic trimming: weekly brushing handles its dense, wavy, feathered double coat and moderate shedding (plus occasional trimming of hair between the toes and occasional baths). Weekly cleaning and drying of its long curly-haired pendant ears—especially after swimming—is essential."
+        "Coat care is moderate and needs no cosmetic clipping: weekly brushing manages its dense, wavy, feathered double coat and moderate shedding, along with occasional baths and trimming of excess fur between the toes. Weekly cleaning and drying of the long curly pendant ears—especially after swimming—is crucial."
     },
     {
-      question: "Are German Spaniels good with children and easy to train?",
+      question: "How do German Spaniels do with children and training?",
       answer:
-        "Yes—inside the home they are calm, patient, friendly, and gentle with children and other animals. They are highly intelligent and cooperative to train, yet their strong hunting willpower requires a firm, consistent, experienced handler and genuine fieldwork or tracking outlets."
+        "Indoors they are calm, patient, friendly, and gentle with children and other pets. They are sharp and cooperative in training, though their strong hunting willpower requires a calm, consistent, experienced handler and genuine fieldwork or tracking outlets."
     },
     {
-      question: "What coat colours does the German Spaniel come in?",
+      question: "What coat colours are seen in the German Spaniel?",
       answer:
-        "It is bred in two main colour lines: solid brown (more rarely red), often with white or ticked chest/toe markings; and brown roan (more rarely red roan), including white-based parti-coloured and ticked/speckled coats—both optionally carrying red/tan markings above the eyes, muzzle, and legs. Black coat colour is disqualifying."
+        "The breed comes in two main colour lines: solid brown (more rarely red), often with white or ticked chest and toe markings; and brown roan (more rarely red roan), including white-based parti-coloured and speckled/ticked coats—both optionally showing red/tan points above the eyes, muzzle, and legs. Black coats are disqualifying."
     },
     {
-      question: "What are the main health concerns for a German Spaniel?",
+      question: "What are the main health risks in a German Spaniel?",
       answer:
-        "Major documented priorities include ear infections (28.4% in Germany's 2014 survey of 2,143 dogs), skin allergies and food intolerances, hip and elbow dysplasia (including IOCH; mandatory HD and ED radiographic screenings in Germany and Sweden), hereditary eye issues (entropion/ectropion disqualifying), idiopathic epilepsy (2.8% in the 2014 survey), and rare autosomal-recessive Wachtelhund-specific PFK deficiency (PFKM c.550C>T, preventable via DNA testing)."
+        "Key documented priorities include outer ear infections (28.4% in Germany's 2014 survey of 2,143 dogs), skin allergies and food intolerances, hip and elbow dysplasia (including IOCH; mandatory HD and ED radiographic screening in Germany and Sweden), inherited eye problems (entropion/ectropion disqualifying), idiopathic epilepsy (2.8% in the 2014 survey), and rare DNA-testable Wachtelhund-specific PFK deficiency (PFKM c.550C>T)."
     }
   ],
 
@@ -395,16 +395,24 @@ export const german_spaniel: Breed = {
     "pmc-inal-gultekin-2012-wachtelhund-pfkm",
     "wikimedia-german-spaniel-canarian",
     "wikimedia-wachtelhund-braunschimmel-arand",
-    "wikimedia-viiriaiskoi1-canarian"
+    "wikimedia-viiriaiskoi1-canarian",
+    "natureserve-canis-lupus-familiaris",
+    "the-dog-api"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Domestic Dog taxonomic classification: Canis lupus familiaris."
+        }
+      ],
+      verifiedOn: "2026-12-14",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Verified domestic dog subspecies taxonomy via NatureServe Explorer."
     },
 
     alternateNames: {
@@ -424,10 +432,15 @@ export const german_spaniel: Breed = {
           id: "akc-deutscher-wachtelhund-profile",
           role: "verified",
           locator: "Notes literal English translation 'German quail dog'."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names: Deutscher Wachtelhund, German Quail Dog."
         }
       ],
-      verifiedOn: "2026-12-11",
-      note: "Verified across FCI Nomenclature No. 104, SKK, AKC, and Central/Northern European usage."
+      verifiedOn: "2026-12-14",
+      note: "Verified across FCI Nomenclature No. 104, SKK, AKC, The Dog API, and Central/Northern European usage."
     },
 
     group: {
@@ -442,11 +455,16 @@ export const german_spaniel: Breed = {
           id: "akc-deutscher-wachtelhund-profile",
           role: "verified",
           locator: "AKC Foundation Stock Service (assigned Sporting Group designation)."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.breed_group: Sporting."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group label written without prohibited registry or section/trial terms per Rule 5."
     },
 
     origin: {
@@ -461,10 +479,15 @@ export const german_spaniel: Breed = {
           id: "scc-chien-doysel-allemand-profile",
           role: "verified",
           locator: "Historique: First stud-book foundation dog 'Lord Augusta 1834 L' from Staufenberg, Upper Bavaria, Germany."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.origin: Germany."
         }
       ],
-      verifiedOn: "2026-12-11",
-      note: "Country (Germany) and Upper Bavarian / woodland regional origin verified from FCI Nomenclature No. 104, SCC, and AKC."
+      verifiedOn: "2026-12-14",
+      note: "Country (Germany) and Upper Bavarian / woodland regional origin verified from FCI Nomenclature No. 104, SCC, AKC, and The Dog API."
     },
 
     overview: {
@@ -499,11 +522,16 @@ export const german_spaniel: Breed = {
           id: "skk-wachtelhund-profile",
           role: "verified",
           locator: "5-30 min short drives on hoofed game and wild boar; in Sweden since 1940s."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.description & breed.history: Developed in Germany in the 1890s from Stöberhund stock for versatile forest/water tracking, flushing, and retrieving; dense wavy feathered double coat."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
-        "Synthesized in original prose from VDW Official Standard (2025), FCI Nomenclature No. 104, VDW Breeding Regulations, SCC, SKK, and AKC."
+        "Rewritten in 100% original prose from VDW Official Standard (2025), FCI Nomenclature No. 104, VDW Breeding Regulations, SCC, SKK, AKC, and The Dog API."
     },
 
     physical: {
@@ -515,9 +543,28 @@ export const german_spaniel: Breed = {
           locator: "Proportions (1.2:1 body:height, 0.5:1 chest:height, 1:1 muzzle:skull), height (48-54 cm / 45-52 cm), weight (18-25 kg), flat skull, minimal stop, large dark nose (Roman nose prized), dry tight lips, complete 42-tooth scissor bite (level tolerated; over-/undershot/wry bite disqualifying), dark medium-brown oblique tight-lidded eyes (entropion/ectropion disqualifying), high/broad flat nose-length curly ears (narrow ear canals faulted), muscular dewlap-free neck, oval deep chest, spoon-shaped tight feet, strong wavy/curly/flat coat with dense undercoat, two colour varieties (solid brown/red & brown/red roan/parti/tiger; black coat disqualifying)."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
         "All anatomical proportions, 42-tooth dentition, ear-canal health wording, wavy double coat, two colour varieties, and disqualifications follow the official VDW/FCI No. 104 standard."
+    },
+
+    "physical.coatColors": {
+      reliability: "official_standard",
+      sources: [
+        {
+          id: "vdw-deutscher-wachtelhund-official-standard",
+          role: "verified",
+          locator: "Two colour lines: solid brown/red and brown/red roan (including parti and tiger), with or without tan markings; black coat colour is disqualifying."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "GET /breeds/{id}/colours lists a generic 17-colour species-wide set (including disqualifying Black, plus Blue, Brindle, Merle, Sable, Tricolour); excluded in favour of VDW/FCI Standard No. 104."
+        }
+      ],
+      verifiedOn: "2026-12-14",
+      note:
+        "Follows VDW/FCI Standard No. 104; The Dog API's generic 17-colour species-wide list is excluded."
     },
 
     "physical.height": {
@@ -542,9 +589,14 @@ export const german_spaniel: Breed = {
           id: "akc-deutscher-wachtelhund-profile",
           role: "cited",
           locator: "AKC FSS profile separately lists 18-21 inches."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.height.metric lists 47-55 cm (male) and 44-52 cm (female); country-of-origin VDW/FCI Standard No. 104 bounds (48-54 cm / 45-52 cm) are retained."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
         "Preserved verbatim in published unit of centimetres (males 48 to 54 cm, females 45 to 52 cm) from country-of-origin VDW/FCI Standard No. 104, SCC, and SKK."
     },
@@ -571,9 +623,14 @@ export const german_spaniel: Breed = {
           id: "akc-deutscher-wachtelhund-profile",
           role: "cited",
           locator: "AKC FSS profile separately lists 40-55 pounds."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.weight.metric lists 20-25 kg; country-of-origin VDW/FCI Standard No. 104 range of 18-25 kg is retained."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
         "Preserved verbatim in published unit of kilograms (18 to 25 kg, females slightly lighter) from country-of-origin VDW/FCI Standard No. 104, SCC, and SKK."
     },
@@ -585,10 +642,15 @@ export const german_spaniel: Breed = {
           id: "akc-deutscher-wachtelhund-profile",
           role: "verified",
           locator: "Average sizes and life expectancy: Life Expectancy: 12-14 years."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span: 12-14 years."
         }
       ],
-      verifiedOn: "2026-12-11",
-      note: "Verified directly from AKC breed profile (12–14 years)."
+      verifiedOn: "2026-12-14",
+      note: "Exact 12 to 14 year lifespan confirmed by both AKC breed profile and The Dog API."
     },
 
     "physical.sheddingLevel": {
@@ -605,7 +667,7 @@ export const german_spaniel: Breed = {
           locator: "Normal coat care brushed and bathed as needed."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -618,7 +680,7 @@ export const german_spaniel: Breed = {
           locator: "Lefzen: Gerade, trocken, straffanliegend; Wangen: Trocken; Hals: ohne Wamme."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: "Dry, straight, tight-fitting lips and dewlap-free neck keep everyday drooling minimal."
     },
 
@@ -639,9 +701,14 @@ export const german_spaniel: Breed = {
           id: "skk-wachtelhund-profile",
           role: "verified",
           locator: "Bold without aggression; calm, secure, open, friendly at home; energetic enduring hunter with strong willpower needing consistent experienced owner; active hunters only."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.temperament: Intelligent, loyal, energetic, adaptable, confident, work-focused."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -702,7 +769,7 @@ export const german_spaniel: Breed = {
           locator: "Vivre en ville: Requires ample space and exercise."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -734,7 +801,7 @@ export const german_spaniel: Breed = {
           locator: "Needs open space and substantial daily exercise."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -752,7 +819,7 @@ export const german_spaniel: Breed = {
           locator: "Requires space and abundant exercise."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -765,7 +832,7 @@ export const german_spaniel: Breed = {
           locator: "Strong close-fitting wavy double coat with dense undercoat and densely haired belly adapted to cold German woods and marshes."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -796,7 +863,7 @@ export const german_spaniel: Breed = {
           locator: "Recommends life-stage medium-breed diet tailored to digestive needs and constant fresh water."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
         "Grounded in VDW 2014 food-intolerance findings, AKC guidance, and active hunting-dog seasonal ration principles."
     },
@@ -805,7 +872,7 @@ export const german_spaniel: Breed = {
       reliability: "general_guidance",
       sources: [],
       verifiedOn: null,
-      note: "Standard medium hunting-breed life-stage feeding schedule dividing adult rations into two measured meals."
+      note: "General medium hunting-breed life-stage feeding schedule dividing adult rations into two measured meals."
     },
 
     "health.overview": {
@@ -842,7 +909,7 @@ export const german_spaniel: Breed = {
           locator: "Life expectancy 12-14 years."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
         "Synthesizes VDW 2014 health survey (n=2,143), VDW Breeding Regulations, SKK health programs, and Inal Gultekin et al. (2012) PFKM discovery without naming clubs or registries in user-facing text."
     },
@@ -871,7 +938,7 @@ export const german_spaniel: Breed = {
           locator: "Autosomal-recessive Wachtelhund-specific PFKM c.550C>T PFK deficiency"
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
         "Explicitly stratifies high-frequency ear/skin/allergy complaints, mandatory orthopaedic screenings (HD/ED/IOCH), epilepsy, eye anomalies, rare DNA-testable PFK deficiency, and late-life cancers."
     },
@@ -918,7 +985,7 @@ export const german_spaniel: Breed = {
           locator: "Diagnostic DNA screening assay for Wachtelhund-specific PFKM c.550C>T PFK deficiency."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
         "Summarizes VDW, SKK, and peer-reviewed PFKM DNA pre-breeding screening panels without naming clubs or registries in user-facing prose."
     },
@@ -937,7 +1004,7 @@ export const german_spaniel: Breed = {
           locator: "Complete 42-tooth scissor bite."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: "Directly grounded in AKC dental care guidance and VDW standard."
     },
 
@@ -960,7 +1027,7 @@ export const german_spaniel: Breed = {
           locator: "Santé: Explicitly notes ears must be monitored ('Ses oreilles sont à surveiller')."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: "Directly grounded in VDW 2014 survey, SKK, and SCC ear-care warnings."
     },
 
@@ -978,7 +1045,7 @@ export const german_spaniel: Breed = {
           locator: "Notes allergies and occasional trimming of hair between toes."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: "Directly grounded in VDW 2014 health survey and SKK guidance."
     },
 
@@ -1025,7 +1092,7 @@ export const german_spaniel: Breed = {
           locator: "90% of 2,143 surveyed German owners would acquire another German Spaniel."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: "Verified historical, genetic-management, scenting, biomedical, and survey facts."
     },
 
@@ -1058,11 +1125,11 @@ export const german_spaniel: Breed = {
           locator: "Wachtelhund-specific PFKM c.550C>T PFK deficiency"
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
         "FAQ answers synthesize VDW Official Standard (2025), VDW Breeding Regulations & 2014 Survey, SCC, SKK, AKC, and Inal Gultekin et al. (2012) without naming clubs or registries in user-facing prose."
     }
   },
 
-  updatedOn: "2026-12-11"
+  updatedOn: "2026-12-14"
 };

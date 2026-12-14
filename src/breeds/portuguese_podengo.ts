@@ -14,8 +14,7 @@ export const portuguese_podengo: Breed = {
     "Podengo"
   ],
 
-  group:
-    "Spitz and Primitive types; Section 7 — Primitive type, Hunting Dogs (without working trial; also classified in the Hound group)",
+  group: "Primitive Hunting Hounds and Sight-and-Scent Hounds",
 
   origin: {
     country: "Portugal",
@@ -29,7 +28,7 @@ export const portuguese_podengo: Breed = {
         "https://commons.wikimedia.org/wiki/File:Medium_SH_Portuguese_Podengo.jpg",
       title: "Medium SH Portuguese Podengo.jpg",
       description:
-        "An adult smooth-haired Medium (Médio) male Portuguese Podengo showing its athletic nearly square primitive-hound frame, quadrangular pyramidal head, large erect pointed triangular ears, slanted expressive eyes, and dense short fawn coat.",
+        "Adult smooth-coated Medium (Médio) male Portuguese Podengo showing its athletic, nearly square primitive outline, wedge-like pyramidal head, upright pointed triangular ears, oblique expressive eyes, and short dense fawn coat.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2017-12-09",
@@ -40,7 +39,7 @@ export const portuguese_podengo: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Medium_SH_Portuguese_Podengo.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-11"
+      metadataCheckedOn: "2026-12-14"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Portuguese_Podengo_Pequeno_Wire-haired_fawn_2.jpg",
@@ -48,7 +47,7 @@ export const portuguese_podengo: Breed = {
         "https://commons.wikimedia.org/wiki/File:Portuguese_Podengo_Pequeno_Wire-haired_fawn_2.jpg",
       title: "Portuguese Podengo Pequeno Wire-haired fawn 2.jpg",
       description:
-        "An adult wire-haired Small (Pequeno) fawn male Portuguese Podengo highlighting its compact slightly elongated build, rough harsh undercoat-free wire jacket with characteristic facial beard, and alert upright triangular ears.",
+        "Adult wire-coated Small (Pequeno) fawn male Portuguese Podengo displaying its compact, slightly longer-than-tall frame, harsh undercoat-free wire jacket with a bearded jaw, and large erect triangular ears.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2020-08-23",
@@ -59,14 +58,14 @@ export const portuguese_podengo: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Portuguese_Podengo_Pequeno_Wire-haired_fawn_2.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-11"
+      metadataCheckedOn: "2026-12-14"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Largepodengo1.jpg",
       sourcePage: "https://commons.wikimedia.org/wiki/File:Largepodengo1.jpg",
       title: "Largepodengo1.jpg",
       description:
-        "An adult smooth-haired Large (Grande) Portuguese Podengo displaying its substantial, muscular big-game primitive-hound stature, clean dewlap-free neck, deep elbow-level chest, and sleek yellow-and-white coat.",
+        "Adult smooth-coated Large (Grande) Portuguese Podengo highlighting its muscular big-game hound build, clean neck without loose skin, chest reaching elbow depth, and sleek yellow-and-white coat.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2022-04-22",
@@ -77,27 +76,27 @@ export const portuguese_podengo: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Largepodengo1.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-11"
+      metadataCheckedOn: "2026-12-14"
     }
   ],
 
   overview: {
     summary:
-      "Portugal's ancient, rustic national warren hound—an extraordinarily versatile primitive-type sight-and-scent hunter uniquely bred in three distinct sizes (Pequeno, Médio, and Grande) and two undercoat-free coats (smooth and wire), combining sharp multi-sensory rabbit and big-game agility outdoors with playful, devoted charm at home.",
+      "Portugal's ancient national warren hound, the Portuguese Podengo is a rustic, athletic sight-and-scent hunter uniquely bred in three separate sizes (Pequeno, Médio, and Grande) and two undercoat-free coats (smooth and wire), pairing agile outdoor grit with lively, affectionate charm indoors.",
 
     description:
-      "The Portuguese Podengo—known natively as the Podengo Português and in English as the Portuguese Warren Hound—is a hardy, sober, finely muscled primitive hunting breed recognized internationally across three distinct, non-interbred size varieties and two coat textures (smooth/short `liso` and wire/long `cerdoso`): Small (Pequeno, 20 to 30 cm and 4 to 6 kg, slightly elongated at a 6:5 length-to-height ratio), Medium (Médio, 40 to 54 cm and 16 to 20 kg, nearly square at 11:10), and Large (Grande, 55 to 70 cm and 20 to 30 kg, nearly square at 11:10). Across all sizes, it shares an unmistakable ancient Mediterranean outline: a lean quadrangular pyramidal head with flat skull, barely defined stop, divergent skull-to-muzzle planes, pointed muzzle shorter than the skull, scissor bite, small slanted honey-to-brown eyes sparkling with intelligence, and large, thin, highly mobile erect triangular ears; a straight dewlap-free muscular neck, level straight topline, elbow-deep chest (half its withers height), lean upright limbs with tight rounded paws, and a natural fringed tail carried horizontally or in an upright sickle curve (never curled) during its swift, light-footed trot. Hunting by scent, sight, and hearing—yet staying within reasonable visual range of its handler—the Portuguese Podengo is lively, funny, fearless, and affectionate with its family while maintaining crisp watchdog alertness.",
+      "Called Podengo Português in its homeland and Portuguese Warren Hound in English, this hardy, finely muscled primitive hunting dog comes in three distinct, non-interbred sizes and two coat textures—smooth/short (liso) and wire/long (cerdoso): Small (Pequeno, 20 to 30 cm and 4 to 6 kg, slightly longer than tall at a 6:5 ratio), Medium (Médio, 40 to 54 cm and 16 to 20 kg, nearly square at 11:10), and Large (Grande, 55 to 70 cm and 20 to 30 kg, nearly square at 11:10). Every size shares a classic Mediterranean primitive silhouette: a lean four-sided pyramidal head with a flat skull, faint stop, diverging skull-to-muzzle planes, a pointed muzzle shorter than the skull, scissor bite, small oblique honey-to-brown eyes, and large, thin, expressive erect triangular ears. A straight, muscular neck free of dewlap leads into a level back, an elbow-deep chest (half the withers height), upright lean limbs with tight rounded paws, and a natural fringed tail carried level or in a sickle curve—never curled—during its brisk, light-footed trot. Relying on scent, sight, and hearing together while staying within reasonable visual range of its handler, the Portuguese Podengo is spirited, playful, fearless, and warmly devoted to its family, with crisp natural watchdog instincts.",
 
     history:
-      "Revered as Portugal's national dog breed, the Portuguese Podengo descends from ancient primitive Mediterranean hunting dogs likely brought to the Iberian Peninsula by Phoenician and Roman traders in Classical Antiquity and later influenced by dogs accompanying the Moors during the eighth century. Over centuries, natural selection across Portugal's rugged hills, rocky warrens, and varying regional climates forged its distinct functional forms: smooth coats flourished in wetter northern Portugal while harsh wire coats protected dogs in drier sun-baked regions, and from the fifteenth century onward the Small (Pequeno) variety was specifically selected to hunt rats aboard the caravels of Portuguese Age of Discovery navigators. Meanwhile, the Medium (Médio) specialized as a classic pack or solo rabbit warren hound, and the Large (Grande) tackled deer and wild boar. Definitively recognized internationally in November 1954 across all six size-and-coat varieties, the Pequeno gained separate full American Hound recognition in 2013 while the Medium and Large varieties continue advancing in American competition. Today, Podengos remain fixtures in rural Portuguese villages and active hunting packs while winning enthusiasts worldwide in lure coursing, agility, and companion homes.",
+      "Celebrated as Portugal's national dog breed, the Portuguese Podengo traces its ancestry to ancient Mediterranean primitive hunting hounds thought to have arrived on the Iberian Peninsula with Phoenician and Roman traders in Classical Antiquity, later shaped by dogs brought by the Moors during the eighth century. Centuries of practical selection across Portugal's stony warrens, hillsides, and regional climates produced its distinct varieties: smooth coats prevailed in damper northern Portugal while rough wire coats offered sun and brush protection in drier areas. Beginning in the fifteenth century, the Small (Pequeno) variety was specifically selected to hunt rats aboard the caravels of Portuguese Age of Discovery mariners, while the Medium (Médio) worked solo or in packs on rabbits and the Large (Grande) pursued deer and wild boar. Internationally recognized since November 1954 across all six size-and-coat combinations, the Pequeno gained separate full Hound recognition in the United States in 2013 while the Medium and Large varieties continue to grow abroad. Today, Podengos remain active hunting hounds across rural Portugal and enthusiastic performers in lure coursing, agility, and family homes worldwide.",
 
     originalPurpose:
-      "Multi-sensory primitive Portuguese hunting dog (using scent, sight, and hearing): Small (Pequeno) for flushing rabbits from burrows and rock crevices and ratting aboard ships; Medium (Médio) for solo or pack rabbit warren hunting; Large (Grande) for hunting deer and wild boar—plus farmstead watchdog duty.",
+      "Multi-sensory primitive Portuguese hunter using scent, sight, and hearing: Small (Pequeno) to bolt rabbits from burrows and rock crevices and clear rats aboard ships; Medium (Médio) for solo or pack rabbit hunting; Large (Grande) for deer and wild boar—alongside alert farmstead guarding.",
 
     currentRoles: [
-      "Active pack and solo warren-hunting dog across Portugal (rabbits, deer, and wild boar according to size variety)",
-      "Agile canine-sports athlete excelling in lure coursing, agility, nose work, barn hunt, rally, and obedience",
-      "Alert, playful, low-grooming family companion and natural watchdog"
+      "Working solo and pack hunting hound across Portugal for rabbits, deer, and wild boar depending on size variety",
+      "Versatile dog-sport competitor in lure coursing, agility, nose work, barn hunt, rally, and obedience",
+      "Lively, playful, low-maintenance family companion and alert home watchdog"
     ]
   },
 
@@ -134,43 +133,43 @@ export const portuguese_podengo: Breed = {
     },
 
     coatType:
-      "Two natural, untrimmed, undercoat-free coat varieties of medium thickness over thin tight skin: short and smooth (liso), which is denser; or long and wire (cerdoso), which is rough and harsh with a characteristic longer beard under the lower jaw. Silky hair or presence of an undercoat is faulted.",
+      "Two natural, untrimmed, undercoat-free coats of medium thickness lying over thin, tight skin: short and smooth (liso), which is denser; or long and wire (cerdoso), which is harsh and rough with a distinct beard beneath the lower jaw. Silky texture or any undercoat is faulted.",
 
     coatLength: "Short",
 
     coatColors: [
-      "Yellow in all shades from light to dark, solid or with white markings, or white with yellow patches",
-      "Fawn in all shades from light to dark, solid or with white markings, or white with fawn patches",
-      "In the Small (Pequeno) variety only: black or brown (with or without white markings, or white with black/brown patches) is accepted though not preferred (brindle, black-and-tan, tricolour, and totally white are disqualifying across all varieties)"
+      "Yellow in all shades from pale to deep, solid or with white markings, or white with yellow patches",
+      "Fawn in all shades from pale to deep, solid or with white markings, or white with fawn patches",
+      "In the Small (Pequeno) variety only: black or brown (with or without white markings, or white with black or brown patches) is accepted though not preferred (brindle, black-and-tan, tricolour, and completely white coats are disqualifying across all varieties)"
     ],
 
     sheddingLevel:
-      "Moderate; both the smooth and wire undercoat-free coats shed moderately year-round, staying neat easily with weekly brushing",
+      "Moderate; both undercoat-free smooth and wire coats shed steadily across the year and stay neat with simple weekly brushing",
 
     droolingLevel:
-      "Low; thin, firm, close-fitting horizontally cut lips and a dewlap-free neck keep everyday drooling minimal",
+      "Low; thin, firm, tight-fitting horizontal lips and a clean dewlap-free neck keep drooling minimal",
 
     distinctiveFeatures: [
       "Uniquely bred in three separate size varieties and two coat types (smooth/liso and wire/cerdoso): Small/Pequeno (20 to 30 cm, 4 to 6 kg; 6:5 body ratio), Medium/Médio (40 to 54 cm, 16 to 20 kg; 11:10 ratio), and Large/Grande (55 to 70 cm, 20 to 30 kg; 11:10 ratio)",
-      "Chest depth equals half the height at the withers across all three sizes, reaching cleanly to elbow level",
-      "Lean quadrangular pyramidal head with broad base, flat skull, barely defined stop, prominent occiput, pointed muzzle shorter than skull, and divergent skull-to-muzzle planes (parallel axes faulted; convergent severely faulted)",
-      "Tapered obliquely truncated protruding nose darker than the coat, thin close-fitting lips, lean cheeks, and scissor bite (full dentition required in the Large variety; over-/undershot bite disqualifying)",
-      "Small, slanted, non-prominent honey-to-brown eyes with darker lids projecting keen primitive vitality (different-coloured eyes disqualifying)",
-      "Large, thin, pointed triangular ears set obliquely at eye level—longer than wide at the base, highly mobile, carried upright or tilting slightly forward (folded or hanging ears disqualifying)",
-      "Straight long muscular dewlap-free neck, straight level topline, slightly tucked-up lean belly, upright well-muscled limbs without rear dewclaws (ideal angles: 110° shoulder, 135° stifle and open hock), and rounded tight dark-nailed paws",
-      "Natural medium-length fringed tail set rather high, hanging slightly curved to the hocks at rest and rising horizontally or in a crisp sickle curve in action (curled tail severely faulted)",
-      "Two undercoat-free rustic coats (dense short smooth or harsh bearded wire) in yellow or fawn with or without white (black/brown also accepted in Pequeno)"
+      "Chest depth equals half the height at the withers across all three sizes, dropping cleanly to the elbows",
+      "Lean four-sided pyramidal head with broad base, flat skull, faint stop, clear occiput, pointed muzzle shorter than the skull, and divergent skull-to-muzzle planes (parallel planes faulted; convergent planes severely faulted)",
+      "Tapered, obliquely cut, slightly protruding nose darker than the coat, thin close-fitting lips, lean cheeks, and scissor bite (full dentition required in Large; over- or undershot bite disqualifying)",
+      "Small, slanted, non-bulging honey-to-brown eyes framed by darker rims conveying keen primitive alertness (mismatched eye colours disqualifying)",
+      "Large, thin, pointed triangular ears set obliquely at eye level, longer than their base width, highly mobile, and held upright or tilted slightly forward (folded or drooping ears disqualifying)",
+      "Straight muscular neck without dewlap, level topline, lightly tucked belly, upright lean legs free of rear dewclaws (110° shoulder angle; 135° stifle and open hock), and compact dark-nailed rounded paws",
+      "Natural medium-length fringed tail set moderately high, hanging in a gentle curve to the hocks at rest and lifting horizontally or in a crisp sickle curve in motion (curled tail severely faulted)",
+      "Two undercoat-free rustic coats (short dense smooth or harsh bearded wire) in yellow or fawn with or without white, with black or brown also accepted in the Small variety"
     ]
   },
 
   temperament: {
     traits: [
-      "Lively, playful, funny, alert, and highly intelligent—happily entertaining itself with toys and bounding playfully outdoors while settling into a charming, tolerant housemate indoors",
-      "Fearless, rustic, and deeply devoted to family members, generally friendly with children and social with other dogs (especially in familiar packs)",
-      "Keenly watchful and alert with a natural watchdog instinct; some individuals—particularly Medium and Large lines—can be initially reserved or cautious with unfamiliar strangers",
-      "Independent primitive hunter driven by sight, scent, and sound—quick to chase rabbits, squirrels, cats, or small wildlife, which limits safe off-leash freedom outside securely fenced areas",
-      "Hunts naturally within visual range of its handler rather than vanishing on miles-long solo cold trails, yet retains sharp self-reliant decision-making",
-      "Fast learner that enjoys games and canine sports, though independent streak calls for engaging, varied, firm-yet-positive training"
+      "Lively, playful, humorous, alert, and sharp-witted—able to amuse itself with toys and bound joyfully outdoors while settling into a charming, easygoing indoor companion",
+      "Bold, rustic, and warmly loyal to its family, typically friendly with children and sociable with other dogs, especially familiar companions",
+      "Keenly observant with natural watchdog instincts; some dogs, especially in the Medium and Large sizes, show initial reserve or caution around unfamiliar visitors",
+      "Self-reliant primitive hunter guided by sight, scent, and sound—quick to pursue rabbits, squirrels, cats, or other small animals, making secure fencing essential",
+      "Naturally stays within visual range of its handler in the field rather than disappearing on long solo trails, while keeping independent judgement",
+      "Quick to grasp new cues and enthusiastic in canine sports, yet its independent streak calls for fun, varied, firm-but-positive training"
     ],
 
     scores: {
@@ -189,7 +188,7 @@ export const portuguese_podengo: Breed = {
   care: {
     exercise: {
       level:
-        "Moderate to high (scaling by size variety); athletic, swift, and playful hounds needing vigorous daily walks, fenced sprinting, and mental enrichment—typically 45 to 60 minutes for Pequenos and 60 to 90 minutes or more for Médios and Grandes",
+        "Moderate to high (scaling with size variety); swift, athletic hounds needing energetic daily walks, fenced running, and mental play—generally 45 to 60 minutes for Pequenos and 60 to 90 minutes or more for Médios and Grandes",
 
       minutesPerDay: {
         min: 60,
@@ -197,10 +196,10 @@ export const portuguese_podengo: Breed = {
       },
 
       activities: [
-        "Lure coursing, Fast CAT, and fenced sprint play to safely channel intense sight-and-scent chase drive",
+        "Lure coursing, Fast CAT, and fenced sprinting to channel strong sight-and-scent chase instincts safely",
         "Agility, barn hunt, nose work, rally, and trick training",
-        "Brisk daily leashed walks and rugged countryside hikes (always leashed or in high-fenced enclosures near wildlife)",
-        "Traditional pack or solo rabbit and game fieldwork where legally practiced"
+        "Brisk daily leashed walks and countryside hikes (kept leashed or inside tall secure fencing near wildlife)",
+        "Traditional solo or pack rabbit and game hunting where legally permitted"
       ]
     },
 
@@ -208,31 +207,31 @@ export const portuguese_podengo: Breed = {
       level: "Low",
 
       brushing:
-        "Very easy-care natural coat—never clipped or scissor-trimmed; brush smooth coats weekly with a rubber grooming mitt and comb wire coats weekly with a slicker brush or metal comb to remove loose hair and woodland burrs.",
+        "Simple natural coat care—never clip or scissor-trim; brush smooth coats weekly with a rubber grooming mitt and comb wire coats weekly with a slicker brush or metal comb to lift shed hair and field burrs.",
 
       bathing:
-        "Bathe only as needed when muddy or dirty using a gentle canine shampoo.",
+        "Bathe only when muddy or dirty using a mild dog shampoo.",
 
       notes: [
-        "Inspect the large, erect, open triangular ears weekly for dust, wax, or scratches—their open carriage allows good airflow and generally lowers moisture-trapped ear infections.",
-        "Keep strong dark nails trimmed regularly so rounded tight paws stay comfortable during fast turns and sprints.",
-        "Brush teeth several times weekly using canine enzymatic toothpaste—especially important in the Small (Pequeno) variety to prevent tartar buildup."
+        "Check the large, open, erect triangular ears weekly for dust, wax, or minor scratches; open airflow naturally helps keep ear canals dry.",
+        "Trim sturdy dark nails regularly so the tight rounded paws stay sound during fast turns and sprints.",
+        "Brush teeth several times a week with enzymatic canine toothpaste—particularly important in the Small (Pequeno) variety to curb tartar."
       ]
     },
 
     training: {
       difficulty:
-        "Moderate; razor-sharp and fast to learn new tricks, yet independently minded as an ancient primitive hunter—responding best to firm, consistent, upbeat, reward-based sessions rather than repetitive drilling",
+        "Moderate; bright and quick to learn, yet independently minded like most ancient primitive hunters—thriving on upbeat, varied, consistent reward-based sessions rather than repetitive drills",
 
       tips: [
-        "Keep training sessions lively, playful, brief, and high-reward to hold this clever primitive hound's attention.",
-        "Teach rock-solid impulse control and recall early, while realistically accepting that intense prey drive requires a secure fence or leash around wild rabbits, squirrels, or roads.",
-        "Start polite stranger-greeting routines early so watchful reserve stays calm and confident.",
-        "Provide regular mental outlets (barn hunt, nose work, puzzle toys, or agility) to prevent boredom-driven digging or barking."
+        "Keep lessons playful, concise, and high-reward to hold this clever hound's interest.",
+        "Build strong impulse control and recall early while recognizing that intense prey drive still demands secure fences or a leash near wildlife and traffic.",
+        "Practice calm, positive greeting routines with visitors from puppyhood so natural watchfulness stays composed.",
+        "Offer mental games such as barn hunt, nose work, puzzle feeders, or agility to head off boredom-driven digging or barking."
       ],
 
       socialization:
-        "Thorough, positive early puppy socialization with varied friendly strangers, calm dogs, children, and everyday noises keeps its watchful primitive temperament balanced, friendly, and self-assured."
+        "Early, positive exposure to varied people, polite dogs, children, and everyday sounds helps keep its watchful primitive character confident, sociable, and well-balanced."
     },
 
     livingEnvironment: {
@@ -240,76 +239,76 @@ export const portuguese_podengo: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Warm, dry, and temperate Mediterranean to four-season climates—wire coats historically shielded dogs from dry Iberian sun while smooth coats evolved in wetter northern Portugal",
-        "Pequenos (4 to 6 kg) adapt well to apartments or small houses with daily walks and mental play, whereas athletic Médios (16 to 20 kg) and Grandes (20 to 30 kg) are far better suited to houses with a securely fenced yard",
-        "Because neither coat variety has an insulating undercoat, provide a warm jacket during freezing winter outings"
+        "Warm, dry, and temperate Mediterranean to four-season climates—smooth coats suited wetter northern Portugal while harsh wire coats shielded dogs from dry southern sun",
+        "Small Pequenos (4 to 6 kg) adapt comfortably to apartments or compact homes with regular daily walks and play, whereas energetic Médios (16 to 20 kg) and Grandes (20 to 30 kg) strongly suit houses with a securely fenced yard",
+        "Because neither coat has an insulating undercoat, use a warm dog coat during freezing winter walks"
       ],
 
       aloneTimeTolerance:
-        "Moderate; playful and able to amuse themselves briefly with toys, though active social hounds thrive best with regular family interaction and daily exercise."
+        "Moderate; playful and capable of amusing themselves with toys for stretches, yet active, family-oriented hounds do best with daily interaction and exercise."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced dog food matched to exact size variety (small-breed formula for Pequeno; medium- or large-breed formula for Médio and Grande) and daily activity level.",
+      "Complete, balanced dog food matched to exact size variety (small-breed diet for Pequeno; medium- or large-breed diet for Médio and Grande) and daily exercise level.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured small meals daily until roughly six months of age matched to variety size.",
+        "Three to four measured small meals daily until roughly six months of age, matched to variety size.",
       adult:
-        "Two measured meals daily on a consistent schedule to sustain lean, agile hunting muscle.",
+        "Two measured daily meals on a consistent schedule to maintain lean, agile working muscle.",
       senior:
-        "Two portion-controlled meals daily adjusted for lower senior activity and joint wellness."
+        "Two portion-controlled daily meals calibrated for lower senior energy needs and joint health."
     },
 
     guidelines:
-      "Because Portuguese Podengo varieties span 4 to 30 kg across Pequeno, Médio, and Grande dogs, select kibble size and calorie formulation specifically for your dog's variety. Keep this sober, rustic primitive hound strictly lean—overweight strains patellas in Pequenos and hips in larger varieties—measure treats carefully, and keep clean fresh water continuously available.",
+      "Because Portuguese Podengos span 4 to 30 kg across Pequeno, Médio, and Grande varieties, match kibble size and calorie density specifically to your dog's variety. Keep this sober, rustic hound strictly lean—extra weight stresses kneecaps in Pequenos and hips in larger dogs—measure treats carefully, and provide fresh water at all times.",
 
     considerations: [
-      "Match diet formulation and daily calories strictly to variety size: Pequeno (4 to 6 kg), Médio (16 to 20 kg), or Grande (20 to 30 kg).",
-      "In the Large (Grande) variety (20 to 30 kg), divide adult food into two daily meals with calm post-meal rest as a sensible deep-chested hound precaution.",
-      "Transition gradually between diet formulas over five to seven days."
+      "Match food formulation and daily calories strictly to variety size: Pequeno (4 to 6 kg), Médio (16 to 20 kg), or Grande (20 to 30 kg).",
+      "For the Large (Grande) variety (20 to 30 kg), split adult rations into two daily meals with calm rest around heavy exercise as a sensible deep-chested hound precaution.",
+      "Transition gradually between diets over five to seven days."
     ],
 
     note:
-      "Daily portions differ more than fivefold between a 4-to-6-kg Pequeno and a 20-to-30-kg Grande. Consult a veterinarian to establish exact daily gram portions for your dog's size variety."
+      "Daily portions vary more than fivefold between a 4 to 6 kg Pequeno and a 20 to 30 kg Grande; consult a veterinarian to set exact daily amounts for your dog's variety."
   },
 
   health: {
     overview:
-      "The Portuguese Podengo is widely regarded across Portugal, Sweden, Great Britain, and North America as a remarkably rustic, naturally evolved, and generally healthy ancient breed with a long typical life expectancy of 10 to 15 years (commonly 12 to 15 years in the Small Pequeno variety) and relatively few systemic genetic diseases. Nevertheless, modern veterinary genetics and breeding screening highlight several specific, actionable priorities. Most notably, a peer-reviewed 2022 UK ophthalmology genetics study (published online December 2021) genotyped 82 Portuguese Podengos for the ADAMTS17:c.1473+1G>A mutation causing Primary Lens Luxation (PLL)—a painful, acute, potentially blinding inherited dislocation of the eye lens—uncovering a surprisingly high mutated allele frequency of 0.09 (1.2% homozygous affected and 15.8% heterozygous carriers, independent of stature) and recommending pre-breeding PLL DNA testing so two carriers are never mated together (as even carriers carry a small elevated clinical risk). Core North American health screenings for the Pequeno variety also target Patellar Luxation, Hip Dysplasia, and specialist Veterinary Ophthalmologist Eye Exams, while British guidance emphasizes prioritising genetic diversity across small regional breeding pools. Routine dental hygiene (especially in Pequenos) and fieldwork safety round out preventive care.",
+      "Across Portugal, Sweden, Great Britain, and North America, the Portuguese Podengo is widely regarded as a hardy, rustic, long-lived primitive breed with a typical life expectancy of 10 to 15 years (often 12 to 15 years in the Small Pequeno variety) and relatively few systemic hereditary disorders. Modern genetic research and health screening still point to specific priorities. Most notably, a peer-reviewed 2022 UK veterinary ophthalmology study (published online December 2021) tested 82 Portuguese Podengos for the ADAMTS17:c.1473+1G>A mutation linked to Primary Lens Luxation (PLL)—a painful, sudden inherited dislocation of the eye lens that can cause secondary glaucoma and blindness—and found a notable mutated allele frequency of 0.09 (1.2% homozygous affected and 15.8% heterozygous carriers, unrelated to dog height). Because even carriers carry a small elevated clinical risk, pre-breeding PLL DNA testing is strongly advised so two carriers are never mated together. Core North American health screenings for the Pequeno variety also focus on patellar luxation, hip dysplasia, and specialist veterinary ophthalmologist eye exams, while British guidance stresses maintaining genetic diversity within small local breeding pools. Regular dental care (especially in Pequenos) and sensible outdoor safety round out preventive stewardship.",
 
     commonConditions: [
-      "Primary Lens Luxation (PLL; ADAMTS17:c.1473+1G>A) — a painful inherited eye-lens dislocation capable of causing secondary glaucoma and blindness; a 2022 peer-reviewed UK study of 82 Portuguese Podengos detected a high mutated allele frequency of 0.09 (1/82 = 1.2% homozygous affected; 13/82 = 15.8% heterozygous carriers; uncorrelated with height); easily prevented via pre-breeding DNA screening",
-      "Patellar luxation (slipping kneecaps) — a core orthopaedic screening target particularly relevant in the Small (Pequeno, 4 to 6 kg) variety",
-      "Hip dysplasia (HD) — a recommended radiographic screening target across sizes, especially pertinent in Medium (16 to 20 kg) and Large (20 to 30 kg) varieties as well as Pequenos",
-      "Hereditary eye anomalies — monitored via periodic board-certified veterinary ophthalmologist examinations alongside ADAMTS17 DNA testing",
-      "Dental tartar/periodontal disease in the Small variety, fieldwork scrapes/parasites in hunting packs, and rare isolated congenital anomalies (such as occasional hydrocephalus reported in neonatal breeding surveys)"
+      "Primary Lens Luxation (PLL; ADAMTS17:c.1473+1G>A) — a painful inherited dislocation of the eye lens capable of triggering secondary glaucoma and blindness; a 2022 peer-reviewed UK study of 82 Portuguese Podengos found a 0.09 mutated allele frequency (1/82 = 1.2% homozygous affected; 13/82 = 15.8% heterozygous carriers, independent of height); preventable through pre-breeding DNA testing",
+      "Patellar luxation (slipping kneecaps) — a core orthopaedic screening focus, especially relevant in the Small (Pequeno, 4 to 6 kg) variety",
+      "Hip dysplasia (HD) — a recommended radiographic screening focus across varieties, pertinent to Medium (16 to 20 kg) and Large (20 to 30 kg) dogs as well as Pequenos",
+      "Hereditary eye conditions — monitored through periodic specialist veterinary ophthalmologist exams alongside ADAMTS17 DNA testing",
+      "Dental tartar and periodontal disease in the Small variety, minor brush scrapes or parasites in active field dogs, and rare isolated neonatal reports (such as occasional hydrocephalus noted in breeding surveys)"
     ],
 
     preventiveCare: [
-      "Insist on documented pre-breeding health clearances for both parents: DNA testing for Primary Lens Luxation (ADAMTS17:c.1473+1G>A — ensuring at least one parent is DNA-clear), official patellar luxation evaluation (especially for Pequenos), radiographic hip dysplasia evaluation, and a current specialist veterinary ophthalmologist eye examination.",
-      "Seek urgent veterinary ophthalmic evaluation if a Podengo ever develops sudden eye redness, squinting, cloudiness, or tearing (potential acute lens luxation).",
-      "Maintain genetic diversity through low-inbreeding pedigrees, keep adults lean, brush teeth regularly (especially in Small Pequenos), and maintain core vaccinations and parasite prevention.",
-      "Provide a warm dog coat in freezing winter weather, as neither smooth nor wire Podengo coats possess an insulating undercoat."
+      "Verify documented pre-breeding clearances for both parents: Primary Lens Luxation DNA testing (ADAMTS17:c.1473+1G>A, ensuring at least one parent is DNA-clear), official patellar luxation checks (especially for Pequenos), radiographic hip dysplasia screening, and a current specialist veterinary ophthalmologist eye exam.",
+      "Seek urgent veterinary eye care if a Podengo ever shows sudden eye redness, squinting, cloudiness, or tearing, which can indicate acute lens luxation.",
+      "Support genetic diversity through low-inbreeding pedigrees, keep adults lean, brush teeth regularly (especially in Small Pequenos), and maintain core vaccinations and parasite control.",
+      "Use a warm dog jacket in freezing winter weather because neither smooth nor wire Podengo coats have an insulating undercoat."
     ],
 
     recommendedScreenings: [
-      "DNA test for Primary Lens Luxation (PLL; ADAMTS17:c.1473+1G>A) prior to breeding (strongly recommended by 2022 veterinary ophthalmology research due to 0.09 allele frequency—never breed carrier to carrier)",
+      "DNA test for Primary Lens Luxation (PLL; ADAMTS17:c.1473+1G>A) prior to breeding (strongly advised by 2022 veterinary ophthalmology research due to the 0.09 allele frequency—never pair carrier with carrier)",
       "Veterinary patellar luxation evaluation prior to breeding (core North American Pequeno screening)",
       "Radiographic hip dysplasia (HD) evaluation prior to breeding (core North American screening and prudent across Medium and Large varieties)",
-      "Specialist veterinary ophthalmologist eye examination prior to breeding, alongside inbreeding/genetic-diversity monitoring"
+      "Specialist veterinary ophthalmologist eye examination prior to breeding, alongside pedigree inbreeding and genetic-diversity monitoring"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental checks—especially vital in the Small (Pequeno) variety to prevent tartar buildup while preserving the strong scissor bite.",
+      "Brush teeth several times a week with enzymatic dog toothpaste and schedule regular veterinary dental exams—especially important in the Small (Pequeno) variety to prevent tartar while keeping the scissor bite healthy.",
 
     earCare:
-      "Inspect the large, erect, open triangular ears weekly for dust, burrs, or wax buildup, cleaning gently only as needed.",
+      "Inspect the large, open, erect triangular ears weekly for dust, plant burrs, or wax, cleaning gently only when needed.",
 
     skinCare:
-      "Brush smooth or wire undercoat-free coats weekly without clipping, checking thin tight skin after outdoor brush runs for scrapes or ticks and using a winter coat in cold climates."
+      "Brush smooth or wire undercoat-free coats weekly without clipping, check thin tight skin for scratches or ticks after brush outings, and add a coat in freezing weather."
   },
 
   suitability: {
@@ -320,70 +319,71 @@ export const portuguese_podengo: Breed = {
     apartmentLiving: true,
 
     idealFor: [
-      "Active individuals and families wanting a playful, clever, rustic, low-grooming hound sized to fit their space—from a 4-to-6-kg Pequeno to a 20-to-30-kg Grande",
-      "Dog-sport enthusiasts excited to compete in lure coursing, agility, barn hunt, nose work, or rally with a quick, versatile athlete",
-      "Rural hunters or outdoorsy owners with a securely fenced yard who appreciate sharp watchdog alertness and joyful, independent personality"
+      "Active singles and families seeking a playful, clever, rustic, low-grooming hound in a size matched to their home—from a 4 to 6 kg Pequeno to a 20 to 30 kg Grande",
+      "Canine-sport enthusiasts looking for a quick, versatile partner in lure coursing, agility, barn hunt, nose work, or rally",
+      "Rural hunters or outdoorsy owners with secure fencing who value sharp watchdog alertness and a lively, independent character"
     ],
 
     notIdealFor: [
-      "Households with free-roaming pet rabbits, guinea pigs, rodents, or cats—strong ancient prey drive makes small pets unsafe",
-      "Owners wanting effortless off-leash park recall in unfenced wildlife areas or passive couch-potato dogs (especially Médios and Grandes)",
-      "Apartment dwellers hoping to keep an athletic Medium (16 to 20 kg) or Large (20 to 30 kg) variety without daily vigorous fenced running"
+      "Homes with free-roaming pet rabbits, guinea pigs, rodents, or cats—strong primitive prey drive puts small pets at risk",
+      "Owners expecting effortless off-leash recall in unfenced wildlife areas or a low-energy lapdog (especially in Medium and Large varieties)",
+      "Apartment households wanting an athletic Medium (16 to 20 kg) or Large (20 to 30 kg) dog without daily vigorous fenced running"
     ]
   },
 
   funFacts: [
-    "From the fifteenth century onward, the Small (Pequeno) Portuguese Podengo sailed aboard the caravels of Portugal's Age of Discovery navigators, serving as a nimble shipboard ratter to protect vital food stores across ocean voyages.",
-    "Few breeds on earth match the Portuguese Podengo's built-in variety: a single ancient national breed encompasses six official combinations—three distinct non-interbred sizes (Small 20–30 cm, Medium 40–54 cm, Large 55–70 cm) paired with two undercoat-free coats (smooth and wire).",
-    "Its two coats evolved for Portugal's contrasting landscapes: the dense short smooth coat developed in wetter northern Portugal, while the harsh bearded wire coat helped shield dogs working in drier, sun-drenched southern brush.",
-    "Unlike long-range trailing scenthounds that vanish over distant hills, Portuguese Podengos hunt using sight, scent, and hearing in unison while naturally staying within visual range of their handler.",
-    "Because the Small (Pequeno) variety stands just 20 to 30 cm tall and weighs 4 to 6 kg while retaining full primitive warren-hunting grit, enthusiasts often call it one of the world's smallest active hunting hounds."
+    "Starting in the fifteenth century, Small (Pequeno) Portuguese Podengos sailed aboard the caravels of Portugal's Age of Discovery explorers, working as nimble shipboard ratters to guard food supplies at sea.",
+    "Few breeds rival the Portuguese Podengo's range: one ancient national breed spans six distinct combinations—three non-interbred sizes (Small 20 to 30 cm, Medium 40 to 54 cm, Large 55 to 70 cm) paired with two undercoat-free coats (smooth and wire).",
+    "Its two coat types reflect Portugal's varied geography: the dense short smooth coat suited damper northern regions, while the harsh bearded wire coat helped shield dogs working in drier, sun-baked southern brush.",
+    "Rather than vanishing over distant hills on cold scent trails, Portuguese Podengos hunt with sight, scent, and hearing together while naturally keeping within visual range of their handler.",
+    "Measuring just 20 to 30 cm tall and weighing 4 to 6 kg while keeping full warren-hunting drive, the Small (Pequeno) variety is widely celebrated as one of the world's smallest active hunting hounds."
   ],
 
   faq: [
     {
       question: "What is a Portuguese Podengo?",
       answer:
-        "The Portuguese Podengo (Podengo Português or Portuguese Warren Hound) is Portugal's ancient, rustic national hunting breed—a lively, erect-eared primitive hound bred in three sizes (Small/Pequeno, Medium/Médio, and Large/Grande) and two undercoat-free coats (smooth and wire) to hunt rabbits and big game using sight, scent, and hearing."
+        "The Portuguese Podengo (Podengo Português or Portuguese Warren Hound) is Portugal's ancient national hunting breed—an energetic, erect-eared primitive hound bred in three sizes (Small/Pequeno, Medium/Médio, and Large/Grande) and two undercoat-free coats (smooth and wire) to hunt rabbits and big game using sight, scent, and hearing."
     },
     {
       question: "How tall and heavy is a Portuguese Podengo?",
       answer:
-        "Size depends on the variety: Small (Pequeno) stands 20 to 30 cm and weighs 4 to 6 kg; Medium (Médio) stands 40 to 54 cm and weighs 16 to 20 kg; and Large (Grande) stands 55 to 70 cm and weighs 20 to 30 kg."
+        "Measurements vary by size variety: Small (Pequeno) stands 20 to 30 cm and weighs 4 to 6 kg; Medium (Médio) stands 40 to 54 cm and weighs 16 to 20 kg; and Large (Grande) stands 55 to 70 cm and weighs 20 to 30 kg."
     },
     {
       question: "How long does a Portuguese Podengo live?",
       answer:
-        "A remarkably rustic and long-lived primitive breed, the Portuguese Podengo has a typical life expectancy of 10 to 15 years (often 12 to 15 years in the Small Pequeno variety)."
+        "A sturdy, long-lived primitive breed overall, the Portuguese Podengo typically lives 10 to 15 years, with the Small (Pequeno) variety commonly reaching 12 to 15 years."
     },
     {
       question: "Can a Portuguese Podengo live in an apartment?",
       answer:
-        "It depends on the size variety: the 4-to-6-kg Small (Pequeno) adapts comfortably to apartment living with daily walks and engaging play, whereas the energetic Medium (16 to 20 kg) and Large (20 to 30 kg) varieties do far better in a house with a securely fenced yard."
+        "That depends on size: the 4 to 6 kg Small (Pequeno) adapts well to apartment living with daily walks and interactive play, while the active Medium (16 to 20 kg) and Large (20 to 30 kg) varieties are much better suited to a house with a securely fenced yard."
     },
     {
       question: "How much grooming and shedding should I expect from a Portuguese Podengo?",
       answer:
-        "Both the smooth and wire undercoat-free coats are low-maintenance and should never be trimmed or clipped: expect moderate shedding managed by simple weekly brushing and occasional baths, plus weekly ear checks, regular nail trims, and frequent toothbrushing."
+        "Both undercoat-free coats are low-maintenance and should never be clipped or trimmed. Expect moderate shedding easily managed with weekly brushing and occasional baths, alongside weekly ear checks, nail trims, and regular toothbrushing."
     },
     {
       question: "Are Portuguese Podengos good with children, cats, and training?",
       answer:
-        "They are playful, charming, tolerant, and loyal with family children and generally friendly with other dogs, yet their strong rabbit-hunting prey drive makes them risky around cats, rabbits, or small pets. Smart and quick to learn, they respond best to fun, varied, firm-yet-positive training and need secure fencing or a leash outdoors."
+        "They are playful, loyal, and tolerant with family children and generally sociable with other dogs, but strong rabbit-hunting instincts make them risky around cats, rabbits, or small pets. Clever and fast to learn, they respond best to engaging, varied, firm-but-positive training and require secure fencing or a leash outdoors."
     },
     {
       question: "What coat types and colours do Portuguese Podengos come in?",
       answer:
-        "Two undercoat-free textures exist—short dense smooth (liso) and rough harsh bearded wire (cerdoso)—in all shades of yellow and fawn, with or without white markings (or white with yellow/fawn patches). In the Small (Pequeno) variety only, black and brown (with or without white) are also accepted, whereas brindle, black-and-tan, tricolour, and totally white are disqualifying."
+        "Two undercoat-free textures occur—short dense smooth (liso) and harsh bearded wire (cerdoso)—in all shades of yellow and fawn, solid or with white markings (or white with yellow or fawn patches). In the Small (Pequeno) variety only, black and brown (with or without white) are also accepted, whereas brindle, black-and-tan, tricolour, and completely white coats are disqualifying."
     },
     {
       question: "What are the main health concerns for a Portuguese Podengo?",
       answer:
-        "Overall a very hardy, long-lived primitive breed, its primary documented screening priority is Primary Lens Luxation (PLL, caused by the ADAMTS17 mutation—found at a 0.09 allele frequency in a 2022 UK study of 82 Podengos, preventable via DNA testing), alongside patellar luxation (especially in Pequenos), hip dysplasia, hereditary eye exams, genetic-diversity stewardship, and dental hygiene."
+        "Generally a hardy, long-lived primitive breed, its key documented genetic screening priority is Primary Lens Luxation (PLL, linked to the ADAMTS17 mutation—found at a 0.09 allele frequency in a 2022 UK study of 82 Podengos and preventable via DNA testing), along with patellar luxation (especially in Pequenos), hip dysplasia, specialist eye exams, genetic-diversity care, and routine dental hygiene."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
     "fci-portuguese-podengo-official-standard",
     "fci-portuguese-podengo-nomenclature",
     "rkc-portuguese-podengo-breed-standard",
@@ -392,6 +392,7 @@ export const portuguese_podengo: Breed = {
     "akc-portuguese-podengo-pequeno-profile",
     "scc-chien-de-garenne-portugais-profile",
     "skk-podengo-portugues-profile",
+    "the-dog-api",
     "pubmed-tzouganakis-2022-podengo-adamts17-pll",
     "pubmed-gould-2011-adamts17-lens-luxation",
     "wikimedia-medium-sh-portuguese-podengo-canarian",
@@ -401,11 +402,17 @@ export const portuguese_podengo: Breed = {
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Domestic Dog taxonomic classification: Canis lupus familiaris"
+        }
+      ],
+      verifiedOn: "2026-12-14",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Canis lupus familiaris verified as the standard domestic-dog taxonomic name via NatureServe Explorer."
     },
 
     alternateNames: {
@@ -415,10 +422,15 @@ export const portuguese_podengo: Breed = {
           id: "fci-portuguese-podengo-nomenclature",
           role: "verified",
           locator: "Official multilingual names: PODENGO PORTUGUÊS (PT), PORTUGUESE WARREN HOUND - PORTUGUESE PODENGO (EN), CHIEN DE GARENNE PORTUGAIS (FR), PORTUGIESISCHER PODENGO (DE), PODENCO PORTUGUÉS (ES)."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names: Podengo Português."
         }
       ],
-      verifiedOn: "2026-12-11",
-      note: "Verified directly from FCI Nomenclature No. 94."
+      verifiedOn: "2026-12-14",
+      note: "Verified from FCI Nomenclature No. 94 and corroborated by The Dog API."
     },
 
     group: {
@@ -438,11 +450,16 @@ export const portuguese_podengo: Breed = {
           id: "akc-portuguese-podengo-pequeno-profile",
           role: "verified",
           locator: "AKC Hound Group (recognized 2013; Medium/Large Miscellaneous assigned Hound Group)."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.breed_group: Hound."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group classification formulated without prohibited registry, section, or trial terms per Rule 5."
     },
 
     origin: {
@@ -457,10 +474,15 @@ export const portuguese_podengo: Breed = {
           id: "fci-portuguese-podengo-nomenclature",
           role: "verified",
           locator: "Country of origin of the breed: PORTUGAL."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.origin: Portugal."
         }
       ],
-      verifiedOn: "2026-12-11",
-      note: "Country of origin (Portugal) verified directly from FCI Standard No. 94 and FCI Nomenclature No. 94."
+      verifiedOn: "2026-12-14",
+      note: "Country of origin (Portugal) verified across FCI Standard No. 94, FCI Nomenclature No. 94, and The Dog API."
     },
 
     "origin.region": {
@@ -504,11 +526,16 @@ export const portuguese_podengo: Breed = {
           id: "skk-podengo-portugues-profile",
           role: "verified",
           locator: "Portugal's national breed; hunts within visual range of handler."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.description and breed.history: three sizes (Pequeno, Medio, Grande), smooth/wire coats, erect ears, Phoenician/Roman origins, rabbit hunting."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
-        "Synthesized in original prose from FCI Standard No. 94, FCI Nomenclature No. 94, RKC, AKC, SCC, and SKK."
+        "Synthesized in original prose from FCI Standard No. 94, FCI Nomenclature No. 94, RKC, AKC, SCC, SKK, and The Dog API."
     },
 
     physical: {
@@ -518,11 +545,16 @@ export const portuguese_podengo: Breed = {
           id: "fci-portuguese-podengo-official-standard",
           role: "verified",
           locator: "IMPORTANT PROPORTIONS (6:5 Small, 11:10 Medium/Large, 1:2 chest depth, muzzle < skull), HEAD (quadrangular pyramid, divergent cranium-facial axes, flat skull, barely defined stop, prominent occiput, pointed muzzle, obliquely truncated protruding dark nose, thin close-fitting lips, scissor bite with full dentition in Large; over-/undershot disqualifying), EYES (small slanted honey-to-brown, dark lids; heterochromia disqualifying), EARS (oblique at eye level, erect pointed triangular thin mobile; folded/hanging disqualifying), NECK (straight dewlap-free), BODY (level topline, elbow-deep chest, slightly tucked belly), TAIL (natural high-set fringed, horizontal or sickle in action; curled severely faulted), LIMBS/FEET (110° shoulder, 135° stifle/hock, no rear dewclaws, rounded tight dark-nailed paws), SKIN (thin tight), COAT (smooth denser or harsh wire with beard, medium thickness, without undercoat), COLOUR (yellow/fawn +/- white; black/brown accepted not preferred in Small; brindle, black-and-tan, tricolour, totally white disqualifying)."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "GET /breeds/{id}/colours lists a generic 17-colour species-wide palette including disqualifying colours such as Brindle, Black and Tan, Tricolour, and White."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
-        "All anatomical proportions, three-size specifications, divergent cranial-facial axes, undercoat-free smooth/wire coats, colour rules, and disqualifications follow FCI Standard No. 94 (2009)."
+        "All anatomical proportions, three-size specifications, divergent cranial-facial axes, undercoat-free smooth/wire coats, colour rules, and disqualifications follow FCI Standard No. 94 (2009); The Dog API's generic 17-colour list was excluded."
     },
 
     "physical.height": {
@@ -542,11 +574,16 @@ export const portuguese_podengo: Breed = {
           id: "skk-podengo-portugues-profile",
           role: "verified",
           locator: "Mankhöjd: liten 20-30 cm, mellan 40-54 cm, stor 55-70 cm."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.height.metric lists 40–55 cm (Medium variety only, omitting Small and Large)."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
-        "Preserved verbatim in published unit of centimetres spanning all three official FCI size varieties (20 to 70 cm overall: Small 20–30 cm, Medium 40–54 cm, Large 55–70 cm)."
+        "Preserved verbatim in centimetres spanning all three official FCI size varieties (20 to 70 cm overall: Small 20–30 cm, Medium 40–54 cm, Large 55–70 cm); takes precedence over The Dog API's Medium-only 40–55 cm range."
     },
 
     "physical.weight": {
@@ -566,11 +603,16 @@ export const portuguese_podengo: Breed = {
           id: "skk-podengo-portugues-profile",
           role: "verified",
           locator: "Vikt: liten 4-6 kg, mellan 16-20 kg, stor 20-30 kg."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.weight.metric lists 16–20 kg (Medium variety only, omitting Small 4–6 kg and Large 20–30 kg)."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
-        "Preserved verbatim in published unit of kilograms spanning all three official FCI size varieties (4 to 30 kg overall: Small 4–6 kg, Medium 16–20 kg, Large 20–30 kg)."
+        "Preserved verbatim in kilograms spanning all three official FCI size varieties (4 to 30 kg overall: Small 4–6 kg, Medium 16–20 kg, Large 20–30 kg); takes precedence over The Dog API's Medium-only 16–20 kg range."
     },
 
     "physical.lifespanYears": {
@@ -590,11 +632,16 @@ export const portuguese_podengo: Breed = {
           id: "rkc-portuguese-podengo-breed-profile",
           role: "verified",
           locator: "Lifespan: Over 10 years."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.life_span lists 12–15 years (narrower than AKC's 10–15 years across all varieties)."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
-        "Verified from AKC Portuguese Podengo profile (10–15 years overall; 12–15 years in Pequeno) and corroborated by The Royal Kennel Club."
+        "Verified from AKC Portuguese Podengo profile (10–15 years overall; 12–15 years in Pequeno) and corroborated by The Royal Kennel Club; The Dog API's 12–15 year figure matches Pequeno but is narrower than the overall breed range."
     },
 
     "physical.sheddingLevel": {
@@ -611,7 +658,7 @@ export const portuguese_podengo: Breed = {
           locator: "Short smooth or long wire coat of medium thickness without undercoat."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -624,7 +671,7 @@ export const portuguese_podengo: Breed = {
           locator: "Lips: Close fitting, thin, firm, horizontally cut; NECK: without dewlap."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: "Thin, close-fitting lips and clean dewlap-free neck keep everyday drooling minimal."
     },
 
@@ -645,9 +692,14 @@ export const portuguese_podengo: Breed = {
           id: "skk-podengo-portugues-profile",
           role: "verified",
           locator: "Alert, cheerful, fearless, loyal and friendly with children and other dogs; hunts within handler's sight; strong prey drive restricts off-leash freedom."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.temperament: Alert, intelligent, energetic, loyal, independent."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -717,7 +769,7 @@ export const portuguese_podengo: Breed = {
           locator: "Agile, active hunter excelling in coursing, agility, nose work, barn hunt, and rally."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -773,7 +825,7 @@ export const portuguese_podengo: Breed = {
           locator: "Requires outdoor space and exercise."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -791,7 +843,7 @@ export const portuguese_podengo: Breed = {
           locator: "Adapted to Portuguese terrain and climate; both coats lack undercoat."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -863,7 +915,7 @@ export const portuguese_podengo: Breed = {
           locator: "Generally considered a healthy breed with few known breed-bound diseases."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
         "Synthesizes peer-reviewed ADAMTS17 PLL findings alongside AKC, RKC, and SKK health guidance without naming clubs or registries in user-facing text."
     },
@@ -887,7 +939,7 @@ export const portuguese_podengo: Breed = {
           locator: "Patellar luxation, hip dysplasia, and eye disease screening priorities"
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
         "Explicitly highlights peer-reviewed ADAMTS17 PLL screening alongside patellar luxation, hip dysplasia, eye exams, and variety-relevant dental/field care."
     },
@@ -929,7 +981,7 @@ export const portuguese_podengo: Breed = {
           locator: "Good Practice: Prioritising genetic diversity."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
         "Summarizes peer-reviewed PLL DNA screening alongside AKC Pequeno and Royal Kennel Club health guidelines without naming clubs or registries in user-facing prose."
     },
@@ -1021,7 +1073,7 @@ export const portuguese_podengo: Breed = {
           locator: "Pequeno celebrated as one of the world's smallest active hunting dogs."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: "Verified historical, geographic, behavioural, and anatomical facts."
     },
 
@@ -1054,11 +1106,11 @@ export const portuguese_podengo: Breed = {
           locator: "ADAMTS17 Primary Lens Luxation 0.09 allele frequency in 82 UK Podengos"
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
         "FAQ answers synthesize FCI Standard No. 94, RKC, AKC, SCC, SKK, and Tzouganakis et al. (2022) without naming clubs or registries in user-facing prose."
     }
   },
 
-  updatedOn: "2026-12-11"
+  updatedOn: "2026-12-14"
 };

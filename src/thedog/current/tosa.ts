@@ -1,22 +1,25 @@
 import type { Breed } from "../../schema/breed.types";
 
-export const bleu_de_gascogne_petit: Breed = {
-  slug: "bleu-de-gascogne-petit",
-  name: "Petit Bleu de Gascogne",
+export const tosa: Breed = {
+  slug: "tosa",
+  name: "Tosa",
   scientificName: null,
   alternateNames: [
-    "Small Blue Gascony Hound",
+    "Tosa Inu",
+    "Japanese Mastiff",
+    "Japanese Fighting Dog",
+    "Tosa Ken",
   ],
-  group: "Hound",
+  group: "Working",
   origin: {
-    country: "Gascony, France",
+    country: "Tosa Province, Japan",
     region: null,
   },
   images: [],
   overview: {
     summary: null,
-    description: "Medium-sized, noble French scent hound distinguished by its distinctive mottled 'blue' coat, long drooping ears, and exceptional sense of smell. Originally developed as a smaller version of the Grand Bleu de Gascogne, this diligent and determined hunter excels at tracking small game.",
-    history: "Originating from the Gascogne province of southwestern France, the Petit Bleu de Gascogne is a direct descendant of the Grand Bleu de Gascogne. Developed as a smaller version specifically for hunting small game such as hare and rabbit, recognized and standardized by the FCI.",
+    description: "Large, powerful mastiff-type breed originally developed for dog fighting, characterized by a calm, dignified demeanor and imposing physical presence. Known for its stately manner, patience, and courage with a naturally quiet temperament.",
+    history: "Developed in mid-to-late 19th century Japan by crossing native Shikoku dogs with Western breeds including Mastiffs, Bulldogs, Bull Terriers, and Great Danes to create a formidable fighting dog with increased size and power.",
     originalPurpose: null,
     currentRoles: [],
   },
@@ -25,28 +28,28 @@ export const bleu_de_gascogne_petit: Breed = {
     height: {
       unit: "cm",
       male: {
-        min: 50,
-        max: 58,
+        min: 60,
+        max: 66,
       },
       female: {
-        min: 50,
-        max: 56,
+        min: 55,
+        max: 61,
       },
     },
     weight: {
       unit: "kg",
       male: {
-        min: 18,
-        max: 25,
+        min: 45,
+        max: 91,
       },
       female: {
-        min: 16,
-        max: 22,
+        min: 36,
+        max: 73,
       },
     },
     lifespanYears: {
       min: 10,
-      max: 13,
+      max: 12,
     },
     coatType: null,
     coatLength: null,
@@ -75,12 +78,11 @@ export const bleu_de_gascogne_petit: Breed = {
   },
   temperament: {
     traits: [
-      "Gentle",
-      "calm",
-      "intelligent",
+      "Calm",
+      "courageous",
       "loyal",
-      "affectionate",
-      "alert",
+      "protective",
+      "confident",
     ],
     scores: {
       affection: null,

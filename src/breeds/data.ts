@@ -345,6 +345,12 @@ import { norwegian_buhund } from "./norwegian_buhund";
 import { braque_du_bourbonnais } from "./braque_du_bourbonnais";
 import { munsterlander_large } from "./munsterlander_large";
 import { irish_red_and_white_setter } from "./irish_red_and_white_setter";
+import { siberian_husky } from "./siberian_husky";
+import { chihuahua } from "./chihuahua";
+import { neapolitan_mastiff } from "./neapolitan_mastiff";
+import { french_bulldog } from "./french_bulldog";
+import { grand_griffon_vendeen } from "./grand_griffon_vendeen";
+import { bichon_frise } from "./bichon_frise";
 
 
 export const breedData: readonly Breed[] = [
@@ -689,4 +695,10 @@ export const breedData: readonly Breed[] = [
   braque_du_bourbonnais,
   munsterlander_large,
   irish_red_and_white_setter,
+  siberian_husky,
+  chihuahua,
+  neapolitan_mastiff,
+  french_bulldog,
+  grand_griffon_vendeen,
+  bichon_frise,
 ];

@@ -15,7 +15,7 @@ export const catahoula_cur: Breed = {
   ],
 
   group:
-    "Herding Dog (also classified as a multipurpose American stock, bay, and tree working cur)",
+    "Herding Dog (also classed as a versatile American stock, bay, and tree working cur)",
 
   origin: {
     country: "United States",
@@ -28,7 +28,7 @@ export const catahoula_cur: Breed = {
       sourcePage: "https://commons.wikimedia.org/wiki/File:Catahoulamerle1.jpg",
       title: "Catahoulamerle1.jpg",
       description:
-        "An adult blue-leopard (blue merle and tan) Catahoula Cur standing outdoors, displaying its muscular trim working build, short close-lying leopard coat, powerful head, close-hanging drop ears, and alert gaze.",
+        "A mature blue-merle and tan Catahoula Cur photographed outdoors, revealing its lean athletic frame, flat short coat with marbled patterning, broad head, close-set drop ears, and keen expression.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2024-05-01",
@@ -39,7 +39,7 @@ export const catahoula_cur: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY 4.0. Source: https://commons.wikimedia.org/wiki/File:Catahoulamerle1.jpg. License: https://creativecommons.org/licenses/by/4.0/. Changes, if any, must be indicated.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-11"
+      metadataCheckedOn: "2026-12-14"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Catahoulanleopardikoira.jpg",
@@ -47,7 +47,7 @@ export const catahoula_cur: Breed = {
         "https://commons.wikimedia.org/wiki/File:Catahoulanleopardikoira.jpg",
       title: "Catahoulanleopardikoira.jpg",
       description:
-        "An adult slate-merle Catahoula Cur standing in profile, highlighting its athletic rectangular silhouette, deep elbow-reaching chest, muscular neck, straight forelegs, and natural curved tail.",
+        "Side view of a slate-merle adult Catahoula Cur standing alertly, illustrating its balanced rectangular build, deep ribcage reaching the elbow, sturdy neck, straight front limbs, and naturally carried curved tail.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2024-10-04",
@@ -58,7 +58,7 @@ export const catahoula_cur: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY 4.0. Source: https://commons.wikimedia.org/wiki/File:Catahoulanleopardikoira.jpg. License: https://creativecommons.org/licenses/by/4.0/. Changes, if any, must be indicated.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-11"
+      metadataCheckedOn: "2026-12-14"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Catahoulared%26white1.jpg",
@@ -66,7 +66,7 @@ export const catahoula_cur: Breed = {
         "https://commons.wikimedia.org/wiki/File:Catahoulared%26white1.jpg",
       title: "Catahoulared&white1.jpg",
       description:
-        "An adult red-leopard and white Catahoula Cur showcasing its vivid patchwork coat, strong tapered muzzle, close-fitting drop ears, and supple athletic stance.",
+        "A red-leopard and white adult Catahoula Cur showing its bold mottled coat markings, deep tapered snout, neat pendant ears, and agile, ready posture.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2024-05-01",
@@ -77,28 +77,28 @@ export const catahoula_cur: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY 4.0. Source: https://commons.wikimedia.org/wiki/File:Catahoulared%26white1.jpg. License: https://creativecommons.org/licenses/by/4.0/. Changes, if any, must be indicated.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-11"
+      metadataCheckedOn: "2026-12-14"
     }
   ],
 
   overview: {
     summary:
-      "Louisiana's official State Dog—an intense, kaleidoscopically patterned American working cur famed for its marbled 'leopard' merle coat, haunting 'glass' or cracked eyes, webbed swamp-swimming feet, and fearless versatility baying wild hogs, working semi-wild cattle, and treeing game for experienced handlers.",
+      "Recognised as the official State Dog of Louisiana, the Catahoula Cur is a hard-driving American working dog celebrated for its marbled leopard coats, striking pale 'glass' or split-colour eyes, webbed feet built for swampy ground, and bold skill at baying wild hogs, moving semi-wild cattle, and treeing game.",
 
     description:
-      "The Catahoula Cur—known formally as the Louisiana Catahoula Leopard Dog and pronounced 'Cat-a-who-la'—is a trim, powerfully muscled, medium-to-medium-large American working dog engineered for relentless agility and endurance across Southern swamps, thickets, and pastures. Standing 22 to 26 inches in males and 20 to 24 inches in females and weighing 50 to 95 pounds proportionate to height, it pairs a level medium-length muscular back, deep chest reaching below the elbows, moderately tucked loin, strong forelegs measuring 50 to 60% of withers height, noticeably webbed toes built for swimming and soft marsh footing, well-angulated hindquarters with low-set hocks, and a natural undocked medium-to-high-set tail with a smooth, effortless, single-tracking trot. Its powerful broad-skulled head features well-developed cheeks, a well-defined stop, a deep tapered muzzle roughly matching skull length, a strong scissor or level bite, medium-length close-hanging or laid-back drop ears (cropped or erect ears disqualified), and strikingly varied eyes—ice-blue 'glass' eyes preferred, yet amber, green, brown, odd-eyed, or partial-glass 'cracked' eyes all accepted. Wearing a short-to-medium single coat (long or fuzzy coats disqualified) across an extraordinary spectrum of preferred leopard (merle) patterns, patches, brindles, and solid colours, the Catahoula is intensely serious on the job, independent, territorial, and protective—rewarding firm, knowledgeable owners with deep loyalty and playful indoor affection while remaining unsuitable for casual urban pet life.",
+      "Also called the Louisiana Catahoula Leopard Dog—pronounced 'Cat-a-who-la'—the Catahoula Cur is a lean, well-muscled medium-to-large working dog shaped for speed, power, and stamina in dense wetlands, brush, and open pasture. Adult males stand 22 to 26 inches tall and females measure 20 to 24 inches, with working weights falling between 50 and 95 pounds in proportion to height. Its athletic body combines a sturdy, level back of moderate length, a deep brisket extending past the elbows, a modest waist tuck, and straight forelegs accounting for roughly 50 to 60% of shoulder height. Prominent webbing between the toes aids traction on mud and powers strong swimming, while well-bent hind limbs with low hocks and an undocked medium-to-high-set tail support a fluid, ground-covering trot. The head is wide across the skull with muscular cheeks, a clear stop, a deep tapering muzzle roughly matching skull length, and a firm scissor or level bite. Medium-sized drop ears lie close to the cheeks or fold back—erect or cropped ears are not permitted—and the eyes appear in almost any shade or mix, with icy blue 'glass' eyes favoured alongside brown, amber, green, odd eyes, or partly blue 'cracked' eyes. Covered in a flat, short-to-medium single coat (long or fluffy hair is disallowed) that displays richly varied merle patterns, brindles, patches, or solid hues, this breed is focused and self-directed outdoors yet deeply devoted and playful with experienced owners who provide firm, steady leadership.",
 
     history:
-      "The only dog breed historically originating in Louisiana, the Catahoula Cur takes its name from Catahoula Parish and a Choctaw word meaning 'sacred lake.' Its frontier ancestry likely blended Indigenous Native American dogs of the Lower Mississippi Valley with heavy war hounds and cur-type dogs brought to the Southeast by Spanish explorers (including Hernando de Soto's 1539 expedition) and later French settlers' herding and hunting dogs—forging a rugged, swamp-tough dog able to bay feral hogs, tree game, and gather semi-wild cattle from dense Louisiana bottomlands. Dedicated breed preservation crystallized with the founding of its primary American registry in 1977, followed on July 9, 1979 by Louisiana legislation designating the Louisiana Catahoula Leopard Dog as the official State Dog of Louisiana. Formal national breed guidelines were codified in early 1984, wider American multi-breed recognition followed in 1995, and foundation-stock recording opened in 1996. Beyond Southern ranches and bay pens, Catahoulas have proven their versatility gathering wild Brahman cattle on Venezuelan ranches, running competitively in Canadian sled-dog teams, and excelling in search-and-rescue and dog sports.",
+      "The Catahoula Cur is the sole dog breed with roots traced historically to Louisiana, drawing its name from Catahoula Parish and a Choctaw term meaning 'sacred lake.' Early frontier stock likely arose from crosses between Indigenous dogs of the Lower Mississippi region, robust hounds and curs brought into the Southeast by Spanish expeditions—including Hernando de Soto's 1539 journey—and herding or hunting dogs introduced later by French settlers. Generations of practical selection in rugged bottomlands produced an all-purpose rural helper capable of holding feral hogs at bay, treeing quarry, and rounding up free-ranging cattle. Organised preservation gained structure when its founding American breed association formed in 1977, and on July 9, 1979 Louisiana enacted legislation naming the Louisiana Catahoula Leopard Dog the state's official dog. Formal national breed guidelines were written in early 1984, followed by wider American multi-breed recognition in 1995 and foundation-stock recording in 1996. Outside the American South, the breed has also worked wild Brahman herds on Venezuelan ranches, pulled sleds in Canadian team competitions, and served in search-and-rescue units.",
 
     originalPurpose:
-      "All-around Louisiana frontier working cur used as a stock dog for gathering semi-wild cattle, bay dog for locating and holding feral hogs, tree dog for small and large game, and territorial homestead watchdog.",
+      "Versatile Louisiana frontier working cur bred to round up semi-wild cattle, track and bay feral hogs, tree forest game, and guard rural homesteads.",
 
     currentRoles: [
-      "Working ranch stock dog (cattle and hog gathering) and hunting bay/tree dog",
-      "Search-and-rescue, scent-tracking, and competitive hog-bay/herding-trial athlete",
-      "Multi-sport working companion (agility, Fast CAT, dock diving, obedience, rally, barn hunt, and canicross)",
-      "Loyal, protective rural family companion and watchdog for experienced owners"
+      "Ranch stock dog for moving cattle and hogs, plus hunting bay and tree dog",
+      "Search-and-rescue, scent-tracking, and competitive hog-bay and stock-working athlete",
+      "Active canine-sports partner in agility, dock diving, Fast CAT, barn hunt, rally, obedience, and canicross",
+      "Devoted, watchful rural companion and property guardian for knowledgeable handlers"
     ]
   },
 
@@ -135,42 +135,42 @@ export const catahoula_cur: Breed = {
     },
 
     coatType:
-      "Single, smooth-to-coarse short-to-medium coat lying flat and close to the body without woolly undercoat; long or fuzzy coats are disqualifying.",
+      "Short-to-medium single coat ranging from smooth to slightly coarse, lying tight and flat with no dense woolly undercoat; long or fuzzy coats are disqualifying.",
 
     coatLength: "Short",
 
     coatColors: [
-      "Leopard (merle) patterns preferred — blue, grey, black, tan, liver, red, white, and patched combinations with black, white, tan, red, or buff trim",
-      "Brindle and solid colours accepted — solid black, yellow, red, chocolate/brown, and silver/gunmetal (predominantly white coats are discouraged due to elevated pigment-linked deafness and eye risks)"
+      "Leopard (merle) patterns preferred — marbled combinations of blue, grey, black, tan, liver, red, and white, often with tan, black, white, red, or buff trim",
+      "Brindle and solid coats also accepted — including solid black, red, yellow, brown/chocolate, and silver/gunmetal (mostly white coats are discouraged because reduced pigment is linked to higher deafness and eye-defect risk)"
     ],
 
     sheddingLevel:
-      "Moderate; the short-to-medium single coat sheds steadily year-round with seasonal upticks and stays neat easily with weekly brushing",
+      "Moderate; the flat single coat drops hair steadily throughout the year with heavier seasonal turnover, easily managed by weekly brushing",
 
     droolingLevel:
-      "Low; strong, clean-cut working jaws without heavy pendulous mastiff flews keep everyday drooling minimal",
+      "Low; clean, tight-fitting working lips without heavy loose jowls keep slobbering to a minimum",
 
     distinctiveFeatures: [
-      "Medium-to-medium-large, well-muscled yet trim rectangular working cur balancing rugged power with agile endurance",
-      "Height at the withers of 22 to 26 inches for males and 20 to 24 inches for females",
-      "Adult working weight of 50 to 95 pounds proportionate to height",
-      "Powerfully built broad-skulled head with well-developed cheeks, moderate well-defined stop, strong deep tapered muzzle roughly equal in length to top-skull, and strong scissor or level bite (over-/undershot bites serious faults)",
-      "Hauntingly expressive eyes in any colour or combination—ice-blue 'glass' eyes preferred, including odd eyes and partial-glass 'cracked' eyes (malformed or acentric pupils are serious faults)",
-      "Medium-length drop ears set level or slightly below skull top, hanging close to the cheeks or laid back (fly-away/houndish ears faulted; cropped or erect ears disqualified)",
-      "Muscular neck, level medium-length back, deep chest reaching below the elbows with well-sprung ribs, moderate loin tuck-up, and natural undocked medium-to-high-set tail (natural bobtail or docked tail serious fault)",
-      "Strong forelegs measuring 50 to 60% of total height ending in feet with evident protective webbing between the toes—ideal for swamp footing and strong swimming (cat-footed or coon-footed structure faulted)",
-      "Short-to-medium single coat (long/fuzzy coat disqualified) in vivid leopard (merle), patchy, brindle, or solid colours"
+      "Trim, muscular rectangular build combining rugged strength with quick, enduring movement",
+      "Shoulder height of 22 to 26 inches in adult males and 20 to 24 inches in adult females",
+      "Working adult weight between 50 and 95 pounds in proportion to frame",
+      "Broad skull with strong cheeks, clear stop, deep tapering muzzle roughly equal to skull length, and scissor or level bite",
+      "Eyes in nearly any hue or mix—pale blue 'glass' eyes preferred, with odd eyes and partly blue 'cracked' eyes also common (misshapen or off-centre pupils are serious faults)",
+      "Medium drop ears set level with or slightly below the top of the skull, hanging close to the cheeks or folded back (erect or cropped ears disallowed)",
+      "Strong neck, level back, deep chest dropping below the elbows, moderate tuck-up, and an undocked medium-to-high-set tail",
+      "Forelegs making up 50 to 60% of shoulder height and ending in noticeably webbed toes suited to marsh footing and swimming",
+      "Flat short-to-medium single coat in preferred marbled leopard patterns as well as brindle and solid shades"
     ]
   },
 
   temperament: {
     traits: [
-      "Intensely independent, self-reliant, intelligent, and driven—built to think and solve problems autonomously while working cattle or baying wild hogs",
-      "Deeply loyal, playful, gentle, and affectionate with its own family once clear household structure and leadership are established",
-      "Naturally watchful, protective, and territorial toward unfamiliar strangers; does not tolerate mistreatment and can show defensive or assertive aggression if mishandled or unsocialized",
-      "Works like an adult by 10 months yet does not reach full mental maturity until roughly 2 years old—requiring fun, varied training to avoid early burnout",
-      "Possesses abundant working stamina and turns quickly to digging, chewing, or household destruction when bored or under-exercised",
-      "Strong prey, baying, and territorial drive often creates friction with unfamiliar dogs, livestock, or small pets without structured early socialization and management"
+      "Highly self-reliant, sharp-minded, and goal-oriented, shaped to make quick independent decisions while handling cattle or baying hogs",
+      "Warm, playful, gentle, and deeply loyal toward its own household once clear rules and steady leadership are in place",
+      "Alert, protective, and territorial around unfamiliar people; resists harsh handling and may respond defensively if mistreated or poorly socialised",
+      "Capable of serious work around 10 months of age, yet does not fully mature mentally until about 2 years old—needing upbeat, varied lessons to prevent burnout",
+      "Brings high working stamina and quickly resorts to digging, chewing, or household mischief when left under-exercised or bored",
+      "Strong prey, baying, and guarding instincts can spark tension with strange dogs, livestock, or small animals without structured early exposure and supervision"
     ],
 
     scores: {
@@ -189,7 +189,7 @@ export const catahoula_cur: Breed = {
   care: {
     exercise: {
       level:
-        "Very high; a tireless frontier ranch and bay athlete needing spacious outdoor freedom, vigorous daily physical running or swimming, and a structured mental job—explicitly unsuited to city apartments",
+        "Very high; a tireless working athlete requiring open outdoor space, vigorous daily running or swimming, and purposeful mental tasks—unsuitable for apartment or dense city living",
 
       minutesPerDay: {
         min: 90,
@@ -197,10 +197,10 @@ export const catahoula_cur: Breed = {
       },
 
       activities: [
-        "Working livestock herding, instinct trials, hog-bay/treeing trials, or search-and-rescue scent work",
-        "Swimming (an outstanding natural swimmer thanks to webbed feet), dock diving, and rugged trail hiking",
-        "Fast CAT, agility, barn hunt, nosework, rally, obedience, and flying-disc or ball retrieving in a securely fenced yard",
-        "Structured daily scent-finding puzzles and impulse-control training games"
+        "Livestock herding, hog-baying and treeing work, or search-and-rescue scent tracking",
+        "Swimming (aided by webbed toes), dock diving, and challenging backcountry trail hikes",
+        "Agility, Fast CAT, barn hunt, nosework, obedience, rally, and structured fetch in a securely fenced yard",
+        "Daily scent-search puzzles and impulse-control training exercises"
       ]
     },
 
@@ -208,31 +208,31 @@ export const catahoula_cur: Breed = {
       level: "Low",
 
       brushing:
-        "Simple, minimal coat maintenance—brush once a week with a rubber grooming brush or hound mitt to lift loose hair and woodland dust from the flat short-to-medium single coat.",
+        "Quick weekly brushing with a rubber curry brush or hound glove removes dead hair and field dust from the tight single coat.",
 
       bathing:
-        "Bathe only occasionally when muddy or smelly after outdoor work using a mild canine shampoo.",
+        "Bathe only when genuinely dirty or muddy after outdoor work, using a gentle dog shampoo.",
 
       notes: [
-        "Inspect the medium-length drop ears regularly—especially after every swim—for wax buildup, water, or debris to prevent outer ear infections.",
-        "Trim strong, fast-growing nails regularly with a clipper or grinder to prevent overgrowth, splitting, and cracking.",
-        "Brush teeth several times weekly using canine enzymatic toothpaste, and provide a warm jacket during freezing winter outings since its single coat lacks an insulating undercoat."
+        "Check and dry the medium drop ears frequently—especially after swimming—to clear trapped moisture, wax, and debris and help prevent outer ear infections.",
+        "Keep sturdy, fast-growing nails trimmed regularly with clippers or a grinder so they do not overgrow or split.",
+        "Brush teeth several times a week with canine enzymatic toothpaste, and use an insulated coat in freezing weather since the single coat lacks a warm undercoat."
       ]
     },
 
     training: {
       difficulty:
-        "Challenging; razor-sharp and fast to learn, yet fiercely independent, strong-willed, and quick to test inconsistent boundaries—requiring a calm, confident, firmly structured, positive experienced handler",
+        "Challenging; learns quickly but thinks independently and readily tests loose rules, calling for a calm, consistent, experienced handler using fair, reward-based methods",
 
       tips: [
-        "Establish calm, consistent household boundaries, crate comfort, loose-leash walking, and rock-solid recall from early puppyhood before adolescent independence surges.",
-        "Keep training upbeat, fair, and reward-based—never harsh or abusive, as a Catahoula will resist mistreatment and assert itself defensively.",
-        "Make early work fun and varied before age 2 (even though Catahoulas can work eagerly by 10 months) so young dogs do not suffer mental burnout.",
-        "Assign a daily mental job (tracking, scent games, agility, or herding) to prevent boredom-driven digging, chewing, and boundary testing."
+        "Build steady household boundaries, crate comfort, polite leash manners, and dependable recall early in puppyhood before adolescent strong-headedness peaks.",
+        "Use firm, upbeat, positive methods—avoid harsh corrections or rough handling, which can trigger resistance and defensive behaviour.",
+        "Keep early training varied and enjoyable before age 2 (even though young dogs often work eagerly by 10 months) so they stay enthusiastic and avoid mental fatigue.",
+        "Provide a purposeful daily job such as tracking, nosework, herding, or agility to channel drive away from digging and chewing."
       ],
 
       socialization:
-        "Extensive, carefully managed early puppy socialization with varied polite strangers, controlled dogs, children, and everyday noises is vital to temper natural territorial wariness into calm adult discernment."
+        "Thorough, controlled puppy socialisation across polite strangers, well-mannered dogs, children, and everyday environments is essential to guide natural territorial wariness into steady adult judgement."
     },
 
     livingEnvironment: {
@@ -240,76 +240,76 @@ export const catahoula_cur: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Warm, humid Southern and temperate climates—its short-to-medium single coat and webbed feet evolved for Louisiana swamps and heat",
-        "Rural acreage or spacious suburban houses with a tall, sturdy, securely fenced yard (explicitly unsuited to city life or apartments due to high energy, digging/chewing when confined, and territorial watchfulness)",
-        "Freezing winter climates require warm indoor living and a protective coat on cold walks, as the single coat offers minimal cold insulation"
+        "Warm, humid Southern and temperate regions—its flat single coat and webbed feet developed for Louisiana marshes and heat",
+        "Rural acreage or a spacious home with tall, sturdy fencing (not suited to apartments or cramped city settings due to high drive, boredom-linked chewing or digging, and territorial alertness)",
+        "Cold winter climates require indoor living and a warm jacket during outdoor outings because the single coat gives little insulation"
       ],
 
       aloneTimeTolerance:
-        "Low; an under-stimulated Catahoula left isolated alone for long stretches quickly invents destructive projects such as digging craters or chewing furniture."
+        "Low; when left idle and alone for long periods, this driven breed often creates its own destructive entertainment by digging holes or chewing household items."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced active large-breed dog food matched to age and daily working output, using a controlled large-breed growth diet during puppyhood.",
+      "Complete, balanced active large-breed dog food matched to life stage and workload, using a controlled large-breed growth recipe during puppyhood.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured small meals daily until roughly six months of age on a controlled large-breed growth formula to protect developing hips.",
+        "Three to four measured small meals per day until about six months of age on a controlled large-breed puppy diet to support steady hip development.",
       adult:
-        "Two measured meals daily on a consistent schedule to fuel intense working endurance and help reduce deep-chested bloat risk.",
+        "Two measured daily meals on a set routine to fuel active output while supporting deep-chested bloat precautions.",
       senior:
-        "Two portion-controlled meals daily calibrated for lower activity and lean joint health."
+        "Two portion-controlled meals daily adjusted for lower activity and lean joint maintenance."
     },
 
     guidelines:
-      "Measure every meal accurately so this lean, powerfully muscled 50-to-95-pound working dog stays trim—some less-active Catahoulas are prone to gaining weight if overfed or given too many training treats, placing avoidable strain on hips. Hard-working ranch or hunting dogs require substantially more calories than companion dogs. Divide adult food into two daily meals (using a slow-feeder bowl for fast eaters) with calm post-meal rest for deep-chested bloat safety, and keep clean fresh water continuously available.",
+      "Weigh or measure every ration carefully so this muscular 50-to-95-pound athlete stays lean—companion dogs with lighter workloads can put on excess weight from overfeeding or frequent treats, adding stress to the hips. Active ranch or hunting dogs need markedly higher daily calories than household companions. Split adult portions into two meals (using a slow-feeder bowl if your dog bolts food), allow calm rest around mealtimes as a precaution against bloat, and keep fresh drinking water available at all times.",
 
     considerations: [
-      "Keep growing puppies strictly lean on controlled large-breed nutrition to lower hip dysplasia severity.",
-      "Because this deep-chested 50-to-95-pound working breed carries general large-breed susceptibility to gastric dilatation-volvulus (GDV / bloat), split daily rations into two meals and avoid strenuous running right before or after eating.",
-      "Transition gradually between diet formulas over five to seven days."
+      "Maintain slim body condition in growing puppies on controlled large-breed growth food to help reduce hip dysplasia severity.",
+      "Because deep-chested 50-to-95-pound dogs share general large-breed susceptibility to gastric dilatation-volvulus (GDV / bloat), feed two smaller daily meals and avoid hard running right before or after eating.",
+      "Switch between dog foods gradually over five to seven days to avoid stomach upset."
     ],
 
     note:
-      "Daily portions vary widely across the 50-to-95-pound adult weight span and between working ranch dogs and household companions. Consult a veterinarian to establish exact daily portions."
+      "Calorie needs vary substantially across the 50-to-95-pound adult weight range and between working dogs and pets. Ask your veterinarian to set exact daily portions."
   },
 
   health: {
     overview:
-      "The Catahoula Cur is generally a hardy, rugged American working breed with a typical life expectancy of 10 to 14 years, yet its famous leopard (merle) coat genetics and heavy athletic workload create three paramount documented health priorities: (1) Congenital Sensorineural Deafness & Merle Ocular Malformations — linked to the SILV/PMEL merle locus and white spotting; a landmark 2018 peer-reviewed PLOS ONE study led by Catahoula researchers and veterinary geneticists identified six distinct SILV SINE-length merle alleles (Mc, Mc+, Ma, Ma+, M, Mh), 16.6% mosaicism, and solid-appearing Catahoulas carrying cryptic or atypical merle alleles, demonstrating that both homozygous M/M ('double merle') and certain Mh genotypes carry high risk of unilateral or bilateral deafness and severe ocular defects (microphthalmia, iris hypoplasia, acentric/malformed pupils, cataracts, retinal detachment)—making precise SINE-length merle DNA testing and Brainstem Auditory Evoked Response (BAER) hearing screening essential before breeding (unilateral or bilateral deafness is a disqualification in multi-breed conformation rings); (2) Hip Dysplasia (and Elbow Dysplasia) — the primary orthopaedic concern in this 50-to-95-pound explosive working dog, monitored via official radiographic hip and elbow evaluations at 24 months or older; and (3) Hereditary Eye Anomalies — monitored via specialist veterinary ophthalmologist exams alongside merle-allele management. Routine drop-ear care, fieldwork trauma vigilance, and deep-chested bloat (GDV) precautions complete lifelong stewardship.",
+      "Overall, the Catahoula Cur is a resilient, hardy working dog with a typical lifespan of 10 to 14 years, though its signature leopard (merle) coat genetics and demanding athletic lifestyle bring three key documented health priorities. First—and most firmly established in peer-reviewed research—is pigment-linked congenital sensorineural deafness and merle ocular dysgenesis. A 2018 PLOS ONE genetic study examining 181 merle dogs (including Louisiana Catahoulas) identified six distinct SILV/PMEL SINE-length merle alleles (Mc, Mc+, Ma, Ma+, M, and Mh), 16.6% mosaicism, and solid-looking Catahoulas carrying cryptic or atypical merle alleles, confirming that homozygous M/M ('double merle') and certain Mh pairings carry elevated risk of one-sided or complete deafness and serious eye malformations (microphthalmia, iris hypoplasia, malformed or off-centre pupils, cataracts, and retinal detachment); deafness is also disqualifying under multi-breed guidelines. Second, hip dysplasia (with elbow dysplasia also commonly screened) is the main orthopaedic concern reported in this 50-to-95-pound working breed, assessed through veterinary radiographs at 24 months or older. Third, inherited eye anomalies warrant routine specialist veterinary eye examinations alongside responsible merle-allele pairing. Practical everyday risks—including drop-ear outer ear infections, outdoor fieldwork injuries, weight gain in under-exercised pets, and general deep-chested large-breed bloat (GDV) precautions—round out preventive care.",
 
     commonConditions: [
-      "Congenital sensorineural deafness (unilateral or bilateral) and merle ocular dysgenesis — the single highest-priority genetic concern in the breed; driven by pigment-associated cochleo-saccular degeneration linked to SILV/PMEL merle alleles (especially homozygous M/M double merle and Mh genotypes) and excessive white pigment; causes hearing loss and eye malformations (microphthalmia, iris hypoplasia, malformed/acentric pupils, cataracts, retinal detachment); screened via BAER hearing testing and precise SINE-length merle allele DNA testing",
-      "Hip dysplasia (HD) and elbow dysplasia (ED) — the primary orthopaedic priorities in this 50- to 95-pound athletic working cur, monitored via official radiographic hip and elbow evaluations at 24 months or older",
-      "Hereditary eye anomalies (acentric/malformed pupils, cataracts, microphthalmia, retinal defects) — linked strongly to merle genetics and monitored via board-certified veterinary ophthalmologist examinations",
-      "Otitis externa (outer ear infections) — practical drop-ear risk heightened by frequent swimming and woodland debris",
-      "Fieldwork trauma (hog-tusk wounds, brush lacerations, paw cuts), overweight in under-exercised companions, and general deep-chested large-breed bloat (GDV) precautions"
+      "Congenital sensorineural deafness (unilateral or bilateral) and merle-linked eye malformations — firmly documented in peer-reviewed genetic and hearing studies; tied to SILV/PMEL merle alleles (especially M/M double merle and certain Mh combinations) and excessive white pigment, causing hearing loss and ocular defects such as microphthalmia, iris hypoplasia, off-centre or malformed pupils, cataracts, and retinal detachment; managed through BAER hearing tests and SINE-length merle DNA testing",
+      "Hip dysplasia (and elbow dysplasia) — documented orthopaedic priority in this 50-to-95-pound athletic working dog, evaluated via veterinary radiographs at 24 months or older",
+      "Inherited eye anomalies (off-centre or misshapen pupils, cataracts, microphthalmia, and retinal abnormalities) — closely associated with merle genetics and monitored through specialist veterinary ophthalmologist exams",
+      "Outer ear infections (otitis externa) — practical risk linked to medium drop ears, frequent swimming, and brush debris",
+      "Practical fieldwork injuries (brush cuts, paw scrapes, hog-tusk wounds), weight gain in under-exercised companions, and general deep-chested large-breed bloat (GDV) precautions"
     ],
 
     preventiveCare: [
-      "Insist on documented pre-breeding clearances for both parents: Brainstem Auditory Evoked Response (BAER) bilateral hearing certification, precise SINE-length SILV/PMEL merle allele DNA testing (never mating risky merle/Mh combinations—remembering even solid-looking Catahoulas can carry cryptic/atypical merle alleles), official radiographic hip (and elbow) dysplasia evaluations at 24 months or older, and a specialist veterinary ophthalmologist eye exam.",
-      "Have Catahoula puppies BAER-tested for bilateral hearing prior to placement, since unilaterally deaf puppies behave almost normally at home.",
-      "Keep growing puppies lean on controlled large-breed nutrition, feed adults two measured meals daily with calm post-meal rest for bloat (GDV) safety, and inspect drop ears after every swim.",
-      "Maintain core vaccinations, year-round parasite and heartworm prevention, nail trims, toothbrushing, and annual veterinary wellness checks."
+      "Verify pre-breeding health clearances for both parents: Brainstem Auditory Evoked Response (BAER) bilateral hearing testing, precise SINE-length SILV/PMEL merle allele DNA testing (avoiding risky merle/Mh matings, noting that solid-appearing dogs can carry cryptic or atypical merle alleles), radiographic hip (and elbow) evaluations at 24 months or older, and a specialist veterinary ophthalmologist eye exam.",
+      "Request BAER hearing screening for puppies before adoption, because unilaterally deaf puppies often adapt so well at home that hearing loss goes unnoticed.",
+      "Keep growing puppies lean on controlled large-breed nutrition, split adult meals in two with quiet post-meal rest for bloat (GDV) safety, and inspect and dry drop ears after every swim.",
+      "Stay current on core vaccinations, year-round parasite and heartworm prevention, regular nail trims, routine toothbrushing, and annual veterinary check-ups."
     ],
 
     recommendedScreenings: [
-      "Brainstem Auditory Evoked Response (BAER) hearing evaluation (confirming normal bilateral hearing; deaf dogs must never be bred)",
-      "Precise SINE-length SILV/PMEL merle allele DNA test (distinguishing m, Mc, Mc+, Ma, Ma+, M, Mh and mosaicism) prior to every breeding to prevent deaf or visually impaired offspring",
-      "Radiographic hip dysplasia (HD) evaluation (and elbow dysplasia evaluation) at 24 months or older prior to breeding",
-      "Specialist veterinary ophthalmologist eye examination prior to breeding (screening for acentric/malformed pupils, merle ocular dysgenesis, and hereditary cataracts)"
+      "Brainstem Auditory Evoked Response (BAER) hearing test confirming bilateral hearing (deaf dogs should never be bred)",
+      "Precise SINE-length SILV/PMEL merle allele DNA test (identifying m, Mc, Mc+, Ma, Ma+, M, Mh, and mosaicism) before any breeding to prevent deaf or visually impaired litters",
+      "Veterinary radiographic hip dysplasia (and elbow dysplasia) evaluation at 24 months or older prior to breeding",
+      "Specialist veterinary ophthalmologist eye examination prior to breeding to screen for malformed or off-centre pupils, merle ocular dysgenesis, and hereditary cataracts"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental checks to keep the strong scissor or level bite and gums healthy.",
+      "Brush teeth several times a week with canine enzymatic toothpaste and pair home care with regular veterinary dental checks to maintain strong jaws and healthy gums.",
 
     earCare:
-      "Inspect the medium-length drop ears weekly—and dry thoroughly after every swim—using a mild veterinarian-approved ear cleanser to prevent wax buildup, debris, and outer ear infections.",
+      "Inspect the medium drop ears weekly—and dry them thoroughly after swimming—using a mild vet-approved ear cleaner to prevent wax buildup, debris, and outer ear infections.",
 
     skinCare:
-      "Brush the flat short-to-medium single coat weekly, check webbed paws and skin after swamp or brush outings for ticks and scrapes, and protect lightly pigmented pink skin areas from intense sunburn."
+      "Brush the short single coat weekly, check webbed feet and skin for ticks or brush scrapes after outdoor outings, and protect pale pink skin areas from strong sunlight."
   },
 
   suitability: {
@@ -320,67 +320,67 @@ export const catahoula_cur: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Experienced working-dog handlers, ranchers, and hunters needing a tough, fearless, self-reliant 50-to-95-pound stock, bay, or tree dog",
-      "Highly active rural or large-yard suburban owners able to commit 90 to 120 minutes or more daily to vigorous swimming, hiking, tracking, or canine sports",
-      "Calm, firmly consistent leaders who respect an independent, territorial guardian and invest thoroughly in early socialization"
+      "Experienced working-dog handlers, ranchers, and hunters looking for a fearless, self-directed 50-to-95-pound stock, bay, or tree dog",
+      "Highly active rural or large-yard owners able to provide 90 to 120 minutes or more of daily running, swimming, scent work, or canine sports",
+      "Calm, steady leaders who appreciate an independent, protective guardian and commit seriously to early socialisation"
     ],
 
     notIdealFor: [
-      "First-time dog owners (its primary American registry famously lives by the motto 'not everyone needs a Louisiana Catahoula')",
-      "City dwellers, apartments, sedentary households, or busy owners leaving a high-drive dog alone without a daily job",
-      "Homes with unsupervised toddlers, frequent unannounced guests, or free-roaming small pets and cats",
-      "Owners wanting an easygoing off-leash dog-park socialite or relying on harsh punitive training"
+      "First-time dog owners (its founding American breed association candidly reminds newcomers that 'not everyone needs a Louisiana Catahoula')",
+      "Apartment residents, dense city households, low-activity homes, or busy owners who leave a driven dog alone without daily work",
+      "Households with unsupervised young children, frequent unannounced visitors, or free-roaming small pets and cats",
+      "People seeking an easygoing off-leash dog-park companion or relying on harsh, punitive training"
     ]
   },
 
   funFacts: [
-    "Signed into law on July 9, 1979 (Louisiana Revised Statutes §49:165), the Louisiana Catahoula Leopard Dog became the official State Dog of Louisiana—and remains the only dog breed historically originating in the state.",
-    "The name 'Catahoula' comes from a Choctaw word meaning 'sacred lake,' and the breed evolved prominently webbed feet that make it an extraordinary natural swimmer across Louisiana bayous and marshes.",
-    "Not every Catahoula wears spots: while marbled 'leopard' coats and ice-blue 'glass' or partial-glass 'cracked' eyes are iconic, solid black, red, yellow, chocolate, and brindle Catahoulas are all authentic—and a 2018 genetic study led by Catahoula breeders revealed that even solid-looking Catahoulas can secretly carry cryptic or atypical merle alleles.",
-    "Proving its grit far outside Southern bayous, the Catahoula has been exported to Venezuela to gather wild Brahman cattle on massive ranches and has competed successfully in Canadian sled-dog racing.",
-    "Its original American registry candidly warns prospective buyers with the official motto: 'Not everyone needs a Louisiana Catahoula'—underscoring the breed's intense drive and independence."
+    "Enacted into law on July 9, 1979 (Louisiana Revised Statutes §49:165), the Louisiana Catahoula Leopard Dog serves as Louisiana's official State Dog—and is the only breed with historical origins in the state.",
+    "The word 'Catahoula' derives from a Choctaw term meaning 'sacred lake,' and the breed's prominently webbed toes make it a natural swimmer through marshes and bayous.",
+    "Not every Catahoula has a spotted coat: solid black, red, yellow, chocolate, and brindle dogs are all genuine—and a 2018 genetic study showed that even solid-looking Catahoulas can quietly carry hidden cryptic or atypical merle alleles.",
+    "Far beyond Southern wetlands, Catahoulas have been sent to Venezuela to round up wild Brahman cattle on sprawling ranches and have raced in Canadian sled-dog teams.",
+    "Its founding American breed association openly cautions prospective owners with the motto 'Not everyone needs a Louisiana Catahoula,' highlighting the breed's strong will and intense work drive."
   ],
 
   faq: [
     {
       question: "What is a Catahoula Cur?",
       answer:
-        "The Catahoula Cur (formally the Louisiana Catahoula Leopard Dog) is Louisiana's official State Dog—an athletic, independent American working cur bred to gather semi-wild cattle, bay feral hogs, and tree game, famous for its marbled 'leopard' coat, glass or cracked eyes, and webbed swimming feet."
+        "Also called the Louisiana Catahoula Leopard Dog, the Catahoula Cur is Louisiana's official State Dog—a lean, self-reliant American working dog developed to herd semi-wild cattle, bay feral hogs, and tree game, known for its marbled leopard coats, pale glass or split-colour eyes, and webbed toes."
     },
     {
-      question: "How tall and heavy is a Catahoula Cur?",
+      question: "How tall and heavy does a Catahoula Cur get?",
       answer:
-        "Adult males stand 22 to 26 inches at the withers and adult females stand 20 to 24 inches, with adult weights typically ranging from 50 to 95 pounds proportionate to height."
+        "Adult males stand 22 to 26 inches at the shoulder and females measure 20 to 24 inches, with adult weights generally falling between 50 and 95 pounds in proportion to height."
     },
     {
-      question: "How long does a Catahoula Cur live?",
+      question: "What is the typical lifespan of a Catahoula Cur?",
       answer:
-        "Generally a rugged, hardy working breed, the Catahoula Cur has a typical life expectancy of 10 to 14 years with lean nutrition, vigorous exercise, and conscientious health screening."
+        "A rugged, hardy working breed overall, the Catahoula Cur typically lives 10 to 14 years with lean nutrition, daily exercise, and preventive veterinary care."
     },
     {
-      question: "Can a Catahoula Cur live in an apartment or with first-time owners?",
+      question: "Is a Catahoula Cur suited to apartments or first-time owners?",
       answer:
-        "No. Its abundant working energy (90 to 120 minutes or more daily), independent and territorial character, destructive boredom when confined, and need for firm, experienced leadership make a rural or large fenced property and an experienced owner essential."
+        "No. Its intense daily exercise needs (90 to 120 minutes or more), independent and protective nature, tendency to dig or chew when confined and bored, and need for confident, experienced handling make a rural or large fenced property and a seasoned owner essential."
     },
     {
-      question: "How much grooming and shedding should I expect from a Catahoula Cur?",
+      question: "How much grooming and shedding does a Catahoula Cur have?",
       answer:
-        "Grooming is effortless: its short-to-medium single coat sheds moderately and needs only weekly brushing and occasional baths. Focus routine care on regular drop-ear checks (especially after swimming), frequent nail trims, toothbrushing, and a winter jacket in freezing weather."
+        "Coat care is minimal: the flat short-to-medium single coat sheds moderately and only needs weekly brushing and occasional baths. Focus routine upkeep on checking drop ears (especially after swimming), regular nail trims, toothbrushing, and a warm coat in freezing weather."
     },
     {
-      question: "Are Catahoulas good with children, strangers, and other dogs?",
+      question: "How do Catahoulas behave with children, strangers, and other pets?",
       answer:
-        "Once firmly bonded and socialized, they are loyal, playful, and gentle with their own family (best with older, dog-savvy children due to high energy). However, strong territoriality, independence, and prey drive make them naturally wary of unfamiliar strangers and often selective with strange dogs or small pets."
+        "With firm guidance and thorough early socialisation, they are loyal, playful, and gentle with their own family, though their high energy suits older, dog-savvy children best. Natural territorial wariness makes them cautious around unfamiliar people, and strong prey drive can create friction with strange dogs or small pets."
     },
     {
       question: "Do all Catahoulas have leopard spots and blue eyes?",
       answer:
-        "No. While marbled 'leopard' (merle) patterns and ice-blue 'glass' or partial-glass 'cracked' eyes are signature traits, authentic Catahoulas also come in solid black, red, yellow, chocolate, and brindle coats with brown, amber, or green eyes—and working ability always outweighs coat pattern."
+        "No. Although marbled merle ('leopard') coats and icy blue 'glass' or partly blue 'cracked' eyes are iconic, genuine Catahoulas also appear in solid black, red, yellow, chocolate, and brindle coats with brown, amber, or green eyes."
     },
     {
-      question: "What are the main health concerns for a Catahoula Cur?",
+      question: "What are the top health concerns in a Catahoula Cur?",
       answer:
-        "Overall a tough working breed, its highest-priority documented health risks are congenital sensorineural deafness and merle-linked eye malformations (preventable through BAER hearing testing and precise SINE-length SILV/PMEL merle DNA testing before breeding), alongside hip and elbow dysplasia, drop-ear infections, fieldwork injuries, and deep-chested bloat (GDV) precautions."
+        "While generally tough and long-lived, the breed's highest-priority documented risks are congenital sensorineural deafness and merle-linked eye malformations (screened before breeding via BAER hearing tests and SINE-length SILV/PMEL merle DNA testing), along with hip and elbow dysplasia, drop-ear infections, fieldwork injuries, and general large-breed bloat (GDV) precautions."
     }
   ],
 
@@ -395,16 +395,24 @@ export const catahoula_cur: Breed = {
     "pubmed-strain-2004-deafness-prevalence",
     "wikimedia-catahoulamerle1-canarian",
     "wikimedia-catahoulanleopardikoira-canarian",
-    "wikimedia-catahoulared-white1-canarian"
+    "wikimedia-catahoulared-white1-canarian",
+    "natureserve-canis-lupus-familiaris",
+    "the-dog-api"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Domestic Dog taxonomic classification: Canis lupus familiaris."
+        }
+      ],
+      verifiedOn: "2026-12-14",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Verified domestic dog subspecies taxonomy via NatureServe Explorer."
     },
 
     alternateNames: {
@@ -419,10 +427,15 @@ export const catahoula_cur: Breed = {
           id: "akc-catahoula-leopard-dog-profile",
           role: "verified",
           locator: "AKC FSS name: Catahoula Leopard Dog; Did You Know lists Louisiana Catahoula Leopard Dog, Catahoula Cur, Catahoula Hog Dog, and Catahoula Hound."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names: Catahoula Leopard Dog, Catahoula Cur, Catahoula Hound."
         }
       ],
-      verifiedOn: "2026-12-11",
-      note: "Verified across NALC Official Standard, Louisiana R.S. 49:165, and AKC FSS."
+      verifiedOn: "2026-12-14",
+      note: "Verified across NALC Official Standard, Louisiana R.S. 49:165, AKC FSS, and The Dog API."
     },
 
     group: {
@@ -437,11 +450,16 @@ export const catahoula_cur: Breed = {
           id: "akc-catahoula-leopard-dog-profile",
           role: "verified",
           locator: "Assigned AKC Herding Group designation (Foundation Stock Service since 1996)."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.breed_group: Herding."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group label written without prohibited registry names per Rule 5."
     },
 
     origin: {
@@ -461,10 +479,15 @@ export const catahoula_cur: Breed = {
           id: "louisiana-rs-49-165-state-dog",
           role: "verified",
           locator: "Official State Dog of Louisiana (Acts 1979, No. 239)."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.origin: Louisiana, United States."
         }
       ],
-      verifiedOn: "2026-12-11",
-      note: "Country (United States) and region (Louisiana) verified from NALC Official Standard, Louisiana statutory law, and AKC."
+      verifiedOn: "2026-12-14",
+      note: "Country (United States) and region (Louisiana) verified from NALC Official Standard, Louisiana statutory law, AKC, and The Dog API."
     },
 
     overview: {
@@ -489,11 +512,16 @@ export const catahoula_cur: Breed = {
           id: "akc-catahoula-leopard-dog-profile",
           role: "verified",
           locator: "Pronunciation 'Cat-a-who-la'; Choctaw origin 'sacred lake'; Hernando de Soto 1539 historical context; AKC FSS since 1996; Venezuela wild Brahman cattle herding; Canadian sled-dog racing; weight 50-95 lb."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.description & breed.history: Northern Louisiana origin from Native American, Spanish, and French settlers' dogs for hog hunting and cattle herding; Catahoula Parish; Louisiana state dog; merle coat and glass eyes."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
-        "Synthesized in original prose from NALC Official Standard, NALC History, Louisiana R.S. 49:165, and AKC."
+        "Rewritten in 100% original prose from NALC Official Standard, NALC History, Louisiana R.S. 49:165, AKC, and The Dog API."
     },
 
     physical: {
@@ -510,9 +538,33 @@ export const catahoula_cur: Breed = {
           locator: "Documents blue/dark/red/light leopard, brindle, and solid black, silver/gunmetal, chocolate/brown, tan, yellow, and red coats."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
         "All anatomical proportions, webbed toes, glass/cracked eyes, drop ears, natural tail, coat types, and disqualifications follow the NALC Official Standard."
+    },
+
+    "physical.coatColors": {
+      reliability: "official_standard",
+      sources: [
+        {
+          id: "nalc-catahoula-official-standard",
+          role: "verified",
+          locator: "Coat & Color: Leopard (merle) patterns preferred; brindle and solid colours accepted; predominantly white discouraged."
+        },
+        {
+          id: "nalc-catahoula-coat-colors",
+          role: "verified",
+          locator: "Documents leopard patterns, brindle, and solid black, silver/gunmetal, chocolate/brown, tan, yellow, and red coats."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "GET /breeds/{id}/colours lists a generic 17-colour species-wide set (including Cream, Fawn, Pied/Piebald, Sable, Tricolour, White); excluded in favour of NALC breed-specific coat colours."
+        }
+      ],
+      verifiedOn: "2026-12-14",
+      note:
+        "Follows NALC Official Standard and NALC Coat Colors; The Dog API's generic 17-colour species-wide list is excluded."
     },
 
     "physical.height": {
@@ -521,15 +573,20 @@ export const catahoula_cur: Breed = {
         {
           id: "nalc-catahoula-official-standard",
           role: "verified",
-          locator: "Size: Males should measure 22-26 inches (55.8 cm – 66.0 cm). Females should measure 20-24 inches (50.8 cm – 60.9 cm)."
+          locator: "Size: Males should measure 22-26 inches. Females should measure 20-24 inches."
         },
         {
           id: "akc-catahoula-leopard-dog-profile",
           role: "cited",
           locator: "Lists condensed typical average height of 22-24 inches."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.height.metric lists 56-66 cm (male) and 51-61 cm (female); NALC primary published unit of inches (22-26 in / 20-24 in) is retained per Rule 9."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
         "Preserved verbatim in first-stated published unit of inches (males 22 to 26 in, females 20 to 24 in) from the NALC Official Standard."
     },
@@ -546,9 +603,14 @@ export const catahoula_cur: Breed = {
           id: "nalc-catahoula-official-standard",
           role: "cited",
           locator: "NALC Official Standard specifies height only and omits numeric weight bounds."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.weight.metric lists 29-41 kg (male) and 23-29 kg (female); official AKC published unit of pounds (50-95 lb unsexed) is retained per Rule 9."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
         "NALC Official Standard omits numeric weight; preserved verbatim in published unit of pounds (50 to 95 lb unsexed) from the official AKC Breed Profile."
     },
@@ -560,10 +622,15 @@ export const catahoula_cur: Breed = {
           id: "akc-catahoula-leopard-dog-profile",
           role: "verified",
           locator: "Average sizes and life expectancy: Life Expectancy: 10-14 years."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span: 10-14 years."
         }
       ],
-      verifiedOn: "2026-12-11",
-      note: "Verified directly from AKC breed profile."
+      verifiedOn: "2026-12-14",
+      note: "Exact 10 to 14 year lifespan confirmed by both AKC breed profile and The Dog API."
     },
 
     "physical.sheddingLevel": {
@@ -575,7 +642,7 @@ export const catahoula_cur: Breed = {
           locator: "Grooming: Short-to-medium single coat requiring weekly grooming and occasional bathing."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -588,7 +655,7 @@ export const catahoula_cur: Breed = {
           locator: "Strong, deep, tapered muzzle without loose pendulous flews."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: "Clean-cut working muzzle without heavy flews keeps everyday drooling minimal."
     },
 
@@ -604,9 +671,14 @@ export const catahoula_cur: Breed = {
           id: "akc-catahoula-leopard-dog-profile",
           role: "verified",
           locator: "Serious while working and playful at home; loyal, gentle, and affectionate with family once boundaries are set; will not tolerate mistreatment; works like adult at 10 months but matures fully at 2 years; destructive if under-exercised."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.temperament: Independent, intelligent, loyal, protective, energetic, work-focused."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -652,7 +724,7 @@ export const catahoula_cur: Breed = {
           locator: "Exercise: Needs space to expend copious energy and always needs a job; digs and chews without adequate exercise and attention; excellent swimmer."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -679,7 +751,7 @@ export const catahoula_cur: Breed = {
           locator: "Exercise: Explicitly states the breed 'is not suited for the city or as an apartment dog.'"
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -692,7 +764,7 @@ export const catahoula_cur: Breed = {
           locator: "Needs space and preferably a fenced yard alongside vigorous daily outdoor work."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -705,7 +777,7 @@ export const catahoula_cur: Breed = {
           locator: "Originated in Louisiana with short-to-medium single coat and webbed swamp-ready feet."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -718,7 +790,7 @@ export const catahoula_cur: Breed = {
           locator: "Exercise & Training: Without proper exercise, mental stimulation, and attention, becomes destructive digging holes and chewing things."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -731,15 +803,15 @@ export const catahoula_cur: Breed = {
           locator: "Nutrition: Quality age-appropriate food; some dogs prone to overweight so watch calories and treats; fresh water always available."
         }
       ],
-      verifiedOn: "2026-12-11",
-      note: "Grounded in AKC nutrition guidance and standard deep-chested large-breed growth/GDV precautions."
+      verifiedOn: "2026-12-14",
+      note: "Grounded in AKC nutrition guidance and general deep-chested large-breed growth/GDV precautions."
     },
 
     "nutrition.feedingFrequency": {
       reliability: "general_guidance",
       sources: [],
       verifiedOn: null,
-      note: "Standard large deep-chested breed life-stage feeding schedule dividing adult rations into two measured meals."
+      note: "General large deep-chested breed life-stage feeding schedule dividing adult rations into two measured meals."
     },
 
     "health.overview": {
@@ -771,7 +843,7 @@ export const catahoula_cur: Breed = {
           locator: "Flags malformed/acentric pupils as serious fault and cryptorchidism as disqualification."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
         "Synthesizes peer-reviewed Catahoula merle/deafness research (Langevin et al. 2018; Strain 2004 & 2015), NALC Standard, and AKC without naming clubs or registries in user-facing text."
     },
@@ -805,7 +877,7 @@ export const catahoula_cur: Breed = {
           locator: "Malformed or acentric pupils"
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
         "Explicitly stratifies documented merle/BAER deafness and ocular risks, hip/elbow dysplasia, drop-ear otitis externa, fieldwork trauma, and general large-breed GDV precautions."
     },
@@ -852,7 +924,7 @@ export const catahoula_cur: Breed = {
           locator: "Notes hip dysplasia, deafness, and eye problems as key breed health concerns warranting pre-breeding screening."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
         "Summarizes BAER hearing, SINE-length merle DNA, hip/elbow radiography, and specialist ophthalmic screening without naming clubs or registries in user-facing prose."
     },
@@ -872,7 +944,7 @@ export const catahoula_cur: Breed = {
         }
       ],
       verifiedOn: null,
-      note: "Standard home and veterinary dental hygiene guidelines."
+      note: "General home and veterinary dental hygiene guidelines."
     },
 
     "health.earCare": {
@@ -889,7 +961,7 @@ export const catahoula_cur: Breed = {
           locator: "Medium-length close-hanging or laid-back drop ears."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: "Directly grounded in AKC regular ear-check guidance and swimming/drop-ear anatomy."
     },
 
@@ -959,7 +1031,7 @@ export const catahoula_cur: Breed = {
           locator: "2018 discovery of cryptic/atypical merle alleles in solid-appearing Catahoulas."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: "Verified statutory, etymological, anatomical, working-history, and genetic facts."
     },
 
@@ -987,11 +1059,11 @@ export const catahoula_cur: Breed = {
           locator: "BAER hearing testing for congenital deafness"
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
         "FAQ answers synthesize NALC Official Standard, NALC History, Louisiana R.S. 49:165, AKC, and peer-reviewed merle/deafness research without naming clubs or registries in user-facing prose."
     }
   },
 
-  updatedOn: "2026-12-11"
+  updatedOn: "2026-12-14"
 };

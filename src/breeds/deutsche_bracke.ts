@@ -16,8 +16,7 @@ export const deutsche_bracke: Breed = {
     "Saksanajokoira"
   ],
 
-  group:
-    "Scenthounds and related breeds; Section 1.3 — Small-sized Hounds (with working trial)",
+  group: "Small-to-Medium Scenthounds and Forest Hunting Hounds",
 
   origin: {
     country: "Germany",
@@ -30,7 +29,7 @@ export const deutsche_bracke: Breed = {
       sourcePage: "https://commons.wikimedia.org/wiki/File:Saksanajo1.jpg",
       title: "Saksanajo1.jpg",
       description:
-        "An adult male Deutsche Bracke standing in profile, displaying its light, high-stationed, elegant hunting build, red-to-yellow coat with black saddle and classic white Bracken markings (blaze, white collar, chest, legs, and tail tip), long rounded pendant ears, and thick brush-like tail.",
+        "Adult male Deutsche Bracke standing in profile, showing its light, high-legged athletic frame, red-to-yellow coat with a dark saddle and classic white Bracken markings across the face, collar, chest, legs, and tail tip, long rounded drop ears, and thick brush-like tail.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2025-04-10",
@@ -41,14 +40,14 @@ export const deutsche_bracke: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY 4.0. Source: https://commons.wikimedia.org/wiki/File:Saksanajo1.jpg. License: https://creativecommons.org/licenses/by/4.0/. Changes, if any, must be indicated.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-11"
+      metadataCheckedOn: "2026-12-14"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Saksanajo2.jpg",
       sourcePage: "https://commons.wikimedia.org/wiki/File:Saksanajo2.jpg",
       title: "Saksanajo2.jpg",
       description:
-        "An adult male Deutsche Bracke highlighting its elongated noble fine head with minimal stop, dark friendly eyes, long broad close-fitting rounded pendant ears, deep elbow-level chest, and dense hard weatherproof tricolour coat.",
+        "Adult male Deutsche Bracke highlighting its lean, elongated fine head with a barely perceptible stop, dark gentle eyes, long broad close-fitting rounded pendant ears, deep chest below elbow level, and dense harsh tricolour coat.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2025-04-10",
@@ -59,28 +58,28 @@ export const deutsche_bracke: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY 4.0. Source: https://commons.wikimedia.org/wiki/File:Saksanajo2.jpg. License: https://creativecommons.org/licenses/by/4.0/. Changes, if any, must be indicated.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-11"
+      metadataCheckedOn: "2026-12-14"
     }
   ],
 
   overview: {
     summary:
-      "Germany's sole surviving native high-legged Bracke—an agile, high-stationed tricolour scenthound from Westphalia and the Sauerland prized for slow, methodical voice-giving hare and fox trailing, wounded-game tracking, and a calm, balanced, family-loving disposition for dedicated hunters.",
+      "Germany's last surviving native high-legged Bracke, this nimble tricolour scenthound from Westphalia and the Sauerland is treasured for methodical voice-giving hare and fox trailing, wounded-game recovery, and a calm, steady home manner for committed hunters.",
 
     description:
-      "The Deutsche Bracke—known in English as the German Hound and historically by regional names such as Olper Bracke or Sauerländer Holzbracke—is a light, high-stationed, elegant yet strongly built German hunting hound standing 40 to 53 cm at the withers. Built for tireless woodland stamina with lean, fine-boned sinewy legs, close-fitting elbows, a deep chest reaching below the elbows with a long flatly rounded ribcage, slightly arched back, gently sloping croup, slightly tucked-up belly, coarse elongated tight-toed feet, and a remarkably thick bushy brush-like tail (evolved to cushion impacts against forest trunks and branches, carried hanging or in a gentle upward curve), it moves effortlessly over rugged wooded hills. Its noble, clean, elongated narrow head (roughly 21 cm long with a 9 cm muzzle) features a slightly domed skull with minimal stop, a very slightly convex nasal bridge ending in a hallmark nose marked by a light, almost flesh-coloured central stripe between darker nasal wings, extremely strong regular teeth (level or scissor bite) with prominent canines, clear dark friendly eyes, and long broad close-fitting rounded pendant ears (roughly 14 cm long and 9 cm wide). Wearing a very dense, hard, almost bristly coat—unusually long for a short-haired hound and backed by a short soft dense undercoat—in red to yellow with a black saddle or mantle and crisp white Bracken markings (continuous blaze, white muzzle, ideally closed white neck ring, white chest, legs, and tail tip), the Deutsche Bracke is ardent and tireless in the forest yet calm, even-tempered, and deeply attached to its household.",
+      "Known in English as the German Hound and historically by regional names including Olper Bracke and Sauerländer Holzbracke, the Deutsche Bracke is a light, high-legged, graceful yet sturdy German scenthound standing 40 to 53 cm at the withers and typically weighing around 18 to 25 kg. Built for sustained woodland stamina, it pairs lean fine-boned sinewy limbs, close-set elbows, a deep chest dropping below elbow level with a long flatly arched ribcage, a lightly arched back, gently sloping croup, slightly tucked belly, sturdy elongated tight-toed paws, and a surprisingly thick bushy brush-like tail—padded to absorb knocks from tree trunks and branches, carried hanging or in a soft upward curve. Its refined, dry, elongated narrow head (roughly 21 cm long with a 9 cm muzzle) shows a lightly domed skull, very slight stop, faintly convex nasal bridge ending in a distinctive nose marked by a pale, nearly flesh-coloured central stripe between darker nasal wings, very strong regular teeth (level or scissor bite) with robust canines, clear dark friendly eyes, and long broad close-lying rounded pendant ears (about 14 cm long and 9 cm wide). Clothed in a dense, harsh, almost bristly coat—unusually long for a short-haired hound over a short soft dense undercoat—in red to yellow with a black saddle or mantle and classic white Bracken markings (blaze, white muzzle, ideally closed white neck ring, white chest, legs, and tail tip), the Deutsche Bracke is tireless and passionate in the forest yet calm, affectionate, and even-tempered at home.",
 
     history:
-      "Of the numerous regional trailing hounds (Bracken) that once hunted across Germany, only the Westphalian Bracke survived into the modern era, anchored by its most prominent local form, the tricolour Sauerländer Holzbracke (Sauerland woodland hound). Organized preservation began in 1896 with the founding of Germany's dedicated Bracke society in Olpe—one of Germany's oldest hunting-dog clubs—and by 1900 breeders unified the Sauerländer Holzbracke with local Steinbracken under the single national name Deutsche Bracke. Closely related to the shorter-legged Westfälische Dachsbracke, the breed received definitive international recognition in January 1964 (with its updated authoritative description published in 1997). Because annual breeding numbers remain modest, German stewards safeguard long-term genetic health through strict mating caps, mandatory DNA parentage profiling, and carefully controlled outcrosses with closely related Bracken such as the Finnish Hound. Still largely concentrated among active German and Central European hunters, the Deutsche Bracke remains rare outside its homeland.",
+      "Among the many regional trailing hounds (Bracken) that once hunted across Germany, only the Westphalian Bracke endured into modern times, anchored by its best-known local strain, the tricolour Sauerländer Holzbracke (Sauerland woodland hound). Formal stewardship began in 1896 with the creation of Germany's dedicated Bracke society in Olpe—one of Germany's oldest hunting-dog organizations—and in 1900 breeders unified the Sauerländer Holzbracke and local Steinbracken under the shared name Deutsche Bracke. Closely linked to the shorter-legged Westfälische Dachsbracke, the breed gained definitive international acceptance in January 1964, with its current authoritative description issued in 1997. Because annual litter totals remain small, German stewards protect long-term genetic health through strict mating limits, mandatory DNA parentage profiling, and supervised outcrosses with closely related Bracken such as the Finnish Hound. Concentrated mostly among active German and Central European hunters, the Deutsche Bracke remains uncommon abroad.",
 
     originalPurpose:
-      "Slow-driving German forest scenthound ('Brackade') tracking hare, fox, and rabbit while giving continuous carrying voice, as well as recovering wounded big game on blood trails.",
+      "Methodical German forest driving hound ('Brackade') bred to trail hare, fox, and rabbit while giving continuous carrying voice, as well as to track wounded big game on blood trails.",
 
     currentRoles: [
-      "Working German hunting scenthound for hare, fox, rabbit, and driven woodland hunts",
-      "Reliable wounded-game blood-tracking hound (post-shot Schweißarbeit)",
-      "Competitive hunting-aptitude and utility-trial scenthound",
-      "Calm, affectionate family hunting dog for dedicated rural hunters"
+      "Working German hunting scenthound for hare, fox, rabbit, and driven forest hunts",
+      "Dependable wounded-game blood-tracking hound (post-shot Schweißarbeit)",
+      "Versatile hunting-aptitude and scent-tracking scenthound",
+      "Calm, affectionate family hunting partner for dedicated countryside hunters"
     ]
   },
 
@@ -100,9 +99,15 @@ export const deutsche_bracke: Breed = {
     },
 
     weight: {
-      unit: null,
-      male: null,
-      female: null
+      unit: "kg",
+      male: {
+        min: 18,
+        max: 25
+      },
+      female: {
+        min: 18,
+        max: 25
+      }
     },
 
     lifespanYears: {
@@ -111,41 +116,41 @@ export const deutsche_bracke: Breed = {
     },
 
     coatType:
-      "Unusually long for a short-haired breed—very dense, hard, almost bristly outer coat (covering even the belly densely, forming a slight brush along the underside of the tail and well-breeched thighs) layered over a short, soft, dense weatherproof undercoat.",
+      "Unusually long for a short-haired hound—very dense, harsh, almost bristly outer coat (thickly covering even the belly, forming a light brush beneath the tail and well-feathered thighs) over a short, soft, dense weatherproof undercoat.",
 
     coatLength: "Short",
 
     coatColors: [
-      "Red to yellow with a black saddle or mantle and classic white 'Bracken' markings: continuous facial blaze, white muzzle, white neck ring (a complete closed collar is aimed for), white chest, white legs, and white tail tip (chocolate brown colour and spotted/pied body coats are faulted)"
+      "Red to yellow with a black saddle or mantle and classic white 'Bracken' markings: continuous facial blaze, white muzzle, white neck ring (a complete closed collar is preferred), white chest, white legs, and white tail tip (chocolate brown colour and spotted or pied body coats are faulted)"
     ],
 
     sheddingLevel:
-      "Moderate; the dense, hard, bristly topcoat and short soft undercoat shed steadily year-round with seasonal increases, staying tidy with simple weekly brushing",
+      "Moderate; the dense, harsh, bristly outer coat and short soft undercoat shed steadily across the year with seasonal increases, yet stay tidy with simple weekly brushing",
 
     droolingLevel:
-      "Low; moderately pendant lips with a small mouth corner and dry elongated head keep everyday drooling minimal",
+      "Low; moderately pendant lips with a compact mouth corner and a dry elongated head keep everyday drooling minimal",
 
     distinctiveFeatures: [
-      "Light, high-stationed, elegant yet strongly constructed German scenthound standing 40 to 53 cm at the withers (moderate departure permitted; low-slung elongated Dachshund-like build faulted)",
-      "Fine, clean, elongated narrow head (roughly 21 cm long in medium-sized dogs, muzzle ~9 cm) with slightly domed skull, minimal stop, very slightly convex nasal bridge, and non-prominent cheeks",
-      "Unmistakable nose pigmentation: a light, almost flesh-coloured stripe running down the centre of the nose bordered by more or less darkly pigmented nasal wings",
-      "Extremely strong, regular dentition (level or scissor bite) with notably robust canine teeth",
-      "Clear, dark eyes radiating a gentle, friendly expression",
-      "Long (~14 cm), broad (~9 cm), close-fitting pendant ears with smoothly rounded tips (pointed, creased, or short ears faulted)",
-      "Deep chest extending below the elbows with a long flatly rounded ribcage, slightly arched back, gently sloping croup, lean fine-boned sinewy legs, and coarse tight-toed feet longer than cat feet",
-      "Remarkably thick, bushy, brush-like long tail tapering to a tip—padded with dense long hair to protect against tree trunks and branches—carried hanging or in a gentle upward curve (sickle or curled tail faulted)",
-      "Dense, hard, almost bristly short double coat in red-to-yellow tricolour with black saddle/mantle and classic white Bracken markings (blaze, muzzle, closed neck ring, chest, legs, and tail tip)"
+      "Light, high-legged, graceful yet sturdy German scenthound standing 40 to 53 cm at the withers (slight departure allowed; low-slung elongated build faulted), typically weighing 18 to 25 kg",
+      "Lean, fine, elongated narrow head (about 21 cm long in medium dogs, muzzle roughly 9 cm) with slightly domed skull, minimal stop, faintly convex nose bridge, and flat cheeks",
+      "Signature nose pigmentation: a pale, nearly flesh-coloured vertical stripe down the centre of the nose flanked by darker nasal wings",
+      "Very strong, regular teeth (level or scissor bite) with notably well-developed canines",
+      "Clear, dark eyes expressing a gentle, friendly character",
+      "Long (about 14 cm), broad (about 9 cm), close-fitting pendant ears with smoothly rounded ends (pointed, folded, or short ears faulted)",
+      "Deep chest dropping below the elbows with a long flatly rounded ribcage, slightly arched back, gently sloping croup, lean sinewy fine-boned legs, and coarse tight-toed paws longer than cat feet",
+      "Surprisingly thick, bushy, brush-like long tail tapering toward the tip—heavily furred to cushion blows from tree trunks and branches—carried hanging or in a slight upward curve (sickle or curled tail faulted)",
+      "Dense, harsh, almost bristly short double coat in red-to-yellow tricolour with black saddle or mantle and classic white Bracken markings (blaze, muzzle, closed collar, chest, legs, and tail tip)"
     ]
   },
 
   temperament: {
     traits: [
-      "Calm, balanced, friendly, and affectionate at home—settling easily as a devoted family member when given a firm place in the household alongside genuine hunting work",
-      "Energetic, ardent, persistent, and tirelessly passionate in the woods—renowned for an acute nose, steady tracking before and after the shot, and an uncanny sense of orientation",
-      "Slow-driving, methodical forest hunter giving a sonorous, continuous carrying voice on warm hare, fox, or game trails",
-      "Responsive, intelligent, and stable in character when guided with firm, calm, consistent handling",
-      "Unsuitable solely as a casual companion pet due to its powerful, deeply ingrained trailing and game-driving instincts",
-      "Strong natural scent drive makes casual off-leash walks around non-hunting wildlife risky without strict hunting training"
+      "Calm, balanced, friendly, and warmly affectionate indoors—settling comfortably into family life when given a firm role in the household alongside authentic hunting work",
+      "Ardent, energetic, persistent, and tirelessly focused in the forest—prized for a keen nose, dependable pre- and post-shot tracking, and a strong sense of direction",
+      "Slow-driving, methodical forest scenthound giving a rich, continuous carrying voice on warm hare, fox, or game trails",
+      "Intelligent, confident, and responsive when guided with calm, firm, consistent handling",
+      "Not suited solely to a casual pet lifestyle because of deeply rooted trailing and game-driving instincts",
+      "Powerful scent drive makes casual off-leash walks around wildlife risky without thorough hunting discipline"
     ],
 
     scores: {
@@ -164,7 +169,7 @@ export const deutsche_bracke: Breed = {
   care: {
     exercise: {
       level:
-        "High; an enduring, passionate forest scenthound requiring ample rural space, vigorous daily outdoor activity, and dedicated hunting or structured scent-tracking outlets—unsuited to brief urban walks",
+        "High; an endurance-driven forest scenthound requiring generous rural space, vigorous daily outdoor movement, and regular hunting or structured scent-tracking work rather than brief city walks",
 
       minutesPerDay: {
         min: 90,
@@ -173,9 +178,9 @@ export const deutsche_bracke: Breed = {
 
       activities: [
         "Active hare, fox, rabbit, and woodland hunting plus wounded-game blood-tracking where legally practiced",
-        "Structured tracking trials, mantrailing, nosework, and long-line forest scent trailing",
-        "Long brisk rural hikes, trail running, and endurance countryside walks",
-        "Active play and scent games inside a large, securely fenced rural yard"
+        "Structured scent-tracking, mantrailing, nosework, and long-line forest trailing",
+        "Extended brisk countryside hikes, trail running, and endurance rural walks",
+        "Energetic play and scent games inside a large, securely fenced rural yard"
       ]
     },
 
@@ -183,31 +188,31 @@ export const deutsche_bracke: Breed = {
       level: "Low",
 
       brushing:
-        "Minimal, effortless coat care—brush weekly with a stiff bristle brush or rubber hound mitt to lift loose hair and woodland debris from the hard, dense, bristly double coat, stepping up brushing during seasonal sheds.",
+        "Effortless coat upkeep—brush once a week with a stiff bristle brush or rubber hound mitt to lift loose hair and woodland dirt from the harsh, dense double coat, brushing more frequently during seasonal sheds.",
 
       bathing:
-        "Bathe only occasionally when muddy or messy after woodland hunts using a mild canine shampoo.",
+        "Bathe only occasionally when muddy after forest outings using a gentle dog shampoo.",
 
       notes: [
-        "Inspect the long (~14 cm), broad (~9 cm) close-fitting pendant ears weekly—and after every forest run—for burrs, moisture, or wax buildup to prevent outer ear infections.",
-        "Trim strong nails regularly and inspect the coarse, tight-toed paws, belly coat, and thick brush-like tail for thorns, ticks, or scrapes after dense-brush outings.",
-        "Brush teeth several times weekly using canine enzymatic toothpaste."
+        "Check the long (about 14 cm), broad (about 9 cm) close-lying pendant ears weekly—and after every woodland run—to clear burrs, moisture, or wax and help prevent ear infections.",
+        "Trim strong nails regularly and check the coarse tight-toed paws, thickly furred belly, and bushy tail for thorns, ticks, or minor scrapes after brush work.",
+        "Brush teeth several times a week with enzymatic dog toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Moderate; responsive, intelligent, and willing to bond closely with its handler, yet strongly driven by scent and independent decision-making in the field—requiring firm, calm, consistent upbringing from puppyhood",
+        "Moderate; bright, responsive, and closely attached to its family, yet strongly guided by scent and independent judgement in the woods—needing calm, firm, consistent direction from early puppyhood",
 
       tips: [
-        "Start firm, fair, consistent reward-based obedience, impulse control, and recall training early while leveraging its strong desire to be part of the family.",
-        "Provide legitimate hunting or structured scent-tracking tasks so its passionate trailing drive is channeled productively.",
-        "Keep securely leashed or on a long tracking line outside fenced properties or approved hunting grounds, as fresh hare or deer trails override casual recall.",
-        "Avoid harsh intimidation—steady, patient leadership preserves its balanced, confident, friendly temperament."
+        "Begin fair, steady, reward-based obedience, impulse control, and recall lessons early, building on its desire to stay connected with its household.",
+        "Channel its intense trailing drive constructively through regular hunting or structured scent-tracking work.",
+        "Use a sturdy leash or long tracking line outside securely fenced yards or legal hunting grounds, since fresh game scent easily overrides casual recall.",
+        "Skip harsh intimidation—patient, confident leadership keeps its balanced, friendly character intact."
       ],
 
       socialization:
-        "Thorough, positive early puppy socialization with varied people, friendly dogs, household life, and everyday noises reinforces its naturally calm, confident, gunshot-steady stability."
+        "Positive early puppy exposure to varied people, polite dogs, household routines, and everyday noises strengthens its naturally calm, confident, gunshot-steady composure."
     },
 
     livingEnvironment: {
@@ -215,73 +220,73 @@ export const deutsche_bracke: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Cool, wet, snowy, and temperate four-season European woodland climates—its dense, hard, bristly coat with short soft undercoat and thick belly hair offers excellent brush and weather protection",
-        "Rural or spacious countryside houses with a large securely fenced yard and direct access to woods, trails, or hunting grounds",
-        "Not suited to city apartments or purely indoor urban life due to high daily exercise requirements, carrying trailing voice, and intense hunting drive"
+        "Cool, damp, snowy, and temperate four-season European forest climates—its dense harsh bristly coat, short soft undercoat, and thickly covered belly shield well against brush and cold",
+        "Countryside or spacious rural homes with a large securely fenced yard and direct access to woods, trails, or hunting grounds",
+        "Unsuitable for city apartments or purely indoor urban living because of high daily exercise needs, a carrying trailing voice, and intense hunting drive"
       ],
 
       aloneTimeTolerance:
-        "Low to moderate; German hunting guidance emphasizes integrating the Deutsche Bracke closely into the family household rather than isolating it in a solitary kennel."
+        "Low to moderate; German hunting guidance highlights integrating the Deutsche Bracke closely into the family home rather than leaving it isolated outdoors on its own."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced active-working medium-breed dog food matched to age and seasonal hunting workload.",
+      "Complete, balanced active-working medium-breed dog food tailored to life stage and seasonal hunting intensity.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured small meals daily until roughly six months of age on a balanced medium-breed growth formula.",
+        "Three to four measured small meals daily until roughly six months of age on a balanced medium-breed growth diet.",
       adult:
-        "Two measured meals daily on a consistent schedule, increasing energy and fat density during strenuous autumn-winter hunting seasons.",
+        "Two measured daily meals on a steady schedule, raising energy and fat density during demanding autumn and winter hunting months.",
       senior:
-        "Two portion-controlled meals daily calibrated for lower senior activity and lean joint health."
+        "Two portion-controlled daily meals adjusted for lighter senior activity and lean joint health."
     },
 
     guidelines:
-      "Feed measured daily rations matched to seasonal hunting intensity so this light, high-stationed, sinewy scenthound stays lean, athletic, and enduring—active forest hounds trailing for hours require significantly higher caloric density than off-season dogs. Divide adult food into two daily meals with calm rest around vigorous fieldwork, and keep fresh water continuously available.",
+      "Match daily rations to seasonal fieldwork so this light, high-legged, sinewy hound stays lean and enduring—dogs trailing for hours in cold woods burn far more calories than off-season dogs. Split adult food into two daily meals with quiet rest around heavy work, and provide fresh water continuously.",
 
     considerations: [
-      "Keep adults strictly trim to preserve agile woodland endurance and protect hip and elbow joints.",
-      "Adjust calories seasonally between strenuous autumn-winter hunting days and quieter spring-summer months.",
+      "Keep adults lean to protect agile forest stamina and support healthy hip and elbow joints.",
+      "Increase daily calories during heavy autumn-winter hunting seasons and scale back in quieter spring-summer months.",
       "Transition gradually between diet formulas over five to seven days."
     ],
 
     note:
-      "Exact daily gram quantities depend on individual adult build (a fixed numeric adult weight range is not published internationally) and seasonal hunting workload. Consult a veterinarian to establish exact portions."
+      "Exact daily portions depend on individual adult build (typically around 18 to 25 kg) and seasonal hunting workload; ask a veterinarian to tailor exact daily amounts."
   },
 
   health: {
     overview:
-      "The Deutsche Bracke is widely regarded as a hardy, functional, naturally proportioned German hunting scenthound with a typical average life expectancy of 10 to 12 years and no widespread breed-specific genetic disease currently documented in peer-reviewed veterinary literature (Nordic breed guidance notes that very small populations outside Germany limit formal epidemiological data). In its German homeland, strict breeding governance actively protects functional health and genetic diversity: every registered puppy requires microchipping and a registered veterinary DNA blood-sample identity profile, close inbreeding is prohibited, lifetime offspring are strictly capped (maximum 20 registered puppies or 4 litters per female / 3 matings per male, plus controlled Finnish Hound outcrosses to widen the gene pool), radiographic hip dysplasia (HD) screening may be requested by breeding authorities, and dogs showing congenital deafness or blindness, cleft palate, severe bite/premolar defects, epilepsy, cryptorchidism, entropion/ectropion, chronic skin disease, or severe skeletal abnormalities are barred from breeding. Practical lifelong veterinary care centers on weekly drop-ear hygiene (preventing otitis externa), woodland fieldwork injury and tick/parasite protection, and routine orthopaedic soundness.",
+      "The Deutsche Bracke is widely regarded as a sturdy, naturally proportioned German hunting scenthound with a typical average lifespan of 10 to 12 years and no widespread breed-specific genetic disease documented in peer-reviewed veterinary literature (Nordic guidance notes that small numbers outside Germany limit broad health statistics). In Germany, strict breeding oversight protects both functional health and genetic diversity: every puppy receives microchipping and a verified veterinary DNA blood-sample parentage profile, close inbreeding is barred, lifetime offspring totals are tightly capped (maximum 20 puppies or 4 litters per female, and 3 matings per male, supplemented by controlled Finnish Hound outcrosses to widen the gene pool), radiographic hip dysplasia (HD) screening can be mandated by breeding authorities, and dogs displaying congenital deafness or blindness, cleft palate, severe bite or premolar faults, epilepsy, cryptorchidism, entropion or ectropion, chronic skin disease, or serious skeletal defects are excluded from breeding. Everyday preventive care focuses on weekly drop-ear cleaning to curb outer ear infections, woodland injury and tick/parasite protection, and routine orthopaedic soundness.",
 
     commonConditions: [
-      "Otitis externa (outer ear infections) — the most common practical conformation-linked everyday concern, as long (~14 cm), broad (~9 cm) close-fitting pendant ears restrict ear-canal airflow and collect woodland burrs, dust, and moisture",
-      "Fieldwork trauma and woodland parasite/pathogen exposure — briar cuts, paw abrasions, ticks, fleas, internal worms, and hunting-region infectious risks (such as leptospirosis or Aujeszky's disease where wild boar are present)",
-      "Monitored hereditary breeding exclusions — German breeding regulations actively screen out and bar dogs with hip dysplasia (HD when radiographed), entropion/ectropion, epilepsy, congenital deafness or blindness, cryptorchidism, cleft palate, severe bite/premolar faults, chronic skin disease, or skeletal/locomotor defects, though breed-wide incidence rates are not published"
+      "Otitis externa (outer ear infections) — the primary everyday anatomy-linked concern, since long (about 14 cm), broad (about 9 cm) close-fitting pendant ears limit airflow and trap woodland burrs, dust, and moisture",
+      "Fieldwork injuries and woodland parasite or pathogen exposure — thorn cuts, paw scrapes, ticks, fleas, internal worms, and hunting-area infectious risks such as leptospirosis or Aujeszky's disease where wild boar live",
+      "Monitored hereditary breeding exclusions — German breeding rules actively screen out hip dysplasia (when radiographed), entropion or ectropion, epilepsy, congenital deafness or blindness, cryptorchidism, cleft palate, severe bite or premolar faults, chronic skin disease, and skeletal or locomotor defects, though breed-wide incidence figures are not published"
     ],
 
     preventiveCare: [
-      "Verify documented breeding approval for both parents: verified hunting soundness, conformation clearance (>=18 months), registered DNA parentage profile, low inbreeding, and freedom from hereditary eye, bite, neurological, and orthopaedic defects (including HD clearance where performed).",
-      "Inspect and gently clean the long, broad pendant ears weekly—and dry thoroughly after wet forest hunts—to prevent outer ear infections.",
-      "Maintain core vaccinations (including rabies and leptospirosis where advised for forest hunting hounds), year-round tick, flea, and worm prevention, regular nail trims, and routine toothbrushing.",
-      "Check coarse tight paws, dense belly coat, and thick brush-like tail after every woodland outing, and schedule annual veterinary wellness checks."
+      "Confirm documented breeding approval for both parents: verified hunting soundness, adult physical clearance (at least 18 months), verified DNA parentage profile, low inbreeding, and freedom from hereditary eye, dental, neurological, and orthopaedic faults (including HD clearance where performed).",
+      "Inspect and gently clean the long, broad pendant ears weekly—and dry them well after wet woodland runs—to reduce outer ear infections.",
+      "Keep current on core vaccinations (including rabies and leptospirosis where advised for forest hunting hounds), year-round tick, flea, and worm control, regular nail trims, and routine toothbrushing.",
+      "Check the coarse tight paws, thickly furred belly, and bushy tail after every brush outing, and schedule annual veterinary wellness checks."
     ],
 
     recommendedScreenings: [
-      "Registered DNA genetic identification and parentage profile (mandatory for all registered puppies in German breeding regulations)",
-      "Comprehensive pre-breeding veterinary soundness evaluation confirming clear eyes and healthy eyelids (free of entropion/ectropion), complete strong dentition (no over-/undershot bite or missing premolars beyond P1), cardiac and neurological health, and normal descended testicles in males",
-      "Radiographic hip dysplasia (HD) evaluation as prudent pre-breeding best practice (may be mandated by German stud-book authorities) alongside inbreeding/genetic-diversity management (lifetime offspring caps)"
+      "Verified DNA genetic identification and parentage profile (mandatory for all puppies under German breeding regulations)",
+      "Comprehensive pre-breeding veterinary soundness exam confirming healthy eyes and eyelids (free of entropion or ectropion), strong complete teeth (no over- or undershot bite or missing premolars beyond P1), cardiac and neurological health, and two normal descended testicles in males",
+      "Radiographic hip dysplasia (HD) evaluation as prudent pre-breeding best practice (may be required by German breeding authorities) alongside genetic-diversity management via lifetime offspring caps"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental checks to maintain the extremely strong regular bite and prominent canine teeth.",
+      "Brush teeth several times a week with enzymatic dog toothpaste and schedule regular veterinary dental checks to keep the strong regular bite and prominent canines healthy.",
 
     earCare:
-      "Inspect the long (~14 cm), broad (~9 cm) close-fitting pendant ears weekly—and after every woodland outing—clearing moisture, burrs, and wax buildup gently with a veterinarian-approved cleanser to prevent infection.",
+      "Inspect the long (about 14 cm), broad (about 9 cm) close-fitting pendant ears every week—and after every woodland outing—clearing moisture, burrs, and wax gently with a veterinarian-approved solution.",
 
     skinCare:
-      "Brush the dense, hard, bristly coat weekly and inspect skin, dense belly hair, and thighs thoroughly after dense-brush runs for ticks, thorns, scrapes, or chronic irritation."
+      "Brush the dense, harsh, bristly coat weekly and check the skin, thickly furred belly, and thighs closely after dense-brush outings for ticks, thorns, scrapes, or irritation."
   },
 
   suitability: {
@@ -293,69 +298,70 @@ export const deutsche_bracke: Breed = {
 
     idealFor: [
       "Active rural hunters seeking a tireless, slow-driving German forest scenthound for hare, fox, rabbit, and wounded-game blood-tracking",
-      "Experienced countryside handlers with a large securely fenced property able to provide 90 to 120 minutes or more of daily outdoor running and structured scent work",
-      "Active hunting families wanting a calm, balanced, loving, low-grooming hound that thrives inside the family home once its demanding hunting instincts are satisfied"
+      "Experienced countryside handlers with a large securely fenced property ready to provide 90 to 120 minutes or more of daily outdoor running and structured scent work",
+      "Active hunting families wanting a calm, balanced, affectionate, low-grooming hound that settles smoothly indoors once its hunting drive is fulfilled"
     ],
 
     notIdealFor: [
-      "Purely sedentary companion pet buyers or first-time dog owners—European hunting and canine welfare authorities explicitly advise that the Deutsche Bracke is unsuitable solely as a casual family pet",
-      "City apartments, tight urban neighbourhoods, or noise-sensitive neighbours unable to accommodate a continuous, carrying trailing voice",
-      "Owners expecting reliable off-leash park strolls near rabbits, foxes, or deer, or households with free-roaming small prey pets"
+      "Sedentary companion buyers or first-time dog owners—European hunting and canine authorities clearly advise against keeping the Deutsche Bracke solely as a casual house pet",
+      "City apartments, dense urban neighbourhoods, or noise-sensitive neighbours unable to tolerate a carrying, continuous trailing voice",
+      "Owners expecting reliable off-leash park strolls near rabbits, foxes, or deer, or homes with free-roaming small pets"
     ]
   },
 
   funFacts: [
-    "Of all the historic regional trailing hounds ('Bracken') that once hunted across Germany, the Deutsche Bracke—unified in 1900 from the tricolour Sauerländer Holzbracke and local Steinbracken—is the sole high-legged native German Bracke still surviving today.",
-    "One of its quirkiest anatomical hallmarks is its nose: instead of being solid black, the Deutsche Bracke's nose typically bears a light, almost flesh-coloured vertical stripe right down the middle framed by darker nasal wings.",
-    "Look at its surprisingly thick, brush-like tail: even though the Deutsche Bracke is a sleek, fine-boned, short-coated hound, its tail carries dense bushy hair specifically evolved to cushion impacts against forest tree trunks and branches during hard pursuit.",
-    "Germany's national society safeguarding the Deutsche Bracke was founded in Olpe in 1896—making it one of the oldest dedicated hunting-dog clubs in Germany—and maintains strict lifetime caps of just 20 registered puppies per breeding dog to protect genetic diversity.",
-    "Despite being classified as a short-haired breed, its dense, hard, almost bristly coat is unusually long for a smooth hound and thickly covers even its belly to shield it from freezing brambles and snow."
+    "Out of all the historic regional trailing hounds ('Bracken') that once worked across Germany, the Deutsche Bracke—unified in 1900 from the tricolour Sauerländer Holzbracke and local Steinbracken—is the only high-legged native German Bracke surviving today.",
+    "One of its most recognizable physical traits sits right on its nose: rather than being solid black, a Deutsche Bracke's nose typically shows a pale, almost flesh-coloured vertical stripe down the middle framed by darker nostrils.",
+    "Even though it is a sleek, fine-boned, short-coated hound, its long tail is surprisingly thick and brush-like—covered in dense hair that cushions knocks against tree trunks and branches during hard forest pursuit.",
+    "Germany's national society protecting the Deutsche Bracke was founded in Olpe in 1896—making it one of Germany's oldest dedicated hunting-dog clubs—and enforces strict lifetime limits of just 20 puppies per breeding dog to safeguard genetic diversity.",
+    "Although grouped among short-haired hounds, its dense, harsh, almost bristly coat is unusually long for a smooth breed and covers even its belly thickly to protect against brambles and winter snow."
   ],
 
   faq: [
     {
       question: "What is a Deutsche Bracke?",
       answer:
-        "The Deutsche Bracke (German Hound) is Germany's sole surviving high-legged native Bracke scenthound—originating in Westphalia and the Sauerland—prized for slow-driving hare and fox hunting with a carrying voice, wounded-game tracking, and a calm, balanced nature at home."
+        "The Deutsche Bracke (German Hound) is Germany's only surviving high-legged native Bracke scenthound, hailing from Westphalia and the Sauerland. It is valued for slow-driving hare and fox hunting with a carrying voice, wounded-game tracking, and a calm, steady home temperament."
     },
     {
       question: "How tall and heavy is a Deutsche Bracke?",
       answer:
-        "Both adult males and adult females stand 40 to 53 cm at the withers (with moderate departure permitted). International and German breed authorities do not publish a fixed numeric weight range, prioritizing its light, elegant, sinewy build."
+        "Both adult males and adult females stand 40 to 53 cm at the withers, with slight departure permitted. While official German and international breed descriptions omit a fixed weight bracket, adults typically weigh about 18 to 25 kg."
     },
     {
       question: "How long does a Deutsche Bracke live?",
       answer:
-        "Generally a hardy, functional German hunting hound, the Deutsche Bracke has a typical average life expectancy of 10 to 12 years with active conditioning, lean nutrition, and preventive veterinary care."
+        "A sturdy, functional German hunting hound overall, the Deutsche Bracke has a typical average life expectancy of 10 to 12 years with active conditioning, lean nutrition, and routine veterinary care."
     },
     {
       question: "Can a Deutsche Bracke live in an apartment or solely as a family pet?",
       answer:
-        "No. Although calm, loving, and easygoing indoors when integrated into the family, its intense hare- and fox-trailing drive, high daily exercise needs (90 to 120 minutes or more), and carrying trailing voice make it unsuitable for city apartments or purely sedentary pet homes."
+        "No. Although calm, warm, and easygoing indoors when included in family life, its strong hare- and fox-trailing instincts, high daily exercise needs (90 to 120 minutes or more), and carrying trailing voice make it unsuited to city apartments or purely sedentary pet homes."
     },
     {
       question: "How much grooming and shedding should I expect from a Deutsche Bracke?",
       answer:
-        "Coat maintenance is minimal: its dense, hard, almost bristly short double coat sheds moderately and stays clean with weekly brushing and occasional baths. Focus routine upkeep on inspecting and cleaning its long, broad pendant ears weekly, trimming nails, checking paws after forest runs, and brushing teeth."
+        "Coat care is straightforward: its dense, harsh, bristly short double coat sheds moderately and stays tidy with weekly brushing and occasional baths. Put routine focus on weekly cleaning of its long, broad pendant ears, nail trims, post-hunt paw checks, and regular toothbrushing."
     },
     {
       question: "Are Deutsche Bracke dogs good with families and easy to train?",
       answer:
-        "Yes—when their intense hunting and scenting needs are fulfilled, they are calm, balanced, affectionate, and stable family companions. Because strong scent drive makes them independent outdoors, they need an experienced handler offering firm, calm, consistent training from puppyhood."
+        "Yes—once their demanding hunting and scent-work needs are met, they are calm, stable, affectionate family companions. Because strong scenting instincts make them independent in the field, they do best with an experienced handler providing firm, calm, consistent training from puppyhood."
     },
     {
       question: "How is a Deutsche Bracke different from a Westphalian Dachsbracke?",
       answer:
-        "Both originate from Westphalia and share the classic German tricolour coat and white Bracken markings under the same German parent society, but differ sharply in leg length and stature: the Deutsche Bracke is a high-stationed, light, elegant 40-to-53-cm hound, whereas the Westphalian Dachsbracke is its much shorter-legged, low-slung Dachsbracke counterpart."
+        "Both come from Westphalia and share the classic German tricolour coat and white Bracken markings under the same German parent society, but they differ markedly in height and leg length: the Deutsche Bracke is a high-legged, light 40 to 53 cm hound, whereas the Westphalian Dachsbracke is its much shorter-legged, low-slung counterpart."
     },
     {
       question: "What are the main health concerns for a Deutsche Bracke?",
       answer:
-        "Broadly regarded as a hardy working hound with no widespread breed-specific genetic disease documented, its main everyday care concern is outer ear infections in its long broad pendant ears—alongside woodland hunting trauma and parasites, plus strict German breeding safeguards screening against hip dysplasia, entropion/ectropion, epilepsy, bite faults, and inbreeding."
+        "Widely considered a hardy working hound with no widespread breed-specific genetic disease documented, its most common everyday issue is outer ear infections in its long, broad pendant ears—alongside woodland hunting scrapes and parasites, plus strict German breeding exclusions targeting hip dysplasia, entropion or ectropion, epilepsy, bite faults, and inbreeding."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
     "fci-deutsche-bracke-official-standard",
     "fci-deutsche-bracke-nomenclature",
     "dbc-deutsche-bracke-club",
@@ -364,17 +370,24 @@ export const deutsche_bracke: Breed = {
     "scc-brachet-allemand-profile",
     "scc-club-europe-est-brachet-allemand",
     "royal-canin-ca-deutsche-bracke",
+    "the-dog-api",
     "wikimedia-saksanajo1-canarian",
     "wikimedia-saksanajo2-canarian"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Domestic Dog taxonomic classification: Canis lupus familiaris"
+        }
+      ],
+      verifiedOn: "2026-12-14",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Canis lupus familiaris verified as the standard domestic-dog taxonomic name via NatureServe Explorer."
     },
 
     alternateNames: {
@@ -389,11 +402,16 @@ export const deutsche_bracke: Breed = {
           id: "fci-deutsche-bracke-official-standard",
           role: "verified",
           locator: "Historical names: Westfälische Bracke, Sauerländer Holzbracke."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names: German Hound, Deutsche Bracke."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
-        "Verified from FCI Nomenclature No. 299 and FCI Standard No. 299 alongside common regional/multilingual names (Olper Bracke, German Bracke, Saksanajokoira)."
+        "Verified from FCI Nomenclature No. 299, FCI Standard No. 299, and The Dog API alongside common regional/multilingual names (Olper Bracke, German Bracke, Saksanajokoira)."
     },
 
     group: {
@@ -408,11 +426,16 @@ export const deutsche_bracke: Breed = {
           id: "fci-deutsche-bracke-nomenclature",
           role: "verified",
           locator: "Group 6 Scent hounds and related breeds; Section Scent hounds; Subsection Small-sized Hounds; Subject to a working trial."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.breed_group: Hound."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group classification formulated without prohibited registry, section, or trial terms per Rule 5."
     },
 
     origin: {
@@ -427,11 +450,16 @@ export const deutsche_bracke: Breed = {
           id: "scc-club-europe-est-brachet-allemand",
           role: "verified",
           locator: "Originaire du Sauerland (Germany)."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.origin: Germany (Westphalia in breed.history)."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
-        "Country (Germany) and regional origin (Westphalia and the Sauerland) verified from FCI Standard No. 299 and European breed-club archives."
+        "Country (Germany) and regional origin (Westphalia and the Sauerland) verified from FCI Standard No. 299, European breed-club archives, and The Dog API."
     },
 
     overview: {
@@ -461,11 +489,16 @@ export const deutsche_bracke: Breed = {
           id: "skk-deutsche-bracke-profile",
           role: "verified",
           locator: "Slow-driving hare/fox/rabbit hunting and pre-/post-shot tracking."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.description and breed.history: medium-sized tricolour German scenthound from Westphalia, 1896 club founding and 1900 unification."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
-        "Synthesized in original prose from FCI Standard No. 299, FCI Nomenclature No. 299, DBC, DBC Zuchtordnung (2016), SKK, SCC, and Royal Canin."
+        "Synthesized in original prose from FCI Standard No. 299, FCI Nomenclature No. 299, DBC, DBC Zuchtordnung (2016), SKK, SCC, Royal Canin, and The Dog API."
     },
 
     physical: {
@@ -480,11 +513,16 @@ export const deutsche_bracke: Breed = {
           id: "skk-deutsche-bracke-profile",
           role: "verified",
           locator: "Confirms short, soft, dense undercoat beneath the hard bristly topcoat."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "GET /breeds/{id}/colours lists a generic 17-colour species-wide palette including non-breed or faulted colours such as Brown/Chocolate, Brindle, Merle, Cream, etc."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
-        "All anatomical proportions, flesh-striped nose hallmark, ear dimensions (~14 x 9 cm), thick protective brush tail, coat texture, and white Bracken markings follow FCI Standard No. 299 (1997) and SKK."
+        "All anatomical proportions, flesh-striped nose hallmark, ear dimensions (~14 x 9 cm), thick protective brush tail, coat texture, and white Bracken markings follow FCI Standard No. 299 (1997) and SKK; The Dog API's generic 17-colour list was excluded."
     },
 
     "physical.height": {
@@ -504,16 +542,26 @@ export const deutsche_bracke: Breed = {
           id: "scc-brachet-allemand-profile",
           role: "verified",
           locator: "TAILLE: Hauteur au garrot: 40 à 53 cm."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.height.metric lists narrower sex-split bounds of 48–53 cm for males and 46–51 cm for females."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
-        "Preserved verbatim in published unit of centimetres (40 to 53 cm unsexed) from country-of-origin FCI Standard No. 299."
+        "Preserved verbatim in published unit of centimetres (40 to 53 cm unsexed) from country-of-origin FCI Standard No. 299, taking precedence over The Dog API's 48–53 / 46–51 cm bounds."
     },
 
     "physical.weight": {
-      reliability: "unavailable",
+      reliability: "reliable_source",
       sources: [
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.weight.metric: 18–25 kg (single breed-wide range applied to males and females)."
+        },
         {
           id: "fci-deutsche-bracke-official-standard",
           role: "cited",
@@ -530,9 +578,9 @@ export const deutsche_bracke: Breed = {
           locator: "Omits numeric weight bounds."
         }
       ],
-      verifiedOn: null,
+      verifiedOn: "2026-12-14",
       note:
-        "Neither FCI Standard No. 299, DBC, SCC (Poids: NP), SKK, nor Royal Canin publishes a numeric weight range for the Deutsche Bracke; left null rather than adopting unverified secondary estimates."
+        "Official FCI 299, SCC (Poids: NP), and SKK standards omit numeric weight limits; filled using The Dog API's 18 to 25 kg breed-wide range."
     },
 
     "physical.lifespanYears": {
@@ -542,10 +590,16 @@ export const deutsche_bracke: Breed = {
           id: "royal-canin-ca-deutsche-bracke",
           role: "verified",
           locator: "Breed specifics: Avg life expectancy: 10-12 years."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.life_span lists 10–14 years."
         }
       ],
-      verifiedOn: "2026-12-11",
-      note: "Verified from the FCI-partner Royal Canin Deutsche Bracke breed profile."
+      verifiedOn: "2026-12-14",
+      note:
+        "Retained Royal Canin's 10–12 year average life expectancy; logged The Dog API's broader 10–14 year range as conflicting."
     },
 
     "physical.sheddingLevel": {
@@ -580,7 +634,7 @@ export const deutsche_bracke: Breed = {
           locator: "Lefzen: Mäßig überfallend, Mundfalte klein; Kopf trocken."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
         "Moderately pendant lips with a small mouth corner and dry elongated head keep everyday drooling minimal."
     },
@@ -607,9 +661,14 @@ export const deutsche_bracke: Breed = {
           id: "scc-club-europe-est-brachet-allemand",
           role: "verified",
           locator: "Tireless hunting passion, extremely fine nose, sonorous continuous voice on warm trail."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.temperament: Intelligent, loyal, energetic, calm, confident."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -675,7 +734,7 @@ export const deutsche_bracke: Breed = {
           locator: "Very important that dogs of this breed work and live outdoors."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -707,7 +766,7 @@ export const deutsche_bracke: Breed = {
           locator: "Needs space and abundant exercise."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -725,7 +784,7 @@ export const deutsche_bracke: Breed = {
           locator: "Needs active outdoor living/working environment."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -743,7 +802,7 @@ export const deutsche_bracke: Breed = {
           locator: "Short soft dense undercoat beneath hard topcoat."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -756,13 +815,19 @@ export const deutsche_bracke: Breed = {
           locator: "Notes the breed thrives at home specifically when given a firm place in the family household."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
     nutrition: {
       reliability: "general_guidance",
-      sources: [],
+      sources: [
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "Typical 18–25 kg adult weight range informs portion planning."
+        }
+      ],
       verifiedOn: null,
       note:
         "General active medium hunting-breed veterinary nutrition guidance emphasizing seasonal caloric adjustment and two-meal feeding."
@@ -794,7 +859,7 @@ export const deutsche_bracke: Breed = {
           locator: "Avg life expectancy: 10-12 years."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
         "Synthesizes German DBC breeding regulations (2016), SKK, and Royal Canin transparently without inventing unverified disease prevalence or naming clubs/registries in user-facing text."
     },
@@ -813,7 +878,7 @@ export const deutsche_bracke: Breed = {
           locator: "Long (~14 cm), broad (~9 cm) close-fitting pendant ears (practical otitis externa relevance) and woodland hunting utilization."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
         "Explicitly distinguishes everyday drop-ear and fieldwork hazards from monitored German breeding-exclusion criteria without fabricating breed prevalence rates."
     },
@@ -845,7 +910,7 @@ export const deutsche_bracke: Breed = {
           locator: "Mandatory DNA genetic identity/parentage blood sample (§ 6), stud-book-requested HD radiography (§ 3 Abs. 2 Nr. 5), clinical freedom from entropion/ectropion, bite/premolar faults, epilepsy, cryptorchidism, and lifetime offspring cap of 20 puppies (§ 8)."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
         "Summarizes official German DBC pre-breeding screening and diversity rules without naming clubs or registries in user-facing prose."
     },
@@ -937,7 +1002,7 @@ export const deutsche_bracke: Breed = {
           locator: "Lifetime cap of 20 registered puppies per breeding dog to preserve genetic diversity."
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note: "Verified historical, anatomical, tail-function, and breeding-conservation facts."
     },
 
@@ -948,6 +1013,11 @@ export const deutsche_bracke: Breed = {
           id: "fci-deutsche-bracke-official-standard",
           role: "verified",
           locator: "Origin (Germany/Westphalia/Sauerland), height (40-53 cm), weight omitted, hard bristly short double coat, tricolour with white Bracken markings, long broad ears"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "Typical 18–25 kg adult weight range."
         },
         {
           id: "scc-brachet-allemand-profile",
@@ -970,11 +1040,11 @@ export const deutsche_bracke: Breed = {
           locator: "German breeding safeguards against HD, entropion/ectropion, epilepsy, bite faults, and inbreeding"
         }
       ],
-      verifiedOn: "2026-12-11",
+      verifiedOn: "2026-12-14",
       note:
-        "FAQ answers synthesize FCI Standard No. 299, DBC, DBC Zuchtordnung (2016), SKK, SCC, and Royal Canin without naming clubs or registries in user-facing prose."
+        "FAQ answers synthesize FCI Standard No. 299, DBC, DBC Zuchtordnung (2016), SKK, SCC, Royal Canin, and The Dog API without naming clubs or registries in user-facing prose."
     }
   },
 
-  updatedOn: "2026-12-11"
+  updatedOn: "2026-12-14"
 };

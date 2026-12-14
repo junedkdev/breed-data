@@ -14,8 +14,7 @@ export const bleu_de_gascogne_petit: Breed = {
     "Mały Gończy Gaskoński"
   ],
 
-  group:
-    "Scenthounds and related breeds; Section 1.2 — Medium-sized Hounds (with working trial)",
+  group: "Medium-sized Scenthounds and French Hunting Hounds",
 
   origin: {
     country: "France",
@@ -28,7 +27,7 @@ export const bleu_de_gascogne_petit: Breed = {
       sourcePage: "https://commons.wikimedia.org/wiki/File:Petitbleu2.jpg",
       title: "Petitbleu2.jpg",
       description:
-        "An adult male Petit Bleu de Gascogne standing in profile, showcasing its distinguished medium-sized Gascon scenthound build, slate-blue black-and-white mottled coat with black patches, tan eyebrow markings, long curled pendant ears, and sabre-carried tail.",
+        "Side view of a grown male Petit Bleu de Gascogne highlighting its balanced medium Gascon hound silhouette, black-and-white mottled slate-blue coat with black patches, tan brow spots, long folded pendant ears, and sabre-curved tail.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2018-12-15",
@@ -39,14 +38,14 @@ export const bleu_de_gascogne_petit: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Petitbleu2.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-10"
+      metadataCheckedOn: "2026-12-14"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Petitbleu4.jpg",
       sourcePage: "https://commons.wikimedia.org/wiki/File:Petitbleu4.jpg",
       title: "Petitbleu4.jpg",
       description:
-        "An adult female Petit Bleu de Gascogne displaying its well-proportioned, agile frame, gentle brown oval eyes framed by black facial patches and 'four-eyed' tan brow marks, slightly arched muzzle, and short dense slate-blue mottled coat.",
+        "A mature female Petit Bleu de Gascogne showing an athletic, well-balanced frame, warm oval brown eyes set within black facial patches and bright tan brow markings, a gently arched nasal bridge, and a dense short mottled blue coat.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2018-12-15",
@@ -57,27 +56,27 @@ export const bleu_de_gascogne_petit: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Petitbleu4.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-10"
+      metadataCheckedOn: "2026-12-14"
     }
   ],
 
   overview: {
     summary:
-      "Southwestern France's distinguished, slate-blue-mottled medium scenthound—a deliberate smaller counterpart of the Grand Bleu de Gascogne bred for hare shooting and big-game hunting, combining a famous deep howling voice and cold-trail mastery in the field with a calm, gentle, and obedient nature at home.",
+      "A refined, slate-blue-mottled medium scenthound from southwestern France—intentionally scaled down from the Grand Bleu de Gascogne for hare shooting and big-game tracking, blending a booming musical voice and cold-scent skill outdoors with calm, gentle devotion indoors.",
 
     description:
-      "The Petit Bleu de Gascogne—known in English as the Small Blue Gascony—is a refined, medium-sized French scenthound standing 52 to 58 cm in males and 50 to 56 cm in females, uniting noble Gascon heritage with brisk versatility. Far from being a toy or small breed ('Petit' refers to its smaller stature relative to the Grand Bleu de Gascogne and its traditional specialization on smaller game such as hare), it presents a well-proportioned, athletic silhouette: a well-supported back, compact well-coupled loin, gently sloping croup, long chest descending to elbow level with softly rounded ribs, flat let-down flank, sturdy well-boned limbs ending in oval tight black-nailed feet, and a fine tail reaching the hock and carried proudly in a sabre curve. Its classic French hound head pairs a slightly domed skull with a subtle ogival crown and mild stop, a strong often slightly arched nasal bridge equal in length to the skull, a broad open-nostrilled black nose, lean cheeks, scissor bite, gentle brown oval eyes, and moderately thin curled pendant ears reaching at least to the tip of the nose, set over a well-proportioned neck with a hint of dewlap. Clad in a short, medium-thick, dense coat entirely mottled in black and white to produce an unmistakable slate-blue sheen—accented by black ear-and-eye patches, a characteristic small oval black crown spot, and vivid tan brow markings ('quatroeuiller')—it is calm, affectionate, and responsive indoors, yet remains a passionate, resonant-voiced countryside tracker unsuited to city apartments.",
+      "Known in English as the Small Blue Gascony, the Petit Bleu de Gascogne is an athletic, noble medium French scenthound standing 52 to 58 cm in males and 50 to 56 cm in females, uniting classic Gascon hound heritage with nimble all-round fieldwork. The word 'Petit' does not indicate a toy dog—it simply marks its smaller frame compared with the towering Grand Bleu de Gascogne and its traditional role on smaller quarry such as hare. Its balanced build pairs a firm back, compact well-knit loin, mildly sloping croup, long chest reaching elbow level with gently rounded ribs, flat let-down flank, sturdy well-boned legs ending in tight oval black-nailed feet, and a fine tail reaching the hock and carried high in a sabre curve. The refined hound head features a slightly domed skull with a subtle pointed crown and gentle stop, a strong often slightly arched nasal bridge matching skull length, a wide black open-nostrilled nose, dry cheeks, scissor bite, soft brown oval eyes, and moderately thin curled pendant ears reaching at least to the nose tip, carried on a well-set neck with a light dewlap. Covered in a short, dense, medium-thick coat mottled throughout in black and white for a slate-blue sheen—finished with black ear-and-eye patches, a classic small oval black spot on the crown, and vivid tan brow marks ('quatroeuiller')—this hound is peaceful and responsive inside the house yet remains a loud-voiced, nose-driven rural tracker unsuited to city flats.",
 
     history:
-      "Originating in Gascony in southwestern France, the Petit Bleu de Gascogne was created through a deliberate reduction in size of the ancient Grand Bleu de Gascogne—a lineage tracing back centuries alongside France's historic Saint-Hubert hounds—specifically tailored for hunters pursuing hare and smaller game on foot with a shotgun (chasse à tir) while retaining the scenting brilliance and majestic deep voice of its larger forebear. One of four distinct Gascon blue hounds (alongside the Grand Bleu, Griffon Bleu, and Basset Bleu de Gascogne), it achieved definitive international recognition in October 1963, with its updated authoritative description published in August 2023. Remaining deeply rooted in French rural hunting culture, it is still bred actively across southern and central France for hare shooting and big-game pack work, while remaining quite rare outside France.",
+      "Hailing from Gascony in southwestern France, the Petit Bleu de Gascogne was purposefully developed as a smaller version of the ancient Grand Bleu de Gascogne—a historic French lineage linked with old Saint-Hubert hounds—so hunters walking on foot with shotguns (chasse à tir) could pursue hare and smaller game without sacrificing the cold-scent talent and deep, carrying voice of the larger breed. One of four blue Gascon hound varieties alongside the Grand Bleu, Griffon Bleu, and Basset Bleu de Gascogne, it gained full international recognition in October 1963, with its latest official revision published in August 2023. Deeply woven into French countryside hunting traditions, it stays active across southern and central France for hare shooting and big-game pack hunting, while remaining uncommon abroad.",
 
     originalPurpose:
-      "Versatile Gascon hunting scenthound bred primarily for shooting hunts on hare (chasse à tir) and occasionally hunting to hounds (à courre), as well as tracking and holding big game.",
+      "All-round Gascon hunting scenthound bred mainly for foot-hunting hare with a gun (chasse à tir) and occasionally pack hunting (à courre), as well as trailing and baying big game.",
 
     currentRoles: [
-      "Working medium-sized pack and solo hunting scenthound for hare shooting and big-game tracking in rural France and Europe",
-      "Organised scent-trailing and hunting-aptitude field-trial hound",
-      "Active countryside tracking, nosework, and hiking companion for experienced rural owners"
+      "Medium-sized pack and solo hunting hound for hare shooting and big-game trailing across rural France and Europe",
+      "Structured scent-trailing and hunting-aptitude hound",
+      "Active rural tracking, nosework, and countryside hiking partner for experienced owners"
     ]
   },
 
@@ -97,9 +96,15 @@ export const bleu_de_gascogne_petit: Breed = {
     },
 
     weight: {
-      unit: null,
-      male: null,
-      female: null
+      unit: "kg",
+      male: {
+        min: 18,
+        max: 25
+      },
+      female: {
+        min: 16,
+        max: 22
+      }
     },
 
     lifespanYears: {
@@ -108,43 +113,43 @@ export const bleu_de_gascogne_petit: Breed = {
     },
 
     coatType:
-      "Short, medium-thick (demi-gros), well-supplied dense coat lying smoothly over supple, black or heavily black-marbled skin (never entirely white skin) with black mucous membranes.",
+      "Short, medium-thick, dense coat lying flat over supple skin that is black or heavily marbled with black (never completely white) and paired with black mucous membranes.",
 
     coatLength: "Short",
 
     coatColors: [
-      "Entirely mottled black and white giving a distinctive slate-blue sheen, with or without more or less extensive black patches",
-      "Typically marked with two black head patches covering the ears and surrounding the eyes to the cheeks, separated across the crown by a white interval often carrying a characteristic small oval black spot",
-      "Tan markings above the brow ridges creating a 'four-eyed' (quatroeuiller) look, plus tan traces on cheeks, lips, inner ears, legs, and under the tail (any colour outside this pattern is disqualifying)"
+      "Completely mottled in black and white to create a slate-blue sheen, with or without larger black patches",
+      "Usually framed by two black head patches over the ears and around the eyes to the cheeks, separated across the crown by a white band often marked with a small oval black spot",
+      "Bright tan spots above each brow creating a 'four-eyed' (quatroeuiller) appearance, plus tan touches on the cheeks, lips, inner ears, legs, and under the tail; any other colour pattern is disqualifying"
     ],
 
     sheddingLevel:
-      "Moderate; the short, dense, medium-thick coat sheds steadily year-round with mild seasonal increases, easily managed by weekly brushing",
+      "Moderate; the short, dense, medium-thick coat sheds lightly all year with modest seasonal increases, staying neat with weekly brushing",
 
     droolingLevel:
-      "Low to moderate; lips are not overly thick or overdeveloped, though a slight throat dewlap and classic hound flews can leave occasional moisture after drinking or warm-weather trailing",
+      "Low to moderate; lips are lighter and less heavy than in giant hounds, though classic flews and a slight throat dewlap can leave occasional dampness after drinking or warm-weather trailing",
 
     distinctiveFeatures: [
-      "Well-proportioned, distinguished medium-sized French scenthound intentionally reduced in stature from the Grand Bleu de Gascogne for agile shooting-hunt versatility",
-      "Height at the withers of 52 to 58 cm for males and 50 to 56 cm for females",
-      "Slightly domed skull without excessive breadth, lightly marked occiput, subtle ogival crown seen from above, mild stop, and strong often slightly arched (Roman-nosed) muzzle matching skull length",
-      "Broad black nose with well-opened nostrils, lean cheeks, upper lip overlapping the lower without heaviness, and square-set scissor bite (over- or undershot bite disqualifying)",
-      "Brown oval eyes radiating a calm, gentle expression (light eyes disqualifying)",
-      "Moderately thin, characteristically curled/folded (papillotées) pendant ears long enough to reach at least the tip of the nose",
-      "Good-length neck with a small dewlap, well-supported back, compact well-coupled loin, long elbow-deep chest with softly rounded ribs, flat let-down flank, and oval tight black-nailed feet",
-      "Fine tail reaching the point of the hock and carried proudly in a sabre curve",
-      "Short, medium-thick dense coat entirely mottled black-and-white to produce a slate-blue sheen, accented by black ear-and-eye patches, a classic small oval black crown spot, and vivid tan 'four-eyed' brow markings over supple dark-marbled skin"
+      "Balanced, noble medium French scenthound purposefully scaled down from the Grand Bleu de Gascogne for nimble shooting-hunt work",
+      "Shoulder height of 52 to 58 cm in males and 50 to 56 cm in females, with typical adult weight around 18 to 25 kg for males and 16 to 22 kg for females",
+      "Gently domed skull of moderate breadth, subtly marked occiput, mild ogival crown from above, soft stop, and strong often slightly arched nasal bridge equal in length to the skull",
+      "Wide black nose with open nostrils, dry cheeks, upper lip covering the lower without heaviness, and square-set scissor bite",
+      "Oval brown eyes with a soft, calm look (light eyes are disqualifying)",
+      "Moderately thin, characteristically folded and curled (papillotées) pendant ears reaching at least to the tip of the nose",
+      "Well-proportioned neck with a hint of dewlap, firm back, compact loin, long elbow-deep chest with gently rounded ribs, flat let-down flank, and tight oval black-nailed feet",
+      "Slender tail reaching the point of the hock and carried proudly in a sabre curve",
+      "Short, dense coat mottled black and white for a slate-blue sheen, accented by black ear-and-eye patches, a signature small oval black crown spot, and vivid tan 'four-eyed' brow markings over dark-marbled skin"
     ]
   },
 
   temperament: {
     traits: [
-      "Calm, gentle, affectionate, and easygoing indoors—bonding warmly with its handler and settling peacefully in a family home once its daily outdoor scenting needs are met",
-      "Sociable, cooperative pack hound that gets along remarkably well with other dogs and obeys commands readily when trained consistently",
-      "Methodical, conscientious, and tireless hunter with an extraordinary cold-scent nose capable of working overnight hare trails across ground and brush ('rapproché') and courageously holding big game at bay without aggression",
-      "Endowed with a famous, deeply resonant, modulated howling voice ('hurleur') that carries across hills and valleys as soon as it strikes a fresh scent",
-      "Independent and single-minded once locked onto a compelling scent trail—requiring secure fencing or a long tracking line outside safe hunting grounds",
-      "Unsuitable solely as a sedentary city companion; thrives on regular countryside exploration, hunting, or structured scent work"
+      "Peaceful, gentle, loving, and relaxed inside the home—bonding closely with its people and settling calmly once daily outdoor scenting needs are fulfilled",
+      "Friendly, cooperative pack hound that mixes smoothly with other dogs and listens well to consistent training",
+      "Diligent, methodical, and tireless hunter with an acute cold-scent nose capable of working overnight hare trails across brush and ground ('rapproché') and bravely baying big game without aggression",
+      "Famed for a deep, resonant, modulated howling voice ('hurleur') that echoes across countryside valleys as soon as it picks up fresh scent",
+      "Single-minded and independent once locked onto a scent trail, requiring secure fencing or a long tracking line outside safe hunting territory",
+      "Poor match for a purely sedentary city life; needs regular countryside outings, hunting, or organized scent work"
     ],
 
     scores: {
@@ -163,7 +168,7 @@ export const bleu_de_gascogne_petit: Breed = {
   care: {
     exercise: {
       level:
-        "High; an enduring, sustained-pace countryside scenthound needing ample rural space, vigorous daily walks or runs, and regular scent-trailing stimulation to stay balanced",
+        "High; an enduring, steady-paced countryside scenthound that needs open rural space, energetic daily walks or runs, and regular scent-trailing outlets to stay content",
 
       minutesPerDay: {
         min: 60,
@@ -171,10 +176,10 @@ export const bleu_de_gascogne_petit: Breed = {
       },
 
       activities: [
-        "Active hunting fieldwork (hare shooting, pack trailing, and big-game tracking where legally practiced)",
-        "Structured tracking, mantrailing, nosework, and long-line countryside scent exploration",
-        "Long brisk rural hikes, trail running, and endurance countryside walks",
-        "Supervised outdoor running and pack play inside a large, securely fenced yard"
+        "Legal hunting fieldwork including hare shooting, pack trailing, and big-game tracking",
+        "Structured tracking, mantrailing, nosework, and long-line rural scent walks",
+        "Brisk countryside hikes, trail running, and endurance walks",
+        "Supervised running and pack play inside a spacious, securely fenced yard"
       ]
     },
 
@@ -182,31 +187,31 @@ export const bleu_de_gascogne_petit: Breed = {
       level: "Low",
 
       brushing:
-        "Minimal, straightforward coat care—brush weekly with a rubber hound mitt or soft bristle brush to lift loose hair and woodland dust from the short, dense coat.",
+        "Very easy coat maintenance—go over the short, dense coat weekly with a rubber grooming mitt or soft bristle brush to clear loose hair and field dust.",
 
       bathing:
-        "Bathe only occasionally when muddy or smelly after field outings using a gentle canine shampoo.",
+        "Bathe only occasionally when muddy or smelly after outdoor trips using a mild dog shampoo.",
 
       notes: [
-        "Inspect and gently clean the long, curled (papillotées) pendant ears weekly—and after every wet or brushy outing—as restricted airflow and ground-brushing ear tips invite wax buildup, burrs, and outer ear infections.",
-        "Trim strong black nails regularly so the oval tight toes stay well-arched over rugged ground.",
-        "Check oval paws, pads, and eyes for thorns, grass awns, or ticks after countryside runs, and brush teeth several times weekly using canine enzymatic toothpaste."
+        "Check and gently clean the long, curled (papillotées) pendant ears every week—and after every wet or brushy outing—since limited airflow and ground-brushing tips trap dampness, burrs, and wax.",
+        "Trim hard black nails regularly so the tight oval toes remain well-arched over rough ground.",
+        "Look over paws, pads, and eyes after woodland runs for thorns, grass seeds, or ticks, and brush teeth several times a week with enzymatic dog toothpaste."
       ]
     },
 
     training: {
       difficulty:
-        "Moderate; noticeably more tractable, responsive, and willing to obey commands than many independent scenthounds, yet still driven by an intense nose that demands patient, positive, early recall work",
+        "Moderate; generally more willing, attentive, and responsive to commands than many independent scenthounds, though its keen nose still calls for patient, positive recall work from puppyhood",
 
       tips: [
-        "Start calm, positive, reward-based recall and whistle training early while practicing on a long tracking line in scent-rich areas.",
-        "Channel its natural cold-trailing diligence into legitimate scent games, tracking, or fieldwork rather than expecting effortless off-leash obedience around wild rabbits or deer.",
-        "Use gentle, consistent guidance—its calm, sensitive nature responds far better to praise and teamwork than harshness.",
-        "Keep securely fenced or leashed near roads, as a hot hare scent can quickly draw a trailing hound miles away."
+        "Build reliable recall and whistle cues early using calm, reward-based practice on a long tracking line in scent-heavy spots.",
+        "Put its cold-trailing focus to work in scent games, mantrailing, or hunting rather than expecting effortless off-leash recall around wild hares or deer.",
+        "Keep training gentle and consistent—this calm, sensitive hound responds much better to praise and teamwork than harshness.",
+        "Maintain secure fencing and leash control near roads, since a fresh trail can draw a hound far afield."
       ],
 
       socialization:
-        "Gentle, positive early exposure to diverse people, calm dogs, household noises, and everyday sights preserves its friendly, steady temperament and prevents shyness."
+        "Positive, gradual early exposure to varied people, friendly dogs, household sounds, and everyday settings nurtures its naturally calm, sociable outlook and prevents shyness."
     },
 
     livingEnvironment: {
@@ -214,74 +219,74 @@ export const bleu_de_gascogne_petit: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Temperate four-season European countryside climates—hardy and enduring outdoors, though long hot-weather runs should shift to cool dawn or evening hours",
-        "Rural homes or spacious countryside properties with a tall, securely fenced yard and ready access to fields, woods, or hunting grounds",
-        "Explicitly unsuited to city apartments or close noise-sensitive urban streets due to its resonant, carrying howling voice and strong need for outdoor space"
+        "Four-season temperate countryside climates—tough and enduring outdoors, though long hot-weather runs are best scheduled for cool mornings or evenings",
+        "Rural homes or spacious country properties with a tall, securely fenced yard and direct access to fields, woods, or hunting ground",
+        "Unsuitable for city flats or tight noise-sensitive neighbourhoods because of its loud, carrying howling voice and need for wide outdoor space"
       ],
 
       aloneTimeTolerance:
-        "Low to moderate; bred for centuries as a sociable pack hound, it thrives on canine or human company and may howl or grow restless if isolated alone for long stretches."
+        "Low to moderate; shaped for generations as a social pack hound, it thrives on human or canine companionship and may howl or grow restless when left alone for long hours."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced active medium-breed dog food matched to age and seasonal hunting or hiking workload.",
+      "Complete, balanced active medium-breed dog food matched to life stage and seasonal hunting or hiking workload.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured small meals daily until roughly six months of age on a balanced medium-breed growth formula.",
+        "Three to four measured small meals daily until roughly six months old on a balanced medium-breed puppy formula.",
       adult:
-        "Two measured meals daily on a consistent schedule, scaling calories upward during strenuous autumn-winter hunting seasons.",
+        "Two measured meals a day on a steady schedule, raising energy density during heavy autumn and winter hunting months.",
       senior:
-        "Two portion-controlled meals daily calibrated for lower senior activity and lean joint health."
+        "Two portion-controlled meals daily tailored for lower senior output and lean joint health."
     },
 
     guidelines:
-      "Feed measured daily portions tailored to exercise intensity so this well-proportioned medium scenthound stays lean, athletic, and hard-muscled—active field packs burning hours on cold trails require higher energy and protein density than off-season dogs, while under-exercised companions can gain excess weight quickly. Divide adult rations into two meals with calm rest before and after vigorous running as a sensible deep-chested hound precaution, and provide clean fresh water continuously.",
+      "Measure daily meals carefully to keep this athletic 16 to 25 kg scenthound lean and hard-muscled—active packs working long cold trails need extra calories and protein, while quieter companions can gain excess weight quickly. Split adult rations into two meals with calm rest around vigorous exercise as a sensible precaution for deep-chested hounds, and keep clean water continuously available.",
 
     considerations: [
-      "Keep adults strictly trim to preserve sustained endurance and protect hips, hocks, and elbow joints.",
-      "Split daily rations into two meals and avoid intense sprinting immediately before or after eating as a general precaution for deep-chested medium-to-large hounds.",
-      "Transition gradually between diet formulas over five to seven days."
+      "Keep adults lean to support lasting stamina and protect hips, hocks, and elbows.",
+      "Divide daily food into two meals and avoid hard running right before or after eating as a general deep-chested hound safeguard.",
+      "Switch diets gradually over five to seven days."
     ],
 
     note:
-      "Exact daily gram quantities depend on individual adult build (a fixed numeric adult weight range is not established internationally) and seasonal hunting workload. Consult a veterinarian to establish exact portions."
+      "Exact daily portions vary widely with individual adult build (typically 18 to 25 kg for males and 16 to 22 kg for females) and seasonal fieldwork; consult a veterinarian to set exact amounts."
   },
 
   health: {
     overview:
-      "Because the Petit Bleu de Gascogne is an uncommon regional French hunting hound with relatively small global numbers outside France, large-scale epidemiological health statistics are limited (Nordic breed documentation explicitly notes that small local populations prevent definitive breed-wide health assessment), though it is generally regarded as a hardy, functional working breed with an average life expectancy of 10 to 12 years. No widespread breed-specific genetic disease is currently established across the breed; however, a November 2025 peer-reviewed case and whole-genome sequencing study documented an isolated young Petit Bleu de Gascogne with a progressive Neuronal Ceroid Lipofuscinosis (NCL)-like lysosomal storage disorder (causing hind-limb weakness, anxiety/hallucinations, progressive vision loss, ataxia, and diffuse brain atrophy by ~23 months) associated with combined homozygous missense variants in AP3B1 and TRAPPC9—an emerging single-case finding whose broader breed impact remains under study. Practical lifelong veterinary care centers on diligent ear-canal hygiene for its long, curled pendant ears (preventing otitis externa), routine joint and eye soundness monitoring, fieldwork injury and woodland-parasite protection, and sensible deep-chested bloat (GDV) precautions.",
+      "As a relatively rare regional French hunting hound with small populations outside France, large-scale breed-wide health data are sparse (Nordic breed records explicitly note that tiny local numbers prevent definitive population-level health conclusions), though the breed is broadly regarded as a tough, functional working hound with a typical lifespan of 10 to 12 years. No widespread inherited genetic disorder is currently established across the breed; however, a November 2025 peer-reviewed case and whole-genome sequencing study reported a single young Petit Bleu de Gascogne with a progressive Neuronal Ceroid Lipofuscinosis (NCL)-like lysosomal storage disease (marked by hind-limb weakness, anxiety and hallucinatory episodes, progressive vision loss, ataxia, and diffuse brain atrophy by roughly 23 months) linked to combined homozygous missense variants in AP3B1 and TRAPPC9—an isolated emerging case whose wider breed frequency remains unknown. Everyday veterinary care centers on diligent care of its long curled pendant ears against outer ear infections, routine joint and eye checks, fieldwork injury and woodland-parasite protection, and sensible deep-chested bloat (GDV) precautions.",
 
     commonConditions: [
-      "Otitis externa (outer ear infections) and ear-tip trauma — the most practical conformation-linked everyday concern, as long curled pendant ears reaching the nose tip restrict ear-canal airflow and pick up moisture, burrs, and scratches during woodland trailing",
-      "Fieldwork trauma and woodland parasite/pathogen exposure — briar lacerations, paw cuts, grass awns, ticks, fleas, internal worms, and hunting-region infections (such as leptospirosis or Aujeszky's disease where wild boar are hunted)",
-      "Rare emerging neurodegenerative finding (NCL-like lysosomal storage disorder; AP3B1 / TRAPPC9) — a single November 2025 peer-reviewed case report identified progressive neurodegeneration, vision loss, and brain atrophy in one young Petit Bleu de Gascogne homozygous for missense variants in both AP3B1 and TRAPPC9 (unaffected breed controls were homozygous for at most one variant); prevalence across the breed is unknown and not established as a common condition",
-      "General medium-to-large deep-chested scenthound precautions — routine veterinary vigilance for hip dysplasia, eyelid irritation (entropion/ectropion), and gastric dilatation-volvulus (GDV / bloat), though breed-specific prevalence data are not established"
+      "Outer ear infections (otitis externa) and ear-tip scrapes — the most frequent anatomy-linked everyday concern, as long curled pendant ears reaching the nose tip limit airflow and collect moisture, burrs, and brush scratches",
+      "Fieldwork injuries and woodland parasite or pathogen exposure — briar cuts, paw tears, grass awns, ticks, fleas, worms, and hunting-region infections such as leptospirosis or Aujeszky's disease where wild boar are hunted",
+      "Isolated emerging neurodegenerative case (NCL-like lysosomal storage disorder; AP3B1 / TRAPPC9) — a single November 2025 peer-reviewed case report documented progressive neurodegeneration, vision loss, and brain atrophy in one young Petit Bleu de Gascogne homozygous for missense variants in both AP3B1 and TRAPPC9 (unaffected breed controls were homozygous for at most one variant); broader breed prevalence is unknown and not established as common",
+      "General medium-to-large deep-chested hound precautions — routine clinical awareness for hip dysplasia, eyelid irritation (entropion/ectropion), and gastric dilatation-volvulus (GDV / bloat), though breed-specific rates are not established"
     ],
 
     preventiveCare: [
-      "Work with conscientious, health-transparent breeders who confirm functional hunting soundness, sound hips, clear eyes, clean bite/conformation, and documented parentage (DNA identification).",
-      "Inspect and gently clean the long curled pendant ears weekly—and dry thoroughly after rain, dew, or water crossings—to prevent recurrent outer ear infections.",
-      "Maintain core vaccinations (including rabies and leptospirosis for rural hunting hounds), year-round tick, flea, and internal parasite prevention, regular nail trims, and routine toothbrushing.",
-      "Keep adults lean, feed two measured meals daily with calm post-meal rest for deep-chested bloat safety, and schedule annual veterinary wellness checks."
+      "Choose health-transparent breeders who prioritize working soundness, healthy hips, clear eyes, clean bite and sound structure, and documented parentage (DNA identification).",
+      "Check and gently clean the long curled pendant ears weekly—and dry them thoroughly after rain, dew, or water crossings—to prevent recurring outer ear infections.",
+      "Keep core vaccinations up to date (including rabies and leptospirosis for rural hunting hounds), maintain year-round tick, flea, and worm protection, trim nails regularly, and brush teeth several times weekly.",
+      "Maintain a lean body condition, split adult rations into two daily meals with calm post-meal rest for deep-chested bloat safety, and schedule annual veterinary wellness visits."
     ],
 
     recommendedScreenings: [
-      "Comprehensive pre-breeding veterinary soundness evaluation covering dentition/scissor bite, clear brown eyes and healthy eyelids, cardiac auscultation, and orthopaedic gait/joint soundness",
-      "Radiographic hip dysplasia (HD) evaluation as prudent pre-breeding best practice for active medium-to-large hunting hounds (though not universally mandated)",
-      "DNA parentage identification profile prior to breeding where practiced in national registration programs"
+      "Thorough pre-breeding veterinary soundness exam covering scissor bite, clear brown eyes and healthy eyelids, heart auscultation, and orthopaedic gait and joint health",
+      "Radiographic hip dysplasia (HD) scoring as prudent pre-breeding best practice for active medium-to-large hunting hounds (though not universally required)",
+      "DNA parentage profile before breeding where used in national breeding programs"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental checks to keep the scissor bite and gums healthy.",
+      "Brush teeth several times a week with enzymatic dog toothpaste and book routine veterinary dental checks to keep the scissor bite and gums healthy.",
 
     earCare:
-      "Inspect the long, curled (papillotées) pendant ears weekly—and after every woodland run—clearing burrs, moisture, and wax buildup gently with a veterinarian-approved ear cleanser to prevent otitis externa.",
+      "Check the long, curled (papillotées) pendant ears weekly and after every brushy run, gently removing burrs, dampness, and wax with a vet-approved ear cleanser to help prevent outer ear infections.",
 
     skinCare:
-      "Brush the short, dense coat weekly and inspect the supple, dark-marbled skin and oval paws thoroughly after brush or countryside runs for ticks, thorns, and scrapes."
+      "Brush the short, dense coat weekly and inspect the supple, dark-marbled skin and oval paws closely after countryside runs for ticks, thorns, and scrapes."
   },
 
   suitability: {
@@ -292,71 +297,73 @@ export const bleu_de_gascogne_petit: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Active rural hunters seeking a fine-nosed, deep-voiced, easy-to-pack medium scenthound specializing in hare shooting and big-game tracking",
-      "Experienced, outdoorsy countryside households with a large securely fenced property able to supply 60 to 90 minutes or more of daily exercise and scent-working engagement",
-      "Multi-dog rural families wanting a calm, gentle, affectionate, low-grooming hound that thrives in canine company"
+      "Active rural hunters wanting a fine-nosed, deep-voiced, pack-friendly medium scenthound for hare shooting and big-game tracking",
+      "Experienced countryside owners with a spacious, securely fenced yard able to commit 60 to 90 minutes or more daily to exercise and scent work",
+      "Multi-dog rural households looking for a calm, gentle, affectionate, low-grooming hound that enjoys canine company"
     ],
 
     notIdealFor: [
-      "City apartments, urban suburbs, or close noise-sensitive neighbours where a deep, carrying howling hound voice causes complaints",
-      "Purely sedentary companion households or first-time owners expecting effortless off-leash recall around wild hares, deer, or woodland scents",
-      "Busy homes leaving a sociable pack-bred hound isolated alone for long daily hours",
-      "Unfenced properties near busy roads"
+      "City apartments, tight suburbs, or noise-sensitive neighbours where a deep, carrying howling voice creates conflict",
+      "Inactive companion homes or first-time owners expecting effortless off-leash recall around wild hares, deer, or woodland trails",
+      "Households leaving a sociable pack-bred hound isolated alone for long hours every day",
+      "Unfenced yards near busy roads"
     ]
   },
 
   funFacts: [
-    "Despite its name, 'Petit' ('small') does not mean the Petit Bleu de Gascogne is a small lapdog—at 50 to 58 cm tall, it is a solid medium-sized hound named for being deliberately scaled down from the Grand Bleu de Gascogne and geared primarily toward smaller game such as hare.",
-    "Look closely at the white strip between the two black patches on the crown of a Petit Bleu de Gascogne's head: the breed frequently carries a small, distinctive oval black spot right in the centre of the crown.",
-    "Its vivid tan spots placed directly above each brown eye give the breed the classic French hunting nickname 'quatroeuiller'—literally creating the illusion of having 'four eyes.'",
-    "Long treasured by French hunters for its musical baying, the breed's official French working description highlights a deep, resonant, modulated howling voice ('hurleur') that signals the very first hint of an overnight scent trail.",
-    "Its famously folded, curled pendant ears—called 'papillotées' in French—must be long enough to reach at least to the tip of its black nose, helping sweep scent particles upward while trailing."
+    "Despite its name, 'Petit' ('small') does not mean a lapdog—at 50 to 58 cm tall, it is a sturdy medium hound named for being purposefully scaled down from the Grand Bleu de Gascogne and geared mainly toward smaller quarry like hare.",
+    "Between the two black patches on the head, the white strip across the crown frequently displays a small, signature oval black spot right in the centre.",
+    "Bright tan spots positioned right above each brown eye earned the breed the traditional French hunting nickname 'quatroeuiller'—giving the look of having 'four eyes.'",
+    "Prized by French hunters for its musical baying, the breed is celebrated for a deep, resonant, modulated howling voice ('hurleur') that rings out the moment it finds an overnight scent trail.",
+    "Its characteristically folded, curled pendant ears—known in French as 'papillotées'—are long enough to reach at least to the tip of its black nose, helping channel scent upward while trailing."
   ],
 
   faq: [
     {
       question: "What is a Petit Bleu de Gascogne?",
       answer:
-        "The Petit Bleu de Gascogne (Small Blue Gascony) is a medium-sized, slate-blue-mottled French scenthound from Gascony—a deliberate smaller counterpart of the Grand Bleu de Gascogne bred for hare shooting and big-game tracking, celebrated for its fine cold-scent nose, deep howling voice, and calm, affectionate nature."
+        "Also called the Small Blue Gascony, the Petit Bleu de Gascogne is a medium-sized, slate-blue-mottled French scenthound from Gascony—intentionally scaled down from the Grand Bleu de Gascogne for hare shooting and big-game tracking, loved for its cold-scent nose, booming howling voice, and calm, affectionate character."
     },
     {
-      question: "How tall and heavy is a Petit Bleu de Gascogne?",
+      question: "How big is a Petit Bleu de Gascogne?",
       answer:
-        "Adult males stand 52 to 58 cm at the withers and adult females stand 50 to 56 cm. Official international and French breed authorities do not publish a fixed numeric weight range, emphasizing balanced medium-hound proportion and athletic condition instead."
+        "Adult males stand 52 to 58 cm at the shoulder and adult females stand 50 to 56 cm, with typical adult weights around 18 to 25 kg for males and 16 to 22 kg for females."
     },
     {
       question: "How long does a Petit Bleu de Gascogne live?",
       answer:
-        "Generally a hardy, functional French hunting hound, the Petit Bleu de Gascogne has a typical average life expectancy of 10 to 12 years with lean nutrition, attentive ear care, and regular veterinary checkups."
+        "Generally a hardy, functional French hunting hound, the Petit Bleu de Gascogne typically lives 10 to 12 years with lean nutrition, attentive ear hygiene, and regular veterinary care."
     },
     {
-      question: "Can a Petit Bleu de Gascogne live in an apartment or as a purely companion pet?",
+      question: "Can a Petit Bleu de Gascogne live in an apartment or as a casual city pet?",
       answer:
-        "No. French and Nordic canine authorities explicitly advise against city or apartment living—although calm and loving indoors, its carrying deep howling voice, intense scent drive, and daily need for countryside space and tracking outlets make a rural house with a securely fenced yard essential."
+        "No. Although gentle and peaceful indoors, its loud carrying howling voice, strong scent drive, and daily need for open rural space and tracking outlets make a countryside house with a securely fenced yard essential."
     },
     {
       question: "How much grooming and shedding should I expect from a Petit Bleu de Gascogne?",
       answer:
-        "Coat grooming is minimal: its short, medium-thick dense coat sheds moderately and stays clean with weekly brushing and occasional baths. Focus routine upkeep on inspecting and cleaning its long, curled pendant ears weekly to prevent ear infections, trimming nails, and brushing teeth."
+        "Coat care is easy: its short, dense, medium-thick coat sheds moderately and stays tidy with weekly brushing and occasional baths. Focus routine care on checking and cleaning its long, curled pendant ears weekly to prevent ear infections, trimming nails, and brushing teeth."
     },
     {
       question: "Are Petit Bleu de Gascogne dogs good with children, other dogs, and training?",
       answer:
-        "Yes—they are calm, gentle, affectionate with family, remarkably sociable with other dogs thanks to their pack-hunting heritage, and easier to obey commands than many scenthounds. Even so, strong nose-driven independence outdoors requires early, positive recall training and secure fencing."
+        "Yes—they are calm, gentle, loving with family, notably friendly with other dogs thanks to their pack-hunting roots, and more responsive to commands than many scenthounds. Still, strong nose-driven focus outdoors requires early positive recall training and secure fencing."
     },
     {
       question: "How is a Petit Bleu de Gascogne different from a Grand Bleu or Basset Bleu de Gascogne?",
       answer:
-        "All share the signature slate-blue black-and-white mottled Gascon coat, black head patches, and tan brow marks, but differ in stature and build: the Petit Bleu is a medium-sized 50-to-58-cm hound scaled down from the towering Grand Bleu de Gascogne for agile hare shooting, whereas the Basset Bleu de Gascogne is a much shorter-legged, low-slung basset hound."
+        "All share the slate-blue black-and-white mottled Gascon coat, black head patches, and tan brow marks, but differ in height and build: the Petit Bleu is a medium 50 to 58 cm hound scaled down from the much taller Grand Bleu de Gascogne for agile hare shooting, while the Basset Bleu de Gascogne is a shorter-legged, low-slung basset hound."
     },
     {
-      question: "What are the main health concerns for a Petit Bleu de Gascogne?",
+      question: "What health concerns should Petit Bleu de Gascogne owners watch for?",
       answer:
-        "Broadly regarded as a hardy working hound with limited large-scale health statistics due to small populations outside France, its main everyday care concern is outer ear infections in its long curled pendant ears—alongside fieldwork injuries, woodland parasites, routine deep-chested bloat and joint vigilance, and a rare November 2025 single-case report of an NCL-like neurodegenerative disorder linked to AP3B1 and TRAPPC9 variants."
+        "Broadly viewed as a robust working hound with limited large-scale health statistics outside France, its main everyday care risk is outer ear infections in its long curled pendant ears—alongside fieldwork scrapes, woodland parasites, routine deep-chested bloat and joint awareness, and a rare November 2025 single-case report of an NCL-like neurodegenerative disorder linked to AP3B1 and TRAPPC9 variants."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
+    "the-dog-api",
     "fci-petit-bleu-de-gascogne-official-standard",
     "fci-petit-bleu-de-gascogne-nomenclature",
     "scc-petit-bleu-de-gascogne-profile",
@@ -370,11 +377,16 @@ export const bleu_de_gascogne_petit: Breed = {
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
-      note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Scientific Name: Canis lupus familiaris (Domestic Dog)"
+        }
+      ],
+      verifiedOn: "2026-12-14",
+      note: "Domestic dog taxonomic name verified via NatureServe Explorer."
     },
 
     alternateNames: {
@@ -384,11 +396,16 @@ export const bleu_de_gascogne_petit: Breed = {
           id: "fci-petit-bleu-de-gascogne-nomenclature",
           role: "verified",
           locator: "Official multilingual names: PETIT BLEU DE GASCOGNE (FR), SMALL BLUE GASCONY (EN), KLEINER BLAUER GASCOGNE LAUFHUND (DE), PEQUEÑO SABUESO AZUL DE GASCUÑA (ES)."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names: Small Blue Gascony Hound."
         }
       ],
-      verifiedOn: "2026-12-10",
+      verifiedOn: "2026-12-14",
       note:
-        "Verified from FCI Nomenclature No. 31 alongside common English ('Small Blue Gascony Hound') and Polish ('Mały Gończy Gaskoński') names."
+        "Verified from FCI Nomenclature No. 31 and The Dog API alongside Polish ('Mały Gończy Gaskoński') usage."
     },
 
     group: {
@@ -403,11 +420,16 @@ export const bleu_de_gascogne_petit: Breed = {
           id: "fci-petit-bleu-de-gascogne-nomenclature",
           role: "verified",
           locator: "Group 6 Scent hounds and related breeds; Section Scent hounds; Subsection Medium-sized Hounds; Subject to a working trial."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.breed_group: Hound."
         }
       ],
-      verifiedOn: "2026-12-10",
+      verifiedOn: "2026-12-14",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group label kept free of registry, section, and trial terms per Rule 5."
     },
 
     origin: {
@@ -422,10 +444,15 @@ export const bleu_de_gascogne_petit: Breed = {
           id: "fci-petit-bleu-de-gascogne-nomenclature",
           role: "verified",
           locator: "Country of origin of the breed: FRANCE."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.origin: Gascony, France."
         }
       ],
-      verifiedOn: "2026-12-10",
-      note: "Country (France) and historic southwestern Gascony regional origin verified from FCI Standard No. 31 and SCC."
+      verifiedOn: "2026-12-14",
+      note: "Country (France) and historic southwestern Gascony regional origin verified from FCI Standard No. 31, SCC, and The Dog API."
     },
 
     overview: {
@@ -450,11 +477,16 @@ export const bleu_de_gascogne_petit: Breed = {
           id: "scc-petit-bleu-de-gascogne-profile",
           role: "verified",
           locator: "Confirms active French hunting utilization and unsuitability for city living."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.description / breed.history: Smaller counterpart of Grand Bleu de Gascogne from Gascony, mottled blue coat, long drooping ears, small-game hunting."
         }
       ],
-      verifiedOn: "2026-12-10",
+      verifiedOn: "2026-12-14",
       note:
-        "Synthesized in original prose from FCI Standard No. 31 (2023), FCI Nomenclature No. 31, SCC, Club du Bleu de Gascogne, and SKK."
+        "Rewritten in original prose from FCI Standard No. 31 (2023), FCI Nomenclature No. 31, SCC, Club du Bleu de Gascogne, SKK, and The Dog API."
     },
 
     physical: {
@@ -464,11 +496,16 @@ export const bleu_de_gascogne_petit: Breed = {
           id: "fci-petit-bleu-de-gascogne-official-standard",
           role: "verified",
           locator: "ASPECT GENERAL, TETE (slightly domed skull, subtle ogival crown, mild stop, broad black nose, strong slightly arched muzzle equal to skull, scissor bite, lean cheeks), YEUX (oval brown, gentle expression; light eye disqualifying), OREILLES (moderately thin, curled/papillotées, reaching at least nose tip), COU (good length, slight dewlap), CORPS (well-supported back, well-coupled loin, slightly oblique croup, elbow-deep long chest, flat let-down flank), QUEUE (fine, to hock, sabre carriage), MEMBRES/PIEDS (oval tight toes, black pads/nails), PEAU (supple black/heavily black-marbled, black mucosae), ROBE (short medium-thick dense coat; entirely black-and-white mottled slate-blue sheen, black patches, oval black crown spot in white interval, 'quatroeuiller' tan brows and tan points; other colours disqualifying)."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "GET /breeds/{id}/colours lists 17 generic species-wide colours (including Brindle, Cream, Merle, Red, White, etc.) that conflict with FCI Standard No. 31's strict slate-blue mottled black-and-white with tan markings rule."
         }
       ],
-      verifiedOn: "2026-12-10",
+      verifiedOn: "2026-12-14",
       note:
-        "All anatomical features, curled ear length, sabre tail, dark-marbled skin, slate-blue mottling, oval crown spot, 'quatroeuiller' tan markings, and disqualifications follow FCI Standard No. 31 (2023)."
+        "All anatomical features, curled ear length, sabre tail, dark-marbled skin, slate-blue mottling, oval crown spot, 'quatroeuiller' tan markings, and disqualifications follow FCI Standard No. 31 (2023); generic species-wide colours from The Dog API are excluded."
     },
 
     "physical.height": {
@@ -488,16 +525,26 @@ export const bleu_de_gascogne_petit: Breed = {
           id: "skk-petit-bleu-de-gascogne-profile",
           role: "verified",
           locator: "Mankhöjd för hanar är 52-58 cm och för tikar 50-56 cm."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.height.metric lists 50-58 cm for males (conflicts with FCI/SCC/SKK 52-58 cm) and 50-56 cm for females (matches)."
         }
       ],
-      verifiedOn: "2026-12-10",
+      verifiedOn: "2026-12-14",
       note:
-        "Preserved verbatim in published unit of centimetres (males 52 to 58 cm, females 50 to 56 cm) from country-of-origin FCI Standard No. 31 (2023)."
+        "Preserved verbatim in published centimetres (males 52 to 58 cm, females 50 to 56 cm) from country-of-origin FCI Standard No. 31 (2023); official male minimum (52 cm) kept over The Dog API's 50 cm."
     },
 
     "physical.weight": {
-      reliability: "unavailable",
+      reliability: "reliable_source",
       sources: [
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.weight.metric: 18-25 kg (male), 16-22 kg (female)."
+        },
         {
           id: "fci-petit-bleu-de-gascogne-official-standard",
           role: "cited",
@@ -507,16 +554,11 @@ export const bleu_de_gascogne_petit: Breed = {
           id: "scc-petit-bleu-de-gascogne-profile",
           role: "cited",
           locator: "Explicitly lists weight as unspecified (Poids: NP)."
-        },
-        {
-          id: "skk-petit-bleu-de-gascogne-profile",
-          role: "cited",
-          locator: "Omits numeric weight bounds."
         }
       ],
-      verifiedOn: null,
+      verifiedOn: "2026-12-14",
       note:
-        "Neither FCI Standard No. 31 (2023), SCC (Poids: NP), Club du Bleu de Gascogne, nor SKK publishes a numeric weight range for the Petit Bleu de Gascogne; left null rather than adopting conflicting secondary blog estimates."
+        "Filled in published kilograms (males 18 to 25 kg, females 16 to 22 kg) from The Dog API because FCI Standard No. 31 and SCC omit numeric weight bounds."
     },
 
     "physical.lifespanYears": {
@@ -526,10 +568,15 @@ export const bleu_de_gascogne_petit: Breed = {
           id: "royal-canin-petit-bleu-de-gascogne",
           role: "verified",
           locator: "Breed specifics: Avg life expectancy: 10-12 years."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.life_span: 10-13 years."
         }
       ],
-      verifiedOn: "2026-12-10",
-      note: "Verified from the FCI-partner Royal Canin Small Blue Gascony breed profile."
+      verifiedOn: "2026-12-14",
+      note: "Kept Royal Canin's 10 to 12 years; The Dog API lists a slightly wider 10 to 13 year range."
     },
 
     "physical.sheddingLevel": {
@@ -559,7 +606,7 @@ export const bleu_de_gascogne_petit: Breed = {
           locator: "Lèvres: Peu épaisses et développées; COU: avec un peu de fanon."
         }
       ],
-      verifiedOn: "2026-12-10",
+      verifiedOn: "2026-12-14",
       note:
         "Lighter, less overdeveloped lips than the Grand Bleu de Gascogne keep drooling modest, with occasional moisture from classic hound flews and light dewlap."
     },
@@ -581,9 +628,14 @@ export const bleu_de_gascogne_petit: Breed = {
           id: "skk-petit-bleu-de-gascogne-profile",
           role: "verified",
           locator: "Independent purposeful trailing with loud voice; calm, affectionate, social at home; energetic enduring hunter; unsuitable solely as companion pet."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.temperament: Gentle, calm, intelligent, loyal, affectionate, alert."
         }
       ],
-      verifiedOn: "2026-12-10",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -649,7 +701,7 @@ export const bleu_de_gascogne_petit: Breed = {
           locator: "Standard de Travail: Sustained medium pace, very enduring."
         }
       ],
-      verifiedOn: "2026-12-10",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -681,7 +733,7 @@ export const bleu_de_gascogne_petit: Breed = {
           locator: "Unsuitable solely as a companion pet; hunts with a loud carrying voice."
         }
       ],
-      verifiedOn: "2026-12-10",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -699,7 +751,7 @@ export const bleu_de_gascogne_petit: Breed = {
           locator: "Key facts: Requires outdoor space."
         }
       ],
-      verifiedOn: "2026-12-10",
+      verifiedOn: "2026-12-14",
       note: null
     },
 
@@ -763,9 +815,9 @@ export const bleu_de_gascogne_petit: Breed = {
           locator: "Genes 2025 (PMC12651985, PMID 41300827): Isolated single-case report of an NCL-like progressive lysosomal storage disorder in a ~23-month-old Petit Bleu de Gascogne homozygous for AP3B1 and TRAPPC9 missense variants (unaffected breed controls homozygous for at most one variant)."
         }
       ],
-      verifiedOn: "2026-12-10",
+      verifiedOn: "2026-12-14",
       note:
-        "Transparently distinguishes limited breed-wide epidemiological data, the isolated November 2025 AP3B1/TRAPPC9 case report, and routine conformation-linked ear/fieldwork care without exaggerating unverified disease claims."
+        "Transparently distinguishes limited breed-wide epidemiological data, the isolated November 2025 AP3B1/TRAPPC9 case report, and routine anatomy-linked ear/fieldwork care without exaggerating unverified disease claims."
     },
 
     "health.commonConditions": {
@@ -782,7 +834,7 @@ export const bleu_de_gascogne_petit: Breed = {
           locator: "Long curled pendant ears reaching at least nose tip (practical otitis externa / ear-tip hygiene relevance) and hunting utilization."
         }
       ],
-      verifiedOn: "2026-12-10",
+      verifiedOn: "2026-12-14",
       note:
         "Explicitly distinguishes everyday drop-ear and fieldwork hazards from the isolated 2025 AP3B1/TRAPPC9 case report and unquantified general medium-hound precautions."
     },
@@ -886,7 +938,7 @@ export const bleu_de_gascogne_petit: Breed = {
           locator: "Standard de Travail describing deep, resonant, modulated howling voice ('hurleur') on overnight trails."
         }
       ],
-      verifiedOn: "2026-12-10",
+      verifiedOn: "2026-12-14",
       note: "Verified etymological, anatomical, coat-marking, and acoustic facts from FCI Standard No. 31 and the official French working standard."
     },
 
@@ -896,12 +948,17 @@ export const bleu_de_gascogne_petit: Breed = {
         {
           id: "fci-petit-bleu-de-gascogne-official-standard",
           role: "verified",
-          locator: "Origin (France/Gascony), height (52-58 cm males / 50-56 cm females), weight omitted, short dense slate-blue mottled coat, curled ears, calm affectionate obedient pack nature"
+          locator: "Origin (France/Gascony), height (52-58 cm males / 50-56 cm females), short dense slate-blue mottled coat, curled ears, calm affectionate obedient pack nature"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "Typical weight (18-25 kg males / 16-22 kg females)"
         },
         {
           id: "scc-petit-bleu-de-gascogne-profile",
           role: "verified",
-          locator: "Weight unspecified (Poids: NP), unsuitability for city living"
+          locator: "Unsuitability for city living"
         },
         {
           id: "skk-petit-bleu-de-gascogne-profile",
@@ -919,11 +976,11 @@ export const bleu_de_gascogne_petit: Breed = {
           locator: "Rare November 2025 single-case NCL-like disorder linked to AP3B1 and TRAPPC9"
         }
       ],
-      verifiedOn: "2026-12-10",
+      verifiedOn: "2026-12-14",
       note:
-        "FAQ answers synthesize FCI Standard No. 31 (2023), SCC, Club du Bleu de Gascogne, SKK, Royal Canin, and Then et al. (2025) without naming clubs or registries in user-facing prose."
+        "FAQ answers synthesize FCI Standard No. 31 (2023), SCC, Club du Bleu de Gascogne, SKK, Royal Canin, The Dog API, and Then et al. (2025) without naming clubs or registries in user-facing prose."
     }
   },
 
-  updatedOn: "2026-12-10"
+  updatedOn: "2026-12-14"
 };
