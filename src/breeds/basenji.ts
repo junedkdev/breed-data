@@ -9,13 +9,13 @@ export const basenji: Breed = {
     "Congo Dog",
     "Congo Terrier",
     "African Barkless Dog",
+    "African Bush Dog",
     "Zande Dog",
     "Nyam-Nyam Terrier",
     "Jumping-Up-and-Down Dog"
   ],
 
-  group:
-    "Spitz and primitive types; Section 6 — Primitive type (without working trial; also classified in the Hound group)",
+  group: "Spitz and Primitive Companion / Hound (Primitive Type)",
 
   origin: {
     country: "Central Africa",
@@ -29,7 +29,7 @@ export const basenji: Breed = {
       sourcePage: "https://commons.wikimedia.org/wiki/File:Basenji.jpg",
       title: "Basenji.jpg",
       description:
-        "A black-and-white Basenji and a red-and-white Basenji reclining side by side, showcasing their short sleek very fine coats, finely wrinkled foreheads, small pointed forward-set erect ears, dark almond eyes, and compact white-marked feet.",
+        "Two Basenjis—one black-and-white and one red-and-white—resting beside each other, displaying their glossy ultra-fine short coats, finely furrowed foreheads, small pointed forward-set ears, dark almond eyes, and neat white paws.",
       creator: "Pimienta 83",
       uploader: "Pimienta 83",
       capturedOn: "2007-08-09",
@@ -40,14 +40,14 @@ export const basenji: Breed = {
       attribution:
         "Photo by Pimienta 83, via Wikimedia Commons, Public Domain. Source: https://commons.wikimedia.org/wiki/File:Basenji.jpg.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-13"
+      metadataCheckedOn: "2026-12-15"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Basenji_Image.jpg",
       sourcePage: "https://commons.wikimedia.org/wiki/File:Basenji_Image.jpg",
       title: "Basenji Image.jpg",
       description:
-        "A black, tan, and white tricolour Basenji displaying characteristic tan 'melon pips' above its obliquely set dark almond eyes, hooded pointed upright ears, and poised, alert primitive-hound expression.",
+        "Portrait of a black, tan, and white tricolour Basenji showing tan brow spots above angled dark almond eyes, slightly hooded pointed ears, and a composed, watchful expression.",
       creator: "fugzu",
       uploader: "Flickr upload bot (requested by Ltshears)",
       capturedOn: "2008-03-25",
@@ -58,14 +58,14 @@ export const basenji: Breed = {
       attribution:
         "Photo by fugzu, Wikimedia Commons, CC BY 2.0. Source: https://commons.wikimedia.org/wiki/File:Basenji_Image.jpg. License: https://creativecommons.org/licenses/by/2.0/. Changes, if any, must be indicated.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-13"
+      metadataCheckedOn: "2026-12-15"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Basenji_600.jpg",
       sourcePage: "https://commons.wikimedia.org/wiki/File:Basenji_600.jpg",
       title: "Basenji 600.jpg",
       description:
-        "A red-and-white male Basenji standing in side profile, highlighting its high-on-leg gazelle-like proportions, crested lofty neck carriage, deep brisket tucking into a crisp waist, white chest and feet, and tightly curled tail resting closely over the spine.",
+        "Side view of a red-and-white male Basenji illustrating its tall-legged gazelle-like frame, proudly arched neck, deep chest narrowing to a trim waist, white chest and paws, and tightly coiled tail resting flat over the back.",
       creator: "Sannse",
       uploader: "ToB (transferred from en.wikipedia en:Image:Basenji_600.jpg)",
       capturedOn: "2003-08-29",
@@ -76,27 +76,27 @@ export const basenji: Breed = {
       attribution:
         "Photo by Sannse, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Basenji_600.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-13"
+      metadataCheckedOn: "2026-12-15"
     }
   ],
 
   overview: {
     summary:
-      "Central Africa's ancient 'barkless dog'—a finely boned, gazelle-graceful primitive hunter standing 40 to 43 cm tall and weighing 9.5 to 11 kg, renowned for its wrinkled forehead, tightly curled tail, fastidious cat-like cleanliness, yodelling chortle voice, and intensely independent, athletic spirit.",
+      "Central Africa's ancient 'barkless dog'—a fine-boned, gazelle-graceful primitive hunter standing 40 to 43 cm tall and weighing 9.5 to 11 kg, celebrated for its furrowed brow, tightly coiled tail, cat-like odourless grooming, yodelling chortle voice, and fiercely independent athletic spirit.",
 
     description:
-      "The Basenji is a lightly built, aristocratic primitive hunting dog whose crisp outline, lofty neck carriage, and swift, tireless swinging trot evoke a miniature gazelle. Standing ideally 43 cm at the withers and weighing 11 kg in males, and 40 cm and 9.5 kg in females, it stands high on fine-boned, long-forearmed legs relative to its short, level back, pairing a deep oval brisket tucking up sharply into a defined waist, strong muscular hindquarters with long second thighs, small narrow deep-padded feet, and a high-set tail curled tightly in a single or double ring flat against the thigh. Its flat, well-chiselled, clean-cheeked skull tapers gently toward a desirable black nose and complete scissor bite, bursting into fine, profuse forehead wrinkles whenever its small, pointed, slightly hooded forward-set erect ears perk up—framing dark, obliquely set almond eyes with an inscrutable, far-seeing gaze. Clad in a short, sleek, very fine close coat over very pliant skin in pure black and white, red and white, tricolour black-tan-and-white (with tan 'melon pips' over the eyes), or red-ground black brindle (always marked with white on feet, chest, and tail tip), the Basenji does not bark conventionally—expressing excitement with a signature yodel-chortle—grooms itself fastidiously like a cat with virtually no dog odour, and demands experienced, patient ownership alongside mandatory DNA screening for Fanconi syndrome and Basenji progressive retinal atrophy.",
+      "The Basenji is a light-framed, aristocratic primitive hound whose crisp silhouette, proud neck arch, and swift, ground-covering trot recall a small gazelle. Ideal measurements place males at 43 cm at the shoulder and 11 kg, and females at 40 cm and 9.5 kg. Standing tall on fine-boned, long-forearmed legs relative to a short level back, it pairs a deep oval chest rising into a trim waist, muscular hindquarters with long lower thighs, compact narrow deep-padded paws, and a high-set tail coiled tightly in a single or double ring flat against the thigh. Its flat, cleanly sculpted skull tapers smoothly to a desirable black nose and complete scissor bite, gathering into fine, abundant forehead wrinkles whenever its small, pointed, slightly hooded forward-set ears prick up above dark, angled almond eyes. Dressed in a short, sleek, very fine single coat over supple skin in pure black and white, red and white, tricolour black-tan-and-white (marked with tan 'melon pips' over the eyes), or red-ground black brindle (always carrying white on paws, chest, and tail tip), the Basenji cannot produce a conventional bark—voicing excitement with a musical yodel-chortle—grooms itself like a cat with virtually no dog smell, and calls for patient, savvy ownership plus DNA screening for Fanconi syndrome and Basenji progressive retinal atrophy.",
 
     history:
-      "Ranked among the world's oldest surviving basal dog lineages, the Basenji evolved naturally across Central Africa's Congo Basin as a versatile village hunter tracking and driving game into nets by both sight and scent—earning the traditional nickname 'jumping-up-and-down dog' for its extraordinary vertical leaps above tall African grass to spot prey. Small, curly-tailed, prick-eared hounds unmistakably resembling the Basenji appear in Egyptian tomb carvings and artifacts dating back roughly 4,500 years, believed to have travelled down the Nile from interior Africa as prized gifts for the Pharaohs. After early nineteenth-century European import attempts faltered to canine distemper, viable foundation stock from the Congo finally established the breed in Great Britain in 1936 (which still holds international patronage), followed by North American club formation in 1942, full American recognition in 1944, and definitive international recognition in March 1964. Periodic, carefully vetted expeditions back to Central Africa later introduced fresh native village dogs to widen the breed's narrow Western gene pool.",
+      "Among the oldest surviving basal dog lineages on Earth, the Basenji developed naturally in Central Africa's Congo Basin as an agile village hunting partner that tracked game by sight and scent and drove prey into nets—earning the local nickname 'jumping-up-and-down dog' for springing straight up above tall savanna grass to spot quarry. Small, prick-eared, curly-tailed hounds unmistakably resembling the Basenji appear in Egyptian tomb carvings and art roughly 4,500 years old, thought to have travelled north along the Nile from interior Africa as gifts for the Pharaohs. Early nineteenth-century European import attempts were cut short by canine distemper, until healthy Congo foundation dogs established the breed in Great Britain in 1936 (which retains international patronage), followed by North American breed-club organization in 1942, full American recognition in 1944, and definitive international recognition in March 1964. Later vetted expeditions back to Central Africa brought fresh native village dogs into Western breeding programs to widen a narrow gene pool.",
 
     originalPurpose:
-      "Ancient Central African all-purpose sight-and-scent hunting dog bred to scout tall grasslands, track game silently, and drive prey into hunters' nets across the Congo Basin.",
+      "Ancient Central African sight-and-scent hunting hound used to scan tall grasslands, track quietly, and drive game into hunters' nets across the Congo Basin.",
 
     currentRoles: [
-      "Lively, odourless, cat-like indoor companion strictly for active, patient, primitive-breed enthusiasts",
-      "Swift, competitive athlete in lure coursing, straight/oval sighthound racing, agility, and scent work",
-      "Distinctive conformation show hound"
+      "Lively, odourless, cat-like indoor companion strictly for active, patient primitive-hound enthusiasts",
+      "Fast, keen competitor in lure coursing, oval or straight sighthound racing, agility, and scent work",
+      "Distinctive purebred hound appreciated for its ancient primitive silhouette and crisp athletic stride"
     ]
   },
 
@@ -133,43 +133,43 @@ export const basenji: Breed = {
     },
 
     coatType:
-      "Short, sleek, close-lying, very fine single coat over remarkably pliant, supple skin, carrying virtually no doggy odour.",
+      "Short, sleek, close-lying, ultra-fine single coat resting over unusually supple skin and carrying almost no doggy odour.",
 
     coatLength: "Short",
 
     coatColors: [
       "Red and white",
       "Pure black and white",
-      "Black, tan, and white (tricolour) with tan 'melon pips' above the eyes and tan markings on muzzle and cheeks",
-      "Brindle and white (red background with crisp black stripes; white should appear on feet, chest, and tail tip, with white legs, blaze, and collar optional; any other colour or combination is unacceptable)"
+      "Black, tan, and white (tricolour) featuring tan 'melon pips' above the eyes and tan trim on muzzle and cheeks",
+      "Brindle and white (crisp black stripes over a red ground; white should mark the paws, chest, and tail tip, with white legs, blaze, and collar optional; other colours or combinations are unacceptable)"
     ],
 
     sheddingLevel:
-      "Low; the very fine, short single coat sheds lightly year-round, and fastidious cat-like self-grooming keeps both coat and home unusually clean",
+      "Low; the very fine, short single coat drops little hair year-round, and diligent cat-like self-grooming keeps both dog and home remarkably tidy",
 
     droolingLevel:
-      "Low; clean, tight-cheeked primitive-hound lips produce virtually no drooling",
+      "Low; clean, tight-cheeked primitive-hound lips keep drooling virtually nonexistent",
 
     distinctiveFeatures: [
-      "Lightly built, finely boned, high-on-leg aristocratic primitive hound of gazelle-like grace moving with a swift, long, tireless, swinging stride",
-      "Ideal height at the withers of 43 cm for males and 40 cm for females",
+      "Fine-boned, high-on-leg aristocratic primitive hound with gazelle-like grace and a swift, long, effortless swinging trot",
+      "Ideal shoulder height of 43 cm for males and 40 cm for females",
       "Ideal adult weight of 11 kg for males and 9.5 kg for females",
-      "Signature fine, profuse forehead wrinkles (most pronounced in puppies and less visually shadowed in tricolours) appearing whenever the ears prick up, with desirable side wrinkles never forming a dewlap",
-      "Flat, well-chiselled clean-cheeked skull (top-of-head-to-stop slightly longer than stop-to-nose) with slight stop, desirable black nose, and complete regular scissor bite",
-      "Dark, obliquely set almond-shaped eyes with an inscrutable, far-seeing expression, topped by small, pointed, erect, slightly hooded fine-textured ears set well forward",
-      "Crested lofty neck, short level back, deep brisket tucking cleanly into a crisp waist, long forearms, compact deep-padded small narrow feet, and a high-set tail curled tightly in a single or double curl closely against the thigh",
-      "Unusual laryngeal anatomy preventing a typical bark—producing instead a signature yodel-chortle ('baroo')—paired with sleek very fine short coat in four classic white-trimmed colours"
+      "Abundant fine forehead wrinkles (deepest in puppies and visually softer on tricolours) forming whenever the ears prick up, paired with side wrinkles that never create a dewlap",
+      "Flat, cleanly chiselled skull (top-of-head-to-stop slightly longer than stop-to-nose) with slight stop, desirable black nose, and complete even scissor bite",
+      "Dark, obliquely set almond eyes conveying a poised, distant gaze beneath small, pointed, slightly hooded forward-set erect ears",
+      "Proudly crested neck, short level back, deep brisket tucking cleanly into a trim waist, long forearms, narrow compact deep-padded paws, and a high-set tail coiled tightly in a single or double ring flat against the thigh",
+      "Distinctive laryngeal structure preventing a typical bark—producing instead a signature chortle-yodel ('baroo')—paired with an ultra-fine sleek coat in four white-trimmed colours"
     ]
   },
 
   temperament: {
     traits: [
-      "Intelligent, independent, curious, alert, and deeply poised—frequently compared to a cat in both fastidious self-grooming and selective, on-its-own-terms affection",
-      "Calm, affectionate, and loyal with trusted household members yet naturally aloof and cautious with strangers, preferring quiet introductions on its own terms",
-      "Barkless but far from mute: expresses excitement, delight, or protest with a distinctive musical mix of a chortle and a yodel (often nicknamed a 'baroo')",
-      "High-energy, clever, and intensely mischievous if under-exercised—capable of opening latches, scaling fences, counter-surfing, and shredding household items out of sheer boredom",
-      "Explosive sight-and-scent prey drive makes off-leash freedom unsafe anywhere outside securely enclosed areas and puts free-roaming small pets (cats, rabbits, rodents) at risk",
-      "Athletic, fast, and independent-minded—sometimes assertive with unfamiliar dogs, requiring attentive management and respectful socialization"
+      "Sharp, independent, curious, alert, and composed—often likened to a cat for both thorough self-grooming and selective, on-its-own-terms affection",
+      "Calm, warm, and loyal with trusted household members yet instinctively reserved around strangers, preferring quiet, unhurried introductions",
+      "Barkless yet definitely not silent: voices joy, excitement, or frustration through a distinctive musical mix of chortle and yodel (nicknamed a 'baroo')",
+      "Energetic, clever, and wildly mischievous when under-exercised—adept at opening latches, scaling fences, raiding counters, and shredding household items out of boredom",
+      "Intense sight-and-scent prey drive makes off-leash freedom unsafe outside tall secure enclosures and puts loose small pets (cats, rabbits, rodents) in danger",
+      "Swift, athletic, and strong-willed—sometimes assertive toward unfamiliar dogs, calling for attentive handling and respectful socialization"
     ],
 
     scores: {
@@ -188,7 +188,7 @@ export const basenji: Breed = {
   care: {
     exercise: {
       level:
-        "High; an athletic, explosive African hunter needing roughly 45 to 60 minutes daily of brisk leashed walks, secure sprinting, lure coursing, and stimulating brainwork to prevent bored indoor destruction",
+        "High; an athletic, explosive African hunter needing roughly 45 to 60 minutes daily of brisk leashed walks, secure sprinting, lure coursing, and mental puzzles to prevent restless indoor mischief",
 
       minutesPerDay: {
         min: 45,
@@ -196,10 +196,10 @@ export const basenji: Breed = {
       },
 
       activities: [
-        "Lure coursing, straight/oval racing, and fast sprint games inside a tall, securely enclosed field",
-        "Brisk daily leashed walks, vigorous jogging, and trail hikes (always secured on leash or harness)",
-        "Interactive canine sports suited to quick, agile hounds: agility, barn hunt, and nosework",
-        "Daily puzzle feeders, chew enrichment, and indoor scent-search games to outsmart restless curiosity"
+        "Lure coursing, straight or oval sighthound racing, and fast sprint play inside a tall, securely enclosed area",
+        "Brisk daily leashed walks, steady jogging, and trail hikes (always secured on a sturdy leash or harness)",
+        "Fast-paced dog sports suited to agile hounds: agility, barn hunt, and nosework",
+        "Daily puzzle feeders, safe chew outlets, and indoor scent-search games to engage restless curiosity"
       ]
     },
 
@@ -207,31 +207,31 @@ export const basenji: Breed = {
       level: "Low",
 
       brushing:
-        "Effortless wash-and-wear coat care—wipe down or brush once a week with a soft bristle brush or hound mitt to polish the very fine, sleek short coat and lift loose hairs.",
+        "Minimal upkeep—wipe or brush once weekly with a soft bristle brush or rubber hound mitt to lift loose hairs and polish the sleek short coat.",
 
       bathing:
-        "Rarely needed (only occasionally if soiled), because Basenjis groom themselves obsessively like cats and carry virtually no dog odour.",
+        "Seldom needed (only occasionally if dirty), as Basenjis self-groom fastidiously like cats and produce virtually no dog odour.",
 
       notes: [
-        "Keep short, hard nails trimmed regularly so the small, narrow, well-arched feet stay sound for sprinting.",
-        "Check the small, clean erect ears occasionally for dust or wax, and wipe forehead wrinkles gently only if debris collects.",
-        "Brush teeth several times weekly with canine enzymatic toothpaste, and provide a warm dog coat during cold or rainy winter walks (most Basenjis intensely dislike rain and cold)."
+        "Trim hard nails regularly so the small, narrow, well-arched paws stay comfortable for running.",
+        "Check the clean upright ears periodically for dust or wax, and gently wipe forehead folds only if debris gathers.",
+        "Brush teeth several times a week with enzymatic dog toothpaste, and fit a warm dog jacket for cold or wet winter walks (most Basenjis strongly dislike rain and chilly weather)."
       ]
     },
 
     training: {
       difficulty:
-        "Challenging; razor-sharp intelligence paired with supreme primitive independence—Basenjis learn quickly when motivated yet ask 'what's in it for me?' and ignore repetitive drills or harshness",
+        "Challenging; keen intelligence combined with strong primitive independence—Basenjis catch on quickly when rewarded yet question repetitive drills and shut down under harshness",
 
       tips: [
-        "Keep training sessions brief (5 to 10 minutes), playful, varied, and powered by high-value food rewards—never use harsh corrections, which break trust with independent primitive hounds.",
-        "Never trust off-leash recall outside tall, jump-proof, dig-proof fenced enclosures; sudden sight of a squirrel or rabbit triggers instant full-speed pursuit.",
-        "Crate-train positively and puppy-proof cabinets, counters, and trash early—clever, agile Basenjis climb and investigate everything when bored.",
-        "Pair vigorous physical outlets with mental games before expecting calm indoor lounging."
+        "Keep lessons short (5 to 10 minutes), upbeat, varied, and fueled by high-value food rewards—never use harsh corrections, which erode trust with independent primitive hounds.",
+        "Never rely on off-leash recall outside tall, jump-proof, dig-proof fencing; catching sight of a rabbit or squirrel triggers instant full-speed chase.",
+        "Use positive crate training and puppy-proof counters, cabinets, and bins early—nimble, inquisitive Basenjis climb and inspect everything when left idle.",
+        "Deliver vigorous physical outlets alongside brainwork before expecting calm indoor rest."
       ],
 
       socialization:
-        "Calm, positive, unhurried early puppy socialization with respectful strangers, polite dogs, varied handling, and everyday city sights builds poised adult confidence without forcing unwanted crowding."
+        "Gentle, unhurried early puppy socialization with respectful visitors, polite dogs, varied handling, and everyday sights nurtures steady adult poise without forcing crowding."
     },
 
     livingEnvironment: {
@@ -239,78 +239,78 @@ export const basenji: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Warm, dry, sunny climates—evolved in Central Africa with a very fine single coat, Basenjis adore sunbathing and typically detest cold, snow, and wet rain",
-        "Cold-climate Basenjis must live strictly indoors with warm blankets and wear a snug fitted jacket for chilly or damp walks",
-        "Compact 40-to-43-cm size, lack of barking, and cat-like cleanliness fit small houses and apartments well provided daily exercise (up to 1 hour) and tall escape-proof fencing/leashed safety are maintained"
+        "Warm, dry, sunny climates—shaped in Central Africa with a very fine single coat, Basenjis love soaking up sunbeams and usually detest snow, chill, and rain",
+        "In cooler regions, Basenjis must live strictly indoors with cozy bedding and wear a fitted warm coat on chilly or damp walks",
+        "Compact 40-to-43-cm stature, lack of barking, and cat-like cleanliness suit apartments and small homes well when paired with up to an hour of daily exercise and strict leashed or tall-fenced safety"
       ],
 
       aloneTimeTolerance:
-        "Low; although aloof in style, a bored Basenji left alone all day without mental outlets is notorious for creative household destruction, escape attempts, and separation distress."
+        "Low; despite an aloof exterior, an under-stimulated Basenji left alone all day is famous for inventive indoor destruction, escape attempts, and separation distress."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced small-to-medium active adult dog food matched to life stage and athletic conditioning.",
+      "Complete, balanced small-to-medium active adult dog food matched to life stage and athletic workload.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured small meals daily until roughly six months of age on a balanced growth formula.",
+        "Three to four measured small meals daily until roughly six months old on a balanced growth formula.",
       adult:
-        "Two measured meals daily on a consistent schedule to sustain a crisp, gazelle-lean waist.",
+        "Two measured meals per day on a steady schedule to preserve a crisp, gazelle-lean waist.",
       senior:
-        "Two portion-controlled meals daily supporting senior kidney, thyroid, and joint health."
+        "Two portion-controlled meals daily tailored for older-dog kidney, thyroid, and joint wellness."
     },
 
     guidelines:
-      "Measure every meal accurately to keep this finely boned 9.5-to-11-kg hound athletic with a clearly tucked waist—excess weight dulls its swift gait and strains hips. Because hereditary Fanconi syndrome causes abnormal renal loss of glucose, amino acids, bicarbonate, and phosphorus in genetically affected dogs, owners of any Basenji with unknown *FAN1* DNA status should monitor closely for sudden excessive thirst or urination and seek immediate veterinary urinalysis. Keep clean fresh water continuously available.",
+      "Weigh or measure each meal so this fine-boned 9.5-to-11-kg hound keeps a clearly defined waist—extra weight dulls its swift stride and stresses hips. Because hereditary Fanconi syndrome causes abnormal kidney loss of glucose, amino acids, bicarbonate, and phosphorus in affected dogs, owners of any Basenji whose *FAN1* DNA status is unknown should watch closely for sudden excessive thirst or urination and arrange prompt veterinary urinalysis. Keep clean fresh water continuously available.",
 
     considerations: [
-      "Keep adults strictly trim and well hydrated; dogs genetically affected by Fanconi syndrome require specialized lifelong veterinary electrolyte/bicarbonate and dietary management.",
-      "Consult a veterinarian promptly if chronic diarrhea, weight loss, or vomiting develops, as Basenjis have a documented predisposition to immunoproliferative small intestinal disease (IPSID).",
+      "Keep adults lean and well hydrated; dogs genetically affected by Fanconi syndrome need lifelong veterinary bicarbonate, electrolyte, and dietary management.",
+      "Seek prompt veterinary evaluation for persistent diarrhea, vomiting, or weight loss, as Basenjis carry a documented predisposition to immunoproliferative small intestinal disease (IPSID).",
       "Transition gradually between diet formulas over five to seven days."
     ],
 
     note:
-      "Daily portions vary between sprint-active coursing dogs and indoor companions. Consult a veterinarian to establish exact daily gram portions."
+      "Daily calorie needs differ between active lure-coursing hounds and household companions. Consult a veterinarian to set exact daily portions."
   },
 
   health: {
     overview:
-      "The Basenji is a lively, generally sturdy primitive hound with a typical life expectancy of 13 to 14 years (often exceeding 12 years), yet its narrow twentieth-century Western founder base produced several landmark, DNA-testable hereditary conditions that define responsible breeding and lifelong care: (1) Fanconi Syndrome (*FAN1* 317-bp exon deletion) — a serious late-onset autosomal-recessive kidney proximal-tubule transport disorder (first described in 1976) causing metabolic acidosis, paradoxical glucosuria (sugar in urine despite normal blood glucose), aminoaciduria, and phosphaturia; a 2024 peer-reviewed genomic study confirmed near-complete concordance of the homozygous 317-bp *FAN1* deletion across 78 Basenjis (with mandatory pre-breeding DNA screening now preventing affected puppies, and early veterinary protocol treatment extending survival for affected dogs); (2) Basenji Late-Onset Progressive Retinal Atrophy (PRA-BJ1; *SAG* `c.1216T>C`) — an autosomal-recessive adult-onset retinal degeneration mapped in 2013 to a non-stop mutation in the S-antigen (*SAG*) gene (mandatory pre-breeding DNA test); (3) Persistent Pupillary Membranes (PPM) & Other Inherited Eye Conditions — developmental iris strands screened via routine specialist veterinary ophthalmologist exams (a core British and North American screening priority); (4) Hip Dysplasia (HD) & Autoimmune Thyroiditis / Hypothyroidism — core North American pre-breeding radiographic hip and thyroid screening priorities; (5) Pyruvate Kinase Deficiency (*PKLR* `delta C433`) — a severe autosomal-recessive congenital hemolytic anemia mapped in Basenjis in 1994 (now largely controlled via DNA testing); (6) Immunoproliferative Small Intestinal Disease (IPSID / Basenji Enteropathy) — a breed-associated chronic inflammatory malabsorption disorder linked to elevated serum IgA; and (7) Narrow Genetic Diversity (a core British Good Practice breeding priority).",
+      "The Basenji is generally a hardy, energetic primitive hound living 13 to 14 years on average (often past 12 years), yet its small twentieth-century Western founder base concentrated several well-characterized, DNA-testable genetic disorders that anchor responsible breeding and lifelong care: (1) Fanconi Syndrome (*FAN1* 317-bp exon deletion) — a serious adult-onset autosomal-recessive kidney proximal-tubule disorder (first described in 1976) driving metabolic acidosis, paradoxical glucosuria (glucose in urine despite normal blood sugar), aminoaciduria, and phosphaturia; a 2024 peer-reviewed genomic study confirmed near-complete concordance of the homozygous 317-bp *FAN1* deletion across 78 Basenjis, with pre-breeding DNA screening now preventing affected litters and early veterinary protocol care extending survival in affected dogs; (2) Basenji Late-Onset Progressive Retinal Atrophy (PRA-BJ1; *SAG* `c.1216T>C`) — an autosomal-recessive adult-onset retinal degeneration mapped in 2013 to a non-stop variant in the S-antigen (*SAG*) gene (screened via DNA testing); (3) Persistent Pupillary Membranes (PPM) & Inherited Eye Conditions — developmental iris strands checked through routine specialist veterinary ophthalmologist exams; (4) Hip Dysplasia (HD) & Autoimmune Thyroiditis / Hypothyroidism — core pre-breeding radiographic hip and thyroid screening targets; (5) Pyruvate Kinase Deficiency (*PKLR* `delta C433`) — a severe autosomal-recessive congenital hemolytic anemia mapped in Basenjis in 1994 (now largely prevented through DNA screening); (6) Immunoproliferative Small Intestinal Disease (IPSID / Basenji Enteropathy) — a breed-associated chronic inflammatory malabsorption condition marked by elevated serum IgA; and (7) Narrow Genetic Diversity requiring careful low-inbreeding mating decisions.",
 
     commonConditions: [
-      "Fanconi syndrome (*FAN1* 317-bp deletion) — the breed's most famous late-onset autosomal-recessive renal proximal-tubule disorder (confirmed in a 2024 78-Basenji study) causing excessive thirst/urination, paradoxical glucosuria, and metabolic acidosis; preventable via mandatory pre-breeding DNA testing",
-      "Basenji Progressive Retinal Atrophy (PRA-BJ1; *SAG* `c.1216T>C`) — adult-onset autosomal-recessive retinal degeneration causing progressive night blindness and vision loss (mapped in 2013); preventable via mandatory pre-breeding DNA screening",
-      "Persistent Pupillary Membranes (PPM) and colobomas/cataracts — developmental ocular abnormalities monitored via core specialist veterinary ophthalmologist eye exams",
-      "Hip dysplasia (HD) and hypothyroidism (autoimmune thyroiditis) — core North American pre-breeding screening targets in this athletic 9.5-to-11-kg hound",
-      "Immunoproliferative small intestinal disease (IPSID / Basenji enteropathy) — chronic inflammatory bowel/malabsorption disorder characterized by elevated serum IgA, chronic diarrhea, and weight loss",
-      "Pyruvate kinase (PK) deficiency (*PKLR* `delta C433`) — autosomal-recessive congenital hemolytic anemia mapped in 1994 (now rare in DNA-screened lines), plus narrow genetic diversity and umbilical hernias"
+      "Fanconi syndrome (*FAN1* 317-bp deletion) — the breed's best-known adult-onset autosomal-recessive kidney proximal-tubule disorder (confirmed in a 2024 78-Basenji study) causing excessive drinking/urination, paradoxical glucosuria, and metabolic acidosis; preventable through pre-breeding DNA testing",
+      "Basenji Progressive Retinal Atrophy (PRA-BJ1; *SAG* `c.1216T>C`) — adult-onset autosomal-recessive retinal degeneration causing gradual night blindness and vision loss (mapped in 2013); preventable through pre-breeding DNA testing",
+      "Persistent Pupillary Membranes (PPM), colobomas, and cataracts — developmental eye findings monitored through routine specialist veterinary ophthalmologist exams",
+      "Hip dysplasia (HD) and autoimmune thyroiditis (hypothyroidism) — core pre-breeding orthopaedic and endocrine screening priorities in this agile 9.5-to-11-kg hound",
+      "Immunoproliferative small intestinal disease (IPSID / Basenji enteropathy) — chronic inflammatory intestinal malabsorption linked to elevated serum IgA, chronic diarrhea, and weight loss",
+      "Pyruvate kinase (PK) deficiency (*PKLR* `delta C433`) — autosomal-recessive congenital hemolytic anemia mapped in 1994 (now rare in DNA-screened lines), alongside narrow genetic diversity and umbilical hernias"
     ],
 
     preventiveCare: [
-      "Demand verifiable public pre-breeding health clearances for both parents: Fanconi Syndrome (*FAN1*) DNA test, Basenji PRA (*SAG*) DNA test, radiographic hip dysplasia evaluation, specialist veterinary ophthalmologist eye examination (including PPM check), thyroid panel, and careful genetic-diversity / low-inbreeding planning.",
-      "If adopting an adult Basenji with unknown *FAN1* DNA status, run a Fanconi DNA test (or monthly urine glucose dipstick screening starting at age 3) so early veterinary intervention can begin before kidney damage advances.",
-      "Provide 45 to 60 minutes daily of secure, leashed or tall-fenced athletic exercise, keep nails trimmed and teeth brushed, protect from freezing wet weather, and seek prompt veterinary care for excessive drinking/urination or chronic diarrhea.",
-      "Maintain core vaccinations, year-round parasite control, and annual veterinary wellness, eye, and thyroid exams."
+      "Verify public pre-breeding health clearances for both parents: Fanconi Syndrome (*FAN1*) DNA test, Basenji PRA (*SAG*) DNA test, radiographic hip evaluation, specialist veterinary ophthalmologist eye exam (including PPM), thyroid panel, and low-inbreeding diversity planning.",
+      "For any adult Basenji with unknown *FAN1* DNA status, run a Fanconi DNA test (or monthly urine glucose dipstick checks starting at age 3) so veterinary management can begin early if needed.",
+      "Provide 45 to 60 minutes daily of secure leashed or tall-fenced exercise, keep nails short and teeth brushed, dress in a warm coat for cold rain, and seek prompt veterinary care for excessive thirst, urination, or persistent diarrhea.",
+      "Stay current on core vaccines, year-round parasite control, and annual veterinary wellness, eye, and thyroid exams."
     ],
 
     recommendedScreenings: [
-      "Fanconi Syndrome (*FAN1* 317-bp deletion) DNA test prior to breeding (core national pre-breeding requirement)",
-      "Basenji Progressive Retinal Atrophy (PRA-BJ1; *SAG* `c.1216T>C`) DNA test prior to breeding (core national pre-breeding requirement)",
-      "Radiographic hip dysplasia (HD) evaluation prior to breeding (core national pre-breeding requirement)",
-      "Specialist veterinary ophthalmologist eye examination (checking for Persistent Pupillary Membranes [PPM] and retinal disease — core British and North American requirement)",
-      "Thyroid panel evaluation for autoimmune thyroiditis (core national requirement), genetic-diversity/inbreeding management (core British Good Practice priority), and optional Pyruvate Kinase (*PKLR*) DNA clearance"
+      "Fanconi Syndrome (*FAN1* 317-bp deletion) DNA test prior to breeding",
+      "Basenji Progressive Retinal Atrophy (PRA-BJ1; *SAG* `c.1216T>C`) DNA test prior to breeding",
+      "Radiographic hip dysplasia (HD) evaluation prior to breeding",
+      "Specialist veterinary ophthalmologist eye examination (checking for Persistent Pupillary Membranes [PPM] and retinal disease)",
+      "Thyroid panel evaluation for autoimmune thyroiditis, deliberate genetic-diversity/low-inbreeding planning, and optional Pyruvate Kinase (*PKLR*) DNA clearance"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental exams to keep the strong, regular complete scissor bite clean and healthy.",
+      "Brush teeth several times a week with enzymatic dog toothpaste and book routine veterinary dental checks to keep the complete scissor bite and gums free of tartar.",
 
     earCare:
-      "Inspect the small, pointed, erect, forward-set ears periodically for dirt or wax buildup; their upright airy shape generally keeps outer ear infections uncommon.",
+      "Check the small, pointed, forward-set erect ears periodically for dust or wax; their open upright shape generally keeps ear infections uncommon.",
 
     skinCare:
-      "Wipe or brush the short, sleek, very fine single coat weekly, bathe rarely, protect skin from bitter cold with a warm coat, and consult a veterinarian if dry coat or hair thinning suggests hypothyroidism."
+      "Wipe or brush the short, sleek, very fine single coat weekly, bathe rarely, shield skin from bitter cold with a warm coat, and consult a veterinarian if dry coat or hair thinning suggests hypothyroidism."
   },
 
   suitability: {
@@ -321,73 +321,74 @@ export const basenji: Breed = {
     apartmentLiving: true,
 
     idealFor: [
-      "Experienced, patient, active owners who genuinely admire independent, cat-like primitive hounds and enjoy a humorous, clever training challenge",
-      "Apartment or small-house dwellers seeking a quiet (barkless), odourless, low-shedding 9.5-to-11-kg athlete who can commit to 45 to 60 minutes of daily leashed exercise and secure sprinting",
-      "Canine-sport enthusiasts excited about lure coursing, racing, agility, or nosework with a swift, graceful African hound"
+      "Experienced, patient, active owners who genuinely appreciate independent, cat-like primitive hounds and enjoy a clever training challenge",
+      "Apartment or small-home dwellers wanting a barkless, odourless, low-shedding 9.5-to-11-kg athlete who can provide 45 to 60 minutes of daily leashed exercise and secure sprinting",
+      "Dog-sport enthusiasts drawn to lure coursing, racing, agility, or nosework with a swift, graceful African hound"
     ],
 
     notIdealFor: [
-      "First-time dog owners or people wanting an eagerly obedient, off-leash park dog that comes reliably on command",
-      "Households with boisterous young children (sensitive independence and low tolerance for rough handling) or free-roaming small pets (cats, rabbits, rodents, birds)",
-      "Busy owners leaving a clever, restless hound alone all workday—bored Basenjis excel at escape artistry and household destruction"
+      "First-time dog owners or people hoping for an eagerly obedient, reliable off-leash park companion",
+      "Homes with boisterous young children (low tolerance for rough handling) or loose small pets (cats, rabbits, rodents, birds)",
+      "Busy schedules leaving a clever, restless hound alone all workday—bored Basenjis are notorious escape artists and household chewers"
     ]
   },
 
   funFacts: [
-    "Famous worldwide as Africa's 'barkless dog,' the Basenji is not actually mute: an unusually shaped larynx prevents a conventional bark, replacing it with a comical, melodic mix of a chortle and a yodel often called a *baroo*.",
-    "Small, curly-tailed, prick-eared hounds unmistakably resembling the Basenji appear in Egyptian tomb paintings and carvings roughly 4,500 years old, having travelled up the Nile from Central Africa as prized gifts for the Pharaohs.",
-    "Across Central Africa's tall grasslands, the Basenji earned the nickname 'jumping-up-and-down dog' for its astonishing vertical springs straight into the air to spot hidden game above the grass.",
-    "Fastidious to an extreme, Basenjis groom themselves from nose to paw like cats, dislike getting wet in rain, and possess virtually no 'doggy odour'—earning a devoted following as a true 'cult breed.'",
-    "Modern veterinary genomics transformed Basenji longevity: DNA tests for the 317-bp *FAN1* deletion (Fanconi syndrome, confirmed in a 2024 genomic study), the *SAG* non-stop mutation (late-onset PRA-BJ1, mapped in 2013), and *PKLR* (pyruvate kinase deficiency, 1994) allow conscientious breeders to eliminate three historically devastating recessive diseases."
+    "Known worldwide as Africa's 'barkless dog,' the Basenji is far from silent: its unusually shaped larynx prevents a typical bark and instead creates a melodic chortle-yodel often nicknamed a *baroo*.",
+    "Small, prick-eared, curly-tailed hounds unmistakably resembling the Basenji appear in Egyptian tomb carvings and art roughly 4,500 years old, having travelled down the Nile from interior Africa as gifts for the Pharaohs.",
+    "Across Central Africa's tall grasslands, the breed earned the nickname 'jumping-up-and-down dog' for its remarkable vertical springs straight into the air to spot game hidden in tall grass.",
+    "Exceptionally fastidious, Basenjis groom themselves from face to paw like cats, dislike cold rain, and carry virtually no doggy smell—winning a fiercely loyal following among primitive-breed fans.",
+    "Modern canine genomics reshaped Basenji health: DNA tests for the 317-bp *FAN1* deletion (Fanconi syndrome, confirmed in a 2024 genomic study), the *SAG* non-stop variant (late-onset PRA-BJ1, mapped in 2013), and *PKLR* (pyruvate kinase deficiency, 1994) allow conscientious breeders to prevent three historically serious recessive diseases."
   ],
 
   faq: [
     {
       question: "What is a Basenji?",
       answer:
-        "The Basenji is an ancient, lightly built primitive hunting dog from Central Africa's Congo Basin, celebrated as the 'barkless dog' for its yodel-chortle voice, cat-like odourless cleanliness, finely wrinkled forehead, tightly curled tail, and independent, gazelle-like athleticism."
+        "The Basenji is an ancient, fine-boned primitive hunting hound from Central Africa's Congo Basin, famous as the 'barkless dog' for its yodelling voice, odourless cat-like grooming, wrinkled forehead, tightly curled tail, and independent, gazelle-like athleticism."
     },
     {
       question: "How tall and heavy is a Basenji?",
       answer:
-        "Ideal height at the withers is 43 cm for males and 40 cm for females, with ideal adult weights of 11 kg for males and 9.5 kg for females."
+        "Ideal shoulder height is 43 cm for males and 40 cm for females, with ideal adult weights of 11 kg for males and 9.5 kg for females."
     },
     {
       question: "How long does a Basenji live?",
       answer:
-        "With lean nutrition, secure exercise, and DNA-screened parentage (especially clear of Fanconi syndrome and PRA), the Basenji has a typical life expectancy of 13 to 14 years."
+        "Supported by lean nutrition, secure exercise, and DNA-screened parents (especially clear of Fanconi syndrome and PRA), the Basenji lives 13 to 14 years on average."
     },
     {
       question: "Do Basenjis really never bark or make noise?",
       answer:
-        "They do not produce a typical dog bark due to the shape of their larynx, but they are definitely not silent—excited or expressive Basenjis yodel, chortle, howl, whine, and make a memorable singing sound nicknamed a 'baroo.'"
+        "Their unusual larynx prevents a conventional dog bark, but they are not mute—excited or expressive Basenjis yodel, chortle, whine, and produce a memorable singing vocalization nicknamed a 'baroo.'"
     },
     {
       question:
         "Can a Basenji live in an apartment and is it good for first-time owners?",
       answer:
-        "Its compact 40-to-43-cm size, lack of barking, and odourless cleanliness fit apartments well physically if given 45 to 60 minutes of daily exercise. However, extreme primitive independence, high prey drive, escape artistry, and bored destructiveness make Basenjis a poor choice for most first-time dog owners."
+        "Its compact 40-to-43-cm frame, lack of barking, and odourless cleanliness fit apartment living physically if it gets 45 to 60 minutes of daily exercise. However, intense primitive independence, high prey drive, escape artistry, and bored destructiveness make Basenjis a difficult fit for most first-time owners."
     },
     {
       question:
         "How much grooming and shedding should I expect from a Basenji?",
       answer:
-        "Grooming is minimal: its very fine, sleek short coat sheds lightly and stays clean with weekly brushing and very rare baths, as Basenjis self-groom like cats and carry virtually no dog smell. Focus routine upkeep on nail trims, toothbrushing, and a warm winter jacket for cold rain."
+        "Coat care is effortless: its ultra-fine, sleek short coat sheds lightly and stays tidy with weekly brushing and very infrequent baths, since Basenjis groom themselves like cats with almost no dog smell. Focus routine upkeep on nail trims, toothbrushing, and a warm jacket for chilly wet weather."
     },
     {
       question:
         "Are Basenjis good with children, other pets, and training?",
       answer:
-        "Basenjis bond warmly with respectful adults and older calm children, though their independent, aloof nature makes them less tolerant of boisterous toddlers and intense sight-and-scent prey drive makes small pets (rabbits, cats, rodents) unsafe. Highly intelligent yet famously self-willed, they require short, reward-based training and strict leashed or tall-fenced security."
+        "Basenjis form warm bonds with respectful adults and calm older children, but their independent temperament handles rough toddlers poorly and intense prey drive makes small pets (rabbits, cats, rodents) unsafe. Sharp yet famously self-willed, they respond best to brief, reward-based training and strict leashed or tall-fenced security."
     },
     {
       question: "What are the main health concerns for a Basenji?",
       answer:
-        "Major documented genetic priorities are Fanconi syndrome (a late-onset renal tubular disorder caused by a 317-bp *FAN1* deletion), Basenji late-onset Progressive Retinal Atrophy (PRA-BJ1; *SAG* mutation), Persistent Pupillary Membranes (PPM) and eye disorders, hip dysplasia, autoimmune thyroiditis (hypothyroidism), immunoproliferative small intestinal disease (IPSID / Basenji enteropathy), and DNA-testable pyruvate kinase deficiency (*PKLR*)."
+        "Major documented genetic priorities include Fanconi syndrome (an adult-onset kidney tubular disorder tied to a 317-bp *FAN1* deletion), Basenji late-onset Progressive Retinal Atrophy (PRA-BJ1; *SAG* variant), Persistent Pupillary Membranes (PPM) and eye disorders, hip dysplasia, autoimmune thyroiditis (hypothyroidism), immunoproliferative small intestinal disease (IPSID / Basenji enteropathy), and DNA-testable pyruvate kinase deficiency (*PKLR*)."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
     "fci-basenji-official-standard",
     "fci-basenji-nomenclature",
     "rkc-basenji-breed-standard",
@@ -398,6 +399,7 @@ export const basenji: Breed = {
     "pubmed-goldstein-2013-basenji-sag-pra",
     "pubmed-whitney-1994-basenji-pklr",
     "pubmed-debuysscher-1988-basenji-ipsid",
+    "the-dog-api",
     "wikimedia-basenji-pair-pimienta83",
     "wikimedia-basenji-tricolor-fugzu",
     "wikimedia-basenji-600-sannse"
@@ -405,11 +407,16 @@ export const basenji: Breed = {
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
-      note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Domestic dog taxonomic classification: Canis lupus familiaris."
+        }
+      ],
+      verifiedOn: "2026-12-15",
+      note: "Verified standard domestic-dog subspecies taxonomy."
     },
 
     alternateNames: {
@@ -424,9 +431,14 @@ export const basenji: Breed = {
           id: "rkc-basenji-breed-profile",
           role: "verified",
           locator: "Subtitle: 'The barkless dog of Central Africa'; Congo region imports."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.alt_names: lists Congo Dog, African Bush Dog, Ango Angari, Barkless Dog."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: "Verified traditional regional and descriptive names."
     },
 
@@ -447,9 +459,14 @@ export const basenji: Breed = {
           id: "akc-basenji-breed-profile",
           role: "verified",
           locator: "AKC Hound Group."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.breed_group: Hound."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
         "User-facing group classification formulated without prohibited registry names per Rule 5."
     },
@@ -471,11 +488,16 @@ export const basenji: Breed = {
           id: "rkc-basenji-breed-profile",
           role: "verified",
           locator: "Established in England in 1936 with imports from the Congo region."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.origin: Central Africa."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
-        "Origin (Central Africa / Congo Basin) and patronage (Great Britain) verified directly from FCI Standard No. 43, FCI Nomenclature No. 43, and RKC."
+        "Origin (Central Africa / Congo Basin) and patronage (Great Britain) verified directly from FCI Standard No. 43, FCI Nomenclature No. 43, RKC, and The Dog API."
     },
 
     overview: {
@@ -500,11 +522,16 @@ export const basenji: Breed = {
           id: "akc-basenji-breed-profile",
           role: "verified",
           locator: "AKC recognition 1944; BCOA formed 1942; 4,500-year-old Egyptian artifacts; 'jumping-up-and-down dog' vertical grassland leaps."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description and breed.history corroborate Central African origin, 1930s UK establishment, and yodelling barkless voice."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
-        "Synthesized in original prose from FCI Standard No. 43 (2026), FCI Nomenclature No. 43, RKC, and AKC."
+        "Synthesized in original prose from FCI Standard No. 43 (2026), FCI Nomenclature No. 43, RKC, AKC, and The Dog API."
     },
 
     physical: {
@@ -519,11 +546,16 @@ export const basenji: Breed = {
           id: "rkc-basenji-breed-standard",
           role: "verified",
           locator: "Corroborates identical Great Britain patronage standard text, colours, and ideal measurements."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "GET /breeds/{id}/colours lists a generic 17-colour species-wide set (including Blue, Cream, Fawn, Grey, Liver, Merle, Sable), conflicting with FCI Standard No. 43's four accepted white-trimmed colour varieties."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
-        "All anatomical proportions, forehead wrinkles, tight tail curl, coat texture, and colour rules follow FCI Standard No. 43 (2026) and RKC Standard (2025)."
+        "All anatomical proportions, forehead wrinkles, tight tail curl, coat texture, and colour rules follow FCI Standard No. 43 (2026) and RKC Standard; generic species-wide colour list from The Dog API excluded."
     },
 
     "physical.height": {
@@ -538,9 +570,14 @@ export const basenji: Breed = {
           id: "rkc-basenji-breed-standard",
           role: "verified",
           locator: "Size: Ideal height: dogs: 43 cms at withers; bitches: 40 cms at withers."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.height.metric lists ranges of 41–44.5 cm (males) and 38–42 cm (females) rather than FCI Standard No. 43's ideal heights (43 cm / 40 cm)."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
         "Preserved verbatim in published unit of centimetres (males 43 cm, females 40 cm) from patronage FCI Standard No. 43 and RKC Standard."
     },
@@ -557,9 +594,14 @@ export const basenji: Breed = {
           id: "rkc-basenji-breed-standard",
           role: "verified",
           locator: "Size: Ideal weight: dogs: 11 kgs; bitches: 9.5 kgs."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.weight.metric lists ranges of 10–12 kg (males) and 9–11 kg (females) rather than FCI Standard No. 43's ideal weights (11 kg / 9.5 kg)."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
         "Preserved verbatim in published unit of kilograms (males 11 kg, females 9.5 kg) from patronage FCI Standard No. 43 and RKC Standard."
     },
@@ -578,7 +620,7 @@ export const basenji: Breed = {
           locator: "Breed characteristics: Lifespan: Over 12 years."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
         "Verified from AKC breed profile (13–14 years) and corroborated by RKC (>12 years)."
     },
@@ -597,7 +639,7 @@ export const basenji: Breed = {
           locator: "Low shedding short glistening coat; fastidious catlike self-grooming."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -615,7 +657,7 @@ export const basenji: Breed = {
           locator: "Minimal drooling level."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: "Clean, tight primitive-hound lips produce minimal drooling."
     },
 
@@ -631,9 +673,14 @@ export const basenji: Breed = {
           id: "akc-basenji-breed-profile",
           role: "verified",
           locator: "Independent, smart, poised, catlike grooming, energetic sight/scent hunter, aloof with strangers, challenging to train."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.temperament: Independent, intelligent, alert, energetic, curious, affectionate."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -689,7 +736,7 @@ export const basenji: Breed = {
           locator: "Energetic hunter excelling in lure coursing and athletic activity."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -728,7 +775,7 @@ export const basenji: Breed = {
           locator: "Size of home: Small house; Size of garden: Small/medium garden; Town or country: Either."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -741,7 +788,7 @@ export const basenji: Breed = {
           locator: "Central African origin; short, sleek, close, very fine single coat."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -823,7 +870,7 @@ export const basenji: Breed = {
           locator: "Vet Immunol Immunopathol 1988 (PMID 3149068): Immunoproliferative small intestinal disease (IPSID / Basenji enteropathy) with elevated serum IgA."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
         "Synthesizes BCOA/AKC CHIC requirements, RKC health framework, and four peer-reviewed Basenji genetics/medicine studies (FAN1, SAG, PKLR, IPSID) without naming clubs or registries in user-facing text."
     },
@@ -862,7 +909,7 @@ export const basenji: Breed = {
           locator: "Narrow genetic diversity priority and eye scheme"
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
         "Stratifies DNA-testable renal/ocular/hematologic disorders (FAN1, SAG, PKLR) alongside PPM, hip dysplasia, thyroiditis, IPSID, and genetic diversity."
     },
@@ -909,7 +956,7 @@ export const basenji: Breed = {
           locator: "Optional PKLR delta C433 DNA screening for pyruvate kinase deficiency."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
         "Summarizes BCOA/AKC and RKC official pre-breeding testing frameworks without naming clubs or registries in user-facing prose."
     },
@@ -974,7 +1021,7 @@ export const basenji: Breed = {
       ],
       verifiedOn: null,
       note:
-        "Editorial suitability evaluations balancing odourless barkless compactness against extreme primitive independence, high prey drive, and low tolerance for roughhandling or boredom."
+        "Editorial suitability evaluations balancing odourless barkless compactness against extreme primitive independence, high prey drive, and low tolerance for rough handling or boredom."
     },
 
     funFacts: {
@@ -1006,7 +1053,7 @@ export const basenji: Breed = {
           locator: "1994 discovery of PKLR delta C433 deletion in Basenji pyruvate kinase deficiency."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: "Verified vocal, archaeological, behavioural, and canine-genomics facts."
     },
 
@@ -1054,11 +1101,11 @@ export const basenji: Breed = {
           locator: "IPSID / Basenji enteropathy"
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
         "FAQ answers synthesize FCI Standard No. 43, RKC, AKC, and peer-reviewed Basenji genetics studies without naming clubs or registries in user-facing prose."
     }
   },
 
-  updatedOn: "2026-12-13"
+  updatedOn: "2026-12-15"
 };

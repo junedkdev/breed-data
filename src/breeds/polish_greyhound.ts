@@ -13,7 +13,7 @@ export const polish_greyhound: Breed = {
     "Lebrel Polaco"
   ],
 
-  group: "Sighthounds; Section 3 — Short-haired Sighthounds (without working trial)",
+  group: "Sighthound",
 
   origin: {
     country: "Poland",
@@ -26,7 +26,7 @@ export const polish_greyhound: Breed = {
       sourcePage: "https://commons.wikimedia.org/wiki/File:Chart_polski_67u7.jpg",
       title: "Chart polski 67u7.jpg",
       description:
-        "An adult male Polish Greyhound (Chart Polski) standing outdoors, showcasing its towering, muscular, heavier-boned sighthound frame, lean long head with penetrating almond eyes, folded ears, deep spacious chest, and springy short harsh coat.",
+        "An adult male Polish Greyhound (Chart Polski) standing outdoors, highlighting its tall, muscular, sturdy-boned sighthound frame, long lean head with keen almond eyes, folded ears, deep chest, and short springy harsh coat.",
       creator: "Pleple2000",
       uploader: "Pleple2000",
       capturedOn: "2006-10-01",
@@ -37,7 +37,7 @@ export const polish_greyhound: Breed = {
       attribution:
         "Photo by Pleple2000, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Chart_polski_67u7.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-13"
+      metadataCheckedOn: "2026-12-15"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Chart_polskiii_pl.jpg",
@@ -45,7 +45,7 @@ export const polish_greyhound: Breed = {
         "https://commons.wikimedia.org/wiki/File:Chart_polskiii_pl.jpg",
       title: "Chart polskiii pl.jpg",
       description:
-        "A Polish Greyhound standing in full side profile, highlighting its slightly elongated rectangular proportions (10.2–10.3:10), elbow-deep ribcage, tucked belly, well-muscled hindquarters, modest breech feathering, and long sickle-tipped feathered tail.",
+        "A Polish Greyhound shown in full side profile, displaying its slightly elongated rectangular outline (10.2–10.3:10), elbow-deep ribcage, tucked underline, powerful hindquarters, light breech feathering, and long feathered tail curved at the tip.",
       creator: "Pleple2000",
       uploader: "Pleple2000",
       capturedOn: null,
@@ -56,7 +56,7 @@ export const polish_greyhound: Breed = {
       attribution:
         "Photo by Pleple2000, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Chart_polskiii_pl.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-13"
+      metadataCheckedOn: "2026-12-15"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Wyscigi_chartow_Szombierki_2009_chart_polski_dlwlo_p.jpg",
@@ -64,7 +64,7 @@ export const polish_greyhound: Breed = {
         "https://commons.wikimedia.org/wiki/File:Wyscigi_chartow_Szombierki_2009_chart_polski_dlwlo_p.jpg",
       title: "Wyscigi chartow Szombierki 2009 chart polski dlwlo p.jpg",
       description:
-        "A Polish Greyhound in full-extension gallop during a sighthound track race in Poland, illustrating the breed's explosive speed, lean endurance musculature, and agile athleticism.",
+        "A Polish Greyhound at full gallop on a sighthound track in Poland, demonstrating its explosive acceleration, lean muscular power, and ground-covering athleticism.",
       creator: "Przykuta",
       uploader: "Pleple2000",
       capturedOn: "2009-04-25",
@@ -75,27 +75,27 @@ export const polish_greyhound: Breed = {
       attribution:
         "Photo by Przykuta, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Wyscigi_chartow_Szombierki_2009_chart_polski_dlwlo_p.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-13"
+      metadataCheckedOn: "2026-12-15"
     }
   ],
 
   overview: {
     summary:
-      "Poland's oldest native dog breed—a towering, heavily muscled short-haired sighthound standing 68 to 80 cm tall, far stronger and sturdier than other smooth sighthounds, prized for wolf-hunting courage, a sharp penetrating gaze, territorial watchfulness, and loyal, undemonstrative family devotion.",
+      "Poland's oldest native dog breed—a towering, heavily muscled short-haired sighthound standing 68 to 80 cm tall, sturdier and stronger-boned than other smooth sighthounds, known for fearless coursing courage, a piercing gaze, territorial alertness, and calm, loyal family devotion.",
 
     description:
-      "The Polish Greyhound (*Chart Polski*) is a large, powerful, leanly muscled hunting sighthound built distinctly stronger, broader-boned, and more robust than other short-haired sighthounds—yet never heavy or lethargic. Standing ideally 70 to 80 cm at the withers in males and 68 to 75 cm in females in a slightly elongated rectangular silhouette (body-length-to-height ratio of 10.2–10.3:10), it reflects its probable Asiatic Saluki-type ancestry adapted over centuries to Poland's harsh open plains and winters. A long, strong, lean head (measuring 37–39% of withers height in males and 36–38% in females) pairs a flat skull and barely marked stop with a strong, slightly blunt sighthound muzzle on subtly divergent planes, strong jaws closing in a scissor or acceptable pincer bite, expressive, rather large oblique almond eyes ranging from dark brown to amber (small triangular eyes are disqualifying), and medium narrow fleshy ears carried folded against the neck, roof-shaped, or erect in excitement. An oval muscular neck flows into a level thoracic back, a gently arched wide muscular loin, a broad sloping croup (equal in height to the withers), a very spacious elbow-deep chest (elbow-to-ground distance around 54% of height), tucked belly, long parallel limbs moving with flowing ground-covering strides (single-tracking hind action at a slow trot is characteristic), and a long feathered tail ending in an upward sickle or complete ring. Protected by a springy, rather harsh coat (neither wiry nor silky) of variable length with modest breech and tail feathering in any colour, the Chart Polski is brave, self-assured, independent, territorial, and reserved with strangers—demanding secure daily running space, experienced guidance, and careful genetic-diversity stewardship.",
+      "The Polish Greyhound ('Chart Polski') is a giant, powerful, leanly muscled coursing sighthound built noticeably sturdier, broader-boned, and more robust than other smooth-coated sighthounds while remaining agile and never heavy. Ideal withers height is 70 to 80 cm for males and 68 to 75 cm for females, set in a slightly elongated rectangular frame (body length to height ratio of 10.2–10.3:10) that reflects probable Asiatic Saluki-type roots adapted over centuries to Poland's open plains and harsh winters. Its long, lean, strong head (37–39% of height in males, 36–38% in females) pairs a flat skull and minimal stop with a sturdy, slightly blunt sighthound muzzle on subtly divergent planes, strong jaws closing in a scissor or acceptable pincer bite, expressive almond eyes ranging from dark brown to amber (small triangular eyes are a disqualifying fault), and medium narrow fleshy ears carried folded against the neck, roof-shaped, or lifted in excitement. A muscular oval neck transitions into a level thoracic back, a gently arched wide loin, a broad sloping croup level in height with the withers, a spacious elbow-deep chest (elbow-to-ground distance roughly 54% of height), a tucked belly, long straight legs with flowing strides (hind legs single-tracking at a slow trot), and a long feathered tail ending in an upward sickle or full ring. Clad in a springy, rather harsh short coat of variable length with light breech and tail feathering in any colour, the Chart Polski is brave, self-assured, independent, territorial, and reserved with strangers—calling for secure daily sprinting space, experienced handling, and thoughtful genetic-diversity care.",
 
     history:
-      "Recognized as Poland's oldest native dog breed, the Polish Greyhound is attested in Polish territory since the thirteenth century—with medieval chronicles of Gallus Anonymus already noting royal court expenses for keeping sighthounds, sixteenth-century hunting treatises describing its fieldwork, and a detailed written portrait appearing in 1600. Almost certainly descended from Asiatic Saluki-type sighthounds rather than Greyhound–Borzoi crosses (as Borzois only emerged centuries later in the 1500s), the Chart Polski was the prized hunting companion of Polish nobility (*szlachta*) and magnates, coursing hare, fox, roe deer, great bustard, and even wolves in coordinated pairs (*smycz*) or trios. Nearly wiped out during World War II and subsequent Soviet-era hunting bans, the breed was rescued in the 1970s through dedicated Polish enthusiasts—including Stanisław Czerniakowski's foundation imports (*Taiga*, *Strielka*, and *Elbrus*, producing the first postwar Polish pedigree litter in March 1974)—followed by the opening of Poland's Preliminary Book on January 25, 1981 under Małgorzata Szmurło, provisional international acceptance in June 1989, and definitive international recognition in March 2001.",
+      "Regarded as Poland's oldest indigenous breed, the Polish Greyhound has been documented in Polish lands since the thirteenth century, with medieval chronicles of Gallus Anonymus mentioning royal expenses for keeping sighthounds, sixteenth-century hunting writings describing its fieldwork, and a detailed portrait published in 1600. Almost certainly descended from Asiatic Saluki-type sighthounds rather than Greyhound–Borzoi crosses (since Borzois developed centuries later in the 1500s), the Chart Polski served Polish nobility ('szlachta') and estate owners, coursing hare, fox, roe deer, great bustard, and wolves in coordinated pairs ('smycz') or trios. Brought to the brink of extinction by World War II and postwar hunting restrictions, the breed was rescued in the 1970s by dedicated Polish enthusiasts—including Stanisław Czerniakowski's foundation imports ('Taiga', 'Strielka', and 'Elbrus', yielding the first postwar Polish pedigree litter in March 1974)—followed by the opening of Poland's Preliminary Book on January 25, 1981 under Małgorzata Szmurło, provisional international acceptance in June 1989, and definitive international recognition in March 2001.",
 
     originalPurpose:
-      "Ancient Polish coursing sighthound bred to pursue and bring down hare, fox, roe deer, great bustard, and wolf in pairs or trios across harsh open plains and severe winter climates.",
+      "Historic Polish coursing sighthound bred to chase and bring down hare, fox, roe deer, great bustard, and wolf in pairs or trios across harsh open plains and severe winter weather.",
 
     currentRoles: [
-      "Elite open-field lure-coursing athlete and participant in traditional Polish pair-working trials (*próby pracy smyczy*)",
-      "Loyal, dignified, watchful rural family companion strictly for experienced, active sighthound owners",
-      "Alert, territorial estate guardian and conformation show sighthound"
+      "Open-field lure-coursing athlete and participant in traditional Polish pair-coursing events ('próby pracy smyczy')",
+      "Dignified, loyal, watchful rural companion strictly for experienced, active sighthound owners",
+      "Alert, territorial estate guardian"
     ]
   },
 
@@ -126,39 +126,39 @@ export const polish_greyhound: Breed = {
     },
 
     coatType:
-      "Springy to the touch, rather harsh (neither wire-haired nor silky) short coat of variable length—slightly longer on the withers, shortest on sternum and limbs, sparse and delicate on the belly, and longest (still harsh) forming modest breeches on the buttocks and a distinct brush along the entire underside of the tail—over tight, elastic skin.",
+      "Springy to the touch, rather harsh (neither wire-haired nor silky) short coat of varying length—slightly longer at the withers, shortest along the sternum and legs, sparse and fine on the belly, and longest (still harsh) forming modest breeches on the thighs and a clear brush underneath the tail—over tight, elastic skin.",
 
     coatLength: "Short",
 
     coatColors: [
-      "All colours and patterns permitted (including black, blue, fawn/beige, red, grizzle/domino, brindle, cream, white, and parti-coloured)",
-      "Nose and eyelid rims must be black or dark (matching blue or beige pigment is permitted only on lighter blue or beige coats; pink or speckled noses/rims are faulted)"
+      "All colours and patterns are accepted (including black, blue, fawn/beige, red, grizzle/domino, brindle, cream, white, and parti-coloured)",
+      "Nose and eyelid rims should be black or dark (matching blue or beige pigment is accepted only on lighter blue or beige coats; pink or spotted noses and rims are faulted)"
     ],
 
     sheddingLevel:
-      "Moderate; the short, springy harsh coat is easy to maintain and sheds lightly to moderately year-round with occasional brushing",
+      "Moderate; the short, springy harsh coat is low-maintenance and sheds lightly to moderately year-round with occasional brushing",
 
     droolingLevel: "Low; clean, tight, non-pendulous lips keep drooling minimal",
 
     distinctiveFeatures: [
-      "Towering, powerful, muscular sighthound clearly stronger and less fine-boned than other short-haired sighthounds, yet lean and agile rather than heavy",
-      "Ideal height at the withers of 70 to 80 cm for males and 68 to 75 cm for females (larger individuals permitted if typical morphology is maintained; slightly smaller is not disqualifying if otherwise sound)",
-      "Slightly elongated rectangular build (body-length-to-withers-height ratio of 10.2–10.3:10) with withers height equal to croup summit and elbow-to-ground distance around 54% of withers height",
-      "Strong, lean, long head (37–39% of height in males, 36–38% in females) with flat skull, faint ~5 mm frontal furrow, barely marked stop, strong blunt-for-a-sighthound muzzle on slightly divergent planes, and powerful scissor or acceptable pincer bite",
-      "Expressive, rather large obliquely set almond eyes (dark brown to amber; dark preferred) with a lively, sharp, penetrating gaze (small triangular eyes are disqualifying)",
-      "Medium-sized, narrow, fleshy soft-cartilage ears set at eye level reaching inner eye corners when drawn forward—carried folded back against the neck, roof-shaped, or erect/slightly tipped forward in excitement",
-      "Very spacious elbow-deep ribcage, wide muscular loin, broad sloping croup (hip-bone width 12–14% of height), tucked belly, oval arched feet (hind slightly longer than front), and long feathered tail curved into an upward sickle or complete ring",
-      "Springy, rather harsh short coat with modest breech feathering and tail brush in any colour, paired with flowing long strides and characteristic single-line hind action at a slow trot"
+      "Towering, powerful, muscular sighthound noticeably stronger and heavier-boned than other smooth sighthounds while remaining lean and agile",
+      "Ideal withers height of 70 to 80 cm in males and 68 to 75 cm in females (taller individuals are accepted when typical proportions are preserved; slightly smaller height is not disqualifying if sound)",
+      "Slightly elongated rectangular outline (body-length-to-height ratio of 10.2–10.3:10) with withers equal in height to the croup summit and elbow-to-ground distance near 54% of height",
+      "Strong, lean, long head (37–39% of height in males, 36–38% in females) with a flat skull, faint ~5 mm frontal furrow, subtle stop, sturdy slightly blunt muzzle on faintly divergent planes, and a scissor or acceptable pincer bite",
+      "Expressive, fairly large obliquely set almond eyes (dark brown to amber; dark preferred) with a keen, penetrating expression",
+      "Medium, narrow, fleshy soft-cartilage ears set at eye level reaching the inner eye corners when drawn forward—carried folded back, roof-shaped, or lifted in excitement",
+      "Spacious elbow-deep ribcage, wide muscular loin, broad sloping croup (hip width 12–14% of height), tucked belly, oval arched feet (hind slightly longer than front), and long feathered tail ending in an upward sickle or full ring",
+      "Springy, rather harsh short coat with light thigh feathering and tail brush in any colour, paired with flowing ground-covering strides and characteristic single-line hind action at a slow trot"
     ]
   },
 
   temperament: {
     traits: [
-      "Self-assured, confident, brave, dignified, and deeply independent—displaying a calm, poised presence indoors alongside explosive speed and fierce determination in pursuit",
-      "Loyal, gentle, and affectionate with its entire household—including respectful children—yet understated and undemonstrative rather than clingy",
-      "Naturally reserved, watchful, and more markedly territorial and protective than many other sighthounds—making an imposing, fearless home guardian that reacts rapidly if provoked",
-      "Razor-sharp prey drive combining classic sighthound vision with an unusual willingness to use its nose; lightning-fast reaction to moving game makes off-leash freedom unsafe outside large securely fenced areas",
-      "Intelligent and quick to understand, yet independent-minded and selective about obedience—thriving with calm, respectful, experienced leadership rather than repetitive drills"
+      "Self-assured, confident, courageous, dignified, and strongly independent—calm and composed indoors yet explosively fast and determined in pursuit",
+      "Loyal, steady, and affectionate with its household, including respectful children, while remaining understated and undemonstrative rather than clingy",
+      "Naturally alert, reserved with strangers, and noticeably more territorial and protective than many other sighthounds—serving as a fearless, imposing home guardian",
+      "Intense prey drive pairing keen sighthound vision with a readiness to track by scent; instant reactions to moving wildlife make off-leash freedom unsafe outside tall, securely fenced grounds",
+      "Intelligent and quick to grasp cues, yet independent-minded about obedience—responding best to calm, respectful, experienced leadership rather than repetitive drilling"
     ],
 
     scores: {
@@ -177,7 +177,7 @@ export const polish_greyhound: Breed = {
   care: {
     exercise: {
       level:
-        "High; an athletic, untiring giant sighthound requiring 60 to 90 minutes daily of brisk leashed walks combined with regular safe full-speed sprinting in a large, tall securely fenced area or lure coursing",
+        "High; an athletic, tireless giant sighthound requiring 60 to 90 minutes daily of brisk leashed walks paired with regular safe full-speed sprinting in a large, tall securely fenced space or lure coursing",
 
       minutesPerDay: {
         min: 60,
@@ -185,10 +185,10 @@ export const polish_greyhound: Breed = {
       },
 
       activities: [
-        "Open-field lure coursing and traditional pair-working trials (*próby pracy smyczy*), which best engage its sharp hunting intelligence",
-        "Daily full-speed sprinting and free running inside a large, tall, securely enclosed field or rural paddock",
-        "Brisk daily leashed walks and endurance trail hikes (never off-leash near roads, livestock, or wildlife)",
-        "Occasional oval/straight track racing and calm interactive scent/enrichment games at home"
+        "Open-field lure coursing and traditional pair-coursing events ('próby pracy smyczy'), which best satisfy its hunting instincts",
+        "Daily full-speed sprinting and free running inside a large, tall, escape-proof rural paddock or enclosed field",
+        "Brisk daily leashed walks and endurance trail hikes (never off-leash near traffic, livestock, or wildlife)",
+        "Occasional track racing and calm interactive scent or puzzle games indoors"
       ]
     },
 
@@ -196,31 +196,31 @@ export const polish_greyhound: Breed = {
       level: "Low",
 
       brushing:
-        "Very straightforward upkeep—brush weekly or as needed with a rubber hound mitt or firm bristle brush to remove loose hair and keep the springy, rather harsh coat clean and healthy.",
+        "Minimal coat upkeep—brush weekly or as needed with a rubber grooming mitt or firm bristle brush to lift loose hair and maintain the springy, harsh coat.",
 
       bathing:
-        "Bathe only occasionally when dirty using a gentle canine shampoo so natural coat resilience is preserved.",
+        "Bathe only occasionally when soiled using a mild canine shampoo so natural coat texture stays intact.",
 
       notes: [
-        "Trim strong nails regularly so the compact oval feet and arched toes stay sound during high-speed sprinting.",
-        "Inspect folded soft-cartilage ears periodically for wax or debris, and check paws, legs, and thin-coated belly for abrasions after rugged field runs.",
-        "Brush teeth several times weekly with canine enzymatic toothpaste, and provide soft thick indoor bedding to prevent pressure calluses on lean elbows and hips."
+        "Keep strong nails trimmed regularly so the compact oval feet and arched toes stay sound during full-speed sprints.",
+        "Check the folded soft-cartilage ears periodically for wax or debris, and inspect paws, legs, and the thin-coated belly for scrapes after rough field runs.",
+        "Brush teeth several times weekly with canine enzymatic toothpaste and provide thick padded indoor bedding to guard lean elbows and hips against calluses."
       ]
     },
 
     training: {
       difficulty:
-        "Moderate to challenging; intelligent and quick on the uptake, yet deeply independent, brave, and territorial—requiring an experienced, calm, consistent handler using fair, positive, mutual-respect methods",
+        "Moderate to challenging; smart and quick to understand, yet deeply independent, brave, and territorial—requiring a calm, experienced, consistent handler using fair, mutual-respect positive methods",
 
       tips: [
-        "Start polite loose-leash walking, calm stranger greetings, and impulse control early before full towering 68-to-80-cm strength matures.",
-        "Keep training brief, purposeful, and reward-based; harsh force or monotonous repetition alienates this proud, self-assured sighthound.",
-        "Never trust off-leash recall outside tall securely fenced spaces—when game moves, speed and fierce pursuit instinct override voice cues.",
-        "Use a wide, soft martingale sighthound collar or sturdy harness to protect the long muscular neck during sudden prey-triggered lunges."
+        "Begin polite loose-leash walking, calm greetings, and impulse control early before full 68-to-80-cm adult power develops.",
+        "Keep sessions short, purposeful, and reward-based; harsh force or monotonous repetition alienates this proud, confident sighthound.",
+        "Never rely on off-leash recall outside tall securely fenced spaces, as moving game instantly overrides voice commands.",
+        "Use a wide, soft martingale sighthound collar or sturdy harness to protect the long muscular neck during sudden prey-driven lunges."
       ],
 
       socialization:
-        "Thorough, calm, positive early puppy socialization with varied people, neutral dogs, urban/rural sights, and handling is crucial to channel its natural territorial protectiveness and stranger reserve into steady, trustworthy poise."
+        "Thorough, calm, positive early socialization with varied people, neutral dogs, town and rural environments, and gentle handling is essential to channel its territorial protectiveness and stranger reserve into steady composure."
     },
 
     livingEnvironment: {
@@ -228,76 +228,76 @@ export const polish_greyhound: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Cool, four-season, and temperate climates—bred for harsh Polish winters, its springy, harsher coat and heavier substance handle chilly active weather better than delicate smooth sighthounds (though a warm dry indoor bed and fitted coat for freezing stationary periods remain sensible)",
-        "Best suited to a spacious rural or suburban house with a large, tall, escape-proof fenced yard—cramped city apartments are poorly matched to its towering 68-to-80-cm frame and daily sprinting needs",
-        "Quiet and clean indoors when well exercised, relaxing peacefully on soft bedding alongside its family; note that keeping or breeding sighthounds in Poland requires a statutory permit under Polish hunting law"
+        "Cool, four-season, and temperate climates—developed for harsh Polish winters, its springy harsher coat and heavier build handle cold active weather better than finer smooth sighthounds (a warm dry indoor bed and fitted coat for freezing stillness remain helpful)",
+        "Best suited to a spacious rural or suburban house with a large, tall, securely fenced yard; cramped apartments do not fit its towering 68-to-80-cm frame and daily sprinting needs",
+        "Calm, quiet, and clean indoors when well exercised; note that owning or breeding sighthounds in Poland requires an official permit under Polish hunting law"
       ],
 
       aloneTimeTolerance:
-        "Moderate; self-assured and undemonstrative, a well-exercised mature Polish Greyhound generally tolerates sensible solo stretches calmly indoors once routine and secure outlets are established."
+        "Moderate; self-assured and undemonstrative, a well-exercised adult Polish Greyhound typically handles reasonable solo stretches calmly indoors once a steady routine is in place."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced large/giant-breed active adult dog food matched to life stage, using a controlled large/giant-breed growth formula throughout puppyhood.",
+      "High-quality complete and balanced active large/giant-breed dog food matched to life stage, using a controlled large/giant-breed growth diet during puppyhood.",
 
     feedingFrequency: {
       puppy:
-        "Three measured meals daily until roughly six months of age on a controlled large/giant-breed growth diet to support steady bone and joint maturation.",
+        "Three measured meals daily until about six months of age on a controlled large/giant-breed growth formula to support steady bone and joint development.",
       adult:
-        "Two measured meals daily on a consistent schedule to maintain lean endurance muscle and lower deep-chested bloat (GDV) risk.",
+        "Two measured meals daily on a consistent schedule to sustain lean endurance muscle and help lower deep-chested bloat (GDV) risk.",
       senior:
-        "Two smaller portion-controlled meals daily calibrated for lower senior metabolism and cardiac/joint wellness."
+        "Two smaller portion-controlled meals daily tailored to slower senior metabolism and heart and joint health."
     },
 
     guidelines:
-      "Keep this towering sighthound lean, sinewy, and athletically muscled without excess weight—excess fat undermines endurance and strains joints. Because its very spacious, deep chest carries standard giant-sighthound vulnerability to life-threatening gastric dilatation-volvulus (GDV / bloat), divide adult food into two smaller daily meals, slow rapid eaters with a slow-feeder bowl, and enforce 60 to 90 minutes of calm rest before and after eating. Keep clean fresh water continuously available.",
+      "Keep this tall sighthound lean, sinewy, and athletically muscled—extra fat reduces stamina and strains joints. Because its very spacious, deep chest carries typical giant-sighthound vulnerability to life-threatening gastric dilatation-volvulus (GDV / bloat), split adult food into two daily meals, use a slow-feeder bowl for rapid eaters, and ensure 60 to 90 minutes of quiet rest before and after eating. Keep clean fresh water continuously available.",
 
     considerations: [
-      "Follow strict bloat (GDV) feeding hygiene (two split daily meals, calm pre- and post-meal rest) for this large, deep-chested sighthound.",
-      "Feed growing puppies controlled large/giant-breed growth nutrition rather than rapid high-calorie forcing to protect developing hips and long limbs.",
+      "Practice strict bloat (GDV) mealtime habits—two split daily meals and calm pre- and post-meal rest—for this giant deep-chested sighthound.",
+      "Feed growing puppies controlled large/giant-breed growth nutrition rather than high-calorie forcing to protect developing hips and long limbs.",
       "Transition gradually between diet formulas over five to seven days."
     ],
 
     note:
-      "Exact daily gram portions depend on adult size (68 to 80 cm) and lure-coursing versus companion activity. Consult a veterinarian to establish exact daily rations."
+      "Exact daily gram portions depend on adult height (68 to 80 cm) and lure-coursing versus companion activity. Consult a veterinarian to set exact daily rations."
   },
 
   health: {
     overview:
-      "The Polish Greyhound is broadly regarded by Polish and Nordic canine authorities as a hardy, sound, long-lived giant sighthound with an average life expectancy of 12 to 14 years—and multi-year ophthalmic and cardiology examinations organized in Poland indicate that overt eye and heart diseases currently occur rarely and overall population health is good. Nevertheless, its dramatic post-World War II near-extinction created a documented genetic bottleneck that demands disciplined lifelong stewardship: a landmark 2021 peer-reviewed pedigree and 21-STR DNA study of 912 registered Polish Greyhounds (tracing all dogs since Poland opened its Preliminary Book in 1981) identified just 83 founders (only 27 with both parents unknown), 872 inbred individuals, a mean pedigree inbreeding coefficient of 11.8% (projected to climb 2.56% per complete generation without careful outcrossing), an effective population size (*Ne*) of just 21.76, and a founder genome equivalent of 3.61 (while a negative molecular *FIS* of −0.018 reflected conscious breeder avoidance of close-relative matings). To safeguard this narrow gene pool, Polish breed stewardship actively recommends pre-breeding **cardiac evaluations** and **specialist ophthalmologist eye exams** (monitoring for progressive retinal atrophy [PRA] and congenital eye defects), alongside **hip dysplasia (HD)** monitoring. Standard giant, deep-chested sighthound precautions also apply: gastric dilatation-volvulus (GDV / bloat), sprint-related soft-tissue or toe injuries, osteosarcoma awareness in giant sighthounds, and sighthound-specific veterinary anesthesia and hematology baselines (higher packed cell volume/hematocrit and lower thyroid hormone reference ranges than non-sighthounds).",
+      "The Polish Greyhound is widely viewed by Polish and Nordic canine authorities as a hardy, sound, long-lived giant sighthound with a typical lifespan of 12 to 14 years, and multi-year ophthalmic and cardiac examinations organized in Poland show that overt eye and heart disorders occur rarely and overall population health is good. Even so, its post-World War II near-extinction created a documented genetic bottleneck requiring careful stewardship: a 2021 peer-reviewed pedigree and 21-STR DNA study of 912 recorded Polish Greyhounds (tracing dogs since Poland opened its Preliminary Book in 1981) identified just 83 founders (only 27 with both parents unknown), 872 inbred individuals, a mean pedigree inbreeding coefficient of 11.8% (projected to rise 2.56% per complete generation without careful outcrossing), an effective population size of 21.76, and a founder genome equivalent of 3.61 (while a negative molecular FIS of -0.018 reflected deliberate breeder avoidance of close-relative matings). To protect this small gene pool, Polish breed stewardship recommends pre-breeding cardiac evaluations and specialist ophthalmologist eye exams (monitoring for progressive retinal atrophy [PRA] and congenital eye defects), alongside hip dysplasia (HD) monitoring. Typical giant, deep-chested sighthound precautions also apply: gastric dilatation-volvulus (GDV / bloat), sprinting toe or soft-tissue injuries, osteosarcoma awareness, and sighthound-specific anesthesia and bloodwork reference ranges (higher packed cell volume/hematocrit and lower thyroid hormone baselines than non-sighthounds).",
 
     commonConditions: [
-      "Narrow genetic diversity / post-war founder bottleneck — scientifically documented in a 2021 912-dog Polish pedigree and DNA study (83 founders, mean pedigree inbreeding 11.8%, effective population size *Ne* = 21.76), making careful mate selection and inbreeding monitoring a top breed-level priority",
-      "Congenital eye defects and progressive retinal atrophy (PRA) — actively monitored via recommended specialist ophthalmic exams in Poland (currently reported at low incidence in screened breeding stock)",
-      "Cardiac conditions (including dilated cardiomyopathy / arrhythmias monitored across large sighthounds) — actively screened via recommended Polish cardiology evaluations (currently reported as rare in screened stock)",
-      "Hip dysplasia (HD) — monitored across Polish breeding programs given the breed's towering 68-to-80-cm frame and small gene pool",
-      "Gastric dilatation-volvulus (GDV / bloat), high-speed sprinting toe/musculoskeletal injuries, and giant-sighthound anesthesia/hematology sensitivities (standard precautions for large deep-chested sighthounds)"
+      "Narrow genetic diversity / post-war founder bottleneck — scientifically documented in a 2021 912-dog Polish pedigree and DNA study (83 founders, 11.8% mean pedigree inbreeding, effective population size 21.76), making careful mate selection and inbreeding monitoring a top breed-level priority",
+      "Congenital eye defects and progressive retinal atrophy (PRA) — actively monitored through recommended specialist eye exams in Poland (currently reported at low frequency in screened breeding dogs)",
+      "Cardiac disorders (such as dilated cardiomyopathy or arrhythmias monitored across giant sighthounds) — actively screened through recommended Polish cardiology exams (currently reported as rare in screened dogs)",
+      "Hip dysplasia (HD) — monitored in Polish breeding programs given the breed's tall 68-to-80-cm build and small gene pool",
+      "Gastric dilatation-volvulus (GDV / bloat), high-speed sprinting toe or soft-tissue injuries, and sighthound anesthesia and hematology sensitivities (typical precautions for giant deep-chested sighthounds)"
     ],
 
     preventiveCare: [
-      "Verify documented pre-breeding health clearances for both parents: specialist veterinary ophthalmologist eye examination (checking for PRA and congenital eye defects), veterinary cardiac evaluation, radiographic hip dysplasia (HD) status where available, and low-inbreeding pedigree planning.",
-      "Follow strict deep-chested bloat (GDV) feeding precautions: divide adult rations into two measured daily meals and enforce 60 to 90 minutes of calm rest before and after eating.",
-      "Ensure your veterinarian applies sighthound-specific bloodwork reference ranges and modern sighthound-safe anesthesia protocols (avoiding older barbiturate/thiobarbiturate agents), and inspect nails, toes, and pads before and after sprinting.",
-      "Maintain lean athletic conditioning, core vaccinations, year-round parasite control, regular toothbrushing, and annual veterinary wellness and heart/eye checks."
+      "Verify documented pre-breeding health clearances for both parents: specialist veterinary ophthalmologist eye examination (checking for PRA and congenital eye defects), veterinary cardiac evaluation, radiographic hip dysplasia (HD) results where available, and low-inbreeding pedigree planning.",
+      "Follow strict deep-chested bloat (GDV) feeding habits: divide adult food into two daily meals and enforce 60 to 90 minutes of calm rest before and after eating.",
+      "Confirm your veterinarian uses sighthound-specific bloodwork reference ranges and modern sighthound-safe anesthesia protocols (avoiding older thiobarbiturate agents), and check nails, toes, and pads around sprinting sessions.",
+      "Maintain lean athletic conditioning, core vaccinations, year-round parasite prevention, regular toothbrushing, and annual veterinary heart and eye checks."
     ],
 
     recommendedScreenings: [
-      "Specialist veterinary ophthalmologist eye examination (monitoring for PRA and congenital eye defects — actively recommended in Poland for breeding males and females)",
-      "Veterinary cardiac evaluation (auscultation / echocardiography — actively recommended in Poland for breeding males and females)",
+      "Specialist veterinary ophthalmologist eye examination (monitoring for PRA and congenital eye defects — actively recommended in Poland for breeding dogs)",
+      "Veterinary cardiac evaluation (auscultation / echocardiography — actively recommended in Poland for breeding dogs)",
       "Radiographic hip dysplasia (HD) evaluation (monitored in Polish breeding programs)",
-      "Pedigree inbreeding / genetic-diversity assessment (using DNA parentage/STR profiles where available to curb rising generational inbreeding)"
+      "Pedigree inbreeding and genetic-diversity review (using DNA parentage/STR profiles where available to curb rising generational inbreeding)"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental checks to keep the strong jaws and scissor or pincer bite healthy.",
+      "Brush teeth several times weekly with canine enzymatic toothpaste and schedule regular veterinary dental checks to keep the strong jaws and scissor or pincer bite healthy.",
 
     earCare:
-      "Inspect the medium-sized, narrow, soft-cartilage folded ears weekly for wax buildup, dirt, or odour, cleaning gently as needed.",
+      "Check the medium, narrow, soft-cartilage folded ears weekly for wax buildup, dirt, or odour, cleaning gently as needed.",
 
     skinCare:
-      "Brush the springy, rather harsh short coat weekly or as needed, check thin-coated belly and long limbs for cuts or bramble scratches after field runs, and provide padded indoor beds to prevent elbow calluses."
+      "Brush the springy, harsh short coat weekly or as needed, inspect the thin-coated belly and long legs for scrapes or bramble cuts after field outings, and supply thick padded indoor bedding to prevent elbow calluses."
   },
 
   suitability: {
@@ -309,68 +309,68 @@ export const polish_greyhound: Breed = {
 
     idealFor: [
       "Experienced, calm, confident sighthound enthusiasts living in a spacious rural or suburban house with a large, tall, escape-proof fenced yard",
-      "Active families (including households with older, respectful children) able to provide 60 to 90 minutes of daily exercise plus lure coursing or secure open-field sprinting",
-      "Owners seeking a rare, dignified, low-grooming, naturally protective giant sighthound that is serene indoors yet explosively athletic outdoors"
+      "Active families (including households with older, respectful children) able to deliver 60 to 90 minutes of daily exercise plus lure coursing or secure open-field sprinting",
+      "Owners seeking a rare, dignified, easy-grooming, naturally protective giant sighthound that is peaceful indoors yet explosively athletic outdoors"
     ],
 
     notIdealFor: [
-      "First-time dog owners, city apartment residents, small unfenced yards, or frail seniors unable to handle a towering 68-to-80-cm sighthound lunging after wildlife",
-      "Owners wanting an off-leash park dog that greets every stranger and strange dog enthusiastically",
-      "Multi-pet households with free-roaming cats, rabbits, small toy dogs, or poultry that can trigger fierce hunting pursuit"
+      "First-time dog owners, city apartment residents, small unfenced yards, or frail seniors unable to control a 68-to-80-cm sighthound lunging after wildlife",
+      "Owners expecting an off-leash park dog that warmly greets every stranger and unfamiliar dog",
+      "Households with free-roaming cats, rabbits, small toy dogs, or poultry that can trigger intense hunting pursuit"
     ]
   },
 
   funFacts: [
-    "Attested in Poland since the thirteenth century—and referenced in the medieval chronicles of Gallus Anonymus as a royal-court expense—the Polish Greyhound (*Chart Polski*) is Poland's oldest native dog breed.",
-    "Although its English name says 'Greyhound,' the Polish Greyhound is not a branch of the English Greyhound or a Borzoi cross—it descends from ancient Asiatic Saluki-type sighthounds adapted to hunt hare, fox, roe deer, great bustards, and even wolves in Poland's harsh winters.",
-    "Nearly wiped out after World War II, the modern breed was rescued in the 1970s from surviving lines in Ukraine (yielding the first postwar Polish pedigree litter in March 1974), and Poland formally opened its Preliminary Book on January 25, 1981—with a 2021 genomic study of 912 dogs tracing the entire registered population back to just 83 founders.",
-    "Unlike most other sighthounds, the Polish Greyhound combines classic sharp-eyed coursing speed with a distinctly heavier, sturdier bone structure, a marked territorial guardian instinct, and a willingness to use its nose when tracking.",
-    "In its homeland of Poland, owning or breeding any purebred sighthound—including the native Chart Polski—requires an official permit from the local district governor (*starosta*) under Article 10.1 of Polish hunting legislation designed to prevent illegal poaching."
+    "Attested in Poland since the thirteenth century—and noted in the medieval chronicles of Gallus Anonymus as a royal-court expense—the Polish Greyhound ('Chart Polski') is Poland's oldest native dog breed.",
+    "Despite its English name, the Polish Greyhound is neither a branch of the English Greyhound nor a Borzoi cross—it descends from ancient Asiatic Saluki-type sighthounds adapted to course hare, fox, roe deer, great bustards, and wolves through harsh Polish winters.",
+    "Nearly wiped out after World War II, the modern population was rebuilt in the 1970s from surviving lines in Ukraine (yielding the first postwar Polish pedigree litter in March 1974), and Poland opened its Preliminary Book on January 25, 1981—with a 2021 genomic study of 912 dogs tracing the entire recorded population back to just 83 founders.",
+    "Unlike many other sighthounds, the Polish Greyhound pairs rapid coursing speed with noticeably sturdier bone, a strong territorial guardian instinct, and a readiness to use its nose when tracking.",
+    "In Poland, keeping or breeding any purebred sighthound—including the native Chart Polski—requires an official permit from the local district governor ('starosta') under Article 10.1 of Polish hunting law designed to curb illegal poaching."
   ],
 
   faq: [
     {
       question: "What is a Polish Greyhound (Chart Polski)?",
       answer:
-        "The Polish Greyhound (*Chart Polski*) is Poland's oldest native dog breed—a towering, heavily muscled short-haired sighthound historically kept by Polish nobility to hunt hare, fox, roe deer, great bustards, and wolves, combining explosive coursing speed with stronger bone, territorial watchfulness, and calm, undemonstrative family loyalty."
+        "The Polish Greyhound ('Chart Polski') is Poland's oldest native dog breed—a tall, heavily muscled short-haired sighthound historically kept by Polish nobility to course hare, fox, roe deer, great bustards, and wolves, blending explosive speed with sturdier bone, territorial alertness, and calm, undemonstrative family loyalty."
     },
     {
       question: "How tall and heavy is a Polish Greyhound?",
       answer:
-        "Ideal height at the withers is 70 to 80 cm for males and 68 to 75 cm for females (taller individuals are permitted if typical proportions are preserved). Primary official breed specifications do not publish a fixed numeric weight range, emphasizing lean, muscular balance rather than heaviness."
+        "Ideal height at the withers is 70 to 80 cm for males and 68 to 75 cm for females (taller dogs are accepted when typical proportions are maintained). Official primary specifications do not publish a fixed numeric weight range, emphasizing lean muscular balance instead of heaviness."
     },
     {
       question: "How long does a Polish Greyhound live?",
       answer:
-        "For such a towering giant sighthound, the Polish Greyhound is notably hardy and long-lived, with a typical average life expectancy of 12 to 14 years."
+        "For such a tall giant sighthound, the Polish Greyhound is notably resilient and long-lived, with a typical average lifespan of 12 to 14 years."
     },
     {
       question:
         "Can a Polish Greyhound live in an apartment or with first-time owners?",
       answer:
-        "No—neither city apartments nor most first-time owners suit this breed well. Its giant 68-to-80-cm frame, need for daily safe full-speed sprinting in a large securely fenced space, intense prey drive, proud independence, and territorial guardian instinct fit a spacious rural or suburban home with an experienced sighthound owner."
+        "No—neither city apartments nor most first-time owners are a good match. Its towering 68-to-80-cm frame, need for daily safe full-speed sprinting in a large securely fenced area, intense prey drive, proud independence, and territorial watchfulness suit a spacious rural or suburban home with an experienced sighthound handler."
     },
     {
       question:
         "How much grooming and shedding should I expect from a Polish Greyhound?",
       answer:
-        "Coat maintenance is very low: its short, springy, rather harsh coat sheds lightly to moderately and stays clean with weekly brushing and occasional baths only when dirty. Focus routine care on nail trimming, toothbrushing, periodic ear checks, and thick padded indoor beds."
+        "Coat upkeep is very easy: its short, springy, rather harsh coat sheds lightly to moderately and stays clean with weekly brushing and occasional baths only when dirty. Focus routine care on nail trimming, toothbrushing, periodic ear checks, and thick padded indoor beds."
     },
     {
       question:
         "Are Polish Greyhounds good with children, other pets, and training?",
       answer:
-        "They are loyal, steady, and gentle with their own family—including respectful children—though undemonstrative and naturally reserved or territorial with strangers. Because intense prey drive makes small pets (cats, rabbits, toy breeds) unsafe and off-leash recall unreliable, they need calm, respectful, reward-based training and strict leashed or tall-fenced security."
+        "They are loyal, steady, and gentle with their own family—including respectful children—though understated and naturally reserved or territorial around strangers. Because intense prey drive makes small pets (cats, rabbits, toy breeds) unsafe and off-leash recall unreliable, they need calm, respectful positive training and strict leashed or tall-fenced security."
     },
     {
       question: "How is a Polish Greyhound different from an English Greyhound?",
       answer:
-        "Compared with the English Greyhound, the Polish Greyhound is more powerfully boned and broader-jawed with a harsher, slightly longer springy coat (including modest breech and tail feathering), carries its head slightly lower at rest, possesses a far stronger territorial guardian instinct, and descends from Asiatic Saluki-type sighthounds rather than British racing lines."
+        "Compared with the English Greyhound, the Polish Greyhound has stronger bone and broader jaws, a harsher slightly longer springy coat with light thigh and tail feathering, a slightly lower resting head carriage, a much stronger territorial guarding instinct, and Asiatic Saluki-type ancestry rather than British racing roots."
     },
     {
       question: "What are the main health concerns for a Polish Greyhound?",
       answer:
-        "Overall population health is good, with multi-year Polish screenings reporting low rates of eye and heart disease. The primary breed-level concern is narrow genetic diversity from its post-WWII bottleneck (83 founders across 912 registered dogs in a 2021 study), alongside recommended pre-breeding eye (PRA) and cardiac exams, hip dysplasia monitoring, deep-chested bloat (GDV) precautions, and sighthound-specific anesthesia care."
+        "Overall population health is good, with multi-year Polish screenings reporting low rates of eye and heart disease. The main breed-level concern is narrow genetic diversity from its post-WWII bottleneck (83 founders across 912 recorded dogs in a 2021 study), alongside recommended pre-breeding eye (PRA) and cardiac exams, hip dysplasia monitoring, deep-chested bloat (GDV) precautions, and sighthound-specific anesthesia care."
     }
   ],
 
@@ -384,16 +384,24 @@ export const polish_greyhound: Breed = {
     "pmc-goleman-2021-polish-greyhound-genetics",
     "wikimedia-chart-polski-rybnik-pleple2000",
     "wikimedia-chart-polski-raciborz-pleple2000",
-    "wikimedia-chart-polski-racing-przykuta"
+    "wikimedia-chart-polski-racing-przykuta",
+    "natureserve-canis-lupus-familiaris",
+    "the-dog-api"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Taxonomic name: Canis lupus familiaris Linnaeus, 1758 (ITIS TSN 726821)."
+        }
+      ],
+      verifiedOn: "2026-12-15",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Verified domestic dog taxonomy from NatureServe Explorer / ITIS."
     },
 
     alternateNames: {
@@ -403,10 +411,15 @@ export const polish_greyhound: Breed = {
           id: "fci-polish-greyhound-nomenclature",
           role: "verified",
           locator: "Official multilingual names: CHART POLSKI, POLISH GREYHOUND (EN), LEVRIER POLONAIS (FR), POLNISCHER WINDHUND (DE), LEBREL POLACO (ES)."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names: 'Chart Polski', 'Polish Sighthound'."
         }
       ],
-      verifiedOn: "2026-12-13",
-      note: "Verified from FCI Nomenclature No. 333 alongside common English synonym 'Polish Sighthound'."
+      verifiedOn: "2026-12-15",
+      note: "Verified from FCI Nomenclature No. 333 and corroborated by The Dog API."
     },
 
     group: {
@@ -416,11 +429,16 @@ export const polish_greyhound: Breed = {
           id: "fci-polish-greyhound-official-standard",
           role: "verified",
           locator: "FCI-CLASSIFICATION: Group 10 Sighthounds; Section 3 Short-haired Sighthounds; Without working trial."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.breed_group: 'Hound'."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group label kept concise and free of registry or trial wording per Rule 5; corroborated by FCI Group 10 and The Dog API Hound classification."
     },
 
     origin: {
@@ -435,10 +453,15 @@ export const polish_greyhound: Breed = {
           id: "fci-polish-greyhound-nomenclature",
           role: "verified",
           locator: "Country of origin of the breed: POLAND."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.origin: 'Poland'."
         }
       ],
-      verifiedOn: "2026-12-13",
-      note: "Country (Poland) verified directly from FCI Standard No. 333 and Nomenclature No. 333."
+      verifiedOn: "2026-12-15",
+      note: "Country (Poland) verified from FCI Standard No. 333, Nomenclature No. 333, and corroborated by The Dog API."
     },
 
     "origin.region": {
@@ -481,11 +504,16 @@ export const polish_greyhound: Breed = {
           id: "zkwp-polish-greyhound-commentary-2025",
           role: "verified",
           locator: "1970s foundation imports (Taiga, Strielka, Elbrus; March 21, 1974 litter); territorial and protective instinct; nose use."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description and breed.history corroborate 13th-century Polish nobility coursing heritage and post-WWII revival."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
-        "Synthesized in original prose from FCI Standard No. 333, FCI Nomenclature No. 333, ZKwP, Klub Charta Polskiego, SCC, SKK, and Goleman et al. (2021)."
+        "Synthesized in original prose from FCI Standard No. 333, FCI Nomenclature No. 333, ZKwP, Klub Charta Polskiego, SCC, SKK, Goleman et al. (2021), and The Dog API."
     },
 
     physical: {
@@ -500,9 +528,14 @@ export const polish_greyhound: Breed = {
           id: "zkwp-polish-greyhound-commentary-2025",
           role: "verified",
           locator: "Corroborates lean endurance musculature, piercing gaze, and single-line hind action."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "GET /breeds/{id}/colours lists a generic 17-colour species-wide list; FCI Standard No. 333 permits all colours and patterns with dark (or coat-matched blue/beige) pigment."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
         "All anatomical ratios, coat texture, ear carriages, tail tip, and disqualifications follow FCI Standard No. 333 (1999) and ZKwP 2025 Commentary."
     },
@@ -519,11 +552,16 @@ export const polish_greyhound: Breed = {
           id: "skk-chart-polski-profile",
           role: "verified",
           locator: "Mankhöjd för hanar är 70–80 cm och tikar 68–75 cm."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.height.metric: males 70-80 cm, females 68-78 cm (female upper bound differs from FCI 75 cm)."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
-        "Preserved verbatim in published unit of centimetres (males 70 to 80 cm, females 68 to 75 cm) from FCI Standard No. 333."
+        "Preserved verbatim in centimetres (males 70 to 80 cm, females 68 to 75 cm) from FCI Standard No. 333; The Dog API's higher 78 cm female upper bound is logged as conflicting."
     },
 
     "physical.weight": {
@@ -538,11 +576,16 @@ export const polish_greyhound: Breed = {
           id: "scc-levrier-polonais-profile",
           role: "cited",
           locator: "Caractéristiques: Poids: NP (non précisé / not specified)."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.weight.metric: males 28-43 kg, females 25-37 kg."
         }
       ],
       verifiedOn: null,
       note:
-        "Neither FCI Standard No. 333, ZKwP, SKK, nor France's SCC (which explicitly marks weight 'NP') publishes an official numeric weight range; left null per data-quality rules."
+        "Neither FCI Standard No. 333, ZKwP, SKK, nor France's SCC (which explicitly marks weight 'NP') publishes an official numeric weight range; The Dog API lists 28-43 kg (males) and 25-37 kg (females), but weight is kept null to follow official standards."
     },
 
     "physical.lifespanYears": {
@@ -552,10 +595,15 @@ export const polish_greyhound: Breed = {
           id: "scc-levrier-polonais-profile",
           role: "verified",
           locator: "Historique: Explicitly states average life expectancy of 12 to 14 years ('espérance de vie moyenne de 12 à 14 ans')."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.life_span: 10-12 years."
         }
       ],
-      verifiedOn: "2026-12-13",
-      note: "Verified from official French Kennel Club (SCC) breed profile (12–14 years)."
+      verifiedOn: "2026-12-15",
+      note: "Verified from official French Kennel Club (SCC) breed profile (12–14 years); The Dog API lists a shorter 10–12 year range."
     },
 
     "physical.sheddingLevel": {
@@ -585,7 +633,7 @@ export const polish_greyhound: Breed = {
           locator: "Lips: Clean without excess; never pendulous and do not hide the lower jaw."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: "Clean, tight non-pendulous lips keep drooling minimal."
     },
 
@@ -611,9 +659,14 @@ export const polish_greyhound: Breed = {
           id: "skk-chart-polski-profile",
           role: "verified",
           locator: "Fearless, independent, reserved with strangers, high hunting instinct restricting off-leash freedom."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.temperament: Independent, loyal, alert, calm, confident, courageous, protective, intelligent."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -674,7 +727,7 @@ export const polish_greyhound: Breed = {
           locator: "High activity rating; thrives on daily sprints in large fenced areas and lure coursing."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -705,7 +758,7 @@ export const polish_greyhound: Breed = {
           locator: "Large, long-legged sighthound needing large fenced area for daily sprints."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -718,7 +771,7 @@ export const polish_greyhound: Breed = {
           locator: "Thrives with large securely fenced outdoor running space."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -731,7 +784,7 @@ export const polish_greyhound: Breed = {
           locator: "Strong bone, distinct musculature, and springy harsh coat adapted to harsh Polish climate hunting conditions."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -793,7 +846,7 @@ export const polish_greyhound: Breed = {
           locator: "Notes no widespread known breed-specific health crises in Sweden."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
         "Synthesizes peer-reviewed 2021 Polish Greyhound pedigree/STR genomics (912 dogs), Polish parent-club cardiac/eye screening results, SCC lifespan, and SKK health status without naming clubs or registries in user-facing text."
     },
@@ -812,9 +865,9 @@ export const polish_greyhound: Breed = {
           locator: "Recommended cardiac and eye (PRA) monitoring (currently low incidence in screened breeding stock)."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
-        "Clearly distinguishes scientifically proven narrow genetic diversity and recommended low-incidence Polish screenings (eyes/PRA, cardiac, HD) from standard giant-sighthound precautions (GDV, sprint injuries, anesthesia)."
+        "Clearly distinguishes scientifically proven narrow genetic diversity and recommended low-incidence Polish screenings (eyes/PRA, cardiac, HD) from typical giant-sighthound precautions (GDV, sprint injuries, anesthesia)."
     },
 
     "health.preventiveCare": {
@@ -849,7 +902,7 @@ export const polish_greyhound: Breed = {
           locator: "Documents Polish monitoring for congenital eye defects, hip dysplasia, and pedigree/STR inbreeding control."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
         "Summarizes Polish parent-club recommended cardiac and ophthalmic (PRA) screenings plus hip dysplasia and inbreeding monitoring without naming clubs or registries in user-facing prose."
     },
@@ -946,7 +999,7 @@ export const polish_greyhound: Breed = {
           locator: "Polish Hunting Law Art. 10.1 statutory permit from local starosta required to keep or breed sighthounds in Poland."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: "Verified historical, genetic, behavioural, and statutory Polish-law facts."
     },
 
@@ -979,11 +1032,11 @@ export const polish_greyhound: Breed = {
           locator: "Narrow genetic diversity (83 founders across 912 dogs) and HD/eye monitoring"
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
         "FAQ answers synthesize FCI Standard No. 333, ZKwP, Klub Charta Polskiego, SCC, SKK, and Goleman et al. (2021) without naming clubs or registries in user-facing prose."
     }
   },
 
-  updatedOn: "2026-12-13"
+  updatedOn: "2026-12-15"
 };

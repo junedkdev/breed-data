@@ -358,6 +358,13 @@ import { pointer } from "./pointer";
 import { karst_shepherd } from "./karst_shepherd";
 import { swedish_vallhund } from "./swedish_vallhund";
 import { bearded_collie } from "./bearded_collie";
+import { beagle } from "./beagle";
+import { irish_terrier } from "./irish_terrier";
+import { mioritic } from "./mioritic";
+import { mexican_hairless_dog } from "./mexican_hairless_dog";
+import { black_and_tan_coonhound } from "./black_and_tan_coonhound";
+import { dandie_dinmont_terrier } from "./dandie_dinmont_terrier";
+import { griffon_belge } from "./griffon_belge";
 
 
 export const breedData: readonly Breed[] = [
@@ -715,4 +722,11 @@ export const breedData: readonly Breed[] = [
   karst_shepherd,
   swedish_vallhund,
   bearded_collie,
+  beagle,
+  irish_terrier,
+  mioritic,
+  mexican_hairless_dog,
+  black_and_tan_coonhound,
+  dandie_dinmont_terrier,
+  griffon_belge,
 ];

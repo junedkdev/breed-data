@@ -26,7 +26,7 @@ export const olde_english_bulldogge: Breed = {
         "https://commons.wikimedia.org/wiki/File:Olde_English_Bulldogge_Duke.jpg",
       title: "Olde English Bulldogge Duke.jpg",
       description:
-        "An adult male Olde English Bulldogge standing outdoors, displaying its muscular, athletic medium-sized frame, broad deep chest, straight medium-boned forelegs, rose ears, and agile, less-exaggerated bulldog conformation.",
+        "A mature male Olde English Bulldogge standing outdoors, showing a brawny medium-sized athletic frame, deep wide chest, straight medium-boned front legs, folded rose ears, and a cleaner, less-exaggerated bulldog build.",
       creator: "Cindy Funk",
       uploader: "Pharaoh Hound (transferred from Flickr; reviewed by FlickreviewR)",
       capturedOn: "2006-10-23",
@@ -37,7 +37,7 @@ export const olde_english_bulldogge: Breed = {
       attribution:
         "Photo by Cindy Funk, Wikimedia Commons, CC BY 2.0. Source: https://commons.wikimedia.org/wiki/File:Olde_English_Bulldogge_Duke.jpg. License: https://creativecommons.org/licenses/by/2.0/. Changes, if any, must be indicated.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-13"
+      metadataCheckedOn: "2026-12-15"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/UKC_Olde_English_Bulldogge_at_8_years_old.jpg",
@@ -45,10 +45,10 @@ export const olde_english_bulldogge: Breed = {
         "https://commons.wikimedia.org/wiki/File:UKC_Olde_English_Bulldogge_at_8_years_old.jpg",
       title: "UKC Olde English Bulldogge at 8 years old.jpg",
       description:
-        "An athletic 8-year-old female Olde English Bulldogge outdoors, illustrating the breed's longer-legged balanced stance, moderate muzzle with wide open nostrils, short shiny coat, and healthy active longevity.",
+        "An active 8-year-old female Olde English Bulldogge photographed outside, demonstrating the breed's longer-legged balanced stance, moderate muzzle with wide nostrils, glossy short coat, and sound older-age fitness.",
       creator: "Ss 051",
       uploader: "Ss 051",
-      capturedOn: "2013-03-31",
+      capturedOn: "2013-05-19",
       uploadedOn: "2013-11-07",
       width: 788,
       height: 809,
@@ -56,7 +56,7 @@ export const olde_english_bulldogge: Breed = {
       attribution:
         "Photo by Ss 051, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:UKC_Olde_English_Bulldogge_at_8_years_old.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-13"
+      metadataCheckedOn: "2026-12-15"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Olde_English_Bulldogge_portrait.jpg",
@@ -64,7 +64,7 @@ export const olde_english_bulldogge: Breed = {
         "https://commons.wikimedia.org/wiki/File:Olde_English_Bulldogge_portrait.jpg",
       title: "Olde English Bulldogge portrait.jpg",
       description:
-        "A close portrait of a male Olde English Bulldogge highlighting its large square head, defined medial furrow, broad deep muzzle with semi-pendulous flews, almond brown eyes with black rims, and small high-set rose ears.",
+        "Head study of a male Olde English Bulldogge highlighting a broad square skull, clear forehead furrow, deep square muzzle with semi-pendulous upper lips, black-rimmed almond brown eyes, and small high-set rose ears.",
       creator: "Cindy Funk",
       uploader: "Flickr upload bot (requested by Pharaoh Hound)",
       capturedOn: "2007-05-13",
@@ -75,27 +75,27 @@ export const olde_english_bulldogge: Breed = {
       attribution:
         "Photo by Cindy Funk, Wikimedia Commons, CC BY 2.0. Source: https://commons.wikimedia.org/wiki/File:Olde_English_Bulldogge_portrait.jpg. License: https://creativecommons.org/licenses/by/2.0/. Changes, if any, must be indicated.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-13"
+      metadataCheckedOn: "2026-12-15"
     }
   ],
 
   overview: {
     summary:
-      "A muscular, agile American recreation of the athletic early-1800s Regency-period bulldog—standing 16 to 20 inches tall and weighing 50 to 80 pounds—bred since 1971 to replace extreme modern bulldog breathing and whelping issues with sound athleticism, a confident friendly family nature, and natural longevity.",
+      "An athletic, strongly muscled American recreation of the early-1800s Regency-era bulldog—standing 16 to 20 inches tall and weighing 50 to 80 pounds—developed since 1971 to trade extreme modern bulldog breathing and birthing struggles for fluid movement, natural longevity, and a steady, affectionate family temperament.",
 
     description:
-      "The Olde English Bulldogge is a powerful, medium-sized, slightly rectangular guardian and companion bulldog created to restore the functional health, open breathing, and fluid athletic movement of the early nineteenth-century working bulldog without its historical fighting aggression. At full maturity (age 2 and older), males stand 17 to 20 inches at the withers and weigh 60 to 80 pounds, while females stand 16 to 19 inches and weigh 50 to 70 pounds—carrying lean, muscular substance rather than excess fat. Its large, well-proportioned head features a defined furrow from stop to occiput, a square wide deep muzzle with moderate layback (nose-to-stop distance not exceeding one-third of nose-to-occiput distance) and semi-pendulous flews, an undershot or reverse-scissors bite (overbite or wry jaw disqualifying), a large black nose with wide open nostrils (slit nostrils are a serious fault), medium almond-shaped brown eyes framed by black eye rims (non-brown, wall, or crossed eyes disqualifying), and small high-set rose, button, or tulip ears (rose preferred). A wide slightly arched neck with a double dewlap flows into broad heavily muscled shoulders, a wide deep chest with well-sprung ribs and distinct tuck, a gently roached loin rising behind the withers, straight parallel medium-boned legs with muscular hindquarters appearing slightly longer than the forelegs, strong rounded feet, and a natural tapering pump-handle or straight tail reaching roughly to the hock (kinked, docked, bobbed, or screw tails are disqualifying in recognized American conformation competition). Clad in a short, close, shiny coat in brindle or solid colours (with or without white), the Olde English Bulldogge is confident, expressive, devoted, and far more athletic than a modern English Bulldog—yet still needs diligent heat awareness, joint/skin screening, and early dog-to-dog socialization.",
+      "The Olde English Bulldogge is a brawny, medium-sized, slightly rectangular guardian and family bulldog engineered to revive the open breathing, athletic agility, and functional soundness of the early nineteenth-century working bulldog while leaving behind its historic arena aggression. At full maturity (age 2 and older), males stand 17 to 20 inches at the shoulder and weigh 60 to 80 pounds, while females stand 16 to 19 inches and weigh 50 to 70 pounds—carrying lean working muscle rather than excess body fat. A substantial head balances broad, heavily muscled shoulders, displaying a clear furrow from stop to occiput, a square deep muzzle with moderate layback (nose-to-stop distance no more than one-third of nose-to-occiput length) and semi-pendulous flews, an undershot or reverse-scissors bite (overbite or wry jaw disqualifying), a large black nose with open nostrils (slit nostrils are a serious fault), medium almond-shaped brown eyes with black rims (non-brown, wall, or crossed eyes disqualifying), and small high-set rose, button, or tulip ears (rose preferred). A muscular arched neck with a double dewlap leads into a wide, deep, well-sprung chest with a clear waist tuck, a gentle rise over the loin, straight medium-boned legs with rear legs appearing slightly longer than the front, compact rounded paws, and a natural tapering straight or pump-handle tail reaching roughly to the hock (kinked, docked, natural bob, or screw tails are disqualifying under primary American breed guidelines). Wearing a close, glossy short coat in brindle or accepted solid shades (with or without white), the Olde English Bulldogge is bold, lively, devoted, and far more athletic than a modern English Bulldog, though it still needs warm-weather care, joint and skin screening, and thoughtful dog-to-dog socialization.",
 
     history:
-      "After England outlawed bull-baiting in 1835, the agile early-1800s working bulldog nearly vanished and was reshaped primarily for conformation show rings into the much squatter, heavily wrinkled modern English Bulldog—bringing severe breathing, birthing, and lifespan challenges. In 1971, breeder David Leavitt of Coatesville, Pennsylvania launched a deliberate reconstruction project using a cattle linebreeding scheme designed by Ohio State University geneticist Dr. Fechheimer to establish a true-breeding, healthy 'Regency-period' bulldog with a gentler companion temperament. Leavitt's foundation combined roughly one-half English Bulldog with the remaining half drawn from Bullmastiff, American Bulldog, and American Pit Bull Terrier bloodlines—aiming for free breathers, free breeders, and free whelpers living well into their teens. Decades of selective breeding produced consistent, stable purebred lines, culminating in full American purebred recognition in the Guardian Dog Group on January 1, 2014. Because of its restored health and broader genetic diversity, the Olde English Bulldogge has also been cited by veterinary geneticists as a valuable outcross candidate—and was used in Switzerland to help create the Continental Bulldog.",
+      "Once England banned bull-baiting in 1835, the nimble early-1800s working bulldog largely faded and was reshaped through ornamental breeding into the far squatter, heavily wrinkled modern English Bulldog—bringing widespread breathing, birthing, and lifespan challenges. In 1971, David Leavitt of Coatesville, Pennsylvania began a structured restoration effort using a cattle linebreeding formula designed by Ohio State University geneticist Dr. Fechheimer to build a stable, healthy Regency-era bulldog with a gentle companion disposition. Leavitt's foundation paired roughly half English Bulldog ancestry with the remaining half drawn from Bullmastiff, American Bulldog, and American Pit Bull Terrier lines, prioritizing dogs that could breathe freely, breed naturally, whelp unaided, and live well into their teens. Over four decades of selective breeding established consistent purebred lines, earning full American purebred recognition in the Guardian Dog Group on January 1, 2014. Thanks to its broader genetic diversity and restored physical soundness, veterinary geneticists have also noted the Olde English Bulldogge as a constructive outcross option—and Swiss breeders used it when developing the Continental Bulldog.",
 
     originalPurpose:
-      "Purpose-bred American reconstruction of the athletic, healthy early-1800s Regency-period bulldog—designed as a sound, free-breathing, natural-whelping companion, guardian, and versatile working dog.",
+      "Deliberate American recreation of the athletic, healthy early-1800s Regency-era bulldog—bred to be a sound, free-breathing, natural-whelping companion, home guardian, and versatile working dog.",
 
     currentRoles: [
-      "Devoted, confident, animated family companion and alert household watchdog",
-      "Athletic participant in conformation, weight pull, obedience, rally, agility, barn hunt, and service/therapy work",
-      "Health-focused outcross foundation used in European efforts to restore bulldog soundness (such as the Continental Bulldog)"
+      "Loyal, expressive, confident household companion and natural family watchdog",
+      "Athletic participant in weight pull, obedience, rally, agility, barn hunt, and service or therapy work",
+      "Soundness-focused outcross contributor used in European bulldog restoration programs (such as the Continental Bulldog)"
     ]
   },
 
@@ -132,41 +132,41 @@ export const olde_english_bulldogge: Breed = {
     },
 
     coatType:
-      "Short, close, medium-density, glossy smooth coat that is easy to maintain and free of fringe, feathering, or curl (excessive skin wrinkling is a serious fault).",
+      "Short, close-lying, medium-density smooth coat with a healthy gloss and no curl, feathering, or fringe (heavy skin wrinkling is a serious fault).",
 
     coatLength: "Short",
 
     coatColors: [
       "Brindle (red brindle, fawn brindle, brown brindle, and grey brindle — solid or pied)",
-      "Solid or pied white, fawn, red, red sable, fawn sable, or black with or without white (in primary American conformation competition, albinism, blue, and black with rust/mahogany/tan trim are disqualifying, though some independent registries accept all colours)"
+      "Solid or pied white, fawn, or red (with or without white; under primary American breed guidelines, albinism, blue, black, and black with rust, mahogany, or tan trim are disqualifying, though some independent clubs allow broader colours)"
     ],
 
     sheddingLevel:
-      "Moderate; the short, close smooth single coat sheds steadily year-round and stays clean easily with weekly brushing",
+      "Moderate; the short, close single coat sheds steadily throughout the year and stays tidy with weekly brushing",
 
     droolingLevel:
-      "Moderate to high; semi-pendulous flews and a broad undershot muzzle produce noticeable drooling after drinking, eating, or warm-weather play",
+      "Moderate to high; semi-pendulous flews and a wide undershot jaw lead to noticeable drool after meals, water bowls, or warm-weather play",
 
     distinctiveFeatures: [
-      "Muscular, athletic, medium-sized slightly rectangular bulldog with fluid, powerful, energetic movement and open breathing",
-      "Adult height at the withers (age 2+) of 17 to 20 inches for males and 16 to 19 inches for females",
-      "Adult working weight (age 2+) of 60 to 80 pounds for males and 50 to 70 pounds for females, proportionate to height and never fat",
-      "Large head well proportioned to prominent muscular shoulders with a defined furrow from stop to occiput and moderate wrinkling (excessive wrinkles or pigment loss are serious faults)",
-      "Square, wide, deep muzzle with definite layback (nose-to-stop distance not exceeding one-third of nose-to-occiput distance), wide open black nostrils (non-black nose disqualifying; slit nostrils serious fault), semi-pendulous flews, and an undershot or reverse-scissors bite (wry jaw or overbite disqualifying)",
+      "Powerful, athletic, medium-sized slightly rectangular bulldog moving with fluid energy and unrestricted breathing",
+      "Mature shoulder height (age 2 and older) of 17 to 20 inches for males and 16 to 19 inches for females",
+      "Mature working weight (age 2 and older) of 60 to 80 pounds for males and 50 to 70 pounds for females, proportionate to height and lean",
+      "Large head balanced to broad muscular shoulders with a clear stop-to-occiput furrow and moderate wrinkling (excessive wrinkles or pigment loss are serious faults)",
+      "Wide, deep, square muzzle with clear layback (nose-to-stop distance not exceeding one-third of nose-to-occiput length), open black nostrils (non-black nose disqualifying; slit nostrils serious fault), semi-pendulous flews, and an undershot or reverse-scissors bite (overbite or wry jaw disqualifying)",
       "Medium almond-shaped dark-to-light brown eyes set wide and low with black rims (non-brown, wall, or crossed eyes disqualifying) and small high-set rose, button, or tulip ears (rose preferred)",
-      "Wide, muscular slightly arched neck with double dewlap, wide deep well-sprung chest with distinct waist tuck, slight dip behind withers rising into a gentle roach over the loin, straight medium-boned legs with muscular hindquarters slightly longer than forelegs, and strong rounded feet",
-      "Natural tapering crank/pump-handle or straight tail reaching roughly to the hock (kinked, docked, natural bob, or screw tail disqualifying in primary American competition)"
+      "Thick, muscular arched neck with double dewlap, deep well-sprung chest with clear waist tuck, slight dip behind the withers rising into a gentle loin roach, straight medium-boned limbs with hind legs appearing slightly longer than front legs, and compact rounded paws",
+      "Natural tapering pump-handle or straight tail extending roughly to the hock (kinked, docked, natural bob, or screw tails disqualifying under primary American breed guidelines)"
     ]
   },
 
   temperament: {
     traits: [
-      "Confident, friendly, alert, animated, and expressive—balancing courageous family protection with an affectionate, docile, clownish devotion indoors",
-      "Generally outgoing, playful, and patient with respectful family children, eager to join active outings and equally happy relaxing close to its people",
-      "Courageous, watchful home guardian with a deep, carrying bark when alerting to genuine intrusions, while unwarranted aggression or extreme shyness is strictly unacceptable",
-      "Smart and eager to please with positive reward-based leadership, yet can turn headstrong if subjected to harsh or negative training methods",
-      "Can display territoriality or assertiveness toward unfamiliar large dogs—especially of the same sex—making thorough early socialization and attentive management important",
-      "Often a 'mouthy' chewer that loves carrying toys or household items and thrives on regular family interaction rather than long isolated stretches"
+      "Bold, friendly, alert, lively, and expressive—pairing brave household watchfulness with warm, clownish, docile affection indoors",
+      "Typically outgoing, playful, and steady with respectful children, happy to join active outings and equally content lounging beside its family",
+      "Protective home guardian with a deep, carrying bark when alerting to real intrusions, while unprovoked aggression or extreme shyness is unacceptable",
+      "Clever and willing to cooperate under fair, reward-based training, though prone to bulldog stubbornness if handled harshly",
+      "Can be territorial or assertive toward unfamiliar large dogs—particularly of the same sex—calling for thorough early socialization and attentive supervision",
+      "Often a playful, mouthy chewer that loves carrying toys or household items and needs regular family interaction rather than long isolated stretches"
     ],
 
     scores: {
@@ -185,7 +185,7 @@ export const olde_english_bulldogge: Breed = {
   care: {
     exercise: {
       level:
-        "Moderate to high; far more athletic and energetic than a modern English Bulldog, requiring roughly 45 to 60 minutes daily of brisk walks, structured play, and mental work—while carefully avoiding strenuous exertion in hot, humid weather",
+        "Moderate to high; markedly more athletic and energetic than a modern English Bulldog, needing roughly 45 to 60 minutes daily of brisk walks, structured play, and mental enrichment—while skipping heavy exertion during hot, humid spells",
 
       minutesPerDay: {
         min: 45,
@@ -193,10 +193,10 @@ export const olde_english_bulldogge: Breed = {
       },
 
       activities: [
-        "Brisk daily leashed walks and cool-weather trail hikes (scheduling walks early morning or evening in summer heat)",
-        "Interactive tug, sturdy-toy fetch, and obedience/trick sessions inside a securely fenced yard (avoiding excessive high-twisting Frisbee leaps that strain knee ligaments)",
-        "Athletic companion sports: weight pull, rally, obedience, barn hunt, nosework, and low-impact agility",
-        "Durable chew toys and puzzle feeders to satisfy natural mouthy chewing urges safely"
+        "Brisk daily leashed walks and cool-weather hikes (scheduled early morning or evening in summer heat)",
+        "Interactive tug, sturdy-toy fetch, and obedience games inside a securely fenced yard (avoiding repetitive high-twisting Frisbee jumps that stress knee ligaments)",
+        "Athletic dog sports: weight pull, rally, obedience, barn hunt, nosework, and low-impact agility",
+        "Heavy-duty chew toys and puzzle feeders to channel natural mouthy chewing safely"
       ]
     },
 
@@ -204,31 +204,31 @@ export const olde_english_bulldogge: Breed = {
       level: "Low",
 
       brushing:
-        "Simple, low-maintenance coat care—brush at least once weekly with a rubber curry brush or hound mitt to lift loose short hairs and keep the close coat glossy.",
+        "Straightforward weekly care—go over the close coat at least once a week with a rubber curry brush or grooming mitt to remove loose hair and maintain its shine.",
 
       bathing:
-        "Bathe occasionally as needed using a gentle, soothing canine shampoo (more frequently with veterinarian-guided medicated washes if atopic skin allergies flare).",
+        "Bathe as needed with a mild, soothing dog shampoo (or follow veterinarian-recommended medicated washes if atopic skin allergies flare).",
 
       notes: [
-        "Wipe facial wrinkles, semi-pendulous lips, and the double neck dewlap dry regularly to prevent moisture-trapped skin fold dermatitis.",
-        "Clean the small rose/button ears weekly from puppyhood, watching closely for allergy-driven redness, odour, or recurrent ear infections.",
-        "Brush teeth at least twice weekly (ideally daily) using canine enzymatic toothpaste, and trim strong nails regularly so rounded feet stay compact."
+        "Dry facial wrinkles, semi-pendulous lips, and the double neck dewlap routinely so trapped dampness does not spark skin-fold irritation.",
+        "Clean the small rose or button ears weekly starting in puppyhood, checking early for allergy-linked redness, odour, or repeat ear infections.",
+        "Brush teeth at least twice a week (daily is best) with enzymatic dog toothpaste, and trim strong nails regularly to keep rounded paws compact."
       ]
     },
 
     training: {
       difficulty:
-        "Low to moderate; bright, food-motivated, and eager to please a confident, fair handler, yet physically powerful (50 to 80 pounds) and prone to stubbornness if handled harshly—best guided with upbeat, consistent positive reinforcement",
+        "Low to moderate; sharp, food-motivated, and happy to please a calm, consistent handler, yet physically strong (50 to 80 pounds) and quick to dig in its heels against harsh handling—best trained with upbeat positive reinforcement",
 
       tips: [
-        "Start polite loose-leash walking, calm greeting manners, and impulse control early before full muscular 50-to-80-pound strength develops.",
-        "Use strictly reward-based positive reinforcement (treats, play, praise); heavy-handed or negative methods quickly trigger bulldog stubbornness.",
-        "Teach a reliable 'drop it' and 'leave it' early and puppy-proof floors, as playful mouthy Bulldogges frequently swallow socks, rocks, or household objects.",
-        "Use a sturdy well-fitted chest harness (especially for vigorous pullers) and keep close supervision around unfamiliar large same-sex dogs."
+        "Establish loose-leash walking, polite greetings, and impulse control early before mature 50-to-80-pound muscle power arrives.",
+        "Use upbeat positive reinforcement (treats, play, and praise); stern or heavy-handed corrections quickly provoke stubborn resistance.",
+        "Build reliable 'drop it' and 'leave it' cues early and keep small household items out of reach, as playful mouthy Bulldogges readily swallow socks, rocks, or toy pieces.",
+        "Fit a sturdy chest harness for strong pullers and supervise closely around unfamiliar large same-sex dogs."
       ],
 
       socialization:
-        "Consistent, positive early puppy socialization with varied people, gentle children, calm vaccinated dogs, and new environments shapes confident, steady, trustworthy adult judgment."
+        "Steady, positive early puppy exposure to varied people, gentle children, calm vaccinated dogs, and new environments fosters confident, trustworthy adult manners."
     },
 
     livingEnvironment: {
@@ -236,77 +236,77 @@ export const olde_english_bulldogge: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Mild, cool, and moderate four-season climates—despite dramatically better breathing than extreme flat-faced bulldogs, the moderate-muzzled Olde English Bulldogge remains sensitive to prolonged hot, humid weather and must have air conditioning, shade, and cool water",
-        "Well suited to a house with a securely fenced yard, and capable of adapting to spacious apartments when given 45 to 60 minutes of reliable daily walks and indoor engagement",
-        "Strictly an indoor family companion—short single coat lacks insulation for freezing outdoor housing and heat exposure can rapidly trigger heat stress"
+        "Cool, mild, and moderate four-season climates—although far freer breathing than extreme flat-faced bulldogs, this moderate-muzzled breed still handles prolonged heat and humidity poorly and needs air conditioning, shade, and cool water",
+        "Well matched to a home with a securely fenced yard, and adaptable to spacious apartments when given 45 to 60 minutes of dependable daily walks and indoor interaction",
+        "Strictly an indoor family companion—its short single coat offers little insulation in freezing outdoor housing, and outdoor heat exposure risks rapid heat stress"
       ],
 
       aloneTimeTolerance:
-        "Low to moderate; deeply family-oriented and attentive, an Olde English Bulldogge thrives on daily human companionship and grows bored or destructive if left alone for long hours."
+        "Low to moderate; strongly attached to its household, an Olde English Bulldogge thrives on regular daily contact and grows bored or destructive if left alone for long stretches."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced medium-to-large breed dog food matched to age, activity level, and skin/digestive sensitivity (using controlled growth nutrition during puppyhood).",
+      "Complete, balanced medium-to-large breed dog food matched to life stage, activity level, and any skin or digestive sensitivities (using controlled growth formulas for puppies).",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured meals daily until roughly six months of age on a balanced growth formula supporting steady joint development.",
+        "Three to four measured feedings daily until roughly six months of age on a balanced growth diet supporting steady joint development.",
       adult:
-        "Two measured meals daily on a consistent schedule to sustain lean muscular condition and reduce gulping/flatulence.",
+        "Two measured meals per day on a steady schedule to keep muscle lean and curb rapid gulping or gas.",
       senior:
-        "Two smaller portion-controlled meals daily calibrated for lower senior metabolism and joint/heart wellness."
+        "Two smaller portion-controlled meals daily adjusted for slower senior metabolism and joint or cardiac support."
     },
 
     guidelines:
-      "Measure every meal accurately—obesity is a major preventable hazard in Olde English Bulldogges that accelerates hip arthritis, knee ligament tears, back pain, and breathing strain. Use a slow-feeder bowl if your dog gulps food rapidly (which also helps minimize classic bulldog flatulence), avoid rich table scraps, and keep cool fresh water continuously available—especially around warm-weather walks.",
+      "Measure every portion carefully—excess weight is a major preventable threat in Olde English Bulldogges that accelerates hip arthritis, cruciate ligament tears, back discomfort, and breathing strain. Serve fast eaters from a slow-feeder dish (which also helps cut down classic bulldog gas), skip rich table scraps, and keep cool fresh water available at all times, especially around warm-weather walks.",
 
     considerations: [
-      "Keep adults strictly trim so visible waist tuck and lean muscle protect hips, elbows, and cranial cruciate ligaments.",
-      "If chronic paw licking, itchy skin folds, or recurrent ear infections appear, consult your veterinarian to evaluate environmental or dietary allergies.",
-      "Transition gradually between diet formulas over five to seven days to avoid gastrointestinal upset and excess gas."
+      "Maintain a lean, athletic silhouette with a visible waist tuck so hips, elbows, and cranial cruciate ligaments stay protected.",
+      "Consult your veterinarian if persistent paw chewing, irritated skin folds, or repeat ear infections suggest environmental or food allergies.",
+      "Switch diets gradually over five to seven days to limit stomach upset and excess flatulence."
     ],
 
     note:
-      "Caloric needs differ substantially between a lean 50-pound female and an active 80-pound male. Consult a veterinarian to establish exact daily gram portions."
+      "Daily calorie needs differ considerably between a trim 50-pound female and a muscular 80-pound male. Work with a veterinarian to set exact daily portions."
   },
 
   health: {
     overview:
-      "Purpose-bred since 1971 specifically to escape the extreme breathing, reproductive, and inbreeding crises of the modern English Bulldog, the Olde English Bulldogge enjoys a longer typical lifespan of 10 to 14 years, substantially greater heat/exercise tolerance, and predominantly natural breeding and whelping. Even so, peer-reviewed genetics and clinical veterinary practice confirm that the breed is not free of inherited bulldog/molosser disorders: (1) Brachycephalic & Caudal Vertebral Genetics (*DVL2*) — a 2021 genetics study of 1,954 dogs across 15 breeds found that while 100% of English Bulldogs, French Bulldogs, and Boston Terriers were homozygous for the *DVL2* frameshift deletion linked to Robinow-like brachycephaly and screw-tail vertebral malformations, a small Olde English Bulldogge cohort (n = 4) showed 0% homozygous dogs yet 50% heterozygous carriers (2/4), confirming *DVL2* still segregates in some lines and underscoring why kinked/screw tails are disqualified in primary conformation rules; (2) Cystine Uroliths / Cystinuria — a 2025 US epidemiology study of 5,477 cystine-stone dogs (99% male, 98% intact) specifically identified the Olde English Bulldogge among bulldog-type breeds forming cystine bladder stones, highlighting androgen-dependent Type III cystinuria alongside *SLC3A1*/*SLC7A9* genetic screening; (3) Orthopaedic Conditions — hip dysplasia (HD), elbow dysplasia (ED), patellar luxation, and active-dog cranial cruciate ligament (CCL) tears; (4) Ocular & Dermatologic Priorities — entropion (inward-rolling eyelids), Canine Multifocal Retinopathy Type 1 (CMR1; *BEST1*), atopic skin allergies (feet, folds, belly), and secondary ear infections; and (5) Cardiac Disease, Hypothyroidism, Hyperuricosuria (HUU; *SLC2A9*), Senior Laryngeal Paralysis, Dental Disease, and Foreign-Body Ingestion.",
+      "Developed since 1971 specifically to move away from the severe breathing, whelping, and inbreeding problems of the modern English Bulldog, the Olde English Bulldogge typically lives 10 to 14 years, tolerates exercise and warmth noticeably better, and predominantly breeds and whelps naturally. Still, peer-reviewed genetics and veterinary clinical data confirm inherited bulldog and molosser risks remain: (1) Brachycephalic & Tail Vertebral Genetics (*DVL2*) — a 2021 genetics study of 1,954 dogs across 15 breeds found 100% of English Bulldogs, French Bulldogs, and Boston Terriers were homozygous for the *DVL2* frameshift deletion tied to Robinow-like skull shortening and screw-tail vertebral anomalies, whereas a small Olde English Bulldogge group (n = 4) showed 0% homozygotes but 50% heterozygous carriers (2/4), confirming *DVL2* still circulates in some lines and reinforcing why kinked or screw tails are disqualifying under primary breed guidelines; (2) Cystine Uroliths / Cystinuria — a 2025 US epidemiological study of 5,477 dogs with cystine bladder stones (99% male, 98% intact) specifically identified the Olde English Bulldogge among bulldog-type breeds forming cystine stones, pointing to androgen-dependent Type III cystinuria alongside *SLC3A1*/*SLC7A9* DNA screening; (3) Joint Disorders — hip dysplasia (HD), elbow dysplasia (ED), patellar luxation, and cranial cruciate ligament (CCL) tears in active adults; (4) Eye & Skin Priorities — entropion (inward-rolling eyelids), Canine Multifocal Retinopathy Type 1 (CMR1; *BEST1*), atopic skin allergies affecting paws, folds, and belly, and secondary ear infections; and (5) Heart Disease, Hypothyroidism, Hyperuricosuria (HUU; *SLC2A9*), Senior Laryngeal Paralysis, Dental Disease, and Foreign-Body Ingestion.",
 
     commonConditions: [
-      "Hip dysplasia (HD), elbow dysplasia (ED), patellar luxation, and cranial cruciate ligament (CCL) tears — major orthopaedic priorities in muscular 50-to-80-pound bulldogges requiring radiographic pre-breeding joint screening and lean weight management",
-      "Atopic skin allergies (atopy), skin-fold dermatitis, and chronic otitis externa (ear infections) — frequent clinical issues affecting paws, belly, facial folds, and ears starting between ages 1 and 3",
-      "Entropion (inward-rolling eyelids) and inherited retinal conditions (including Canine Multifocal Retinopathy Type 1 / CMR1) — painful eyelid irritation requiring prompt veterinary care and ophthalmic screening",
-      "Cystine urolithiasis (cystinuria, particularly in intact males, documented in a 2025 5,477-dog epidemiological study) and hyperuricosuria (HUU / *SLC2A9* urate bladder stones) — urinary-tract stone risks warranting DNA screening and prompt attention to straining or discoloured urine",
-      "Segregating *DVL2* brachycephalic/vertebral variant (heterozygous carriers detected in 2/4 Olde English Bulldogges in a 2021 study), heat stress, and senior laryngeal paralysis — dramatically reduced compared with modern English Bulldogs, yet requiring open-nostril, non-screw-tail selection and warm-weather caution",
+      "Hip dysplasia (HD), elbow dysplasia (ED), patellar luxation, and cranial cruciate ligament (CCL) tears — primary orthopaedic concerns in muscular 50-to-80-pound dogs requiring pre-breeding joint radiographs and lean weight control",
+      "Atopic skin allergies (atopy), skin-fold dermatitis, and chronic otitis externa (ear infections) — common clinical issues affecting paws, belly, facial wrinkles, and ears, often emerging between ages 1 and 3",
+      "Entropion (inward-rolling eyelids) and inherited retinal conditions (including Canine Multifocal Retinopathy Type 1 / CMR1) — irritating eyelid or retinal defects warranting prompt veterinary treatment and ophthalmic checks",
+      "Cystine bladder stones (cystinuria, especially in intact males, documented in a 2025 5,477-dog epidemiological study) and hyperuricosuria (HUU / *SLC2A9* urate stones) — urinary-tract risks warranting DNA screening and urgent care for straining or bloody urine",
+      "Segregating *DVL2* brachycephalic/vertebral variant (heterozygous carriers identified in 2/4 Olde English Bulldogges in a 2021 study), heat sensitivity, and senior laryngeal paralysis — far less severe than in modern English Bulldogs, yet still requiring open-nostril, non-screw-tail selection and heat awareness",
       "Heart disease, hypothyroidism, dental tartar/periodontal disease, obesity, and gastrointestinal foreign-body ingestion from enthusiastic chewing"
     ],
 
     preventiveCare: [
-      "Verify documented pre-breeding health clearances for both parents: radiographic hip and elbow dysplasia evaluations, patellar luxation evaluation, veterinary cardiac evaluation, specialist eye exam (confirming freedom from entropion and retinal defects), and DNA screening for Hyperuricosuria (HUU), Canine Multifocal Retinopathy (CMR1), Degenerative Myelopathy (DM), Cystinuria markers, and *DVL2* / non-screw-tail soundness.",
-      "Keep adults strictly lean, avoid strenuous exercise or prolonged outdoor exposure in hot humid weather, and prevent high-twisting leaps to safeguard knee ligaments and hips.",
-      "Wipe facial wrinkles and neck folds dry regularly, clean ears weekly, brush teeth at least twice weekly, and puppy-proof rooms against swallowed socks, toys, or rocks.",
-      "Watch intact males carefully for urinary straining or blood in urine (cystine/urate stone emergency), and maintain annual veterinary exams including cardiac and thyroid monitoring."
+      "Review documented pre-breeding clearances for both parents: radiographic hip and elbow evaluations, clinical patellar luxation exam, veterinary cardiac evaluation, specialist eye exam (checking for entropion and retinal defects), and DNA screening for Hyperuricosuria (HUU), Canine Multifocal Retinopathy (CMR1), Degenerative Myelopathy (DM), Cystinuria markers, and *DVL2* / non-screw-tail soundness.",
+      "Keep adults lean, skip strenuous activity or long outdoor stays in hot humid weather, and avoid high-twisting leaps to protect knees and hips.",
+      "Wipe facial wrinkles and neck folds dry regularly, clean ears weekly, brush teeth at least twice weekly, and keep chewable hazards (socks, rocks, small toys) out of reach.",
+      "Monitor intact males closely for urinary straining or blood in urine (a stone emergency), and schedule annual veterinary wellness visits including heart and thyroid checks."
     ],
 
     recommendedScreenings: [
       "Radiographic hip dysplasia (HD) and elbow dysplasia (ED) evaluations prior to breeding",
       "Clinical patellar luxation evaluation and veterinary cardiac evaluation prior to breeding",
-      "Specialist veterinary ophthalmologist eye examination (checking for entropion, cataracts, and retinal disease)",
-      "DNA health panel for bulldog/molosser variants: Hyperuricosuria (*SLC2A9* / HUU), Canine Multifocal Retinopathy Type 1 (*BEST1* / CMR1), Cystinuria (*SLC3A1*/*SLC7A9* where applicable), Degenerative Myelopathy (*SOD1* / DM), and *DVL2* tail/brachycephaly status, plus thyroid panel awareness"
+      "Specialist veterinary ophthalmologist eye exam (checking for entropion, cataracts, and retinal disease)",
+      "DNA health panel covering bulldog/molosser markers: Hyperuricosuria (*SLC2A9* / HUU), Canine Multifocal Retinopathy Type 1 (*BEST1* / CMR1), Cystinuria (*SLC3A1*/*SLC7A9* where applicable), Degenerative Myelopathy (*SOD1* / DM), and *DVL2* tail/brachycephaly status, alongside thyroid awareness"
     ],
 
     dentalCare:
-      "Brush teeth at least twice weekly (ideally daily) using canine enzymatic toothpaste and schedule regular veterinary dental cleanings to keep the strong undershot or reverse-scissors bite free of tartar and periodontal disease.",
+      "Brush teeth at least twice weekly (daily is ideal) with enzymatic dog toothpaste and book routine veterinary dental cleanings to keep the strong undershot or reverse-scissors bite healthy.",
 
     earCare:
-      "Inspect and gently clean the small rose, button, or tulip ears weekly from puppyhood, checking promptly for allergy-linked redness, odour, head shaking, or discharge.",
+      "Check and gently clean the small rose, button, or tulip ears once a week from puppyhood, watching promptly for allergy-related redness, odour, head shaking, or discharge.",
 
     skinCare:
-      "Brush the short glossy coat weekly, wipe facial folds and double neck dewlap clean and dry to prevent fold dermatitis, and consult a veterinarian early for persistent paw licking or itchy atopic allergies."
+      "Brush the glossy short coat weekly, keep facial wrinkles and the double neck dewlap clean and dry to ward off fold dermatitis, and consult a veterinarian early for chronic paw licking or itchy skin."
   },
 
   suitability: {
@@ -317,74 +317,75 @@ export const olde_english_bulldogge: Breed = {
     apartmentLiving: true,
 
     idealFor: [
-      "Active families with respectful children and dedicated first-time or experienced owners who love bulldog charm and loyalty in a healthier, more athletic 50-to-80-pound package",
-      "Owners seeking a confident, expressive, low-grooming family companion and natural home watchdog ready for 45 to 60 minutes of daily cool-weather walks and play",
-      "People who enjoy upbeat positive training, do not mind moderate drooling or occasional bulldog snoring/gas, and value thorough pre-breeding health testing"
+      "Active families with respectful children and committed first-time or experienced owners who love bulldog loyalty in a healthier, more athletic 50-to-80-pound frame",
+      "Owners wanting a confident, expressive, easy-coat companion and natural home watchdog ready for 45 to 60 minutes of daily cool-weather walks and play",
+      "Households comfortable with upbeat reward-based training, moderate drooling, occasional snoring or gas, and thorough breeder health screening"
     ],
 
     notIdealFor: [
-      "Frail seniors or owners unable to physically manage a strong, muscular 50-to-80-pound bulldogge on leash",
-      "Extremely hot, humid outdoor-only lifestyles or owners seeking a marathon distance runner in summer heat",
-      "Fastidious drool-averse households, owners leaving a deeply family-oriented dog alone all day, or multi-dog homes unwilling to manage potential same-sex dog territoriality"
+      "Frail seniors or handlers unable to comfortably control a muscular 50-to-80-pound dog on leash",
+      "Very hot, humid outdoor-only setups or owners wanting a long-distance running partner in summer heat",
+      "Drool-averse households, schedules leaving a people-focused dog alone all day, or multi-dog homes unwilling to manage potential same-sex dog territoriality"
     ]
   },
 
   funFacts: [
-    "In 1971, Pennsylvania breeder David Leavitt borrowed a cattle linebreeding formula created by Ohio State University geneticist Dr. Fechheimer to recreate the agile early-1800s 'Regency-period' bulldog—blending roughly half English Bulldog with half Bullmastiff, American Bulldog, and American Pit Bull Terrier.",
-    "Unlike the modern English Bulldog—which has become notorious for extreme breathing difficulties and Cesarean-dependent whelping—the Olde English Bulldogge was engineered from day one around three functional ideals: 'free breathers, free breeders, and free whelpers.'",
-    "In 2016, veterinary geneticists studying the severe genetic bottleneck of the modern English Bulldog highlighted the Olde English Bulldogge as a constructive reconstruction—and Swiss breeders actively crossed English Bulldogs with Olde English Bulldogges to create the Continental Bulldog.",
-    "A 2021 genetics study of 1,954 dogs revealed that while 100% of tested English Bulldogs, French Bulldogs, and Boston Terriers carried two copies of the *DVL2* screw-tail/brachycephaly deletion, tested Olde English Bulldogges had zero homozygotes (though half carried a single copy), explaining why primary American rules strictly disqualify kinked or screw tails in favour of natural tapering pump-handle tails.",
-    "After more than four decades of careful purebred linebreeding, the Olde English Bulldogge achieved full American purebred recognition in the Guardian Dog Group on January 1, 2014."
+    "In 1971, Pennsylvania breeder David Leavitt applied a cattle linebreeding formula created by Ohio State University geneticist Dr. Fechheimer to revive the agile early-1800s Regency-era bulldog—blending roughly half English Bulldog with half Bullmastiff, American Bulldog, and American Pit Bull Terrier.",
+    "To break away from the modern English Bulldog's severe breathing and Cesarean-whelping challenges, the Olde English Bulldogge was built around three practical ideals: 'free breathers, free breeders, and free whelpers.'",
+    "In 2016, veterinary geneticists studying the narrow genetic diversity of the modern English Bulldog noted the Olde English Bulldogge as a constructive reconstruction—and Swiss breeders actively crossed English Bulldogs with Olde English Bulldogges to establish the Continental Bulldog.",
+    "A 2021 genetics study of 1,954 dogs showed that while 100% of tested English Bulldogs, French Bulldogs, and Boston Terriers carried two copies of the *DVL2* screw-tail/brachycephaly deletion, tested Olde English Bulldogges had zero homozygotes (though half carried one copy), reinforcing why primary American guidelines disqualify kinked or screw tails in favour of natural tapering tails.",
+    "Following more than forty years of structured linebreeding, the Olde English Bulldogge earned full American purebred recognition in the Guardian Dog Group on January 1, 2014."
   ],
 
   faq: [
     {
       question: "What is an Olde English Bulldogge?",
       answer:
-        "The Olde English Bulldogge is a muscular, medium-sized American purebred developed starting in 1971 in Coatesville, Pennsylvania to recreate the healthy, athletic, free-breathing bulldog of the early 1800s—blending English Bulldog, Bullmastiff, American Bulldog, and American Pit Bull Terrier heritage into a confident, friendly family guardian."
+        "The Olde English Bulldogge is a muscular, medium-sized American purebred started in 1971 in Coatesville, Pennsylvania to recreate the healthier, athletic, free-breathing bulldog of the early 1800s—blending English Bulldog, Bullmastiff, American Bulldog, and American Pit Bull Terrier ancestry into a confident, friendly family guardian."
     },
     {
       question: "How tall and heavy is an Olde English Bulldogge?",
       answer:
-        "At full adult maturity (age 2 and older), males stand 17 to 20 inches at the withers and weigh 60 to 80 pounds, while females stand 16 to 19 inches and weigh 50 to 70 pounds—muscular and proportionate rather than fat."
+        "At full adult maturity (age 2 and older), males stand 17 to 20 inches at the shoulder and weigh 60 to 80 pounds, while females stand 16 to 19 inches and weigh 50 to 70 pounds—carrying lean working muscle rather than excess fat."
     },
     {
       question: "How long does an Olde English Bulldogge live?",
       answer:
-        "With lean nutrition, preventive veterinary care, and health-screened parentage, the Olde English Bulldogge has a typical lifespan of 10 to 14 years—longer than the average modern English Bulldog."
+        "Supported by lean nutrition, preventive veterinary care, and health-screened parents, the Olde English Bulldogge typically lives 10 to 14 years—longer than the average modern English Bulldog."
     },
     {
       question:
         "How is an Olde English Bulldogge different from a modern English Bulldog?",
       answer:
-        "Compared with the shorter, heavier-wrinkled modern English Bulldog, the Olde English Bulldogge is taller, longer-legged, more athletic, less wrinkled, and carries a moderately longer muzzle with wider nostrils and a natural pump-handle or straight tail—resulting in noticeably better breathing, heat tolerance, natural whelping, and longevity."
+        "Compared with the shorter, more heavily wrinkled modern English Bulldog, the Olde English Bulldogge is taller, longer-legged, leaner, less wrinkled, and carries a moderately longer muzzle with wider nostrils and a natural pump-handle or straight tail—delivering noticeably better breathing, heat tolerance, natural whelping, and lifespan."
     },
     {
       question:
         "Can an Olde English Bulldogge live in an apartment and how much exercise does it need?",
       answer:
-        "Yes—though a house with a fenced yard is ideal, its calm indoor manners allow it to adapt to spacious apartments if it receives roughly 45 to 60 minutes daily of brisk walks and interactive play. Always avoid heavy exercise in hot, humid weather, as moderate-muzzled bulldogges can still overheat."
+        "Yes—although a home with a fenced yard is ideal, calm indoor manners allow it to settle into spacious apartments when given roughly 45 to 60 minutes daily of brisk walks and play. Always skip heavy exertion in hot, humid weather, since moderate-muzzled bulldogges can still overheat."
     },
     {
       question:
         "How much grooming, shedding, and drooling should I expect from an Olde English Bulldogge?",
       answer:
-        "Coat care is easy: its short, glossy coat sheds moderately and needs only weekly brushing and occasional baths. However, expect noticeable drooling from its semi-pendulous flews, wipe facial and neck folds dry regularly, clean ears weekly, and brush teeth at least twice weekly."
+        "Coat upkeep is simple: the short, glossy coat sheds moderately and needs only weekly brushing and occasional baths. Expect noticeable drooling from the semi-pendulous lips, wipe facial and neck folds dry regularly, clean ears weekly, and brush teeth at least twice a week."
     },
     {
       question:
         "Are Olde English Bulldogges good with children, other dogs, and training?",
       answer:
-        "They are affectionate, playful, confident, and devoted guardians with family children, and smart, eager learners under consistent positive-reinforcement training (avoid harsh methods). Because they can be territorial toward unfamiliar large same-sex dogs, thorough early socialization and attentive supervision are essential."
+        "They are warm, playful, confident, and devoted with respectful family children, and quick learners under steady reward-based training (avoid harsh methods). Because they can be territorial toward unfamiliar large same-sex dogs, early socialization and close supervision matter."
     },
     {
       question: "What are the main health concerns for an Olde English Bulldogge?",
       answer:
-        "Although markedly healthier in breathing and birthing than modern English Bulldogs, key documented priorities include hip and elbow dysplasia, patellar luxation, knee ligament (CCL) tears, atopic skin allergies and ear infections, entropion (inward-rolling eyelids), cystine and urate urinary stones (especially cystinuria in intact males), heart disease, hypothyroidism, segregating *DVL2* tail/brachycephaly alleles, and heat sensitivity."
+        "While markedly sounder in breathing and birthing than modern English Bulldogs, key documented priorities include hip and elbow dysplasia, patellar luxation, cruciate ligament (CCL) tears, atopic skin allergies and ear infections, entropion (inward-rolling eyelids), cystine and urate urinary stones (especially cystinuria in intact males), heart disease, hypothyroidism, segregating *DVL2* tail/brachycephaly alleles, and heat sensitivity."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
     "oebkc-ukc-olde-english-bulldogge-standard",
     "ioeba-olde-english-bulldogge-standard",
     "ebkc-olde-english-bulldogge-profile",
@@ -392,6 +393,7 @@ export const olde_english_bulldogge: Breed = {
     "pmc-pedersen-2016-english-bulldog-genetics",
     "pmc-niskanen-2021-dvl2-brachycephaly-caudal",
     "pmc-lulich-2025-canine-cystine-uroliths",
+    "the-dog-api",
     "wikimedia-olde-english-bulldogge-duke-funk",
     "wikimedia-ukc-olde-english-bulldogge-8yo-ss051",
     "wikimedia-olde-english-bulldogge-portrait-funk"
@@ -399,11 +401,16 @@ export const olde_english_bulldogge: Breed = {
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
-      note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Domestic dog taxonomic classification: Canis lupus familiaris."
+        }
+      ],
+      verifiedOn: "2026-12-15",
+      note: "Verified standard domestic-dog subspecies taxonomy."
     },
 
     alternateNames: {
@@ -413,9 +420,14 @@ export const olde_english_bulldogge: Breed = {
           id: "oebkc-ukc-olde-english-bulldogge-standard",
           role: "verified",
           locator: "Uses abbreviation 'OEB' and refers to the recreated 'Regency-Period' bulldog."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.alt_names: lists OEB."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: "Verified abbreviation (OEB) alongside common informal and founder-line names."
     },
 
@@ -426,11 +438,16 @@ export const olde_english_bulldogge: Breed = {
           id: "oebkc-ukc-olde-english-bulldogge-standard",
           role: "verified",
           locator: "GUARDIAN GROUP (UKC Standard as of January 1, 2014)."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.breed_group lists 'Foundation Stock Service', conflicting with UKC Guardian Dog Group recognition (January 1, 2014) and non-AKC status."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group classification formulated without prohibited registry names per Rule 5; official UKC Guardian Group classification takes precedence over The Dog API."
     },
 
     origin: {
@@ -445,10 +462,15 @@ export const olde_english_bulldogge: Breed = {
           id: "oebkc-ukc-olde-english-bulldogge-standard",
           role: "verified",
           locator: "Confirms 1971 US breeding project using Dr. Fechheimer's Ohio State linebreeding scheme."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.origin: United States."
         }
       ],
-      verifiedOn: "2026-12-13",
-      note: "Country (United States) and region (Coatesville, Pennsylvania) verified across EBKC and OEBKC/UKC."
+      verifiedOn: "2026-12-15",
+      note: "Country (United States) and region (Coatesville, Pennsylvania) verified across EBKC, OEBKC/UKC, and The Dog API."
     },
 
     overview: {
@@ -457,7 +479,7 @@ export const olde_english_bulldogge: Breed = {
         {
           id: "oebkc-ukc-olde-english-bulldogge-standard",
           role: "verified",
-          locator: "1971 Regency-period reconstruction using Dr. Fechheimer's Ohio State scheme, UKC recognition Jan 1, 2014, Guardian Group, 17-20 in / 60-80 lb males, 16-19 in / 50-70 lb females, conformation, open breathing, pump-handle/straight tail (kinked/screw DQ), colours."
+          locator: "1971 Regency-period reconstruction using Dr. Fechheimer's Ohio State scheme, UKC recognition Jan 1, 2014, Guardian Group, 17-20 in / 60-80 lb males, 16-19 in / 50-70 lb females, open breathing, pump-handle/straight tail (kinked/screw DQ), colours."
         },
         {
           id: "ebkc-olde-english-bulldogge-profile",
@@ -473,11 +495,16 @@ export const olde_english_bulldogge: Breed = {
           id: "pmc-pedersen-2016-english-bulldog-genetics",
           role: "verified",
           locator: "Notes Olde English Bulldogge reconstruction from English Bulldog, American Bulldog, APBT, and Mastiff, and Swiss outcrossing to create the Continental Bulldog."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description and breed.history corroborate 1970s David Leavitt Regency-era reconstruction and UKC recognition."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
-        "Synthesized in original prose from OEBKC/UKC Official Standard, IOEBA, EBKC, and Pedersen et al. (2016)."
+        "Synthesized in original prose from OEBKC/UKC Official Standard, IOEBA, EBKC, Pedersen et al. (2016), and The Dog API."
     },
 
     physical: {
@@ -486,17 +513,22 @@ export const olde_english_bulldogge: Breed = {
         {
           id: "oebkc-ukc-olde-english-bulldogge-standard",
           role: "verified",
-          locator: "Muscular medium-sized slightly rectangular build, large head with medial furrow, square deep muzzle (<=1/3 nose-to-occiput), semi-pendulous flews, undershot/reverse scissors bite (wry/overbite DQ), wide black nose (non-black DQ; slit nostrils serious fault), almond brown eyes with black rims (non-brown/wall/crossed DQ), small rose/button/tulip ears, double dewlap, wide deep chest, slightly roached loin, hindlegs slightly longer than forelegs, pump-handle/straight tail (kinked/docked/bob/screw DQ), short glossy coat, brindle/solid colours (albinism/blue/black-and-tan DQ), height 17-20 / 16-19 in, weight 60-80 / 50-70 lb."
+          locator: "Muscular medium-sized slightly rectangular build, large head with medial furrow, square deep muzzle (<=1/3 nose-to-occiput), semi-pendulous flews, undershot/reverse scissors bite (wry/overbite DQ), wide black nose (non-black DQ; slit nostrils serious fault), almond brown eyes with black rims (non-brown/wall/crossed DQ), small rose/button/tulip ears, double dewlap, wide deep chest, slightly roached loin, hindlegs slightly longer than forelegs, pump-handle/straight tail (kinked/docked/bob/screw DQ), short glossy coat, accepted brindle and solid white/fawn/red colours (albinism, blue, black, and black with rust/mahogany/tan trim DQ), height 17-20 / 16-19 in, weight 60-80 / 50-70 lb."
         },
         {
           id: "ioeba-olde-english-bulldogge-standard",
           role: "cited",
           locator: "IOEBA permits all colours and notes alternative heights/weights (18-20 in / 65-85 lb males; 17-19 in / 50-70 lb females)."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "GET /breeds/{id}/colours lists a generic 17-colour species-wide set (including Blue, Black, Black and Tan, Merle), conflicting with UKC disqualifications for albinism, blue, black, and black with rust/mahogany/tan trim."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
-        "Primary anatomical proportions, tail/bite/eye/nose disqualifications, and measurements follow the official 2014 UKC Breed Standard hosted by OEBKC."
+        "Primary anatomical proportions, tail/bite/eye/nose/colour disqualifications, and measurements follow the official 2014 UKC Breed Standard hosted by OEBKC; generic species-wide colour list from The Dog API excluded."
     },
 
     "physical.height": {
@@ -516,9 +548,14 @@ export const olde_english_bulldogge: Breed = {
           id: "ioeba-olde-english-bulldogge-standard",
           role: "cited",
           locator: "IOEBA separately lists 18-20 in (males) and 17-19 in (females)."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.height.metric: males 43–51 cm, females 41–48 cm (metric equivalents of 17–20 in and 16–19 in)."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
         "Preserved verbatim in published unit of inches (males 17 to 20 in, females 16 to 19 in) from the official 2014 UKC Breed Standard."
     },
@@ -540,9 +577,14 @@ export const olde_english_bulldogge: Breed = {
           id: "ioeba-olde-english-bulldogge-standard",
           role: "cited",
           locator: "IOEBA separately lists 65-85 lb (males) and 50-70 lb (females)."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.weight.metric: males 27–36 kg, females 23–32 kg (metric equivalents of 60–80 lb and 50–70 lb)."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
         "Preserved verbatim in published unit of pounds (males 60 to 80 lb, females 50 to 70 lb) from the official 2014 UKC Breed Standard."
     },
@@ -554,10 +596,15 @@ export const olde_english_bulldogge: Breed = {
           id: "ioeba-olde-english-bulldogge-standard",
           role: "verified",
           locator: "General Description: The typical lifespan of an Olde English Bulldogge is between 10 and 14 years."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.life_span lists 9–14 years (slightly lower minimum than IOEBA's 10–14 years)."
         }
       ],
-      verifiedOn: "2026-12-13",
-      note: "Verified from the official IOEBA Olde English Bulldogge breed standard."
+      verifiedOn: "2026-12-15",
+      note: "Verified from the official IOEBA Olde English Bulldogge breed standard (10–14 years); The Dog API's 9–14 year range logged as conflicting."
     },
 
     "physical.sheddingLevel": {
@@ -592,7 +639,7 @@ export const olde_english_bulldogge: Breed = {
           locator: "Explicitly notes Olde English Bulldogges can be gassy and drool a lot."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: "Semi-pendulous flews and broad undershot jaw cause moderate-to-high drooling."
     },
 
@@ -613,9 +660,14 @@ export const olde_english_bulldogge: Breed = {
           id: "valley-vet-olde-english-bulldogge-health",
           role: "verified",
           locator: "Good with children, protective family watchdog, territorial with larger same-sex dogs, mouthy chewer, headstrong with negative-reinforcement training."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.temperament: Confident, courageous, alert, friendly, loyal."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -671,7 +723,7 @@ export const olde_english_bulldogge: Breed = {
           locator: "Possesses drive, temperament, and agility to perform in numerous working venues."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -715,7 +767,7 @@ export const olde_english_bulldogge: Breed = {
           locator: "Strong, active guardian dog requiring ample regular exercise and outdoor supervision."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -733,7 +785,7 @@ export const olde_english_bulldogge: Breed = {
           locator: "Bred to perform better in heat and cold than extreme flat-faced bulldogs, with a short single coat."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -746,7 +798,7 @@ export const olde_english_bulldogge: Breed = {
           locator: "Explicitly notes the breed needs frequent attention from its family and turns mischievous if bored."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -764,7 +816,7 @@ export const olde_english_bulldogge: Breed = {
           locator: "Neither dog nor bitch should appear fat."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: "Grounded in clinical veterinary obesity/joint guidance and UKC lean conditioning requirements."
     },
 
@@ -804,7 +856,7 @@ export const olde_english_bulldogge: Breed = {
           locator: "Clinical predispositions: hip dysplasia, patellar luxation, CCL tears, entropion, atopy/ear infections, heart disease, hypothyroidism, senior laryngeal paralysis, dental disease, obesity, foreign-body ingestion."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
         "Synthesizes peer-reviewed DVL2 (Niskanen et al. 2021), cystinuria (Lulich et al. 2025), and bulldog diversity (Pedersen et al. 2016) research alongside clinical veterinary and breed-club guidance without naming clubs or registries in user-facing text."
     },
@@ -828,7 +880,7 @@ export const olde_english_bulldogge: Breed = {
           locator: "Segregating DVL2 brachycephalic/screw-tail variant (2/4 heterozygous in small OEB sample)"
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: "Stratifies orthopaedic, dermatologic/allergic, ocular, urinary-stone, DVL2/airway, and systemic veterinary priorities."
     },
 
@@ -887,7 +939,7 @@ export const olde_english_bulldogge: Breed = {
           locator: "Recommends brushing teeth at least twice a week (ideally daily) plus regular veterinary dental cleanings."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: "Directly grounded in veterinary dental guidance."
     },
 
@@ -900,7 +952,7 @@ export const olde_english_bulldogge: Breed = {
           locator: "Recommends cleaning ears weekly from puppyhood and watching for allergy-linked ear infections."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: "Directly grounded in veterinary ear-care guidance."
     },
 
@@ -913,7 +965,7 @@ export const olde_english_bulldogge: Breed = {
           locator: "Brush at least weekly; monitor paws, belly, and skin folds for atopic skin allergies and fold dermatitis."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: "Directly grounded in veterinary dermatologic guidance."
     },
 
@@ -965,7 +1017,7 @@ export const olde_english_bulldogge: Breed = {
           locator: "Full UKC Guardian Group recognition January 1, 2014; kinked/screw tails disqualifying."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: "Verified historical, breeding-philosophy, genetic, and recognition facts."
     },
 
@@ -998,11 +1050,11 @@ export const olde_english_bulldogge: Breed = {
           locator: "Cystine urinary stones in intact males"
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
         "FAQ answers synthesize OEBKC/UKC Standard, IOEBA, EBKC, Valley Veterinary Clinic, Pedersen et al. (2016), Niskanen et al. (2021), and Lulich et al. (2025) without naming clubs or registries in user-facing prose."
     }
   },
 
-  updatedOn: "2026-12-13"
+  updatedOn: "2026-12-15"
 };

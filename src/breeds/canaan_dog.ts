@@ -6,13 +6,13 @@ export const canaan_dog: Breed = {
   scientificName: "Canis lupus familiaris",
 
   alternateNames: [
+    "Kelef Kna'ani",
     "Chien de Canaan",
     "Kanaan-Hund",
     "Israel Canaan Dog"
   ],
 
-  group:
-    "Spitz and primitive types; Section 6 — Primitive type (without working trial; also classified in the Utility and Herding groups)",
+  group: "Herding",
 
   origin: {
     country: "Israel",
@@ -26,7 +26,7 @@ export const canaan_dog: Breed = {
         "https://commons.wikimedia.org/wiki/File:Canaan_Dog_(un_maschio_di_3_anni).jpg",
       title: "Canaan Dog (un maschio di 3 anni).jpg",
       description:
-        "A 3-year-old male Canaan Dog standing outdoors, showcasing its strong, square, well-balanced desert pariah-dog build, blunt wedge head with low-set broad erect ears, dense straight harsh double coat, and thick brush tail curled over the back.",
+        "A 3-year-old male Canaan Dog standing outdoors, highlighting its sturdy, square, balanced desert pariah build, blunt wedge head with low-set broad upright ears, straight harsh double coat, and thick brush tail curled over the back.",
       creator: "Giora Sluzky",
       uploader: "Velb95",
       capturedOn: "2013-06-16",
@@ -37,7 +37,7 @@ export const canaan_dog: Breed = {
       attribution:
         "Photo by Giora Sluzky, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Canaan_Dog_(un_maschio_di_3_anni).jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-13"
+      metadataCheckedOn: "2026-12-15"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Canaan_Dog_(una_femmina_di_un_anno).jpg",
@@ -45,7 +45,7 @@ export const canaan_dog: Breed = {
         "https://commons.wikimedia.org/wiki/File:Canaan_Dog_(una_femmina_di_un_anno).jpg",
       title: "Canaan Dog (una femmina di un anno).jpg",
       description:
-        "A 1-year-old female Canaan Dog displaying the breed's distinctive feminine refinement, dark almond-shaped eyes with black rims, alert rounded-tip upright ears, and clean desert-toned coat.",
+        "A 1-year-old female Canaan Dog showing feminine refinement, dark almond eyes framed by black rims, alert rounded-tip erect ears, and a clean desert-toned coat.",
       creator: "Giora Sluzky",
       uploader: "Velb95",
       capturedOn: "2013-06-16",
@@ -56,14 +56,14 @@ export const canaan_dog: Breed = {
       attribution:
         "Photo by Giora Sluzky, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Canaan_Dog_(una_femmina_di_un_anno).jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-13"
+      metadataCheckedOn: "2026-12-15"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/CanaanDog3.jpg",
       sourcePage: "https://commons.wikimedia.org/wiki/File:CanaanDog3.jpg",
       title: "CanaanDog3.jpg",
       description:
-        "An adult male Canaan Dog standing outdoors in winter snow, highlighting the breed's insulating seasonal double coat, symmetrical dark facial markings with white trim, straight medium-boned legs, and attentive watchdog poise.",
+        "An adult male Canaan Dog standing outdoors in winter snow, showing its dense seasonal double coat, symmetrical dark facial markings with crisp white trim, straight medium-boned legs, and watchful sentry posture.",
       creator: "Matilda Holger",
       uploader: "Ltshears (transferred from sv.wikipedia)",
       capturedOn: null,
@@ -74,27 +74,27 @@ export const canaan_dog: Breed = {
       attribution:
         "Photo by Matilda Holger, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:CanaanDog3.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-13"
+      metadataCheckedOn: "2026-12-15"
     }
   ],
 
   overview: {
     summary:
-      "Israel's national dog and one of the world's rarest desert-adapted primitive breeds—a strong, square, medium-sized pariah-type sentry standing 50 to 60 cm tall and weighing 18 to 25 kg, prized for razor-sharp territorial vigilance, desert endurance, clean self-maintaining coat, and devoted yet stranger-wary loyalty.",
+      "Israel's national dog and a rare desert-evolved primitive breed—a strong, square, medium-sized pariah sentry standing 50 to 60 cm tall and weighing 18 to 25 kg, known for sharp territorial alertness, heat resilience, a self-cleaning coat, and devoted yet stranger-cautious loyalty.",
 
     description:
-      "The Canaan Dog is a medium-sized, square-proportioned, athletic primitive dog that preserves the lean, self-reliant outline of the ancient Middle Eastern desert pariah dog. Standing 50 to 60 cm at the withers and weighing 18 to 25 kg—with marked distinction between powerfully built males and more refined females—it combines a level back, muscular loin, deep moderately broad chest with well-sprung ribs, crisp abdominal tuck, perfectly straight medium-boned legs on strong round hard-padded cat-like feet, and a high-set thick brush tail curled boldly over the back when moving or excited, driven by a quick, light, agile endurance trot. Its blunt, medium-length wedge head appears slightly broader thanks to relatively short, broad, slightly rounded-tip erect ears set low on the skull, pairing a shallow yet defined stop, black nose, tight pigmented lips, and strong jaws with a full scissor or acceptable level bite beneath dark-brown, slightly slanted almond eyes framed by essential dark rims. Clothed in a dense, harsh, straight short-to-medium outer coat over a close, profuse seasonal undercoat—most classically in desert shades of sand, gold, red, or cream, as well as white, black, or spotted patterns (often with symmetrical black masks or crisp white trim; grey, brindle, black-and-tan, and tricolour are unacceptable internationally)—the Canaan Dog is extraordinarily devoted and docile with its own household, yet sharply territorial, vocal, sensitive, and naturally distrustful of unfamiliar people and environments.",
+      "The Canaan Dog is a medium-sized, square-proportioned, athletic primitive breed that preserves the lean, self-reliant build of the ancient Middle Eastern desert pariah dog. Measuring 50 to 60 cm at the withers and weighing 18 to 25 kg—with clear visual contrast between sturdy males and more refined females—it pairs a level back, muscular loin, deep moderately wide chest with well-sprung ribs, crisp abdominal tuck, straight medium-boned legs over round hard-padded cat-like feet, and a high-set thick brush tail curled over the back when moving or alert, all propelled by a brisk, light endurance trot. Its blunt, medium-length wedge head looks slightly wider because of relatively short, broad, slightly rounded-tip erect ears set low on the skull. A shallow yet defined stop, black nose, tight pigmented lips, and strong jaws with a complete scissor or acceptable level bite sit beneath dark-brown, slightly slanted almond eyes edged by essential dark rims. Its dense, harsh, straight short-to-medium outer coat over a close, abundant seasonal undercoat appears most characteristically in desert shades of sand, gold, red, or cream, as well as white, black, or spotted patterns (often featuring symmetrical dark masks or crisp white trim; grey, brindle, black-and-tan, and tricolour are not accepted internationally). Deeply loyal and gentle with its own family, the Canaan Dog remains sharply territorial, vocal, sensitive, and instinctively wary around unfamiliar people and places.",
 
     history:
-      "Named after the ancient Land of Canaan (spanning modern Israel, Lebanon, and neighbouring Levantine regions), the Canaan Dog descends directly from semi-wild Middle Eastern pariah dogs depicted on Egyptian tomb walls at Beni-Hassan as early as 2200 to 2000 BCE. After ancient Israelite herding societies dispersed in the first century CE, these hardy desert dogs survived largely undomesticated in the Negev Desert for nearly two millennia, while some lived semi-domesticated alongside nomadic Bedouin camps and Druze communities on Mount Carmel as flock and camp sentries. Modern selective breeding began in 1935 under Austrian-born cynologist Dr. Rudolphina Menzel (alongside Rudolph Menzel), who recognized that European working breeds struggled in the harsh Levantine climate and domesticated local pariah dogs to guard isolated settlements, detect landmines, carry messages, and assist the Red Cross—work later continued in Israel by Myrna Shiboleth. Ursula Berkowitz imported the first four Canaan Dogs (*Birion*, *Belith*, *Toro*, and *Waf*) to the United States in 1965; the breed gained definitive international recognition in November 1966 and full American Herding Group recognition in 1997, standing today as Israel's official national dog.",
+      "Named for the ancient Land of Canaan (spanning modern Israel, Lebanon, and neighbouring Levantine territories), the Canaan Dog stems from semi-wild Middle Eastern pariah dogs depicted on Egyptian tomb walls at Beni-Hassan as early as 2200 to 2000 BCE. After ancient Israelite herding communities dispersed in the first century CE, these resilient dogs lived largely undomesticated across the Negev Desert for almost two thousand years, while others served semi-domesticated alongside Bedouin camps and Druze villages on Mount Carmel as flock and camp watchdogs. Modern selective breeding started in 1935 under Austrian-born cynologist Dr. Rudolphina Menzel (working with Rudolph Menzel), who saw that European working breeds struggled in the arid Levantine climate and trained local pariah dogs to guard remote settlements, locate landmines, carry messages, and assist the Red Cross—efforts later carried forward in Israel by Myrna Shiboleth. Ursula Berkowitz brought the first four Canaan Dogs ('Birion', 'Belith', 'Toro', and 'Waf') to the United States in 1965; international acceptance followed in November 1966 and full American herding recognition in 1997, establishing the breed today as Israel's official national dog.",
 
     originalPurpose:
-      "Ancient Middle Eastern desert pariah dog selectively domesticated in Israel from 1935 as an agile, heat-hardy camp sentry, flock herder, settlement guard, mine detector, and utility messenger.",
+      "Ancient Middle Eastern desert pariah dog selectively domesticated in Israel starting in 1935 as an agile, heat-hardy camp sentry, flock herder, settlement guard, mine detector, and utility messenger.",
 
     currentRoles: [
-      "Devoted, watchful indoor household companion and natural territorial watchdog strictly for experienced owners",
-      "Versatile canine-sport participant in herding trials, agility, obedience, tracking, nosework, carting, and coursing ability tests",
-      "Rarely seen heritage conformation show breed and Israel's national dog"
+      "Devoted, watchful indoor household companion and natural territorial sentry strictly for experienced owners",
+      "Versatile canine-sport partner in herding events, agility, obedience, tracking, nosework, carting, and coursing ability tests",
+      "Rare heritage breed and Israel's national dog"
     ]
   },
 
@@ -131,41 +131,41 @@ export const canaan_dog: Breed = {
     },
 
     coatType:
-      "Dense, harsh, straight, flat-lying double coat of short to medium length (shorter on head and front of legs; slightly longer on neck ruff, withers, rear thighs, and thick brush tail) supported by a close, profuse climate-adapting undercoat that should never be trimmed or clipped.",
+      "Dense, harsh, straight, flat-lying double coat of short to medium length (shorter on the head and front of legs; slightly longer on the neck ruff, withers, back of thighs, and thick brush tail) backed by a close, profuse seasonal undercoat that should never be clipped or shaved.",
 
     coatLength: "Short",
 
     coatColors: [
-      "Desert tones—sand, gold, red-brown, red, and cream (most characteristic of the breed)",
-      "White, black, or white-and-coloured spotted patterns (including common white 'Boston Terrier'-style chest/collar/leg trim and symmetrical black or matching facial masks; internationally, grey, brindle, black-and-tan, and tricolour are unacceptable)"
+      "Desert shades—sand, gold, red-brown, red, and cream (most characteristic of the breed)",
+      "White, black, or white-and-coloured spotted patterns (including common white 'Boston Terrier'-style collar, chest, and leg trim and symmetrical black or matching facial masks; internationally, grey, brindle, black-and-tan, and tricolour are not accepted)"
     ],
 
     sheddingLevel:
-      "Moderate to heavy (seasonal); the dense harsh double coat sheds moderately year-round and blows its profuse undercoat heavily at least once a year",
+      "Moderate to heavy (seasonal); the dense harsh double coat sheds moderately year-round and blows its abundant undercoat heavily at least once annually",
 
     droolingLevel:
       "Low; tight, clean well-pigmented lips keep everyday drooling minimal",
 
     distinctiveFeatures: [
-      "Medium-sized, strong, well-balanced square primitive dog retaining an authentic, agile wild-dog outline with marked distinction between masculine males and feminine females",
-      "Height at the withers of 50 to 60 cm (males can be considerably larger than females within the range)",
+      "Medium-sized, strong, square primitive dog retaining an authentic, agile wild-dog outline with clear contrast between masculine males and feminine females",
+      "Withers height of 50 to 60 cm (males may be noticeably larger than females within this range)",
       "Adult weight of 18 to 25 kg in lean athletic condition",
-      "Blunt, medium-length wedge head appearing wider due to low-set ears, with somewhat flattened skull, shallow defined stop, sturdy moderate muzzle, black nose, tight lips, and full dentition in a scissor or acceptable level bite",
-      "Dark-brown, slightly slanted almond-shaped eyes framed by essential dark rims conveying a keen, inquisitive, dignified gaze",
-      "Relatively short, broad-based, slightly rounded-tip erect ears set low on the skull and angled sharply toward every sound",
-      "Square body with level back, muscular loin, deep moderately broad chest, crisp waist tuck, straight medium-boned legs on strong round hard-padded cat-like feet, and a high-set thick brush tail curled boldly over the back",
-      "Quick, light, agile endurance trot and harsh, self-cleaning desert double coat in sand, red-brown, black, white, or symmetrical masked/spotted patterns"
+      "Blunt, medium-length wedge head appearing wider due to low-set ears, with a somewhat flat skull, shallow defined stop, sturdy moderate muzzle, black nose, tight lips, and complete dentition in a scissor or acceptable level bite",
+      "Dark-brown, slightly slanted almond eyes framed by essential dark rims giving a sharp, inquisitive, dignified look",
+      "Relatively short, broad-based, slightly rounded-tip erect ears set low on the skull and swivelling keenly toward sounds",
+      "Square body with a level back, muscular loin, deep moderately wide chest, crisp tuck-up, straight medium-boned legs over round hard-padded cat-like feet, and a high-set thick brush tail curled boldly over the back",
+      "Quick, light, agile endurance trot and harsh, self-cleaning desert double coat in sand, red-brown, black, white, or symmetrical masked and spotted patterns"
     ]
   },
 
   temperament: {
     traits: [
-      "Alert, quick to react, hyper-vigilant, and strongly territorial—shaped by millennia of desert self-preservation into an unrivalled natural sentry against both human intruders and unfamiliar animals",
-      "Deeply devoted, docile, sensitive, and affectionate with its own family once trust and respectful leadership are established",
-      "Naturally distrustful, cautious, and aloof with strangers and unfamiliar situations—strongly defensive by instinct without being naturally aggressive (unwarranted aggression or extreme shyness is disqualifying)",
-      "Vocal and persistent watchdog that readily barks to announce anything unusual around its territory, especially if bored or under-stimulated",
-      "Clever, independent-minded, and remarkably trainable when guided with upbeat, varied positive reinforcement—yet quickly bored by repetitive drills, sensitive to harsh corrections, and prone to taking charge of passive owners",
-      "Can display territoriality or assertiveness toward unfamiliar dogs and strong prey drive toward small animals, requiring early calm socialization and secure containment"
+      "Alert, quick to react, hyper-vigilant, and strongly territorial—shaped by millennia of desert survival into a sharp natural sentry against both unfamiliar people and animals",
+      "Deeply loyal, docile, sensitive, and affectionate with its own family once trust and steady leadership are built",
+      "Naturally cautious, distrustful, and aloof with strangers and unfamiliar settings—strongly defensive without being naturally aggressive (unprovoked aggression or extreme shyness is disqualifying)",
+      "Vocal, persistent watchdog that barks readily to announce anything unusual around its territory, particularly if bored or under-stimulated",
+      "Intelligent, independent, confident, and highly trainable through upbeat, varied positive reinforcement—yet easily bored by repetitive drills, sensitive to harshness, and quick to take charge of passive handlers",
+      "Can be territorial or assertive toward unfamiliar dogs and show strong prey drive toward small animals, requiring calm early socialization and secure fencing"
     ],
 
     scores: {
@@ -184,7 +184,7 @@ export const canaan_dog: Breed = {
   care: {
     exercise: {
       level:
-        "Moderate to high; an agile, tireless desert trotter requiring roughly 60 minutes daily of brisk walks, hiking, and purposeful mental engagement to stay calm and prevent bored digging or barking",
+        "Moderate to high; an agile, enduring desert trotter needing roughly 60 minutes daily of brisk walks, hiking, and purposeful mental challenges to stay settled and avoid bored barking or digging",
 
       minutesPerDay: {
         min: 45,
@@ -192,10 +192,10 @@ export const canaan_dog: Breed = {
       },
 
       activities: [
-        "Brisk daily leashed walks, trail hikes, and moderate jogging (always secured on leash or in a tall fenced yard given strong territorial and prey instincts)",
-        "Structured mental and athletic dog sports: herding trials, agility, obedience, tracking, nosework, carting, and coursing ability tests",
-        "Interactive puzzle feeders, scent-search games, and short varied trick sessions to challenge sharp desert problem-solving",
-        "Controlled play inside a tall, securely fenced yard"
+        "Brisk daily leashed walks, trail hikes, and moderate jogging (always secured on leash or within tall fencing given strong territorial and prey instincts)",
+        "Structured mental and athletic dog sports such as herding events, agility, obedience, tracking, nosework, carting, and coursing ability tests",
+        "Interactive puzzle feeders, scent-search games, and short varied trick training to engage sharp problem-solving instincts",
+        "Supervised play inside a tall, securely fenced yard"
       ]
     },
 
@@ -203,31 +203,31 @@ export const canaan_dog: Breed = {
       level: "Low to moderate",
 
       brushing:
-        "Brush once to a few times weekly with a pin/slicker brush and undercoat comb to keep the flat, harsh double coat tidy, stepping up to daily brushing during heavy seasonal undercoat blows; never shave or clip the natural protective double coat.",
+        "Brush one to three times weekly with a pin or slicker brush and undercoat comb to keep the flat, harsh double coat tidy, stepping up to daily brushing during heavy seasonal undercoat drops; never shave or clip the natural protective double coat.",
 
       bathing:
-        "Infrequent—wash only occasionally when genuinely dirty using a gentle canine shampoo, as Canaan Dogs are remarkably clean, self-maintaining desert dogs with minimal doggy odour.",
+        "Infrequent—bathe only when noticeably muddy or dirty using a mild canine shampoo, as Canaan Dogs are naturally clean desert dogs with very little dog odour.",
 
       notes: [
-        "Trim strong hard nails regularly if natural pavement or trail wear does not keep the round cat-like feet compact.",
-        "Check the erect, low-set ears periodically for redness, debris, or odour, and brush teeth several times weekly with canine enzymatic toothpaste.",
-        "In hot, humid monsoon climates, ensure the dense profuse undercoat dries thoroughly after rain or swimming to prevent skin hot spots."
+        "Trim strong hard nails regularly if everyday walking surfaces do not keep the round cat-like feet neat.",
+        "Inspect the low-set erect ears periodically for redness, wax, or odour, and brush teeth several times weekly with canine enzymatic toothpaste.",
+        "In hot, humid climates, dry the dense profuse undercoat thoroughly after rain or swimming to help prevent skin hot spots."
       ]
     },
 
     training: {
       difficulty:
-        "Moderate to challenging; razor-sharp, quick to understand, and responsive to upbeat, fair positive training, yet strong-willed, territorial, and emotionally sensitive—requiring an experienced, confident leader and thorough puppy socialization",
+        "Moderate to challenging; sharp, quick to learn, and responsive to upbeat positive training, yet strong-willed, territorial, and emotionally sensitive—requiring a confident, experienced leader and thorough early socialization",
 
       tips: [
-        "Start puppy socialization and reward-based obedience classes immediately (continuing work begun by the breeder) so natural desert wariness stays poised rather than fearful or reactive.",
-        "Keep training sessions short, lively, varied, and strictly positive with high-value treats and praise—harsh methods damage trust with this sensitive primitive breed, while repetitive drills bore it.",
-        "Establish calm, consistent household boundaries early so this clever, confident dog does not assume decision-making control over passive owners.",
-        "Teach a reliable 'quiet' cue and pair daily walks with brain games to curb persistent alert barking and backyard digging."
+        "Begin puppy socialization and reward-based obedience early (building on breeder foundations) so natural desert wariness stays poised rather than fearful or reactive.",
+        "Keep training sessions brief, lively, varied, and strictly positive with high-value treats and praise—harshness breaks trust with this sensitive primitive breed, while repetitive drills bore it.",
+        "Set calm, consistent household boundaries early so this smart, confident dog does not take over decision-making from passive owners.",
+        "Teach a dependable 'quiet' cue and pair daily walks with brain work to curb persistent alert barking and yard digging."
       ],
 
       socialization:
-        "Early, broad, calm, positive socialization with varied strangers, polite dogs, gentle children, and busy public places is indispensable to balance its deep-rooted survival wariness."
+        "Broad, calm, positive puppy socialization with varied people, polite dogs, respectful children, and busy public settings is essential to balance its deep-rooted survival caution."
     },
 
     livingEnvironment: {
@@ -235,35 +235,35 @@ export const canaan_dog: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Hot, dry desert and warm-to-four-season temperate climates—one of the very few recognized breeds genuinely evolved for arid desert heat while its profuse seasonal undercoat also insulates in cool weather (always provide shade, water, and thorough coat drying in high humidity)",
-        "Best suited to a rural or suburban house with a securely fenced garden; cramped shared-wall apartments are generally a poor fit due to persistent vocal alert barking and constant corridor stranger traffic",
-        "Adaptable indoors once daily exercise and mental challenges are met, happily napping close to its family"
+        "Hot, dry desert and warm-to-four-season temperate climates—one of very few breeds genuinely evolved for arid desert heat while its dense seasonal undercoat also insulates in winter cold (provide shade, fresh water, and thorough coat drying in humid weather)",
+        "Best suited to a rural or suburban house with a securely fenced yard; shared-wall apartments are generally a poor match due to persistent alert barking and constant hallway stranger traffic",
+        "Settles calmly indoors once daily exercise and mental challenges are met, napping happily near its family"
       ],
 
       aloneTimeTolerance:
-        "Low to moderate; deeply vigilant and intelligent, a bored Canaan Dog left alone for long stretches readily resorts to persistent alarm barking or digging."
+        "Low to moderate; highly vigilant and intelligent, a bored Canaan Dog left alone for long periods readily turns to persistent alert barking or digging."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced medium-breed dog food matched to life stage (puppy, adult, or senior) and activity level.",
+      "High-quality complete and balanced medium-breed dog food matched to life stage (puppy, adult, or senior) and daily activity.",
 
     feedingFrequency: {
       puppy:
         "Three to four measured small meals daily until roughly six months of age on a balanced medium-breed growth formula.",
       adult:
-        "Two measured meals daily (morning and evening) on a consistent schedule.",
+        "Two measured meals daily (morning and evening) on a steady routine.",
       senior:
-        "Two smaller portion-controlled meals daily calibrated for lower senior activity and joint wellness."
+        "Two smaller portion-controlled meals daily calibrated for lower senior activity and joint health."
     },
 
     guidelines:
-      "Measure every meal accurately and account for training treats—despite its lean desert ancestry, some pet Canaan Dogs gain excess weight readily when overfed. Keep adults strictly trim with a visible tucked waist to protect hips, elbows, and knees, avoid feeding table scraps, and keep clean fresh water continuously available.",
+      "Measure meals carefully and factor in training treats—despite lean desert roots, some companion Canaan Dogs gain excess weight easily when overfed. Keep adults lean with a visible tucked waist to protect hips, elbows, and knees, skip table scraps, and keep clean fresh water available at all times.",
 
     considerations: [
-      "Maintain lean athletic conditioning to protect hip, elbow, and patellar joints.",
-      "Avoid arbitrary supplements unless prescribed by a veterinarian, and monitor appetite/coat changes for occasional hypothyroidism.",
+      "Keep adults lean and athletic to reduce stress on hip, elbow, and patellar joints.",
+      "Skip unprescribed supplements and monitor for unexplained weight gain or coat dullness that could warrant thyroid testing.",
       "Transition gradually between diet formulas over five to seven days."
     ],
 
@@ -273,40 +273,40 @@ export const canaan_dog: Breed = {
 
   health: {
     overview:
-      "Shaped by millennia of natural survival in harsh Middle Eastern deserts before selective breeding began in 1935, the Canaan Dog is widely regarded as an unusually hardy, sound, long-lived primitive breed with a typical life expectancy of 12 to 15 years. While serious inherited disorders occur at low frequency overall, a small international breeding population makes proactive pre-breeding health testing essential. Five clinical evaluations anchor official North American and British screening frameworks: (1) Hip Dysplasia (HD) — radiographic hip evaluation (core North American and British Best Practice test); (2) Elbow Dysplasia (ED) — radiographic elbow evaluation (core North American test); (3) Patellar Luxation — clinical patella evaluation (core North American test, though reported as uncommon); (4) Eye Disorders including Progressive Retinal Atrophy (PRA) — specialist veterinary ophthalmologist eye examination (core North American and British Best Practice test); and (5) Autoimmune Thyroiditis / Hypothyroidism — thyroid panel evaluation (core North American test, with occasional autoimmune cases also noted in Nordic reports). In addition, a landmark 2014 peer-reviewed 222-breed canine genetics study of 33,747 dogs genotyped 169 Canaan Dogs for the Degenerative Myelopathy (*SOD1* `c.118G>A`) risk allele and found an allele frequency of 0.29 (87 clear `G/G`, 67 carriers `G/A`, and 15 homozygous at-risk `A/A` dogs)—indicating that while clinical degenerative myelopathy reports remain scarce and submission samples carry ascertainment bias, optional *SOD1* DNA screening helps breeders avoid producing homozygous at-risk puppies while preserving vital genetic diversity.",
+      "Shaped by millennia of natural survival in harsh Middle Eastern deserts before selective breeding began in 1935, the Canaan Dog is widely recognized as an unusually hardy, sound, long-lived primitive breed with a typical life expectancy of 12 to 15 years. Although serious inherited disorders remain uncommon overall, the breed's small international population makes disciplined pre-breeding health screening essential. Five clinical evaluations anchor official North American and British screening frameworks: (1) Hip Dysplasia (HD) — radiographic hip evaluation (core North American and British screening); (2) Elbow Dysplasia (ED) — radiographic elbow evaluation (core North American screening); (3) Patellar Luxation — clinical patella evaluation (core North American screening, though reported as uncommon); (4) Eye Disorders including Progressive Retinal Atrophy (PRA) — specialist veterinary ophthalmologist eye exam (core North American and British screening); and (5) Autoimmune Thyroiditis / Hypothyroidism — thyroid panel evaluation (core North American screening, with sporadic autoimmune cases also noted in Nordic reports). Additionally, a 2014 peer-reviewed 222-breed canine genetics survey of 33,747 dogs genotyped 169 Canaan Dogs for the Degenerative Myelopathy ('SOD1' c.118G>A) risk variant and found an allele frequency of 0.29 (87 clear G/G, 67 carriers G/A, and 15 homozygous at-risk A/A dogs)—meaning that while clinical degenerative myelopathy cases remain scarce and laboratory samples carry ascertainment bias, optional 'SOD1' DNA testing helps breeders avoid homozygous at-risk matings while safeguarding genetic diversity.",
 
     commonConditions: [
-      "Hip dysplasia (HD) and elbow dysplasia (ED) — core pre-breeding radiographic orthopaedic screening priorities in this medium 18-to-25-kg breed (overall incidence low compared with heavier breeds)",
-      "Progressive Retinal Atrophy (PRA) and inherited eye disorders — core pre-breeding specialist veterinary ophthalmologist screening target across North American and British health frameworks",
-      "Autoimmune thyroiditis / hypothyroidism (and occasional autoimmune disorders) — core North American pre-breeding thyroid screening target",
+      "Hip dysplasia (HD) and elbow dysplasia (ED) — core pre-breeding radiographic orthopaedic screening priorities in this medium 18-to-25-kg breed (incidence remains low compared with heavier breeds)",
+      "Progressive Retinal Atrophy (PRA) and inherited eye disorders — core pre-breeding specialist veterinary ophthalmologist screening targets across North American and British health frameworks",
+      "Autoimmune thyroiditis / hypothyroidism (and sporadic autoimmune disorders) — core North American pre-breeding thyroid screening target",
       "Patellar luxation (slipping kneecaps) — recommended North American pre-breeding clinical screening target, though reported as uncommon in the breed",
-      "Degenerative Myelopathy (*SOD1* `c.118G>A`) risk allele — detected at a 0.29 allele frequency in a 2014 screened cohort of 169 Canaan Dogs (15 homozygous at-risk, 67 carriers); optional DNA testing assists mate selection without implying high clinical incidence",
-      "Weight gain / obesity if overfed and under-exercised, plus occasional epilepsy or cryptorchidism reported sporadically across small populations"
+      "Degenerative Myelopathy ('SOD1' c.118G>A) risk allele — detected at a 0.29 allele frequency in a 2014 screened cohort of 169 Canaan Dogs (15 homozygous at-risk, 67 carriers); optional DNA testing aids mate selection without implying high clinical incidence",
+      "Weight gain / obesity if overfed and under-exercised, plus occasional epilepsy or cryptorchidism noted sporadically across small populations"
     ],
 
     preventiveCare: [
-      "Verify documented pre-breeding health clearances for both parents across the five core evaluations: radiographic hip dysplasia and elbow dysplasia evaluations, clinical patellar luxation evaluation, specialist veterinary ophthalmologist eye exam, and full thyroid evaluation (plus optional *SOD1* Degenerative Myelopathy DNA status).",
-      "Keep adults strictly lean and active with roughly 45 to 60 minutes of daily exercise and mental engagement to protect joints and curb stress behaviours.",
-      "Schedule annual veterinary wellness exams including eye checks (watching for night-vision hesitation or cloudiness), periodic thyroid monitoring if unexplained weight gain or coat dullness arises, and regular dental care.",
-      "Maintain core vaccinations, year-round parasite control, regular nail trimming, and thorough coat drying in humid climates."
+      "Verify documented pre-breeding health clearances for both parents across the five core evaluations: radiographic hip and elbow dysplasia exams, clinical patellar luxation evaluation, specialist veterinary ophthalmologist eye exam, and full thyroid evaluation (plus optional 'SOD1' Degenerative Myelopathy DNA status).",
+      "Keep adults lean and engaged with roughly 45 to 60 minutes of daily exercise and mental work to protect joints and curb stress behaviours.",
+      "Schedule annual veterinary wellness exams including eye checks (watching for night-vision hesitation or lens cloudiness), periodic thyroid testing if unexplained weight gain or coat changes occur, and regular dental care.",
+      "Stay current on core vaccinations, year-round parasite prevention, nail trims, and thorough coat drying in humid weather."
     ],
 
     recommendedScreenings: [
-      "Radiographic hip dysplasia (HD) evaluation prior to breeding (core North American and British Best Practice screening)",
-      "Radiographic elbow dysplasia (ED) evaluation prior to breeding (core North American screening)",
-      "Clinical patellar luxation evaluation prior to breeding (core North American screening)",
-      "Specialist veterinary ophthalmologist eye examination prior to breeding (core North American and British Best Practice screening for PRA and inherited eye conditions)",
-      "Thyroid panel evaluation for autoimmune thyroiditis prior to breeding (core North American screening), plus optional *SOD1* Degenerative Myelopathy DNA awareness"
+      "Pre-breeding radiographic hip dysplasia (HD) evaluation (core North American and British screening)",
+      "Pre-breeding radiographic elbow dysplasia (ED) evaluation (core North American screening)",
+      "Pre-breeding clinical patellar luxation evaluation (core North American screening)",
+      "Pre-breeding specialist veterinary ophthalmologist eye examination (core North American and British screening for PRA and inherited eye conditions)",
+      "Pre-breeding thyroid panel for autoimmune thyroiditis (core North American screening), plus optional 'SOD1' Degenerative Myelopathy DNA awareness"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental cleanings to keep the strong scissor or level bite and full dentition healthy.",
+      "Brush teeth several times weekly with canine enzymatic toothpaste and schedule regular veterinary dental cleanings to keep the strong scissor or level bite and full dentition healthy.",
 
     earCare:
-      "Inspect the low-set, broad, erect ears regularly for redness, wax buildup, or odour, cleaning gently as recommended by a veterinarian.",
+      "Check the low-set, broad, erect ears regularly for redness, wax buildup, or odour, cleaning gently as guided by a veterinarian.",
 
     skinCare:
-      "Brush the flat, harsh double coat weekly (daily during heavy seasonal undercoat drops), bathe only occasionally when soiled, never shave the coat, and ensure the dense undercoat dries fully after rain or swimming."
+      "Brush the flat, harsh double coat weekly (daily during heavy seasonal undercoat blows), bathe only occasionally when dirty, never shave the coat, and dry the dense undercoat thoroughly after rain or swimming."
   },
 
   suitability: {
@@ -317,68 +317,68 @@ export const canaan_dog: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Experienced, confident, patient owners who appreciate ancient primitive-breed intelligence, territorial vigilance, and independent character",
-      "Active individuals or families with older, respectful children living in a rural or suburban house with a tall, securely fenced yard",
+      "Experienced, confident, patient owners who value ancient primitive-breed intelligence, territorial vigilance, and independent character",
+      "Active individuals or families with older, respectful children living in a rural or suburban home with a tall, securely fenced yard",
       "Hikers, joggers, and dog-sport enthusiasts interested in herding, agility, tracking, nosework, or obedience with a rare, clean, desert-hardy companion"
     ],
 
     notIdealFor: [
-      "First-time or passive dog owners expecting an effortlessly outgoing, quiet lapdog that loves every stranger",
-      "Noise-sensitive apartments or shared-wall buildings where persistent territorial alert barking causes neighbour friction",
-      "Busy households unable to invest in early puppy socialization, daily mental enrichment, or secure fenced/leashed management around unfamiliar dogs and small prey animals"
+      "First-time or passive dog owners hoping for an effortlessly outgoing, quiet lapdog that welcomes every stranger",
+      "Noise-sensitive apartments or shared-wall buildings where persistent territorial alert barking creates neighbour complaints",
+      "Busy households unable to invest in early puppy socialization, daily mental work, or secure fenced and leashed management around unfamiliar dogs and small prey animals"
     ]
   },
 
   funFacts: [
-    "Designated the official national dog of Israel, the Canaan Dog closely matches ancient dog carvings on the Egyptian tombs at Beni-Hassan dating back to 2200–2000 BCE—making it one of the world's oldest unchanged dog types.",
-    "After surviving nearly two thousand years as semi-wild desert pariah dogs in the Negev Desert and alongside Bedouin camps, the breed was selectively domesticated starting in 1935 by Dr. Rudolphina Menzel, who trained early Canaan Dogs as settlement sentries, landmine detectors, messengers, and Red Cross helpers.",
-    "Canaan Dogs are among the very few recognized dog breeds genuinely adapted to arid desert climates—combining heat resilience and a dirt-shedding, low-odour harsh double coat with a profuse seasonal undercoat that also handles winter snow.",
-    "The first four Canaan Dogs ever imported into the United States (*Birion*, *Belith*, *Toro*, and *Waf*) arrived from Israel in 1965 through Ursula Berkowitz's two-year correspondence with Dr. Rudolphina Menzel, founding modern North American bloodlines.",
-    "Although widely celebrated for natural desert hardiness and a 12-to-15-year lifespan, a 2014 222-breed canine genetics survey of 169 tested Canaan Dogs revealed a 0.29 allele frequency for the *SOD1* degenerative myelopathy variant—demonstrating why DNA awareness complements physical hip, elbow, patella, eye, and thyroid testing even in ancient landraces."
+    "Designated the official national dog of Israel, the Canaan Dog closely resembles ancient dog carvings on the Egyptian tombs at Beni-Hassan dating back to 2200–2000 BCE—making it one of the world's oldest unchanged dog types.",
+    "After living almost two thousand years as semi-wild desert pariah dogs in the Negev Desert and near Bedouin camps, the breed was selectively domesticated starting in 1935 by Dr. Rudolphina Menzel, who trained early Canaan Dogs as settlement sentries, landmine detectors, messengers, and Red Cross helpers.",
+    "Canaan Dogs are among the very few recognized breeds genuinely adapted to arid desert climates—pairing heat endurance and a dirt-shedding, low-odour harsh double coat with a profuse seasonal undercoat that also handles winter snow.",
+    "The first four Canaan Dogs imported to the United States ('Birion', 'Belith', 'Toro', and 'Waf') arrived from Israel in 1965 following Ursula Berkowitz's two-year correspondence with Dr. Rudolphina Menzel, founding modern North American lines.",
+    "Even with its renowned desert hardiness and 12-to-15-year lifespan, a 2014 222-breed canine genetics survey of 169 tested Canaan Dogs detected a 0.29 allele frequency for the 'SOD1' degenerative myelopathy variant—showing why DNA awareness complements physical hip, elbow, patella, eye, and thyroid testing."
   ],
 
   faq: [
     {
       question: "What is a Canaan Dog?",
       answer:
-        "The Canaan Dog is Israel's national dog—a rare, medium-sized, square-built primitive pariah dog descended from ancient Middle Eastern desert sentries and selectively domesticated from 1935, prized for fierce territorial alertness, desert hardiness, low-odour cleanliness, and devoted yet stranger-reserved loyalty."
+        "The Canaan Dog is Israel's national dog—a rare, medium-sized, square-built primitive pariah dog descended from ancient Middle Eastern desert sentries and selectively domesticated from 1935, valued for sharp territorial alertness, desert hardiness, low-odour cleanliness, and devoted yet stranger-cautious loyalty."
     },
     {
       question: "How tall and heavy is a Canaan Dog?",
       answer:
-        "Adult Canaan Dogs stand 50 to 60 cm at the withers (with males often noticeably larger than females) and weigh 18 to 25 kg in lean, athletic condition."
+        "Adult Canaan Dogs measure 50 to 60 cm at the withers (with males often noticeably larger than females) and weigh 18 to 25 kg in lean, athletic condition."
     },
     {
       question: "How long does a Canaan Dog live?",
       answer:
-        "Naturally sturdy and hardy, the Canaan Dog has an average life expectancy of 12 to 15 years with lean nutrition, daily activity, and routine preventive veterinary care."
+        "Naturally sturdy and resilient, the Canaan Dog has an average lifespan of 12 to 15 years with lean feeding, daily exercise, and routine veterinary care."
     },
     {
       question: "Can a Canaan Dog live in an apartment and do they bark a lot?",
       answer:
-        "Although compact enough physically at 18 to 25 kg, apartment living is generally a poor fit because Canaan Dogs are highly territorial, sensitive to constant hallway stranger traffic, and famously vocal, persistent alert barkers—especially if under-stimulated. A rural or suburban house with a securely fenced yard suits them far better."
+        "Although compact enough at 18 to 25 kg, apartment living is generally a poor fit because Canaan Dogs are strongly territorial, sensitive to constant hallway stranger traffic, and famously vocal, persistent alert barkers—especially when bored. A rural or suburban home with a securely fenced yard suits them much better."
     },
     {
       question:
         "How much grooming and shedding should I expect from a Canaan Dog?",
       answer:
-        "Everyday grooming is low maintenance: Canaan Dogs stay remarkably clean with minimal dog odour and need only occasional baths when dirty. Brush the harsh, flat double coat once to a few times weekly, increasing to daily brushing during heavy seasonal undercoat shedding (at least once a year), and never shave or clip the coat."
+        "Everyday grooming is straightforward: Canaan Dogs stay remarkably clean with minimal dog odour and only need occasional baths when dirty. Brush the harsh, flat double coat one to three times weekly, stepping up to daily brushing during heavy seasonal undercoat drops (at least once a year), and never shave or clip the coat."
     },
     {
       question:
         "Are Canaan Dogs good with children, other pets, and training?",
       answer:
-        "When socialized calmly from puppyhood, Canaan Dogs are devoted and gentle with their own family's respectful children, though naturally reserved with strangers and often territorial or assertive with unfamiliar dogs and small animals. Bright and quick to learn through short, varied, positive-reward training, they are emotionally sensitive to harshness and best suited to experienced owners."
+        "With calm puppy socialization, Canaan Dogs are loyal and gentle with their own family's respectful children, though naturally reserved with strangers and often territorial or assertive toward unfamiliar dogs and small animals. Bright and quick to learn through short, varied positive-reward sessions, they are sensitive to harshness and best suited to experienced owners."
     },
     {
       question: "Why are Canaan Dogs so cautious around strangers?",
       answer:
-        "Millennia of surviving semi-wild in the Middle Eastern desert instilled an intense instinct for self-preservation and rapid danger detection. While not naturally aggressive, Canaan Dogs remain instinctively vigilant, aloof, and suspicious of unfamiliar people and situations—making early positive socialization essential."
+        "Millennia of surviving semi-wild in the Middle Eastern desert built a strong instinct for self-preservation and rapid danger detection. Although not naturally aggressive, Canaan Dogs remain instinctively alert, aloof, and suspicious of unfamiliar people and environments, making early positive socialization essential."
     },
     {
       question: "What are the main health concerns for a Canaan Dog?",
       answer:
-        "Overall a remarkably healthy primitive breed, the core pre-breeding screening priorities are hip dysplasia, elbow dysplasia, patellar luxation, inherited eye disorders (including progressive retinal atrophy [PRA]), and autoimmune thyroiditis (hypothyroidism), alongside optional *SOD1* degenerative myelopathy DNA awareness (a 2014 study detected the *SOD1* risk allele at a 0.29 frequency in 169 tested Canaan Dogs)."
+        "Overall a remarkably sound primitive breed, the core pre-breeding screening priorities are hip dysplasia, elbow dysplasia, patellar luxation, inherited eye disorders (including progressive retinal atrophy [PRA]), and autoimmune thyroiditis (hypothyroidism), alongside optional 'SOD1' degenerative myelopathy DNA awareness (a 2014 survey detected the 'SOD1' risk allele at a 0.29 frequency in 169 tested Canaan Dogs)."
     }
   ],
 
@@ -395,16 +395,24 @@ export const canaan_dog: Breed = {
     "pmc-zeng-2014-sod1-dm-breeds",
     "wikimedia-canaan-dog-male-sluzky",
     "wikimedia-canaan-dog-female-sluzky",
-    "wikimedia-canaan-dog-3-holger"
+    "wikimedia-canaan-dog-3-holger",
+    "natureserve-canis-lupus-familiaris",
+    "the-dog-api"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Taxonomic name: Canis lupus familiaris Linnaeus, 1758 (ITIS TSN 726821)."
+        }
+      ],
+      verifiedOn: "2026-12-15",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Verified domestic dog taxonomy from NatureServe Explorer / ITIS."
     },
 
     alternateNames: {
@@ -419,10 +427,15 @@ export const canaan_dog: Breed = {
           id: "cdca-canaan-dog-breed-information",
           role: "verified",
           locator: "References 'Israel Canaan Dog' name used by breed organizations."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names: 'Kelef Kna'ani'."
         }
       ],
-      verifiedOn: "2026-12-13",
-      note: "Verified from FCI Nomenclature No. 273 and CDCA documentation."
+      verifiedOn: "2026-12-15",
+      note: "Verified from FCI Nomenclature No. 273, CDCA documentation, and The Dog API."
     },
 
     group: {
@@ -442,11 +455,16 @@ export const canaan_dog: Breed = {
           id: "akc-canaan-dog-breed-profile",
           role: "verified",
           locator: "AKC Herding Group."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.breed_group: 'Herding'."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group label kept concise and free of registry or trial wording per Rule 5; corroborated by AKC Herding Group, The Dog API, RKC Utility Group, and FCI Group 5."
     },
 
     origin: {
@@ -466,11 +484,16 @@ export const canaan_dog: Breed = {
           id: "akc-canaan-dog-breed-profile",
           role: "verified",
           locator: "Named for the ancient Land of Canaan (Israel, Lebanon, bordering regions); Negev Desert survival."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.origin: 'Israel'."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
-        "Country (Israel) and historical Land of Canaan / Negev Desert heritage verified across FCI Standard No. 273, FCI Nomenclature No. 273, AKC, and SKK."
+        "Country (Israel) and historical Land of Canaan / Negev Desert heritage verified across FCI Standard No. 273, FCI Nomenclature No. 273, AKC, SKK, and The Dog API."
     },
 
     overview: {
@@ -500,11 +523,16 @@ export const canaan_dog: Breed = {
           id: "akc-canaan-dog-breed-profile",
           role: "verified",
           locator: "Beni-Hassan tomb drawings (2200-2000 BCE); AKC's 141st breed (1997)."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description and breed.history corroborate ancient Canaan pariah roots, 1930s Dr. Rudolphina Menzel redomestication, and national dog of Israel status."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
-        "Synthesized in original prose from FCI Standard No. 273, FCI Nomenclature No. 273, RKC, AKC, CDCA, and SKK."
+        "Synthesized in original prose from FCI Standard No. 273, FCI Nomenclature No. 273, RKC, AKC, CDCA, SKK, and The Dog API."
     },
 
     physical: {
@@ -518,12 +546,17 @@ export const canaan_dog: Breed = {
         {
           id: "rkc-canaan-dog-breed-standard",
           role: "verified",
-          locator: "Corroborates square build, head/bite/ear/tail conformation, double coat, colours, height 50-60 cm, and weight 18-25 kg."
+          locator: "Corroborates square build, head/bite/ear/tail structure, double coat, colours, height 50-60 cm, and weight 18-25 kg."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "GET /breeds/{id}/colours lists a generic 17-colour species-wide list including unacceptable grey, brindle, black and tan, blue, merle, and tricolour."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
-        "All anatomical proportions, coat texture, colour restrictions, and measurements follow country-of-origin FCI Standard No. 273 (1985/1999) and RKC Standard (2025)."
+        "All anatomical proportions, coat texture, colour restrictions, and measurements follow country-of-origin FCI Standard No. 273 (1985/1999) and RKC Standard (2025); The Dog API's generic 17-colour list is excluded."
     },
 
     "physical.height": {
@@ -543,11 +576,16 @@ export const canaan_dog: Breed = {
           id: "skk-canaan-dog-profile",
           role: "verified",
           locator: "Mankhöjd är 50–60 cm."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.height.metric: males 51-61 cm, females 48-58 cm (converted from AKC imperial ranges)."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
-        "Preserved verbatim in published unit of centimetres (50 to 60 cm unified range; males considerably larger than females) from FCI Standard No. 273 and RKC Standard."
+        "Preserved verbatim in centimetres (50 to 60 cm unified range; males considerably larger than females) from FCI Standard No. 273 and RKC Standard; The Dog API's sex-split metric conversion is logged as conflicting."
     },
 
     "physical.weight": {
@@ -562,11 +600,16 @@ export const canaan_dog: Breed = {
           id: "rkc-canaan-dog-breed-standard",
           role: "verified",
           locator: "Size: Weight 18-25 kgs."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.weight.metric: males 20-25 kg, females 16-20 kg (converted from AKC imperial ranges)."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
-        "Preserved verbatim in published unit of kilograms (18 to 25 kg) from FCI Standard No. 273 and RKC Standard."
+        "Preserved verbatim in kilograms (18 to 25 kg) from FCI Standard No. 273 and RKC Standard; The Dog API's sex-split metric conversion is logged as conflicting."
     },
 
     "physical.lifespanYears": {
@@ -578,14 +621,19 @@ export const canaan_dog: Breed = {
           locator: "Average lifespan: 12-15 years."
         },
         {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span: 12-15 years."
+        },
+        {
           id: "rkc-canaan-dog-breed-profile",
           role: "cited",
           locator: "Breed characteristics: Lifespan: Over 12 years."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
-        "Verified from veterinarian-reviewed PetMD guide (12–15 years) and corroborated by RKC (>12 years)."
+        "Verified from veterinarian-reviewed PetMD guide and The Dog API (12–15 years), corroborated by RKC (>12 years)."
     },
 
     "physical.sheddingLevel": {
@@ -602,7 +650,7 @@ export const canaan_dog: Breed = {
           locator: "Breed characteristics: Sheds: Yes; Grooming: Once a week."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -620,7 +668,7 @@ export const canaan_dog: Breed = {
           locator: "Lips tight and well pigmented."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: "Tight, clean lips keep everyday drooling minimal."
     },
 
@@ -641,9 +689,14 @@ export const canaan_dog: Breed = {
           id: "skk-canaan-dog-profile",
           role: "verified",
           locator: "Strong self-preservation instinct, cautious with strangers/unfamiliar situations, strong guarding instinct."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.temperament: Alert, intelligent, loyal, independent, protective, confident."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -704,7 +757,7 @@ export const canaan_dog: Breed = {
           locator: "Moderate exercise needs; rugged agile trotter excelling in hikes, runs, herding, agility, tracking, and nosework."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -722,7 +775,7 @@ export const canaan_dog: Breed = {
           locator: "Up to 1 hour per day."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: "Directly grounded in RKC and veterinarian-reviewed PetMD daily activity guidance (45 to 60 minutes)."
     },
 
@@ -740,7 +793,7 @@ export const canaan_dog: Breed = {
           locator: "Vocal, persistent territorial watchdog mistrustful of strange people and environments."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -753,7 +806,7 @@ export const canaan_dog: Breed = {
           locator: "Large house with garden recommended."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -771,7 +824,7 @@ export const canaan_dog: Breed = {
           locator: "Dense harsh straight outer coat with close profuse seasonal undercoat."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -784,7 +837,7 @@ export const canaan_dog: Breed = {
           locator: "Explicitly notes bored Canaan Dogs may bark excessively or dig up the yard without ample mental stimulation."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -802,7 +855,7 @@ export const canaan_dog: Breed = {
           locator: "Age-specific balanced food; 2 adult meals/day, 3-4 puppy meals/day; no unprescribed supplements."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: "Grounded in AKC and veterinarian-reviewed PetMD nutrition and obesity-prevention guidance."
     },
 
@@ -815,7 +868,7 @@ export const canaan_dog: Breed = {
           locator: "Puppies: 3-4 meals/day; adults: 2 meals/day (morning and evening)."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: "Directly grounded in veterinarian-reviewed PetMD feeding frequency guidance."
     },
 
@@ -848,7 +901,7 @@ export const canaan_dog: Breed = {
           locator: "JVIM 2014 (PMC4238831, PMID 24524809): 169 tested Canaan Dogs genotyped for SOD1:c.118G>A — 87 G/G clear, 67 G/A carriers, 15 A/A homozygotes (allele frequency 0.29)."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
         "Synthesizes CDCA/AKC, RKC, SKK, PetMD, and Zeng et al. (2014) SOD1 genotyping data while preserving clear distinction between overall landrace health, core pre-breeding tests, and screened-cohort DNA allele frequencies."
     },
@@ -877,7 +930,7 @@ export const canaan_dog: Breed = {
           locator: "Weight gain / obesity tendency if overfed"
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
         "Stratifies low-incidence screened orthopaedic, ophthalmic, and endocrine priorities alongside screened-cohort SOD1 DM allele frequency and obesity prevention."
     },
@@ -924,7 +977,7 @@ export const canaan_dog: Breed = {
           locator: "Optional SOD1:c.118G>A DNA testing to avoid homozygous at-risk matings."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
         "Summarizes CDCA/AKC and RKC official pre-breeding testing frameworks plus optional SOD1 awareness without naming clubs or registries in user-facing prose."
     },
@@ -943,7 +996,7 @@ export const canaan_dog: Breed = {
           locator: "Full dentition with scissor or level bite."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: "Directly grounded in AKC dental hygiene guidance."
     },
 
@@ -961,7 +1014,7 @@ export const canaan_dog: Breed = {
           locator: "Ear Care: Watch for redness, debris, or odour and consult vet on cleaning."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: "Directly grounded in AKC and PetMD ear-care guidance."
     },
 
@@ -979,7 +1032,7 @@ export const canaan_dog: Breed = {
           locator: "Skin & Coat Care: Bathe only when dirty; brush a few times weekly; flat non-matting coat."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: "Directly grounded in AKC and PetMD coat/skin guidance."
     },
 
@@ -1036,7 +1089,7 @@ export const canaan_dog: Breed = {
           locator: "2014 222-breed study showing 0.29 SOD1 DM allele frequency in 169 tested Canaan Dogs."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: "Verified archaeological, historical, environmental-adaptation, and canine-genetics facts."
     },
 
@@ -1069,11 +1122,11 @@ export const canaan_dog: Breed = {
           locator: "2014 SOD1 DM allele frequency (0.29 in 169 tested Canaan Dogs)"
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
         "FAQ answers synthesize FCI Standard No. 273, RKC, AKC, CDCA, SKK, PetMD, and Zeng et al. (2014) without naming clubs or registries in user-facing prose."
     }
   },
 
-  updatedOn: "2026-12-13"
+  updatedOn: "2026-12-15"
 };

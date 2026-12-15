@@ -12,11 +12,11 @@ export const spanish_water_dog: Breed = {
     "Turco Andaluz",
     "Perro Turco",
     "Andalusian Turk",
+    "Andalusian Water Dog",
     "SWD"
   ],
 
-  group:
-    "Retrievers, Flushing Dogs, and Water Dogs; Section 3 — Water Dogs (working trial optional; also classified in the Gundog and Herding groups)",
+  group: "Herding",
 
   origin: {
     country: "Spain",
@@ -30,7 +30,7 @@ export const spanish_water_dog: Breed = {
       sourcePage: "https://commons.wikimedia.org/wiki/File:Spanish_Water_dog.JPG",
       title: "Spanish Water dog.JPG",
       description:
-        "An adult Spanish Water Dog standing in profile outdoors, displaying its rustic, athletic, slightly rectangular medium-sized frame, naturally curly woolly coat, triangular drooping ears, and strong well-muscled limbs.",
+        "Outdoor side view of an adult Spanish Water Dog showing its sturdy, athletic, slightly rectangular medium frame, dense woolly curls, triangular drop ears, and strong muscled legs.",
       creator: "Томасина",
       uploader: "Томасина",
       capturedOn: "2013-08-17",
@@ -41,14 +41,14 @@ export const spanish_water_dog: Breed = {
       attribution:
         "Photo by Томасина, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Spanish_Water_dog.JPG. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-14"
+      metadataCheckedOn: "2026-12-15"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Perro_agua.jpg",
       sourcePage: "https://commons.wikimedia.org/wiki/File:Perro_agua.jpg",
       title: "Perro agua.jpg",
       description:
-        "A brown-and-white Spanish Water Dog showing its hallmark tight, woolly, unbrushed rustic curls forming tapered cords, matching brown nose pigmentation, and alert, watchful gaze.",
+        "Brown-and-white Spanish Water Dog displaying its signature tight, unbrushed woolly curls twisting into tapered cords, brown nose matching the coat, and attentive gaze.",
       creator: "Brindis320~commonswiki",
       uploader: "Brindis320~commonswiki",
       capturedOn: "2005-03-20",
@@ -59,7 +59,7 @@ export const spanish_water_dog: Breed = {
       attribution:
         "Photo by Brindis320~commonswiki, via Wikimedia Commons, Public Domain. Source: https://commons.wikimedia.org/wiki/File:Perro_agua.jpg.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-14"
+      metadataCheckedOn: "2026-12-15"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Perro_de_Agua_Espa%C3%B1ol_aka_Spanish_Waterdog.jpg",
@@ -67,7 +67,7 @@ export const spanish_water_dog: Breed = {
         "https://commons.wikimedia.org/wiki/File:Perro_de_Agua_Espa%C3%B1ol_aka_Spanish_Waterdog.jpg",
       title: "Perro de Agua Español aka Spanish Waterdog.jpg",
       description:
-        "A Spanish Water Dog in its Andalusian homeland of Nerja, southern Spain, highlighting its dense, evenly textured curly coat and sturdy working build.",
+        "Spanish Water Dog photographed in Nerja, Andalusia, illustrating its even, dense curly coat and compact working build.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2004-03-24",
@@ -78,27 +78,27 @@ export const spanish_water_dog: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Perro_de_Agua_Espa%C3%B1ol_aka_Spanish_Waterdog.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-14"
+      metadataCheckedOn: "2026-12-15"
     }
   ],
 
   overview: {
     summary:
-      "Spain's rustic, curly-coated all-purpose farm, herding, and marshland water dog—a muscular, athletic medium-sized worker standing 40 to 50 cm tall and weighing 14 to 22 kg, unmistakable for its never-brushed woolly coat that forms natural cords, keen learning grasp, strong swimming skill, and vigilant family loyalty.",
+      "Spain's curly-coated all-purpose farm, herding, and wetland dog, the Spanish Water Dog is a muscular, agile medium worker standing 40 to 50 cm tall and weighing 14 to 22 kg. Instantly recognisable for its never-brushed woolly curls that twist into rustic cords, it combines strong swimming ability and sharp intelligence with vigilant household loyalty.",
 
     description:
-      "The Spanish Water Dog (*Perro de Agua Español*) is a robust, athletic, well-muscled medium-sized working dog engineered over centuries to thrive equally in arid Andalusian pastures and wet coastal marshes. Standing 44 to 50 cm at the withers and weighing 18 to 22 kg in males, and 40 to 46 cm and 14 to 18 kg in females (with a ± 2 cm height deviation permitted when well balanced), it has a slightly elongated rectangular silhouette (9:8 length-to-height ratio) with a broad, elbow-deep chest (half its withers height), straight powerful back, short muscular dewlap-free neck, sturdy vertical limbs with webbed tight round feet, and either a naturally short bobtail (congenital brachyury) or an undocked scimitar-carried medium-set tail barely reaching the hock. Its strong, elegant dolichocephalic head carries parallel skull and muzzle planes (3:2 skull-to-muzzle ratio), a slight stop, well-fitting lips, a complete regular scissor bite, a nose matching or darker than the darkest coat shade, expressive slightly oblique hazel-to-chestnut eyes, and triangular drooping ears. Its signature single coat—born curly in every puppy—consists of tight woolly curls that form tapered cords as they grow, clipped evenly all over once or twice yearly without ever being brushed, combed, or aesthetically sculpted, in solid white, black, or brown/chestnut or bicoloured black-and-white or brown-and-white (tricolour, black-and-tan, hazelnut-and-tan, flecked, or smooth/wavy coats are unacceptable internationally). Cheerful, devoted, and remarkably trainable, the Spanish Water Dog is naturally wary of strangers and requires structured daily mental and physical work alongside comprehensive DNA and clinical health screening.",
+      "Known in its homeland as the *Perro de Agua Español*, the Spanish Water Dog is a sturdy, well-muscled medium working breed shaped over centuries to handle both dry Andalusian grazing lands and coastal wetlands. Males measure 44 to 50 cm at the withers and weigh 18 to 22 kg, while females stand 40 to 46 cm and weigh 14 to 18 kg (with a ± 2 cm height allowance when overall balance is preserved). Its slightly elongated rectangular body (9:8 length-to-height proportion) pairs a broad, elbow-deep chest (half its height) with a straight strong back, short muscular dewlap-free neck, vertical limbs over tight webbed feet, and either a naturally short bobtail or a medium-set scimitar-curved full tail barely reaching the hock. The strong, clean head features parallel skull and muzzle planes (3:2 skull-to-muzzle ratio), a mild stop, tidy lips, a complete scissor bite, a nose matching or darker than the darkest coat shade, expressive slightly slanted hazel-to-chestnut eyes, and triangular drop ears. Every puppy is born curly, growing a dense woolly single coat that forms tapered cords if left long and is clipped evenly all over once or twice a year—never brushed, combed, or sculpted. Accepted colours are solid white, black, or brown/chestnut, or bicolour white-and-black or white-and-brown (tricolour, tan-pointed, flecked, or wavy/smooth coats are unacceptable internationally). Upbeat, loyal, and quick to learn, this breed is naturally cautious with strangers and needs daily mental and physical work plus thorough DNA and clinical health screening.",
 
     history:
-      "Present across the Iberian Peninsula for more than 800 years and sharing ancient ancestry with the old French Barbet, the Spanish Water Dog reached its densest concentration in southern Spain's Andalusia, where shepherds and villagers called it *Perro Turco* or *Turco Andaluz* ('Andalusian Turk')—possibly reflecting historic trade links with North Africa or Turkish seafarers. Across rural Spain, three regional working lines evolved to drive sheep and cattle during seasonal pasture migrations, retrieve waterfowl in marshes, and assist inshore fishermen along the Cantabrian coast with nets and lines. Modern formal selection and standardization began in Spain in 1975 to unify these regional types, leading to definitive international recognition in May 1999 and full American Herding Group recognition on January 1, 2015 (following its North American parent society's founding in 2011). Today it excels worldwide as a versatile dog-sport athlete and lively rural family guardian.",
+      "Worked across the Iberian Peninsula for more than 800 years and sharing deep roots with the old French Barbet, the Spanish Water Dog was most numerous in southern Spain's Andalusia, where shepherds and locals called it *Perro Turco* or *Turco Andaluz* ('Andalusian Turk')—a nickname likely tied to maritime trade with North Africa or Turkish vessels. Three regional working types developed across rural Spain to herd sheep and cattle on seasonal drives, fetch waterfowl from marshes, and help inshore fishermen along the Cantabrian coast handle nets and lines. Formal selection to consolidate these regional lines began in Spain in 1975 after numbers had dwindled, leading to definitive international recognition in May 1999 and full United States recognition in January 2015 (following its American parent club's founding in 2011). Today the breed thrives worldwide in canine sports and active rural homes.",
 
     originalPurpose:
-      "Ancient Iberian multi-purpose livestock herder (sheep, goats, and cattle), marshland waterfowl retriever, and inshore fisherman's assistant.",
+      "Multi-purpose Iberian farm herder for sheep, goats, and cattle, wetland waterfowl retriever, and inshore fisherman's helper.",
 
     currentRoles: [
-      "Versatile canine-sport competitor excelling in agility, herding trials, dock diving, swimming, obedience, rally, tracking, nosework, and search-and-rescue",
-      "Loyal, observant, low-shedding family companion and natural home watchdog strictly for active, engaged owners",
-      "Traditional working farm herder and rustic conformation show dog"
+      "All-around canine-sport athlete excelling in agility, herding competitions, dock diving, swimming, obedience, rally, tracking, nosework, and search-and-rescue",
+      "Devoted, alert, low-shedding companion and natural home watchdog strictly for active, engaged households",
+      "Traditional working farm herder and lively rural companion"
     ]
   },
 
@@ -135,40 +135,40 @@ export const spanish_water_dog: Breed = {
     },
 
     coatType:
-      "Always curly and consistently woolly in texture (puppies are always born curly), naturally forming tapered cords when grown long; clipped evenly to one uniform length across the whole body (show length typically 3 to 12 cm, up to 15 cm extended) and NEVER brushed, combed, or given an aesthetic sculpted trim.",
+      "Consistently curly and woolly in feel (puppies are born curly from day one), naturally forming tapered cords when grown long; clipped evenly to one uniform length over the entire body (typically kept between 3 and 12 cm, or up to 15 cm extended) and never brushed, combed, or given an ornamental trim.",
 
     coatLength: "Medium",
 
     coatColors: [
-      "Solid white, solid black, or solid chestnut/brown in various shades (including beige/cream shades in North American rings)",
-      "Bicoloured white-and-black or white-and-brown/chestnut in various shades (tricolour, black-and-tan, hazelnut/chestnut-and-tan, spotty/flecked coats, albinism, and smooth or wavy coats are disqualifying internationally)"
+      "Solid white, solid black, or solid brown/chestnut in varied shades (including beige or cream shades in North America)",
+      "Bicolour white-and-black or white-and-brown/chestnut in varied shades (tricolour, black-and-tan, hazelnut/chestnut-and-tan, flecked/spotted coats, albinism, and smooth or wavy coats are unacceptable internationally)"
     ],
 
     sheddingLevel:
-      "Very low (virtually non-shedding); the tight woolly single coat traps dead hair inside curls or cords rather than dropping it onto furniture, requiring periodic even clipping rather than brushing (no dog is 100% hypoallergenic)",
+      "Very low (virtually non-shedding); the tight woolly single coat holds dead hair inside its curls or cords instead of dropping fur onto furniture, relying on periodic even clipping rather than brushing (no dog is 100% hypoallergenic)",
 
     droolingLevel:
-      "Low; clean, well-fitting lips and a dewlap-free neck keep everyday drooling minimal",
+      "Low; tidy, close-fitting lips and a clean dewlap-free neck keep everyday drool minimal",
 
     distinctiveFeatures: [
-      "Rustic, muscular, athletic medium-sized water and herding dog with slightly elongated rectangular proportions (9:8 body-length-to-height ratio) and an ample elbow-deep chest (4:8 of height)",
-      "Height at the withers of 44 to 50 cm for males and 40 to 46 cm for females (± 2 cm deviation tolerated if balanced)",
-      "Adult weight of 18 to 22 kg for males and 14 to 18 kg for females",
-      "Strong, elegant dolichocephalic head with flat skull, parallel skull and muzzle planes (3:2 skull-to-muzzle ratio), slight stop, nose matching or darker than darkest coat tone, complete regular scissor bite (prognathism disqualifying), expressive slightly oblique hazel-to-chestnut eyes, and medium triangular drooping ears",
-      "Signature never-brushed woolly curly coat (born curly from birth) forming natural rustic cords when long, always clipped to one even length with zero ornamental styling",
-      "Webbed, tight, rounded paws with resistant pads powering strong swimming (dewclaws are disqualifying in international show rings)",
-      "May be born with a natural shortened bobtail (congenital brachyury linked to the *T* gene) or carry a medium-set tapering scimitar-like full tail barely reaching the hock (never curled over the back)"
+      "Rustic, well-muscled, athletic medium water and herding dog with a slightly rectangular 9:8 body-length-to-height ratio and an elbow-deep chest (half its withers height)",
+      "Withers height of 44 to 50 cm in males and 40 to 46 cm in females (± 2 cm tolerated when balanced)",
+      "Adult weight of 18 to 22 kg in males and 14 to 18 kg in females",
+      "Strong, clean head with flat skull, parallel skull and muzzle planes (3:2 skull-to-muzzle ratio), mild stop, nose matching or darker than the darkest coat shade, complete scissor bite, slightly slanted hazel-to-chestnut eyes, and medium triangular drop ears",
+      "Never-brushed curly woolly coat (born curly) that naturally twists into rustic cords when long, always clipped to one even length without sculpted styling",
+      "Tight, rounded webbed paws with tough pads built for strong swimming (dewclaws are unacceptable)",
+      "Either born with a natural shortened bobtail (linked to the *T* gene) or carrying a medium-set tapering scimitar-curved full tail barely reaching the hock (never curled over the back)"
     ]
   },
 
   temperament: {
     traits: [
-      "Faithful, upbeat, playful, brave, obedient, and extraordinarily quick to grasp new tasks—a work-oriented partner that thrives on active problem-solving alongside its owner",
-      "Deeply devoted and affectionate with its own household (often forming an especially close bond with a primary handler) while naturally indifferent, reserved, or wary toward unfamiliar strangers",
-      "Vigilant territorial watchdog with a loud, sharp carrying alert bark ensuring uninvited visitors never approach unnoticed",
-      "Strong instinctive herding and prey drive—prone to herding running children, family cats, or moving vehicles and chasing squirrels or rabbits unless guided with reliable recall and supervision",
-      "High-energy, intelligent, and versatile across land and water—calm indoors only after receiving substantial daily mental and physical outlets; bored dogs may dig or leap fences",
-      "Requires proactive, positive puppy socialization across varied environments, people, and handling so natural caution matures into balanced adult confidence"
+      "Loyal, cheerful, playful, bold, obedient, and remarkably quick to learn—a work-driven dog that thrives on active problem-solving alongside its handler",
+      "Deeply devoted to its family (often bonding most closely with one primary person) while remaining naturally aloof, indifferent, or cautious around strangers",
+      "Alert territorial watchdog with a loud, sharp carrying bark that announces unfamiliar visitors promptly",
+      "Strong herding and chasing instincts—likely to herd running kids, household cats, or passing cars and chase small wildlife without reliable recall and supervision",
+      "Energetic, athletic, and sharp-minded on land and in water—settling comfortably indoors only after thorough daily exercise and mental engagement; under-stimulated dogs may dig or jump fences",
+      "Benefits from early, positive socialization across diverse people, places, and handling so natural watchfulness matures into steady adult confidence"
     ],
 
     scores: {
@@ -187,7 +187,7 @@ export const spanish_water_dog: Breed = {
   care: {
     exercise: {
       level:
-        "High; an energetic, tireless dual-purpose herding and water dog needing 60 to 90 minutes daily of vigorous running, swimming, retrieving, and brain-engaging training tasks to stay calm indoors",
+        "High; an energetic dual-purpose herding and swimming worker needing 60 to 90 minutes each day of brisk running, water retrieves, and mentally engaging training to relax indoors",
 
       minutesPerDay: {
         min: 60,
@@ -195,10 +195,10 @@ export const spanish_water_dog: Breed = {
       },
 
       activities: [
-        "Swimming, water retrieving, and dock diving (low-impact exercise ideally suited to its webbed feet and waterproof curls)",
-        "Structured mental and athletic dog sports: agility, herding trials, obedience, rally, nosework, tracking, and frisbee",
-        "Daily brisk countryside runs, trail hikes, and interactive retrieving sessions in a securely fenced area",
-        "Trick training, clicker problem-solving, and puzzle feeders to challenge its sharp working intellect"
+        "Swimming, water retrieving, and dock diving (joint-friendly exercise suited to webbed feet and water-ready curls)",
+        "Structured mental and athletic dog sports: agility, herding events, obedience, rally, nosework, tracking, and disc games",
+        "Daily brisk countryside runs, trail hikes, and retrieving sessions inside a securely fenced area",
+        "Trick training, clicker problem-solving, and puzzle feeders to occupy a sharp working mind"
       ]
     },
 
@@ -206,31 +206,31 @@ export const spanish_water_dog: Breed = {
       level: "Moderate",
 
       brushing:
-        "NEVER brush or comb a Spanish Water Dog—brushing ruins the rustic curls and packs the woolly coat into a dense, suffocating felt mat. Instead, clip the entire coat evenly to one uniform length 1 to 3 times per year; if growing long cords, gently separate tangles down to the skin using fingers only.",
+        "Never brush or comb a Spanish Water Dog—brushing destroys the natural curls and compresses the woolly coat into a dense felt mat. Instead, clip the entire body evenly to one uniform length 1 to 3 times a year; if keeping long cords, gently separate tangles down to the skin by hand only.",
 
       bathing:
-        "Wash only as needed with a mild canine shampoo by gently squeezing water and diluted shampoo through the coat—just like hand-washing a wool sweater—without harsh scrubbing or vigorous towel rubbing, then allow the coat to air dry completely.",
+        "Bathe only when needed with mild dog shampoo by gently squeezing water and diluted shampoo through the curls—like hand-washing a wool sweater—without scrubbing or vigorous towel rubbing, then let the coat air dry completely.",
 
       notes: [
-        "Inspect, clean, and thoroughly dry the drooping triangular ears regularly (especially after swimming), keeping ear canals clear of excess hair buildup to prevent chronic ear infections.",
-        "Check between the webbed toes and resistant paw pads regularly so hair does not felt around grit, gravel, or burrs.",
-        "Brush teeth several times weekly (ideally daily) with canine enzymatic toothpaste, offer safe chews for strong jaws, and trim nails regularly."
+        "Check, clean, and dry the triangular drop ears thoroughly (especially after swimming), keeping ear canals clear of excess hair to help prevent ear infections.",
+        "Inspect between the webbed toes and pads regularly so fur does not felt around gravel, grit, or burrs.",
+        "Brush teeth several times weekly (ideally daily) with canine enzymatic toothpaste, provide durable chews for strong jaws, and trim nails regularly."
       ]
     },
 
     training: {
       difficulty:
-        "Low to moderate; extraordinarily intelligent, observant, and eager to cooperate—thriving on upbeat clicker and positive-reward training, yet strong-willed enough to require consistent structure and extensive early socialization",
+        "Low to moderate; exceptionally sharp, observant, and willing to work—excelling with upbeat clicker and reward-based training, while needing steady structure and broad early socialization",
 
       tips: [
-        "Use upbeat positive-reinforcement or clicker training with varied problem-solving games—these quick learners thrive on clear, fair partnership and structured daily routines.",
-        "Start crate training, calm stranger exposure, and environmental socialization immediately in puppyhood so instinctive watchfulness never turns into fearfulness or reactivity.",
-        "Build rock-solid recall and teach gentle boundaries around running children, cats, and traffic early, as herding and prey instincts run deep.",
-        "Supervise yard time carefully and maintain secure fencing—clever, springy Spanish Water Dogs can jump or dig out when bored."
+        "Use upbeat positive-reinforcement or clicker training with varied problem-solving games—these fast learners respond best to clear, fair partnership and consistent routines.",
+        "Start crate training, calm stranger exposure, and environmental socialization early in puppyhood so natural caution stays balanced rather than reactive.",
+        "Establish reliable recall and calm rules around running children, cats, and traffic early, as herding and prey instincts run strong.",
+        "Supervise yard time and maintain secure fencing—agile, clever Spanish Water Dogs can dig or leap out when under-exercised."
       ],
 
       socialization:
-        "Extensive, positive, ongoing puppy socialization with varied people, polite dogs, everyday handling, clippers, and bustling environments is essential to balance its natural wariness of strangers."
+        "Thorough, upbeat, ongoing puppy exposure to different people, steady dogs, everyday handling, clippers, and busy settings is vital to balance its natural reserve toward strangers."
     },
 
     livingEnvironment: {
@@ -238,78 +238,78 @@ export const spanish_water_dog: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Highly adaptable across both damp, marshy cool climates and warm dry Mediterranean summers—its rustic curly woolly coat evolved specifically to handle Andalusia's swings between drought and wet marshes (clip shorter in peak summer heat and provide shade and water)",
-        "Best suited to a rural or suburban house with a securely fenced garden; cramped city apartments are a poor fit due to high working-dog energy, loud sharp watchdog barking, and stranger vigilance",
-        "Thrives indoors closely connected to active, engaged owners who dedicate daily time to training and play"
+        "Well adapted to both damp cool marshes and warm dry summers—its rustic curly coat evolved for Andalusia's shifts between drought and wetlands (clip shorter in peak summer heat and provide shade and water)",
+        "Best suited to a rural or suburban home with a securely fenced yard; compact city apartments are generally a poor match given high working energy, a loud sharp watchdog bark, and stranger vigilance",
+        "Belongs indoors alongside active, involved owners who invest daily time in training and play"
       ],
 
       aloneTimeTolerance:
-        "Low; deeply people-attached and mentally driven, a Spanish Water Dog left alone for long stretches without structured daily work easily grows restless, vocal, or destructive."
+        "Low; people-oriented and mentally driven, a Spanish Water Dog left alone for long hours without daily work can quickly become vocal, restless, or destructive."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced active medium-breed commercial or veterinarian-formulated dog food matched to life stage (puppy, adult, or senior) and daily activity level.",
+      "Complete, balanced active medium-breed commercial or veterinarian-formulated dog food matched to life stage (puppy, adult, or senior) and daily workload.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured small meals daily until roughly six months of age on a balanced medium-breed growth formula.",
+        "Three to four measured small meals daily until around six months of age on a balanced medium-breed growth formula.",
       adult:
-        "Two evenly spaced measured meals daily to sustain steady athletic energy and prevent overeating.",
+        "Two evenly spaced measured daily meals to support steady athletic energy and prevent weight gain.",
       senior:
-        "Two smaller portion-controlled meals daily calibrated for lower senior metabolism and joint health."
+        "Two smaller, portion-controlled meals daily tailored for slower senior metabolism and joint care."
     },
 
     guidelines:
-      "Measure every meal accurately to keep this muscular 14-to-22-kg athlete strictly lean—excess weight worsens hip dysplasia and dampens agility. Account for training treats in daily totals, avoid arbitrary supplements unless guided by a veterinarian (who may suggest omega-3 fatty acids or joint support when clinically indicated), and keep clean fresh water continuously available.",
+      "Measure every meal carefully to keep this muscular 14-to-22-kg worker lean, as extra pounds stress hip joints and reduce agility. Count training treats within daily totals, avoid unprescribed supplements unless advised by a veterinarian (who may suggest omega-3 fatty acids or joint support when needed), and keep fresh water available at all times.",
 
     considerations: [
-      "Keep adults lean and well muscled to protect hip joints, and consult a veterinarian if unexplained weight gain, lethargy, or chronic ear/skin issues suggest adult hypothyroidism.",
-      "Provide sturdy, veterinary-safe chew options suited to strong chewers alongside daily toothbrushing.",
-      "Transition gradually between diet formulas over five to seven days."
+      "Keep adults lean and well muscled to protect hip joints, and consult a veterinarian if unexplained weight gain, sluggishness, or recurring skin/ear issues point toward adult hypothyroidism.",
+      "Offer sturdy, veterinary-safe chews suited to strong jaws alongside routine toothbrushing.",
+      "Switch food formulas gradually over five to seven days."
     ],
 
     note:
-      "Daily caloric portions vary between a 14-kg companion female and a hard-working 22-kg sporting male. Consult a veterinarian to establish exact daily gram rations."
+      "Exact daily rations differ between a 14-kg female companion and a hard-working 22-kg sporting male. Consult a veterinarian to determine individual gram portions."
   },
 
   health: {
     overview:
-      "The Spanish Water Dog is broadly regarded as a sturdy, hardy medium-sized working breed with an average life expectancy of 12 to 14 years (often exceeding 10 to 12 years in good health). However, several well-characterized, DNA-testable hereditary conditions and clinical screening priorities define responsible breeding and lifelong care: (1) Progressive Rod-Cone Degeneration (`prcd-PRA`; *PRCD* `c.5G>A`) & Primary Glaucoma / Ocular Anomalies — autosomal-recessive late-onset retinal degeneration confirmed in Spanish Water Dogs in global testing data (2023 86,667-dog analysis) and a core British Good Practice DNA test, paired with routine specialist veterinary ophthalmologist exams (including gonioscopy for pectinate ligament abnormality [PLA] in British Good Practice and North American core eye screening); (2) Neuroaxonal Dystrophy (`NAD`; *TECPR2* `c.4009C>T`, `p.R1337W`) — a severe juvenile-onset autosomal-recessive neurodegenerative disorder mapped in a landmark 2015 study (perfectly associated across >300 Spanish Water Dogs) causing progressive gait ataxia, behavioral changes, and incontinence starting at 6 to 11 months of age; now preventable via a core British Best Practice DNA test; (3) Congenital Hypothyroidism with Goiter (`CHG`; *TPO* exon 1 single-G insertion) — an autosomal-recessive thyroid-hormone synthesis defect mapped in Spanish Water Dogs in 2013 causing stunted growth, lethargy, and goiter within the first two weeks of life; preventable via a core British Best Practice DNA test; (4) Hip Dysplasia (`HD`) — a core radiographic pre-breeding requirement across North American, British Best Practice, and Nordic programs; (5) Adult Hypothyroidism, Drop-Ear Infections (otitis externa from water work and ear-canal hair), Genetic Diversity (core British Good Practice priority), and Natural Bobtail (*T* gene) Lethal Homozygosity (a 2019 morphological study documented a 14% bobtail allele frequency in Spanish Water Dogs; because homozygous *T/T* embryos do not survive, breeders must never mate two natural bobtails together).",
+      "The Spanish Water Dog is generally a resilient medium working breed with a typical lifespan of 12 to 14 years. Responsible breeding and lifelong veterinary care focus on several well-documented, DNA-testable conditions and clinical checks: (1) Progressive Rod-Cone Degeneration (`prcd-PRA`; *PRCD* `c.5G>A`) & Ocular Anomalies — autosomal-recessive late-onset retinal degeneration confirmed in global testing data (2023 86,667-dog analysis) and screened via DNA testing alongside specialist veterinary ophthalmologist exams (including gonioscopy for pectinate ligament abnormality [PLA] / glaucoma risk); (2) Neuroaxonal Dystrophy (`NAD`; *TECPR2* `c.4009C>T`, `p.R1337W`) — a fatal juvenile-onset autosomal-recessive neurological disease mapped in a 2015 study (perfectly associated across >300 Spanish Water Dogs) causing progressive gait ataxia, behavioural deficits, and incontinence beginning at 6 to 11 months of age, now preventable through DNA screening; (3) Congenital Hypothyroidism with Goiter (`CHG`; *TPO* exon 1 single-G insertion) — an autosomal-recessive neonatal thyroid defect mapped in 2013 causing stunted growth, lethargy, and goiter within the first two weeks of life, also preventable via DNA screening; (4) Hip Dysplasia (`HD`) — a core radiographic pre-breeding screening priority; and (5) Adult Hypothyroidism, Drop-Ear Infections (otitis externa from water work and ear-canal hair), Genetic Diversity management, and Natural Bobtail (*T* gene) Breeding Safety (a 2019 study found a 14% bobtail allele frequency in the breed; because homozygous *T/T* embryos are non-viable, two natural bobtails should never be mated together).",
 
     commonConditions: [
-      "Progressive Rod-Cone Degeneration (`prcd-PRA`; *PRCD* `c.5G>A`) and ocular anomalies (including pectinate ligament abnormality [PLA] / glaucoma risk) — core British Good Practice and North American pre-breeding DNA and ophthalmic screening targets",
-      "Neuroaxonal Dystrophy (`NAD`; *TECPR2* `c.4009C>T`) — fatal juvenile-onset autosomal-recessive neurological disorder (mapped in 2015 across >300 Spanish Water Dogs, signs at 6–11 months); preventable via pre-breeding DNA screening",
-      "Congenital Hypothyroidism with Goiter (`CHG`; *TPO* exon 1 insertion) — autosomal-recessive neonatal thyroid disorder mapped in 2013 (detectable in the first two weeks of life); preventable via pre-breeding DNA screening, alongside adult-onset hypothyroidism",
-      "Hip dysplasia (`HD`) — core radiographic orthopaedic screening target across North American, British, and Nordic breeding programs",
-      "Otitis externa (outer ear infections) — frequent everyday care issue caused by drooping ears, ear-canal hair, and enthusiastic swimming",
-      "Genetic-diversity / inbreeding management (core British Good Practice priority) and natural bobtail (*T* gene) breeding management (14% allele frequency in a 2019 study; avoid bobtail-to-bobtail matings due to embryonic lethality)"
+      "Progressive Rod-Cone Degeneration (`prcd-PRA`; *PRCD* `c.5G>A`) and ocular anomalies (including pectinate ligament abnormality [PLA] / glaucoma risk) — core pre-breeding DNA and specialist eye-screening targets",
+      "Neuroaxonal Dystrophy (`NAD`; *TECPR2* `c.4009C>T`) — fatal juvenile-onset autosomal-recessive neurological disorder (mapped in 2015 across >300 Spanish Water Dogs, signs at 6–11 months); preventable via pre-breeding DNA testing",
+      "Congenital Hypothyroidism with Goiter (`CHG`; *TPO* exon 1 insertion) — autosomal-recessive neonatal thyroid condition mapped in 2013 (evident within the first two weeks of life); preventable via pre-breeding DNA testing, alongside adult-onset hypothyroidism",
+      "Hip dysplasia (`HD`) — established radiographic orthopaedic screening target prior to breeding",
+      "Otitis externa (outer ear infections) — frequent practical risk from triangular drop ears, ear-canal hair, and frequent swimming",
+      "Genetic-diversity / inbreeding management and natural bobtail (*T* gene) breeding precautions (14% allele frequency in a 2019 study; avoid bobtail-to-bobtail matings due to embryonic lethality)"
     ],
 
     preventiveCare: [
-      "Demand verifiable public pre-breeding health clearances for both parents across all core tests: `prcd-PRA` DNA test, specialist veterinary ophthalmologist eye examination (with gonioscopy for PLA where available), radiographic hip dysplasia evaluation, `NAD` (*TECPR2*) DNA test, `CHG` (*TPO*) DNA test, and thoughtful genetic-diversity planning (avoiding bobtail-to-bobtail matings).",
-      "Inspect, clean, and thoroughly dry the drooping ears after every swim, keep ear canals clear of excessive hair buildup, and check webbed paws for felted grit.",
-      "Follow proper curly-coat hygiene: clip evenly 1 to 3 times yearly, never brush or comb, wash gently like a wool sweater, and air dry to prevent tight skin-pulling felt mats.",
-      "Maintain lean athletic conditioning, daily toothbrushing, core vaccinations, year-round parasite prevention, and annual veterinary wellness, eye, and thyroid exams."
+      "Verify documented pre-breeding health clearances for both parents across core tests: `prcd-PRA` DNA test, specialist veterinary ophthalmologist eye exam (with gonioscopy for PLA where practiced), radiographic hip dysplasia evaluation, `NAD` (*TECPR2*) DNA test, `CHG` (*TPO*) DNA test, and thoughtful genetic-diversity planning (avoiding bobtail-to-bobtail matings).",
+      "Inspect, clean, and dry the drop ears thoroughly after every swim, keep ear canals clear of excess hair, and check webbed paws for felted grit.",
+      "Maintain proper curly-coat care: clip evenly 1 to 3 times yearly, never brush or comb, wash gently like a wool sweater, and air dry to prevent skin-pulling felt mats.",
+      "Keep adults lean and conditioned, brush teeth daily, maintain core vaccinations and parasite prevention, and schedule annual veterinary wellness, eye, and thyroid checks."
     ],
 
     recommendedScreenings: [
-      "Progressive Rod-Cone Degeneration (`prcd-PRA`; *PRCD*) DNA test prior to breeding (core British Good Practice screening)",
-      "Specialist veterinary ophthalmologist eye examination — including gonioscopy for pectinate ligament abnormality (PLA) where practiced (core North American and British Good Practice screening)",
-      "Radiographic hip dysplasia (`HD`) evaluation prior to breeding (core North American and British Best Practice screening)",
-      "Neuroaxonal Dystrophy (`NAD`; *TECPR2* `c.4009C>T`) DNA test prior to breeding (core British Best Practice screening)",
-      "Congenital Hypothyroidism with Goiter (`CHG`; *TPO*) DNA test prior to breeding (core British Best Practice screening), plus genetic-diversity management (core British Good Practice priority) and optional adult thyroid evaluation"
+      "Progressive Rod-Cone Degeneration (`prcd-PRA`; *PRCD*) DNA test before breeding",
+      "Specialist veterinary ophthalmologist eye examination — including gonioscopy for pectinate ligament abnormality (PLA) where practiced",
+      "Radiographic hip dysplasia (`HD`) evaluation before breeding",
+      "Neuroaxonal Dystrophy (`NAD`; *TECPR2* `c.4009C>T`) DNA test before breeding",
+      "Congenital Hypothyroidism with Goiter (`CHG`; *TPO*) DNA test before breeding, alongside genetic-diversity planning and optional adult thyroid screening"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly (ideally daily) using canine enzymatic toothpaste, provide safe sturdy chews suited to strong chewers, and schedule regular veterinary dental cleanings.",
+      "Brush teeth several times a week (ideally daily) using canine enzymatic toothpaste, offer durable chews suited to strong jaws, and schedule routine veterinary dental cleanings.",
 
     earCare:
-      "Clean and thoroughly dry the drooping triangular ears regularly—especially after swimming—and keep ear canals clear of excessive hair buildup to prevent moisture-trapped outer ear infections.",
+      "Clean and dry the triangular drop ears thoroughly—especially after swimming—and keep ear canals clear of excess hair buildup to reduce moisture-trapped ear infections.",
 
     skinCare:
-      "Never brush or comb the woolly curly coat; clip evenly to one uniform length 1 to 3 times a year (separating any long cords gently by hand), wash gently like a wool sweater without harsh towel rubbing, air dry, and inspect skin and paw pads regularly."
+      "Never brush or comb the curly woolly coat; clip evenly to one uniform length 1 to 3 times a year (separating any long cords gently by hand), wash gently like a wool sweater without harsh towel rubbing, air dry, and inspect skin and paw pads routinely."
   },
 
   suitability: {
@@ -320,74 +320,76 @@ export const spanish_water_dog: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Active, engaged rural or suburban owners who enjoy outdoor adventures, swimming, agility, herding, or nosework and have ample daily time for training",
-      "Energetic families with respectful children (who learn calm boundaries around herding instincts) wanting a loyal, low-shedding, intelligent 14-to-22-kg working partner",
-      "Owners willing to follow the breed's distinctive no-brushing, even-clipping curly-coat care and prioritize thorough DNA and clinical health clearances"
+      "Active, hands-on rural or suburban owners who enjoy swimming, outdoor sports, agility, herding, or nosework and have daily time for training",
+      "Energetic families with respectful children (taught calm habits around herding instincts) seeking a loyal, low-shedding, sharp-minded 14-to-22-kg working partner",
+      "Owners comfortable with the breed's unusual no-brushing, even-clipping coat routine and committed to verifying full DNA and clinical health clearances"
     ],
 
     notIdealFor: [
-      "First-time or casual pet buyers attracted solely by its cute teddy-bear curls who cannot deliver 60 to 90 minutes of daily mental and physical work",
-      "Apartment dwellers or noise-sensitive buildings (loud sharp watchdog bark and high working energy) or busy owners leaving a dog alone all workday",
-      "Owners expecting a conventionally brushed show-groomed coat or a dog that effusively welcomes every stranger"
+      "First-time or casual pet seekers drawn mainly by its woolly curls who cannot provide 60 to 90 minutes of daily physical and mental work",
+      "Apartments or noise-sensitive buildings (loud sharp watchdog bark and high working drive) or busy households leaving a dog alone all day",
+      "Owners wanting an ornamentally groomed coat or a dog that eagerly welcomes every stranger"
     ]
   },
 
   funFacts: [
-    "In its Andalusian homeland, the Spanish Water Dog was known for centuries as *Perro Turco* or *Turco Andaluz* ('Andalusian Turk')—a versatile rustic farmhand capable of herding sheep across arid hills one day and diving off boats to retrieve fishermen's nets the next.",
-    "Breaking nearly every rule of ordinary dog grooming, a Spanish Water Dog's curly woolly coat must NEVER be brushed or combed—brushing packs the curls into solid felt; instead it is washed gently like a wool sweater, air-dried, and clipped evenly to one uniform length like a sheep's fleece.",
-    "Every Spanish Water Dog puppy is born curly from day one, and left unclipped past 12 cm the tight woolly curls naturally twist into rustic, tapered cords—while sculpted poodle-style trims are strictly forbidden in conformation rings.",
-    "A 2019 morphological genetics study of 212 breeds found a 14% natural bobtail (*T* gene / brachyury) allele frequency in Spanish Water Dogs—explaining why some puppies are born with naturally short tails (and why breeders avoid mating two bobtails together, as homozygous inheritance is embryonically lethal).",
-    "Modern veterinary genomics gave conscientious breeders powerful tools to eliminate three severe autosomal-recessive diseases in the breed: *TECPR2*-linked juvenile neuroaxonal dystrophy (mapped in 2015), *TPO*-linked congenital hypothyroidism with goiter (mapped in 2013), and *PRCD* progressive rod-cone degeneration."
+    "In southern Spain's Andalusia, locals knew the Spanish Water Dog for centuries as *Perro Turco* or *Turco Andaluz* ('Andalusian Turk')—a rugged farm all-rounder equally comfortable driving sheep across dry hills or leaping from boats to fetch fishermen's nets.",
+    "Turning ordinary grooming habits upside down, a Spanish Water Dog's woolly curls must never be brushed or combed—brushing packs the hair into solid felt; instead it is washed gently like a wool sweater, air-dried, and clipped evenly like a sheep's fleece.",
+    "Every Spanish Water Dog puppy is born curly from birth, and left unclipped past 12 cm the tight woolly curls naturally form rustic tapered cords—while sculpted poodle-style trims are avoided.",
+    "A 2019 morphological genetics study across 212 breeds measured a 14% natural bobtail (*T* gene) allele frequency in Spanish Water Dogs—explaining why many puppies are born short-tailed and why breeders avoid mating two bobtails together due to homozygous embryonic lethality.",
+    "Modern canine genetics gave breeders reliable DNA tests to prevent three serious autosomal-recessive disorders in the breed: *TECPR2*-linked juvenile neuroaxonal dystrophy (mapped in 2015), *TPO*-linked congenital hypothyroidism with goiter (mapped in 2013), and *PRCD* progressive rod-cone degeneration."
   ],
 
   faq: [
     {
       question: "What is a Spanish Water Dog (Perro de Agua Español)?",
       answer:
-        "The Spanish Water Dog (*Perro de Agua Español*) is an ancient, rustic, medium-sized Spanish herding, hunting, and water-retrieving dog from Andalusia, instantly recognizable by its never-brushed curly woolly coat that forms natural cords when long, webbed swimming paws, sharp learning ability, and vigilant family loyalty."
+        "The Spanish Water Dog (*Perro de Agua Español*) is an ancient, rustic, medium-sized Spanish herding, hunting, and water-retrieving dog from Andalusia, unmistakable for its never-brushed woolly curls that form natural cords when long, webbed paws, quick learning ability, and watchful family loyalty."
     },
     {
       question: "How tall and heavy is a Spanish Water Dog?",
       answer:
-        "Adult males stand 44 to 50 cm at the withers and weigh 18 to 22 kg, while adult females stand 40 to 46 cm and weigh 14 to 18 kg (a ± 2 cm height deviation is tolerated when the dog remains well balanced)."
+        "Adult males measure 44 to 50 cm at the withers and weigh 18 to 22 kg, while adult females measure 40 to 46 cm and weigh 14 to 18 kg (with a ± 2 cm height allowance when overall balance is sound)."
     },
     {
       question: "How long does a Spanish Water Dog live?",
       answer:
-        "Generally a hardy, athletic working breed, the Spanish Water Dog has an average life expectancy of 12 to 14 years with lean nutrition, vigorous exercise, and DNA-screened parentage."
+        "This athletic working breed typically lives 12 to 14 years with lean nutrition, daily exercise, and DNA-screened parentage."
     },
     {
       question:
         "Why should you never brush a Spanish Water Dog, and are they hypoallergenic?",
       answer:
-        "Brushing or combing destroys its natural rustic curls and packs the woolly coat into a dense, painful felt mat. Instead, clip the coat evenly all over 1 to 3 times a year (separating any long cords gently by hand), wash gently like a wool sweater, and air dry. Although it sheds virtually no loose hair, no dog breed is 100% hypoallergenic."
+        "Brushing or combing ruins its natural curls and mats the woolly hair into tight, uncomfortable felt. Instead, clip the coat evenly all over 1 to 3 times yearly (separating any long cords gently by hand), wash gently like a wool sweater, and let it air dry. While it drops almost no loose hair, no dog breed is 100% hypoallergenic."
     },
     {
       question:
         "Can a Spanish Water Dog live in an apartment or with first-time owners?",
       answer:
-        "Usually no. Beneath its cute curly look sits an intense, energetic working herder with a loud, sharp watchdog bark, strong stranger wariness, and a daily need for 60 to 90 minutes of vigorous physical and mental engagement—making it far better suited to an experienced, active owner in a house with a securely fenced yard."
+        "Generally no. Beneath its teddy-bear curls is a driven, energetic working herder with a loud sharp alert bark, strong wariness of strangers, and a daily need for 60 to 90 minutes of vigorous physical and mental work—making it much better suited to an experienced, active owner in a house with a securely fenced yard."
     },
     {
       question:
         "Are Spanish Water Dogs good with children, other pets, and training?",
       answer:
-        "When thoroughly socialized from puppyhood, they are deeply loyal, playful, and affectionate with family children and household pets—though owners must guide their strong natural urge to herd moving kids, cats, or vehicles. Exceptionally smart and eager to please, they excel under upbeat positive or clicker training while remaining naturally reserved with strangers."
+        "With thorough early socialization, they are loyal, playful, and affectionate with family children and household pets, though owners need to manage their natural urge to herd moving kids, cats, or vehicles. Highly intelligent and biddable, they thrive on upbeat positive or clicker training while staying naturally reserved with strangers."
     },
     {
       question:
         "How is a Spanish Water Dog different from a Portuguese Water Dog?",
       answer:
-        "While both are ancient Iberian water dogs, the Spanish Water Dog hails from Spain as a dual-purpose livestock herder and marsh retriever with a denser, never-brushed woolly coat that forms natural cords and is always clipped evenly all over, whereas the Portuguese Water Dog is slightly larger, bred primarily for coastal fishing work, and has a single curly/wavy coat that is brushed and often given a sculpted retriever or lion clip."
+        "Both are ancient Iberian water breeds, but the Spanish Water Dog comes from Spain as a dual-purpose livestock herder and marsh retriever with a denser, never-brushed woolly coat that forms natural cords and is clipped evenly all over, whereas the Portuguese Water Dog is slightly larger, developed mainly for coastal fishing work, and has a curly or wavy coat that is brushed and often shaped into a retriever or lion clip."
     },
     {
       question: "What are the main health concerns for a Spanish Water Dog?",
       answer:
-        "Core documented priorities are `prcd-PRA` (*PRCD* progressive retinal atrophy) and eye anomalies (including gonioscopy screening for pectinate ligament abnormality), hip dysplasia, DNA-testable juvenile neuroaxonal dystrophy (`NAD`; *TECPR2* mutation), DNA-testable congenital hypothyroidism with goiter (`CHG`; *TPO* mutation), adult hypothyroidism, swimming-related drop-ear infections, genetic diversity, and avoiding natural bobtail-to-bobtail matings."
+        "Documented priorities include `prcd-PRA` (*PRCD* progressive retinal atrophy) and eye anomalies (including gonioscopy screening for pectinate ligament abnormality), hip dysplasia, DNA-testable juvenile neuroaxonal dystrophy (`NAD`; *TECPR2*), DNA-testable congenital hypothyroidism with goiter (`CHG`; *TPO*), adult hypothyroidism, swimming-related drop-ear infections, genetic diversity, and avoiding natural bobtail-to-bobtail matings."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
+    "the-dog-api",
     "fci-spanish-water-dog-official-standard",
     "fci-spanish-water-dog-nomenclature",
     "rkc-spanish-water-dog-breed-standard",
@@ -407,11 +409,16 @@ export const spanish_water_dog: Breed = {
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
-      note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Taxon record: Canis lupus familiaris Linnaeus, 1758 (ITIS TSN 726821)."
+        }
+      ],
+      verifiedOn: "2026-12-15",
+      note: "Verified domestic dog scientific name from NatureServe Explorer."
     },
 
     alternateNames: {
@@ -431,10 +438,15 @@ export const spanish_water_dog: Breed = {
           id: "akc-spanish-water-dog-breed-profile",
           role: "verified",
           locator: "Uses common abbreviation 'SWD' and documents traditional names Turco Andaluz / Perro Turco."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names ('Perro de Agua Español', 'Turco Andaluz', 'Andalusian Water Dog')."
         }
       ],
-      verifiedOn: "2026-12-14",
-      note: "Verified from FCI Nomenclature No. 336, FCI Standard No. 336, and AKC."
+      verifiedOn: "2026-12-15",
+      note: "Verified from FCI Nomenclature No. 336, FCI Standard No. 336, AKC, and The Dog API."
     },
 
     group: {
@@ -454,11 +466,16 @@ export const spanish_water_dog: Breed = {
           id: "akc-spanish-water-dog-breed-profile",
           role: "verified",
           locator: "AKC Herding Group."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.breed_group ('Herding')."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "Simplified to 'Herding' in user-facing text without registry or trial terminology per Rule 5."
     },
 
     origin: {
@@ -473,11 +490,16 @@ export const spanish_water_dog: Breed = {
           id: "fci-spanish-water-dog-nomenclature",
           role: "verified",
           locator: "Country of origin of the breed: ESPAGNE (Spain)."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.origin ('Spain')."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note:
-        "Country (Spain) and primary historical region (Andalusia) verified directly from FCI Standard No. 336 and Nomenclature No. 336."
+        "Country (Spain) and primary historical region (Andalusia) verified directly from FCI Standard No. 336, Nomenclature No. 336, and The Dog API."
     },
 
     overview: {
@@ -507,11 +529,16 @@ export const spanish_water_dog: Breed = {
           id: "petmd-spanish-water-dog-health-care-2024",
           role: "verified",
           locator: ">800-year Spanish countryside presence; 12-14 year average lifespan."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description, breed.history"
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note:
-        "Synthesized in original prose from FCI Standard No. 336, FCI Nomenclature No. 336, RKC, AKC, SKK, and PetMD."
+        "Synthesized in original prose from FCI Standard No. 336, FCI Nomenclature No. 336, RKC, AKC, SKK, PetMD, and The Dog API."
     },
 
     physical: {
@@ -531,11 +558,16 @@ export const spanish_water_dog: Breed = {
           id: "rkc-spanish-water-dog-breed-profile",
           role: "verified",
           locator: "Confirms webbed feet, strong swimming ability, and Sheds No."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "GET /breeds/{id}/colours lists 17 generic species-wide colours (including disqualifying tricolour, black-and-tan, merle, brindle, and blue)."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note:
-        "All anatomical proportions, curly/corded coat specifications, disqualifications, and metric measurements follow FCI Standard No. 336 (2019) and RKC Standard (2025)."
+        "All anatomical proportions, curly/corded coat specifications, disqualifications, and metric measurements follow FCI Standard No. 336 (2019) and RKC Standard (2025); The Dog API's generic 17-colour list was excluded."
     },
 
     "physical.height": {
@@ -550,11 +582,16 @@ export const spanish_water_dog: Breed = {
           id: "rkc-spanish-water-dog-breed-standard",
           role: "verified",
           locator: "Size: Height: dogs 44-50 cms; bitches 40-46 cms."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.height.metric (males 44-50 cm, females 40-46 cm)."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note:
-        "Preserved verbatim in published unit of centimetres (males 44 to 50 cm, females 40 to 46 cm) from country-of-origin FCI Standard No. 336 and RKC Standard."
+        "Preserved verbatim in published unit of centimetres (males 44 to 50 cm, females 40 to 46 cm) from country-of-origin FCI Standard No. 336, RKC Standard, and The Dog API."
     },
 
     "physical.weight": {
@@ -569,11 +606,16 @@ export const spanish_water_dog: Breed = {
           id: "rkc-spanish-water-dog-breed-standard",
           role: "verified",
           locator: "Size: Weight: dogs 18-22 kgs; bitches 14-18 kgs."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.weight.metric (males 18-22 kg, females 14-18 kg)."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note:
-        "Preserved verbatim in published unit of kilograms (males 18 to 22 kg, females 14 to 18 kg) from country-of-origin FCI Standard No. 336 and RKC Standard."
+        "Preserved verbatim in published unit of kilograms (males 18 to 22 kg, females 14 to 18 kg) from country-of-origin FCI Standard No. 336, RKC Standard, and The Dog API."
     },
 
     "physical.lifespanYears": {
@@ -590,14 +632,19 @@ export const spanish_water_dog: Breed = {
           locator: "Spanish Water Dog Health Issues: Average lifespan of 12-14 years."
         },
         {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span (12-14 years)."
+        },
+        {
           id: "rkc-spanish-water-dog-breed-profile",
           role: "cited",
           locator: "Lifespan: Over 10 years."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note:
-        "Verified from AKC and veterinarian-reviewed PetMD (12–14 years), corroborated by RKC (>10 years)."
+        "Verified from AKC, veterinarian-reviewed PetMD, and The Dog API (12–14 years), corroborated by RKC (>10 years)."
     },
 
     "physical.sheddingLevel": {
@@ -619,7 +666,7 @@ export const spanish_water_dog: Breed = {
           locator: "Low-shedding curly coat; notes no dog breed is entirely hypoallergenic."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -632,7 +679,7 @@ export const spanish_water_dog: Breed = {
           locator: "Lips: Well fitting; labial corners well defined; Neck: without dewlap."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: "Well-fitting lips and dewlap-free neck keep everyday drooling minimal."
     },
 
@@ -653,9 +700,14 @@ export const spanish_water_dog: Breed = {
           id: "skk-perro-de-agua-espanol-profile",
           role: "verified",
           locator: "Loud sharp watchdog bark, guarding instinct, independent working capability, often indifferent to strangers."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.temperament ('Loyal, intelligent, work-focused, athletic, energetic, alert')."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -721,7 +773,7 @@ export const spanish_water_dog: Breed = {
           locator: "RKC lists 'Up to 1 hour per day' baseline."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -757,7 +809,7 @@ export const spanish_water_dog: Breed = {
           locator: "Loud sharp watchdog bark and intense working-dog exercise/mental needs."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -770,7 +822,7 @@ export const spanish_water_dog: Breed = {
           locator: "Country home with small/medium garden recommended."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -788,7 +840,7 @@ export const spanish_water_dog: Breed = {
           locator: "Coat equips the breed well for varied climates across both water and land."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -806,7 +858,7 @@ export const spanish_water_dog: Breed = {
           locator: "Notes bored dogs may dig or attempt fence escapes without supervision and mental engagement."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -824,7 +876,7 @@ export const spanish_water_dog: Breed = {
           locator: "Clean fresh water continuously; strong chewers enjoying safe dental chews."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: "Grounded in veterinarian-reviewed PetMD and AKC nutrition guidance."
     },
 
@@ -837,7 +889,7 @@ export const spanish_water_dog: Breed = {
           locator: "Adults: 2 evenly spaced meals/day; puppies: more frequent meals supporting growth."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: "Directly grounded in veterinarian-reviewed PetMD feeding guidance."
     },
 
@@ -880,7 +932,7 @@ export const spanish_water_dog: Breed = {
           locator: "Average lifespan 12–14 yr; hip dysplasia, PRA, adult hypothyroidism, CHG (detectable first 2 weeks), drop-ear infections."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note:
         "Synthesizes RKC Good/Best Practice, SWDCA/AKC requirements, SKK, PetMD, and four peer-reviewed genetics studies (TECPR2 NAD, TPO CHG, PRCD PRA, and T-gene brachyury) without naming clubs or registries in user-facing text."
     },
@@ -919,7 +971,7 @@ export const spanish_water_dog: Breed = {
           locator: "Natural bobtail (T gene, 14% frequency) homozygous lethality management"
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note:
         "Stratifies DNA-testable recessive diseases (PRCD, TECPR2 NAD, TPO CHG) alongside PLA/glaucoma eye checks, hip dysplasia, adult hypothyroidism, drop-ear otitis externa, genetic diversity, and bobtail breeding management."
     },
@@ -961,7 +1013,7 @@ export const spanish_water_dog: Breed = {
           locator: "Recommended Health Tests: Hip Evaluation, Ophthalmologist Evaluation."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note:
         "Summarizes RKC Good/Best Practice and SWDCA/AKC official pre-breeding testing frameworks without naming clubs or registries in user-facing prose."
     },
@@ -975,7 +1027,7 @@ export const spanish_water_dog: Breed = {
           locator: "Health & Nutrition: Teeth should be brushed often, ideally every day; strong chewers benefiting from sturdy dental chews."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: "Directly grounded in AKC dental hygiene guidance."
     },
 
@@ -993,7 +1045,7 @@ export const spanish_water_dog: Breed = {
           locator: "Explicitly highlights keeping ear canals free of excessive hair."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: "Directly grounded in PetMD and SKK ear-care guidance."
     },
 
@@ -1011,7 +1063,7 @@ export const spanish_water_dog: Breed = {
           locator: "No brushing/combing (causes dense felt), finger-separate long cords, check paw pads for felted grit."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: "Directly grounded in PetMD and SKK curly-coat skin hygiene guidance."
     },
 
@@ -1068,7 +1120,7 @@ export const spanish_water_dog: Breed = {
           locator: "2013 discovery of TPO exon 1 insertion causing CHG."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: "Verified historical, grooming, coat-biology, bobtail-genetics, and veterinary-genomics facts."
     },
 
@@ -1111,11 +1163,11 @@ export const spanish_water_dog: Breed = {
           locator: "Natural bobtail T-gene management"
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note:
         "FAQ answers synthesize FCI Standard No. 336, RKC, AKC, SKK, PetMD, and peer-reviewed genetics studies without naming clubs or registries in user-facing prose."
     }
   },
 
-  updatedOn: "2026-12-14"
+  updatedOn: "2026-12-15"
 };

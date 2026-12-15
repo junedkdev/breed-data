@@ -25,7 +25,7 @@ export const alaskan_klee_kai: Breed = {
       sourcePage: "https://commons.wikimedia.org/wiki/File:Nakoa.jpg",
       title: "Nakoa.jpg",
       description:
-        "An athletic Miniature Alaskan Klee Kai bounding effortlessly across an open field, displaying its agile slightly longer-than-tall northern spitz build, symmetrical contrasting facial mask, erect triangular ears, and plush double coat.",
+        "A nimble Miniature Alaskan Klee Kai striding across open grass, showing a slightly rectangular northern spitz frame, crisp symmetrical face markings, upright pointed ears, and a thick double coat.",
       creator: "Jay Valena (Pauxcide)",
       uploader: "Pauxcide~commonswiki",
       capturedOn: "2009-12-28",
@@ -36,7 +36,7 @@ export const alaskan_klee_kai: Breed = {
       attribution:
         "Photo by Jay Valena (Pauxcide), Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Nakoa.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-13"
+      metadataCheckedOn: "2026-12-15"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Standard_Klee_Kai.jpg",
@@ -44,7 +44,7 @@ export const alaskan_klee_kai: Breed = {
         "https://commons.wikimedia.org/wiki/File:Standard_Klee_Kai.jpg",
       title: "Standard Klee Kai.jpg",
       description:
-        "An adult female Standard Alaskan Klee Kai showcasing its striking symmetrical mask, broad-based wedge head, large mobile erect triangular ears, dense double coat with neck ruff, and alert intelligent expression.",
+        "A mature female Standard Alaskan Klee Kai displaying a clean wedge-shaped head, high-contrast symmetrical mask, generously sized upright triangular ears, plush neck ruff, and bright watchful expression.",
       creator: "Cometguy1961",
       uploader: "Cometguy1961",
       capturedOn: "2018-02-10",
@@ -55,14 +55,14 @@ export const alaskan_klee_kai: Breed = {
       attribution:
         "Photo by Cometguy1961, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Standard_Klee_Kai.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-13"
+      metadataCheckedOn: "2026-12-15"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Alaskan_Klee_Kai.jpg",
       sourcePage: "https://commons.wikimedia.org/wiki/File:Alaskan_Klee_Kai.jpg",
       title: "Alaskan Klee Kai.jpg",
       description:
-        "A portrait of a black-and-white Alaskan Klee Kai highlighting its contrasting symmetrical facial mask, bright expressive eyes with black eye rims, tight black lips, and thick well-furred upright ears.",
+        "Close-up of a black-and-white Alaskan Klee Kai showing its balanced contrasting facial mask, dark-rimmed expressive eyes, snug black lips, and plushly furred upright triangular ears.",
       creator: "Just Chaos",
       uploader: "Raghith (transferred from Flickr)",
       capturedOn: "2009-05-06",
@@ -73,27 +73,27 @@ export const alaskan_klee_kai: Breed = {
       attribution:
         "Photo by Just Chaos, Wikimedia Commons, CC BY 2.0. Source: https://commons.wikimedia.org/wiki/File:Alaskan_Klee_Kai.jpg. License: https://creativecommons.org/licenses/by/2.0/. Changes, if any, must be indicated.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-13"
+      metadataCheckedOn: "2026-12-15"
     }
   ],
 
   overview: {
     summary:
-      "A true purebred miniature mirror of the Alaskan Husky—developed in Alaska in the 1970s in Toy, Miniature, and Standard sizes standing 12 to 17 inches tall—prized for its symmetrical contrasting facial mask, expressive eyes, cat-like cleanliness, comical 'talking' voice, and deeply devoted yet stranger-reserved personality.",
+      "A compact purebred northern spitz created in Alaska during the 1970s to echo the Alaskan Husky in Toy, Miniature, and Standard heights of 12 to 17 inches—admired for its crisp symmetrical facial mask, bright eyes, fastidious self-grooming, expressive vocal chatter, and fiercely loyal yet stranger-cautious nature.",
 
     description:
-      "The Alaskan Klee Kai—whose name stays identical in singular and plural and derives from Alaskan Athabaskan words meaning 'little dog'—is a small, agile northern spitz-type companion dog engineered to capture the athletic beauty of the Alaskan Husky in a compact, home-sized frame. Standing 12 to 17 inches at the withers and weighing roughly 6 to 25 pounds across three height-defined varieties—Toy (up to and including 13 inches), Miniature (over 13 inches up to and including 15 inches), and Standard (over 15 inches up to and including 17.5 inches, with over 17.5 inches disqualifying)—it has slightly longer-than-tall balanced proportions, a level topline, a heart-shaped cross-section ribcage reaching the elbows, straight well-boned limbs on thickly cushioned furred oval feet, a well-furred tail carried in a loose natural curl over the back or draped to either side, and a smooth, single-tracking fast trot. Its broad-based wedge head displays strongly erect, slightly large, ultra-mobile triangular ears (drop ears disqualifying), tight scissor dentition (over-/undershot/wry mouths disqualifying), and medium eyes of any colour or combination (almond-shaped most prized) framed by black pigment on black- or gray-and-white dogs and liver/brown pigment on red-and-white dogs. Instantly distinguished by a symmetrical dark-and-white contrasting facial mask and natural medium-length double coat (body trimming severely penalized), the Alaskan Klee Kai is brilliant, energetic, mischievous, and fiercely loyal to its family—yet noticeably more reserved with strangers than a Siberian Husky.",
+      "Taking its invariant name from Alaskan Athabaskan words meaning 'little dog,' the Alaskan Klee Kai is a small, spirited northern spitz companion bred to bring the athletic look of the Alaskan Husky into an apartment- or home-friendly size. Overall height spans 12 to 17 inches at the shoulder and weight ranges from roughly 6 to 25 pounds across three height classes: Toy (up to and including 13 inches), Miniature (over 13 up to and including 15 inches), and Standard (over 15 up to and including 17.5 inches, with anything taller than 17.5 inches disqualifying). Its balanced, slightly rectangular outline combines a level back, a heart-shaped chest extending to the elbows, sturdy straight legs over cushioned furred oval paws, a plush tail curled loosely over the back or resting to either side, and a crisp, single-tracking trot. A wedge-shaped head carries large, mobile, firmly erect triangular ears (hanging ears disqualifying), a snug scissor bite (overshot, undershot, or wry bites disqualifying), and medium eyes in any shade or pairing—almond-shaped preferred—rimmed in black on black- or gray-and-white coats and in liver or brown on red-and-white coats. Unmistakable for its symmetrical dark-and-white facial mask and untrimmed medium double coat, this clever, lively dog bonds intensely with its household while remaining noticeably more guarded around unfamiliar people than a Siberian Husky.",
 
     history:
-      "Unlike recent designer crossbreeds such as Pomskies, the Alaskan Klee Kai is a purposefully established purebred developed in Wasilla, Alaska, starting in the early 1970s by Linda S. Spurlin and her family. Inspired after encountering a petite 17-pound Alaskan Husky named *Curious*, Spurlin set out to create a companion-sized northern dog using Alaskan Huskies and Siberian Huskies blended carefully with small infusions of American Eskimo Dog and Schipperke to achieve petite stature without dwarfism. Keeping the breeding program strictly private for over fifteen years to fix health, type, and symmetrical markings, Spurlin introduced the breed to the public in 1988, the same year its original national association was formed. The breed earned full American recognition in January 1997, entered American Foundation Stock registration in October 2020, and advanced into American Miscellaneous Class competition effective June 25, 2025—steadily growing from a rare Alaskan creation into a cherished companion and performance dog worldwide.",
+      "Rather than a recent designer mix such as a Pomsky, the Alaskan Klee Kai is a deliberately established purebred started in Wasilla, Alaska, in the early 1970s by Linda S. Spurlin and her family. Sparked by meeting a petite 17-pound Alaskan Husky named *Curious*, Spurlin set out to build a household-sized northern dog using Alaskan Huskies and Siberian Huskies blended selectively with American Eskimo Dogs and Schipperkes to scale down stature without dwarfism. Keeping her breeding lines private for more than fifteen years to stabilize health, build, and symmetrical markings, she introduced the breed publicly in 1988 alongside its founding national association. The breed gained full American recognition in January 1997, entered an American preliminary purebred development program in October 2020, and moved into Miscellaneous Class competition on June 25, 2025—expanding from a rare Alaskan project into a dedicated companion and dog-sport breed around the world.",
 
     originalPurpose:
-      "Companion-sized purebred northern spitz developed in Alaska to bring the striking masked appearance and spirited agility of the Alaskan Husky into smaller homes.",
+      "House-sized purebred northern spitz created in Alaska to preserve the masked look and nimble energy of the Alaskan Husky in a smaller companion.",
 
     currentRoles: [
-      "Devoted, lively indoor family and individual companion",
-      "Enthusiastic small-dog performance athlete in agility, obedience, rally, nosework, barn hunt, dock diving, weight pull, and carting",
-      "Alert, vocal household watchdog and outdoor adventure partner for hiking, camping, and kayaking"
+      "Loyal, spirited indoor companion for active individuals and families",
+      "Keen small-dog sport competitor in agility, obedience, rally, scent work, barn hunt, dock diving, weight pull, and carting",
+      "Alert, vocal household watchdog and outdoor companion for hiking, camping, and paddling"
     ]
   },
 
@@ -130,42 +130,42 @@ export const alaskan_klee_kai: Breed = {
     },
 
     coatType:
-      "Medium-length natural arctic double coat with straight, somewhat smooth-lying guard hairs (never harsh nor overly soft) supported by a dense, soft insulating undercoat, protective neck ruff blending into the chest apron, and well-furred tail (longer coats acceptable if outline remains clear; only foot neatening permitted—body or whisker trimming severely penalized).",
+      "Natural medium-length arctic double coat pairing straight, fairly smooth-lying outer hairs (neither harsh nor overly soft) over a thick, plush undercoat, framed by a neck ruff merging into the chest apron and a generously furred tail (fuller coats are acceptable when body lines stay clear; only paw neatening is permitted, and trimming body hair or whiskers is heavily faulted).",
 
     coatLength: "Medium",
 
     coatColors: [
-      "Black with white (symmetrical contrasting facial mask and body markings; black eye rims, lips, and nose)",
-      "Gray with white (symmetrical contrasting facial mask and body markings; black eye rims, lips, and nose)",
-      "Red with white (symmetrical contrasting facial mask and body markings; liver/brown eye rims, lips, and nose—partial or completely black pigment on red-with-white, solid coats lacking contrasting markings, absent masks, or asymmetrical markings are disqualifying)"
+      "Black with white (symmetrical contrasting facial mask and body markings paired with black nose, lips, and eye rims)",
+      "Gray with white (symmetrical contrasting facial mask and body markings paired with black nose, lips, and eye rims)",
+      "Red with white (symmetrical contrasting facial mask and body markings paired with liver or brown nose, lips, and eye rims; black pigment on red-with-white, solid coats without contrast, missing masks, or uneven markings are disqualifying)"
     ],
 
     sheddingLevel:
-      "Heavy (seasonal); the dense arctic double coat sheds moderately year-round and blows its undercoat heavily twice a year, requiring weekly brushing and high-velocity cool blow-outs during coat blows",
+      "Heavy (seasonal); the thick double coat sheds lightly to moderately all year and drops its dense undercoat heavily twice annually, calling for weekly brushing and cool high-velocity blow-outs during coat blows",
 
     droolingLevel:
-      "Low; tight-fitting clean lips keep everyday drooling minimal, and the breed is famously clean and cat-like with very little doggy odour",
+      "Low; clean, snug lips keep saliva minimal, and the breed grooms itself cleanly with very little doggy odour",
 
     distinctiveFeatures: [
-      "Three official height-defined varieties measured at the withers: Toy (up to and including 13 inches; roughly 6 to 12 pounds), Miniature (over 13 inches up to and including 15 inches; roughly 10 to 18 pounds), and Standard (over 15 inches up to and including 17.5 inches; roughly 16 to 25 pounds; over 17.5 inches disqualifying)",
-      "Slightly longer-than-tall agile northern spitz build with level topline, heart-shaped cross-section chest reaching the elbows, and smooth single-tracking fast trot",
-      "Trademark symmetrical contrasting facial mask (full mask most prized, followed by symmetrical split muzzle stripe and widow's peak) paired with white/light markings on lower face, cheeks, throat, chest, belly, legs, feet, and tail underside",
-      "Broad-based wedge head with straight muzzle equal to or slightly shorter than skull, tight lips, and strong white tight scissor bite (over-/undershot/wry mouths disqualifying)",
-      "Medium-sized eyes (almond-shaped most prized, followed by oval and round) allowed in any colour or combination—including blue, brown, amber, bi-eyed, or parti-eyed",
-      "Strongly erect, thick-leathered, well-furred triangular ears slightly large for the head and remarkably expressive and mobile (drop ears disqualifying)",
-      "Well-furred tail carried in a loose natural curl resting on the center of the back or draped to either side when alert/moving, and hanging relaxed at rest (kinked or overly short tails disqualifying)",
-      "Three symmetrical contrasting colour varieties—black with white, gray with white, and red with white—in a natural untrimmed arctic double coat"
+      "Three height-defined varieties measured at the shoulder: Toy (up to and including 13 inches; roughly 6 to 12 pounds), Miniature (over 13 up to and including 15 inches; roughly 10 to 18 pounds), and Standard (over 15 up to and including 17.5 inches; roughly 16 to 25 pounds; over 17.5 inches disqualifying)",
+      "Agile, slightly elongated northern spitz build with a level back, heart-shaped chest reaching the elbows, and an effortless single-tracking trot",
+      "Signature symmetrical dark-and-white facial mask (full mask most prized, followed by symmetrical split muzzle stripe and widow's peak) paired with pale markings on the lower face, cheeks, throat, chest, belly, legs, paws, and tail underside",
+      "Broad-based wedge head with a straight muzzle equal to or slightly shorter than the skull, tight lips, and a strong white scissor bite (overshot, undershot, and wry mouths disqualifying)",
+      "Medium-sized eyes (almond preferred over oval or round) permitted in any colour or mix, including brown, amber, blue, bi-eyed, or parti-eyed",
+      "Firmly upright, thick-leathered, well-furred triangular ears slightly generous for head size and highly expressive in motion (drop ears disqualifying)",
+      "Plush tail carried in a loose natural curl over the center of the back or draped to one side when alert or moving, relaxing downward at rest (kinked or overly short tails disqualifying)",
+      "Three contrasting symmetrical colour combinations—black with white, gray with white, and red with white—in an untrimmed natural arctic double coat"
     ]
   },
 
   temperament: {
     traits: [
-      "Loyal, deeply bonded, affectionate, quirky, and comical with its own family—delighting owners with expressive antics and affectionate lap time after exercise",
-      "Naturally reserved, cautious, and observant around unfamiliar people and new situations—noticeably more aloof and watchful than the famously stranger-friendly Siberian Husky",
-      "Exceptionally bright, curious, perceptive, and independent-minded problem solver—notorious for escaping yards or crates by digging, climbing, squeezing through tiny gaps, or opening latches",
-      "Energetic, agile, and mischievous, needing daily physical and mental challenges to avoid boredom and loud vocal complaints",
-      "Expressively 'talkative,' communicating with an amusing repertoire of howling, yodeling, grumbling, whining, chirping, and purring—making shared-wall apartments challenging if under-stimulated",
-      "Strong northern prey drive toward small animals (rodents, birds, rabbits, and unfamiliar cats) demands constant leashed control or escape-proof fencing"
+      "Deeply devoted, affectionate, playful, and quirky with its own people—enjoying close cuddle time once daily energy is spent",
+      "Instinctively cautious, watchful, and reserved with unfamiliar people and novel settings—noticeably less outgoing with strangers than a Siberian Husky",
+      "Razor-sharp, observant, curious, and independent-minded—skilled at testing boundaries and escaping enclosures by digging, climbing, squeezing through tight gaps, or unlatching gates and crates",
+      "Spirited, athletic, and mischievous, needing daily physical outlets and brainwork to stave off restlessness and loud protests",
+      "Famously vocal 'talker' that communicates through howling, yodeling, grumbling, whining, chirping, and purring—a key consideration in noise-sensitive apartments",
+      "Strong northern hunting drive toward small animals (rodents, rabbits, birds, and unfamiliar cats) makes leashes or escape-proof fencing essential"
     ],
 
     scores: {
@@ -184,7 +184,7 @@ export const alaskan_klee_kai: Breed = {
   care: {
     exercise: {
       level:
-        "Moderate to high; an athletic, energetic companion needing roughly 45 to 60 minutes daily of brisk walks, outdoor adventures, fetch, and mental stimulation—always leashed or securely fenced",
+        "Moderate to high; a nimble, lively companion requiring roughly 45 to 60 minutes daily of brisk walks, play, outdoor outings, and mental challenges—always on leash or inside secure fencing",
 
       minutesPerDay: {
         min: 45,
@@ -192,10 +192,10 @@ export const alaskan_klee_kai: Breed = {
       },
 
       activities: [
-        "Brisk daily leashed walks, countryside hikes, camping, and outdoor exploration (many even enjoy kayaking or paddle boarding with their owners)",
-        "Performance canine sports: agility, obedience, rally, nosework, barn hunt, dock diving, weight pull, and carting",
-        "Energetic fetch and interactive brain games inside a tall, dig-proof, escape-proof fenced yard",
-        "Daily puzzle feeders, snuffle mats, and trick-training sessions to challenge sharp northern curiosity"
+        "Brisk daily leashed walks, trail hikes, camping trips, and outdoor outings (many enjoy riding on kayaks or paddleboards with their owners)",
+        "Small-dog performance sports: agility, obedience, rally, nosework, barn hunt, dock diving, weight pull, and carting",
+        "High-energy fetch and interactive games inside a tall, dig-proof, escape-proof fenced yard",
+        "Daily puzzle feeders, snuffle mats, and trick training to challenge sharp northern problem-solving instincts"
       ]
     },
 
@@ -203,31 +203,31 @@ export const alaskan_klee_kai: Breed = {
       level: "Moderate",
 
       brushing:
-        "Weekly brushing and combing keep the natural double coat tidy most of the year, stepping up to daily slicker/undercoat combing and cool high-velocity blow-drying during heavy twice-yearly undercoat blows; never shave the double coat or use blade deshedding tools that damage guard hairs.",
+        "Weekly brushing and combing keep the double coat neat most of the year, stepping up to daily slicker/undercoat combing and cool high-velocity blow-drying during heavy twice-yearly coat blows; avoid shaving the coat or using bladed deshedding tools that slice guard hairs.",
 
       bathing:
-        "Infrequent—often only a few baths per year—because Alaskan Klee Kai are fastidiously cat-like self-groomers whose coat naturally repels dirt and carries very little dog odour.",
+        "Minimal—often just a few baths each year—since Alaskan Klee Kai self-groom like cats, shed dirt easily, and carry almost no doggy odour.",
 
       notes: [
-        "Only light neatening around the feet is permissible for show dogs; never shave or clip the body coat or trim whiskers, as the double coat insulates against both cold and heat and shields skin from sun.",
-        "Trim nails regularly so compact oval feet stay sound, inspect erect ears periodically (especially watching for recurring infections linked to thyroid issues), and wipe occasional eye tear marks gently.",
-        "Brush teeth several times weekly with canine enzymatic toothpaste, as small northern breeds accumulate tartar readily."
+        "Only light neatening around the paws is typically done; never shave or clip the body coat or trim whiskers, because the natural double coat insulates against both cold and heat while shielding the skin from sunlight.",
+        "Clip nails regularly to keep compact oval feet healthy, check upright ears routinely (especially watching for repeat infections that can point to thyroid trouble), and gently wipe any eye-corner buildup.",
+        "Brush teeth several times a week with enzymatic dog toothpaste to control small-breed tartar."
       ]
     },
 
     training: {
       difficulty:
-        "Moderate; razor-sharp, perceptive, and eager to learn tricks and sports with gentle positive reinforcement, yet sensitive to harshness and independently willful—requiring patient, upbeat consistency and early socialization",
+        "Moderate; quick-witted, observant, and responsive to upbeat positive coaching for tricks and dog sports, yet sensitive to stern corrections and independently minded—needing gentle consistency and early socialization",
 
       tips: [
-        "Use strictly gentle, reward-based positive reinforcement (tiny treats, toys, and praise); harsh corrections quickly make sensitive Alaskan Klee Kai shut down or turn distrustful.",
-        "Socialize thoroughly and calmly from early puppyhood so natural reserve with strangers remains poised curiosity rather than fearfulness or shyness.",
-        "Never trust off-leash recall outside securely fenced areas, and double-check fences, gates, and crate latches—clever Alaskan Klee Kai dig, climb, and slip small openings with ease.",
-        "Feed meals in puzzle toys or snuffle mats and teach a reliable 'quiet' cue to channel vocal, brainy energy."
+        "Rely strictly on gentle, reward-based positive reinforcement (small food treats, toys, and warm praise), as harsh handling can make a sensitive Alaskan Klee Kai shut down or grow wary.",
+        "Build calm, positive puppy experiences with new people and places early so natural reserve matures into steady poise rather than timidity.",
+        "Keep leashed outside securely fenced yards and verify latches, gates, and fence bottoms regularly—resourceful Alaskan Klee Kai dig, climb, and slip small gaps quickly.",
+        "Serve meals in puzzle toys or snuffle mats and train a dependable 'quiet' cue to channel vocal, clever energy."
       ],
 
       socialization:
-        "Extensive, positive, non-forced early puppy socialization with calm strangers, polite dogs, gentle children, and varied noises is paramount to balance the breed's innate sensitivity and reserve."
+        "Patient, unforced early puppy socialization with calm visitors, well-mannered dogs, gentle children, and varied everyday sounds is crucial to counterbalance innate sensitivity and stranger reserve."
     },
 
     livingEnvironment: {
@@ -235,78 +235,78 @@ export const alaskan_klee_kai: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Cool, snowy, and four-season temperate climates—its dense arctic double coat and thickly furred paws thrive in winter weather while also insulating against moderate summer heat (always provide shade, fresh water, and air conditioning in hot summers; never shave the coat)",
-        "Physically compact enough for apartments or urban homes provided it receives at least an hour of daily exercise and vocal howling/talking is managed; a house with a tall, dig-proof fenced yard is ideal",
-        "Strictly an indoor family companion closely integrated with its people—not an outdoor kennel dog"
+        "Cool, snowy, and four-season temperate climates—its dense double coat and well-furred paws relish cold weather while also buffering moderate summer warmth (provide shade, fresh water, and indoor cooling in heat; never shave the coat)",
+        "Small enough to fit apartment or city living physically when given roughly an hour of daily exercise and consistent noise management; a home with a tall, dig-proof fenced yard is ideal",
+        "Strictly an indoor family companion thriving on close daily contact—unsuited to outdoor housing"
       ],
 
       aloneTimeTolerance:
-        "Low; deeply bonded to its household and mentally restless, an Alaskan Klee Kai left alone for long workdays quickly becomes bored, anxious, and loudly vocal."
+        "Low; closely bonded to its household and mentally active, an Alaskan Klee Kai left solo for long stretches quickly becomes restless, stressed, and loudly vocal."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced small-to-medium breed dog food matched to life stage and activity level.",
+      "Complete, balanced small-to-medium breed dog food matched to life stage and daily activity.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured small meals daily until roughly six months of age on a balanced small/medium growth formula.",
+        "Three to four measured small feedings daily until roughly six months of age on a balanced small- or medium-breed growth formula.",
       adult:
-        "Two measured meals daily (morning and evening)—ideally served via puzzle toys, snuffle mats, or slow feeders for mental enrichment.",
+        "Two measured feedings per day (morning and evening), ideally offered through puzzle feeders, snuffle mats, or slow-feeder bowls for mental engagement.",
       senior:
-        "Two portion-controlled meals daily adjusted for lower senior activity and lean joint health."
+        "Two portion-controlled meals daily calibrated for slower older-dog metabolism and joint comfort."
     },
 
     guidelines:
-      "Measure every meal accurately according to individual variety and bone structure—a 20-to-25-pound Standard adult requires markedly more food than a 6-to-12-pound Toy adult. Watch calories and training treats carefully because some Alaskan Klee Kai gain excess weight easily (and unexplained weight gain can also signal autoimmune hypothyroidism). Keep clean fresh water continuously available.",
+      "Measure every meal to fit the individual variety and frame—a 16-to-25-pound Standard adult needs noticeably more calories than a 6-to-12-pound Toy adult. Monitor treats and body condition closely because some Alaskan Klee Kai put on excess weight easily (and unexplained weight gain can also be an early sign of autoimmune hypothyroidism). Keep fresh water available at all times.",
 
     considerations: [
-      "Keep adults strictly trim to minimize strain on knees predisposed to patellar luxation.",
-      "Monitor for sudden weight gain, lethargy, brittle coat, or recurring ear/skin infections—classic signs of autoimmune thyroiditis requiring a veterinary thyroid blood panel.",
-      "Transition gradually between diet formulas over five to seven days, and avoid supplements unless advised by a veterinarian."
+      "Keep adults lean to reduce mechanical stress on knees susceptible to patellar luxation.",
+      "Watch for sudden weight gain, sluggishness, dry brittle fur, or recurring skin and ear infections—hallmark signs of autoimmune thyroiditis that warrant a veterinary thyroid blood panel.",
+      "Switch food formulas gradually over five to seven days, and skip extra supplements unless recommended by a veterinarian."
     ],
 
     note:
-      "Daily gram portions vary widely across Toy (6 to 12 pounds), Miniature (10 to 18 pounds), and Standard (16 to 25 pounds) adults. Consult a veterinarian to establish exact daily portions."
+      "Exact calorie needs vary widely across Toy (6 to 12 pounds), Miniature (10 to 18 pounds), and Standard (16 to 25 pounds) adults. Ask your veterinarian to calculate ideal daily portions."
   },
 
   health: {
     overview:
-      "The Alaskan Klee Kai is generally a hardy, long-lived small companion breed with a typical life expectancy of 13 to 16 years, yet its recent 1970s foundation from a small pool of northern and small-breed ancestors makes comprehensive pre-breeding health screening indispensable. Five documented priorities anchor official pre-breeding testing: (1) Hereditary Factor VII Deficiency (F7 exon 5 c.407G>A; Gly96Glu) — an autosomal-recessive blood-clotting disorder proven in a landmark 2007 veterinary genetics study of 18 Alaskan Klee Kai (6 affected dogs with median 5% FVII activity vs. 50–150% normal, all homozygous for the same F7 mutation identified in Beagles); because plasma clotting assays cannot reliably separate heterozygous carriers from clear dogs, DNA testing is mandatory for breeding stock and has dramatically reduced affected births; (2) Patellar Luxation — slipping kneecaps inherited across small spitz/companion lines, screened via clinical patella evaluation; (3) Autoimmune Thyroiditis / Hypothyroidism — an inherited immune thyroid disorder causing weight gain, lethargy, dry brittle coat, and recurring skin/ear infections, screened via full thyroid blood panels; (4) Cardiac Conditions & Heart Murmurs — screened via veterinary cardiac evaluation; and (5) Inherited Eye Disorders (such as juvenile cataracts) — screened via specialist veterinary ophthalmologist exams. Occasional cases of congenital liver shunts (portosystemic shunts) and small-breed dental tartar have also been reported.",
+      "Overall a hardy, long-lived small breed with a typical life expectancy of 13 to 16 years, the Alaskan Klee Kai's relatively young 1970s foundation from a small ancestral pool makes rigorous pre-breeding screening vital. Five documented priorities form the core pre-breeding health panel: (1) Hereditary Factor VII Deficiency (F7 exon 5 c.407G>A; Gly96Glu) — an autosomal-recessive blood-clotting disorder proven in a 2007 veterinary genetics study of 18 Alaskan Klee Kai (6 affected dogs showed median 5% FVII activity versus 50–150% normal, all homozygous for the same F7 variant seen in Beagles); because clotting-time blood assays cannot reliably distinguish carriers from clear dogs, DNA screening is required for breeding parents and has sharply curtailed affected litters; (2) Patellar Luxation — slipping kneecaps common across small companion breeds, evaluated clinically prior to breeding; (3) Autoimmune Thyroiditis / Hypothyroidism — an inherited immune thyroid condition linked to weight gain, lethargy, brittle coat, and chronic skin or ear infections, screened with full thyroid panels; (4) Cardiac Conditions & Heart Murmurs — screened by veterinary cardiac evaluation; and (5) Inherited Eye Conditions (including juvenile cataracts) — screened by specialist veterinary ophthalmologists. Isolated or occasional cases of congenital liver shunts (portosystemic shunts) and small-breed dental tartar have also been noted.",
 
     commonConditions: [
-      "Hereditary Factor VII deficiency (F7 exon 5 c.407G>A) — an autosomal-recessive blood-clotting deficiency documented in Alaskan Klee Kai in a 2007 peer-reviewed study (risking prolonged or severe bleeding after trauma or surgery); completely preventable in puppies via mandatory pre-breeding DNA screening",
-      "Patellar luxation (slipping kneecaps) — a core pre-breeding orthopaedic screening priority in this small 6-to-25-pound northern companion",
-      "Autoimmune thyroiditis / hypothyroidism — a documented inherited endocrine priority screened via thyroid blood panels; causes weight gain, lethargy, brittle coat, and chronic skin or ear infections (manageable with lifelong thyroid medication)",
-      "Heart murmurs and congenital cardiac anomalies — core pre-breeding veterinary cardiac screening target",
-      "Hereditary eye disorders (including cataracts and corneal/vitreous changes) — core pre-breeding specialist veterinary ophthalmologist screening target",
-      "Occasional reports of congenital liver shunts (portosystemic shunts) and small-breed dental tartar buildup"
+      "Hereditary Factor VII deficiency (F7 exon 5 c.407G>A) — an autosomal-recessive clotting disorder confirmed in Alaskan Klee Kai by a 2007 peer-reviewed study (capable of causing prolonged or severe bleeding after injury or surgery); preventable in puppies through pre-breeding DNA screening",
+      "Patellar luxation (slipping kneecaps) — a core pre-breeding orthopaedic priority in this small 6-to-25-pound northern companion",
+      "Autoimmune thyroiditis / hypothyroidism — an inherited endocrine screening priority causing weight gain, lethargy, dry brittle coat, and recurring ear or skin infections (controllable with daily lifelong thyroid medication)",
+      "Heart murmurs and congenital cardiac anomalies — a core pre-breeding veterinary cardiac screening priority",
+      "Hereditary eye disorders (including cataracts and corneal or vitreous findings) — a core specialist veterinary ophthalmologist screening priority",
+      "Occasional reports of congenital liver shunts (portosystemic shunts) and small-breed dental tartar"
     ],
 
     preventiveCare: [
-      "Insist on documented public pre-breeding health clearances for both parents across all five core tests: Factor VII Deficiency DNA test, clinical patellar luxation evaluation, full thyroid evaluation, veterinary cardiac evaluation, and specialist veterinary ophthalmologist eye examination.",
-      "If your Alaskan Klee Kai's Factor VII DNA status is unknown, test prior to any elective surgery (such as spay/neuter or dental extractions) so your veterinarian can prepare safe clotting protocols.",
-      "Keep adults strictly lean, brush teeth frequently, check ears and coat for thyroid-related changes, and provide 45 to 60 minutes of daily leashed or securely fenced exercise.",
-      "Maintain core vaccinations, year-round parasite control, and annual veterinary wellness exams (including periodic thyroid and cardiac checks as adults mature)."
+      "Verify public pre-breeding health clearances for both parents across all five core checks: Factor VII Deficiency DNA test, clinical patellar luxation exam, full thyroid panel, veterinary cardiac exam, and specialist veterinary ophthalmologist eye exam.",
+      "If an adult Alaskan Klee Kai's Factor VII DNA status is unknown, run the DNA test before any planned surgery (such as spay, neuter, or dental extractions) so the veterinary team can prepare appropriate clotting precautions.",
+      "Maintain a lean body weight, brush teeth regularly, monitor ears and coat for thyroid-related signs, and provide 45 to 60 minutes of daily leashed or securely fenced activity.",
+      "Stay current on core vaccines, year-round parasite prevention, and annual veterinary wellness visits including periodic thyroid and heart checks as the dog matures."
     ],
 
     recommendedScreenings: [
-      "Factor VII Deficiency (F7 c.407G>A) DNA test prior to breeding (core national pre-breeding requirement)",
-      "Clinical patellar luxation evaluation prior to breeding (core national pre-breeding requirement)",
-      "Full thyroid panel evaluation for autoimmune thyroiditis (core national pre-breeding requirement)",
-      "Veterinary cardiac evaluation prior to breeding (core national pre-breeding requirement)",
-      "Specialist veterinary ophthalmologist eye examination prior to breeding (core national pre-breeding requirement)"
+      "Factor VII Deficiency (F7 c.407G>A) DNA test prior to breeding",
+      "Clinical patellar luxation evaluation prior to breeding",
+      "Full thyroid panel evaluation for autoimmune thyroiditis prior to breeding",
+      "Veterinary cardiac evaluation prior to breeding",
+      "Specialist veterinary ophthalmologist eye examination prior to breeding"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental exams to keep the tight scissor bite and small-breed gums free of tartar.",
+      "Brush teeth several times a week with enzymatic dog toothpaste and book routine veterinary dental checks to keep the scissor bite and small-breed gums free of tartar.",
 
     earCare:
-      "Inspect the erect, well-furred triangular ears weekly for redness, odour, or discharge—noting that recurring ear infections can be an early clue to autoimmune hypothyroidism.",
+      "Check the erect, well-furred triangular ears weekly for redness, odour, or discharge, keeping in mind that repeat ear infections can be an early clue to autoimmune hypothyroidism.",
 
     skinCare:
-      "Brush the natural double coat weekly (increasing during twice-yearly coat blows), bathe only a few times a year, never shave the coat, and consult a veterinarian for dry, brittle coat or unexplained hair thinning."
+      "Brush the natural double coat once a week (increasing during twice-yearly coat blows), bathe only a few times a year, never shave the coat, and consult a veterinarian if the coat turns dry, brittle, or thin."
   },
 
   suitability: {
@@ -317,74 +317,75 @@ export const alaskan_klee_kai: Breed = {
     apartmentLiving: true,
 
     idealFor: [
-      "Experienced, patient, active owners who love northern spitz beauty and personality in a compact 6-to-25-pound package",
-      "Outdoorsy individuals, couples, or families with older, gentle children ready for 45 to 60 minutes of daily exercise, canine sports, and regular coat blowing",
-      "Households where someone is home frequently and appreciates a quirky, talkative, cat-clean companion with a devoted bond"
+      "Patient, active, dog-savvy owners who want northern spitz looks and character in a compact 6-to-25-pound frame",
+      "Outdoorsy singles, couples, or families with older, gentle children prepared for 45 to 60 minutes of daily exercise, dog sports, and seasonal coat blowing",
+      "Households where people are home often and enjoy a quirky, vocal, cat-clean companion that forms a deep bond"
     ],
 
     notIdealFor: [
-      "First-time owners expecting an instantly outgoing, quiet lapdog—natural stranger reserve, high sensitivity, loud vocalizing, and escape artistry require informed handling",
-      "Noise-sensitive apartment buildings where husky-style howling, yodeling, and vocal 'talking' trigger neighbour complaints",
-      "Households with free-roaming pocket pets (hamsters, rabbits, birds, reptiles), roughhousing toddlers, or long daily work hours leaving the dog alone"
+      "First-time dog owners hoping for an immediately outgoing, quiet lapdog—stranger reserve, sensitivity, loud vocalizing, and escape artistry demand informed handling",
+      "Quiet apartment buildings where husky-like howling, yodeling, and vocal chatter could disturb neighbours",
+      "Homes with loose small pets (hamsters, rabbits, birds, reptiles), roughhousing toddlers, or long workdays leaving the dog alone"
     ]
   },
 
   funFacts: [
-    "The name *Klee Kai* was coined by breed founder Linda Spurlin in Alaska from Alaskan Athabaskan words meaning 'little dog'—and the breed's singular and plural name are identical (*Alaskan Klee Kai*, never with an 's').",
-    "The entire breed began in the 1970s in Wasilla, Alaska, after Linda Spurlin fell in love with a petite 17-pound Alaskan Husky named *Curious* and spent more than fifteen years privately developing a healthy, companion-sized northern dog before unveiling it in 1988.",
-    "Alaskan Klee Kai are famous for their expressive 'talking' voices—chatting to their families with comical blends of howling, yodeling, grumbling, chirping, and even purring—while grooming themselves with fastidious, cat-like cleanliness and almost no dog odour.",
-    "Although they look like miniature Siberian Huskies, Alaskan Klee Kai are markedly more reserved and cautious with strangers than their famously gregarious sled-dog cousins—and they are purebred dogs, not designer Pomsky (Pomeranian × Husky) mixes.",
-    "In 2007, veterinary geneticists identified the exact *F7* gene mutation (`c.407G>A`) behind hereditary Factor VII bleeding disorder in Alaskan Klee Kai—allowing conscientious breeders to use DNA testing to virtually eliminate affected puppies."
+    "Breed founder Linda Spurlin drew the name *Klee Kai* from Alaskan Athabaskan words meaning 'little dog,' and the name never takes an 's'—whether referring to one dog or several, it stays *Alaskan Klee Kai*.",
+    "The breed traces back to the 1970s in Wasilla, Alaska, after Linda Spurlin met a petite 17-pound Alaskan Husky named *Curious* and spent over fifteen years quietly refining a healthy companion-sized northern dog before unveiling it in 1988.",
+    "Alaskan Klee Kai delight owners with comical 'talking' voices—blending howls, yodels, grumbles, chirps, and purrs—while grooming themselves with neat, cat-like habits and minimal dog odour.",
+    "Despite resembling miniature Siberian Huskies, Alaskan Klee Kai are much more cautious with strangers than their gregarious sled-dog cousins—and they are established purebreds rather than Pomsky (Pomeranian × Husky) crossbreeds.",
+    "In 2007, veterinary geneticists pinpointed the exact *F7* gene variant (`c.407G>A`) behind hereditary Factor VII bleeding disorder in Alaskan Klee Kai, enabling breeders to screen parents by DNA and virtually eliminate affected puppies."
   ],
 
   faq: [
     {
       question: "What is an Alaskan Klee Kai?",
       answer:
-        "The Alaskan Klee Kai is a purebred, small northern spitz-type companion dog developed in Wasilla, Alaska in the 1970s to mirror the Alaskan Husky in miniature—celebrated for its symmetrical contrasting facial mask, erect triangular ears, loosely curled tail, cat-like cleanliness, and devoted yet stranger-reserved personality."
+        "The Alaskan Klee Kai is a purebred small northern spitz companion created in Wasilla, Alaska during the 1970s to mirror the Alaskan Husky in miniature—known for its symmetrical contrasting facial mask, upright triangular ears, loosely curled tail, cat-like cleanliness, and devoted yet stranger-reserved temperament."
     },
     {
       question: "How big does an Alaskan Klee Kai get?",
       answer:
-        "Overall, Alaskan Klee Kai stand 12 to 17 inches at the withers and weigh roughly 6 to 25 pounds across three height-defined varieties: Toy (up to and including 13 inches; roughly 6 to 12 pounds), Miniature (over 13 to 15 inches; roughly 10 to 18 pounds), and Standard (over 15 to 17.5 inches; roughly 16 to 25 pounds)."
+        "Overall, Alaskan Klee Kai measure 12 to 17 inches tall at the shoulder and weigh roughly 6 to 25 pounds across three height classes: Toy (up to and including 13 inches; roughly 6 to 12 pounds), Miniature (over 13 to 15 inches; roughly 10 to 18 pounds), and Standard (over 15 to 17.5 inches; roughly 16 to 25 pounds)."
     },
     {
       question: "How long does an Alaskan Klee Kai live?",
       answer:
-        "Generally a hardy, long-lived small breed, the Alaskan Klee Kai has a typical life expectancy of 13 to 16 years with lean nutrition, active conditioning, and health-screened parentage."
+        "Generally a hardy, long-lived small breed, the Alaskan Klee Kai lives 13 to 16 years on average when supported by lean nutrition, regular exercise, and health-screened parentage."
     },
     {
       question:
         "How is an Alaskan Klee Kai different from a Siberian Husky or a Pomsky?",
       answer:
-        "Unlike the 35-to-60-pound working Siberian Husky, the Alaskan Klee Kai was bred strictly as a 6-to-25-pound companion and is far more reserved with strangers. Unlike the Pomsky (a Pomeranian × Siberian Husky crossbreed with unpredictable traits), the Alaskan Klee Kai is an established purebred with multi-generation pedigrees, defined height varieties, and formal recognition."
+        "Compared with the 35-to-60-pound working Siberian Husky, the Alaskan Klee Kai was developed solely as a 6-to-25-pound companion and tends to be much more reserved with strangers. Unlike the Pomsky (a Pomeranian × Siberian Husky cross with unpredictable traits), the Alaskan Klee Kai is a recognized purebred with multi-generation pedigrees and defined height classes."
     },
     {
       question:
         "Can an Alaskan Klee Kai live in an apartment and do they bark a lot?",
       answer:
-        "Its compact 12-to-17-inch size fits apartments physically, provided it gets roughly 45 to 60 minutes of daily exercise and mental play. However, Alaskan Klee Kai are famously vocal 'talkers' that howl, yodel, chirp, and complain loudly when bored or lonely—so noise-sensitive shared walls can be tricky."
+        "Its compact 12-to-17-inch frame fits apartment spaces physically if it receives roughly 45 to 60 minutes of daily exercise and mental play. Still, Alaskan Klee Kai are famously vocal 'talkers' that howl, yodel, chirp, and protest loudly when bored or lonely, which can be challenging in buildings with thin walls."
     },
     {
       question:
         "How much grooming and shedding should I expect from an Alaskan Klee Kai?",
       answer:
-        "They are remarkably clean, low-odour self-groomers needing only weekly brushing and a few baths a year, but their dense arctic double coat blows heavily twice a year (requiring daily combing and cool blow-outs during shedding season). Never shave the double coat or trim the body fur."
+        "They are remarkably clean, low-odour self-groomers needing only weekly brushing and a few baths per year, yet their thick double coat blows heavily twice a year—calling for daily combing and cool blow-outs during shedding seasons. Never shave or trim the body coat."
     },
     {
       question:
         "Are Alaskan Klee Kai good with children, other pets, and training?",
       answer:
-        "They are affectionate and playful with older, gentle family children and can enjoy other dogs when socialized early, though sensitive reserve makes them uneasy with rough toddlers and strong northern prey drive makes small pocket pets (rodents, birds, rabbits) unsafe. Brilliant and eager to learn with gentle positive rewards, they are also gifted escape artists requiring secure fencing."
+        "They are affectionate and playful with older, gentle children and can get along with other dogs when socialized early, but their sensitivity makes rough toddlers a poor match and strong prey drive makes small pets (rodents, birds, rabbits) unsafe. Clever and quick with gentle positive rewards, they are also determined escape artists needing secure fencing."
     },
     {
       question: "What are the main health concerns for an Alaskan Klee Kai?",
       answer:
-        "Five core screened priorities are hereditary Factor VII deficiency (an autosomal-recessive `F7` bleeding disorder preventable via DNA testing), patellar luxation (slipping kneecaps), autoimmune thyroiditis (hypothyroidism), heart murmurs/cardiac conditions, and inherited eye disorders (such as cataracts), alongside occasional reports of liver shunts."
+        "The five core screened priorities are hereditary Factor VII deficiency (an autosomal-recessive `F7` clotting disorder preventable through DNA testing), patellar luxation (slipping kneecaps), autoimmune thyroiditis (hypothyroidism), heart murmurs and cardiac anomalies, and inherited eye conditions (such as cataracts), alongside occasional reports of liver shunts."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
     "akc-alaskan-klee-kai-official-standard",
     "akc-alaskan-klee-kai-breed-profile",
     "akkcoa-alaskan-klee-kai-about",
@@ -392,6 +393,7 @@ export const alaskan_klee_kai: Breed = {
     "akkaoa-alaskan-klee-kai-standards",
     "petmd-alaskan-klee-kai-health-care-2023",
     "pubmed-kaae-2007-alaskan-klee-kai-factor-vii",
+    "the-dog-api",
     "wikimedia-alaskan-klee-kai-nakoa-valena",
     "wikimedia-alaskan-klee-kai-standard-cometguy1961",
     "wikimedia-alaskan-klee-kai-just-chaos"
@@ -399,11 +401,16 @@ export const alaskan_klee_kai: Breed = {
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
-      note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Domestic dog taxonomic classification: Canis lupus familiaris."
+        }
+      ],
+      verifiedOn: "2026-12-15",
+      note: "Verified standard domestic-dog subspecies taxonomy."
     },
 
     alternateNames: {
@@ -418,10 +425,15 @@ export const alaskan_klee_kai: Breed = {
           id: "akkcoa-alaskan-klee-kai-club-history",
           role: "verified",
           locator: "Confirms 'Klee Kai' Athabaskan etymology and invariant singular/plural spelling."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.alt_names: lists Klee Kai and AKK."
         }
       ],
-      verifiedOn: "2026-12-13",
-      note: "Verified from AKKCOA parent-club documentation."
+      verifiedOn: "2026-12-15",
+      note: "Verified from AKKCOA parent-club documentation and corroborated by The Dog API."
     },
 
     group: {
@@ -436,11 +448,16 @@ export const alaskan_klee_kai: Breed = {
           id: "akkaoa-alaskan-klee-kai-standards",
           role: "verified",
           locator: "UKC recognized breed (Northern Breed Group, recognized January 1, 1997)."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.breed_group lists 'Non-Sporting', conflicting with UKC Northern Breed Group and AKC Miscellaneous Class (effective June 25, 2025)."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group classification formulated without prohibited registry names per Rule 5; official UKC/AKC classifications take precedence over The Dog API."
     },
 
     origin: {
@@ -455,10 +472,15 @@ export const alaskan_klee_kai: Breed = {
           id: "akkaoa-alaskan-klee-kai-standards",
           role: "verified",
           locator: "Original breed created by Linda Spurlin in Alaska (Wasilla)."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.origin: Wasilla, Alaska, United States."
         }
       ],
-      verifiedOn: "2026-12-13",
-      note: "Country (United States) and region (Wasilla, Alaska) verified across AKKAOA, AKKCOA, and PetMD."
+      verifiedOn: "2026-12-15",
+      note: "Country (United States) and region (Wasilla, Alaska) verified across AKKAOA, AKKCOA, PetMD, and The Dog API."
     },
 
     overview: {
@@ -488,11 +510,16 @@ export const alaskan_klee_kai: Breed = {
           id: "petmd-alaskan-klee-kai-health-care-2023",
           role: "verified",
           locator: "1970s foundation dog 'Curious' (17-lb small Husky)."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description and breed.history corroborate 1970s Linda S. Spurlin origin in Alaska (note: The Dog API text predates June 25, 2025 AKC Miscellaneous Class advancement)."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
-        "Synthesized in original prose from AKC FSS/Miscellaneous Standard, AKC Profile, AKKCOA, AKKAOA, and PetMD."
+        "Synthesized in original prose from AKC FSS/Miscellaneous Standard, AKC Profile, AKKCOA, AKKAOA, PetMD, and The Dog API."
     },
 
     physical: {
@@ -507,11 +534,16 @@ export const alaskan_klee_kai: Breed = {
           id: "petmd-alaskan-klee-kai-health-care-2023",
           role: "verified",
           locator: "Approximate size-tier weights (Toy 6-12 lb, Miniature 10-18 lb, Standard 16-25 lb)."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "GET /breeds/{id}/colours lists a generic 17-colour species-wide set (including Brindle, Merle, Tricolour, Fawn, Cream), conflicting with the official standard's three permitted symmetrical contrasting colour varieties (black/white, gray/white, red/white)."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
-        "All anatomical proportions, mask symmetry, pigment rules, coat texture, and disqualifications follow the official AKC FSS/Miscellaneous Breed Standard."
+        "All anatomical proportions, mask symmetry, pigment rules, coat texture, and disqualifications follow the official AKC FSS/Miscellaneous Breed Standard; generic species-wide colour list from The Dog API excluded."
     },
 
     "physical.height": {
@@ -531,9 +563,14 @@ export const alaskan_klee_kai: Breed = {
           id: "akc-alaskan-klee-kai-official-standard",
           role: "verified",
           locator: "Size varieties: Toy <=13 in; Miniature >13 to <=15 in; Standard >15 to <=17.5 in (>17.5 in disqualifying)."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.height.metric lists 38–43 cm for males and 33–38 cm for females (mapping Standard/Miniature tiers by sex rather than covering all three official height varieties)."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
         "Preserved verbatim in published unit of inches (12 to 17 inches overall from AKC Profile and AKKCOA, with all three height varieties detailed in text)."
     },
@@ -555,9 +592,14 @@ export const alaskan_klee_kai: Breed = {
           id: "petmd-alaskan-klee-kai-health-care-2023",
           role: "cited",
           locator: "Breaks down approximate weights: Toy 6-12 lb, Miniature 10-18 lb, Standard 16-25 lb."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.weight.metric lists 7–10.4 kg for males and 4.5–8.2 kg for females, narrower than AKC/AKKCOA's 6–25 lb span across Toy, Miniature, and Standard varieties."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: "Preserved verbatim in published unit of pounds (6 to 25 lb overall from AKC Profile and AKKCOA)."
     },
 
@@ -575,7 +617,7 @@ export const alaskan_klee_kai: Breed = {
           locator: "Confirms typical lifespan of 13-16 years."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: "Verified from AKC breed profile and PetMD (13–16 years)."
     },
 
@@ -593,7 +635,7 @@ export const alaskan_klee_kai: Breed = {
           locator: "Thick double coat sheds heavily twice a year."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -611,7 +653,7 @@ export const alaskan_klee_kai: Breed = {
           locator: "Clean, low-odour breed requiring infrequent baths."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: "Tight lips and fastidious self-grooming keep drooling minimal."
     },
 
@@ -632,9 +674,14 @@ export const alaskan_klee_kai: Breed = {
           id: "akkcoa-alaskan-klee-kai-about",
           role: "verified",
           locator: "High prey drive requiring leash or secure fenced yard."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.temperament: Alert, intelligent, energetic, loyal, curious, playful."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -690,7 +737,7 @@ export const alaskan_klee_kai: Breed = {
           locator: "Needs about 1 hour of playtime and exercise daily."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -703,7 +750,7 @@ export const alaskan_klee_kai: Breed = {
           locator: "Explicitly notes Alaskan Klee Kai need about 1 hour of playtime and exercise every day."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: "Grounded in veterinarian-reviewed PetMD daily activity guidance (~45 to 60 minutes)."
     },
 
@@ -721,7 +768,7 @@ export const alaskan_klee_kai: Breed = {
           locator: "Adaptable to urban settings with daily walks and fetch."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -734,7 +781,7 @@ export const alaskan_klee_kai: Breed = {
           locator: "Requires securely fenced yard at all times outdoors due to curiosity and prey drive."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -747,7 +794,7 @@ export const alaskan_klee_kai: Breed = {
           locator: "Grooming: Double coat insulates from cold and heat and protects skin from sun."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -765,7 +812,7 @@ export const alaskan_klee_kai: Breed = {
           locator: "Vocalizes loudly if bored or under-stimulated."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -783,7 +830,7 @@ export const alaskan_klee_kai: Breed = {
           locator: "2 adult meals/day, 3-4 puppy meals/day; puzzle toys/snuffle mats/slow feeders for mental stimulation."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: "Grounded in AKKCOA parent-club and PetMD veterinary nutrition guidance."
     },
 
@@ -796,7 +843,7 @@ export const alaskan_klee_kai: Breed = {
           locator: "Puppies: 3-4 meals/day; adults: 2 meals/day (morning and night)."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: "Directly grounded in veterinarian-reviewed PetMD feeding frequency guidance."
     },
 
@@ -824,7 +871,7 @@ export const alaskan_klee_kai: Breed = {
           locator: "Clinical signs of patellar luxation, autoimmune thyroiditis, heart murmurs, and Factor VII deficiency."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
         "Synthesizes peer-reviewed Alaskan Klee Kai Factor VII genetics (Kaae et al. 2007), AKKCOA, AKC, and PetMD without naming clubs or registries in user-facing text."
     },
@@ -848,7 +895,7 @@ export const alaskan_klee_kai: Breed = {
           locator: "Patellar luxation, autoimmune thyroiditis, heart murmurs, Factor VII deficiency"
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
         "Stratifies peer-reviewed Factor VII deficiency and core screened conditions (patella, thyroiditis, cardiac, eyes) alongside occasionally reported liver shunts and dental tartar."
     },
@@ -885,7 +932,7 @@ export const alaskan_klee_kai: Breed = {
           locator: "Corroborates the exact same five national breed-club screening priorities."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
         "Summarizes official AKKCOA/AKC pre-breeding health screening panel without naming clubs or registries in user-facing prose."
     },
@@ -912,7 +959,7 @@ export const alaskan_klee_kai: Breed = {
           locator: "Ear Care: Notes recurring ear infections can signal thyroid issues; monitor for redness, odour, or discharge."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: "Directly grounded in veterinarian-reviewed PetMD ear/thyroid guidance."
     },
 
@@ -930,7 +977,7 @@ export const alaskan_klee_kai: Breed = {
           locator: "Skin Care: Watch for hair loss or dry brittle coat linked to thyroid conditions."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: "Directly grounded in AKKCOA and PetMD coat/skin guidance."
     },
 
@@ -977,7 +1024,7 @@ export const alaskan_klee_kai: Breed = {
           locator: "2007 discovery of F7 exon 5 c.407G>A mutation in Alaskan Klee Kai."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: "Verified etymological, historical, behavioural, and veterinary-genetics facts."
     },
 
@@ -1010,11 +1057,11 @@ export const alaskan_klee_kai: Breed = {
           locator: "Hereditary Factor VII deficiency (F7 DNA testing)"
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
         "FAQ answers synthesize AKC FSS/Miscellaneous Standard, AKC Profile, AKKCOA, AKKAOA, PetMD, and Kaae et al. (2007) without naming clubs or registries in user-facing prose."
     }
   },
 
-  updatedOn: "2026-12-13"
+  updatedOn: "2026-12-15"
 };

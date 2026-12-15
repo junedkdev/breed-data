@@ -13,8 +13,7 @@ export const tibetan_spaniel: Breed = {
     "Simkhyi (Lion Dog)"
   ],
 
-  group:
-    "Companion and Toy Dogs; Section 5 — Tibetan breeds (without working trial; also classified in the Utility and Non-Sporting groups)",
+  group: "Non-Sporting",
 
   origin: {
     country: "Tibet (China)",
@@ -28,7 +27,7 @@ export const tibetan_spaniel: Breed = {
         "https://commons.wikimedia.org/wiki/File:Tibetan_Spaniel_in_appearance.jpg",
       title: "Tibetan Spaniel in appearance.jpg",
       description:
-        "Close-up view of a Tibetan Spaniel highlighting its small proud head, blunt cushioned wrinkle-free muzzle, dark-brown oval forward-looking eyes with black rims, high-set feathered pendant ears, and silky coat.",
+        "Portrait of a Tibetan Spaniel displaying its compact proud head, blunt cushioned wrinkle-free muzzle, dark-brown oval eyes with black rims, high-set feathered drop ears, and smooth facial coat.",
       creator: "Docter Nick",
       uploader: "Docter Nick",
       capturedOn: "2016-12-02",
@@ -39,14 +38,14 @@ export const tibetan_spaniel: Breed = {
       attribution:
         "Photo by Docter Nick, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Tibetan_Spaniel_in_appearance.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-13"
+      metadataCheckedOn: "2026-12-15"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Tibetan_Spaniel.jpg",
       sourcePage: "https://commons.wikimedia.org/wiki/File:Tibetan_Spaniel.jpg",
       title: "Tibetan Spaniel.jpg",
       description:
-        "An adult Tibetan Spaniel outdoors displaying its expressive dark oval eyes, black nose, feathered drop ears with slight lift from the skull, silky lion-like neck shawl, and alert, watchful demeanor.",
+        "Full-grown Tibetan Spaniel outdoors showing its lively dark oval eyes, black nose, lightly lifted feathered pendant ears, silky neck mane, and watchful expression.",
       creator: "Angelica",
       uploader: "Flickr upload bot (requested by Ltshears)",
       capturedOn: "2011-08-23",
@@ -57,14 +56,14 @@ export const tibetan_spaniel: Breed = {
       attribution:
         "Photo by Angelica, Wikimedia Commons, CC BY 2.0. Source: https://commons.wikimedia.org/wiki/File:Tibetan_Spaniel.jpg. License: https://creativecommons.org/licenses/by/2.0/. Changes, if any, must be indicated.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-13"
+      metadataCheckedOn: "2026-12-15"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Tibetansk_spaniel.jpg",
       sourcePage: "https://commons.wikimedia.org/wiki/File:Tibetansk_spaniel.jpg",
       title: "Tibetansk spaniel.jpg",
       description:
-        "An adult Tibetan Spaniel standing in profile, illustrating its balanced slightly rectangular small frame, flat silky double coat with feathered ears and hindquarters, neat harefeet, and high-set richly plumed tail curled over the back.",
+        "Side profile of an adult Tibetan Spaniel highlighting its balanced slightly elongated small frame, flat silky double coat with feathered ears and rear legs, neat harefeet, and high-set plumed tail curled over the back.",
       creator: "Wolfman1",
       uploader: "Wolfman1",
       capturedOn: null,
@@ -75,27 +74,27 @@ export const tibetan_spaniel: Breed = {
       attribution:
         "Photo by Wolfman1, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Tibetansk_spaniel.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-13"
+      metadataCheckedOn: "2026-12-15"
     }
   ],
 
   overview: {
     summary:
-      "The ancient 'little lion' sentinel of Tibet's Himalayan monasteries—a small, balanced, silky-coated companion standing about 25 cm tall and weighing 4 to 7 kg, famed for its lion-like neck shawl, plumed curled tail, cat-like independence, elevated windowsill perching, and extraordinary longevity.",
+      "Once a monastery wall lookout across Tibet's Himalayan highlands, the Tibetan Spaniel is a compact, silky-coated companion standing about 25 cm tall and weighing 4 to 7 kg. Known for its lion-like neck shawl, plumed curled tail, cat-like independence, fondness for high perches, and remarkable lifespan, it brings playful charm to indoor life.",
 
     description:
-      "The Tibetan Spaniel—affectionately nicknamed the 'Tibbie'—is a small, active, alert, well-balanced companion dog whose outline is slightly longer than tall and deliberately free from physical exaggeration. Standing about 25 cm at the withers and ideally weighing 4 to 7 kg, it carries a small, proud head (masculine in males without coarseness) featuring a slightly domed skull, slight defined stop, medium-length blunt cushioned muzzle completely free from wrinkles, preferred black nose, and a slightly undershot bite with teeth and tongue hidden when the mouth is closed. Medium-sized, bright, dark-brown oval forward-looking eyes framed by black rims give a lively, inscrutable intelligence beneath fairly high-set, medium pendant well-feathered ears lifted slightly from the skull (never large or low-set). A moderately short strong neck wrapped in a signature mane or 'shawl' of longer hair (more pronounced in males) joins a level back, well-sprung ribs, slightly bowed yet shoulder-firm forelegs, small neat feathered harefeet (round cat-feet are undesirable), and a high-set, richly plumed tail curled gaily over the back in motion. Dressed in a flat-lying, moderate-length silky double coat with a fine dense undercoat in every colour and mixture except merle (explicitly unacceptable), the Tibetan Spaniel is not a Western gun-dog spaniel at all—it is a witty, devoted, independent Himalayan watchdog ranked among the world's longest-lived purebred dogs.",
+      "Affectionately called the 'Tibbie', the Tibetan Spaniel is a small, lively, well-proportioned companion dog built slightly longer than it is tall and free from physical exaggeration. Measuring about 25 cm at the withers and ideally weighing 4 to 7 kg, it has a compact, proud head with a gently domed skull, a subtle defined stop, a medium blunt cushioned muzzle free of wrinkles, a preferred black nose, and a slightly undershot bite whose teeth and tongue stay tucked out of sight when closed. Expressive, medium-sized dark-brown oval eyes rimmed in black sit forward beneath fairly high-set feathered drop ears that lift slightly away from the skull. Its sturdy, moderately short neck wears a distinctive mane or 'shawl' of longer hair—heavier in males—flowing into a level back, well-sprung ribs, gently bowed forelegs firm at the shoulders, small neat feathered harefeet (rather than round cat-feet), and a high-set, richly plumed tail carried curled over the back on the move. Its flat-lying, silky medium double coat with a fine dense undercoat comes in every colour and pattern except merle, which is unacceptable. Despite its name, this is not a Western hunting spaniel; it is a bright, independent, devoted Himalayan watchdog counted among the longest-lived purebred dogs.",
 
     history:
-      "Known for more than 2,000 years across Tibet's Himalayan mountains, the Tibetan Spaniel lived closely alongside Buddhist monks and Lhasa Apsos inside high-altitude monasteries—serving as keen-eyed sentinels perched atop monastery walls to alert monks and larger Tibetan Mastiffs to approaching wolves or strangers, while also acting as treasured companions and foot-warmers. Historically never sold, these 'little lions' left monasteries only as esteemed diplomatic gifts, sharing ancient Asian companion ancestry with the Pekingese, Pug, and Japanese Chin; early European visitors gave them the name 'spaniel' simply by resemblance to toy spaniels. First brought to England in late Victorian times (around 1898), the breed was firmly established in Great Britain (which holds international patronage) after World War II using Tibetan imports from Lord and Lady Wakefield and Colonel and Mrs Hawkins, leading to British club formation in 1957 and definitive international recognition in August 1961. Arriving in the United States in the 1960s, the Tibetan Spaniel formed its American parent society in 1971 and achieved full American Non-Sporting Group recognition in 1983.",
+      "Recorded across Tibet's Himalayan mountains for more than 2,000 years, the Tibetan Spaniel lived beside Buddhist monks and Lhasa Apsos inside high-altitude monasteries. Perched along high monastery walls, these sharp-eyed little dogs spotted approaching wolves or travellers and alerted the monks and giant Tibetan Mastiffs below, while doubling as prized companions and bed-warmers. Traditionally never sold, these 'little lions' left monasteries only as honoured gifts to friends and dignitaries, sharing ancient Asian companion roots with the Pekingese, Pug, and Japanese Chin; early European visitors called them 'spaniels' merely because they looked somewhat like toy spaniels. First reaching England in late Victorian times around 1898, the breed became firmly established in Great Britain—which holds international patronage—after World War II through Tibetan imports brought in by Lord and Lady Wakefield and Colonel and Mrs Hawkins, leading to a British parent club in 1957 and definitive international acceptance in August 1961. Imported to the United States during the 1960s, the breed formed its American club in 1971 and gained full United States recognition in 1983.",
 
     originalPurpose:
-      "Ancient Himalayan monastery wall sentinel, alert watchdog, and cherished companion and lap-warmer to Tibetan Buddhist monks.",
+      "High-altitude Himalayan monastery wall lookout, alert watchdog, and treasured companion and lap-warmer for Tibetan Buddhist monks.",
 
     currentRoles: [
-      "Affectionate, observant, apartment-friendly indoor family companion and natural household watchdog",
-      "Clever, agile participant in agility, rally, scent work, obedience, and therapy visits",
-      "Distinctive, naturally presented conformation show companion"
+      "Devoted, watchful, apartment-friendly indoor companion and natural home lookout",
+      "Agile, clever competitor in agility, rally, scent work, obedience, and therapy visits",
+      "Distinctive, naturally presented companion valued for its unclipped silky coat and poise"
     ]
   },
 
@@ -132,40 +131,40 @@ export const tibetan_spaniel: Breed = {
     },
 
     coatType:
-      "Silky-textured, moderate-length, flat-lying double coat (smooth on face and front of legs) over a fine, dense insulating undercoat, with a pronounced neck mane or 'shawl' (heavier in males) and graceful feathering on ears, backs of forelegs, buttocks, toes, and plumed tail; never overcoated and never clipped or scissor-trimmed on the body.",
+      "Flat-lying, medium-length silky double coat (smooth along the face and fronts of the legs) over a fine, dense insulating undercoat, accented by a fuller neck mane or 'shawl' (more pronounced in males) and light feathering on the ears, backs of the forelegs, hindquarters, toes, and plumed tail; never heavily overcoated and never clipped or shaved on the body.",
 
     coatLength: "Medium",
 
     coatColors: [
-      "All colours and mixtures of colours permitted—including red, gold, fawn, cream, sable, silver sable, black, black-and-tan, white, and particolour (often with black masks and white markings)",
+      "Any colour or combination of colours—such as red, gold, fawn, cream, sable, silver sable, black, black-and-tan, white, and particolour (frequently with dark masks and white trim)",
       "Merle is explicitly unacceptable"
     ],
 
     sheddingLevel:
-      "Moderate (heavy seasonally); sheds lightly week to week and blows its dense undercoat heavily once or twice a year, requiring daily brushing during seasonal sheds",
+      "Moderate (heavier seasonally); sheds lightly week to week and drops its dense undercoat heavily once or twice a year, needing daily brushing during those periods",
 
     droolingLevel:
-      "Low; clean, wrinkle-free cushioned muzzle with hidden teeth and tongue keeps drooling minimal",
+      "Low; tidy, wrinkle-free cushioned muzzle with concealed teeth and tongue keeps drool minimal",
 
     distinctiveFeatures: [
-      "Small, active, balanced, slightly rectangular Himalayan companion free from physical exaggeration",
+      "Compact, active, balanced, slightly rectangular Himalayan companion free of exaggeration",
       "Height at the withers of about 25 cm and ideal adult weight of 4 to 7 kg",
-      "Small proud head with slightly domed skull, slight defined stop, medium blunt cushioned wrinkle-free muzzle, preferred black nose, and slightly undershot bite showing neither teeth nor tongue when closed",
-      "Bright, expressive, medium-sized dark-brown oval forward-looking eyes with black rims and fairly high-set feathered pendant ears lifting slightly from the skull",
-      "Characteristic lion-like neck mane or 'shawl' of longer hair (more pronounced in males than females), level back, slightly bowed forelegs firm at shoulder, and neat feathered harefeet (round cat-feet undesirable)",
-      "High-set, richly plumed tail carried in a gay curl over the back while moving (drooping while standing is natural and not faulted)",
-      "Silky, flat-lying double coat in any solid, sable, masked, or particolour pattern except merle (unacceptable)"
+      "Small proud head with gently domed skull, slight defined stop, medium blunt cushioned wrinkle-free muzzle, preferred black nose, and slightly undershot bite hiding teeth and tongue when closed",
+      "Bright, medium-sized dark-brown oval forward-facing eyes with black rims and fairly high-set feathered pendant ears lifting lightly from the skull",
+      "Signature lion-like neck mane or 'shawl' of longer hair (fuller in males), level back, slightly bowed forelegs firm at the shoulder, and neat feathered harefeet (round cat-feet undesirable)",
+      "High-set, richly plumed tail curled gaily over the back in motion (resting down while standing is natural)",
+      "Flat silky double coat acceptable in any solid, sable, masked, or particolour pattern except merle (unacceptable)"
     ]
   },
 
   temperament: {
     traits: [
-      "Cheerful, bright, curious, assertive, and deeply affectionate—forming an intense, emotionally attuned bond with its family while retaining unmistakable cat-like independence",
-      "Instinctive elevated-perch lookout: loves claiming windowsills, sofa backs, and high vantage points to monitor the household and bark immediately at unfamiliar noises or visitors",
-      "Confident and loyal with trusted people yet naturally aloof and reserved with strangers—never nervous or aggressive, simply selective about warming up",
-      "Playful, humorous, and adaptable—equally delighted by brisk outdoor walks and cozy couch naps, remaining remarkably sprightly well into its teens",
-      "Smart and eager to please yet famously independent-minded—requiring upbeat positive motivation, patience, and a sense of humour rather than rigid obedience expectations",
-      "Generally sociable with other pets and polite children when well socialized from puppyhood, though sensitive to rough handling and prolonged isolation"
+      "Cheerful, clever, inquisitive, self-assured, and deeply loving—forming a close emotional bond with its household while keeping a distinct cat-like independence",
+      "Natural elevated-perch sentinel: loves claiming sofa backs, armchairs, and windowsills to survey the surroundings and bark promptly at unfamiliar sounds or visitors",
+      "Confident and devoted with trusted people yet naturally reserved and selective around strangers—neither timid nor aggressive, simply slow to warm up",
+      "Playful, witty, and adaptable—equally happy on brisk neighbourhood walks or curled up on the sofa, often staying lively well into its teens",
+      "Bright and eager to connect yet proudly independent-minded—thriving on upbeat positive motivation, patience, and humour rather than strict drills",
+      "Generally friendly with other pets and gentle children when socialized early, though sensitive to rough handling or long hours alone"
     ],
 
     scores: {
@@ -184,7 +183,7 @@ export const tibetan_spaniel: Breed = {
   care: {
     exercise: {
       level:
-        "Low to moderate; a compact, agile companion satisfied with 30 to 60 minutes daily of brisk leashed walks, indoor play, and light canine sports—adapting easily to both lively outings and calm home days",
+        "Low to moderate; an agile small companion well satisfied by 30 to 60 minutes daily of brisk on-leash walks, indoor play, and light dog sports—adapting smoothly to active outings and relaxed days indoors",
 
       minutesPerDay: {
         min: 30,
@@ -192,10 +191,10 @@ export const tibetan_spaniel: Breed = {
       },
 
       activities: [
-        "Short to moderate daily leashed neighbourhood walks and scenic trail strolls (always on leash or inside securely fenced areas given independent curiosity)",
-        "Fun, upbeat dog sports tailored to clever small hounds: agility, rally, and scent work",
-        "Indoor fetch, puzzle toys, and interactive hide-and-seek games",
-        "Safe high-vantage window watching and cozy lap time"
+        "Short to moderate daily leashed walks and scenic neighbourhood strolls (kept on leash or inside a secure fence due to independent curiosity)",
+        "Upbeat small-dog activities such as agility, rally, and scent work",
+        "Indoor fetch, food puzzles, and interactive hide-and-seek play",
+        "Safe elevated window-watching and relaxed lap time"
       ]
     },
 
@@ -203,31 +202,31 @@ export const tibetan_spaniel: Breed = {
       level: "Moderate",
 
       brushing:
-        "Brush and comb thoroughly once or twice weekly (focusing on behind the ears, ear fringes, armpits, tail plume, and hindquarters where mats form), increasing to daily brushing during heavy once- or twice-yearly undercoat sheds; keep the coat natural and never clip or shave the body.",
+        "Brush and comb once or twice a week—checking behind the ears, ear fringes, armpits, tail plume, and hindquarters where tangles collect—and switch to daily brushing during heavy once- or twice-yearly seasonal undercoat sheds; leave the body coat natural without clipping or shaving.",
 
       bathing:
-        "Bathe occasionally as needed using a gentle, moisturizing canine shampoo, rinsing and drying the dense undercoat thoroughly.",
+        "Bathe occasionally as needed using a mild, moisturizing canine shampoo, rinsing thoroughly and drying the dense undercoat completely.",
 
       notes: [
-        "Trim ONLY the excess hair growing on the underside of the paw pads so the neat feathered harefeet keep safe traction on slick floors without collecting dirt.",
-        "Clean the medium pendant ears regularly with a dog-specific ear cleanser and comb ear fringes weekly to prevent tangles and ear infections.",
-        "Brush teeth several times weekly (ideally daily) using canine enzymatic toothpaste, keep nails neatly trimmed, and check eyes daily for discharge or cloudiness."
+        "Trim only the excess fur on the underside of the paw pads so the neat feathered harefeet keep safe grip on smooth floors without tracking dirt.",
+        "Clean the medium drop ears routinely with a dog-safe ear cleanser and comb ear fringes weekly to avoid knots and ear infections.",
+        "Brush teeth several times a week (ideally daily) with canine enzymatic toothpaste, keep nails trimmed short, and inspect eyes daily for cloudiness or discharge."
       ]
     },
 
     training: {
       difficulty:
-        "Moderate; highly intelligent and eager to connect with its family, yet self-assured, sensitive, and famously independent—rewarding patient, humorous, treat-based positive training while ignoring harshness or monotonous drills",
+        "Moderate; quick-witted and eager to engage with its family, yet proud, sensitive, and independent—responding best to patient, humorous, reward-based training while shutting down under harshness or repetitive drills",
 
       tips: [
-        "Start puppy training and gentle socialization early using short, upbeat, varied positive-reinforcement sessions packed with tasty treats and praise.",
-        "Respect its sensitive, proud personality—harsh scolding or heavy-handed corrections quickly cause this independent thinker to shut down.",
-        "Teach a polite 'quiet' cue early to keep instinctive windowsill alert barking manageable in apartments or suburban neighbourhoods.",
-        "Always use a leash or securely fenced yard outdoors; a curious Tibetan Spaniel spotting something intriguing will cheerfully choose its own route."
+        "Start puppy training and gentle socialization early with brief, varied, upbeat sessions fueled by tasty treats and praise.",
+        "Respect its sensitive, self-possessed nature—stern scolding or heavy-handed corrections quickly make this independent thinker disengage.",
+        "Teach a reliable 'quiet' cue early so instinctive windowsill alert barking stays polite in apartments or close neighbourhoods.",
+        "Keep a leash on or use a securely fenced yard outdoors; an intrigued Tibetan Spaniel may happily wander off to investigate on its own."
       ],
 
       socialization:
-        "Calm, positive early puppy exposure to respectful strangers, polite dogs, gentle children, and varied urban sounds builds confident adult poise without forcing intrusive stranger crowding."
+        "Positive, unhurried puppy exposure to polite strangers, calm dogs, respectful children, and everyday city sights builds steady adult confidence without forcing crowded stranger greetings."
     },
 
     livingEnvironment: {
@@ -235,76 +234,76 @@ export const tibetan_spaniel: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Cool, temperate, and moderate four-season climates—evolved in the high Himalayan mountains with a fine dense undercoat, Tibetan Spaniels handle crisp cool weather well while needing air conditioning, shade, and paced walks in hot humid summers (due to their dense double coat and moderate blunt muzzle)",
-        "Superbly suited to apartments, flats, townhomes, and small-garden houses alike thanks to compact 4-to-7-kg size and modest exercise needs (manage window alert barking in thin-walled buildings)",
-        "Strictly an indoor family companion that thrives on close daily presence with its owners"
+        "Cool, temperate, and moderate four-season climates—shaped in the Himalayan mountains with a fine dense undercoat, this breed handles chilly weather comfortably but needs air conditioning, shade, and paced walks in hot, humid summers due to its dense coat and moderate blunt muzzle",
+        "Well suited to apartments, flats, townhomes, and houses with small yards given its compact 4-to-7-kg build and modest exercise needs (manage windowsill alert barking in quiet buildings)",
+        "Strictly an indoor family dog that thrives on regular daily company"
       ],
 
       aloneTimeTolerance:
-        "Low; deeply devoted and sensitive to household rhythms, a Tibetan Spaniel does not thrive when left alone all workday."
+        "Low; deeply attached to household routines, a Tibetan Spaniel does not do well when left alone for full workdays."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced small-breed commercial or veterinarian-formulated dog food matched to life stage (puppy, adult, or senior).",
+      "Complete, balanced small-breed commercial or veterinarian-formulated diet matched to life stage (puppy, adult, or senior).",
 
     feedingFrequency: {
       puppy:
-        "At least three measured small meals daily on a consistent schedule to protect young small-breed puppies against low blood sugar (hypoglycemia).",
+        "At least three measured small meals a day on a regular timetable to help protect young small-breed puppies from low blood sugar (hypoglycemia).",
       adult:
-        "Two measured meals daily on a consistent schedule to maintain an agile 4-to-7-kg frame.",
+        "Two measured daily meals on a consistent schedule to maintain a trim 4-to-7-kg body.",
       senior:
-        "Two smaller portion-controlled meals daily calibrated for lower senior metabolism and sustained longevity into the mid-teens."
+        "Two smaller, portion-controlled meals daily adjusted for slower senior metabolism and healthy aging into the mid-teens."
     },
 
     guidelines:
-      "Measure every meal accurately and keep training treats modest—small 4-to-7-kg dogs gain excess weight quickly, straining knees (patellas) and dampening their lively stride. Feed small-breed kibble suited to its slightly undershot mouth, avoid arbitrary supplements without veterinary advice, and keep clean fresh water continuously available.",
+      "Measure every meal carefully and keep training treats small—4-to-7-kg dogs put on extra weight easily, which strains kneecaps (patellas) and slows their lively gait. Choose small-breed kibble suited to a slightly undershot bite, avoid unprescribed supplements unless advised by a veterinarian, and keep fresh water available at all times.",
 
     considerations: [
-      "Feed puppies consistently at least three times daily to prevent toy/small-breed hypoglycemia.",
-      "Keep adults strictly trim to protect kneecaps (patellar luxation) and preserve mobility into advanced senior years.",
-      "Transition gradually between diet formulas over five to seven days."
+      "Feed puppies reliably at least three times daily to guard against small-breed hypoglycemia.",
+      "Keep adults lean to protect kneecaps (patellar luxation) and preserve mobility into late senior years.",
+      "Transition gradually between foods over five to seven days."
     ],
 
     note:
-      "Exact daily gram portions depend on whether an adult sits closer to 4 kg or 7 kg and on daily activity. Consult a veterinarian to establish exact daily rations."
+      "Exact daily gram portions depend on whether an adult sits nearer 4 kg or 7 kg and on activity level. Consult a veterinarian to set exact daily rations."
   },
 
   health: {
     overview:
-      "The Tibetan Spaniel is one of the healthiest and longest-lived purebred dogs in the world: typical lifespan spans 12 to 15 years—frequently reaching 15+ years while staying active into advanced age—and a landmark 2024 UK survival study of 584,734 companion dogs ranked the Tibetan Spaniel second longest-lived out of 155 purebreds with a median survival of 15.2 years (hazard ratio 0.5 vs. 12.5 years overall). Responsible breeding and preventive veterinary care center on four clearly documented priorities: (1) Progressive Retinal Atrophy (PRA3; *FAM161A*) & Inherited Ocular Disease — a 2014 peer-reviewed genomic study identified an autosomal-recessive 238-bp intronic SINE insertion in *FAM161A* (`c.1758-15_1758-16ins238`) causing exon-skipping and late-onset PRA3 (typically diagnosed around 5 years of age) in 63% (22/35) of tested Tibetan Spaniel PRA cases (with a 15% carrier rate in controls); crucially, the same study found discordant PRA-affected dogs diagnosed later (averaging 7.01 years), proving genetic heterogeneity and demonstrating why BOTH *FAM161A* PRA3 DNA testing AND ongoing clinical ophthalmologist eye exams remain indispensable; (2) Other Ocular Conditions — cherry eye (prolapsed third-eyelid gland) and occasional distichiasis/entropion or cataracts; (3) Patellar Luxation — slipping kneecaps, a core North American pre-breeding clinical screening priority; and (4) Genetic Diversity & Sporadic Renal Dysplasia — preserving genetic diversity is a core British Good Practice breeding priority, while Nordic health monitoring notes isolated cases of progressive renal dysplasia (PNP) alongside routine small-breed dental care.",
+      "The Tibetan Spaniel ranks among the healthiest and longest-lived purebred dogs: typical life expectancy is 12 to 15 years—with many living past 15 while staying spry—and a 2024 UK survival study of 584,734 companion dogs placed the breed second longest-lived out of 155 purebreds at a median survival of 15.2 years (hazard ratio 0.5). Preventive care and responsible breeding focus on four documented priorities: (1) Progressive Retinal Atrophy (PRA3; *FAM161A*) & Inherited Eye Conditions — a 2014 peer-reviewed genomic study linked an autosomal-recessive 238-bp intronic SINE insertion in *FAM161A* (`c.1758-15_1758-16ins238`) to exon-skipping and late-onset PRA3 (typically diagnosed around 5 years of age) in 63% (22/35) of tested Tibetan Spaniel PRA cases (with 15% carriers in controls); importantly, other PRA-affected dogs lacked this mutation and were diagnosed later (averaging 7.01 years), proving genetic heterogeneity and showing why both *FAM161A* PRA3 DNA testing and ongoing clinical ophthalmologist exams remain essential; (2) Other Eye Issues — cherry eye (prolapsed third-eyelid gland) and occasional distichiasis, entropion, or cataracts; (3) Patellar Luxation — slipping kneecaps, a primary pre-breeding clinical check; and (4) Genetic Diversity & Sporadic Renal Dysplasia — safeguarding genetic diversity is an established breeding priority, while Nordic health records note isolated cases of progressive renal dysplasia (PNP) alongside routine small-breed dental care.",
 
     commonConditions: [
-      "Progressive Retinal Atrophy (PRA, including late-onset PRA3 caused by an intronic SINE insertion in *FAM161A* `c.1758-15_1758-16ins238`, documented in 63% of tested cases in a 2014 study, plus a genetically distinct later-onset form averaging ~7 years at diagnosis) — primary hereditary ocular priority screened via both DNA testing and routine specialist eye exams",
-      "Patellar luxation (slipping kneecaps) — core North American pre-breeding clinical screening target in this small 4-to-7-kg breed, managed with weight control, medication, or surgery in severe grades",
-      "Cherry eye (prolapsed third-eyelid gland) and occasional eyelid/corneal irritation (distichiasis, entropion) — treatable ocular conditions highlighted in veterinary and national health guidance",
-      "Isolated renal dysplasia (progressive juvenile nephropathy / PNP) — documented in occasional Nordic cases, warranting attention to unexplained excess thirst/urination in young dogs",
-      "Small-breed periodontal/dental tartar buildup (warranting regular toothbrushing) and narrow-population genetic diversity management (core British Good Practice breeding priority)"
+      "Progressive Retinal Atrophy (PRA, including late-onset PRA3 caused by an intronic SINE insertion in *FAM161A* `c.1758-15_1758-16ins238`, found in 63% of tested cases in a 2014 study, plus a genetically distinct later-onset form averaging ~7 years at diagnosis) — primary inherited eye concern screened via both DNA testing and routine specialist eye exams",
+      "Patellar luxation (slipping kneecaps) — established pre-breeding clinical screening priority in this small 4-to-7-kg breed, managed via weight control, medication, or surgery in severe cases",
+      "Cherry eye (prolapsed third-eyelid gland) and occasional eyelid or corneal irritation (distichiasis, entropion) — treatable eye issues noted in veterinary guidance",
+      "Isolated renal dysplasia (progressive juvenile nephropathy / PNP) — noted in sporadic Nordic cases, making unexplained excess thirst or urination in young dogs worth prompt veterinary evaluation",
+      "Small-breed dental tartar buildup (calling for regular toothbrushing) and careful genetic-diversity management in a modest breeding population"
     ],
 
     preventiveCare: [
-      "Verify documented public pre-breeding health clearances for both parents: *FAM161A* PRA3 DNA test, current specialist veterinary ophthalmologist eye examination (crucial because non-PRA3 forms of PRA also occur), clinical patellar luxation evaluation, and thoughtful genetic-diversity / low-inbreeding planning.",
-      "Keep adults strictly trim at 4 to 7 kg to minimize stress on patellas and joints, brush teeth several times weekly, and clean pendant ears regularly.",
-      "Schedule annual veterinary wellness exams including ophthalmic checks—monitoring for night-vision hesitation, clumsiness in dim light, eye discharge, or sudden hind-leg skipping.",
-      "Protect from severe heat and humidity during summer walks, trim excess hair under paw pads for safe indoor footing, and maintain core vaccinations and parasite prevention."
+      "Confirm documented pre-breeding clearances for both parents: *FAM161A* PRA3 DNA test, current specialist veterinary ophthalmologist exam (essential because non-PRA3 forms of PRA also exist), clinical patellar luxation check, and low-inbreeding mating choices.",
+      "Keep adults lean at 4 to 7 kg to protect kneecaps and joints, brush teeth several times a week, and clean drop ears routinely.",
+      "Book annual veterinary wellness exams including eye checks—watching for dim-light hesitation, eye discharge, or sudden hind-leg skipping.",
+      "Guard against heat and humidity during summer walks, trim excess hair beneath paw pads for safe indoor footing, and keep vaccinations and parasite prevention current."
     ],
 
     recommendedScreenings: [
-      "Progressive Retinal Atrophy Type 3 (PRA3; *FAM161A* `c.1758-15_1758-16ins238`) DNA test prior to breeding (core British Best Practice screening)",
-      "Specialist veterinary ophthalmologist eye examination prior to breeding and periodically through adulthood (core North American, British, and Nordic screening — essential to detect both PRA3 and genetically distinct late-onset PRA forms)",
-      "Clinical patellar luxation evaluation prior to breeding (core North American screening)",
-      "Genetic-diversity / inbreeding coefficient management prior to breeding (core British Good Practice priority)"
+      "Progressive Retinal Atrophy Type 3 (PRA3; *FAM161A* `c.1758-15_1758-16ins238`) DNA test before breeding",
+      "Specialist veterinary ophthalmologist eye examination before breeding and periodically through adulthood (vital to catch both PRA3 and genetically distinct late-onset PRA forms)",
+      "Clinical patellar luxation evaluation before breeding",
+      "Pedigree and genetic-diversity planning before breeding"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly (ideally daily) using canine enzymatic toothpaste and schedule regular veterinary dental cleanings to keep the slightly undershot mouth and evenly placed teeth healthy.",
+      "Brush teeth several times a week (ideally daily) using canine enzymatic toothpaste and schedule regular veterinary dental cleanings to keep the slightly undershot mouth and teeth healthy.",
 
     earCare:
-      "Comb the silky ear fringes weekly to prevent matting behind the ears and clean the medium pendant ear canals regularly with a gentle dog-specific ear cleanser to prevent infections.",
+      "Comb the silky ear fringes weekly to prevent tangles behind the ears and clean the medium pendant ear canals regularly with a gentle dog-safe ear cleanser.",
 
     skinCare:
-      "Brush and comb the flat silky double coat once or twice weekly (daily during heavy seasonal undercoat sheds), bathe only occasionally, never clip or shave the body coat, and trim only the hair beneath paw pads for traction."
+      "Brush and comb the flat silky double coat once or twice weekly (daily during heavy seasonal undercoat drops), bathe only occasionally, never clip or shave the body coat, and trim only the fur beneath paw pads for traction."
   },
 
   suitability: {
@@ -315,74 +314,76 @@ export const tibetan_spaniel: Breed = {
     apartmentLiving: true,
 
     idealFor: [
-      "Apartment dwellers, retirees, active seniors, and attentive first-time or experienced owners who appreciate a humorous, independent, cat-like 4-to-7-kg companion",
-      "Families with gentle, respectful children wanting a sturdy, exceptionally long-lived small dog that enjoys both scenic walks and cozy couch time",
-      "Owners home much of the day who enjoy an alert windowsill watchdog and easy weekly silky-coat brushing"
+      "Apartment residents, retirees, active seniors, and attentive first-time or experienced owners looking for a witty, independent, cat-like 4-to-7-kg companion",
+      "Families with gentle, respectful children wanting a sturdy, unusually long-lived small dog that enjoys both scenic walks and sofa time",
+      "People home much of the day who enjoy an alert windowsill watchdog and straightforward weekly silky-coat brushing"
     ],
 
     notIdealFor: [
-      "Owners away at work all day leaving a deeply bonded companion isolated for long hours",
-      "People expecting instant robot-like off-leash obedience or a dog that effusively greets every stranger at the door",
-      "Extremely noise-sensitive apartments where alert barking at hallway or street activity cannot be managed, or homes with rough toddlers"
+      "Owners away all workday who would leave a closely bonded companion alone for long stretches",
+      "Anyone expecting instant off-leash obedience or a dog that eagerly rushes up to greet every stranger",
+      "Very noise-sensitive apartments where windowsill alert barking cannot be guided, or homes with rough toddlers"
     ]
   },
 
   funFacts: [
-    "In a landmark 2024 UK longevity study analyzing 584,734 companion dogs across 155 purebreds, the Tibetan Spaniel ranked second longest-lived breed overall with an extraordinary median survival of 15.2 years—trailing only the Lancashire Heeler (15.4 years).",
-    "Despite its name, the Tibetan Spaniel is not a Western hunting spaniel at all: it is an ancient Himalayan monastery sentinel and 'little lion' (*Simkhyi*) closely linked to Pekingese, Pug, and Lhasa Apso traditions, nicknamed 'spaniel' by early European travellers simply because it resembled small toy spaniels.",
-    "For more than 2,000 years, Tibetan Spaniels perched atop the high walls of Tibetan Buddhist monasteries to spot approaching wolves or strangers and sound the alarm for the monks and giant Tibetan Mastiffs below—an instinct that lives on today as an irresistible love of windowsills and sofa backs.",
-    "Historically considered too sacred to be bought or sold, Tibetan Spaniels left Himalayan monasteries strictly as honoured gifts to esteemed friends and visiting dignitaries before establishing modern Western lines in Britain after World War II.",
-    "In 2014, geneticists pinpointed an intronic SINE insertion in the *FAM161A* gene causing late-onset PRA3 in both Tibetan Spaniels and Tibetan Terriers (explaining 63% of tested Tibetan Spaniel cases)—while also discovering a second later-onset PRA form, showing why DNA testing and regular eye exams work best together."
+    "In a 2024 UK longevity study of 584,734 companion dogs covering 155 purebreds, the Tibetan Spaniel placed second longest-lived overall with a median survival of 15.2 years—behind only the Lancashire Heeler (15.4 years).",
+    "Despite its name, the Tibetan Spaniel is not a Western gun-dog spaniel: it is an ancient Himalayan monastery lookout and 'little lion' (*Simkhyi*) connected to Pekingese, Pug, and Lhasa Apso traditions, nicknamed 'spaniel' by early European travellers simply for its toy-spaniel look.",
+    "For over 2,000 years, Tibetan Spaniels sat atop high Tibetan monastery walls watching for wolves and strangers and sounding the alarm for the monks and giant Tibetan Mastiffs below—a habit still visible today in their love of sofa backs and windowsills.",
+    "Historically regarded as too special to be bought or sold, Tibetan Spaniels left Himalayan monasteries strictly as honoured gifts to friends and visiting dignitaries before modern Western breeding took root in Britain after World War II.",
+    "In 2014, researchers identified an intronic SINE insertion in the *FAM161A* gene causing late-onset PRA3 in both Tibetan Spaniels and Tibetan Terriers (explaining 63% of tested Tibetan Spaniel cases)—while also uncovering a second later-onset PRA form, underlining why DNA testing and regular eye exams complement each other."
   ],
 
   faq: [
     {
       question: "What is a Tibetan Spaniel?",
       answer:
-        "The Tibetan Spaniel ('Tibbie') is an ancient, small, silky-coated Himalayan companion breed from Tibet's Buddhist monasteries—not a Western gun-dog spaniel—prized for its lion-like neck shawl, curled plumed tail, alert windowsill sentinel instincts, witty cat-like independence, and remarkable longevity."
+        "The Tibetan Spaniel ('Tibbie') is an ancient, small, silky-coated companion breed from Tibet's Himalayan Buddhist monasteries—not a Western hunting spaniel—celebrated for its lion-like neck shawl, plumed curled tail, alert windowsill lookout habits, independent charm, and exceptional lifespan."
     },
     {
       question: "How tall and heavy is a Tibetan Spaniel?",
       answer:
-        "Adult Tibetan Spaniels stand about 25 cm at the withers and ideally weigh 4 to 7 kg in a well-balanced, slightly rectangular frame."
+        "Adult Tibetan Spaniels measure about 25 cm at the withers and ideally weigh 4 to 7 kg on a balanced, slightly rectangular frame."
     },
     {
       question: "How long does a Tibetan Spaniel live?",
       answer:
-        "It is one of the longest-lived dog breeds in the world: typical life expectancy is 12 to 15 years (often reaching 15+ years), and a 2024 UK study of 584,734 dogs ranked the Tibetan Spaniel second longest-lived of 155 purebreds with a median lifespan of 15.2 years."
+        "It is among the longest-lived dog breeds: typical lifespan is 12 to 15 years (often surpassing 15 years), and a 2024 UK study of 584,734 dogs ranked the Tibetan Spaniel second longest-lived of 155 purebreds with a median survival of 15.2 years."
     },
     {
       question:
         "Can a Tibetan Spaniel live in an apartment and how much exercise does it need?",
       answer:
-        "Yes—its compact 4-to-7-kg size and modest exercise needs (roughly 30 to 60 minutes of daily walks and play) make it an excellent apartment or house companion, provided you spend ample time at home and gently manage its natural watchdog barking from windowsills."
+        "Yes—its compact 4-to-7-kg size and modest exercise needs (about 30 to 60 minutes of daily walks and play) suit apartments and houses alike, as long as someone is home often and natural windowsill alert barking is gently managed."
     },
     {
       question:
         "How much grooming and shedding should I expect from a Tibetan Spaniel?",
       answer:
-        "Despite its luxurious look, the flat silky double coat is easier to maintain than many long-coated breeds: brush once or twice weekly (especially behind the ears, armpits, and tail) and daily during heavy once- or twice-yearly seasonal sheds. Never shave or trim the body coat—only trim excess hair beneath the paw pads for traction."
+        "Its flat silky double coat is simpler to care for than many long-coated breeds: brush once or twice a week (focusing behind the ears, armpits, and tail) and daily during heavy once- or twice-yearly seasonal sheds. Never clip or shave the body coat—trim only the excess hair beneath the paw pads for traction."
     },
     {
       question:
         "Are Tibetan Spaniels good with children, other pets, and training?",
       answer:
-        "They are affectionate, cheerful, and loyal with respectful children and generally friendly with other dogs and pets when socialized early, though naturally reserved with strangers. Bright yet proudly independent, they respond best to patient, humorous, treat-based positive training and should always stay leashed or fenced outdoors."
+        "They are warm, cheerful, and loyal with respectful children and usually sociable with other dogs and pets when socialized early, though naturally reserved around strangers. Clever yet independent, they respond best to patient, humorous, treat-based positive training and should always stay leashed or fenced outside."
     },
     {
       question:
         "Why do Tibetan Spaniels love sitting on sofa backs and windowsills?",
       answer:
-        "Over two millennia as monastery lookouts perched high on Tibetan walls watching for wolves and travellers ingrained a deep fondness for elevated vantage points—modern Tibbies instinctively claim sofa backs, armchairs, and windowsills to survey their household."
+        "More than two millennia of perching atop high Tibetan monastery walls to spot wolves and travellers bred a lasting fondness for high vantage points—modern Tibbies instinctively climb onto sofa backs, armchairs, and windowsills to keep watch."
     },
     {
       question: "What are the main health concerns for a Tibetan Spaniel?",
       answer:
-        "Overall an exceptionally healthy, long-lived breed, the primary documented priorities are Progressive Retinal Atrophy (including *FAM161A* PRA3—screened via both DNA testing and routine specialist eye exams because a second later-onset PRA form also occurs), patellar luxation, cherry eye, isolated cases of renal dysplasia, small-breed dental tartar, and preserving genetic diversity."
+        "Overall an unusually sturdy, long-lived breed, its main documented priorities are Progressive Retinal Atrophy (including *FAM161A* PRA3—screened with both DNA tests and regular specialist eye exams because a second later-onset PRA form also occurs), patellar luxation, cherry eye, isolated cases of renal dysplasia, small-breed dental tartar, and maintaining genetic diversity."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
+    "the-dog-api",
     "fci-tibetan-spaniel-official-standard",
     "fci-tibetan-spaniel-nomenclature",
     "rkc-tibetan-spaniel-breed-standard",
@@ -400,11 +401,16 @@ export const tibetan_spaniel: Breed = {
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
-      note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Taxon record: Canis lupus familiaris Linnaeus, 1758 (ITIS TSN 726821)."
+        }
+      ],
+      verifiedOn: "2026-12-15",
+      note: "Verified domestic dog scientific name from NatureServe Explorer."
     },
 
     alternateNames: {
@@ -419,10 +425,15 @@ export const tibetan_spaniel: Breed = {
           id: "akc-tibetan-spaniel-breed-profile",
           role: "verified",
           locator: "Uses common affectionate nickname 'Tibbie'."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names ('Tibbie')."
         }
       ],
-      verifiedOn: "2026-12-13",
-      note: "Verified from FCI Nomenclature No. 231 and AKC alongside traditional Tibetan name Simkhyi ('Lion Dog')."
+      verifiedOn: "2026-12-15",
+      note: "Verified from FCI Nomenclature No. 231, AKC, and The Dog API alongside traditional Tibetan name Simkhyi ('Lion Dog')."
     },
 
     group: {
@@ -442,11 +453,16 @@ export const tibetan_spaniel: Breed = {
           id: "akc-tibetan-spaniel-breed-profile",
           role: "verified",
           locator: "AKC Non-Sporting Group."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.breed_group ('Non-Sporting')."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "Simplified to 'Non-Sporting' in user-facing text without registry or trial terminology per Rule 5."
     },
 
     origin: {
@@ -461,9 +477,14 @@ export const tibetan_spaniel: Breed = {
           id: "fci-tibetan-spaniel-nomenclature",
           role: "verified",
           locator: "Country of origin: Tibet (China); Country of patronage: GREAT BRITAIN."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.origin ('Tibet')."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
         "Origin (Tibet [China] / Himalayan monasteries) and patronage (Great Britain) verified directly from FCI Standard No. 231 and Nomenclature No. 231."
     },
@@ -500,11 +521,16 @@ export const tibetan_spaniel: Breed = {
           id: "petmd-tibetan-spaniel-health-care-2024",
           role: "verified",
           locator: ">2,000-year Himalayan monastery sentinel history, 1898 English arrival, 1960s US arrival, treasured monastery gifts."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description, breed.history"
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
-        "Synthesized in original prose from FCI Standard No. 231 (2026), FCI Nomenclature No. 231, RKC Standard (2025), RKC Profile, AKC, SKK, and PetMD."
+        "Synthesized in original prose from FCI Standard No. 231 (2026), FCI Nomenclature No. 231, RKC Standard (2025), RKC Profile, AKC, SKK, PetMD, and The Dog API."
     },
 
     physical: {
@@ -519,11 +545,16 @@ export const tibetan_spaniel: Breed = {
           id: "rkc-tibetan-spaniel-breed-standard",
           role: "verified",
           locator: "Corroborates identical Great Britain patronage standard text plus whole-number metric height (about 25 cm) and weight (4 to 7 kg)."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "GET /breeds/{id}/colours lists 17 generic species-wide colours including merle (explicitly unacceptable in official standards)."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
-        "All anatomical features, harefeet, lion's mane, merle exclusion, and measurements follow RKC Patronage Standard (2025) and FCI Standard No. 231 (2026)."
+        "All anatomical features, harefeet, lion's mane, merle exclusion, and measurements follow RKC Patronage Standard (2025) and FCI Standard No. 231 (2026); The Dog API's generic 17-colour list (including unacceptable merle) was excluded."
     },
 
     "physical.height": {
@@ -543,11 +574,16 @@ export const tibetan_spaniel: Breed = {
           id: "fci-tibetan-spaniel-official-standard",
           role: "cited",
           locator: "FCI Standard No. 231 prints 'About 25,4 cm' (decimal conversion of legacy 10 inches)."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.height.metric lists 24-28 cm."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
-        "Preserved verbatim in published unit of centimetres (about 25 cm) from the Great Britain patronage standard (RKC 2025) and SKK."
+        "Preserved verbatim in published unit of centimetres (about 25 cm) from the Great Britain patronage standard (RKC 2025) and SKK; The Dog API lists a wider 24-28 cm range."
     },
 
     "physical.weight": {
@@ -564,14 +600,19 @@ export const tibetan_spaniel: Breed = {
           locator: "Vikt ca 4-7 kg."
         },
         {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.weight.metric (4-7 kg)."
+        },
+        {
           id: "fci-tibetan-spaniel-official-standard",
           role: "cited",
           locator: "FCI Standard No. 231 prints 'Ideal 4,1 to 6,8 kg' (decimal conversion of legacy 9–15 lb)."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
-        "Preserved verbatim in published unit of kilograms (4 to 7 kg) from the Great Britain patronage standard (RKC 2025) and SKK."
+        "Preserved verbatim in published unit of kilograms (4 to 7 kg) from the Great Britain patronage standard (RKC 2025), SKK, and The Dog API."
     },
 
     "physical.lifespanYears": {
@@ -588,6 +629,11 @@ export const tibetan_spaniel: Breed = {
           locator: "Average lifespan of 12-15 years."
         },
         {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span (12-15 years)."
+        },
+        {
           id: "pmc-mcmillan-2024-uk-dog-longevity",
           role: "verified",
           locator: "Sci Rep 2024 (PMC10834484): Median survival 15.2 years across UK dataset (#2 longest-lived of 155 purebreds)."
@@ -598,9 +644,9 @@ export const tibetan_spaniel: Breed = {
           locator: "Lifespan: Over 12 years."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
-        "Verified from AKC and PetMD (12–15 years), strongly corroborated by McMillan et al. (2024) median survival of 15.2 years and SKK noting 15 years is not uncommon."
+        "Verified from AKC, PetMD, and The Dog API (12–15 years), strongly corroborated by McMillan et al. (2024) median survival of 15.2 years and SKK noting 15 years is not uncommon."
     },
 
     "physical.sheddingLevel": {
@@ -617,7 +663,7 @@ export const tibetan_spaniel: Breed = {
           locator: "Sheds its profuse undercoat 1-2 times per year requiring daily brushing during seasonal sheds."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -635,7 +681,7 @@ export const tibetan_spaniel: Breed = {
           locator: "Minimal drooling level."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: "Wrinkle-free cushioned muzzle with hidden teeth and tongue keeps drooling minimal."
     },
 
@@ -656,9 +702,14 @@ export const tibetan_spaniel: Breed = {
           id: "skk-tibetansk-spaniel-profile",
           role: "verified",
           locator: "Independent mentality requiring humour and patience; enjoys both long walks and couch lounging; active into old age."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.temperament ('Intelligent, alert, independent, playful, confident, affectionate')."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -719,7 +770,7 @@ export const tibetan_spaniel: Breed = {
           locator: "Minimal to moderate daily exercise needs satisfied by short on-leash walks, outings, and play."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -750,7 +801,7 @@ export const tibetan_spaniel: Breed = {
           locator: "Small size and modest exercise needs make them great apartment or house dogs."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -763,7 +814,7 @@ export const tibetan_spaniel: Breed = {
           locator: "Town or country: Either; Size of garden: Small/medium garden."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -776,7 +827,7 @@ export const tibetan_spaniel: Breed = {
           locator: "Tibetan Himalayan origin; flat silky double coat with fine dense undercoat and blunt medium-length muzzle."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -789,7 +840,7 @@ export const tibetan_spaniel: Breed = {
           locator: "Considerations for Pet Parents: Explicitly notes they love attention and may not fit families away most of the day."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -802,7 +853,7 @@ export const tibetan_spaniel: Breed = {
           locator: "Feeding Guide: Complete balanced diet, 2 measured adult meals/day, at least 3 puppy meals/day to prevent hypoglycemia, no unprescribed supplements."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: "Directly grounded in veterinarian-reviewed PetMD feeding and hypoglycemia-prevention guidance."
     },
 
@@ -815,7 +866,7 @@ export const tibetan_spaniel: Breed = {
           locator: "Puppies: at least 3 meals/day to prevent hypoglycemia; adults: 2 measured meals/day."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: "Directly grounded in veterinarian-reviewed PetMD feeding schedule."
     },
 
@@ -830,7 +881,7 @@ export const tibetan_spaniel: Breed = {
         {
           id: "pmc-downs-2014-tibetan-spaniel-fam161a-pra3",
           role: "verified",
-          locator: "PLoS One 2014 (PMC3976383, PMID 24705771): Autosomal-recessive intronic SINE insertion in FAM161A (c.1758-15_1758-16ins238) causing late-onset PRA3 (~5 yr typical diagnosis; 22/35 [63%] tested cases, 15% carriers in controls), plus genetically distinct later-onset PRA form (mean 7.01 yr)."
+          locator: "PLoS One 2014 (PMC3976383, PMID 24705771): Autosomal-recessive intronic SINE insertion in FAM161A (c.1758-15_1758-16ins238) causing exon-skipping and late-onset PRA3 (~5 yr typical diagnosis; 22/35 [63%] tested cases, 15% carriers in controls), plus genetically distinct later-onset PRA form (mean 7.01 yr)."
         },
         {
           id: "rkc-tibetan-spaniel-breed-profile",
@@ -853,7 +904,7 @@ export const tibetan_spaniel: Breed = {
           locator: "Sound longevity (15 yr not uncommon); SKK PRA eye program; isolated PRA and renal dysplasia (PNP) cases."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
         "Synthesizes McMillan et al. (2024) longevity study, Downs & Mellersh (2014) FAM161A PRA3 genomics, RKC Best/Good Practice, TSCA/AKC screening requirements, SKK, and PetMD without naming clubs or registries in user-facing text."
     },
@@ -887,7 +938,7 @@ export const tibetan_spaniel: Breed = {
           locator: "Genetic diversity priority and PRA3/eye scheme"
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
         "Stratifies genetically proven FAM161A PRA3 and heterogeneous PRA alongside patellar luxation, cherry eye, isolated renal dysplasia, dental care, and genetic diversity."
     },
@@ -934,7 +985,7 @@ export const tibetan_spaniel: Breed = {
           locator: "Confirms genetic heterogeneity of PRA in Tibetan Spaniels, necessitating both FAM161A PRA3 DNA testing and clinical ophthalmologist exams."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
         "Summarizes RKC, TSCA/AKC, and SKK official pre-breeding testing frameworks without naming clubs or registries in user-facing prose."
     },
@@ -961,7 +1012,7 @@ export const tibetan_spaniel: Breed = {
           locator: "Ear Care: Comb ear fringes weekly to prevent matting and clean ears often with dog-specific ear cleaner to prevent infections."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: "Directly grounded in veterinarian-reviewed PetMD ear-care guidance."
     },
 
@@ -979,7 +1030,7 @@ export const tibetan_spaniel: Breed = {
           locator: "Weekly brushing and daily brushing during 1-2 yearly seasonal undercoat drops."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: "Directly grounded in PetMD and SKK coat/skin guidance."
     },
 
@@ -1031,7 +1082,7 @@ export const tibetan_spaniel: Breed = {
           locator: "2014 FAM161A SINE insertion causing PRA3 in Tibetan Spaniels and Tibetan Terriers (63% of tested cases) plus a second later-onset PRA form."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: "Verified longevity, etymological, historical, behavioural, and canine-genetics facts."
     },
 
@@ -1069,11 +1120,11 @@ export const tibetan_spaniel: Breed = {
           locator: "Cherry eye, patellar luxation, PRA, non-Western spaniel ancestry"
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
         "FAQ answers synthesize FCI Standard No. 231, RKC, AKC, SKK, PetMD, Downs & Mellersh (2014), and McMillan et al. (2024) without naming clubs or registries in user-facing prose."
     }
   },
 
-  updatedOn: "2026-12-13"
+  updatedOn: "2026-12-15"
 };
