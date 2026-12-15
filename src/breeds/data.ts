@@ -368,6 +368,8 @@ import { griffon_belge } from "./griffon_belge";
 import { shetland_sheepdog } from "./shetland_sheepdog";
 import { pyrenean_sheepdog_smooth_faced } from "./pyrenean_sheepdog_smooth_faced";
 import { entlebucher_mountain_dog } from "./entlebucher_mountain_dog";
+import { magyar_agar } from "./magyar_agar";
+import { istrian_shorthaired_hound } from "./istrian_shorthaired_hound";
 
 
 export const breedData: readonly Breed[] = [
@@ -735,4 +737,6 @@ export const breedData: readonly Breed[] = [
   shetland_sheepdog,
   pyrenean_sheepdog_smooth_faced,
   entlebucher_mountain_dog,
+  magyar_agar,
+  istrian_shorthaired_hound,
 ];

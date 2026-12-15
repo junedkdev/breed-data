@@ -14,13 +14,12 @@ export const siberian_husky: Breed = {
     "Husky Siberiano"
   ],
 
-  group:
-    "Spitz and Primitive Types; Section 1 — Nordic Sledge Dogs (without working trial; also classified in the Working Group)",
+  group: "Nordic Sledge Dogs (Spitz and Primitive Types) and Working Group",
 
   origin: {
     country: "Russia and United States",
     region:
-      "Northeastern Siberia (Chukotka Peninsula, developed by the Chukchi people) and formalized in Alaska, United States"
+      "Northeastern Siberia (Chukotka Peninsula, developed by the Chukchi people) and formally established in Alaska, United States"
   },
 
   images: [
@@ -30,7 +29,7 @@ export const siberian_husky: Breed = {
         "https://commons.wikimedia.org/wiki/File:Siberian_Husky_(5743885083).jpg",
       title: "Siberian Husky (5743885083).jpg",
       description:
-        "An adult Siberian Husky outdoors displaying its medium-length dense double coat, high-set triangular thick furred erect ears, keen friendly expression, clean-cut athletic proportions, and classic northern spitz markings.",
+        "Adult Siberian Husky outdoors showing a thick medium-length double coat, high-set triangular ears, alert friendly expression, and classic northern spitz markings.",
       creator: "Helgi Halldórsson",
       uploader: "Russavia (transferred from Flickr)",
       capturedOn: "2011-05-21",
@@ -41,7 +40,7 @@ export const siberian_husky: Breed = {
       attribution:
         "Photo by Helgi Halldórsson, via Flickr / Wikimedia Commons, CC BY-SA 2.0. Source: https://commons.wikimedia.org/wiki/File:Siberian_Husky_(5743885083).jpg. License: https://creativecommons.org/licenses/by-sa/2.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-14"
+      metadataCheckedOn: "2026-12-15"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Siberian_Husky_(Unsplash).jpg",
@@ -49,7 +48,7 @@ export const siberian_husky: Breed = {
         "https://commons.wikimedia.org/wiki/File:Siberian_Husky_(Unsplash).jpg",
       title: "Siberian Husky (Unsplash).jpg",
       description:
-        "An adult Siberian Husky with bright blue almond-shaped eyes standing in winter snow, showcasing the breed's cold-weather double coat, distinctive facial mask, and Arctic endurance heritage.",
+        "Blue-eyed adult Siberian Husky standing in winter snow, highlighting its insulating double coat and distinctive facial mask.",
       creator: "Ellie Lord (ellie_lord)",
       uploader: "Fæ (imported from Unsplash)",
       capturedOn: "2016-02-15",
@@ -60,7 +59,7 @@ export const siberian_husky: Breed = {
       attribution:
         "Photo by Ellie Lord (ellie_lord), via Unsplash / Wikimedia Commons, CC0 1.0 Public Domain Dedication. Source: https://commons.wikimedia.org/wiki/File:Siberian_Husky_(Unsplash).jpg.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-14"
+      metadataCheckedOn: "2026-12-15"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Siberian_Husky_portrait_heterochromia.jpg",
@@ -68,7 +67,7 @@ export const siberian_husky: Breed = {
         "https://commons.wikimedia.org/wiki/File:Siberian_Husky_portrait_heterochromia.jpg",
       title: "Siberian Husky portrait heterochromia.jpg",
       description:
-        "Close-up portrait of an adult Siberian Husky demonstrating sectoral heterochromia (parti-coloured blue and brown irises), almond-shaped slightly oblique eyes, straight nasal bridge, and thick erect triangular ears.",
+        "Portrait of an adult Siberian Husky with sectoral heterochromia (parti-coloured blue and brown irises), almond-shaped eyes, straight nasal bridge, and thick erect ears.",
       creator: "Linda Kenney",
       uploader: "Flickr upload bot (Pharaoh Hound)",
       capturedOn: "2006-06-10",
@@ -79,27 +78,27 @@ export const siberian_husky: Breed = {
       attribution:
         "Photo by Linda Kenney, via Flickr / Wikimedia Commons, CC BY-SA 2.0. Source: https://commons.wikimedia.org/wiki/File:Siberian_Husky_portrait_heterochromia.jpg. License: https://creativecommons.org/licenses/by-sa/2.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-14"
+      metadataCheckedOn: "2026-12-15"
     }
   ],
 
   overview: {
     summary:
-      "The lightest and fastest of the classic Arctic sled dogs—a nimble, medium-sized, fox-brush-tailed endurance athlete standing 20 to 23.5 inches tall and weighing 35 to 60 pounds, iconic for its blue, brown, or bi-coloured eyes, naturally clean plush double coat, talkative howling charm, friendly pack spirit, and relentless urge to run.",
+      "The lightest and swiftest of the classic Arctic sled dogs—an agile, medium-sized endurance runner standing 20 to 23.5 inches tall and weighing 35 to 60 pounds, known for its plush low-odour double coat, blue, brown, or bi-coloured eyes, expressive howls, and sociable pack nature.",
 
     description:
-      "The Siberian Husky is a medium-sized, moderately compact, quick and light-footed Arctic working sled dog engineered for effortless long-distance endurance—hauling light loads at moderate speed over vast frozen expanses rather than heavy freighting. Standing 21 to 23.5 inches at the withers and weighing 45 to 60 pounds in males, and 20 to 22 inches and 35 to 50 pounds in females (heights over 23.5 inches in males or 22 inches in females are disqualifying), it is noticeably lighter and more agile than its burly cousin the Alaskan Malamute, with a slightly longer-than-tall rectangular body, deep strong chest flattened slightly at the sides for free stride, straight level back, well-furred oval snowshoe paws, and a round fox-brush tail carried in a graceful sickle curve over the back when alert (never snapped flat or tightly curled). Its medium-sized head pairs a slightly rounded tapering skull, defined stop, equal-length straight muzzle, scissor bite, and black, liver, flesh, or lighter-streaked 'snow nose' with thick high-set erect triangular ears and mildly oblique almond eyes in brown, blue, one of each, or parti-coloured—linked to a 98.6-kb duplication near *ALX4*. Clad in a naturally clean, low-odour medium-length double coat (straight smooth-lying guard hairs over a dense soft undercoat; never trimmed on the body) across black, gray, agouti, sable, red, and white in solid, masked, or piebald patterns (merle and brindle are disqualifying), the Siberian Husky is famously friendly, mischievous, vocal, and independent—demanding >2 hours of daily vigorous activity, escape-proof fencing, and comprehensive eye, hip, *SPS1*, and *SHPN1* health screening.",
+      "Built for stamina rather than heavy freighting, the Siberian Husky is a medium-sized, moderately compact sled dog designed to haul light loads at a steady pace across long frozen routes. Adult males measure 21 to 23.5 inches at the withers and weigh 45 to 60 pounds, while females measure 20 to 22 inches and weigh 35 to 50 pounds. Compared with the heavier Alaskan Malamute, the Siberian Husky is trimmer and quicker, with a slightly rectangular frame, a deep chest flattened slightly at the sides for unimpeded shoulder movement, a level back, oval fur-cushioned paws, and a rounded fox-brush tail carried in a sickle curve over the back when alert. Its finely chiselled head pairs a gently rounded skull, clear stop, straight muzzle of equal length, and scissor bite with high-set, thick triangular ears and mildly slanted almond eyes in brown, blue, one of each, or parti-coloured combinations—a trait linked to a 98.6-kb duplication near *ALX4*. Nose pigment may be black, liver, flesh in pure white dogs, or a lighter winter 'snow nose.' Its smooth-lying, medium-length double coat stays naturally clean and nearly odourless across black, gray, agouti, sable, red, and white patterns (merle and brindle do not belong to the breed). Friendly, vocal, clever, and independent, it needs more than two hours of daily activity, secure escape-proof fencing, and thorough eye, hip, *SPS1*, and *SHPN1* screening.",
 
     history:
-      "Created centuries ago in the extreme cold of northeastern Siberia by the indigenous Chukchi people, the Siberian Husky was selectively bred both to pull light sleds across immense frozen distances and to live peacefully inside family shelters—producing an endurance athlete renowned for friendly pack sociability and minimal food needs. Imported to Nome, Alaska in 1908 by Russian fur trader William Goosak for the All-Alaska Sweepstakes sled races, the compact 'Siberians' stunned skeptics with their speed and stamina. They achieved worldwide immortality during the 1925 Nome Serum Run, when a relay of sled-dog teams—anchored by Leonhard Seppala's Siberian Husky team (led by Togo across the longest, most perilous stretch) and Gunnar Kaasen's final team (led by Balto)—raced life-saving diphtheria antitoxin hundreds of miles through brutal sub-zero blizzards to save the isolated Alaskan town. Formally recognized in North America in 1930 (with its national parent society founded in 1938) and granted definitive international recognition in September 1966, the Siberian Husky remains one of the world's most beloved yet demanding working companions.",
+      "Generations ago, the Chukchi people of northeastern Siberia bred this hardy sled dog to travel long distances across harsh tundra on modest rations while living peacefully alongside families in camp shelters. Russian fur trader William Goosak introduced the compact teams to Nome, Alaska in 1908 for the All-Alaska Sweepstakes, where their speed and staying power quickly silenced early doubters. The breed gained lasting international fame during the 1925 Nome Serum Run, when relay sled teams—including Leonhard Seppala's team led by Togo across the longest, most treacherous leg and Gunnar Kaasen's final team led by Balto—carried life-saving diphtheria antitoxin hundreds of miles through brutal winter storms. North American recognition arrived in 1930, a national breed club followed in 1938, and international recognition was finalized in September 1966.",
 
     originalPurpose:
-      "Endurance Arctic pack sled dog developed by the Chukchi people of northeastern Siberia to haul light loads at moderate speed over vast frozen distances while serving as a gentle, cooperative family and camp companion.",
+      "Arctic endurance sled dog bred by the Chukchi people of northeastern Siberia to pull light loads at moderate speed over vast distances while serving as a gentle, sociable camp companion.",
 
     currentRoles: [
-      "Long-distance and mid-distance sled-dog racing, skijoring, bikejoring, dryland carting, and canicross athlete",
-      "Athletic trail-running, hiking, agility, rally, and conformation competitor",
-      "Playful, vocal, affectionate family companion strictly for highly active, escape-ready households"
+      "Distance and mid-distance sled-dog racing, skijoring, bikejoring, dryland carting, and canicross partner",
+      "Trail-running, hiking, agility, and rally companion",
+      "Affectionate, vocal, high-energy family pet for active households with secure fencing"
     ]
   },
 
@@ -136,39 +135,39 @@ export const siberian_husky: Breed = {
     },
 
     coatType:
-      "Medium-length, naturally clean, low-odour insulating double coat consisting of straight, smooth-lying guard hairs (never harsh, long, shaggy, or standing off the body) supported by a soft, dense woolly undercoat (normal to shed completely during seasonal blows); trimming is permissible ONLY on whiskers and around/between the feet and toes—never shave or clip the body coat.",
+      "Medium-length, low-odour insulating double coat with straight, smooth-lying guard hairs over a soft, dense woolly undercoat that sheds out seasonally; never shave or clip the body coat, limiting any neatening strictly to whiskers and fur around the feet and toes.",
 
     coatLength: "Medium",
 
     coatColors: [
-      "All ranges of black, gray, agouti, sable, red (copper), and pure white—solid or shaded, commonly paired with striking symmetrical or asymmetrical white markings, facial masks, spectacles, saddle-back, or piebald patterns (no preference among allowable colours)",
-      "Merle (marbled dark patches on lighter background of same colour) and brindle (vertical tiger striping) patterns are strictly unacceptable and disqualifying"
+      "All shades of black, gray, agouti, sable, red (copper), and pure white—solid or shaded, often paired with white markings, facial masks, spectacles, saddle patterns, or piebald spotting",
+      "Merle and brindle coat patterns are not acceptable in the breed"
     ],
 
     sheddingLevel:
-      "Very high seasonally (moderate year-round); blows its dense woolly undercoat dramatically twice yearly in spring and autumn, requiring daily undercoat-rake brushing during heavy sheds",
+      "Moderate year-round and very heavy twice a year, when the dense woolly undercoat blows out in spring and autumn",
 
     droolingLevel:
-      "Low; clean, well-pigmented, close-fitting lips keep everyday drooling minimal",
+      "Low; tight, well-pigmented lips keep everyday drooling minimal",
 
     distinctiveFeatures: [
-      "Medium-sized, moderately compact, nimble endurance sled dog—noticeably lighter and faster than heavy freighting breeds like the Alaskan Malamute, with body length slightly exceeding withers height and elbow-to-ground slightly exceeding elbow-to-withers",
-      "Height at the withers of 21 to 23.5 inches for males and 20 to 22 inches for females (males over 23.5 inches and females over 22 inches are disqualifying)",
-      "Adult weight of 45 to 60 pounds for males and 35 to 50 pounds for females in lean, muscular working condition",
-      "Almond-shaped, mildly oblique eyes in brown, blue, complete heterochromia (one brown, one blue), or sectoral heterochromia (parti-coloured)—blue eyes and heterochromia driven primarily by a 98.6-kb tandem duplication near *ALX4* on chromosome 18",
-      "Medium-sized, thick, well-furred, high-set erect triangular ears, equal nose-to-stop and stop-to-occiput head length, complete scissor bite, and black, liver, flesh (in white dogs), or acceptable lighter-streaked 'snow nose'",
-      "Round, well-furred fox-brush tail carried in a graceful sickle curve over the back when alert (never snapped flat or tightly curled) and compact oval fur-cushioned snowshoe paws",
-      "Effortless, smooth, single-tracking moderately fast trot and medium-length smooth-lying double coat in all shades of black, gray, agouti, sable, red, or white (merle and brindle disqualifying)"
+      "Lean, moderately compact endurance build that is lighter and faster than heavy freighting breeds, with body length slightly exceeding height at the withers",
+      "Withers height of 21 to 23.5 inches for males and 20 to 22 inches for females",
+      "Working weight of 45 to 60 pounds for males and 35 to 50 pounds for females",
+      "Slightly oblique almond eyes in brown, blue, complete heterochromia, or sectoral heterochromia—linked to a 98.6-kb duplication near *ALX4* on chromosome 18",
+      "High-set, thick, well-furred triangular erect ears, equal skull-to-stop and stop-to-nose proportions, complete scissor bite, and black, liver, flesh, or lighter winter 'snow nose' pigmentation",
+      "Well-furred fox-brush tail carried in a graceful sickle curve over the back when alert, paired with compact oval snowshoe paws",
+      "Smooth, effortless single-tracking trot and medium-length double coat in black, gray, agouti, sable, red, or white (never merle or brindle)"
     ]
   },
 
   temperament: {
     traits: [
-      "Friendly, gentle, outgoing, mischievous, and deeply pack-oriented—warm and affectionate with family members, generally cheerful with children (under supervision), and sociable with other dogs",
-      "Indifferent watchdog lacking possessive territorial guarding instincts: greets most strangers amiably rather than protecting property",
-      "Famously talkative and theatrical—communicating with expressive howls, 'woos,' singing, chirps, and barks rather than quiet stoicism",
-      "Exceptionally smart, independent thinker and notorious escape artist—driven by an intense running urge and high prey drive toward squirrels, cats, poultry, and small wildlife, making off-leash freedom unsafe outside tall, dig-proof fencing",
-      "High-energy and easily bored indoors: without vigorous daily runs and brainwork, readily resorts to howling, chewing furniture, excavating yards, and scaling or digging under fences"
+      "Friendly, gentle, outgoing, and pack-oriented—affectionate with family, good-natured with supervised children, and usually sociable with other dogs",
+      "Poor watchdog with little territorial guarding drive, tending to welcome strangers rather than challenge them",
+      "Notoriously vocal and expressive, communicating through howls, 'woos,' singing, and chirps",
+      "Clever, independent, and an adept escape artist with strong running instincts and high prey drive toward cats, squirrels, and poultry—unsafe off-leash outside tall, dig-proof fencing",
+      "Restless if under-exercised: boredom indoors quickly leads to chewing, digging, howling, and fence-scaling"
     ],
 
     scores: {
@@ -187,7 +186,7 @@ export const siberian_husky: Breed = {
   care: {
     exercise: {
       level:
-        "Very high; an Arctic endurance runner built to cover vast distances daily, mature adults require 90 to 120 minutes daily of vigorous leashed running, hiking, sledding/bikejoring, and mental stimulation to stay calm and non-destructive indoors",
+        "Very high; built to cover long distances daily, adults typically need 90 to 120 minutes of vigorous leashed running, hiking, pulling sports, and mental engagement each day",
 
       minutesPerDay: {
         min: 90,
@@ -195,10 +194,10 @@ export const siberian_husky: Breed = {
       },
 
       activities: [
-        "Daily brisk running, jogging, canicross, bikejoring, skijoring, and recreational sledding or dryland carting",
-        "Long leashed trail hikes and vigorous play inside a tall (6+ ft), dig-proof fenced yard",
-        "Brain-engaging dog sports: agility, rally, obedience, and interactive food-puzzle work",
-        "Always exercised on a secure leash or harness in open areas—never trusted off-leash near roads or small wildlife"
+        "Brisk running, canicross, bikejoring, skijoring, and recreational sledding or carting",
+        "Long leashed hikes and active play inside a tall (6+ ft), dig-proof fenced yard",
+        "Structured dog sports such as agility, rally, obedience, and food-puzzle enrichment",
+        "Keep on a secure leash or harness in unfenced spaces rather than relying on off-leash recall"
       ]
     },
 
@@ -206,31 +205,31 @@ export const siberian_husky: Breed = {
       level: "Moderate (high during twice-yearly coat blows)",
 
       brushing:
-        "Brush two to three times weekly with an undercoat rake and slicker brush to lift dead hair and distribute natural skin oils, shifting to daily de-shedding sessions during the massive spring and autumn undercoat blows; NEVER shave or clip the protective double coat.",
+        "Brush two to three times a week with an undercoat rake and slicker brush, increasing to daily de-shedding during heavy spring and autumn coat blows; never shave or clip the protective double coat.",
 
       bathing:
-        "Infrequent—Siberian Huskies are remarkably fastidious and carry almost no doggy odour, needing baths only occasionally when genuinely dirty or smelly.",
+        "Infrequent; this fastidious breed has minimal doggy odour and only needs a bath when visibly dirty or smelly.",
 
       notes: [
-        "Trim strong nails regularly, inspect erect furred ears periodically for debris or odour, wipe eye corners gently (especially on white faces) while watching for cloudiness or discharge, and brush teeth several times weekly.",
-        "Never shave a Husky for summer heat: its double coat insulates against both Arctic cold and summer sunburn/heat, and shaving can permanently damage coat regrowth.",
-        "Only light neatening around the feet/toes or whiskers is ever acceptable; body coat remains completely natural."
+        "Keep nails trimmed, check erect ears periodically for wax or odour, wipe eye corners gently, and brush teeth several times a week.",
+        "Do not shave the coat in summer—the double coat shields skin from heat and sunburn, and clipping can ruin regrowth.",
+        "Limit any trimming to whiskers and neatening fur between or around the toes."
       ]
     },
 
     training: {
       difficulty:
-        "Moderate to challenging; razor-sharp yet strongly independent and selective about obedience—demanding patient, consistent, fear-free positive reinforcement from puppyhood rather than heavy-handed authority",
+        "Moderate to challenging; quick to learn yet strongly independent, requiring patient, consistent, reward-based training from early puppyhood",
 
       tips: [
-        "Start consistent, short, upbeat reward-based training immediately in puppyhood (using high-value food treats before meals) to curb pulling, chewing, and excessive vocalizing early.",
-        "Practice rock-solid loose-leash walking and harness cues—Huskies were bred to lean into a leash and pull for miles.",
-        "Never rely on off-leash recall around wildlife, cats, or unfenced streets, no matter how polished indoor obedience seems.",
-        "Invest in escape-proof fencing (tall height plus buried dig-guards) and rotate puzzle toys and sports to keep its clever mind out of mischief."
+        "Begin short, upbeat, treat-motivated sessions early to manage leash pulling, chewing, and loud vocalizing.",
+        "Teach loose-leash manners and directional harness cues deliberately, since pulling is deeply instinctive.",
+        "Avoid trusting off-leash recall around wildlife, small pets, or open roads.",
+        "Use tall, dig-proof fencing and rotate puzzle feeders and active sports to prevent boredom."
       ],
 
       socialization:
-        "Thorough, positive puppy socialization with varied people, friendly dogs, everyday noises, and veterinary handling builds calm confidence—while remaining realistic that prey drive toward small animals is deeply hardwired."
+        "Early, positive exposure to varied people, friendly dogs, household sounds, and handling builds steady confidence, though strong prey drive toward small animals usually persists."
     },
 
     livingEnvironment: {
@@ -238,75 +237,75 @@ export const siberian_husky: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Cold, snowy, and four-season temperate climates—its dense double coat and fur-cushioned snowshoe paws thrive in freezing winters, while summer heat requires air-conditioned indoor shelter, abundant cool water, and early-morning/evening exercise",
-        "Best suited to a spacious house with a large, tall, dig-proof fenced yard; shared-wall apartments are a poor fit due to loud howling/singing and intense running needs",
-        "Deeply pack-oriented and happiest living indoors closely bonded with its family (or another compatible dog) rather than isolated outside"
+        "Thrives in cold, snowy, and temperate four-season climates thanks to its dense double coat and furred paws; in warm weather, provide air-conditioned indoor rest, fresh water, and cool-hour exercise",
+        "Best suited to a house with a large, tall, dig-proof fenced yard; apartments with shared walls are rarely practical due to loud howling and high running needs",
+        "Pack-minded and happiest living indoors alongside its family or a compatible canine companion"
       ],
 
       aloneTimeTolerance:
-        "Low; a classic pack dog that quickly turns to loud howling, destructive chewing, or ingenious escape attempts when left bored and alone."
+        "Low; extended isolation or boredom often triggers loud howling, indoor chewing, and escape attempts."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced active working-dog commercial or veterinarian-formulated food matched to life stage (puppy under 1 year, adult, or senior 7+ years) and daily exercise level.",
+      "Complete, balanced commercial or veterinarian-guided working-dog diet tailored to life stage (puppy under 1 year, adult, or senior 7+ years) and daily activity.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured small meals daily until roughly six months of age on a balanced puppy growth formula.",
+        "Three to four measured meals per day on a balanced puppy formula until about six months of age.",
       adult:
-        "Two to three smaller measured meals daily on a strict schedule (never free-feeding) to match efficient sled-dog metabolism and prevent obesity.",
+        "Two to three measured meals per day on a set schedule (avoid free-feeding) to match efficient sled-dog metabolism and maintain lean condition.",
       senior:
-        "Two smaller portion-controlled meals daily on a senior formula (from ~7 years onward) calibrated for lower senior metabolism."
+        "Two smaller measured meals per day on a senior diet (from around 7 years) adjusted for reduced activity."
     },
 
     guidelines:
-      "Siberian Huskies evolved on sparse Arctic rations and possess a remarkably efficient metabolism—measure every meal carefully rather than leaving food out all day, keeping mature adults strictly lean and muscular within 35 to 60 pounds. Because Huskies are the single breed most predisposed to Syndrome I zinc-responsive dermatosis (impaired intestinal zinc absorption), watch for crusting or scaling around the eyes, mouth, or paw pads and consult a veterinarian promptly rather than experimenting with unguided mineral doses. Keep clean fresh water continuously available.",
+      "Siberian Huskies evolved on modest Arctic rations and utilize calories efficiently, so measure meals carefully rather than leaving food out all day and keep mature adults lean within 35 to 60 pounds. Because this breed is uniquely prone to Syndrome I zinc-responsive dermatosis (reduced intestinal zinc absorption), watch for crusting or scaling around the eyes, lips, or paw pads and seek veterinary advice rather than self-supplementing. Always keep fresh water available.",
 
     considerations: [
-      "Avoid free-feeding and adjust calories realistically between heavy winter running seasons and quieter hot-weather periods.",
-      "Never add unsupervised high-calcium or unbalanced supplements—calcium excess can further impair intestinal zinc absorption in susceptible Huskies.",
-      "Transition gradually between diet formulas over five to seven days."
+      "Adjust daily portions between heavy winter exercise and lighter warm-weather routines to prevent weight gain.",
+      "Avoid unguided high-calcium or mineral supplements that can interfere with zinc absorption.",
+      "Switch between foods gradually over five to seven days."
     ],
 
-    note: "Exact daily gram portions depend on body weight (35 to 60 pounds) and running workload. Consult a veterinarian to establish exact daily rations."
+    note: "Exact daily gram amounts depend on individual weight (35 to 60 pounds) and workload; confirm specific rations with a veterinarian."
   },
 
   health: {
     overview:
-      "The Siberian Husky is generally a hardy, athletic, relatively long-lived working breed with a typical life expectancy of 12 to 14 years, often staying active well into its senior years. Five clearly documented hereditary and clinical priorities govern ethical breeding and lifelong veterinary care: (1) Inherited Ocular Disorders (Juvenile Cataracts, Corneal Dystrophy, Primary Glaucoma / `PLA`, & `XLPRA1`) — eye health is the single highest clinical priority across both North American (annual board-certified veterinary ophthalmologist exams from 12+ months) and British Good Practice frameworks (eye testing with gonioscopy for pectinate ligament abnormality [`PLA`]). Key conditions include juvenile/hereditary cataracts (emerging from a few months to ~6 years), stromal corneal dystrophy, painful primary glaucoma, and X-linked Progressive Retinal Atrophy 1 (`XLPRA1`) caused by a microdeletion in *RPGR* exon ORF15 (2002, predominantly affecting males with progressive night-to-day blindness); (2) Autosomal-Recessive Neurological Disorders (`SPS1` & `SHPN1`) — since February 2023, DNA tests developed by the University of Minnesota and UC Davis (required under September 2024 North American ethical breeding standards) screen for Siberian Husky Shaking Puppy Syndrome Type 1 (`SPS1`) (fully penetrant; puppy tremors at ~2 weeks that often improve temporarily before sudden death by age 2) and Siberian Husky Polyneuropathy Type 1 (`SHPN1`) (partially penetrant progressive peripheral neuropathy, distinct from *NDRG1*, *ARHGEF10*, *RAB3GAP1*, `AMPN`, and `AHE`). Ethical guidelines explicitly advise mating carriers to clear dogs rather than removing carriers so long-term genetic diversity is protected; (3) Hip Dysplasia (`HD`) — core pre-breeding radiographic evaluation across North American and British Best Practice frameworks (historically lower incidence than many similarly sized breeds, yet still screened routinely); (4) Zinc-Responsive Dermatosis (Syndrome I) — a 2001 multi-institution review of 41 canine cases established the Siberian Husky as the predominant breed affected by impaired intestinal zinc absorption, producing characteristic crusty/scaly periocular, perioral, and paw-pad skin lesions (parakeratosis on biopsy) that typically require lifelong veterinarian-guided oral elemental zinc supplementation; and (5) Hypothyroidism & Genetic Diversity / Conformation Watch — periodic thyroid monitoring (especially with chronic skin/ear signs or unexplained weight gain), prioritising genetic diversity (core British Good Practice pillar), and monitoring conformation.",
+      "The Siberian Husky is generally an athletic, sturdy breed with a typical lifespan of 12 to 14 years. Five documented hereditary and clinical areas anchor preventive care and responsible breeding: (1) Inherited Ocular Conditions — annual board-certified veterinary ophthalmologist exams (including gonioscopy for pectinate ligament abnormality [`PLA`] where recommended) screen for juvenile/hereditary cataracts, corneal dystrophy, primary glaucoma, and X-linked Progressive Retinal Atrophy 1 (`XLPRA1`), caused by an *RPGR* exon ORF15 microdeletion that primarily impairs night and then day vision in males; (2) Autosomal-Recessive Neurological Disorders (`SPS1` and `SHPN1`) — DNA tests released in February 2023 screen for Siberian Husky Shaking Puppy Syndrome Type 1 (`SPS1`, fully penetrant puppy tremors around 2 weeks that often ease briefly before sudden death by age 2) and Siberian Husky Polyneuropathy Type 1 (`SHPN1`, partially penetrant progressive peripheral neuropathy distinct from *NDRG1*, *ARHGEF10*, *RAB3GAP1*, `AMPN`, and `AHE`). Ethical breeding guidelines advise pairing carriers strictly with clear mates rather than discarding carriers, protecting genetic diversity; (3) Hip Dysplasia (`HD`) — evaluated radiographically prior to breeding, though overall incidence tends to be lower than in many similarly sized breeds; (4) Zinc-Responsive Dermatosis (Syndrome I) — a 41-case veterinary dermatology study established the Siberian Husky as the primary breed affected by impaired intestinal zinc absorption, causing crusty periocular, perioral, and paw-pad parakeratosis that generally responds to veterinarian-monitored lifelong oral zinc; and (5) Hypothyroidism & Genetic Diversity — occasional thyroid monitoring when weight gain, coat thinning, or recurrent skin/ear issues appear, alongside broad genetic-diversity stewardship.",
 
     commonConditions: [
-      "Inherited eye disorders — juvenile/hereditary cataracts (onset a few months to ~6 years), corneal dystrophy, primary glaucoma / pectinate ligament abnormality (`PLA` / goniodysgenesis), and X-linked Progressive Retinal Atrophy 1 (`XLPRA1`; *RPGR* exon ORF15 deletion, predominantly affecting males) — core annual specialist ophthalmic screening priorities",
-      "Siberian Husky Shaking Puppy Syndrome Type 1 (`SPS1`) — fatal autosomal-recessive fully penetrant neurological disorder (2-week puppy tremors resolving temporarily, followed by sudden death by age 2); DNA test available since February 2023 (core North American breeding requirement)",
-      "Siberian Husky Polyneuropathy Type 1 (`SHPN1`) — autosomal-recessive partially penetrant progressive peripheral neuropathy impairing gait (distinct from other breed neuropathies); DNA test available since February 2023 (core North American breeding requirement)",
-      "Zinc-responsive dermatosis (Syndrome I) — impaired intestinal zinc absorption in which the Siberian Husky is the predominant affected breed (2001 41-case study), causing periocular/perioral crusting and parakeratosis responsive to vet-guided oral zinc therapy",
-      "Hip dysplasia (`HD` — core radiographic pre-breeding evaluation) and hypothyroidism (slowed metabolism, weight gain, dull/thinning coat, recurrent skin/ear infections)"
+      "Inherited eye disorders — juvenile/hereditary cataracts, corneal dystrophy, primary glaucoma / pectinate ligament abnormality (`PLA`), and X-linked Progressive Retinal Atrophy 1 (`XLPRA1`, *RPGR* exon ORF15 deletion) — core annual specialist ophthalmic screening priorities",
+      "Siberian Husky Shaking Puppy Syndrome Type 1 (`SPS1`) — fatal autosomal-recessive neurological condition (tremors at ~2 weeks, sudden death by age 2) with a dedicated DNA test available since February 2023",
+      "Siberian Husky Polyneuropathy Type 1 (`SHPN1`) — autosomal-recessive progressive peripheral neuropathy affecting gait (distinct from other northern-breed neuropathies), DNA-testable since February 2023",
+      "Syndrome I zinc-responsive dermatosis — scientifically established breed predisposition to impaired intestinal zinc absorption, producing crusty/scaly facial and paw-pad lesions managed with vet-guided oral zinc",
+      "Hip dysplasia (`HD` — routine radiographic screening target) and hypothyroidism (periodic clinical risk)"
     ],
 
     preventiveCare: [
-      "Verify documented public pre-breeding health clearances for both parents across all core evaluations: annual board-certified veterinary ophthalmologist eye exam (including gonioscopy for PLA where recommended), radiographic hip dysplasia (`HD`) evaluation, `SPS1` DNA test, and `SHPN1` DNA test (mating carriers strictly to clear dogs to prevent affected pups while preserving genetic diversity).",
-      "Schedule annual veterinary wellness and eye exams throughout life—investigating any sudden eye cloudiness, squinting, redness, or night-vision hesitation immediately.",
-      "Inspect skin around the eyes, nose, lips, and paw pads for persistent crusting or scaling (flagging potential zinc-responsive dermatosis to your veterinarian before switching foods), and test thyroid levels if unexplained weight gain or coat thinning appears.",
-      "Keep adults strictly lean within 35 to 60 pounds, brush teeth regularly, maintain core vaccinations and parasite prevention, and never shave the protective double coat."
+      "Confirm documented pre-breeding health clearances for both parents: annual specialist eye examination (with gonioscopy for `PLA` where advised), radiographic hip dysplasia (`HD`) check, and `SPS1` and `SHPN1` DNA results (mating carriers only to clear dogs).",
+      "Maintain annual veterinary wellness and eye checks, seeking prompt care for any cloudiness, redness, squinting, or night-vision hesitation.",
+      "Watch skin around the eyes, mouth, and paw pads for persistent crusting (evaluating for zinc-responsive dermatosis with your veterinarian) and check thyroid function if unexplained lethargy, coat thinning, or weight gain develops.",
+      "Keep weight lean within 35 to 60 pounds, brush teeth regularly, stay current on vaccines and parasite control, and leave the double coat unshaved."
     ],
 
     recommendedScreenings: [
-      "Annual board-certified veterinary ophthalmologist eye examination starting at 12 months of age—plus gonioscopy for pectinate ligament abnormality (`PLA`) (core North American and British Good Practice screening)",
-      "Radiographic hip dysplasia (`HD`) evaluation prior to breeding (core North American and British Best Practice screening)",
-      "Siberian Husky Shaking Puppy Syndrome Type 1 (`SPS1`) DNA test prior to breeding (core North American ethical breeding requirement since 2024; carriers mated only to clear dogs)",
-      "Siberian Husky Polyneuropathy Type 1 (`SHPN1`) DNA test prior to breeding (core North American ethical breeding requirement since 2024; carriers mated only to clear dogs), plus genetic-diversity management (core British Good Practice pillar) and optional *RPGR* (`XLPRA1`) DNA awareness"
+      "Annual board-certified veterinary ophthalmologist exam from 12 months onward, plus gonioscopy for pectinate ligament abnormality (`PLA`)",
+      "Pre-breeding radiographic hip dysplasia (`HD`) evaluation",
+      "Siberian Husky Shaking Puppy Syndrome Type 1 (`SPS1`) DNA test prior to breeding (pairing carriers only with clear dogs)",
+      "Siberian Husky Polyneuropathy Type 1 (`SHPN1`) DNA test prior to breeding (pairing carriers only with clear dogs), alongside genetic-diversity planning and optional *RPGR* (`XLPRA1`) DNA awareness"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly with canine enzymatic toothpaste and schedule regular veterinary dental exams and professional cleanings as needed to keep the scissor bite free of plaque and tartar.",
+      "Brush teeth several times weekly with canine enzymatic toothpaste and schedule regular veterinary dental checks to keep the scissor bite healthy.",
 
     earCare:
-      "Inspect the thick, furred, erect triangular ears periodically and clean gently with a veterinarian-approved cleanser only if wax or debris accumulates (ear infections are relatively uncommon compared with drop-eared breeds).",
+      "Check the furred, erect ears periodically and clean gently with a veterinarian-recommended cleanser only if wax or debris builds up; ear infections are relatively infrequent.",
 
     skinCare:
-      "Brush two to three times weekly with an undercoat rake (daily during massive twice-yearly undercoat blows), bathe only infrequently for this naturally low-odour breed, never shave the double coat, and watch around the eyes, mouth, and paw pads for crusting suggestive of zinc-responsive dermatosis."
+      "Brush two to three times weekly with an undercoat rake (daily during seasonal coat blows), bathe only when needed, never shave the coat, and monitor periocular, perioral, and paw-pad skin for zinc-responsive crusting."
   },
 
   suitability: {
@@ -317,69 +316,69 @@ export const siberian_husky: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Highly active, experienced runners, hikers, sled-sport enthusiasts, and outdoorsy families living in a house with a large, tall, dig-proof fenced yard",
-      "Households ready for 90 to 120 minutes of daily vigorous exercise, patient positive training, dramatic seasonal shedding, and comical daily howling conversations",
-      "Multi-dog homes wanting a friendly, clean, low-odour Arctic pack companion"
+      "Experienced, energetic runners, hikers, sled-sport enthusiasts, and active families in houses with tall, dig-proof fenced yards",
+      "Owners prepared for 90 to 120 minutes of daily vigorous exercise, patient positive training, heavy seasonal shedding, and talkative howling",
+      "Multi-dog households looking for a friendly, low-odour, social pack companion"
     ],
 
     notIdealFor: [
-      "Shared-wall apartments, sedentary households, first-time owners expecting effortless off-leash obedience, or homes with unfenced/low-fenced yards",
-      "Neat freaks intolerant of massive twice-yearly fur clouds, or owners seeking a suspicious, protective guard dog",
-      "Households with free-roaming small pets (cats, rabbits, poultry) or owners leaving a pack dog alone all workday"
+      "Apartments with shared walls, low-activity homes, first-time owners wanting easy off-leash reliability, or yards with low/unsecured fencing",
+      "Households bothered by heavy seasonal coat blows or wanting an alert, protective guard dog",
+      "Homes with free-roaming small pets (cats, rabbits, poultry) or long daily stretches alone"
     ]
   },
 
   funFacts: [
-    "During the legendary 1925 Nome Serum Run, relay teams of Siberian Huskies—most famously Leonhard Seppala's team led by Togo and Gunnar Kaasen's final team led by Balto—hauled life-saving diphtheria antitoxin hundreds of miles across sub-zero Alaskan blizzards, earning a permanent bronze statue in New York's Central Park.",
-    "In 2018, the largest canine genome-wide association study to date (over 6,000 dogs) cracked the genetic secret behind the Siberian Husky's iconic blue and bi-coloured eyes: a 98.6-kilobase duplication directly upstream of the *ALX4* gene on chromosome 18, carried by 100% of tested blue-eyed purebred Huskies in the discovery cohort.",
-    "Despite sporting one of dogdom's thickest winter coats, Siberian Huskies are remarkably cat-like and fastidious—grooming themselves cleanly and carrying virtually zero 'doggy' odour, while their lighter-streaked winter 'snow nose' is completely accepted alongside black or liver noses.",
-    "Rather than barking repeatedly like classic watchdogs, Siberian Huskies are famous theatrical talkers—greeting owners and protesting boredom with melodic howls, 'woos,' and full-volume singing debates.",
-    "Two breed-specific hereditary neurological disorders—Shaking Puppy Syndrome Type 1 (`SPS1`) and Siberian Husky Polyneuropathy Type 1 (`SHPN1`)—only gained dedicated DNA tests in February 2023, allowing modern breeders to prevent affected puppies while keeping healthy carriers in clear-paired breeding lines to safeguard genetic diversity."
+    "In the 1925 Nome Serum Run, Siberian Husky relay teams—including Leonhard Seppala's team led by Togo and Gunnar Kaasen's team led by Balto—raced diphtheria antitoxin across hundreds of miles of Alaskan blizzards, a feat later honoured by a bronze statue in New York's Central Park.",
+    "A 2018 genomic study of over 6,000 dogs traced the Siberian Husky's signature blue and bi-coloured eyes to a 98.6-kb duplication near the *ALX4* gene on chromosome 18, present in 100% of tested blue-eyed purebred Huskies in the discovery group.",
+    "Despite its thick Arctic coat, the Siberian Husky grooms itself cleanly and carries almost no typical 'doggy' odour, while a lighter-streaked winter 'snow nose' is completely normal.",
+    "Instead of repetitive guard barking, Huskies are famous vocal performers—expressing excitement or boredom through melodic howls, 'woos,' and dramatic 'singing.'",
+    "Dedicated DNA tests for two breed-specific neurological conditions—`SPS1` and `SHPN1`—only became available in February 2023, helping breeders prevent affected puppies while keeping healthy carriers in clear-paired lines."
   ],
 
   faq: [
     {
       question: "What is a Siberian Husky?",
       answer:
-        "The Siberian Husky is a medium-sized, nimble, enduring Arctic sled dog originally bred by the Chukchi people of northeastern Siberia and formalized in Alaska—famed for its plush double coat, striking blue, brown, or bi-coloured eyes, friendly pack nature, theatrical howling voice, and heroic 1925 Nome Serum Run legacy."
+        "The Siberian Husky is a medium-sized, fast, enduring Arctic sled dog developed by the Chukchi people of northeastern Siberia and formalized in Alaska—celebrated for its plush double coat, striking blue, brown, or bi-coloured eyes, friendly pack temperament, vocal howls, and role in the 1925 Nome Serum Run."
     },
     {
       question: "How tall and heavy is a Siberian Husky?",
       answer:
-        "Adult males stand 21 to 23.5 inches at the withers and weigh 45 to 60 pounds, while adult females stand 20 to 22 inches and weigh 35 to 50 pounds (dogs over 23.5 inches and bitches over 22 inches are disqualifying in show rings)."
+        "Adult males stand 21 to 23.5 inches at the withers and weigh 45 to 60 pounds, while adult females stand 20 to 22 inches and weigh 35 to 50 pounds (heights above 23.5 inches in males and 22 inches in females fall outside typical breed limits)."
     },
     {
       question: "How long does a Siberian Husky live?",
       answer:
-        "Generally a hardy, athletic working breed, the Siberian Husky has a typical life expectancy of 12 to 14 years—often remaining active well into its senior years with lean nutrition and preventive veterinary care."
+        "A generally sturdy working breed, the Siberian Husky typically lives 12 to 14 years and often stays active well into its senior years with lean feeding and routine veterinary care."
     },
     {
       question: "How is a Siberian Husky different from an Alaskan Malamute?",
       answer:
-        "The Siberian Husky is considerably smaller, lighter (35 to 60 pounds), and faster—built to pull light loads at moderate speed over great distances—and can have blue, brown, or bi-coloured eyes; the Alaskan Malamute is far larger, heavier-boned, built for heavy freight hauling, and strictly brown-eyed."
+        "The Siberian Husky is noticeably smaller, lighter (35 to 60 pounds), and quicker—built for distance at moderate speed—and can have blue, brown, or bi-coloured eyes. The Alaskan Malamute is heavier-boned, larger, built for heavy freight hauling, and strictly brown-eyed."
     },
     {
       question:
         "Can a Siberian Husky live in an apartment and can it be trusted off-leash?",
       answer:
-        "Shared-wall apartments are generally a poor fit due to loud howling/singing and intense 90-to-120-minute daily running needs. Even well-trained Huskies should never be trusted off-leash outside tall, dig-proof fenced areas because their running instinct and strong prey drive easily override recall."
+        "Apartments with shared walls are usually a poor match because of loud howling and 90-to-120-minute daily exercise needs. Even well-trained Huskies should stay on a leash or inside tall, dig-proof fencing, as strong running instincts and prey drive easily override recall."
     },
     {
       question:
         "How much grooming and shedding should I expect from a Siberian Husky?",
       answer:
-        "Although naturally clean, virtually odourless, and needing only infrequent baths, Siberian Huskies shed heavily—blowing their dense woolly undercoat twice a year in dramatic fluff clouds that demand daily undercoat-rake brushing (and two to three weekly brushings year-round). Never shave a Husky's double coat."
+        "Although naturally clean, low-odour, and needing only occasional baths, Huskies shed heavily—blowing their woolly undercoat twice a year, which requires daily undercoat-rake brushing (and two to three sessions weekly year-round). Never shave the double coat."
     },
     {
       question:
         "Are Siberian Huskies good with children, other dogs, and as guard dogs?",
       answer:
-        "Yes with families and dogs, but no as guard dogs. Born pack dogs, they are friendly, gentle, and playful with supervised children and usually get along well with other dogs (though small prey pets like cats or rabbits are often unsafe). Their innate friendliness toward strangers makes them terrible guard dogs."
+        "They are typically gentle and playful with supervised children and sociable with other dogs, though small pets like cats or rabbits can trigger prey drive. Because they are naturally friendly toward strangers, they make poor guard dogs."
     },
     {
       question: "What are the main health concerns for a Siberian Husky?",
       answer:
-        "Core documented priorities include inherited eye diseases (juvenile cataracts, corneal dystrophy, primary glaucoma / `PLA`, and X-linked *RPGR* `XLPRA1`—requiring annual specialist eye exams), DNA-testable autosomal-recessive neurological disorders (`SPS1` and `SHPN1`, tests released in 2023), hip dysplasia (`HD`), Syndrome I zinc-responsive dermatosis (crusty facial/paw skin lesions responding to vet-guided zinc therapy), and hypothyroidism."
+        "Key documented concerns include inherited eye disorders (juvenile cataracts, corneal dystrophy, primary glaucoma / `PLA`, and X-linked *RPGR* `XLPRA1`), DNA-testable neurological diseases (`SPS1` and `SHPN1`), hip dysplasia (`HD`), Syndrome I zinc-responsive dermatosis (crusty facial or paw-pad lesions), and hypothyroidism."
     }
   ],
 
@@ -399,20 +398,27 @@ export const siberian_husky: Breed = {
     "pubmed-jahns-2020-siberian-husky-polyneuropathy",
     "wikimedia-siberian-husky-halldorsson",
     "wikimedia-siberian-husky-snow-ellie-lord",
-    "wikimedia-siberian-husky-heterochromia-kenney"
+    "wikimedia-siberian-husky-heterochromia-kenney",
+    "natureserve-canis-lupus-familiaris",
+    "the-dog-api"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
-      note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "NatureServe Explorer taxonomic record for domestic dog (Canis lupus familiaris / Canis familiaris)."
+        }
+      ],
+      verifiedOn: "2026-12-15",
+      note: "Verified via NatureServe Explorer domestic-dog taxonomic record."
     },
 
     alternateNames: {
-      reliability: "official_standard",
+      reliability: "reliable_source",
       sources: [
         {
           id: "fci-siberian-husky-nomenclature",
@@ -428,10 +434,15 @@ export const siberian_husky: Breed = {
           id: "akc-siberian-husky-breed-profile",
           role: "verified",
           locator: "Common nicknames: Sibe, Husky."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.alt_names ('Sibes', 'Husky', 'Chukcha Dog')"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note: "Verified across FCI Nomenclature No. 270, RKC, and AKC alongside historical 'Chukcha'."
+      verifiedOn: "2026-12-15",
+      note: "Verified across FCI Nomenclature No. 270, RKC, AKC, and The Dog API alongside historical 'Chukcha'."
     },
 
     group: {
@@ -451,16 +462,26 @@ export const siberian_husky: Breed = {
           id: "rkc-siberian-husky-breed-profile",
           role: "verified",
           locator: "Royal Kennel Club Working Group."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.breed_group ('Working')"
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group classification formulated without prohibited registry, section, or trial terms per Rule 5."
     },
 
     origin: {
       reliability: "official_standard",
       sources: [
+        {
+          id: "fci-siberian-husky-official-standard",
+          role: "verified",
+          locator: "ORIGIN: U.S.A. (official standard)."
+        },
         {
           id: "fci-siberian-husky-nomenclature",
           role: "verified",
@@ -475,9 +496,14 @@ export const siberian_husky: Breed = {
           id: "petmd-siberian-husky-2024",
           role: "verified",
           locator: "U.S. debut in Nome, Alaska in 1908 via Russian fur trader William Goosak."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.origin ('Siberia, Russia')"
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: "Captures both ancestral Chukchi Siberian heritage and formal US breed development/patronage."
     },
 
@@ -487,7 +513,7 @@ export const siberian_husky: Breed = {
         {
           id: "akc-siberian-husky-official-standard",
           role: "verified",
-          locator: "Medium-sized endurance sled dog (light load, moderate speed, great distances), height (21–23.5 / 20–22 in; DQ over), weight (45–60 / 35–50 lb), fox-brush sickle tail, almond brown/blue/bi-eyed/parti-colored eyes, allowable colours (merle/brindle DQ), friendly gentle outgoing non-guarding temperament."
+          locator: "Medium-sized endurance sled dog (light load, moderate speed, great distances), height (21–23.5 / 20–22 in), weight (45–60 / 35–50 lb), fox-brush sickle tail, almond brown/blue/bi-eyed/parti-colored eyes, allowable colours (merle/brindle DQ), friendly gentle outgoing non-guarding temperament."
         },
         {
           id: "fci-siberian-husky-nomenclature",
@@ -513,11 +539,16 @@ export const siberian_husky: Breed = {
           id: "pmc-deane-coe-2018-siberian-husky-alx4-blue-eyes",
           role: "verified",
           locator: "98.6-kb duplication near ALX4 linked to blue eyes and heterochromia."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description and breed.history corroborating Chukchi endurance sledding, 1908 Alaska arrival, 1925 Nome run, and 1930 recognition."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note:
-        "Synthesized in original prose from AKC Official Standard (2021), FCI Standard No. 270 & Nomenclature, RKC, AKC Profile, PetMD, and Deane-Coe et al. (2018)."
+        "Synthesized in original prose from AKC Official Standard, FCI Standard No. 270 & Nomenclature, RKC, AKC Profile, PetMD, Deane-Coe et al. (2018), and The Dog API."
     },
 
     physical: {
@@ -526,7 +557,7 @@ export const siberian_husky: Breed = {
         {
           id: "akc-siberian-husky-official-standard",
           role: "verified",
-          locator: "Medium-sized moderately compact rectangular build, height (21–23.5 / 20–22 in; over DQ), weight (45–60 / 35–50 lb), elbow-to-ground > elbow-to-withers, almond mildly oblique brown/blue/bi-eyed/parti-colored eyes, thick high-set triangular erect ears, equal muzzle-to-skull length, scissor bite, black/liver/flesh/'snow' nose, fox-brush sickle tail (snapped/tightly curled faulted), oval well-furred snowshoe feet, single-tracking fast trot, medium-length double coat (trimming only whiskers & feet/toes), black/gray/agouti/sable/red/white solid or patterned (merle/brindle DQ)."
+          locator: "Medium-sized moderately compact rectangular build, height (21–23.5 / 20–22 in), weight (45–60 / 35–50 lb), almond mildly oblique brown/blue/bi-eyed/parti-colored eyes, thick high-set triangular erect ears, equal muzzle-to-skull length, scissor bite, black/liver/flesh/'snow' nose, fox-brush sickle tail, oval well-furred snowshoe feet, single-tracking fast trot, medium-length double coat (trimming only whiskers & feet/toes), black/gray/agouti/sable/red/white solid or patterned (merle/brindle DQ)."
         },
         {
           id: "fci-siberian-husky-official-standard",
@@ -539,9 +570,9 @@ export const siberian_husky: Breed = {
           locator: "98.6-kb duplication near ALX4 on CFA18 driving blue eyes and heterochromia."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note:
-        "All anatomical proportions, disqualifications, trimming rules, and imperial height/weight ranges follow AKC Official Standard (2021) and FCI Standard No. 270 (2022)."
+        "All anatomical proportions, trimming rules, colour boundaries, and imperial height/weight ranges follow AKC Official Standard and FCI Standard No. 270."
     },
 
     "physical.height": {
@@ -550,17 +581,22 @@ export const siberian_husky: Breed = {
         {
           id: "akc-siberian-husky-official-standard",
           role: "verified",
-          locator: "Size, Proportion, Substance: Height - Dogs, 21 to 23½ inches at the withers. Bitches, 20 to 22 inches at the withers. Disqualification - Dogs over 23½ inches and bitches over 22 inches."
+          locator: "Size, Proportion, Substance: Height - Dogs, 21 to 23½ inches at the withers. Bitches, 20 to 22 inches at the withers."
         },
         {
           id: "fci-siberian-husky-official-standard",
           role: "cited",
           locator: "FCI Standard No. 270 publishes metric equivalents of the US standard (53.5–60 cm males, 50.5–56 cm females)."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.height.metric reports 53–60 cm males and 51–56 cm females (metric-rounded)."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note:
-        "Preserved verbatim in published unit of inches (males 21 to 23.5 in, females 20 to 22 in) from the authentic patron AKC Official Standard (2021) without conversion."
+        "Preserved verbatim in published unit of inches (males 21 to 23.5 in, females 20 to 22 in) from the patron AKC Official Standard without conversion."
     },
 
     "physical.weight": {
@@ -575,11 +611,16 @@ export const siberian_husky: Breed = {
           id: "fci-siberian-husky-official-standard",
           role: "cited",
           locator: "FCI Standard No. 270 publishes metric equivalents of the US standard (20.5–28 kg males, 15.5–23 kg females)."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.weight.metric reports 20–27 kg males and 16–23 kg females."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note:
-        "Preserved verbatim in published whole-number unit of pounds (males 45 to 60 lb, females 35 to 50 lb) from the authentic patron AKC Official Standard (2021) without conversion."
+        "Preserved verbatim in published whole-number unit of pounds (males 45 to 60 lb, females 35 to 50 lb) from the patron AKC Official Standard without conversion."
     },
 
     "physical.lifespanYears": {
@@ -594,10 +635,33 @@ export const siberian_husky: Breed = {
           id: "rkc-siberian-husky-breed-profile",
           role: "cited",
           locator: "Breed characteristics: Lifespan: Over 10 years."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.life_span (12–14 years)"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note: "Verified from veterinarian-authored PetMD (12–14 years), corroborated by RKC ('Over 10 years')."
+      verifiedOn: "2026-12-15",
+      note: "Verified from veterinarian-authored PetMD (12–14 years), corroborated by RKC and The Dog API."
+    },
+
+    "physical.coatColors": {
+      reliability: "official_standard",
+      sources: [
+        {
+          id: "akc-siberian-husky-official-standard",
+          role: "verified",
+          locator: "All colors from black to pure white are allowed; merle and brindle patterns are unacceptable/disqualifying."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "GET /breeds/{id}/colours lists 21 generic species colours including disqualifying Brindle and Merle."
+        }
+      ],
+      verifiedOn: "2026-12-15",
+      note: "Official standards govern allowable coat colours and exclude merle and brindle."
     },
 
     "physical.sheddingLevel": {
@@ -614,7 +678,7 @@ export const siberian_husky: Breed = {
           locator: "Breed characteristics: Sheds: Yes; Grooming: More than once a week."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -627,7 +691,7 @@ export const siberian_husky: Breed = {
           locator: "Lips are well pigmented and close fitting."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: "Close-fitting pigmented lips keep everyday drooling minimal."
     },
 
@@ -637,7 +701,7 @@ export const siberian_husky: Breed = {
         {
           id: "akc-siberian-husky-official-standard",
           role: "verified",
-          locator: "Temperament: Friendly and gentle, alert and outgoing; does not display possessive guard-dog qualities, nor overly suspicious of strangers or aggressive with other dogs; some reserve/dignity in maturity; intelligent, tractable, eager."
+          locator: "Temperament: Friendly and gentle, alert and outgoing; does not display possessive guard-dog qualities, nor overly suspicious of strangers or aggressive with other dogs; intelligent, tractable, eager."
         },
         {
           id: "akc-siberian-husky-breed-profile",
@@ -648,9 +712,14 @@ export const siberian_husky: Breed = {
           id: "petmd-siberian-husky-2024",
           role: "verified",
           locator: "Very vocal (howls, sings, barks), independent thinker, strong-willed, destructive/digging/escaping when bored."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.temperament ('Friendly, outgoing, intelligent, alert, gentle, independent, energetic')"
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -684,7 +753,7 @@ export const siberian_husky: Breed = {
         {
           id: "petmd-siberian-husky-2024",
           role: "cited",
-          locator: "Twice-yearly undercoat blow with rake brushing, minimal baths for low-odour coat, fear-free LIMA early training, leash & fence security, unsuited to shared-wall apartments"
+          locator: "Twice-yearly undercoat blow with rake brushing, minimal baths for low-odour coat, fear-free early training, leash & fence security, unsuited to shared-wall apartments"
         },
         {
           id: "akc-siberian-husky-official-standard",
@@ -711,7 +780,7 @@ export const siberian_husky: Breed = {
           locator: "Endless energy needing vigorous daily running and mental stimulation to prevent destructive boredom."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -747,7 +816,7 @@ export const siberian_husky: Breed = {
           locator: "Size of home: Large house; Town or country: Country; Size of garden: Large garden."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -765,7 +834,7 @@ export const siberian_husky: Breed = {
           locator: "Secure running room is essential due to prey drive and escape skills."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -778,7 +847,7 @@ export const siberian_husky: Breed = {
           locator: "Arctic sled-dog heritage; medium-length dense double coat and fur-cushioned snowshoe feet built for extreme cold."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -791,7 +860,7 @@ export const siberian_husky: Breed = {
           locator: "Behavior: Warns cooped-up or bored Huskies are notorious for indoor destruction, digging, howling, and escaping."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -809,7 +878,7 @@ export const siberian_husky: Breed = {
           locator: "Vet Dermatol 2001 (PMID 11360336): Establishes Siberian Husky as predominant breed affected by Syndrome I zinc-responsive dermatosis."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: "Grounded in veterinarian-authored PetMD nutrition guidance and White et al. (2001) zinc-absorption awareness."
     },
 
@@ -822,7 +891,7 @@ export const siberian_husky: Breed = {
           locator: "How To Feed: Adults 2–3 scheduled meals/day; puppies 3–4 meals/day; avoid free-feeding."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: "Directly grounded in veterinarian-authored PetMD feeding schedule."
     },
 
@@ -832,12 +901,12 @@ export const siberian_husky: Breed = {
         {
           id: "shca-health-statement-2024",
           role: "verified",
-          locator: "SHCA Board-approved Health Statement (2024-09-10): Annual ACVO ophthalmologist exam (12+ mo, SHOR/CAER), Hip Dysplasia evaluation (OFA/OVC/PennHIP), UMN DNA tests for SPS1 and SHPN1 (registered with OFA; breed carriers to clear to preserve genetic diversity)."
+          locator: "Annual ACVO ophthalmologist exam (12+ mo), Hip Dysplasia evaluation, UMN DNA tests for SPS1 and SHPN1 (breed carriers to clear to preserve genetic diversity)."
         },
         {
           id: "american-kennel-club-working-group-health-testing-requirements",
           role: "verified",
-          locator: "Siberian Husky National Breed Club recommended tests: Hip Evaluation, Ophthalmologist Evaluation, SPS1, SHPN1."
+          locator: "Siberian Husky recommended tests: Hip Evaluation, Ophthalmologist Evaluation, SPS1, SHPN1."
         },
         {
           id: "shca-sps1-information",
@@ -847,7 +916,7 @@ export const siberian_husky: Breed = {
         {
           id: "rkc-siberian-husky-breed-profile",
           role: "verified",
-          locator: "Good Practice: Prioritising genetic diversity, Eye testing with gonioscopy for PLA; Best Practice: Hip Dysplasia Scheme; Breed Watch Category 2."
+          locator: "Good Practice: Prioritising genetic diversity, Eye testing with gonioscopy for PLA; Best Practice: Hip Dysplasia Scheme."
         },
         {
           id: "pubmed-zhang-2002-rpgr-xlpra1",
@@ -870,7 +939,7 @@ export const siberian_husky: Breed = {
           locator: "Lifespan 12–14 yr; juvenile cataracts, X-linked PRA, corneal dystrophy, hypothyroidism, hip dysplasia."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note:
         "Synthesizes SHCA 2024 Health Statement & SPS1/SHPN1 sheets, AKC Working Group requirements, RKC Good/Best Practice, PetMD, Zhang et al. (2002), White et al. (2001), and Jahns et al. (2020) without naming clubs or registries in user-facing prose."
     },
@@ -904,7 +973,7 @@ export const siberian_husky: Breed = {
           locator: "Syndrome I zinc-responsive dermatosis"
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note:
         "Stratifies ophthalmic disorders, newly DNA-testable SPS1/SHPN1 neuropathies, zinc-responsive dermatosis, hip dysplasia, and hypothyroidism."
     },
@@ -943,7 +1012,7 @@ export const siberian_husky: Breed = {
         {
           id: "shca-health-statement-2024",
           role: "verified",
-          locator: "Required ethical breeding tests (Sept 2024): Annual ACVO ophthalmologist exam (12+ mo), Hip Dysplasia evaluation, SPS1 DNA test, SHPN1 DNA test."
+          locator: "Annual ACVO ophthalmologist exam (12+ mo), Hip Dysplasia evaluation, SPS1 DNA test, SHPN1 DNA test."
         },
         {
           id: "american-kennel-club-working-group-health-testing-requirements",
@@ -961,7 +1030,7 @@ export const siberian_husky: Breed = {
           locator: "Supports optional RPGR (XLPRA1) DNA awareness."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note:
         "Summarizes SHCA 2024, AKC Working Group, and RKC Good/Best Practice pre-breeding testing frameworks without naming clubs or registries in user-facing prose."
     },
@@ -975,7 +1044,7 @@ export const siberian_husky: Breed = {
           locator: "Dental Care: Brush teeth regularly with canine toothpaste/toothbrush and schedule veterinary dental cleanings as needed."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: "Directly grounded in veterinarian-authored PetMD dental care guidance."
     },
 
@@ -988,7 +1057,7 @@ export const siberian_husky: Breed = {
           locator: "Ear Care: Generally low ear-infection risk; clean with vet-approved cleanser if debris builds up and check promptly if scratching or odour occurs."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: "Directly grounded in veterinarian-authored PetMD ear care guidance."
     },
 
@@ -1006,7 +1075,7 @@ export const siberian_husky: Breed = {
           locator: "Monitor periocular, perioral, and paw-pad skin for crusting/scaling indicative of zinc-responsive dermatosis."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: "Directly grounded in PetMD skin/coat guidance and White et al. (2001) dermatology findings."
     },
 
@@ -1063,7 +1132,7 @@ export const siberian_husky: Breed = {
           locator: "February 2023 release of UMN/UC Davis DNA tests for SPS1 and SHPN1."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: "Verified historical, genomic, coat-biology, behavioural, and veterinary-testing facts."
     },
 
@@ -1073,7 +1142,7 @@ export const siberian_husky: Breed = {
         {
           id: "akc-siberian-husky-official-standard",
           role: "verified",
-          locator: "Height (21–23.5 / 20–22 in; over DQ), weight (45–60 / 35–50 lb), blue/brown/bi-eyed eyes, friendly non-guarding character"
+          locator: "Height (21–23.5 / 20–22 in), weight (45–60 / 35–50 lb), blue/brown/bi-eyed eyes, friendly non-guarding character"
         },
         {
           id: "akc-siberian-husky-breed-profile",
@@ -1096,11 +1165,11 @@ export const siberian_husky: Breed = {
           locator: "Zinc-responsive dermatosis in Siberian Huskies"
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note:
         "FAQ answers synthesize AKC Standard & Profile, FCI Standard No. 270, RKC, SHCA 2024, PetMD, Zhang et al. (2002), and White et al. (2001) without naming clubs or registries in user-facing prose."
     }
   },
 
-  updatedOn: "2026-12-14"
+  updatedOn: "2026-12-15"
 };

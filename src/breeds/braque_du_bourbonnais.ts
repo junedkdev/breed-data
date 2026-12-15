@@ -13,13 +13,12 @@ export const braque_du_bourbonnais: Breed = {
     "Canis Burbonensis (historical)"
   ],
 
-  group:
-    "Pointing Dogs; Section 1.1 — Continental Pointing Dogs, 'Braque' Type (with working trial; also enrolled in North American Foundation Stock Service with Sporting designation)",
+  group: "Sporting",
 
   origin: {
     country: "France",
     region:
-      "Bourbonnais (central France, centred in Allier and surrounding departments)"
+      "Bourbonnais (central France, centred around Allier and neighbouring areas)"
   },
 
   images: [
@@ -29,7 +28,7 @@ export const braque_du_bourbonnais: Breed = {
         "https://commons.wikimedia.org/wiki/File:Braque_du_Bourbonnais_-_world_dog_show_2010.jpg",
       title: "Braque du Bourbonnais - world dog show 2010.jpg",
       description:
-        "An adult Braque du Bourbonnais standing in profile, showcasing its compact, muscular medium-sized pointing-dog frame, fine short white coat densely ticked with warm brown ('wine dregs'), characteristic pear-shaped head, coat-matching nose, and cheek-hugging drop ears.",
+        "Side profile of an adult Braque du Bourbonnais displaying its sturdy, muscular medium-sized pointing-dog frame, short white coat finely speckled with warm brown, pear-shaped head, coat-matching nose, and drop ears resting close to the cheeks.",
       creator: "MJ Klaver (mjk23)",
       uploader: "Flickr upload bot (Ltshears) / VortBot",
       capturedOn: "2010-06-26",
@@ -40,7 +39,7 @@ export const braque_du_bourbonnais: Breed = {
       attribution:
         "Photo by MJ Klaver (mjk23), via Flickr / Wikimedia Commons, CC BY 2.0. Source: https://commons.wikimedia.org/wiki/File:Braque_du_Bourbonnais_-_world_dog_show_2010.jpg. License: https://creativecommons.org/licenses/by/2.0/. Changes, if any, must be indicated.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-14"
+      metadataCheckedOn: "2026-12-15"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Braque_du_bourbonnais_113.jpg",
@@ -48,7 +47,7 @@ export const braque_du_bourbonnais: Breed = {
         "https://commons.wikimedia.org/wiki/File:Braque_du_bourbonnais_113.jpg",
       title: "Braque du bourbonnais 113.jpg",
       description:
-        "An adult Braque du Bourbonnais displaying its finely ticked short coat, broad rounded skull tapering smoothly to a truncated-cone muzzle, expressive hazel-amber eyes, and sturdy muscular build.",
+        "Adult Braque du Bourbonnais showing its densely ticked short coat, rounded skull narrowing cleanly into a cone-shaped muzzle, soft hazel-amber eyes, and compact athletic musculature.",
       creator: "Pleple2000",
       uploader: "Pleple2000",
       capturedOn: "2006-11-12",
@@ -59,7 +58,7 @@ export const braque_du_bourbonnais: Breed = {
       attribution:
         "Photo by Pleple2000, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Braque_du_bourbonnais_113.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-14"
+      metadataCheckedOn: "2026-12-15"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Braque_du_Bourbonnais.jpg",
@@ -67,7 +66,7 @@ export const braque_du_bourbonnais: Breed = {
         "https://commons.wikimedia.org/wiki/File:Braque_du_Bourbonnais.jpg",
       title: "Braque du Bourbonnais.jpg",
       description:
-        "An adult male Braque du Bourbonnais (Vrac du Rocher des Jastres) locked on a classic high-headed field point over grass, showing its natural short bobtail and compact athletic posture.",
+        "Adult male Braque du Bourbonnais (Vrac du Rocher des Jastres) holding a crisp, high-headed field point in grass, illustrating its natural short bobtail and taut working stance.",
       creator: "Mic comte (at English Wikipedia)",
       uploader: "Caronna (transferred from en.wikipedia)",
       capturedOn: null,
@@ -78,27 +77,27 @@ export const braque_du_bourbonnais: Breed = {
       attribution:
         "Photo of Vrac du Rocher des Jastres by Mic comte (at English Wikipedia), via Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Braque_du_Bourbonnais.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-14"
+      metadataCheckedOn: "2026-12-15"
     }
   ],
 
   overview: {
     summary:
-      "One of France's oldest continental pointers—a compact, muscular, short-haired upland gundog standing 48 to 57 cm tall and weighing 16 to 25 kg, unmistakable for its pear-shaped head, finely ticked 'wine-dregs' or 'peach-blossom' coat, frequent natural short bobtail, gentle household devotion, and adaptable, cooperative field intelligence.",
+      "An ancient central-French short-haired pointer standing 48 to 57 cm tall and weighing 16 to 25 kg, distinguished by its pear-shaped head, finely speckled brown or fawn coat, frequent natural bobtail, calm indoor gentleness, and cooperative upland hunting talent.",
 
     description:
-      "The Braque du Bourbonnais (pronounced *'brock-do-boor-bon-nay'* and known in English as the Bourbonnais Pointing Dog) is a medium-sized, compact, muscular short-haired French pointer combining rugged strength with quiet elegance—with females presenting a slightly sleeker, less stocky silhouette than males. Standing 51 to 57 cm at the withers and weighing 18 to 25 kg in males, and 48 to 55 cm and 16 to 22 kg in females (with a ±1 cm height tolerance), it carries a nearly square, solid body (length equal to or slightly exceeding height; elbow-deep broad chest at least half its height), a straight well-sustained topline, short powerful loins, strong upright limbs on tight arched spoon- or round-shaped paws, and either a naturally absent/short bobtail (congenital brachyury/anouria) or a low-set tail carried below the topline where docking is banned. Its defining signature is a well-proportioned pear-shaped head: a skull rounded from every angle with parallel or slightly divergent cranio-facial axes, a moderately defined stop, a strong truncated-cone muzzle slightly shorter than the skull, a broad coat-matching nose without unpigmented patches, a complete scissor or tolerated level bite, large rounded hazel or dark-amber eyes brimming with softness, and medium-length flat or gently inward-curled drop ears. Clad in a fine, dense, short coat (slightly coarser on the back) of predominant white finely ticked with brown (*'wine dregs'*) or fawn (*'peach blossom'*)—where any trace of black hair or black nose, an all-white coat, long coarse hair, or dewclaws are disqualifying—the Braque du Bourbonnais is famously affectionate, calm, and sensitive indoors yet a passionate, high-headed, adaptable foot-hunter's partner in the field.",
+      "The Braque du Bourbonnais (pronounced 'brock-do-boor-bon-nay') is a compact, muscular, medium-sized French gundog that pairs rugged field strength with understated grace—females carrying a slightly lighter, more streamlined outline than males. Adult males measure 51 to 57 cm at the withers and weigh 18 to 25 kg, while females measure 48 to 55 cm and weigh 16 to 22 kg (a 1 cm margin above or below is tolerated). Its solid, nearly square frame features a deep, broad chest reaching at least halfway to the ground, a firm straight back, short strong loins, straight well-boned legs on compact arched paws, and either a naturally absent or short bobtail or a low-set full tail carried below back level where tail shortening is forbidden. The breed's signature trait is its pear-shaped head: a skull rounded from every view, a moderate stop, a sturdy tapered muzzle slightly shorter than the skull, a wide coat-matching nose free of pale spots, a complete scissor or level bite, large rounded hazel or dark-amber eyes full of warmth, and medium-length drop ears framing the cheeks. Wrapped in a fine, dense, short white coat finely speckled in brown ('wine dregs') or fawn ('peach blossom')—where any black hair, black nose pigment, pure-white coat, long coarse hair, or dewclaws are disallowed—this pointer is quietly affectionate and sensitive at home yet an energetic, high-headed, adaptable partner in the field.",
 
     history:
-      "Among the very oldest of France's continental pointing breeds, the Braque du Bourbonnais—named for central France's historic province of Bourbonnais (modern Allier and neighbouring departments)—was already celebrated as a skilled quail hunter in the sixteenth century under King Henry IV and documented by Italian naturalist Ulisse Aldrovandi in his 1598 *Natural History* as *Canis Burbonensis*. Preserved after the French Revolution by noble families in Allier (including the House of Orléans at Château de Randan and the de Chabannes de la Palice family), the breed enjoyed wide nineteenth-century popularity and gained its French national society in 1919 after World War I. However, during the 1930s, overly rigid selection demanding both a specific *'faded lilac'* coat shade and a naturally born short tail from a small working gene pool drove the breed to the brink of extinction—culminating in zero French studbook registrations between 1963 and 1973. Starting in 1970, French breeder Michel Comte and a dedicated team located surviving Bourbonnais-type dogs across rural France, registering the first reborn litters in 1973 and reviving the breed while restoring genetic viability. Definitively recognized internationally in June 1955, first imported into the United States in 1988, and enrolled in North America's Foundation Stock Service in May 2011 (eligible for performance events since January 2012), the breed is now firmly re-established on both sides of the Atlantic.",
+      "One of the earliest pointing breeds developed in France, the Braque du Bourbonnais takes its name from the historic central province of Bourbonnais (around modern Allier). Already prized in the 1500s during King Henry IV's reign as a skilled quail hunter, it was recorded in 1598 by Italian naturalist Ulisse Aldrovandi under the Latin name Canis Burbonensis. Local noble estates in Allier safeguarded the bloodlines after the French Revolution, and a French national breed society formed in 1919. During the 1930s, however, rigid breeding rules insisting on both a specific 'faded lilac' coat tone and a naturally born short tail narrowed the gene pool so drastically that zero births were recorded in France between 1963 and 1973. Beginning in 1970, French enthusiast Michel Comte and fellow breeders tracked down surviving rural dogs of Bourbonnais type, producing the first revived litters in 1973 and rebuilding healthy genetic numbers. Internationally accepted since June 1955 and first brought to the United States in 1988, the breed later entered North American rare-breed programmes in May 2011 and now thrives across Europe and North America.",
 
     originalPurpose:
-      "Renaissance-era central French close-working upland bird pointer (*chien d'arrêt*), originally renowned for locating, pointing, and retrieving quail, partridge, and varied small game across diverse terrain for hunters on foot.",
+      "Close- to medium-ranging central French upland bird pointer bred to find, point, and retrieve quail, partridge, and small game across varied countryside for hunters walking on foot.",
 
     currentRoles: [
-      "Versatile close- to medium-ranging upland bird pointer, retriever, and tracker ideally suited to the foot hunter",
-      "Cooperative canine-sport competitor in hunt tests, field trials, tracking, agility, obedience, and rally",
-      "Calm, gentle, affectionate, short-coated home companion strictly for active outdoorsy or hunting families"
+      "Versatile upland bird pointer, soft-mouthed retriever, and game tracker suited to walking hunters",
+      "Cooperative sporting partner in hunting tests, field competitions, tracking, agility, obedience, and rally",
+      "Quiet, affectionate, short-coated family companion for active outdoor or hunting homes"
     ]
   },
 
@@ -135,39 +134,42 @@ export const braque_du_bourbonnais: Breed = {
     },
 
     coatType:
-      "Fine, dense, short smooth coat lying close to supple, fold-free skin—slightly coarser and occasionally a touch longer along the back, and finest and shortest on the head and ears (long coarse coats are disqualifying).",
+      "Fine, dense, short smooth coat lying closely over supple skin—slightly coarser and occasionally a touch longer along the back, and shortest and finest on the head and ears (long coarse hair is disallowed).",
 
     coatLength: "Short",
 
     coatColors: [
-      "Predominant white coat finely ticked with brown/liver (traditionally called 'lie de vin' / 'wine dregs' or 'faded lilac') in all shades, or roan blend",
-      "Predominant white coat finely flecked with fawn (traditionally called 'fleur de pêcher' / 'peach blossom') in all shades, or roan blend; only few small coloured patches accepted on head/body, while ANY trace of black hair or black nose, an entirely white coat, or non-conforming colours are strictly disqualifying"
+      "Predominantly white coat finely speckled with brown/liver (traditionally termed 'lie de vin' / 'wine dregs' or 'faded lilac') in any shade, or a roan blend",
+      "Predominantly white coat finely flecked with fawn (traditionally termed 'fleur de pêcher' / 'peach blossom') in any shade, or a roan blend; only limited small coloured patches are accepted, while any black hair, black nose, entirely white coat, or other colour is disallowed"
     ],
 
     sheddingLevel:
-      "Low to moderate; the fine, short smooth coat sheds lightly year-round and more noticeably twice a year during seasonal coat changes",
+      "Low to moderate; light shedding through most of the year with two heavier seasonal sheds",
 
     droolingLevel:
-      "Low; neat, well-pigmented lips without excessive corner folds and at most a slight neck dewlap keep everyday drooling minimal",
+      "Low; clean, neatly fitted lips without heavy corner folds keep everyday drooling minimal",
 
     distinctiveFeatures: [
-      "Compact, muscular, robust yet subtly elegant medium-sized French 'Braque' pointer (body length equal to or slightly greater than withers height; chest depth at least half height)",
-      "Height at the withers of 51 to 57 cm for males and 48 to 55 cm for females (±1 cm tolerance; ±2 cm serious fault; ±3 cm disqualifying)",
-      "Typical adult weight of 18 to 25 kg for males and 16 to 22 kg for females",
-      "Unmistakable 'pear-shaped' head: skull rounded from every angle with parallel or slightly divergent cranio-facial axes, moderate stop, truncated-cone muzzle slightly shorter than skull, coat-matching broad nose (black nose disqualifying), and complete scissor or tolerated level bite (over/undershot without incisor contact or deviated incisor arcade disqualifying)",
-      "Large, rounded, soft, intelligent hazel or dark-amber eyes harmonizing with coat colour and medium-length cheek-hugging drop ears",
-      "Often born naturally tailless (anourous) or with a short natural bobtail linked to the ancestral *T*-box (*TBXT*) `C189G` gene, or carrying a low-set full tail below the topline where docking is prohibited",
-      "Fine short white coat densely ticked in brown ('wine dregs') or fawn ('peach blossom') with zero black pigmentation anywhere—and zero dewclaws (presence of dewclaws or removal scars is disqualifying internationally)"
+      "Compact, muscular, medium-sized French pointing-dog build with body length equal to or slightly greater than withers height and chest depth at least half the height",
+      "Distinctive pear-shaped head: rounded skull from every angle, moderate stop, tapered cone-like muzzle slightly shorter than the skull, and broad coat-matching nose",
+      "Large, rounded, gentle hazel or dark-amber eyes harmonizing with the coat, framed by medium-length flat or softly curled drop ears",
+      "Frequent natural taillessness or short bobtail caused by the ancestral TBXT (C189G) gene, or a low-set full tail carried below the back line",
+      "Fine short white coat densely ticked in brown ('wine dregs') or fawn ('peach blossom') with zero black pigment anywhere",
+      "Absence of dewclaws (presence of dewclaws or removal scars is disallowed in international breed evaluations)"
     ]
   },
 
   temperament: {
     traits: [
-      "Remarkably kind, gentle, quiet, affectionate, and even-tempered at home—forming a deeply sensitive emotional bond with its household and frequently seeking reassuring eye contact with its owner",
-      "Passionate, intelligent, cooperative, and highly adaptable in the field—naturally carrying its head high to catch airborne bird scent and holding useful, precise points across varied terrain and game",
-      "Calm, composed, and well-suited to hunting on foot—working naturally within cooperative range rather than bolting out of sight, yet retaining an unmistakable hunting drive that calls for real outdoor employment",
-      "Eager to please and quick to learn under gentle, positive guidance; keenly perceptive of handler mood and easily discouraged by harsh or heavy-handed discipline",
-      "Generally sociable and steady with family children (with standard supervision) and other hunting or household dogs, while showing strong prey focus around free-roaming birds and small wildlife"
+      "Gentle",
+      "Affectionate",
+      "Quiet",
+      "Intelligent",
+      "Adaptable",
+      "Loyal",
+      "Calm",
+      "Cooperative",
+      "Sensitive"
     ],
 
     scores: {
@@ -185,8 +187,7 @@ export const braque_du_bourbonnais: Breed = {
 
   care: {
     exercise: {
-      level:
-        "High; an athletic, sustained-galloping continental bird dog that stays calm and peaceful indoors only after 60 to 90 minutes daily of brisk outdoor walks, open field running, swimming, retrieving, or structured scent/hunting work",
+      level: "High",
 
       minutesPerDay: {
         min: 60,
@@ -194,10 +195,10 @@ export const braque_du_bourbonnais: Breed = {
       },
 
       activities: [
-        "Upland bird hunting, field trials, and pointing/retrieving hunt tests across varied woodland and meadow cover",
-        "Structured scent tracking, nosework, hiking, swimming, and ball or flying-disc retrieving",
-        "Cooperative dog sports: agility, obedience, and rally",
-        "Daily brisk runs and interactive play in a securely fenced yard plus indoor scent-finding or trick games on stormy days"
+        "Upland bird hunting, pointing and retrieving tests, and field competitions across woods and meadows",
+        "Brisk countryside walks, trail hiking, swimming, scent tracking, and fetch games",
+        "Structured handler-focused dog sports including agility, obedience, and rally",
+        "Active off-lead play in securely fenced spaces paired with indoor scent puzzles on rainy days"
       ]
     },
 
@@ -205,31 +206,30 @@ export const braque_du_bourbonnais: Breed = {
       level: "Low",
 
       brushing:
-        "Minimal maintenance—brush once weekly with a rubber hound mitt or soft bristle brush (slightly more often during twice-yearly seasonal sheds) to lift dead hair and keep the fine ticked coat sleek.",
+        "Brush about once a week with a rubber grooming mitt or soft bristle brush (increasing slightly during the two seasonal sheds) to clear loose hair and keep the coat glossy.",
 
       bathing:
-        "Bathe only occasionally when muddy after field outings using a gentle canine shampoo.",
+        "Bathe only when muddy or soiled after outdoor excursions using a mild dog shampoo.",
 
       notes: [
-        "Inspect, clean, and thoroughly dry the medium-length cheek-hugging drop ears regularly—especially after woodland runs or swims—to prevent wax, grass awns, or moisture-trapped ear infections.",
-        "Trim strong, fast-growing nails regularly with a clipper or grinder to prevent splitting or overgrowth, and check tight spoon-shaped paws after thorny fieldwork.",
-        "Brush teeth several times weekly with canine enzymatic toothpaste."
+        "Check, wipe, and thoroughly dry the medium-length drop ears regularly—especially after swimming or brushy field runs—to keep moisture, wax, and grass awns from triggering infections.",
+        "Trim strong, fast-growing nails routinely with clippers or a grinder and inspect the compact paws after thorny terrain.",
+        "Brush teeth several times a week with a dog-safe enzymatic toothpaste."
       ]
     },
 
     training: {
-      difficulty:
-        "Low; exceptionally biddable, observant, and eager to cooperate—excelling rapidly under calm, gentle, positive-reinforcement methods tailored to a sensitive handler-focused pointer",
+      difficulty: "Low",
 
       tips: [
-        "Use gentle, consistent, upbeat positive reinforcement—this emotionally sensitive pointer reads its handler's mood immediately and shuts down under harsh corrections.",
-        "Channel its natural high-headed scenting and pointing passion early with structured recall, steadiness drills, and scent games.",
-        "Build reliable recall on a long line before trusting off-leash freedom near game birds or busy roads.",
-        "Keep training varied and interactive (obedience, rally, tracking, field work) to satisfy its keen cooperative intellect."
+        "Rely on calm, upbeat, reward-based training; this emotionally tuned-in pointer reads its handler's mood closely and loses confidence under harsh corrections.",
+        "Harness its natural high-headed scenting and pointing instincts early through recall work, steadiness exercises, and structured nose games.",
+        "Proof off-lead recall on a long line before granting freedom near game birds, wildlife, or roads.",
+        "Keep lessons varied and engaging to match its quick, cooperative mind."
       ],
 
       socialization:
-        "Calm, positive early puppy exposure to varied people, friendly dogs, field noises, and everyday household life nurtures its naturally steady, affectionate, confident temperament."
+        "Introduce puppies gently to diverse people, friendly dogs, everyday household sounds, and outdoor field environments to build on their naturally steady, trusting nature."
     },
 
     livingEnvironment: {
@@ -237,74 +237,74 @@ export const braque_du_bourbonnais: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Temperate four-season countryside climates—adapted to central France's varied autumn and winter hunting terrains, though its fine short coat lacks heavy winter insulation (provide a warm coat in freezing weather and shade/water in peak summer heat)",
-        "Best suited to a rural or suburban house with a securely fenced garden and ready access to fields, woods, or trails; purely sedentary urban apartment living rarely meets its strong hunting passion",
-        "Quiet, gentle, and deeply people-oriented indoors—must live inside with its family rather than isolated in an outdoor kennel"
+        "Temperate four-season countryside climates (provide a warm coat in freezing weather and shade plus water during hot summer spells, as the fine short coat offers limited insulation)",
+        "Best matched to a rural or suburban home with a securely fenced garden and easy access to trails, meadows, or hunting grounds",
+        "Needs to live indoors alongside its people rather than left isolated outside"
       ],
 
       aloneTimeTolerance:
-        "Low to moderate; deeply handler-focused and affectionate, it relaxes peacefully after vigorous field exercise but dislikes prolonged daily isolation without companionship or activity."
+        "Low to moderate; deeply bonded and eye-contact seeking, it settles quietly indoors after proper outdoor activity but does poorly with long stretches of daily solitude."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced active medium-breed commercial or veterinarian-formulated dog food matched to life stage (puppy, adult, or senior) and seasonal hunting or exercise workload.",
+      "Complete, balanced diet formulated for active medium-sized dogs, tailored to life stage (puppy, adult, or senior) and seasonal fieldwork intensity.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured small meals daily until roughly six months of age on a balanced medium-breed growth formula.",
+        "3 to 4 measured meals per day until roughly 6 months of age on a balanced medium-breed growth diet.",
       adult:
-        "Two measured meals daily on a consistent schedule to sustain athletic hunting stamina while preventing weight gain and deep-chested bloat (GDV).",
+        "2 measured meals per day on a steady routine to support field stamina while helping manage weight and deep-chested bloat risk.",
       senior:
-        "Two smaller portion-controlled meals daily calibrated for lower senior metabolism and lean joint support."
+        "2 smaller measured meals per day adjusted for reduced activity and lean joint health."
     },
 
     guidelines:
-      "Measure every meal carefully and factor training treats into daily totals—some Braques du Bourbonnais gain weight readily during off-season lulls, straining hip joints and blunting field endurance. Because its wide, deep chest reaches or extends slightly below the elbow, divide adult food into two daily meals and allow calm rest before and after vigorous field runs. Keep clean fresh water continuously available.",
+      "Weigh or measure each meal and include training rewards in daily calorie counts, as some individuals gain weight easily during quieter off-season months. Splitting adult rations into two calm meals spaced away from hard galloping helps protect its deep chest from gastric dilatation-volvulus (bloat). Keep fresh drinking water available at all times.",
 
     considerations: [
-      "Adjust daily calories between demanding multi-hour autumn hunting days and quieter off-season weeks to keep adults strictly trim within 16 to 25 kg.",
-      "Avoid overfeeding training treats and keep meal times calmly separated from strenuous galloping.",
-      "Transition gradually between diet formulas over five to seven days."
+      "Scale calories up during heavy multi-hour hunting days and back down during off-season rest to keep adults lean within 16 to 25 kg.",
+      "Limit high-calorie training treats and allow quiet rest before and after vigorous exercise.",
+      "Make any diet transitions gradually over 5 to 7 days."
     ],
 
-    note: "Daily gram rations vary across a 16-to-25-kg adult range and between working hunting dogs and companion pets. Consult a veterinarian to establish exact daily portions."
+    note: "General veterinary feeding guidance; exact daily portions depend on age, metabolism, neuter status, and hunting workload."
   },
 
   health: {
     overview:
-      "Generally regarded as a sturdy, hardy, long-lived French pointing breed with a typical life expectancy of 13 to 15 years (some North American sources estimate 10 to 12 years), the Braque du Bourbonnais nonetheless carries four well-documented breed-relevant health and genetic-management priorities reflecting both its working anatomy and its dramatic 1970s genetic bottleneck: (1) Hip Dysplasia (`HD`) — the core mandatory pre-breeding orthopaedic screening enforced by France's national breed society, which requires certified radiographic hip grades A or B for breeding cotation levels 2 through 6 and for French field-trial and conformation championships; (2) Natural Bobtail (*Brachyury* / *TBXT* `C189G`) Homozygous Lethality — peer-reviewed canine genetics research (2009, 360 dogs across 23 breeds) confirmed that congenital short/absent tails in Braques du Bourbonnais stem from the dominant ancestral *T*-box (*TBXT*) `C189G` mutation, which is embryonically lethal when homozygous (explaining smaller litters and why the 1930s mandatory-bobtail rule nearly wiped the breed out); conscientious breeders therefore avoid mating two natural bobtails together and pair bobtailed dogs with full-tailed mates; (3) Exfoliative Cutaneous Lupus Erythematosus (`ECLE`; *UNC93B1* `c.1438C>A`, `p.Pro480Thr`) Awareness — a 2020 Bern-led international genetics study mapping autosomal-recessive canine ECLE (a severe juvenile-onset autoimmune crusting/scarring skin and joint disease) specifically noted that ECLE has been observed in closely related hunting breeds—German Shorthaired Pointers, Braques du Bourbonnais, and Vizslas—though all 7 Braques du Bourbonnais sampled as controls in that cohort tested clear, warranting dermatological vigilance and optional DNA awareness; and (4) Conformation, Drop-Ear, & Small-Population Considerations — routine checks against eyelid anomalies (entropion/ectropion noted historically in breed confirmation checks), chest/sternum conformation (inwardly deviated xiphoid process is an international disqualification), drop-ear infections (*otitis externa*) after wet field runs, deep-chested bloat (GDV) precautions, and thoughtful outcrossing given its 1970s founder recovery.",
+      "The Braque du Bourbonnais is broadly considered a resilient, long-lived pointing breed averaging 13 to 15 years (some North American profiles estimate 10 to 12 years), though its working build and 1970s population bottleneck highlight several clear health and breeding priorities. Hip dysplasia is the main orthopaedic screening focus in French breeding programmes. Scientifically, canine genetics research confirms that the breed's natural short or absent tail stems from the dominant TBXT (C189G) mutation, which is embryonically lethal when inherited from both parents—so responsible breeders avoid mating two natural bobtails together. Separately, a 2020 genetics study of exfoliative cutaneous lupus erythematosus (ECLE, linked to UNC93B1) noted reports across closely related continental pointers (including German Shorthaired Pointers, Braques du Bourbonnais, and Vizslas), though all 7 sampled Bourbonnais controls tested clear; it remains a rare dermatological consideration rather than a common breed ailment. Everyday care also calls for drop-ear hygiene after wet fieldwork, routine eyelid and chest checks, bloat precautions, and weight control.",
 
     commonConditions: [
-      "Hip dysplasia (`HD`) — primary hereditary orthopaedic priority and mandatory radiographic screening target (grades A or B required for official French breeding cotations and championships)",
-      "Natural bobtail (*TBXT* `C189G` brachyury) embryonic lethality when homozygous — mating two naturally bobtailed dogs risks ~25% prenatal embryo loss and smaller litters, requiring bobtail-to-long-tail breeding management",
-      "Exfoliative Cutaneous Lupus Erythematosus (`ECLE`; *UNC93B1* `c.1438C>A`) — severe autosomal-recessive autoimmune skin/joint disorder noted in veterinary dermatology literature across German Shorthaired Pointers, Braques du Bourbonnais, and Vizslas (rare; 7 sampled Bourbonnais controls tested clear in a 2020 study)",
-      "Otitis externa (outer ear infections) from cheek-hugging drop ears and wet brush fieldwork, occasional eyelid anomalies (entropion/ectropion), deep-chested bloat (`GDV`) precaution, and weight-gain tendency if overfed"
+      "Hip dysplasia — primary orthopaedic screening priority in breeding programmes to protect long-term joint soundness",
+      "Natural bobtail (TBXT C189G) homozygous embryonic lethality — scientifically established breeding-genetics risk where mating two natural bobtails causes prenatal embryo loss and smaller litters, avoided by pairing bobtailed dogs with full-tailed mates",
+      "Exfoliative cutaneous lupus erythematosus (ECLE; UNC93B1) — rare autosomal-recessive autoimmune skin and joint disease noted in literature across related continental pointers (7 sampled Braque du Bourbonnais controls tested clear in a 2020 study)",
+      "Outer ear infections (otitis externa) related to drop ears and wet brush fieldwork, occasional eyelid faults (entropion or ectropion), deep-chested bloat (GDV) precaution, and off-season weight gain"
     ],
 
     preventiveCare: [
-      "Verify documented pre-breeding health clearances for both parents—especially certified radiographic hip dysplasia grades (A/B or equivalent), sound eyelid and sternal conformation, careful natural-bobtail (*TBXT* `C189G`) mating management (avoiding bobtail-to-bobtail crosses), and low-inbreeding pedigree planning.",
-      "Inspect, clean, and thoroughly dry the medium-length drop ears after every wet, muddy, or brushy outing, checking for grass seeds, ticks, redness, or odour.",
-      "Feed two measured meals daily with calm rest before and after vigorous galloping for bloat (GDV) safety, keep adults strictly lean within 16 to 25 kg, and trim strong fast-growing nails regularly.",
-      "Maintain core vaccinations, year-round flea, tick, and internal parasite prevention (especially for upland/woodland hunting dogs), regular toothbrushing, and annual veterinary wellness exams."
+      "Confirm health clearances for breeding parents, especially certified radiographic hip evaluations, sound eyelid and chest anatomy, and bobtail-to-full-tail mating plans that avoid homozygous TBXT crosses",
+      "Inspect, clean, and dry the drop ears thoroughly after wet, muddy, or brushy outings to catch grass seeds, ticks, or early redness",
+      "Divide adult food into two measured meals spaced from intense running, keep adults lean within 16 to 25 kg, and trim strong nails regularly",
+      "Keep vaccinations, year-round tick/flea and internal parasite control, toothbrushing, and annual veterinary wellness exams up to date"
     ],
 
     recommendedScreenings: [
-      "Certified radiographic hip dysplasia (`HD`) evaluation prior to breeding (mandatory grades A or B for official French breeding cotations and championship titles)",
-      "Natural bobtail (*TBXT* `C189G` brachyury) genetic awareness / pedigree verification to avoid homozygous-lethal bobtail-to-bobtail matings",
-      "Veterinary ophthalmic and general clinical conformation check (eyelids free of entropion/ectropion, complete dentition, normal sternal/xiphoid conformation, and sound heart)",
-      "Optional *UNC93B1* (`ECLE`) DNA awareness and careful pedigree genetic-diversity tracking given the breed's 1970s founder bottleneck"
+      "Certified radiographic hip dysplasia evaluation prior to breeding",
+      "Natural bobtail (TBXT C189G) genetic or pedigree planning to prevent bobtail-to-bobtail matings",
+      "Veterinary eye and clinical anatomy exam (eyelids free of entropion/ectropion, complete teeth, normal sternal anatomy, and sound heart)",
+      "Optional UNC93B1 (ECLE) DNA awareness and pedigree diversity monitoring given the breed's 1970s founder recovery"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental checks to keep the strong jaws and complete scissor or level bite healthy.",
+      "Brush teeth several times weekly with canine enzymatic toothpaste and schedule regular veterinary dental checks to keep the jaws and teeth healthy.",
 
     earCare:
-      "Inspect, gently clean, and thoroughly dry the medium-length cheek-hugging drop ears regularly—and immediately after wet or brushy field outings—to prevent wax buildup, burrs, and outer ear infections.",
+      "Inspect, gently clean, and thoroughly dry the medium-length cheek-hugging drop ears regularly—and promptly after wet or brushy field work—to prevent wax buildup, debris, and outer ear infections.",
 
     skinCare:
-      "Brush the fine, short smooth coat weekly (more often during twice-yearly seasonal sheds), bathe occasionally when muddy, check skin and spoon-shaped paws for thorns and ticks after hunting, and consult a veterinarian promptly if persistent crusting, scaling, or hair loss appears."
+      "Brush the fine short coat weekly (more often during seasonal sheds), bathe only when muddy, check skin and paws for thorns and ticks after outings, and see a veterinarian promptly for any persistent scaling, crusting, or hair loss."
   },
 
   suitability: {
@@ -315,69 +315,61 @@ export const braque_du_bourbonnais: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Foot hunters, field-trial enthusiasts, and active countryside families wanting a gentle, quiet, compact 16-to-25-kg pointer that transitions effortlessly from upland fields to the living-room rug",
-      "Committed first-time or experienced active owners living in a house with a securely fenced yard who can deliver 60 to 90 minutes daily of hiking, running, swimming, or scent work",
-      "Gentle, positive-reinforcement handlers who appreciate a deeply loyal, eye-contact-seeking, minimal-grooming sporting dog"
+      "Walking hunters, field-sport enthusiasts, and active rural families seeking a gentle, quiet 16-to-25-kg pointer that relaxes easily indoors",
+      "Dedicated first-time or experienced active owners with a securely fenced garden who can provide 60 to 90 minutes of daily hiking, running, swimming, or scent work",
+      "Patient, reward-based handlers who value an affectionate, eye-contact-seeking, easy-care short-coated sporting partner"
     ],
 
     notIdealFor: [
-      "Sedentary households or cramped city apartments unable to satisfy a passionate hunting pointer's daily exercise and scent-work needs",
-      "Harsh, impatient, or heavy-handed trainers (this sensitive pointer wilts under rough handling)",
-      "Households with free-roaming pet birds or owners leaving an affectionate dog isolated all workday"
+      "Sedentary households or small city apartments unable to meet an energetic pointing dog's outdoor and scent-work drive",
+      "Harsh or heavy-handed trainers, as this sensitive breed shuts down under rough discipline",
+      "Homes with free-roaming pet birds or owners away for long stretches every workday"
     ]
   },
 
   funFacts: [
-    "Italian Renaissance naturalist Ulisse Aldrovandi documented the Braque du Bourbonnais as early as 1598 under the Latin name *Canis Burbonensis*, praising it as a hardy companion already famous in King Henry IV's France as a skilled quail hunter.",
-    "Its poetic French coat names sound straight out of a vineyard and orchard: brown ticking over white is traditionally called *'lie de vin'* (wine dregs) or *'lilas passé'* (faded lilac), while fawn flecking is called *'fleur de pêcher'* (peach blossom)—and even a single trace of black hair or a black nose is strictly disqualifying.",
-    "During the 1930s, breeders enforced such a strict double demand—requiring both the *faded lilac* shade and a naturally born short tail—that the gene pool collapsed to zero French studbook registrations between 1963 and 1973, until Michel Comte and a small team rescued the breed from surviving rural farm dogs starting in 1970.",
-    "Look closely at its head: the essential breed hallmark is a distinct 'pear shape'—a rounded skull tapering neatly into a truncated-cone muzzle—paired with a famously soft, eye-contact-seeking gaze.",
-    "Modern genetics solved the mystery behind its famous natural short tail: the trait is driven by the ancestral *T*-box (*TBXT*) `C189G` mutation, which is embryonically lethal when inherited from both parents—explaining why mating two naturally bobtailed dogs produces smaller litters and why wise breeders always pair bobtails with full-tailed dogs."
+    "Italian naturalist Ulisse Aldrovandi described the breed in 1598 under the Latin name Canis Burbonensis, noting its reputation in sixteenth-century France as a hardy, skilled quail hunter.",
+    "Its classic French coat names draw from vineyards and orchards: brown speckling over white is called 'lie de vin' (wine dregs) or 'lilas passé' (faded lilac), while fawn flecking is called 'fleur de pêcher' (peach blossom)—and any black hair or black nose is disallowed.",
+    "Strict 1930s rules demanding both a faded-lilac coat and a naturally short tail pushed the breed to zero recorded births in France between 1963 and 1973, until Michel Comte and a small team rescued it from surviving rural dogs starting in 1970.",
+    "One of its clearest physical trademarks is a distinct pear-shaped head—a skull rounded from every side tapering smoothly into a cone-shaped muzzle—matched with a soft, people-focused gaze.",
+    "Genetic research revealed that its famous natural bobtail comes from the ancestral TBXT (C189G) mutation, which is lethal to embryos when inherited from both parents—explaining why mating two bobtails yields smaller litters and why wise breeders pair bobtails with full-tailed dogs."
   ],
 
   faq: [
     {
-      question: "What is a Braque du Bourbonnais (Bourbonnais Pointing Dog)?",
+      question: "What is a Braque du Bourbonnais?",
       answer:
-        "The Braque du Bourbonnais (pronounced *'brock-do-boor-bon-nay'*) is one of France's oldest continental pointing breeds—a compact, muscular, short-haired upland bird dog from central France's Bourbonnais province, renowned for its pear-shaped head, finely ticked 'wine-dregs' or 'peach-blossom' coat, frequent natural short bobtail, gentle home manners, and cooperative hunting intelligence."
+        "Pronounced 'brock-do-boor-bon-nay', the Braque du Bourbonnais is one of France's oldest short-haired pointing breeds. Originating in central France's Bourbonnais region, it is prized for its pear-shaped head, finely speckled brown or fawn coat, frequent natural short tail, gentle home manners, and cooperative upland hunting ability."
     },
     {
-      question: "How tall and heavy is a Braque du Bourbonnais?",
+      question: "How big does a Braque du Bourbonnais get?",
       answer:
-        "Adult males stand 51 to 57 cm at the withers and typically weigh 18 to 25 kg, while adult females stand 48 to 55 cm and typically weigh 16 to 22 kg (a ±1 cm height tolerance is permitted)."
+        "Adult males stand 51 to 57 cm tall at the withers and weigh 18 to 25 kg, while adult females stand 48 to 55 cm tall and weigh 16 to 22 kg (a 1 cm height margin above or below is tolerated)."
     },
     {
-      question: "How long does a Braque du Bourbonnais live?",
+      question: "How long does a Braque du Bourbonnais typically live?",
       answer:
-        "Generally a hardy, robust sporting breed, the Braque du Bourbonnais has a typical average life expectancy of 13 to 15 years (some North American sources cite 10 to 12 years) with lean nutrition, daily field activity, and preventive veterinary care."
+        "It is generally a hardy sporting breed with a typical average lifespan of 13 to 15 years (some North American profiles estimate 10 to 12 years) when kept lean, active, and well cared for."
     },
     {
-      question:
-        "Can a Braque du Bourbonnais live in an apartment and how much exercise does it need?",
+      question: "Are Braques du Bourbonnais suited to apartment living?",
       answer:
-        "Although quiet, calm, and affectionate indoors, this passionate hunting pointer needs 60 to 90 minutes daily of vigorous outdoor running, hiking, swimming, or scent work—making a rural or suburban house with a securely fenced yard far more suitable than a small city apartment."
+        "Even though they are calm and quiet inside the house, their strong hunting drive calls for 60 to 90 minutes of vigorous daily outdoor activity, making a rural or suburban home with a securely fenced garden a much better fit than an apartment."
     },
     {
-      question: "Why are some Braques du Bourbonnais born without a tail?",
+      question: "Why are some Braques du Bourbonnais born with short or absent tails?",
       answer:
-        "The breed carries the natural dominant *TBXT* (`C189G`) bobtail gene, so some puppies are born naturally tailless (anourous) or with a short bobtail while others are born with full tails. Because inheriting two copies of the bobtail gene is embryonically lethal, responsible breeders avoid mating two natural bobtails together."
+        "Many carry the natural dominant TBXT (C189G) bobtail gene, resulting in puppies born naturally tailless or with short tails alongside full-tailed littermates. Because inheriting two copies is embryonically lethal, responsible breeders avoid mating two natural bobtails together."
     },
     {
-      question:
-        "How much grooming and shedding should I expect from a Braque du Bourbonnais?",
+      question: "How much grooming does a Braque du Bourbonnais need?",
       answer:
-        "Grooming is minimal: its fine, dense, short coat sheds lightly year-round (and more noticeably twice a year) and stays glossy with once-weekly brushing and occasional baths when muddy. Focus regular upkeep on cleaning its cheek-hugging drop ears after field runs and trimming its strong, fast-growing nails."
+        "Coat care is simple: brush the fine, short coat once a week (more often during twice-yearly sheds) and bathe only when muddy. Spend most routine upkeep on cleaning and drying the drop ears after outdoor runs and trimming its strong, fast-growing nails."
     },
     {
-      question:
-        "Are Braques du Bourbonnais good with children, other dogs, and training?",
+      question: "What health screenings are important for a Braque du Bourbonnais?",
       answer:
-        "Yes—they are kind, gentle, affectionate, and steady with family children (with supervision) and generally get along well with other dogs. Exceptionally smart, eager to please, and emotionally sensitive to their handler's mood, they learn quickly with gentle positive reinforcement and wilt under harsh training."
-    },
-    {
-      question: "What are the main health concerns for a Braque du Bourbonnais?",
-      answer:
-        "The primary documented screening priority is hip dysplasia (`HD`, with certified grades A or B mandatory for French breeding cotations and championships), alongside avoiding homozygous-lethal bobtail-to-bobtail matings (*TBXT* `C189G`), awareness of rare exfoliative cutaneous lupus erythematosus (`ECLE`; *UNC93B1*, observed across closely related continental pointers), drop-ear infections after wet fieldwork, occasional eyelid anomalies, deep-chested bloat (`GDV`) precautions, and managing weight during off-season rest."
+        "The core priority is certified radiographic hip dysplasia screening for breeding parents, alongside bobtail-to-full-tail breeding management (TBXT), clinical eye and chest checks, awareness of rare exfoliative cutaneous lupus erythematosus (ECLE) in related pointers, and everyday drop-ear and weight care."
     }
   ],
 
@@ -393,6 +385,8 @@ export const braque_du_bourbonnais: Breed = {
     "royal-canin-braque-du-bourbonnais",
     "pubmed-hytonen-2009-canine-tbox-bobtail",
     "canine-ecle-unc93b1-study",
+    "natureserve-canis-lupus-familiaris",
+    "the-dog-api",
     "wikimedia-braque-du-bourbonnais-wds2010-klaver",
     "wikimedia-braque-du-bourbonnais-113-pleple2000",
     "wikimedia-braque-du-bourbonnais-vrac-comte"
@@ -400,29 +394,44 @@ export const braque_du_bourbonnais: Breed = {
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
-      note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Taxon Canis lupus familiaris / Canis familiaris (ITIS TSN 726821)"
+        }
+      ],
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     alternateNames: {
       reliability: "official_standard",
       sources: [
         {
+          id: "fci-braque-du-bourbonnais-official-standard",
+          role: "verified",
+          locator: "Title: BRAQUE DU BOURBONNAIS (Bourbonnais Pointing Dog)"
+        },
+        {
           id: "fci-braque-du-bourbonnais-nomenclature",
           role: "verified",
-          locator: "Official multilingual names: BRAQUE DU BOURBONNAIS (FR), BOURBONNAIS POINTING DOG (EN), BOURBONNAISER VORSTEHHUND (DE), BRACO DEL BORBONESADO (ES)."
+          locator: "Multilingual names: BRAQUE DU BOURBONNAIS, BOURBONNAIS POINTING DOG, BOURBONNAISER VORSTEHHUND, BRACO DEL BORBONESADO"
         },
         {
           id: "scc-cbb-historique-braque-du-bourbonnais",
           role: "verified",
-          locator: "Aldrovandi's 1598 historical Latin name: Canis Burbonensis."
+          locator: "Historical Latin name Canis Burbonensis (Aldrovandi, 1598)"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names: Bourbonnais Pointer"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note: "Verified from FCI Nomenclature No. 179 and Club du Braque du Bourbonnais history alongside common English form 'Bourbonnais Pointer'."
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     group: {
@@ -431,17 +440,21 @@ export const braque_du_bourbonnais: Breed = {
         {
           id: "fci-braque-du-bourbonnais-official-standard",
           role: "verified",
-          locator: "FCI-CLASSIFICATION: Group 7 Pointing Dogs; Section 1.1 Continental Pointing Dogs, Type 'Braque'; With working trial."
+          locator: "Group 7 Pointing Dogs; Section 1.1 Continental Pointing Dogs, Type 'Braque'"
         },
         {
           id: "akc-braque-du-bourbonnais-breed-profile",
           role: "verified",
-          locator: "AKC Foundation Stock Service (since May 2011) with Sporting Group designation."
+          locator: "Sporting designation"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.breed_group: Sporting"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+      verifiedOn: "2026-12-15",
+      note: "Mapped to Sporting; classified under Continental Pointing Dogs internationally."
     },
 
     origin: {
@@ -450,21 +463,21 @@ export const braque_du_bourbonnais: Breed = {
         {
           id: "fci-braque-du-bourbonnais-official-standard",
           role: "verified",
-          locator: "ORIGIN: France (Province of Bourbonnais)."
-        },
-        {
-          id: "fci-braque-du-bourbonnais-nomenclature",
-          role: "verified",
-          locator: "Country of origin of the breed: FRANCE."
+          locator: "ORIGIN: France (Province of Bourbonnais)"
         },
         {
           id: "scc-cbb-historique-braque-du-bourbonnais",
           role: "verified",
-          locator: "Preserved in Allier and neighbouring central French departments."
+          locator: "Historic Bourbonnais province (Allier and neighbouring departments)"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.origin: Bourbonnais region, France"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note: "Country (France) and historic Province of Bourbonnais / Allier origin verified directly from FCI Standard No. 179, Nomenclature No. 179, and French parent club."
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     overview: {
@@ -473,56 +486,44 @@ export const braque_du_bourbonnais: Breed = {
         {
           id: "fci-braque-du-bourbonnais-official-standard",
           role: "verified",
-          locator: "BRIEF HISTORICAL SUMMARY (1598 Aldrovandi Natural History, 1930s faded-lilac & bobtail near-extinction, 1970s revival), GENERAL APPEARANCE (compact muscular braccoid, pear-shaped head), COAT & COLOUR (wine dregs / peach blossom ticking, black DQ), SIZE (51–57 / 48–55 cm, +/- 1 cm)."
-        },
-        {
-          id: "fci-braque-du-bourbonnais-nomenclature",
-          role: "verified",
-          locator: "Definitive FCI acceptance date: 1955-06-29; valid official standard 2006-02-21."
+          locator: "Historical summary (1598 Aldrovandi, 1930s decline, 1970s revival), general appearance, pear-shaped head, coat, and height"
         },
         {
           id: "scc-cbb-historique-braque-du-bourbonnais",
           role: "verified",
-          locator: "16th-century King Henry IV quail hunting, Canis Burbonensis, Allier preservation (Randan / de Chabannes de la Palice), 1919 French breed club founding."
+          locator: "King Henry IV quail hunting, Allier preservation, 1919 national club, 1970s revival"
         },
         {
           id: "cbb-archive-fci-1991-standard-braque-du-bourbonnais",
           role: "verified",
-          locator: "1963–1973 zero LOF registrations, Michel Comte's 1970 revival, 1991 metric weight (18–25 / 16–22 kg)."
+          locator: "1991 metric weight (18–25 / 16–22 kg)"
         },
         {
           id: "akc-braque-du-bourbonnais-breed-profile",
           role: "verified",
-          locator: "1988 US import, May 2011 AKC FSS recording, Jan 2012 Performance Events eligibility, pronunciation 'brock-do-boor-bon-nay', foot-hunter suitability."
+          locator: "Pronunciation, foot-hunter suitability, US introduction"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "Synthesized in original prose from FCI Standard No. 179 (2006 & 1991), FCI Nomenclature No. 179, SCC, Club du Braque du Bourbonnais, and AKC FSS."
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
-    physical: {
+    "physical.sizeCategory": {
       reliability: "official_standard",
       sources: [
         {
           id: "fci-braque-du-bourbonnais-official-standard",
           role: "verified",
-          locator: "Compact muscular braccoid build (length >= withers height, chest depth >= half height, muzzle slightly shorter than skull), pear-shaped rounded head with parallel or slightly divergent axes, coat-matching broad nose (black DQ), complete scissor or level bite, large rounded hazel/dark-amber eyes, medium-length cheek-hugging ears, natural anouria/bobtail or low-set tail, fine dense short coat (slightly coarser on back), invasive white ticked with brown ('wine dregs') or fawn ('peach blossom') or roan (black hair/nose, all-white, long coarse hair, dewclaws/removal scars, inward xiphoid process DQ), height 51–57 / 48–55 cm (+/- 1 cm)."
+          locator: "General Appearance: Medium sized, short-haired 'Braque' type"
         },
         {
-          id: "scc-braque-du-bourbonnais-profile",
+          id: "royal-canin-braque-du-bourbonnais",
           role: "verified",
-          locator: "Corroborates pear-shaped head, lie de vin / fleur de pêcher coat descriptions, natural anouria, and 51–57 / 48–55 cm height."
-        },
-        {
-          id: "pubmed-hytonen-2009-canine-tbox-bobtail",
-          role: "verified",
-          locator: "Confirms ancestral T-box (TBXT) C189G natural bobtail mutation."
+          locator: "Size category: Medium"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "All anatomical proportions, pear-shaped head, wine-dregs/peach-blossom coat rules, disqualifications, and metric height follow FCI Standard No. 179 (2006)."
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     "physical.height": {
@@ -531,22 +532,26 @@ export const braque_du_bourbonnais: Breed = {
         {
           id: "fci-braque-du-bourbonnais-official-standard",
           role: "verified",
-          locator: "SIZE: Height at the withers: Dogs 51–57 cm; Bitches 48–55 cm (Tolerance of +/- 1 cm)."
+          locator: "Height at withers: Males 51–57 cm, Females 48–55 cm (+/- 1 cm tolerance)"
         },
         {
           id: "scc-braque-du-bourbonnais-profile",
           role: "verified",
-          locator: "TAILLE: Mâle 51 à 57 cm; Femelle 48 à 55 cm."
+          locator: "Mâle 51 à 57 cm; Femelle 48 à 55 cm"
         },
         {
           id: "skk-braque-du-bourbonnais-profile",
           role: "verified",
-          locator: "Mankhöjd för hanar är 51–57 cm och för tikar 48–55 cm."
+          locator: "Hanar 51–57 cm, tikar 48–55 cm"
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "height.metric: 50–57 cm male, 47–56 cm female (official standard retained)"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "Preserved verbatim in published whole-number unit of centimetres (males 51 to 57 cm, females 48 to 55 cm) from FCI Standard No. 179, SCC, and SKK."
+      verifiedOn: "2026-12-15",
+      note: "Preserved verbatim in centimetres from FCI Standard No. 179 (51–57 cm male, 48–55 cm female); The Dog API lists slightly wider bounds (50–57 / 47–56 cm)."
     },
 
     "physical.weight": {
@@ -555,22 +560,21 @@ export const braque_du_bourbonnais: Breed = {
         {
           id: "cbb-archive-fci-1991-standard-braque-du-bourbonnais",
           role: "verified",
-          locator: "1991 FCI Standard No. 179 Section 11 SIZE AND WEIGHT: Weight: dog 18 to 25 kg; bitch 16 to 22 kg."
+          locator: "1991 FCI Standard No. 179: Males 18–25 kg, Females 16–22 kg"
         },
         {
           id: "fci-braque-du-bourbonnais-official-standard",
           role: "cited",
-          locator: "The revised 2006 FCI Standard No. 179 omits numeric weight (SCC lists 'Poids: NP')."
+          locator: "2006 revision omits numeric weight (SCC lists 'NP')"
         },
         {
-          id: "akc-braque-du-bourbonnais-breed-profile",
-          role: "cited",
-          locator: "AKC FSS lists 35–53 pounds."
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "weight.metric: 18–26 kg male, 16–24 kg female (1991 FCI figures retained)"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "Preserved verbatim in published whole-number unit of kilograms (males 18 to 25 kg, females 16 to 22 kg) from the 1991 FCI Standard No. 179 (the 2006 revision omits numeric weight)."
+      verifiedOn: "2026-12-15",
+      note: "Preserved verbatim in kilograms from the 1991 FCI Standard No. 179 (18–25 / 16–22 kg); The Dog API lists 18–26 / 16–24 kg."
     },
 
     "physical.lifespanYears": {
@@ -579,17 +583,80 @@ export const braque_du_bourbonnais: Breed = {
         {
           id: "royal-canin-braque-du-bourbonnais",
           role: "verified",
-          locator: "Breed specifics: Avg life expectancy: 13–15 years."
+          locator: "Avg life expectancy: 13–15 years"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "life_span: 12–15 years"
         },
         {
           id: "akc-braque-du-bourbonnais-breed-profile",
           role: "conflicting",
-          locator: "AKC FSS profile lists Life Expectancy: 10–12 years."
+          locator: "Life expectancy estimate: 10–12 years"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "Primary range (13–15 years) verified from FCI-partner Royal Canin profile; AKC FSS publishes a lower estimate (10–12 years), noted transparently as conflicting."
+      verifiedOn: "2026-12-15",
+      note: "Primary range 13–15 years from Royal Canin; The Dog API gives 12–15 years and AKC estimates 10–12 years."
+    },
+
+    "physical.coatType": {
+      reliability: "official_standard",
+      sources: [
+        {
+          id: "fci-braque-du-bourbonnais-official-standard",
+          role: "verified",
+          locator: "Fine, dense, short coat; slightly coarser/longer on back, finer/shorter on head and ears"
+        },
+        {
+          id: "scc-braque-du-bourbonnais-profile",
+          role: "verified",
+          locator: "Poil fin, dense et court, un peu plus gros sur le dos"
+        }
+      ],
+      verifiedOn: "2026-12-15",
+      note: null
+    },
+
+    "physical.coatLength": {
+      reliability: "official_standard",
+      sources: [
+        {
+          id: "fci-braque-du-bourbonnais-official-standard",
+          role: "verified",
+          locator: "Short-haired 'Braque' type"
+        },
+        {
+          id: "skk-braque-du-bourbonnais-profile",
+          role: "verified",
+          locator: "Kort päls"
+        }
+      ],
+      verifiedOn: "2026-12-15",
+      note: null
+    },
+
+    "physical.coatColors": {
+      reliability: "official_standard",
+      sources: [
+        {
+          id: "fci-braque-du-bourbonnais-official-standard",
+          role: "verified",
+          locator: "White coat finely ticked with brown ('wine dregs') or fawn ('peach blossom') or roan; black hair/nose and all-white coat disqualified"
+        },
+        {
+          id: "scc-braque-du-bourbonnais-profile",
+          role: "verified",
+          locator: "Robe blanche finement mouchetée de marron ou de fauve, rouanné admis"
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "Generic 17-colour species list (excluded in favour of official breed colours)"
+        }
+      ],
+      verifiedOn: "2026-12-15",
+      note: "Official white-with-brown and white-with-fawn ticking retained; The Dog API's generic 17-colour list was excluded."
     },
 
     "physical.sheddingLevel": {
@@ -598,15 +665,15 @@ export const braque_du_bourbonnais: Breed = {
         {
           id: "skk-braque-du-bourbonnais-profile",
           role: "verified",
-          locator: "Skötsel: Fine dense short coat, easy to care for; sheds normally twice per year."
+          locator: "Easy-care short coat shedding normally twice per year"
         },
         {
           id: "akc-braque-du-bourbonnais-breed-profile",
           role: "verified",
-          locator: "Low shedding (rating 2/5) needing periodic brushing."
+          locator: "Fine, dense, short coat requiring periodic brushing"
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -616,11 +683,29 @@ export const braque_du_bourbonnais: Breed = {
         {
           id: "fci-braque-du-bourbonnais-official-standard",
           role: "verified",
-          locator: "Lips: Not too thick, upper lip covers lower lip without forming too much fold at corners; Neck: slight dewlap tolerated."
+          locator: "Lips not too thick, covering lower lip without excessive fold at corners"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note: "Neat lips without excessive corner folds keep everyday drooling minimal."
+      verifiedOn: "2026-12-15",
+      note: null
+    },
+
+    "physical.distinctiveFeatures": {
+      reliability: "official_standard",
+      sources: [
+        {
+          id: "fci-braque-du-bourbonnais-official-standard",
+          role: "verified",
+          locator: "Pear-shaped head, coat-matching nose, hazel/dark-amber eyes, natural anouria/bobtail, wine-dregs/peach-blossom ticking, dewclaws disqualified"
+        },
+        {
+          id: "pubmed-hytonen-2009-canine-tbox-bobtail",
+          role: "verified",
+          locator: "TBXT C189G natural bobtail mutation confirmed in Braque du Bourbonnais"
+        }
+      ],
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     "temperament.traits": {
@@ -629,25 +714,25 @@ export const braque_du_bourbonnais: Breed = {
         {
           id: "fci-braque-du-bourbonnais-official-standard",
           role: "verified",
-          locator: "BEHAVIOUR/TEMPERAMENT: Kind and affectionate in the home; passionate, intelligent, adaptable to varied terrains and game; naturally carries head high to find scent with useful precise pointing; aggressive or overly shy disqualified."
+          locator: "Kind and affectionate at home; passionate, intelligent, adaptable in the field"
         },
         {
           id: "akc-braque-du-bourbonnais-breed-profile",
           role: "verified",
-          locator: "Calm gentle demeanor ideal for foot hunter; sensitive to handler's mood, seeking eye contact at all times; requires gentle handling."
-        },
-        {
-          id: "skk-braque-du-bourbonnais-profile",
-          role: "verified",
-          locator: "Versatile, enduring, cooperative hunter with strong field passion; calm indoors yet energetic outdoors; affectionate, friendly, easy to train."
+          locator: "Calm, gentle demeanor; sensitive to handler mood and seeks eye contact"
         },
         {
           id: "royal-canin-braque-du-bourbonnais",
           role: "verified",
-          locator: "Loving, intelligent, quiet, even-tempered, hard-working."
+          locator: "Loving, intelligent, quiet, even-tempered, hard-working"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "temperament: Gentle, intelligent, loyal, calm, affectionate, adaptable"
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -657,328 +742,129 @@ export const braque_du_bourbonnais: Breed = {
         {
           id: "akc-braque-du-bourbonnais-breed-profile",
           role: "cited",
-          locator: "Affectionate, gentle, eager to please, low barking (2/5), good with dogs (4/5), supervised with children"
-        },
-        {
-          id: "royal-canin-braque-du-bourbonnais",
-          role: "cited",
-          locator: "Quiet, loving, even-tempered, intelligent, hard-working"
+          locator: "Affectionate, gentle, eager to please, calm indoors"
         },
         {
           id: "skk-braque-du-bourbonnais-profile",
           role: "cited",
-          locator: "High activity rating, calm indoors, strong hunting drive"
+          locator: "High hunting energy outdoors, calm indoors, friendly and easy to train"
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial 1–5 estimates reflecting maximum household affection and cooperative trainability, low barking and guarding suspicion, and high field energy."
+      note: "Editorial 1–5 synthesis derived from international breed profiles."
     },
 
-    care: {
-      reliability: "general_guidance",
-      sources: [
-        {
-          id: "akc-braque-du-bourbonnais-breed-profile",
-          role: "cited",
-          locator: "Periodic brushing, occasional baths, fast-growing nails, regular ear/teeth checks, fenced yard walks/hiking/swimming/sports, gentle handling"
-        },
-        {
-          id: "skk-braque-du-bourbonnais-profile",
-          role: "cited",
-          locator: "High hunting energy needing regular physical and mental activation; easy-care short coat shedding twice yearly"
-        }
-      ],
-      verifiedOn: null,
-      note:
-        "General continental pointing-dog care combining daily field/scent activity, minimal short-coat grooming, drop-ear drying, and gentle positive training."
-    },
-
-    "care.exercise.level": {
+    "care.exercise": {
       reliability: "reliable_source",
       sources: [
         {
           id: "skk-braque-du-bourbonnais-profile",
           role: "verified",
-          locator: "High activity rating; strong hunting passion unsuited to purely sedentary companion homes; requires regular physical and mental activation."
+          locator: "Strong hunting drive requiring regular physical and mental activation"
         },
         {
           id: "akc-braque-du-bourbonnais-breed-profile",
           role: "verified",
-          locator: "Exercise: Multiple daily walks, fenced-yard play, swimming, hiking, retrieving, agility, obedience, and rally."
+          locator: "Fenced yard play, daily walks, hiking, swimming, and dog sports"
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
-    "care.exercise.minutesPerDay": {
+    "care.grooming": {
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "akc-braque-du-bourbonnais-breed-profile",
+          role: "verified",
+          locator: "Periodic brushing, occasional baths, regular nail trims, ear and tooth checks"
+        },
+        {
+          id: "royal-canin-braque-du-bourbonnais",
+          role: "verified",
+          locator: "Requires minimal grooming"
+        }
+      ],
+      verifiedOn: "2026-12-15",
+      note: null
+    },
+
+    "care.training": {
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "akc-braque-du-bourbonnais-breed-profile",
+          role: "verified",
+          locator: "Requires gentle handling; senses handler mood and seeks constant eye contact"
+        },
+        {
+          id: "royal-canin-braque-du-bourbonnais",
+          role: "verified",
+          locator: "Enjoys training"
+        }
+      ],
+      verifiedOn: "2026-12-15",
+      note: null
+    },
+
+    "care.livingEnvironment": {
       reliability: "estimate",
       sources: [
         {
+          id: "royal-canin-braque-du-bourbonnais",
+          role: "cited",
+          locator: "Requires outdoor space"
+        },
+        {
           id: "skk-braque-du-bourbonnais-profile",
           role: "cited",
-          locator: "High activity rating for versatile pointing gundog"
+          locator: "Pronounced hunting drive; needs access to open/hunting areas"
         }
       ],
       verifiedOn: null,
-      note: "Editorial daily activity range (60 to 90 minutes) reflecting energetic upland pointer needs."
-    },
-
-    "care.livingEnvironment.apartmentSuitable": {
-      reliability: "reliable_source",
-      sources: [
-        {
-          id: "royal-canin-braque-du-bourbonnais",
-          role: "verified",
-          locator: "Key facts: Requires outdoor space."
-        },
-        {
-          id: "skk-braque-du-bourbonnais-profile",
-          role: "verified",
-          locator: "Explicitly notes pronounced hunting drive makes it unsuitable as a purely sedentary pet without access to open/hunting grounds."
-        }
-      ],
-      verifiedOn: "2026-12-14",
-      note: null
-    },
-
-    "care.livingEnvironment.houseWithYardSuitable": {
-      reliability: "reliable_source",
-      sources: [
-        {
-          id: "akc-braque-du-bourbonnais-breed-profile",
-          role: "verified",
-          locator: "Fenced backyard play and outdoor access recommended."
-        },
-        {
-          id: "royal-canin-braque-du-bourbonnais",
-          role: "verified",
-          locator: "Requires outdoor space."
-        }
-      ],
-      verifiedOn: "2026-12-14",
-      note: null
-    },
-
-    "care.livingEnvironment.climates": {
-      reliability: "official_standard",
-      sources: [
-        {
-          id: "fci-braque-du-bourbonnais-official-standard",
-          role: "verified",
-          locator: "Central France (Bourbonnais) origin; fine dense short coat without heavy winter undercoat."
-        }
-      ],
-      verifiedOn: "2026-12-14",
-      note: null
-    },
-
-    "care.livingEnvironment.aloneTimeTolerance": {
-      reliability: "reliable_source",
-      sources: [
-        {
-          id: "akc-braque-du-bourbonnais-breed-profile",
-          role: "verified",
-          locator: "Deeply handler-focused, affectionate, and eye-contact seeking."
-        }
-      ],
-      verifiedOn: "2026-12-14",
-      note: null
+      note: "Editorial living-environment guidance based on outdoor-space and hunting-drive profiles."
     },
 
     nutrition: {
-      reliability: "reliable_source",
-      sources: [
-        {
-          id: "akc-braque-du-bourbonnais-breed-profile",
-          role: "verified",
-          locator: "Nutrition: Age-appropriate high-quality commercial or vet-supervised diet; some dogs prone to becoming overweight so watch calories and training treats; clean fresh water continuously."
-        }
-      ],
-      verifiedOn: "2026-12-14",
-      note: "Directly grounded in AKC FSS life-stage nutrition and weight-control guidance."
-    },
-
-    "nutrition.feedingFrequency": {
-      reliability: "general_guidance",
-      sources: [],
-      verifiedOn: null,
-      note: "Standard active medium-sized deep-chested pointer life-stage feeding schedule dividing adult rations into two measured meals."
-    },
-
-    "health.overview": {
-      reliability: "reliable_source",
-      sources: [
-        {
-          id: "scc-cbb-dysplasie-braque-du-bourbonnais",
-          role: "verified",
-          locator: "Mandatory certified radiographic hip dysplasia qualification A or B for official French breeding cotations (levels 2–6) and French Trialer/Champion titles."
-        },
-        {
-          id: "pubmed-hytonen-2009-canine-tbox-bobtail",
-          role: "verified",
-          locator: "J Hered 2009 (PMID 18854372): Confirms dominant ancestral T-box (TBXT) C189G natural bobtail mutation across 17 short-tailed breeds (including Braque du Bourbonnais) with homozygous embryonic lethality."
-        },
-        {
-          id: "canine-ecle-unc93b1-study",
-          role: "verified",
-          locator: "Genes 2020 (PMID 32028618 / PMC7074252): Maps autosomal-recessive ECLE to UNC93B1 c.1438C>A (p.Pro480Thr), noting ECLE has been observed in German Shorthaired Pointers, Braques du Bourbonnais, and Vizslas (7 sampled Bourbonnais controls tested clear)."
-        },
-        {
-          id: "royal-canin-braque-du-bourbonnais",
-          role: "verified",
-          locator: "Avg life expectancy: 13–15 years."
-        },
-        {
-          id: "akc-braque-du-bourbonnais-breed-profile",
-          role: "cited",
-          locator: "Notes most are healthy; lists 10–12 year life expectancy and regular ear/nail/teeth checks."
-        },
-        {
-          id: "cbb-archive-fci-1991-standard-braque-du-bourbonnais",
-          role: "cited",
-          locator: "Historical 1991 confirmation list explicitly flagged entropion/ectropion and noted the breed's reduced 1970s gene pool."
-        }
-      ],
-      verifiedOn: "2026-12-14",
-      note:
-        "Synthesizes French Club du Braque du Bourbonnais hip protocol, Hytönen et al. (2009) TBXT bobtail lethality, Leeb et al. (2020) UNC93B1 ECLE findings, Royal Canin, and AKC without naming clubs or registries in user-facing prose."
-    },
-
-    "health.commonConditions": {
-      reliability: "reliable_source",
-      sources: [
-        {
-          id: "scc-cbb-dysplasie-braque-du-bourbonnais",
-          role: "verified",
-          locator: "Hip dysplasia (HD) — mandatory radiographic screening for official French breeding cotations and championships"
-        },
-        {
-          id: "pubmed-hytonen-2009-canine-tbox-bobtail",
-          role: "verified",
-          locator: "TBXT C189G natural bobtail homozygous embryonic lethality"
-        },
-        {
-          id: "canine-ecle-unc93b1-study",
-          role: "verified",
-          locator: "ECLE (UNC93B1 c.1438C>A) observed across closely related pointers (GSP, Braque du Bourbonnais, Vizsla; 7 Bourbonnais controls clear)"
-        },
-        {
-          id: "akc-braque-du-bourbonnais-breed-profile",
-          role: "verified",
-          locator: "Ear infection prevention and weight-gain tendency if overfed"
-        }
-      ],
-      verifiedOn: "2026-12-14",
-      note:
-        "Stratifies mandatory French hip screening, proven TBXT bobtail breeding genetics, rare ECLE awareness, and everyday drop-ear/GDV/weight considerations."
-    },
-
-    "health.preventiveCare": {
       reliability: "general_guidance",
       sources: [
         {
-          id: "scc-cbb-dysplasie-braque-du-bourbonnais",
-          role: "cited",
-          locator: "Certified hip dysplasia screening (A/B)"
-        },
-        {
-          id: "pubmed-hytonen-2009-canine-tbox-bobtail",
-          role: "cited",
-          locator: "Avoid bobtail-to-bobtail crosses (TBXT embryonic lethality)"
-        },
-        {
           id: "akc-braque-du-bourbonnais-breed-profile",
           role: "cited",
-          locator: "Regular ear checks, fast-growing nail trims, regular toothbrushing, weight/calorie monitoring"
+          locator: "Life-stage feeding and calorie monitoring"
         }
       ],
       verifiedOn: null,
-      note: "General preventive veterinary care protocol tailored to Braques du Bourbonnais."
+      note: "General veterinary feeding guidance for active medium-sized deep-chested pointers."
     },
 
-    "health.recommendedScreenings": {
+    health: {
       reliability: "reliable_source",
       sources: [
         {
           id: "scc-cbb-dysplasie-braque-du-bourbonnais",
           role: "verified",
-          locator: "Mandatory certified radiographic hip dysplasia qualification A or B for French breeding cotations (levels 2–6) and Trialer/Champion titles."
+          locator: "Official French radiographic hip dysplasia screening protocol"
         },
         {
           id: "pubmed-hytonen-2009-canine-tbox-bobtail",
           role: "verified",
-          locator: "Supports TBXT C189G bobtail mating management to prevent homozygous embryonic loss."
+          locator: "TBXT C189G natural bobtail mutation with homozygous embryonic lethality (PMID 18854372)"
         },
         {
           id: "canine-ecle-unc93b1-study",
-          role: "cited",
-          locator: "Supports optional UNC93B1 ECLE awareness in continental pointers."
-        }
-      ],
-      verifiedOn: "2026-12-14",
-      note:
-        "Summarizes mandatory French hip dysplasia screening alongside TBXT bobtail management, clinical eye/sternal checks, and ECLE/diversity awareness without naming clubs or registries in user-facing prose."
-    },
-
-    "health.dentalCare": {
-      reliability: "reliable_source",
-      sources: [
+          role: "verified",
+          locator: "UNC93B1 c.1438C>A ECLE study across related pointers; 7 Bourbonnais controls tested clear (PMID 32028618)"
+        },
         {
           id: "akc-braque-du-bourbonnais-breed-profile",
           role: "verified",
-          locator: "Grooming: Teeth should be brushed regularly."
-        },
-        {
-          id: "fci-braque-du-bourbonnais-official-standard",
-          role: "cited",
-          locator: "Strong jaws with complete dentition and scissor or tolerated level bite."
+          locator: "Regular ear, nail, and dental care guidance"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note: "Directly grounded in AKC dental hygiene guidance."
-    },
-
-    "health.earCare": {
-      reliability: "reliable_source",
-      sources: [
-        {
-          id: "akc-braque-du-bourbonnais-breed-profile",
-          role: "verified",
-          locator: "Grooming: Ears should be checked regularly to avoid wax and debris buildup that can result in infection."
-        },
-        {
-          id: "fci-braque-du-bourbonnais-official-standard",
-          role: "cited",
-          locator: "Medium-length ears hanging naturally against the cheeks."
-        }
-      ],
-      verifiedOn: "2026-12-14",
-      note: "Directly grounded in AKC drop-ear care guidance."
-    },
-
-    "health.skinCare": {
-      reliability: "reliable_source",
-      sources: [
-        {
-          id: "akc-braque-du-bourbonnais-breed-profile",
-          role: "verified",
-          locator: "Grooming: Fine dense short coat; periodic brushing and occasional baths."
-        },
-        {
-          id: "skk-braque-du-bourbonnais-profile",
-          role: "verified",
-          locator: "Easy-care short coat shedding normally twice yearly."
-        },
-        {
-          id: "canine-ecle-unc93b1-study",
-          role: "cited",
-          locator: "Vigilance for persistent scaling/crusting autoimmune skin signs (ECLE)."
-        }
-      ],
-      verifiedOn: "2026-12-14",
-      note: "Directly grounded in AKC and SKK coat/skin guidance with dermatological awareness."
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     suitability: {
@@ -987,17 +873,16 @@ export const braque_du_bourbonnais: Breed = {
         {
           id: "akc-braque-du-bourbonnais-breed-profile",
           role: "cited",
-          locator: "Ideal home companion for active hunting families; gentle handling needed; minimal grooming"
+          locator: "Ideal home companion for active hunting families; gentle handling required"
         },
         {
           id: "skk-braque-du-bourbonnais-profile",
           role: "cited",
-          locator: "Unsuited to purely sedentary pet homes; needs access to open/hunting areas and daily activation"
+          locator: "Unsuited to purely sedentary pet homes; requires daily physical and mental activity"
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial suitability evaluations balancing gentle household manners, trainability, and minimal grooming against strong hunting drive and handler sensitivity."
+      note: "Editorial household suitability assessment."
     },
 
     funFacts: {
@@ -1006,26 +891,21 @@ export const braque_du_bourbonnais: Breed = {
         {
           id: "fci-braque-du-bourbonnais-official-standard",
           role: "verified",
-          locator: "1598 Aldrovandi Natural History, 'wine dregs' / 'faded lilac' and 'peach blossom' coats, black DQ, 1930s near-extinction, essential pear-shaped head."
+          locator: "1598 Aldrovandi Natural History, pear-shaped head, coat colours, 1930s decline and 1970s revival"
         },
         {
           id: "scc-cbb-historique-braque-du-bourbonnais",
           role: "verified",
-          locator: "16th-century King Henry IV quail hunting and Latin name Canis Burbonensis."
-        },
-        {
-          id: "cbb-archive-fci-1991-standard-braque-du-bourbonnais",
-          role: "verified",
-          locator: "Zero LOF registrations 1963–1973 and Michel Comte's 1970 revival."
+          locator: "16th-century King Henry IV quail hunting and revival history"
         },
         {
           id: "pubmed-hytonen-2009-canine-tbox-bobtail",
           role: "verified",
-          locator: "Ancestral T-box (TBXT) C189G mutation with homozygous embryonic lethality."
+          locator: "TBXT C189G bobtail homozygous lethality"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note: "Verified Renaissance-historical, coat-nomenclature, conservation-revival, anatomical, and bobtail-genetics facts."
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     faq: {
@@ -1034,44 +914,33 @@ export const braque_du_bourbonnais: Breed = {
         {
           id: "fci-braque-du-bourbonnais-official-standard",
           role: "verified",
-          locator: "French Bourbonnais origin, height (51–57 / 48–55 cm, +/- 1 cm), pear-shaped head, wine-dregs/peach-blossom coat, natural anouria/bobtail"
+          locator: "Height 51–57 / 48–55 cm, pear-shaped head, coat colours, natural bobtail"
         },
         {
           id: "cbb-archive-fci-1991-standard-braque-du-bourbonnais",
           role: "verified",
-          locator: "Weight (18–25 / 16–22 kg)"
+          locator: "Weight 18–25 / 16–22 kg"
         },
         {
           id: "royal-canin-braque-du-bourbonnais",
           role: "verified",
-          locator: "Average life expectancy (13–15 yr), minimal grooming, outdoor space"
-        },
-        {
-          id: "akc-braque-du-bourbonnais-breed-profile",
-          role: "verified",
-          locator: "Gentle sensitive training, pronunciation, 10–12 yr estimate, ear/nail checks"
+          locator: "13–15 year average lifespan, minimal grooming, outdoor space"
         },
         {
           id: "scc-cbb-dysplasie-braque-du-bourbonnais",
           role: "verified",
-          locator: "Mandatory hip dysplasia screening (A/B) for French cotations/titles"
+          locator: "Hip dysplasia radiographic screening"
         },
         {
           id: "pubmed-hytonen-2009-canine-tbox-bobtail",
           role: "verified",
-          locator: "TBXT C189G homozygous-lethal bobtail genetics"
-        },
-        {
-          id: "canine-ecle-unc93b1-study",
-          role: "verified",
-          locator: "ECLE (UNC93B1) awareness across closely related continental pointers"
+          locator: "TBXT C189G natural bobtail genetics"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "FAQ answers synthesize FCI Standard No. 179 (2006 & 1991), SCC, French parent club, AKC FSS, SKK, Royal Canin, Hytönen et al. (2009), and Leeb et al. (2020) without naming clubs or registries in user-facing prose."
+      verifiedOn: "2026-12-15",
+      note: null
     }
   },
 
-  updatedOn: "2026-12-14"
+  updatedOn: "2026-12-15"
 };

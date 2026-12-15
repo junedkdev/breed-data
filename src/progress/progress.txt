@@ -338,12 +338,11 @@
 335:boerboel - CG
 336:flat-coated_retriever - CG
 337:norwegian_buhund - CG
+338:braque_du_bourbonnais - CG
+339:munsterlander,_large - CG
+340:irish_red_and_white_setter - CG
+341:siberian_husky - CG
 
-338:braque_du_bourbonnais - CR
-
-339:munsterlander,_large - C
-340:irish_red_and_white_setter - C
-341:siberian_husky - C
 342:chihuahua - C
 343:neapolitan_mastiff - C
 344:french_bulldog - C
@@ -366,10 +365,9 @@
 361:shetland_sheepdog - C
 362:pyrenean_sheepdog,_smooth-faced - C
 363:entlebucher_mountain_dog - C
+364:magyar_agar - C
+365:istrian_shorthaired_hound - C
 
-364:magyar_agar - R
-
-365:istrian_shorthaired_hound
 366:australian_stumpy_tail_cattle_dog
 367:english_foxhound
 368:sealyham_terrier

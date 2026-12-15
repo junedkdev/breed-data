@@ -34006,525 +34006,577 @@ export const sources = defineSources({
     accessedOn: "2026-12-15",
     note: "Two black Norwegian Buhund females by Knytshall, transferred by Liftarn (454x404, Public Domain)."
   },
-  "fci-braque-du-bourbonnais-official-standard": {
+"fci-braque-du-bourbonnais-official-standard": {
     id: "fci-braque-du-bourbonnais-official-standard",
-    name: "FCI - Braque du Bourbonnais (Bourbonnais Pointing Dog) Official Breed Standard No. 179",
+    name: "FCI-Standard N° 179 — Braque du Bourbonnais (Bourbonnais Pointing Dog)",
+    publisher: "Fédération Cynologique Internationale",
     url: "https://www.fci.be/Nomenclature/Standards/179g07-en.pdf",
     type: "official_breed_standard",
+    commercialUse: "reference_only",
     publishedOn: "2006-03-29",
-    accessedOn: "2026-12-14",
-    note: "Official English FCI Standard No. 179 (valid official standard dated 2006-02-21, published 2006-03-29; authentic language French). Covers France (Province of Bourbonnais) origin, 1598 Aldrovandi Natural History record, 1930s near-extinction from strict faded-lilac and natural-bobtail selection, 1970s revival, Group 7 Section 1.1 Continental Pointing Dogs Type 'Braque' with working trial, compact muscular braccoid build (body length >= withers height, chest depth >= half height, muzzle slightly shorter than skull), essential pear-shaped rounded head with parallel or slightly divergent cranio-facial axes, broad coat-matching nose without depigmentation, complete scissor or tolerated level bite, large rounded hazel/dark-amber eyes, medium-length flat or slightly curled cheek-hugging ears, natural anourous/bobtail or docked/low-set tail, sustained balanced supple hunting gallop, fine dense short coat (slightly coarser/longer on back), invasive white coat finely ticked with brown ('wine dregs') or fawn ('peach blossom') or roan with few small patches (black hair/nose, long coarse hair, all-white coat, dewclaws/removal traces, inwards xiphoid process, converging axes, deviated incisor arcade, or +/- 3 cm height disqualifying), and withers height (dogs 51–57 cm, bitches 48–55 cm, +/- 1 cm tolerance; omits numeric weight).",
-    publisher: "Fédération Cynologique Internationale"
+    accessedOn: "2026-12-15",
+    note: "Official FCI Standard No. 179 (valid edition 2006-02-21, published 2006-03-29), Group 7 Section 1.1 Continental Pointing Dogs; height 51–57 cm males / 48–55 cm females (+/- 1 cm), pear-shaped head, wine-dregs and peach-blossom ticking."
   },
-  "fci-braque-du-bourbonnais-nomenclature": {
+"fci-braque-du-bourbonnais-nomenclature": {
     id: "fci-braque-du-bourbonnais-nomenclature",
-    name: "FCI - Braque du Bourbonnais (Bourbonnais Pointing Dog) Breed Nomenclature (No. 179)",
+    name: "FCI Nomenclature — Braque du Bourbonnais (179)",
+    publisher: "Fédération Cynologique Internationale",
     url: "https://www.fci.be/en/nomenclature/BRAQUE-DU-BOURBONNAIS-179.html",
-    type: "official_breed_standard",
+    type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: "2006-03-29",
-    accessedOn: "2026-12-14",
-    note: "Official FCI breed nomenclature record confirming France as country of origin, Group 7 Section 1.1 Continental Pointing Dogs ('Braque' type) classification subject to a working trial, definitive acceptance date (1955-06-29), official authentic French language, valid official standard date (2006-02-21), English/French publication date (2006-03-29), and multilingual names (Braque du Bourbonnais, Bourbonnais Pointing Dog, Bourbonnaiser Vorstehhund, Braco del Borbonesado).",
-    publisher: "Fédération Cynologique Internationale"
+    accessedOn: "2026-12-15",
+    note: "Official FCI nomenclature entry for Braque du Bourbonnais (No. 179), multilingual names, and standard publication date."
   },
-  "scc-braque-du-bourbonnais-profile": {
+"scc-braque-du-bourbonnais-profile": {
     id: "scc-braque-du-bourbonnais-profile",
-    name: "Société Centrale Canine (SCC) - Braque du Bourbonnais Fiche de Race",
+    name: "Société Centrale Canine — Braque du Bourbonnais",
+    publisher: "Société Centrale Canine",
     url: "https://www.centrale-canine.fr/le-chien-de-race/braque-du-bourbonnais",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-14",
-    note: "Official French Kennel Club (SCC) breed profile confirming height (males 51–57 cm, females 48–55 cm; numeric weight unspecified 'NP' under the 2006 standard), pear-shaped head, hazel/dark-amber eyes, natural anouria/bobtail occurrence, 'lie de vin' (wine dregs) and 'fleur de pêcher' (peach blossom) ticked coats, 1598 Aldrovandi origin, and gentle affectionate home nature paired with passionate high-headed scent hunting.",
-    publisher: "Société Centrale Canine"
+    accessedOn: "2026-12-15",
+    note: "French Kennel Club breed profile confirming pear-shaped head, height 51–57 / 48–55 cm, short ticked coat, and natural anouria."
   },
-  "scc-cbb-historique-braque-du-bourbonnais": {
+"scc-cbb-historique-braque-du-bourbonnais": {
     id: "scc-cbb-historique-braque-du-bourbonnais",
-    name: "Club du Braque du Bourbonnais (SCC) - Historique du Braque du Bourbonnais",
+    name: "Club du Braque du Bourbonnais — Historique du Braque du Bourbonnais",
+    publisher: "Club du Braque du Bourbonnais (Société Centrale Canine)",
     url: "https://www.centrale-canine.fr/club-du-braque-du-bourbonnais/articles/historique-du-braque-du-bourbonnais",
     type: "breed_club",
-    publishedOn: "2026-06-18",
-    accessedOn: "2026-12-14",
-    note: "Official French parent breed club history article (originally published 2018-10-22, updated 2026-06-18) documenting 16th-century quail-hunting fame under King Henry IV, Aldrovandi's 1598 'Canis Burbonensis', preservation in Allier (Château de Randan / de Chabannes de la Palice), 1919 founding of the Club du Braque du Bourbonnais after WWI, post-WWII crisis, and 1970s revival.",
-    publisher: "Club du Braque du Bourbonnais (Société Centrale Canine)"
+    commercialUse: "reference_only",
+    publishedOn: "2018-10-22",
+    accessedOn: "2026-12-15",
+    note: "French parent club historical account covering 16th-century quail hunting under Henry IV, Allier preservation, and the 1970s revival."
   },
-  "scc-cbb-dysplasie-braque-du-bourbonnais": {
+"scc-cbb-dysplasie-braque-du-bourbonnais": {
     id: "scc-cbb-dysplasie-braque-du-bourbonnais",
-    name: "Club du Braque du Bourbonnais (SCC) - Protocole Dysplasie de la Hanche",
+    name: "Club du Braque du Bourbonnais — Dépistage de la Dysplasie",
+    publisher: "Club du Braque du Bourbonnais (Société Centrale Canine)",
     url: "https://www.centrale-canine.fr/club-du-braque-du-bourbonnais/articles/dysplasie-0",
     type: "breed_club",
-    publishedOn: "2026-06-18",
-    accessedOn: "2026-12-14",
-    note: "Official French parent breed club hip dysplasia protocol (originally published 2018-10-23, updated 2026-06-18) requiring certified radiographic hip dysplasia qualification A or B for breeding grid cotation levels 2–6 and for Trialer, French Conformation Champion, Working Champion, and Youth Champion titles.",
-    publisher: "Club du Braque du Bourbonnais (Société Centrale Canine)"
+    commercialUse: "reference_only",
+    publishedOn: "2018-10-23",
+    accessedOn: "2026-12-15",
+    note: "French parent club official radiographic hip dysplasia screening procedure and veterinary reading protocol."
   },
-  "cbb-archive-fci-1991-standard-braque-du-bourbonnais": {
+"cbb-archive-fci-1991-standard-braque-du-bourbonnais": {
     id: "cbb-archive-fci-1991-standard-braque-du-bourbonnais",
-    name: "Braque du Bourbonnais Info (Comte Archive) - 1991 Official Breed Standard No. 179",
+    name: "Braque du Bourbonnais Info — 1991 FCI Standard Archive",
+    publisher: "Braque du Bourbonnais Info (Michel Comte archive)",
     url: "https://www.braquedubourbonnais.info/Standard/Standard1991_en.htm",
     type: "breed_club",
+    commercialUse: "reference_only",
     publishedOn: "1991-01-07",
-    accessedOn: "2026-12-14",
-    note: "Archived English text of the 1991 FCI Standard No. 179 (valid date 1991-01-07) documenting the 1963–1973 ten-year gap with zero LOF registrations, Michel Comte's 1970 revival initiative, and the last published FCI metric weight range before weight was removed in 2006 (males 18–25 kg, females 16–22 kg), alongside entropion/ectropion screening history.",
-    publisher: "Braque du Bourbonnais Info (Michaël Comte Archive)"
+    accessedOn: "2026-12-15",
+    note: "Archived 1991 FCI Standard No. 179 text preserving published metric weight ranges (18–25 kg males, 16–22 kg females)."
   },
-  "akc-braque-du-bourbonnais-breed-profile": {
+"akc-braque-du-bourbonnais-breed-profile": {
     id: "akc-braque-du-bourbonnais-breed-profile",
-    name: "American Kennel Club - Braque du Bourbonnais Breed Information (FSS)",
+    name: "American Kennel Club — Braque du Bourbonnais Breed Profile",
+    publisher: "American Kennel Club",
     url: "https://www.akc.org/dog-breeds/braque-du-bourbonnais/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-14",
-    note: "Official AKC Foundation Stock Service breed profile (recorded in FSS May 2011; Sporting Group designation; AKC Performance Events eligible January 1, 2012; first US import 1988; Braque du Bourbonnais Club of America) confirming calm gentle foot-hunter demeanor, gentle sensitive handling seeking constant eye contact, periodic brushing and occasional baths, fast-growing nails, regular ear/dental checks, weight-gain tendency if overfed, and AKC life expectancy estimate (10–12 years).",
-    publisher: "American Kennel Club"
+    accessedOn: "2026-12-15",
+    note: "AKC FSS profile covering pronunciation, gentle handler-sensitive temperament, foot-hunter role, grooming, ear/nail/teeth care, and exercise."
   },
-  "skk-braque-du-bourbonnais-profile": {
+"skk-braque-du-bourbonnais-profile": {
     id: "skk-braque-du-bourbonnais-profile",
-    name: "Svenska Kennelklubben (SKK) - Braque du Bourbonnais Rasprofil",
+    name: "Svenska Kennelklubben — Braque du Bourbonnais",
+    publisher: "Svenska Kennelklubben (Swedish Kennel Club)",
     url: "https://www.skk.se/hundraser/braque-du-bourbonnais/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-14",
-    note: "Official Swedish Kennel Club (SKK) breed profile confirming height (51–57 cm males, 48–55 cm females), easy-care short coat shedding normally twice yearly, high hunting passion unsuited to purely sedentary companion homes, calm indoor manners paired with high outdoor energy, natural airborne scenting and pointing, and very small Swedish population.",
-    publisher: "Svenska Kennelklubben"
+    accessedOn: "2026-12-15",
+    note: "Swedish Kennel Club profile confirming height 51–57 / 48–55 cm, easy-care coat shedding twice yearly, calm indoor character, and strong hunting drive."
   },
-  "royal-canin-braque-du-bourbonnais": {
+"royal-canin-braque-du-bourbonnais": {
     id: "royal-canin-braque-du-bourbonnais",
-    name: "Royal Canin - Bourbonnais Pointing Dog (Braque du Bourbonnais) Breed Profile",
+    name: "Royal Canin — Bourbonnais Pointing Dog Breed Profile",
+    publisher: "Royal Canin",
     url: "https://www.royalcanin.com/in/dogs/breeds/braque-du-bourbonnais",
     type: "veterinary",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-14",
-    note: "FCI-partner breed profile confirming French origin, medium size category, average life expectancy (13–15 years), loving/intelligent/quiet/even-tempered/hard-working temperament, minimal grooming, enjoyment of training, and outdoor space requirement.",
-    publisher: "Royal Canin"
+    accessedOn: "2026-12-15",
+    note: "Breed overview confirming medium size, 13–15 year average life expectancy, minimal grooming, training enjoyment, and outdoor space need."
   },
-  "wikimedia-braque-du-bourbonnais-wds2010-klaver": {
+"wikimedia-braque-du-bourbonnais-wds2010-klaver": {
     id: "wikimedia-braque-du-bourbonnais-wds2010-klaver",
-    name: "Wikimedia Commons - File:Braque du Bourbonnais - world dog show 2010.jpg",
+    name: "Wikimedia Commons — File:Braque du Bourbonnais - world dog show 2010.jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Braque_du_Bourbonnais_-_world_dog_show_2010.jpg",
     type: "other",
+    commercialUse: "commercial_use",
     publishedOn: "2012-08-06",
-    accessedOn: "2026-12-14",
-    note: "High-resolution photograph (3010 x 2589 px) of an adult Braque du Bourbonnais at the World Dog Show Herning 2010 by MJ Klaver / mjk23 (EXIF capture date 2010-06-26 on Canon EOS 1000D, imported from Flickr 2012-08-06, full-res updated 2017-10-20). Licensed under CC BY 2.0 Generic on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    accessedOn: "2026-12-15",
+    note: "Adult Braque du Bourbonnais in profile by MJ Klaver (mjk23) (3010x2589, CC BY 2.0)."
   },
-  "wikimedia-braque-du-bourbonnais-113-pleple2000": {
+"wikimedia-braque-du-bourbonnais-113-pleple2000": {
     id: "wikimedia-braque-du-bourbonnais-113-pleple2000",
-    name: "Wikimedia Commons - File:Braque du bourbonnais 113.jpg",
+    name: "Wikimedia Commons — File:Braque du bourbonnais 113.jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Braque_du_bourbonnais_113.jpg",
     type: "other",
+    commercialUse: "commercial_use",
     publishedOn: "2006-11-22",
-    accessedOn: "2026-12-14",
-    note: "High-resolution photograph (1146 x 1098 px) of an adult Braque du Bourbonnais at the World Dog Show Poznań by Pleple2000 (captured 2006-11-12, uploaded 2006-11-22). Licensed under CC BY-SA 3.0 Unported (dual-licensed with GFDL) on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    accessedOn: "2026-12-15",
+    note: "Adult Braque du Bourbonnais by Pleple2000 (1146x1098, CC BY-SA 3.0 Unported)."
   },
-  "wikimedia-braque-du-bourbonnais-vrac-comte": {
+"wikimedia-braque-du-bourbonnais-vrac-comte": {
     id: "wikimedia-braque-du-bourbonnais-vrac-comte",
-    name: "Wikimedia Commons - File:Braque du Bourbonnais.jpg",
+    name: "Wikimedia Commons — File:Braque du Bourbonnais.jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Braque_du_Bourbonnais.jpg",
     type: "other",
+    commercialUse: "commercial_use",
     publishedOn: "2006-10-28",
-    accessedOn: "2026-12-14",
-    note: "Field photograph (549 x 478 px) of an adult male Braque du Bourbonnais ('Vrac du Rocher des Jastres') pointing a partridge by Mic comte (originally uploaded to en.wikipedia 2006-08-04, transferred to Commons by Caronna on 2006-10-28). Licensed under CC BY-SA 3.0 Unported (dual-licensed with GFDL) on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    accessedOn: "2026-12-15",
+    note: "Adult male Braque du Bourbonnais (Vrac du Rocher des Jastres) pointing by Mic comte, transferred by Caronna (549x478, CC BY-SA 3.0 Unported)."
   },
-  "fci-large-munsterlander-official-standard": {
+"fci-large-munsterlander-official-standard": {
     id: "fci-large-munsterlander-official-standard",
-    name: "FCI - Großer Münsterländer Vorstehhund (Large Münsterländer) Official Breed Standard No. 118",
-    url: "https://www.centrale-canine.fr/sites/default/files/fci_race/118.pdf?1795771162",
+    name: "FCI-Standard N° 118 — Großer Münsterländer Vorstehhund (Large Munsterlander)",
+    publisher: "Fédération Cynologique Internationale",
+    url: "https://www.fci.be/Nomenclature/Standards/118g07-en.pdf",
     type: "official_breed_standard",
-    publishedOn: "2018-10-16",
-    accessedOn: "2026-12-14",
-    note: "Official French FCI Standard No. 118 (valid official standard dated 2013-10-29, French edition published 2018-10-16; authentic language German). Covers German origin (western Münsterland and Lower Saxony), medieval hawking-dog and 19th-century German longhaired pointer roots, 1909 German Longhaired Pointer ban on black coats, 1919 founding of the Large Münsterländer club, 1922 start of methodical breeding from 83 primary-register dogs, Group 7 Section 1.2 Continental Pointing Dogs Spaniel Type with working trial, muscular noble square build (body length ideally equal to height, up to +2 cm), elongated head with slight stop, black nose, non-pendulous lips, complete 42-tooth scissor bite, dark tight-lidded eyes (entropion/ectropion DQ), broad high-set rounded feathered ears, horizontal or slightly raised well-feathered tail, dewclaw-free paws, long dense smooth feathered coat (short on head, never curly or open), strictly black-and-white or blue-roan colour with black head (optional white blaze/snip/star; non-standard colours, gun-shyness, game-shyness, stranger-fear, or depigmented nose DQ), withers height (males 60–65 cm, females 58–63 cm, +2 cm upper tolerance), and approximate target weight (~30 kg).",
-    publisher: "Fédération Cynologique Internationale (via Société Centrale Canine)"
+    commercialUse: "reference_only",
+    publishedOn: "2014-03-05",
+    accessedOn: "2026-12-15",
+    note: "Official FCI Standard No. 118 (Group 7 Section 1.2 Continental Pointing Dogs, Spaniel Type); height 60–65 cm males / 58–63 cm females (+2 cm tolerance), black-and-white / blue-roan coat, 42-tooth scissor bite."
   },
-  "fci-large-munsterlander-nomenclature": {
+"fci-large-munsterlander-nomenclature": {
     id: "fci-large-munsterlander-nomenclature",
-    name: "FCI - Großer Münsterländer Vorstehhund (Large Münsterländer) Breed Nomenclature (No. 118)",
+    name: "FCI Nomenclature — Großer Münsterländer Vorstehhund (118)",
+    publisher: "Fédération Cynologique Internationale",
     url: "https://www.fci.be/en/nomenclature/GROSSER-MUNSTERLANDER-VORSTEHHUND-118.html",
-    type: "official_breed_standard",
-    publishedOn: "2018-10-16",
-    accessedOn: "2026-12-14",
-    note: "Official FCI breed nomenclature record confirming Germany as country of origin, Group 7 Section 1.2 Continental Pointing Dogs (Spaniel Type) classification subject to a working trial, definitive acceptance date (1954-12-20), official authentic German language, valid official standard date (2013-10-29), publication dates (English/German/Spanish 2014-03-05, French 2018-10-16), and multilingual names (Großer Münsterländer Vorstehhund, Large Munsterlander, Grand Epagneul de Münster, Gran Munsterlander).",
-    publisher: "Fédération Cynologique Internationale"
+    type: "kennel_club",
+    commercialUse: "reference_only",
+    publishedOn: "2014-03-05",
+    accessedOn: "2026-12-15",
+    note: "Official FCI nomenclature entry for Großer Münsterländer Vorstehhund (No. 118), multilingual names, and standard publication date."
   },
-  "rkc-large-munsterlander-breed-standard": {
+"rkc-large-munsterlander-breed-standard": {
     id: "rkc-large-munsterlander-breed-standard",
-    name: "The Royal Kennel Club - Large Munsterlander Breed Standard",
+    name: "The Royal Kennel Club Breed Standard — Large Munsterlander",
+    publisher: "The Royal Kennel Club",
     url: "https://www.royalkennelclub.com/breed-standards/gundog/large-munsterlander/",
     type: "official_breed_standard",
+    commercialUse: "reference_only",
     publishedOn: "2025-04-01",
-    accessedOn: "2026-12-14",
-    note: "Official Royal Kennel Club breed standard (Gundog Group, updated April 1, 2025) confirming alert muscular build, multi-purpose land-and-water gundog ability, loyal affectionate trustworthy temperament, elongated head with slight rise and no pronounced stop, complete scissor bite, dark-brown medium eyes, broad high-set feathered ears, square body (length equal to height or +2 cm), long dense sleek feathered coat (short on head), strictly black head and white/blue-roan body with black patches/ticking, and height (dogs 60–65 cm, bitches 58–63 cm).",
-    publisher: "The Royal Kennel Club"
+    accessedOn: "2026-12-15",
+    note: "UK breed standard for the Large Munsterlander (Gundog Group), confirming 60–65 / 58–63 cm height, elongated black head, sleek feathered black-and-white/blue-roan coat, and loyal, easily taught temperament."
   },
-  "rkc-large-munsterlander-breed-profile": {
+"rkc-large-munsterlander-breed-profile": {
     id: "rkc-large-munsterlander-breed-profile",
-    name: "The Royal Kennel Club - Large Munsterlander Breeds A to Z",
+    name: "The Royal Kennel Club Breed Information — Large Munsterlander",
+    publisher: "The Royal Kennel Club",
     url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/large-munsterlander/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-14",
-    note: "Official Royal Kennel Club Breeds A to Z profile confirming shared root stock with the German Longhaired Pointer, 1919 German club founding, 1971 UK Kennel Club recognition, large size, >2 hours daily exercise, large house and large garden, grooming more than once weekly, Sheds Yes, lifespan over 10 years, Colour Watch Category 0, Breed Watch Category 1, Good Practice screening (Prioritising genetic diversity, BVA/KC Elbow Dysplasia Scheme, BVA/KC Hip Dysplasia Scheme), Best Practice screening (Hyperuricosuria [HUU] DNA test, BVA/KC/ISDS Eye Scheme), and mandatory January 6, 2025 UK registration restriction requiring HUU DNA clearance/carrier-to-clear status for imported dogs and litters from overseas sires.",
-    publisher: "The Royal Kennel Club"
+    accessedOn: "2026-12-15",
+    note: "RKC profile detailing Large size, >2 hours/day exercise, large house/garden, grooming >1x/week, Good Practice hip/elbow schemes, Best Practice HUU DNA and eye schemes, and UK import/overseas-sire HUU restriction."
   },
-  "akc-large-munsterlander-breed-profile": {
+"akc-large-munsterlander-breed-profile": {
     id: "akc-large-munsterlander-breed-profile",
-    name: "American Kennel Club - Large Munsterlander Breed Information (FSS)",
+    name: "American Kennel Club — Large Munsterlander Breed Profile",
+    publisher: "American Kennel Club",
     url: "https://www.akc.org/dog-breeds/large-munsterlander/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-14",
-    note: "Official AKC Foundation Stock Service breed profile (approved July 2023 AKC Board Meeting) confirming adult weight (50–70 lbs), life expectancy (12–14 years), versatile before-and-after-shot hunting drive (field, forest, water), calm loving loyal home character, seasonal late-spring and early-fall shedding, regular nail/ear/dental checks, wandering/self-hunting risk if under-exercised, and 1922 separate-breed milestone.",
-    publisher: "American Kennel Club"
+    accessedOn: "2026-12-15",
+    note: "AKC FSS breed profile covering 1909/1919/1922 German history, weight 50–70 lbs, lifespan 12–14 years, versatile hunting roles, and calm family temperament."
   },
-  "skk-grosser-munsterlander-profile": {
+"skk-grosser-munsterlander-profile": {
     id: "skk-grosser-munsterlander-profile",
-    name: "Svenska Kennelklubben (SKK) - Grosser Münsterländer Rasprofil",
+    name: "Svenska Kennelklubben — Grosser Münsterländer",
+    publisher: "Svenska Kennelklubben (Swedish Kennel Club)",
     url: "https://www.skk.se/hundraser/grosser-munsterlander/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-14",
-    note: "Official Swedish Kennel Club (SKK) breed profile confirming height (60–65 cm males, 58–63 cm females), approximate weight (~30 kg), 1909/1919/1922 German history, early-1980s arrival in Sweden (~10 registrations/year), dense feathered coat care including keeping hair between paw pads trimmed especially in winter, strong hunting and after-shot tracking drive unsuited to purely sedentary companion homes, sociability paired with noticeable guarding instinct, and sound health with occasional hip dysplasia.",
-    publisher: "Svenska Kennelklubben"
+    accessedOn: "2026-12-15",
+    note: "Swedish Kennel Club profile confirming height 60–65 / 58–63 cm, winter paw-pad trimming, strong guarding and after-shot hunting instincts, and early-1980s Swedish introduction."
   },
-  "scc-grand-epagneul-de-munster-profile": {
+"scc-grand-epagneul-de-munster-profile": {
     id: "scc-grand-epagneul-de-munster-profile",
-    name: "Société Centrale Canine (SCC) - Grand Épagneul de Münster Fiche de Race",
+    name: "Société Centrale Canine — Grand Épagneul de Münster",
+    publisher: "Société Centrale Canine",
     url: "https://www.centrale-canine.fr/le-chien-de-race/grand-epagneul-de-munster",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-14",
-    note: "Official French Kennel Club (SCC) breed profile confirming height (58–65 cm), approximate weight (~30 kg), shared origins with Small Münsterländer and Deutsch-Langhaar, medium head carriage ideal for wounded-game blood tracking in plain and woodland after the shot, courageous lively yet calm loyal guardian temperament, countryside preference with multiple daily long walks if kept in town, and balanced activity-matched diet.",
-    publisher: "Société Centrale Canine"
+    accessedOn: "2026-12-15",
+    note: "French Kennel Club profile highlighting post-shot wounded-game tracking, countryside exercise needs, and field-calibrated nutrition."
   },
-  "pmc-karmi-2010-canine-huu-slc2a9": {
+"pmc-karmi-2010-canine-huu-slc2a9": {
     id: "pmc-karmi-2010-canine-huu-slc2a9",
-    name: "Estimated Frequency of the Canine Hyperuricosuria Mutation in Different Dog Breeds (JVIM 2010)",
+    name: "Estimated frequency of the canine hyperuricosuria mutation in different dog breeds (Karmi et al., Journal of Veterinary Internal Medicine, 2010)",
+    publisher: "Journal of Veterinary Internal Medicine / PubMed Central",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5535792/",
     type: "scientific",
+    commercialUse: "reference_only",
     publishedOn: "2010-11-01",
-    accessedOn: "2026-12-14",
-    note: "Peer-reviewed UC Davis / Animal Health Trust / Royal Canin study by Karmi, Brown, Hughes, McLaughlin, Mellersh, Biourge, and Bannasch (J Vet Intern Med. 2010 Nov-Dec;24(6):1337–1342, PMID 21054540, PMC5535792) screening 3,530 dogs across 127 breeds (including 40 Large Münsterländers genotyped at the Animal Health Trust) and confirming segregation of the autosomal-recessive SLC2A9 hyperuricosuria (HUU) mutation predisposing dogs to urate urolithiasis in Large Münsterländers.",
-    publisher: "Journal of Veterinary Internal Medicine / National Library of Medicine (PMC)"
+    accessedOn: "2026-12-15",
+    note: "Peer-reviewed study (PMID 21054540, DOI 10.1111/j.1939-1676.2010.0631.x) screening 3,530 dogs across 127 breeds and confirming the SLC2A9 hyperuricosuria mutation in Large Münsterländers."
   },
-  "pmc-philipp-2005-mlph-bhfd-large-munsterlander": {
+"pmc-philipp-2005-mlph-bhfd-large-munsterlander": {
     id: "pmc-philipp-2005-mlph-bhfd-large-munsterlander",
-    name: "Polymorphisms within the canine MLPH gene are associated with dilute coat color in dogs (BMC Genetics 2005)",
+    name: "Polymorphisms within the canine MLPH gene are associated with dilute coat color in dogs (Philipp et al., BMC Genetics, 2005)",
+    publisher: "BMC Genetics / PubMed Central",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC1183202/",
     type: "scientific",
+    commercialUse: "reference_only",
     publishedOn: "2005-06-16",
-    accessedOn: "2026-12-14",
-    note: "Peer-reviewed University of Veterinary Medicine Hannover / Texas A&M / Stanford / University of Saskatchewan study by Philipp, Hamann, Mecklenburg, Nishino, Mignot, Günzel-Apel, Schmutz, and Leeb (BMC Genet. 2005 Jun 16;6:34, PMID 15960853, PMC1183202) identifying SNPs around exon 2 of the melanophilin (MLPH) gene strongly associated with autosomal-recessive coat dilution and Black Hair Follicular Dysplasia (BHFD — alopecia, brittle hair shafts, dry scaly skin, and recurrent folliculitis restricted to black hair zones) in Large Münsterländers.",
-    publisher: "BMC Genetics / National Library of Medicine (PMC)"
+    accessedOn: "2026-12-15",
+    note: "Peer-reviewed Hannover study (PMID 15960853) associating MLPH exon 2 polymorphisms with autosomal-recessive coat dilution and Black Hair Follicular Dysplasia (BHFD) in Large Münsterländers."
   },
-  "wikimedia-grosser-munsterlander-pm16-delicaat": {
+"wikimedia-grosser-munsterlander-pm16-delicaat": {
     id: "wikimedia-grosser-munsterlander-pm16-delicaat",
-    name: "Wikimedia Commons - File:Großer Münsterländer PM16 1.jpg",
+    name: "Wikimedia Commons — File:Großer Münsterländer PM16 1.jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fer_M%C3%BCnsterl%C3%A4nder_PM16_1.jpg",
     type: "other",
+    commercialUse: "commercial_use",
     publishedOn: "2016-11-30",
-    accessedOn: "2026-12-14",
-    note: "High-resolution photograph (4896 x 3672 px) of an adult Large Münsterländer in Kalkar-Grieth, Germany by Pieter Delicaat (EXIF capture date 2016-04-03 on Sony DSC-WX350, uploaded by Pelikana on 2016-11-30). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    accessedOn: "2026-12-15",
+    note: "Adult Large Münsterländer outdoors by Pieter Delicaat (Pelikana) (4896x3672, CC BY-SA 4.0)."
   },
-  "wikimedia-grote-munsterlander-wds2010-klaver": {
+"wikimedia-grote-munsterlander-wds2010-klaver": {
     id: "wikimedia-grote-munsterlander-wds2010-klaver",
-    name: "Wikimedia Commons - File:Grote Münsterländer - world dog show 2010.jpg",
+    name: "Wikimedia Commons — File:Grote Münsterländer - world dog show 2010.jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Grote_M%C3%BCnsterl%C3%A4nder_-_world_dog_show_2010.jpg",
     type: "other",
+    commercialUse: "commercial_use",
     publishedOn: "2012-09-16",
-    accessedOn: "2026-12-14",
-    note: "High-resolution photograph (1200 x 1364 px) of an adult Large Münsterländer at the World Dog Show Herning 2010 by MJ Klaver / mjk23 (EXIF capture date 2010-06-26 on Canon EOS 1000D, imported from Flickr 2012-09-16, full-res updated 2017-10-20). Licensed under CC BY 2.0 Generic on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    accessedOn: "2026-12-15",
+    note: "Adult Large Münsterländer portrait by MJ Klaver (mjk23) (1200x1364, CC BY 2.0)."
   },
-  "wikimedia-grosser-muensterlaender-groening": {
+"wikimedia-grosser-muensterlaender-groening": {
     id: "wikimedia-grosser-muensterlaender-groening",
-    name: "Wikimedia Commons - File:GrosserMuensterlaender.jpg",
+    name: "Wikimedia Commons — File:GrosserMuensterlaender.jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:GrosserMuensterlaender.jpg",
     type: "other",
+    commercialUse: "commercial_use",
     publishedOn: "2006-03-14",
-    accessedOn: "2026-12-14",
-    note: "Photograph (462 x 388 px) of an adult Large Münsterländer by Pia C. Groening (originally uploaded with permission to de.wikipedia by Caronna on 2005-02-13, transferred to Commons by MU on 2006-03-14). Licensed under CC BY-SA 3.0 Unported (dual-licensed with GFDL) on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    accessedOn: "2026-12-15",
+    note: "Adult Large Münsterländer by Pia C. Groening, uploaded by MU (462x388, CC BY-SA 3.0 Unported)."
   },
-  "fci-irish-red-and-white-setter-official-standard": {
+"fci-irish-red-and-white-setter-official-standard": {
     id: "fci-irish-red-and-white-setter-official-standard",
-    name: "FCI - Irish Red and White Setter Official Breed Standard No. 330 (KUSA English Reprint)",
-    url: "https://www.kusa.co.za/images/GUNDOG%20GROUP%202025/Irish%20Red%20and%20White%20Setter%20-%20FCI%20%5B03-2016%5D.pdf",
+    name: "FCI-Standard N° 330 — Irish Red and White Setter",
+    publisher: "Fédération Cynologique Internationale",
+    url: "https://www.fci.be/Nomenclature/Standards/330g07-en.pdf",
     type: "official_breed_standard",
-    publishedOn: "2016-03-31",
-    accessedOn: "2026-12-14",
-    note: "Official English text of FCI Standard No. 330 (Group 7 Pointing Dogs, Section 2.2 British and Irish Pointers and Setters — Setter type, with working trial; KUSA reprint effective 2016-03-31). Covers Irish origin, late-17th-century heritage as the older of the two Irish Setter breeds, late-19th-century eclipse by the solid Red Setter, 1920s revival, 1944 first club, 1981 Irish Red and White Setter Field & Show Society founding, strong balanced athletic-rather-than-racy build, aristocratic keen kindly determined temperament, broad domed skull without occipital protuberance, good stop, clean square muzzle, scissor or acceptable edge-to-edge bite, dark hazel/brown oval eyes without haw, eye-level close-lying ears, deep ribbed chest, hock-length tapering feathered tail carried level or below back, silky straight/slightly wavy feathering on ears/legs/flank/chest/tail with short flat body coat, pearl-white base with solid clear red patches (flecking but not roaning permitted on face/feet/forelegs to elbow/hindlegs to hock; visible excessive roaning/flecking/mottling elsewhere disqualifying), and withers height (males 62–66 cm, females 57–61 cm; omits numeric weight).",
-    publisher: "Fédération Cynologique Internationale / Kennel Union of Southern Africa"
-  },
-  "fci-irish-red-and-white-setter-nomenclature": {
-    id: "fci-irish-red-and-white-setter-nomenclature",
-    name: "FCI - Irish Red and White Setter Breed Nomenclature (No. 330)",
-    url: "https://www.fci.be/en/nomenclature/IRISH-RED-AND-WHITE-SETTER-330.html",
-    type: "official_breed_standard",
+    commercialUse: "reference_only",
     publishedOn: "2005-06-15",
-    accessedOn: "2026-12-14",
-    note: "Official FCI breed nomenclature record confirming Ireland as country of origin, Group 7 Section 2 British and Irish Pointers and Setters (Setter subsection) classification subject to a working trial, definitive acceptance date (1989-06-06), official authentic English language, valid official standard date (2005-04-19), publication date (2005-06-15), and multilingual names (Irish Red and White Setter, Setter Irlandais Rouge et Blanc, Irischer Rot-Weisser Setter, Setter Irlandés Rojo y Blanco).",
-    publisher: "Fédération Cynologique Internationale"
+    accessedOn: "2026-12-15",
+    note: "Official FCI Standard No. 330 (Group 7 Section 2 British and Irish Pointers and Setters); height 62–66 cm males / 57–61 cm females, athletic-rather-than-racy build, domed skull without occipital peak, pearl-white with solid red patches."
   },
-  "rkc-irish-red-and-white-setter-breed-standard": {
+"fci-irish-red-and-white-setter-nomenclature": {
+    id: "fci-irish-red-and-white-setter-nomenclature",
+    name: "FCI Nomenclature — Irish Red and White Setter (330)",
+    publisher: "Fédération Cynologique Internationale",
+    url: "https://www.fci.be/en/nomenclature/IRISH-RED-AND-WHITE-SETTER-330.html",
+    type: "kennel_club",
+    commercialUse: "reference_only",
+    publishedOn: "2005-06-15",
+    accessedOn: "2026-12-15",
+    note: "Official FCI nomenclature entry for Irish Red and White Setter (No. 330), multilingual names, and standard publication date."
+  },
+"rkc-irish-red-and-white-setter-breed-standard": {
     id: "rkc-irish-red-and-white-setter-breed-standard",
-    name: "The Royal Kennel Club - Irish Red & White Setter Breed Standard",
+    name: "The Royal Kennel Club Breed Standard — Irish Red & White Setter",
+    publisher: "The Royal Kennel Club",
     url: "https://www.royalkennelclub.com/breed-standards/gundog/irish-red-white-setter/",
     type: "official_breed_standard",
+    commercialUse: "reference_only",
     publishedOn: "2025-11-01",
-    accessedOn: "2026-12-14",
-    note: "Official Royal Kennel Club breed standard (Gundog Group, updated November 1, 2025) confirming strong athletic-rather-than-racy build, biddable highly intelligent happy affectionate character, domed skull without occipital protuberance, level non-sloping back, close-knit feathered feet, finely textured feathered coat (never curly), and pearl-white base with solid red patches.",
-    publisher: "The Royal Kennel Club"
+    accessedOn: "2026-12-15",
+    note: "UK breed standard for the Irish Red & White Setter (Gundog Group), confirming athletic-rather-than-racy build, domed skull without occiput, level back, pearl-white base with solid red patches, and biddable affectionate character."
   },
-  "rkc-irish-red-and-white-setter-breed-profile": {
+"rkc-irish-red-and-white-setter-breed-profile": {
     id: "rkc-irish-red-and-white-setter-breed-profile",
-    name: "The Royal Kennel Club - Irish Red & White Setter Breeds A to Z",
+    name: "The Royal Kennel Club Breed Information — Irish Red & White Setter",
+    publisher: "The Royal Kennel Club",
     url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/irish-red-white-setter/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-14",
-    note: "Official Royal Kennel Club Breeds A to Z profile confirming original pre-gunpowder falconry and net-hunting setter heritage (red-and-white coat chosen for visibility at a distance), Vulnerable Native Breed status (Yes), large size, >2 hours daily exercise, large house and large garden, grooming more than once weekly, Sheds Yes, lifespan over 10 years, Colour Watch Category 0, Breed Watch Category 1, Good Practice priority (Prioritising genetic diversity), Best Practice tests (CLAD DNA test, BVA/KC/ISDS Eye Scheme, BVA/KC Hip Dysplasia Scheme), and mandatory January 6, 2025 UK registration restriction requiring CLAD DNA clear/carrier-to-clear status for imported dogs and litters from overseas sires.",
-    publisher: "The Royal Kennel Club"
+    accessedOn: "2026-12-15",
+    note: "RKC profile detailing Large size, >2 hours/day exercise, large house/garden, grooming >1x/week, Vulnerable Native Breed status, Best Practice CLAD DNA, Eye, and Hip Dysplasia schemes, and UK import/overseas-sire CLAD restriction."
   },
-  "akc-irish-red-and-white-setter-official-standard": {
+"akc-irish-red-and-white-setter-official-standard": {
     id: "akc-irish-red-and-white-setter-official-standard",
-    name: "American Kennel Club - Official Standard for the Irish Red & White Setter",
+    name: "AKC Official Standard for the Irish Red & White Setter",
+    publisher: "American Kennel Club",
     url: "https://images.akc.org/pdf/breeds/standards/IrishRedWhiteSetter.pdf",
     type: "official_breed_standard",
-    publishedOn: "2019-10-01",
-    accessedOn: "2026-12-14",
-    note: "Official AKC Sporting Group breed standard (approved July 9, 2019; effective October 1, 2019) establishing body length equal to or up to 10:9 over height, equal muzzle-to-skull length with parallel planes, level topline, minimal natural grooming (never shaved with clippers; light thinning-shear neatening allowed under ears, tail, pasterns, hocks, and foot edges leaving inter-toe feathering; whiskers must remain intact), and kindly, determined, courageous, high-spirited temperament.",
-    publisher: "American Kennel Club"
+    commercialUse: "reference_only",
+    publishedOn: null,
+    accessedOn: "2026-12-15",
+    note: "Official AKC breed standard covering field-oriented conformation, equal muzzle-to-skull length, level topline, minimal natural grooming (never clipper-shaved, whiskers intact), and kindly determined temperament."
   },
-  "akc-irish-red-and-white-setter-breed-profile": {
+"akc-irish-red-and-white-setter-breed-profile": {
     id: "akc-irish-red-and-white-setter-breed-profile",
-    name: "American Kennel Club - Irish Red and White Setter Dog Breed Information",
+    name: "American Kennel Club — Irish Red and White Setter Breed Profile",
+    publisher: "American Kennel Club",
     url: "https://www.akc.org/dog-breeds/irish-red-and-white-setter/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-14",
-    note: "Official AKC Sporting Group breed profile (recognized 2009; Irish Red and White Setter Association of America established 1997) confirming sex-specific adult weight (males 42–60 pounds, females 35–50 pounds), life expectancy (11–15 years), shorter stockier build than the solid red Irish Setter, vivid red islands on pearl white for field visibility, and fun-loving, courageous, spirited, determined field character.",
-    publisher: "American Kennel Club"
+    accessedOn: "2026-12-15",
+    note: "AKC profile covering 1997 US parent club, 2009 recognition, weight 42–60 / 35–50 lb, lifespan 11–15 years, shorter stockier build than Irish Setter, and upbeat positive training guidance."
   },
-  "skk-irlandsk-rod-och-vit-setter-profile": {
+"skk-irlandsk-rod-och-vit-setter-profile": {
     id: "skk-irlandsk-rod-och-vit-setter-profile",
-    name: "Svenska Kennelklubben (SKK) - Irländsk Röd och Vit Setter Rasprofil",
+    name: "Svenska Kennelklubben — Irländsk röd och vit setter",
+    publisher: "Svenska Kennelklubben (Swedish Kennel Club)",
     url: "https://www.skk.se/hundraser/irlandsk-rod-och-vit-setter/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-14",
-    note: "Official Swedish Kennel Club (SKK) breed profile confirming height (62–66 cm males, 57–61 cm females), easy-care untrimmed feathered coat with characteristic throat/chest ruff, high daily physical and mental hunting demands, friendly biddable nature (occasionally slightly reserved with strangers), 1920s western Ireland rediscovery and 1944 club founding, and noted breed health concerns (hip dysplasia, CLAD, thyroid disorders, PRA, epilepsy, and cryptorchidism).",
-    publisher: "Svenska Kennelklubben"
+    accessedOn: "2026-12-15",
+    note: "Swedish Kennel Club profile confirming height 62–66 / 57–61 cm, 1920s western Ireland revival, 1944 club, high hunting energy, and health notes (HD, CLAD, thyroid, PRA, epilepsy, cryptorchidism)."
   },
-  "irwsc-gb-health-history": {
+"irwsc-gb-health-history": {
     id: "irwsc-gb-health-history",
-    name: "Irish Red and White Setter Club of Great Britain - Health History of the Breed",
-    url: "https://irishredandwhitesetterclub.com/health-history/",
+    name: "Irish Red and White Setter Club of Great Britain — Breed Health",
+    publisher: "Irish Red and White Setter Club of Great Britain",
+    url: "https://irishredandwhitesetterclub.com/health/health-2/",
     type: "breed_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-14",
-    note: "Official UK breed club health overview (club promoting the breed since 1982) documenting UK 2023 BVA/KC breed average hip score of 4.29 across 230 scored dogs, ongoing annual specialist monitoring for Posterior Polar Cataract (PPC), successful near-elimination of CLAD via DNA testing, and historical screening for von Willebrand disease (vWD).",
-    publisher: "Irish Red and White Setter Club of Great Britain"
+    accessedOn: "2026-12-15",
+    note: "UK breed club health page documenting CLAD clearance rules, Posterior Polar Cataract (PPC) eye monitoring, and hip scoring history."
   },
-  "royal-canin-irish-red-and-white-setter": {
+"royal-canin-irish-red-and-white-setter": {
     id: "royal-canin-irish-red-and-white-setter",
-    name: "Royal Canin - Irish Red and White Setter Breed Profile",
+    name: "Royal Canin — Irish Red and White Setter Breed Profile",
+    publisher: "Royal Canin",
     url: "https://www.royalcanin.com/in/dogs/breeds/irish-red-and-white-setter",
     type: "veterinary",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-14",
-    note: "FCI-partner breed profile confirming Irish origin, average life expectancy (11–15 years), loving/alert/friendly/confident/enthusiastic/lively/gentle/intelligent temperament, and high training, exercise, and outdoor space requirements.",
-    publisher: "Royal Canin"
+    accessedOn: "2026-12-15",
+    note: "Breed overview confirming Irish origin, 11–15 year average life expectancy, high training and exercise needs, and outdoor space requirement."
   },
-  "pubmed-foureman-2002-irws-clad-itgb2": {
+"pubmed-foureman-2002-irws-clad-itgb2": {
     id: "pubmed-foureman-2002-irws-clad-itgb2",
-    name: "Canine leukocyte adhesion deficiency: presence of the Cys36Ser beta-2 integrin mutation in an affected US Irish Setter cross-breed dog and in US Irish Red and White Setters (JVIM 2002)",
+    name: "Canine leukocyte adhesion deficiency: presence of the Cys36Ser beta-2 integrin mutation in an affected US Irish Setter cross-breed dog and in US Irish Red and White Setters (Foureman et al., JVIM, 2002)",
+    publisher: "Journal of Veterinary Internal Medicine / PubMed",
     url: "https://pubmed.ncbi.nlm.nih.gov/12322699/",
     type: "scientific",
+    commercialUse: "reference_only",
     publishedOn: "2002-09-01",
-    accessedOn: "2026-12-14",
-    note: "Peer-reviewed University of Pennsylvania study by Foureman, Whiteley, and Giger (J Vet Intern Med. 2002 Sep-Oct;16(5):518–523, PMID 12322699) identifying the autosomal-recessive ITGB2 (CD18) c.107G>C (Cys36Ser) Canine Leukocyte Adhesion Deficiency (CLAD) mutation in 7 of 54 screened US Irish Red and White Setters (13% carrier rate, with 5 linked to a UK sire), establishing international DNA screening across the breed.",
-    publisher: "Journal of Veterinary Internal Medicine / PubMed"
+    accessedOn: "2026-12-15",
+    note: "Peer-reviewed study (PMID 12322699, DOI 10.1892/0891-6640(2002)016<0518:cladpo>2.3.co;2) finding 7 of 54 (13%) US Irish Red and White Setters carried the ITGB2 Cys36Ser CLAD mutation."
   },
-  "wikimedia-irish-red-and-white-setter-ezlens": {
+"wikimedia-irish-red-and-white-setter-ezlens": {
     id: "wikimedia-irish-red-and-white-setter-ezlens",
-    name: "Wikimedia Commons - File:Irish Red and White Setter.jpg",
+    name: "Wikimedia Commons — File:Irish Red and White Setter.jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Irish_Red_and_White_Setter.jpg",
     type: "other",
+    commercialUse: "commercial_use",
     publishedOn: "2009-03-11",
-    accessedOn: "2026-12-14",
-    note: "High-resolution photograph (2816 x 2112 px) of an adult Irish Red and White Setter by Ordinary Guy / ezlens (EXIF capture date 2007-09-13 on Canon Digital IXUS 800 IS, Flickr-reviewed and uploaded to Commons by MU on 2009-03-11). Licensed under CC BY 2.0 Generic on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    accessedOn: "2026-12-15",
+    note: "Adult Irish Red and White Setter by Ordinary Guy (ezlens), uploaded by MU (2816x2112, CC BY 2.0)."
   },
-  "wikimedia-irish-red-and-white-setter-tallinn-tomasina": {
+"wikimedia-irish-red-and-white-setter-tallinn-tomasina": {
     id: "wikimedia-irish-red-and-white-setter-tallinn-tomasina",
-    name: "Wikimedia Commons - File:Irish Red And White Setter in Tallinn 5.JPG",
+    name: "Wikimedia Commons — File:Irish Red And White Setter in Tallinn 5.JPG",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Irish_Red_And_White_Setter_in_Tallinn_5.JPG",
     type: "other",
+    commercialUse: "commercial_use",
     publishedOn: "2013-10-16",
-    accessedOn: "2026-12-14",
-    note: "High-resolution photograph (2081 x 1503 px) of an adult Irish Red and White Setter at Tallinn duo CACIB by Томасина (EXIF capture date 2013-08-17 on Canon PowerShot SX50 HS, uploaded 2013-10-16). Licensed under CC BY-SA 3.0 Unported on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    accessedOn: "2026-12-15",
+    note: "Adult Irish Red and White Setter profile by Томасина (2081x1503, CC BY-SA 3.0 Unported)."
   },
-  "wikimedia-rzeszow-irish-red-and-white-setter-pleple2000": {
+"wikimedia-rzeszow-irish-red-and-white-setter-pleple2000": {
     id: "wikimedia-rzeszow-irish-red-and-white-setter-pleple2000",
-    name: "Wikimedia Commons - File:Rzeszów Irish Red and White Setter 1pl.jpg",
+    name: "Wikimedia Commons — File:Rzeszów Irish Red and White Setter 1pl.jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Rzesz%C3%B3w_Irish_Red_and_White_Setter_1pl.jpg",
     type: "other",
+    commercialUse: "commercial_use",
     publishedOn: "2011-02-27",
-    accessedOn: "2026-12-14",
-    note: "High-resolution photograph (1940 x 1648 px) of an adult Irish Red and White Setter at the Rzeszów International Dog Show in Poland by Pleple2000 (captured 2011-02-19, uploaded 2011-02-27). Licensed under CC BY-SA 3.0 Unported (dual-licensed with GFDL) on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    accessedOn: "2026-12-15",
+    note: "Adult Irish Red and White Setter by Pleple2000 (1940x1648, CC BY-SA 3.0 Unported)."
   },
-  "akc-siberian-husky-official-standard": {
+"akc-siberian-husky-official-standard": {
     id: "akc-siberian-husky-official-standard",
-    name: "American Kennel Club - Official Standard of the Siberian Husky",
+    name: "AKC Official Standard for the Siberian Husky",
+    publisher: "American Kennel Club",
     url: "https://images.akc.org/pdf/breeds/standards/SiberianHusky.pdf",
     type: "official_breed_standard",
-    publishedOn: "2021-05-12",
-    accessedOn: "2026-12-14",
-    note: "Official AKC Working Group breed standard (approved February 9, 2021; effective May 12, 2021). Covers medium-sized endurance sled-dog conformation (carrying a light load at moderate speed over great distances), height at withers (dogs 21–23.5 inches, bitches 20–22 inches; over 23.5/22 inches disqualifying), weight (dogs 45–60 pounds, bitches 35–50 pounds), slightly longer-than-tall rectangular proportions, elbow-to-ground slightly exceeding elbow-to-withers, almond slightly oblique brown/blue/bi-eyed/parti-colored eyes, high-set triangular thick furred erect ears, equal nose-to-stop and stop-to-occiput head ratio, scissor bite, black/liver/flesh/'snow' nose, graceful fox-brush sickle tail (never snapped flat or tightly curled), smooth single-tracking fast trot, medium-length double coat (straight smooth-lying guard hairs over soft dense undercoat; trimming permitted only on whiskers and feet/toes; woolly/long rough coat faulted), all allowable colours (black, gray, agouti, sable, red, white, solid or piebald/patterned; merle and brindle disqualified), and friendly, gentle, alert, outgoing, non-guarding temperament.",
-    publisher: "American Kennel Club"
+    commercialUse: "reference_only",
+    publishedOn: null,
+    accessedOn: "2026-12-15",
+    note: "Official AKC breed standard confirming 21–23.5 in / 20–22 in height, 45–60 lb / 35–50 lb weight, almond eyes (brown, blue, bi-coloured, parti-coloured), fox-brush sickle tail, single-tracking gait, coat trimming rules, and merle/brindle disqualifications."
   },
-  "akc-siberian-husky-breed-profile": {
+"akc-siberian-husky-breed-profile": {
     id: "akc-siberian-husky-breed-profile",
-    name: "American Kennel Club - Siberian Husky Dog Breed Information",
+    name: "American Kennel Club — Siberian Husky Breed Information",
+    publisher: "American Kennel Club",
     url: "https://www.akc.org/dog-breeds/siberian-husky/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-14",
-    note: "Official AKC Working Group breed profile (Siberian Husky Club of America founded 1938) confirming pack-oriented friendliness with family and other dogs, indifferent watchdog nature, intense prey drive toward small animals requiring secure containment, naturally clean coat with little doggy odour, lighter build than the Alaskan Malamute, and long active lifespan.",
-    publisher: "American Kennel Club"
+    accessedOn: "2026-12-15",
+    note: "AKC Working Group breed profile covering pack sociability, indifferent watchdog character, high prey drive, fastidiously clean low-odour coat, and 1930 recognition."
   },
-  "fci-siberian-husky-official-standard": {
+"fci-siberian-husky-official-standard": {
     id: "fci-siberian-husky-official-standard",
-    name: "FCI - Siberian Husky Official Breed Standard No. 270",
+    name: "FCI-Standard N° 270 — Siberian Husky",
+    publisher: "Fédération Cynologique Internationale",
     url: "https://www.fci.be/Nomenclature/Standards/270g05-en.pdf",
     type: "official_breed_standard",
-    publishedOn: "2022-11-18",
-    accessedOn: "2026-12-14",
-    note: "Official authentic English FCI Standard No. 270 (valid official standard dated 2022-11-14, published 2022-11-18; origin listed as U.S.A.). Corroborates Group 5 Section 1 Nordic Sledge Dogs without working trial, identical anatomical/temperament/coat/colour rules, merle and brindle disqualifications, aggressive/overly shy disqualifications, and metric conversions of the US height/weight limits.",
-    publisher: "Fédération Cynologique Internationale"
+    commercialUse: "reference_only",
+    publishedOn: "2022-11-14",
+    accessedOn: "2026-12-15",
+    note: "Official FCI Standard No. 270 (Group 5 Section 1 Nordic Sledge Dogs), corroborating structure, gait, coat care, and metric conversions of the US standard."
   },
-  "fci-siberian-husky-nomenclature": {
+"fci-siberian-husky-nomenclature": {
     id: "fci-siberian-husky-nomenclature",
-    name: "FCI - Siberian Husky Breed Nomenclature (No. 270)",
+    name: "FCI Nomenclature — Siberian Husky (270)",
+    publisher: "Fédération Cynologique Internationale",
     url: "https://www.fci.be/en/nomenclature/siberian-husky-270.html",
-    type: "official_breed_standard",
+    type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: "2022-11-18",
-    accessedOn: "2026-12-14",
-    note: "Official FCI breed nomenclature record confirming U.S.A. as country of origin (standard patron), Group 5 Section 1 Nordic Sledge Dogs classification without working trial, definitive acceptance date (1966-09-08), official authentic English language, valid official standard date (2022-11-14), publication date (2022-11-18), and multilingual names (Siberian Husky, Husky de Sibérie, Husky Siberiano).",
-    publisher: "Fédération Cynologique Internationale"
+    accessedOn: "2026-12-15",
+    note: "Official FCI nomenclature entry (No. 270) listing USA patronage, definitive 1966-09-08 acceptance, and multilingual names."
   },
-  "rkc-siberian-husky-breed-profile": {
+"rkc-siberian-husky-breed-profile": {
     id: "rkc-siberian-husky-breed-profile",
-    name: "The Royal Kennel Club - Siberian Husky Breeds A to Z",
+    name: "The Royal Kennel Club — Siberian Husky Breed Information",
+    publisher: "The Royal Kennel Club",
     url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/siberian-husky/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-14",
-    note: "Official Royal Kennel Club Breeds A to Z profile (Working Group) confirming Northeast Siberian Chukchi sled-dog origins, 1925 Nome diphtheria serum run relay, 'lightest and fastest of the sled dogs', >2 hours daily exercise, large house and large garden (country preference), grooming more than once weekly, Sheds Yes, lifespan over 10 years, Colour Watch Category 0, Breed Watch Category 2, Good Practice pre-breeding tests (Prioritising genetic diversity; Eye testing and gonioscopy for PLA using BVA/RKC/ISDS Eye Scheme), and Best Practice test (Hip testing using BVA/RKC Hip Dysplasia Scheme).",
-    publisher: "The Royal Kennel Club"
+    accessedOn: "2026-12-15",
+    note: "RKC Working Group profile noting >2 hours/day exercise, large house/garden, 1925 Nome serum relay, Good Practice eye testing with gonioscopy for PLA, and Best Practice Hip Dysplasia Scheme."
   },
-  "shca-health-statement-2024": {
+"shca-health-statement-2024": {
     id: "shca-health-statement-2024",
-    name: "Siberian Husky Club of America (SHCA) - Official Health Statement (2024)",
+    name: "Siberian Husky Club of America — Health Statement",
+    publisher: "Siberian Husky Club of America, Inc.",
     url: "https://www.shca.org/healthstatement",
     type: "breed_club",
+    commercialUse: "reference_only",
     publishedOn: "2024-09-10",
-    accessedOn: "2026-12-14",
-    note: "Official SHCA Board-approved Health Statement (approved September 10, 2024) establishing ethical pre-breeding health testing requirements: annual ACVO board-certified ophthalmologist eye exam from 12+ months (registered with SHOR or OFA CAER), hip dysplasia evaluation (OFA, OVC, PennHIP, or equivalent), and University of Minnesota DNA testing registered with OFA for both Siberian Husky Shaking Puppy Syndrome Type 1 (SPS1) and Siberian Husky Polyneuropathy Type 1 (SHPN1), advising carrier-to-clear breeding rather than eliminating carriers to preserve genetic diversity.",
-    publisher: "Siberian Husky Club of America, Inc."
+    accessedOn: "2026-12-15",
+    note: "SHCA pre-breeding health testing guidelines requiring annual ACVO ophthalmologist exam (12+ mo), hip dysplasia evaluation, and SPS1 and SHPN1 DNA tests (advising carrier-to-clear matings to protect genetic diversity)."
   },
-  "shca-sps1-information": {
+"shca-sps1-information": {
     id: "shca-sps1-information",
-    name: "Siberian Husky Club of America (SHCA) - Shaking Puppy Syndrome Type 1 (SPS1)",
+    name: "Siberian Husky Club of America — Shaking Puppy Syndrome Type 1 (SPS1) & Polyneuropathy Type 1 (SHPN1)",
+    publisher: "Siberian Husky Club of America, Inc.",
     url: "https://www.shca.org/sps1",
     type: "breed_club",
-    publishedOn: "2024-12-01",
-    accessedOn: "2026-12-14",
-    note: "Official SHCA breed health fact sheet (version 12.24) detailing SPS1 (first recognized 2012 alongside SHPN1 [2008]; distinct from AMPN and AHE), autosomal-recessive fully penetrant neurological disease beginning with tremors/incoordination at ~2 weeks that often improve temporarily before causing sudden death by 2 years of age; UC Davis / University of Minnesota DNA test available since February 2023 and accepted by OFA.",
-    publisher: "Siberian Husky Club of America, Inc."
+    commercialUse: "reference_only",
+    publishedOn: "2023-02-01",
+    accessedOn: "2026-12-15",
+    note: "SHCA disease sheets detailing SPS1 (2-week puppy tremors, sudden death by age 2, autosomal-recessive fully penetrant) and SHPN1 (partially penetrant progressive neuropathy), with UMN/UC Davis DNA tests released February 2023."
   },
-  "petmd-siberian-husky-2024": {
+"petmd-siberian-husky-2024": {
     id: "petmd-siberian-husky-2024",
-    name: "PetMD - Siberian Husky Dog Breed Health and Care (Veterinary-Authored, 2024)",
+    name: "PetMD — Siberian Husky Dog Breed Health and Care",
+    publisher: "PetMD",
     url: "https://www.petmd.com/dog/breeds/siberian-husky",
     type: "veterinary",
+    commercialUse: "reference_only",
     publishedOn: "2024-08-08",
-    accessedOn: "2026-12-14",
-    note: "Veterinarian-authored and reviewed breed health and care guide (Tiffany Paul, DVM; reviewed by Jo Cornett, DVM; updated August 8, 2024) confirming 1908 Nome arrival with William Goosak, 12–14 year typical lifespan, vocal howling/singing unsuited to shared-wall apartments, 2–3 scheduled daily adult meals (3–4 puppy meals; no free-feeding), minimal bathing for low-odour coat, twice-yearly heavy undercoat blow with rake brushing, escape/digging/chewing risk when bored, and clinical health priorities (juvenile cataracts, X-linked PRA, corneal dystrophy, hypothyroidism, and hip dysplasia).",
-    publisher: "PetMD"
+    accessedOn: "2026-12-15",
+    note: "Veterinarian-reviewed breed profile covering 1908 Nome debut, 12–14 year lifespan, 2–3 adult / 3–4 puppy scheduled meals, heavy twice-yearly coat blows, low-odour skin, vocalizing, and eye/thyroid/hip health."
   },
-  "pmc-deane-coe-2018-siberian-husky-alx4-blue-eyes": {
+"pmc-deane-coe-2018-siberian-husky-alx4-blue-eyes": {
     id: "pmc-deane-coe-2018-siberian-husky-alx4-blue-eyes",
-    name: "Direct-to-consumer DNA testing of 6,000 dogs reveals 98.6-kb duplication associated with blue eyes and heterochromia in Siberian Huskies (PLoS Genetics 2018)",
+    name: "Direct-to-consumer DNA testing of 6,000 dogs reveals 98.6-kb duplication associated with blue eyes and heterochromia in Siberian Huskies (Deane-Coe et al., PLOS Genetics, 2018)",
+    publisher: "PLOS Genetics / PubMed Central",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6171790/",
     type: "scientific",
+    commercialUse: "reference_only",
     publishedOn: "2018-10-04",
-    accessedOn: "2026-12-14",
-    note: "Peer-reviewed Embark / Cornell University GWAS of 6,070 dogs by Deane-Coe, Chu, Slavney, Boyko, and Sams (PLoS Genet. 2018 Oct 4;14(10):e1007648, PMID 30286082, PMC6171790) identifying a 98.6-kb tandem duplication directly upstream of ALX4 on canine chromosome 18 strongly associated with blue eyes and complete/sectoral heterochromia, carried by 100% of blue-eyed purebred Siberian Huskies (N = 22) in the discovery cohort.",
-    publisher: "PLoS Genetics / National Library of Medicine (PMC)"
+    accessedOn: "2026-12-15",
+    note: "Peer-reviewed GWAS (PMCID PMC6171790, PMID 30286082) identifying a 98.6-kb duplication near ALX4 on chromosome 18 in 100% of blue-eyed purebred Siberian Huskies in the discovery cohort."
   },
-  "pubmed-zhang-2002-rpgr-xlpra1": {
+"pubmed-zhang-2002-rpgr-xlpra1": {
     id: "pubmed-zhang-2002-rpgr-xlpra1",
-    name: "Different RPGR exon ORF15 mutations in Canids provide insights into photoreceptor cell degeneration (Human Molecular Genetics 2002)",
+    name: "Different RPGR exon ORF15 mutations in Canids provide insights into photoreceptor cell degeneration (Zhang et al., Human Molecular Genetics, 2002)",
+    publisher: "Human Molecular Genetics / PubMed",
     url: "https://pubmed.ncbi.nlm.nih.gov/11978759/",
     type: "scientific",
-    publishedOn: "2002-05-01",
-    accessedOn: "2026-12-14",
-    note: "Peer-reviewed Cornell University study by Zhang, Acland, Wu, Johnson, Pearce-Kelling, Tulloch, Vervoort, Wright, and Aguirre (Hum Mol Genet. 2002 May 1;11(9):993–1003, PMID 11978759) identifying the microdeletion in RPGR exon ORF15 responsible for X-linked Progressive Retinal Atrophy 1 (XLPRA1) in Siberian Huskies and Samoyeds, causing post-developmental progressive photoreceptor degeneration and blindness predominantly in males.",
-    publisher: "Human Molecular Genetics / PubMed"
+    commercialUse: "reference_only",
+    publishedOn: "2002-04-15",
+    accessedOn: "2026-12-15",
+    note: "Peer-reviewed study (PMID 11978759, DOI 10.1093/hmg/11.9.993) identifying the RPGR exon ORF15 microdeletion causing X-linked PRA1 (XLPRA1) in Siberian Huskies."
   },
-  "pubmed-white-2001-zinc-responsive-dermatosis": {
+"pubmed-white-2001-zinc-responsive-dermatosis": {
     id: "pubmed-white-2001-zinc-responsive-dermatosis",
-    name: "Zinc-responsive dermatosis in dogs: 41 cases and literature review (Veterinary Dermatology 2001)",
+    name: "Zinc-responsive dermatosis in dogs: 41 cases and literature review (White et al., Veterinary Dermatology, 2001)",
+    publisher: "Veterinary Dermatology / PubMed",
     url: "https://pubmed.ncbi.nlm.nih.gov/11360336/",
     type: "scientific",
+    commercialUse: "reference_only",
     publishedOn: "2001-04-01",
-    accessedOn: "2026-12-14",
-    note: "Peer-reviewed UC Davis multi-institution study by White, Bourdeau, Rosychuk, Cohen, Bonenberger, Fieseler, Ihrke, Chapman, Schultheiss, Zur, Cannon, and Outerbridge (Vet Dermatol. 2001 Apr;12(2):101–109, PMID 11360336) reviewing 41 canine cases of zinc-responsive dermatosis, establishing the Siberian Husky as the predominant affected breed (most commonly presenting with periocular crusting and parakeratosis on biopsy, responsive to lifelong oral elemental zinc supplementation).",
-    publisher: "Veterinary Dermatology / PubMed"
+    accessedOn: "2026-12-15",
+    note: "Peer-reviewed 41-case clinical review (PMID 11360336, DOI 10.1046/j.1365-3164.2001.00233.x) establishing the Siberian Husky as the predominant breed affected by Syndrome I zinc-responsive dermatosis."
   },
-  "pubmed-jahns-2020-siberian-husky-polyneuropathy": {
+"pubmed-jahns-2020-siberian-husky-polyneuropathy": {
     id: "pubmed-jahns-2020-siberian-husky-polyneuropathy",
-    name: "Polyneuropathy in Young Siberian Huskies Caused by Degenerative and Inflammatory Diseases (Veterinary Pathology 2020)",
+    name: "Polyneuropathy in Young Siberian Huskies Caused by Degenerative and Inflammatory Diseases (Jahns et al., Veterinary Pathology, 2020)",
+    publisher: "Veterinary Pathology / PubMed",
     url: "https://pubmed.ncbi.nlm.nih.gov/32578500/",
     type: "scientific",
+    commercialUse: "reference_only",
     publishedOn: "2020-06-24",
-    accessedOn: "2026-12-14",
-    note: "Peer-reviewed University College Dublin / UC Davis / UC San Diego study by Jahns, Vernau, Nolan, O'Neill, Shiel, and Shelton (Vet Pathol. 2020 Sep;57(5):666–674, epub 2020-06-24, PMID 32578500) documenting degenerative and inflammatory polyneuropathies (including laryngeal paralysis and megaesophagus in young Siberian Huskies) and showing they were negative for 5 known mutations in NDRG1, ARHGEF10, and RAB3GAP1.",
-    publisher: "Veterinary Pathology / PubMed"
+    accessedOn: "2026-12-15",
+    note: "Peer-reviewed pathology study (PMID 32578500, DOI 10.1177/0300985820934112) characterizing degenerative and inflammatory polyneuropathies in young Siberian Huskies negative for NDRG1, ARHGEF10, and RAB3GAP1."
   },
-  "wikimedia-siberian-husky-halldorsson": {
+"wikimedia-siberian-husky-halldorsson": {
     id: "wikimedia-siberian-husky-halldorsson",
-    name: "Wikimedia Commons - File:Siberian Husky (5743885083).jpg",
+    name: "Wikimedia Commons — File:Siberian Husky (5743885083).jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Siberian_Husky_(5743885083).jpg",
     type: "other",
-    publishedOn: "2014-07-06",
-    accessedOn: "2026-12-14",
-    note: "High-resolution photograph (5184 x 3456 px) of an adult Siberian Husky by Helgi Halldórsson (EXIF capture date 2011-05-21 on Canon EOS 7D, Flickr-reviewed and uploaded to Commons by Russavia on 2014-07-06). Licensed under CC BY-SA 2.0 Generic on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    commercialUse: "commercial_use",
+    publishedOn: "2011-05-21",
+    accessedOn: "2026-12-15",
+    note: "Adult Siberian Husky outdoors by Helgi Halldórsson, transferred from Flickr by Russavia (5184x3456, CC BY-SA 2.0)."
   },
-  "wikimedia-siberian-husky-snow-ellie-lord": {
+"wikimedia-siberian-husky-snow-ellie-lord": {
     id: "wikimedia-siberian-husky-snow-ellie-lord",
-    name: "Wikimedia Commons - File:Siberian Husky (Unsplash).jpg",
+    name: "Wikimedia Commons — File:Siberian Husky (Unsplash).jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Siberian_Husky_(Unsplash).jpg",
     type: "other",
-    publishedOn: "2017-08-16",
-    accessedOn: "2026-12-14",
-    note: "High-resolution photograph (5184 x 3456 px) of a blue-eyed Siberian Husky in snow at Mont-Tremblant, Canada by Ellie Lord (EXIF capture date 2016-02-15 on Canon EOS Rebel SL1, published on Unsplash 2016-03-13 under pre-June 2017 CC0 1.0, uploaded to Commons by Fæ on 2017-08-16). Dedicated to the Public Domain under CC0 1.0 Universal.",
-    publisher: "Wikimedia Commons"
+    commercialUse: "commercial_use",
+    publishedOn: "2016-02-15",
+    accessedOn: "2026-12-15",
+    note: "Blue-eyed adult Siberian Husky in snow by Ellie Lord (ellie_lord), imported from Unsplash by Fæ (5184x3456, CC0 1.0)."
   },
-  "wikimedia-siberian-husky-heterochromia-kenney": {
+"wikimedia-siberian-husky-heterochromia-kenney": {
     id: "wikimedia-siberian-husky-heterochromia-kenney",
-    name: "Wikimedia Commons - File:Siberian Husky portrait heterochromia.jpg",
+    name: "Wikimedia Commons — File:Siberian Husky portrait heterochromia.jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Siberian_Husky_portrait_heterochromia.jpg",
     type: "other",
-    publishedOn: "2007-10-29",
-    accessedOn: "2026-12-14",
-    note: "Portrait photograph (747 x 1000 px) of an adult Siberian Husky displaying sectoral heterochromia by Linda Kenney (EXIF capture date 2006-06-10 on Fujifilm FinePix S5600, Flickr-reviewed by Pharaoh Hound and uploaded to Commons on 2007-10-29). Licensed under CC BY-SA 2.0 Generic on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    commercialUse: "commercial_use",
+    publishedOn: "2006-06-10",
+    accessedOn: "2026-12-15",
+    note: "Adult Siberian Husky with sectoral heterochromia by Linda Kenney, uploaded by Pharaoh Hound (747x1000, CC BY-SA 2.0)."
   },
   "fci-chihuahua-official-standard": {
     id: "fci-chihuahua-official-standard",
@@ -37134,6 +37186,216 @@ export const sources = defineSources({
     publishedOn: "2014-07-20",
     accessedOn: "2026-12-15",
     note: "High-resolution photograph (3264 x 2448 px) of an 11-month-old Entlebucher Mountain Dog by Bedlamhotel (EXIF capture date 2014-05-21 on Samsung SGH-I747, uploaded 2014-07-20). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "fci-magyar-agar-official-standard": {
+    id: "fci-magyar-agar-official-standard",
+    name: "FCI - Magyar Agár (Hungarian Greyhound) Official Breed Standard No. 240",
+    url: "https://www.fci.be/Nomenclature/Standards/240g10-en.pdf",
+    type: "official_breed_standard",
+    publishedOn: "2000-09-13",
+    accessedOn: "2026-12-15",
+    note: "Official English translation of FCI Standard No. 240 (official authentic language German; valid official standard dated 2000-04-06, English published 2000-09-13; origin Hungary). Covers Magyar conquest archaeological skull-bone origins, 19th-century sighthound crosses for speed, Group 10 Section 3 Short-Haired Sighthounds without working trial, strong well-boned muscular yet elegant frame (body length slightly exceeds height; muzzle ~half head length), untiring stamina excelling on longer racing/coursing distances, reserved non-shy sensible watchful protective non-aggressive temperament, broad-based wedge head with pronounced stop, well-pigmented nose and tight lips, powerful complete scissor bite (over/undershot, wry mouth, missing incisors/canines/PM2-4/M1-2, or >2 missing PM1 DQ), medium dark keen eyes (entropion/ectropion DQ), thick medium-set rose ears (heavier preferred; permanently pricked faulty), deep rounded chest, strong hock-length tail with wiry underside hair, relatively large elongated feet, thick close-fitting skin, short dense coarse smooth coat developing substantial winter undercoat, all sighthound colours except disqualifying blue, blue-white, brown, wolf-grey, black-and-tan, and tricolour, and ideal height at withers (males 65–70 cm, females 62–67 cm; omits numeric weight).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "fci-magyar-agar-nomenclature": {
+    id: "fci-magyar-agar-nomenclature",
+    name: "FCI - Magyar Agár Breed Nomenclature (No. 240)",
+    url: "https://www.fci.be/en/nomenclature/MAGYAR-AGAR-240.html",
+    type: "official_breed_standard",
+    publishedOn: "2000-09-13",
+    accessedOn: "2026-12-15",
+    note: "Official FCI breed nomenclature record confirming Hungary as country of origin, Group 10 Section 3 Short-haired Sighthounds without working trial, definitive acceptance date (1963-03-29), official authentic German language, valid official standard date (2000-04-06), multilingual publication date (2000-09-13), and official names (Magyar Agar, Hungarian Greyhound, Lévrier Hongrois, Ungarischer Windhund, Lebrel Húngaro).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "skk-magyar-agar-profile": {
+    id: "skk-magyar-agar-profile",
+    name: "Svenska Kennelklubben (SKK) - Magyar Agár Rasprofil",
+    url: "https://www.skk.se/hundraser/magyar-agar/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-15",
+    note: "Official Swedish Kennel Club (SKK) breed profile confirming 10th-century Magyar migration into Hungary and Romania, historical long-distance coursing of hare and roe deer alongside mounted hunters over 30–50 km in a single day, height (65–70 cm males, 62–67 cm females), easy-care short coat developing winter undercoat, reserved balanced faithful watchful temperament with strong hunting drive limiting off-leash freedom, and absence of widely established breed-specific health problems in Sweden.",
+    publisher: "Svenska Kennelklubben"
+  },
+  "scc-levrier-hongrois-profile": {
+    id: "scc-levrier-hongrois-profile",
+    name: "Société Centrale Canine (SCC) - Lévrier Hongrois (Magyar Agár) Fiche de Race",
+    url: "https://www.centrale-canine.fr/le-chien-de-race/levrier-hongrois",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-15",
+    note: "Official French Kennel Club (SCC) breed profile confirming Hungarian origin, height (62–70 cm; weight 'NP'), hare and fox coursing tenacity, gentle calm devoted yet somewhat independent character needing firm consistent education, average life expectancy around 14 years, conditional urban adaptability if given regular running, caution around livestock, and cold sensitivity in extreme chill despite winter undercoat.",
+    publisher: "Société Centrale Canine"
+  },
+  "namaa-magyar-agar-breed-profile": {
+    id: "namaa-magyar-agar-breed-profile",
+    name: "North American Magyar Agár Association (NAMAA) - About the Magyar Agár",
+    url: "http://www.magyaragar.org/breed.html",
+    type: "breed_club",
+    publishedOn: null,
+    accessedOn: "2026-12-15",
+    note: "Official North American breed association guide confirming heavier bone, thicker skin, and greater cold tolerance/long-distance endurance than the English Greyhound, published adult weight stated first in pounds (49 to 68 pounds), typical lifespan of 12 to 14 years, need for extensive early and ongoing socialization, fondness for children and compatible household dogs/animals, minimum 1 hour+ daily walk plus running/biking/hiking, and health reporting of occasional epilepsy, thyroid disease, and progressive retinal atrophy (PRA) in certain lines with recommendation for OFA/PennHIP and eye testing of breeding stock.",
+    publisher: "North American Magyar Agár Association"
+  },
+  "royal-canin-magyar-agar": {
+    id: "royal-canin-magyar-agar",
+    name: "Royal Canin - Hungarian Greyhound (Magyar Agár) Breed Profile",
+    url: "https://www.royalcanin.com/in/dogs/breeds/magyar-agar",
+    type: "other",
+    publishedOn: null,
+    accessedOn: "2026-12-15",
+    note: "Breed profile referencing FCI characteristics confirming Hungary origin, large size category, average life expectancy of 12–14 years, capacious ribcage housing powerful heart and lungs, resilient/reserved/intelligent/loyal temperament, and companion, sporting, and watchdog aptitude.",
+    publisher: "Royal Canin"
+  },
+  "pmc-brunner-2019-sighthound-bald-thigh-syndrome": {
+    id: "pmc-brunner-2019-sighthound-bald-thigh-syndrome",
+    name: "Bald thigh syndrome in sighthounds—Revisiting the cause of a well-known disease (PLoS One 2019)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6386255/",
+    type: "scientific",
+    publishedOn: "2019-02-22",
+    accessedOn: "2026-12-15",
+    note: "Peer-reviewed University of Bern dermatology/genomics study by Brunner, Rüfenacht, Bauer, Erpel, Buchs, Braga-Lagache, Heller, Leeb, Jagannathan, Wiener, and Welle (PLoS One 2019 Feb 22;14(2):e0212645, PMID 30794648, PMC6386255) specifically noting Bald Thigh Syndrome (BTS — non-endocrine bilateral hair loss on caudal/lateral thighs caused by structural hair-shaft keratin/desmocollin assembly defects and linked with an IGFBP5 missense variant) in Greyhounds and sighthounds with Greyhound introgression including the Magyar Agár, Whippet, and Galgo Español.",
+    publisher: "PLoS One / National Library of Medicine (PMC)"
+  },
+  "pmc-palocz-2026-hungarian-abcb1-mdr1": {
+    id: "pmc-palocz-2026-hungarian-abcb1-mdr1",
+    name: "Association Between the nt230(del4) Mutation and c.-6-180T>G Polymorphism in the Canine ABCB1 Gene (Vet Med Int 2026)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13355399/",
+    type: "scientific",
+    publishedOn: "2026-07-11",
+    accessedOn: "2026-12-15",
+    note: "Peer-reviewed University of Veterinary Medicine Budapest study by Palócz, Wágner, and Csikó (Vet Med Int 2026 Jul 11;2026:1075604, PMID 42436707, PMC13355399) genotyping 263 client-owned dogs across 17 breeds in Hungary including 14 Hungarian Greyhounds (Magyar Agár), confirming absence of the ABCB1 (MDR1) nt230(del4) drug-sensitivity deletion in all 14 tested Magyar Agárs (0/14 carriers or homozygotes; 5 T/T, 8 T/G, 1 G/G at the promoter SNP c.-6-180T>G).",
+    publisher: "Veterinary Medicine International / National Library of Medicine (PMC)"
+  },
+  "wikimedia-hungarian-grey-1-canarian": {
+    id: "wikimedia-hungarian-grey-1-canarian",
+    name: "Wikimedia Commons - File:HungarianGrey1.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:HungarianGrey1.jpg",
+    type: "other",
+    publishedOn: "2021-07-05",
+    accessedOn: "2026-12-15",
+    note: "High-resolution photograph (1454 x 1386 px) of an adult brindle Magyar Agár (Hungarian Greyhound) by Canarian (EXIF capture date 2021-07-04 on Sony DSLR-A350, uploaded 2021-07-05). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-magyar-agar-katowice-2005-pleple2000": {
+    id: "wikimedia-magyar-agar-katowice-2005-pleple2000",
+    name: "Wikimedia Commons - File:Magyar Agar-Katowice 2005.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Magyar_Agar-Katowice_2005.jpg",
+    type: "other",
+    publishedOn: "2009-09-16",
+    accessedOn: "2026-12-15",
+    note: "High-resolution photograph (2226 x 1628 px) of an adult Magyar Agár at the Katowice dog show by Pleple2000 (originally uploaded to pl.wikipedia 2005-04-26, transferred to Commons 2009-09-16). Licensed under CC BY-SA 3.0 Unported (dual-licensed with GFDL) on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-magyar-agar-01-tux-man": {
+    id: "wikimedia-magyar-agar-01-tux-man",
+    name: "Wikimedia Commons - File:Magyar Agar 01.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Magyar_Agar_01.jpg",
+    type: "other",
+    publishedOn: "2020-06-13",
+    accessedOn: "2026-12-15",
+    note: "Photograph (720 x 481 px) of an adult Magyar Agár by Tux-Man (captured 2019-07-06, uploaded 2020-06-13). Dedicated to the Public Domain under CC0 1.0 Universal on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "fci-istrian-shorthaired-hound-official-standard": {
+    id: "fci-istrian-shorthaired-hound-official-standard",
+    name: "FCI - Istarski Kratkodlaki Gonič (Istrian Short-haired Hound) Official Breed Standard No. 151",
+    url: "https://www.fci.be/Nomenclature/Standards/151g06-en.pdf",
+    type: "official_breed_standard",
+    publishedOn: "2015-05-29",
+    accessedOn: "2026-12-15",
+    note: "Official English translation of FCI Standard No. 151 (official authentic language German; valid official standard dated 2014-11-03, English published 2015-05-29; origin Croatia). Covers 'East Adriatic white hound with markings' heritage (1327–1348 Dubrovnik Franciscan monastery capital column, 1474 Beram fresco, 1476 Zadar altar painting, 1719 Bishop Petar Bakić manuscript, April 2, 1955 first FCI standard), Group 6 Section 1.2 Medium-sized Scenthounds with working trial, noble rectangular body (elbow height ~50% withers height; skull slightly longer than muzzle with slightly divergent head planes), hare/fox/boar karst hunting and leash tracking, strong melodic voice, gentle docile obedient owner-devoted stranger-wary temperament, black/brown nose/eyelids/lips (totally unpigmented DQ), complete 42-tooth scissor bite desirable (PM1/M3 disregarded; over/undershot/wry DQ), oval dark-brown eyes at 10–15 deg (blue eyes DQ), thin eye-level dropped triangular ears, taut dewlap-free neck at 45 deg, croup sloping 25–30 deg, sabre tail below topline (ring/laterally curved DQ), 115–120 deg shoulder angle, ~130 deg hock angle, elastic pink skin (grey-black/brownish mottles through white permitted), hard dense shiny 1–2 cm coat (>2.5 cm DQ), snow-white colour with clearly separated even orange markings <=1/3 of body (red, chestnut, lemon yellow, or third colour DQ), and height at withers (males 49–53 cm, females 47–51 cm, +/-3 cm tolerance; omits numeric weight).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "fci-istrian-shorthaired-hound-nomenclature": {
+    id: "fci-istrian-shorthaired-hound-nomenclature",
+    name: "FCI - Istarski Kratkodlaki Gonič Breed Nomenclature (No. 151)",
+    url: "https://www.fci.be/en/nomenclature/ISTRIAN-SHORT-HAIRED-HOUND-151.html",
+    type: "official_breed_standard",
+    publishedOn: "2015-05-29",
+    accessedOn: "2026-12-15",
+    note: "Official FCI breed nomenclature record confirming Croatia as country of origin, Group 6 Section 1.2 Medium-sized Scenthounds subject to a working trial, definitive acceptance date (1955-04-02), official authentic German language, valid official standard date (2014-11-03), English publication date (2015-05-29), and multilingual names (Istarski kratkodlaki gonič, Istrian Short-Haired Hound, Chien courant d'Istrie à poil ras, Kurzhaarige Istrianer Bracke, Sabueso de Istria de pelo corto).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "hks-istarski-kratkodlaki-gonic-krs": {
+    id: "hks-istarski-kratkodlaki-gonic-krs",
+    name: "Hrvatski kinološki savez (HKS / Moj Pas) - Istarski kratkodlaki gonič: pas stvoren za krš",
+    url: "https://mojpas.hks.hr/hrvatske-pasmine/pasmine/istarski-kratkodlaki-gonic-pas-stvoren-za-krs",
+    type: "kennel_club",
+    publishedOn: "2026-03-10",
+    accessedOn: "2026-12-15",
+    note: "Official Croatian Kennel Club (HKS / Moj Pas) breed feature (published March 10, 2026) detailing karst/maquis hot-stone adaptation of the Istrian Shorthaired Hound, rapid 10–15 minute high-intensity game drives with head often carried high using keen scent, sight, and hearing, mid-to-high-pitched resonant voice, hare/rabbit/fox/marten/wild boar hunting, sharper drive on predators (jackal, fox, marten), sex temperament nuances (males slightly more independent/stubborn, females more attached/obedient), and greater responsiveness to voice commands than body signals.",
+    publisher: "Hrvatski kinološki savez (Croatian Kennel Club)"
+  },
+  "skk-istarski-kratkodlaki-gonic-profile": {
+    id: "skk-istarski-kratkodlaki-gonic-profile",
+    name: "Svenska Kennelklubben (SKK) - Istarski Kratkodlaki Gonič Rasprofil",
+    url: "https://www.skk.se/hundraser/istarski-kratkodlaki-gonic/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-15",
+    note: "Official Swedish Kennel Club (SKK) breed profile confirming Croatian origin, 1924 first stud-book entries, dedicated hunting dog unsuited solely as a pet, persistent sharp resonant voice, height (44–56 cm overall tolerated span), approximate adult male weight (~18 kg, females slightly lighter), easy-care short coat bathed as needed, friendly cooperative owner-bonded indoor calm when properly exercised, and very small Swedish population precluding national health prevalence statistics.",
+    publisher: "Svenska Kennelklubben"
+  },
+  "scc-chien-courant-distrie-poil-ras-profile": {
+    id: "scc-chien-courant-distrie-poil-ras-profile",
+    name: "Société Centrale Canine (SCC) - Chien Courant d'Istrie à Poil Ras Fiche de Race",
+    url: "https://www.centrale-canine.fr/le-chien-de-race/chien-courant-distrie-poil-ras",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-15",
+    note: "Official French Kennel Club (SCC) breed profile confirming ancient Istrian origin (1474 Beram fresco, 1719 Bishop Bakić chronicle, 1924 stud-book entries), approx 18 kg adult male weight ('NP' in summary table), high-pitched resonant hunting voice, gentle docile calm affectionate indoor character paired with passionate hunting drive, and strong space and exercise needs unsuited to confined urban life.",
+    publisher: "Société Centrale Canine"
+  },
+  "royal-canin-istrian-short-haired-hound": {
+    id: "royal-canin-istrian-short-haired-hound",
+    name: "Royal Canin - Istrian Short-Haired Hound Breed Profile",
+    url: "https://www.royalcanin.com/in/dogs/breeds/istrian-short-haired-hound",
+    type: "other",
+    publishedOn: null,
+    accessedOn: "2026-12-15",
+    note: "Breed profile referencing FCI characteristics confirming Croatia origin, medium size category, average life expectancy of 12–15 years, minimal grooming needs, outdoor space requirements, and alert/calm/gentle/lively/obedient traits.",
+    publisher: "Royal Canin"
+  },
+  "pmc-djurkin-kusec-2020-istrian-shorthaired-hound-genomics": {
+    id: "pmc-djurkin-kusec-2020-istrian-shorthaired-hound-genomics",
+    name: "Genomic Characterization of the Istrian Shorthaired Hound (Animals 2020)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7693797/",
+    type: "scientific",
+    publishedOn: "2020-11-01",
+    accessedOn: "2026-12-15",
+    note: "Peer-reviewed Croatian-Slovenian genomic study by Djurkin Kušec, Bošković, Zorc, Gvozdanović, Škorput, Dovč, and Kušec (Animals 2020 Nov 1;10(11):2013, PMID 33139624, PMC7693797) analyzing 520 pedigreed Istrian Shorthaired Hounds plus 48 distantly related adults on a 220,853-SNP array (compared across 151 breeds / 3,093 dogs). Confirmed remarkably well-preserved genetic diversity and ancient origin without recent bottlenecks: low genealogical inbreeding (0.42%), low genomic FROH (0.123), high effective population size (Ne = 111.24 genealogical / 109 SNP-based), 179 founders (100 effective), closest phylogenetic relationship to Italian hounds (Segugio Italiano a Pelo Raso & Pelo Forte), and selective sweeps near cognitive/behavioural genes—while warning that declining puppy registrations (862 born in Croatia in 2019) without a formal breeding programme warrant proactive conservation.",
+    publisher: "Animals (MDPI) / National Library of Medicine (PMC)"
+  },
+  "wikimedia-istrianhoundshort2-canarian": {
+    id: "wikimedia-istrianhoundshort2-canarian",
+    name: "Wikimedia Commons - File:Istrianhoundshort2.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Istrianhoundshort2.jpg",
+    type: "other",
+    publishedOn: "2022-06-25",
+    accessedOn: "2026-12-15",
+    note: "High-resolution photograph (2158 x 2143 px) of an adult Istrian Shorthaired Hound by Canarian (EXIF capture date 2022-06-25 on Canon EOS 1100D, uploaded 2022-06-25). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-istrianhound-mirta12": {
+    id: "wikimedia-istrianhound-mirta12",
+    name: "Wikimedia Commons - File:IstrianHound.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:IstrianHound.jpg",
+    type: "other",
+    publishedOn: "2012-01-25",
+    accessedOn: "2026-12-15",
+    note: "High-resolution photograph (2048 x 1536 px) of an adult Istrian Shorthaired Hound at CACIB Zadar, Croatia by Mirta12 (EXIF capture date 2006-04-29 on Olympus C-310 Zoom, uploaded 2012-01-25). Dedicated to the Public Domain under CC0 1.0 Universal on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-istrische-bracke-cazadero": {
+    id: "wikimedia-istrische-bracke-cazadero",
+    name: "Wikimedia Commons - File:Istrische Bracke.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Istrische_Bracke.jpg",
+    type: "other",
+    publishedOn: "2006-06-24",
+    accessedOn: "2026-12-15",
+    note: "Photograph (700 x 520 px) of an adult Istrian Shorthaired Hound by Cazadero (EXIF capture date 2006-06-15 on Kodak DX7590, uploaded 2006-06-24). Released into the Public Domain by the copyright holder on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
 });

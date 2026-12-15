@@ -13,8 +13,7 @@ export const irish_red_and_white_setter: Breed = {
     "Setter Irlandés Rojo y Blanco"
   ],
 
-  group:
-    "Pointing Dogs; Section 2.2 — British and Irish Pointers and Setters, Setter Type (with working trial; also classified in the Gundog and Sporting groups)",
+  group: "Sporting",
 
   origin: {
     country: "Ireland",
@@ -28,7 +27,7 @@ export const irish_red_and_white_setter: Breed = {
         "https://commons.wikimedia.org/wiki/File:Irish_Red_and_White_Setter.jpg",
       title: "Irish Red and White Setter.jpg",
       description:
-        "An adult Irish Red and White Setter outdoors displaying its vivid solid red patches on a pearl-white coat, silky leg and ear feathering, broad domed skull without an accentuated occiput, clean square muzzle, and kindly, alert expression.",
+        "Adult Irish Red and White Setter outdoors displaying clear solid red patches on a pearl-white coat, silky ear and leg feathering, broad domed skull without a sharp occipital peak, clean square muzzle, and kindly, alert expression.",
       creator: "Ordinary Guy (ezlens)",
       uploader: "MU (imported from Flickr)",
       capturedOn: "2007-09-13",
@@ -39,7 +38,7 @@ export const irish_red_and_white_setter: Breed = {
       attribution:
         "Photo by Ordinary Guy (ezlens), via Flickr / Wikimedia Commons, CC BY 2.0. Source: https://commons.wikimedia.org/wiki/File:Irish_Red_and_White_Setter.jpg. License: https://creativecommons.org/licenses/by/2.0/. Changes, if any, must be indicated.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-14"
+      metadataCheckedOn: "2026-12-15"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Irish_Red_And_White_Setter_in_Tallinn_5.JPG",
@@ -47,7 +46,7 @@ export const irish_red_and_white_setter: Breed = {
         "https://commons.wikimedia.org/wiki/File:Irish_Red_And_White_Setter_in_Tallinn_5.JPG",
       title: "Irish Red And White Setter in Tallinn 5.JPG",
       description:
-        "An adult Irish Red and White Setter standing in profile, showcasing its strong, muscular, athletic-rather-than-racy field frame, level topline, deep well-ribbed chest, clear red 'islands' over white, and feathered tail carried level with the back.",
+        "Side view of an adult Irish Red and White Setter illustrating its strong, muscular athletic-rather-than-racy build, level back, deep well-ribbed chest, vivid red patches over pearl white, and feathered tail held level with the back.",
       creator: "Томасина",
       uploader: "Томасина",
       capturedOn: "2013-08-17",
@@ -58,7 +57,7 @@ export const irish_red_and_white_setter: Breed = {
       attribution:
         "Photo by Томасина, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Irish_Red_And_White_Setter_in_Tallinn_5.JPG. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-14"
+      metadataCheckedOn: "2026-12-15"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Rzesz%C3%B3w_Irish_Red_and_White_Setter_1pl.jpg",
@@ -66,7 +65,7 @@ export const irish_red_and_white_setter: Breed = {
         "https://commons.wikimedia.org/wiki/File:Rzesz%C3%B3w_Irish_Red_and_White_Setter_1pl.jpg",
       title: "Rzeszów Irish Red and White Setter 1pl.jpg",
       description:
-        "An adult Irish Red and White Setter showing its shorter flat body coat contrasted with straight silky ear, chest, leg, and tail feathering, dark-hazel expressive eyes, and permitted fine facial and lower-leg flecking.",
+        "Adult Irish Red and White Setter highlighting its flat short body coat contrasted with straight silky ear, chest, leg, and tail feathering, dark-hazel eyes, and light permitted facial and lower-leg flecking.",
       creator: "Pleple2000",
       uploader: "Pleple2000",
       capturedOn: "2011-02-19",
@@ -77,27 +76,27 @@ export const irish_red_and_white_setter: Breed = {
       attribution:
         "Photo by Pleple2000, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Rzesz%C3%B3w_Irish_Red_and_White_Setter_1pl.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-14"
+      metadataCheckedOn: "2026-12-15"
     }
   ],
 
   overview: {
     summary:
-      "Ireland's original, rarer bird-setting gundog—a powerful, athletic, silky-feathered pointer standing 57 to 66 cm tall and weighing 35 to 60 pounds, distinguished by vivid solid red 'islands' on pearl white, a broader skull than its solid-red cousin, tireless high-spirited field stamina, and a warm, biddable, deeply affectionate home character.",
+      "Ireland's original, rarer bird-setting gundog—a muscular, athletic, silky-feathered pointer standing 57 to 66 cm tall and weighing 35 to 60 pounds, recognizable for its bold solid red patches on pearl white, broader skull than the solid-red Irish Setter, tireless outdoor stamina, and warm, devoted home nature.",
 
     description:
-      "The Irish Red and White Setter is the historic forerunner of the solid-red Irish Setter—a strong, well-balanced, muscular gundog built to be *athletic rather than racy* and judged foremost as a working field dog. Standing 62 to 66 cm at the withers and weighing 42 to 60 pounds in males, and 57 to 61 cm and 35 to 50 pounds in females, it is slightly shorter and stockier than the Irish Setter, pairing a powerful level back (body length equal to or up to 10:9 over height), a deep well-sprung chest, sinewy muscular limbs on close-knit feathered feet, and a moderate hock-length feathered tail carried level with or below the back. Its broad, domed skull lacks the pronounced occipital protuberance of the solid-red Irish Setter and meets a clean, square, equal-length muzzle at a distinct yet unexaggerated stop, finished with a scissor or acceptable level bite, slightly prominent oval dark-hazel or dark-brown eyes without visible haw, and eye-level close-lying ears. Clothed in a short, flat, curl-free body coat accented by long, fine, silky straight (or lightly waved) feathering on the outer ears, chest/throat fringe, flanks, leg backs, and tail—strictly in pearl white with bold, clear solid red patches (light flecking permitted only on face, feet, forelegs to elbows, and hindlegs to hocks; excessive body roaning or mottling disqualifying)—the Irish Red and White Setter is joyful, dependable, and deeply loving at home yet requires >2 hours of daily vigorous outdoor activity plus mandatory *ITGB2* (`CLAD`) DNA, hip, and specialist eye screening.",
+      "The Irish Red and White Setter is the historic ancestor of the solid-red Irish Setter—a strong, balanced, muscular gundog built to look athletic rather than racy and bred foremost for demanding field work. Adult males stand 62 to 66 cm at the withers and weigh 42 to 60 pounds, while females stand 57 to 61 cm and weigh 35 to 50 pounds, giving the breed a slightly shorter, sturdier frame than its solid-red cousin. Its level, powerful back, deep well-ribbed chest, sinewy limbs on close-knit feathered feet, and hock-length feathered tail carried level with or below the back support effortless ground-covering movement. A broad, domed skull—without the sharp occipital peak seen in the solid-red Irish Setter—transitions across a clear stop into a clean, square, equal-length muzzle with a scissor or acceptable level bite, slightly prominent dark-hazel or dark-brown oval eyes showing no haw, and eye-level ears lying close to the head. Its short, flat, curl-free body coat is accented by long, fine, silky straight (or lightly waved) feathering on the outer ears, throat and chest fringe, flanks, leg backs, toes, and tail, exclusively in pearl white with bold solid red patches (light flecking is allowed only on the face, feet, forelegs up to the elbow, and hindlegs up to the hock; heavy body roaning or mottling is disallowed). Joyful, loyal, and affectionate indoors, it requires more than 2 hours of vigorous daily activity plus careful ITGB2 (CLAD) DNA, hip, and specialist eye screening.",
 
     history:
-      "Emerging in Ireland by the late seventeenth century, the Irish Red and White Setter is widely recognized as the older original Irish Setter, prized by pre-gunpowder falconers and net hunters who relied on its crouched 'set' over game birds and chose its bright red-and-white coat so they could spot the dog easily across distant moors and bogs. Through selective breeding, the all-red Irish Setter evolved from this stock—and after show-ring fashion in the mid-to-late nineteenth century overwhelmingly favoured solid red, the Red and White nearly vanished and was feared extinct by World War I. Beginning in the 1920s, dedicated Irish enthusiasts located surviving working dogs in rural western Ireland and launched a careful revival; by 1944 the breed had its own club, and in 1981 the Irish Red and White Setter Field & Show Society was established to guide modern conservation and fieldwork. Definitively recognized internationally in June 1989 and granted full American Sporting Group recognition in 2009 (following its American association's founding in 1997), the breed remains genuinely scarce—listed as a Vulnerable Native Breed in the United Kingdom and numbering only roughly 500 dogs in North America—supported by careful international genetic-diversity and outcross stewardship.",
+      "Established in Ireland by the late seventeenth century, the Irish Red and White Setter is widely considered the older of Ireland's two setter breeds, originally valued by falconers and net hunters who relied on its crouching 'set' over game birds and favoured high-contrast red-and-white markings for visibility across open moors and bogs. Selective breeding later produced the all-red Irish Setter, and as nineteenth-century fashion swung heavily toward solid red, the Red and White declined so steeply that many feared it extinct by World War I. During the 1920s, dedicated Irish enthusiasts found surviving working dogs in rural western Ireland and began a steady recovery; the breed gained its own club in 1944, and a dedicated Irish field and breed society formed in 1981 to steer modern conservation. Internationally recognized in June 1989 and granted full American sporting recognition in 2009 (after its US club formed in 1997), it remains genuinely scarce—classified as a Vulnerable Native Breed in the United Kingdom—and benefits from careful global genetic-diversity management.",
 
     originalPurpose:
-      "Seventeenth-century Irish upland bird setter originally bred for falconry and net hunting—and later shotgun fieldwork—to range boldly over moorland, locate game birds by airborne scent, hold a motionless point ('set'), flush on command, and retrieve.",
+      "Seventeenth-century Irish upland bird setter developed for falconry and net hunting—and later shotgun work—to range across moorland, scent game birds on the wind, hold a firm point ('set'), flush on cue, and retrieve.",
 
     currentRoles: [
-      "Tireless upland bird pointer, field-trial competitor, and versatile 'gentleman's hunting dog' working closely with its handler",
-      "High-stamina canine-sport athlete in hunt tests, agility, obedience, rally, tracking, hiking, and biking",
-      "Joyful, affectionate, spirited family companion strictly for very active outdoorsy households"
+      "Tireless upland bird pointer, field-sport competitor, and close-working hunting partner",
+      "High-endurance canine-sport athlete in hunting tests, agility, obedience, rally, tracking, hiking, and biking",
+      "Joyful, affectionate, spirited family companion for very active outdoors-oriented households"
     ]
   },
 
@@ -134,39 +133,41 @@ export const irish_red_and_white_setter: Breed = {
     },
 
     coatType:
-      "Short, flat, curl-free body coat paired with long, fine, silky straight (or lightly waved, never curly) 'feathering' on the outer ears, throat/chest fringe (ruff), flanks, backs of front and hind legs, toes, and tail; kept naturally untrimmed (never clipper-shaved; whiskers must remain intact).",
+      "Short, flat, curl-free body coat paired with long, fine, silky straight (or lightly waved, never curly) feathering on the outer ears, throat and chest fringe, flanks, backs of the legs, toes, and tail; kept naturally untrimmed (never clipper-shaved, with whiskers left intact).",
 
     coatLength: "Medium",
 
     coatColors: [
-      "Pearl-white base colour marked with vivid, clearly defined solid red patches ('clear islands of red'), both colours rich with life and bloom",
-      "Light flecking (never roaning) is permitted only around the face, feet, forelegs up to the elbow, and hindlegs up to the hock; visible excessive roaning, flecking, or mottling elsewhere on the body, or any other colour, is disqualifying"
+      "Pearl-white base colour marked with vivid, clearly outlined solid red patches ('clear islands of red'), both colours rich with life and bloom",
+      "Light flecking (never roaning) is allowed only around the face, feet, forelegs up to the elbow, and hindlegs up to the hock; excessive roaning, flecking, or mottling elsewhere on the body, or any other colour, is disallowed"
     ],
 
     sheddingLevel:
-      "Moderate; the silky feathered coat sheds steadily year-round and more heavily seasonally, staying tangle-free with brushing two to three times weekly",
+      "Moderate; sheds steadily year-round and heavier seasonally, staying neat and tangle-free with brushing two to three times weekly",
 
     droolingLevel:
-      "Low; clean, square muzzle lips and a throatiness-free neck keep everyday drooling minimal",
+      "Low; clean, square muzzle lips and a dry, throatiness-free neck keep everyday drooling minimal",
 
     distinctiveFeatures: [
-      "Strong, powerful, muscular yet un-lumbering Irish gundog built to be 'athletic rather than racy'—slightly shorter and stockier than the solid-red Irish Setter (body length equal to or up to 10:9 over height)",
-      "Height at the withers of 62 to 66 cm for males and 57 to 61 cm for females (deviations from height limits are a severe fault internationally)",
-      "Adult weight of 42 to 60 pounds for males and 35 to 50 pounds for females",
-      "Broad, domed skull lacking the pronounced occipital protuberance of the solid-red Irish Setter, with a distinct stop, clean square equal-length muzzle, and regular complete scissor (or acceptable level) bite",
-      "Slightly prominent oval-to-round dark-hazel or dark-brown eyes with tight lids showing no haw, and eye-level ears set well back lying close to the head",
-      "Pearl-white short flat body coat with bold, vivid solid red 'islands' (high-visibility field patterning) plus silky straight/lightly waved feathering on ears, throat/chest fringe, legs, inter-toe spaces, and hock-length tail (excessive body roaning/mottling disqualifying)",
-      "Long-striding, lively, graceful, high-headed trot driven smoothly from wide muscular hindquarters without crossing or weaving"
+      "Strong, muscular, balanced Irish gundog built to look athletic rather than racy—slightly shorter and stockier than the solid-red Irish Setter",
+      "Broad, domed skull lacking the pronounced occipital peak of the solid-red Irish Setter, with a clean square equal-length muzzle and scissor or acceptable level bite",
+      "Slightly prominent oval dark-hazel or dark-brown eyes with tight lids showing no haw, paired with eye-level ears lying close to the head",
+      "Pearl-white flat body coat with bold solid red patches plus silky straight or lightly waved feathering on ears, chest fringe, legs, inter-toe spaces, and hock-length tail",
+      "Long-striding, lively, graceful, high-headed trot powered smoothly from broad muscular hindquarters"
     ]
   },
 
   temperament: {
     traits: [
-      "Kindly, happy, friendly, aristocratic, and deeply affectionate with its family—bringing playful humour and warm devotion indoors once properly exercised",
-      "Determined, courageous, keen, and high-spirited in the field—a tireless 'gentleman's hunting dog' that hunts cooperatively *for* its handler rather than solely for itself",
-      "Highly intelligent, biddable, and dependable, responding eagerly to upbeat, gentle persuasion while resisting heavy-handed or repetitive coercion",
-      "Generally good-natured and sociable with family children (with standard supervision around high-energy youngsters) and other dogs, though some individuals can be mildly reserved at first with unfamiliar strangers",
-      "Intensely energetic and driven—hunting stamina does not switch off at the front door, so under-exercised dogs quickly become an exuberant indoor handful"
+      "Friendly",
+      "Energetic",
+      "Intelligent",
+      "Courageous",
+      "Devoted",
+      "Gentle",
+      "Eager to please",
+      "Spirited",
+      "Determined"
     ],
 
     scores: {
@@ -184,8 +185,7 @@ export const irish_red_and_white_setter: Breed = {
 
   care: {
     exercise: {
-      level:
-        "Very high; bred to quarter moorland and hunt birds all day long, mature adults require 90 to 120 minutes or more daily of brisk open running, hiking, biking, swimming, and structured bird or scent work",
+      level: "Very high",
 
       minutesPerDay: {
         min: 90,
@@ -193,10 +193,10 @@ export const irish_red_and_white_setter: Breed = {
       },
 
       activities: [
-        "Upland bird hunting, field trials, pointing/retrieving hunt tests, and structured scent tracking",
-        "Long countryside trail hikes, brisk jogging, biking alongside a mature dog, and water retrieving",
-        "Energetic canine sports: agility, obedience, rally, and dock diving",
-        "Secure off-leash sprinting and interactive retrieving inside a large, tall, escape-proof fenced yard"
+        "Upland bird hunting, field competitions, pointing and retrieving tests, and scent tracking",
+        "Long countryside trail hikes, brisk running, biking with a mature dog, and water retrieving",
+        "Active dog sports including agility, obedience, rally, and dock diving",
+        "Off-lead sprinting and fetch inside a large, tall, securely fenced garden"
       ]
     },
 
@@ -204,31 +204,30 @@ export const irish_red_and_white_setter: Breed = {
       level: "Moderate",
 
       brushing:
-        "Brush two to three times weekly with a pin brush and metal comb—focusing on silky feathering on the ears, throat/chest fringe, flanks, legs, and tail to lift burrs and prevent mats; keep trimming strictly minimal (never clipper-shave the body coat or trim whiskers; only light thinning-shear neatening under ears, tail, pasterns, hocks, and foot edges while leaving feathering between toes).",
+        "Brush two to three times weekly with a pin brush and metal comb—paying special attention to silky feathering on the ears, chest fringe, flanks, legs, and tail to remove burrs and prevent mats. Keep trimming minimal: never clipper-shave the body or trim whiskers, and limit tidying to light thinning-shear neatening under ears, tail, pasterns, hocks, and foot edges while leaving hair between the toes.",
 
       bathing:
-        "Bathe occasionally as needed (or after muddy bog/field outings) using a mild canine shampoo to preserve the bright pearl-white and deep-red coat bloom.",
+        "Bathe occasionally as needed (or after muddy field outings) with a mild dog shampoo to keep the pearl-white and deep-red coat bright.",
 
       notes: [
-        "Inspect, clean, and thoroughly dry the close-lying feathered drop ears weekly—and after every wet or brushy run—to prevent trapped moisture, grass seeds, and outer ear infections.",
-        "Check abundant feathering between the toes for burrs, thorns, mud, or winter snowballs after field runs.",
-        "Trim strong nails regularly and brush teeth several times weekly."
+        "Inspect, clean, and thoroughly dry the close-lying feathered drop ears weekly—and after every wet run or swim—to prevent trapped moisture, grass seeds, and ear infections.",
+        "Check the abundant feathering between the toes for burrs, thorns, mud, or winter snowballs after outdoor exercise.",
+        "Trim strong nails routinely and brush teeth several times weekly."
       ]
     },
 
     training: {
-      difficulty:
-        "Low to moderate; remarkably bright, cooperative, and eager to work alongside its owner—thriving on short, varied, gentle positive-reinforcement sessions while resenting harsh pressure or monotonous drills",
+      difficulty: "Low to moderate",
 
       tips: [
-        "Keep training sessions short, upbeat, and reward-based—this keen, sensitive setter thrives on gentle persuasion and dislikes being forced.",
-        "Establish rock-solid recall and whistle/hand cues early on a long line before granting off-leash freedom near upland birds or roads.",
-        "Channel its natural bird-finding passion into structured pointing, scent games, agility, or rally so high outdoor energy never turns into indoor chaos.",
-        "Use positive early social exposure to nurture confidence in individuals that start out mildly reserved around strangers."
+        "Keep sessions short, upbeat, and reward-based; this bright, sensitive setter thrives on gentle encouragement and resists heavy-handed force.",
+        "Build dependable recall and whistle cues early on a long line before allowing off-lead freedom near birds or roads.",
+        "Direct its high outdoor drive into structured scent games, pointing drills, agility, or rally so energy stays constructive.",
+        "Offer positive, relaxed early introductions to new people to support confidence in mildly reserved individuals."
       ],
 
       socialization:
-        "Calm, positive early puppy socialization with varied people, friendly dogs, field cover, gunfire conditioning (for hunting prospects), and everyday household bustle builds steady, self-assured adult poise."
+        "Positive early puppy exposure to diverse people, friendly dogs, varied outdoor terrain, and everyday household sounds builds steady, self-assured adult confidence."
     },
 
     livingEnvironment: {
@@ -236,75 +235,75 @@ export const irish_red_and_white_setter: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Cool, damp, breezy, and four-season temperate climates—forged on Irish moors and bogs with a weather-shedding silky coat (pace strenuous exercise in hot summer weather and provide shade and cool water)",
-        "Best suited to a large rural or suburban house with a large, tall, securely fenced garden and ready access to open countryside trails; cramped apartments are a poor fit for >2-hour daily athletic needs",
-        "Deeply people-oriented and happiest living indoors beside its family once daily field energy is thoroughly spent"
+        "Cool, damp, breezy, and four-season temperate climates—developed on Irish moors with a weather-shedding silky coat (pace strenuous exercise in warm summer weather and provide shade and cool water)",
+        "Best suited to a large rural or suburban house with a large, tall, securely fenced garden and ready access to open countryside",
+        "Deeply people-oriented and happiest living inside with its family once daily athletic needs are met"
       ],
 
       aloneTimeTolerance:
-        "Low; deeply attached, spirited, and energetic, an under-exercised setter left isolated for long workdays grows restless, noisy, or destructive."
+        "Low; intensely social and energetic, an under-exercised setter left alone for long workdays quickly becomes restless, vocal, or destructive."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced active large-breed sporting dog food (commercial or veterinarian-formulated) matched to life stage (puppy, adult, or senior) and daily fieldwork or exercise expenditure.",
+      "Complete, balanced diet formulated for active large-breed sporting dogs, matched to life stage (puppy, adult, or senior) and daily field workload.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured small meals daily until roughly six months of age on a controlled large-breed growth formula supporting steady hip maturation.",
+        "3 to 4 measured meals daily until roughly 6 months of age on a controlled large-breed growth formula supporting steady hip maturation.",
       adult:
-        "Two measured meals daily on a consistent schedule to fuel all-day stamina and lower deep-chested bloat (GDV) risk.",
+        "2 measured meals daily on a consistent schedule to sustain high stamina while helping reduce deep-chested bloat risk.",
       senior:
-        "Two smaller portion-controlled meals daily calibrated for lower senior metabolism and lean joint support."
+        "2 smaller portion-controlled meals daily calibrated for lower senior metabolism and lean joint support."
     },
 
     guidelines:
-      "Feed accurately measured rations tuned to working intensity so this muscular, sinewy 35-to-60-pound setter stays strictly lean and athletic without losing condition during heavy hunting seasons. Because its deep chest carries susceptibility to gastric dilatation-volvulus (GDV / bloat), split adult food into two floor-level meals and enforce 60 to 90 minutes of calm rest before and after vigorous running. Keep clean fresh water continuously available.",
+      "Measure rations accurately to match daily work so this muscular 35-to-60-pound setter stays lean and athletic without losing condition during heavy field seasons. Because its deep chest carries susceptibility to gastric dilatation-volvulus (bloat), split adult food into two floor-level meals and allow 60 to 90 minutes of calm rest before and after vigorous running. Keep fresh water available at all times.",
 
     considerations: [
-      "Adjust calories seasonally between all-day hunting or hiking days and quieter rest weeks to preserve an athletic silhouette.",
-      "Divide adult rations into two floor-level meals (never one massive daily meal or raised bowls) as a deep-chested bloat (GDV) precaution.",
-      "Transition gradually between diet formulas over five to seven days."
+      "Adjust calories between all-day hunting or hiking days and quieter rest weeks to maintain a lean athletic build.",
+      "Feed two floor-level adult meals rather than one large meal as a deep-chested bloat (GDV) precaution.",
+      "Make any diet changes gradually over 5 to 7 days."
     ],
 
-    note: "Exact daily gram portions vary between a 35-pound companion female and a hard-running 60-pound field male. Consult a veterinarian to establish exact daily rations."
+    note: "General veterinary feeding guidance; exact daily rations vary widely between a 35-pound companion female and a hard-working 60-pound field male."
   },
 
   health: {
     overview:
-      "The Irish Red and White Setter is broadly regarded as a hardy, long-lived sporting breed with a typical life expectancy of 11 to 15 years (commonly over 10 to 12 years), bolstered by decades of proactive DNA and clinical screening. Five clearly documented clinical and genetic priorities guide responsible breeding and veterinary care: (1) Canine Leukocyte Adhesion Deficiency (`CLAD` / `LAD-A`; *ITGB2* `c.107G>C`, `Cys36Ser`) — a fatal autosomal-recessive primary immunodeficiency shared with its solid-red Irish Setter cousin; a 2002 University of Pennsylvania survey found 7 of 54 screened US Irish Red and White Setters (13%) were carriers (five traced to an imported UK sire). Thanks to disciplined DNA testing, clinical CLAD is now nearly eliminated in well-managed lines—and to keep it out of Britain, UK authorities enacted a mandatory registration restriction effective January 6, 2025 requiring imported Irish Red and White Setters and litters from overseas sires to carry verified CLAD DNA clear or carrier-mated-to-clear status; (2) Posterior Polar Cataract (`PPC`) & Hereditary Eye Conditions (`PRA`) — annual specialist veterinary ophthalmologist exams are a core North American and British Best Practice screening to monitor inherited posterior polar cataracts (avoiding affected-to-affected matings) and rare progressive retinal atrophy; (3) Hip Dysplasia (`HD`) — a core radiographic pre-breeding requirement across North American and British frameworks, where careful selection has yielded notably strong UK scores (2023 UK screened-cohort average hip score of 4.29 across 230 scored dogs); (4) Genetic Diversity & Vulnerable Population Stewardship — because the breed suffered near-extinction in the early twentieth century and remains a UK Vulnerable Native Breed (with ~500 dogs in North America), prioritising genetic diversity is a core British Good Practice pillar, supported internationally by structured Irish/UK outcross programmes with closely related Irish Setters; and (5) Additional Reported Conditions & Sporting Precautions — occasional historical screening for von Willebrand disease (`vWD`), plus scattered reports of hypothyroidism, epilepsy, cryptorchidism, deep-chested bloat (`GDV`), and wet-field drop-ear infections (*otitis externa*).",
+      "The Irish Red and White Setter is broadly regarded as a hardy, long-lived sporting breed averaging 11 to 15 years (commonly over 10 to 12 years), supported by strong international DNA and clinical screening. Five documented genetic and health priorities guide responsible breeding: autosomal-recessive Canine Leukocyte Adhesion Deficiency (CLAD, caused by the ITGB2 Cys36Ser mutation—detected in 13% [7/54] of US dogs in a 2002 survey, now nearly eliminated through universal DNA testing and backed by a mandatory UK import and overseas-sire breeding rule since January 2025); annual specialist eye exams for inherited Posterior Polar Cataract (PPC) and rare Progressive Retinal Atrophy (PRA); radiographic hip dysplasia screening (where disciplined UK selection yielded a low average hip score of 4.29 across 230 scored dogs in 2023); active genetic-diversity stewardship given its Vulnerable Native Breed status and historic bottleneck; and awareness of uncommon reports of von Willebrand disease (vWD), hypothyroidism, epilepsy, and cryptorchidism, alongside deep-chested bloat precautions and drop-ear hygiene.",
 
     commonConditions: [
-      "Canine Leukocyte Adhesion Deficiency (`CLAD`; *ITGB2* `c.107G>C`, `Cys36Ser`) — fatal autosomal-recessive juvenile immunodeficiency historically detected in 13% (7/54) of US dogs in a 2002 study; now exceedingly rare thanks to universal DNA screening (mandatory UK import/overseas-sire registration restriction since January 2025)",
-      "Posterior Polar Cataract (`PPC`) and rare Progressive Retinal Atrophy (`PRA`) — inherited ocular screening targets monitored via annual specialist veterinary ophthalmologist examinations",
-      "Hip dysplasia (`HD`) — core radiographic pre-breeding screening priority (UK 2023 screened cohort showed a low average score of 4.29 across 230 dogs)",
-      "Narrow genetic base / Vulnerable Native Breed status — core British Good Practice priority requiring thoughtful outcrossing and low-inbreeding mate selection",
-      "Uncommon/sporadic reports of von Willebrand disease (`vWD`), hypothyroidism, epilepsy, and cryptorchidism, plus general deep-chested bloat (`GDV`) and swimming/field drop-ear infection (*otitis externa*) precautions"
+      "Canine Leukocyte Adhesion Deficiency (CLAD; ITGB2 c.107G>C, Cys36Ser) — scientifically established fatal autosomal-recessive immunodeficiency historically found in 13% (7/54) of US dogs in a 2002 survey; now exceedingly rare thanks to universal DNA screening",
+      "Posterior Polar Cataract (PPC) and rare Progressive Retinal Atrophy (PRA) — inherited eye screening targets monitored via annual specialist veterinary ophthalmologist exams",
+      "Hip dysplasia — core radiographic pre-breeding screening priority (UK 2023 screened cohort showed a low average score of 4.29 across 230 dogs)",
+      "Narrow genetic base / Vulnerable Native Breed status — core genetic-diversity priority requiring thoughtful low-inbreeding mate selection",
+      "Uncommon or sporadic reports of von Willebrand disease (vWD), hypothyroidism, epilepsy, and cryptorchidism, plus general deep-chested bloat (GDV) and wet-field drop-ear infection (otitis externa) precautions"
     ],
 
     preventiveCare: [
-      "Verify documented public pre-breeding health clearances for both parents across all core evaluations: *ITGB2* (`CLAD`) DNA test (clear or hereditary clear), radiographic hip dysplasia (`HD`) evaluation, annual specialist veterinary ophthalmologist eye examination (for PPC/PRA), and low-inbreeding genetic-diversity planning.",
-      "Follow deep-chested GDV/bloat feeding precautions (two floor-level daily adult meals with 60 to 90 minutes of calm pre- and post-meal rest) and keep adults strictly lean within 35 to 60 pounds.",
-      "Inspect, clean, and dry the close-lying feathered drop ears weekly and after every wet hunt or swim, check feathered paws for burrs and thorns, and brush teeth several times weekly.",
-      "Maintain core vaccinations, diligent year-round flea, tick, and internal parasite prevention (especially for moorland/woodland hunters), and annual veterinary wellness and eye checks."
+      "Verify documented pre-breeding health clearances for both parents: ITGB2 (CLAD) DNA test, radiographic hip dysplasia evaluation, annual specialist veterinary ophthalmologist eye exam (PPC/PRA), and low-inbreeding genetic-diversity planning",
+      "Follow deep-chested bloat (GDV) feeding hygiene (two floor-level daily adult meals with 60 to 90 minutes of quiet pre- and post-meal rest) and keep adults lean within 35 to 60 pounds",
+      "Inspect, clean, and dry the close-lying feathered drop ears weekly and after every wet hunt or swim, check feathered paws for burrs, and brush teeth several times weekly",
+      "Keep vaccinations, year-round tick, flea, and internal parasite control, and annual veterinary wellness and eye checks up to date"
     ],
 
     recommendedScreenings: [
-      "Canine Leukocyte Adhesion Deficiency (`CLAD` / `LAD-A`; *ITGB2* `c.107G>C`) DNA test prior to breeding (core North American and British Best Practice screening; mandatory since January 2025 for UK imports and overseas-sired litters)",
-      "Radiographic hip dysplasia (`HD`) evaluation prior to breeding (core North American and British Best Practice screening)",
-      "Specialist veterinary ophthalmologist eye examination prior to breeding and annually (core North American and British Best Practice screening for Posterior Polar Cataract and PRA)",
-      "Genetic-diversity / inbreeding assessment prior to breeding (core British Good Practice priority given Vulnerable Native Breed status), plus optional von Willebrand disease (`vWD`) and thyroid screening awareness"
+      "Canine Leukocyte Adhesion Deficiency (CLAD; ITGB2) DNA test prior to breeding (mandatory in Britain since January 2025 for imported dogs and litters by overseas sires)",
+      "Radiographic hip dysplasia evaluation prior to breeding",
+      "Specialist veterinary ophthalmologist eye examination prior to breeding and annually (for Posterior Polar Cataract and PRA)",
+      "Genetic-diversity and inbreeding assessment prior to breeding, plus optional von Willebrand disease (vWD) and thyroid awareness"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental checks to keep the strong jaws and complete scissor or level bite healthy.",
+      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental checks to keep the jaws and complete bite healthy.",
 
     earCare:
-      "Inspect, gently clean, and thoroughly dry the eye-level, close-lying feathered drop ears weekly—and immediately after every wet hunt, bath, or swim—to prevent moisture-trapped outer ear infections and grass awns.",
+      "Inspect, gently clean, and thoroughly dry the eye-level, close-lying feathered drop ears weekly—and promptly after every wet hunt, bath, or swim—to prevent moisture-trapped outer ear infections and grass awns.",
 
     skinCare:
-      "Brush the silky feathered coat two to three times weekly (checking behind ears, flanks, tail, and inter-toe feathering for burrs and ticks), bathe occasionally when muddy, and never clipper-shave the natural coat."
+      "Brush the silky feathered coat two to three times weekly (checking behind ears, flanks, tail, and inter-toe feathering for burrs and ticks), bathe only when muddy, and never clipper-shave the natural coat."
   },
 
   suitability: {
@@ -315,70 +314,61 @@ export const irish_red_and_white_setter: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Upland bird hunters, field-trialers, and very active rural or suburban families living in a large house with a large fenced garden ready for 90 to 120 minutes or more of daily vigorous exercise",
-      "Outdoorsy hikers, runners, cyclists, and dog-sport enthusiasts wanting a joyful, biddable, affectionate 'gentleman's hunting dog' that bonds deeply with its handler",
-      "Enthusiasts committed to supporting a rare, heritage Irish Vulnerable Native Breed through health-tested, genetically diverse breeding"
+      "Upland bird hunters, field-sport enthusiasts, and very active rural or suburban families in a large house with a large fenced garden ready for 90 to 120 minutes or more of daily exercise",
+      "Hikers, runners, cyclists, and dog-sport handlers wanting a joyful, biddable, deeply affectionate sporting partner",
+      "Owners committed to supporting a rare Irish heritage breed through health-tested, genetically diverse lines"
     ],
 
     notIdealFor: [
-      "City apartment dwellers, sedentary households, or casual owners unprepared for >2 hours of daily energetic exercise and mental work",
-      "Novice or impatient owners who struggle with high-spirited indoor energy or use harsh, heavy-handed training methods",
+      "Apartment dwellers, sedentary households, or casual owners unprepared for more than 2 hours of daily energetic activity",
+      "Impatient owners who struggle with spirited indoor energy or rely on harsh, heavy-handed training",
       "Busy households leaving an intensely social sporting dog alone for long daily stretches or keeping free-roaming pet birds"
     ]
   },
 
   funFacts: [
-    "Long before the famous solid-red Irish Setter stole the spotlight in Victorian show rings, the Irish Red and White Setter was Ireland's original seventeenth-century setter—its vivid red patches on pearl white intentionally bred so pre-gunpowder falconers and net hunters could spot their crouching dog across distant moors.",
-    "So completely did the solid-red fashion eclipse the original bicolour setter that the Irish Red and White Setter was widely feared extinct by World War I, until enthusiasts tracked down surviving working dogs in rural western Ireland in the 1920s and founded its dedicated club in 1944.",
-    "Even today it remains genuinely scarce—classified as a Vulnerable Native Breed in the United Kingdom (with only around 500 dogs estimated in North America)—prompting rare international outcross programmes with closely related Irish Setters to safeguard long-term genetic diversity.",
-    "Compare its head side by side with a solid-red Irish Setter: the Irish Red and White Setter is slightly shorter, stockier, and more muscular (*'athletic rather than racy'*), with a broader domed skull lacking the solid-red setter's prominent occipital peak—and its whiskers must never be trimmed for shows.",
-    "DNA testing turned a deadly hereditary disease into one of canine health's biggest victories: after a 2002 US survey detected a 13% carrier rate (7 of 54 dogs) for fatal *ITGB2* Canine Leukocyte Adhesion Deficiency (`CLAD`), widespread testing nearly wiped the condition out—backed since January 2025 by mandatory UK import/overseas-sire CLAD clearance rules."
+    "Before the famous solid-red Irish Setter rose to prominence in Victorian times, the Irish Red and White Setter was Ireland's original seventeenth-century setter—its vivid red patches on pearl white prized so falconers and net hunters could spot their crouching dog across distant moors.",
+    "Solid-red fashion eclipsed the original bicolour setter so thoroughly that it was feared extinct by World War I, until enthusiasts found surviving working dogs in rural western Ireland in the 1920s and established a dedicated club in 1944.",
+    "It remains genuinely scarce today—listed as a Vulnerable Native Breed in the United Kingdom—leading to carefully managed international outcross programmes with closely related Irish Setters to protect long-term genetic health.",
+    "Side by side with a solid-red Irish Setter, the Red and White is slightly shorter, broader-skulled (lacking a sharp occipital peak), and more muscular ('athletic rather than racy'), and its whiskers are always left intact for breed evaluations.",
+    "DNA screening turned a fatal hereditary illness into a major health success: after a 2002 US survey found a 13% carrier rate (7 of 54 dogs) for ITGB2 Canine Leukocyte Adhesion Deficiency (CLAD), routine testing nearly eliminated clinical cases—reinforced since January 2025 by mandatory UK import and overseas-sire clearance rules."
   ],
 
   faq: [
     {
       question: "What is an Irish Red and White Setter?",
       answer:
-        "The Irish Red and White Setter is Ireland's original seventeenth-century bird-setting gundog—a powerful, athletic, silky-feathered pointer known for its vivid solid red 'islands' on pearl white, high-spirited cooperative fieldwork, and warm, gentle, deeply devoted family temperament."
+        "The Irish Red and White Setter is Ireland's original seventeenth-century bird-setting gundog—a strong, athletic, silky-feathered pointer known for bold solid red patches on pearl white, high-spirited cooperative fieldwork, and a warm, gentle, devoted home temperament."
     },
     {
-      question: "How tall and heavy is an Irish Red and White Setter?",
+      question: "How big does an Irish Red and White Setter get?",
       answer:
-        "Adult males stand 62 to 66 cm at the withers and weigh 42 to 60 pounds, while adult females stand 57 to 61 cm and weigh 35 to 50 pounds."
+        "Adult males stand 62 to 66 cm tall at the withers and weigh 42 to 60 pounds, while adult females stand 57 to 61 cm tall and weigh 35 to 50 pounds."
     },
     {
       question: "How long does an Irish Red and White Setter live?",
       answer:
-        "Generally a hardy, robust sporting breed, the Irish Red and White Setter has a typical life expectancy of 11 to 15 years with lean nutrition, vigorous daily activity, and health-tested parentage."
+        "It is generally a hardy sporting breed with a typical average lifespan of 11 to 15 years when kept lean, vigorously exercised, and bred from health-tested parents."
     },
     {
-      question:
-        "How is an Irish Red and White Setter different from an Irish Setter?",
+      question: "How is an Irish Red and White Setter different from an Irish Setter?",
       answer:
-        "Although the solid-red Irish Setter evolved from the older Irish Red and White Setter, the two are distinct breeds: the Red and White is slightly shorter, broader-skulled (lacking a pronounced occipital peak), and more muscular (*'athletic rather than racy'*), carries a pearl-white coat with vivid solid red patches and less profuse feathering, and is far rarer worldwide."
+        "While the solid-red Irish Setter evolved from the older Red and White, they are distinct breeds: the Red and White is slightly shorter, broader-skulled (without a prominent occipital peak), and more muscular ('athletic rather than racy'), wears a pearl-white coat with clear solid red patches and lighter feathering, and is much rarer."
     },
     {
-      question:
-        "Can an Irish Red and White Setter live in an apartment and how much exercise does it need?",
+      question: "Can an Irish Red and White Setter live in an apartment?",
       answer:
-        "Generally no. Built to hunt upland game all day long, mature adults need 90 to 120 minutes or more daily of brisk running, hiking, retrieving, or scent work—thriving in a large rural or suburban house with a large, securely fenced garden rather than an apartment."
+        "Generally no. Built to hunt upland game all day, mature adults need 90 to 120 minutes or more of vigorous daily running, hiking, retrieving, or scent work, making a large house with a large fenced garden a much better fit."
     },
     {
-      question:
-        "How much grooming and shedding should I expect from an Irish Red and White Setter?",
+      question: "How much grooming does an Irish Red and White Setter need?",
       answer:
-        "Coat care is moderate and intentionally natural: brush the silky feathered coat two to three times weekly to prevent tangles in ear, chest, leg, and tail feathering, bathe occasionally when muddy, clean and dry drop ears weekly (and after wet outings), and never clipper-shave the coat or trim its whiskers."
+        "Coat upkeep is moderate and intentionally natural: brush the silky feathered coat two to three times a week to prevent mats in ear, chest, leg, and tail feathering, bathe only when muddy, clean and dry drop ears weekly, and never clipper-shave the coat or trim whiskers."
     },
     {
-      question:
-        "Are Irish Red and White Setters good with children, other dogs, and training?",
+      question: "What health screenings are most important for an Irish Red and White Setter?",
       answer:
-        "Yes—they are kindly, joyful, and affectionate with family children (supervise around toddlers due to exuberant sporting energy) and generally very friendly with other dogs, though occasionally mildly reserved at first with strangers. Smart and eager to hunt cooperatively for their owner, they excel with short, upbeat, gentle positive training."
-    },
-    {
-      question: "What are the main health concerns for an Irish Red and White Setter?",
-      answer:
-        "Core documented priorities include DNA-testable Canine Leukocyte Adhesion Deficiency (`CLAD`; *ITGB2* `Cys36Ser`—once 13% carrier rate in a 2002 US survey, now nearly eliminated via testing and subject to mandatory UK import/overseas-sire clearance rules since January 2025), Posterior Polar Cataract (`PPC`) and rare `PRA` (annual specialist eye exams), hip dysplasia (`HD`), Vulnerable Native Breed genetic-diversity stewardship, occasional `vWD`/thyroid/epilepsy awareness, deep-chested bloat (`GDV`), and wet-field drop-ear infections."
+        "Core screenings include an ITGB2 DNA test for Canine Leukocyte Adhesion Deficiency (CLAD), annual specialist eye exams for Posterior Polar Cataract (PPC) and rare PRA, and radiographic hip dysplasia evaluations, alongside careful genetic-diversity planning and bloat/ear-care precautions."
     }
   ],
 
@@ -394,6 +384,8 @@ export const irish_red_and_white_setter: Breed = {
     "irwsc-gb-health-history",
     "royal-canin-irish-red-and-white-setter",
     "pubmed-foureman-2002-irws-clad-itgb2",
+    "natureserve-canis-lupus-familiaris",
+    "the-dog-api",
     "wikimedia-irish-red-and-white-setter-ezlens",
     "wikimedia-irish-red-and-white-setter-tallinn-tomasina",
     "wikimedia-rzeszow-irish-red-and-white-setter-pleple2000"
@@ -401,29 +393,44 @@ export const irish_red_and_white_setter: Breed = {
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
-      note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Taxon Canis lupus familiaris / Canis familiaris (ITIS TSN 726821)"
+        }
+      ],
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     alternateNames: {
       reliability: "official_standard",
       sources: [
         {
+          id: "fci-irish-red-and-white-setter-official-standard",
+          role: "verified",
+          locator: "Title: Irish Red and White Setter / Irish Red & White Setter"
+        },
+        {
           id: "fci-irish-red-and-white-setter-nomenclature",
           role: "verified",
-          locator: "Official multilingual names: IRISH RED AND WHITE SETTER (EN), SETTER IRLANDAIS ROUGE ET BLANC (FR), IRISCHER ROT-WEISSER SETTER (DE), SETTER IRLANDÉS ROJO Y BLANCO (ES)."
+          locator: "Multilingual names: IRISH RED AND WHITE SETTER, SETTER IRLANDAIS ROUGE ET BLANC, IRISCHER ROT-WEISSER SETTER, SETTER IRLANDÉS ROJO Y BLANCO"
         },
         {
           id: "rkc-irish-red-and-white-setter-breed-standard",
           role: "verified",
-          locator: "Official UK spelling: Irish Red & White Setter."
+          locator: "Irish Red & White Setter"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names: IRWS"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note: "Verified from FCI Nomenclature No. 330 and RKC Breed Standard alongside common breed abbreviation 'IRWS'."
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     group: {
@@ -432,22 +439,26 @@ export const irish_red_and_white_setter: Breed = {
         {
           id: "fci-irish-red-and-white-setter-official-standard",
           role: "verified",
-          locator: "FCI Classification: Group 7 Pointing Dogs; Section 2.2 British and Irish Pointers and Setters — Setter type; With Working Trial."
+          locator: "Group 7 Pointing Dogs; Section 2 British and Irish Pointers and Setters"
         },
         {
           id: "rkc-irish-red-and-white-setter-breed-profile",
           role: "verified",
-          locator: "Royal Kennel Club Gundog Group."
+          locator: "Gundog Group"
         },
         {
           id: "akc-irish-red-and-white-setter-breed-profile",
           role: "verified",
-          locator: "AKC Sporting Group."
+          locator: "Sporting Group"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.breed_group: Sporting"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+      verifiedOn: "2026-12-15",
+      note: "Mapped to Sporting; classified under British and Irish Pointers and Setters internationally and Gundog in the UK."
     },
 
     origin: {
@@ -456,21 +467,21 @@ export const irish_red_and_white_setter: Breed = {
         {
           id: "fci-irish-red-and-white-setter-official-standard",
           role: "verified",
-          locator: "ORIGIN: Ireland."
-        },
-        {
-          id: "fci-irish-red-and-white-setter-nomenclature",
-          role: "verified",
-          locator: "Country of origin of the breed: IRELAND."
+          locator: "ORIGIN: Ireland"
         },
         {
           id: "skk-irlandsk-rod-och-vit-setter-profile",
           role: "verified",
-          locator: "Notes 1920s rediscovery of surviving working dogs in rural western Ireland."
+          locator: "1920s rediscovery in rural western Ireland"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.origin: Ireland"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note: "Country (Ireland) and western Ireland revival region verified directly from FCI Standard No. 330, Nomenclature No. 330, and SKK."
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     overview: {
@@ -479,51 +490,34 @@ export const irish_red_and_white_setter: Breed = {
         {
           id: "fci-irish-red-and-white-setter-official-standard",
           role: "verified",
-          locator: "Late-17th-century Irish heritage as older of the two Irish Setter breeds, late-19th-century near-extinction, 1920s revival, 1944 first club, 1981 Field & Show Society, strong athletic-rather-than-racy build, broad domed skull without occipital protuberance, pearl-white with clear solid red patches, height 62–66 / 57–61 cm."
-        },
-        {
-          id: "fci-irish-red-and-white-setter-nomenclature",
-          role: "verified",
-          locator: "Definitive FCI acceptance date: 1989-06-06; valid official standard 2005-04-19."
+          locator: "17th-century Irish origin, 1981 Field & Show Society, athletic-rather-than-racy build, domed skull without occiput, pearl-white with solid red patches, height 62–66 / 57–61 cm"
         },
         {
           id: "rkc-irish-red-and-white-setter-breed-profile",
           role: "verified",
-          locator: "Pre-gunpowder falconry and net-hunting setter origin; red-and-white coat for field visibility; Vulnerable Native Breed: Yes."
+          locator: "Original net-hunting setter, Vulnerable Native Breed status"
         },
         {
           id: "akc-irish-red-and-white-setter-breed-profile",
           role: "verified",
-          locator: "AKC recognition 2009, IRWSAA 1997, weight 42–60 / 35–50 lbs, shorter stockier than Irish Setter, vivid red islands on pearl white."
+          locator: "1997 US club, 2009 recognition, shorter stockier than Irish Setter"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "Synthesized in original prose from FCI Standard No. 330 & Nomenclature, RKC, AKC Standard & Profile, and SKK."
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
-    physical: {
-      reliability: "official_standard",
+    "physical.sizeCategory": {
+      reliability: "reliable_source",
       sources: [
         {
-          id: "fci-irish-red-and-white-setter-official-standard",
+          id: "rkc-irish-red-and-white-setter-breed-profile",
           role: "verified",
-          locator: "Strong well-balanced athletic-rather-than-racy build, broad domed skull without occipital protuberance, good stop, clean square muzzle, scissor or acceptable edge-to-edge bite, dark hazel/brown oval eyes without haw, eye-level close-lying ears, deep ribbed chest, hock-length tapering feathered tail carried level or below back, silky straight/lightly waved feathering on ears/legs/flank/chest/tail with short flat body coat, pearl-white with solid clear red patches (flecking permitted on face/feet/forelegs to elbow/hindlegs to hock; excessive body roaning/mottling DQ), height 62–66 / 57–61 cm."
-        },
-        {
-          id: "akc-irish-red-and-white-setter-official-standard",
-          role: "verified",
-          locator: "Body length equal to or up to 10:9 over height, equal muzzle-to-skull length, level topline, minimal natural grooming (never clipper-shaved, whiskers intact)."
-        },
-        {
-          id: "rkc-irish-red-and-white-setter-breed-standard",
-          role: "verified",
-          locator: "Corroborates pearl-white base with solid red patches, level non-sloping back, close-knit feathered feet, and athletic build."
+          locator: "Size: Large"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "All anatomical proportions, no-clipping/whisker rules, coat patterning disqualifications, and metric height follow FCI Standard No. 330, RKC Standard (2025), and AKC Standard (2019)."
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     "physical.height": {
@@ -532,17 +526,21 @@ export const irish_red_and_white_setter: Breed = {
         {
           id: "fci-irish-red-and-white-setter-official-standard",
           role: "verified",
-          locator: "SIZE: Height at withers: Males 62 cm – 66 cm; Females 57 cm – 61 cm."
+          locator: "Desirable height: Dogs 62–66 cm, Bitches 57–61 cm"
         },
         {
           id: "skk-irlandsk-rod-och-vit-setter-profile",
           role: "verified",
-          locator: "Mankhöjd för hanar är 62–66 cm och för tikar 57–61 cm."
+          locator: "Hanar 62–66 cm, tikar 57–61 cm"
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "height.metric: 61–66 cm male, 57–61 cm female (FCI/SKK 62–66 cm male retained)"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "Preserved verbatim in published whole-number unit of centimetres (males 62 to 66 cm, females 57 to 61 cm) from FCI Standard No. 330 and SKK."
+      verifiedOn: "2026-12-15",
+      note: "Preserved verbatim in centimetres from FCI Standard No. 330 and SKK (62–66 cm male, 57–61 cm female); The Dog API lists 61–66 cm for males."
     },
 
     "physical.weight": {
@@ -551,40 +549,98 @@ export const irish_red_and_white_setter: Breed = {
         {
           id: "akc-irish-red-and-white-setter-breed-profile",
           role: "verified",
-          locator: "Average sizes and life expectancy: Weight: 42–60 pounds (male); 35–50 pounds (female)."
+          locator: "Weight: 42–60 lb male, 35–50 lb female"
         },
         {
           id: "fci-irish-red-and-white-setter-official-standard",
           role: "cited",
-          locator: "FCI Standard No. 330 and RKC Standard omit numeric weight."
+          locator: "FCI Standard No. 330 and RKC Standard omit numeric weight"
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "weight.metric: 23–32 kg male, 20–27 kg female (AKC lb figures retained)"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "FCI Standard No. 330 and RKC omit numeric weight; preserved verbatim in published whole-number unit of pounds (males 42 to 60 lb, females 35 to 50 lb) from AKC Breed Profile."
+      verifiedOn: "2026-12-15",
+      note: "Preserved verbatim in pounds (42–60 / 35–50 lb) from AKC; The Dog API lists 23–32 / 20–27 kg."
     },
 
     "physical.lifespanYears": {
       reliability: "reliable_source",
       sources: [
         {
-          id: "akc-irish-red-and-white-setter-breed-profile",
-          role: "verified",
-          locator: "Average sizes and life expectancy: Life Expectancy: 11–15 years."
-        },
-        {
           id: "royal-canin-irish-red-and-white-setter",
           role: "verified",
-          locator: "Breed specifics: Avg life expectancy: 11–15 years."
+          locator: "Avg life expectancy: 11–15 years"
         },
         {
-          id: "rkc-irish-red-and-white-setter-breed-profile",
-          role: "cited",
-          locator: "Breed characteristics: Lifespan: Over 10 years."
+          id: "akc-irish-red-and-white-setter-breed-profile",
+          role: "verified",
+          locator: "Life Expectancy: 11–15 years"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "life_span: 11–15 years"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note: "Verified across AKC Breed Profile and Royal Canin (11–15 years), corroborated by RKC ('Over 10 years')."
+      verifiedOn: "2026-12-15",
+      note: null
+    },
+
+    "physical.coatType": {
+      reliability: "official_standard",
+      sources: [
+        {
+          id: "fci-irish-red-and-white-setter-official-standard",
+          role: "verified",
+          locator: "Short flat body coat with long silky straight or lightly waved feathering on ears, legs, flanks, chest, and tail"
+        },
+        {
+          id: "akc-irish-red-and-white-setter-official-standard",
+          role: "verified",
+          locator: "Natural minimal grooming; never clipper-shaved; whiskers intact"
+        }
+      ],
+      verifiedOn: "2026-12-15",
+      note: null
+    },
+
+    "physical.coatLength": {
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "rkc-irish-red-and-white-setter-breed-profile",
+          role: "verified",
+          locator: "Coat length: Medium"
+        }
+      ],
+      verifiedOn: "2026-12-15",
+      note: null
+    },
+
+    "physical.coatColors": {
+      reliability: "official_standard",
+      sources: [
+        {
+          id: "fci-irish-red-and-white-setter-official-standard",
+          role: "verified",
+          locator: "Pearl-white base with solid red patches; flecking permitted only on face, feet, forelegs to elbow, hindlegs to hock"
+        },
+        {
+          id: "rkc-irish-red-and-white-setter-breed-standard",
+          role: "verified",
+          locator: "Clearly particoloured: pearl white with solid red patches; any other colour unacceptable"
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "Generic 17-colour species list (excluded in favour of official pearl-white and solid red colours)"
+        }
+      ],
+      verifiedOn: "2026-12-15",
+      note: "Official pearl-white with solid red patches retained; The Dog API's generic 17-colour list was excluded."
     },
 
     "physical.sheddingLevel": {
@@ -593,10 +649,10 @@ export const irish_red_and_white_setter: Breed = {
         {
           id: "rkc-irish-red-and-white-setter-breed-profile",
           role: "verified",
-          locator: "Breed characteristics: Sheds: Yes; Grooming: More than once a week."
+          locator: "Sheds: Yes; Grooming: More than once a week"
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -606,11 +662,29 @@ export const irish_red_and_white_setter: Breed = {
         {
           id: "fci-irish-red-and-white-setter-official-standard",
           role: "verified",
-          locator: "Clean square muzzle and neck free from all tendency to throatiness."
+          locator: "Clean square muzzle and neck free from throatiness"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note: "Clean muzzle and throatiness-free neck keep everyday drooling minimal."
+      verifiedOn: "2026-12-15",
+      note: null
+    },
+
+    "physical.distinctiveFeatures": {
+      reliability: "official_standard",
+      sources: [
+        {
+          id: "fci-irish-red-and-white-setter-official-standard",
+          role: "verified",
+          locator: "Athletic-rather-than-racy build, domed skull without occipital peak, dark oval eyes without haw, pearl-white with red islands, long-striding high-headed trot"
+        },
+        {
+          id: "rkc-irish-red-and-white-setter-breed-standard",
+          role: "verified",
+          locator: "Level back, close-knit feathered feet, hock-length feathered tail"
+        }
+      ],
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     "temperament.traits": {
@@ -619,25 +693,20 @@ export const irish_red_and_white_setter: Breed = {
         {
           id: "fci-irish-red-and-white-setter-official-standard",
           role: "verified",
-          locator: "BEHAVIOUR/TEMPERAMENT: Aristocratic, keen, intelligent; kindly friendly attitude behind which are determination, courage, and high spirit; very friendly, dependable, easily trained gundog; aggressive or overly shy disqualified."
+          locator: "Aristocratic, keen, intelligent, kindly, friendly, determined, courageous, high-spirited"
         },
         {
           id: "rkc-irish-red-and-white-setter-breed-standard",
           role: "verified",
-          locator: "Biddable, highly intelligent, good worker; happy, good natured and affectionate."
+          locator: "Biddable, highly intelligent, happy, good natured, affectionate"
         },
         {
-          id: "skk-irlandsk-rod-och-vit-setter-profile",
+          id: "the-dog-api",
           role: "verified",
-          locator: "Intense, easy to learn, soft and friendly, strong hunting drive; occasionally slightly reserved with strangers."
-        },
-        {
-          id: "royal-canin-irish-red-and-white-setter",
-          role: "verified",
-          locator: "Loving, alert, friendly, confident, enthusiastic, lively, gentle, intelligent."
+          locator: "temperament: Friendly, energetic, intelligent, courageous, devoted, gentle, eager to please"
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -647,149 +716,88 @@ export const irish_red_and_white_setter: Breed = {
         {
           id: "fci-irish-red-and-white-setter-official-standard",
           role: "cited",
-          locator: "Kindly friendly dependable easily trained gundog with high spirit and courage"
-        },
-        {
-          id: "rkc-irish-red-and-white-setter-breed-profile",
-          role: "cited",
-          locator: ">2 hours daily exercise, high sporting stamina"
+          locator: "Kindly friendly dependable easily trained gundog with high spirit"
         },
         {
           id: "skk-irlandsk-rod-och-vit-setter-profile",
           role: "cited",
-          locator: "Occasionally mildly reserved with strangers; strong hunting energy"
+          locator: "High energy hunting dog, soft and friendly, occasionally mildly reserved with strangers"
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial 1–5 estimates reflecting maximum family affection, dog sociability, trainability, and field energy, paired with low guarding suspicion."
+      note: "Editorial 1–5 synthesis derived from international breed standards and profiles."
     },
 
-    care: {
-      reliability: "general_guidance",
-      sources: [
-        {
-          id: "rkc-irish-red-and-white-setter-breed-profile",
-          role: "cited",
-          locator: ">2 hours daily exercise, large house, large garden, grooming more than once weekly"
-        },
-        {
-          id: "akc-irish-red-and-white-setter-official-standard",
-          role: "cited",
-          locator: "Minimal natural grooming: never clipper-shave, whiskers remain intact, leave inter-toe feathering"
-        },
-        {
-          id: "royal-canin-irish-red-and-white-setter",
-          role: "cited",
-          locator: "Needs abundant training, exercise, and outdoor space"
-        }
-      ],
-      verifiedOn: null,
-      note:
-        "General high-energy Irish setter care balancing >2 hr/day fieldwork/exercise with gentle positive training, natural feathered-coat brushing, and drop-ear drying."
-    },
-
-    "care.exercise.level": {
+    "care.exercise": {
       reliability: "reliable_source",
       sources: [
         {
           id: "rkc-irish-red-and-white-setter-breed-profile",
           role: "verified",
-          locator: "Breed characteristics: Exercise: More than 2 hours per day."
-        },
-        {
-          id: "skk-irlandsk-rod-och-vit-setter-profile",
-          role: "verified",
-          locator: "High activity rating; fundamentally a hunting dog requiring heavy daily mental and physical training."
+          locator: "Exercise: More than 2 hours per day"
         },
         {
           id: "royal-canin-irish-red-and-white-setter",
           role: "verified",
-          locator: "Key facts: Needs a lot of exercise and outdoor space."
+          locator: "Needs a lot of exercise and outdoor space"
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
-    "care.exercise.minutesPerDay": {
-      reliability: "estimate",
-      sources: [
-        {
-          id: "rkc-irish-red-and-white-setter-breed-profile",
-          role: "cited",
-          locator: "More than 2 hours per day baseline"
-        },
-        {
-          id: "skk-irlandsk-rod-och-vit-setter-profile",
-          role: "cited",
-          locator: "High-energy upland bird-hunting setter"
-        }
-      ],
-      verifiedOn: null,
-      note: "Editorial daily activity range (90 to 120 minutes) synthesizing RKC >2 hr/day guidance and field-setter stamina."
-    },
-
-    "care.livingEnvironment.apartmentSuitable": {
-      reliability: "reliable_source",
-      sources: [
-        {
-          id: "rkc-irish-red-and-white-setter-breed-profile",
-          role: "verified",
-          locator: "Size of home: Large house; Size of garden: Large garden."
-        },
-        {
-          id: "royal-canin-irish-red-and-white-setter",
-          role: "verified",
-          locator: "Key facts: Requires outdoor space."
-        }
-      ],
-      verifiedOn: "2026-12-14",
-      note: null
-    },
-
-    "care.livingEnvironment.houseWithYardSuitable": {
-      reliability: "reliable_source",
-      sources: [
-        {
-          id: "rkc-irish-red-and-white-setter-breed-profile",
-          role: "verified",
-          locator: "Large house with large garden recommended."
-        },
-        {
-          id: "royal-canin-irish-red-and-white-setter",
-          role: "verified",
-          locator: "Requires outdoor space."
-        }
-      ],
-      verifiedOn: "2026-12-14",
-      note: null
-    },
-
-    "care.livingEnvironment.climates": {
+    "care.grooming": {
       reliability: "official_standard",
       sources: [
         {
-          id: "fci-irish-red-and-white-setter-official-standard",
+          id: "akc-irish-red-and-white-setter-official-standard",
           role: "verified",
-          locator: "Irish origin; short flat body coat with silky weather-shedding feathering built for moorland fieldwork."
+          locator: "Minimal natural trimming; never clipper-shaved; whiskers remain intact"
+        },
+        {
+          id: "rkc-irish-red-and-white-setter-breed-profile",
+          role: "verified",
+          locator: "Grooming: More than once a week"
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
-    "care.livingEnvironment.aloneTimeTolerance": {
+    "care.training": {
+      reliability: "official_standard",
+      sources: [
+        {
+          id: "rkc-irish-red-and-white-setter-breed-standard",
+          role: "verified",
+          locator: "Biddable, highly intelligent, good worker"
+        },
+        {
+          id: "akc-irish-red-and-white-setter-breed-profile",
+          role: "verified",
+          locator: "Short, interesting, upbeat positive training sessions"
+        }
+      ],
+      verifiedOn: "2026-12-15",
+      note: null
+    },
+
+    "care.livingEnvironment": {
       reliability: "estimate",
       sources: [
         {
-          id: "skk-irlandsk-rod-och-vit-setter-profile",
+          id: "rkc-irish-red-and-white-setter-breed-profile",
           role: "cited",
-          locator: "High daily mental and physical energy requiring regular engagement with owner"
+          locator: "Large house, large garden, >2 hr/day exercise"
+        },
+        {
+          id: "royal-canin-irish-red-and-white-setter",
+          role: "cited",
+          locator: "Requires outdoor space"
         }
       ],
       verifiedOn: null,
-      note: "Editorial assessment reflecting strong handler bond and high sporting energy."
+      note: "Editorial living-environment guidance based on exercise and outdoor-space requirements."
     },
 
     nutrition: {
@@ -798,177 +806,44 @@ export const irish_red_and_white_setter: Breed = {
         {
           id: "fci-irish-red-and-white-setter-official-standard",
           role: "cited",
-          locator: "Deep well-ribbed chest and high-stamina athletic field build warranting split-meal GDV hygiene and activity-calibrated rations."
+          locator: "Deep chest and high-stamina athletic field build"
         }
       ],
       verifiedOn: null,
-      note: "General active large-breed sporting-dog nutrition guidance with deep-chested bloat (GDV) feeding hygiene."
+      note: "General veterinary feeding guidance for active deep-chested sporting breeds."
     },
 
-    "nutrition.feedingFrequency": {
-      reliability: "general_guidance",
-      sources: [],
-      verifiedOn: null,
-      note: "Standard active deep-chested sporting-breed life-stage feeding schedule dividing adult rations into two measured floor-level meals."
-    },
-
-    "health.overview": {
+    health: {
       reliability: "reliable_source",
       sources: [
         {
           id: "pubmed-foureman-2002-irws-clad-itgb2",
           role: "verified",
-          locator: "JVIM 2002 (PMID 12322699): ITGB2 (CD18) c.107G>C (Cys36Ser) CLAD mutation detected in 7 of 54 screened US Irish Red and White Setters (13% carrier rate, 5 traced to a UK sire)."
+          locator: "ITGB2 Cys36Ser CLAD mutation found in 7 of 54 (13%) US Irish Red and White Setters (PMID 12322699)"
         },
         {
           id: "rkc-irish-red-and-white-setter-breed-profile",
           role: "verified",
-          locator: "Vulnerable Native Breed: Yes; Good Practice: Prioritising genetic diversity; Best Practice: CLAD DNA test, BVA/KC/ISDS Eye Scheme, BVA/KC Hip Dysplasia Scheme; mandatory Jan 6, 2025 UK registration restriction requiring CLAD DNA clearance/carrier-to-clear status for imports and overseas sires."
+          locator: "Vulnerable Native Breed; Best Practice: CLAD DNA test (mandatory for imports/overseas sires), Eye Scheme, Hip Dysplasia Scheme"
         },
         {
           id: "american-kennel-club-sporting-group-health-testing",
           role: "verified",
-          locator: "Irish Red and White Setter National Breed Club recommended tests: Hip Evaluation, Ophthalmologist Evaluation, Leukocyte Adhesion Deficiency Type I (CLAD, LAD-A) DNA Test."
+          locator: "Recommended tests: Hip Evaluation, Ophthalmologist Evaluation, CLAD DNA Test"
         },
         {
           id: "irwsc-gb-health-history",
           role: "verified",
-          locator: "2023 UK breed average hip score 4.29 (from 230 scored dogs), ongoing annual specialist Posterior Polar Cataract (PPC) eye monitoring, near-elimination of clinical CLAD via DNA testing, and historical vWD screening."
+          locator: "Posterior Polar Cataract (PPC) monitoring, hip scoring, and CLAD elimination"
         },
         {
           id: "skk-irlandsk-rod-och-vit-setter-profile",
           role: "verified",
-          locator: "Notes hip dysplasia, CLAD, thyroid disorders, PRA, epilepsy, and cryptorchidism."
-        },
-        {
-          id: "akc-irish-red-and-white-setter-breed-profile",
-          role: "verified",
-          locator: "Life expectancy 11–15 years."
+          locator: "Notes hip dysplasia, CLAD, thyroid disorders, PRA, epilepsy, and cryptorchidism"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "Synthesizes Foureman et al. (2002) ITGB2 CLAD data, RKC Good/Best Practice & Jan 2025 CLAD import rule, AKC Sporting Group requirements, IRWSC GB 2023 hip score & PPC overview, and SKK without naming clubs or registries in user-facing prose."
-    },
-
-    "health.commonConditions": {
-      reliability: "reliable_source",
-      sources: [
-        {
-          id: "pubmed-foureman-2002-irws-clad-itgb2",
-          role: "verified",
-          locator: "Autosomal-recessive ITGB2 (Cys36Ser) CLAD — 13% carrier rate in 2002 US survey (7/54 dogs)"
-        },
-        {
-          id: "rkc-irish-red-and-white-setter-breed-profile",
-          role: "verified",
-          locator: "CLAD DNA test (Jan 2025 import restriction), eye scheme, hip dysplasia scheme, Vulnerable Native Breed genetic diversity"
-        },
-        {
-          id: "irwsc-gb-health-history",
-          role: "verified",
-          locator: "Posterior Polar Cataract (PPC), hip dysplasia (2023 UK avg score 4.29/230 dogs), historical vWD"
-        },
-        {
-          id: "skk-irlandsk-rod-och-vit-setter-profile",
-          role: "verified",
-          locator: "Hip dysplasia, CLAD, hypothyroidism, PRA, epilepsy, cryptorchidism"
-        }
-      ],
-      verifiedOn: "2026-12-14",
-      note:
-        "Stratifies DNA-controlled CLAD, ongoing PPC/PRA eye monitoring, hip dysplasia, Vulnerable Native Breed genetic diversity, sporadic vWD/thyroid/epilepsy/cryptorchidism reports, and GDV/ear precautions."
-    },
-
-    "health.preventiveCare": {
-      reliability: "general_guidance",
-      sources: [
-        {
-          id: "rkc-irish-red-and-white-setter-breed-profile",
-          role: "cited",
-          locator: "CLAD DNA test, Eye Scheme, Hip Scheme, genetic diversity"
-        },
-        {
-          id: "american-kennel-club-sporting-group-health-testing",
-          role: "cited",
-          locator: "Hip, Ophthalmologist, and CLAD DNA evaluations"
-        },
-        {
-          id: "irwsc-gb-health-history",
-          role: "cited",
-          locator: "Annual specialist eye checks for PPC and hip scoring"
-        }
-      ],
-      verifiedOn: null,
-      note: "General preventive veterinary care protocol tailored to Irish Red and White Setters."
-    },
-
-    "health.recommendedScreenings": {
-      reliability: "reliable_source",
-      sources: [
-        {
-          id: "american-kennel-club-sporting-group-health-testing",
-          role: "verified",
-          locator: "Recommended Health Tests: Hip Evaluation, Ophthalmologist Evaluation, Leukocyte Adhesion Deficiency Type I (CLAD, LAD-A) - DNA Test."
-        },
-        {
-          id: "rkc-irish-red-and-white-setter-breed-profile",
-          role: "verified",
-          locator: "Good Practice: Prioritising genetic diversity; Best Practice: CLAD DNA test (mandatory Jan 2025 for UK imports/overseas sires), BVA/KC/ISDS Eye Scheme, BVA/KC Hip Dysplasia Scheme."
-        },
-        {
-          id: "irwsc-gb-health-history",
-          role: "verified",
-          locator: "Annual specialist eye exams for Posterior Polar Cataract (PPC) and historical vWD testing."
-        }
-      ],
-      verifiedOn: "2026-12-14",
-      note:
-        "Summarizes AKC Sporting Group and RKC Good/Best Practice pre-breeding frameworks without naming clubs or registries in user-facing prose."
-    },
-
-    "health.dentalCare": {
-      reliability: "general_guidance",
-      sources: [
-        {
-          id: "fci-irish-red-and-white-setter-official-standard",
-          role: "cited",
-          locator: "Regular teeth with ideal scissor or acceptable edge-to-edge bite."
-        }
-      ],
-      verifiedOn: null,
-      note: "Standard home and veterinary dental hygiene guidelines."
-    },
-
-    "health.earCare": {
-      reliability: "general_guidance",
-      sources: [
-        {
-          id: "fci-irish-red-and-white-setter-official-standard",
-          role: "cited",
-          locator: "Eye-level feathered ears set well back lying close to the head."
-        }
-      ],
-      verifiedOn: null,
-      note: "Routine drop-ear cleaning and post-field drying guidance."
-    },
-
-    "health.skinCare": {
-      reliability: "reliable_source",
-      sources: [
-        {
-          id: "rkc-irish-red-and-white-setter-breed-profile",
-          role: "verified",
-          locator: "Grooming more than once a week for silky feathered coat."
-        },
-        {
-          id: "akc-irish-red-and-white-setter-official-standard",
-          role: "verified",
-          locator: "Minimal natural grooming; never clipper-shave; leave inter-toe feathering."
-        }
-      ],
-      verifiedOn: "2026-12-14",
-      note: "Directly grounded in RKC and AKC natural-coat care standards."
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     suitability: {
@@ -977,17 +852,16 @@ export const irish_red_and_white_setter: Breed = {
         {
           id: "rkc-irish-red-and-white-setter-breed-profile",
           role: "cited",
-          locator: "Large size, >2 hours daily exercise, large house and large garden, grooming >1x/week, Vulnerable Native Breed"
+          locator: "Large house, large garden, >2 hr/day exercise, Vulnerable Native Breed"
         },
         {
           id: "skk-irlandsk-rod-och-vit-setter-profile",
           role: "cited",
-          locator: "Fundamentally a high-energy hunting dog needing heavy daily physical and mental activation"
+          locator: "Fundamentally a hunting dog requiring heavy daily mental and physical training"
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial suitability evaluations balancing kindly family affection and biddability against >2 hr/day hunting stamina and feathered coat upkeep."
+      note: "Editorial household suitability assessment."
     },
 
     funFacts: {
@@ -996,31 +870,26 @@ export const irish_red_and_white_setter: Breed = {
         {
           id: "fci-irish-red-and-white-setter-official-standard",
           role: "verified",
-          locator: "Older of the two Irish Setter breeds (late 17th century), near-extinction in late 19th century, 1920s revival, 1944 club, broad domed skull without occipital protuberance."
+          locator: "Older of the two Irish Setter breeds, domed skull without occipital peak"
         },
         {
           id: "rkc-irish-red-and-white-setter-breed-profile",
           role: "verified",
-          locator: "Pre-gunpowder falconry/net-hunting origin, red-and-white field visibility, Vulnerable Native Breed status, mandatory January 6, 2025 UK CLAD import/overseas-sire restriction."
+          locator: "Net-hunting origin, Vulnerable Native Breed status, UK import CLAD rule"
         },
         {
           id: "akc-irish-red-and-white-setter-official-standard",
           role: "verified",
-          locator: "Whiskers must remain intact for shows."
+          locator: "Whiskers must remain intact"
         },
         {
           id: "pubmed-foureman-2002-irws-clad-itgb2",
           role: "verified",
-          locator: "2002 US survey finding 13% (7/54) ITGB2 CLAD carrier rate."
-        },
-        {
-          id: "irwsc-gb-health-history",
-          role: "verified",
-          locator: "Near-elimination of clinical CLAD via DNA testing."
+          locator: "2002 US survey finding 13% (7/54) ITGB2 CLAD carrier rate"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note: "Verified historical, conservation, anatomical, and canine-genetics facts."
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     faq: {
@@ -1029,39 +898,28 @@ export const irish_red_and_white_setter: Breed = {
         {
           id: "fci-irish-red-and-white-setter-official-standard",
           role: "verified",
-          locator: "Irish origin, height (62–66 / 57–61 cm), athletic-rather-than-racy build, broad domed skull without occiput, pearl-white with solid red patches"
+          locator: "Height 62–66 / 57–61 cm, athletic-rather-than-racy build, pearl-white with solid red patches"
         },
         {
           id: "akc-irish-red-and-white-setter-breed-profile",
           role: "verified",
-          locator: "Weight (42–60 / 35–50 lbs), lifespan (11–15 yr), shorter stockier build than solid-red Irish Setter"
+          locator: "Weight 42–60 / 35–50 lb, lifespan 11–15 years"
         },
         {
           id: "rkc-irish-red-and-white-setter-breed-profile",
           role: "verified",
-          locator: ">2 hr exercise, large house/garden, Vulnerable Native Breed, CLAD (Jan 2025 import rule), eye & hip schemes"
+          locator: ">2 hr/day exercise, CLAD DNA, Eye & Hip schemes"
         },
         {
           id: "pubmed-foureman-2002-irws-clad-itgb2",
           role: "verified",
-          locator: "ITGB2 Cys36Ser CLAD (13% carrier rate in 2002 US survey)"
-        },
-        {
-          id: "irwsc-gb-health-history",
-          role: "verified",
-          locator: "Posterior Polar Cataract (PPC) monitoring and 2023 UK hip average"
-        },
-        {
-          id: "akc-irish-red-and-white-setter-official-standard",
-          role: "verified",
-          locator: "Natural minimal grooming without clipper-shaving or whisker trimming"
+          locator: "ITGB2 Cys36Ser CLAD genetics"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "FAQ answers synthesize FCI Standard No. 330, RKC, AKC Standard & Profile, SKK, IRWSC GB, Royal Canin, and Foureman et al. (2002) without naming clubs or registries in user-facing prose."
+      verifiedOn: "2026-12-15",
+      note: null
     }
   },
 
-  updatedOn: "2026-12-14"
+  updatedOn: "2026-12-15"
 };
