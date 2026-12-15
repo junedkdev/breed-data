@@ -4320,13 +4320,13 @@ export const sources = defineSources({
     note: "UK parent-club historical account documenting British records from c. 1300, St. Hubert's Abbey origins, Scottish border 'sleuth hound' tracking of cattle reivers, Robert Boyle's 17th-century 7-mile trailing trial, Sir Walter Scott and Landseer depictions, and WWII population bottleneck.",
     publisher: "The Bloodhound Club (UK)"
   },
-  "bloodhound-gdv-mortality-morbidity-uk-2010": {
+"bloodhound-gdv-mortality-morbidity-uk-2010": {
     id: "bloodhound-gdv-mortality-morbidity-uk-2010",
     name: "Mortality and Morbidity Due to Gastric Dilatation-Volvulus Syndrome in Pedigree Dogs in the UK",
     url: "https://pubmed.ncbi.nlm.nih.gov/20626784/",
     type: "scientific",
     publishedOn: "2010-07-15",
-    accessedOn: "2026-10-21",
+    accessedOn: "2026-12-15",
     note: "Evans KM, Adams VJ (Journal of Small Animal Practice 2010;51(7):376–381, PMID 20626784). Epidemiological study of 15,881 deceased and 36,006 live UK pedigree dogs identifying the Bloodhound among the breeds at greatest risk of both GDV mortality and GDV morbidity.",
     publisher: "Journal of Small Animal Practice (BSAVA / Wiley)"
   },
@@ -25464,12 +25464,12 @@ export const sources = defineSources({
   },
 "akc-george-washington-foxhounds-2020": {
     id: "akc-george-washington-foxhounds-2020",
-    name: "American Kennel Club - By George: A Founding Father and His American Foxhounds (2020)",
+    name: "American Kennel Club - By George: A Founding Father and his American Foxhounds",
     url: "https://www.akc.org/expert-advice/dog-breeds/by-george-washington-american-foxhounds/",
     type: "kennel_club",
     publishedOn: "2020-05-26",
-    accessedOn: "2026-12-13",
-    note: "Published AKC historical article (May 26, 2020) documenting Robert Brooke's 1650 arrival in Maryland with British hounds and George Washington's Mount Vernon breeding program crossing colonial hounds with French staghounds gifted by the Marquis de Lafayette (1785) and Irish hounds.",
+    accessedOn: "2026-12-15",
+    note: "AKC historical article documenting the Marquis de Lafayette's post-Revolutionary gift of seven French hounds (widely identified as Grand Bleu de Gascogne) to George Washington, who likened their musical voices to 'the bells of Moscow' and bred them into his Virginia hounds to help establish the American Foxhound.",
     publisher: "American Kennel Club"
   },
 "akc-state-dogs-virginia-2021": {
@@ -28500,13 +28500,13 @@ export const sources = defineSources({
     note: "Photograph (600 x 598 px) of an adult black-and-white male Russo-European Laika standing in profile by Canarian (EXIF capture date 2016-12-04 on Sony DSLR-A350, uploaded 2016-12-05). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "pubmed-vredegoor-2012-can-f1-hypoallergenic-dogs": {
+"pubmed-vredegoor-2012-can-f1-hypoallergenic-dogs": {
     id: "pubmed-vredegoor-2012-can-f1-hypoallergenic-dogs",
     name: "Can f 1 levels in hair and homes of different dog breeds: lack of evidence to describe any dog breed as hypoallergenic (Journal of Allergy and Clinical Immunology)",
     url: "https://pubmed.ncbi.nlm.nih.gov/22728082/",
     type: "scientific",
     publishedOn: "2012-10-01",
-    accessedOn: "2026-12-02",
+    accessedOn: "2026-12-15",
     note: "Peer-reviewed study by Vredegoor et al. (J Allergy Clin Immunol 2012;130(4):904-909.e7, Epub 2012-06-22, PMID 22728082) measuring Can f 1 allergen levels in hair, coat, and home dust of Labradoodles, Poodles, Spanish Water Dogs, and Airedale Terriers compared with Labrador Retrievers and controls, finding higher Can f 1 in hair/coat of so-called hypoallergenic dogs and no difference in airborne allergen levels.",
     publisher: "Journal of Allergy and Clinical Immunology / PubMed"
   },
@@ -32161,93 +32161,93 @@ export const sources = defineSources({
     accessedOn: "2026-12-13",
     note: "Official country-of-origin French Kennel Club (SCC) breed profile confirming height (62-70 cm), approximate weight (around 30 kg), short fine coat, ancient French hound ancestry including the Billy, hardy/bold/strong-voiced/fine-nosed pack temperament, and deer-hunting quarry (red deer and roe deer).",
   },
-  "fci-bleu-de-gascogne-grand-official-standard": {
+"fci-bleu-de-gascogne-grand-official-standard": {
     id: "fci-bleu-de-gascogne-grand-official-standard",
     name: "FCI - Grand Bleu de Gascogne Official Breed Standard No. 22",
     url: "https://www.fci.be/Nomenclature/Standards/022g06-fr.pdf",
     type: "official_breed_standard",
     publishedOn: "1996-01-24",
-    accessedOn: "2026-12-13",
+    accessedOn: "2026-12-15",
     note: "Official authentic French FCI Standard No. 22 (valid official standard and French publication dated 1996-01-24; English translation published 1997-02-18). Covers French Gascony origin (14th-century contemporary of St. Hubert Hound in Gaston Fébus's wolf/bear/boar packs; progenitor of all 'chiens courants du Midi'), Group 6 Section 1.1 Large-sized Hounds with working trial, imposing noble calm-strength outline, very fine nose, deep howling/baying voice, instinctive pack hunter or lone limier, slightly domed skull with pronounced occiput and slight stop, strong slightly arched muzzle equal to skull, pendulous lips giving square profile, scissor bite, 1–2 cheek folds, oval brown eyes with gentle slightly sad expression and occasional lower-lid laxity, fine curled pointed ears set well below eye line extending beyond nose tip, well-developed dewlap, rather long well-supported back, deep elbow-level chest, thick sabre tail to hock, tight oval black-padded feet, regular nonchalant gait, thick black-marbled skin, short fairly coarse dense coat, slate-blue black-and-white mottling with head patches, oval crown spot, and 'quatre-œil' tan markings, height at withers (males 65-72 cm, females 62-68 cm; omits numeric weight), and disqualifying faults (aggressive/shy, over-/undershot mouth, light eye, non-standard coat colour).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "fci-bleu-de-gascogne-grand-nomenclature": {
+"fci-bleu-de-gascogne-grand-nomenclature": {
     id: "fci-bleu-de-gascogne-grand-nomenclature",
     name: "FCI - Grand Bleu de Gascogne Breed Nomenclature (No. 22)",
     url: "https://www.fci.be/en/nomenclature/GRAND-BLEU-DE-GASCOGNE-22.html",
     type: "official_breed_standard",
     publishedOn: "1997-02-18",
-    accessedOn: "2026-12-13",
+    accessedOn: "2026-12-15",
     note: "Official FCI breed nomenclature record confirming France as country of origin, Group 6 Section 1 (Subsection Large-sized Hounds) classification subject to a working trial, definitive acceptance date (1963-08-10), official authentic French language, valid official standard date (1996-01-24), English publication date (1997-02-18), and multilingual names (Grand Bleu de Gascogne, Great Gascony Blue, Grosser Blauer Gascogne-Laufhund, Gran Sabueso Azul de Gascuña).",
     publisher: "Fédération Cynologique Internationale"
   },
-  "scc-bleu-de-gascogne-grand-profile": {
+"scc-bleu-de-gascogne-grand-profile": {
     id: "scc-bleu-de-gascogne-grand-profile",
     name: "Société Centrale Canine (SCC) - Grand Bleu de Gascogne Fiche de Race",
     url: "https://www.centrale-canine.fr/le-chien-de-race/grand-bleu-de-gascogne",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-12-13",
+    accessedOn: "2026-12-15",
     note: "Official French Kennel Club (SCC) breed profile confirming Gascony/Midi origin (14th-century packs of Gaston Fébus), height (males 65-72 cm, females 62-68 cm), approximate weight (environ 35 kg), short fairly coarse dense slate-blue mottled coat with 'quatre-œil' tan points, calm obedient temperament with deep howling voice, big-game (roe deer, wild boar) and hare hunting, and explicit unsuitability for city living (must live in countryside with ample space and exercise).",
     publisher: "Société Centrale Canine"
   },
-  "rkc-bleu-de-gascogne-grand-breed-standard": {
+"rkc-bleu-de-gascogne-grand-breed-standard": {
     id: "rkc-bleu-de-gascogne-grand-breed-standard",
     name: "The Royal Kennel Club - Grand Bleu de Gascogne (Imp) Breed Standard",
     url: "https://www.royalkennelclub.com/breed-standards/hound/grand-bleu-de-gascogne-imp/",
     type: "official_breed_standard",
     publishedOn: "2025-04-01",
-    accessedOn: "2026-12-13",
+    accessedOn: "2026-12-15",
     note: "Official Royal Kennel Club breed standard (Hound Group, Imported Register, updated April 1, 2025) confirming gentle kind temperament, deep bay, pronounced occiput, pendulous well-pigmented lips, black palate, excessive loose skin highly undesirable, fine curled pointed ears reaching beyond nose tip, regular complete scissor bite, mottled blue coat with 'four-eyed' tan points, and UK height specification (dogs 64-70 cm, bitches 60-65 cm).",
     publisher: "The Royal Kennel Club"
   },
-  "rkc-bleu-de-gascogne-grand-breed-profile": {
+"rkc-bleu-de-gascogne-grand-breed-profile": {
     id: "rkc-bleu-de-gascogne-grand-breed-profile",
     name: "The Royal Kennel Club - Grand Bleu de Gascogne (Imp) Breeds A to Z",
     url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/grand-bleu-de-gascogne-imp/",
     type: "kennel_club",
     publishedOn: null,
-    accessedOn: "2026-12-13",
+    accessedOn: "2026-12-15",
     note: "Official Royal Kennel Club Breeds A to Z profile documenting 11th-century Norman Conquest historical ties, large size, more than 2 hours daily exercise, large house and large garden, weekly grooming, Sheds Yes, conservative lifespan category (Under 10 years), Colour Watch Category 0, Breed Watch Category 1, and Good Practice pre-breeding priority (prioritising genetic diversity).",
     publisher: "The Royal Kennel Club"
   },
-  "royal-canin-bleu-de-gascogne-grand": {
+"royal-canin-bleu-de-gascogne-grand": {
     id: "royal-canin-bleu-de-gascogne-grand",
     name: "Royal Canin - Great Gascony Blue (Grand Bleu de Gascogne) Breed Profile",
     url: "https://www.royalcanin.com/in/dogs/breeds/grand-bleu-de-gascogne",
     type: "veterinary",
     publishedOn: null,
-    accessedOn: "2026-12-13",
+    accessedOn: "2026-12-15",
     note: "FCI-partner breed profile documenting French Gascony origin, large size category, average life expectancy (10-12 years), obedient/determined/calm temperament, patience with children and other animals, high exercise needs, and moderate training requirements.",
     publisher: "Royal Canin"
   },
-  "pmc-mccord-2025-dog-aging-project-gdv": {
+"pmc-mccord-2025-dog-aging-project-gdv": {
     id: "pmc-mccord-2025-dog-aging-project-gdv",
     name: "Gastric dilatation-volvulus is associated with Poodle breeds, increased body size, and male sex, but not primary diet type or anxiety in the Dog Aging Project cohort (JAVMA 2025)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13355656/",
     type: "scientific",
     publishedOn: "2025-12-05",
-    accessedOn: "2026-12-13",
+    accessedOn: "2026-12-15",
     note: "Peer-reviewed Texas A&M / Virginia Tech Dog Aging Project study (n = 47,444 US dogs; McCord, O'Brien, Ryave, Reiter, Ruple, Creevy, Dickerson; JAVMA. 2025 Dec 5;264(4):1-9, PMID 41349220, PMC13355656) documenting 28.6%–49% canine GDV case fatality and >95% preventive efficacy of prophylactic gastropexy, and confirming increased body size (>40 kg), low body condition score, and male sex as key GDV risk factors.",
     publisher: "Journal of the American Veterinary Medical Association / National Library of Medicine (PMC)"
   },
-  "wikimedia-bleu-de-gascogne-grand-isogascognenak-canarian": {
+"wikimedia-bleu-de-gascogne-grand-isogascognenak-canarian": {
     id: "wikimedia-bleu-de-gascogne-grand-isogascognenak-canarian",
     name: "Wikimedia Commons - File:Isogascognenak.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Isogascognenak.jpg",
     type: "other",
     publishedOn: "2024-04-26",
-    accessedOn: "2026-12-13",
+    accessedOn: "2026-12-15",
     note: "High-resolution photograph (2624 x 2082 px) of an adult Grand Bleu de Gascogne (Great Gascony Blue) by Canarian (captured and uploaded 2024-04-26). Licensed under CC BY 4.0 International on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-bleu-de-gascogne-grand-ranchorosco": {
+"wikimedia-bleu-de-gascogne-grand-ranchorosco": {
     id: "wikimedia-bleu-de-gascogne-grand-ranchorosco",
     name: "Wikimedia Commons - File:Grand Bleu de Gascogne in a blue dogcollar.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Grand_Bleu_de_Gascogne_in_a_blue_dogcollar.jpg",
     type: "other",
     publishedOn: "2006-05-11",
-    accessedOn: "2026-12-13",
+    accessedOn: "2026-12-15",
     note: "High-resolution photograph (1199 x 1600 px) of an adult Grand Bleu de Gascogne by RanchoRosco (EXIF capture date 2002-06-29 on Canon PowerShot S40, transferred to Commons by Vonvon on 2006-05-11). Licensed under CC BY-SA 3.0 Unported (dual-licensed with GFDL) on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
@@ -32261,103 +32261,103 @@ export const sources = defineSources({
     note: "Official Swedish Kennel Club (SKK) breed profile confirming Carpathian/Polish white flock-guardian history, height (65-70 cm males, 60-65 cm females), pure white long hard double coat needing weekly brushing (more during shedding), calm alert independent temperament with strong territorial guarding instinct and suspicion toward strangers, unsuitability for apartments/urban settings or first-time owners, and note that small regional population makes breed-wide health assessment difficult.",
     publisher: "Svenska Kennelklubben"
   },
-  "gana-goldendoodle-breed-standard": {
+"gana-goldendoodle-breed-standard": {
     id: "gana-goldendoodle-breed-standard",
     name: "Goldendoodle Association of North America (GANA) - Goldendoodle Breed Standard",
     url: "https://www.goldendoodleassociation.com/about-the-breed/goldendoodle-breed-standard/",
     type: "breed_club",
     publishedOn: null,
-    accessedOn: "2026-12-13",
+    accessedOn: "2026-12-15",
     note: "Non-profit parent-club breed standard (first established 2017) defining the Goldendoodle as a Golden Retriever × Poodle crossbreed/multigenerational companion, therapy, and service dog with an open stud book. Details four size categories measured at the withers (Petite Mini: under 14 in, typically 25 lb or less; Mini: over 14 to under 17 in, typically 26-35 lb; Medium: over 17 to under 21 in, typically 36-50 lb; Standard: over 21 in, typically 51 lb or more), slightly longer endurance-trotter proportions, parallel skull/muzzle planes, required scissor bite, drop ears hanging to just below the lower jaw, three approved soft furnished coat types (curly, wavy, straight) plus shedding unfurnished 'incorrect coats', all colours excluding health-risk patterns (double merles, extreme deafness-linked whites, double dilutes), and friendly, confident, trustworthy temperament.",
     publisher: "Goldendoodle Association of North America"
   },
-  "gana-goldendoodle-history": {
+"gana-goldendoodle-history": {
     id: "gana-goldendoodle-history",
     name: "Goldendoodle Association of North America (GANA) - History of the Goldendoodle",
     url: "https://www.goldendoodleassociation.com/about-the-breed/history-of-the-goldendoodle/",
     type: "breed_club",
     publishedOn: null,
-    accessedOn: "2026-12-13",
+    accessedOn: "2026-12-15",
     note: "Official breed-club historical record documenting Monica Dickens's 1960s Golden Retriever × Poodle guide-dog crosses, late-1990s North American development inspired by Labradoodles, Amy Lane's 2001/January 2002 first documented Miniature Goldendoodle litter (Golden Retriever × Miniature Poodle), the 2008 founding of GANA (2009 online pedigree database, >38,000 registered dogs by early 2024), and the 2017 adoption of GANA's first written breed standard.",
     publisher: "Goldendoodle Association of North America"
   },
-  "gana-goldendoodle-health-testing-standards": {
+"gana-goldendoodle-health-testing-standards": {
     id: "gana-goldendoodle-health-testing-standards",
     name: "Goldendoodle Association of North America (GANA) - Health Testing Standards",
     url: "https://www.goldendoodleassociation.com/for-breeders/health-standards-and-ethical-breeding/",
     type: "breed_club",
     publishedOn: "2024-07-31",
-    accessedOn: "2026-12-13",
+    accessedOn: "2026-12-15",
     note: "Official breed-club Bronze, Silver, and Gold pre-breeding health-testing tiers (effective for dogs born on or after July 31, 2024) requiring OFA/PennHIP/BVA hip evaluations, OFA/BVA elbow evaluations, OFA Basic Cardiac clearances, permanent OFA patella clearances (all sizes), biennial CAER ophthalmic exams, and autosomal-recessive DNA clearances for prcd-PRA, GR-PRA1, GR-PRA2, von Willebrand Disease Type I (vWD1), Neonatal Encephalopathy with Seizures (NEWS), Golden Retriever Ichthyosis (ICH1), and Degenerative Myelopathy (DM), plus optional CDPA/CDDY/IVDD monitoring in smaller sizes.",
     publisher: "Goldendoodle Association of North America"
   },
-  "petmd-goldendoodle-health-care-2025": {
+"petmd-goldendoodle-health-care-2025": {
     id: "petmd-goldendoodle-health-care-2025",
     name: "PetMD - Goldendoodle Dog Breed Health and Care (Veterinary-Reviewed, 2025)",
     url: "https://www.petmd.com/dog/breeds/goldendoodle",
     type: "veterinary",
     publishedOn: "2025-02-18",
-    accessedOn: "2026-12-13",
+    accessedOn: "2026-12-15",
     note: "Veterinarian-reviewed breed health and care guide (reviewed by Jo Cornett, DVM; updated February 18, 2025; quoting Jamie Whittenburg, DVM and Sophie Whoriskey, DVM) confirming Standard Goldendoodle size (20-24 inches tall, 50-90 pounds), average lifespan (10-15 years), 30-60 minutes daily exercise baseline, separation-anxiety susceptibility (avoid leaving >8 hours alone), two daily adult meals (three to four for puppies) with slow-feeder and post-meal rest precautions against GDV/bloat, high-maintenance coat grooming, and key health conditions inherited from Golden Retrievers and Poodles (hip dysplasia, subvalvular aortic stenosis [SAS], glaucoma, cataracts, PRA, and GDV).",
     publisher: "PetMD"
   },
-  "vca-designer-dog-breeds-2026": {
+"vca-designer-dog-breeds-2026": {
     id: "vca-designer-dog-breeds-2026",
     name: "VCA Animal Hospitals - Designer Dog Breeds",
     url: "https://vcahospitals.com/know-your-pet/designer-dog-breeds",
     type: "veterinary",
     publishedOn: "2026-01-19",
-    accessedOn: "2026-12-13",
+    accessedOn: "2026-12-15",
     note: "Veterinary hospital guide (published January 19, 2026) confirming the Goldendoodle as a Golden Retriever × Poodle crossbreed valued for a friendly, loyal companion temperament while highlighting crossbreed variability.",
     publisher: "VCA Animal Hospitals"
   },
-  "pmc-shouldice-2019-goldendoodle-behaviour": {
+"pmc-shouldice-2019-goldendoodle-behaviour": {
     id: "pmc-shouldice-2019-goldendoodle-behaviour",
     name: "Expression of Behavioural Traits in Goldendoodles and Labradoodles (Animals 2019)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6940824/",
     type: "scientific",
     publishedOn: "2019-12-17",
-    accessedOn: "2026-12-13",
+    accessedOn: "2026-12-15",
     note: "Peer-reviewed University of Guelph / University of Pennsylvania C-BARQ study of 5,141 dogs by Shouldice, Edwards, Serpell, Niel, and Robinson (Animals (Basel). 2019 Dec 17;9(12):1162, PMID 31861203, PMC6940824) comparing F1 Goldendoodles and Labradoodles against Standard Poodles, Miniature Poodles, Golden Retrievers, and Labrador Retrievers across 14 behavioural traits—finding that while F1 crosses generally fell between their parent breeds, F1 Goldendoodles differed significantly from one or more constituent breeds in dog rivalry, dog-directed aggression, dog-directed fear, and stranger-directed fear, underscoring the importance of early socialization and ethical breeding.",
     publisher: "Animals (Basel) / National Library of Medicine (PMC)"
   },
-  "pmc-hladky-krage-2022-designer-dog-reality": {
+"pmc-hladky-krage-2022-designer-dog-reality": {
     id: "pmc-hladky-krage-2022-designer-dog-reality",
     name: "Expectations versus Reality of Designer Dog Ownership in the United States (Animals 2022)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9736103/",
     type: "scientific",
     publishedOn: "2022-11-23",
-    accessedOn: "2026-12-13",
+    accessedOn: "2026-12-15",
     note: "Peer-reviewed Canisius College survey of 2,191 US dog owners by Hladky-Krage and Hoffman (Animals (Basel). 2022 Nov 23;12(23):3247, PMID 36496768, PMC9736103) showing that although doodle owners reported high overall satisfaction, more than twice as many doodle owners as non-doodle owners found grooming and coat maintenance more intensive than expected, and highlighting that crossbreeding does not automatically guarantee non-shedding coats or immunity from parent-breed genetic diseases.",
     publisher: "Animals (Basel) / National Library of Medicine (PMC)"
   },
-  "wikimedia-goldendoodle-standing-lyrandian": {
+"wikimedia-goldendoodle-standing-lyrandian": {
     id: "wikimedia-goldendoodle-standing-lyrandian",
     name: "Wikimedia Commons - File:Goldendoodle standing.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Goldendoodle_standing.jpg",
     type: "other",
     publishedOn: "2007-10-23",
-    accessedOn: "2026-12-13",
+    accessedOn: "2026-12-15",
     note: "High-resolution photograph (2048 x 1536 px) of an adult male cream/apricot wavy-coated Goldendoodle standing outdoors by lyrandian (EXIF capture date 2007-10-20 on Canon PowerShot G9, transferred to Commons via Flickr upload bot on 2007-10-23). Licensed under CC BY 2.0 Generic on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-goldendoodle-gullpavon": {
+"wikimedia-goldendoodle-gullpavon": {
     id: "wikimedia-goldendoodle-gullpavon",
     name: "Wikimedia Commons - File:Goldendoodle.jpg",
     url: "https://commons.wikimedia.org/wiki/File:Goldendoodle.jpg",
     type: "other",
     publishedOn: "2017-02-11",
-    accessedOn: "2026-12-13",
+    accessedOn: "2026-12-15",
     note: "High-resolution photograph (4480 x 2520 px) of a seated golden wavy-coated Goldendoodle indoors by Gullpavon (EXIF capture date 2017-01-23 on Panasonic DMC-LX100, uploaded 2017-02-11). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
-  "wikimedia-golden-doodle-tony-alter": {
+"wikimedia-golden-doodle-tony-alter": {
     id: "wikimedia-golden-doodle-tony-alter",
     name: "Wikimedia Commons - File:Golden-Doodle (9088186397).jpg",
     url: "https://commons.wikimedia.org/wiki/File:Golden-Doodle_(9088186397).jpg",
     type: "other",
     publishedOn: "2013-06-28",
-    accessedOn: "2026-12-13",
+    accessedOn: "2026-12-15",
     note: "High-resolution photograph (4608 x 3072 px) of an adult curly-coated Goldendoodle outdoors by Tony Alter (EXIF capture date 2013-06-19 on Nikon D3100, transferred from Flickr by User:theveravee on 2013-06-28). Licensed under CC BY 2.0 Generic on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
@@ -35659,6 +35659,266 @@ export const sources = defineSources({
     publishedOn: "2016-12-03",
     accessedOn: "2026-12-14",
     note: "Photograph (488 x 600 px) of an adult female iron-grey Karst Shepherd Dog by Canarian (EXIF capture date 2016-12-03 on Sony DSLR-A350, uploaded 2016-12-03). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "fci-swedish-vallhund-official-standard": {
+    id: "fci-swedish-vallhund-official-standard",
+    name: "FCI - Västgötaspets (Swedish Vallhund / Vizigothic Spitz) Official Breed Standard No. 14",
+    url: "https://fci.be/Nomenclature/Standards/014g05-en.pdf",
+    type: "official_breed_standard",
+    publishedOn: "2014-05-27",
+    accessedOn: "2026-12-15",
+    note: "Official authentic English FCI Standard No. 14 (valid official standard dated 2013-10-29, published 2014-05-27; origin Sweden). Covers early-1940s rescue on the plains of Vara (Västergötland) by Count Björn von Rosen and headmaster Karl-Gustav Zetterstén, Group 5 Section 3 Nordic Watchdogs and Herders without working trial, small low-legged sturdy 2:3 height-to-length ratio (chest clearance >=1/3 height), watchful energetic fearless alert temperament, clean fairly long parallel-plane head with almost flat skull and well-defined stop, black nose, complete regular scissor bite (over/undershot DQ), dark-brown oval eyes (blue eyes DQ), medium pointed pricked hard-leathered ears (hanging/semi-erect ears DQ), long or naturally short bobtail in all lengths/carriages, medium-length harsh tight coat over dense soft undercoat (long curly coat DQ), grey/greyish-brown/greyish-yellow/reddish-yellow/reddish-brown colours with desirable lighter shoulder harness markings and cheek markings (white >30% severe fault; black, white, liver-brown, or blue coat DQ), and ideal height at withers (males 33 cm, females 31 cm, tolerance +2 cm / -1 cm [males 32–35 cm, females 30–33 cm]; omits numeric weight).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "fci-swedish-vallhund-nomenclature": {
+    id: "fci-swedish-vallhund-nomenclature",
+    name: "FCI - Västgötaspets (Swedish Vallhund) Breed Nomenclature (No. 14)",
+    url: "https://www.fci.be/en/nomenclature/Vastgotaspets-14.html",
+    type: "official_breed_standard",
+    publishedOn: "2014-05-27",
+    accessedOn: "2026-12-15",
+    note: "Official FCI breed nomenclature record confirming Sweden as country of origin, Group 5 Section 3 Nordic Watchdogs and Herders classification without working trial, definitive acceptance date (1954-01-03), official authentic English language, valid official standard date (2013-10-29), English/French/Spanish publication date (2014-05-27), and multilingual names (Västgötaspets, Swedish Vallhund, Vallhund Suédois - Spitz des Visigoths, Schwedischer Wallhund, Spitz de los Visigodos - Vallhund Sueco).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "skk-vastgotaspets-profile": {
+    id: "skk-vastgotaspets-profile",
+    name: "Svenska Kennelklubben (SKK) - Västgötaspets Rasprofil",
+    url: "https://www.skk.se/hundraser/vastgotaspets/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-15",
+    note: "Official country-of-origin Swedish Kennel Club (SKK) breed profile confirming Swedish national-breed heritage since Viking times, 1943 SKK recognition and first standard (renamed Västgötaspets from Svensk Vallhund in 1953), weight (9–15 kg), height (31–33 cm), congenital bobtail variation within the same litter, easy-care double coat with regular seasonal shedding, vocal expression, high daily physical and mental exercise needs, versatility in obedience/agility/tracking/nosework/freestyle/cattle herding, and notable longevity.",
+    publisher: "Svenska Kennelklubben"
+  },
+  "rkc-swedish-vallhund-breed-standard": {
+    id: "rkc-swedish-vallhund-breed-standard",
+    name: "The Royal Kennel Club - Swedish Vallhund Breed Standard",
+    url: "https://www.royalkennelclub.com/breed-standards/pastoral/swedish-vallhund/",
+    type: "official_breed_standard",
+    publishedOn: "2025-11-01",
+    accessedOn: "2026-12-15",
+    note: "Official Royal Kennel Club breed standard (Pastoral Group, updated November 1, 2025) confirming 2:3 height-to-length ratio, watchful friendly eager-to-please temperament, blunt-wedge head with light eye/muzzle/throat contrast mask, complete scissor bite, clearly defined harness markings, natural bobtail or full tail, harsh tight double coat, grey/red shades with dark guard hairs (white <=1/3), and size (dogs 33–35 cm, bitches 31–33 cm; weight 11.5–16 kg).",
+    publisher: "The Royal Kennel Club"
+  },
+  "rkc-swedish-vallhund-breed-profile": {
+    id: "rkc-swedish-vallhund-breed-profile",
+    name: "The Royal Kennel Club - Swedish Vallhund Breeds A to Z",
+    url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/swedish-vallhund/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-15",
+    note: "Official Royal Kennel Club Breeds A to Z profile (Pastoral Group) confirming small size, small house and small/medium garden, weekly grooming, Sheds Yes, lifespan over 10 years, Colour Watch Category 1 (>0–2% NBS blue/white), Breed Watch Category 1, natural bobtail veterinary registration recording since October 2008, Good Practice screening (Prioritising genetic diversity), and Best Practice screening (Retinopathy DNA test, BVA/KC/ISDS Eye Scheme, and BVA/KC Hip Dysplasia Scheme).",
+    publisher: "The Royal Kennel Club"
+  },
+  "akc-swedish-vallhund-official-standard": {
+    id: "akc-swedish-vallhund-official-standard",
+    name: "American Kennel Club - Official Standard of the Swedish Vallhund",
+    url: "https://images.akc.org/pdf/breeds/standards/SwedishVallhund.pdf",
+    type: "official_breed_standard",
+    publishedOn: "2005-09-01",
+    accessedOn: "2026-12-15",
+    note: "Official AKC Herding Group breed standard (approved April 12, 2005; effective September 1, 2005) confirming Viking-era cattle-herding spitz build, 2:3 height-to-length ratio, untrimmed natural medium harsh double coat with essential harness markings (fluffy coat, >1/3 white, non-black nose, or non-scissor bite severely penalized to elimination), natural long/stub/bob tail, and steady agile herding gait.",
+    publisher: "American Kennel Club"
+  },
+  "akc-swedish-vallhund-breed-profile": {
+    id: "akc-swedish-vallhund-breed-profile",
+    name: "American Kennel Club - Swedish Vallhund Dog Breed Information",
+    url: "https://www.akc.org/dog-breeds/swedish-vallhund/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-15",
+    note: "Official AKC Herding Group breed profile (recognized 2007; Swedish Vallhund Club of America founded 1987; #152 of 210 popularity) confirming 12–15 year life expectancy, 'Viking Dog' nickname, cattle-heeling low build less extreme than corgis, unique expressive vocalizations, and cheerful high-energy sociability.",
+    publisher: "American Kennel Club"
+  },
+  "petmd-swedish-vallhund-2024": {
+    id: "petmd-swedish-vallhund-2024",
+    name: "PetMD - Swedish Vallhund Dog Breed Health and Care (Veterinary-Authored, 2024)",
+    url: "https://www.petmd.com/dog/breeds/swedish-valhund",
+    type: "veterinary",
+    publishedOn: "2024-03-25",
+    accessedOn: "2026-12-15",
+    note: "Veterinarian-authored breed health and care guide (Virginia LaMon, DVM; published March 25, 2024) confirming affectionate high-energy herding temperament (may try to herd children or chase small animals; vocal barkers; slow introductions if reserved with new dogs/people; socialize within first 16 weeks), feeding (puppies >=3 meals/day to prevent hypoglycemia, adults 2 measured meals/day, lean weight for joints), grooming (weekly brushing, heavy spring/fall sheds, bath few times/year, ear cleaning every 1–2 weeks), and key health conditions (Swedish Vallhund Retinopathy, cataracts, dental disease needing daily brushing, hip dysplasia, and patellar luxation).",
+    publisher: "PetMD"
+  },
+  "pmc-everson-2017-sv-mertk-retinopathy": {
+    id: "pmc-everson-2017-sv-mertk-retinopathy",
+    name: "An intronic LINE-1 insertion in MERTK is strongly associated with retinopathy in Swedish Vallhund dogs (PLoS One 2017)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5558984/",
+    type: "scientific",
+    publishedOn: "2017-08-16",
+    accessedOn: "2026-12-15",
+    note: "Peer-reviewed Animal Health Trust / University of Helsinki / Michigan State University study by Everson, Pettitt, Forman, Dower-Tylee, McLaughlin, Ahonen, Kaukonen, Komáromy, Lohi, Mellersh, Sansom, and Ricketts (PLoS One 2017 Aug 16;12(8):e0183021, PMID 28813472, PMC5558984) identifying a 6–8 kb full-length intact LINE-1 retroelement insertion in intron 1 of MERTK (linked to 6-fold retinal MERTK overexpression) strongly associated with breed-unique progressive Swedish Vallhund Retinopathy (red-brown tapetal discolouration progressing to retinal thinning and vision loss with variable onset): across pooled UK (24 cases, 97 controls) and Finnish (49 cases, 89 controls) cohorts (73 cases, 186 controls total), the insertion conferred ~20-fold increased risk (OR 23.41, P = 1.3x10^-27), enabling direct DNA screening.",
+    publisher: "PLoS One / National Library of Medicine (PMC)"
+  },
+  "wikimedia-swedish-vallhund-2012-westportwiki": {
+    id: "wikimedia-swedish-vallhund-2012-westportwiki",
+    name: "Wikimedia Commons - File:Swedish Vallhund December 2012 006.JPG",
+    url: "https://commons.wikimedia.org/wiki/File:Swedish_Vallhund_December_2012_006.JPG",
+    type: "other",
+    publishedOn: "2012-12-23",
+    accessedOn: "2026-12-15",
+    note: "High-resolution photograph (5760 x 3840 px) of an adult Swedish Vallhund by WestportWiki (captured and uploaded 2012-12-23). Licensed under CC BY-SA 3.0 Unported on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-swedish-vallhund-lemmon": {
+    id: "wikimedia-swedish-vallhund-lemmon",
+    name: "Wikimedia Commons - File:Swedish Vallhund.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Swedish_Vallhund.jpg",
+    type: "other",
+    publishedOn: "2012-09-13",
+    accessedOn: "2026-12-15",
+    note: "High-resolution photograph (1280 x 851 px) of an adult Swedish Vallhund showing classic wolf-grey sable coat and harness markings by Matt Lemmon (EXIF capture date 2007-12-19 on Nikon D50, uploaded to Commons 2012-09-13, hi-res updated 2017-10-20). Licensed under CC BY-SA 2.0 Generic on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-swedish-vallhund-001-sheltieboy": {
+    id: "wikimedia-swedish-vallhund-001-sheltieboy",
+    name: "Wikimedia Commons - File:Swedish Vallhund 001.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Swedish_Vallhund_001.jpg",
+    type: "other",
+    publishedOn: "2007-03-05",
+    accessedOn: "2026-12-15",
+    note: "High-resolution action photograph (1280 x 856 px) of an adult Swedish Vallhund competing in agility by SheltieBoy (cropped by Ltshears; EXIF capture date 2007-02-24 on Nikon D80, Flickr-reviewed and uploaded to Commons 2007-03-05). Licensed under CC BY 2.0 Generic on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "fci-bearded-collie-official-standard": {
+    id: "fci-bearded-collie-official-standard",
+    name: "FCI - Bearded Collie Official Breed Standard No. 271",
+    url: "http://www.fci.be/nomenclature/Standards/271g01-en.pdf",
+    type: "official_breed_standard",
+    publishedOn: "2026-10-06",
+    accessedOn: "2026-12-15",
+    note: "Official authentic English FCI Standard No. 271 (valid official standard dated 2026-09-08, published 2026-10-06; origin Great Britain). Covers 16th-century Scottish herding records, possible 500-year-old connection to Polish Lowland Sheepdog forerunners, 1940s revival by G. Olive Willison ('Jeannie' and 'Bailey', Bothkennar kennels), Group 1 Section 1 Sheepdogs without working trial, lean active 5:4 length-to-height build showing daylight under body, alert lively steady non-aggressive temperament, broad flat square skull with equal-length strong muzzle, solid coat-matching nose/lips/eye-rims, complete scissor bite preferred (level tolerated), large wide-set affectionate eyes framed by arched eyebrows, medium drooping ears lifting level with skull when alert, low-set hock-length tail with upward tip swirl (never over back), oval padded furred feet, untrimmed flat harsh shaggy double coat with soft furry undercoat and typical beard, slate-grey/reddish-fawn/black/blue/grey/brown/sandy colours with or without white and optional slight tan (merle/dapple and any other colour unacceptable), and ideal height at withers (males 53–56 cm, females 51–53 cm; omits numeric weight).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "fci-bearded-collie-nomenclature": {
+    id: "fci-bearded-collie-nomenclature",
+    name: "FCI - Bearded Collie Breed Nomenclature (No. 271)",
+    url: "https://www.fci.be/en/nomenclature/BEARDED-COLLIE-271.html",
+    type: "official_breed_standard",
+    publishedOn: "2026-10-06",
+    accessedOn: "2026-12-15",
+    note: "Official FCI breed nomenclature record confirming Great Britain as country of origin, Group 1 Section 1 Sheepdogs classification without working trial, definitive acceptance date (1967-08-30), official authentic English language, valid official standard date (2026-09-08), English publication date (2026-10-06), and multilingual names (Bearded Collie, Collie Barbu, Collie Barbudo).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "rkc-bearded-collie-breed-standard": {
+    id: "rkc-bearded-collie-breed-standard",
+    name: "The Royal Kennel Club - Bearded Collie Breed Standard",
+    url: "https://www.royalkennelclub.com/breed-standards/pastoral/bearded-collie/",
+    type: "official_breed_standard",
+    publishedOn: "2025-04-01",
+    accessedOn: "2026-12-15",
+    note: "Official Royal Kennel Club breed standard (Pastoral Group, updated April 1, 2025) matching FCI Standard No. 271 across 5:4 proportions, bright enquiring expression, complete scissor bite, untrimmed shaggy double coat, accepted colours (merle unacceptable), and ideal height (dogs 53–56 cm, bitches 51–53 cm).",
+    publisher: "The Royal Kennel Club"
+  },
+  "rkc-bearded-collie-breed-profile": {
+    id: "rkc-bearded-collie-breed-profile",
+    name: "The Royal Kennel Club - Bearded Collie Breeds A to Z",
+    url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/bearded-collie/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-15",
+    note: "Official Royal Kennel Club Breeds A to Z profile (Pastoral Group) confirming 500-year Scottish Borders/Highlands cattle- and sheep-herding heritage, 1912 first standard, 1940s Bothkennar revival ('Jeannie' mistakenly delivered as a Shetland Sheepdog), 1955 club and 1959 RKC recognition, UK Vulnerable Native Breed status, medium size, large house & large garden, daily grooming, Sheds Yes, lifespan over 12 years, Colour Watch Category 0, Breed Watch Category 1, Good Practice priority (Prioritising genetic diversity), and Best Practice screening (Collie Eye Anomaly [CEA/CH] DNA test, BVA/KC Elbow Dysplasia Scheme, and BVA/KC Hip Dysplasia Scheme).",
+    publisher: "The Royal Kennel Club"
+  },
+  "akc-bearded-collie-official-standard": {
+    id: "akc-bearded-collie-official-standard",
+    name: "American Kennel Club - Official Standard of the Bearded Collie",
+    url: "https://images.akc.org/pdf/breeds/standards/BeardedCollie.pdf",
+    type: "official_breed_standard",
+    publishedOn: "1978-08-09",
+    accessedOn: "2026-12-15",
+    note: "Official AKC Herding Group breed standard (approved August 9, 1978) detailing 5:4 lean working build, coat colour fading gene (all puppies born black, blue, brown, or fawn, often lightening into slate/silver/sandy shades with maturity), natural untrimmed coat (trimmed/sculptured or excessively long silky coats severely penalized), supple gliding gait, and serious faults.",
+    publisher: "American Kennel Club"
+  },
+  "akc-bearded-collie-breed-profile": {
+    id: "akc-bearded-collie-breed-profile",
+    name: "American Kennel Club - Bearded Collie Dog Breed Information",
+    url: "https://www.akc.org/dog-breeds/bearded-collie/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-15",
+    note: "Official AKC Herding Group breed profile (recognized 1976; #140 of 210 popularity) confirming 45–55 pound weight, 12–14 year life expectancy, 'Beardie' nickname, leaner angular frame than Old English Sheepdogs, bouncy charismatic independent decision-making temperament, and need for varied engaging training.",
+    publisher: "American Kennel Club"
+  },
+  "bcca-bearded-collie-health-statement": {
+    id: "bcca-bearded-collie-health-statement",
+    name: "Bearded Collie Club of America (BCCA) - Official Health Statement",
+    url: "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2023/02/21160002/Bearded-Collie_BCCA-Parent-Club-health-statement.pdf",
+    type: "breed_club",
+    publishedOn: "2023-02-21",
+    accessedOn: "2026-12-15",
+    note: "Official BCCA Board-approved Health Statement recommending breeding-stock clearances for Hip Dysplasia (OFA/PennHIP/BVA/OVC/FCI), annual ACVO Ophthalmologist Eye Examination, Autoimmune Thyroiditis (OFA annually until age 5, then every 2 years), and optional OFA Elbow Dysplasia evaluation.",
+    publisher: "Bearded Collie Club of America (via AKC)"
+  },
+  "skk-bearded-collie-profile": {
+    id: "skk-bearded-collie-profile",
+    name: "Svenska Kennelklubben (SKK) - Bearded Collie Rasprofil",
+    url: "https://www.skk.se/hundraser/bearded-collie/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-15",
+    note: "Official Swedish Kennel Club (SKK) breed profile confirming 18th-century Scottish Highland (brown-white) and Border (grey-white) droving types, 1960 arrival in Sweden, height (53–56 cm males, 51–53 cm females), ~1-hour thorough weekly coat brushing to prevent painful matting (coat brings in twigs/grit), low hunting prey drive, documented noise sensitivity and gunfire fear in the breed, strong daily exercise & mental needs, versatility in agility/obedience/herding/tracking/nosework/freestyle, and hip dysplasia awareness.",
+    publisher: "Svenska Kennelklubben"
+  },
+  "petmd-bearded-collie-2024": {
+    id: "petmd-bearded-collie-2024",
+    name: "PetMD - Bearded Collie Dog Breed Health and Care (Veterinary-Reviewed, 2024)",
+    url: "https://www.petmd.com/dog/breeds/bearded-collie",
+    type: "veterinary",
+    publishedOn: "2024-04-29",
+    accessedOn: "2026-12-15",
+    note: "Veterinarian-reviewed breed health and care guide (Zack Newman; reviewed by Barri J. Morrison, DVM; updated April 29, 2024) confirming 45–55 pound weight, 12–14 year lifespan, 10–15 min daily brushing plus weekly thorough grooming session, twice-daily adult meals (3–4 puppy meals; optional slow-feeder bowl), leash/fenced-yard safety against chasing cars/animals, positive varied training, and health awareness (hip dysplasia, Addison's disease, and PRA).",
+    publisher: "PetMD"
+  },
+  "pmc-gershony-2020-beardie-addisons-gwas": {
+    id: "pmc-gershony-2020-beardie-addisons-gwas",
+    name: "Genetic characterization of Addison's disease in Bearded Collies (BMC Genomics 2020)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7690126/",
+    type: "scientific",
+    publishedOn: "2020-11-26",
+    accessedOn: "2026-12-15",
+    note: "Peer-reviewed UC Davis / University of Helsinki GWAS by Gershony, Belanger, Hytönen, Lohi, Famula, and Oberbauer (BMC Genomics 2020 Nov 26;21:833, PMID 33243158, PMC7690126) investigating primary hypoadrenocorticism (Addison's disease, AD) in 140 Bearded Collies (55 AD cases, 85 controls; citing 2019 Bearded Collie Foundation for Health survey of 3,072 Beardies showing 11.1% overall autoimmune disease prevalence and 3.1% AD prevalence, affecting males and females equally). Identified the first genome-wide significant locus for canine AD on CFA18 (OR 5.8 GA vs GG; OR 4.7 AA vs GG) plus additive suggestive loci on CFA11, CFA16, and CFA29 (carrying 3–4 risk genotypes vs 1–2 gave OR 32.9), confirming complex polygenic inheritance.",
+    publisher: "BMC Genomics / National Library of Medicine (PMC)"
+  },
+  "pmc-gershony-2019-beardie-dla-ad-slo": {
+    id: "pmc-gershony-2019-beardie-dla-ad-slo",
+    name: "DLA class II risk haplotypes for autoimmune diseases in the bearded collie offer insight to autoimmunity signatures across dog breeds (Canine Genetics and Epidemiology 2019)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6376674/",
+    type: "scientific",
+    publishedOn: "2019-02-15",
+    accessedOn: "2026-12-15",
+    note: "Peer-reviewed UC Davis / University of Manchester / University of Helsinki study by Gershony, Belanger, Short, Le, Hytönen, Lohi, Famula, Kennedy, and Oberbauer (Canine Genet Epidemiol 2019 Feb 15;6:2, PMID 30783534, PMC6376674) analyzing 233 Bearded Collies for MHC/DLA class II associations with the breed's two most frequent autoimmune disorders: Addison's disease (AD; risk haplotype DLA-DRB1*009:01/DQA1*001:01/DQB1*008:02) and Symmetrical Lupoid Onychodystrophy (SLO — painful autoimmune claw sloughing; risk haplotypes DLA-DRB1*018:01/DQA1*001:01/DQB1*002:01 and DLA-DRB1*018:01/DQA1*001:01/DQB1*008:02), noting >half of autoimmune cases in breed health reports are AD or SLO.",
+    publisher: "Canine Genetics and Epidemiology / National Library of Medicine (PMC)"
+  },
+  "wikimedia-bearded-collie-handley": {
+    id: "wikimedia-bearded-collie-handley",
+    name: "Wikimedia Commons - File:Bearded Collie.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Bearded_Collie.jpg",
+    type: "other",
+    publishedOn: "2011-04-01",
+    accessedOn: "2026-12-15",
+    note: "High-resolution photograph (2816 x 2112 px) of an adult Bearded Collie outdoors by Blake Handley (marbla123; EXIF capture date 2008-10-28 on Canon PowerShot S3 IS, Flickr-reviewed by Lymantria and uploaded by Pilettes on 2011-04-01). Licensed under CC BY 2.0 Generic on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-bearded-collie-portrait-haslam": {
+    id: "wikimedia-bearded-collie-portrait-haslam",
+    name: "Wikimedia Commons - File:Bearded Collie portrait.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Bearded_Collie_portrait.jpg",
+    type: "other",
+    publishedOn: "2007-07-25",
+    accessedOn: "2026-12-15",
+    note: "High-resolution portrait (3456 x 2304 px) of a brown/reddish-fawn Bearded Collie by John Haslam (EXIF capture date 2007-07-21 on Canon EOS 350D, Flickr-reviewed and uploaded to Commons by Pharaoh Hound on 2007-07-25). Licensed under CC BY 2.0 Generic on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-bearded-collie-cornischong": {
+    id: "wikimedia-bearded-collie-cornischong",
+    name: "Wikimedia Commons - File:Bearded Collie w.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Bearded_Collie_w.jpg",
+    type: "other",
+    publishedOn: "2012-07-23",
+    accessedOn: "2026-12-15",
+    note: "High-resolution photograph (2044 x 3079 px) of an adult Bearded Collie by Cornischong at Luxembourgish Wikipedia (EXIF capture date 2008-12-07 on Nikon D300, originally uploaded to lb.wikipedia 2008-12-08, transferred to Commons 2012-07-23). Licensed under CC BY-SA 3.0 Unported (dual-licensed with GFDL) on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
 });

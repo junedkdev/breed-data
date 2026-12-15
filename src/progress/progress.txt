@@ -321,10 +321,11 @@
 318:westphalian_dachsbracke - CG
 319:greek_harehound - CG
 320:maltese - CG
+321:bleu_de_gascogne,_grand - CG
+322:goldendoodle - CG
 
-321:bleu_de_gascogne,_grand - C
-322:goldendoodle - C
-323:alaskan_klee_kai - C
+323:alaskan_klee_kai - CR
+
 324:olde_english_bulldogge - C
 325:basenji - C
 326:briquet_griffon_vendeen - C
@@ -353,10 +354,11 @@
 349:sloughi - C
 350:pointer - C
 351:karst_shepherd - C
+352:swedish_vallhund - C
+353:bearded_collie - C
 
-352:swedish_vallhund
-353:bearded_collie
-354:beagle
+354:beagle - R
+
 355:irish_terrier
 356:mioritic
 357:mexican_hairless_dog

@@ -8,13 +8,13 @@ export const bleu_de_gascogne_grand: Breed = {
   alternateNames: [
     "Great Gascony Blue",
     "Great Blue Gascony Hound",
+    "Large Blue Gascony Hound",
     "Grosser Blauer Gascogne-Laufhund",
     "Gran Sabueso Azul de Gascuña",
     "Isogascognenajokoira"
   ],
 
-  group:
-    "Scenthounds and related breeds; Section 1.1 — Large-sized Hounds (with working trial; also classified in the Hound group)",
+  group: "Large-sized Scenthounds",
 
   origin: {
     country: "France",
@@ -27,7 +27,7 @@ export const bleu_de_gascogne_grand: Breed = {
       sourcePage: "https://commons.wikimedia.org/wiki/File:Isogascognenak.jpg",
       title: "Isogascognenak.jpg",
       description:
-        "An adult Grand Bleu de Gascogne displaying its aristocratic, imposing large-hound silhouette, slate-blue black-and-white mottled coat with black patches and 'four-eyed' tan brow points, long curled pointed low-set ears, and deep-chested muscular frame.",
+        "A mature Grand Bleu de Gascogne showing its tall, muscular outline, slate-blue black-and-white mottled coat with dark patches and tan eyebrow spots, low-set curled pointed ears, and deep chest.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2024-04-26",
@@ -38,7 +38,7 @@ export const bleu_de_gascogne_grand: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY 4.0. Source: https://commons.wikimedia.org/wiki/File:Isogascognenak.jpg. License: https://creativecommons.org/licenses/by/4.0/. Changes, if any, must be indicated.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-13"
+      metadataCheckedOn: "2026-12-15"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Grand_Bleu_de_Gascogne_in_a_blue_dogcollar.jpg",
@@ -46,7 +46,7 @@ export const bleu_de_gascogne_grand: Breed = {
         "https://commons.wikimedia.org/wiki/File:Grand_Bleu_de_Gascogne_in_a_blue_dogcollar.jpg",
       title: "Grand Bleu de Gascogne in a blue dogcollar.jpg",
       description:
-        "A seated adult Grand Bleu de Gascogne highlighting its noble elongated head, slightly arched muzzle, gentle dark brown eyes with tan eyebrow spots, pendulous well-pigmented lips, throat dewlap, and slate-blue ticking.",
+        "Close view of a seated Grand Bleu de Gascogne showing its long noble head, gently arched muzzle, soft dark brown eyes beneath tan brow points, hanging dark-edged lips, throat dewlap, and blue-ticked coat.",
       creator: "RanchoRosco",
       uploader: "Vonvon (transferred from en.wikipedia en:Image:Oldblue.jpg)",
       capturedOn: "2002-06-29",
@@ -57,27 +57,27 @@ export const bleu_de_gascogne_grand: Breed = {
       attribution:
         "Photo by RanchoRosco, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Grand_Bleu_de_Gascogne_in_a_blue_dogcollar.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-13"
+      metadataCheckedOn: "2026-12-15"
     }
   ],
 
   overview: {
     summary:
-      "France's aristocratic giant of the Gascon blue hounds—an ancient, slate-blue mottled scenthound standing 62 to 72 cm tall with sweeping curled ears and a thunderous bass bay, famed since the fourteenth century as the progenitor of southern French hounds and a direct ancestor of American Foxhounds and Bluetick Coonhounds.",
+      "An ancient, stately French pack hound from Gascony standing 62 to 72 cm tall with a slate-blue mottled coat, long curled ears, and a deep carrying bay—the foundational ancestor of southern French scenthounds and an early contributor to American Foxhounds and Bluetick Coonhounds.",
 
     description:
-      "The Grand Bleu de Gascogne—known in English as the Great Gascony Blue—is an imposing, noble, quintessential French pack hound radiating calm strength and medieval grandeur. Standing 65 to 72 cm in males and 62 to 68 cm in females and weighing approximately 35 kg, it pairs a rather long, well-supported muscular back, deep elbow-level broad chest, prominent hips along a gently sloping croup, heavily boned powerful straight forelegs, muscular broad hindquarters with low-set hocks, tight oval black-padded feet, and a thick sabre-carried tail reaching the hock with an effortless, long-striding, unhurried gait. Its distinguished elongated head features a slightly domed skull with a pronounced occipital crest and slight stop, a strong slightly arched muzzle equal in length to the skull, pendulous black-pigmented lips forming a square muzzle profile, a scissor bite (over- or undershot bites disqualifying), dry cheeks marked by one or two skin folds, deep-set oval dark brown eyes radiating a gentle, slightly melancholic expression, a well-developed throat dewlap, and signature Gascony Blue ears—thin, narrowly set well below eye level, curled inward (*papillotées*) to pointed tips extending past the nose. Clad in a short, fairly coarse, dense coat entirely mottled in black and white to create a luminous slate-blue sheen—offset by black head patches, a characteristic oval black crown spot, and vivid tan 'four-eyed' (*quatre-œil*) eyebrow marks—the Grand Bleu de Gascogne is calm, gentle, and pack-sociable yet strictly a rural country hound carrying one of the canine world's highest documented risks of acute life-threatening bloat (GDV).",
+      "Also known in English as the Great Gascony Blue, the Grand Bleu de Gascogne is an impressive, serene large scenthound embodying old-world French hunting heritage. Males measure 65 to 72 cm at the withers and females 62 to 68 cm, with adults weighing roughly 35 kg. Built for steady, all-day travel rather than bursts of speed, it combines a rather long, firm muscular back, broad chest reaching the elbows, gently angled croup with noticeable hips, heavy-boned straight forelegs, powerful hindquarters with low hocks, tight black-padded oval feet, and a sturdy sabre tail extending to the hock. Its long, aristocratic head displays a slightly domed skull with a prominent occiput and mild stop, a strong subtly arched muzzle matching skull length, hanging dark-pigmented lips forming a square profile over a scissor bite, lean cheeks with one or two folds, oval dark brown eyes set somewhat deeply for a gentle, wistful look, a pronounced throat dewlap, and thin low-set ears curled inward (*papillotées*) to pointed tips reaching past the nose. Covered in a short, fairly coarse, dense coat mottled throughout in black and white to produce a slate-blue cast—accented by black head patches, a small oval black crown mark, and bright tan 'four-eyed' (*quatre-œil*) brow dots—this calm, pack-loving hound belongs strictly in spacious countryside homes and requires vigilant prevention against acute bloat (GDV).",
 
     history:
-      "A contemporary of the medieval St. Hubert Hound, the Grand Bleu de Gascogne is among Europe's oldest scenthound lineages: during the fourteenth century, it already formed the prized hunting packs of Gaston Fébus, Count of Foix, pursuing wolves, bears, and wild boar across southwestern France's Gascony and the Midi. Spreading across southern France, it became the foundational ancestor of all southern French scenthounds (*chiens courants du Midi*)—including the Petit Bleu de Gascogne, Griffon Bleu de Gascogne, Basset Bleu de Gascogne, Gascon Saintongeois, and Ariégeois. Its reach crossed the Atlantic after the American Revolution when the Marquis de Lafayette sent seven massive French hounds (widely identified as Grand Bleu de Gascogne) to George Washington, who marvelled at their baying voices 'like the bells of Moscow' and blended their blood into his Virginia hounds to help create the American Foxhound—and later, via its blue-ticked heritage, the Bluetick Coonhound. Definitively recognized internationally in August 1963 and still bred actively by French hunting packs today, it remains rare outside rural France.",
+      "Dating back alongside the medieval St. Hubert Hound, the Grand Bleu de Gascogne is one of Europe's oldest scenthounds. By the fourteenth century, it filled the hunting packs of Gaston Fébus, Count of Foix, pursuing wolf, bear, and wild boar across Gascony and southern France, eventually giving rise to the family of southern French scenthounds (*chiens courants du Midi*)—including the Petit Bleu de Gascogne, Griffon Bleu de Gascogne, Basset Bleu de Gascogne, Gascon Saintongeois, and Ariégeois. Its influence reached North America after the American Revolution, when the Marquis de Lafayette gifted seven large French hounds widely identified as Grand Bleu de Gascogne to George Washington; Washington praised their deep voices as 'like the bells of Moscow' and bred them into his Virginia pack, helping lay the groundwork for the American Foxhound and later the Bluetick Coonhound. Granted definitive international recognition in August 1963, it remains active in rural French hunting packs while staying uncommon elsewhere.",
 
     originalPurpose:
-      "Ancient medieval French pack hound and solo tracking hound (*limier*) bred in Gascony to hunt wolf, bear, wild boar, roe deer, and hare with unhurried endurance, an extraordinary cold-trail nose, and a resonant bass howling voice.",
+      "Medieval southwestern French pack hound and solo tracking dog (*limier*) bred in Gascony to trail wolf, bear, wild boar, roe deer, and hare with steady endurance, a subtle cold-trail nose, and a resonant bass bay.",
 
     currentRoles: [
-      "Working French big-game (wild boar, roe deer) and hare pack hound or solo *limier* tracker",
-      "Search-and-rescue, mantrailing, and competitive scent-tracking hound",
-      "Calm, dignified rural companion strictly for highly active countryside hound enthusiasts"
+      "Working big-game (wild boar, roe deer) and hare pack hound or solo tracking hound (*limier*)",
+      "Mantrailing, search-and-rescue, and structured scent-tracking hound",
+      "Calm, dignified country companion strictly for active rural hound owners"
     ]
   },
 
@@ -114,39 +114,38 @@ export const bleu_de_gascogne_grand: Breed = {
     },
 
     coatType:
-      "Short, fairly thick and coarse, weather-resistant, well-furnished smooth coat over fairly thick, supple black or heavily black-marbled skin (never entirely white skin).",
+      "Short, dense, fairly coarse, weather-resistant smooth single coat over fairly thick, supple skin that is black or heavily marbled with black.",
 
     coatLength: "Short",
 
     coatColors: [
-      "Slate-blue mottled tricolour: entirely ticked/mottled black and white giving a distinct slate-blue sheen, with or without larger black body patches; black patches typically cover each side of the head (ears and eyes, stopping at cheeks) leaving a white blaze often bearing a characteristic small oval black crown spot; tan markings above each eye create the trademark 'four-eyed' (quatre-œil) look, with tan traces on cheeks, lips, inner ears, legs, and under the tail (any other coat colour is disqualifying)"
+      "Slate-blue mottled tricolour: fine black-and-white mottling across the body creating a slate-blue tone, with or without larger black patches; black patches typically frame both sides of the head around the ears and eyes with a white forehead stripe often holding a small oval black spot, paired with tan 'four-eyed' (quatre-œil) brow marks and tan accents on the cheeks, lips, inner ears, legs, and underside of the tail"
     ],
 
     sheddingLevel:
-      "Moderate; the short, fairly thick smooth coat sheds steadily year-round and stays tidy easily with weekly brushing",
+      "Moderate; the short, fairly thick coat sheds steadily through the year and stays tidy with a simple weekly brushing",
 
     droolingLevel:
-      "Moderate to high; pendulous well-pigmented upper lips and a well-developed throat dewlap produce noticeable drooling after drinking, eating, or warm-weather tracking",
+      "Moderate to high; hanging well-pigmented upper lips and a pronounced throat dewlap create noticeable drool after drinking, eating, or warm outings",
 
     distinctiveFeatures: [
-      "Imposing, noble, long-legged French pack hound radiating calm strength and moving with a regular, effortless, long-striding gait",
-      "Height at the withers of 65 to 72 cm for males and 62 to 68 cm for females",
-      "Approximate adult working weight of 35 kg",
-      "Aristocratic long head with slightly domed skull, pronounced occipital crest, slight stop, strong slightly arched muzzle matching skull length, black palate, pendulous lips giving a square muzzle profile, one or two cheek folds, and a complete regular scissor bite (overshot or undershot bites disqualifying)",
-      "Oval dark brown/chestnut eyes slightly deep-set under thick eyelids (occasional slight lower-lid laxity) conveying a gentle, trusting, slightly sad expression (light eyes disqualifying)",
-      "Trademark Gascony Blue ears: fine, narrowly set well below the eye line, curled inward (*papillotées*) to pointed tips able to reach past the tip of the nose",
-      "Well-developed throat dewlap, rather long well-supported back, long broad elbow-deep chest, thick sabre-carried tail reaching the hock, strong-boned limbs, and slightly elongated oval tight feet with black pads and nails",
-      "Short, fairly coarse weatherproof coat in luminous slate-blue black-and-white mottling with black head patches, oval crown spot, and vivid tan 'four-eyed' brow markings over black-marbled skin"
+      "Tall, stately French pack hound with calm strength and an unhurried, effortless, long-striding gait",
+      "Height at the withers of 65 to 72 cm for males and 62 to 68 cm for females, weighing approximately 35 kg",
+      "Long, noble head with a slightly domed skull, prominent occipital crest, mild stop, gently arched muzzle equal to skull length, black palate, hanging square-profile lips, one or two cheek folds, and a complete scissor bite",
+      "Oval dark brown eyes set slightly deep beneath thick lids (sometimes showing slight lower-lid looseness) giving a gentle, somewhat melancholic expression",
+      "Characteristic thin, narrowly attached ears set well below eye level, curled inward (*papillotées*) to pointed ends extending past the nose tip",
+      "Pronounced throat dewlap, fairly long well-supported back, deep broad chest to the elbows, thick sabre tail reaching the hock, strong-boned legs, and tight oval feet with black pads and nails",
+      "Short, fairly coarse weatherproof coat in slate-blue black-and-white mottling with black head patches, oval crown spot, and bright tan 'four-eyed' brow marks over dark-marbled skin"
     ]
   },
 
   temperament: {
     traits: [
-      "Calm, gentle, kind, affectionate, and deeply noble in manner—exhibiting serene composure rather than nervous hyperactivity",
-      "Instinctively pack-oriented and remarkably sociable with other hounds and patient with children, often thriving far better alongside canine company than in lonely isolation",
-      "Endowed with an extraordinary cold-trail nose, relentless unhurried endurance, and a famous, deeply resonant bass howling/baying voice that carries over vast distances",
-      "Determined, methodical, and conscientious on scent—obeys a respected handler willingly with moderate training, yet powerful hunting instincts easily override casual off-leash recall",
-      "Not suited to city apartments or sedentary households; requires spacious rural living, extensive daily scenting walks, and secure containment"
+      "Calm, gentle, affectionate, and dignified in disposition, displaying steady composure rather than frantic energy",
+      "Deeply pack-oriented, naturally sociable with other hounds, and patient with children—typically far happier with canine companionship than left alone",
+      "Gifted with an exceptional cold-trail nose, unhurried all-day stamina, and a deep, resonant bass howling bay that carries long distances",
+      "Focused, methodical, and willing to obey a respected handler with moderate training, though strong scent drive easily overrides casual off-leash recall",
+      "Poorly suited to apartments or urban life; needs open rural surroundings, lengthy daily scent walks, and secure fencing"
     ],
 
     scores: {
@@ -165,7 +164,7 @@ export const bleu_de_gascogne_grand: Breed = {
   care: {
     exercise: {
       level:
-        "Very high; built to trail big game at an unhurried, relentless pace all day, mature adults need more than 2 hours daily of long countryside walking, secure running, and rich scent-tracking work",
+        "Very high; shaped for unhurried, day-long big-game trailing, adult dogs need over 2 hours each day of long countryside walks, secure running, and engaging scent work",
 
       minutesPerDay: {
         min: 120,
@@ -173,10 +172,10 @@ export const bleu_de_gascogne_grand: Breed = {
       },
 
       activities: [
-        "Traditional pack hunting or solo *limier* big-game and hare tracking where legally practiced",
-        "Structured scent sports: mantrailing, search-and-rescue tracking, and countryside nosework",
-        "Long, multi-mile rural walks and endurance hikes on a long tracking line",
-        "Free-running and social play with compatible hounds inside a large, tall, escape-proof securely fenced rural garden"
+        "Traditional pack or solo *limier* big-game and hare tracking where legally allowed",
+        "Mantrailing, search-and-rescue practice, and structured outdoor nosework",
+        "Long multi-mile country walks and trail hikes on a long tracking line",
+        "Free running and social play with compatible hounds in a large property with tall, escape-proof fencing"
       ]
     },
 
@@ -184,31 +183,31 @@ export const bleu_de_gascogne_grand: Breed = {
       level: "Low",
 
       brushing:
-        "Simple, minimal coat maintenance—brush once a week with a rubber hound mitt or soft bristle brush to lift loose hair and woodland dust from the short, weather-resistant coat.",
+        "Easy coat upkeep—brush once a week with a rubber hound mitt or soft bristle brush to clear loose hair and trail dust.",
 
       bathing:
-        "Bathe only occasionally when muddy or smelly after outdoor work using a mild canine shampoo.",
+        "Bathe only when muddy or dusty after fieldwork, using a mild canine shampoo.",
 
       notes: [
-        "Inspect and gently clean the very long, curled, low-set pendant ears at least once a week—and after every wet forest run—to prevent trapped moisture, grass seeds, wax buildup, and chronic outer ear infections.",
-        "Wipe drool from the pendulous lips and cheek/dewlap folds as needed, and check the lower eyelids for dust or irritation.",
-        "Inspect the long oval black-padded feet for thorns, grit, or cracks after countryside miles, trim black nails regularly, and brush teeth several times weekly."
+        "Check and gently clean the very long, curled, low-set ears at least once a week—and after every damp forest walk—to prevent trapped moisture, grass seeds, wax buildup, and ear infections.",
+        "Wipe drool from the hanging lips and dewlap folds as needed, and check the lower eyelids for dust or irritation after dusty outings.",
+        "Inspect the oval black-padded feet for thorns, grit, or cracks after long walks, trim nails regularly, and brush teeth several times a week."
       ]
     },
 
     training: {
       difficulty:
-        "Moderate; calm, gentle, and willing to follow commands from a respected owner, yet deeply scent-driven and independent—requiring patient, positive, food-motivated consistency from puppyhood",
+        "Moderate; calm, gentle, and responsive to a trusted handler, yet strongly scent-driven and independent—best guided with patient, upbeat, food-rewarded consistency from puppyhood",
 
       tips: [
-        "Reward cooperation generously with high-value scents and food treats, keeping sessions calm and upbeat—harshness clashes with this gentle, noble hound.",
-        "Start polite loose-leash walking and calm mealtime manners early before full 35-kg hound strength arrives.",
-        "Always use a sturdy leash or long tracking line outside securely fenced land or authorized hunting areas, since a fresh trail consumes total focus.",
-        "Channel its extraordinary nose into daily mantrailing or hide-and-seek scent games so it settles peacefully indoors."
+        "Use generous food rewards and scent games in calm, upbeat sessions; harsh handling clashes with this gentle, noble hound.",
+        "Teach polite loose-leash walking and calm mealtime routines early before full 35-kg strength develops.",
+        "Keep on a sturdy leash or long tracking line outside securely fenced ground or legal hunting areas, as a fresh scent trail captures full attention.",
+        "Provide daily mantrailing or scent-search outlets so the hound relaxes comfortably indoors."
       ],
 
       socialization:
-        "Early, positive puppy socialization with polite strangers, children, calm dogs, livestock, and everyday rural/town sights keeps its gentle, dignified adult poise steady."
+        "Early positive exposure to polite strangers, children, calm dogs, livestock, and everyday rural or town sights reinforces its composed, gentle adult nature."
     },
 
     livingEnvironment: {
@@ -216,75 +215,75 @@ export const bleu_de_gascogne_grand: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Temperate rural and southwestern European countryside climates—its short, fairly coarse smooth coat handles mild to cool active hunting well, while freezing wet stillness warrants warm shelter or a dog coat",
-        "Strictly suited to a large rural house with a large, tall, securely fenced garden (unsuitable for city apartments due to >2 hours daily exercise needs, massive scent drive, and thunderous carrying bay)",
-        "Pack-oriented by nature, thriving best in households with present owners or alongside compatible hound companions"
+        "Well suited to temperate rural and southwestern European climates; the short, fairly coarse coat handles cool active work well, while freezing wet stillness calls for warm shelter or a dog coat",
+        "Requires a large country house with a large, tall, securely fenced yard—unsuitable for city apartments due to 2+ hours of daily exercise, strong scent drive, and a booming carrying bay",
+        "Thrives best with present owners or alongside compatible hound companions rather than in solitary confinement"
       ],
 
       aloneTimeTolerance:
-        "Low; deeply pack-bonded, a Grand Bleu de Gascogne left isolated alone for long stretches grows lonely and voices its booming, far-carrying bay."
+        "Low; strongly pack-bonded, a Grand Bleu de Gascogne left alone for long stretches becomes lonely and voices its deep, far-carrying bay."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced active large-breed dog food matched to age and daily endurance workload, using a controlled large-breed growth diet during puppyhood.",
+      "Complete, balanced active large-breed diet matched to life stage and daily endurance output, using a controlled large-breed growth formula for puppies.",
 
     feedingFrequency: {
       puppy:
-        "Three measured meals daily until roughly six months of age on a controlled large-breed puppy formula to protect developing hips and long limbs.",
+        "Three measured meals per day until about six months old on a controlled large-breed puppy diet to support steady joint and bone growth.",
       adult:
-        "Two to three smaller measured meals daily (never one single massive meal) to help manage acute bloat (GDV) vulnerability.",
+        "Two to three smaller measured meals per day—never one oversized meal—to help reduce acute bloat (GDV) risk.",
       senior:
-        "Two smaller portion-controlled meals daily supporting senior joint and digestive health."
+        "Two smaller portion-controlled meals daily tailored for senior joint and digestive health."
     },
 
     guidelines:
-      "Because this large, deep-chested 35-kg hound ranks among the canine breeds at highest documented risk for gastric dilatation-volvulus (GDV / bloat), strict mealtime discipline is vital: divide daily rations into two or three smaller meals, use a slow-feeder bowl for rapid eaters, enforce at least 60 to 90 minutes of calm rest before and after eating, and avoid letting the dog become underweight (low body condition score was linked to elevated canine GDV odds in 2025 US cohort research) or obese. Provide clean fresh water continuously in moderation after heavy runs.",
+      "Because this deep-chested 35-kg hound sits in a high-risk group for gastric dilatation-volvulus (GDV / bloat), disciplined feeding habits matter: split daily food into two or three smaller meals, slow down fast eaters with a slow-feeder bowl, keep at least 60 to 90 minutes of quiet rest before and after eating, and maintain a healthy lean-normal weight (avoiding both obesity and underweight condition, as low body condition score was linked to higher canine GDV odds in 2025 US cohort research). Offer fresh water steadily rather than letting the dog gulp large volumes right after intense exercise.",
 
     considerations: [
-      "Discuss prophylactic gastropexy (>95% effective at preventing stomach torsion) with your veterinarian, given the breed's top-tier documented GDV morbidity and mortality risk.",
-      "Keep growing puppies steadily conditioned on controlled large-breed nutrition to help reduce hip dysplasia risk.",
-      "Transition gradually between diet formulas over five to seven days."
+      "Discuss preventive gastropexy (>95% effective at stopping stomach torsion) with a veterinarian given the breed's elevated bloat risk.",
+      "Keep growing puppies at a steady, lean pace on controlled large-breed food to support hip and limb development.",
+      "Transition gradually between foods over five to seven days."
     ],
 
     note:
-      "Daily caloric requirements differ markedly between multi-hour working pack hounds and companion hikers. Consult a veterinarian to establish exact daily gram portions."
+      "Calorie requirements vary widely between multi-hour hunting pack dogs and active country companions; ask a veterinarian to tailor exact daily gram portions."
   },
 
   health: {
     overview:
-      "The Grand Bleu de Gascogne is generally a hardy, naturally athletic French working hound with a typical average life expectancy of 10 to 12 years (though British guidance conservatively lists under 10 years, reflecting acute bloat mortality and small local numbers). Because the breed is uncommon outside French hunting packs, formal breed-wide prevalence data are limited—with one towering, peer-reviewed clinical exception: Gastric Dilatation-Volvulus (GDV / Bloat). In a landmark 2010 UK pedigree dog health survey covering 15,881 deceased and 36,006 live dogs across more than 165 breeds, the Grand Bleu de Gascogne ranked among the very highest-risk breeds in the entire study for both GDV morbidity (listed first alongside Bloodhound, Otterhound, Irish Setter, and Weimaraner) and GDV mortality (alongside Bloodhound, German Longhaired Pointer, and Neapolitan Mastiff). Broader canine GDV epidemiology (including a 2025 US cohort study of 47,444 dogs) reports 28.6% to 49% GDV case fatality and >95% preventive efficacy for prophylactic gastropexy. Beyond GDV, key conformation-linked and large-hound health priorities include chronic outer ear infections (otitis externa) in its very long, curled low-set ears, lower-eyelid laxity (ectropion/entropion awareness), large-breed hip dysplasia (HD), narrow genetic diversity outside France (a core British breeding priority), and woodland hunting trauma or parasites.",
+      "Generally a resilient, naturally proportioned French working hound, the Grand Bleu de Gascogne has a typical average lifespan of 10 to 12 years (though some British estimates sit conservatively under 10 years, reflecting acute bloat risk and small local numbers). Formal breed-wide health surveys are limited by its rarity outside French hunting packs, but one life-threatening emergency stands out clearly in veterinary literature: Gastric Dilatation-Volvulus (GDV / bloat). In a major 2010 UK pedigree dog health survey of 15,881 deceased and 36,006 live dogs across more than 165 breeds, the Grand Bleu de Gascogne ranked among the highest-risk breeds for both GDV morbidity (3 of 14 live dogs, 21.4%) and GDV mortality (3 of 6 reported deaths, 50.0%)—with the authors noting that the small UK breed sample size produced wide confidence intervals. Broader canine GDV epidemiology (including a 2025 US cohort study of 47,444 dogs) reports 28.6% to 49% case fatality and >95% preventive efficacy for prophylactic gastropexy. Other key health priorities include chronic outer ear infections (otitis externa) from its very long curled ears, occasional lower-eyelid laxity, large-breed hip dysplasia awareness, careful genetic-diversity management outside France, and woodland fieldwork injuries or parasites.",
 
     commonConditions: [
-      "Gastric dilatation-volvulus (GDV / bloat) — the breed's single most critical documented life-threatening emergency; a 2010 UK study of 15,881 deceased and 36,006 live pedigree dogs ranked the Grand Bleu de Gascogne among the very highest-risk breeds for both GDV morbidity and mortality; requires strict meal-rest routines, owner recognition of emergency symptoms (unproductive retching, swollen abdomen, restlessness), and veterinary discussion of prophylactic gastropexy",
-      "Otitis externa (outer ear infections) — major everyday conformation risk due to very long, thin, curled low-set ears that restrict airflow and trap woodland moisture, burrs, and wax",
-      "Hip dysplasia (HD) — prudent large-breed orthopaedic concern in this 62-to-72-cm, ~35-kg athletic hound",
-      "Eyelid laxity / ectropion and conjunctival irritation — noted directly in conformation descriptions ('lower eyelid sometimes shows slight laxity'), warranting avoidance of exaggerated loose skin and routine eye checks after dusty field work",
-      "Low genetic diversity outside France (core British breeding concern) and fieldwork trauma (wild-boar injuries, brush lacerations, paw-pad cuts, ticks)"
+      "Gastric dilatation-volvulus (GDV / bloat) — the breed's most critical documented acute emergency; ranked among the highest-risk breeds for GDV morbidity and mortality in a 2010 UK pedigree survey (though based on a small UK sample of 3/6 deaths and 3/14 live dogs); requires strict meal-rest routines, rapid recognition of symptoms (swollen belly, dry heaving, restlessness), and veterinary discussion of prophylactic gastropexy",
+      "Outer ear infections (otitis externa) — frequent practical risk caused by very long, thin, curled low-set ears that limit airflow and hold woodland moisture, burrs, and wax",
+      "Hip dysplasia (HD) — prudent large-breed orthopaedic concern in a 62-to-72-cm, ~35-kg active hound",
+      "Lower-eyelid laxity (ectropion/entropion awareness) and eye irritation — slight lower-lid looseness can occur, so avoiding exaggerated loose skin and checking eyes after dusty work is important",
+      "Small breeding-pool genetic diversity outside France and outdoor fieldwork trauma (wild-boar wounds, brush cuts, paw abrasions, and ticks)"
     ],
 
     preventiveCare: [
-      "Educate every household member on emergency bloat (GDV) signs (distended belly, dry heaving, pacing, drooling, collapse), split adult rations into two or three smaller meals with calm pre- and post-meal rest, and discuss prophylactic gastropexy with your veterinarian.",
-      "Inspect, clean, and dry the very long curled pendant ears at least once weekly—and after every wet woodland run—to prevent chronic otitis externa.",
-      "Ask breeders for documented genetic-diversity / low-inbreeding planning, prudent pre-breeding hip dysplasia radiography, clean eyelid conformation without excessive loose skin, and family history free of GDV.",
-      "Maintain core vaccinations, year-round tick, flea, and worm prevention (avoiding raw wild-boar meat in pseudorabies-endemic regions), nail trims, toothbrushing, and annual veterinary wellness exams."
+      "Make sure everyone in the home recognizes emergency bloat (GDV) signs (distended abdomen, unproductive retching, pacing, drooling, collapse), serve two or three smaller daily meals with quiet rest around mealtimes, and discuss prophylactic gastropexy with a veterinarian.",
+      "Inspect, clean, and dry the very long curled ears at least weekly—and after every wet forest run—to prevent chronic ear infections.",
+      "Ask breeders about genetic-diversity planning, prudent pre-breeding hip dysplasia radiographs, clean eyelids without excessive loose skin, and family history regarding GDV.",
+      "Keep vaccinations current, maintain year-round tick, flea, and parasite protection (avoiding raw wild-boar meat in pseudorabies-endemic areas), trim nails, brush teeth, and schedule annual veterinary exams."
     ],
 
     recommendedScreenings: [
-      "Genetic-diversity / inbreeding coefficient management prior to breeding (core British priority given small breeding pools outside France)",
-      "Prudent large-hound pre-breeding radiographic hip dysplasia (HD) evaluation and thorough clinical ophthalmic/eyelid conformation assessment (free of ectropion/entropion)",
-      "Veterinary consultation regarding prophylactic gastropexy for adult dogs given peer-reviewed top-tier GDV risk (no mandatory breed-specific DNA disease panel is currently established)"
+      "Genetic-diversity and low-inbreeding planning prior to breeding, especially in small populations outside France",
+      "Prudent large-hound pre-breeding radiographic hip dysplasia (HD) screening and clinical eye and eyelid structure assessment (free of ectropion or entropion)",
+      "Veterinary discussion of prophylactic gastropexy for adult dogs given documented elevated GDV risk (no mandatory breed-specific DNA disease panel is currently established)"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental checks to keep the strong scissor bite and black-pigmented gums healthy.",
+      "Brush teeth several times a week with enzymatic dog toothpaste and include regular veterinary dental checks to keep the strong scissor bite and dark gums healthy.",
 
     earCare:
-      "Inspect and gently clean the very long, thin, curled pendant ears weekly—and dry thoroughly after every wet hike or swim—checking carefully for grass seeds, burrs, odour, or redness.",
+      "Inspect and gently clean the very long, thin, curled ears every week—and dry them thoroughly after wet hikes or swimming—watching for grass seeds, burrs, odour, or redness.",
 
     skinCare:
-      "Brush the short, fairly coarse smooth coat weekly, wipe drool from pendulous lips and neck dewlap folds as needed, and check the long oval paw pads and legs for thorns, grit, scrapes, or ticks after countryside runs."
+      "Brush the short, fairly coarse coat weekly, wipe drool from hanging lips and dewlap folds as needed, and check the long oval paw pads and legs for thorns, grit, scrapes, or ticks after rural outings."
   },
 
   suitability: {
@@ -295,74 +294,71 @@ export const bleu_de_gascogne_grand: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Experienced rural hound enthusiasts and hunters living in a large countryside home with a large, tall, securely fenced garden",
-      "Highly active owners able to dedicate more than 2 hours daily to multi-mile countryside walks, scent sports, or mantrailing—ideally alongside another compatible hound",
-      "Calm, affectionate rural families (with older children) who adore noble pack hounds, do not mind drool or booming bass baying, and stay vigilant about GDV bloat prevention"
+      "Experienced rural hound owners and hunters with a large country house and a large, tall, securely fenced yard",
+      "Very active owners able to provide over 2 hours daily of long countryside walks, mantrailing, or scent work—ideally alongside another compatible hound",
+      "Calm, affectionate country families with older children who appreciate noble pack hounds, accept drool and deep baying, and stay proactive on bloat prevention"
     ],
 
     notIdealFor: [
-      "City dwellers, apartments, small suburban yards, or noise-sensitive neighbourhoods unable to tolerate a thunderous howling bay",
-      "First-time dog owners, sedentary households, or busy owners leaving a pack-oriented hound alone for long workdays",
-      "Owners wanting an off-leash park socialite, a fastidious drool-free indoor home, or free-roaming small prey pets"
+      "Apartments, city homes, small suburban yards, or noise-sensitive areas where a loud carrying bass bay would cause conflict",
+      "First-time dog owners, sedentary households, or people away for long workdays leaving a pack-loving hound isolated",
+      "Owners seeking casual off-leash park strolls, a spotless drool-free home, or households with free-roaming small prey pets"
     ]
   },
 
   funFacts: [
-    "In the fourteenth century, Grand Bleu de Gascogne hounds already hunted wolves, bears, and wild boar in the famed royal packs of Gaston Fébus, Count of Foix—making the breed the foundational ancestor of all southern French *chiens courants du Midi*.",
-    "After the American Revolution, the Marquis de Lafayette gifted seven massive French hounds widely identified as Grand Bleu de Gascogne to George Washington—who compared their thunderous baying voices to 'the bells of Moscow' and crossed them into his Virginia pack to help create the American Foxhound (and later the Bluetick Coonhound).",
-    "Look closely at a Grand Bleu de Gascogne's face and crown: vivid tan dots above each dark eye create its trademark *quatre-œil* ('four-eyed') expression, while the white stripe between its black head patches frequently displays a tiny, characteristic oval black spot right on top of the skull.",
-    "Its signature thin, curled (*papillotées*) pointed ears are so extraordinarily long that they must extend past the very tip of the nose when drawn forward.",
-    "In a landmark 2010 UK veterinary study of over 50,000 pedigree dogs across more than 165 breeds, the Grand Bleu de Gascogne ranked among the top breeds at highest risk of both bloat (GDV) morbidity and mortality—making bloat awareness and prophylactic gastropexy discussions lifesaving for owners."
+    "By the fourteenth century, Grand Bleu de Gascogne hounds already hunted wolf, bear, and wild boar in the renowned packs of Gaston Fébus, Count of Foix, becoming the ancestral cornerstone of all southern French *chiens courants du Midi*.",
+    "After the American Revolution, the Marquis de Lafayette sent George Washington seven large French hounds widely identified as Grand Bleu de Gascogne; Washington likened their booming bay to 'the bells of Moscow' and crossed them into his Virginia hounds, helping shape the American Foxhound and later the Bluetick Coonhound.",
+    "Bright tan spots above each dark eye create the breed's classic *quatre-œil* ('four-eyed') expression, while the white forehead stripe between its black head patches often carries a small, oval black spot on top of the skull.",
+    "Its thin, inward-curled (*papillotées*) pointed ears are remarkably long—reaching past the very tip of the nose when drawn forward.",
+    "In a 2010 UK veterinary survey covering over 50,000 pedigree dogs across more than 165 breeds, the Grand Bleu de Gascogne ranked among the breeds at highest risk for both bloat (GDV) morbidity and mortality, underscoring why bloat awareness and gastropexy discussions are so valuable for owners."
   ],
 
   faq: [
     {
-      question: "What is a Grand Bleu de Gascogne?",
+      question: "What kind of dog is a Grand Bleu de Gascogne?",
       answer:
-        "The Grand Bleu de Gascogne (Great Gascony Blue) is an ancient, aristocratic French large scenthound from Gascony, instantly recognizable by its slate-blue black-and-white mottled coat, 'four-eyed' tan brow marks, very long curled pointed ears, gentle sad-eyed expression, and resonant bass bay."
+        "The Grand Bleu de Gascogne (Great Gascony Blue) is an ancient, stately large scenthound from southwestern France, recognized by its slate-blue black-and-white mottled coat, tan 'four-eyed' eyebrow marks, very long curled pointed ears, gentle dark eyes, and deep bass bay."
     },
     {
-      question: "How tall and heavy is a Grand Bleu de Gascogne?",
+      question: "How big does a Grand Bleu de Gascogne get?",
       answer:
-        "Adult males stand 65 to 72 cm at the withers and adult females stand 62 to 68 cm, with adults weighing approximately 35 kg."
+        "Adult males stand 65 to 72 cm at the withers and females stand 62 to 68 cm, with adults weighing about 35 kg."
     },
     {
-      question: "How long does a Grand Bleu de Gascogne live?",
+      question: "What is the typical lifespan of a Grand Bleu de Gascogne?",
       answer:
-        "Its typical average life expectancy is 10 to 12 years (though some British estimates sit closer to 10 years, reflecting acute bloat vulnerability in large deep-chested hounds), making proactive bloat prevention and attentive veterinary care vital."
+        "Average life expectancy is typically 10 to 12 years, though some conservative British estimates sit under 10 years due to acute bloat vulnerability in large deep-chested hounds."
     },
     {
-      question:
-        "Can a Grand Bleu de Gascogne live in an apartment or with first-time owners?",
+      question: "Can a Grand Bleu de Gascogne live in an apartment or with first-time owners?",
       answer:
-        "No. Although calm and gentle indoors, its large 62-to-72-cm size, requirement for more than 2 hours of daily countryside walking and scenting, thunderous carrying bay, pack-oriented intolerance of solitude, and independent nose make a large rural home with a securely fenced garden and an experienced hound owner essential."
+        "No. Although calm and gentle indoors, its 62-to-72-cm size, need for more than 2 hours of daily countryside walking and scenting, loud carrying bay, pack-oriented dislike of being alone, and strong tracking instincts require a large rural home with secure fencing and an experienced hound handler."
     },
     {
-      question:
-        "How much grooming, shedding, and drooling should I expect from a Grand Bleu de Gascogne?",
+      question: "How much grooming, shedding, and drooling should I expect?",
       answer:
-        "Coat brushing is effortless: its short, fairly coarse smooth coat sheds moderately and stays clean with weekly brushing and occasional baths. However, expect noticeable drooling from its pendulous lips and dewlap, plus mandatory weekly cleaning and drying of its very long curled pendant ears to prevent ear infections."
+        "Coat care is easy: the short, fairly coarse coat sheds moderately and stays clean with weekly brushing and occasional baths. Plan on regular drool wiping around the hanging lips and dewlap, plus weekly cleaning and drying of the very long curled ears to avoid infections."
     },
     {
-      question:
-        "Are Grand Bleu de Gascognes good with children, other dogs, and training?",
+      question: "How does a Grand Bleu de Gascogne do with children, other dogs, and training?",
       answer:
-        "Yes—they are gentle, kind, calm, patient with children, and exceptionally sociable with other hounds thanks to centuries of pack hunting. They are cooperative with calm, patient, food-motivated training, though strong scent instincts mean they must stay leashed outside securely fenced land or hunting grounds."
+        "It is gentle, calm, patient with children, and exceptionally sociable with other hounds from centuries of pack work. It responds well to patient, food-rewarded training, though intense scent focus means it should stay leashed outside fenced yards or legal hunting ground."
     },
     {
-      question:
-        "How is the Grand Bleu de Gascogne related to American Foxhounds and Bluetick Coonhounds?",
+      question: "How is this breed connected to American Foxhounds and Bluetick Coonhounds?",
       answer:
-        "Following the American Revolution, the Marquis de Lafayette gifted George Washington seven huge French hounds widely identified as Grand Bleu de Gascogne; Washington bred them with his Virginia hounds to help create the American Foxhound, and the Grand Bleu's slate-blue ticked bloodline also helped shape the Bluetick Coonhound."
+        "Following the American Revolution, the Marquis de Lafayette gifted George Washington seven large French hounds widely identified as Grand Bleu de Gascogne. Washington bred them with his Virginia pack to help develop the American Foxhound, and their blue-ticked heritage also contributed to the Bluetick Coonhound."
     },
     {
       question: "What are the main health concerns for a Grand Bleu de Gascogne?",
       answer:
-        "By far the most critical documented risk is acute, life-threatening gastric dilatation-volvulus (GDV / bloat), where a major 2010 UK veterinary study ranked the Grand Bleu de Gascogne among the very highest-risk breeds for both morbidity and mortality. Other key priorities are chronic outer ear infections in its long curled ears, hip dysplasia, lower-eyelid laxity, and maintaining genetic diversity."
+        "The most critical documented emergency risk is gastric dilatation-volvulus (GDV / bloat), where a 2010 UK veterinary survey placed the breed among the highest-risk groups for morbidity and mortality (in a small UK breed sample). Other key priorities include outer ear infections in its very long curled ears, hip dysplasia, lower-eyelid laxity, and maintaining genetic diversity."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
     "fci-bleu-de-gascogne-grand-official-standard",
     "fci-bleu-de-gascogne-grand-nomenclature",
     "scc-bleu-de-gascogne-grand-profile",
@@ -372,17 +368,23 @@ export const bleu_de_gascogne_grand: Breed = {
     "akc-george-washington-foxhounds-2020",
     "bloodhound-gdv-mortality-morbidity-uk-2010",
     "pmc-mccord-2025-dog-aging-project-gdv",
+    "the-dog-api",
     "wikimedia-bleu-de-gascogne-grand-isogascognenak-canarian",
     "wikimedia-bleu-de-gascogne-grand-ranchorosco"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
-      note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Taxonomy: Canis lupus familiaris (domestic dog)."
+        }
+      ],
+      verifiedOn: "2026-12-15",
+      note: "Domestic dog scientific classification verified via NatureServe."
     },
 
     alternateNames: {
@@ -392,10 +394,15 @@ export const bleu_de_gascogne_grand: Breed = {
           id: "fci-bleu-de-gascogne-grand-nomenclature",
           role: "verified",
           locator: "Official multilingual names: GRAND BLEU DE GASCOGNE (FR), GREAT GASCONY BLUE (EN), GROSSER BLAUER GASCOGNE-LAUFHUND (DE), GRAN SABUESO AZUL DE GASCUÑA (ES)."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.alt_names: Great Gascony Blue, Large Blue Gascony Hound."
         }
       ],
-      verifiedOn: "2026-12-13",
-      note: "Verified from FCI Nomenclature No. 22 alongside common English/Finnish names."
+      verifiedOn: "2026-12-15",
+      note: "Verified from FCI Nomenclature No. 22 alongside common English/Finnish names; corroborated by The Dog API."
     },
 
     group: {
@@ -410,11 +417,16 @@ export const bleu_de_gascogne_grand: Breed = {
           id: "rkc-bleu-de-gascogne-grand-breed-profile",
           role: "verified",
           locator: "Royal Kennel Club Hound Group."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.breed_group: Hound."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group label phrased without registry, section, or working-trial terminology per Rule 5."
     },
 
     origin: {
@@ -429,10 +441,15 @@ export const bleu_de_gascogne_grand: Breed = {
           id: "scc-bleu-de-gascogne-grand-profile",
           role: "verified",
           locator: "Midi and southwest France, especially Gascony."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.origin: Gascony, France."
         }
       ],
-      verifiedOn: "2026-12-13",
-      note: "Country (France) and regional origin (Gascony and the Midi) verified from FCI Standard No. 22 and SCC."
+      verifiedOn: "2026-12-15",
+      note: "Country (France) and regional origin (Gascony and the Midi) verified from FCI Standard No. 22 and SCC; corroborated by The Dog API."
     },
 
     overview: {
@@ -461,10 +478,15 @@ export const bleu_de_gascogne_grand: Breed = {
         {
           id: "bloodhound-gdv-mortality-morbidity-uk-2010",
           role: "verified",
-          locator: "Top-tier UK GDV morbidity and mortality risk."
+          locator: "Top-tier UK GDV morbidity and mortality risk (small UK breed sample)."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description and breed.history corroborate noble blue-mottled French pack scenthound from Gascony."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
         "Synthesized in original prose from FCI Standard No. 22, FCI Nomenclature No. 22, SCC, RKC, Royal Canin, AKC history, and Evans & Adams (2010)."
     },
@@ -481,11 +503,16 @@ export const bleu_de_gascogne_grand: Breed = {
           id: "rkc-bleu-de-gascogne-grand-breed-standard",
           role: "verified",
           locator: "Corroborates black palate, curled pointed ears extending beyond nose tip, regular scissor bite, 'four-eyed' tan points, and excessive loose skin undesirable."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "GET /breeds/{id}/colours lists a generic 17-colour species-wide array (Brindle, Cream, Merle, Red, White, etc.); excluded non-breed colours in favour of FCI Standard No. 22 slate-blue mottled tricolour specification."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
-        "All anatomical proportions, curled ears, slate-blue mottling, crown spot, 'quatre-œil' tan points, and disqualifications follow FCI Standard No. 22 (1996) and RKC Standard (2025)."
+        "All anatomical proportions, curled ears, slate-blue mottling, crown spot, and 'quatre-œil' tan points follow FCI Standard No. 22 (1996) and RKC Standard."
     },
 
     "physical.height": {
@@ -505,11 +532,16 @@ export const bleu_de_gascogne_grand: Breed = {
           id: "rkc-bleu-de-gascogne-grand-breed-standard",
           role: "cited",
           locator: "RKC Standard separately lists 64-70 cm (dogs) and 60-65 cm (bitches)."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.height.metric: males 65-71 cm, females 61-68 cm; retained official FCI Standard No. 22 ranges (65-72 cm males, 62-68 cm females)."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
-        "Preserved verbatim in published unit of centimetres (males 65 to 72 cm, females 62 to 68 cm) from country-of-origin FCI Standard No. 22 and SCC."
+        "Preserved verbatim in published unit of centimetres (males 65 to 72 cm, females 62 to 68 cm) from country-of-origin FCI Standard No. 22 and SCC; minor The Dog API range difference logged as conflicting."
     },
 
     "physical.weight": {
@@ -524,11 +556,16 @@ export const bleu_de_gascogne_grand: Breed = {
           id: "fci-bleu-de-gascogne-grand-official-standard",
           role: "cited",
           locator: "FCI Standard No. 22 specifies height only and omits numeric weight."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.weight.metric: males 36-50 kg, females 32-50 kg; retained France's national kennel club (SCC) published figure (approximately 35 kg)."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
-        "FCI Standard No. 22 and RKC Standard omit numeric weight; preserved verbatim in published unit of kilograms (approximately 35 kg) from France's official national kennel club (SCC)."
+        "FCI Standard No. 22 and RKC Standard omit numeric weight; preserved verbatim in published unit of kilograms (approximately 35 kg) from France's official national kennel club (SCC), with The Dog API's broader 32-50 kg / 36-50 kg range logged as conflicting."
     },
 
     "physical.lifespanYears": {
@@ -543,11 +580,16 @@ export const bleu_de_gascogne_grand: Breed = {
           id: "rkc-bleu-de-gascogne-grand-breed-profile",
           role: "cited",
           locator: "RKC lists conservative category 'Under 10 years'."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.life_span: 10-12 years."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
-        "Verified from FCI-partner Royal Canin (10–12 years), noting RKC's conservative 'Under 10 years' category in health overview and FAQ."
+        "Verified from FCI-partner Royal Canin (10–12 years) and corroborated by The Dog API, noting RKC's conservative 'Under 10 years' category in health overview and FAQ."
     },
 
     "physical.sheddingLevel": {
@@ -559,7 +601,7 @@ export const bleu_de_gascogne_grand: Breed = {
           locator: "Breed characteristics: Sheds: Yes; Grooming: Once a week."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -577,7 +619,7 @@ export const bleu_de_gascogne_grand: Breed = {
           locator: "Lips pendulous and well pigmented; moderate dewlap."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: "Pendulous hound lips and developed throat dewlap produce moderate-to-high drooling."
     },
 
@@ -603,9 +645,14 @@ export const bleu_de_gascogne_grand: Breed = {
           id: "scc-bleu-de-gascogne-grand-profile",
           role: "verified",
           locator: "Unsuited to city life; must live in countryside with ample space and exercise."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.temperament: Gentle, calm, independent, intelligent, loyal, devoted."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -666,7 +713,7 @@ export const bleu_de_gascogne_grand: Breed = {
           locator: "Key facts: Needs a lot of exercise."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -697,7 +744,7 @@ export const bleu_de_gascogne_grand: Breed = {
           locator: "Size of home: Large house; Size of garden: Large garden."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -715,7 +762,7 @@ export const bleu_de_gascogne_grand: Breed = {
           locator: "Must live in the countryside with ample space and exercise."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -728,7 +775,7 @@ export const bleu_de_gascogne_grand: Breed = {
           locator: "Southwestern French Gascony origin; short fairly coarse weather-resistant coat over thick supple skin."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -756,10 +803,10 @@ export const bleu_de_gascogne_grand: Breed = {
         {
           id: "pmc-mccord-2025-dog-aging-project-gdv",
           role: "verified",
-          locator: "JAVMA 2025 (PMC13355656): Confirms low body condition score and large size (>40 kg) increase canine GDV odds, and supports >95% preventive efficacy of prophylactic gastropexy."
+          locator: "JAVMA 2025 (PMID 41349220): Dog Aging Project cohort (47,444 dogs) examining canine GDV risk factors and supporting owner conversations on prophylactic gastropexy."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: "Grounded in breed-specific UK GDV epidemiology and broader US canine GDV risk-factor research."
     },
 
@@ -776,12 +823,12 @@ export const bleu_de_gascogne_grand: Breed = {
         {
           id: "bloodhound-gdv-mortality-morbidity-uk-2010",
           role: "verified",
-          locator: "J Small Anim Pract 2010 (PMID 20626784): UK survey of 15,881 deceased and 36,006 live pedigree dogs—Grand Bleu de Gascogne ranked among greatest-risk breeds for both GDV morbidity (listed first) and GDV mortality."
+          locator: "J Small Anim Pract 2010 (PMID 20626784): UK survey of 15,881 deceased and 36,006 live pedigree dogs—Grand Bleu de Gascogne ranked among greatest-risk breeds for GDV morbidity (3/14 live dogs, 21.4%) and mortality (3/6 deaths, 50.0%; small UK sample size noted)."
         },
         {
           id: "pmc-mccord-2025-dog-aging-project-gdv",
           role: "verified",
-          locator: "JAVMA 2025 (PMC13355656): Dog Aging Project cohort (n = 47,444 US dogs) documenting 28.6%–49% canine GDV case fatality and >95% preventive efficacy of prophylactic gastropexy."
+          locator: "JAVMA 2025 (PMID 41349220): Dog Aging Project cohort (n = 47,444 US dogs) documenting canine GDV case fatality and prophylactic gastropexy guidance."
         },
         {
           id: "fci-bleu-de-gascogne-grand-official-standard",
@@ -799,9 +846,9 @@ export const bleu_de_gascogne_grand: Breed = {
           locator: "Avg life expectancy: 10-12 years."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
-        "Synthesizes breed-specific UK GDV epidemiology (Evans & Adams 2010), broader US canine GDV mortality/gastropexy data (McCord et al. 2025), FCI conformation details, RKC diversity guidance, and Royal Canin longevity without naming clubs or registries in user-facing text."
+        "Synthesizes breed-specific UK GDV epidemiology (Evans & Adams 2010, noting small UK sample size), broader US canine GDV data (McCord et al. 2025), FCI conformation details, RKC diversity guidance, and Royal Canin longevity without naming clubs or registries in user-facing text."
     },
 
     "health.commonConditions": {
@@ -810,12 +857,12 @@ export const bleu_de_gascogne_grand: Breed = {
         {
           id: "bloodhound-gdv-mortality-morbidity-uk-2010",
           role: "verified",
-          locator: "Top-tier GDV morbidity and mortality risk in Grand Bleu de Gascogne"
+          locator: "Top-tier GDV morbidity and mortality risk in Grand Bleu de Gascogne (3/14 live, 3/6 deaths in UK survey)"
         },
         {
           id: "pmc-mccord-2025-dog-aging-project-gdv",
           role: "verified",
-          locator: "Canine GDV case fatality (28.6%–49%) and prophylactic gastropexy guidance"
+          locator: "Canine GDV risk factors and prophylactic gastropexy guidance"
         },
         {
           id: "fci-bleu-de-gascogne-grand-official-standard",
@@ -828,9 +875,9 @@ export const bleu_de_gascogne_grand: Breed = {
           locator: "Low genetic diversity priority"
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
-        "Highlights peer-reviewed top-tier GDV emergency risk alongside long-ear otitis externa, eyelid laxity, prudent hip dysplasia awareness, and genetic diversity."
+        "Highlights peer-reviewed GDV emergency risk (with transparent sample-size context) alongside long-ear otitis externa, eyelid laxity, prudent hip dysplasia awareness, and genetic diversity."
     },
 
     "health.preventiveCare": {
@@ -844,7 +891,7 @@ export const bleu_de_gascogne_grand: Breed = {
         {
           id: "pmc-mccord-2025-dog-aging-project-gdv",
           role: "cited",
-          locator: "Prophylactic gastropexy discussion (>95% effective)"
+          locator: "Prophylactic gastropexy discussion"
         },
         {
           id: "rkc-bleu-de-gascogne-grand-breed-profile",
@@ -870,7 +917,7 @@ export const bleu_de_gascogne_grand: Breed = {
           locator: "Veterinary consultation regarding prophylactic gastropexy in high-GDV-risk breeds."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
         "Summarizes RKC Good Practice diversity priority and prudent large-hound radiographic/eyelid/GDV precautions without naming clubs or registries in user-facing prose."
     },
@@ -957,7 +1004,7 @@ export const bleu_de_gascogne_grand: Breed = {
           locator: "2010 UK study (>50,000 dogs) ranking Grand Bleu de Gascogne among top breeds for GDV morbidity and mortality."
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note: "Verified medieval-French, American-Revolutionary, anatomical, and veterinary-epidemiology facts."
     },
 
@@ -992,14 +1039,14 @@ export const bleu_de_gascogne_grand: Breed = {
         {
           id: "bloodhound-gdv-mortality-morbidity-uk-2010",
           role: "verified",
-          locator: "Top-tier GDV morbidity and mortality risk"
+          locator: "Top-tier GDV morbidity and mortality risk (small UK sample noted)"
         }
       ],
-      verifiedOn: "2026-12-13",
+      verifiedOn: "2026-12-15",
       note:
         "FAQ answers synthesize FCI Standard No. 22, SCC, RKC, Royal Canin, AKC history, and Evans & Adams (2010) without naming clubs or registries in user-facing prose."
     }
   },
 
-  updatedOn: "2026-12-13"
+  updatedOn: "2026-12-15"
 };

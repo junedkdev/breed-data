@@ -356,6 +356,8 @@ import { finnish_lapphund } from "./finnish_lapphund";
 import { sloughi } from "./sloughi";
 import { pointer } from "./pointer";
 import { karst_shepherd } from "./karst_shepherd";
+import { swedish_vallhund } from "./swedish_vallhund";
+import { bearded_collie } from "./bearded_collie";
 
 
 export const breedData: readonly Breed[] = [
@@ -711,4 +713,6 @@ export const breedData: readonly Breed[] = [
   sloughi,
   pointer,
   karst_shepherd,
+  swedish_vallhund,
+  bearded_collie,
 ];
