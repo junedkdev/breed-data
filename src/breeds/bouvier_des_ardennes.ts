@@ -12,8 +12,7 @@ export const bouvier_des_ardennes: Breed = {
     "Bovaro delle Ardenne"
   ],
 
-  group:
-    "Sheepdogs and Cattledogs (except Swiss Cattledogs); Section 2 — Cattledogs (with working trial; also enrolled in North American Foundation Stock Service)",
+  group: "Herding",
 
   origin: {
     country: "Belgium",
@@ -27,7 +26,7 @@ export const bouvier_des_ardennes: Breed = {
         "https://commons.wikimedia.org/wiki/File:Bouvier_des_Ardennes_-_Ardennentreibhund.jpg",
       title: "Bouvier des Ardennes - Ardennentreibhund.jpg",
       description:
-        "An adult female Bouvier des Ardennes standing naturally outdoors, showcasing its short, compact, heavily muscled square cattle-dog build, dry coarse tousled coat, bushy eyebrows, moustache and little beard, and high-set pointed ears.",
+        "Adult female Bouvier des Ardennes standing naturally outdoors, illustrating its compact, muscular square cattle-dog frame, coarse tousled double coat, facial furnishings, and high-set pointed ears.",
       creator: "User Rebo",
       uploader: "User Rebo",
       capturedOn: "2012-09-27",
@@ -38,7 +37,7 @@ export const bouvier_des_ardennes: Breed = {
       attribution:
         "Photo by User Rebo, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Bouvier_des_Ardennes_-_Ardennentreibhund.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-14"
+      metadataCheckedOn: "2026-12-15"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Bouvier_des_Ardennes.JPG",
@@ -46,7 +45,7 @@ export const bouvier_des_ardennes: Breed = {
         "https://commons.wikimedia.org/wiki/File:Bouvier_des_Ardennes.JPG",
       title: "Bouvier des Ardennes.JPG",
       description:
-        "An adult Bouvier des Ardennes standing in full profile, highlighting its thick-set square frame, heavier bone than its medium height suggests, rustic unclipped rough coat with breech feathering, and alert working expression.",
+        "Side profile of an adult Bouvier des Ardennes highlighting its sturdy bone, short-coupled square silhouette, natural unclipped rough coat with thigh breeches, and watchful expression.",
       creator: "Томасина",
       uploader: "Томасина",
       capturedOn: "2013-08-17",
@@ -57,7 +56,7 @@ export const bouvier_des_ardennes: Breed = {
       attribution:
         "Photo by Томасина, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Bouvier_des_Ardennes.JPG. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-14"
+      metadataCheckedOn: "2026-12-15"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Bouvier_des_Ardennes_aka_Ardennes_Cattle_Dog_1.JPG",
@@ -65,7 +64,7 @@ export const bouvier_des_ardennes: Breed = {
         "https://commons.wikimedia.org/wiki/File:Bouvier_des_Ardennes_aka_Ardennes_Cattle_Dog_1.JPG",
       title: "Bouvier des Ardennes aka Ardennes Cattle Dog 1.JPG",
       description:
-        "A fawn adult female Bouvier des Ardennes displaying its broad flat skull, shorter flatter head coat contrasted with a rough tousled body coat, dark eyes, black nose, and small uncropped triangular ears.",
+        "Fawn adult female Bouvier des Ardennes showing its broad flat skull with shorter head hair contrasted against the coarse body coat, dark eyes, black nose, and small uncropped triangular ears.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2013-12-14",
@@ -76,27 +75,27 @@ export const bouvier_des_ardennes: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Bouvier_des_Ardennes_aka_Ardennes_Cattle_Dog_1.JPG. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-14"
+      metadataCheckedOn: "2026-12-15"
     }
   ],
 
   overview: {
     summary:
-      "Belgium's rare, uncompromising cattle drover of the Ardennes—a short, compact, heavily muscled rough-coated herder standing 52 to 62 cm tall and weighing 22 to 35 kg, prized for relentless endurance, a natural unclipped weatherproof coat, fearless property guarding, and intense working devotion.",
+      "A rare, rugged Belgian cattle dog from the Ardennes—compact, heavily muscled, and rough-coated, standing 52 to 62 cm tall and weighing 22 to 35 kg—bred for tireless all-weather livestock driving and fearless guarding.",
 
     description:
-      "The Bouvier des Ardennes—literally 'cow herder of the Ardennes'—is a hardy, stocky, medium-sized Belgian cattle dog that makes zero concessions to show-ring glamour, built squarely to work long days outdoors in punishing weather. Standing 56 to 62 cm at the withers and weighing 28 to 35 kg in males, and 52 to 56 cm and 22 to 28 kg in females (with a ±1 cm height tolerance), it packs heavier bone and thicker muscle into a short-coupled square frame (body length roughly equal to withers height; chest depth about half its height) than its medium stature first suggests. A strong, relatively short head pairs a broad flat skull parallel to a broad, thick, shorter muzzle, a broad always-black nose, thin close-fitting black-edged lips framed by a 5-to-6-cm moustache and little beard, powerful jaws with a complete scissor or acceptable pincer bite, dark slightly oval medium eyes beneath bushy eyebrows, and small, uncropped, high-set triangular ears (erect pointed preferred; forward-tipped or outward-folded half-pricked accepted). Most individuals are naturally short-tailed or born completely tailless—though natural full tails also appear in the same litter—and off-lead the dog characteristically orbits its owner in sweeping semi-circles at a lively trot, capable of spinning around on a dime from any speed. Clad in a dry, coarse, tousled ~6-cm outer coat (shorter and flatter on the skull) over a dense year-round undercoat in any colour except white (never trimmed or hand-stripped), the Bouvier des Ardennes is playful, adaptable, fiercely loyal, obstinate, and intensely protective—demanding serious daily work, experienced guidance, and mandatory *KCNJ10* spinocerebellar ataxia DNA screening.",
+      "The Bouvier des Ardennes is a tough, compact, medium-sized cattle dog shaped entirely for hard outdoor labour in harsh weather rather than cosmetic polish. Males stand 56 to 62 cm at the withers and weigh 28 to 35 kg, while females stand 52 to 56 cm and weigh 22 to 28 kg (with a ±1 cm height tolerance). Its short-coupled, square frame carries noticeably heavier bone and thicker muscle than its height alone suggests. A strong, relatively short head combines a broad flat skull parallel to a broad, shorter muzzle, an always-black nose, thin close-fitting black-edged lips framed by a 5–6 cm moustache and small beard, dark oval eyes beneath bushy eyebrows, and small, uncropped, high-set triangular ears. Many individuals are naturally short-tailed or born without a tail, though full-tailed pups can appear in the same litter. Outdoors off lead, it characteristically orbits its handler in sweeping semi-circles at a brisk trot and can pivot 180 degrees instantly at any speed. Wrapped in a dry, coarse, tousled ~6 cm outer coat over a dense year-round undercoat in any colour except white—always left completely untrimmed—this playful, adaptable, strong-willed herder is deeply loyal to its household yet intensely protective, requiring experienced leadership, daily work, and pre-breeding KCNJ10 spinocerebellar ataxia DNA testing.",
 
     history:
-      "Forged by the harsh climate, rugged hills, and lean farms of Belgium's Ardennes region, the Bouvier des Ardennes was selected strictly for tough cattle driving—summarized by the traditional Belgian maxim that it *'does not exist to be beautiful, but to be good.'* Beyond dairy cows and sheep, nineteenth-century drovers used these tenacious dogs to move pigs and horses, track deer and wild boar, and assist poachers during both World Wars. On April 27, 1903, Professor Adolphe Reul singled out *Tom* at the Liège Show as the prototype drover's dog; the Society of Liège drafted the first written specifications in 1913 (adopted by Belgium in 1923), and the breed received definitive international acceptance in June 1955 (with international publication in June 1963). Post-World War II farm consolidation nearly wiped the breed out—its last registered Belgian dog vanished around 1976—until dairy colostrum collectors around 1985 and Belgian judge Yves Dambrain tracked down surviving farm dogs across the Ardennes, joined in 1996 by the surprise discovery in northern Flanders of a discreetly preserved working line transplanted there around 1930. Enrolled in North America's Foundation Stock Service in 2024, the breed remains exceptionally rare worldwide.",
+      "Shaped by the cold, hilly farms of Belgium's Ardennes region, the Bouvier des Ardennes was selected strictly for practical livestock work, captured in the traditional Belgian saying that the dog 'does not exist to be beautiful, but to be good.' Beyond dairy cattle and sheep, nineteenth-century drovers relied on these gritty dogs to move pigs and horses as well as track deer and wild boar. In 1903, Professor Adolphe Reul highlighted an exemplary working dog named Tom in Liège; the Society of Liège drafted the first formal breed description in 1913 (adopted nationally in 1923), with international acceptance following in 1955 and international publication in 1963. Post-World War II changes in dairy farming pushed the breed to the brink of disappearance—the last recorded Belgian dog vanished around 1976—until dairy colostrum collectors around 1985 and Belgian specialist Yves Dambrain located surviving working farm dogs across the Ardennes. A further recovery boost came in 1996 with the discovery of a preserved working line in northern Flanders descended from dogs moved there around 1930. Despite growing international interest, including new North American recognition in 2024, the breed remains very rare worldwide.",
 
     originalPurpose:
-      "All-weather Belgian cattle drover and farm guardian bred to round up, drive, and protect dairy cattle, sheep, pigs, and horses—and occasionally track deer and wild boar—across the rugged Ardennes.",
+      "All-weather Belgian cattle drover and farm guardian used to gather, drive, and protect dairy cattle, sheep, pigs, and horses—and occasionally track deer and wild boar—across rugged Ardennes terrain.",
 
     currentRoles: [
-      "Working cattle and sheep herder and vigilant rural farm/estate guardian",
-      "Intense canine-sport competitor in herding trials, obedience, agility, tracking, protection/ring sports, and endurance hiking",
-      "Devoted, adaptable, rustically natural companion strictly for experienced, highly active rural owners"
+      "Working cattle and sheep herder and watchful rural property guardian",
+      "High-drive dog-sport partner in herding competitions, obedience, agility, tracking, protection sports, and endurance hiking",
+      "Devoted, rustic companion strictly for experienced, highly active rural owners"
     ]
   },
 
@@ -133,40 +132,39 @@ export const bouvier_des_ardennes: Breed = {
     },
 
     coatType:
-      "Dry, coarse, tousled rough double coat about 6 cm long across the body (shorter and flatter on the skull, with bushy eyebrows, a 5–6 cm moustache and little beard, shaggy forearms with short rear fringes, thigh breeches, and protective ear-canal hairs) over a very dense, half-length insulating undercoat; NEVER trimmed, clipped, or hand-stripped.",
+      "Dry, coarse, tousled rough double coat about 6 cm long across the body (shorter and flatter on the skull, with bushy eyebrows, a 5–6 cm moustache and small beard, shaggy forearms, thigh breeches, and protective ear-canal hairs) over a very dense half-length undercoat; never trimmed, clipped, or hand-stripped.",
 
     coatLength: "Medium",
 
     coatColors: [
-      "All colours acceptable except white—most often mixtures of grey, black, and fawn hairs (pale to dark grey), brownish, red, straw/fawn, black, sable, or brindle (undercoat harmonizing with topcoat)",
-      "A small white mark on the chest or toe tips is tolerated without being sought; a white coat or white anywhere else is disqualifying"
+      "All colours acceptable except white—commonly mixtures of grey, black, and fawn hairs (pale to dark grey), brownish, red, straw/fawn, black, sable, or brindle, with an undercoat matching the topcoat",
+      "A small white spot on the chest or toe tips is tolerated without being sought; a white coat or white elsewhere is unacceptable"
     ],
 
     sheddingLevel:
-      "Moderate; the resilient rough double coat sheds moderately year-round (releasing mature dead topcoat naturally when full length) and more noticeably seasonally",
+      "Moderate; mature dead outer hairs release naturally at full length alongside regular seasonal undercoat shedding",
 
     droolingLevel:
-      "Low; thin, close-fitting, black-edged lips with firm mouth corners keep drooling minimal (though the 5–6 cm beard retains water after drinking)",
+      "Low; thin, close-fitting, black-edged lips with firm corners keep drooling minimal, though the 5–6 cm beard holds water after drinking",
 
     distinctiveFeatures: [
-      "Short, compact, thick-set square cattle dog (shoulder-to-buttock length ≈ withers height; chest depth ≈ half height) with noticeably heavier bone and musculature than its medium size suggests",
-      "Height at the withers of 56 to 62 cm for males and 52 to 56 cm for females (±1 cm tolerance; outside limits disqualifying)",
-      "Adult weight of 28 to 35 kg for males and 22 to 28 kg for females",
-      "Strong, relatively short head with broad flat skull parallel to a broad, thick, distinctly shorter muzzle, always-black broad nose, thin black-edged lips with 5–6 cm moustache and little beard, and powerful complete scissor or acceptable pincer bite (over/undershot, inverse scissor, wry mouth, missing carnassial/molar, or ≥3 missing teeth disqualifying)",
-      "Dark, medium, slightly oval eyes with black rims beneath bushy eyebrows (yellow or china eyes disqualifying) and uncropped, small, high-set triangular ears—erect pointed preferred (cropped or flat cheek-hugging ears disqualifying)",
-      "Majority naturally short-tailed or born completely tailless (natural bobtail and natural full-tail pups can appear in the same litter; vertical whip or curled tails disqualifying)",
-      "Dry, coarse, tousled ~6-cm weatherproof coat (shorter and flatter on skull) over a dense undercoat in any colour except white—always left completely natural (any trimming or stripping is disqualifying) and judged standing naturally without stacking",
-      "Lively ground-covering trot with instant 180-degree pivot agility and a signature habit of orbiting its off-lead owner in sweeping semi-circles"
+      "Compact, thick-set square build (shoulder-to-buttock length roughly equal to withers height; chest depth about half height) with heavier bone and muscle than its medium height implies",
+      "Withers height of 56 to 62 cm in males and 52 to 56 cm in females (±1 cm tolerance), with adult weights of 28 to 35 kg for males and 22 to 28 kg for females",
+      "Strong, fairly short head with a broad flat skull parallel to a broad, shorter muzzle, always-black nose, 5–6 cm moustache and little beard, and powerful complete scissor or acceptable pincer bite",
+      "Dark, slightly oval medium eyes with black rims beneath bushy eyebrows and small, uncropped, high-set triangular ears (erect pointed preferred)",
+      "Most dogs are naturally short-tailed or tailless, though naturally full-tailed and bobtail puppies can appear in the same litter",
+      "Dry, coarse ~6 cm weatherproof double coat in any colour except white, kept completely natural with zero trimming or hand-stripping",
+      "Lively, ground-covering trot with instant 180-degree pivot agility and a signature habit of orbiting its off-lead owner in sweeping semi-circles"
     ]
   },
 
   temperament: {
     traits: [
-      "Energetic, tireless, playful, curious, agile, and remarkably adaptable—settling readily into varied situations while staying constantly alert and ready to work",
-      "Deeply devoted, affectionate, and responsive with its own family (often displaying a soft, attentive gaze for its owner behind a forbidding exterior) and patient with respectful children",
-      "Obstinate, independent problem-solver that thinks for itself and commits fully to a task—quickly questioning boring, repetitive drills and overwhelming passive or novice owners",
-      "Extremely courageous, assertive, and strongly protective of its people, livestock, and property—wary or imposing toward uninvited strangers unless taught clear neutrality",
-      "Generally sociable with other dogs and household pets when introduced properly and socialized early, though strong cattle-driving and territorial instincts require structured management"
+      "Energetic, tireless, playful, curious, agile, and adaptable—settling readily into changing environments while remaining alert and ready to work",
+      "Deeply loyal, warm, and attentive with its own family and patient with respectful children",
+      "Stubborn, independent thinker that commits wholeheartedly to real tasks yet quickly resists repetitive, pointless drills",
+      "Fearless, assertive, and strongly protective of its family, livestock, and territory—reserved or imposing with uninvited strangers",
+      "Generally able to live peacefully with other dogs and household pets when properly introduced and socialized early, though strong herding and guarding instincts require steady management"
     ],
 
     scores: {
@@ -185,7 +183,7 @@ export const bouvier_des_ardennes: Breed = {
   care: {
     exercise: {
       level:
-        "Very high; a tireless farm cattle drover that is never satisfied by brief neighbourhood strolls or backyard lounging alone—requiring 90 to 120 minutes daily of vigorous off-farm runs, structured training, herding, or demanding canine sports",
+        "Very high; a tireless farm cattle drover rarely satisfied by short neighbourhood walks alone, requiring 90 to 120 minutes daily of brisk running, structured training, herding, or demanding dog sports",
 
       minutesPerDay: {
         min: 90,
@@ -193,10 +191,10 @@ export const bouvier_des_ardennes: Breed = {
       },
 
       activities: [
-        "Livestock herding trials (cattle, sheep, or goats), which best channel its sweeping semi-circle driving instincts",
-        "Demanding working dog sports: obedience, agility, tracking, nosework, mondioring/protection sports, and rally",
-        "Daily rugged countryside trail runs, long hikes, and interactive problem-solving sessions",
-        "Structured rural farm tasks and controlled outdoor play inside a tall, securely fenced yard"
+        "Livestock herding competitions and farm work (cattle, sheep, or goats)",
+        "Structured canine sports such as obedience, agility, tracking, nosework, protection sports, and rally",
+        "Daily rugged trail runs, long countryside hikes, and mentally challenging problem-solving sessions",
+        "Active outdoor play and working tasks within a securely fenced yard"
       ]
     },
 
@@ -204,31 +202,31 @@ export const bouvier_des_ardennes: Breed = {
       level: "Low to moderate",
 
       brushing:
-        "No-fuss rustic maintenance—brush weekly with a stiff bristle or coarse brush to remove dirt and prevent mats (especially in beard, breeches, and behind ears); NEVER trim, clip, or hand-strip the rough coat, which sheds mature dead hair naturally to stay weatherproof.",
+        "Simple rustic upkeep: brush weekly with a stiff bristle or coarse brush to clear dirt and prevent tangles in the beard, breeches, and behind the ears; never trim, clip, or hand-strip the rough coat.",
 
       bathing:
-        "Bathe only occasionally when genuinely muddy or soiled using a mild canine shampoo so natural weather-repelling coat oils stay intact.",
+        "Bathe only occasionally when genuinely muddy, using a mild canine shampoo to preserve the coat's natural weather-repelling oils.",
 
       notes: [
-        "Inspect the uncropped high-set ears periodically for debris or wax while keeping protective natural ear-canal hairs tidy without aggressive plucking unless vet-advised.",
-        "Check round tight paws, thick dark pads, and short inter-pad hair after rocky or muddy fieldwork, and trim strong dark nails regularly.",
-        "Brush teeth several times weekly with canine enzymatic toothpaste and wipe the 5–6 cm beard after wet meals or muddy outings."
+        "Check the uncropped high-set ears regularly for wax or debris while leaving protective ear-canal hairs tidy unless a veterinarian advises otherwise.",
+        "Inspect round tight feet, thick dark pads, and inter-pad hair after rocky or muddy outings, and trim strong dark nails regularly.",
+        "Brush teeth several times weekly with canine toothpaste and wipe the 5–6 cm beard after wet meals or muddy runs."
       ]
     },
 
     training: {
       difficulty:
-        "Moderate to challenging; razor-sharp, focused, and capable of precision competitive work under fair, confident, stimulating leadership, yet stubborn, independent, and deeply protective—unsuited to novice or harsh handlers",
+        "Moderate to challenging; intelligent and capable of sharp competitive work under fair, confident leadership, yet strong-willed, independent, and deeply protective—unsuitable for novice or harsh handlers",
 
       tips: [
-        "Establish firm, fair, consistent discipline early without ever using cruelty or brutality, which this proud, loyal cattle dog will not tolerate.",
-        "Keep training sessions purposeful, varied, and engaging with strong rewards; intelligent Bouviers des Ardennes resist pointless repetition or micromanagement.",
-        "Teach clear boundaries distinguishing friendly guests, neutral passersby, and genuine threats so fearless territorial guarding remains reliable and controlled.",
-        "Give it a consistent daily 'job' (herding, tracking, obedience, or agility)—an unemployed Bouvier des Ardennes invents its own disruptive projects."
+        "Use firm, fair, consistent guidance from puppyhood without ever resorting to harshness or brutality, which this proud cattle dog will resent.",
+        "Keep sessions varied, engaging, and reward-based; an independent working mind tunes out monotonous drills.",
+        "Teach clear social boundaries between welcomed guests, neutral passersby, and genuine threats so guarding instincts stay controlled.",
+        "Provide a reliable daily job—herding, tracking, agility, or obedience—to prevent bored, self-invented habits."
       ],
 
       socialization:
-        "Structured, positive, ongoing puppy socialization with varied people, neutral dogs, livestock/pets, and public environments is vital to channel its strong protective drive into calm, discerning adult confidence."
+        "Early, positive, ongoing exposure to varied people, neutral dogs, livestock, and everyday environments is essential to shape its fearless guarding drive into calm, discerning adult judgement."
     },
 
     livingEnvironment: {
@@ -236,75 +234,75 @@ export const bouvier_des_ardennes: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Cold, damp, four-season, and harsh outdoor climates—its dry ~6-cm tousled outer coat and very dense year-round undercoat were forged in the unforgiving Belgian Ardennes for all-weather outdoor work (provide shade, cool water, and rest in hot summer weather)",
-        "Strongly suited to a working farm or rural/spacious suburban house with a large securely fenced yard and open trail access; cramped city apartments poorly suit its tireless energy and territorial watchfulness",
-        "Despite all-weather outdoor toughness, it thrives emotionally when living closely integrated with its owner and relaxing indoors after work"
+        "Cold, damp, four-season, and harsh outdoor climates—its dry ~6 cm outer coat and dense year-round undercoat were built for all-weather work in the Belgian Ardennes (provide shade, fresh water, and rest in hot weather)",
+        "Best suited to a working farm or rural/spacious suburban home with a large, securely fenced yard and open trail access; small city apartments poorly match its stamina and territorial alertness",
+        "Despite its outdoor toughness, it thrives emotionally when living closely with its owner and resting indoors after work"
       ],
 
       aloneTimeTolerance:
-        "Low to moderate; an active, busy-minded working dog that settles quietly indoors after thorough employment, but grows destructive or overly territorial if left bored and isolated."
+        "Low to moderate; settles calmly indoors once thoroughly exercised and mentally worked, but can become restless, destructive, or overly territorial if left bored and isolated."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced active medium-to-large working dog food (commercial or veterinarian-formulated) matched to life stage (puppy, adult, or senior) and daily workload.",
+      "Complete, balanced active medium-to-large working dog diet (commercial or veterinarian-formulated) matched to life stage and daily workload.",
 
     feedingFrequency: {
       puppy:
-        "Three measured meals daily until roughly six months of age on a controlled growth formula supporting steady heavy-boned hip and elbow maturation.",
+        "Three measured meals daily until about six months of age on a controlled-growth formula supporting steady bone and joint development.",
       adult:
-        "Two measured meals daily on a consistent schedule to fuel high endurance muscle and lower deep-chested bloat (GDV) risk.",
+        "Two measured meals daily on a consistent schedule to fuel working endurance and help reduce deep-chested bloat (GDV) risk.",
       senior:
-        "Two smaller portion-controlled meals daily calibrated for lower senior metabolism and joint longevity."
+        "Two portion-controlled meals daily adjusted for slower senior metabolism and joint comfort."
     },
 
     guidelines:
-      "Feed accurately measured rations keeping this compact, heavily muscled 22-to-35-kg cattle dog strictly fit and lean—excess weight accelerates hip and elbow wear. Because its broad chest descends to elbow level (half its withers height), split adult rations into two daily meals and enforce 60 to 90 minutes of calm rest before and after strenuous work. Keep clean fresh water continuously available.",
+      "Measure portions carefully to keep this compact, heavily muscled 22 to 35 kg dog lean and fit, as excess weight increases hip and elbow strain. Split adult rations into two daily meals and allow 60 to 90 minutes of calm rest before and after strenuous work. Provide fresh water at all times.",
 
     considerations: [
-      "Prioritize controlled puppy growth nutrition to protect developing hips and elbows in this heavy-boned working breed.",
-      "Adjust calories seasonally between heavy herding/sport days and quieter rest weeks.",
-      "Transition gradually between diet formulas over five to seven days."
+      "Choose controlled-growth puppy nutrition to support healthy hip and elbow maturation in this heavy-boned breed.",
+      "Adjust calorie intake between heavy working or sport days and lighter rest periods.",
+      "Transition gradually between diets over five to seven days."
     ],
 
     note:
-      "Exact daily gram portions differ substantially between a 22-kg companion female and a hard-working 35-kg male. Consult a veterinarian to establish exact daily rations."
+      "Daily calorie needs vary widely between a 22 kg companion female and an active 35 kg working male; consult a veterinarian for tailored portions."
   },
 
   health: {
     overview:
-      "Built as a rugged, no-nonsense Belgian cattle dog with an average life expectancy of 11 to 14 years, the Bouvier des Ardennes nonetheless faces two critical, scientifically documented genetic challenges stemming directly from its dramatic post-World War II near-extinction: (1) Spinocerebellar Ataxia (`SDCA1` / `SAMS`; *KCNJ10* `c.986T>C`, `p.Leu329Pro`) — a landmark 2022–2023 peer-reviewed Ghent University and University of Liège study confirmed that the exact autosomal-recessive *KCNJ10* potassium-channel missense variant responsible for Spongy Degeneration with Cerebellar Ataxia 1 (`SDCA1`) and `SAMS` in Belgian Malinois also causes fatal early-onset spinocerebellar ataxia in Bouviers des Ardennes (signs starting at 6 to 10 weeks—severe intention tremors, hypermetric ataxia, absent reflexes, progression to nonambulatory status and euthanasia by 8 weeks to under 11 months). Crucially, screening of 63 healthy unrelated Bouviers des Ardennes revealed a 15% mutant allele frequency, making *KCNJ10* (`SDCA1`) DNA testing an urgent pre-breeding priority (while keeping healthy carriers in thoughtful outcross matings to clear dogs so genetic diversity is not further narrowed); (2) Severe Bottleneck & Compromised Genetic Diversity — a 2016 KU Leuven genealogical and microsatellite study of 23 Belgian dog breeds documented inbreeding coefficients up to 44.7% (`F ≈ 0.45` in Bouvier des Ardennes, among the most inbred native Belgian breeds), making careful outcrossing and pedigree diversity management essential; (3) Hip Dysplasia (`HD`) & Elbow Dysplasia (`ED`) — core radiographic orthopaedic screenings recommended for this heavy-boned 22-to-35-kg working dog; and (4) Natural Bobtail (*brachyury*) Breeding Caution & General Working Precautions — because the breed carries natural bobtail genetics (full and bobtail pups in the same litter), breeders should avoid mating two natural bobtails together where homozygous embryonic lethality applies, alongside standard deep-chested bloat (GDV) feeding hygiene and periodic ear checks.",
+      "Although built as a hardy, all-weather working dog with a typical lifespan of 11 to 14 years, the Bouvier des Ardennes faces two well-documented genetic priorities linked to its severe post-World War II population bottleneck: (1) Spinocerebellar Ataxia (SDCA1 / SAMS; KCNJ10 c.986T>C, p.Leu329Pro) — a peer-reviewed Belgian veterinary genetics study published in 2023 confirmed that the same autosomal-recessive KCNJ10 missense variant seen in Belgian Malinois causes fatal early-onset spinocerebellar ataxia in Bouvier des Ardennes puppies (signs starting at 6 to 10 weeks, progressing to nonambulatory status and euthanasia between 8 weeks and under 11 months). Testing of 63 healthy dogs revealed a 15% mutant allele frequency, making pre-breeding KCNJ10 DNA testing essential (while pairing healthy carriers thoughtfully with clear mates so genetic diversity is preserved); (2) Narrow Genetic Diversity — a 2016 Belgian study of 23 breeds found an average inbreeding coefficient of 44.7% and a realised effective population size of 3.2 in the Bouvier des Ardennes, the highest inbreeding among all 23 breeds examined, underscoring the need for careful outcross pedigree planning; (3) Hip and Elbow Dysplasia — key radiographic joint evaluations recommended for this compact, heavy-boned 22 to 35 kg working dog; and (4) Natural Bobtail Breeding Caution & Routine Working Care — avoid mating two natural bobtails together where homozygous embryonic lethality applies, and follow routine deep-chested bloat (GDV) feeding precautions and periodic ear checks.",
 
     commonConditions: [
-      "Spinocerebellar Ataxia (`SDCA1` / `SAMS`; *KCNJ10* `c.986T>C`, `p.Leu329Pro`) — scientifically proven fatal autosomal-recessive juvenile neurological disorder (onset 6–10 weeks, cerebellar spongy degeneration and demyelinating myelopathy) with a 15% mutant allele frequency documented in 63 healthy Bouviers des Ardennes in a 2022–2023 Belgian study; fully preventable via pre-breeding DNA screening",
-      "Severely compromised genetic diversity / post-WWII founder bottleneck — documented in a 2016 Belgian 23-breed genomic/pedigree study (inbreeding reaching ~45% in the breed), requiring careful outcross mate selection",
-      "Hip dysplasia (`HD`) and elbow dysplasia (`ED`) — key radiographic orthopaedic screening priorities for this compact, heavy-boned 22-to-35-kg working cattle dog",
-      "Natural bobtail (*brachyury*) breeding management (avoid mating two natural bobtails together to prevent homozygous embryonic lethality) and general deep-chested bloat (GDV) feeding precautions"
+      "Spinocerebellar Ataxia (SDCA1 / SAMS; KCNJ10 c.986T>C, p.Leu329Pro) — scientifically established fatal autosomal-recessive juvenile neurological disorder (onset 6–10 weeks) documented with a 15% mutant allele frequency in 63 healthy dogs; preventable through pre-breeding DNA screening",
+      "Severely reduced genetic diversity / post-WWII bottleneck — scientifically documented in a 2016 Belgian 23-breed study showing 44.7% average inbreeding and an effective population size of 3.2, requiring careful outcross mate selection",
+      "Hip dysplasia and elbow dysplasia — recommended radiographic orthopaedic screening priorities for this heavy-boned 22 to 35 kg working breed",
+      "Natural bobtail breeding precaution (avoid bobtail-to-bobtail matings to prevent homozygous embryonic lethality) and general deep-chested bloat (GDV) feeding hygiene"
     ],
 
     preventiveCare: [
-      "Verify documented pre-breeding health clearances for both parents: *KCNJ10* (`SDCA1` / `SAMS`) spinocerebellar ataxia DNA test (never mate two carriers together), radiographic hip dysplasia (`HD`) and elbow dysplasia (`ED`) evaluations, and careful low-inbreeding pedigree planning.",
-      "Follow split-meal bloat (GDV) feeding precautions (two daily adult meals with calm pre- and post-meal rest), keep adults strictly lean, and feed controlled growth nutrition during puppyhood.",
-      "Inspect uncropped ears, dark paws, and thick rough coat after rugged outdoor work, brush weekly without ever trimming/stripping, and brush teeth several times weekly.",
-      "Maintain core vaccinations, year-round parasite prevention, and annual veterinary wellness and orthopaedic evaluations."
+      "Confirm documented parent health clearances before acquiring a puppy: KCNJ10 (SDCA1 / SAMS) DNA test (never mating two carriers), radiographic hip and elbow evaluations, and low-inbreeding pedigree planning.",
+      "Use split-meal bloat (GDV) feeding precautions (two daily adult meals with calm rest before and after exercise), maintain a lean body condition, and feed controlled-growth puppy nutrition.",
+      "Inspect uncropped ears, dark paws, and coarse coat after outdoor work, brush weekly without trimming or stripping, and brush teeth several times a week.",
+      "Keep core vaccinations, year-round parasite prevention, and annual veterinary wellness and orthopaedic checks up to date."
     ],
 
     recommendedScreenings: [
-      "Spinocerebellar Ataxia (`SDCA1` / `SAMS`; *KCNJ10* `c.986T>C`) DNA test prior to breeding (urgent breed-specific genetic priority — 15% allele frequency documented in 2022–2023 study)",
-      "Radiographic hip dysplasia (`HD`) evaluation prior to breeding",
-      "Radiographic elbow dysplasia (`ED`) evaluation prior to breeding",
-      "Pedigree inbreeding / genetic-diversity assessment prior to breeding (critical given documented ~45% historical inbreeding in Belgian populations) and optional specialist eye examination"
+      "Spinocerebellar Ataxia (SDCA1 / SAMS; KCNJ10 c.986T>C) DNA test prior to breeding (top documented breed-specific genetic priority)",
+      "Radiographic hip dysplasia evaluation prior to breeding",
+      "Radiographic elbow dysplasia evaluation prior to breeding",
+      "Pedigree inbreeding and genetic-diversity assessment prior to breeding (critical given 44.7% documented historical inbreeding) plus optional specialist eye examination"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental checks to keep the powerful jaws and complete scissor or pincer bite healthy.",
+      "Brush teeth several times weekly with canine enzymatic toothpaste and schedule regular veterinary dental checks to protect the powerful jaws and complete bite.",
 
     earCare:
-      "Check the high-set, uncropped triangular ears periodically for dirt, wax, or irritation, keeping protective natural ear-canal hair tidy and dry after wet weather.",
+      "Inspect the high-set, uncropped triangular ears regularly for dirt, wax, or redness, keeping protective ear-canal hairs tidy and dry after wet outdoor work.",
 
     skinCare:
-      "Brush the dry, coarse ~6-cm tousled double coat weekly to remove dirt and prevent tangles behind ears or in breeches, bathe only occasionally, and never shave, clip, or hand-strip the natural coat."
+      "Brush the dry, coarse ~6 cm double coat weekly to clear debris and prevent tangles behind the ears or in the breeches, bathe only occasionally, and never shave, clip, or hand-strip the natural coat."
   },
 
   suitability: {
@@ -315,31 +313,31 @@ export const bouvier_des_ardennes: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Experienced, confident, consistent working-dog handlers living on a farm or in a rural/spacious suburban home with a large fenced property",
-      "Active owners and outdoorsy families (with respectful older children) ready to provide 90 to 120 minutes daily of herding, tracking, agility, or rugged trail work",
-      "Enthusiasts drawn to rare, no-nonsense, low-grooming all-weather Belgian cattle dogs with fierce loyalty and independent intelligence"
+      "Experienced, confident, consistent working-dog handlers living on a farm or in a rural or spacious suburban home with a large fenced yard",
+      "Active owners and outdoorsy families with respectful older children ready to provide 90 to 120 minutes daily of herding, tracking, agility, or rugged trail work",
+      "People seeking a rare, low-grooming, all-weather Belgian cattle dog with fierce loyalty and independent intelligence"
     ],
 
     notIdealFor: [
-      "First-time, passive, or casual pet owners expecting a dog satisfied by short neighborhood walks or backyard lounging",
+      "First-time, passive, or casual owners expecting a dog content with short neighbourhood walks or backyard lounging",
       "City apartment dwellers or owners uncomfortable managing strong territorial guarding and stubborn problem-solving",
-      "Households unable to invest in thorough early socialization, ongoing structured training, and careful *KCNJ10* DNA-screened breeder selection"
+      "Households unable to commit to thorough early socialization, ongoing structured training, and careful KCNJ10 DNA-screened breeder selection"
     ]
   },
 
   funFacts: [
-    "Traditional Belgian drovers summed up the Bouvier des Ardennes in one blunt motto: *'This dog does not exist to be beautiful, but to be good'*—and even today, show judges must evaluate it standing completely naturally, with zero stacking, physical posing, trimming, or hand-stripping.",
-    "Off-leash, a Bouvier des Ardennes betrays its centuries of cattle-driving ancestry by trotting behind its owner in sweeping semi-circles—and despite rarely galloping, it can execute an instant 180-degree spin at any speed to head off a bolting cow.",
-    "Believed extinct in Belgian studbooks by 1976 after post-World War II farm declines, the breed was dramatically rescued twice: first around 1985 when dairy colostrum collectors spotted surviving Ardennes farm dogs, and again in 1996 when authorities discovered a secret working line transplanted to northern Flanders around 1930.",
-    "Natural bobtail genetics run deep in the breed: a single Bouvier des Ardennes litter can contain puppies born completely tailless, naturally short-tailed, and full-tailed side by side.",
-    "In 2022–2023, Belgian veterinary geneticists discovered that hereditary spinocerebellar ataxia in Bouviers des Ardennes is caused by the exact same *KCNJ10* (`c.986T>C`) mutation as Belgian Malinois `SDCA1`—at a 15% allele frequency among 63 tested healthy dogs—giving breeders a decisive DNA test to prevent affected puppies."
+    "Traditional Belgian drovers summed up the Bouvier des Ardennes in one blunt saying: 'This dog does not exist to be beautiful, but to be good'—and breed evaluators still assess it standing completely naturally, with zero physical posing, trimming, or hand-stripping.",
+    "Off lead, a Bouvier des Ardennes reveals its cattle-driving heritage by trotting around its owner in sweeping semi-circles and can execute an instant 180-degree spin from any speed.",
+    "Thought lost from Belgian breeding records by 1976 after post-World War II farming shifts, the breed was saved twice: around 1985 when dairy colostrum collectors spotted surviving Ardennes farm dogs, and again in 1996 when a hidden working line transplanted to northern Flanders around 1930 was rediscovered.",
+    "Natural bobtail genetics are common in the breed, so a single litter can include puppies born completely tailless, naturally short-tailed, and full-tailed side by side.",
+    "In 2022–2023, Belgian veterinary geneticists proved that juvenile spinocerebellar ataxia in Bouviers des Ardennes stems from the exact same KCNJ10 (c.986T>C) variant found in Belgian Malinois—occurring at a 15% allele frequency among 63 healthy dogs tested—giving breeders a direct DNA test to prevent affected litters."
   ],
 
   faq: [
     {
       question: "What is a Bouvier des Ardennes?",
       answer:
-        "The Bouvier des Ardennes ('cow herder of the Ardennes') is a rare, stocky, medium-sized rough-coated Belgian cattle dog bred to drive and guard livestock across the harsh Ardennes hills—celebrated for its completely natural unclipped ~6-cm coat, tireless stamina, fearless guarding courage, and devoted family loyalty."
+        "The Bouvier des Ardennes is a rare, stocky, medium-sized rough-coated Belgian cattle dog originally bred to drive and guard livestock in the harsh Ardennes hills. It is known for its completely natural, untrimmed ~6 cm coat, tireless endurance, fearless guarding instinct, and devoted loyalty."
     },
     {
       question: "How tall and heavy is a Bouvier des Ardennes?",
@@ -349,36 +347,36 @@ export const bouvier_des_ardennes: Breed = {
     {
       question: "How long does a Bouvier des Ardennes live?",
       answer:
-        "Hardy and ruggedly built, the Bouvier des Ardennes has an average life expectancy of 11 to 14 years with lean nutrition, daily working activity, and DNA-screened parentage."
+        "With lean nutrition, daily working activity, and DNA-screened parentage, the Bouvier des Ardennes typically lives 11 to 14 years."
     },
     {
       question:
         "Can a Bouvier des Ardennes live in an apartment or with first-time owners?",
       answer:
-        "Generally no. This intense, stubborn, strongly territorial working cattle dog is not satisfied by casual neighborhood walks and needs 90 to 120 minutes daily of meaningful physical and mental work, firm fair discipline, and thorough socialization—fitting an experienced, active rural or suburban owner with a large fenced yard."
+        "Generally no. This energetic, stubborn, strongly territorial working cattle dog needs 90 to 120 minutes daily of meaningful physical and mental work, firm fair leadership, and thorough socialization—suiting an experienced, active rural or spacious suburban owner with a large fenced yard."
     },
     {
       question:
         "How much grooming and shedding should I expect from a Bouvier des Ardennes?",
       answer:
-        "Grooming is straightforward and intentionally rustic: brush the dry, coarse ~6-cm double coat weekly to remove dirt and prevent tangles, and bathe only occasionally when muddy. Unlike many wirehaired breeds, it must NEVER be trimmed, clipped, or hand-stripped—dead outer coat sheds out naturally."
+        "Grooming is simple and intentionally rustic: brush the dry, coarse ~6 cm double coat weekly to remove dirt and prevent tangles, and bathe only occasionally when muddy. It must never be trimmed, clipped, or hand-stripped, as dead outer hair sheds naturally."
     },
     {
       question:
         "Are Bouviers des Ardennes good with children, other pets, and training?",
       answer:
-        "They are affectionate, playful, and patient with respectful family children and settle well with other pets when properly introduced and socialized early, though strongly protective toward uninvited strangers. Smart and capable of sharp competitive focus, they question repetitive micromanagement and require firm, fair, cruelty-free training."
+        "They are affectionate, playful, and patient with respectful family children and generally settle well with other pets when properly introduced and socialized early, though they are strongly protective toward uninvited strangers. Smart and capable of sharp focus, they resist monotonous drills and respond best to firm, fair, cruelty-free training."
     },
     {
       question:
         "How is a Bouvier des Ardennes different from a Bouvier des Flandres?",
       answer:
-        "Although both are rough-coated Belgian cattle dogs, the Bouvier des Ardennes is smaller (52 to 62 cm and 22 to 35 kg), lighter-coated (~6 cm, shorter and flatter on the skull, never sculpted or hand-stripped), naturally uncropped with erect pointed ears preferred, and far rarer—whereas the Bouvier des Flandres is taller, heavier, carries a profuse sculpted shaggy coat, and has drop ears."
+        "Both are rough-coated Belgian cattle dogs, but the Bouvier des Ardennes is smaller (52 to 62 cm and 22 to 35 kg), carries a lighter ~6 cm unclipped coat (shorter and flatter on the skull, never sculpted or hand-stripped), prefers natural uncropped erect ears, and is far rarer—whereas the Bouvier des Flandres is taller, heavier, carries a profuse sculpted shaggy coat, and has drop ears."
     },
     {
       question: "What are the main health concerns for a Bouvier des Ardennes?",
       answer:
-        "The top documented priority is autosomal-recessive Spinocerebellar Ataxia (`SDCA1` / `SAMS`; *KCNJ10* `c.986T>C`), which showed a 15% allele frequency in a 2022–2023 Belgian study and is fully preventable via pre-breeding DNA testing. Other key priorities include narrow genetic diversity from its post-WWII bottleneck (historical inbreeding reaching ~45%), radiographic hip and elbow dysplasia screening, avoiding bobtail-to-bobtail matings, and deep-chested bloat (GDV) feeding hygiene."
+        "The top documented genetic priority is autosomal-recessive Spinocerebellar Ataxia (SDCA1 / SAMS; KCNJ10 c.986T>C), which showed a 15% allele frequency in a Belgian study of 63 healthy dogs and is preventable through pre-breeding DNA testing. Other key priorities are managing narrow genetic diversity (44.7% historical inbreeding), radiographic hip and elbow screening, avoiding bobtail-to-bobtail matings, and deep-chested bloat (GDV) feeding hygiene."
     }
   ],
 
@@ -391,6 +389,8 @@ export const bouvier_des_ardennes: Breed = {
     "royal-canin-bouvier-des-ardennes",
     "pmc-stee-2023-bouvier-des-ardennes-kcnj10-sca",
     "pubmed-wijnrocx-2016-belgian-dog-breeds-diversity",
+    "natureserve-canis-lupus-familiaris",
+    "the-dog-api",
     "wikimedia-bouvier-des-ardennes-rebo",
     "wikimedia-bouvier-des-ardennes-tallinn-tomasina",
     "wikimedia-bouvier-des-ardennes-fawn-canarian"
@@ -398,29 +398,44 @@ export const bouvier_des_ardennes: Breed = {
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
-      note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Taxon: Canis lupus familiaris (ITIS TSN 726821)"
+        }
+      ],
+      verifiedOn: "2026-12-15",
+      note: "Verified domestic dog scientific taxonomy via NatureServe Explorer / ITIS."
     },
 
     alternateNames: {
       reliability: "official_standard",
       sources: [
         {
+          id: "fci-bouvier-des-ardennes-official-standard",
+          role: "verified",
+          locator: "FCI-Standard N° 171"
+        },
+        {
           id: "fci-bouvier-des-ardennes-nomenclature",
           role: "verified",
-          locator: "Official multilingual names: BOUVIER DES ARDENNES (EN/FR), ARDENNEN-TREIBHUND (DE), BOYERO DE LAS ARDENAS (ES)."
+          locator: "Official multilingual names (EN/FR/DE/ES)"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names: Ardennes Cattle Dog"
         },
         {
           id: "wikimedia-bouvier-des-ardennes-fawn-canarian",
           role: "cited",
-          locator: "Uses common English translation 'Ardennes Cattle Dog'."
+          locator: "Common English name: Ardennes Cattle Dog"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note: "Verified from FCI Nomenclature No. 171 alongside common English ('Ardennes Cattle Dog') and Italian ('Bovaro delle Ardenne') names."
+      verifiedOn: "2026-12-15",
+      note: "Verified from FCI Nomenclature N° 171 and corroborated by The Dog API."
     },
 
     group: {
@@ -429,17 +444,21 @@ export const bouvier_des_ardennes: Breed = {
         {
           id: "fci-bouvier-des-ardennes-official-standard",
           role: "verified",
-          locator: "FCI-CLASSIFICATION: Group 1 Sheep and cattle dogs (except Swiss cattle dogs); Section 2 Cattle dogs; With working trial."
+          locator: "FCI Classification: Group 1 Sheep and cattle dogs; Section 2 Cattle dogs"
         },
         {
           id: "akc-bouvier-des-ardennes-breed-profile",
           role: "verified",
-          locator: "AKC Foundation Stock Service (recorded since 2024)."
+          locator: "AKC Foundation Stock Service (2024)"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.breed_group: Herding"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     origin: {
@@ -448,16 +467,21 @@ export const bouvier_des_ardennes: Breed = {
         {
           id: "fci-bouvier-des-ardennes-official-standard",
           role: "verified",
-          locator: "ORIGIN: Belgium; Ardennes region and Province of Liège."
+          locator: "Origin: Belgium (Ardennes region)"
         },
         {
           id: "fci-bouvier-des-ardennes-nomenclature",
           role: "verified",
-          locator: "Country of origin of the breed: BELGIUM."
+          locator: "Country of origin: BELGIUM"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.origin: Ardennes region, Belgium"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note: "Country (Belgium) and Ardennes / Liège regional origin verified directly from FCI Standard No. 171 and Nomenclature No. 171."
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     overview: {
@@ -466,27 +490,36 @@ export const bouvier_des_ardennes: Breed = {
         {
           id: "fci-bouvier-des-ardennes-official-standard",
           role: "verified",
-          locator: "BRIEF HISTORICAL SUMMARY (Ardennes cowdog, 19th-century cattle/sheep/pig/horse droving & deer/wild-boar tracking, April 27, 1903 'Tom' discovery by Prof. Reul, 1913 Society of Liège standard, 1923 adoption, June 16, 1963 FCI publication, ~1985 colostrum-collection rediscovery, 1996 northern Flanders 1930-line discovery), GENERAL APPEARANCE (short compact thick-set square, natural stance without stacking), COAT, COLOUR (all except white), SIZE AND WEIGHT (56–62 / 52–56 cm; 28–35 / 22–28 kg)."
+          locator: "Brief Historical Summary, General Appearance, Coat, Size and Weight"
         },
         {
           id: "fci-bouvier-des-ardennes-nomenclature",
           role: "verified",
-          locator: "Definitive FCI acceptance date: 1955-06-13; valid official standard 2000-10-25."
+          locator: "Nomenclature N° 171"
         },
         {
           id: "scc-bouvier-des-ardennes-profile",
           role: "verified",
-          locator: "~1976 last Belgian studbook dog; Yves Dambrain farm reconstruction; Belgian maxim 'does not exist to be beautiful, but to be good'."
+          locator: "Historique & Yves Dambrain reconstruction"
+        },
+        {
+          id: "skk-bouvier-des-ardennes-profile",
+          role: "verified",
+          locator: "Historik (1913, 1963, northern Flanders recovery)"
         },
         {
           id: "akc-bouvier-des-ardennes-breed-profile",
           role: "verified",
-          locator: "AKC Foundation Stock Service recording since 2024; full/bobtail same-litter pups; no hand-stripping."
+          locator: "2024 AKC FSS recognition"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description & breed.history"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "Synthesized in original prose from FCI Standard No. 171, FCI Nomenclature No. 171, AKC FSS, SCC, SKK, and Royal Canin."
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     physical: {
@@ -495,17 +528,16 @@ export const bouvier_des_ardennes: Breed = {
         {
           id: "fci-bouvier-des-ardennes-official-standard",
           role: "verified",
-          locator: "Short compact thick-set square build (length ≈ withers height, chest depth ≈ half height, heavier bone than size suggests), broad flat skull parallel to shorter thick muzzle, black nose, thin black-edged lips with 5–6 cm moustache/beard, complete scissor/pincer bite (over/undershot/wry/carnassial-missing/≥3 teeth DQ), dark slightly oval eyes (yellow/china DQ), uncropped high-set small triangular erect ears preferred (cropped/flat DQ), majority short-tailed or naturally tailless (whip/curled DQ), lively trot with instant spin and off-lead sweeping semi-circles, dry coarse tousled ~6 cm coat over dense half-length undercoat (all trimming DQ), all colours except white (white DQ), height 56–62 / 52–56 cm (±1 cm), weight 28–35 / 22–28 kg."
+          locator: "General Appearance, Proportions, Head, Body, Gait, Coat, Colour, Size and Weight"
         },
         {
-          id: "akc-bouvier-des-ardennes-breed-profile",
+          id: "skk-bouvier-des-ardennes-profile",
           role: "verified",
-          locator: "Corroborates natural unstripped ~6 cm rough coat, same-litter full/bobtail pups, and wide colour range."
+          locator: "Storlek och utseende"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "All anatomical proportions, no-trimming/natural-stance rules, disqualifications, and metric measurements follow FCI Standard No. 171 (2000/2002)."
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     "physical.height": {
@@ -514,17 +546,21 @@ export const bouvier_des_ardennes: Breed = {
         {
           id: "fci-bouvier-des-ardennes-official-standard",
           role: "verified",
-          locator: "SIZE AND WEIGHT: Height at withers: 56–62 cm for males; 52–56 cm for females (±1 cm tolerance)."
+          locator: "Size and Weight: Males 56–62 cm; Females 52–56 cm (±1 cm)"
         },
         {
           id: "skk-bouvier-des-ardennes-profile",
           role: "verified",
-          locator: "Mankhöjd för hanar är 56–62 cm och tikar 52–56 cm."
+          locator: "Mankhöjd: hanar 56–62 cm, tikar 52–56 cm"
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.height.metric"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "Preserved verbatim in published unit of centimetres (males 56 to 62 cm, females 52 to 56 cm) from FCI Standard No. 171 and SKK."
+      verifiedOn: "2026-12-15",
+      note: "Preserved in published centimetres per FCI Standard N° 171 (males 56–62 cm, females 52–56 cm); The Dog API conflicts slightly on male upper height (56–61 cm)."
     },
 
     "physical.weight": {
@@ -533,17 +569,21 @@ export const bouvier_des_ardennes: Breed = {
         {
           id: "fci-bouvier-des-ardennes-official-standard",
           role: "verified",
-          locator: "SIZE AND WEIGHT: Weight: 28–35 kg for males; 22–28 kg for females."
+          locator: "Size and Weight: Males 28–35 kg; Females 22–28 kg"
         },
         {
           id: "skk-bouvier-des-ardennes-profile",
           role: "verified",
-          locator: "Vikten för hanar är 28–35 kg och tikar 22–28 kg."
+          locator: "Vikt: hanar 28–35 kg, tikar 22–28 kg"
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.weight.metric"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "Preserved verbatim in published unit of kilograms (males 28 to 35 kg, females 22 to 28 kg) from FCI Standard No. 171 and SKK."
+      verifiedOn: "2026-12-15",
+      note: "Preserved in published kilograms per FCI Standard N° 171 (males 28–35 kg, females 22–28 kg); The Dog API conflicts by listing 27–34 kg for males and 23–29 kg for females."
     },
 
     "physical.lifespanYears": {
@@ -552,24 +592,57 @@ export const bouvier_des_ardennes: Breed = {
         {
           id: "royal-canin-bouvier-des-ardennes",
           role: "verified",
-          locator: "Breed specifics: Avg life expectancy: 11–14 years."
+          locator: "Breed specifics: Avg life expectancy 11–14 years"
+        },
+        {
+          id: "akc-bouvier-des-ardennes-breed-profile",
+          role: "conflicting",
+          locator: "Life Expectancy: 12–16 years"
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.life_span: 10–12 years"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note: "Verified from FCI-partner Royal Canin breed profile (11–14 years)."
+      verifiedOn: "2026-12-15",
+      note: "Royal Canin reports 11–14 years; AKC lists 12–16 years and The Dog API lists 10–12 years."
+    },
+
+    "physical.coatColors": {
+      reliability: "official_standard",
+      sources: [
+        {
+          id: "fci-bouvier-des-ardennes-official-standard",
+          role: "verified",
+          locator: "Coat: Colour (all colours acceptable except white)"
+        },
+        {
+          id: "skk-bouvier-des-ardennes-profile",
+          role: "verified",
+          locator: "Alla färger förekommer utom vitt"
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "GET /breeds/{id}/colours"
+        }
+      ],
+      verifiedOn: "2026-12-15",
+      note: "Excluded The Dog API's generic 17-colour species list (which includes prohibited white); FCI allows all colours except white."
     },
 
     "physical.sheddingLevel": {
-      reliability: "reliable_source",
+      reliability: "estimate",
       sources: [
         {
-          id: "akc-bouvier-des-ardennes-breed-profile",
-          role: "verified",
-          locator: "Grooming: Dead topcoat roots shed naturally when reaching full length; weekly brushing removes loose hair without hand-stripping."
+          id: "fci-bouvier-des-ardennes-official-standard",
+          role: "cited",
+          locator: "Coat: dry coarse outer coat over very dense year-round undercoat"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note: null
+      verifiedOn: null,
+      note: "Editorial estimate based on the rough double coat with dense seasonal undercoat."
     },
 
     "physical.droolingLevel": {
@@ -578,11 +651,11 @@ export const bouvier_des_ardennes: Breed = {
         {
           id: "fci-bouvier-des-ardennes-official-standard",
           role: "verified",
-          locator: "Lips: Thin, close-fitting, always with black edges; corner of the mouth must not be slack."
+          locator: "Lips: thin, close-fitting, always with black edges; firm mouth corners"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note: "Thin, close-fitting lips with firm corners keep drooling minimal (bearded chin holds water after drinking)."
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     "temperament.traits": {
@@ -591,26 +664,26 @@ export const bouvier_des_ardennes: Breed = {
         {
           id: "fci-bouvier-des-ardennes-official-standard",
           role: "verified",
-          locator: "BEHAVIOUR/TEMPERAMENT: Much endurance and energy; playful, curious, agile, sociable, adaptable; obstinate and extremely courageous defending its people, belongings, and territory; aggressive or nervous disqualified."
-        },
-        {
-          id: "akc-bouvier-des-ardennes-breed-profile",
-          role: "verified",
-          locator: "Passionate livestock worker, patient yet stubborn independent problem-solver, strong property/master protection requiring early socialization and firm fair cruelty-free discipline."
+          locator: "Behaviour / Temperament"
         },
         {
           id: "royal-canin-bouvier-des-ardennes",
           role: "verified",
-          locator: "Loving attentive family companion; patient with children and other pets when properly introduced; great guard dog."
+          locator: "Breed specifics & About"
         },
         {
           id: "skk-bouvier-des-ardennes-profile",
           role: "verified",
-          locator: "Strong territorial/flock guarding demanding a knowledgeable, consistent, responsible owner."
+          locator: "Egenskaper och mentalitet"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.temperament"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note: null
+      verifiedOn: "2026-12-15",
+      note: "Corroborated across FCI, Royal Canin, SKK, and The Dog API."
     },
 
     "temperament.scores": {
@@ -619,32 +692,26 @@ export const bouvier_des_ardennes: Breed = {
         {
           id: "fci-bouvier-des-ardennes-official-standard",
           role: "cited",
-          locator: "Extremely courageous defender, obstinate, energetic, playful, adaptable"
+          locator: "Behaviour / Temperament"
         },
         {
-          id: "akc-bouvier-des-ardennes-breed-profile",
+          id: "skk-bouvier-des-ardennes-profile",
           role: "cited",
-          locator: "High intensity working energy, strong territorial guarding, independent problem solver, sharp training focus"
+          locator: "Egenskaper och mentalitet"
         },
         {
           id: "royal-canin-bouvier-des-ardennes",
           role: "cited",
-          locator: "Patient with children and pets when introduced properly"
+          locator: "Breed specifics"
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial 1–5 estimates reflecting maximum territorial protectiveness and working energy, strong independent problem-solving, low stranger openness, and loyal family devotion."
+      note: "Editorial 1–5 scores reflecting high working energy, strong territorial guarding, independent problem-solving, and family loyalty."
     },
 
     care: {
       reliability: "general_guidance",
       sources: [
-        {
-          id: "akc-bouvier-des-ardennes-breed-profile",
-          role: "cited",
-          locator: "High working exercise (not satisfied by neighborhood walks alone), weekly brushing, occasional baths, NEVER hand-strip, firm fair cruelty-free training, early socialization"
-        },
         {
           id: "scc-bouvier-des-ardennes-profile",
           role: "cited",
@@ -653,29 +720,33 @@ export const bouvier_des_ardennes: Breed = {
         {
           id: "skk-bouvier-des-ardennes-profile",
           role: "cited",
-          locator: "Easy-care weatherproof coat, experienced consistent owner needed"
+          locator: "Skötsel & Om du funderar på bouvier des ardennes"
+        },
+        {
+          id: "akc-bouvier-des-ardennes-breed-profile",
+          role: "cited",
+          locator: "Working exercise, grooming, and training guidance"
         }
       ],
       verifiedOn: null,
-      note:
-        "General working Belgian cattle-dog care balancing high daily mental/physical work with simple natural coat upkeep (never trimmed/stripped) and structured socialization."
+      note: "General working cattle-dog care guidance."
     },
 
     "care.exercise.level": {
       reliability: "reliable_source",
       sources: [
         {
-          id: "akc-bouvier-des-ardennes-breed-profile",
-          role: "verified",
-          locator: "Exercise: Tireless farm hustler generally not satisfied by neighborhood walks, backyard roaming, or fetch alone; needs free runs, daily training, and sports."
-        },
-        {
           id: "skk-bouvier-des-ardennes-profile",
           role: "verified",
-          locator: "High activity rating; energetic demanding cattle herder needing regular physical and mental stimulation."
+          locator: "Om du funderar på bouvier des ardennes (active family, regular physical and mental stimulation)"
+        },
+        {
+          id: "akc-bouvier-des-ardennes-breed-profile",
+          role: "verified",
+          locator: "High working exercise demands"
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -683,30 +754,30 @@ export const bouvier_des_ardennes: Breed = {
       reliability: "estimate",
       sources: [
         {
-          id: "akc-bouvier-des-ardennes-breed-profile",
+          id: "skk-bouvier-des-ardennes-profile",
           role: "cited",
-          locator: "Tireless high-intensity working cattle dog needing daily training, runs, and sports"
+          locator: "Energetic working cattle herder needing daily physical and mental activity"
         }
       ],
       verifiedOn: null,
-      note: "Editorial daily activity range (90 to 120 minutes) reflecting high-intensity working drover needs."
+      note: "Editorial daily exercise estimate (90–120 minutes) for a high-drive working cattle dog."
     },
 
     "care.livingEnvironment.apartmentSuitable": {
       reliability: "reliable_source",
       sources: [
         {
-          id: "akc-bouvier-des-ardennes-breed-profile",
-          role: "verified",
-          locator: "Exercise: Explicitly highlights working farm or rural home with regular free runs and sporting events rather than casual urban neighborhood walks."
-        },
-        {
           id: "scc-bouvier-des-ardennes-profile",
           role: "verified",
-          locator: "Explicitly prefers rural life over urban life."
+          locator: "Prefers rural environment; urban life requires substantial daily exercise"
+        },
+        {
+          id: "skk-bouvier-des-ardennes-profile",
+          role: "verified",
+          locator: "Working outdoor herder and territory guardian"
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -714,17 +785,17 @@ export const bouvier_des_ardennes: Breed = {
       reliability: "reliable_source",
       sources: [
         {
-          id: "akc-bouvier-des-ardennes-breed-profile",
-          role: "verified",
-          locator: "Thrives on a farm or rural home with open landscape and daily work."
-        },
-        {
           id: "scc-bouvier-des-ardennes-profile",
           role: "verified",
-          locator: "Prefers rural housing with ample space."
+          locator: "Rural housing with ample space"
+        },
+        {
+          id: "skk-bouvier-des-ardennes-profile",
+          role: "verified",
+          locator: "Active outdoor working environment"
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -734,59 +805,42 @@ export const bouvier_des_ardennes: Breed = {
         {
           id: "fci-bouvier-des-ardennes-official-standard",
           role: "verified",
-          locator: "COAT: Dry coarse ~6 cm topcoat over very dense year-round undercoat built to live and guard outdoors in extreme Ardennes weather conditions."
+          locator: "Coat: built to live outside and guard/drive herds in extreme weather"
         },
         {
           id: "skk-bouvier-des-ardennes-profile",
           role: "verified",
-          locator: "Well adapted to year-round outdoor work."
+          locator: "Allmänt: well adapted for year-round outdoor life"
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
     "care.livingEnvironment.aloneTimeTolerance": {
-      reliability: "reliable_source",
+      reliability: "estimate",
       sources: [
         {
-          id: "akc-bouvier-des-ardennes-breed-profile",
-          role: "verified",
-          locator: "Exercise: Busy-body who can make trouble if not gainfully employed, happy to retire indoors once work is done."
-        },
-        {
-          id: "scc-bouvier-des-ardennes-profile",
-          role: "verified",
-          locator: "Adapts best when remaining close to its owner."
+          id: "skk-bouvier-des-ardennes-profile",
+          role: "cited",
+          locator: "Needs regular activity and mental stimulation"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note: null
+      verifiedOn: null,
+      note: "Editorial estimate based on working drive and owner-bonded temperament."
     },
 
     nutrition: {
-      reliability: "reliable_source",
+      reliability: "general_guidance",
       sources: [
         {
-          id: "akc-bouvier-des-ardennes-breed-profile",
-          role: "verified",
-          locator: "Nutrition: High-quality commercial or balanced diet tailored to puppy steady growth, adult maintenance, and senior longevity; fresh water continuously."
-        },
-        {
           id: "scc-bouvier-des-ardennes-profile",
-          role: "verified",
-          locator: "Rustic breed thriving on balanced commercial kibble or equivalent."
+          role: "cited",
+          locator: "Alimentation & Santé: adapts well to balanced commercial kibble"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note: "Grounded in AKC and SCC life-stage nutrition guidance plus deep-chested meal-splitting precautions."
-    },
-
-    "nutrition.feedingFrequency": {
-      reliability: "general_guidance",
-      sources: [],
       verifiedOn: null,
-      note: "Standard heavy-boned deep-chested working-breed life-stage feeding schedule dividing adult rations into two measured meals."
+      note: "General life-stage nutrition and deep-chested meal-splitting guidance."
     },
 
     "health.overview": {
@@ -795,32 +849,26 @@ export const bouvier_des_ardennes: Breed = {
         {
           id: "pmc-stee-2023-bouvier-des-ardennes-kcnj10-sca",
           role: "verified",
-          locator: "JVIM 2023 (PMC9889618, PMID 36426918): Autosomal-recessive KCNJ10 c.986T>C (p.Leu329Pro) causes progressive spinocerebellar ataxia (SDCA1/SAMS) in 5 Bouvier des Ardennes puppies (onset 6–10 weeks, nonambulatory euthanasia 8 weeks to <11 months), with 15% mutant allele frequency in 63 healthy unrelated dogs."
+          locator: "JVIM 2023 (PMC9889618, PMID 36426918): KCNJ10 c.986T>C (p.Leu329Pro) causes juvenile spinocerebellar ataxia (SDCA1/SAMS); 15% allele frequency in 63 healthy dogs"
         },
         {
           id: "pubmed-wijnrocx-2016-belgian-dog-breeds-diversity",
           role: "verified",
-          locator: "JABG 2016 (PMID 26927793): Genealogical and microsatellite study of 23 Belgian breeds documenting compromised genetic diversity and inbreeding coefficients up to 44.7% (F ≈ 0.45 in Bouvier des Ardennes)."
-        },
-        {
-          id: "akc-bouvier-des-ardennes-breed-profile",
-          role: "verified",
-          locator: "Health: Explicitly advises hip dysplasia testing, elbow dysplasia testing, and Spinocerebellar Ataxia DNA testing."
+          locator: "JABG 2016 (PMID 26927793): 44.7% average inbreeding and realised effective population size 3.2 in Bouvier des Ardennes"
         },
         {
           id: "royal-canin-bouvier-des-ardennes",
           role: "verified",
-          locator: "Avg life expectancy: 11–14 years."
+          locator: "Avg life expectancy: 11–14 years"
         },
         {
           id: "skk-bouvier-des-ardennes-profile",
           role: "cited",
-          locator: "Notes population outside Belgium (e.g., Sweden) is too small for independent national epidemiological estimates."
+          locator: "Hälsa: very small population outside Belgium limits national epidemiological estimates"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "Synthesizes Stee et al. (2022/2023) KCNJ10 SDCA1 genomics (15% allele frequency), Wijnrocx et al. (2016) Belgian genetic-diversity study, AKC health recommendations, and Royal Canin lifespan without naming clubs or registries in user-facing prose."
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     "health.commonConditions": {
@@ -829,22 +877,21 @@ export const bouvier_des_ardennes: Breed = {
         {
           id: "pmc-stee-2023-bouvier-des-ardennes-kcnj10-sca",
           role: "verified",
-          locator: "KCNJ10 c.986T>C spinocerebellar ataxia (SDCA1/SAMS; 15% allele frequency in 63 healthy dogs)"
+          locator: "KCNJ10 c.986T>C spinocerebellar ataxia (15% allele frequency in 63 healthy dogs)"
         },
         {
           id: "pubmed-wijnrocx-2016-belgian-dog-breeds-diversity",
           role: "verified",
-          locator: "Compromised genetic diversity / high historical inbreeding (~45%)"
+          locator: "44.7% average inbreeding and Ne = 3.2 across 23 Belgian breeds"
         },
         {
           id: "akc-bouvier-des-ardennes-breed-profile",
-          role: "verified",
-          locator: "Hip dysplasia, elbow dysplasia, and Spinocerebellar Ataxia"
+          role: "cited",
+          locator: "Hip and elbow orthopaedic screening priorities"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "Stratifies scientifically proven KCNJ10 spinocerebellar ataxia and severe post-WWII inbreeding bottleneck alongside radiographic hip/elbow screening and natural bobtail/GDV precautions."
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     "health.preventiveCare": {
@@ -853,12 +900,7 @@ export const bouvier_des_ardennes: Breed = {
         {
           id: "pmc-stee-2023-bouvier-des-ardennes-kcnj10-sca",
           role: "cited",
-          locator: "KCNJ10 (SDCA1) DNA testing before breeding"
-        },
-        {
-          id: "akc-bouvier-des-ardennes-breed-profile",
-          role: "cited",
-          locator: "Hip, elbow, and SCA DNA testing; natural unstripped coat care"
+          locator: "Pre-breeding KCNJ10 DNA screening"
         },
         {
           id: "pubmed-wijnrocx-2016-belgian-dog-breeds-diversity",
@@ -867,7 +909,7 @@ export const bouvier_des_ardennes: Breed = {
         }
       ],
       verifiedOn: null,
-      note: "General preventive veterinary care protocol tailored to Bouviers des Ardennes."
+      note: "General preventive veterinary care tailored to the breed's documented priorities."
     },
 
     "health.recommendedScreenings": {
@@ -876,22 +918,21 @@ export const bouvier_des_ardennes: Breed = {
         {
           id: "pmc-stee-2023-bouvier-des-ardennes-kcnj10-sca",
           role: "verified",
-          locator: "Establishes KCNJ10 c.986T>C (SDCA1/SAMS) DNA screening (15% allele frequency in 63 healthy dogs)."
-        },
-        {
-          id: "akc-bouvier-des-ardennes-breed-profile",
-          role: "verified",
-          locator: "Health: Recommends hip dysplasia evaluation, elbow dysplasia evaluation, and Spinocerebellar Ataxia DNA testing."
+          locator: "KCNJ10 c.986T>C (SDCA1/SAMS) DNA screening (15% allele frequency)"
         },
         {
           id: "pubmed-wijnrocx-2016-belgian-dog-breeds-diversity",
           role: "verified",
-          locator: "Documents severe inbreeding bottleneck (~45%) requiring pedigree genetic-diversity management."
+          locator: "Pedigree inbreeding and genetic-diversity management (44.7% inbreeding)"
+        },
+        {
+          id: "akc-bouvier-des-ardennes-breed-profile",
+          role: "verified",
+          locator: "Hip, elbow, and spinocerebellar ataxia screening recommendations"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "Summarizes KCNJ10 DNA testing, radiographic hip/elbow evaluations, and genetic-diversity management without naming clubs or registries in user-facing prose."
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     "health.dentalCare": {
@@ -900,11 +941,11 @@ export const bouvier_des_ardennes: Breed = {
         {
           id: "fci-bouvier-des-ardennes-official-standard",
           role: "cited",
-          locator: "Powerful jaws with complete regular scissor or acceptable pincer bite."
+          locator: "Powerful jaws with complete scissor or acceptable pincer bite"
         }
       ],
       verifiedOn: null,
-      note: "Standard home and veterinary dental hygiene guidelines."
+      note: "General canine dental hygiene guidance."
     },
 
     "health.earCare": {
@@ -913,53 +954,47 @@ export const bouvier_des_ardennes: Breed = {
         {
           id: "fci-bouvier-des-ardennes-official-standard",
           role: "cited",
-          locator: "Uncropped high-set triangular ears with protective longer hairs guarding the auditory canal."
+          locator: "Uncropped high-set triangular ears with protective ear-canal hairs"
         }
       ],
       verifiedOn: null,
-      note: "Routine ear-inspection guidance."
+      note: "General routine ear-inspection guidance."
     },
 
     "health.skinCare": {
-      reliability: "reliable_source",
+      reliability: "official_standard",
       sources: [
-        {
-          id: "akc-bouvier-des-ardennes-breed-profile",
-          role: "verified",
-          locator: "Grooming: Weekly brushing, occasional baths, never hand-strip; resilient outdoor coat."
-        },
         {
           id: "fci-bouvier-des-ardennes-official-standard",
           role: "verified",
-          locator: "All trimming prohibited; tight-fitting supple wrinkle-free skin."
+          locator: "Skin: tight-fitting, supple, without wrinkles; Coat: no trimming permitted"
+        },
+        {
+          id: "scc-bouvier-des-ardennes-profile",
+          role: "verified",
+          locator: "Regular stiff-brush upkeep"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note: "Directly grounded in AKC and FCI Standard No. 171 natural-coat rules."
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     suitability: {
       reliability: "estimate",
       sources: [
         {
-          id: "akc-bouvier-des-ardennes-breed-profile",
-          role: "cited",
-          locator: "High-intensity working drover not satisfied by neighborhood walks; independent problem-solver problematic for novice handlers"
-        },
-        {
           id: "skk-bouvier-des-ardennes-profile",
           role: "cited",
-          locator: "Requires knowledgeable, consistent, responsible owner; strong territorial guarding"
+          locator: "Requires an experienced, consistent, responsible owner; strong guarding"
         },
         {
           id: "royal-canin-bouvier-des-ardennes",
           role: "cited",
-          locator: "Patient with children and pets when properly introduced"
+          locator: "Patient with children and pets when introduced properly"
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial suitability evaluations balancing low-fuss coat care and loyal family devotion against extreme working energy, strong territorial guarding, and independent stubbornness."
+      note: "Editorial household suitability assessment."
     },
 
     funFacts: {
@@ -968,26 +1003,26 @@ export const bouvier_des_ardennes: Breed = {
         {
           id: "scc-bouvier-des-ardennes-profile",
           role: "verified",
-          locator: "Belgian motto 'does not exist to be beautiful, but to be good'; ~1976 studbook disappearance."
+          locator: "Belgian motto & Yves Dambrain reconstruction"
         },
         {
           id: "fci-bouvier-des-ardennes-official-standard",
           role: "verified",
-          locator: "Natural-stance judging without stacking, all trimming DQ, sweeping off-lead semi-circles, instant spin agility, ~1985 colostrum-collection rediscovery, 1996 northern Flanders 1930-line discovery."
+          locator: "Natural stance without stacking, no trimming, sweeping semi-circles, instant spin"
         },
         {
-          id: "akc-bouvier-des-ardennes-breed-profile",
+          id: "skk-bouvier-des-ardennes-profile",
           role: "verified",
-          locator: "Naturally full and naturally bobtail puppies can be born in the same litter."
+          locator: "Post-WWII decline and northern Flanders recovery"
         },
         {
           id: "pmc-stee-2023-bouvier-des-ardennes-kcnj10-sca",
           role: "verified",
-          locator: "2022–2023 discovery of KCNJ10 c.986T>C (SDCA1) at 15% allele frequency in 63 healthy Bouviers des Ardennes."
+          locator: "KCNJ10 c.986T>C discovery at 15% allele frequency in 63 healthy dogs"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note: "Verified cultural, behavioural, historical, tail-genetics, and canine-genomics facts."
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     faq: {
@@ -996,34 +1031,28 @@ export const bouvier_des_ardennes: Breed = {
         {
           id: "fci-bouvier-des-ardennes-official-standard",
           role: "verified",
-          locator: "Belgian Ardennes origin, height (56–62 / 52–56 cm, ±1 cm), weight (28–35 / 22–28 kg), ~6 cm rough coat never trimmed, uncropped erect ears preferred"
+          locator: "Height, weight, coat, ears, temperament"
         },
         {
           id: "royal-canin-bouvier-des-ardennes",
           role: "verified",
-          locator: "Average life expectancy (11–14 yr), patient with children and pets when introduced properly"
-        },
-        {
-          id: "akc-bouvier-des-ardennes-breed-profile",
-          role: "verified",
-          locator: "High working exercise, not for novice/casual owners, never hand-strip, hip/elbow/SCA testing"
+          locator: "Lifespan (11–14 years) and family/pet temperament"
         },
         {
           id: "pmc-stee-2023-bouvier-des-ardennes-kcnj10-sca",
           role: "verified",
-          locator: "KCNJ10 c.986T>C spinocerebellar ataxia (15% allele frequency in 63 healthy dogs)"
+          locator: "KCNJ10 spinocerebellar ataxia (15% allele frequency)"
         },
         {
           id: "pubmed-wijnrocx-2016-belgian-dog-breeds-diversity",
           role: "verified",
-          locator: "Historical inbreeding (~45%) and compromised genetic diversity"
+          locator: "44.7% historical inbreeding"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "FAQ answers synthesize FCI Standard No. 171, AKC FSS, SCC, SKK, Royal Canin, Stee et al. (2022/2023), and Wijnrocx et al. (2016) without naming clubs or registries in user-facing prose."
+      verifiedOn: "2026-12-15",
+      note: null
     }
   },
 
-  updatedOn: "2026-12-14"
+  updatedOn: "2026-12-15"
 };

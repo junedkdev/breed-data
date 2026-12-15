@@ -365,6 +365,9 @@ import { mexican_hairless_dog } from "./mexican_hairless_dog";
 import { black_and_tan_coonhound } from "./black_and_tan_coonhound";
 import { dandie_dinmont_terrier } from "./dandie_dinmont_terrier";
 import { griffon_belge } from "./griffon_belge";
+import { shetland_sheepdog } from "./shetland_sheepdog";
+import { pyrenean_sheepdog_smooth_faced } from "./pyrenean_sheepdog_smooth_faced";
+import { entlebucher_mountain_dog } from "./entlebucher_mountain_dog";
 
 
 export const breedData: readonly Breed[] = [
@@ -729,4 +732,7 @@ export const breedData: readonly Breed[] = [
   black_and_tan_coonhound,
   dandie_dinmont_terrier,
   griffon_belge,
+  shetland_sheepdog,
+  pyrenean_sheepdog_smooth_faced,
+  entlebucher_mountain_dog,
 ];

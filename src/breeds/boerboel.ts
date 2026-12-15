@@ -8,11 +8,11 @@ export const boerboel: Breed = {
   alternateNames: [
     "South African Mastiff",
     "South African Boerboel",
-    "Boer Mastiff"
+    "Boer Mastiff",
+    "African Mastiff"
   ],
 
-  group:
-    "Working Group (Molosser / Mastiff-type guardian; recognized nationally in South Africa and North America)",
+  group: "Working",
 
   origin: {
     country: "South Africa",
@@ -26,7 +26,7 @@ export const boerboel: Breed = {
         "https://commons.wikimedia.org/wiki/File:Boerboel_fawn_border.jpg",
       title: "Boerboel fawn border.jpg",
       description:
-        "An adult fawn Boerboel (South African Mastiff) displaying its massive blocky square head, dark facial mask, short dense smooth shiny coat, heavy-boned muscular build, and calm, confident guardian stance.",
+        "Adult fawn Boerboel showing its massive blocky head, dark facial mask, short glossy coat, heavy-boned muscular frame, and calm guardian stance.",
       creator: "Jln115",
       uploader: "Jln115",
       capturedOn: "2020-10-08",
@@ -37,14 +37,14 @@ export const boerboel: Breed = {
       attribution:
         "Photo by Jln115, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Boerboel_fawn_border.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-14"
+      metadataCheckedOn: "2026-12-15"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Boerboel.jpg",
       sourcePage: "https://commons.wikimedia.org/wiki/File:Boerboel.jpg",
       title: "Boerboel.jpg",
       description:
-        "An adult female Boerboel highlighting the breed's deep well-filled muzzle with black pigmentation, V-shaped ears carried close to the head, powerful muscular neck, and attentive, intelligent expression.",
+        "Adult female Boerboel highlighting the deep well-filled muzzle with black pigmentation, V-shaped drop ears carried close to the head, powerful neck, and attentive expression.",
       creator: "Jeff Vier",
       uploader: "Caronna (transferred from en.wikipedia)",
       capturedOn: "2006-03-02",
@@ -55,27 +55,27 @@ export const boerboel: Breed = {
       attribution:
         "Photo by Jeff Vier, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Boerboel.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-14"
+      metadataCheckedOn: "2026-12-15"
     }
   ],
 
   overview: {
     summary:
-      "South Africa's colossal, agile farm mastiff—a blocky, heavily muscled guardian standing 22 to 27 inches tall and weighing 150 to 200 pounds, prized for buoyant molosser athleticism, fearless property protection, calm family devotion, and discerning judgment strictly for experienced owners.",
+      "A giant, agile South African farm mastiff—blocky, heavily muscled, and standing 22 to 27 inches tall at 150 to 200 pounds—prized for fearless property protection, buoyant athleticism, and calm family loyalty.",
 
     description:
-      "The Boerboel (pronounced *'bor-bull'* and also called the South African Mastiff) is a giant, imposing, powerfully muscled molosser forged on remote South African homesteads as a first line of defence against apex predators. Standing 24 to 27 inches at the shoulder in males and 22 to 25 inches in females and weighing 150 to 200 pounds—with marked sexual dimorphism between larger, heavier-boned males and distinctly feminine yet substantial females—it combines a blocky, solid rectangular body (ideally 10:9 length-to-height ratio, brisket descending to elbow level at half its height) with buoyant, supple, unencumbered movement often regarded as the most agile among mastiff breeds. Its unmistakable blocky head features a square, flat, muscular skull with moderate forehead wrinkling when attentive, a gradually sloping stop, a broad deep muzzle measuring slightly over one-third of head length, wide black nostrils, strong deep jaws with a preferred complete scissor bite (up to one-quarter inch underbite accepted in North America; overshot or wry mouth disqualifying), loose fleshy upper lips without excessive pendulous jowls, medium round forward-facing brown eyes framed by tight black-pigmented eyelids (blue eyes, entropion, or ectropion disqualifying), and wide high-set V-shaped ears carried close to the head. Clothed in a short, dense, smooth, shiny coat over thick, well-pigmented skin in red, brown, fawn, cream, or brindle (typically with a desirable black mask; blue/powder coats, long coats, and >33% white are disqualifying, while solid black is accepted by some South African custodian registries but disqualified elsewhere), the Boerboel is calm, bright, and affectionate with its household yet dominant, intensely protective, and demanding of expert lifelong leadership, space, and orthopaedic and cardiac screening.",
+      "The Boerboel, also known as the South African Mastiff, is an imposing, powerfully built guardian forged on remote South African homesteads to confront apex predators. Males stand 24 to 27 inches at the shoulder and females 22 to 25 inches, with mature adults weighing 150 to 200 pounds. Beneath a rectangular, heavily boned frame (ideally 10:9 body-length-to-height ratio, with a deep chest reaching elbow level), it moves with supple, buoyant athleticism unmatched among heavy molossers. Its blocky square head pairs a flat muscular skull and gradual stop with a broad, deep muzzle, wide black nostrils, strong jaws with a preferred scissor bite (up to one-quarter inch underbite accepted in North America), loose fleshy upper lips, brown eyes set in tight black-pigmented eyelids, and wide high-set V-shaped drop ears. Clad in a short, dense, glossy coat in red, brown, fawn, cream, or brindle (typically with a black mask), the Boerboel is calm, bright, and devoted to its household yet dominant and strongly protective—requiring experienced leadership, space, and proactive joint and cardiac screening.",
 
     history:
-      "Meaning 'farmer's dog' in Afrikaans (*boer* = farmer, *boel* = dog), the Boerboel developed from the seventeenth century onward as a rugged all-purpose homestead guardian and wounded-game tracker for European pioneers settling southern Africa, blending tough European mastiff and bulldog types with hardy indigenous African dogs—and later influenced by purebred British Bullmastiffs imported by De Beers in the late 1920s–1930s to guard South African diamond mines. Only the strongest, bravest, and most agile dogs survived the harsh southern African frontier, defending farms against lions, leopards, hyenas, and baboons. Modern breed rehabilitation and formal selection began in South Africa in 1983, later gaining statutory recognition under South Africa's Animal Improvement Act of 1998 as an indigenous protected breed alongside national South African registration. Achieving full North American Working Group recognition in 2015 (following its American parent society's establishment in February 2014), the Boerboel remains without a European international federation standard yet enjoys devoted global followings—while also facing breed-specific ownership restrictions in several countries.",
+      "Meaning 'farmer's dog' in Afrikaans, the Boerboel evolved from the seventeenth century onward as an all-purpose homestead defender and wounded-game tracker for European settlers in southern Africa, combining European mastiff and bulldog stock with hardy local African dogs, and later absorbing influence from British Bullmastiffs brought in by De Beers during the late 1920s and 1930s to guard diamond mines. Harsh frontier survival against lions, leopards, hyenas, and baboons favoured only the strongest, bravest, and most agile dogs. Formal breed rehabilitation began in South Africa in 1983, later earning statutory protection under South Africa's Animal Improvement Act of 1998 as an indigenous breed. Full North American recognition arrived in 2015, and while the breed enjoys a dedicated international following, it also faces breed-specific ownership restrictions in several countries.",
 
     originalPurpose:
-      "South African frontier farm and homestead guardian built to protect families and livestock from large predators (including lions, leopards, hyenas, and baboons) and to track and hold wounded big game.",
+      "South African frontier homestead guardian bred to defend families and livestock against large predators such as lions, leopards, hyenas, and baboons, and to track and hold wounded big game.",
 
     currentRoles: [
       "Devoted, discerning rural homestead and family guardian strictly for experienced giant-breed owners",
-      "Powerful, agile canine-sport participant in obedience, agility, weight-pulling, tracking, and stock work",
-      "Imposing, functional conformation show mastiff in South African and North American rings"
+      "Powerful, agile canine-sport partner in obedience, agility, weight-pulling, tracking, and stock work",
+      "Imposing working and companion mastiff"
     ]
   },
 
@@ -112,39 +112,38 @@ export const boerboel: Breed = {
     },
 
     coatType:
-      "Short, dense, smooth, and shiny single-looking tight coat lying cleanly over thick, loose yet smooth-fitting, richly black-pigmented skin, with moderate forehead wrinkling when attentive and a small dewlap disappearing toward the sternum (long coats are disqualifying).",
+      "Short, dense, smooth, glossy coat lying closely over thick, supple, richly black-pigmented skin, with moderate forehead wrinkling when attentive and a small dewlap fading toward the sternum (long coats are unacceptable).",
 
     coatLength: "Short",
 
     coatColors: [
-      "All shades of red, brown, reddish brown, fawn/yellow, and cream—with or without a black mask (black mask desirable)—plus brindle (irregular vertical black stripes over any accepted base colour) and Irish markings",
-      "Limited clear white on forechest/legs or piebald up to 33% white is allowed in North American rings (white >33%, ticking/spots in white, blue/powder coat, or non-black nose leather are disqualifying; solid black is accepted by some South African custodian registries but disqualified under other South African and North American show rules)"
+      "Shades of red, brown, reddish brown, fawn/yellow, and cream—with or without a black facial mask—plus brindle (irregular vertical black stripes over an accepted base colour) and Irish markings",
+      "Limited clear white on the forechest or legs, or piebald up to 33% white, is permitted in North America (excessive white over 33%, ticking in white areas, blue/powder coats, or non-black nose leather are unacceptable; solid black is accepted by some South African groups but disallowed elsewhere)"
     ],
 
     sheddingLevel:
-      "Moderate; the short, dense smooth coat sheds steadily year-round and stays tidy with weekly brushing",
+      "Moderate; the short, dense coat sheds steadily year-round and stays tidy with weekly brushing",
 
     droolingLevel:
-      "Moderate to high; loose, fleshy upper lips produce noticeable drool—especially after drinking, eating, or in heat—requiring routine facial wiping",
+      "Moderate to high; loose, fleshy upper lips produce noticeable drool, especially after eating, drinking, or during warm weather",
 
     distinctiveFeatures: [
-      "Giant, blocky, heavily boned, powerfully muscled South African molosser displaying distinct sexual dimorphism and buoyant agility unmatched among heavy mastiff breeds",
-      "Preferred height at the shoulder of 24 to 27 inches for males and 22 to 25 inches for females",
-      "Massive adult weight of 150 to 200 pounds in solid, fit athletic condition",
-      "Impressive blocky square head with flat muscular skull, moderate forehead wrinkles when attentive, gradual stop, broad deep muzzle (>1/3 of head length), large black nostrils, strong deep jaws, and preferred complete scissor bite (up to 1/4 inch underbite allowed in North America; overshot, >1/4 inch underbite, or wry mouth disqualifying)",
-      "Medium-sized, round, forward-facing brown eyes framed by tight black-pigmented eyelids (blue eyes, entropion, or ectropion disqualifying) and wide high-set V-shaped drop ears carried close to the head (prick ears disqualifying)",
-      "Rectangular solid body (10:9 length-to-height ratio), elbow-deep broad chest (half its withers height), firm level back, muscular arched neck, parallel strong-boned limbs on large round black-padded feet, and thick high-set tail (either natural reaching hocks or traditionally docked where legal)",
-      "Short, dense, glossy coat over thoroughly black-pigmented skin in red, brown, fawn, cream, or brindle (blue/powder coat, long coat, and excessive >33% white disqualifying)"
+      "Giant, blocky, heavily boned, powerfully muscled South African molosser combining clear sexual dimorphism with buoyant agility",
+      "Preferred shoulder height of 24 to 27 inches for males and 22 to 25 inches for females, with mature weights of 150 to 200 pounds",
+      "Impressive square head with a flat muscular skull, moderate forehead wrinkles when alert, gradual stop, broad deep muzzle, large black nostrils, strong jaws, and preferred complete scissor bite (up to 1/4 inch underbite accepted in North America)",
+      "Medium round forward-facing brown eyes framed by tight black-pigmented eyelids and wide, high-set V-shaped drop ears carried close to the head",
+      "Rectangular solid body (10:9 length-to-height ratio), elbow-deep broad chest, firm level back, muscular arched neck, straight strong-boned limbs on large round black-padded feet, and a thick high-set tail (natural or docked where legal)",
+      "Short, dense, shiny coat over dark-pigmented skin in red, brown, fawn, cream, or brindle"
     ]
   },
 
   temperament: {
     traits: [
-      "Calm, steadfast, self-assured, and deeply devoted to its family—forming an intense protective bond and staying attentive, affectionate, and gentle with trusted household members",
-      "Discerning, fearless guardian with razor-sharp territorial instincts capable of assessing threats accurately while displaying calm, self-assured aloofness or suspicion toward unfamiliar strangers",
-      "Dominant, intelligent, and willing to please—quick to learn under confident, fair leadership yet independent-minded enough to overwhelm passive or novice owners",
-      "Frequently assertive or aggressive toward unfamiliar dogs (especially same-sex dogs), requiring careful early socialization, secure leashed management, and controlled introductions",
-      "Surprising athletic agility and strength for a 150-to-200-pound mastiff—demanding firm impulse control from puppyhood because an untrained giant jumping or lunging poses real physical risk"
+      "Calm, steadfast, self-assured, and deeply devoted to its family, staying affectionate and attentive with trusted household members",
+      "Fearless, discerning guardian with strong territorial instincts that assess threats accurately while remaining aloof or wary toward uninvited strangers",
+      "Dominant, intelligent, and eager to engage under confident, fair leadership, yet independent enough to overwhelm passive or novice owners",
+      "Often assertive or intolerant toward unfamiliar dogs (particularly same-sex dogs), requiring early socialization, sturdy leashed control, and careful introductions",
+      "Remarkably agile and powerful for a 150 to 200 pound mastiff, making early impulse control essential"
     ],
 
     scores: {
@@ -163,7 +162,7 @@ export const boerboel: Breed = {
   care: {
     exercise: {
       level:
-        "Moderate; noticeably more agile and active than heavier mastiffs, mature adults need 45 to 60 minutes daily of structured leashed walks, yard play, and mental training to stay fit and prevent bored chewing—while growing giant puppies must strictly avoid high-impact jumping to protect developing hips and elbows",
+        "Moderate; noticeably more agile than heavier mastiffs, mature adults need 45 to 60 minutes daily of structured leashed walks, yard activity, and mental engagement, while growing giant puppies must avoid high-impact jumping to protect developing joints",
 
       minutesPerDay: {
         min: 45,
@@ -171,10 +170,10 @@ export const boerboel: Breed = {
       },
 
       activities: [
-        "Structured daily leashed walks and controlled countryside outings (always on a sturdy leash in public given massive strength and possible dog-assertiveness)",
-        "Brain-engaging obedience, tracking, rally, weight-pulling (mature X-ray-cleared adults only), and low-impact agility",
+        "Structured daily leashed walks and controlled outdoor outings on a heavy-duty leash",
+        "Mentally engaging obedience, tracking, rally, weight-pulling (mature X-ray-cleared adults only), and low-impact agility",
         "Supervised play and scent exploration inside a tall, heavy-duty fenced yard",
-        "Stock work or property patrolling on rural estates where appropriate"
+        "Stock work or property patrolling on rural homesteads where appropriate"
       ]
     },
 
@@ -182,31 +181,31 @@ export const boerboel: Breed = {
       level: "Low",
 
       brushing:
-        "Simple weekly brushing with a rubber hound mitt or soft bristle brush removes loose hair and keeps the short, glossy coat gleaming.",
+        "Weekly brushing with a rubber hound mitt or soft bristle brush removes loose hair and keeps the short, glossy coat clean.",
 
       bathing:
-        "Bathe roughly once a month or as needed using a mild canine shampoo.",
+        "Bathe roughly once a month or as needed with a mild canine shampoo.",
 
       notes: [
-        "Wipe the loose upper lips, muzzle, and forehead wrinkles regularly with a damp cloth or pet-safe wipe to clear drool and food debris and prevent skin irritation.",
-        "Inspect and clean the V-shaped drop ears routinely with a veterinarian-approved ear cleanser—especially after bathing or swimming.",
-        "Wipe eye corners gently, watch closely for squinting, tearing, or rolling eyelids (entropion/ectropion), trim strong black nails regularly, and brush teeth several times weekly."
+        "Wipe loose upper lips, muzzle, and forehead wrinkles regularly with a damp cloth or pet wipe to remove drool and food debris.",
+        "Clean the V-shaped drop ears routinely with a veterinarian-approved ear cleanser, especially after swimming or bathing.",
+        "Gently wipe eye corners, monitor for squinting or eyelid rolling, trim strong black nails regularly, and brush teeth several times weekly."
       ]
     },
 
     training: {
       difficulty:
-        "Moderate to challenging; intelligent, responsive, and eager to engage with a respected leader, yet physically immense, dominant, and naturally suspicious of strangers—requiring an experienced, calm, consistent handler from week one",
+        "Moderate to challenging; intelligent and responsive with a respected leader, yet physically immense, dominant, and naturally wary of strangers—demanding an experienced, calm, consistent handler from puppyhood",
 
       tips: [
-        "Start puppy socialization and consistent positive-reinforcement training immediately—impeccable loose-leash manners, door boundaries, and calm greetings are non-negotiable before a pup hits 150 to 200 pounds.",
-        "Set clear, unwavering, cruelty-free household boundaries; harsh physical conflict damages trust with a dominant giant mastiff, while permissive handling invites dangerous control issues.",
-        "Expose puppies early and calmly to varied neutral strangers, sounds, veterinary exams, and controlled canine environments so protective instinct remains discerning rather than reactive.",
-        "Never leave a giant Boerboel unsupervised with young children or unfamiliar dogs, and verify local breed laws and insurance rules before acquiring one."
+        "Begin positive-reinforcement training and loose-leash manners immediately, before a puppy approaches 150 to 200 pounds.",
+        "Maintain firm, clear, cruelty-free household boundaries; harsh conflict undermines trust, while permissiveness creates serious control risks.",
+        "Expose puppies calmly to varied neutral strangers, everyday sounds, and veterinary handling so guarding instincts remain measured and reliable.",
+        "Never leave a giant Boerboel unsupervised with young children or unfamiliar dogs, and check local breed laws and housing rules before bringing one home."
       ],
 
       socialization:
-        "Early, structured, positive socialization with varied people, calm environments, and veterinary handling is indispensable to build steady, self-assured adult judgment."
+        "Early, structured, positive socialization with varied people, calm settings, and veterinary handling is essential for steady adult judgment."
     },
 
     livingEnvironment: {
@@ -214,77 +213,77 @@ export const boerboel: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Warm, dry, and temperate climates—forged on the South African veld with a short glossy coat and thorough black skin pigmentation, Boerboels handle moderate warmth well (always pace midday exercise and provide shade and cool water in intense heat, and provide indoor warmth in freezing winters)",
-        "Requires a spacious house with a large, tall, heavy-duty fenced yard—cramped apartments are unsuitable for a 150-to-200-pound territorial guardian",
-        "Thrives indoors closely bonded to its household rather than isolated outside, and prospective owners must verify local regulations as ownership is restricted in several countries"
+        "Warm, dry, and temperate climates—forged in South Africa with a short glossy coat and dark skin pigmentation, it tolerates moderate warmth well (pace midday exercise with shade and cool water in high heat, and provide indoor warmth in freezing winters)",
+        "Needs a spacious house with a tall, heavy-duty fenced yard; small apartments are unsuitable for a 150 to 200 pound territorial guardian",
+        "Thrives indoors closely bonded to its household rather than isolated outside, and prospective owners must verify local breed regulations"
       ],
 
       aloneTimeTolerance:
-        "Low to moderate; deeply family-oriented and strong-jawed, an under-stimulated Boerboel left bored for long stretches can become powerfully destructive."
+        "Low to moderate; deeply bonded to its family and powerful-jawed, an under-stimulated Boerboel left bored for long periods can become destructive."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced large- or giant-breed dog food matched strictly to life stage (controlled giant-breed puppy growth formula, adult maintenance, or senior joint-support diet).",
+      "Complete, balanced large- or giant-breed dog food matched strictly to life stage (controlled giant-breed puppy growth formula, adult maintenance, or senior joint-support diet).",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured meals daily on a controlled large/giant-breed puppy formula to promote slow, steady bone growth and protect developing hips and elbows.",
+        "Three to four measured meals daily on a controlled large- or giant-breed puppy formula to support slow, steady bone and joint development.",
       adult:
-        "Two to three smaller measured meals daily (often totaling up to ~10 cups/day for a 150-to-200-pound adult) to fuel lean muscle and minimize deep-chested bloat (GDV) risk.",
+        "Two to three smaller measured meals daily (often up to roughly 10 cups per day for a 150 to 200 pound adult) to sustain muscle and help reduce bloat (GDV) risk.",
       senior:
-        "Two smaller portion-controlled meals daily calibrated for lower senior activity and joint/heart wellness."
+        "Two smaller portion-controlled meals daily tailored for slower senior metabolism and joint health."
     },
 
     guidelines:
-      "Budget carefully for giant-breed food volume while keeping adults strictly lean and muscular—excess body weight severely accelerates hip and elbow arthritis. Because this deep-chested giant faces acute, life-threatening gastric dilatation-volvulus (GDV / bloat), divide daily food into two or three smaller meals, serve from floor level rather than elevated bowls, avoid vigorous exercise before and after eating, and keep clean fresh water continuously available. Ask your veterinarian about omega-3 fatty acids or glucosamine/chondroitin joint support when clinically appropriate.",
+      "Measure portions carefully to keep mature adults lean and muscular, as excess weight strains hips and elbows. Because this deep-chested giant is susceptible to life-threatening gastric dilatation-volvulus (GDV / bloat), split daily food into two or three smaller meals served from floor level rather than elevated bowls, avoid vigorous exercise before and after meals, and keep fresh water available at all times. Discuss omega-3 fatty acids or glucosamine/chondroitin joint support with your veterinarian if appropriate.",
 
     considerations: [
-      "Never feed giant Boerboel puppies high-calcium or rapid-growth rations—controlled large/giant-breed growth nutrition is vital for elbow and hip development.",
-      "Never use elevated food bowls or feed one massive daily meal, as both factors increase deep-chested GDV/bloat risk.",
-      "Transition gradually between diet formulas over five to seven days."
+      "Avoid high-calcium or rapid-growth puppy diets; controlled large- or giant-breed growth formulas protect developing hips and elbows.",
+      "Avoid elevated bowls and single massive daily meals, both of which increase deep-chested GDV/bloat risk.",
+      "Transition gradually between foods over five to seven days."
     ],
 
     note:
-      "Daily food quantities vary widely across a 150-to-200-pound adult range and activity level. Consult a veterinarian to establish exact daily rations."
+      "Daily food requirements vary widely across a 150 to 200 pound adult range and activity level; consult a veterinarian for exact portions."
   },
 
   health: {
     overview:
-      "Like other 150-to-200-pound giant molossers, the Boerboel has a relatively modest average lifespan of 9 to 11 years, making proactive pre-breeding screening and careful giant-breed management vital. Six clearly documented clinical and genetic priorities stand out across veterinary and scientific literature: (1) Elbow Dysplasia (`ED`) & Hip Dysplasia (`HD`) — both are core North American radiographic pre-breeding requirements; notably, a 2007 University of Pretoria radiographic survey of 1,827 South African elbow evaluations (1999–2006) placed the Boerboel among the highest-affected breeds with elbow dysplasia incidence exceeding 38% (males significantly more affected than females); (2) Cardiac Disease & Dilated Cardiomyopathy (`DCM`) — cardiac evaluation is a core North American pre-breeding requirement, and veterinarians highlight genetic susceptibility to dilated cardiomyopathy (weakened heart-muscle pumping); (3) Eyelid Conformational Disorders (`Entropion` & `Ectropion`) — inward-rolling (`entropion`) or outward-drooping (`ectropion`) eyelids causing corneal irritation or chronic exposure are well-recognized clinical concerns and explicit show-ring disqualifications; (4) Gastric Dilatation-Volvulus (`GDV` / Bloat) — a sudden, life-threatening stomach-twisting emergency in deep-chested giant breeds warranting split floor-level meals and discussion of prophylactic gastropexy; (5) Hereditary Juvenile Focal Epilepsy with Ictal Fear — a 2018–2019 Utrecht University neurology study characterized a novel (presumed autosomal-recessive) juvenile focal epilepsy in five Boerboel littermates starting at 3 months of age, presenting primarily as sudden severe fear-related 'panic attacks' (loud howling, terrified expression, trembling) with distinctive cerebral cortical neuronal vacuoles on histopathology; and (6) Pedigree Inbreeding & Loss of Genetic Diversity — a 2024 South African study of 87,755 Boerboel pedigree records (1971–2019) found 91.2% of dogs were inbred (mean inbreeding 7.5%, max 50%, effective population size 83.1), with just 10 influential ancestors explaining over 50% of the population's genetic diversity, highlighting the urgency of avoiding close matings and popular-sire overuse.",
+      "Like other 150 to 200 pound giant mastiff breeds, the Boerboel has a relatively modest average lifespan of 9 to 11 years, making proactive pre-breeding screening and giant-breed preventive care vital. Six documented clinical and genetic priorities stand out in veterinary and scientific literature: (1) Elbow Dysplasia and Hip Dysplasia — core radiographic pre-breeding screening targets; a 2007 South African radiographic survey of 1,827 elbow evaluations recorded elbow dysplasia incidence exceeding 38% in Boerboels, with males significantly more affected than females; (2) Heart Disease and Dilated Cardiomyopathy (DCM) — cardiac evaluation is a core pre-breeding priority, and veterinarians note a genetic predisposition to dilated cardiomyopathy; (3) Eyelid Structural Disorders (Entropion and Ectropion) — inward-rolling or outward-drooping eyelids causing corneal irritation or chronic tearing are well-recognized clinical concerns; (4) Gastric Dilatation-Volvulus (GDV / Bloat) — a sudden, life-threatening stomach-twisting emergency in deep-chested giant breeds requiring immediate surgery; (5) Hereditary Juvenile Focal Epilepsy with Ictal Fear — a 2018–2019 Dutch veterinary neurology study documented a novel (suspected autosomal-recessive) juvenile focal epilepsy in five Boerboel littermates starting at 3 months of age, presenting primarily as sudden severe fear-related 'panic attacks' (loud howling, terrified expression, trembling) with cortical neuronal vacuoles on histopathology; and (6) Pedigree Inbreeding and Loss of Genetic Diversity — a 2024 analysis of 87,755 South African Boerboel pedigree records (1971–2019) found 91.2% of dogs were inbred (mean inbreeding 7.5%, effective population size 83.1), with just 10 influential ancestors accounting for over 50% of the breed's genetic diversity.",
 
     commonConditions: [
-      "Elbow dysplasia (`ED`) and hip dysplasia (`HD`) — major hereditary orthopaedic concerns and core radiographic pre-breeding screenings (a 2007 South African study of 1,827 elbow evaluations recorded >38% incidence in Boerboels, with males more affected)",
-      "Cardiac disease including Dilated Cardiomyopathy (`DCM`) — core North American pre-breeding cardiac screening target; watch for lethargy, coughing, weakness, or exercise intolerance",
-      "Eyelid disorders (`entropion` and `ectropion`) — recognized conformational eye issues causing irritation or tearing, often surgically correctable when symptomatic",
-      "Gastric dilatation-volvulus (`GDV` / bloat) — sudden, life-threatening deep-chested giant-breed emergency requiring immediate veterinary surgery",
-      "Juvenile-onset focal epilepsy with ictal fear — hereditary (suspected autosomal-recessive) neurological disorder documented in Boerboel littermates in a 2018–2019 Dutch study (onset at 3 months, severe paroxysmal fear/howling episodes with cortical neuronal vacuoles)",
-      "Reduced genetic diversity / unequal founder contribution (91.2% inbred across 87,755 South African pedigree records in a 2024 study; 10 ancestors explaining >50% of diversity)"
+      "Elbow dysplasia and hip dysplasia — major hereditary orthopaedic concerns and core radiographic screening priorities (a 2007 South African survey recorded >38% elbow dysplasia incidence in Boerboels)",
+      "Heart disease including dilated cardiomyopathy (DCM) — core pre-breeding cardiac screening target; monitor for lethargy, coughing, weakness, or exercise intolerance",
+      "Eyelid disorders (entropion and ectropion) — recognized structural eye conditions causing ocular irritation or tearing",
+      "Gastric dilatation-volvulus (GDV / bloat) — acute, life-threatening deep-chested giant-breed emergency requiring immediate veterinary intervention",
+      "Juvenile-onset focal epilepsy with ictal fear — rare hereditary (suspected autosomal-recessive) neurological disorder documented in Boerboel littermates in a 2018–2019 study (onset at 3 months, paroxysmal fear and howling episodes)",
+      "Reduced genetic diversity — scientifically documented in a 2024 analysis of 87,755 South African pedigree records showing 91.2% inbred dogs and 10 ancestors explaining >50% of diversity"
     ],
 
     preventiveCare: [
-      "Demand verifiable public pre-breeding health clearances for both parents across all three core evaluations—radiographic hip dysplasia, radiographic elbow dysplasia, and cardiac evaluation—plus tight, healthy eyelids free of entropion/ectropion, clear family seizure history, and low-inbreeding pedigree pairing.",
-      "Protect developing giant-breed joints with slow-growth large/giant-breed puppy food, strictly lean lifelong conditioning, and zero repetitive high-impact jumping until full skeletal maturity (~18–24 months).",
-      "Practice strict GDV/bloat prevention: feed 2 to 3 smaller meals daily from floor level (never elevated bowls), enforce calm rest before and after eating, know emergency signs (distended belly, unproductive retching, sudden drooling), and discuss prophylactic gastropexy with your veterinarian.",
-      "Wipe drool from facial folds daily, clean V-shaped drop ears routinely, brush teeth regularly, and schedule annual veterinary wellness, cardiac, and joint evaluations."
+      "Verify documented parent health clearances before acquiring a puppy: radiographic hip and elbow evaluations, specialist cardiac evaluation, healthy eyelids free of entropion/ectropion, clear family seizure history, and low-inbreeding pedigree pairing.",
+      "Protect developing giant-breed joints with slow-growth puppy nutrition, lean adult conditioning, and zero repetitive high-impact jumping until skeletal maturity.",
+      "Follow strict GDV/bloat precautions: feed 2 to 3 smaller meals daily from floor level (never elevated bowls), enforce calm rest around mealtimes, know emergency bloat signs, and discuss prophylactic gastropexy with a veterinarian.",
+      "Wipe drool from facial wrinkles daily, clean V-shaped drop ears routinely, brush teeth regularly, and schedule annual veterinary wellness, cardiac, and joint exams."
     ],
 
     recommendedScreenings: [
-      "Radiographic hip dysplasia (`HD`) evaluation prior to breeding (core North American screening)",
-      "Radiographic elbow dysplasia (`ED`) evaluation prior to breeding (core North American screening; >38% historical South African incidence documented)",
-      "Specialist veterinary cardiac evaluation prior to breeding (core North American screening for DCM and congenital/acquired heart disease)",
-      "Veterinary ophthalmic / eyelid conformation check (screening against entropion and ectropion) and careful pedigree inbreeding review prior to breeding"
+      "Radiographic hip dysplasia evaluation prior to breeding",
+      "Radiographic elbow dysplasia evaluation prior to breeding (critical given >38% historical South African incidence)",
+      "Specialist veterinary cardiac evaluation prior to breeding (screening for DCM and congenital/acquired heart disease)",
+      "Veterinary eyelid exam (screening against entropion and ectropion) and pedigree inbreeding review prior to breeding"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental checks to keep the massive jaws and strong scissor bite healthy.",
+      "Brush teeth several times weekly with canine enzymatic toothpaste and schedule regular veterinary dental checks to maintain healthy gums and powerful jaws.",
 
     earCare:
-      "Clean the wide, high-set V-shaped drop ears routinely with a veterinarian-approved ear cleanser—especially after bathing or swimming—watching for redness, wax, or odour.",
+      "Clean the wide, high-set V-shaped drop ears routinely with a veterinarian-approved ear cleanser, especially after swimming or bathing, watching for redness, wax, or odour.",
 
     skinCare:
-      "Brush the short, dense smooth coat weekly, bathe monthly as needed, and wipe drool and food debris from loose upper lips, muzzle, and forehead wrinkles regularly to keep skin clean and rash-free."
+      "Brush the short, dense glossy coat weekly, bathe monthly as needed, and wipe drool and food debris from loose upper lips, muzzle, and forehead wrinkles regularly to prevent skin irritation."
   },
 
   suitability: {
@@ -296,69 +295,69 @@ export const boerboel: Breed = {
 
     idealFor: [
       "Experienced, calm, physically capable giant-breed handlers living in a spacious house or rural property with a tall, heavy-duty fenced yard",
-      "Families with older, dog-savvy children (who understand respectful boundaries around a 150-to-200-pound dog) seeking a loyal, discerning home guardian",
-      "Committed owners prepared for giant-breed food and veterinary budgets, thorough puppy socialization, and lifelong structured obedience"
+      "Families with older, dog-savvy children who respect boundaries around a 150 to 200 pound dog and want a loyal home guardian",
+      "Committed owners prepared for giant-breed food and veterinary budgets, thorough puppy socialization, and lifelong structured training"
     ],
 
     notIdealFor: [
-      "First-time, timid, or inconsistent dog owners, or small apartments and unfenced yards",
-      "Households with toddlers easily knocked over by a 150-to-200-pound mastiff, or owners expecting an off-leash dog-park socialite friendly with every strange dog",
-      "Prospective owners living in countries, municipalities, or rental housing where Boerboel ownership is legally restricted or banned"
+      "First-time, timid, or inconsistent owners, or small apartments and unfenced yards",
+      "Households with toddlers easily knocked over by a 150 to 200 pound mastiff, or owners seeking an off-leash dog-park companion",
+      "Prospective owners living in regions or rental properties where Boerboel ownership is legally restricted"
     ]
   },
 
   funFacts: [
-    "In Afrikaans, *Boerboel* translates directly to 'farmer's dog' (*boer* = farmer, *boel* = dog)—honouring the towering homestead guardians that defended seventeenth-century South African frontier families against lions, leopards, hyenas, and baboons.",
-    "Often described as the most agile of all molosser breeds, a fit 150-to-200-pound Boerboel moves with buoyant, springy athleticism rather than a lumbering heavy-mastiff plod.",
-    "Purebred British Bullmastiffs imported by the De Beers mining company in the late 1920s–1930s to guard South African diamond mines helped shape the modern Boerboel's blocky head and formidable substance before formal rehabilitation began in 1983.",
-    "Recognized under South Africa's Animal Improvement Act of 1998 as an indigenous protected breed, a 2024 analysis of 87,755 South African Boerboel pedigrees (1971–2019) revealed that just 10 influential ancestors account for over 50% of the breed's entire genetic diversity.",
-    "In 2018–2019, veterinary neurologists in the Netherlands identified a unique juvenile-onset focal epilepsy in Boerboel littermates whose seizures look remarkably like sudden severe 'panic attacks'—marked by loud howling, trembling, and terrified expressions starting around 3 months of age."
+    "In Afrikaans, 'Boerboel' translates directly to 'farmer's dog'—honouring the towering homestead guardians that defended seventeenth-century southern African farms against lions, leopards, hyenas, and baboons.",
+    "Often described as the most agile of the molosser breeds, a fit 150 to 200 pound Boerboel moves with buoyant, supple athleticism rather than a heavy, lumbering plod.",
+    "British Bullmastiffs imported by the De Beers mining company in the late 1920s and 1930s to guard South African diamond mines contributed to the modern Boerboel's blocky head and substance before formal breed rehabilitation began in 1983.",
+    "A 2024 analysis of 87,755 South African Boerboel pedigrees (1971–2019) revealed that 91.2% of dogs were inbred and just 10 influential ancestors accounted for over 50% of the breed's entire genetic diversity.",
+    "In 2018–2019, veterinary neurologists in the Netherlands documented a distinctive juvenile-onset focal epilepsy in Boerboel littermates whose seizures resemble sudden severe 'panic attacks' with loud howling and trembling starting around 3 months of age."
   ],
 
   faq: [
     {
       question: "What is a Boerboel (South African Mastiff)?",
       answer:
-        "The Boerboel—meaning 'farmer's dog' in Afrikaans and also called the South African Mastiff—is a giant, heavily muscled, remarkably agile working mastiff from South Africa, originally bred to protect frontier homesteads from large predators and valued today as a calm, devoted, discerning guardian strictly for experienced owners."
+        "The Boerboel—meaning 'farmer's dog' in Afrikaans and also called the South African Mastiff—is a giant, heavily muscled, agile working mastiff from South Africa, originally bred to protect frontier homesteads from large predators and valued today as a calm, devoted guardian strictly for experienced owners."
     },
     {
       question: "How tall and heavy is a Boerboel?",
       answer:
-        "Preferred shoulder height is 24 to 27 inches for males and 22 to 25 inches for females, with mature adults typically weighing 150 to 200 pounds in lean, powerfully muscled condition."
+        "Preferred shoulder height is 24 to 27 inches for males and 22 to 25 inches for females, with mature adults typically weighing 150 to 200 pounds in lean, muscular condition."
     },
     {
       question: "How long does a Boerboel live?",
       answer:
-        "Like other giant mastiff breeds, the Boerboel has a typical life expectancy of 9 to 11 years with lean giant-breed nutrition, joint protection, and preventive cardiac and veterinary care."
+        "Like other giant mastiff breeds, the Boerboel has an average life expectancy of 9 to 11 years with lean giant-breed nutrition, joint protection, and preventive cardiac and veterinary care."
     },
     {
       question:
         "Can a Boerboel live in an apartment or with first-time owners?",
       answer:
-        "No. Its immense 150-to-200-pound stature, dominant guardian instincts, high food and space needs, and potential assertiveness toward strangers and unfamiliar dogs make it poorly suited to apartments or novice owners—it thrives with an experienced, consistent handler in a spacious house with a sturdy fenced yard (and check local breed restrictions first)."
+        "No. Its 150 to 200 pound size, dominant guardian instincts, high space and food requirements, and potential assertiveness toward strangers and unfamiliar dogs make it poorly suited to apartments or novice owners; it needs an experienced handler and a spacious home with a sturdy fenced yard."
     },
     {
       question:
         "How much grooming, shedding, and drooling should I expect from a Boerboel?",
       answer:
-        "Coat grooming is low maintenance: its short, dense glossy coat sheds moderately and needs only weekly brushing and monthly baths. However, expect noticeable drool from its loose fleshy upper lips, requiring regular wiping of the muzzle and forehead wrinkles plus routine cleaning of its V-shaped drop ears."
+        "Coat care is low maintenance: its short, glossy coat sheds moderately and needs only weekly brushing and monthly baths. Expect noticeable drooling from its loose upper lips, requiring regular wiping of the muzzle and forehead wrinkles plus routine cleaning of its V-shaped drop ears."
     },
     {
       question:
         "Are Boerboels good with children, other pets, and training?",
       answer:
-        "With early socialization and firm, positive boundaries, Boerboels are calm, loving, and protective with their own family and gentle with older, dog-savvy children (always supervise around small kids due to sheer 150-to-200-pound bulk). They are smart and trainable, can live peacefully with pets raised alongside them, but are frequently aloof with strangers and assertive toward unfamiliar dogs."
+        "With early socialization and clear boundaries, Boerboels are calm, affectionate, and protective with their family and gentle with older, dog-savvy children (always supervise around young kids due to their 150 to 200 pound size). They are intelligent and trainable, can live with pets raised alongside them, but are often aloof with strangers and assertive toward unfamiliar dogs."
     },
     {
       question:
         "How is a Boerboel different from a Cane Corso or Bullmastiff?",
       answer:
-        "The Boerboel is substantially heavier than both—typically weighing 150 to 200 pounds compared with much lighter Cane Corsi and Bullmastiffs—and blends immense mastiff bone with standout buoyant agility, an Afrikaans South African frontier heritage, and intense territorial discernment."
+        "The Boerboel is substantially heavier than both—typically 150 to 200 pounds—and combines massive mastiff bone with standout buoyant agility, a South African frontier heritage, and intense territorial discernment."
     },
     {
       question: "What are the main health concerns for a Boerboel?",
       answer:
-        "Key documented priorities include elbow dysplasia (>38% incidence in a 2007 South African radiographic study) and hip dysplasia, heart disease including dilated cardiomyopathy (`DCM`), eyelid conformational disorders (`entropion` and `ectropion`), life-threatening deep-chested bloat (`GDV`), rare hereditary juvenile focal epilepsy with ictal fear (documented in 2018–2019), and managing pedigree inbreeding (91.2% inbred across 87,755 South African records in a 2024 study)."
+        "Documented priorities include elbow dysplasia (>38% incidence in a 2007 South African radiographic survey) and hip dysplasia, heart disease including dilated cardiomyopathy (DCM), eyelid disorders (entropion and ectropion), life-threatening deep-chested bloat (GDV), rare hereditary juvenile focal epilepsy with ictal fear, and managing pedigree inbreeding."
     }
   ],
 
@@ -370,17 +369,24 @@ export const boerboel: Breed = {
     "pmc-stassen-2019-boerboel-focal-epilepsy",
     "pmc-mabunda-2024-boerboel-genetic-diversity",
     "pubmed-kirberger-2007-south-africa-elbow-dysplasia",
+    "natureserve-canis-lupus-familiaris",
+    "the-dog-api",
     "wikimedia-boerboel-fawn-border-jln115",
     "wikimedia-boerboel-josie-fee-jeff-vier"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
-      note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Taxon: Canis lupus familiaris (ITIS TSN 726821)"
+        }
+      ],
+      verifiedOn: "2026-12-15",
+      note: "Verified domestic dog scientific taxonomy via NatureServe Explorer / ITIS."
     },
 
     alternateNames: {
@@ -389,16 +395,21 @@ export const boerboel: Breed = {
         {
           id: "petmd-boerboel-health-care-2023",
           role: "verified",
-          locator: "Title & overview: 'Boerboel (South African Mastiff)' and 'South African Boerboel'."
+          locator: "Title & overview: South African Mastiff, South African Boerboel"
         },
         {
           id: "pmc-mabunda-2024-boerboel-genetic-diversity",
           role: "verified",
-          locator: "Introduction: Notes alternate name 'Boer mastiff'."
+          locator: "Introduction: Boer mastiff"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names: South African Mastiff, African Mastiff"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note: "Verified from veterinarian-authored PetMD guide and peer-reviewed Mabunda et al. (2024)."
+      verifiedOn: "2026-12-15",
+      note: "Verified across PetMD, Mabunda et al. (2024), and The Dog API."
     },
 
     group: {
@@ -407,17 +418,21 @@ export const boerboel: Breed = {
         {
           id: "kusa-boerboel-official-standard",
           role: "verified",
-          locator: "WORKING GROUP: Boerboel; explicitly notes 'There is no FCI standard for this breed.'"
+          locator: "Working Group: Boerboel"
         },
         {
           id: "akc-boerboel-official-standard",
           role: "verified",
-          locator: "AKC Working Group; described as a South African-developed molosser/mastiff."
+          locator: "Working Group"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.breed_group: Working"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     origin: {
@@ -426,16 +441,21 @@ export const boerboel: Breed = {
         {
           id: "kusa-boerboel-official-standard",
           role: "verified",
-          locator: "ORIGIN: South Africa; developed as a general farm dog for pioneers since the 17th century."
+          locator: "Origin: South Africa"
         },
         {
           id: "akc-boerboel-official-standard",
           role: "verified",
-          locator: "South African developed mastiff for frontier pioneers since the 17th century."
+          locator: "South African developed frontier mastiff"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.origin: South Africa"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note: "Country (South Africa) and frontier-farm origin verified directly from KUSA and AKC official standards."
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     overview: {
@@ -444,27 +464,31 @@ export const boerboel: Breed = {
         {
           id: "kusa-boerboel-official-standard",
           role: "verified",
-          locator: "17th-century South African pioneer farm guarding & wounded-game tracking, blocky muscular symmetrical build, sexual dimorphism, buoyant movement, black pigmentation, short glossy coat, red/brown/fawn/brindle colours (black disqualified in KUSA)."
+          locator: "Origin, General Appearance, Movement, Coat, Colour"
         },
         {
           id: "akc-boerboel-official-standard",
           role: "verified",
-          locator: "Preferred height (24–27 in males, 22–25 in females), 10:9 ratio, 'most agile of the molosser breeds', scissor bite (up to 1/4 in underbite allowed), disqualifications (blue eyes, entropion/ectropion, blue coat, >33% white, long coat)."
+          locator: "Size, Proportion, Substance, Head, Movement, Disqualifications"
         },
         {
           id: "akc-boerboel-breed-profile",
           role: "verified",
-          locator: "Weight (150–200 lb), lifespan (9–11 yr), AKC recognition 2015, American Boerboel Club Feb 2014, pronunciation 'Bor-Bull'."
+          locator: "Weight (150–200 lb), Lifespan (9–11 yr), 2015 recognition"
         },
         {
           id: "pmc-mabunda-2024-boerboel-genetic-diversity",
           role: "verified",
-          locator: "De Beers Bullmastiff imports, 1983 SABBA rehabilitation, Animal Improvement Act 62 of 1998 indigenous protected status, SABBS vs. KUSA black-coat divergence."
+          locator: "De Beers Bullmastiff imports, 1983 rehabilitation, Animal Improvement Act of 1998"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description & breed.history"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "Synthesized in original prose from KUSA Standard (2008), AKC Standard (2020), AKC Profile, PetMD, and Mabunda et al. (2024)."
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     physical: {
@@ -473,17 +497,16 @@ export const boerboel: Breed = {
         {
           id: "akc-boerboel-official-standard",
           role: "verified",
-          locator: "Preferred height (24–27 in dogs, 22–25 in bitches), 10:9 ratio, elbow-deep chest (~50% height), blocky square muscular head with moderate forehead wrinkling, gradual stop, broad deep muzzle (>1/3 head length), black nostrils, complete scissor bite (<=1/4 in underbite allowed; overbite/wry DQ), loose fleshy upper lip without excessive jowls, medium round brown eyes with tight black eyelids (blue/entropion/ectropion DQ), V-shaped drop ears (prick DQ), natural or docked tail, short dense smooth shiny coat, accepted colours (red/brown/fawn/cream/brindle/Irish/piebald <=33% white; blue/long/non-black nose DQ)."
+          locator: "Size, Proportion, Head, Body, Forequarters, Hindquarters, Coat, Colour, Disqualifications"
         },
         {
           id: "kusa-boerboel-official-standard",
           role: "verified",
-          locator: "Corroborates blocky muscular build, sexual dimorphism, black eumelanin pigmentation, short glossy coat, and buoyant unencumbered movement."
+          locator: "General Appearance, Pigmentation, Coat, Movement"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "All anatomical proportions, disqualifications, coat/colour rules, and imperial height range follow AKC Official Standard (2020) and KUSA Standard (2008)."
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     "physical.height": {
@@ -492,17 +515,21 @@ export const boerboel: Breed = {
         {
           id: "akc-boerboel-official-standard",
           role: "verified",
-          locator: "Size, Proportion, Substance: The preferred height for Dogs - 24 to 27 inches. Bitches - 22 to 25 inches."
+          locator: "Size, Proportion, Substance: Dogs 24 to 27 inches; Bitches 22 to 25 inches"
         },
         {
           id: "kusa-boerboel-official-standard",
           role: "cited",
-          locator: "KUSA publishes metric ideals and minimums without an upper maximum: Males ideal 66 cm (min 60 cm); Females ideal 61 cm (min 55 cm)."
+          locator: "Males ideal 66 cm (min 60 cm); Females ideal 61 cm (min 55 cm)"
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.height.metric: 61–69 cm male, 56–64 cm female"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "Preserved verbatim in published whole-number unit of inches (males 24 to 27 in, females 22 to 25 in) from AKC Official Standard (2020) without conversion."
+      verifiedOn: "2026-12-15",
+      note: "Preserved verbatim in published inches (24–27 in males, 22–25 in females) per AKC Official Standard without conversion."
     },
 
     "physical.weight": {
@@ -511,22 +538,21 @@ export const boerboel: Breed = {
         {
           id: "akc-boerboel-breed-profile",
           role: "verified",
-          locator: "Average sizes and life expectancy: Weight: 150-200 pounds."
+          locator: "Weight: 150–200 pounds"
         },
         {
           id: "petmd-boerboel-health-care-2023",
           role: "verified",
-          locator: "Confirms full-grown Boerboels typically weigh 150–200 pounds."
+          locator: "150–200 pounds"
         },
         {
-          id: "kusa-boerboel-official-standard",
-          role: "cited",
-          locator: "KUSA Standard omits numeric weight."
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.weight.metric: 68–91 kg male, 50–68 kg female"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "KUSA and AKC official standards omit numeric weight; preserved verbatim in published whole-number unit of pounds (150 to 200 lb) from AKC Breed Profile and veterinarian-authored PetMD without conversion."
+      verifiedOn: "2026-12-15",
+      note: "Preserved verbatim in published pounds (150–200 lb) per AKC Breed Profile and PetMD; The Dog API lists separate metric ranges (68–91 kg male, 50–68 kg female)."
     },
 
     "physical.lifespanYears": {
@@ -535,16 +561,44 @@ export const boerboel: Breed = {
         {
           id: "akc-boerboel-breed-profile",
           role: "verified",
-          locator: "Average sizes and life expectancy: Life Expectancy: 9-11 years."
+          locator: "Life Expectancy: 9–11 years"
         },
         {
           id: "petmd-boerboel-health-care-2023",
           role: "verified",
-          locator: "Boerboel Health Issues: Average lifespan of 9–11 years."
+          locator: "Average lifespan: 9–11 years"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span: 9–11 years"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note: "Verified across both AKC Breed Profile and veterinarian-authored PetMD (9–11 years)."
+      verifiedOn: "2026-12-15",
+      note: "Corroborated across AKC, PetMD, and The Dog API."
+    },
+
+    "physical.coatColors": {
+      reliability: "official_standard",
+      sources: [
+        {
+          id: "akc-boerboel-official-standard",
+          role: "verified",
+          locator: "Color & Disqualifications (<=33% white; blue/powder DQ)"
+        },
+        {
+          id: "kusa-boerboel-official-standard",
+          role: "verified",
+          locator: "Colour (red, brown, fawn, brindle; black DQ in KUSA)"
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "GET /breeds/{id}/colours"
+        }
+      ],
+      verifiedOn: "2026-12-15",
+      note: "Excluded The Dog API's generic 17-colour species list (which includes disqualified blue/merle/solid white)."
     },
 
     "physical.sheddingLevel": {
@@ -553,10 +607,10 @@ export const boerboel: Breed = {
         {
           id: "petmd-boerboel-health-care-2023",
           role: "verified",
-          locator: "Coat Care: Short, dense coat and moderate shedders; weekly brushing reduces shedding."
+          locator: "Coat Care: moderate shedders; weekly brushing"
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -566,15 +620,15 @@ export const boerboel: Breed = {
         {
           id: "petmd-boerboel-health-care-2023",
           role: "verified",
-          locator: "Skin Care: Explicitly notes Boerboels can drool a lot and drool/food can collect in facial wrinkles."
+          locator: "Skin Care: Boerboels can drool a lot"
         },
         {
           id: "kusa-boerboel-official-standard",
           role: "cited",
-          locator: "Upper lip is loose and fleshy."
+          locator: "Upper lip is loose and fleshy"
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -584,21 +638,26 @@ export const boerboel: Breed = {
         {
           id: "kusa-boerboel-official-standard",
           role: "verified",
-          locator: "TEMPERAMENT: Intelligent, trainable, manageable, strong protective instinct, loyal to family, steadfast, calm, balanced, confident, fearless when threatened, requires early training and firm handling."
+          locator: "Temperament"
         },
         {
           id: "akc-boerboel-official-standard",
           role: "verified",
-          locator: "Dominant, intelligent, strong protective instincts, willing to please, calm/stable/confident with self-assured aloofness, loving with children and family, aggressive/belligerent attitude toward other dogs not faulted."
+          locator: "Temperament"
         },
         {
           id: "petmd-boerboel-health-care-2023",
           role: "verified",
-          locator: "Suspicious of strangers, gentle with dog-savvy children, independent thinking unsuited to first-time owners."
+          locator: "Behavior and Training"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.temperament"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note: null
+      verifiedOn: "2026-12-15",
+      note: "Corroborated across KUSA, AKC, PetMD, and The Dog API."
     },
 
     "temperament.scores": {
@@ -607,17 +666,16 @@ export const boerboel: Breed = {
         {
           id: "akc-boerboel-official-standard",
           role: "cited",
-          locator: "Dominant, maximum protective instinct, self-assured aloofness with strangers, dog-assertiveness not faulted"
+          locator: "Dominant, strong protective instincts, self-assured aloofness"
         },
         {
           id: "petmd-boerboel-health-care-2023",
           role: "cited",
-          locator: "Calm indoors, affectionate with family, best with older dog-savvy kids, experienced handlers needed"
+          locator: "Devoted to family, gentle with dog-savvy children, suspicious of strangers"
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial 1–5 estimates reflecting maximum territorial protectiveness, low dog/stranger openness, strong independent confidence, loyal family affection, and moderate mastiff energy."
+      note: "Editorial 1–5 scores reflecting strong territorial protectiveness, low dog/stranger openness, and moderate mastiff energy."
     },
 
     care: {
@@ -626,17 +684,16 @@ export const boerboel: Breed = {
         {
           id: "petmd-boerboel-health-care-2023",
           role: "cited",
-          locator: "Daily long leashed walks/fenced yard play, weekly brushing, monthly baths, facial wrinkle wiping, routine ear cleaning, consistent positive training, experienced owners"
+          locator: "Daily walks/yard play, weekly brushing, monthly baths, wrinkle wiping, ear cleaning"
         },
         {
           id: "akc-boerboel-breed-profile",
           role: "cited",
-          locator: "Early training and socialization before reaching dominant adulthood; not for novice owners"
+          locator: "Early training and socialization"
         }
       ],
       verifiedOn: null,
-      note:
-        "General giant guardian mastiff care emphasizing early manners, joint-safe puppy exercise, drool/wrinkle hygiene, and secure fenced containment."
+      note: "General giant guardian mastiff care guidance."
     },
 
     "care.exercise.level": {
@@ -645,15 +702,10 @@ export const boerboel: Breed = {
         {
           id: "petmd-boerboel-health-care-2023",
           role: "verified",
-          locator: "Behavior: Quite agile for a mastiff; needs daily long leashed walks or fenced-yard playtime plus mental stimulation to avoid destructive chewing."
-        },
-        {
-          id: "akc-boerboel-official-standard",
-          role: "cited",
-          locator: "Described as the most agile of the molosser breeds."
+          locator: "Behavior: agile for a mastiff; needs daily long leashed walks or yard playtime"
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -663,11 +715,11 @@ export const boerboel: Breed = {
         {
           id: "petmd-boerboel-health-care-2023",
           role: "cited",
-          locator: "Daily long leashed walks and fenced-yard activity for an agile giant mastiff"
+          locator: "Daily leashed walks and yard activity"
         }
       ],
       verifiedOn: null,
-      note: "Editorial mature-adult daily activity range (45 to 60 minutes) balancing agile molosser needs with giant-breed joint preservation."
+      note: "Editorial mature-adult daily exercise estimate (45–60 minutes) balancing agility with giant-breed joint protection."
     },
 
     "care.livingEnvironment.apartmentSuitable": {
@@ -676,10 +728,10 @@ export const boerboel: Breed = {
         {
           id: "petmd-boerboel-health-care-2023",
           role: "verified",
-          locator: "Considerations for Pet Parents: Explicitly notes 200-lb size won't do well crammed into a small apartment and prefers a fenced yard."
+          locator: "Considerations for Pet Parents: unsuitable for small apartments"
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -689,10 +741,10 @@ export const boerboel: Breed = {
         {
           id: "petmd-boerboel-health-care-2023",
           role: "verified",
-          locator: "Prefers a spacious home with a securely fenced yard to sniff and roam."
+          locator: "Prefers a spacious home with a fenced yard"
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -702,10 +754,10 @@ export const boerboel: Breed = {
         {
           id: "kusa-boerboel-official-standard",
           role: "verified",
-          locator: "South African frontier origin; short dense smooth coat with thorough black skin pigmentation."
+          locator: "South African origin; short glossy coat and dark skin pigmentation"
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -715,10 +767,10 @@ export const boerboel: Breed = {
         {
           id: "petmd-boerboel-health-care-2023",
           role: "verified",
-          locator: "Notes Boerboels can become destructive chewers if physical and mental needs are unmet."
+          locator: "Can become destructive chewers if physical and mental needs are unmet"
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -728,11 +780,11 @@ export const boerboel: Breed = {
         {
           id: "petmd-boerboel-health-care-2023",
           role: "verified",
-          locator: "What To Feed: Large-breed life-stage diet, up to ~10 cups/day for 150–200 lb adults split into 2–3 smaller meals, NO elevated bowls, avoid vigorous exercise around meals (GDV prevention), optional vet-guided glucosamine/chondroitin and omega-3s."
+          locator: "What To Feed & How To Feed (up to ~10 cups/day, 2–3 smaller meals, no elevated bowls, GDV precautions)"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note: "Directly grounded in veterinarian-authored PetMD giant-breed and GDV feeding guidance."
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     "nutrition.feedingFrequency": {
@@ -741,11 +793,11 @@ export const boerboel: Breed = {
         {
           id: "petmd-boerboel-health-care-2023",
           role: "verified",
-          locator: "How To Feed: Feed multiple smaller meals (2 or 3) throughout the day to help prevent bloat/GDV."
+          locator: "How To Feed: 2 or 3 smaller meals throughout the day"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note: "Directly grounded in veterinarian-authored PetMD feeding frequency guidance."
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     "health.overview": {
@@ -754,32 +806,31 @@ export const boerboel: Breed = {
         {
           id: "akc-boerboel-breed-profile",
           role: "verified",
-          locator: "Life expectancy 9–11 yr; responsible breeders screen for hip dysplasia, elbow dysplasia, heart disease, and eyelid disorders (ectropion and entropion)."
+          locator: "Hip dysplasia, elbow dysplasia, heart disease, ectropion, entropion"
         },
         {
           id: "petmd-boerboel-health-care-2023",
           role: "verified",
-          locator: "Lifespan 9–11 yr; hip & elbow dysplasia, dilated cardiomyopathy (DCM), entropion/ectropion, and GDV/bloat (prophylactic gastropexy)."
+          locator: "Lifespan 9–11 yr; hip/elbow dysplasia, DCM, entropion/ectropion, GDV/bloat"
         },
         {
           id: "pubmed-kirberger-2007-south-africa-elbow-dysplasia",
           role: "verified",
-          locator: "J S Afr Vet Assoc 2007 (PMID 17941595): 1,827 South African radiographic elbow evaluations (1999–2006) found >38% elbow dysplasia incidence in Boerboels (males significantly more affected)."
+          locator: "J S Afr Vet Assoc 2007 (PMID 17941595): >38% elbow dysplasia incidence in Boerboels"
         },
         {
           id: "pmc-stassen-2019-boerboel-focal-epilepsy",
           role: "verified",
-          locator: "JVIM 2019 (PMC6430876, PMID 30580458): Novel hereditary (suspected autosomal-recessive) juvenile focal epilepsy in 5 Boerboel littermates (onset 3 months; ictal fear 'panic attacks', howling, trembling, cortical neuronal vacuoles)."
+          locator: "JVIM 2019 (PMC6430876): juvenile focal epilepsy with ictal fear in 5 littermates"
         },
         {
           id: "pmc-mabunda-2024-boerboel-genetic-diversity",
           role: "verified",
-          locator: "Animals 2024 (PMC10967628, PMID 38540072): 87,755 South African Boerboel pedigree records (1971–2019) — 91.2% inbred (mean 7.5%, max 50%, Ne = 83.1), 10 ancestors explaining >50% of genetic diversity."
+          locator: "Animals 2024 (PMC10967628): 91.2% inbred across 87,755 records; Ne = 83.1"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "Synthesizes AKC, PetMD, Kirberger & Stander (2007) elbow dysplasia data, Stassen et al. (2018/2019) focal epilepsy study, and Mabunda et al. (2024) pedigree diversity analysis without naming clubs or registries in user-facing prose."
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     "health.commonConditions": {
@@ -788,7 +839,7 @@ export const boerboel: Breed = {
         {
           id: "pubmed-kirberger-2007-south-africa-elbow-dysplasia",
           role: "verified",
-          locator: "Elbow dysplasia >38% incidence in South African radiographic survey"
+          locator: ">38% South African elbow dysplasia incidence"
         },
         {
           id: "akc-boerboel-breed-profile",
@@ -798,22 +849,21 @@ export const boerboel: Breed = {
         {
           id: "petmd-boerboel-health-care-2023",
           role: "verified",
-          locator: "Hip/elbow dysplasia, dilated cardiomyopathy (DCM), entropion/ectropion, GDV/bloat"
+          locator: "Hip/elbow dysplasia, DCM, entropion/ectropion, GDV/bloat"
         },
         {
           id: "pmc-stassen-2019-boerboel-focal-epilepsy",
           role: "verified",
-          locator: "Hereditary juvenile focal epilepsy with ictal fear"
+          locator: "Juvenile focal epilepsy with ictal fear"
         },
         {
           id: "pmc-mabunda-2024-boerboel-genetic-diversity",
           role: "verified",
-          locator: "Reduced genetic diversity / 91.2% inbred pedigree records"
+          locator: "91.2% inbred pedigree records"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "Stratifies documented orthopaedic (>38% SA elbow dysplasia), cardiac (DCM), ophthalmic (entropion/ectropion), acute GDV, juvenile focal epilepsy, and pedigree inbreeding risks."
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     "health.preventiveCare": {
@@ -827,16 +877,16 @@ export const boerboel: Breed = {
         {
           id: "petmd-boerboel-health-care-2023",
           role: "cited",
-          locator: "Split floor-level meals, no elevated bowls, prophylactic gastropexy discussion, facial fold wiping, ear cleaning"
+          locator: "Split floor-level meals, no elevated bowls, prophylactic gastropexy, wrinkle wiping, ear cleaning"
         },
         {
           id: "pmc-mabunda-2024-boerboel-genetic-diversity",
           role: "cited",
-          locator: "Avoid closely related matings and popular-sire overuse"
+          locator: "Low-inbreeding pedigree pairing"
         }
       ],
       verifiedOn: null,
-      note: "General giant-breed preventive veterinary care protocol tailored to Boerboels."
+      note: "General giant-breed preventive veterinary care tailored to Boerboels."
     },
 
     "health.recommendedScreenings": {
@@ -845,22 +895,21 @@ export const boerboel: Breed = {
         {
           id: "akc-boerboel-breed-profile",
           role: "verified",
-          locator: "Health: Screen breeding stock for hip dysplasia, elbow dysplasia, heart disease, and eyelid disorders (ectropion/entropion)."
+          locator: "Hip, elbow, cardiac, and eyelid screenings"
         },
         {
           id: "pubmed-kirberger-2007-south-africa-elbow-dysplasia",
           role: "verified",
-          locator: "Reinforces critical radiographic elbow dysplasia screening (>38% SA incidence)."
+          locator: ">38% elbow dysplasia incidence"
         },
         {
           id: "pmc-mabunda-2024-boerboel-genetic-diversity",
           role: "verified",
-          locator: "Supports pedigree inbreeding monitoring to preserve genetic diversity."
+          locator: "Pedigree inbreeding monitoring"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "Summarizes core North American hip, elbow, and cardiac evaluations plus eyelid and pedigree-diversity checks without naming clubs or registries in user-facing prose."
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     "health.dentalCare": {
@@ -869,11 +918,11 @@ export const boerboel: Breed = {
         {
           id: "akc-boerboel-official-standard",
           role: "cited",
-          locator: "Strong deep jaws with complete dentition and preferred scissor bite."
+          locator: "Strong deep jaws with complete dentition"
         }
       ],
       verifiedOn: null,
-      note: "Standard home and veterinary dental hygiene guidelines."
+      note: "General canine dental hygiene guidance."
     },
 
     "health.earCare": {
@@ -882,16 +931,16 @@ export const boerboel: Breed = {
         {
           id: "petmd-boerboel-health-care-2023",
           role: "verified",
-          locator: "Ear Care: Routine cleaning with vet-approved ear cleanser, especially after swimming or bathing."
+          locator: "Ear Care: routine cleaning with vet-approved ear cleanser"
         },
         {
           id: "akc-boerboel-breed-profile",
           role: "verified",
-          locator: "Ears should be checked regularly."
+          locator: "Regular ear checks"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note: "Directly grounded in PetMD and AKC ear-care guidance."
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     "health.skinCare": {
@@ -900,11 +949,11 @@ export const boerboel: Breed = {
         {
           id: "petmd-boerboel-health-care-2023",
           role: "verified",
-          locator: "Skin & Coat Care: Weekly brushing, monthly baths, and wiping drool/food bits from facial wrinkles with a damp cloth or pet wipe."
+          locator: "Skin & Coat Care: weekly brushing, monthly baths, facial wrinkle wiping"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note: "Directly grounded in veterinarian-authored PetMD skin and facial-fold hygiene guidance."
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     suitability: {
@@ -913,17 +962,16 @@ export const boerboel: Breed = {
         {
           id: "petmd-boerboel-health-care-2023",
           role: "cited",
-          locator: "Experienced owners only, fenced yard needed (not small apartments), best without toddlers, large food/space budget"
+          locator: "Experienced owners, fenced yard, best without toddlers"
         },
         {
           id: "akc-boerboel-breed-profile",
           role: "cited",
-          locator: "Too much dog for novice owners; dominant confident guardian"
+          locator: "Not for novice owners"
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial suitability evaluations balancing calm family devotion and low coat upkeep against 150–200 lb size, dominance, dog-assertiveness, and legal restrictions in some jurisdictions."
+      note: "Editorial household suitability assessment."
     },
 
     funFacts: {
@@ -932,26 +980,26 @@ export const boerboel: Breed = {
         {
           id: "kusa-boerboel-official-standard",
           role: "verified",
-          locator: "17th-century South African pioneer farm guardian protecting against predators."
+          locator: "17th-century South African frontier guardian"
         },
         {
           id: "akc-boerboel-official-standard",
           role: "verified",
-          locator: "Explicitly described as 'the most agile of the molosser breeds'."
+          locator: "Most agile of the molosser breeds"
         },
         {
           id: "pmc-mabunda-2024-boerboel-genetic-diversity",
           role: "verified",
-          locator: "De Beers Bullmastiff diamond-mine guard imports, 1983 rehabilitation, Animal Improvement Act of 1998 indigenous protected status, 2024 87,755-pedigree study showing 10 ancestors explain >50% of genetic diversity."
+          locator: "De Beers imports, 1983 rehabilitation, 87,755-pedigree study"
         },
         {
           id: "pmc-stassen-2019-boerboel-focal-epilepsy",
           role: "verified",
-          locator: "2018–2019 Utrecht study identifying juvenile focal epilepsy with ictal fear 'panic attacks' starting at 3 months."
+          locator: "Juvenile focal epilepsy with ictal fear"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note: "Verified etymological, historical, athletic, pedigree-diversity, and veterinary-neurology facts."
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     faq: {
@@ -960,39 +1008,28 @@ export const boerboel: Breed = {
         {
           id: "akc-boerboel-official-standard",
           role: "verified",
-          locator: "Height (24–27 in males, 22–25 in females), agile molosser build, dominant protective temperament"
+          locator: "Height (24–27 in / 22–25 in)"
         },
         {
           id: "akc-boerboel-breed-profile",
           role: "verified",
-          locator: "Weight (150–200 lb), lifespan (9–11 yr), hip/elbow/cardiac/eyelid screenings, not for novice owners"
+          locator: "Weight (150–200 lb), Lifespan (9–11 yr)"
         },
         {
           id: "petmd-boerboel-health-care-2023",
           role: "verified",
-          locator: "South African Mastiff name, apartment unsuitability, drooling/wrinkle wiping, comparison with Cane Corso, DCM/GDV/entropion/ectropion"
+          locator: "Apartment unsuitability, drool/wrinkle care, Cane Corso comparison, DCM/GDV"
         },
         {
           id: "pubmed-kirberger-2007-south-africa-elbow-dysplasia",
           role: "verified",
-          locator: ">38% South African elbow dysplasia incidence"
-        },
-        {
-          id: "pmc-stassen-2019-boerboel-focal-epilepsy",
-          role: "verified",
-          locator: "Juvenile focal epilepsy with ictal fear"
-        },
-        {
-          id: "pmc-mabunda-2024-boerboel-genetic-diversity",
-          role: "verified",
-          locator: "91.2% inbred across 87,755 South African pedigree records"
+          locator: ">38% elbow dysplasia incidence"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "FAQ answers synthesize KUSA Standard, AKC Standard & Profile, PetMD, Kirberger & Stander (2007), Stassen et al. (2018/2019), and Mabunda et al. (2024) without naming clubs or registries in user-facing prose."
+      verifiedOn: "2026-12-15",
+      note: null
     }
   },
 
-  updatedOn: "2026-12-14"
+  updatedOn: "2026-12-15"
 };

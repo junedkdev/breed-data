@@ -334,12 +334,13 @@
 331:tibetan_spaniel - CG
 332:spanish_water_dog - CG
 333:serbian_tricolour_hound - CG
+334:bouvier_des_ardennes - CG
+335:boerboel - CG
+336:flat-coated_retriever - CG
+337:norwegian_buhund - CG
 
-334:bouvier_des_ardennes - C
-335:boerboel - C
-336:flat-coated_retriever - C
-337:norwegian_buhund - C
-338:braque_du_bourbonnais - C
+338:braque_du_bourbonnais - CR
+
 339:munsterlander,_large - C
 340:irish_red_and_white_setter - C
 341:siberian_husky - C
@@ -362,12 +363,12 @@
 358:black_and_tan_coonhound - C
 359:dandie_dinmont_terrier - C
 360:griffon_belge - C
+361:shetland_sheepdog - C
+362:pyrenean_sheepdog,_smooth-faced - C
+363:entlebucher_mountain_dog - C
 
-361:shetland_sheepdog - R
+364:magyar_agar - R
 
-362:pyrenean_sheepdog,_smooth-faced
-363:entlebucher_mountain_dog
-364:magyar_agar
 365:istrian_shorthaired_hound
 366:australian_stumpy_tail_cattle_dog
 367:english_foxhound

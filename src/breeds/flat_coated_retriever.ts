@@ -15,8 +15,7 @@ export const flat_coated_retriever: Breed = {
     "Cobrador de Pelo Liso"
   ],
 
-  group:
-    "Retrievers, Flushing Dogs, and Water Dogs; Section 1 — Retrievers (with working trial; also classified in the Gundog and Sporting groups)",
+  group: "Sporting",
 
   origin: {
     country: "Great Britain",
@@ -29,7 +28,7 @@ export const flat_coated_retriever: Breed = {
       sourcePage: "https://commons.wikimedia.org/wiki/File:Flatcoated_Retriever.jpg",
       title: "Flatcoated Retriever.jpg",
       description:
-        "An 8-year-old adult black Flat-Coated Retriever outdoors displaying its sleek, flat-lying lustrous coat, well-feathered legs and tail, leaner racy retriever frame, and long nicely moulded head.",
+        "Adult black Flat-Coated Retriever outdoors showing its sleek flat lustrous coat, feathered legs and tail, lean athletic retriever build, and long cleanly moulded head.",
       creator: "Pdusschooten",
       uploader: "Pdusschooten",
       capturedOn: "2018-03-23",
@@ -40,25 +39,25 @@ export const flat_coated_retriever: Breed = {
       attribution:
         "Photo by Pdusschooten, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Flatcoated_Retriever.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-14"
+      metadataCheckedOn: "2026-12-15"
     },
     {
-      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Flat_coated_retriever.JPG",
-      sourcePage: "https://commons.wikimedia.org/wiki/File:Flat_coated_retriever.JPG",
-      title: "Flat coated retriever.JPG",
+      url: "https://commons.wikimedia.org/wiki/Special:FilePath/Flat_Coated_Retriever.jpg",
+      sourcePage: "https://commons.wikimedia.org/wiki/File:Flat_Coated_Retriever.jpg",
+      title: "Flat Coated Retriever.jpg",
       description:
-        "Portrait of an adult liver Flat-Coated Retriever bitch showcasing the breed's rich liver colouration, signature long one-piece moulded head with slight stop, intelligent hazel-brown eyes, and small close-lying ears.",
-      creator: "Caroline Hewison",
-      uploader: "Chris hewison",
-      capturedOn: "2008-09-18",
-      uploadedOn: "2008-11-01",
-      width: 3072,
-      height: 2048,
-      licenseId: "public-domain",
+        "Liver-coloured Flat-Coated Retriever displaying its rich chocolate-brown flat coat, streamlined long head with a slight stop, warm hazel-brown eyes, and small close-lying drop ears.",
+      creator: "Fesoj-wr",
+      uploader: "Fesoj-wr",
+      capturedOn: "2019-03-28",
+      uploadedOn: "2019-03-28",
+      width: 2000,
+      height: 1284,
+      licenseId: "cc-by-sa-4.0",
       attribution:
-        "Photo by Caroline Hewison, via Wikimedia Commons, Public Domain. Source: https://commons.wikimedia.org/wiki/File:Flat_coated_retriever.JPG.",
+        "Photo by Fesoj-wr, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Flat_Coated_Retriever.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-14"
+      metadataCheckedOn: "2026-12-15"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Flat-Coated_Retriever_front.jpg",
@@ -66,7 +65,7 @@ export const flat_coated_retriever: Breed = {
         "https://commons.wikimedia.org/wiki/File:Flat-Coated_Retriever_front.jpg",
       title: "Flat-Coated Retriever front.jpg",
       description:
-        "Front portrait of an adult black Flat-Coated Retriever highlighting its glossy flat black coat, kindly intelligent expression, medium-sized dark-brown eyes, and deep fairly broad chest.",
+        "Front portrait of an adult black Flat-Coated Retriever highlighting its glossy flat black coat, kindly intelligent gaze, medium dark-brown eyes, and deep fairly broad chest.",
       creator: "Peulle",
       uploader: "Peulle",
       capturedOn: "2019-09-03",
@@ -77,27 +76,27 @@ export const flat_coated_retriever: Breed = {
       attribution:
         "Photo by Peulle, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Flat-Coated_Retriever_front.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-14"
+      metadataCheckedOn: "2026-12-15"
     }
   ],
 
   overview: {
     summary:
-      "The 'Peter Pan' of the retriever family—a sleek, racy, endlessly optimistic British gundog standing 56 to 61 cm tall and weighing 25 to 36 kg, celebrated for its lustrous flat black or liver coat, unique long moulded head, nonstop tail-wagging joy, and tireless land-and-water retrieving drive—tempered by a high genetic risk of histiocytic sarcoma.",
+      "The joyful 'Peter Pan' of retrievers—a sleek, athletic British gundog standing 56 to 61 cm tall and weighing 25 to 36 kg, prized for its glossy flat black or liver coat, unique long moulded head, and tireless land-and-water retrieving drive, alongside an elevated hereditary cancer risk.",
 
     description:
-      "The Flat-Coated Retriever ('Flatcoat' or 'Flattie') is a bright, active, athletic British retriever embodying *'power without lumber, and raciness without weediness'*—standing as tall as a Labrador Retriever yet presenting a leaner, cleaner, more elegant silhouette. Standing 58 to 61 cm at the withers and weighing 27 to 36 kg in males, and 56 to 58 cm and 25 to 32 kg in females in hard working condition, it is instantly set apart from every other retriever by its unique, long, cleanly moulded 'one-piece' head: a flat, moderately broad skull flowing across a barely perceptible stop (never down- or dish-faced) into long, strong jaws capable of carrying a hare or pheasant with a complete regular scissor bite, flanked by medium dark-brown or hazel non-oblique eyes and small close-lying drop ears. A reasonably long, clean neck joins a deep fairly broad chest, flat foreribs, short square loin, straight well-boned limbs on thick-soled round feet, and a short straight tail carried gaily level with the back—in nearly perpetual celebratory motion. Clothed in a dense, fine-to-medium, lustrously flat coat with full leg and tail feathering strictly in solid black or solid liver (rare recessive yellow puppies occur occasionally but are non-standard and disqualifying in conformation rings), the Flat-Coated Retriever matures slowly and stays exuberantly puppy-like well into adulthood, thriving on vigorous daily outdoor work and requiring vigilant veterinary screening for cancer (especially histiocytic sarcoma) and glaucoma.",
+      "The Flat-Coated Retriever is a bright, active British gundog built for strength without heaviness and athleticism without fragility—standing as tall as a Labrador yet showing a leaner, cleaner outline. Males stand 58 to 61 cm at the withers and weigh 27 to 36 kg in hard working condition, while females stand 56 to 58 cm and weigh 25 to 32 kg. It is easily distinguished from other retrievers by its long, smoothly contoured 'one-piece' head: a flat, moderately broad skull flowing over a barely noticeable stop into long strong jaws with a complete scissor bite, framed by medium dark-brown or hazel eyes and small close-set drop ears. A clean neck meets a deep fairly broad chest, short square loin, straight well-boned limbs, and a short straight tail carried gaily level with the back in near-constant motion. Clad in a dense, fine-to-medium flat coat with elegant leg and tail feathering exclusively in solid black or solid liver (occasional recessive yellow puppies occur in litters but fall outside accepted breed colours), the Flat-Coated Retriever matures slowly and retains exuberant puppyish charm well into adulthood, thriving on vigorous daily outdoor work while requiring attentive veterinary monitoring for cancer—particularly histiocytic sarcoma—and glaucoma.",
 
     history:
-      "Developed on nineteenth-century British shooting estates from early St. John's water dogs crossed with setters, spaniels, and collie-type sheepdogs to create an athletic, biddable upland and waterfowl gamekeeper's retriever, the breed was initially known as the Wavy-Coated Retriever. Early breeders originally kept only black puppies (despite occasional golden/yellow pups appearing in litters) before selective breeding later established the rich liver colour as well. Sewallis Evelyn Shirley—founder and Chairman of Britain's national canine club from 1873 to 1899—championed the breed and helped stabilize its modern flat-coated type, making it the premier estate gundog of late Victorian Britain before the Labrador and Golden Retrievers surged ahead in popularity after World War I. Achieving American Sporting Group recognition in 1915 and definitive international recognition in December 1954, the Flat-Coated Retriever arrived in Sweden in the 1960s and enjoys a passionate working, show, and family following across Europe and North America.",
+      "Bred on nineteenth-century British sporting estates from St. John's water dogs blended with setters, spaniels, and collie-type dogs to produce an agile gamekeeper's retriever, the breed was first called the Wavy-Coated Retriever. Early breeders originally favoured black puppies before selective work also established the rich liver coat. Sewallis Evelyn Shirley (1873–1899) championed the breed and helped stabilize its modern flat-coated type, making it Britain's leading estate retriever until Labradors and Golden Retrievers rose to prominence after World War I. Formally recognised in North America in 1915 and internationally in 1954, the Flat-Coated Retriever reached Sweden in the 1960s and maintains a loyal working and family following across Europe and North America.",
 
     originalPurpose:
-      "Nineteenth-century British estate gamekeeper's gundog bred to find, mark, and softly retrieve upland game birds, hares, and waterfowl across both dry cover and icy water.",
+      "Nineteenth-century British estate gundog developed to locate, mark, and softly retrieve upland game birds, hares, and waterfowl across heavy cover and cold water.",
 
     currentRoles: [
-      "Versatile upland and waterfowl working retriever and field-trial competitor",
-      "Enthusiastic all-round canine-sport partner in obedience, agility, dock diving, swimming, tracking, rally, and therapy visits",
-      "Joyful, endlessly affectionate, high-energy family companion for active outdoor households"
+      "Versatile upland and waterfowl working retriever and field-work competitor",
+      "All-round canine-sport partner in obedience, agility, dock diving, swimming, tracking, rally, and therapy visits",
+      "Joyful, affectionate, high-energy companion for active outdoor families"
     ]
   },
 
@@ -134,39 +133,38 @@ export const flat_coated_retriever: Breed = {
     },
 
     coatType:
-      "Dense, fine-to-medium textured, high-quality lustrous coat lying as flat as possible across the body, with generous feathering on the backs of the legs, chest, and tail (full furnishings develop at full maturity); never woolly, curly, or clipped short.",
+      "Dense, fine-to-medium textured lustrous coat lying as flat as possible across the body, with generous feathering on the backs of the legs, chest, and tail (full furnishings develop at maturity); never woolly, curly, or clipped short.",
 
     coatLength: "Medium",
 
     coatColors: [
       "Solid black only, or solid liver (rich chocolate brown) only",
-      "Recessive yellow puppies occur occasionally in purebred litters but are non-standard and unacceptable/disqualifying in conformation rings, as are any other colours or colour combinations"
+      "Recessive yellow puppies appear occasionally in purebred litters but fall outside accepted breed colours"
     ],
 
     sheddingLevel:
-      "Moderate; the dense flat feathered coat sheds steadily year-round and more heavily seasonally, staying sleek with twice-weekly brushing",
+      "Moderate; the dense flat feathered coat sheds steadily year-round and heavier seasonally, staying tidy with twice-weekly brushing",
 
     droolingLevel:
       "Low; clean, tight retriever lips and a throatiness-free neck keep everyday drooling minimal",
 
     distinctiveFeatures: [
-      "Medium-to-large, bright, racy British retriever embodying 'power without lumber, and raciness without weediness'—leaner and cleaner-lined than a Labrador or Golden Retriever",
-      "Preferred height at the withers of 58 to 61 cm for males and 56 to 58 cm for females",
-      "Preferred working weight in hard condition of 27 to 36 kg for males and 25 to 32 kg for females",
-      "Signature long, cleanly moulded 'one-piece' head unique among retrievers, with flat moderately broad skull, slight unaccentuated stop (never down- or dish-faced), long strong jaws, and complete regular scissor bite",
-      "Medium-sized, dark-brown or hazel non-oblique eyes with a warm, intelligent expression (round prominent eyes undesirable) and small ears set close to the side of the head",
-      "Deep fairly broad chest with flat foreribs, short square loin, muscular quarters, straight strong-boned limbs on thick-soled round arched feet, and a short straight tail wagging gaily level with the back",
-      "Glossy, dense, flat-lying coat with elegant leg and tail feathering exclusively in solid black or solid liver (yellow is non-standard)"
+      "Bright, athletic British retriever combining solid bone with a leaner, racier silhouette than a Labrador or Golden Retriever",
+      "Preferred withers height of 58 to 61 cm for males and 56 to 58 cm for females, with working weights of 27 to 36 kg for males and 25 to 32 kg for females",
+      "Signature long, cleanly moulded 'one-piece' head unique among retrievers, with a flat moderately broad skull, very slight stop, long strong jaws, and complete scissor bite",
+      "Medium dark-brown or hazel non-oblique eyes with a warm intelligent expression and small ears lying close to the sides of the head",
+      "Deep fairly broad chest with flat foreribs, short square loin, straight well-boned legs on thick-soled round feet, and a short straight tail wagging level with the back",
+      "Glossy, dense, flat-lying coat with leg and tail feathering strictly in solid black or solid liver (yellow is not an accepted breed colour)"
     ]
   },
 
   temperament: {
     traits: [
-      "Radiantly optimistic, cheerful, confident, kindly, and endlessly social—famous as 'dogdom's champion tail-wagger' that greets family members and strangers alike with buoyant warmth",
-      "Slow-maturing 'Peter Pan' of the dog world: retains exuberant, rambunctious puppyish playfulness, curiosity, and occasional mischief well into middle and senior age",
-      "Generously endowed with natural gundog retrieving drive, sharp responsiveness, and eagerness to work alongside its owner—yet slightly more independent-minded than a Golden Retriever",
-      "Patient, affectionate, and generally sociable with children and other household dogs when properly socialized, though exuberant bouncy greetings require calm manners around toddlers",
-      "Inquisitive, food-motivated, and energetic—calm and harmonious indoors once given daily outdoor work, yet prone to bored digging, shoe chewing, mud-rolling, or fence scaling if under-stimulated"
+      "Cheerful, optimistic, confident, kindly, and deeply social—famous for an enthusiastic wagging tail and warm greetings toward family and strangers alike",
+      "Slow-maturing 'Peter Pan' personality that keeps playful, curious, puppyish energy well into middle and senior years",
+      "Strong natural retrieving drive, quick responsiveness, and eagerness to work with its owner, paired with a slightly more independent streak than a Golden Retriever",
+      "Patient, affectionate, and generally friendly with children and other dogs when properly socialized, though bouncy greetings need calm manners around toddlers",
+      "Food-motivated and energetic—calm and settled indoors after ample daily outdoor work, yet prone to bored digging, chewing, mud-rolling, or fence climbing if under-exercised"
     ],
 
     scores: {
@@ -185,7 +183,7 @@ export const flat_coated_retriever: Breed = {
   care: {
     exercise: {
       level:
-        "Very high; a boundless, athletic retriever requiring 90 to 120 minutes or more daily of vigorous countryside walks, swimming, retrieving, and purposeful brainwork to stay settled indoors",
+        "Very high; an energetic athletic retriever needing 90 to 120 minutes or more daily of brisk walks, swimming, retrieving, and mental engagement to settle calmly indoors",
 
       minutesPerDay: {
         min: 90,
@@ -193,10 +191,10 @@ export const flat_coated_retriever: Breed = {
       },
 
       activities: [
-        "Swimming, water retrieving, and dock diving—natural passions that burn energy with low joint impact",
+        "Swimming, water retrieving, and dock diving for low-impact conditioning",
         "Structured gundog field work, hunt tests, scent tracking, and nosework",
-        "Obedience, agility, obstacle courses, rally, and disc/retrieving games",
-        "Brisk trail hikes, long runs, and interactive play in a large, tall, securely fenced yard"
+        "Obedience, agility, rally, and interactive retrieving games",
+        "Brisk trail hikes, runs, and active play in a large, tall, securely fenced yard"
       ]
     },
 
@@ -204,31 +202,31 @@ export const flat_coated_retriever: Breed = {
       level: "Moderate",
 
       brushing:
-        "Brush thoroughly at least twice weekly with a pin brush and metal comb (focusing on the feathering behind the ears, chest, elbows, trousers, and tail to prevent tangles and lift burrs), with light neatening trims around the feet, ears, and hocks as needed.",
+        "Brush thoroughly at least twice weekly with a pin brush and metal comb—focusing on feathering behind the ears, chest, elbows, hindquarters, and tail to prevent tangles and clear burrs—with light neatening around feet and hocks as needed.",
 
       bathing:
-        "Bathe roughly every 1 to 2 months (or after muddy swims) using a gentle canine shampoo to keep the dark coat glossy without stripping protective skin oils.",
+        "Bathe roughly every 1 to 2 months (or after muddy swims) using a gentle canine shampoo to keep the coat gleaming without drying the skin.",
 
       notes: [
-        "Clean and thoroughly dry the small close-lying drop ears every 1 to 2 weeks—and after every swim or bath—to prevent moisture-trapped outer ear infections.",
-        "Search the dense dark black or liver coat thoroughly after woodland or tall-grass outings, as ticks and fleas blend easily into dark fur.",
-        "Trim nails regularly, wipe eye corners gently if debris collects (watching for redness, cloudiness, or squinting), and brush teeth several times weekly."
+        "Clean and thoroughly dry the small close-lying drop ears every 1 to 2 weeks—and after every swim or bath—to help prevent moisture-related ear infections.",
+        "Inspect the dense dark black or liver coat carefully after woodland or tall-grass walks, as ticks and fleas hide easily in dark fur.",
+        "Trim nails regularly, wipe eye corners gently if needed (watching for redness, cloudiness, or squinting), and brush teeth several times weekly."
       ]
     },
 
     training: {
       difficulty:
-        "Low to moderate; remarkably smart, eager to please, and quick to learn—thriving on upbeat, varied positive reinforcement, yet slow to mentally mature and easily bored by monotonous, heavy-handed drills",
+        "Low to moderate; bright, eager to please, and fast to learn under upbeat, varied positive reinforcement, yet slow to mature mentally and easily bored by repetitive or harsh drills",
 
       tips: [
-        "Use short, lively, varied positive-reinforcement sessions with food, toys, and retrieving games; harsh or repetitive methods dampen this sensitive optimist's spirit.",
-        "Start calm greeting manners, loose-leash walking, and impulse control early so exuberant teenage jumping is mastered before reaching 25 to 36 kg.",
-        "Maintain patient, consistent follow-through through extended adolescence (often lasting 2 to 3 years)—Flatcoats learn rapidly but test rules playfully.",
-        "Channel its love of carrying things into structured retrieving, scent tracking, or agility to prevent bored backyard digging or chewing."
+        "Keep training short, playful, and varied with food, toys, and retrieving rewards; harsh or monotonous drills dampen this sensitive optimist's enthusiasm.",
+        "Teach calm greetings, loose-leash walking, and impulse control early before teenage exuberance hits 25 to 36 kg.",
+        "Stay patient and consistent through an extended 2-to-3-year adolescence—Flatcoats learn cues fast but playfully test boundaries.",
+        "Channel its love of carrying objects into structured retrieving, nosework, or agility to prevent bored chewing or digging."
       ],
 
       socialization:
-        "Early, positive puppy exposure to varied people, dogs, water, field cover, and calm indoor settling channels boundless friendliness into polished adult manners."
+        "Early, positive exposure to varied people, dogs, water, field cover, and calm indoor settling shapes boundless sociability into reliable adult manners."
     },
 
     livingEnvironment: {
@@ -236,76 +234,76 @@ export const flat_coated_retriever: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Cool, wet, and four-season temperate climates—evolved for British autumn marshes and cold water with a dense flat coat (avoid strenuous midday exercise in intense summer heat, especially for dark heat-absorbing black coats)",
-        "Best suited to a large rural or suburban house with a large, tall, securely fenced garden and regular access to trails or water; cramped apartments are generally a poor fit due to high energy and exuberant space needs",
-        "Thrives indoors tightly integrated with its family—never suited to isolated outdoor kennel living"
+        "Cool, wet, and four-season temperate climates—developed for British marshes and cold water with a dense flat coat (avoid strenuous midday exercise in high summer heat, especially for heat-absorbing black coats)",
+        "Best suited to a spacious rural or suburban house with a large, tall, securely fenced garden and regular trail or water access; small apartments rarely suit its high energy",
+        "Thrives indoors closely connected to its family rather than in isolated outdoor housing"
       ],
 
       aloneTimeTolerance:
-        "Low; deeply social, curious, and energetic, a Flat-Coated Retriever left alone for long stretches readily resorts to bored chewing, digging, or fence-escape attempts."
+        "Low; deeply social and energetic, a Flat-Coated Retriever left alone for long periods often turns to bored chewing, digging, or fence-escape attempts."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality, protein-rich, nutrient-dense complete large-breed commercial or veterinarian-formulated dog food matched to life stage (puppy, adult, or senior) and daily workload.",
+      "High-quality, protein-rich complete large-breed commercial or veterinarian-formulated dog food matched to life stage and daily activity level.",
 
     feedingFrequency: {
       puppy:
         "Three to four measured small meals daily until roughly six months of age on a controlled large-breed growth formula.",
       adult:
-        "Two to three smaller measured meals daily on a consistent schedule (never free-feeding) to prevent obesity and lower deep-chested bloat (GDV) risk.",
+        "Two to three smaller measured meals daily on a set schedule (avoiding free-feeding) to prevent obesity and help reduce bloat (GDV) risk.",
       senior:
-        "Two smaller portion-controlled meals daily calibrated for lower senior metabolism and lean joint support."
+        "Two smaller portion-controlled meals daily adjusted for slower senior metabolism and joint health."
     },
 
     guidelines:
-      "Measure every meal strictly rather than free-feeding—Flat-Coated Retrievers are famously food-motivated and gain excess weight readily, straining joints and dulling athleticism. Because its deep chest carries vulnerability to life-threatening gastric dilatation-volvulus (GDV / bloat), split daily rations into two or three smaller floor-level meals (never elevated bowls), serve in slow-feeder or puzzle bowls for mental enrichment, and avoid vigorous exercise right before or after eating. Keep clean fresh water continuously available, and ask your veterinarian before adding omega-3 fatty acids or glucosamine joint support.",
+      "Measure every meal carefully rather than free-feeding—Flat-Coated Retrievers are strongly food-motivated and gain excess weight easily. Because deep-chested retrievers face acute gastric dilatation-volvulus (GDV / bloat) risk, divide daily rations into two or three smaller floor-level meals (never elevated bowls), use slow-feeder or puzzle bowls for mental enrichment, and avoid vigorous exercise right before or after meals. Keep fresh water available at all times.",
 
     considerations: [
-      "Never feed from raised bowls or offer a single giant daily meal, as both factors elevate deep-chested bloat (GDV) risk.",
-      "Monitor body condition closely to keep adults strictly lean in 'hard working condition' and reduce strain on hips, elbows, and patellas.",
+      "Avoid elevated bowls and single large daily meals to help reduce deep-chested GDV/bloat risk.",
+      "Keep adults strictly lean in working condition to minimize strain on hips, elbows, and kneecaps.",
       "Transition gradually between diet formulas over five to seven days."
     ],
 
     note:
-      "Daily gram portions vary across a 25-to-36-kg adult range and between active field retrievers and family companions. Consult a veterinarian to establish exact daily rations."
+      "Exact daily portions vary across a 25 to 36 kg adult range and between working retrievers and family pets; consult a veterinarian for tailored rations."
   },
 
   health: {
     overview:
-      "While the Flat-Coated Retriever is structurally sound with a relatively low incidence of joint dysplasia compared with some large breeds, its overall life expectancy is soberingly short—averaging just 8 to 10 years (commonly under 10 years)—due primarily to one of the highest documented cancer burdens of any dog breed. Five clearly established clinical and genomic priorities define responsible breeding and lifelong veterinary care: (1) Histiocytic Sarcoma (`HS`) & Hematopoietic Malignancies (*PIK3R6* & *TNFAIP6* loci) — a landmark 2021 multi-omics GWAS of 177 affected and 132 control Flat-Coated Retrievers established that roughly 20% of Flat-Coated Retrievers develop lethal histiocytic sarcoma, pinpointing two germline susceptibility loci on chromosomes 5 (regulatory variants near the tumor-suppressor/PI3K gene *PIK3R6*, shared with Golden Retriever hemangiosarcoma and B-cell lymphoma) and 19 (unique to Flatcoats, upregulating *TNFAIP6*) that together explain ~35% of disease risk. A 2022 clinical pathology study of 289 affected Flat-Coated Retrievers found a mean diagnosis age of 8.2 years (range 0.6–13.7 yr), with localized soft-tissue/periarticular HS predominating (60.6% vs. 39.4% disseminated) and front-limb lameness (78.1% of lameness-causing localized cases) serving as a crucial early clinical warning sign alongside elevated rates of lymphoma, mast cell tumours, and bone cancer; (2) Primary Glaucoma & Pectinate Ligament Abnormality (`PLA` / Goniodysgenesis) — inherited drainage-angle narrowing leading to painful elevated eye pressure and blindness (often emerging around ages 5 to 6), making specialist veterinary ophthalmologist exams with gonioscopy for PLA a core British Good Practice and North American requirement; (3) Orthopaedic Joint Screening (Hip Dysplasia, Elbow Dysplasia, Patellar Luxation) — core pre-breeding evaluations across North American (hips and patellas) and British Best Practice (hips and elbows) frameworks; (4) Gastric Dilatation-Volvulus (`GDV` / Bloat) — acute life-threatening stomach twisting risk in deep-chested retrievers warranting split floor-level meals and discussion of prophylactic gastropexy; and (5) Water-Linked Drop-Ear Infections (*Otitis Externa*).",
+      "Although structurally athletic with a relatively low rate of joint dysplasia compared with some large breeds, the Flat-Coated Retriever has a soberingly short average lifespan of 8 to 10 years (commonly under 10 years), driven primarily by one of the highest documented cancer burdens among dog breeds. Five established clinical and genetic priorities guide breeding and veterinary care: (1) Histiocytic Sarcoma (HS) and Hematopoietic Cancers (PIK3R6 and TNFAIP6 loci) — a 2021 multi-omics GWAS demonstrated that roughly 20% of Flat-Coated Retrievers develop lethal histiocytic sarcoma, identifying two germline regulatory risk loci near PIK3R6 (chromosome 5) and TNFAIP6 (chromosome 19) that together explain ~35% of disease risk. A 2022 clinical study of 289 affected Flat-Coated Retrievers found a mean diagnosis age of 8.2 years (range 0.6–13.7 years), with localized soft-tissue/periarticular tumours predominating (60.6%) and front-limb lameness occurring in 78.1% of lameness-causing localized cases—making any persistent front-leg limp or firm swelling an urgent warning sign alongside elevated rates of lymphoma, mast cell tumours, and bone cancer; (2) Primary Glaucoma and Pectinate Ligament Abnormality (PLA / Goniodysgenesis) — inherited drainage-angle narrowing causing painful elevated eye pressure and potential blindness (typically around ages 5 to 6), making specialist eye exams with gonioscopy a top pre-breeding requirement; (3) Orthopaedic Screening (Hip Dysplasia, Elbow Dysplasia, Patellar Luxation) — core pre-breeding evaluations; (4) Gastric Dilatation-Volvulus (GDV / Bloat) — sudden, life-threatening deep-chested emergency; and (5) Swimming-Linked Drop-Ear Infections (Otitis Externa).",
 
     commonConditions: [
-      "Histiocytic sarcoma (`HS` — localized periarticular/soft-tissue [60.6%] and disseminated visceral [39.4%] forms; ~20% lifetime breed risk linked to *PIK3R6* [CFA5] and *TNFAIP6* [CFA19] risk loci in a 2021 multi-omics study; mean diagnosis age 8.2 years in a 2022 289-dog study; persistent front-leg lameness or firm limb swellings demand immediate veterinary evaluation) plus elevated risk of other cancers (lymphoma, mast cell tumours, osteosarcoma)",
-      "Primary glaucoma / goniodysgenesis (pectinate ligament abnormality [`PLA`]) — inherited painful ocular condition typically presenting around ages 5 to 6; core British Good Practice (with gonioscopy) and North American specialist eye screening target",
-      "Hip dysplasia (`HD`), patellar luxation (slipping kneecaps), and elbow dysplasia (`ED`) — core pre-breeding orthopaedic screening priorities across North American and British frameworks (overall incidence relatively lower than cancer)",
-      "Gastric dilatation-volvulus (`GDV` / bloat) — sudden, life-threatening deep-chested emergency requiring immediate surgical intervention",
-      "Otitis externa (outer ear infections) — frequent everyday risk in swimming-obsessed retrievers with close-lying drop ears, plus obesity if overfed"
+      "Histiocytic sarcoma (localized soft-tissue/periarticular [60.6%] and disseminated forms; ~20% lifetime breed risk linked to PIK3R6 and TNFAIP6 loci in a 2021 study; mean diagnosis age 8.2 years in a 2022 289-dog study; persistent front-leg lameness or firm swellings require prompt veterinary assessment) plus elevated rates of lymphoma, mast cell tumours, and bone cancer",
+      "Primary glaucoma / pectinate ligament abnormality (PLA / goniodysgenesis) — inherited painful eye condition typically presenting around ages 5 to 6; core pre-breeding specialist eye and gonioscopy screening target",
+      "Hip dysplasia, patellar luxation, and elbow dysplasia — core pre-breeding orthopaedic screening priorities (though overall joint-dysplasia rates are relatively lower than cancer)",
+      "Gastric dilatation-volvulus (GDV / bloat) — sudden, life-threatening deep-chested emergency requiring immediate surgery",
+      "Otitis externa (outer ear infections) — common everyday risk in water-loving retrievers with close-lying drop ears, plus weight gain if overfed"
     ],
 
     preventiveCare: [
-      "Verify documented public pre-breeding health clearances for both parents across all core tests: specialist veterinary ophthalmologist eye exam including gonioscopy for PLA, radiographic hip dysplasia evaluation, clinical patellar luxation evaluation, and radiographic elbow dysplasia evaluation—and examine multi-generational family longevity and cancer history closely.",
-      "Schedule proactive twice-yearly veterinary wellness exams from age 6 onward, and investigate ANY new unexplained lump, persistent front-leg lameness, lethargy, or eye redness/squinting immediately—early detection of localized histiocytic sarcoma or glaucoma significantly improves outcomes.",
-      "Follow strict deep-chested GDV/bloat feeding hygiene: feed 2 to 3 smaller measured meals daily from floor-level slow feeders (never elevated bowls), avoid vigorous exercise around mealtimes, keep adults strictly lean, and discuss prophylactic gastropexy with your veterinarian.",
-      "Clean and thoroughly dry drop ears every 1 to 2 weeks and after every swim, check the dark coat carefully for ticks after field work, brush teeth regularly, and maintain core vaccinations and parasite prevention."
+      "Verify documented parent health clearances before acquiring a puppy: specialist veterinary ophthalmologist exam including gonioscopy for PLA, radiographic hip and elbow evaluations, clinical patella evaluation, and multi-generational family longevity and cancer history.",
+      "Schedule twice-yearly veterinary wellness exams from age 6 onward, and investigate any new lump, persistent front-leg lameness, lethargy, or eye redness/squinting immediately.",
+      "Follow deep-chested GDV/bloat precautions: feed 2 to 3 smaller measured meals daily from floor-level slow feeders (never elevated bowls), avoid vigorous exercise around mealtimes, keep adults lean, and discuss prophylactic gastropexy with a veterinarian.",
+      "Clean and dry drop ears every 1 to 2 weeks and after every swim, check the dark coat closely for ticks after outdoor outings, brush teeth regularly, and keep vaccinations and parasite prevention current."
     ],
 
     recommendedScreenings: [
-      "Specialist veterinary ophthalmologist eye examination — including gonioscopy for pectinate ligament abnormality (`PLA`) prior to breeding (core British Good Practice and North American screening)",
-      "Radiographic hip dysplasia (`HD`) evaluation prior to breeding (core North American and British Best Practice screening)",
-      "Clinical patellar luxation evaluation prior to breeding (core North American screening)",
-      "Radiographic elbow dysplasia (`ED`) evaluation prior to breeding (core British Best Practice screening) and multi-generational longevity/cancer pedigree review"
+      "Specialist veterinary ophthalmologist eye examination including gonioscopy for pectinate ligament abnormality (PLA) prior to breeding",
+      "Radiographic hip dysplasia evaluation prior to breeding",
+      "Clinical patellar luxation evaluation prior to breeding",
+      "Radiographic elbow dysplasia evaluation prior to breeding plus multi-generational longevity and cancer pedigree review"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental cleanings to keep the long strong jaws and complete scissor bite healthy.",
+      "Brush teeth several times weekly with canine enzymatic toothpaste and schedule periodic veterinary dental cleanings to keep the long strong jaws and scissor bite healthy.",
 
     earCare:
-      "Clean and thoroughly dry the small close-lying drop ears every 1 to 2 weeks—and immediately after every swim or bath—watching for redness, wax, or odour.",
+      "Clean and thoroughly dry the small close-lying drop ears every 1 to 2 weeks—and after every swim or bath—monitoring for redness, wax, or odour.",
 
     skinCare:
-      "Brush the dense flat feathered coat at least twice weekly, bathe every 1 to 2 months as needed, and check the dark black or liver fur closely for ticks, fleas, burrs, and any new subcutaneous lumps."
+      "Brush the dense flat feathered coat at least twice weekly, bathe every 1 to 2 months as needed, and inspect the dark black or liver fur closely for ticks, fleas, burrs, and any new subcutaneous lumps."
   },
 
   suitability: {
@@ -316,31 +314,31 @@ export const flat_coated_retriever: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Highly active, outdoorsy individuals and families (including households with children) living in a spacious house with a large fenced yard and ready for 90 to 120 minutes daily of hiking, swimming, or dog sports",
-      "Enthusiastic first-time or experienced owners who adore joyful, goofy, slow-maturing 'forever-puppy' energy and positive-reinforcement training",
-      "Hunters, field-trialers, and water-sport lovers seeking a sleek, cheerful, people-loving retriever"
+      "Highly active individuals and families (including homes with children) living in a spacious house with a large fenced yard and ready for 90 to 120 minutes daily of hiking, swimming, or dog sports",
+      "Enthusiastic first-time or experienced owners who enjoy playful, slow-maturing 'forever-puppy' energy and upbeat positive-reinforcement training",
+      "Hunters, field-work enthusiasts, and water-sport lovers seeking a sleek, cheerful, people-loving retriever"
     ],
 
     notIdealFor: [
-      "Apartment dwellers, sedentary households, or busy owners leaving a social, energetic retriever alone for long workdays",
-      "Prospective owners unprepared for prolonged 2-to-3-year puppyish adolescence, twice-weekly feathered coat care, or the emotional and financial reality of an elevated breed cancer risk and 8-to-10-year lifespan",
-      "Households expecting a suspicious, standoffish guard dog (Flatcoats greet nearly everyone with wagging enthusiasm)"
+      "Apartment dwellers, sedentary households, or busy owners leaving a social retriever alone for long workdays",
+      "Prospective owners unprepared for an extended 2-to-3-year adolescence, twice-weekly feathered coat care, or the emotional and financial impact of an elevated breed cancer risk and 8 to 10 year lifespan",
+      "Households looking for a wary, standoffish guard dog"
     ]
   },
 
   funFacts: [
-    "Affectionately nicknamed the 'Peter Pan of the Sporting Group,' the Flat-Coated Retriever matures so slowly that many owners joke it never truly grows up—keeping a joyful, rambunctious puppy spirit and nonstop tail wag well into old age.",
-    "Before taking its modern name, the breed was called the Wavy-Coated Retriever and was championed in late Victorian Britain by Sewallis Evelyn Shirley (Chairman of Britain's national canine club from 1873 to 1899)—reigning as the premier estate gundog until Labradors and Golden Retrievers surged ahead after World War I.",
-    "Look at its profile next to a Golden or Labrador Retriever: the Flatcoat is the only retriever with a sleek, streamlined 'one-piece' long head featuring a barely perceptible stop rather than a blocky broad skull.",
-    "Although strictly solid black or solid liver in show rings, Flat-Coated Retrievers still carry the recessive yellow coat gene from their nineteenth-century foundation—so an occasional golden-yellow puppy still surprises breeders in purebred litters.",
-    "In 2021, a landmark multi-omics genomic study of 309 Flat-Coated Retrievers revealed that two germline regulatory loci (*PIK3R6* on chromosome 5 and *TNFAIP6* on chromosome 19) explain a remarkable 35% of the breed's risk for histiocytic sarcoma—offering critical insights for both canine and rare human histiocytic cancers."
+    "Affectionately nicknamed the 'Peter Pan' of the retriever world, the Flat-Coated Retriever matures so slowly that it keeps a playful puppy spirit and nonstop tail wag well into senior years.",
+    "Originally called the Wavy-Coated Retriever, the breed was championed in late Victorian Britain by Sewallis Evelyn Shirley (1873–1899) and stood as the premier estate retriever until Labradors and Golden Retrievers surged ahead after World War I.",
+    "Compared with a Golden or Labrador Retriever, the Flat-Coated Retriever is the only retriever featuring a sleek, streamlined 'one-piece' long head with a barely perceptible stop.",
+    "Although accepted strictly in solid black or solid liver, Flat-Coated Retrievers still carry the recessive yellow coat gene from their nineteenth-century roots, so an occasional yellow puppy still appears in purebred litters.",
+    "A 2021 multi-omics genomic study revealed that two germline regulatory loci (PIK3R6 on chromosome 5 and TNFAIP6 on chromosome 19) explain roughly 35% of the breed's risk for histiocytic sarcoma—offering valuable insights for both canine and rare human histiocytic cancers."
   ],
 
   faq: [
     {
       question: "What is a Flat-Coated Retriever?",
       answer:
-        "The Flat-Coated Retriever ('Flatcoat' or 'Flattie') is a sleek, athletic, endlessly joyful British gundog bred on nineteenth-century sporting estates to retrieve game on land and water—famous for its flat lustrous black or liver coat, unique long moulded head, nonstop wagging tail, and slow-maturing 'Peter Pan' personality."
+        "The Flat-Coated Retriever is a sleek, athletic, joyful British gundog developed on nineteenth-century sporting estates to retrieve game on land and water—known for its glossy flat black or liver coat, unique long moulded head, nonstop wagging tail, and slow-maturing 'Peter Pan' personality."
     },
     {
       question: "How tall and heavy is a Flat-Coated Retriever?",
@@ -350,36 +348,36 @@ export const flat_coated_retriever: Breed = {
     {
       question: "How long does a Flat-Coated Retriever live?",
       answer:
-        "Average life expectancy is sadly shorter than many similarly sized retrievers—typically 8 to 10 years (often under 10 years)—primarily because of an elevated hereditary predisposition to cancers, especially histiocytic sarcoma."
+        "Average life expectancy is shorter than many similar retrievers—typically 8 to 10 years (often under 10 years)—primarily due to an elevated hereditary predisposition to cancers, especially histiocytic sarcoma."
     },
     {
       question:
         "Can a Flat-Coated Retriever live in an apartment and how much exercise does it need?",
       answer:
-        "Generally no. This exuberant, space-loving sporting retriever needs 90 to 120 minutes or more daily of brisk hikes, swimming, retrieving, and mental games—thriving in a spacious house with a large, securely fenced yard rather than a cramped apartment."
+        "Generally no. This energetic sporting retriever needs 90 to 120 minutes or more daily of brisk hikes, swimming, retrieving, and mental games, thriving best in a spacious house with a large, securely fenced yard."
     },
     {
       question:
         "How much grooming and shedding should I expect from a Flat-Coated Retriever?",
       answer:
-        "Expect moderate year-round shedding and moderate upkeep: brush the dense flat feathered coat at least twice weekly (paying extra attention to ear, leg, chest, and tail feathering), bathe every 1 to 2 months as needed, clean and dry drop ears every 1 to 2 weeks (and after every swim), and check dark fur carefully for ticks."
+        "Expect moderate year-round shedding and moderate grooming: brush the dense flat feathered coat at least twice weekly, bathe every 1 to 2 months as needed, clean and dry drop ears every 1 to 2 weeks and after every swim, and check the dark coat carefully for ticks."
     },
     {
       question:
         "Are Flat-Coated Retrievers good with children, other pets, and training?",
       answer:
-        "Yes—they are radiantly friendly, affectionate, and patient with children, other dogs, and strangers alike (supervise around toddlers due to bouncy youthful energy). Bright and eager to please, they excel under upbeat, varied positive training, though owners need patience through a prolonged 2-to-3-year puppyish adolescence."
+        "Yes—they are radiantly friendly, affectionate, and patient with children, other dogs, and strangers (supervise around toddlers due to bouncy youthful energy). Smart and eager to please, they respond well to upbeat positive training, though owners need patience through a 2-to-3-year adolescence."
     },
     {
       question:
         "How is a Flat-Coated Retriever different from a Golden Retriever?",
       answer:
-        "Though both are British feathered bird-retrieving dogs with sunny temperaments, the Flat-Coated Retriever has a sleek, flat lustrous black or liver coat (never golden in show rings), a leaner racy frame, a uniquely long 'one-piece' head with a very slight stop (rather than a broader Golden head), slower mental maturity, and a slightly more independent working streak."
+        "Both are feathered British bird-retrieving breeds with sunny dispositions, but the Flat-Coated Retriever has a sleek flat black or liver coat (never golden in accepted breed colours), a leaner racy frame, a uniquely long 'one-piece' head with a slight stop, slower mental maturity, and a slightly more independent working streak."
     },
     {
       question: "What are the main health concerns for a Flat-Coated Retriever?",
       answer:
-        "The overriding concern is cancer—especially histiocytic sarcoma (affecting ~20% of dogs, often presenting as localized soft-tissue/periarticular tumours causing front-leg lameness around age 8, linked to *PIK3R6* and *TNFAIP6* risk loci in a 2021 study), alongside lymphoma, mast cell tumours, and osteosarcoma. Other key priorities are primary glaucoma / pectinate ligament abnormality (`PLA`, screened with gonioscopy), hip dysplasia, patellar luxation, elbow dysplasia, deep-chested bloat (`GDV`), and swimming-related drop-ear infections."
+        "Cancer is the primary concern—especially histiocytic sarcoma (affecting roughly 20% of dogs, often presenting as localized soft-tissue tumours causing front-leg lameness around age 8, linked to PIK3R6 and TNFAIP6 risk loci), alongside lymphoma, mast cell tumours, and bone cancer. Other key priorities include primary glaucoma / pectinate ligament abnormality (PLA, screened with gonioscopy), hip dysplasia, patellar luxation, elbow dysplasia, deep-chested bloat (GDV), and swimming-related drop-ear infections."
     }
   ],
 
@@ -394,36 +392,47 @@ export const flat_coated_retriever: Breed = {
     "petmd-flat-coated-retriever-2023",
     "pmc-evans-2021-fcr-pik3r6-histiocytic-sarcoma",
     "pmc-erich-2022-fcr-bmd-histiocytic-sarcoma",
+    "natureserve-canis-lupus-familiaris",
     "wikimedia-flatcoated-retriever-pdusschooten",
-    "wikimedia-flat-coated-retriever-liver-hewison",
+    "wikimedia-flat-coated-retriever-liver-fesoj",
     "wikimedia-flat-coated-retriever-front-peulle"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
-      note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Taxon: Canis lupus familiaris (ITIS TSN 726821)"
+        }
+      ],
+      verifiedOn: "2026-12-15",
+      note: "Verified domestic dog scientific taxonomy via NatureServe Explorer / ITIS."
     },
 
     alternateNames: {
       reliability: "official_standard",
       sources: [
         {
+          id: "fci-flat-coated-retriever-official-standard",
+          role: "verified",
+          locator: "FCI-Standard N° 121"
+        },
+        {
           id: "fci-flat-coated-retriever-nomenclature",
           role: "verified",
-          locator: "Official multilingual names: FLAT COATED RETRIEVER (EN/DE), RETRIEVER A POIL PLAT (FR), COBRADOR DE PELO LISO (ES)."
+          locator: "Official multilingual names (EN/FR/ES)"
         },
         {
           id: "rkc-flat-coated-retriever-breed-profile",
           role: "verified",
-          locator: "Official UK name 'Retriever (Flat Coated)', common 'Flatcoat', and historical 'Wavy Coated Retriever'."
+          locator: "Retriever (Flat Coated), Flatcoat, historical Wavy Coated Retriever"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note: "Verified across FCI Nomenclature No. 121 and RKC Breeds A to Z alongside common nickname 'Flattie'."
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     group: {
@@ -432,22 +441,21 @@ export const flat_coated_retriever: Breed = {
         {
           id: "fci-flat-coated-retriever-official-standard",
           role: "verified",
-          locator: "FCI-CLASSIFICATION: Group 8 Retrievers-Flushing Dogs-Water Dogs; Section 1 Retrievers; With working trial."
+          locator: "FCI Classification: Group 8 Retrievers-Flushing Dogs-Water Dogs; Section 1 Retrievers"
         },
         {
           id: "rkc-flat-coated-retriever-breed-profile",
           role: "verified",
-          locator: "Royal Kennel Club Gundog Group."
+          locator: "Gundog Group"
         },
         {
           id: "akc-flat-coated-retriever-breed-profile",
           role: "verified",
-          locator: "AKC Sporting Group."
+          locator: "Sporting Group"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     origin: {
@@ -456,21 +464,16 @@ export const flat_coated_retriever: Breed = {
         {
           id: "fci-flat-coated-retriever-official-standard",
           role: "verified",
-          locator: "ORIGIN: Great Britain."
-        },
-        {
-          id: "fci-flat-coated-retriever-nomenclature",
-          role: "verified",
-          locator: "Country of origin of the breed: GREAT BRITAIN."
+          locator: "Origin: Great Britain"
         },
         {
           id: "skk-flatcoated-retriever-profile",
           role: "verified",
-          locator: "Origins in England on sporting estates."
+          locator: "England sporting estates"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note: "Country (Great Britain) and English shooting-estate origin verified directly from FCI Standard No. 121, Nomenclature No. 121, RKC, and SKK."
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     overview: {
@@ -479,32 +482,26 @@ export const flat_coated_retriever: Breed = {
         {
           id: "rkc-flat-coated-retriever-breed-standard",
           role: "verified",
-          locator: "General appearance ('power without lumber, raciness without weediness'), long nicely moulded head, slight stop, flat dense feathered coat in black or liver only, height (58–61 / 56–58 cm), weight (27–36 / 25–32 kg)."
+          locator: "General Appearance, Head, Coat, Colour, Size"
         },
         {
           id: "rkc-flat-coated-retriever-breed-profile",
           role: "verified",
-          locator: "Former Wavy Coated Retriever name, Setter/Spaniel/Retriever ancestry, Sewallis Evelyn Shirley (1873–1899), occasional non-standard yellow pups, later liver establishment."
-        },
-        {
-          id: "fci-flat-coated-retriever-nomenclature",
-          role: "verified",
-          locator: "Definitive FCI acceptance date: 1954-12-23; valid official standard 2026-09-08."
+          locator: "History (Sewallis Evelyn Shirley 1873–1899), non-standard yellow note"
         },
         {
           id: "akc-flat-coated-retriever-breed-profile",
           role: "verified",
-          locator: "'Peter Pan of the Sporting Group', AKC recognition 1915, unique long head, leaner than Labrador, slow maturity."
+          locator: "1915 recognition, 8–10 year lifespan, slow maturity"
         },
         {
           id: "pmc-evans-2021-fcr-pik3r6-histiocytic-sarcoma",
           role: "verified",
-          locator: "~20% lifetime histiocytic sarcoma incidence."
+          locator: "Histiocytic sarcoma genetic susceptibility"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "Synthesized in original prose from RKC Standard & Profile, FCI Standard No. 121 & Nomenclature, AKC, SKK, PetMD, and Evans et al. (2021)."
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     physical: {
@@ -513,22 +510,16 @@ export const flat_coated_retriever: Breed = {
         {
           id: "rkc-flat-coated-retriever-breed-standard",
           role: "verified",
-          locator: "Bright active build ('power without lumber, raciness without weediness'), long nicely moulded head, flat moderately broad skull, slight unaccentuated stop, long strong jaws with complete scissor bite, dark-brown/hazel non-oblique medium eyes, small close-set ears, deep fairly broad chest, flat foreribs, short square loin, short straight gaily carried tail, dense fine-to-medium flat feathered coat, black or liver only, height (58–61 / 56–58 cm), weight (27–36 / 25–32 kg)."
+          locator: "General Appearance, Head, Body, Tail, Coat, Colour, Size"
         },
         {
           id: "fci-flat-coated-retriever-official-standard",
           role: "verified",
-          locator: "Corroborates identical Great Britain conformation, black/liver-only colour rules, and 27–36 / 25–32 kg weight."
-        },
-        {
-          id: "rkc-flat-coated-retriever-breed-profile",
-          role: "verified",
-          locator: "Documents occasional non-standard yellow pups (Colour Watch Category 1)."
+          locator: "Head, Eyes, Ears, Body, Coat, Colour (black or liver only)"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "All anatomical proportions, unique long head, coat/colour rules, and clean whole-number metric measurements follow country-of-origin RKC Breed Standard (2025) and FCI Standard No. 121 (2026)."
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     "physical.height": {
@@ -537,22 +528,16 @@ export const flat_coated_retriever: Breed = {
         {
           id: "rkc-flat-coated-retriever-breed-standard",
           role: "verified",
-          locator: "Size: Preferred height: dogs: 58-61 cms (23-24 ins); bitches: 56-58 cms (22-23 ins) — metric stated first in clean whole numbers."
+          locator: "Preferred height: dogs 58–61 cms; bitches 56–58 cms"
         },
         {
           id: "skk-flatcoated-retriever-profile",
           role: "verified",
-          locator: "Mankhöjd för hanar är ca 58–61 cm och för tikar ca 56–58 cm."
-        },
-        {
-          id: "fci-flat-coated-retriever-official-standard",
-          role: "cited",
-          locator: "FCI Standard No. 121 (2026) prints 'Dogs: 59 - 61,5 cm (23-24 ins), Bitches: 56,5 - 59 cm (22-23 ins)'."
+          locator: "Mankhöjd: hanar ca 58–61 cm, tikar ca 56–58 cm"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "Preserved verbatim in published whole-number unit of centimetres (males 58 to 61 cm, females 56 to 58 cm) from country-of-origin RKC Standard (2025) and SKK."
+      verifiedOn: "2026-12-15",
+      note: "Preserved verbatim in whole centimetres (males 58–61 cm, females 56–58 cm) from country-of-origin RKC Breed Standard."
     },
 
     "physical.weight": {
@@ -561,22 +546,16 @@ export const flat_coated_retriever: Breed = {
         {
           id: "rkc-flat-coated-retriever-breed-standard",
           role: "verified",
-          locator: "Size: Preferred weight in hard condition: dogs: 27-36 kgs (60-80 lbs); bitches: 25-32 kgs (55-70 lbs) — metric stated first in clean whole numbers."
-        },
-        {
-          id: "fci-flat-coated-retriever-official-standard",
-          role: "verified",
-          locator: "Preferred weight in hard condition: Dogs: 27 - 36 kg; Bitches: 25 - 32 kg."
+          locator: "Preferred weight in hard condition: dogs 27–36 kgs; bitches 25–32 kgs"
         },
         {
           id: "skk-flatcoated-retriever-profile",
           role: "verified",
-          locator: "Vikten är för hanar 27–36 kg och för tikar 25–32 kg."
+          locator: "Vikt: hanar 27–36 kg, tikar 25–32 kg"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "Preserved verbatim in published whole-number unit of kilograms (males 27 to 36 kg, females 25 to 32 kg) from RKC Standard, FCI Standard No. 121, and SKK."
+      verifiedOn: "2026-12-15",
+      note: "Preserved verbatim in whole kilograms (males 27–36 kg, females 25–32 kg) from country-of-origin RKC Breed Standard."
     },
 
     "physical.lifespanYears": {
@@ -585,21 +564,21 @@ export const flat_coated_retriever: Breed = {
         {
           id: "akc-flat-coated-retriever-breed-profile",
           role: "verified",
-          locator: "Average sizes and life expectancy: Life Expectancy: 8-10 years."
+          locator: "Life Expectancy: 8–10 years"
         },
         {
           id: "petmd-flat-coated-retriever-2023",
           role: "verified",
-          locator: "Flat-Coated Retriever Health Issues: Typical lifespan of 8–10 years."
+          locator: "Typical lifespan: 8–10 years"
         },
         {
           id: "rkc-flat-coated-retriever-breed-profile",
           role: "cited",
-          locator: "Breed characteristics: Lifespan: Under 10 years."
+          locator: "Lifespan: Under 10 years"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note: "Verified from AKC and veterinarian-authored PetMD (8–10 years), corroborated by RKC ('Under 10 years')."
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     "physical.sheddingLevel": {
@@ -608,15 +587,15 @@ export const flat_coated_retriever: Breed = {
         {
           id: "petmd-flat-coated-retriever-2023",
           role: "verified",
-          locator: "Grooming Guide: Dark fur sheds moderately and benefits from twice-weekly brushing."
+          locator: "Grooming Guide: moderate shedding, twice-weekly brushing"
         },
         {
           id: "rkc-flat-coated-retriever-breed-profile",
           role: "verified",
-          locator: "Breed characteristics: Sheds: Yes; Grooming: More than once a week."
+          locator: "Sheds: Yes; Grooming: More than once a week"
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -624,13 +603,13 @@ export const flat_coated_retriever: Breed = {
       reliability: "official_standard",
       sources: [
         {
-          id: "rkc-flat-coated-retriever-breed-standard",
+          id: "fci-flat-coated-retriever-official-standard",
           role: "verified",
-          locator: "Clean, nicely moulded head and neck free from throatiness."
+          locator: "Neck reasonably long and free from throatiness; cleanly moulded head"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note: "Clean retriever lips and throatiness-free neck keep everyday drooling minimal."
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     "temperament.traits": {
@@ -639,25 +618,20 @@ export const flat_coated_retriever: Breed = {
         {
           id: "rkc-flat-coated-retriever-breed-standard",
           role: "verified",
-          locator: "Characteristics & Temperament: Generously endowed with natural gundog ability, optimism, friendliness demonstrated by enthusiastic tail action; confident and kindly."
+          locator: "Characteristics & Temperament"
         },
         {
-          id: "fci-flat-coated-retriever-official-standard",
+          id: "skk-flatcoated-retriever-profile",
           role: "verified",
-          locator: "Corroborates optimistic friendly confident kindly character; aggressive or overly shy disqualified."
-        },
-        {
-          id: "akc-flat-coated-retriever-breed-profile",
-          role: "verified",
-          locator: "'Peter Pan' slow maturity, puppyish mischief into old age, champion tail-wagger, cheerful/optimistic/good-humored."
+          locator: "Egenskaper och mentalitet"
         },
         {
           id: "petmd-flat-coated-retriever-2023",
           role: "verified",
-          locator: "Friendly with kids and other pets, slightly more independent than Golden Retriever, bored digging/chewing/fence-scaling if under-stimulated."
+          locator: "Personality, Temperament, and Behavior"
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -667,22 +641,16 @@ export const flat_coated_retriever: Breed = {
         {
           id: "rkc-flat-coated-retriever-breed-standard",
           role: "cited",
-          locator: "Maximum friendliness, optimism, natural gundog ability, kindly confidence"
-        },
-        {
-          id: "akc-flat-coated-retriever-breed-profile",
-          role: "cited",
-          locator: "High outdoor energy, social with kids/dogs/strangers, eager to please"
+          locator: "Friendly, optimistic, kindly, confident"
         },
         {
           id: "petmd-flat-coated-retriever-2023",
           role: "cited",
-          locator: "Slightly more independent than Golden Retriever; low guarding suspicion"
+          locator: "Social with children and pets, energetic, eager to train"
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial 1–5 estimates reflecting maximum sociability (family, children, dogs, strangers), high trainability and athletic energy, and low protective suspicion."
+      note: "Editorial 1–5 scores reflecting high sociability, trainability, and athletic energy."
     },
 
     care: {
@@ -691,17 +659,16 @@ export const flat_coated_retriever: Breed = {
         {
           id: "rkc-flat-coated-retriever-breed-profile",
           role: "cited",
-          locator: ">2 hours daily exercise, large house, large garden, grooming more than once weekly"
+          locator: ">2 hr/day exercise, large house/garden, grooming >1x/week"
         },
         {
           id: "petmd-flat-coated-retriever-2023",
           role: "cited",
-          locator: "Twice-weekly brushing, bath every 1–2 months, ear cleaning every 1–2 weeks & after swims, dark-coat tick checks, positive training"
+          locator: "Twice-weekly brushing, ear hygiene, dark-coat tick checks, positive training"
         }
       ],
       verifiedOn: null,
-      note:
-        "General active British retriever care balancing >2 hr/day physical/mental engagement with twice-weekly feathered coat care and swimming ear hygiene."
+      note: "General active British retriever care guidance."
     },
 
     "care.exercise.level": {
@@ -710,20 +677,15 @@ export const flat_coated_retriever: Breed = {
         {
           id: "rkc-flat-coated-retriever-breed-profile",
           role: "verified",
-          locator: "Breed characteristics: Exercise: More than 2 hours per day."
-        },
-        {
-          id: "akc-flat-coated-retriever-breed-profile",
-          role: "verified",
-          locator: "Highly energetic breed requiring abundant outdoorsy exercise."
+          locator: "Exercise: More than 2 hours per day"
         },
         {
           id: "skk-flatcoated-retriever-profile",
           role: "verified",
-          locator: "High activity rating; working retriever needing both mental and physical training."
+          locator: "Active working retriever needing both mental and physical training"
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -733,11 +695,11 @@ export const flat_coated_retriever: Breed = {
         {
           id: "rkc-flat-coated-retriever-breed-profile",
           role: "cited",
-          locator: "More than 2 hours per day baseline"
+          locator: "More than 2 hours per day"
         }
       ],
       verifiedOn: null,
-      note: "Editorial daily activity range (90 to 120 minutes) synthesizing RKC >2 hr/day guidance and vigorous working-retriever needs."
+      note: "Editorial daily exercise range (90–120 minutes) for a high-energy sporting retriever."
     },
 
     "care.livingEnvironment.apartmentSuitable": {
@@ -746,15 +708,15 @@ export const flat_coated_retriever: Breed = {
         {
           id: "rkc-flat-coated-retriever-breed-profile",
           role: "verified",
-          locator: "Size of home: Large house; Size of garden: Large garden."
+          locator: "Size of home: Large house; Size of garden: Large garden"
         },
         {
           id: "petmd-flat-coated-retriever-2023",
           role: "verified",
-          locator: "Considerations for Pet Parents: Explicitly notes apartment living may not be a good option as they prefer ample space to run and play."
+          locator: "Apartment living may not be a good option"
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -764,10 +726,10 @@ export const flat_coated_retriever: Breed = {
         {
           id: "rkc-flat-coated-retriever-breed-profile",
           role: "verified",
-          locator: "Large house with large garden recommended."
+          locator: "Large house with large garden"
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -775,12 +737,12 @@ export const flat_coated_retriever: Breed = {
       reliability: "official_standard",
       sources: [
         {
-          id: "rkc-flat-coated-retriever-breed-standard",
+          id: "fci-flat-coated-retriever-official-standard",
           role: "verified",
-          locator: "British gundog origin; dense fine-to-medium flat coat in black or liver."
+          locator: "Great Britain gundog origin; dense flat black or liver coat"
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -790,10 +752,10 @@ export const flat_coated_retriever: Breed = {
         {
           id: "petmd-flat-coated-retriever-2023",
           role: "verified",
-          locator: "Behavior: Explicitly warns bored Flatcoats with pent-up energy may dig yards, chew shoes, roll in mud, or scale fences."
+          locator: "Bored Flat-Coated Retrievers may dig, chew, roll in mud, or scale fences"
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -803,29 +765,29 @@ export const flat_coated_retriever: Breed = {
         {
           id: "petmd-flat-coated-retriever-2023",
           role: "verified",
-          locator: "What to Feed: Protein-rich complete food, 2–3 smaller meals/day (3–4 puppy meals), scheduled meals instead of free feeding, NO elevated bowls, slow/puzzle feeders, avoid mealtime exercise against GDV."
+          locator: "Scheduled smaller meals, GDV precautions"
         },
         {
           id: "skk-flatcoated-retriever-profile",
           role: "verified",
-          locator: "Explicitly warns Flatcoats are very food-motivated and gain weight easily."
+          locator: "Strongly food-motivated; gains weight easily"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note: "Directly grounded in veterinarian-authored PetMD GDV/portion guidance and SKK obesity warnings."
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     "nutrition.feedingFrequency": {
-      reliability: "reliable_source",
+      reliability: "general_guidance",
       sources: [
         {
           id: "petmd-flat-coated-retriever-2023",
-          role: "verified",
-          locator: "How to Feed: Adults 2–3 small meals/day; puppies 3–4 meals/day."
+          role: "cited",
+          locator: "Split smaller meals to help reduce GDV risk"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note: "Directly grounded in veterinarian-authored PetMD feeding frequency guidance."
+      verifiedOn: null,
+      note: "General large deep-chested retriever feeding schedule."
     },
 
     "health.overview": {
@@ -834,37 +796,31 @@ export const flat_coated_retriever: Breed = {
         {
           id: "pmc-evans-2021-fcr-pik3r6-histiocytic-sarcoma",
           role: "verified",
-          locator: "PLoS Genet 2021 (PMC8118335, PMID 33983928): Multi-omics GWAS (177 HS cases, 132 controls) — ~20% of FCRs develop lethal histiocytic sarcoma; CFA5 (PIK3R6) and CFA19 (TNFAIP6) loci explain ~35% of risk."
+          locator: "PLoS Genet 2021 (PMC8118335): PIK3R6 (CFA5) and TNFAIP6 (CFA19) loci explain ~35% of HS risk"
         },
         {
           id: "pmc-erich-2022-fcr-bmd-histiocytic-sarcoma",
           role: "verified",
-          locator: "Vet Sci 2022 (PMC9504151, PMID 36136714): 289 confirmed FCR HS cases — mean diagnosis age 8.2 yr (range 0.6–13.7), 60.6% localized vs. 39.4% disseminated, front-leg lameness in 78.1% of lameness-causing localized cases."
+          locator: "Vet Sci 2022 (PMC9504151): 289 FCR HS cases, mean age 8.2 yr, 60.6% localized, 78.1% front-leg lameness"
         },
         {
           id: "rkc-flat-coated-retriever-breed-profile",
           role: "verified",
-          locator: "Good Practice: BVA/KC/ISDS Eye Scheme (with gonioscopy for PLA); Best Practice: BVA/KC Hip & Elbow Dysplasia Schemes; Lifespan Under 10 years."
+          locator: "Good Practice eye/gonioscopy PLA; Best Practice hip & elbow schemes; lifespan under 10 years"
         },
         {
           id: "american-kennel-club-sporting-group-health-testing",
           role: "verified",
-          locator: "Flat-Coated Retriever National Breed Club recommended tests: Patella Evaluation, Hip Evaluation, Ophthalmologist Evaluation."
+          locator: "Patella, Hip, and Ophthalmologist evaluations"
         },
         {
           id: "petmd-flat-coated-retriever-2023",
           role: "verified",
-          locator: "Typical lifespan 8–10 yr; histiocytic sarcoma/cancer, glaucoma (~ages 5–6), hip dysplasia, GDV/bloat (prophylactic gastropexy), drop-ear infections."
-        },
-        {
-          id: "skk-flatcoated-retriever-profile",
-          role: "verified",
-          locator: "Relatively low joint dysplasia frequency alongside marked tumour overrepresentation."
+          locator: "Lifespan 8–10 yr; cancer, glaucoma (ages 5–6), hip dysplasia, GDV, ear infections"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "Synthesizes Evans et al. (2021) PIK3R6/TNFAIP6 genomics, Erich et al. (2022) 289-dog clinical HS analysis, RKC Good/Best Practice, FCRSA/AKC screenings, SKK, and PetMD without naming clubs or registries in user-facing text."
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     "health.commonConditions": {
@@ -873,32 +829,31 @@ export const flat_coated_retriever: Breed = {
         {
           id: "pmc-evans-2021-fcr-pik3r6-histiocytic-sarcoma",
           role: "verified",
-          locator: "~20% histiocytic sarcoma incidence; PIK3R6 and TNFAIP6 germline risk loci"
+          locator: "Histiocytic sarcoma (~35% risk explained by PIK3R6 and TNFAIP6)"
         },
         {
           id: "pmc-erich-2022-fcr-bmd-histiocytic-sarcoma",
           role: "verified",
-          locator: "60.6% localized soft-tissue HS, front-limb lameness, mean age 8.2 yr"
+          locator: "Localized HS (60.6%), mean age 8.2 yr, front-limb lameness"
         },
         {
           id: "rkc-flat-coated-retriever-breed-profile",
           role: "verified",
-          locator: "Glaucoma/PLA (gonioscopy), hip dysplasia, elbow dysplasia"
+          locator: "PLA/glaucoma, hip dysplasia, elbow dysplasia"
         },
         {
           id: "american-kennel-club-sporting-group-health-testing",
           role: "verified",
-          locator: "Patellar luxation, hip dysplasia, ocular conditions"
+          locator: "Patellar luxation, hip dysplasia, eye conditions"
         },
         {
           id: "petmd-flat-coated-retriever-2023",
           role: "verified",
-          locator: "Cancer, glaucoma (ages 5–6), hip dysplasia, GDV/bloat, ear infections"
+          locator: "Cancer, glaucoma (ages 5–6), hip dysplasia, GDV, ear infections"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "Stratifies dominant cancer/histiocytic sarcoma burden alongside primary glaucoma/PLA, orthopaedic screenings, acute GDV, and water-linked otitis externa."
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     "health.preventiveCare": {
@@ -907,21 +862,16 @@ export const flat_coated_retriever: Breed = {
         {
           id: "rkc-flat-coated-retriever-breed-profile",
           role: "cited",
-          locator: "Eye exam + gonioscopy for PLA, Hip & Elbow schemes"
-        },
-        {
-          id: "american-kennel-club-sporting-group-health-testing",
-          role: "cited",
-          locator: "Patella, Hip, Ophthalmologist evaluations"
+          locator: "Eye exam + gonioscopy, hip & elbow schemes"
         },
         {
           id: "petmd-flat-coated-retriever-2023",
           role: "cited",
-          locator: "GDV feeding precautions, prophylactic gastropexy discussion, ear cleaning after swims, dark-coat tick checks, periodic cancer/lump monitoring"
+          locator: "Periodic cancer screenings, ear hygiene, dark-coat tick checks"
         }
       ],
       verifiedOn: null,
-      note: "General preventive veterinary care protocol tailored to Flat-Coated Retrievers."
+      note: "General preventive veterinary care tailored to Flat-Coated Retrievers."
     },
 
     "health.recommendedScreenings": {
@@ -930,43 +880,42 @@ export const flat_coated_retriever: Breed = {
         {
           id: "rkc-flat-coated-retriever-breed-profile",
           role: "verified",
-          locator: "Good Practice: BVA/KC/ISDS Eye Scheme (with gonioscopy for PLA); Best Practice: BVA/KC Hip & Elbow Dysplasia Schemes."
+          locator: "Good Practice: Eye testing with gonioscopy for PLA; Best Practice: Hip & Elbow Dysplasia Schemes"
         },
         {
           id: "american-kennel-club-sporting-group-health-testing",
           role: "verified",
-          locator: "Recommended Health Tests: Patella Evaluation, Hip Evaluation, Ophthalmologist Evaluation."
+          locator: "Patella, Hip, and Ophthalmologist evaluations"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "Summarizes RKC Good/Best Practice and FCRSA/AKC official pre-breeding testing frameworks without naming clubs or registries in user-facing prose."
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     "health.dentalCare": {
       reliability: "general_guidance",
       sources: [
         {
-          id: "rkc-flat-coated-retriever-breed-standard",
+          id: "fci-flat-coated-retriever-official-standard",
           role: "cited",
-          locator: "Long strong jaws with complete regular scissor bite and sound strong teeth."
+          locator: "Sound strong teeth with complete scissor bite"
         }
       ],
       verifiedOn: null,
-      note: "Standard home and veterinary dental hygiene guidelines."
+      note: "General canine dental hygiene guidance."
     },
 
     "health.earCare": {
-      reliability: "reliable_source",
+      reliability: "general_guidance",
       sources: [
         {
           id: "petmd-flat-coated-retriever-2023",
-          role: "verified",
-          locator: "Ear Care: Clean ears every 1–2 weeks and always after swimming or bathing to prevent moisture-trapped ear infections."
+          role: "cited",
+          locator: "Routine drop-ear cleaning and drying after swims"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note: "Directly grounded in veterinarian-authored PetMD ear-care guidance."
+      verifiedOn: null,
+      note: "General swimming-retriever ear-care guidance."
     },
 
     "health.skinCare": {
@@ -975,11 +924,11 @@ export const flat_coated_retriever: Breed = {
         {
           id: "petmd-flat-coated-retriever-2023",
           role: "verified",
-          locator: "Skin & Coat Care: Twice-weekly brushing, bath every 1–2 months, careful tick/flea checks in dense dark brown/black fur."
+          locator: "Skin Care: dark coat requires careful tick and flea checks"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note: "Directly grounded in veterinarian-authored PetMD coat and skin hygiene guidance."
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     suitability: {
@@ -988,45 +937,39 @@ export const flat_coated_retriever: Breed = {
         {
           id: "rkc-flat-coated-retriever-breed-profile",
           role: "cited",
-          locator: ">2 hours daily exercise, large house, large garden, grooming >1x/week"
+          locator: ">2 hr/day exercise, large house/garden"
         },
         {
           id: "petmd-flat-coated-retriever-2023",
           role: "cited",
-          locator: "Great active family dog with kids/pets, poor fit for small apartments, elevated cancer risk & 8–10 yr lifespan"
-        },
-        {
-          id: "akc-flat-coated-retriever-breed-profile",
-          role: "cited",
-          locator: "Slow-maturing puppyish exuberance into adulthood"
+          locator: "Active family dog, poor apartment fit, 8–10 yr lifespan"
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial suitability evaluations balancing joyful sociability and trainability against >2 hr/day exercise demands, extended adolescence, and shortened cancer-driven lifespan."
+      note: "Editorial household suitability assessment."
     },
 
     funFacts: {
       reliability: "reliable_source",
       sources: [
         {
-          id: "akc-flat-coated-retriever-breed-profile",
-          role: "verified",
-          locator: "'Peter Pan of the Sporting Group', slow maturity, unique long head among retrievers."
-        },
-        {
           id: "rkc-flat-coated-retriever-breed-profile",
           role: "verified",
-          locator: "Former Wavy Coated Retriever name, Sewallis Evelyn Shirley (1873–1899), occasional non-standard yellow pups."
+          locator: "Sewallis Evelyn Shirley (1873–1899), occasional yellow puppies"
+        },
+        {
+          id: "akc-flat-coated-retriever-breed-profile",
+          role: "verified",
+          locator: "Slow-maturing joyful temperament"
         },
         {
           id: "pmc-evans-2021-fcr-pik3r6-histiocytic-sarcoma",
           role: "verified",
-          locator: "2021 multi-omics study (309 FCRs) showing PIK3R6 (CFA5) and TNFAIP6 (CFA19) loci explain ~35% of histiocytic sarcoma risk."
+          locator: "PIK3R6 and TNFAIP6 loci explaining ~35% of histiocytic sarcoma risk"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note: "Verified behavioural, historical, anatomical, coat-genetics, and comparative-oncology facts."
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     faq: {
@@ -1035,34 +978,28 @@ export const flat_coated_retriever: Breed = {
         {
           id: "rkc-flat-coated-retriever-breed-standard",
           role: "verified",
-          locator: "British origin, height (58–61 / 56–58 cm), weight (27–36 / 25–32 kg), flat black/liver coat, long moulded head"
+          locator: "Height (58–61 / 56–58 cm), weight (27–36 / 25–32 kg), flat black/liver coat"
         },
         {
           id: "petmd-flat-coated-retriever-2023",
           role: "verified",
-          locator: "Lifespan (8–10 yr), apartment unsuitability, twice-weekly brushing, ear cleaning, comparison with Golden Retriever, glaucoma & GDV"
-        },
-        {
-          id: "rkc-flat-coated-retriever-breed-profile",
-          role: "verified",
-          locator: ">2 hr exercise, large house/garden, eye exam with gonioscopy for PLA, hip/elbow schemes"
+          locator: "Lifespan (8–10 yr), apartment unsuitability, grooming, glaucoma & cancer"
         },
         {
           id: "pmc-evans-2021-fcr-pik3r6-histiocytic-sarcoma",
           role: "verified",
-          locator: "~20% histiocytic sarcoma risk linked to PIK3R6 and TNFAIP6"
+          locator: "PIK3R6 and TNFAIP6 histiocytic sarcoma risk loci"
         },
         {
           id: "pmc-erich-2022-fcr-bmd-histiocytic-sarcoma",
           role: "verified",
-          locator: "Localized soft-tissue HS causing front-leg lameness around age 8"
+          locator: "Mean diagnosis age 8.2 yr, localized HS, front-leg lameness"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "FAQ answers synthesize RKC Standard & Profile, FCI Standard No. 121, AKC, SKK, PetMD, Evans et al. (2021), and Erich et al. (2022) without naming clubs or registries in user-facing prose."
+      verifiedOn: "2026-12-15",
+      note: null
     }
   },
 
-  updatedOn: "2026-12-14"
+  updatedOn: "2026-12-15"
 };

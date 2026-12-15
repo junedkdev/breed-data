@@ -14,13 +14,11 @@ export const norwegian_buhund: Breed = {
     "Buhund Noruego"
   ],
 
-  group:
-    "Spitz and Primitive Types; Section 3 — Nordic Watchdogs and Herders (without working trial; also classified in the Pastoral and Herding groups)",
+  group: "Herding",
 
   origin: {
     country: "Norway",
-    region:
-      "Rural farms across Norway (including historic breeding stronghold Rogaland in southwestern Norway)"
+    region: "Western and coastal rural Norway (traditional Nordic farmsteads)"
   },
 
   images: [
@@ -29,7 +27,7 @@ export const norwegian_buhund: Breed = {
       sourcePage: "https://commons.wikimedia.org/wiki/File:Buhunden.jpg",
       title: "Buhunden.jpg",
       description:
-        "A wheaten (blakk) adult Norwegian Buhund outdoors on grass, displaying its alert spitz expression, wedge-shaped head, sharply pointed erect ears, dark oval eyes, dense smooth-lying weatherproof double coat, and tightly curled tail.",
+        "Adult wheaten Norwegian Buhund standing on grass showing its compact square Nordic spitz silhouette, erect pointed ears, dense smooth-lying coat, and curled tail.",
       creator: "Canossa",
       uploader: "Canossa~commonswiki",
       capturedOn: "2012-10-02",
@@ -40,15 +38,16 @@ export const norwegian_buhund: Breed = {
       attribution:
         "Photo by Canossa, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Buhunden.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-14"
+      metadataCheckedOn: "2026-12-15"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Norwegian_Buhund_600.jpg",
-      sourcePage: "https://commons.wikimedia.org/wiki/File:Norwegian_Buhund_600.jpg",
+      sourcePage:
+        "https://commons.wikimedia.org/wiki/File:Norwegian_Buhund_600.jpg",
       title: "Norwegian Buhund 600.jpg",
       description:
-        "A wheaten adult Norwegian Buhund standing in profile, showcasing the breed's compact square spitz outline, level back, deep chest, clean wedge-shaped head, erect mobile ears, and high-set tail tightly curled over the back.",
-      creator: "Sannse",
+        "Close view of a wheaten Norwegian Buhund highlighting its clean wedge-shaped head, dark oval eyes, black nose, strongly erect mobile ears, and fuller neck ruff.",
+      creator: "sannse",
       uploader: "Muu-karhu",
       capturedOn: "2003-08-30",
       uploadedOn: "2006-07-31",
@@ -56,47 +55,48 @@ export const norwegian_buhund: Breed = {
       height: 600,
       licenseId: "cc-by-sa-3.0",
       attribution:
-        "Photo by Sannse, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Norwegian_Buhund_600.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
+        "Photo by sannse, Wikimedia Commons, CC BY-SA 3.0 Unported. Source: https://commons.wikimedia.org/wiki/File:Norwegian_Buhund_600.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-14"
+      metadataCheckedOn: "2026-12-15"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Black_Buhund_dogs.jpg",
-      sourcePage: "https://commons.wikimedia.org/wiki/File:Black_Buhund_dogs.jpg",
+      sourcePage:
+        "https://commons.wikimedia.org/wiki/File:Black_Buhund_dogs.jpg",
       title: "Black Buhund dogs.jpg",
       description:
-        "Two adult black Norwegian Buhund females outdoors, illustrating the breed's self-coloured solid black coat variety alongside alert pointed ears, tight black-rimmed dark eyes, and curled spitz tails.",
-      creator: "Knytshall (at English Wikipedia)",
-      uploader: "Liftarn (transferred from en.wikipedia)",
+        "Two black Norwegian Buhund females displaying the breed's solid dark coat variety, alert pointed ears, tight dark lips, and sturdy medium-sized build.",
+      creator: "Knytshall",
+      uploader: "Liftarn",
       capturedOn: "2003-02-08",
       uploadedOn: "2007-03-28",
       width: 454,
       height: 404,
       licenseId: "public-domain",
       attribution:
-        "Photo by Knytshall (at English Wikipedia), via Wikimedia Commons, Public Domain. Source: https://commons.wikimedia.org/wiki/File:Black_Buhund_dogs.jpg.",
+        "Photo by Knytshall, Wikimedia Commons, Public Domain. Source: https://commons.wikimedia.org/wiki/File:Black_Buhund_dogs.jpg.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-14"
+      metadataCheckedOn: "2026-12-15"
     }
   ],
 
   overview: {
     summary:
-      "Norway's agile, Viking-heritage farm spitz—a compact, square-built herder and watchdog standing 41 to 47 cm tall and weighing 12 to 18 kg, distinguished by sharply pointed mobile ears, a tightly curled tail, an easy-care weatherproof wheaten or black double coat, boundless family warmth, and remarkable working versatility.",
+      "A lively, squarely built Nordic spitz herding and farm dog standing 41 to 47 cm tall and weighing 12 to 18 kg, admired for its crisp weather-resistant double coat, tightly curled tail, bright people-oriented nature, and keen watchdog voice.",
 
     description:
-      "The Norwegian Buhund (*Norsk Buhund*) is a classic, lightly built Nordic spitz slightly under medium size, engineered over centuries as an all-purpose Norwegian homestead guardian and livestock herder. Standing 43 to 47 cm at the withers and weighing roughly 14 to 18 kg in males, and 41 to 45 cm and roughly 12 to 16 kg in females, it has a clean, compact, square outline free from exaggeration: a short, strong level back, deep well-ribbed chest, moderately angulated muscular limbs on compact oval feet, and a high-set tail carried firmly curled over the centre of the back. Its lean, wedge-shaped head carries an almost flat skull parallel to an equal-length straight muzzle, a well-defined yet unexaggerated stop, a black nose, tightly closed black lips over a complete regular scissor bite (overshot or undershot bites disqualifying), dark oval expressive eyes with black rims, and medium-sized, sharply pointed, highly mobile erect ears (which fold back affectionately when greeting trusted people). Protected by a naturally clean, nearly odourless double coat—a thick, hard, smooth-lying outer coat (longer on neck, chest, backs of thighs, and underside of tail; never shaved or sculpted) over a soft dense woolly undercoat in wheaten or solid black—the Norwegian Buhund is cheerful, bold, intensely social, and quick to learn, thriving on vigorous daily mental and physical work alongside thorough eye, hip, and *KCNIP4* cerebellar ataxia screening.",
+      "The Norwegian Buhund is a classic medium-sized Nordic spitz whose compact, square frame blends agility, endurance, and everyday practicality. Males measure 43 to 47 cm at the withers and weigh roughly 14 to 18 kg, while females measure 41 to 45 cm and weigh roughly 12 to 16 kg. Its wedge-shaped head is clean and well proportioned, with a straight muzzle roughly equal in length to the skull, a black nose, tight black lips, a complete scissor bite, dark oval eyes with black rims, and medium-sized pointed ears held crisply upright yet folding back affectionately when greeting loved ones. A strong, clean neck leads into a short, level back, deep well-ribbed chest, moderately angulated limbs with compact oval feet, and a high-set tail curled tightly over the midline of the back. Covered in a thick, hard, smooth-lying outer coat over a soft, dense undercoat in wheaten or solid black, the Buhund stays remarkably clean and nearly odour-free, brings cheerful energy and sharp intelligence to active households, and remains a devoted, vocal partner that thrives on daily mental and physical engagement.",
 
     history:
-      "Named from the Old Norse word *bu*—meaning homestead, farm, hut, or livestock—the Norwegian Buhund descends directly from the spitz-type farm dogs accompanying Norway's earliest settlers and Viking seafarers more than a millennium ago; archaeologists have unearthed skeletons closely resembling the modern Buhund buried alongside masters in Norwegian Viking graves. For centuries nearly every Norwegian farm kept a Buhund living in the barn to guard the homestead and drive sheep, cattle, reindeer, and pigs to pasture, with some dogs also assisting in elk and small-game hunting. Rapidly declining in the early 1900s as imported breeds gained favour, the breed was rescued through systematic registration and specialized exhibitions—often held alongside state sheep and goat shows in the 1920s, especially in southwestern Norway's 'sheep county' of Rogaland. Granted definitive international recognition in February 1963 and full American Herding Group recognition in 2009 (as its 160th recognized breed, following North American society founding in 1983), the Buhund remains a small-numbered breed—with roughly 100 to 150 puppies registered annually in Norway—yet shines globally in herding, agility, obedience, search-and-rescue, guide work, and assistance roles.",
+      "Named from the Norwegian words 'bu' (homestead or farm) and 'hund' (dog), the Norwegian Buhund descends from ancient spitz dogs that accompanied Norway's earliest settlers. Archaeological excavations of Viking-era graves have uncovered skeletons closely matching the modern Buhund, reflecting its centuries-long role guarding homesteads, driving sheep and cattle across rugged terrain, and assisting on occasional hunts. Selective preservation during the twentieth century stabilized the breed's uniform wheaten and black types while maintaining a modest annual birthrate—around 100 to 150 puppies per year in its homeland—making careful genetic stewardship important. Enthusiasm eventually spread to Great Britain and North America, where a dedicated national breed club formed in 1983 and broader recognition followed in 2009.",
 
     originalPurpose:
-      "All-purpose Norwegian Viking-era homestead watchdog, farmyard guardian, and agile herder of sheep, cattle, reindeer, and pigs (and occasional elk/small-game hunting assistant).",
+      "All-purpose Norwegian homestead dog used to herd sheep and cattle, alert farmers to visitors or predators, and occasionally assist with hunting game such as elk.",
 
     currentRoles: [
-      "Versatile canine-sport athlete excelling in agility, obedience, rally, tracking, nosework, and herding trials",
-      "Working search-and-rescue dog, disability assistance/guide dog, and scent-detection partner",
-      "Energetic, endlessly playful, intensely social family companion and alert watchdog for active households"
+      "Versatile herding competitor and active farm helper",
+      "Enthusiastic canine-sport partner in agility, obedience, rally, tracking, and scent work",
+      "Alert, affectionate family companion for energetic, outdoors-oriented households"
     ]
   },
 
@@ -105,26 +105,14 @@ export const norwegian_buhund: Breed = {
 
     height: {
       unit: "cm",
-      male: {
-        min: 43,
-        max: 47
-      },
-      female: {
-        min: 41,
-        max: 45
-      }
+      male: { min: 43, max: 47 },
+      female: { min: 41, max: 45 }
     },
 
     weight: {
       unit: "kg",
-      male: {
-        min: 14,
-        max: 18
-      },
-      female: {
-        min: 12,
-        max: 16
-      }
+      male: { min: 14, max: 18 },
+      female: { min: 12, max: 16 }
     },
 
     lifespanYears: {
@@ -133,176 +121,157 @@ export const norwegian_buhund: Breed = {
     },
 
     coatType:
-      "Weatherproof, naturally clean, nearly odourless double coat consisting of a thick, abundant, hard, smooth-lying outer coat (short on head and front of legs; longer on neck, chest, backs of thighs, and underside of tail) over a soft, dense, woolly undercoat; shown completely natural (shaving, sculpting, or removing facial whiskers is severely penalized).",
-
+      "Weatherproof double coat: thick, harsh, abundant outer guard hairs lying smoothly close to the body over a soft, dense woolly undercoat; shorter on the head and front of the legs, longer around the neck, chest, and back of the thighs",
     coatLength: "Medium",
 
     coatColors: [
-      "Wheaten (biscuit/fawn) ranging from pale cream to bright yellowish-red/orange, with or without dark-tipped hairs and optional black mask (clean, bright base colour preferred with minimal white)",
-      "Solid black (preferably uniform without excessive bronzing), with small symmetrical white markings acceptable on chest, narrow neck ring, face blaze, paws, and tail tip; British rings also recognize red and wolf-sable, while international rings restrict colours strictly to wheaten and black"
+      "Wheaten (ranging from pale cream to bright yellowish-red, with or without dark-tipped hairs, minimal white preferred; dark mask permitted in some traditions)",
+      "Black (preferably solid self-coloured without heavy bronzing, minimal white preferred)",
+      "Red and wolf-sable (additionally recognized in British breeding lines)"
     ],
 
     sheddingLevel:
-      "High seasonally (moderate year-round); blows its dense woolly undercoat heavily once or twice a year—followed by outer guard hairs—requiring daily brushing during seasonal sheds",
-
-    droolingLevel:
-      "Low; tight, firmly closed black lips and a clean, loose-skin-free throat keep everyday drooling minimal",
+      "Moderate year-round with two heavy seasonal coat blows (typically shedding the dense undercoat first, followed by guard hairs)",
+    droolingLevel: "Low",
 
     distinctiveFeatures: [
-      "Classic, slightly under-medium-sized square-built Nordic spitz combining compact athletic lightness with rugged cold-weather stamina",
-      "Height at the withers of 43 to 47 cm for males and 41 to 45 cm for females (internationally disqualifying if more than 1 cm under or 2 cm over standard)",
-      "Adult weight of approximately 14 to 18 kg for males and 12 to 16 kg for females",
-      "Clean, lean wedge-shaped head with almost flat skull parallel to an equal-length straight muzzle, defined yet moderate stop, black nose, tightly closed black lips, and complete regular scissor bite (overshot or undershot mouth disqualifying)",
-      "Dark, oval, frank, expressive eyes with black rims and medium-sized, sharply pointed, strongly erect mobile ears that fold back affectionately when greeting loved ones",
-      "Short, strong level back, deep well-sprung chest, minimal croup slope, oval compact paws, effortless parallel stride, and high-set thick tail carried tightly curled over the centre of the back",
-      "Dense, smooth-lying, dirt-shedding double coat in wheaten or solid black that stays virtually odourless even when wet and must never be shaved or sculpted"
+      "Square, light-footed Nordic spitz outline sitting just under medium size",
+      "Clean wedge-shaped head with a straight nasal bridge and dark oval eyes",
+      "Medium-sized, sharply pointed ears carried firmly upright yet highly expressive and mobile",
+      "High-set tail curled tightly over the centre of the back",
+      "Naturally clean, virtually odour-free double coat that sheds dirt readily once dry",
+      "Height deviations more than 1 cm under the lower limit or 2 cm over the upper limit are considered major type departures"
     ]
   },
 
   temperament: {
     traits: [
-      "Cheerful, confident, courageous, lively, and overwhelmingly social—greeting family members, children, friendly dogs, and welcomed guests with boundless warmth and playful enthusiasm",
-      "Deeply devoted 'people dog' that craves constant involvement in family activities and stays calm and affectionate at its owner's feet once properly exercised",
-      "Keen-eared, observant, self-appointed homestead watchdog that promptly barks to announce visitors or unusual noises—and becomes notably vocal ('yappy') if bored or under-exercised",
-      "Exceptionally smart, perceptive, and food-motivated—far more biddable than many northern spitz breeds, yet retaining an independent, environmentally sensitive streak that requires upbeat positive leadership",
-      "Tireless, playful, and energetic across land and snow—unsuited to sedentary 'couch-potato' lifestyles without daily running and mental challenges"
+      "Energetic",
+      "Courageous",
+      "Affectionate",
+      "Intelligent",
+      "Alert",
+      "Self-confident",
+      "Loyal",
+      "Playful",
+      "Vocal"
     ],
 
     scores: {
       affection: 5,
-      withChildren: 5,
+      withChildren: 4,
       withDogs: 4,
       withStrangers: 4,
-      protectiveness: 3,
+      protectiveness: 4,
       independence: 3,
       trainability: 4,
-      barking: 4,
+      barking: 5,
       energy: 5
     }
   },
 
   care: {
     exercise: {
-      level:
-        "High; an energetic Viking-era herding spitz built to work farms for hours, needing 60 to 90 minutes daily of brisk running, hiking, retrieving, and brain-engaging training (ideally two vigorous outings per day) to stay calm and quiet indoors",
-
-      minutesPerDay: {
-        min: 60,
-        max: 90
-      },
-
+      level: "High",
+      minutesPerDay: { min: 60, max: 90 },
       activities: [
-        "Fast-paced countryside hikes, jogging, biking alongside a mature dog, and energetic ball-retrieving sessions",
-        "Structured canine sports showcasing its quick mind and agility: agility, obedience, rally, tracking, nosework, and herding trials",
-        "Interactive food-puzzle games, trick training, and clicker problem-solving to prevent bored vocalizing",
-        "Active outdoor play inside a securely fenced yard"
+        "Brisk daily walks or trail hikes, ideally split into two active outings",
+        "Agility, obedience, rally, and structured herding competitions",
+        "Interactive puzzle games, nosework, and trick training to channel sharp mental drive",
+        "Supervised off-lead running in securely fenced areas"
       ]
     },
 
     grooming: {
       level: "Moderate",
-
       brushing:
-        "Brush two to three times weekly with a slicker brush and undercoat rake to lift loose hair, increasing to thorough daily brushing during heavy once- or twice-yearly seasonal coat blows (when undercoat sheds first, followed by guard hairs); NEVER shave, sculpt, or trim the body coat or whiskers (only neatening around the feet if needed).",
-
+        "Brush thoroughly once or twice weekly with a slicker brush and metal comb during normal months, increasing to daily sessions during the twice-yearly seasonal coat blows.",
       bathing:
-        "Infrequent—its dirt-repellent, virtually odourless coat stays naturally clean even when wet, needing only occasional baths with a mild canine shampoo and thorough drying.",
-
+        "Bathe only when genuinely dirty, as the harsh outer coat naturally repels mud and stays almost odourless even when damp.",
       notes: [
-        "Never trim or remove the facial whiskers, which serve a natural sensory function.",
-        "Check the erect pointed ears periodically for wax or debris, keep nails neatly trimmed regularly, and brush teeth several times weekly.",
-        "Expect substantial tumbleweeds of soft woolly undercoat during spring and autumn sheds—consistent daily combing prevents compacted mats around the neck ruff and rear trousers."
+        "Never shave, clip, or sculpt the double coat; only light tidying around the feet is appropriate.",
+        "Leave facial whiskers intact, as they serve an important sensory function.",
+        "Check and trim nails regularly and inspect the compact oval paws after rough terrain outings."
       ]
     },
 
     training: {
-      difficulty:
-        "Low to moderate; far easier to train than many northern spitz breeds—bright, food-motivated, and eager to cooperate with upbeat clicker and reward-based training, yet independent and environmentally sensitive enough to need consistent early puppy structure",
-
+      difficulty: "Moderate",
       tips: [
-        "Harness its strong food motivation with upbeat clicker training, short varied games, and enthusiastic praise—avoid harsh corrections or dull repetition that cause this independent thinker to lose focus.",
-        "Start calm focus work and environmental confidence building early in puppyhood, as many Buhunds are keenly sensitive to sudden noises or busy unfamiliar settings.",
-        "Teach a reliable 'quiet' cue early and pair it with ample daily mental stimulation to keep instinctive alert barking well managed.",
-        "Keep exercise and training varied (obedience, tracking, agility, tricks) so its sharp herding mind stays happily employed."
+        "Begin consistent, reward-based training in early puppyhood before clever habits become entrenched.",
+        "Keep practice sessions short, upbeat, and varied; repetitive drilling quickly bores this quick-thinking breed.",
+        "Teach a reliable 'quiet' cue early to manage the breed's keen watchdog barking.",
+        "Pair physical exercise with structured mental tasks so excess energy does not turn into restlessness or vocalizing."
       ],
-
       socialization:
-        "Positive, varied early puppy socialization across lively public places, novel surfaces, friendly dogs, and gentle handling builds steady confidence and tempers environmental sensitivity."
+        "Introduce puppies early to varied people, friendly dogs, urban noises, and everyday handling to reinforce their naturally confident, sociable disposition and prevent excessive alarm barking."
     },
 
     livingEnvironment: {
       apartmentSuitable: false,
       houseWithYardSuitable: true,
-
-      climates: [
-        "Cold, snowy, damp, and four-season temperate climates—its dense woolly undercoat and smooth weatherproof outer coat were forged for harsh Norwegian winters while remaining manageable in mild summers (provide shade, cool water, and paced exercise in heat)",
-        "Best suited to a small-to-medium house with a securely fenced garden and outdoor trail access—cramped apartments are a poor fit due to high daily exercise needs and keen watchdog barking",
-        "Must live indoors closely integrated with its household; thrives on companionship and dislikes being relegated to an outdoor run"
-      ],
-
+      climates: ["Cold", "Temperate", "Cool maritime"],
       aloneTimeTolerance:
-        "Low; intensely social and active, a Norwegian Buhund left alone frequently without daily mental and physical outlets quickly becomes restless and loudly vocal."
+        "Low to moderate; strongly people-oriented and prone to boredom or vocalizing if left alone for long stretches without prior exercise and enrichment."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced active medium-breed commercial or veterinarian-formulated dog food matched to life stage (puppy, adult, or senior) and daily activity level.",
+      "Complete, balanced commercial diet formulated for medium-sized active dogs, matched to life stage (puppy, adult, or senior) and daily workload.",
 
     feedingFrequency: {
-      puppy:
-        "Three to four measured small meals daily until roughly six months of age on a balanced medium-breed growth formula.",
-      adult:
-        "Two measured meals daily on a consistent schedule to sustain working stamina while guarding against excess weight gain.",
-      senior:
-        "Two smaller portion-controlled meals daily calibrated for lower senior metabolism and sustained longevity into the mid-teens."
+      puppy: "3 to 4 measured meals daily until about 6 months of age, then transition to 2 meals",
+      adult: "2 measured meals daily",
+      senior: "2 smaller measured meals daily with calories adjusted for lower activity"
     },
 
     guidelines:
-      "Measure every meal accurately and count high-value training treats toward daily totals—because Norwegian Buhunds are famously food-motivated, some individuals gain weight readily if overfed, putting unnecessary stress on hips and agility. Keep clean fresh water continuously available, and consult a veterinarian before adding supplements.",
+      "Feed measured portions rather than free-feeding and adjust intake according to body condition and exercise level so ribs remain easily felt under a light fat cover without excess weight stressing the joints.",
 
     considerations: [
-      "Watch portion sizes and training-treat calories closely to keep adults lean and athletic within 12 to 18 kg.",
-      "Adjust daily calories seasonally between long hiking or sporting days and quieter off-days.",
-      "Transition gradually between diet formulas over five to seven days."
+      "Keep training treats within roughly 10% of total daily calories, especially during frequent obedience or agility work.",
+      "Provide fresh water at all times, particularly after vigorous exercise or in warmer weather.",
+      "Consult a veterinarian before adding supplements or switching to specialized diets."
     ],
 
-    note: "Exact daily gram portions depend on whether an adult weighs closer to 12 kg or 18 kg and on daily activity level. Consult a veterinarian to establish exact daily rations."
+    note:
+      "General veterinary nutrition guidance; individual caloric needs vary with age, neuter status, metabolism, and daily activity."
   },
 
   health: {
     overview:
-      "The Norwegian Buhund is broadly regarded as a sturdy, hardy, long-lived Nordic spitz with a typical life expectancy of **12 to 15 years**. Responsible breeding and lifelong veterinary care focus on five clearly documented clinical and genetic priorities: (1) **Pulverulent Nuclear Cataracts (`PNC`) & Inherited Cataracts** — a 2017 Nordic veterinary ophthalmology survey of **250 Norwegian Buhunds** across Norway, Sweden, and Denmark found **52.4%** affected by pulverulent nuclear cataracts (building on a 1995 Norwegian study finding 52/102 affected, with lens changes visible as early as 6.5 weeks and suggesting autosomal-dominant inheritance with high penetrance) and **21.2%** (53/250) affected by other presumably inherited cataracts (cortical 17.6%, posterior polar 6.4%); reassuringly, cataracts rarely cause vision loss in this breed, yet routine **specialist veterinary ophthalmologist eye examinations** remain a core pre-breeding requirement across North America, Britain, and Scandinavia; (2) **Hereditary Cerebellar Ataxia (`HCA`; *KCNIP4* `c.436T>C`)** — a landmark 2020 whole-genome sequencing study identified an autosomal-recessive T>C missense mutation in **`KCNIP4`** (`NC_006585.3:g.88890674T>C`, tryptophan-to-arginine substitution dramatically reducing cerebellar KCNIP4 protein) causing slowly progressive hereditary cerebellar ataxia—the first implication of *KCNIP4* in ataxia in any species—enabling a core British Best Practice **DNA test** that allows breeders to prevent affected puppies completely; (3) **Hip Dysplasia (`HD`)** — a core radiographic pre-breeding evaluation across both North American and British Best Practice frameworks; (4) **Narrow Population & Genetic Diversity** — with only roughly 100 to 150 puppies registered annually in Norway, **prioritising genetic diversity** is a core British Good Practice priority; and (5) **Von Willebrand Disease Awareness & Obesity Prevention** — occasional bleeding-disorder screening awareness alongside weight management.",
+      "The Norwegian Buhund is generally a hardy, long-lived breed with a typical lifespan of 12 to 15 years, though its small global breeding population makes careful genetic screening important. Scientific studies document two well-characterized hereditary concerns in the breed: pulverulent nuclear cataracts (and other lens opacities, which remain common yet seldom cause blindness) and hereditary cerebellar ataxia linked to a KCNIP4 gene variant, alongside routine screening for hip dysplasia and occasional bleeding-disorder checks.",
 
     commonConditions: [
-      "Pulverulent nuclear cataracts (`PNC` — 52.4% prevalence across 250 Nordic Buhunds in a 2017 study, visible from early puppyhood/increasing with age up to ~8 years) and other presumably inherited cataracts (21.2%, mainly cortical and posterior polar) — rarely causing blindness, yet making routine specialist ophthalmologist eye screening a core breeding priority",
-      "Hereditary Cerebellar Ataxia (`HCA`; *KCNIP4* `c.436T>C` / `g.88890674T>C`) — slowly progressive autosomal-recessive cerebellar movement disorder mapped in 2020; fully preventable via pre-breeding DNA screening (core British Best Practice test)",
-      "Hip dysplasia (`HD`) — core radiographic orthopaedic screening target across North American and British pre-breeding programs",
-      "Small global population / genetic-diversity management (~100–150 puppies registered yearly in Norway — core British Good Practice priority), plus occasional von Willebrand disease awareness and weight-gain tendency if overfed"
+      "Pulverulent nuclear cataracts (PNC) and other hereditary cataracts — scientifically established at high prevalence in Norwegian Buhunds; early changes may not appear in young dogs and progression varies, though vision loss is rare",
+      "Hereditary cerebellar ataxia (HCA) — scientifically linked to a canine KCNIP4 gene variant in Norwegian Buhunds, causing progressive loss of coordination; preventable in breeding programmes through DNA testing",
+      "Hip dysplasia — orthopedic screening is routinely recommended for breeding stock",
+      "von Willebrand's disease — screened in some breeding programmes as a precautionary check for clotting disorders"
     ],
 
     preventiveCare: [
-      "Verify documented public pre-breeding clearances for both parents across all core tests: **specialist veterinary ophthalmologist eye examination**, **radiographic hip dysplasia (`HD`) evaluation**, **`KCNIP4` hereditary cerebellar ataxia (`HCA`) DNA test**, and thoughtful genetic-diversity / low-inbreeding pedigree planning.",
-      "Keep adults strictly trim within 12 to 18 kg through measured meals and vigorous daily exercise to safeguard hip joints and longevity into the mid-teens.",
-      "Brush teeth several times weekly, inspect erect ears periodically, brush thoroughly during heavy twice-yearly sheds without shaving the coat, and schedule annual veterinary wellness and eye exams.",
-      "Maintain core vaccinations and year-round flea, tick, and internal parasite prevention."
+      "Schedule annual veterinary wellness exams and keep vaccinations and parasite prevention current",
+      "Arrange periodic veterinary ophthalmologist eye checks, as lens changes can develop or become visible after puppyhood",
+      "Maintain lean body weight and steady low-impact conditioning to support lifelong joint health",
+      "Monitor for subtle gait unsteadiness or coordination changes and seek veterinary evaluation promptly if observed"
     ],
 
     recommendedScreenings: [
-      "Specialist veterinary ophthalmologist eye examination prior to breeding and periodically through adulthood (core North American and British Best Practice screening for pulverulent nuclear and cortical/posterior polar cataracts)",
-      "Radiographic hip dysplasia (`HD`) evaluation prior to breeding (core North American and British Best Practice screening)",
-      "Hereditary Cerebellar Ataxia (`HCA`; *KCNIP4* `c.436T>C`) DNA test prior to breeding (core British Best Practice screening)",
-      "Genetic-diversity / inbreeding management prior to breeding (core British Good Practice priority), plus optional von Willebrand disease awareness"
+      "DNA test for hereditary cerebellar ataxia (KCNIP4 variant) prior to breeding",
+      "Formal veterinary ophthalmologist eye examination (repeated periodically through adulthood)",
+      "Radiographic hip dysplasia evaluation",
+      "von Willebrand's disease screening where recommended by breed health advisers"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental checks to maintain the clean, complete scissor bite.",
+      "Brush teeth several times a week (ideally daily) using dog-safe enzymatic toothpaste and schedule routine veterinary dental assessments to control plaque and tartar.",
 
     earCare:
-      "Inspect the sharply pointed, erect mobile ears periodically for wax, dirt, or irritation, wiping gently with a dog-safe cleanser only when needed.",
+      "Inspect the erect, open ears weekly for wax buildup, redness, or debris and wipe gently with a veterinarian-approved ear cleanser only when needed.",
 
     skinCare:
-      "Brush the dense, naturally odourless double coat two to three times weekly (daily during heavy twice-yearly undercoat blows), bathe only occasionally, and never shave or clip the protective outer coat."
+      "Keep the dense undercoat combed free of dead hair and trapped moisture during seasonal blows so air reaches the skin cleanly and prevents irritation or hot spots."
   },
 
   suitability: {
@@ -313,70 +282,53 @@ export const norwegian_buhund: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Active, outdoorsy individuals and families (including households with children) living in a house with a securely fenced garden and ready for 60 to 90 minutes of daily exercise and mental engagement",
-      "Enthusiastic first-time or experienced owners interested in agility, obedience, tracking, hiking, or herding with a cheerful, compact 12-to-18-kg spitz",
-      "Cold-weather lovers who appreciate an exceptionally clean, odourless dog and don't mind seasonal undercoat shedding and alert watchdog barking"
+      "Active families or individuals who enjoy daily brisk walks, hiking, or canine sports",
+      "Owners willing to provide consistent early training and regular mental stimulation",
+      "Homes with a securely fenced garden where an alert, vocal watchdog will not disturb close neighbours",
+      "People who appreciate a clean, virtually odourless coat and do not mind twice-yearly heavy shedding"
     ],
 
     notIdealFor: [
-      "Sedentary 'couch-potato' households, cramped noise-sensitive apartments, or owners away from home all workday",
-      "People intolerant of heavy twice-yearly undercoat shedding or an observant watchdog that barks when bored",
-      "Owners seeking a low-energy lapdog or harsh, militaristic training routines"
+      "Noise-sensitive apartments or dense multi-unit buildings where barking is a problem",
+      "Sedentary households or owners unable to commit at least an hour of daily active engagement",
+      "People away from home for long workdays without midday exercise or companionship",
+      "Owners seeking a low-shedding coat or a dog that requires minimal mental work"
     ]
   },
 
   funFacts: [
-    "In Old Norse, *bu* means 'homestead,' 'farm,' or 'livestock'—and skeletons closely resembling the Norwegian Buhund have been excavated from Norwegian Viking graves, buried alongside their owners to accompany them into the afterlife.",
-    "Thanks to its remarkable intelligence, biddability, and compact 12-to-18-kg agility, the Norwegian Buhund has worked far beyond sheep herding—serving in Sweden as search-and-rescue and disability service dogs, and in England as both guide dogs and drug-detection dogs.",
-    "Unlike many double-coated dogs that smell musky in wet weather, the Norwegian Buhund's dense smooth-lying coat sheds dirt effortlessly and stays naturally clean and virtually odourless even when soaked—and shaving its body coat or facial whiskers is strictly penalized in conformation rings.",
-    "In 2020, whole-genome sequencing of affected Norwegian Buhund siblings uncovered an autosomal-recessive mutation in the *KCNIP4* gene causing hereditary cerebellar ataxia—marking the very first time *KCNIP4* was linked to hereditary ataxia in any species and delivering a decisive DNA test for breeders.",
-    "Nordic ophthalmology studies found that over half (52.4%) of screened Norwegian Buhunds show distinctive 'pulverulent' (dust-like) nuclear cataracts in the lens—yet remarkably, unlike cataracts in many other breeds, these changes rarely impair functional vision."
+    "The name 'Buhund' combines the Norwegian word 'bu' (homestead or farm) with 'hund' (dog), reflecting its centuries-old role watching over rural Nordic farms.",
+    "Archaeologists have found spitz-type dog skeletons matching the Norwegian Buhund in Viking-era graves, linking the breed to Norway's early seafaring and farming heritage.",
+    "Despite its thick double coat, the Buhund is famously clean and stays practically odour-free even after getting caught in rain or snow.",
+    "When relaxed or greeting someone affectionately, a Buhund flattens its normally upright pointed ears backward—a classic friendly expression that is considered normal during formal breed evaluations.",
+    "A landmark 2020 whole-genome study of affected Norwegian Buhunds pinpointed KCNIP4 as a novel canine gene for hereditary cerebellar ataxia, enabling targeted DNA screening."
   ],
 
   faq: [
     {
-      question: "What is a Norwegian Buhund (Norsk Buhund)?",
+      question: "How big does a Norwegian Buhund get?",
       answer:
-        "The Norwegian Buhund (*Norsk Buhund*) is an ancient, compact, square-built Viking-heritage Nordic spitz from Norway—whose name derives from the Old Norse word *bu* ('homestead')—bred as an all-purpose farm watchdog and livestock herder and prized today as a cheerful, smart, exceptionally versatile family and dog-sport companion."
+        "The Norwegian Buhund is a compact, medium-sized spitz. Males typically stand 43 to 47 cm tall at the withers and weigh roughly 14 to 18 kg, while females stand 41 to 45 cm tall and weigh roughly 12 to 16 kg."
     },
     {
-      question: "How tall and heavy is a Norwegian Buhund?",
+      question: "Are Norwegian Buhunds noisy or prone to barking?",
       answer:
-        "Adult males stand 43 to 47 cm at the withers and weigh roughly 14 to 18 kg, while adult females stand 41 to 45 cm and weigh roughly 12 to 16 kg."
+        "Yes—they are alert watchdogs with sharp hearing and a ready voice. While they can be calm and devoted indoors once their exercise and mental needs are met, boredom or under-stimulation quickly leads to vocalizing, so early 'quiet' training and daily activity are essential."
     },
     {
-      question: "How long does a Norwegian Buhund live?",
+      question: "How much do Norwegian Buhunds shed, and do they smell?",
       answer:
-        "Generally a hardy, robust Nordic breed, the Norwegian Buhund has a typical life expectancy of 12 to 15 years with lean nutrition, vigorous daily exercise, and preventive veterinary care."
+        "They shed moderately throughout the year and blow their dense undercoat heavily twice a year, usually dropping the soft undercoat before the outer guard hairs. Even so, their harsh outer coat naturally sheds dirt and remains nearly odourless, even when wet."
     },
     {
-      question:
-        "Can a Norwegian Buhund live in an apartment and do they bark a lot?",
+      question: "What health tests matter most for a Norwegian Buhund?",
       answer:
-        "Apartments are generally a poor fit. Bred as an alert homestead watchdog with high herding stamina (60 to 90 minutes daily), a Buhund promptly barks to announce visitors and quickly becomes loudly vocal if under-exercised—whereas a well-exercised, mentally engaged Buhund in a house with a fenced yard settles calmly indoors."
+        "Key breed screenings include a DNA test for hereditary cerebellar ataxia (linked to the KCNIP4 gene), periodic veterinary eye examinations for pulverulent nuclear and other cataracts, and radiographic hip evaluations. Some breeders also screen for von Willebrand's disease."
     },
     {
-      question:
-        "How much grooming and shedding should I expect from a Norwegian Buhund?",
+      question: "Are Norwegian Buhunds good family dogs for apartments?",
       answer:
-        "Its dense smooth-lying double coat is naturally clean, dirt-repellent, and virtually odourless even when wet, requiring brushing two to three times weekly and infrequent baths. However, expect very heavy shedding once or twice a year when it blows its woolly undercoat (needing daily brushing)—and never shave or clip the coat or whiskers."
-    },
-    {
-      question:
-        "Are Norwegian Buhunds good with children, other dogs, and training?",
-      answer:
-        "Yes—they are intensely social, playful, affectionate, and patient with children and generally get along well with other dogs. Far more biddable than many spitz breeds and strongly food-motivated, they excel with upbeat clicker and positive training, though early socialization helps balance their independent streak and environmental sensitivity."
-    },
-    {
-      question:
-        "How is a Norwegian Buhund different from a Norwegian Elkhound or Icelandic Sheepdog?",
-      answer:
-        "Compared with the heavier grey hunting Norwegian Elkhound, the Norwegian Buhund is lighter and slightly smaller (41 to 47 cm, 12 to 18 kg), comes in wheaten or solid black rather than silver-grey, and is bred primarily for farm herding rather than big-game elk baying. Compared with the Icelandic Sheepdog, the Buhund has a smoother, closer-lying coat (no long-haired variety) and lacks the Icelandic Sheepdog's mandatory double rear dewclaws."
-    },
-    {
-      question: "What are the main health concerns for a Norwegian Buhund?",
-      answer:
-        "Key documented priorities include hereditary eye cataracts (especially pulverulent nuclear cataracts, present in 52.4% of 250 screened Nordic Buhunds in 2017 yet rarely causing blindness, plus cortical/posterior polar cataracts), DNA-testable hereditary cerebellar ataxia (`HCA`; *KCNIP4* mutation mapped in 2020), hip dysplasia, genetic-diversity stewardship due to small registration numbers, and occasional von Willebrand disease awareness."
+        "They are warm, playful, and loyal with families and children, making them wonderful companions for active homes. However, their high daily energy, need for outdoor space, and alert barking make a house with a securely fenced garden a much better fit than an apartment."
     }
   ],
 
@@ -394,6 +346,8 @@ export const norwegian_buhund: Breed = {
     "pmc-jenkins-2020-buhund-kcnip4-ataxia",
     "pubmed-kristiansen-2017-buhund-cataracts",
     "pubmed-bjerkas-1995-buhund-pulverulent-cataract",
+    "natureserve-canis-lupus-familiaris",
+    "the-dog-api",
     "wikimedia-buhunden-canossa",
     "wikimedia-norwegian-buhund-600-sannse",
     "wikimedia-black-buhund-dogs-knytshall"
@@ -401,76 +355,100 @@ export const norwegian_buhund: Breed = {
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
-      note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Taxon Canis lupus familiaris / Canis familiaris (ITIS TSN 726821)"
+        }
+      ],
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     alternateNames: {
       reliability: "official_standard",
       sources: [
         {
-          id: "fci-norwegian-buhund-nomenclature",
+          id: "fci-norwegian-buhund-official-standard",
           role: "verified",
-          locator: "Official multilingual names: NORSK BUHUND, NORWEGIAN BUHUND (EN), BUHUND NORVEGIEN (FR), NORWEGISCHER BUHUND (DE), BUHUND NORUEGO (ES)."
+          locator: "Title: Norsk Buhund (Norwegian Buhund)"
         },
         {
-          id: "akc-norwegian-buhund-breed-profile",
+          id: "fci-norwegian-buhund-nomenclature",
           role: "verified",
-          locator: "Did You Know: Also known as Norsk Buhund and Norwegian Sheepdog."
+          locator: "NORSK BUHUND (237), French/German/English nomenclature"
         },
         {
           id: "nku-norwegian-buhund-profile",
           role: "verified",
-          locator: "Also known as: Norsk buhund, Buhund Norvegien, Norwegischer Buhund, Buhund Noruego, Buhund."
-        }
-      ],
-      verifiedOn: "2026-12-14",
-      note: "Verified across FCI Nomenclature No. 237, AKC, and NKU."
-    },
-
-    group: {
-      reliability: "official_standard",
-      sources: [
-        {
-          id: "fci-norwegian-buhund-nomenclature",
-          role: "verified",
-          locator: "Group 5 Spitz and primitive types; Section 3 Nordic Watchdogs and Herders; Not subject to a working trial."
-        },
-        {
-          id: "rkc-norwegian-buhund-breed-profile",
-          role: "verified",
-          locator: "Royal Kennel Club Pastoral Group."
+          locator: "Also known as: Norsk buhund, Buhund Norvegien, Norwegischer Buhund, Buhund Noruego, Buhund"
         },
         {
           id: "akc-norwegian-buhund-breed-profile",
           role: "verified",
-          locator: "AKC Herding Group."
+          locator: "Also known as Norsk Buhund and Norwegian Sheepdog"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names: Norsk Buhund, Norwegian Sheepdog"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+      verifiedOn: "2026-12-15",
+      note: null
+    },
+
+    group: {
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "akc-norwegian-buhund-official-standard",
+          role: "verified",
+          locator: "Herding dog classification"
+        },
+        {
+          id: "fci-norwegian-buhund-nomenclature",
+          role: "verified",
+          locator: "Group 5 Spitz and primitive types, Section 3 Nordic Watchdogs and Herders"
+        },
+        {
+          id: "rkc-norwegian-buhund-breed-profile",
+          role: "verified",
+          locator: "Pastoral Group"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.breed_group: Herding"
+        }
+      ],
+      verifiedOn: "2026-12-15",
+      note: "Mapped to Herding; classified in Nordic Watchdogs and Herders internationally and Pastoral in the UK."
     },
 
     origin: {
       reliability: "official_standard",
       sources: [
         {
-          id: "fci-norwegian-buhund-nomenclature",
+          id: "fci-norwegian-buhund-official-standard",
           role: "verified",
-          locator: "Country of origin of the breed: NORWAY."
+          locator: "Origin: Norway"
         },
         {
           id: "nku-norwegian-buhund-profile",
           role: "verified",
-          locator: "Documents Norwegian farm heritage and historic 1920s breeding stronghold in Rogaland, southwestern Norway."
+          locator: "Direct descendant of dogs used by the first settlers in Norway"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.origin: Norway"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note: "Country (Norway) and rural/Rogaland historical region verified directly from FCI Nomenclature No. 237 and NKU."
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     overview: {
@@ -479,61 +457,44 @@ export const norwegian_buhund: Breed = {
         {
           id: "fci-norwegian-buhund-official-standard",
           role: "verified",
-          locator: "Square spitz build slightly under medium size, wedge-shaped head, erect pointed ears, tightly curled tail, wheaten/black smooth-lying double coat, height (43–47 / 41–45 cm), weight (14–18 / 12–16 kg)."
-        },
-        {
-          id: "fci-norwegian-buhund-nomenclature",
-          role: "verified",
-          locator: "Definitive FCI acceptance date: 1963-02-25; valid official standard 2026-02-11, published 2026-03-24."
-        },
-        {
-          id: "nku-norwegian-buhund-profile",
-          role: "verified",
-          locator: "Old Norse 'bu' etymology, early-1900s decline & 1920s Rogaland revival, ~100–150 puppies registered annually in Norway, sheep herding, elk hunting, English guide/drug-detection work."
-        },
-        {
-          id: "rkc-norwegian-buhund-breed-profile",
-          role: "verified",
-          locator: "Viking grave skeleton archaeology and homestead heritage."
+          locator: "General appearance, utilization, size, weight, coat, and colour"
         },
         {
           id: "akc-norwegian-buhund-breed-profile",
           role: "verified",
-          locator: "AKC recognition 2009 (160th breed), NBCA formed 1983, nearly odourless clean coat."
+          locator: "Club history (1983), recognition (2009), clean odourless coat"
+        },
+        {
+          id: "nku-norwegian-buhund-profile",
+          role: "verified",
+          locator: "Archaeological history, sheep herding, elk hunting, 100–150 puppies/year"
         },
         {
           id: "skk-norsk-buhund-profile",
           role: "verified",
-          locator: "Swedish search-and-rescue and disability service-dog roles."
+          locator: "Viking grave finds, twice-yearly shedding, social watchdog temperament"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "Synthesized in original prose from FCI Standard No. 237 & Nomenclature, RKC, AKC, NKU, and SKK."
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
-    physical: {
-      reliability: "official_standard",
+    "physical.sizeCategory": {
+      reliability: "reliable_source",
       sources: [
         {
-          id: "fci-norwegian-buhund-official-standard",
+          id: "rkc-norwegian-buhund-breed-profile",
           role: "verified",
-          locator: "Square spitz outline, wedge-shaped head with parallel skull/muzzle planes, equal-length straight muzzle, black nose & tight black lips, complete scissor bite, dark oval black-rimmed eyes, pointed erect ears, high-set tail curled over centre of back, thick hard smooth-lying outer coat over soft dense undercoat, wheaten or solid black colours, height 43–47 / 41–45 cm, weight 14–18 / 12–16 kg."
+          locator: "Size: Medium"
         },
         {
-          id: "akc-norwegian-buhund-official-standard",
+          id: "royal-canin-norwegian-buhund",
           role: "verified",
-          locator: "Corroborates square 1:1 proportions, natural unshaved coat (shaving/sculpting or whisker removal severely penalized), ears folding back when affectionate, overshot/undershot disqualifying."
-        },
-        {
-          id: "rkc-norwegian-buhund-breed-standard",
-          role: "verified",
-          locator: "Corroborates compact square build, oval tight feet, and notes UK acceptance of red and wolf-sable alongside wheaten and black."
+          locator: "Size: Medium"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "All anatomical proportions, no-shaving/no-whisker-trimming rules, colour nuances, and metric measurements follow FCI Standard No. 237, AKC Standard (2020), and RKC Standard (2025)."
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     "physical.height": {
@@ -542,22 +503,26 @@ export const norwegian_buhund: Breed = {
         {
           id: "fci-norwegian-buhund-official-standard",
           role: "verified",
-          locator: "TAMAÑO Y PESO: Altura a la cruz: Machos 43–47 cm; Hembras 41–45 cm (DQ: 1 cm under or 2 cm over)."
-        },
-        {
-          id: "nku-norwegian-buhund-profile",
-          role: "verified",
-          locator: "Height at the withers is 43–47 cm for males and 41–45 cm for bitches."
+          locator: "Height at withers: Males 43–47 cm, Females 41–45 cm"
         },
         {
           id: "skk-norsk-buhund-profile",
           role: "verified",
-          locator: "Mankhöjd för hanar är 43–47 cm och tikar 41–45 cm."
+          locator: "Males 43–47 cm, females 41–45 cm"
+        },
+        {
+          id: "nku-norwegian-buhund-profile",
+          role: "verified",
+          locator: "Males 43–47 cm, bitches 41–45 cm"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "height.metric: 43–47 cm male, 41–45 cm female"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "Preserved verbatim in published whole-number unit of centimetres (males 43 to 47 cm, females 41 to 45 cm) from country-of-origin FCI Standard No. 237, NKU, and SKK."
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     "physical.weight": {
@@ -566,76 +531,162 @@ export const norwegian_buhund: Breed = {
         {
           id: "fci-norwegian-buhund-official-standard",
           role: "verified",
-          locator: "TAMAÑO Y PESO: Peso: Machos aproximadamente 14–18 kg; Hembras aproximadamente 12–16 kg."
+          locator: "Weight: Males approx. 14–18 kg, Females approx. 12–16 kg"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "weight.metric: 14–18 kg male, 12–16 kg female"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "Preserved verbatim in published whole-number unit of kilograms (males 14 to 18 kg, females 12 to 16 kg) from country-of-origin FCI Standard No. 237."
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     "physical.lifespanYears": {
       reliability: "reliable_source",
       sources: [
         {
-          id: "akc-norwegian-buhund-breed-profile",
-          role: "verified",
-          locator: "Average sizes and life expectancy: Life Expectancy: 12-15 years."
-        },
-        {
           id: "royal-canin-norwegian-buhund",
           role: "verified",
-          locator: "Breed specifics: Avg life expectancy: 12-15 years."
+          locator: "Average life expectancy: 12–15 years"
         },
         {
           id: "rkc-norwegian-buhund-breed-profile",
-          role: "cited",
-          locator: "Breed characteristics: Lifespan: Over 12 years."
+          role: "verified",
+          locator: "Lifespan: Over 12 years"
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "life_span: 12–15 years"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note: "Verified across AKC Breed Profile and Royal Canin (12–15 years), corroborated by RKC ('Over 12 years')."
+      verifiedOn: "2026-12-15",
+      note: null
+    },
+
+    "physical.coatType": {
+      reliability: "official_standard",
+      sources: [
+        {
+          id: "fci-norwegian-buhund-official-standard",
+          role: "verified",
+          locator: "Coat: thick, abundant, hard smooth-lying outer coat; soft dense undercoat"
+        },
+        {
+          id: "akc-norwegian-buhund-official-standard",
+          role: "verified",
+          locator: "Coat texture and distribution across head, neck, chest, and thighs"
+        }
+      ],
+      verifiedOn: "2026-12-15",
+      note: null
+    },
+
+    "physical.coatLength": {
+      reliability: "official_standard",
+      sources: [
+        {
+          id: "fci-norwegian-buhund-official-standard",
+          role: "verified",
+          locator: "Smooth-lying medium-length double coat; short on head/front legs, fuller on neck and thighs"
+        },
+        {
+          id: "akc-norwegian-buhund-official-standard",
+          role: "verified",
+          locator: "Shorter on head and front of legs, longer on neck, chest, and back of thighs"
+        }
+      ],
+      verifiedOn: "2026-12-15",
+      note: null
+    },
+
+    "physical.coatColors": {
+      reliability: "official_standard",
+      sources: [
+        {
+          id: "fci-norwegian-buhund-official-standard",
+          role: "verified",
+          locator: "Colour: Wheaten and Black"
+        },
+        {
+          id: "akc-norwegian-buhund-official-standard",
+          role: "verified",
+          locator: "Color: Wheaten (black mask acceptable) and Black"
+        },
+        {
+          id: "rkc-norwegian-buhund-breed-standard",
+          role: "verified",
+          locator: "Colour: Wheaten, Black, Red, Wolf-sable"
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "Generic 17-colour species list (excluded in favour of official breed colours)"
+        }
+      ],
+      verifiedOn: "2026-12-15",
+      note: "Official standards accept wheaten and black internationally, while the British standard additionally lists red and wolf-sable; The Dog API's generic 17-colour list was excluded."
     },
 
     "physical.sheddingLevel": {
       reliability: "reliable_source",
       sources: [
         {
-          id: "akc-norwegian-buhund-breed-profile",
-          role: "verified",
-          locator: "Grooming & Did You Know: Sheds heavily once or twice a year when blowing undercoat; brush 2–3 times weekly and daily during shedding season."
-        },
-        {
           id: "skk-norsk-buhund-profile",
           role: "verified",
-          locator: "Skötsel: Sheds twice yearly—undercoat first, followed by guard hairs—requiring thorough grooming during sheds."
+          locator: "Sheds twice yearly, undercoat first then guard hairs"
+        },
+        {
+          id: "akc-norwegian-buhund-breed-profile",
+          role: "verified",
+          locator: "Sheds heavily a couple of times a year"
         },
         {
           id: "rkc-norwegian-buhund-breed-profile",
           role: "verified",
-          locator: "Breed characteristics: Sheds: Yes; Grooming: More than once a week."
+          locator: "Sheds: Yes"
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
     "physical.droolingLevel": {
+      reliability: "estimate",
+      sources: [
+        {
+          id: "fci-norwegian-buhund-official-standard",
+          role: "cited",
+          locator: "Tightly closed black lips without loose flews"
+        },
+        {
+          id: "akc-norwegian-buhund-official-standard",
+          role: "cited",
+          locator: "Lips black and tightly closed"
+        }
+      ],
+      verifiedOn: null,
+      note: "Editorial assessment based on dry, tightly closed lip conformation."
+    },
+
+    "physical.distinctiveFeatures": {
       reliability: "official_standard",
       sources: [
         {
           id: "fci-norwegian-buhund-official-standard",
           role: "verified",
-          locator: "Lips firmly closed, black."
+          locator: "Square build, wedge head, prick ears, tightly curled tail, height fault limits (-1 cm / +2 cm)"
         },
         {
           id: "akc-norwegian-buhund-official-standard",
           role: "verified",
-          locator: "Lips black and tightly closed; no loose skin on throat."
+          locator: "Mobile erect ears folding back affectionately, natural untrimmed coat, functional whiskers"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note: "Tightly closed lips and dry throat keep everyday drooling minimal."
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     "temperament.traits": {
@@ -644,30 +695,20 @@ export const norwegian_buhund: Breed = {
         {
           id: "fci-norwegian-buhund-official-standard",
           role: "verified",
-          locator: "TEMPERAMENTO: Energetic, courageous, kind/good-natured; aggressive or overly shy disqualified."
+          locator: "Temperament: Energetic, courageous, friendly"
         },
         {
           id: "akc-norwegian-buhund-official-standard",
           role: "verified",
-          locator: "Self-confident, alert, lively, very affectionate with people; self-appointed watchdog content at owner's feet after work."
+          locator: "Self-confident, alert, lively, very affectionate with people"
         },
         {
-          id: "skk-norsk-buhund-profile",
+          id: "the-dog-api",
           role: "verified",
-          locator: "Extraordinarily social, loves children and other dogs, strong territorial awareness, keen hearing, playful."
-        },
-        {
-          id: "nku-norwegian-buhund-profile",
-          role: "verified",
-          locator: "Notes vocal/yappy behaviour arises when daily exercise and mental challenges are insufficient; calm and devoted when satisfied."
-        },
-        {
-          id: "akc-norwegian-buhund-breed-profile",
-          role: "verified",
-          locator: "Food-motivated yet independent and environmentally sensitive."
+          locator: "temperament: Intelligent, energetic, friendly, confident, alert, loyal, playful"
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
@@ -675,350 +716,151 @@ export const norwegian_buhund: Breed = {
       reliability: "estimate",
       sources: [
         {
-          id: "skk-norsk-buhund-profile",
+          id: "nku-norwegian-buhund-profile",
           role: "cited",
-          locator: "Maximum family and child affection, strong dog sociability, keen watchdog hearing, tireless playfulness"
-        },
-        {
-          id: "akc-norwegian-buhund-breed-profile",
-          role: "cited",
-          locator: "High energy, vocal alert barking, easier to train than many spitz breeds yet retaining independence"
-        }
-      ],
-      verifiedOn: null,
-      note:
-        "Editorial 1–5 estimates reflecting maximum family and child sociability, high working energy, active watchdog barking, and balanced spitz trainability/independence."
-    },
-
-    care: {
-      reliability: "general_guidance",
-      sources: [
-        {
-          id: "akc-norwegian-buhund-breed-profile",
-          role: "cited",
-          locator: "Two vigorous daily exercise sessions, brush 2–3x/week (daily in shedding season), naturally clean/odourless coat, food-motivated clicker training"
-        },
-        {
-          id: "akc-norwegian-buhund-official-standard",
-          role: "cited",
-          locator: "Never shave/sculpt coat or trim whiskers"
+          locator: "Very active, friendly, loyal, vocal when under-stimulated"
         },
         {
           id: "skk-norsk-buhund-profile",
           role: "cited",
-          locator: "Twice-yearly heavy shed (undercoat then guard hairs); thrives on family inclusion"
+          locator: "Social with children and dogs, keen watchdog hearing"
         }
       ],
       verifiedOn: null,
-      note:
-        "General active Nordic spitz care combining vigorous daily exercise and brainwork with natural double-coat brushing and positive clicker training."
+      note: "Editorial 1–5 synthesis derived from Nordic and international breed profiles."
     },
 
-    "care.exercise.level": {
+    "care.exercise": {
       reliability: "reliable_source",
       sources: [
         {
+          id: "rkc-norwegian-buhund-breed-profile",
+          role: "verified",
+          locator: "Exercise: Up to 1 hour per day"
+        },
+        {
           id: "akc-norwegian-buhund-breed-profile",
           role: "verified",
-          locator: "Exercise: Very energetic workers needing vigorous exercise (allowing fast running) twice daily—hiking, biking, retrieving, agility, tracking."
+          locator: "Needs vigorous exercise twice a day"
         },
         {
           id: "nku-norwegian-buhund-profile",
           role: "verified",
-          locator: "Very active and requires substantial daily exercise and mental stimulation."
-        },
-        {
-          id: "skk-norsk-buhund-profile",
-          role: "verified",
-          locator: "Explicitly notes the breed is not a couch dog and needs regular activation and exercise."
-        },
-        {
-          id: "rkc-norwegian-buhund-breed-profile",
-          role: "cited",
-          locator: "RKC lists 'Up to 1 hour per day' minimum baseline."
+          locator: "Very active, needs daily exercise and mental stimulation"
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
-    "care.exercise.minutesPerDay": {
-      reliability: "estimate",
-      sources: [
-        {
-          id: "akc-norwegian-buhund-breed-profile",
-          role: "cited",
-          locator: "Two vigorous daily exercise sessions plus mental training"
-        },
-        {
-          id: "rkc-norwegian-buhund-breed-profile",
-          role: "cited",
-          locator: "Up to 1 hour per day minimum baseline"
-        }
-      ],
-      verifiedOn: null,
-      note: "Editorial daily activity range (60 to 90 minutes) synthesizing vigorous Nordic herding stamina and twice-daily outing guidance."
-    },
-
-    "care.livingEnvironment.apartmentSuitable": {
-      reliability: "reliable_source",
-      sources: [
-        {
-          id: "rkc-norwegian-buhund-breed-profile",
-          role: "verified",
-          locator: "Size of home: Small house; Size of garden: Small/medium garden."
-        },
-        {
-          id: "royal-canin-norwegian-buhund",
-          role: "verified",
-          locator: "Key facts: Requires outdoor space."
-        }
-      ],
-      verifiedOn: "2026-12-14",
-      note: null
-    },
-
-    "care.livingEnvironment.houseWithYardSuitable": {
-      reliability: "reliable_source",
-      sources: [
-        {
-          id: "rkc-norwegian-buhund-breed-profile",
-          role: "verified",
-          locator: "Small house with small/medium garden recommended."
-        },
-        {
-          id: "royal-canin-norwegian-buhund",
-          role: "verified",
-          locator: "Requires outdoor space."
-        }
-      ],
-      verifiedOn: "2026-12-14",
-      note: null
-    },
-
-    "care.livingEnvironment.climates": {
+    "care.grooming": {
       reliability: "official_standard",
       sources: [
         {
-          id: "fci-norwegian-buhund-official-standard",
+          id: "akc-norwegian-buhund-official-standard",
           role: "verified",
-          locator: "Norwegian Nordic spitz origin; thick hard smooth-lying outer coat over soft dense woolly undercoat."
+          locator: "Natural coat untrimmed except feet; facial whiskers must not be removed"
+        },
+        {
+          id: "rkc-norwegian-buhund-breed-profile",
+          role: "verified",
+          locator: "Grooming: More than once a week"
         },
         {
           id: "akc-norwegian-buhund-breed-profile",
           role: "verified",
-          locator: "Cold-weather Nordic worker."
+          locator: "Naturally clean and essentially odourless even when wet"
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
-    "care.livingEnvironment.aloneTimeTolerance": {
-      reliability: "reliable_source",
+    "care.training": {
+      reliability: "official_standard",
       sources: [
         {
-          id: "skk-norsk-buhund-profile",
+          id: "akc-norwegian-buhund-official-standard",
           role: "verified",
-          locator: "Explicitly notes it wants to be together with its pack/family."
+          locator: "Extremely intelligent; consistent training needed from early puppyhood"
         },
         {
           id: "nku-norwegian-buhund-profile",
           role: "verified",
-          locator: "Notes boredom and lack of daily challenges trigger vocal/yappy behaviour."
+          locator: "Excellent learning abilities; vocalizing mitigated by daily challenges"
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-15",
       note: null
     },
 
+    "care.livingEnvironment": {
+      reliability: "estimate",
+      sources: [
+        {
+          id: "rkc-norwegian-buhund-breed-profile",
+          role: "cited",
+          locator: "Small house, small/medium garden"
+        },
+        {
+          id: "royal-canin-norwegian-buhund",
+          role: "cited",
+          locator: "Requires outdoor space"
+        }
+      ],
+      verifiedOn: null,
+      note: "Editorial living-environment guidance based on exercise, outdoor-space, and vocalization traits."
+    },
+
     nutrition: {
+      reliability: "general_guidance",
+      sources: [
+        {
+          id: "royal-canin-norwegian-buhund",
+          role: "cited",
+          locator: "Medium-sized active dog nutritional profile"
+        }
+      ],
+      verifiedOn: null,
+      note: "General veterinary feeding guidance for medium-sized active breeds."
+    },
+
+    health: {
       reliability: "reliable_source",
       sources: [
         {
-          id: "akc-norwegian-buhund-breed-profile",
+          id: "pmc-jenkins-2020-buhund-kcnip4-ataxia",
           role: "verified",
-          locator: "Nutrition: Age-appropriate high-quality commercial or vet-supervised diet; some dogs prone to becoming overweight so monitor calories and training treats; clean fresh water at all times."
-        }
-      ],
-      verifiedOn: "2026-12-14",
-      note: "Directly grounded in AKC life-stage nutrition and weight-management guidance."
-    },
-
-    "nutrition.feedingFrequency": {
-      reliability: "general_guidance",
-      sources: [],
-      verifiedOn: null,
-      note: "Standard active medium-breed life-stage feeding schedule dividing adult rations into two measured meals."
-    },
-
-    "health.overview": {
-      reliability: "reliable_source",
-      sources: [
+          locator: "KCNIP4 gene identified for hereditary cerebellar ataxia in Norwegian Buhunds"
+        },
         {
           id: "pubmed-kristiansen-2017-buhund-cataracts",
           role: "verified",
-          locator: "Vet Ophthalmol 2017 (PMID 28044393): 250 Norwegian Buhunds in Norway, Sweden, and Denmark — 52.4% affected by pulverulent nuclear cataracts (PNC; odds rising to ~8 yr) and 21.2% (53/250) by other presumably inherited cataracts (cortical 17.6%, posterior polar 6.4%), rarely causing vision loss."
+          locator: "Persistent high prevalence of pulverulent nuclear cataracts; rarely causes vision loss"
         },
         {
           id: "pubmed-bjerkas-1995-buhund-pulverulent-cataract",
           role: "verified",
-          locator: "J Small Anim Pract 1995 (PMID 8587319): 52/102 Buhunds with PNC visible from 6.5 weeks, suggesting autosomal-dominant inheritance with high penetrance."
-        },
-        {
-          id: "pmc-jenkins-2020-buhund-kcnip4-ataxia",
-          role: "verified",
-          locator: "PLoS Genet 2020 (PMC7012447, PMID 31999692): Autosomal-recessive KCNIP4 SNP (NC_006585.3:g.88890674T>C; Trp->Arg) causing slowly progressive hereditary cerebellar ataxia (HCA) in Norwegian Buhunds — first implication of KCNIP4 in ataxia in any species."
+          locator: "52 of 102 Buhunds affected; autosomal dominant inheritance with high penetrance suggested"
         },
         {
           id: "rkc-norwegian-buhund-breed-profile",
           role: "verified",
-          locator: "Good Practice: Prioritising genetic diversity; Best Practice: HCA DNA test, BVA/KC/ISDS Eye Scheme, BVA/KC Hip Dysplasia Scheme; Lifespan Over 12 years."
+          locator: "Best Practice: HCA DNA test, BVA/KC/ISDS Eye Scheme, BVA/KC Hip Dysplasia Scheme"
+        },
+        {
+          id: "akc-norwegian-buhund-breed-profile",
+          role: "verified",
+          locator: "Recommended screenings: hip dysplasia, eye disease, von Willebrand's disease"
         },
         {
           id: "akc-polish-lowland-sheepdog-health-testing",
           role: "verified",
-          locator: "Norwegian Buhund National Breed Club recommended tests: Hip Evaluation, Ophthalmologist Evaluation."
-        },
-        {
-          id: "akc-norwegian-buhund-breed-profile",
-          role: "verified",
-          locator: "Life expectancy 12–15 yr; screens for hip dysplasia, von Willebrand's disease, and eye disease."
-        },
-        {
-          id: "nku-norwegian-buhund-profile",
-          role: "verified",
-          locator: "~100–150 puppies registered annually in Norway (small population size)."
+          locator: "Herding Group breed health testing requirements page"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "Synthesizes Kristiansen et al. (2017) & Bjerkås & Haaland (1995) cataract epidemiology, Jenkins et al. (2020) KCNIP4 ataxia genomics, RKC Good/Best Practice, NBCA/AKC screenings, and NKU population context without naming clubs or registries in user-facing prose."
-    },
-
-    "health.commonConditions": {
-      reliability: "reliable_source",
-      sources: [
-        {
-          id: "pubmed-kristiansen-2017-buhund-cataracts",
-          role: "verified",
-          locator: "Pulverulent nuclear cataracts (52.4% in 250 dogs) and cortical/posterior polar cataracts (21.2%)"
-        },
-        {
-          id: "pmc-jenkins-2020-buhund-kcnip4-ataxia",
-          role: "verified",
-          locator: "Autosomal-recessive KCNIP4 hereditary cerebellar ataxia (HCA)"
-        },
-        {
-          id: "rkc-norwegian-buhund-breed-profile",
-          role: "verified",
-          locator: "Genetic diversity priority, HCA DNA test, eye scheme, hip dysplasia scheme"
-        },
-        {
-          id: "akc-norwegian-buhund-breed-profile",
-          role: "verified",
-          locator: "Hip dysplasia, von Willebrand's disease awareness, eye disease, weight gain tendency"
-        }
-      ],
-      verifiedOn: "2026-12-14",
-      note:
-        "Stratifies high-prevalence yet rarely blinding PNC/cataracts alongside DNA-testable KCNIP4 cerebellar ataxia, hip dysplasia, small-population genetic diversity, and von Willebrand awareness."
-    },
-
-    "health.preventiveCare": {
-      reliability: "general_guidance",
-      sources: [
-        {
-          id: "rkc-norwegian-buhund-breed-profile",
-          role: "cited",
-          locator: "HCA DNA test, Eye Scheme, Hip Scheme, genetic diversity"
-        },
-        {
-          id: "akc-polish-lowland-sheepdog-health-testing",
-          role: "cited",
-          locator: "Hip and Ophthalmologist clearances"
-        },
-        {
-          id: "akc-norwegian-buhund-breed-profile",
-          role: "cited",
-          locator: "Calorie/weight monitoring, coat brushing, regular nail trims"
-        }
-      ],
-      verifiedOn: null,
-      note: "General preventive veterinary care protocol tailored to Norwegian Buhunds."
-    },
-
-    "health.recommendedScreenings": {
-      reliability: "reliable_source",
-      sources: [
-        {
-          id: "rkc-norwegian-buhund-breed-profile",
-          role: "verified",
-          locator: "Good Practice: Prioritising genetic diversity; Best Practice: HCA DNA test, BVA/KC/ISDS Eye Scheme, BVA/KC Hip Dysplasia Scheme."
-        },
-        {
-          id: "akc-polish-lowland-sheepdog-health-testing",
-          role: "verified",
-          locator: "Recommended Health Tests: Hip Evaluation, Ophthalmologist Evaluation."
-        },
-        {
-          id: "pmc-jenkins-2020-buhund-kcnip4-ataxia",
-          role: "verified",
-          locator: "Establishes KCNIP4 DNA testing for hereditary cerebellar ataxia."
-        },
-        {
-          id: "pubmed-kristiansen-2017-buhund-cataracts",
-          role: "verified",
-          locator: "Documents persistent cataract prevalence warranting repeat adult eye screening."
-        }
-      ],
-      verifiedOn: "2026-12-14",
-      note:
-        "Summarizes RKC Good/Best Practice and NBCA/AKC official pre-breeding testing frameworks without naming clubs or registries in user-facing prose."
-    },
-
-    "health.dentalCare": {
-      reliability: "general_guidance",
-      sources: [
-        {
-          id: "fci-norwegian-buhund-official-standard",
-          role: "cited",
-          locator: "Complete dentition with scissor bite."
-        }
-      ],
-      verifiedOn: null,
-      note: "Standard home and veterinary dental hygiene guidelines."
-    },
-
-    "health.earCare": {
-      reliability: "general_guidance",
-      sources: [
-        {
-          id: "fci-norwegian-buhund-official-standard",
-          role: "cited",
-          locator: "Medium-sized, sharply pointed, strongly erect ears."
-        }
-      ],
-      verifiedOn: null,
-      note: "Routine erect-ear inspection guidance."
-    },
-
-    "health.skinCare": {
-      reliability: "reliable_source",
-      sources: [
-        {
-          id: "akc-norwegian-buhund-breed-profile",
-          role: "verified",
-          locator: "Grooming: Naturally clean, virtually odourless coat; brush 2–3x/week and more during seasonal blows; never shave."
-        },
-        {
-          id: "skk-norsk-buhund-profile",
-          role: "verified",
-          locator: "Thorough grooming during twice-yearly undercoat and guard-hair sheds."
-        }
-      ],
-      verifiedOn: "2026-12-14",
-      note: "Directly grounded in AKC and SKK double-coat skin/coat guidance."
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     suitability: {
@@ -1027,65 +869,49 @@ export const norwegian_buhund: Breed = {
         {
           id: "rkc-norwegian-buhund-breed-profile",
           role: "cited",
-          locator: "Medium size, small house with small/medium garden, shedding double coat"
-        },
-        {
-          id: "skk-norsk-buhund-profile",
-          role: "cited",
-          locator: "Not a couch dog; loves children and other dogs; needs regular activation and family presence"
+          locator: "Medium size, up to 1 hr/day exercise, small house and garden"
         },
         {
           id: "nku-norwegian-buhund-profile",
           role: "cited",
-          locator: "Vocal if under-exercised; calm and devoted when satisfied"
+          locator: "Friendly loyal family dog requiring daily activity and stimulation"
+        },
+        {
+          id: "royal-canin-norwegian-buhund",
+          role: "cited",
+          locator: "Great family dog requiring outdoor space"
         }
       ],
       verifiedOn: null,
-      note:
-        "Editorial suitability evaluations balancing social warmth, clean odourless coat, and trainability against high daily exercise needs, seasonal shedding, and watchdog vocalizing."
+      note: "Editorial household suitability assessment."
     },
 
     funFacts: {
       reliability: "reliable_source",
       sources: [
         {
-          id: "rkc-norwegian-buhund-breed-profile",
-          role: "verified",
-          locator: "Old Norse 'bu' ('homestead') etymology and Norwegian Viking grave skeleton discoveries."
-        },
-        {
-          id: "nku-norwegian-buhund-profile",
-          role: "verified",
-          locator: "English guide-dog and drug-detection work."
-        },
-        {
           id: "skk-norsk-buhund-profile",
           role: "verified",
-          locator: "Swedish search-and-rescue and disability service-dog roles."
-        },
-        {
-          id: "akc-norwegian-buhund-official-standard",
-          role: "verified",
-          locator: "Strict prohibition on shaving body coat or removing facial whiskers."
+          locator: "Viking grave finds"
         },
         {
           id: "akc-norwegian-buhund-breed-profile",
           role: "verified",
-          locator: "Naturally clean, basically odourless coat even when wet."
+          locator: "Clean, practically odourless coat even when wet"
+        },
+        {
+          id: "akc-norwegian-buhund-official-standard",
+          role: "verified",
+          locator: "Ears folding back affectionately accepted during examination"
         },
         {
           id: "pmc-jenkins-2020-buhund-kcnip4-ataxia",
           role: "verified",
-          locator: "2020 first-in-any-species discovery linking KCNIP4 to hereditary cerebellar ataxia."
-        },
-        {
-          id: "pubmed-kristiansen-2017-buhund-cataracts",
-          role: "verified",
-          locator: "52.4% PNC prevalence in 250 screened Nordic Buhunds yet rarely impairing vision."
+          locator: "2020 whole-genome discovery of KCNIP4 ataxia gene"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note: "Verified archaeological, working-versatility, coat-biology, genomics, and veterinary-ophthalmology facts."
+      verifiedOn: "2026-12-15",
+      note: null
     },
 
     faq: {
@@ -1094,39 +920,33 @@ export const norwegian_buhund: Breed = {
         {
           id: "fci-norwegian-buhund-official-standard",
           role: "verified",
-          locator: "Norwegian origin, height (43–47 / 41–45 cm), weight (14–18 / 12–16 kg), wheaten/black smooth-lying double coat"
-        },
-        {
-          id: "akc-norwegian-buhund-breed-profile",
-          role: "verified",
-          locator: "Lifespan (12–15 yr), odourless clean coat, heavy seasonal shedding, food-motivated training, hip/eye/vWD screening"
-        },
-        {
-          id: "rkc-norwegian-buhund-breed-profile",
-          role: "verified",
-          locator: "Small house & garden, HCA DNA test, eye scheme, hip scheme, genetic diversity"
+          locator: "Height 43–47 / 41–45 cm, weight 14–18 / 12–16 kg"
         },
         {
           id: "nku-norwegian-buhund-profile",
           role: "verified",
-          locator: "Old Norse 'bu' meaning, vocal when bored vs. calm when satisfied"
+          locator: "Vocalizing when under-stimulated, family loyalty"
+        },
+        {
+          id: "skk-norsk-buhund-profile",
+          role: "verified",
+          locator: "Twice-yearly shedding pattern"
         },
         {
           id: "pmc-jenkins-2020-buhund-kcnip4-ataxia",
           role: "verified",
-          locator: "KCNIP4 hereditary cerebellar ataxia (HCA)"
+          locator: "KCNIP4 hereditary cerebellar ataxia DNA test"
         },
         {
           id: "pubmed-kristiansen-2017-buhund-cataracts",
           role: "verified",
-          locator: "52.4% PNC prevalence rarely causing blindness"
+          locator: "Pulverulent nuclear cataracts and eye exams"
         }
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "FAQ answers synthesize FCI Standard No. 237, RKC, AKC, NKU, SKK, Royal Canin, Jenkins et al. (2020), and Kristiansen et al. (2017) without naming clubs or registries in user-facing prose."
+      verifiedOn: "2026-12-15",
+      note: null
     }
   },
 
-  updatedOn: "2026-12-14"
+  updatedOn: "2026-12-15"
 };
