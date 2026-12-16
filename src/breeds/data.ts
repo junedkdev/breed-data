@@ -370,6 +370,7 @@ import { pyrenean_sheepdog_smooth_faced } from "./pyrenean_sheepdog_smooth_faced
 import { entlebucher_mountain_dog } from "./entlebucher_mountain_dog";
 import { magyar_agar } from "./magyar_agar";
 import { istrian_shorthaired_hound } from "./istrian_shorthaired_hound";
+import { australian_stumpy_tail_cattle_dog } from "./australian_stumpy_tail_cattle_dog";
 
 
 export const breedData: readonly Breed[] = [
@@ -739,4 +740,5 @@ export const breedData: readonly Breed[] = [
   entlebucher_mountain_dog,
   magyar_agar,
   istrian_shorthaired_hound,
+  australian_stumpy_tail_cattle_dog,
 ];

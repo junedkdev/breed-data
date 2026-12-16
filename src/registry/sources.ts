@@ -34578,235 +34578,258 @@ export const sources = defineSources({
     accessedOn: "2026-12-15",
     note: "Adult Siberian Husky with sectoral heterochromia by Linda Kenney, uploaded by Pharaoh Hound (747x1000, CC BY-SA 2.0)."
   },
-  "fci-chihuahua-official-standard": {
+"fci-chihuahua-official-standard": {
     id: "fci-chihuahua-official-standard",
-    name: "FCI - Chihuahueño (Chihuahua) Official Breed Standard No. 218",
+    name: "FCI-Standard N° 218 — Chihuahua (Chihuahueño)",
+    publisher: "Fédération Cynologique Internationale",
     url: "https://www.fci.be/nomenclature/Standards/218g09-en.pdf",
     type: "official_breed_standard",
-    publishedOn: "2019-10-04",
-    accessedOn: "2026-12-14",
-    note: "Official English FCI Standard No. 218 (valid official standard dated 2019-09-04, published 2019-10-04; authentic language Spanish). Covers Mexican origin (State of Chihuahua; Toltec 'Techichi' architectural statues in Tula), Group 9 Companion and Toy Dogs Section 6 Chihuahueño without working trial, compact almost-square body (slightly longer permitted in bitches), quick alert lively courageous temperament, well-rounded apple-shaped skull, deep broad stop, short straight tapering muzzle, scissor or pincer bite (missing teeth & retained double deciduous teeth faulted; deformed jaws DQ), large roundish non-protruding dark eyes, large upright ears flaring 45° in repose, high-set flat tapering tail carried high in a curve/semicircle toward loin (never between legs; absence of tail DQ), two coat varieties (Smooth-haired glossy soft; Long-haired fine silky with feathered ears, neck ruff, legs, feet, and tail plume — billowing coat DQ), all colours admitted except merle (merle DQ), and weight-only size standard (1 to 3 kg; ideal 1.5 to 2.5 kg; <1 kg or >3 kg, deer-type dogs, open fontanelle, drop/short ears, smooth-coat alopecia, or aggressive/overly shy DQ).",
-    publisher: "Fédération Cynologique Internationale"
+    commercialUse: "reference_only",
+    publishedOn: "2019-09-04",
+    accessedOn: "2026-12-16",
+    note: "Official FCI Standard No. 218 (Group 9 Section 6 Chihuahueño); Mexican origin, weight 1–3 kg (ideal 1.5–2.5 kg), apple-shaped skull, 45° flaring ears, Smooth and Long Coat varieties, and disqualifications (<1/>3 kg, deer-type, open fontanelle, merle)."
   },
-  "fci-chihuahua-nomenclature": {
+"fci-chihuahua-nomenclature": {
     id: "fci-chihuahua-nomenclature",
-    name: "FCI - Chihuahueño (Chihuahua) Breed Nomenclature (No. 218)",
+    name: "FCI Nomenclature — Chihuahueño (218)",
+    publisher: "Fédération Cynologique Internationale",
     url: "https://www.fci.be/en/nomenclature/CHIHUAHUENO-218.html",
-    type: "official_breed_standard",
+    type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: "2019-10-04",
-    accessedOn: "2026-12-14",
-    note: "Official FCI breed nomenclature record confirming Mexico as country of origin, Group 9 Section 6 Chihuahueño classification without working trial, two CACIB varieties (Long-haired and Smooth-haired), definitive acceptance date (1959-12-04), official authentic Spanish language, valid official standard date (2019-09-04), publication date (2019-10-04), and multilingual names (Chihuahueño, Chihuahua).",
-    publisher: "Fédération Cynologique Internationale"
+    accessedOn: "2026-12-16",
+    note: "Official FCI nomenclature entry for Chihuahueño (No. 218), Mexican country of origin, definitive acceptance date, and Smooth/Long coat varieties."
   },
-  "akc-chihuahua-official-standard": {
+"akc-chihuahua-official-standard": {
     id: "akc-chihuahua-official-standard",
-    name: "American Kennel Club - Official Standard of the Chihuahua",
+    name: "AKC Official Standard for the Chihuahua",
+    publisher: "American Kennel Club",
     url: "https://images.akc.org/pdf/breeds/standards/Chihuahua.pdf",
     type: "official_breed_standard",
-    publishedOn: "2008-10-01",
-    accessedOn: "2026-12-14",
-    note: "Official AKC Toy Group breed standard (approved August 12, 2008; effective October 1, 2008) detailing off-square compact build, saucy terrier-like self-reliant temperament, well-rounded 'apple dome' skull (with or without molera under AKC), ~90° stop, full luminous dark or ruby eyes (blue/heterochromatic eyes serious fault), 45° resting ear flare, level or scissor bite, Smooth and Long Coat varieties groomed minimally for neatness, any solid/marked/splashed colour, and disqualifications (>6 lbs, broken-down/cropped ears, docked/bobtail, or bare-looking thin Long Coat).",
-    publisher: "American Kennel Club"
+    commercialUse: "reference_only",
+    publishedOn: null,
+    accessedOn: "2026-12-16",
+    note: "Official AKC breed standard confirming weight not exceeding 6 lb, off-square build, apple-dome skull, saucy terrier-like temperament, and Smooth/Long Coat traits."
   },
-  "akc-chihuahua-breed-profile": {
+"akc-chihuahua-breed-profile": {
     id: "akc-chihuahua-breed-profile",
-    name: "American Kennel Club - Chihuahua Dog Breed Information",
+    name: "American Kennel Club — Chihuahua Breed Information",
+    publisher: "American Kennel Club",
     url: "https://www.akc.org/dog-breeds/chihuahua/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-14",
-    note: "Official AKC Toy Group breed profile (recognized 1904) confirming typical height (5–8 inches), life expectancy (14–16 years), pre-Columbian Americas heritage as a national symbol of Mexico, charming/graceful/sassy 'big-dog attitude', and need for consistent training to prevent household bossiness.",
-    publisher: "American Kennel Club"
+    accessedOn: "2026-12-16",
+    note: "AKC Toy Group profile covering 5–8 in height, 14–16 year life expectancy, 1904 recognition, and positive training guidance."
   },
-  "cca-chihuahua-health-statement": {
+"cca-chihuahua-health-statement": {
     id: "cca-chihuahua-health-statement",
-    name: "Chihuahua Club of America (CCA) - Official Health Statement",
+    name: "Chihuahua Club of America — Health Statement",
+    publisher: "Chihuahua Club of America",
     url: "https://cdn.akc.org/Marketplace/Health-Statement/Chihuahua.pdf",
     type: "breed_club",
+    commercialUse: "reference_only",
     publishedOn: "2015-11-01",
-    accessedOn: "2026-12-14",
-    note: "Official CCA Board-approved Health Statement (November 2015) confirming common mid-to-late-teens lifespan (some living to 20) and CHIC pre-breeding screening requirements: annual OFA Cardiac auscultation (from 1+ yr, screening for early-onset Degenerative Mitral Valve Disease), ACVO board-certified Ophthalmologist exam, and OFA Patella luxation grading (from 1+ yr).",
-    publisher: "Chihuahua Club of America (via AKC)"
+    accessedOn: "2026-12-16",
+    note: "CCA health statement detailing CHIC requirements (annual OFA Cardiac auscultation from 1+ yr for DMVD, ACVO Ophthalmologist exam, OFA Patella from 1+ yr) and mid-to-late teens longevity."
   },
-  "rkc-chihuahua-smooth-coat-profile": {
+"rkc-chihuahua-smooth-coat-profile": {
     id: "rkc-chihuahua-smooth-coat-profile",
-    name: "The Royal Kennel Club - Chihuahua (Smooth Coat) Breeds A to Z",
+    name: "The Royal Kennel Club — Chihuahua (Smooth Coat) Breed Information",
+    publisher: "The Royal Kennel Club",
     url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/chihuahua-smooth-coat/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-14",
-    note: "Official Royal Kennel Club Breeds A to Z profile (Toy Group) confirming world's smallest breed, Smooth and Long Coat varieties (Smooth parents can produce Long Coat pups), flat/apartment suitability, up to 30 minutes daily exercise, lifespan over 12 years, Breed Watch Category 2, Best Practice eye testing plus NEW August 2026 BOAS Respiratory Function Grading scheme (formalized Jan 2027), and strict UK merle registration bans (since 2007/2009/2013 due to impaired hearing and vision).",
-    publisher: "The Royal Kennel Club"
+    accessedOn: "2026-12-16",
+    note: "RKC Toy Group profile noting flat/apartment suitability, up to 30 min/day exercise, Smooth parents producing Long Coat pups, UK merle exclusion, and BOAS Respiratory Function Grading."
   },
-  "petmd-chihuahua-2024": {
+"petmd-chihuahua-2024": {
     id: "petmd-chihuahua-2024",
-    name: "PetMD - Chihuahua Dog Breed Health and Care (Veterinary-Authored, 2024)",
+    name: "PetMD — Chihuahua Dog Breed Health and Care",
+    publisher: "PetMD",
     url: "https://www.petmd.com/dog/breeds/chihuahua",
     type: "veterinary",
+    commercialUse: "reference_only",
     publishedOn: "2024-02-20",
-    accessedOn: "2026-12-14",
-    note: "Veterinarian-authored and reviewed breed health and care guide (Katie Grzyb, DVM; reviewed by Veronica Higgs, DVM; updated February 20, 2024) confirming 5–8 inch height, 14–16 year average lifespan, daily toothbrushing priority, twice-daily adult small-bite dry meals (3–4 frequent puppy meals against juvenile hypoglycemia), raised bowls for older dogs with tracheal collapse, walking strictly on a harness rather than a neck collar, separation-anxiety tendency, supervised child safety, and clinical health priorities (obesity, patellar luxation, periodontal disease/retained baby teeth, collapsing trachea, DMVD/PDA heart disease, hydrocephalus, glaucoma/dry eye/cataracts, Legg-Calvé-Perthes disease, dystocia/C-sections, and hypoglycemia).",
-    publisher: "PetMD"
+    accessedOn: "2026-12-16",
+    note: "Veterinarian-reviewed Chihuahua profile covering 5–8 in height, 14–16 year lifespan, daily toothbrushing, harness walking against tracheal collapse, patellar luxation, and puppy hypoglycemia."
   },
-  "pmc-oneill-2020-uk-chihuahua-vetcompass": {
+"pmc-oneill-2020-uk-chihuahua-vetcompass": {
     id: "pmc-oneill-2020-uk-chihuahua-vetcompass",
-    name: "Demography and commonly recorded clinical conditions of Chihuahuas under primary veterinary care in the UK in 2016 (BMC Veterinary Research 2020)",
+    name: "Demography and commonly recorded clinical conditions of Chihuahuas under primary veterinary care in the UK in 2016 (O'Neill et al., BMC Veterinary Research, 2020)",
+    publisher: "BMC Veterinary Research / PubMed Central",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7014602/",
     type: "scientific",
+    commercialUse: "reference_only",
     publishedOn: "2020-02-12",
-    accessedOn: "2026-12-14",
-    note: "Peer-reviewed Royal Veterinary College VetCompass study by O'Neill, Packer, Lobb, Church, Brodbelt, and Pegram (BMC Vet Res. 2020 Feb 12;16:42, PMID 32046714, PMC7014602) analyzing 11,647 Chihuahuas (3.46% of 336,865 UK dogs in 2016): median adult primary-care bodyweight 3.4 kg (IQR 2.7–4.3 kg), top specific disorders periodontal disease (13.5%), obesity (5.9%), retained deciduous dentition (5.7%), anal sac impaction (4.9%), and aggression (4.2%), and top grouped causes of death heart disease (18.8%), lower respiratory tract disorder (16.3%), and traumatic injury (13.8%).",
-    publisher: "BMC Veterinary Research / National Library of Medicine (PMC)"
+    accessedOn: "2026-12-16",
+    note: "VetCompass study of 11,647 UK Chihuahuas (PMCID PMC7014602, PMID 32046714) documenting top disorders (periodontal disease 13.5%, obesity 5.9%, retained deciduous teeth 5.7%, anal sac impaction 4.9%, aggression 4.2%) and mortality (heart disease 18.8%, lower respiratory 16.3%, trauma 13.8%)."
   },
-  "pmc-kiviranta-2021-chihuahua-persistent-fontanelles": {
+"pmc-kiviranta-2021-chihuahua-persistent-fontanelles": {
     id: "pmc-kiviranta-2021-chihuahua-persistent-fontanelles",
-    name: "Persistent fontanelles in Chihuahuas. Part II: Association with craniocervical junction abnormalities, syringomyelia, and ventricular volume (JVIM 2021)",
+    name: "Persistent fontanelles in Chihuahuas. Part II: Association with craniocervical junction abnormalities, syringomyelia, and ventricular volume (Kiviranta et al., JVIM, 2021)",
+    publisher: "Journal of Veterinary Internal Medicine / PubMed Central",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8295681/",
     type: "scientific",
+    commercialUse: "reference_only",
     publishedOn: "2021-05-03",
-    accessedOn: "2026-12-14",
-    note: "Peer-reviewed University of Helsinki / University of Surrey CT & MRI study of 50 Chihuahuas by Kiviranta, Rusbridge, Lappalainen, Junnila, and Jokinen (J Vet Intern Med. 2021 Jul;35(4):1848–1856, epub 2021-05-03, PMID 33939205, PMC8295681) reporting persistent cranial fontanelles (PFs) in 92% of Chihuahuas and demonstrating that more numerous and larger PFs are significantly associated with lower body weight, enlarged lateral ventricles (ventriculomegaly), craniocervical junction overcrowding (Chiari-like malformation), and syringomyelia (SM), challenging the assumption that moleras/PFs are clinically irrelevant.",
-    publisher: "Journal of Veterinary Internal Medicine / National Library of Medicine (PMC)"
+    accessedOn: "2026-12-16",
+    note: "CT/MRI study of 50 Chihuahuas (PMCID PMC8295681, PMID 33939205) finding persistent fontanelles in 92% of dogs and linking larger/more numerous PFs to low body weight, ventriculomegaly, craniocervical overcrowding, and syringomyelia."
   },
-  "wikimedia-chihuahua-dog-niewiadomek": {
+"wikimedia-chihuahua-dog-niewiadomek": {
     id: "wikimedia-chihuahua-dog-niewiadomek",
-    name: "Wikimedia Commons - File:Chihuahua dog.jpg",
+    name: "Wikimedia Commons — File:Chihuahua dog.jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Chihuahua_dog.jpg",
     type: "other",
-    publishedOn: "2010-09-18",
-    accessedOn: "2026-12-14",
-    note: "High-resolution photograph (3872 x 2592 px) of a young smooth-coated Chihuahua outdoors on a beach by Niewiadomek (EXIF capture date 2010-08-14 on Nikon D3000, uploaded 2010-09-18). Released into the public domain worldwide by the copyright holder.",
-    publisher: "Wikimedia Commons"
+    commercialUse: "commercial_use",
+    publishedOn: "2010-08-14",
+    accessedOn: "2026-12-16",
+    note: "Smooth-coated Chihuahua outdoors by Niewiadomek (3872x2592, Public Domain)."
   },
-  "wikimedia-chihuahua-long-coat-marin-gamo": {
+"wikimedia-chihuahua-long-coat-marin-gamo": {
     id: "wikimedia-chihuahua-long-coat-marin-gamo",
-    name: "Wikimedia Commons - File:Long coat Chihuahua Dog, Marin - ロングコートチワワのマリン (8730049585).jpg",
+    name: "Wikimedia Commons — File:Long coat Chihuahua Dog, Marin - ロングコートチワワのマリン (8730049585).jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Long_coat_Chihuahua_Dog,_Marin_-_%E3%83%AD%E3%83%B3%E3%82%B0%E3%82%B3%E3%83%BC%E3%83%88%E3%83%81%E3%83%AF%E3%83%AF%E3%81%AE%E3%83%9E%E3%83%AA%E3%83%B3_(8730049585).jpg",
     type: "other",
-    publishedOn: "2015-01-26",
-    accessedOn: "2026-12-14",
-    note: "High-resolution photograph (3840 x 2560 px) of an adult long-coated Chihuahua ('Marin') in Yokohama, Japan by Toshihiro Gamo (EXIF capture date 2013-05-05 on Nikon D5100, Flickr-reviewed and uploaded to Commons by Томасина on 2015-01-26). Licensed under CC BY 2.0 Generic on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    commercialUse: "commercial_use",
+    publishedOn: "2013-05-05",
+    accessedOn: "2026-12-16",
+    note: "Long-coated Chihuahua outdoors by Toshihiro Gamo, transferred from Flickr by Томасина (3840x2560, CC BY 2.0)."
   },
-  "wikimedia-chihuahua-portrait-simmons": {
+"wikimedia-chihuahua-portrait-simmons": {
     id: "wikimedia-chihuahua-portrait-simmons",
-    name: "Wikimedia Commons - File:Chihuahua portrait.jpg",
+    name: "Wikimedia Commons — File:Chihuahua portrait.jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Chihuahua_portrait.jpg",
     type: "other",
-    publishedOn: "2007-08-09",
-    accessedOn: "2026-12-14",
-    note: "High-resolution portrait photograph (2048 x 1536 px) of an adult smooth-coated Chihuahua by Robert Simmons / Wyscan (EXIF capture date 2007-08-08 on Sony DSC-P200, Flickr-reviewed by Pharaoh Hound and uploaded to Commons on 2007-08-09). Licensed under CC BY 2.0 Generic on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    commercialUse: "commercial_use",
+    publishedOn: "2007-08-08",
+    accessedOn: "2026-12-16",
+    note: "Smooth-coated Chihuahua portrait by Robert Simmons (Wyscan), uploaded by Pharaoh Hound (2048x1536, CC BY 2.0)."
   },
-  "fci-neapolitan-mastiff-official-standard": {
+"fci-neapolitan-mastiff-official-standard": {
     id: "fci-neapolitan-mastiff-official-standard",
-    name: "FCI - Mastino Napoletano (Neapolitan Mastiff) Official Breed Standard No. 197",
-    url: "http://www.fci.be/nomenclature/Standards/197g02-en.pdf",
+    name: "FCI-Standard N° 197 — Neapolitan Mastiff (Mastino Napoletano)",
+    publisher: "Fédération Cynologique Internationale",
+    url: "https://www.fci.be/nomenclature/Standards/197g02-en.pdf",
     type: "official_breed_standard",
+    commercialUse: "reference_only",
     publishedOn: "2015-12-17",
-    accessedOn: "2026-12-14",
-    note: "Official English FCI Standard No. 197 (valid official standard dated 2015-11-13, English edition published 2015-12-17; authentic language French). Covers Italian origin (countryside at the foot of Mount Vesuvius and Naples region), Roman Mastiff descent described by Columella (1st century AD, De re rustica), re-selection since 1947, Group 2 Section 2.1 Molossoid breeds Mastiff type without working trial, heavy massive bulky rectangular build (body length +15% over height, skull:muzzle 2:1, head ~3.8/10 of height), steady loyal non-aggressive vigilant guardian temperament, massive wrinkled head with parallel axes and characteristic fold from outer eye corner to lip corner, thick inverted-V upper lips, scissor/pincer/tolerated reverse-scissor bite (overshot DQ), round dark eyes unobstructed by folds (entropion/ectropion/wall eye/cross-eyed DQ), small natural triangular ears, separated non-exaggerated double dewlap, thick hock-length sabre tail (absence DQ), feline lion-like/bear-like slow walk with tolerated pacing, thick loose abundant skin (never interfering with health/welfare; absence of wrinkles/folds/dewlap DQ), short hard dense uniform coat <=1.5 cm, preferred grey/lead-grey/black plus brown/fawn/deep-fawn/brindle/tolerated hazel/dove-grey/isabella (extensive white or white on head DQ), withers height (males 65–75 cm, females 60–68 cm), and weight (males 60–70 kg, females 50–60 kg).",
-    publisher: "Fédération Cynologique Internationale"
+    accessedOn: "2026-12-16",
+    note: "Official FCI Standard No. 197 (Group 2 Section 2.1 Molossoid breeds, Mastiff type); Italian origin, height 65–75 / 60–68 cm, weight 60–70 / 50–60 kg, +15% rectangular build, 2:1 skull:muzzle, feline lion/bear walk, and short <=1.5 cm coat."
   },
-  "fci-neapolitan-mastiff-nomenclature": {
+"fci-neapolitan-mastiff-nomenclature": {
     id: "fci-neapolitan-mastiff-nomenclature",
-    name: "FCI - Mastino Napoletano (Neapolitan Mastiff) Breed Nomenclature (No. 197)",
+    name: "FCI Nomenclature — Mastino Napoletano (197)",
+    publisher: "Fédération Cynologique Internationale",
     url: "https://www.fci.be/en/nomenclature/MASTINO-NAPOLETANO-197.html",
-    type: "official_breed_standard",
+    type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: "2015-12-17",
-    accessedOn: "2026-12-14",
-    note: "Official FCI breed nomenclature record confirming Italy as country of origin, Group 2 Section 2 Molossian type (Mastiff subsection) classification without working trial, definitive acceptance date (1956-03-08), official authentic French language, valid official standard date (2015-11-13), English publication date (2015-12-17), and multilingual names (Mastino Napoletano, Neapolitan Mastiff, Mâtin Napolitain, Mastín Napolitano).",
-    publisher: "Fédération Cynologique Internationale"
+    accessedOn: "2026-12-16",
+    note: "Official FCI nomenclature entry for Mastino Napoletano (No. 197), Italian origin, multilingual names, and standard publication date."
   },
-  "rkc-neapolitan-mastiff-breed-standard": {
+"rkc-neapolitan-mastiff-breed-standard": {
     id: "rkc-neapolitan-mastiff-breed-standard",
-    name: "The Royal Kennel Club - Neapolitan Mastiff Breed Standard",
+    name: "The Royal Kennel Club Breed Standard — Neapolitan Mastiff",
+    publisher: "The Royal Kennel Club",
     url: "https://www.royalkennelclub.com/breed-standards/working/neapolitan-mastiff/",
     type: "official_breed_standard",
+    commercialUse: "reference_only",
     publishedOn: "2025-11-01",
-    accessedOn: "2026-12-14",
-    note: "Official Royal Kennel Club breed standard (Working Group, updated November 1, 2025) emphasizing sound functional conformation with loose skin permitted without excess, clean eyes with tight rims free from obvious eye problems, scissor or level bite, slow free gait with tolerated pacing, short hard dense glossy coat, and height/weight guidelines (65–75 cm, 50–70 kg; bitches somewhat less).",
-    publisher: "The Royal Kennel Club"
+    accessedOn: "2026-12-16",
+    note: "UK Working Group breed standard confirming height 65–75 cm, weight 50–70 kg, loose skin without excess, clean tight-rimmed eyes, and slow free gait."
   },
-  "rkc-neapolitan-mastiff-breed-profile": {
+"rkc-neapolitan-mastiff-breed-profile": {
     id: "rkc-neapolitan-mastiff-breed-profile",
-    name: "The Royal Kennel Club - Neapolitan Mastiff Breeds A to Z",
+    name: "The Royal Kennel Club — Neapolitan Mastiff Breed Information",
+    publisher: "The Royal Kennel Club",
     url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/neapolitan-mastiff/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-14",
-    note: "Official Royal Kennel Club Breeds A to Z profile (Working Group) confirming Piero Scanziani's foundational role, 1946 Naples show debut, Harry Potter film fame, modern effort to reduce excessive loose skin, large house & large garden (country preference), up to 1 hour daily exercise, weekly grooming, Sheds Yes, lifespan under 10 years, Breed Watch Category 3 (highest conformational watch tier), Good Practice screening (Prioritising genetic diversity, BVA/KC Elbow Dysplasia Scheme, BVA/KC Hip Dysplasia Scheme), and Best Practice screening (BVA/KC/ISDS Eye Scheme).",
-    publisher: "The Royal Kennel Club"
+    accessedOn: "2026-12-16",
+    note: "RKC Working Group profile noting up to 1 hr/day exercise, large house/garden, Breed Watch Category 3, Good Practice Elbow/Hip Dysplasia Schemes, and Best Practice Eye Scheme."
   },
-  "akc-neapolitan-mastiff-official-standard": {
+"akc-neapolitan-mastiff-official-standard": {
     id: "akc-neapolitan-mastiff-official-standard",
-    name: "American Kennel Club - Official Standard of the Neapolitan Mastiff",
+    name: "AKC Official Standard for the Neapolitan Mastiff",
+    publisher: "American Kennel Club",
     url: "https://images.akc.org/pdf/breeds/standards/NeapolitanMastiff.pdf",
     type: "official_breed_standard",
-    publishedOn: "2004-05-01",
-    accessedOn: "2026-12-14",
-    note: "Official AKC Working Group breed standard (approved January 13, 2004; effective May 1, 2004) describing the massive, heavy-boned, extensively wrinkled Italian guardian, parallel cranio-facial axes, voluminous dewlap, rolling lumbering gait, calm wary non-aggressive protective temperament, and disqualifications (absence of wrinkles/folds, absence of dewlap, missing/overly short tail, disallowed white markings).",
-    publisher: "American Kennel Club"
+    commercialUse: "reference_only",
+    publishedOn: null,
+    accessedOn: "2026-12-16",
+    note: "Official AKC breed standard detailing steady, loyal, calm yet wary guardian temperament and 1940s Italian rediscovery."
   },
-  "akc-neapolitan-mastiff-breed-profile": {
+"akc-neapolitan-mastiff-breed-profile": {
     id: "akc-neapolitan-mastiff-breed-profile",
-    name: "American Kennel Club - Neapolitan Mastiff Dog Breed Information",
+    name: "American Kennel Club — Neapolitan Mastiff Breed Information",
+    publisher: "American Kennel Club",
     url: "https://www.akc.org/dog-breeds/neapolitan-mastiff/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-14",
-    note: "Official AKC Working Group breed profile (recognized 2004 as AKC's 152nd breed; United States Neapolitan Mastiff Club founded 1991) confirming 7–9 year life expectancy, placid sweet family demeanor wary with strangers, heavy drooling requiring constant towel wiping, slow maturity (settling into laidback adult behaviour around ages 3–4), heat-sensitivity and joint-safe puppy stair/jump precautions, no extra calcium supplementation during growth, and bloat/hip/cherry-eye awareness.",
-    publisher: "American Kennel Club"
+    accessedOn: "2026-12-16",
+    note: "AKC Working Group profile covering 7–9 year life expectancy, 2004 recognition, drool towel care, joint-safe puppy exercise, heat caution, and avoiding extra puppy calcium."
   },
-  "petmd-neapolitan-mastiff-2023": {
+"petmd-neapolitan-mastiff-2023": {
     id: "petmd-neapolitan-mastiff-2023",
-    name: "PetMD - Neapolitan Mastiff Dog Breed Health and Care (Veterinary-Reviewed, 2023)",
+    name: "PetMD — Neapolitan Mastiff Dog Breed Health and Care",
+    publisher: "PetMD",
     url: "https://www.petmd.com/dog/breeds/neapolitan-mastiff",
     type: "veterinary",
+    commercialUse: "reference_only",
     publishedOn: "2023-03-16",
-    accessedOn: "2026-12-14",
-    note: "Veterinarian-reviewed breed health and care guide (Kaitlyn Arford; reviewed by Barri J. Morrison, DVM; updated March 16, 2023) confirming 7–9 year lifespan, Harry Potter 'Fang' (Hugo) trivia, low-activity homebody lifestyle, daily facial/skin-fold wiping and 1–2 baths monthly for sensitive oily skin, two scheduled daily adult meals (3–4 puppy meals) from floor-level slow feeders (no elevated bowls against GDV), large-breed lower-calcium puppy growth diets, experienced-owner training need, Cane Corso skin comparison, and key health conditions (dilated cardiomyopathy [DCM], skin-fold allergies/dermatitis, GDV/bloat, hip/elbow dysplasia, and cherry eye).",
-    publisher: "PetMD"
+    accessedOn: "2026-12-16",
+    note: "Veterinarian-reviewed breed profile covering 7–9 year lifespan, Hugo as Fang in Harry Potter, daily skin-fold wiping, 1–2 baths/month, DCM, GDV, allergies, and experienced-owner training."
   },
-  "pmc-oneill-2022-pnmg-cherry-eye-vetcompass": {
+"pmc-oneill-2022-pnmg-cherry-eye-vetcompass": {
     id: "pmc-oneill-2022-pnmg-cherry-eye-vetcompass",
-    name: "Breed and conformational predispositions for prolapsed nictitating membrane gland (PNMG) in dogs in the UK: A VetCompass study (PLoS One 2022)",
+    name: "Breed and conformational predispositions for prolapsed nictitating membrane gland (PNMG) in dogs in the UK: A VetCompass study (O'Neill et al., PLoS One, 2022)",
+    publisher: "PLoS One / PubMed Central",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8791520/",
     type: "scientific",
+    commercialUse: "reference_only",
     publishedOn: "2022-01-26",
-    accessedOn: "2026-12-14",
-    note: "Peer-reviewed Royal Veterinary College / University of Helsinki VetCompass study of 905,543 UK primary-care dogs by O'Neill, Yin, Tetas Pont, Brodbelt, Church, Pegram, and Mustikka (PLoS One. 2022 Jan 26;17(1):e0260538, PMID 35081121, PMC8791520) identifying the Neapolitan Mastiff as the #1 highest-risk breed in the UK for prolapsed nictitating membrane gland ('cherry eye'), with 4.91% one-year period prevalence (95% CI 2.14–9.44%) and 34.26 times the odds (OR 34.26, 95% CI 15.92–73.75) compared with crossbred dogs (surgical repositioning preferred over gland excision to preserve 30–60% of aqueous tear production and avoid dry eye/KCS).",
-    publisher: "PLoS One / National Library of Medicine (PMC)"
+    accessedOn: "2026-12-16",
+    note: "VetCompass study of 905,543 UK dogs (PMCID PMC8791520, PMID 35081121) ranking Neapolitan Mastiff #1 highest-risk breed for cherry eye / PNMG (4.91% 1-year prevalence; OR 34.26 vs. crossbreds)."
   },
-  "wikimedia-neapolitan-mastiff-bramans": {
+"wikimedia-neapolitan-mastiff-bramans": {
     id: "wikimedia-neapolitan-mastiff-bramans",
-    name: "Wikimedia Commons - File:Neapolitan Mastiff (mastino napoletano).jpg",
+    name: "Wikimedia Commons — File:Neapolitan Mastiff (mastino napoletano).jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Neapolitan_Mastiff_(mastino_napoletano).jpg",
     type: "other",
-    publishedOn: "2019-01-03",
-    accessedOn: "2026-12-14",
-    note: "High-resolution photograph (2585 x 2500 px) of an adult Neapolitan Mastiff (Mastino Napoletano) in northern Italy by Bramans (EXIF capture date 2015-08-27 on Sony SLT-A77V, uploaded 2019-01-03). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    commercialUse: "commercial_use",
+    publishedOn: "2015-08-27",
+    accessedOn: "2026-12-16",
+    note: "Adult Neapolitan Mastiff outdoors by Bramans (2585x2500, CC BY-SA 4.0)."
   },
-  "wikimedia-mastino-napoletano-rude-3268zauber": {
+"wikimedia-mastino-napoletano-rude-3268zauber": {
     id: "wikimedia-mastino-napoletano-rude-3268zauber",
-    name: "Wikimedia Commons - File:Mastino Napoletano Rüde clp.JPG",
+    name: "Wikimedia Commons — File:Mastino Napoletano Rüde clp.JPG",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Mastino_Napoletano_R%C3%BCde_clp.JPG",
     type: "other",
-    publishedOn: "2009-07-10",
-    accessedOn: "2026-12-14",
-    note: "High-resolution photograph (1455 x 1104 px) of an adult male Neapolitan Mastiff by 3268zauber (cropped derivative by Anka Friedrich; EXIF capture date 2009-07-07 on Panasonic DMC-TZ5, uploaded 2009-07-10). Licensed under CC BY-SA 3.0 Unported on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    commercialUse: "commercial_use",
+    publishedOn: "2009-07-07",
+    accessedOn: "2026-12-16",
+    note: "Adult male Neapolitan Mastiff profile by 3268zauber, cropped by Anka Friedrich (1455x1104, CC BY-SA 3.0)."
   },
-  "wikimedia-mastino-napoletano-675-przykuta": {
+"wikimedia-mastino-napoletano-675-przykuta": {
     id: "wikimedia-mastino-napoletano-675-przykuta",
-    name: "Wikimedia Commons - File:Mastino napoletano 675.jpg",
+    name: "Wikimedia Commons — File:Mastino napoletano 675.jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Mastino_napoletano_675.jpg",
     type: "other",
-    publishedOn: "2006-10-07",
-    accessedOn: "2026-12-14",
-    note: "High-resolution photograph (2826 x 2304 px) of an adult Neapolitan Mastiff at the Rybnik dog show in Poland by Przykuta (captured 2006-10-01, uploaded by Pleple2000 on 2006-10-07). Licensed under CC BY-SA 2.5 Generic on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    commercialUse: "commercial_use",
+    publishedOn: "2006-10-01",
+    accessedOn: "2026-12-16",
+    note: "Adult grey Neapolitan Mastiff outdoors by Przykuta, uploaded by Pleple2000 (2826x2304, CC BY-SA 2.5)."
   },
   "fci-french-bulldog-official-standard": {
     id: "fci-french-bulldog-official-standard",
@@ -37396,6 +37419,106 @@ export const sources = defineSources({
     publishedOn: "2006-06-24",
     accessedOn: "2026-12-15",
     note: "Photograph (700 x 520 px) of an adult Istrian Shorthaired Hound by Cazadero (EXIF capture date 2006-06-15 on Kodak DX7590, uploaded 2006-06-24). Released into the Public Domain by the copyright holder on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "dogs-australia-stumpy-tail-cattle-dog-standard": {
+    id: "dogs-australia-stumpy-tail-cattle-dog-standard",
+    name: "Dogs Australia (ANKC) - Australian Stumpy Tail Cattle Dog Official Breed Standard",
+    url: "https://dogsaustralia.org.au/members/breeds/breed-standards/Australian-Stumpy-Tail-Cattle-Dog",
+    type: "official_breed_standard",
+    publishedOn: "2009-07-02",
+    accessedOn: "2026-12-16",
+    note: "Official country-of-origin Dogs Australia (ANKC) Group 5 Working Dogs breed standard (last updated July 2, 2009; original ANKC standard 1988). Covers square profile (breastbone-to-buttocks equals withers height), hard-bitten rugged working appearance, alert watchful obedient owner-devoted stranger-reserved temperament, flat broad skull, slight definite stop, black nose irrespective of colour, dark-brown almond eyes, moderately small high-set pricked pointed ears furnished inside, scissor bite, undocked natural tail <=10 cm set high, moderately short straight dense medium-harsh outer coat with short dense soft undercoat and mild neck ruff, strictly Blue (mottle/speckle with or without black markings; no red undercoat) or Red (mottle/speckle with or without red markings; no blue undercoat) with tan markings strictly forbidden under any circumstances, and withers height (dogs 46–51 cm, bitches 43–48 cm; omits numeric weight).",
+    publisher: "Dogs Australia (Australian National Kennel Council)"
+  },
+  "fci-australian-stumpy-tail-cattle-dog-official-standard": {
+    id: "fci-australian-stumpy-tail-cattle-dog-official-standard",
+    name: "FCI - Australian Stumpy Tail Cattle Dog Official Breed Standard No. 351",
+    url: "https://www.fci.be/Nomenclature/Standards/351g01-en.pdf",
+    type: "official_breed_standard",
+    publishedOn: "2005-07-13",
+    accessedOn: "2026-12-16",
+    note: "Official authentic English FCI Standard No. 351 (valid official standard dated 2005-07-06, published 2005-07-13; origin Australia). Covers Group 1 Section 2 Cattledogs without working trial, early-19th-century Australian origins (Thomas Simpson Hall's 'Hall's Heeler' and Timmins of Bathurst's 1830 'Timmins Biters' — Smithfield x Dingo + smooth blue merle Collie/German Coolie), 2001 official renaming to Australian Stumpy Tail Cattle Dog, square build, undocked natural tail <=10 cm (docked tail and tan markings strictly disqualifying; tail >10 cm, brown/flesh nose, pink eye rims, pink/white nails, and white/cream coat severe faults), and withers height (dogs 46–51 cm, bitches 43–48 cm).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "fci-australian-stumpy-tail-cattle-dog-nomenclature": {
+    id: "fci-australian-stumpy-tail-cattle-dog-nomenclature",
+    name: "FCI - Australian Stumpy Tail Cattle Dog Breed Nomenclature (No. 351)",
+    url: "https://www.fci.be/en/nomenclature/AUSTRALIAN-STUMPY-TAIL-CATTLE-DOG-351.html",
+    type: "official_breed_standard",
+    publishedOn: "2005-07-13",
+    accessedOn: "2026-12-16",
+    note: "Official FCI breed nomenclature record confirming Australia as country of origin, Group 1 Section 2 Cattledogs without working trial, provisional FCI acceptance date (2005-07-06), official authentic English language, valid official standard date (2005-07-06), English publication date (2005-07-13), and multilingual names (Australian Stumpy Tail Cattle Dog, Bouvier Australien Courte Queue, Pastor Australiano Stumpy Tail).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "akc-australian-stumpy-tail-cattle-dog-breed-profile": {
+    id: "akc-australian-stumpy-tail-cattle-dog-breed-profile",
+    name: "American Kennel Club - Australian Stumpy Tail Cattle Dog Breed Information",
+    url: "https://www.akc.org/dog-breeds/australian-stumpy-tail-cattle-dog/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-16",
+    note: "Official AKC Foundation Stock Service (FSS, admitted May 2018) breed profile confirming distinct status from the Australian Cattle Dog (square build with longer legs, no tan markings, natural bobtail; noting occasional long-tailed pups should be retained if structurally sound and bred back to bobtails), published adult weight (males 38–45 lbs, females 32–35 lbs), life expectancy (12–15 years), minimal weekly brushing and fast-growing sharp nails, high stamina needing daily work/hiking/obedience, reward-based trainability, recommended health screenings (hips, elbows, PRA / rod-cone atrophy, PLL DNA tests, and BAER hearing testing for all pups), and Vermont Sheriff's Department Paw of Courage recipient 'Betcha'.",
+    publisher: "American Kennel Club"
+  },
+  "skk-australian-stumpy-tail-cattle-dog-profile": {
+    id: "skk-australian-stumpy-tail-cattle-dog-profile",
+    name: "Svenska Kennelklubben (SKK) - Australian Stumpy Tail Cattle Dog Rasprofil",
+    url: "https://www.skk.se/hundraser/australian-stumpy-tail-cattle-dog/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-16",
+    note: "Official Swedish Kennel Club (SKK) breed profile confirming Australian early-1800s silent heel-nipping cattle-drover history, provisional FCI status, height (46–51 cm males, 43–48 cm females), easy-care short double coat, high activity and demanding mental needs requiring an experienced, consistent, responsive owner, stranger reserve and guarding instinct, and very small Swedish population.",
+    publisher: "Svenska Kennelklubben"
+  },
+  "petmd-australian-stumpy-tail-cattle-dog-2025": {
+    id: "petmd-australian-stumpy-tail-cattle-dog-2025",
+    name: "PetMD - Australian Stumpy Tail Cattle Dog Breed Health and Care (Veterinary-Reviewed, 2025)",
+    url: "https://www.petmd.com/dog/breeds/australian-stumpy-tail-cattle-dog",
+    type: "veterinary",
+    publishedOn: "2025-07-11",
+    accessedOn: "2026-12-16",
+    note: "Veterinarian-reviewed breed health and care guide (Sarah Mouton Dowdy, MA; reviewed by Teresa Manucy, DVM; updated July 11, 2025) confirming 12–15 year lifespan, 'Velcro dog' loyalty unsuited to prolonged boredom/loneliness (chewing/barking), best fit with older children and often as an only dog, leash/fenced-yard safety, twice-daily adult meals (3–4 for puppies; high-energy performance diets; treats <=10%), regular shedding peaking spring/fall, burr/tick checks, clear distinction from the rectangular tan-marked Australian Cattle Dog, and five key health priorities (congenital deafness / BAER, hip dysplasia, elbow dysplasia, PRA, and primary lens luxation).",
+    publisher: "PetMD"
+  },
+  "pmc-sommerlad-2010-ascd-deafness-cfa10": {
+    id: "pmc-sommerlad-2010-ascd-deafness-cfa10",
+    name: "Congenital Sensorineural Deafness in Australian Stumpy-Tail Cattle Dogs Is an Autosomal Recessive Trait That Maps to CFA10 (PLoS One 2010)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC2953516/",
+    type: "scientific",
+    publishedOn: "2010-10-12",
+    accessedOn: "2026-12-16",
+    note: "Landmark peer-reviewed University of Queensland study by Sommerlad, McRae, McDonald, Johnstone, Cuttell, Seddon, and O'Leary (PLoS One 2010 Oct 12;5(10):e13364, PMID 20967282, PMC2953516) BAER-testing 315 Australian Stumpy Tail Cattle Dogs in Australia: documented 17.8% congenital sensorineural deafness incidence (56/315; 17 bilaterally deaf, 39 unilaterally deaf; no sex or left/right ear bias), estimated 72% penetrance under an autosomal recessive model mapping to CFA10 (325-microsatellite genome scan on 50-dog pedigree + fine mapping in 93 dogs), and identified significantly higher within-family deafness association with red coat colour (p = 0.00036; 1.8x higher overall odds in red vs. blue dogs), establishing the scientific basis for mandatory puppy BAER testing.",
+    publisher: "PLoS One / National Library of Medicine (PMC)"
+  },
+  "omia-000975-9615-canine-bobtail-tbxt": {
+    id: "omia-000975-9615-canine-bobtail-tbxt",
+    name: "OMIA:000975-9615 - Tail, short (Bobtail / TBXT) in Canis lupus familiaris (University of Sydney)",
+    url: "https://omia.org/OMIA000975/9615/",
+    type: "scientific",
+    publishedOn: "2026-12-11",
+    accessedOn: "2026-12-16",
+    note: "Authoritative veterinary genetics database record (last updated December 11, 2026; citing Haworth et al. 2001 and Hytönen et al. 2009) documenting the autosomal-dominant TBXT (T-box transcription factor T) c.189C>G (p.Ile63Met) natural bobtail variant in breeds including the Australian Stumpy Tail Cattle Dog, noting early embryonic lethality in homozygous state and explaining why natural long-tailed puppies still occur in bobtail breeds.",
+    publisher: "Online Mendelian Inheritance in Animals (University of Sydney)"
+  },
+  "wikimedia-ascd-wendy-hodges": {
+    id: "wikimedia-ascd-wendy-hodges",
+    name: "Wikimedia Commons - File:Australian Stumpy Tail Cattle Dog.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Australian_Stumpy_Tail_Cattle_Dog.jpg",
+    type: "other",
+    publishedOn: "2011-10-14",
+    accessedOn: "2026-12-16",
+    note: "High-resolution photograph (2622 x 1738 px) of an adult blue-mottled Australian Stumpy Tail Cattle Dog by Wendy Hodges (EXIF capture date 2011-10-01 on Canon EOS 30D, Flickr-reviewed and uploaded to Commons by Armbrust on 2011-10-14). Licensed under CC BY 2.0 Generic on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-ascd-astcd-buruma": {
+    id: "wikimedia-ascd-astcd-buruma",
+    name: "Wikimedia Commons - File:Astcd.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Astcd.jpg",
+    type: "other",
+    publishedOn: "2011-10-06",
+    accessedOn: "2026-12-16",
+    note: "Photograph (347 x 482 px) of an Australian Stumpy Tail Cattle Dog by Buruma (captured 2011-07-14, uploaded 2011-10-06). Multi-licensed under CC BY-SA 4.0 International (and earlier CC BY-SA versions / GFDL) on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
 });

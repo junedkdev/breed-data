@@ -342,10 +342,11 @@
 339:munsterlander,_large - CG
 340:irish_red_and_white_setter - CG
 341:siberian_husky - CG
+342:chihuahua - CG
+343:neapolitan_mastiff - CG
 
-342:chihuahua - C
-343:neapolitan_mastiff - C
-344:french_bulldog - C
+344:french_bulldog - CR
+
 345:grand_griffon_vendeen - C
 346:bichon_frise - C
 347:black_russian_terrier - C
@@ -367,9 +368,10 @@
 363:entlebucher_mountain_dog - C
 364:magyar_agar - C
 365:istrian_shorthaired_hound - C
+366:australian_stumpy_tail_cattle_dog - C
 
-366:australian_stumpy_tail_cattle_dog
-367:english_foxhound
+367:english_foxhound - R
+
 368:sealyham_terrier
 369:majorca_shepherd_dog
 370:king_charles_spaniel
