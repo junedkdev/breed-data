@@ -4,35 +4,26 @@ export const black_russian_terrier: Breed = {
   slug: "black-russian-terrier",
   name: "Black Russian Terrier",
   scientificName: "Canis lupus familiaris",
-
   alternateNames: [
     "Russian Black Terrier",
     "Russkiy Tchiorny Terrier",
-    "Tchiorny Terrier",
+    "Terrier Noir Russe",
     "Chornyi Terrier",
     "BRT",
-    "Terrier Noir Russe",
-    "Russischer Schwarzer Terrier",
-    "Terrier Ruso Negro"
+    "Stalin's Dog",
   ],
-
-  group:
-    "Pinscher and Schnauzer, Molossoid Breeds, and Swiss Mountain and Cattledogs; Section 1.4 — Tchiorny Terrier (working trial optional; also classified in the Working Group, NOT a true Terrier)",
-
+  group: "Working",
   origin: {
     country: "Russia",
-    region:
-      "Moscow Oblast (Red Star military cynological kennel outside Moscow, former Soviet Union)"
+    region: "Moscow region, Russia (developed at the Red Star military breeding centre)",
   },
-
   images: [
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Russian_Black_Terrier.JPG",
-      sourcePage:
-        "https://commons.wikimedia.org/wiki/File:Russian_Black_Terrier.JPG",
+      sourcePage: "https://commons.wikimedia.org/wiki/File:Russian_Black_Terrier.JPG",
       title: "Russian Black Terrier.JPG",
       description:
-        "An adult Black Russian Terrier outdoors displaying its imposing massive-boned black frame, dense slightly waved rough double coat, abundant brows, square bearded muzzle, and calm, self-assured working presence.",
+        "Adult Black Russian Terrier standing outdoors, showing its dense black double coat, heavy-boned build, and pronounced eyebrows, moustache, and beard.",
       creator: "Томасина",
       uploader: "Томасина",
       capturedOn: "2013-08-18",
@@ -43,7 +34,7 @@ export const black_russian_terrier: Breed = {
       attribution:
         "Photo by Томасина, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Russian_Black_Terrier.JPG. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-14"
+      metadataCheckedOn: "2026-12-16",
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Wystawa_Rybnik_02.10.2011_czarny_terier_rosyjski_1pl.jpg",
@@ -51,7 +42,7 @@ export const black_russian_terrier: Breed = {
         "https://commons.wikimedia.org/wiki/File:Wystawa_Rybnik_02.10.2011_czarny_terier_rosyjski_1pl.jpg",
       title: "Wystawa Rybnik 02.10.2011 czarny terier rosyjski 1pl.jpg",
       description:
-        "An adult Black Russian Terrier standing in profile, showcasing its slightly longer-than-tall athletic working outline, deep voluminous chest, heavily furnished columnar legs, sculpted beard and fall, and high-set tail.",
+        "Black Russian Terrier trotting across grass, illustrating its ground-covering stride, thick black leg furnishings, and alert bearing.",
       creator: "Pleple2000",
       uploader: "Pleple2000",
       capturedOn: "2011-10-02",
@@ -62,16 +53,15 @@ export const black_russian_terrier: Breed = {
       attribution:
         "Photo by Pleple2000, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Wystawa_Rybnik_02.10.2011_czarny_terier_rosyjski_1pl.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-14"
+      metadataCheckedOn: "2026-12-16",
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Tchiorny_Terrier,_Tallinn,_Estonia,_duo_CACIB_2013,_August_17-18.jpg",
       sourcePage:
         "https://commons.wikimedia.org/wiki/File:Tchiorny_Terrier,_Tallinn,_Estonia,_duo_CACIB_2013,_August_17-18.jpg",
-      title:
-        "Tchiorny Terrier, Tallinn, Estonia, duo CACIB 2013, August 17-18.jpg",
+      title: "Tchiorny Terrier, Tallinn, Estonia, duo CACIB 2013, August 17-18.jpg",
       description:
-        "An adult Black Russian Terrier moving freely in an open ring, illustrating its nimble ground-covering stride, dark lustrous coat, and powerful bearded head carriage.",
+        "Head detail of a Black Russian Terrier highlighting its bushy overhanging eyebrows, heavy beard and moustache, triangular pendant ears, and dark double coat.",
       creator: "Томасина",
       uploader: "Томасина",
       capturedOn: "2013-08-17",
@@ -82,98 +72,81 @@ export const black_russian_terrier: Breed = {
       attribution:
         "Photo by Томасина, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Tchiorny_Terrier,_Tallinn,_Estonia,_duo_CACIB_2013,_August_17-18.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-14"
-    }
+      metadataCheckedOn: "2026-12-16",
+    },
   ],
-
   overview: {
     summary:
-      "Russia's formidable, jet-black military guardian—a colossal, nimble-footed working giant standing 68 to 76 cm tall and weighing 45 to 60 kg (not a true terrier despite its name), celebrated for its weatherproof low-shedding bearded double coat, cool-headed family devotion, keen watchfulness, and decisive DNA-testable health priorities (`JLPP` and `HUU`).",
-
+      "A giant, weather-resistant Russian working dog developed for military guarding, pairing heavy bone, a dense black double coat, and steady devotion with natural watchfulness.",
     description:
-      "The Black Russian Terrier (*Russkiy Tchiorny Terrier* or 'BRT') is a massive, heavy-boned, powerfully muscled yet remarkably agile working guard dog—not a true terrier at all, but an all-weather Soviet service breed anchored primarily in Giant Schnauzer, Rottweiler, Airedale Terrier, and Newfoundland bloodlines. Standing 72 to 76 cm at the withers (minimum 70 cm, maximum 78 cm) and weighing 50 to 60 kg in males, and 68 to 72 cm (minimum 66 cm, maximum 74 cm) and 45 to 50 kg in females, it has a slightly longer-than-tall rectangular body, deep voluminous oval chest reaching elbow level (at least half its height), pronounced withers, tight fold-free skin, massive vertical limbs on round black-padded feet, a thick high-set sabre or sickle tail, and an effortless, ground-covering trot. Its long massive brick-shaped head (at least 40% of withers height) carries a flat forehead parallel to a slightly shorter broad muzzle framed by profuse eyebrows, fall, moustache, and beard, a large black nose (non-black disqualifying), thick tight black lips, full 42-tooth scissor bite (missing teeth or non-scissor bite disqualifying), dark oval wide-set eyes, and high-set hanging triangular uncropped ears. Clad in a rough, thick, slightly waved low-shedding double coat (natural 5 to 15 cm, cleanly sculpted to emphasize working strength rather than decoration) strictly in jet black or black with up to one-third scattered grey hairs (white spots, grey patches, or other colours disqualifying), the Black Russian Terrier is calm, deeply loyal, and intensely protective—demanding experienced lifelong positive training, heavy grooming commitment, and mandatory screening for `JLPP`, `HUU`, hips, elbows, heart, and eyes.",
-
+      "The Black Russian Terrier is an imposing, heavily boned working breed built for stamina, power, and cold-weather resilience. Beneath its thick, slightly waved black double coat and bearded face sits a balanced, muscular body with a deep chest and ground-covering stride. Despite the word terrier in its name, it behaves far more like a classic guardian and utility dog: calm, deeply attached to its household, quick to learn, and naturally reserved around unfamiliar people.",
     history:
-      "Engineered in the late 1940s and early 1950s at the Soviet state military kennel Red Star (*Krasnaya Zvezda*) outside Moscow, the Black Russian Terrier was purposefully created after World War II devastated Russia's working-dog population, leaving armed forces and border guards in urgent need of a fearless, manageable, cold-hardy sentinel able to patrol vast, harsh climates. Selecting the Giant Schnauzer as the principal foundation ancestor (notably a famous sire named Roy), military geneticists crossed Giant Schnauzers with Rottweilers, Airedale Terriers, and Moscow Retrievers (themselves derived from Newfoundland and Russian sheepdog lines) alongside smaller working inputs. First exhibited publicly in Moscow in 1955, given its first Soviet standard in 1958, and stabilized as a true-breeding population by the early 1970s (reaching Sweden in 1973), the breed received definitive international recognition in September 1983 (effective 1984) and full North American Working Group recognition in 2004 (as its 151st recognized breed, following US parent society founding in 1997).",
-
+      "The breed took shape in the Soviet Union during the late 1940s and 1950s at the state-run Red Star military breeding centre near Moscow. Programme breeders crossed Giant Schnauzers with Rottweilers, Airedale Terriers, and Moscow Water Dogs—themselves derived largely from Newfoundlands and Shepherd lines—to create a tough, obedient, cold-hardy military and police service dog. Early specimens were first presented publicly in Moscow in 1955, the first written breed description appeared in 1958, and the breed gradually moved into civilian homes while gaining formal international recognition in 1984 and wider recognition in North America in 2004.",
     originalPurpose:
-      "Post-World War II Soviet military, border-patrol, and police working guard dog engineered to detain intruders, endure severe Russian winters, and respond reliably to its handler.",
-
+      "Military, border patrol, and security guarding in harsh Russian winters, along with general police and utility service.",
     currentRoles: [
-      "Devoted, watchful, calm family and estate guardian strictly for experienced working-breed owners",
-      "Athletic, versatile competitor in obedience, rally, agility, tracking, carting, and protection sports (IGP/Schutzhund)",
-      "Imposing, cold-hardy companion thriving on close daily family partnership and structured mental jobs"
-    ]
+      "Family guardian and companion",
+      "Obedience and rally competitor",
+      "Tracking, scent work, and search-and-rescue dog",
+      "Carting, drafting, and agility participant",
+      "Service and therapy work (for well-socialised individuals)",
+    ],
   },
-
   physical: {
-    sizeCategory: "Giant",
-
+    sizeCategory: "giant",
     height: {
       unit: "cm",
       male: {
         min: 72,
-        max: 76
+        max: 76,
       },
       female: {
         min: 68,
-        max: 72
-      }
+        max: 72,
+      },
     },
-
     weight: {
       unit: "kg",
       male: {
         min: 50,
-        max: 60
+        max: 60,
       },
       female: {
         min: 45,
-        max: 50
-      }
+        max: 50,
+      },
     },
-
     lifespanYears: {
       min: 10,
-      max: 12
+      max: 12,
     },
-
-    coatType:
-      "Rough, thick, weatherproof low-shedding double coat combining a coarse, thick, slightly waved outer guard coat (never wiry, curly, silky, or smooth) with a soft, short, dense insulating undercoat (natural length 5 to 15 cm), featuring abundant eyebrows/fall, moustache, beard, and heavy leg furnishings; functional sculpting/clipping is required to accent its powerful working outline (smooth coat lacking furnishings is disqualifying).",
-
-    coatLength: "Medium",
-
+    coatType: "double",
+    coatLength: "medium",
     coatColors: [
-      "Solid jet black, or black with insignificant scattered grey hairs (not exceeding one-third of the body)",
-      "White spots or markings, clearly defined grey patches, or any colour other than black/black-with-scattered-grey are strictly disqualifying"
+      "Black",
+      "Black with scattered grey hairs (up to one-third of the coat)",
     ],
-
-    sheddingLevel:
-      "Low; despite its massive dense double coat, the Black Russian Terrier sheds minimally into the home—instead requiring thorough weekly-to-daily brushing so dead undercoat does not felt into tight mats",
-
-    droolingLevel:
-      "Low to moderate; thick tight black lips keep drooling low, though its heavy rectangular beard soaks up water after drinking and collects food bits",
-
+    sheddingLevel: "low",
+    droolingLevel: "moderate",
     distinctiveFeatures: [
-      "Imposing, massive-boned, heavily muscled yet nimble-footed Russian working giant with a slightly longer-than-tall rectangular build and unmistakable sexual dimorphism",
-      "Desired height at the withers of 72 to 76 cm for males (accepted range 70 to 78 cm) and 68 to 72 cm for females (accepted range 66 to 74 cm), with adult weight of 50 to 60 kg in males and 45 to 50 kg in females",
-      "Long massive brick-shaped head (>=40% of withers height) with parallel skull/muzzle planes, large black nose (non-black disqualifying), thick tight black lips, dark gums, and full 42-tooth scissor bite (missing teeth or non-scissor bite disqualifying)",
-      "Medium oval wide-set dark eyes with tight black rims (wall eyes or heterochromia disqualifying) and high-set uncropped triangular hanging ears",
-      "Deep voluminous oval chest (>=50% of withers height), strong straight back, tight fold-free skin, massive straight limbs on large black-padded round feet, and thick high-set sabre or sickle tail",
-      "Rough, thick, slightly waved low-shedding jet-black double coat (up to 1/3 scattered grey hairs allowed; white markings or defined grey patches disqualifying) with profuse brows, beard, moustache, and columnar leg furnishings",
-      "Free, fluid, long-striding energetic trot with powerful rear drive—remarkably agile for a 45-to-60-kg guardian"
-    ]
+      "Rough, dense, slightly waved black double coat measuring 5 to 15 cm in natural length",
+      "Heavy facial furnishings forming overhanging eyebrows, a moustache, and a squared-off beard",
+      "Substantial, heavy-boned build with a deep chest reaching at least half the height at the withers",
+      "High-set triangular pendant ears lying close to the cheeks and dark, oval, wide-set eyes",
+      "Thick, high-set sabre or sickle tail when left natural",
+    ],
   },
-
   temperament: {
     traits: [
-      "Calm, dignified, courageous, self-assured, and deeply loyal to its household—craving close daily companionship and thriving as an involved indoor family member rather than an isolated yard sentry",
-      "Instinctively protective and naturally aloof or cautious around unfamiliar strangers—assuming an immediate active-defensive stance when genuinely threatened yet calming down swiftly once the threat passes",
-      "Highly intelligent, hard-working, and quick to master complex obedience and dog sports, yet wilful and dominant enough to push around hesitant or inconsistent handlers",
-      "Notably low hunting prey drive compared with sporting or terrier breeds, and capable of living peacefully with supervised family children and properly introduced household dogs or cats",
-      "Requires firm, fair, reward-based lifelong leadership and thorough socialization—under-exercised or socially isolated BRTs can develop destructive or overly defensive habits"
+      "Confident",
+      "Courageous",
+      "Calm",
+      "Intelligent",
+      "Protective",
+      "Loyal",
+      "Wary of strangers",
+      "Adaptable",
     ],
-
     scores: {
       affection: 4,
       withChildren: 4,
@@ -182,211 +155,160 @@ export const black_russian_terrier: Breed = {
       protectiveness: 5,
       independence: 3,
       trainability: 4,
-      barking: 2,
-      energy: 4
-    }
+      barking: 3,
+      energy: 4,
+    },
   },
-
   care: {
     exercise: {
-      level:
-        "High; a brawny yet athletic working dog needing 60 to 120 minutes daily of brisk walks, hikes, swimming, retrieving, and brain-engaging obedience or tracking—not hyperactive indoors once properly exercised, yet destructive if under-stimulated",
-
+      level: "high",
       minutesPerDay: {
         min: 60,
-        max: 120
+        max: 120,
       },
-
       activities: [
-        "Twice-daily brisk walks, countryside hikes, swimming, and energetic retrieving games",
-        "Structured working dog sports: obedience, rally, agility, tracking, carting, and controlled protection sports (IGP)",
-        "Interactive mental puzzles and obedience drills to keep its sharp working mind fulfilled",
-        "Active outdoor play inside a large, tall, securely fenced yard"
-      ]
-    },
-
-    grooming: {
-      level:
-        "High (substantial regular brushing plus scissoring and clipping every 2 to 3 months)",
-
-      brushing:
-        "Brush and comb thoroughly down to the skin at least twice weekly—and ideally several times weekly or daily in longer coats—using a slicker brush and long-toothed metal comb, focusing closely on friction zones (behind the ears, armpits, chest, groin, beard, and thick leg furnishings) where mats form rapidly.",
-
-      bathing:
-        "Bathe every 4 to 8 weeks (or several times yearly alongside full trims) with a gentle canine shampoo, rinsing and drying the dense double coat thoroughly; schedule professional scissoring/clipping every 2 to 3 months to preserve its clean, masculine working outline (never overly decorative).",
-
-      notes: [
-        "Wipe the heavy beard and moustache after meals and drinks to prevent sour odours and damp skin irritation, and keep hair neatly trimmed around the eyes so vision stays clear.",
-        "Inspect and clean the hanging triangular ears weekly with a dog-safe cleanser, keeping excess inner-ear hair tidy to prevent trapped moisture and ear infections.",
-        "Trim strong black nails regularly and brush teeth several times weekly."
-      ]
-    },
-
-    training: {
-      difficulty:
-        "Moderate to challenging; razor-sharp and eager to work for respected leaders, yet massive, wilful, and dominant—strictly requiring an experienced, calm, firm, reward-based trainer from early puppyhood through adulthood",
-
-      tips: [
-        "Commit to structured puppy obedience and lifelong socialization from day one—a 50-to-60-kg BRT must respond to calm voice cues, never brute physical restraint.",
-        "Use firm, consistent, respectful positive reinforcement—never harsh punishment or intimidation, which provokes resentment or defensive resistance in this proud guardian.",
-        "Keep training varied and purposeful (obedience, rally, tracking, tricks) so its military-working intellect stays happily channeled.",
-        "Maintain regular calm public exposure throughout adulthood so aloofness toward strangers stays poised and discerning rather than fearful or overly reactive."
+        "Brisk daily leash walks and structured hikes",
+        "Obedience, rally, and tracking drills",
+        "Interactive fetch, tug, and scent-detection games",
+        "Swimming and cold-weather outdoor play",
+        "Drafting or carting once skeletal growth is complete",
       ],
-
-      socialization:
-        "Extensive, positive, lifelong socialization across varied people, calm dogs, public environments, and grooming routines is non-negotiable for stable, reliable adult guardian temperament."
     },
-
+    grooming: {
+      level: "high",
+      brushing:
+        "Thorough line-brushing and combing down to the skin at least once or twice weekly, plus daily beard and leg checks to prevent tangles and food matting",
+      bathing:
+        "Every 4 to 8 weeks, or as needed after muddy outings, with full drying and comb-out to stop the dense undercoat from felting",
+      notes: [
+        "Despite low visible shedding, loose undercoat traps easily and forms tight mats behind the ears, under the collar, and along the feathered legs if skipped.",
+        "Professional scissoring and coat shaping every 6 to 10 weeks keeps the silhouette tidy and hygienic.",
+        "Wipe the beard and muzzle dry after meals and drinking to avoid moisture irritation and odour.",
+        "Keep hair trimmed around the paw pads and check ear canals frequently because thick ear hair traps moisture.",
+      ],
+    },
+    training: {
+      difficulty: "moderate",
+      tips: [
+        "Start calm, consistent obedience training in puppyhood before the dog reaches adult strength and weight.",
+        "Use reward-based methods with clear, fair boundaries; harsh corrections undermine trust in this thoughtful guardian breed.",
+        "Keep sessions varied and purposeful—repetition without mental challenge can bring out stubbornness.",
+        "Teach reliable loose-leash manners, impulse control around visitors, and a rock-solid recall early.",
+      ],
+      socialization:
+        "Extensive, structured socialisation from puppyhood through adolescence is essential so the breed's natural wariness of strangers develops into calm discernment rather than unnecessary reactivity.",
+    },
     livingEnvironment: {
       apartmentSuitable: false,
       houseWithYardSuitable: true,
-
-      climates: [
-        "Cold, snowy, and four-season climates—its thick all-black double coat was specifically engineered to patrol brutal Russian winters, while its dark coat absorbs summer heat rapidly (provide shade, air conditioning, cool water, and cool-hour exercise in summer)",
-        "Best suited to a spacious house with a large, tall, securely fenced garden; cramped apartments rarely accommodate a 45-to-60-kg bearded guardian",
-        "Must live indoors closely integrated with its household—isolating a BRT outside in a kennel risks severe behavioural and guarding issues"
-      ],
-
-      aloneTimeTolerance:
-        "Low to moderate; deeply bonded to its family, a mature well-exercised BRT settles calmly for reasonable stretches, but chronic isolation or lack of family time fuels restlessness and over-protectiveness."
-    }
-  },
-
-  nutrition: {
-    dietType:
-      "High-quality complete and balanced large- or giant-breed working dog food matched to life stage (controlled-calcium large-breed puppy formula, adult working diet, or senior diet)—or a veterinarian-prescribed low-purine diet for any dog testing homozygous affected for hyperuricosuria (`HUU`).",
-
-    feedingFrequency: {
-      puppy:
-        "Three to four evenly spaced measured meals daily on a controlled large-breed growth formula supporting slow, steady hip and elbow development.",
-      adult:
-        "Two strictly scheduled measured meals daily (never free-feeding) using a slow-feeder bowl to prevent obesity and lower deep-chested bloat (GDV) risk.",
-      senior:
-        "Two smaller portion-controlled meals daily calibrated for lower senior metabolism and lean joint support."
+      climates: ["cold", "temperate", "cool"],
+      aloneTimeTolerance: "low",
     },
-
-    guidelines:
-      "Measure every meal accurately and keep adults strictly lean and muscular within 45 to 60 kg to protect massive hips and elbows. Because its deep oval chest carries serious risk of sudden gastric dilatation-volvulus (GDV / bloat), divide adult food into two floor-level slow-feeder meals and avoid strenuous exercise right before and after eating. Keep abundant clean fresh water continuously available—especially vital given the breed's unusually high genetic rate of hyperuricosuria (`HUU`), where well-diluted urine helps prevent urate bladder stones.",
-
-    considerations: [
-      "Verify your dog's `SLC2A9` (`HUU`) DNA status early: homozygous affected dogs benefit greatly from generous hydration and veterinarian-guided low-purine dietary management.",
-      "Avoid rapid over-supplemented puppy growth and keep meal times calmly separated from vigorous running for bloat (GDV) safety.",
-      "Transition gradually between diet formulas over five to seven days."
-    ],
-
-    note: "Exact daily gram portions depend on body weight (45 to 60 kg), age, and exercise workload. Consult a veterinarian to establish exact daily rations and discuss joint or omega-3 supplements."
   },
-
+  nutrition: {
+    dietType: "Complete, balanced large- or giant-breed commercial diet formulated for life stage",
+    feedingFrequency: {
+      puppy: "3 to 4 measured meals daily",
+      adult: "2 measured meals daily",
+      senior: "2 smaller measured meals daily",
+    },
+    guidelines:
+      "Feed a high-quality large- or giant-breed formula in measured portions to keep this heavy-boned dog lean and protect developing and adult joints. Giant-breed puppy diets with controlled energy and calcium-to-phosphorus ratios support steady skeletal growth without excess weight gain.",
+    considerations: [
+      "Split daily food into two or more meals and avoid vigorous exercise right before or after eating to help reduce gastric dilatation-volvulus (bloat) risk.",
+      "Dogs known to carry two copies of the SLC2A9 hyperuricosuria mutation require veterinary dietary management with a low-purine diet and generous hydration to help prevent urate stones.",
+      "Monitor body condition regularly; excess weight puts avoidable strain on hips and elbows.",
+      "Provide fresh water at all times and expect wet beard drips around the water bowl.",
+    ],
+    note: "Adjust daily calories to activity level and age, and consult a veterinarian before adding joint supplements or switching to therapeutic urinary diets.",
+  },
   health: {
     overview:
-      "The Black Russian Terrier is broadly considered a hardy, robust giant working breed with a typical life expectancy of 10 to 12 years, yet five major peer-reviewed genetic and clinical priorities make comprehensive pre-breeding testing non-negotiable: (1) Juvenile Laryngeal Paralysis & Polyneuropathy (`JLPP` / `POANV`; *RAB3GAP1* `c.743delC`) — a fatal autosomal-recessive neurological syndrome mapped in 2015 in Black Russian Terriers (13 affected BRTs homozygous; genotyped across 249 unaffected BRTs) causing juvenile-onset laryngeal paralysis (raspy breathing, choking), progressive hind-limb weakness, microphthalmia, cataracts, and neuronal vacuolation; because a single DNA test prevents affected puppies completely, `JLPP` DNA testing is a core North American and British Best Practice screening; (2) Hyperuricosuria (`HUU`; *SLC2A9* `Cys181Phe` / `c.542G>T`) — a landmark 2010 veterinary genetics study of 101 Black Russian Terriers found a striking 0.51 mutant allele frequency (far higher than Bulldogs at 0.16), estimating 27% of the BRT population is homozygous hyperuricosuric and predisposed to painful urate bladder stones (mean stone-submission age ~4.7 years); `HUU` DNA testing is a core British Best Practice test enabling breeders to select away from affected litters while guiding low-purine hydration care for affected dogs; (3) Hip Dysplasia (`HD`) & Elbow Dysplasia (`ED`) — both are core radiographic pre-breeding schemes across North American and British Good Practice frameworks; (4) Ocular & Cardiac Screenings (`prcd-PRA`, Ophthalmologist Exam, & Cardiac Exam) — specialist veterinary ophthalmologist exams and cardiac evaluations are core North American pre-breeding requirements, alongside British Best Practice screening for `prcd-PRA` progressive retinal atrophy; and (5) Gastric Dilatation-Volvulus (`GDV` / Bloat), Allergies/Ear Infections, & Genetic Diversity — deep-chested giant bloat awareness, hairy drop-ear hygiene, and prioritising genetic diversity (core British Good Practice pillar).",
-
+      "Black Russian Terriers typically live 10 to 12 years and are generally sturdy, though like other giant breeds they face orthopaedic concerns and bloat risk alongside two well-documented inherited genetic disorders—juvenile laryngeal paralysis and polyneuropathy (JLPP) and hyperuricosuria (HUU)—that responsible DNA screening can prevent.",
     commonConditions: [
-      "Hyperuricosuria (`HUU`; *SLC2A9* `Cys181Phe`) — autosomal-recessive urate bladder-stone predisposition with a 0.51 allele frequency (~27% estimated homozygous affected) in a 2010 study of 101 BRTs; preventable via DNA testing (core British Best Practice test) and manageable via hydration/low-purine diet",
-      "Juvenile Laryngeal Paralysis & Polyneuropathy (`JLPP` / `POANV`; *RAB3GAP1* `c.743delC`) — fatal autosomal-recessive juvenile neuropathy with laryngeal paralysis, hind-limb weakness, and ocular defects mapped in 2015; completely preventable via DNA screening (core North American and British Best Practice test)",
-      "Hip dysplasia (`HD`) and elbow dysplasia (`ED`) — core radiographic pre-breeding orthopaedic priorities across North American and British Good Practice schemes",
-      "Ocular disorders (`prcd-PRA` progressive retinal atrophy and cataracts) and cardiac conditions — core North American and British pre-breeding screening targets",
-      "Gastric dilatation-volvulus (`GDV` / bloat — acute deep-chested giant emergency), skin allergies, and outer ear infections (*otitis externa*) inside hair-lined hanging ears"
+      "Hip dysplasia (established orthopaedic concern in the breed)",
+      "Elbow dysplasia (established orthopaedic concern in the breed)",
+      "Juvenile laryngeal paralysis and polyneuropathy (JLPP, established autosomal recessive RAB3GAP1 disorder)",
+      "Hyperuricosuria (HUU, established autosomal recessive SLC2A9 disorder predisposing affected dogs to urate urinary stones)",
+      "Gastric dilatation-volvulus (GDV / bloat, recognised risk in large deep-chested dogs)",
+      "Progressive retinal atrophy (PRA, reported inherited eye condition)",
+      "Cardiac disease (screened as a breed health priority)",
+      "Ear infections (otitis externa, common risk due to hairy, pendant ears)",
     ],
-
     preventiveCare: [
-      "Verify documented public pre-breeding health clearances for both parents across all core evaluations: *RAB3GAP1* (`JLPP`) DNA test, *SLC2A9* (`HUU`) DNA test, radiographic hip dysplasia (`HD`), radiographic elbow dysplasia (`ED`), specialist veterinary cardiac exam, specialist veterinary ophthalmologist exam (plus `prcd-PRA` DNA status), and thoughtful genetic-diversity planning.",
-      "Protect developing giant joints with controlled-calcium large-breed puppy nutrition and strictly lean adult conditioning (45 to 60 kg).",
-      "Practice deep-chested GDV/bloat safety (two floor-level slow-feeder meals daily with calm pre- and post-meal rest), keep abundant fresh water continuously available (especially for HUU-affected dogs, watching for straining or blood-tinged urine), and pace summer exertion in its heavy black coat.",
-      "Brush thoroughly multiple times weekly, clean hair-lined hanging ears weekly, wipe beard after meals, brush teeth regularly, and maintain core vaccinations, parasite prevention, and annual veterinary wellness checks."
+      "Choose puppies from parents cleared by DNA testing for JLPP and HUU so puppies are not born affected by either recessive condition.",
+      "Protect growing joints by avoiding repetitive high-impact jumping and forced long-distance running until skeletal maturity around 18 to 24 months.",
+      "Learn the urgent warning signs of bloat—unproductive retching, abdominal swelling, and restlessness—and discuss preventive gastropexy with a veterinarian.",
+      "Schedule annual veterinary wellness exams, routine dental care, and regular ear checks.",
     ],
-
     recommendedScreenings: [
-      "Juvenile Laryngeal Paralysis & Polyneuropathy (`JLPP`; *RAB3GAP1* `c.743delC`) DNA test prior to breeding (core North American and British Best Practice screening)",
-      "Hyperuricosuria (`HUU`; *SLC2A9* `Cys181Phe`) DNA test prior to breeding (core British Best Practice screening; strongly recommended globally given 0.51 allele frequency)",
-      "Radiographic hip dysplasia (`HD`) and elbow dysplasia (`ED`) evaluations prior to breeding (core North American and British Good Practice screenings)",
-      "Specialist veterinary ophthalmologist eye examination plus `prcd-PRA` DNA screening, specialist veterinary cardiac examination, and genetic-diversity management (core North American and British Good/Best Practice screenings)"
+      "Hip dysplasia radiographic evaluation",
+      "Elbow dysplasia radiographic evaluation",
+      "Juvenile laryngeal paralysis and polyneuropathy (JLPP) DNA test (RAB3GAP1)",
+      "Hyperuricosuria (HUU) DNA test (SLC2A9)",
+      "Ophthalmologist eye examination (including screening for PRA)",
+      "Veterinary cardiac examination",
     ],
-
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste, wipe food debris from the heavy beard/moustache after meals, and schedule regular veterinary dental checks to keep the complete 42-tooth scissor bite healthy.",
-
+      "Brush teeth several times a week with canine toothpaste and schedule routine veterinary dental checks to keep the large, 42-tooth scissor bite free of tartar and gum inflammation.",
     earCare:
-      "Inspect and clean the hanging triangular ears weekly using a veterinarian-recommended cleanser, keeping excess hair inside the ear opening neatly trimmed or plucked to prevent trapped moisture and yeast/bacterial infections.",
-
+      "Inspect the triangular pendant ears weekly, keep excess hair from blocking airflow as advised by your veterinarian or groomer, and dry the canals carefully after swimming or bathing.",
     skinCare:
-      "Brush and comb the dense double coat down to the skin at least twice weekly (preventing tight mats behind ears and under legs), bathe every 4 to 8 weeks with thorough drying, trim around eyes/beard/paws periodically, and monitor for allergic redness or lumps."
+      "Part the thick double coat down to the skin during weekly brushing to check for dampness, hot spots, or ticks, and keep the bearded muzzle clean and dry after meals.",
   },
-
   suitability: {
     firstTimeOwners: false,
     familiesWithChildren: true,
     seniorOwners: false,
     activeOwners: true,
     apartmentLiving: false,
-
     idealFor: [
-      "Experienced, confident, physically capable working-dog owners living in a spacious house with a large securely fenced yard",
-      "Active individuals and families (with supervised, dog-savvy children) committed to 60 to 120 minutes of daily exercise, firm reward-based lifelong training, and substantial coat grooming",
-      "Working-sport enthusiasts interested in obedience, rally, tracking, agility, carting, or cold-weather hiking with a calm, intensely loyal, low-shedding guardian"
+      "Experienced, confident dog owners who enjoy structured training and partnership",
+      "Active households with a securely fenced yard and cool-to-temperate climate",
+      "Families who spend significant time at home and want a devoted guardian companion",
+      "Owners prepared for regular coat brushing and routine professional grooming",
     ],
-
     notIdealFor: [
-      "First-time dog owners, passive handlers, or busy households unable to commit to early, lifelong training and socialization",
-      "Small apartments, owners unwilling to brush and groom a massive bearded double coat regularly, or people wanting a dog that greets every stranger like an old friend",
-      "Households planning to keep a guardian isolated outdoors in a kennel"
-    ]
+      "First-time dog owners looking for an easy-going, low-maintenance pet",
+      "Small apartments or households that leave a dog alone for long workdays",
+      "People who dislike frequent brushing, beard cleanup, or regular grooming costs",
+      "Owners wanting a dog that eagerly greets every stranger without reservation",
+    ],
   },
-
   funFacts: [
-    "Despite its name, the Black Russian Terrier is not a true terrier at all—it is a giant working guardian engineered in the late 1940s and early 1950s at the Soviet Army's secret Red Star (*Krasnaya Zvezda*) kennel outside Moscow by blending Giant Schnauzers (its main ancestor), Rottweilers, Airedale Terriers, and Newfoundland-based Moscow Retrievers.",
-    "Making its public debut in Moscow in 1955 and receiving its first Soviet standard in 1958, the breed was specifically tailored to patrol harsh sub-zero Russian climates—earning the Russian nickname 'Black Pearl of Russia' for its lustrous, low-shedding jet-black double coat.",
-    "Don't let the massive 45-to-60-kg silhouette fool you: despite towering up to 76 cm at the shoulder with heavy bone, a well-bred Black Russian Terrier is prized for a remarkably nimble, fluid, ground-covering trot and surprisingly low hunting prey drive.",
-    "A landmark 2010 genetic study of 101 Black Russian Terriers uncovered an astonishing 51% mutant allele frequency for autosomal-recessive *SLC2A9* hyperuricosuria (`HUU`)—meaning roughly 27% of tested BRTs were genetically prone to urate bladder stones until DNA testing allowed breeders to turn the tide.",
-    "In 2015, whole-genome sequencing of affected Black Russian Terriers solved the mystery of fatal juvenile laryngeal paralysis and polyneuropathy (`JLPP`), linking it to a single base deletion in the *RAB3GAP1* gene (also mutated in human Warburg micro syndrome) and delivering a decisive DNA test that prevents affected puppies completely."
+    "Despite its name, the Black Russian Terrier is not a true terrier at all—it was engineered in the mid-20th century from Giant Schnauzers, Rottweilers, Airedale Terriers, and Newfoundland-derived Moscow Water Dogs.",
+    "Because the breed was developed at the Soviet Red Star military breeding centre during the late 1940s, it earned the informal nickname 'Stalin's Dog.'",
+    "Its low-shedding black double coat can grow up to 15 cm long if left untrimmed, giving it built-in insulation for freezing Russian winters.",
+    "Breeders historically selected for unmistakable differences between males and females, with adult males noticeably taller, heavier, and more powerfully framed than females.",
+    "Unlike many high-prey-drive working dogs, the Black Russian Terrier generally shows a relatively modest hunting instinct, preferring to stay close and watch over its people.",
   ],
-
   faq: [
     {
-      question: "What is a Black Russian Terrier (Russkiy Tchiorny Terrier)?",
+      question: "Is the Black Russian Terrier actually a terrier?",
       answer:
-        "The Black Russian Terrier (*Russkiy Tchiorny Terrier* or 'BRT') is a massive, powerful, jet-black working guard dog created in post-World War II Russia at the Red Star military kennel from Giant Schnauzer, Rottweiler, Airedale Terrier, and Newfoundland bloodlines—celebrated for its calm confidence, deep family loyalty, low-shedding bearded coat, and all-weather endurance."
+        "No. Although Airedale Terriers contributed to its early ancestry alongside Giant Schnauzers, Rottweilers, and Moscow Water Dogs, the breed was created as a giant military guard and service dog and behaves like a working guardian rather than a small earth-working terrier.",
     },
     {
-      question: "Is a Black Russian Terrier actually a terrier?",
+      question: "Do Black Russian Terriers shed a lot?",
       answer:
-        "No. Despite its name (inspired partly by its Airedale Terrier ancestry and bearded silhouette), the Black Russian Terrier is a giant Working Group guardian—closely aligned with Pinscher, Schnauzer, and Molosser working breeds rather than true earth-hunting terriers."
+        "They shed very little onto floors and furniture compared with most double-coated breeds, but dead undercoat stays trapped in the outer hair. Without thorough weekly combing and periodic trimming, the coat mats quickly.",
     },
     {
-      question: "How tall and heavy is a Black Russian Terrier?",
+      question: "Are Black Russian Terriers good with families and children?",
       answer:
-        "Desired mature height at the withers is 72 to 76 cm for males (accepted 70 to 78 cm) and 68 to 72 cm for females (accepted 66 to 74 cm), with mature adults weighing 50 to 60 kg for males and 45 to 50 kg for females."
+        "When raised with steady training and early socialisation, they are typically calm, affectionate, and deeply loyal to their own family. Because of their giant size and protective instincts, interactions with young children and visiting playmates should always be supervised.",
     },
     {
-      question: "How long does a Black Russian Terrier live?",
+      question: "What are the most important health tests for a Black Russian Terrier?",
       answer:
-        "Generally a robust giant working breed, the Black Russian Terrier has a typical life expectancy of 10 to 12 years with lean nutrition, regular exercise, and DNA- and orthopaedic-screened parentage."
+        "Responsible breeders screen breeding dogs for hip and elbow dysplasia, perform eye and cardiac evaluations, and run DNA tests for juvenile laryngeal paralysis and polyneuropathy (JLPP) and hyperuricosuria (HUU).",
     },
     {
-      question:
-        "How much grooming and shedding should I expect from a Black Russian Terrier?",
+      question: "Can a Black Russian Terrier live happily in an apartment?",
       answer:
-        "Surprisingly, it sheds very little into the home—but grooming is a serious commitment: brush and comb its dense double coat thoroughly down to the skin at least twice weekly to prevent mats, wipe the beard after meals, clean hair-lined ears weekly, and budget for scissoring/clipping every 2 to 3 months."
+        "Apartment life is rarely ideal for this giant, watchful breed. They thrive best in a spacious home with a securely fenced yard, daily structured exercise, and close daily contact with their owners.",
     },
-    {
-      question:
-        "Can a Black Russian Terrier live in an apartment or with first-time owners?",
-      answer:
-        "Generally no. Its immense 45-to-60-kg size, 60-to-120-minute daily exercise needs, wilful dominant intelligence, and strong protective instincts make it best suited to experienced, firm, reward-based owners in a spacious house with a large fenced yard."
-    },
-    {
-      question:
-        "Are Black Russian Terriers good with children, other pets, and strangers?",
-      answer:
-        "With early, consistent lifelong socialization, they are deeply devoted and steady with supervised family children and can live peacefully with properly introduced household dogs and cats (they have notably low prey drive). However, they are naturally aloof and cautious with strangers, acting immediately if they perceive a genuine threat."
-    },
-    {
-      question: "What are the main health concerns for a Black Russian Terrier?",
-      answer:
-        "Core documented priorities include DNA-testable autosomal-recessive Juvenile Laryngeal Paralysis & Polyneuropathy (`JLPP`; *RAB3GAP1*) and Hyperuricosuria (`HUU`; *SLC2A9* — 0.51 allele frequency, predisposing to urate bladder stones), hip and elbow dysplasia, progressive retinal atrophy (`prcd-PRA`) and cataracts, cardiac screenings, deep-chested bloat (`GDV`), and hairy-ear infections."
-    }
   ],
-
   references: [
     "fci-black-russian-terrier-official-standard",
     "fci-black-russian-terrier-nomenclature",
@@ -399,675 +321,780 @@ export const black_russian_terrier: Breed = {
     "pubmed-mhlanga-2015-brt-rab3gap1-jlpp",
     "pmc-karmi-2010-brt-slc2a9-hyperuricosuria",
     "canine-hyperuricosuria-slc2a9-study",
+    "natureserve-canis-lupus-familiaris",
+    "the-dog-api",
     "wikimedia-russian-black-terrier-tomasina",
     "wikimedia-brt-rybnik-2011-pleple2000",
-    "wikimedia-tchiorny-terrier-tallinn-tomasina"
+    "wikimedia-tchiorny-terrier-tallinn-tomasina",
   ],
-
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
-      note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Domestic dog taxonomic classification (Canis lupus familiaris)",
+        },
+      ],
+      verifiedOn: "2026-12-16",
+      note: "Verified standard scientific name for domestic dogs.",
     },
-
     alternateNames: {
-      reliability: "official_standard",
+      reliability: "reliable_source",
       sources: [
         {
           id: "fci-black-russian-terrier-nomenclature",
           role: "verified",
-          locator: "Official multilingual names: RUSSKIY TCHIORNY TERRIER, RUSSIAN BLACK TERRIER (EN), TERRIER NOIR RUSSE (FR), RUSSISCHER SCHWARZER TERRIER (DE), TERRIER RUSO NEGRO (ES)."
+          locator: "FCI No. 327 official nomenclature (Russkiy Tchiorny Terrier / Russian Black Terrier / Terrier Noir Russe)",
         },
         {
           id: "akc-black-russian-terrier-breed-profile",
           role: "verified",
-          locator: "Common abbreviation: BRT."
-        }
+          locator: "Black Russian Terrier breed profile",
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.alt_names (BRT, Chornyi Terrier, Stalin's Dog)",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note: "Verified across FCI Nomenclature No. 327 and AKC alongside common Russian transliterations 'Tchiorny Terrier' and 'Chornyi Terrier'."
+      verifiedOn: "2026-12-16",
+      note: "Combines official international nomenclature names with widely used English and historical nicknames.",
     },
-
     group: {
-      reliability: "official_standard",
+      reliability: "reliable_source",
       sources: [
-        {
-          id: "fci-black-russian-terrier-official-standard",
-          role: "verified",
-          locator: "FCI-CLASSIFICATION: Group 2 Pinscher and Schnauzer – Molossoid breeds – Swiss Mountain Dogs and Cattle Dogs; Section 1.4 Pinscher and Schnauzer (Tchiorny Terrier); Working trial optional."
-        },
         {
           id: "akc-black-russian-terrier-breed-profile",
           role: "verified",
-          locator: "AKC Working Group (explicitly NOT in Terrier Group)."
+          locator: "Working Group classification",
         },
         {
           id: "rkc-russian-black-terrier-breed-profile",
-          role: "verified",
-          locator: "Royal Kennel Club Working Group."
-        }
+          role: "cited",
+          locator: "Working breed group",
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.breed_group (Working)",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+      verifiedOn: "2026-12-16",
+      note: "Classified in the Working Group by AKC and The Royal Kennel Club (FCI Group 2).",
     },
-
-    origin: {
+    "origin.country": {
       reliability: "official_standard",
       sources: [
         {
           id: "fci-black-russian-terrier-official-standard",
           role: "verified",
-          locator: "ORIGIN / PATRONAGE: Russia; military cynological school ('Red Star' kennels) outside Moscow."
+          locator: "FCI Standard No. 327, Origin: Russia",
         },
         {
           id: "fci-black-russian-terrier-nomenclature",
-          role: "verified",
-          locator: "Country of origin of the breed: RUSSIAN FEDERATION."
-        }
+          role: "cited",
+          locator: "Country of origin: Russia",
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.origin (Russia)",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note: "Country (Russia) and Moscow Red Star military kennel origin verified directly from FCI Standard No. 327 and Nomenclature No. 327."
+      verifiedOn: "2026-12-16",
+      note: null,
     },
-
-    overview: {
+    "origin.region": {
       reliability: "official_standard",
       sources: [
         {
           id: "fci-black-russian-terrier-official-standard",
           role: "verified",
-          locator: "Late-1940s/early-1950s Red Star military kennel outside Moscow, Giant Schnauzer (main ancestor) + Rottweiler + Airedale Terrier + Newfoundland, large athletic rectangular build, head >=40% height, chest >=50% height, full 42-tooth scissor bite, rough slightly waved double coat (5–15 cm, black or <=1/3 grey), height 72–76 / 68–72 cm (70–78 / 66–74 cm), weight 50–60 / 45–50 kg."
-        },
-        {
-          id: "fci-black-russian-terrier-nomenclature",
-          role: "verified",
-          locator: "Definitive FCI acceptance date: 1983-09-29; valid official standard 2010-10-13."
-        },
-        {
-          id: "rkc-russian-black-terrier-breed-profile",
-          role: "verified",
-          locator: "1955 Moscow debut, 1958 first standard, Moscow Retriever (Newfoundland-Sheepdog) input."
-        },
-        {
-          id: "akc-black-russian-terrier-breed-profile",
-          role: "verified",
-          locator: "AKC recognition 2004 (151st breed), BRTCA founded 1997, lifespan 10–12 years, Working Group (not Terrier)."
+          locator: "Brief Historical Summary (Red Star military facility, Russia)",
         },
         {
           id: "skk-rysk-svart-terrier-profile",
-          role: "verified",
-          locator: "Established by early 1970s; arrived in Sweden 1973."
-        }
+          role: "cited",
+          locator: "Historik (Red Star breeding programme)",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "Synthesized in original prose from FCI Standard No. 327 & Nomenclature, RKC, AKC Standard & Profile, SKK, and PetMD."
+      verifiedOn: "2026-12-16",
+      note: null,
     },
-
-    physical: {
+    "overview.summary": {
       reliability: "official_standard",
       sources: [
         {
           id: "fci-black-russian-terrier-official-standard",
           role: "verified",
-          locator: "Slightly long massive-boned athletic build, chest depth >=50% height, head >=40% height with parallel skull/muzzle planes, large black nose (non-black DQ), full 42-tooth scissor bite (missing teeth/non-scissor DQ), dark oval eyes (wall eye/heterochromia DQ), high-set hanging triangular ears, high-set sabre/sickle tail, tight fold-free skin, rough thick slightly waved double coat 5–15 cm (smooth/no furnishings DQ), black or <=1/3 scattered grey (white spots/grey patches/other colours DQ), height 72–76 / 68–72 cm (70–78 / 66–74 cm), weight 50–60 / 45–50 kg."
+          locator: "General Appearance & Behaviour / Temperament",
         },
         {
           id: "akc-black-russian-terrier-official-standard",
-          role: "verified",
-          locator: "Corroborates 9.5:10 rectangular ratio, uncropped triangular ears, dark gums, solid black or scattered grey only, and functional sculpted outline."
-        }
+          role: "cited",
+          locator: "General Appearance",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "All anatomical proportions, disqualifications, coat/colour rules, and country-of-origin metric height/weight follow FCI Standard No. 327 (2010/2011) and AKC Standard (2009)."
+      verifiedOn: "2026-12-16",
+      note: null,
     },
-
+    "overview.description": {
+      reliability: "official_standard",
+      sources: [
+        {
+          id: "fci-black-russian-terrier-official-standard",
+          role: "verified",
+          locator: "General Appearance, Proportions & Temperament",
+        },
+        {
+          id: "akc-black-russian-terrier-official-standard",
+          role: "cited",
+          locator: "General Appearance & Substance",
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description",
+        },
+      ],
+      verifiedOn: "2026-12-16",
+      note: null,
+    },
+    "overview.history": {
+      reliability: "official_standard",
+      sources: [
+        {
+          id: "fci-black-russian-terrier-official-standard",
+          role: "verified",
+          locator: "Brief Historical Summary",
+        },
+        {
+          id: "rkc-russian-black-terrier-breed-profile",
+          role: "cited",
+          locator: "History milestones (1955 Moscow debut, 1958 first standard, 1984 FCI recognition)",
+        },
+        {
+          id: "akc-black-russian-terrier-breed-profile",
+          role: "cited",
+          locator: "2004 AKC recognition",
+        },
+        {
+          id: "skk-rysk-svart-terrier-profile",
+          role: "cited",
+          locator: "Historik (foundation breeds)",
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.history",
+        },
+      ],
+      verifiedOn: "2026-12-16",
+      note: null,
+    },
+    "overview.originalPurpose": {
+      reliability: "official_standard",
+      sources: [
+        {
+          id: "fci-black-russian-terrier-official-standard",
+          role: "verified",
+          locator: "Utilization & Brief Historical Summary (military and guard work)",
+        },
+        {
+          id: "skk-rysk-svart-terrier-profile",
+          role: "cited",
+          locator: "Historik (military and police service dog)",
+        },
+      ],
+      verifiedOn: "2026-12-16",
+      note: null,
+    },
+    "overview.currentRoles": {
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "fci-black-russian-terrier-official-standard",
+          role: "verified",
+          locator: "Utilization (working, guard, companion, and sport dog)",
+        },
+        {
+          id: "skk-rysk-svart-terrier-profile",
+          role: "cited",
+          locator: "Allmänt (working disciplines and dog sports)",
+        },
+        {
+          id: "akc-black-russian-terrier-breed-profile",
+          role: "cited",
+          locator: "Breed activities and companion roles",
+        },
+      ],
+      verifiedOn: "2026-12-16",
+      note: null,
+    },
+    "physical.sizeCategory": {
+      reliability: "official_standard",
+      sources: [
+        {
+          id: "fci-black-russian-terrier-official-standard",
+          role: "verified",
+          locator: "Size and Weight (males 72–76 cm / 50–60 kg; females 68–72 cm / 45–50 kg)",
+        },
+      ],
+      verifiedOn: "2026-12-16",
+      note: "Classified as giant based on adult height and weight in FCI Standard No. 327.",
+    },
     "physical.height": {
       reliability: "official_standard",
       sources: [
         {
           id: "fci-black-russian-terrier-official-standard",
           role: "verified",
-          locator: "SIZE AND WEIGHT: Desired height at withers: Males 72–76 cm (no less than 70 cm, no more than 78 cm); Females 68–72 cm (no less than 66 cm, no more than 74 cm)."
+          locator: "Size: desired height males 72–76 cm (tolerance 70–78 cm), females 68–72 cm (tolerance 66–74 cm)",
         },
         {
           id: "skk-rysk-svart-terrier-profile",
-          role: "verified",
-          locator: "Mankhöjden för hanhundar är 72–76 cm, tikar 68–72 cm."
-        }
+          role: "cited",
+          locator: "Storlek och utseende (males 72–76 cm, females 68–72 cm)",
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.height (68–76 cm males, 66–74 cm females)",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "Preserved verbatim in published whole-number unit of centimetres (desired males 72 to 76 cm, females 68 to 72 cm) from country-of-origin FCI Standard No. 327 and SKK without conversion."
+      verifiedOn: "2026-12-16",
+      note: "Follows FCI Standard No. 327 desired height ranges in cm; The Dog API reports broader ranges that include lower tolerances.",
     },
-
     "physical.weight": {
       reliability: "official_standard",
       sources: [
         {
           id: "fci-black-russian-terrier-official-standard",
           role: "verified",
-          locator: "SIZE AND WEIGHT: Weight: Males 50–60 kg; Females 45–50 kg."
+          locator: "Weight: males 50–60 kg, females 45–50 kg",
         },
         {
           id: "skk-rysk-svart-terrier-profile",
-          role: "verified",
-          locator: "Vikten 50–60 kg (hanar) och 45–50 kg (tikar)."
-        }
+          role: "cited",
+          locator: "Storlek och utseende (males 50–60 kg, females 45–50 kg)",
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.weight (36–59 kg unisex)",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "Preserved verbatim in published whole-number unit of kilograms (males 50 to 60 kg, females 45 to 50 kg) from country-of-origin FCI Standard No. 327 and SKK without conversion."
+      verifiedOn: "2026-12-16",
+      note: "Follows FCI Standard No. 327 sex-specific weights in kg; The Dog API lists a wider unisex range.",
     },
-
     "physical.lifespanYears": {
       reliability: "reliable_source",
       sources: [
         {
           id: "akc-black-russian-terrier-breed-profile",
           role: "verified",
-          locator: "Average sizes and life expectancy: Life Expectancy: 10-12 years."
+          locator: "Life Expectancy: 10–12 years",
         },
         {
           id: "petmd-black-russian-terrier-2024",
-          role: "verified",
-          locator: "Black Russian Terrier Health Issues: Lifespan is typically 10–12 years."
-        },
-        {
-          id: "rkc-russian-black-terrier-breed-profile",
           role: "cited",
-          locator: "Breed characteristics: Lifespan: Over 10 years."
-        }
-      ],
-      verifiedOn: "2026-12-14",
-      note: "Verified across AKC Breed Profile and veterinarian-authored PetMD (10–12 years), corroborated by RKC ('Over 10 years')."
-    },
-
-    "physical.sheddingLevel": {
-      reliability: "reliable_source",
-      sources: [
-        {
-          id: "rkc-russian-black-terrier-breed-profile",
-          role: "verified",
-          locator: "Breed characteristics: Sheds: No; Grooming: Every day."
+          locator: "Lifespan: 10–12 years",
         },
         {
-          id: "petmd-black-russian-terrier-2024",
-          role: "verified",
-          locator: "Grooming Guide: Despite dense double coats, not a heavy shedder; requires regular brushing to prevent matting."
-        }
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.life_span (10–12 years)",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note: null
+      verifiedOn: "2026-12-16",
+      note: null,
     },
-
-    "physical.droolingLevel": {
+    "physical.coatType": {
       reliability: "official_standard",
       sources: [
         {
           id: "fci-black-russian-terrier-official-standard",
           role: "verified",
-          locator: "Lips: Thick, well pigmented and tight."
+          locator: "Coat (rough, thick double coat with dense undercoat)",
         },
         {
           id: "akc-black-russian-terrier-official-standard",
-          role: "verified",
-          locator: "Lips thick, fleshy, black, tight and without flews."
-        }
+          role: "cited",
+          locator: "Coat (double coat)",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note: "Tight flew-free lips keep drooling low, though heavy beard hair catches water after drinking."
+      verifiedOn: "2026-12-16",
+      note: null,
     },
-
+    "physical.coatLength": {
+      reliability: "official_standard",
+      sources: [
+        {
+          id: "fci-black-russian-terrier-official-standard",
+          role: "verified",
+          locator: "Coat (natural length 5–15 cm)",
+        },
+        {
+          id: "rkc-russian-black-terrier-breed-profile",
+          role: "cited",
+          locator: "Coat length: Medium",
+        },
+      ],
+      verifiedOn: "2026-12-16",
+      note: null,
+    },
+    "physical.coatColors": {
+      reliability: "official_standard",
+      sources: [
+        {
+          id: "fci-black-russian-terrier-official-standard",
+          role: "verified",
+          locator: "Colour: black, or black with scattered grey hairs not exceeding one-third of the coat",
+        },
+        {
+          id: "rkc-russian-black-terrier-breed-profile",
+          role: "cited",
+          locator: "Breed standard colours: Black; Black With Grey Hairs",
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.coat_colors (lists 17 generic dog colours)",
+        },
+      ],
+      verifiedOn: "2026-12-16",
+      note: "Only black and black with up to one-third scattered grey hairs are accepted; generic non-black colours from The Dog API are excluded.",
+    },
+    "physical.sheddingLevel": {
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "petmd-black-russian-terrier-2024",
+          role: "verified",
+          locator: "Coat and shedding (low shedding despite dense double coat)",
+        },
+        {
+          id: "rkc-russian-black-terrier-breed-profile",
+          role: "cited",
+          locator: "Sheds: No",
+        },
+      ],
+      verifiedOn: "2026-12-16",
+      note: null,
+    },
+    "physical.droolingLevel": {
+      reliability: "general_guidance",
+      sources: [
+        {
+          id: "petmd-black-russian-terrier-2024",
+          role: "cited",
+          locator: "Beard and muzzle care after drinking",
+        },
+      ],
+      verifiedOn: null,
+      note: "Moderate moisture and beard drips around water bowls are typical for this bearded giant breed.",
+    },
+    "physical.distinctiveFeatures": {
+      reliability: "official_standard",
+      sources: [
+        {
+          id: "fci-black-russian-terrier-official-standard",
+          role: "verified",
+          locator: "General Appearance, Head, Body, Tail, Coat",
+        },
+        {
+          id: "akc-black-russian-terrier-official-standard",
+          role: "cited",
+          locator: "Head, Body, Coat",
+        },
+      ],
+      verifiedOn: "2026-12-16",
+      note: null,
+    },
     "temperament.traits": {
       reliability: "official_standard",
       sources: [
         {
           id: "fci-black-russian-terrier-official-standard",
           role: "verified",
-          locator: "BEHAVIOUR AND TEMPERAMENT: Dignified, confident, well controlled; immediate active-defensive posture when needed, quickly calming when threat disappears; amiable, smart, friendly, reliable; aggressive or overly shy disqualified."
-        },
-        {
-          id: "akc-black-russian-terrier-official-standard",
-          role: "verified",
-          locator: "Calm, confident, courageous, self-assured, instinctively protective, deeply loyal to family, aloof with strangers."
-        },
-        {
-          id: "akc-black-russian-terrier-breed-profile",
-          role: "verified",
-          locator: "Wilful and dominant if unmanaged; requires firm consistent reward-based training and family inclusion."
+          locator: "Behaviour / Temperament",
         },
         {
           id: "skk-rysk-svart-terrier-profile",
-          role: "verified",
-          locator: "Explicitly notes no pronounced hunting/prey instinct; loyal to family and close friends; reserved with strangers."
-        }
+          role: "cited",
+          locator: "Egenskaper och mentalitet",
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.temperament",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note: null
+      verifiedOn: "2026-12-16",
+      note: null,
     },
-
     "temperament.scores": {
       reliability: "estimate",
       sources: [
         {
-          id: "akc-black-russian-terrier-official-standard",
-          role: "cited",
-          locator: "Maximum protective vigilance, aloof with strangers, calm self-assured loyalty"
-        },
-        {
           id: "akc-black-russian-terrier-breed-profile",
           role: "cited",
-          locator: "High intelligence/trainability under firm positive leadership, strong daily activity needs"
-        }
+          locator: "Breed trait ratings",
+        },
+        {
+          id: "skk-rysk-svart-terrier-profile",
+          role: "cited",
+          locator: "Egenskaper och mentalitet",
+        },
       ],
       verifiedOn: null,
-      note:
-        "Editorial 1–5 estimates reflecting maximum protective instinct, low stranger openness, strong family loyalty, quiet watchfulness, and high working stamina."
+      note: "Relative 1–5 trait scores synthesised from breed profile descriptions.",
     },
-
-    care: {
+    "care.exercise": {
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "rkc-russian-black-terrier-breed-profile",
+          role: "verified",
+          locator: "Exercise: More than 2 hours per day (adult working dog guideline)",
+        },
+        {
+          id: "petmd-black-russian-terrier-2024",
+          role: "cited",
+          locator: "Exercise needs (at least two daily walks plus interactive play)",
+        },
+        {
+          id: "skk-rysk-svart-terrier-profile",
+          role: "cited",
+          locator: "Active working dog lifestyle",
+        },
+      ],
+      verifiedOn: "2026-12-16",
+      note: null,
+    },
+    "care.grooming": {
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "skk-rysk-svart-terrier-profile",
+          role: "verified",
+          locator: "Skötsel (thorough weekly combing, bathing and trimming several times a year)",
+        },
+        {
+          id: "rkc-russian-black-terrier-breed-profile",
+          role: "cited",
+          locator: "Grooming: Every day",
+        },
+        {
+          id: "petmd-black-russian-terrier-2024",
+          role: "cited",
+          locator: "Grooming and coat maintenance",
+        },
+      ],
+      verifiedOn: "2026-12-16",
+      note: null,
+    },
+    "care.training": {
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "skk-rysk-svart-terrier-profile",
+          role: "verified",
+          locator: "Allmänt & Om du funderar på rysk svart terrier (trainable, needs motivation and consistent upbringing)",
+        },
+        {
+          id: "petmd-black-russian-terrier-2024",
+          role: "cited",
+          locator: "Training and early socialisation guidance",
+        },
+      ],
+      verifiedOn: "2026-12-16",
+      note: null,
+    },
+    "care.livingEnvironment": {
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "rkc-russian-black-terrier-breed-profile",
+          role: "verified",
+          locator: "Size of home: Large house",
+        },
+        {
+          id: "fci-black-russian-terrier-official-standard",
+          role: "cited",
+          locator: "Adaptability to varied and cold climatic conditions",
+        },
+      ],
+      verifiedOn: "2026-12-16",
+      note: null,
+    },
+    "nutrition.dietType": {
       reliability: "general_guidance",
       sources: [
         {
-          id: "akc-black-russian-terrier-breed-profile",
-          role: "cited",
-          locator: "Brushing 1–2x/week + face scissoring & clipper trims every few months; firm consistent reward-based lifelong training & socialization; daily exercise & family closeness"
-        },
-        {
-          id: "rkc-russian-black-terrier-breed-profile",
-          role: "cited",
-          locator: ">2 hours daily exercise, large house, large garden, daily grooming"
-        },
-        {
           id: "petmd-black-russian-terrier-2024",
           role: "cited",
-          locator: "Brushing several times weekly, ear-canal hair trimming/cleaning, slow feeders and mealtime rest against GDV"
-        }
+          locator: "Feeding and nutrition guidance for large/giant breeds",
+        },
       ],
       verifiedOn: null,
-      note:
-        "General giant bearded working-guardian care balancing structured daily exercise and firm reward-based training with intensive mat-preventive grooming."
+      note: "General veterinary nutrition guidance for giant breeds.",
     },
-
-    "care.exercise.level": {
-      reliability: "reliable_source",
+    "nutrition.feedingFrequency": {
+      reliability: "general_guidance",
       sources: [
-        {
-          id: "rkc-russian-black-terrier-breed-profile",
-          role: "verified",
-          locator: "Breed characteristics: Exercise: More than 2 hours per day."
-        },
-        {
-          id: "akc-black-russian-terrier-breed-profile",
-          role: "verified",
-          locator: "Exercise: At least 30–40 min daily minimum; eager for brisk walks, long runs, biking, swims, hikes, obedience, agility, rally, and Schutzhund; becomes unhappy/destructive if under-exercised."
-        },
-        {
-          id: "petmd-black-russian-terrier-2024",
-          role: "verified",
-          locator: "At least two daily walks plus interactive play, hiking, swimming, or obedience."
-        }
-      ],
-      verifiedOn: "2026-12-14",
-      note: null
-    },
-
-    "care.exercise.minutesPerDay": {
-      reliability: "estimate",
-      sources: [
-        {
-          id: "rkc-russian-black-terrier-breed-profile",
-          role: "cited",
-          locator: "More than 2 hours per day guideline"
-        },
         {
           id: "petmd-black-russian-terrier-2024",
           role: "cited",
-          locator: "Two daily walks plus active mental/physical play"
-        }
+          locator: "Meal frequency and bloat precautions",
+        },
       ],
       verifiedOn: null,
-      note: "Editorial daily activity range (60 to 120 minutes) synthesizing AKC/PetMD minimum baselines and RKC working-dog exercise guidance."
+      note: "Split daily meals help lower bloat risk in deep-chested giant dogs.",
     },
-
-    "care.livingEnvironment.apartmentSuitable": {
-      reliability: "reliable_source",
-      sources: [
-        {
-          id: "rkc-russian-black-terrier-breed-profile",
-          role: "verified",
-          locator: "Size of home: Large house; Size of garden: Large garden."
-        }
-      ],
-      verifiedOn: "2026-12-14",
-      note: null
-    },
-
-    "care.livingEnvironment.houseWithYardSuitable": {
-      reliability: "reliable_source",
-      sources: [
-        {
-          id: "rkc-russian-black-terrier-breed-profile",
-          role: "verified",
-          locator: "Large house with large garden recommended."
-        }
-      ],
-      verifiedOn: "2026-12-14",
-      note: null
-    },
-
-    "care.livingEnvironment.climates": {
-      reliability: "official_standard",
-      sources: [
-        {
-          id: "fci-black-russian-terrier-official-standard",
-          role: "verified",
-          locator: "Russian origin; dense rough black double coat bred to adapt well to harsh, varied Russian climates."
-        }
-      ],
-      verifiedOn: "2026-12-14",
-      note: null
-    },
-
-    "care.livingEnvironment.aloneTimeTolerance": {
-      reliability: "reliable_source",
-      sources: [
-        {
-          id: "akc-black-russian-terrier-breed-profile",
-          role: "verified",
-          locator: "Exercise: Explicitly warns a BRT that does not spend enough time with its human family can develop aggressive tendencies."
-        }
-      ],
-      verifiedOn: "2026-12-14",
-      note: null
-    },
-
-    nutrition: {
-      reliability: "reliable_source",
+    "nutrition.guidelines": {
+      reliability: "general_guidance",
       sources: [
         {
           id: "petmd-black-russian-terrier-2024",
-          role: "verified",
-          locator: "What To Feed: Life-stage complete large-breed diet, scheduled meals (no free-feeding), slow-feeder bowls and mealtime rest against GDV/bloat, prescription diet/medication for hyperuricosuria stones."
+          role: "cited",
+          locator: "Large-breed growth and adult nutrition",
         },
         {
           id: "pmc-karmi-2010-brt-slc2a9-hyperuricosuria",
-          role: "verified",
-          locator: "High HUU allele frequency (0.51; ~27% affected) underscoring hydration and low-purine dietary awareness for homozygous dogs."
-        }
+          role: "cited",
+          locator: "Dietary relevance for HUU-affected dogs",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note: "Grounded in veterinarian-authored PetMD nutrition/GDV guidance and Karmi et al. (2010) HUU urate-stone findings."
+      verifiedOn: null,
+      note: "General veterinary dietary guidance; HUU-affected dogs require veterinarian-directed urinary nutrition.",
     },
-
-    "nutrition.feedingFrequency": {
-      reliability: "reliable_source",
+    "nutrition.considerations": {
+      reliability: "general_guidance",
       sources: [
         {
           id: "petmd-black-russian-terrier-2024",
-          role: "verified",
-          locator: "How To Feed: Puppies 3–4 evenly spaced meals/day; adults twice daily (morning and evening); no free-feeding."
-        }
+          role: "cited",
+          locator: "Bloat precautions and weight management for giant dogs",
+        },
+        {
+          id: "pmc-karmi-2010-brt-slc2a9-hyperuricosuria",
+          role: "cited",
+          locator: "Low-purine hydration management in SLC2A9 homozygous dogs",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note: "Directly grounded in veterinarian-authored PetMD feeding schedule."
+      verifiedOn: null,
+      note: "General veterinary dietary precautions for deep-chested giant breeds and HUU-affected individuals.",
     },
-
+    "nutrition.note": {
+      reliability: "general_guidance",
+      sources: [
+        {
+          id: "petmd-black-russian-terrier-2024",
+          role: "cited",
+          locator: "Veterinary consultation for supplements and therapeutic diets",
+        },
+      ],
+      verifiedOn: null,
+      note: "General veterinary guidance.",
+    },
     "health.overview": {
       reliability: "reliable_source",
       sources: [
         {
           id: "pubmed-mhlanga-2015-brt-rab3gap1-jlpp",
           role: "verified",
-          locator: "Neurobiol Dis 2016 (epub 2015-11-25, PMID 26607784): Autosomal-recessive RAB3GAP1:c.743delC mutation causing fatal JLPP/POANV (laryngeal paralysis, axonal polyneuropathy, microphthalmia, cataracts, neuronal vacuolation) in 13 affected BRTs (genotyped across 249 unaffected BRTs)."
+          locator: "RAB3GAP1 c.743delC mutation causing JLPP/POANV in Black Russian Terriers",
         },
         {
           id: "pmc-karmi-2010-brt-slc2a9-hyperuricosuria",
           role: "verified",
-          locator: "Am J Vet Res 2010 (PMC5551899, PMID 20673090): 101 BRTs genotyped for SLC2A9 Cys181Phe (c.542G>T) — mutant allele frequency 0.51, estimating 27% of BRT population is homozygous hyperuricosuric (mean urate-stone age ~4.7 yr)."
-        },
-        {
-          id: "canine-hyperuricosuria-slc2a9-study",
-          role: "verified",
-          locator: "Foundational 2008 discovery mapping canine hyperuricosuria to SLC2A9 Cys181Phe in Dalmatians, Bulldogs, and Black Russian Terriers."
-        },
-        {
-          id: "american-kennel-club-working-group-health-testing-requirements",
-          role: "verified",
-          locator: "Black Russian Terrier National Breed Club recommended tests: Hip Evaluation, Elbow Evaluation, Cardiac Exam, Ophthalmologist Evaluation, JLPP DNA Test."
+          locator: "SLC2A9 hyperuricosuria prevalence in Black Russian Terriers",
         },
         {
           id: "rkc-russian-black-terrier-breed-profile",
-          role: "verified",
-          locator: "Good Practice: Prioritising genetic diversity, BVA/RKC Elbow & Hip Dysplasia Schemes; Best Practice: HUU DNA test, JLPP DNA test, prcd-PRA."
-        },
-        {
-          id: "skk-rysk-svart-terrier-profile",
-          role: "verified",
-          locator: "Notes HD, ED, JLPP, and HUU as primary breed health issues."
+          role: "cited",
+          locator: "Health testing recommendations (hip, elbow, HUU, JLPP, prcd-PRA)",
         },
         {
           id: "petmd-black-russian-terrier-2024",
-          role: "verified",
-          locator: "Lifespan 10–12 yr; hip/elbow dysplasia, GDV/bloat, PRA, hyperuricosuria."
-        }
+          role: "cited",
+          locator: "Health overview and lifespan",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "Synthesizes Mhlanga-Mutangadura et al. (2015/2016) RAB3GAP1 JLPP, Karmi et al. (2010) & Bannasch et al. (2008) SLC2A9 HUU, AKC Working Group & RKC Good/Best Practice frameworks, SKK, and PetMD without naming clubs or registries in user-facing prose."
+      verifiedOn: "2026-12-16",
+      note: null,
     },
-
     "health.commonConditions": {
       reliability: "reliable_source",
       sources: [
         {
-          id: "pmc-karmi-2010-brt-slc2a9-hyperuricosuria",
-          role: "verified",
-          locator: "SLC2A9 hyperuricosuria (0.51 allele frequency; ~27% estimated homozygous affected)"
-        },
-        {
           id: "pubmed-mhlanga-2015-brt-rab3gap1-jlpp",
           role: "verified",
-          locator: "RAB3GAP1:c.743delC fatal juvenile laryngeal paralysis & polyneuropathy (JLPP/POANV)"
+          locator: "JLPP (RAB3GAP1)",
         },
         {
-          id: "american-kennel-club-working-group-health-testing-requirements",
+          id: "pmc-karmi-2010-brt-slc2a9-hyperuricosuria",
           role: "verified",
-          locator: "Hip dysplasia, elbow dysplasia, cardiac disease, ocular disorders, JLPP"
+          locator: "Hyperuricosuria (SLC2A9, 0.51 allele frequency in sampled BRT cohort)",
         },
         {
-          id: "rkc-russian-black-terrier-breed-profile",
+          id: "canine-hyperuricosuria-slc2a9-study",
+          role: "cited",
+          locator: "Canine SLC2A9 hyperuricosuria genetic basis",
+        },
+        {
+          id: "skk-rysk-svart-terrier-profile",
           role: "verified",
-          locator: "HUU, JLPP, prcd-PRA, hip & elbow dysplasia"
+          locator: "Hälsa (HD, ED, JLPP, HUU)",
         },
         {
           id: "petmd-black-russian-terrier-2024",
-          role: "verified",
-          locator: "GDV/bloat, PRA, allergies, ear infections"
-        }
+          role: "cited",
+          locator: "Hip/elbow dysplasia, GDV/bloat, PRA, HUU, ear infections",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "Stratifies DNA-testable HUU and JLPP alongside core orthopaedic, ocular/cardiac, acute GDV, and ear/allergy priorities."
+      verifiedOn: "2026-12-16",
+      note: "Distinguishes scientifically established genetic/orthopaedic conditions from recognised giant-breed risks and screening priorities.",
     },
-
     "health.preventiveCare": {
       reliability: "general_guidance",
       sources: [
         {
-          id: "american-kennel-club-working-group-health-testing-requirements",
+          id: "petmd-black-russian-terrier-2024",
           role: "cited",
-          locator: "Hip, Elbow, Cardiac, Ophthalmologist, and JLPP DNA clearances"
+          locator: "Preventive health and bloat awareness",
         },
         {
           id: "rkc-russian-black-terrier-breed-profile",
           role: "cited",
-          locator: "HUU DNA, JLPP DNA, prcd-PRA, Elbow/Hip schemes, genetic diversity"
+          locator: "Pre-breeding health testing guidance",
         },
-        {
-          id: "petmd-black-russian-terrier-2024",
-          role: "cited",
-          locator: "Slow feeders, mealtime rest against GDV, weekly ear cleaning, regular brushing"
-        }
       ],
       verifiedOn: null,
-      note: "General preventive veterinary care protocol tailored to Black Russian Terriers."
+      note: "General preventive veterinary care guidance for giant working breeds.",
     },
-
     "health.recommendedScreenings": {
       reliability: "reliable_source",
       sources: [
         {
-          id: "american-kennel-club-working-group-health-testing-requirements",
+          id: "akc-black-russian-terrier-breed-profile",
           role: "verified",
-          locator: "Recommended Health Tests: Hip Evaluation, Elbow Evaluation, Cardiac Exam, Ophthalmologist Evaluation, JLPP DNA Test."
+          locator: "Recommended Health Tests (Hip, Elbow, Cardiac, Ophthalmologist, JLPP DNA)",
+        },
+        {
+          id: "american-kennel-club-working-group-health-testing-requirements",
+          role: "cited",
+          locator: "Working Group breed health testing requirements",
         },
         {
           id: "rkc-russian-black-terrier-breed-profile",
           role: "verified",
-          locator: "Good Practice: Prioritising genetic diversity, BVA/RKC Elbow & Hip Dysplasia Schemes; Best Practice: HUU DNA test, JLPP DNA test, prcd-PRA."
-        }
-      ],
-      verifiedOn: "2026-12-14",
-      note:
-        "Summarizes AKC Working Group and RKC Good/Best Practice pre-breeding testing frameworks without naming clubs or registries in user-facing prose."
-    },
-
-    "health.dentalCare": {
-      reliability: "reliable_source",
-      sources: [
-        {
-          id: "akc-black-russian-terrier-breed-profile",
-          role: "verified",
-          locator: "Health: Teeth should be brushed regularly."
+          locator: "Recommended hip, elbow, HUU DNA, JLPP DNA, and prcd-PRA screenings",
         },
+      ],
+      verifiedOn: "2026-12-16",
+      note: null,
+    },
+    "health.dentalCare": {
+      reliability: "general_guidance",
+      sources: [
         {
           id: "fci-black-russian-terrier-official-standard",
           role: "cited",
-          locator: "Full 42-tooth scissor bite."
-        }
-      ],
-      verifiedOn: "2026-12-14",
-      note: "Directly grounded in AKC dental hygiene guidance."
-    },
-
-    "health.earCare": {
-      reliability: "reliable_source",
-      sources: [
-        {
-          id: "petmd-black-russian-terrier-2024",
-          role: "verified",
-          locator: "Ear Care: Check ears weekly for redness, wax, or odour; clean with vet-recommended cleanser; pluck or trim excess hair around ear opening."
-        }
-      ],
-      verifiedOn: "2026-12-14",
-      note: "Directly grounded in veterinarian-authored PetMD ear care guidance."
-    },
-
-    "health.skinCare": {
-      reliability: "reliable_source",
-      sources: [
-        {
-          id: "petmd-black-russian-terrier-2024",
-          role: "verified",
-          locator: "Skin & Coat Care: Brush several times weekly to prevent mats behind ears/under legs, trim around eyes/beard/paws, monitor skin for redness or lumps."
-        }
-      ],
-      verifiedOn: "2026-12-14",
-      note: "Directly grounded in veterinarian-authored PetMD coat and skin care guidance."
-    },
-
-    suitability: {
-      reliability: "estimate",
-      sources: [
-        {
-          id: "akc-black-russian-terrier-breed-profile",
-          role: "cited",
-          locator: "Explicitly notes owners unwilling/unable to train a powerful wilful dog should not get a BRT; needs family time & exercise"
+          locator: "Complete 42-tooth scissor dentition",
         },
+      ],
+      verifiedOn: null,
+      note: "General canine dental hygiene guidance.",
+    },
+    "health.earCare": {
+      reliability: "general_guidance",
+      sources: [
+        {
+          id: "petmd-black-russian-terrier-2024",
+          role: "cited",
+          locator: "Pendant hairy ear care",
+        },
+      ],
+      verifiedOn: null,
+      note: "General ear hygiene guidance for furry pendant ears.",
+    },
+    "health.skinCare": {
+      reliability: "general_guidance",
+      sources: [
+        {
+          id: "petmd-black-russian-terrier-2024",
+          role: "cited",
+          locator: "Double coat and beard hygiene",
+        },
+      ],
+      verifiedOn: null,
+      note: "General coat and skin monitoring guidance.",
+    },
+    suitability: {
+      reliability: "general_guidance",
+      sources: [
         {
           id: "rkc-russian-black-terrier-breed-profile",
           role: "cited",
-          locator: "Large house, large garden, >2 hr exercise, daily grooming, Sheds: No"
-        }
+          locator: "Large home, high exercise, daily grooming",
+        },
+        {
+          id: "skk-rysk-svart-terrier-profile",
+          role: "cited",
+          locator: "Consistent training, active lifestyle, high coat care",
+        },
       ],
       verifiedOn: null,
-      note:
-        "Editorial suitability evaluations balancing calm devoted family loyalty and low shedding against 45–60 kg dominant guardian power, heavy grooming, and high exercise/training demands."
+      note: "Owner suitability assessment synthesised from official breed profiles.",
     },
-
     funFacts: {
       reliability: "reliable_source",
       sources: [
         {
           id: "fci-black-russian-terrier-official-standard",
           role: "verified",
-          locator: "Late-1940s/early-1950s Red Star military kennel creation from Giant Schnauzer, Rottweiler, Airedale Terrier, and Newfoundland."
-        },
-        {
-          id: "rkc-russian-black-terrier-breed-profile",
-          role: "verified",
-          locator: "1955 Moscow debut, 1958 first standard, Moscow Retriever ancestry."
+          locator: "Historical development, coat length 5–15 cm, sexual dimorphism",
         },
         {
           id: "skk-rysk-svart-terrier-profile",
           role: "verified",
-          locator: "Low hunting prey drive and agile working ability."
+          locator: "Foundation breeds and low hunting instinct",
         },
         {
-          id: "pmc-karmi-2010-brt-slc2a9-hyperuricosuria",
-          role: "verified",
-          locator: "2010 UC Davis study finding 0.51 SLC2A9 HUU allele frequency (~27% estimated affected) across 101 BRTs."
+          id: "the-dog-api",
+          role: "cited",
+          locator: "Historical nickname 'Stalin's Dog'",
         },
-        {
-          id: "pubmed-mhlanga-2015-brt-rab3gap1-jlpp",
-          role: "verified",
-          locator: "2015 identification of RAB3GAP1:c.743delC causing fatal JLPP/POANV (orthologous to human Warburg micro syndrome)."
-        }
       ],
-      verifiedOn: "2026-12-14",
-      note: "Verified military-historical, breed-classification, movement, and canine-genomics facts."
+      verifiedOn: "2026-12-16",
+      note: null,
     },
-
     faq: {
-      reliability: "reliable_source",
+      reliability: "general_guidance",
       sources: [
         {
           id: "fci-black-russian-terrier-official-standard",
-          role: "verified",
-          locator: "Russian Red Star origin, height (72–76 / 68–72 cm), weight (50–60 / 45–50 kg), non-terrier Group 2 working ancestry"
-        },
-        {
-          id: "akc-black-russian-terrier-breed-profile",
-          role: "verified",
-          locator: "Working Group (not Terrier), lifespan (10–12 yr), experienced training requirement, aloofness with strangers"
+          role: "cited",
+          locator: "History, coat, temperament",
         },
         {
           id: "rkc-russian-black-terrier-breed-profile",
-          role: "verified",
-          locator: "Low shedding, daily grooming, >2 hr exercise, large house/garden, HUU/JLPP/prcd-PRA/Hip/Elbow schemes"
+          role: "cited",
+          locator: "Home size, grooming, health screenings",
         },
         {
-          id: "pubmed-mhlanga-2015-brt-rab3gap1-jlpp",
-          role: "verified",
-          locator: "RAB3GAP1 JLPP"
+          id: "petmd-black-russian-terrier-2024",
+          role: "cited",
+          locator: "Shedding, family life, health",
         },
-        {
-          id: "pmc-karmi-2010-brt-slc2a9-hyperuricosuria",
-          role: "verified",
-          locator: "SLC2A9 HUU (0.51 allele frequency)"
-        }
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "FAQ answers synthesize FCI Standard No. 327, RKC, AKC Standard & Profile, SKK, PetMD, Mhlanga-Mutangadura et al. (2015/2016), and Karmi et al. (2010) without naming clubs or registries in user-facing prose."
-    }
+      verifiedOn: null,
+      note: "Owner-facing FAQ synthesising verified breed standards and care guidance.",
+    },
   },
-
-  updatedOn: "2026-12-14"
+  updatedOn: "2026-12-16",
 };

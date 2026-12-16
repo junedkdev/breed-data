@@ -371,6 +371,10 @@ import { entlebucher_mountain_dog } from "./entlebucher_mountain_dog";
 import { magyar_agar } from "./magyar_agar";
 import { istrian_shorthaired_hound } from "./istrian_shorthaired_hound";
 import { australian_stumpy_tail_cattle_dog } from "./australian_stumpy_tail_cattle_dog";
+import { english_foxhound } from "./english_foxhound";
+import { sealyham_terrier } from "./sealyham_terrier";
+import { majorca_shepherd_dog } from "./majorca_shepherd_dog";
+import { king_charles_spaniel } from "./king_charles_spaniel";
 
 
 export const breedData: readonly Breed[] = [
@@ -741,4 +745,8 @@ export const breedData: readonly Breed[] = [
   magyar_agar,
   istrian_shorthaired_hound,
   australian_stumpy_tail_cattle_dog,
+  english_foxhound,
+  sealyham_terrier,
+  majorca_shepherd_dog,
+  king_charles_spaniel,
 ];

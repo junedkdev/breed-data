@@ -13,16 +13,16 @@ export const finnish_lapphund: Breed = {
     "Chien Finnois de Laponie",
     "Finnischer Lapphund",
     "Perro Finlandés de Laponia",
-    "Suomasámebeana"
+    "Suomasámebeana",
   ],
 
   group:
-    "Spitz and Primitive Types; Section 3.4 — Nordic Watchdogs and Herders (without working trial; also classified in the Herding and Pastoral groups)",
+    "Spitz and Primitive Types — Nordic Watchdogs and Herders (also placed in the Herding and Pastoral groups)",
 
   origin: {
     country: "Finland",
     region:
-      "Lapland (northern Fennoscandia, traditionally bred by the Sámi people)"
+      "Lapland (northern Fennoscandia, traditionally developed by the Sámi people)",
   },
 
   images: [
@@ -32,7 +32,7 @@ export const finnish_lapphund: Breed = {
         "https://commons.wikimedia.org/wiki/File:Suomenlapinkoirauros_Lenni-Kalle_01_IMG_6241.jpg",
       title: "Suomenlapinkoirauros Lenni-Kalle 01 IMG 6241.jpg",
       description:
-        "An adult male Finnish Lapphund ('Lenni-Kalle') in Finnish Lapland, displaying its profuse weatherproof double coat, abundant masculine neck mane, broad spitz head, soft friendly dark oval eyes, mobile triangular erect ears, and sturdy Arctic herding build.",
+        "Adult male Finnish Lapphund outdoors in Finnish Lapland, showing a thick weatherproof double coat, full neck mane, broad spitz head, dark oval eyes, mobile triangular ears, and sturdy Arctic build.",
       creator: "Htm",
       uploader: "Htm",
       capturedOn: "2014-03-30",
@@ -43,7 +43,7 @@ export const finnish_lapphund: Breed = {
       attribution:
         "Photo by Htm, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Suomenlapinkoirauros_Lenni-Kalle_01_IMG_6241.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-14"
+      metadataCheckedOn: "2026-12-16",
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Grupp_5_FINSK_LAPPHUND,_Black_Blossom_Troll_Raffi_(23659980864).jpg",
@@ -52,7 +52,7 @@ export const finnish_lapphund: Breed = {
       title:
         "Grupp 5 FINSK LAPPHUND, Black Blossom Troll Raffi (23659980864).jpg",
       description:
-        "An adult Finnish Lapphund in profile showcasing its slightly longer-than-tall muscular build, long harsh weather-repellent outer coat over dense undercoat, richly plumed tail curled over the back, and agile Nordic stance.",
+        "Adult Finnish Lapphund seen from the side, showing its slightly rectangular muscular frame, long rough outer coat over dense undercoat, and feathered tail carried over the back.",
       creator: "Svenska Mässan (Johan Frick-Meijer)",
       uploader: "Томасина (transferred from Flickr)",
       capturedOn: "2016-01-08",
@@ -63,7 +63,7 @@ export const finnish_lapphund: Breed = {
       attribution:
         "Photo by Svenska Mässan / Johan Frick-Meijer, via Flickr / Wikimedia Commons, CC BY 2.0. Source: https://commons.wikimedia.org/wiki/File:Grupp_5_FINSK_LAPPHUND,_Black_Blossom_Troll_Raffi_(23659980864).jpg. License: https://creativecommons.org/licenses/by/2.0/. Changes, if any, must be indicated.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-14"
+      metadataCheckedOn: "2026-12-16",
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Finnish_lapphund_Elbereth_Norppa_1.jpg",
@@ -71,7 +71,7 @@ export const finnish_lapphund: Breed = {
         "https://commons.wikimedia.org/wiki/File:Finnish_lapphund_Elbereth_Norppa_1.jpg",
       title: "Finnish lapphund Elbereth Norppa 1.jpg",
       description:
-        "An adult Finnish Lapphund illustrating classic black-and-tan 'spectacle' facial markings, broad rounded forehead, soft sweet expression, hair-lined mobile triangular ears, and dense protective coat.",
+        "Adult Finnish Lapphund displaying black-and-tan facial markings, a rounded forehead, gentle dark eyes, fur-lined triangular ears, and dense insulating coat.",
       creator: "Apdevries",
       uploader: "Ltshears (transferred from en.wikipedia)",
       capturedOn: "2006-08-05",
@@ -82,28 +82,28 @@ export const finnish_lapphund: Breed = {
       attribution:
         "Photo by Apdevries, via Wikimedia Commons, CC BY-SA 2.5. Source: https://commons.wikimedia.org/wiki/File:Finnish_lapphund_Elbereth_Norppa_1.jpg. License: https://creativecommons.org/licenses/by-sa/2.5/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-14"
-    }
+      metadataCheckedOn: "2026-12-16",
+    },
   ],
 
   overview: {
     summary:
-      "Finland's beloved, fluffy Arctic reindeer herder—a sturdy, slightly smaller-than-medium Nordic spitz standing 41 to 52 cm tall and weighing 13 to 21 kg, celebrated for its soft teddy-bear face, weatherproof dirt-repellent double coat in virtually any colour, deeply empathetic family devotion, lively herding bark, and long 12-to-15-year lifespan.",
+      "A sturdy, cold-hardy Arctic reindeer herder from Finland standing 41 to 52 cm tall and weighing 13 to 21 kg, known for its dense all-colour double coat, gentle expression, expressive herding bark, deep family loyalty, and 12-to-15-year lifespan.",
 
     description:
-      "The Finnish Lapphund (*Suomenlapinkoira*, officially titled *Finnish Lapponian Dog* internationally and affectionately nicknamed 'Lappie') is a strongly built, slightly smaller-than-medium Nordic herding spitz crafted to work above the Arctic Circle yet cherished across Finland as one of the nation's most popular family companions. Standing an ideal 49 cm (±3 cm; 46 to 52 cm) and weighing 16 to 21 kg in males, and an ideal 44 cm (±3 cm; 41 to 47 cm) and weighing 13 to 16 kg in females, it carries a substantial, slightly longer-than-tall rectangular body free of anatomical exaggerations, a deep chest reaching nearly elbow level (roughly half its height), a strong straight back, powerful straight-boned limbs on oval fur-insulated paws, a profusely plumed high-set tail curled over the back or side in motion (sometimes tipped with a J-shaped hook; kinky tails are disqualifying), and an effortless gait that shifts instantaneously from trot to full gallop. Its broad, slightly convex spitz head features a domed forehead with clear frontal furrow, a slightly shorter broad straight muzzle, tight lips, a clean scissor bite (overshot or undershot mouths disqualifying), dark-brown oval eyes brimming with gentle friendliness, and medium, hair-lined, very mobile triangular ears carried erect or semi-erect—one erect and one semi-erect is completely accepted, while full drop ears are disqualifying. Cloaked in an untrimmed, dirt- and snow-repellent profuse double coat (long harsh straight outer hair over a soft dense undercoat, with a striking neck mane in males) in any colour provided the base colour dominates, the Finnish Lapphund is calm, faithful, and wonderfully friendly with children and dogs—asking only for 60 to 90 minutes of daily activity, positive outlet for its herding voice, twice-yearly de-shedding, and screening for `prcd-PRA`, Pompe disease (`GSD II`), cataracts, hips, and elbows.",
+      "The Finnish Lapphund (Suomenlapinkoira, also known as the Finnish Lapponian Dog or 'Lappie') is a compact, strongly built Nordic herding spitz shaped for sub-zero work across Lapland and treasured today as an affectionate household companion. Adult males stand an ideal 49 cm (within 46 to 52 cm) and weigh 16 to 21 kg, while adult females stand an ideal 44 cm (within 41 to 47 cm) and weigh 13 to 16 kg. Built slightly longer than tall with no physical exaggerations, the breed has a deep chest reaching nearly to the elbows, a firm straight back, strong straight limbs on oval fur-padded feet, and a lushly plumed tail curled over the back or side in motion, moving smoothly between trot and full gallop. Its broad head has a domed forehead, a clear stop, a slightly shorter straight muzzle with tight lips and a scissor bite, soft dark-brown oval eyes, and mobile, hair-lined triangular ears carried erect or semi-erect—one of each is equally acceptable, whereas fully dropped ears are not. Wrapped in a naturally untrimmed, dirt- and snow-repellent double coat with a full ruff in males and virtually any colour allowed as long as one base shade dominates, the breed is calm indoors, eager to learn, and warm with children and dogs, needing 60 to 90 minutes of daily activity, early vocal manners, twice-yearly de-shedding, and targeted health screening.",
 
     history:
-      "For centuries across northern Fennoscandia and the Kola Peninsula, the indigenous Sámi people relied on agile, cold-hardy barking spitz dogs to gather, herd, and guard vast reindeer herds across Arctic tundra—developing a quick, brave herder with a famous 'startle reflex' to dodge sharp reindeer antlers while staying calm enough never to scatter the herd. After World War II disrupted northern herds, Finland established its first formal standard for these dogs in 1945–1946 under the name *Lapponian Herder* (*Lapinpaimenkoira*). Following the 1966 separation of the shorter-coated Lapponian Herder (*Lapinporokoira*), the longer-coated variety was renamed *Lapponian Dog* (*Lapinkoira*) in 1967, stabilized rapidly through the 1970s, and received its modern Finnish title *Suomenlapinkoira* (Finnish Lapponian Dog / Finnish Lapphund) in 1993. Definitively recognized internationally in August 1955 and granted full North American Herding Group recognition in 2011, the Finnish Lapphund remains one of Finland's top companion breeds—still preserving an open studbook in Finland that welcomes documented indigenous northern working dogs to sustain genetic vitality—while still working reindeer, sheep, and cattle on Nordic farms.",
+      "For hundreds of years across northern Fennoscandia and the Kola Peninsula, the indigenous Sámi people depended on agile, vocal spitz dogs to gather, steer, and watch reindeer herds across Arctic terrain. Working around sharp-antlered reindeer favoured a brave, quick-reacting herder that stayed steady enough not to panic the herd. After World War II depleted northern dog populations, Finnish breeders wrote the first formal breed description in 1945 under the name Lapponian Herder (Lapinpaimenkoira). Once the shorter-coated Lapponian Herder was separated in 1966, the longer-coated variety took the name Lapponian Dog (Lapinkoira) in 1967, became consistent in type through the 1970s, and received its current name Suomenlapinkoira (Finnish Lapponian Dog) in 1993. Accepted internationally in August 1955 and recognised in North America in 2011, the breed remains one of Finland's favourite family dogs, still works reindeer, sheep, and cattle on Nordic farms, and keeps an open studbook in Finland so documented northern working dogs can contribute fresh genetic diversity.",
 
     originalPurpose:
-      "Arctic Sámi reindeer-herding and camp-watching spitz bred to gather, direct, and hold reindeer herds using voice and agility across sub-zero Fennoscandian tundra.",
+      "Arctic reindeer herding and camp watching for the Sámi people, using agility and voice to gather and hold herds across sub-zero northern terrain.",
 
     currentRoles: [
-      "Affectionate, adaptable, empathetic family companion and therapy dog (one of Finland's most popular household breeds)",
-      "Versatile canine-sport all-rounder excelling in rally, agility, obedience, nosework, tracking, search-and-rescue, and sheep/reindeer herding",
-      "Alert, non-aggressive family watchdog that announces visitors promptly by voice"
-    ]
+      "Devoted, adaptable family companion and therapy dog",
+      "All-around dog-sport partner in rally, agility, obedience, nosework, tracking, search-and-rescue, and livestock herding",
+      "Alert, non-aggressive watchdog that announces visitors by voice",
+    ],
   },
 
   physical: {
@@ -113,65 +113,65 @@ export const finnish_lapphund: Breed = {
       unit: "cm",
       male: {
         min: 46,
-        max: 52
+        max: 52,
       },
       female: {
         min: 41,
-        max: 47
-      }
+        max: 47,
+      },
     },
 
     weight: {
       unit: "kg",
       male: {
         min: 16,
-        max: 21
+        max: 21,
       },
       female: {
         min: 13,
-        max: 16
-      }
+        max: 16,
+      },
     },
 
     lifespanYears: {
       min: 12,
-      max: 15
+      max: 15,
     },
 
     coatType:
-      "Profuse, weatherproof, untrimmed double coat consisting of long, straight, harsh dirt- and snow-repellent outer guard hair (shorter on the head and front of legs, forming an abundant mane especially in males) over a soft, dense insulating undercoat (curly, flat, or undercoat-less coats are faulted; never scissor-trimmed).",
+      "Abundant, untrimmed, weatherproof double coat with long, straight, coarse dirt- and snow-repellent outer guard hair (shorter on the face and front of the legs, with a prominent ruff on males) over a soft, dense insulating undercoat.",
 
     coatLength: "Long",
 
     coatColors: [
-      "All colours are permitted—including black, black-and-tan (often with distinctive facial 'spectacle' markings), brown/liver, cream, red, sable, wolf sable, grizzle, domino, tricolour, and white—provided the basic colour remains dominant",
-      "Secondary colours/markings may appear on the head, neck, chest, underside, legs, and tail (nose and dark-brown oval eye shades harmonize with the coat colour)"
+      "All colours are accepted—including black, black-and-tan (often with pale facial 'spectacle' markings), brown, cream, red, sable, wolf sable, grizzle, domino, tricolour, and white—provided one main base colour clearly dominates",
+      "Secondary markings may appear on the head, neck, chest, underside, legs, and tail, with nose and dark-brown eye pigment matching the coat",
     ],
 
     sheddingLevel:
-      "High seasonally (moderate year-round); blows its thick insulating undercoat heavily once or twice a year in spring and autumn, requiring frequent combing during moults",
+      "High seasonally (moderate year-round); blows its dense undercoat heavily once or twice per year in spring and autumn",
 
     droolingLevel:
-      "Low; tight, clean lips and wrinkle-free skin keep everyday drooling minimal",
+      "Low; tight lips and clean, wrinkle-free facial skin keep drooling minimal",
 
     distinctiveFeatures: [
-      "Sturdy, slightly smaller-than-medium Nordic spitz—strongly built for its size, slightly longer than tall (chest depth approximately half withers height), free from anatomical exaggerations",
-      "Height at the withers of 46 to 52 cm for males (ideal 49 cm ±3 cm) and 41 to 47 cm for females (ideal 44 cm ±3 cm), with adult weight of 16 to 21 kg for males and 13 to 16 kg for females",
-      "Broad spitz head with domed forehead, clear frontal furrow and stop, slightly shorter straight muzzle, coat-harmonizing black or brown nose, tight lips, and strong scissor bite (overshot or undershot mouth disqualifying)",
-      "Dark-brown oval eyes with a famously soft, gentle, friendly expression and medium-sized, hair-lined, highly mobile triangular ears carried erect or semi-erect (one erect and one semi-erect fully accepted; full drop ears disqualifying)",
-      "Profusely plumed high-set tail curled over the back or side when moving (optional J-shaped tip hook; kinky tail disqualifying) and oval, densely furred Arctic snowshoe paws",
-      "Profuse, untrimmed, dirt- and snow-repellent long harsh double coat with dramatic masculine mane in virtually every colour (dominant base colour required)",
-      "Agile, effortless, parallel movement shifting seamlessly from brisk trot to full gallop—paired with a keen startle reflex honed over centuries of dodging reindeer antlers"
-    ]
+      "Slightly smaller-than-medium, strongly built Nordic spitz that is slightly longer than tall, with chest depth roughly half the height at the withers",
+      "Ideal withers height of 49 cm (46 to 52 cm) for males and 44 cm (41 to 47 cm) for females, weighing 16 to 21 kg in males and 13 to 16 kg in females",
+      "Broad head with domed forehead, clear frontal furrow and stop, strong straight muzzle slightly shorter than the skull, tight lips, and scissor bite",
+      "Soft, friendly dark-brown oval eyes and mobile, fur-lined triangular ears carried erect or semi-erect (one erect and one semi-erect is accepted; fully dropped ears are disqualified)",
+      "High-set, richly feathered tail curled over the back or side when moving (sometimes with a small J-shaped tip hook) and oval, densely furred paws",
+      "Untrimmed, dirt- and snow-repellent long double coat with an abundant neck mane in males, permitted in virtually any colour with a dominant base shade",
+      "Smooth, parallel stride shifting effortlessly from trot to full gallop, paired with quick reflexes suited to dodging reindeer antlers",
+    ],
   },
 
   temperament: {
     traits: [
-      "Remarkably sweet, empathetic, calm indoors, cheerful, and deeply faithful—forming an affectionate bond with its entire family and welcoming gentle children and friendly dogs",
-      "Intelligent, alert, courageous, and eager to learn—often called a 'thinking breed' that grasps cues quickly yet weighs whether a reward is worthwhile, thriving on cooperative partnership rather than heavy-handed control",
-      "Expressive and vocal—herding reindeer by voice left Finnish Lapphunds accomplished barkers (plus a wide repertoire of chirps and vocalizations) that make keen, non-aggressive watchdogs",
-      "Slightly cautious initially with unfamiliar strangers until reassured, yet warm and amiable once introduced—never bred to be an aggressive guardian",
-      "Slow to mature mentally and physically, keeping playful charm well into adulthood; craves close daily companionship and easily turns noisy or mischievous if neglected"
+      "Warm, empathetic, cheerful, and deeply loyal to its household, typically calm indoors and gentle with respectful children and friendly dogs",
+      "Clever, brave, alert, and quick to grasp cues, yet independent enough to judge whether a task and reward feel worthwhile",
+      "Naturally vocal—bred to direct reindeer by voice, it barks readily as a non-aggressive watchdog and uses a wide range of expressive sounds",
+      "Briefly observant with unfamiliar people before warming up amiably once reassured; not bred for harsh guarding",
+      "Slow to mature mentally and physically, keeping a playful streak well into adulthood and needing close daily family contact",
     ],
 
     scores: {
@@ -183,58 +183,58 @@ export const finnish_lapphund: Breed = {
       independence: 3,
       trainability: 4,
       barking: 5,
-      energy: 4
-    }
+      energy: 4,
+    },
   },
 
   care: {
     exercise: {
       level:
-        "Moderate to high; an agile outdoor-loving Arctic herder that relaxes peacefully indoors once given 60 to 90 minutes daily of brisk walks, woodland hikes, nosework, or dog sports—without needing nonstop frantic action",
+        "Moderate to high; enjoys 60 to 90 minutes of brisk daily walks, hikes, scent work, or dog sports and settles calmly indoors afterward",
 
       minutesPerDay: {
         min: 60,
-        max: 90
+        max: 90,
       },
 
       activities: [
-        "Daily brisk trail walks, forest hikes, and winter snow outings (pace walks to cool mornings/evenings during hot summer weather)",
-        "Cooperative canine sports: rally obedience, agility, obedience, nosework, tracking, and sheep/reindeer herding",
-        "Interactive food puzzles and recall games inside a securely fenced yard (always leash in open areas due to chasing/herding instincts)",
-        "Search-and-rescue or therapy-dog community work suited to its gentle, attentive intelligence"
-      ]
+        "Daily brisk walks, forest trails, and winter snow outings (schedule walks in cool hours during summer heat)",
+        "Cooperative sports including rally, agility, obedience, nosework, tracking, and livestock herding",
+        "Recall practice and food-puzzle games in a securely fenced yard (keep leashed in unfenced areas because chasing instincts can kick in)",
+        "Search-and-rescue or therapy visits that draw on its attentive, gentle nature",
+      ],
     },
 
     grooming: {
       level:
-        "Moderate (weekly routine brushing; heavy daily combing during twice-yearly coat blows)",
+        "Moderate (weekly routine brushing; daily combing during twice-yearly coat blows)",
 
       brushing:
-        "Brush and comb thoroughly down to the skin once weekly—paying special attention behind the ears, under the legs/armpits, ruff, and breeches—and shift to daily de-shedding sessions during spring and autumn undercoat blows; NEVER scissor-trim or shave this naturally untrimmed weatherproof coat (note that neutered/spayed coats often grow denser and mat more easily).",
+        "Comb thoroughly down to the skin once a week—focusing behind the ears, under the legs, and through the ruff and trousers—and comb daily during spring and autumn undercoat sheds; never clip or shave this untrimmed coat, and expect neutered coats to grow thicker and tangle more easily.",
 
       bathing:
-        "Infrequent—its harsh outer guard hair naturally repels dirt, mud, and snow, so simple rinsing when muddy and bathing only occasionally (using a gentle shampoo) preserves protective coat texture; over-bathing softens the outer hair.",
+        "Occasional only; coarse outer hair naturally sheds dried mud and snow, so rinsing muddy legs and bathing infrequently with mild shampoo protects the coat's weather-resistant texture.",
 
       notes: [
-        "Keep a quiet eye on the dark oval eyes for any cloudiness, discharge, or night-vision hesitation (given hereditary cataract and `prcd-PRA` predisposition).",
-        "Inspect the hair-lined triangular ears periodically for wax, redness, or debris, and keep claws trimmed neatly.",
-        "Brush teeth several times weekly using canine enzymatic toothpaste."
-      ]
+        "Watch the dark oval eyes for cloudiness, discharge, or hesitation in dim light because hereditary cataracts and prcd-PRA occur in the breed.",
+        "Check the hair-lined triangular ears periodically for wax or redness, and keep nails trimmed regularly.",
+        "Brush teeth several times a week with canine toothpaste.",
+      ],
     },
 
     training: {
       difficulty:
-        "Low to moderate; quick-witted, soft, and cooperative under calm, upbeat positive reinforcement—yet independent enough to evaluate whether rewards are worthwhile, and vocal enough to demand early 'quiet' cue training",
+        "Low to moderate; bright and eager to work with calm, upbeat reward-based training, though independent enough to test unclear cues and vocal enough to need early 'quiet' training",
 
       tips: [
-        "Teach a polite 'quiet' cue and calm greeting manners early—enthusiastic social puppies can otherwise grow into noisy leash-reactive barkers.",
-        "Use varied, fun, reward-based sessions (rally, nosework, tricks) with a calm, reassuring tone; harsh discipline hurts trust with this soft, empathetic spitz.",
-        "Exercise outdoors on a leash or inside a secure fence until recall is rock-solid, as herding and mild wildlife-chasing instincts run deep.",
-        "Expect slower mental maturity—particularly in adolescent males—and stay patient and consistent through the teenage phase."
+        "Introduce a reliable 'quiet' cue and calm greeting habits early so sociable puppies do not turn into noisy leash barkers.",
+        "Keep training varied and upbeat with clear rewards; harsh corrections quickly erode trust in this sensitive spitz.",
+        "Use a leash or secure fence until recall is dependable, as herding and mild wildlife-chasing instincts are common.",
+        "Stay patient and consistent through adolescence, especially with slower-maturing young males.",
       ],
 
       socialization:
-        "Warm, varied puppy exposure during the first 16 weeks to calm strangers, friendly dogs, polite leash passing, and everyday sounds channels natural alertness into confident, steady adult manners."
+        "Positive, varied exposure before 16 weeks to calm visitors, friendly dogs, polite leash passing, and everyday sounds channels natural alertness into relaxed adult confidence.",
     },
 
     livingEnvironment: {
@@ -242,75 +242,75 @@ export const finnish_lapphund: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Cold, snowy, sub-zero, and four-season temperate climates—its dense double coat and fur-insulated snowshoe paws thrive in Arctic frost and rain (avoid strenuous midday activity in hot humid summers and provide cool indoor shade and water)",
-        "Best suited to a detached house with a securely fenced garden where its lively herding bark will not disturb shared-wall apartment neighbours",
-        "Deeply flock-oriented and happiest living indoors beside its family, with generous access to outdoor nature walks"
+        "Cold, snowy, and four-season temperate climates suit its insulating double coat and fur-padded paws (limit intense activity in hot, humid weather and provide cool indoor rest and water)",
+        "A detached house with a securely fenced garden fits best because frequent herding-dog barking can disturb shared-wall neighbours",
+        "Strongly people-oriented and happiest living indoors with its family alongside regular outdoor outings",
       ],
 
       aloneTimeTolerance:
-        "Low to moderate; intensely family-focused and social, a Finnish Lapphund left bored or isolated for long stretches readily protests with excessive barking, chewing, or digging."
-    }
+        "Low to moderate; deeply attached to its household, a Finnish Lapphund left alone and under-stimulated for long stretches often protests by barking, chewing, or digging.",
+    },
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced medium-breed commercial or veterinarian-formulated dog food matched to life stage (puppy, adult, or senior) and daily activity level.",
+      "Complete, balanced medium-breed commercial or veterinarian-formulated diet matched to life stage and daily activity.",
 
     feedingFrequency: {
       puppy:
-        "Three measured meals daily (morning, midday, evening) on a balanced medium-breed growth formula supporting steady hip and elbow development.",
+        "Three measured meals daily on a balanced medium-breed growth diet supporting steady joint development.",
       adult:
-        "Two measured meals daily (morning and evening) on a consistent schedule to maintain a lean athletic waistline.",
+        "Two measured meals daily (morning and evening) to maintain a lean, athletic body condition.",
       senior:
-        "Two smaller portion-controlled meals daily calibrated for lower senior metabolism and lean joint longevity."
+        "Two smaller measured meals daily adjusted for slower senior metabolism and healthy joints.",
     },
 
     guidelines:
-      "Measure every meal accurately and keep training treats to 10% or less of daily calories—thick double coats easily hide gradual weight gain, which worsens hip and elbow wear. Keep adults trim within 16 to 21 kg (males) and 13 to 16 kg (females), adjusting calories between active hiking seasons and quieter weeks. Keep clean fresh water continuously available.",
+      "Measure every meal and keep treats to 10% or less of daily calories, as the dense double coat easily conceals gradual weight gain that adds strain to hips and elbows. Aim to keep adults trim within 16 to 21 kg for males and 13 to 16 kg for females, adjusting portions between active and quieter seasons while keeping fresh water available at all times.",
 
     considerations: [
-      "Check rib coverage regularly beneath the dense ruff and undercoat to ensure weight stays lean.",
-      "Serve meals in interactive puzzle feeders or snuffle mats to satisfy its clever foraging and nosework instincts.",
-      "Transition gradually between diet formulas over five to seven days."
+      "Feel along the ribs beneath the dense coat regularly to verify a lean waistline.",
+      "Use puzzle feeders or snuffle mats to engage the breed's clever foraging instincts.",
+      "Switch foods gradually over five to seven days to avoid digestive upset.",
     ],
 
-    note: "Exact daily gram portions depend on body weight (13 to 21 kg), neuter status, and daily exercise. Consult a veterinarian to establish exact calorie targets."
+    note: "Exact daily portions vary with adult weight (13 to 21 kg), neuter status, and activity level; consult a veterinarian for tailored calorie targets.",
   },
 
   health: {
     overview:
-      "Widely regarded as a hardy, long-lived, functionally sound Nordic breed free from exaggerated conformation—averaging 12 to 15 years (median ~13 years in Finland)—the Finnish Lapphund benefits from one of the world's most transparent breed health frameworks (Finland's mandatory PEVISA breeding rules plus public autoimmune and epilepsy risk scores). Six clearly documented genetic and clinical priorities guide responsible breeding and care: (1) Progressive Rod-Cone Degeneration (`prcd-PRA`; *PRCD* `c.5G>A`) & Hereditary Cataracts — autosomal-recessive `prcd-PRA` (progressive night-to-day blindness) is a core British Good Practice and North American DNA test (tracked globally across 86,667 tested dogs in 2023), while hereditary cataracts represent the single most significant clinical eye disorder in Finland—making valid specialist veterinary ophthalmologist exams (≤24 months old at mating under Finnish PEVISA) and optional gonioscopy for glaucoma essential; (2) Pompe Disease / Glycogen Storage Disease Type II (`GSD II`; *GAA* `c.2237G>A`, `p.W746*`) — mapped in 2013 after four of seven puppies in a Finnish Lapphund litter developed fatal infantile-like glycogen storage disease (onset ~7 months: progressive muscle weakness, mucous vomiting/regurgitation, megaesophagus, panting, cardiac enlargement; lethal before age 2), with 5 of 95 screened healthy Finnish Lapphunds (~5.3%) carrying the allele; a single DNA test prevents affected puppies completely (core North American and British Best Practice test); (3) Hip Dysplasia (`HD`), Elbow Dysplasia (`ED`), & Patellar Luxation — mandatory hip and elbow radiographic evaluations under Finnish PEVISA (hip grade C permitted only with grade A or combined BLUP index ≥101) and core North American/British Best Practice screenings (plus patellar luxation in North America and optional LTV/VA/SP spinal and shoulder X-rays in Finland); (4) Degenerative Myelopathy (`DM`) — core North American DNA screening test for late-onset (8–14 yr) progressive spinal cord weakness; (5) Autoimmune Disorders & Idiopathic Epilepsy — Finland's national database tracks public family risk scores for epilepsy, hypothyroidism, Addison's disease (*hypoadrenocorticism*, typically young-to-middle-aged dogs), and allergies/atopy so breeders can lower incidence responsibly; and (6) Genetic Diversity Stewardship — prioritising genetic diversity is a core British Good Practice pillar, reinforced in Finland by a 50-offspring breeding cap (max 20 under age 5) and an open studbook welcoming indigenous northern working Lapphunds.",
+      "Generally a sturdy, long-lived Nordic breed free of exaggerated physical features—typically living 12 to 15 years (around 13 years on average in Finland)—the Finnish Lapphund is supported by extensive health tracking and mandatory screening programmes in its homeland. Key scientifically documented conditions and screening priorities include: (1) Progressive Rod-Cone Degeneration (`prcd-PRA`, autosomal-recessive *PRCD* `c.5G>A`) and hereditary cataracts, with cataracts being the leading clinical eye disorder reported in Finland, making both `prcd-PRA` DNA testing and regular specialist veterinary eye exams (plus optional gonioscopy for glaucoma) essential; (2) Pompe disease / Glycogen Storage Disease Type II (`GSD II`, autosomal-recessive *GAA* `c.2237G>A`), a fatal juvenile lysosomal storage disorder identified in 2013 (carrying roughly a 5% carrier frequency in a 95-dog Finnish sample, causing progressive muscle weakness, mucous regurgitation, megaesophagus, and heart enlargement from about 6 to 7 months and fatal before age 2) that is completely preventable with DNA testing; (3) Orthopaedic conditions including hip dysplasia, elbow dysplasia, and patellar luxation (with optional spinal and shoulder radiographs in some programmes); (4) Degenerative Myelopathy (`DM`), a late-onset spinal cord disorder included in North American DNA screening; and (5) Idiopathic epilepsy and autoimmune or endocrine disorders—hypothyroidism, Addison's disease (hypoadrenocorticism), and allergies—monitored through family risk scores alongside active genetic-diversity stewardship via offspring caps and an open studbook in Finland.",
 
     commonConditions: [
-      "Hereditary cataracts (most common clinical eye disorder in Finland) and autosomal-recessive `prcd-PRA` (*PRCD* `c.5G>A` progressive retinal blindness) — core specialist ophthalmic exam and British Good Practice / North American DNA screening targets (also occasional RD, PPM, or glaucoma)",
-      "Pompe disease / Glycogen Storage Disease Type II (`GSD II`; *GAA* `c.2237G>A`) — fatal autosomal-recessive juvenile lysosomal storage disorder (onset ~7 months, lethal before age 2; ~5.3% carrier rate in a 2013 Finnish sample); completely preventable via DNA test (core North American and British Best Practice test)",
-      "Hip dysplasia (`HD`), elbow dysplasia (`ED`), and patellar luxation — mandatory Finnish PEVISA and core North American/British orthopaedic screening targets (plus optional spinal LTV/VA/SP screening)",
-      "Degenerative Myelopathy (`DM`) — late-onset progressive spinal-cord neuropathy (core North American DNA test)",
-      "Idiopathic epilepsy and autoimmune/endocrine disorders — hypothyroidism, Addison's disease (hypoadrenocorticism), and allergies/atopy (tracked via public Finnish family risk scores)"
+      "Hereditary cataracts (established primary clinical eye disorder in Finland) and autosomal-recessive `prcd-PRA` (*PRCD* `c.5G>A` progressive retinal blindness) — established eye-screening and DNA-testing priorities (isolated reports of retinal dysplasia, PPM, or glaucoma also occur)",
+      "Pompe disease / Glycogen Storage Disease Type II (`GSD II`, *GAA* `c.2237G>A`) — scientifically established fatal autosomal-recessive juvenile disorder (~5% carrier rate in a 2013 Finnish sample); completely preventable through DNA testing",
+      "Hip dysplasia, elbow dysplasia, and patellar luxation — established orthopaedic screening priorities (spinal variations such as LTV, VA, and spondylosis are also monitored)",
+      "Degenerative Myelopathy (`DM`) — late-onset spinal neuropathy included as a breed DNA screening target",
+      "Idiopathic epilepsy and autoimmune or endocrine conditions (hypothyroidism, Addison's disease, and allergies/atopy) — documented breed health concerns tracked via family risk data",
     ],
 
     preventiveCare: [
-      "Verify documented public pre-breeding health clearances for both parents across all core evaluations: `prcd-PRA` DNA test, Pompe disease (`GSD II` / *GAA*) DNA test, radiographic hip dysplasia (`HD`), radiographic elbow dysplasia (`ED`), recent specialist veterinary ophthalmologist eye exam (within 24 months), patellar luxation and `DM` DNA results where tested, and strong genetic-diversity / low-risk family health history.",
-      "Keep adults strictly trim within 13 to 21 kg beneath the fluffy double coat to protect hips, elbows, and spine, and pace vigorous exercise in hot summer weather.",
-      "Brush weekly (daily during spring and autumn sheds), avoid over-bathing, inspect hair-lined ears and eyes regularly, and brush teeth several times weekly.",
-      "Maintain core vaccinations, parasite prevention, and annual veterinary wellness exams—monitoring seniors for early eye cloudiness, night-vision hesitation, unexplained lethargy, or thyroid/Addison's signs."
+      "Confirm documented pre-breeding clearances for both parents: `prcd-PRA` DNA test, Pompe disease (`GSD II`) DNA test, hip and elbow radiographs, a recent specialist veterinary eye exam (within 24 months), patella and `DM` testing where applicable, and low-risk family history for epilepsy and autoimmune disease.",
+      "Keep adult weight strictly lean within 13 to 21 kg beneath the thick coat to protect hips, elbows, and spine, and shift exercise to cool hours in hot weather.",
+      "Maintain weekly coat combing (daily during seasonal sheds), avoid over-bathing, inspect ears and eyes regularly, and brush teeth several times weekly.",
+      "Keep up annual veterinary wellness exams, vaccinations, and parasite control, watching older dogs for eye cloudiness, dim-light hesitation, unexplained fatigue, or thyroid and Addison's signs.",
     ],
 
     recommendedScreenings: [
-      "Progressive Rod-Cone Degeneration (`prcd-PRA`; *PRCD*) DNA test prior to breeding (core British Good Practice, North American, and Finnish screening)",
-      "Pompe disease / Glycogen Storage Disease Type II (`GSD II`; *GAA*) DNA test prior to breeding (core North American, British Best Practice, and Finnish screening)",
-      "Radiographic hip dysplasia (`HD`) and elbow dysplasia (`ED`) evaluations prior to breeding (mandatory Finnish PEVISA; core North American and British Best Practice screenings)",
-      "Current specialist veterinary ophthalmologist eye examination (mandatory within 24 months under Finnish PEVISA; core North American and British Best Practice screening, plus optional gonioscopy), clinical patellar luxation evaluation and Degenerative Myelopathy (`DM`) DNA test (core North American screenings), optional spinal (`LTV`/`VA`/`SP`) X-rays, and genetic-diversity management (core British Good Practice pillar)"
+      "Progressive Rod-Cone Degeneration (`prcd-PRA`, *PRCD*) DNA test prior to breeding",
+      "Pompe disease / Glycogen Storage Disease Type II (`GSD II`, *GAA*) DNA test prior to breeding",
+      "Hip dysplasia and elbow dysplasia radiographic evaluations prior to breeding",
+      "Current specialist veterinary ophthalmologist eye examination (within 24 months; optional gonioscopy), patellar luxation evaluation, Degenerative Myelopathy (`DM`) DNA test, optional spinal radiographs, and active genetic-diversity planning",
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental checks to keep the strong jaws and clean scissor bite healthy.",
+      "Brush teeth several times a week with canine enzymatic toothpaste and schedule regular veterinary dental checks to keep the strong jaws and scissor bite healthy.",
 
     earCare:
-      "Inspect the hair-lined triangular ears periodically for redness, wax buildup, or odour, cleaning gently with a veterinarian-recommended cleanser only as needed.",
+      "Check the fur-lined triangular ears regularly for wax buildup, redness, or odour, cleaning gently with a veterinarian-approved solution only when needed.",
 
     skinCare:
-      "Brush and comb thoroughly down to the skin weekly (daily during heavy spring and autumn undercoat blows), rinse mud rather than over-bathing (which softens the dirt-repellent guard hair), never clip or shave the double coat, and check skin behind ears and under legs for tangles or allergy irritation."
+      "Comb down to the skin weekly (daily during spring and autumn sheds), rinse off mud instead of over-bathing so the outer hair stays harsh and dirt-repellent, never shave the coat, and inspect behind the ears and under the legs for mats or allergy irritation.",
   },
 
   suitability: {
@@ -321,71 +321,71 @@ export const finnish_lapphund: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Committed first-time or experienced active owners and families with respectful children living in a detached house with a securely fenced garden",
-      "Nature lovers, hikers, and dog-sport enthusiasts (rally, agility, nosework, herding) wanting a gentle, empathetic, cold-hardy 13-to-21-kg partner",
-      "Households home frequently enough to provide rich daily companionship and tolerant of cheerful vocal barking and twice-yearly fluff storms"
+      "Committed first-time or experienced owners and families with respectful children living in a detached home with a fenced yard",
+      "Hikers, outdoor enthusiasts, and dog-sport fans (rally, agility, nosework, herding) looking for a gentle, cold-hardy 13-to-21-kg partner",
+      "Households home often enough to offer steady companionship and comfortable with a vocal watchdog and seasonal shedding",
     ],
 
     notIdealFor: [
-      "Noise-sensitive shared-wall apartments where frequent herding-dog barking will upset neighbours",
-      "Neat freaks intolerant of heavy seasonal shedding, or busy owners leaving a social flock-oriented dog alone all workday",
-      "People seeking an aggressive protection dog or living in hot humid climates without reliable air conditioning"
-    ]
+      "Noise-sensitive apartments with shared walls where frequent herding-dog barking could disturb neighbours",
+      "People bothered by heavy seasonal coat blows or households away from home all workday",
+      "Owners wanting a fierce guard dog or living in hot, humid climates without reliable indoor cooling",
+    ],
   },
 
   funFacts: [
-    "Reindeer aren't gentle sheep—they sport sharp antlers and lethal hooves! Centuries of Arctic Sámi herding gave the Finnish Lapphund a trademark lightning-quick 'startle reflex' so it could dodge an ornery reindeer's strike in a split second.",
-    "While almost every modern breed closed its pedigree book decades ago, Finland still maintains an open studbook for the Finnish Lapphund—allowing documented indigenous northern working dogs to enter the breed registry to keep genetic diversity thriving.",
-    "Even its ears celebrate charming individuality: medium triangular ears may stand fully upright or semi-erect—and having one ear erect and the other semi-erect is officially accepted without penalty.",
-    "Its rough, untrimmed double coat acts like built-in Arctic weatherproofing: snow slides right off, mud dries and brushes out effortlessly, and over-bathing is actually discouraged because it softens the dirt-repellent outer guard hair.",
-    "In 2013, Finnish geneticists solved a 40-year veterinary mystery by identifying the exact *GAA* (`c.2237G>A`) nonsense mutation causing lethal canine Pompe disease (`GSD II`) in Finnish and Swedish Lapphunds—the very same mutation found in human infantile Pompe disease—delivering a simple DNA test that protects future litters."
+    "Herding real reindeer—animals armed with sharp antlers and fast hooves—helped give the Finnish Lapphund a trademark quick startle reflex so it could dodge strikes while keeping the herd calm.",
+    "Unlike most modern breeds with closed pedigree books, Finland still keeps an open studbook for the Finnish Lapphund, allowing documented northern working dogs to enter and strengthen genetic diversity.",
+    "Its mobile triangular ears can stand fully erect or semi-erect—and having one erect ear and one semi-erect ear is completely accepted.",
+    "Its rough outer coat naturally repels snow and dried mud, so frequent bathing is actually discouraged because it softens the weatherproof hair texture.",
+    "In 2013, Finnish researchers traced fatal juvenile Pompe disease (`GSD II`) in Finnish and Swedish Lapphunds to the exact *GAA* (`c.2237G>A`) mutation also responsible for human infantile Pompe disease, enabling a simple DNA test to prevent affected puppies.",
   ],
 
   faq: [
     {
       question: "What is a Finnish Lapphund (Suomenlapinkoira)?",
       answer:
-        "The Finnish Lapphund (*Suomenlapinkoira* or 'Lappie') is an ancient, sturdy, fluffy Arctic spitz bred for centuries by the Sámi people of northern Fennoscandia to herd and watch reindeer—today cherished across Finland and beyond as a deeply empathetic, cheerful, adaptable family companion."
+        "The Finnish Lapphund (Suomenlapinkoira or 'Lappie') is a sturdy, fluffy Arctic spitz developed over centuries by the Sámi people of northern Fennoscandia to herd and watch reindeer, and widely loved today as a gentle, cheerful family companion.",
     },
     {
       question: "How tall and heavy is a Finnish Lapphund?",
       answer:
-        "Adult males stand 46 to 52 cm at the withers (ideal 49 cm ±3 cm) and weigh 16 to 21 kg, while adult females stand 41 to 47 cm (ideal 44 cm ±3 cm) and weigh 13 to 16 kg."
+        "Adult males measure 46 to 52 cm at the withers (ideal 49 cm) and weigh 16 to 21 kg, while adult females measure 41 to 47 cm (ideal 44 cm) and weigh 13 to 16 kg.",
     },
     {
       question: "How long does a Finnish Lapphund live?",
       answer:
-        "Generally a hardy, unexaggerated Nordic breed, the Finnish Lapphund has a typical life expectancy of 12 to 15 years (averaging around 13 years in Finland) with lean nutrition, daily outdoor activity, and health-tested parentage."
+        "A generally sturdy, unexaggerated Nordic breed, the Finnish Lapphund typically lives 12 to 15 years (averaging about 13 years in Finland) with lean weight management, daily activity, and health-tested parents.",
     },
     {
       question:
         "Do Finnish Lapphunds bark a lot, and can they live in an apartment?",
       answer:
-        "Yes—because Sámi herders relied on voice to direct reindeer, Finnish Lapphunds are naturally vocal barkers (and expressive talkers). Although calm indoors after 60 to 90 minutes of daily exercise, their enthusiastic voice makes a detached house with a fenced yard much better suited than a shared-wall apartment."
+        "Yes—centuries of directing reindeer by voice left them naturally vocal barkers and expressive talkers. Even though they relax quietly indoors after 60 to 90 minutes of daily exercise, a detached house with a fenced yard usually suits them much better than a shared-wall apartment.",
     },
     {
       question:
         "How much grooming and shedding should I expect from a Finnish Lapphund?",
       answer:
-        "Routine coat care is simpler than their fluffy look suggests—brush thoroughly down to the skin once weekly and bathe infrequently so dirt-repellent guard hairs stay harsh (never clip or shave)—but expect heavy undercoat shedding once or twice a year in spring and autumn requiring daily combing."
+        "Weekly combing down to the skin and infrequent bathing keep the untrimmed, dirt-repellent coat tidy (never clip or shave it), but plan for daily combing during heavy spring and autumn undercoat sheds.",
     },
     {
       question:
         "Are Finnish Lapphunds good with children, other pets, and first-time owners?",
       answer:
-        "Yes! Soft, patient, friendly, and eager to please, Finnish Lapphunds are wonderful with supervised children, generally sociable with other dogs, and well suited to committed first-time owners who use upbeat positive training, leash or fence outdoor play (due to chasing instincts), and provide daily companionship."
+        "Yes. Gentle, patient, and affectionate, they do well with supervised children, usually get along with other dogs, and suit dedicated first-time owners who use upbeat positive training, keep outdoor play leashed or fenced, and spend plenty of time together.",
     },
     {
       question:
         "How is a Finnish Lapphund different from a Lapponian Herder or Swedish Lapphund?",
       answer:
-        "All three are closely related Sámi reindeer-herding spitzes: the Finnish Lapphund (*Suomenlapinkoira*) is slightly smaller and carries a profuse long double coat in virtually any colour; the Lapponian Herder (*Lapinporokoira*) is slightly taller, longer-bodied, and shorter-coated for faster long-distance herding; and the Swedish Lapphund (*Svensk Lapphund*) is strictly black (or dark brown) with a slightly lighter build."
+        "All three share Sámi reindeer-herding roots: the Finnish Lapphund is slightly smaller with a profuse long double coat in almost any colour; the Lapponian Herder is taller, longer-bodied, and shorter-coated; and the Swedish Lapphund is strictly black or dark brown with a slightly lighter build.",
     },
     {
       question: "What are the main health concerns for a Finnish Lapphund?",
       answer:
-        "Core documented priorities include DNA-testable `prcd-PRA` (progressive retinal blindness) and hereditary cataracts (annual specialist eye exams), DNA-testable autosomal-recessive Pompe disease (`GSD II`; *GAA*), hip and elbow dysplasia, patellar luxation, Degenerative Myelopathy (`DM`), and monitoring family history for idiopathic epilepsy and autoimmune disorders (hypothyroidism, Addison's disease, and allergies)."
-    }
+        "Key documented priorities include hereditary cataracts and DNA-testable `prcd-PRA`, DNA-testable autosomal-recessive Pompe disease (`GSD II`), hip and elbow dysplasia, patellar luxation, Degenerative Myelopathy (`DM`), and tracking family history for idiopathic epilepsy, hypothyroidism, Addison's disease, and allergies.",
+    },
   ],
 
   references: [
@@ -400,41 +400,54 @@ export const finnish_lapphund: Breed = {
     "petmd-finnish-lapphund-2024",
     "pmc-seppala-2013-lapphund-gaa-pompe",
     "pmc-clark-2023-prcd-pra-global-frequencies",
+    "natureserve-canis-lupus-familiaris",
+    "the-dog-api",
     "wikimedia-suomenlapinkoira-lenni-kalle-htm",
     "wikimedia-finsk-lapphund-mydog2016-svenska-massan",
-    "wikimedia-finnish-lapphund-elbereth-norppa-apdevries"
+    "wikimedia-finnish-lapphund-elbereth-norppa-apdevries",
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
-      note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Scientific Name: Canis lupus familiaris (Domestic Dog).",
+        },
+      ],
+      verifiedOn: "2026-12-16",
+      note: "Verified domestic dog scientific name via NatureServe Explorer.",
     },
 
     alternateNames: {
-      reliability: "official_standard",
+      reliability: "reliable_source",
       sources: [
         {
           id: "fci-finnish-lapphund-nomenclature",
           role: "verified",
-          locator: "Official multilingual names: SUOMENLAPINKOIRA (FI), FINNISH LAPPONIAN DOG (EN), CHIEN FINNOIS DE LAPONIE (FR), FINNISCHER LAPPHUND (DE), PERRO FINLANDÉS DE LAPONIA (ES)."
+          locator:
+            "Official multilingual names: SUOMENLAPINKOIRA (FI), FINNISH LAPPONIAN DOG (EN), CHIEN FINNOIS DE LAPONIE (FR), FINNISCHER LAPPHUND (DE), PERRO FINLANDÉS DE LAPONIA (ES).",
         },
         {
           id: "skk-finsk-lapphund-profile",
           role: "verified",
-          locator: "Swedish/Norwegian name: Finsk Lapphund."
+          locator: "Swedish name: Finsk lapphund.",
         },
         {
           id: "akc-finnish-lapphund-breed-profile",
           role: "verified",
-          locator: "Common affectionate nickname: 'Lappie'."
-        }
+          locator: "Common nickname: 'Lappie'.",
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.alt_names (Suomenlapinkoira, Lappie).",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note: "Verified across FCI Nomenclature No. 189, SKK, and AKC alongside Northern Sámi name 'Suomasámebeana'."
+      verifiedOn: "2026-12-16",
+      note: "Verified across FCI Nomenclature No. 189, SKK, AKC, and The Dog API alongside Northern Sámi name 'Suomasámebeana'.",
     },
 
     group: {
@@ -443,22 +456,27 @@ export const finnish_lapphund: Breed = {
         {
           id: "fci-finnish-lapphund-official-standard",
           role: "verified",
-          locator: "FCI CLASSIFICATION: Group 5 Spitz and Primitive types; Section 3.4 Nordic Watchdogs and Herders; Without working trial."
+          locator:
+            "FCI CLASSIFICATION: Group 5 Spitz and Primitive types; Section 3 Nordic Watchdogs and Herders; Without working trial.",
         },
         {
           id: "akc-finnish-lapphund-breed-profile",
           role: "verified",
-          locator: "AKC Herding Group."
+          locator: "AKC Herding Group.",
         },
         {
           id: "rkc-finnish-lapphund-breed-profile",
           role: "verified",
-          locator: "Royal Kennel Club Pastoral Group."
-        }
+          locator: "Royal Kennel Club Pastoral Group.",
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.breed_group (Herding).",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+      verifiedOn: "2026-12-16",
+      note: "User-facing group label phrased without prohibited registry or trial terminology.",
     },
 
     origin: {
@@ -467,16 +485,22 @@ export const finnish_lapphund: Breed = {
         {
           id: "fci-finnish-lapphund-official-standard",
           role: "verified",
-          locator: "ORIGIN: Finland; used by the Sámi people across northern Fennoscandia and Russia."
+          locator:
+            "ORIGIN: Finland; used by the Sámi people across northern Fennoscandia and Russia.",
         },
         {
           id: "fci-finnish-lapphund-nomenclature",
           role: "verified",
-          locator: "Country of origin of the breed: FINLAND."
-        }
+          locator: "Country of origin: Finland.",
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.origin (Lapland (Finland)).",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note: "Country (Finland) and Sámi Lapland heritage verified directly from FCI Standard No. 189 and Nomenclature No. 189."
+      verifiedOn: "2026-12-16",
+      note: "Finland origin and Sámi Lapland heritage verified from FCI Standard No. 189 and Nomenclature No. 189.",
     },
 
     overview: {
@@ -485,27 +509,34 @@ export const finnish_lapphund: Breed = {
         {
           id: "fci-finnish-lapphund-official-standard",
           role: "verified",
-          locator: "Sámi reindeer-herding/watching heritage, 1945 first standard, 1967 Lapponian Dog, 1970s stabilization, 1993 Finnish Lapponian Dog, smaller-than-medium sturdy slightly longer-than-tall build, erect/semi-erect ears (full drop DQ), profuse untrimmed double coat in all colours (base colour dominant), height 49 ±3 cm (males) / 44 ±3 cm (females)."
+          locator:
+            "Sámi reindeer-herding heritage, 1945 first standard, 1967 Lapponian Dog, 1970s stabilization, 1993 Suomenlapinkoira, build, ears, coat, colour, and height (49 ±3 cm / 44 ±3 cm).",
         },
         {
           id: "fci-finnish-lapphund-nomenclature",
           role: "verified",
-          locator: "Definitive FCI acceptance date: 1955-08-22; valid official standard 2016-09-30."
+          locator:
+            "FCI No. 189 official valid standard published 2016-10-12.",
         },
         {
           id: "kennelliitto-suomenlapinkoira-profile",
           role: "verified",
-          locator: "Weight (males 16–21 kg, females 13–16 kg), average lifespan 13 yr, open studbook (ER register), active herding on reindeer/sheep/cattle farms."
+          locator:
+            "Weight (16–21 kg males, 13–16 kg females), average 13-year lifespan, open studbook, active herding work.",
         },
         {
           id: "akc-finnish-lapphund-breed-profile",
           role: "verified",
-          locator: "AKC recognition 2011, lifespan 12–15 yr, empathetic friendly character, reindeer-dodging startle reflex."
-        }
+          locator: "AKC 2011 recognition, 12–15 year lifespan, startle reflex.",
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description and breed.history.",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "Synthesized in original prose from FCI Standard No. 189 & Nomenclature, Kennelliitto, RKC, AKC, SKK, and PetMD."
+      verifiedOn: "2026-12-16",
+      note: "Rewritten in original prose from FCI Standard No. 189, Kennelliitto, RKC, AKC, SKK, PetMD, and The Dog API.",
     },
 
     physical: {
@@ -514,17 +545,18 @@ export const finnish_lapphund: Breed = {
         {
           id: "fci-finnish-lapphund-official-standard",
           role: "verified",
-          locator: "Smaller-than-medium strongly built slightly longer-than-tall spitz (chest depth ~half height, muzzle slightly shorter than broad skull), domed forehead, scissor bite (overshot/undershot DQ), dark-brown oval friendly eyes, medium hair-lined very mobile erect or semi-erect ears (one of each accepted; full drop DQ), high-set plumed tail with optional J-hook (kinky DQ), oval furred paws, profuse long harsh double coat with male mane, all colours permitted (basic colour dominant), height 49 ±3 / 44 ±3 cm."
+          locator:
+            "Proportions, head, scissor bite, eyes, erect/semi-erect ears (full drop DQ), high-set plumed tail, oval furred paws, profuse harsh double coat with male mane, all colours permitted (base colour dominant), height 49 ±3 / 44 ±3 cm.",
         },
         {
           id: "kennelliitto-suomenlapinkoira-profile",
           role: "verified",
-          locator: "Corroborates untrimmed dirt-/snow-repellent double coat, 49±3 / 44±3 cm height, and 16–21 / 13–16 kg weight."
-        }
+          locator:
+            "Untrimmed dirt-repellent double coat, 49 ±3 / 44 ±3 cm height, 16–21 / 13–16 kg weight.",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "All anatomical proportions, disqualifications, coat/colour rules, and country-of-origin metric measurements follow FCI Standard No. 189 (2016) and Kennelliitto."
+      verifiedOn: "2026-12-16",
+      note: "Anatomical proportions, coat/colour rules, and metric measurements follow FCI Standard No. 189 and Kennelliitto.",
     },
 
     "physical.height": {
@@ -533,17 +565,22 @@ export const finnish_lapphund: Breed = {
         {
           id: "fci-finnish-lapphund-official-standard",
           role: "verified",
-          locator: "SIZE: Ideal height at the withers: males 49 cm and females 44 cm with a tolerance of ±3 cm (males 46–52 cm, females 41–47 cm)."
+          locator:
+            "SIZE: Ideal height at the withers: males 49 cm and females 44 cm with a tolerance of ±3 cm (46–52 cm males, 41–47 cm females).",
         },
         {
           id: "kennelliitto-suomenlapinkoira-profile",
           role: "verified",
-          locator: "Koko: Urokset 49 cm ±3 cm; Nartut 44 cm ±3 cm."
-        }
+          locator: "Koko: Urokset 49 cm ±3 cm; Nartut 44 cm ±3 cm.",
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.height.metric (46–53 cm males, 41–49 cm females).",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "Preserved verbatim in published whole-number unit of centimetres (males 46 to 52 cm, females 41 to 47 cm) from FCI Standard No. 189 and Kennelliitto without conversion."
+      verifiedOn: "2026-12-16",
+      note: "Follows FCI Standard No. 189 and Kennelliitto exact cm ranges (46–52 / 41–47 cm); The Dog API lists slightly higher upper limits (53 / 49 cm).",
     },
 
     "physical.weight": {
@@ -552,17 +589,21 @@ export const finnish_lapphund: Breed = {
         {
           id: "kennelliitto-suomenlapinkoira-profile",
           role: "verified",
-          locator: "Koko: Urokset 16–21 kg; Nartut 13–16 kg."
+          locator: "Koko: Urokset 16–21 kg; Nartut 13–16 kg.",
         },
         {
           id: "fci-finnish-lapphund-official-standard",
           role: "cited",
-          locator: "FCI Standard No. 189 specifies height only and omits numeric weight."
-        }
+          locator: "FCI Standard No. 189 specifies height only and omits numeric weight.",
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.weight.metric (15–24 kg unisex).",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "Preserved verbatim in published whole-number unit of kilograms (males 16 to 21 kg, females 13 to 16 kg) from country-of-origin Finnish Kennel Club (Kennelliitto) without conversion."
+      verifiedOn: "2026-12-16",
+      note: "Follows country-of-origin Kennelliitto sex-specific kg ranges (16–21 / 13–16 kg); The Dog API reports a broader unisex range (15–24 kg).",
     },
 
     "physical.lifespanYears": {
@@ -571,26 +612,31 @@ export const finnish_lapphund: Breed = {
         {
           id: "akc-finnish-lapphund-breed-profile",
           role: "verified",
-          locator: "Average sizes and life expectancy: Life Expectancy: 12-15 years."
+          locator: "Life Expectancy: 12–15 years.",
         },
         {
           id: "petmd-finnish-lapphund-2024",
           role: "verified",
-          locator: "Finnish Lapphund Health Issues: Average lifespan of 12–15 years."
+          locator: "Average lifespan of 12–15 years.",
         },
         {
           id: "skk-finsk-lapphund-profile",
           role: "verified",
-          locator: "Notes a lifespan of 12–15 years is not uncommon."
+          locator: "Lifespan of 12–15 years is not uncommon.",
         },
         {
           id: "kennelliitto-suomenlapinkoira-profile",
           role: "cited",
-          locator: "Keskimääräinen elinikä: 13 vuotta (average 13 years)."
-        }
+          locator: "Average lifespan: 13 years.",
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.life_span (12–15 years).",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note: "Verified across AKC, PetMD, and SKK (12–15 years), corroborated by Kennelliitto (13-year average) and RKC ('Over 12 years')."
+      verifiedOn: "2026-12-16",
+      note: "Verified across AKC, PetMD, SKK, and The Dog API (12–15 years), corroborated by Kennelliitto (13-year average) and RKC (over 12 years).",
     },
 
     "physical.sheddingLevel": {
@@ -599,16 +645,16 @@ export const finnish_lapphund: Breed = {
         {
           id: "skk-finsk-lapphund-profile",
           role: "verified",
-          locator: "Skötsel: Heavy twice-yearly shedding requiring extra brushing during moults."
+          locator: "Skötsel: Heavy shedding twice per year requiring extra brushing.",
         },
         {
           id: "petmd-finnish-lapphund-2024",
           role: "verified",
-          locator: "Grooming Guide: Thick double coat produces abundant fur especially during spring and fall blows."
-        }
+          locator: "Thick double coat sheds heavily in spring and fall.",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note: null
+      verifiedOn: "2026-12-16",
+      note: null,
     },
 
     "physical.droolingLevel": {
@@ -617,11 +663,11 @@ export const finnish_lapphund: Breed = {
         {
           id: "fci-finnish-lapphund-official-standard",
           role: "verified",
-          locator: "Lips: Tight; Skin: Tight, without wrinkles."
-        }
+          locator: "Lips: Tight; Skin: Tight, without wrinkles.",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note: "Tight lips and wrinkle-free skin keep everyday drooling minimal."
+      verifiedOn: "2026-12-16",
+      note: "Tight lips and wrinkle-free facial skin keep everyday drooling minimal.",
     },
 
     "temperament.traits": {
@@ -630,26 +676,33 @@ export const finnish_lapphund: Breed = {
         {
           id: "fci-finnish-lapphund-official-standard",
           role: "verified",
-          locator: "BEHAVIOUR AND TEMPERAMENT: Intelligent, courageous, calm and docile; friendly and faithful; aggressive or overly shy disqualified."
+          locator:
+            "BEHAVIOUR AND TEMPERAMENT: Intelligent, courageous, calm and docile; friendly and faithful.",
         },
         {
           id: "kennelliitto-suomenlapinkoira-profile",
           role: "verified",
-          locator: "Intelligent, brave, cheerful, active, eager to learn, friendly, faithful, calm indoors; watches territory by barking; quick learners who weigh whether rewards are worthwhile."
+          locator:
+            "Intelligent, brave, cheerful, eager to learn, friendly, faithful, calm indoors; vocal territory watchdog.",
         },
         {
           id: "skk-finsk-lapphund-profile",
           role: "verified",
-          locator: "Late maturing, calm herd-controlling stability, varied vocalizations beyond barking, affectionate flock dog."
+          locator: "Late maturing, calm stability, varied vocalizations.",
         },
         {
           id: "petmd-finnish-lapphund-2024",
           role: "verified",
-          locator: "Highly accomplished barker, cuddly, gentle with kids and dogs, craves companionship."
-        }
+          locator: "Accomplished barker, affectionate, gentle with children and dogs.",
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.temperament (Friendly, alert, intelligent, calm, courageous, loyal, adaptable).",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note: null
+      verifiedOn: "2026-12-16",
+      note: null,
     },
 
     "temperament.scores": {
@@ -658,17 +711,16 @@ export const finnish_lapphund: Breed = {
         {
           id: "kennelliitto-suomenlapinkoira-profile",
           role: "cited",
-          locator: "Friendly with family/children/strangers, vocal watchdog barking, independent evaluation of rewards"
+          locator: "Family friendliness, vocal barking, independent evaluation of rewards.",
         },
         {
           id: "petmd-finnish-lapphund-2024",
           role: "cited",
-          locator: "Maximum barking/vocalization, affectionate family/child friendliness, moderate-high daily exercise"
-        }
+          locator: "High vocalization, high family affection, moderate-high exercise.",
+        },
       ],
       verifiedOn: null,
-      note:
-        "Editorial 1–5 estimates reflecting maximum family/child affection and vocal barking, friendly sociability, moderate-high activity, and cooperative intelligence."
+      note: "Editorial 1–5 scores synthesising official breed profiles.",
     },
 
     care: {
@@ -677,17 +729,16 @@ export const finnish_lapphund: Breed = {
         {
           id: "kennelliitto-suomenlapinkoira-profile",
           role: "cited",
-          locator: "1–2 hours daily exercise, untrimmed dirt-repellent coat (avoid over-bathing; neutered coats mat more easily), rally/agility/nosework/herding"
+          locator: "Daily exercise, untrimmed dirt-repellent coat care, dog sports.",
         },
         {
           id: "petmd-finnish-lapphund-2024",
           role: "cited",
-          locator: "60–90 min exercise, weekly brushing (daily in spring/fall), leash/fenced yard, detached home preferred due to barking, positive training"
-        }
+          locator: "60–90 min exercise, weekly brushing, detached home preference, positive training.",
+        },
       ],
       verifiedOn: null,
-      note:
-        "General Nordic herding-spitz care balancing daily outdoor walks and vocal-manner training with untrimmed double-coat de-shedding."
+      note: "General care guidance tailored to Nordic herding spitz needs.",
     },
 
     "care.exercise.level": {
@@ -696,21 +747,21 @@ export const finnish_lapphund: Breed = {
         {
           id: "kennelliitto-suomenlapinkoira-profile",
           role: "verified",
-          locator: "Liikunta: Usually 1–2 hours of daily exercise suitable; loves hiking, nosework, rally, agility, and herding."
+          locator: "Liikunta: 1–2 hours of daily activity suitable.",
         },
         {
           id: "petmd-finnish-lapphund-2024",
           role: "verified",
-          locator: "Moderate daily exercise requirement (~60–90 minutes/day)."
+          locator: "Moderate daily exercise requirement (~60–90 minutes/day).",
         },
         {
           id: "rkc-finnish-lapphund-breed-profile",
           role: "cited",
-          locator: "Exercise: Up to 1 hour per day minimum baseline."
-        }
+          locator: "Exercise: Up to 1 hour per day baseline.",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note: null
+      verifiedOn: "2026-12-16",
+      note: null,
     },
 
     "care.exercise.minutesPerDay": {
@@ -719,16 +770,16 @@ export const finnish_lapphund: Breed = {
         {
           id: "petmd-finnish-lapphund-2024",
           role: "verified",
-          locator: "Caring for a Finnish Lapphund: Explicitly states about 60–90 minutes of exercise every day."
+          locator: "Daily exercise guidance: 60–90 minutes per day.",
         },
         {
           id: "kennelliitto-suomenlapinkoira-profile",
           role: "cited",
-          locator: "1–2 hours daily exercise guidance."
-        }
+          locator: "1–2 hours daily exercise guidance.",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note: "Directly grounded in veterinarian-reviewed PetMD (60–90 min/day) and Kennelliitto (1–2 hr/day)."
+      verifiedOn: "2026-12-16",
+      note: "Grounded in PetMD (60–90 min/day) and Kennelliitto (1–2 hr/day).",
     },
 
     "care.livingEnvironment.apartmentSuitable": {
@@ -737,16 +788,16 @@ export const finnish_lapphund: Breed = {
         {
           id: "petmd-finnish-lapphund-2024",
           role: "verified",
-          locator: "Explicitly notes barking and companionship needs make a detached home preferable and not ideal for shared-wall apartment dwellers."
+          locator: "Notes barking makes detached homes preferable over shared-wall apartments.",
         },
         {
           id: "rkc-finnish-lapphund-breed-profile",
           role: "verified",
-          locator: "Size of home: Small house; Size of garden: Small/ medium garden."
-        }
+          locator: "Size of home: Small house; Size of garden: Small/medium garden.",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note: null
+      verifiedOn: "2026-12-16",
+      note: null,
     },
 
     "care.livingEnvironment.houseWithYardSuitable": {
@@ -755,16 +806,16 @@ export const finnish_lapphund: Breed = {
         {
           id: "rkc-finnish-lapphund-breed-profile",
           role: "verified",
-          locator: "Small house with small/medium garden recommended."
+          locator: "Small house with small/medium garden.",
         },
         {
           id: "petmd-finnish-lapphund-2024",
           role: "verified",
-          locator: "Detached home with securely fenced yard recommended."
-        }
+          locator: "Detached home with securely fenced yard recommended.",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note: null
+      verifiedOn: "2026-12-16",
+      note: null,
     },
 
     "care.livingEnvironment.climates": {
@@ -773,16 +824,16 @@ export const finnish_lapphund: Breed = {
         {
           id: "fci-finnish-lapphund-official-standard",
           role: "verified",
-          locator: "Arctic Finnish Lapland origin; profuse weatherproof double coat and fur-insulated paws."
+          locator: "Arctic Lapland origin; dense weatherproof double coat and fur-insulated paws.",
         },
         {
           id: "kennelliitto-suomenlapinkoira-profile",
           role: "verified",
-          locator: "Thrives in frost and rain; shift walks to cool mornings/evenings during summer heatwaves."
-        }
+          locator: "Thrives in frost and rain; shift walks to cool hours during summer heat.",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note: null
+      verifiedOn: "2026-12-16",
+      note: null,
     },
 
     "care.livingEnvironment.aloneTimeTolerance": {
@@ -791,16 +842,16 @@ export const finnish_lapphund: Breed = {
         {
           id: "petmd-finnish-lapphund-2024",
           role: "verified",
-          locator: "Behavior: Craves companionship; bored/lonely Lappies readily bark excessively, chew, or dig."
+          locator: "Craves companionship; lonely dogs readily bark excessively, chew, or dig.",
         },
         {
           id: "akc-finnish-lapphund-breed-profile",
           role: "verified",
-          locator: "Craves companionship and becomes miserable when neglected."
-        }
+          locator: "People-oriented breed needing abundant human companionship.",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note: null
+      verifiedOn: "2026-12-16",
+      note: null,
     },
 
     nutrition: {
@@ -809,11 +860,12 @@ export const finnish_lapphund: Breed = {
         {
           id: "petmd-finnish-lapphund-2024",
           role: "verified",
-          locator: "What To Feed: Life-stage complete balanced diet, twice-daily adult meals (3 puppy meals), treats <=10% of daily calories, body-condition monitoring under dense coat."
-        }
+          locator:
+            "Life-stage complete balanced diet, twice-daily adult meals (three puppy meals), treats <=10% of daily calories, lean weight monitoring.",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note: "Directly grounded in veterinarian-reviewed PetMD feeding guidance."
+      verifiedOn: "2026-12-16",
+      note: "Grounded in veterinary-reviewed PetMD nutrition guidance.",
     },
 
     "nutrition.feedingFrequency": {
@@ -822,11 +874,11 @@ export const finnish_lapphund: Breed = {
         {
           id: "petmd-finnish-lapphund-2024",
           role: "verified",
-          locator: "How To Feed: Adults two meals/day (morning & evening); puppies three meals/day."
-        }
+          locator: "Adults fed twice daily; puppies three times daily.",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note: "Directly grounded in veterinarian-reviewed PetMD feeding schedule."
+      verifiedOn: "2026-12-16",
+      note: null,
     },
 
     "health.overview": {
@@ -835,37 +887,42 @@ export const finnish_lapphund: Breed = {
         {
           id: "kennelliitto-suomenlapinkoira-profile",
           role: "verified",
-          locator: "Mandatory Finnish PEVISA (hip dysplasia [grade C only with A or BLUP >=101], elbow dysplasia, eye exam <=24 mo, min breeding age 22 mo, 50-offspring cap [max 20 under age 5], open ER studbook), recommended LTV/VA/SP spine, patella, gonioscopy, cardiac, shoulder, prcd-PRA, and Pompe tests; public epilepsy/autoimmune risk scores; cataracts #1 eye disease; allergies, hypothyroidism, Addison's, epilepsy."
+          locator:
+            "PEVISA hip/elbow/eye rules, cataracts #1 eye disease, prcd-PRA, Pompe, epilepsy/autoimmune risk scores, open studbook.",
         },
         {
           id: "pmc-seppala-2013-lapphund-gaa-pompe",
           role: "verified",
-          locator: "PLoS One 2013 (PMC3573005, PMID 23457621): Autosomal-recessive GAA c.2237G>A (p.W746*) nonsense mutation causing fatal canine Pompe disease (GSD II) in Finnish & Swedish Lapphunds (4/7 affected littermates; 5/95 healthy Finnish Lapphunds carriers [~5.3%]; onset ~7 mo, fatal <2 yr)."
+          locator:
+            "PLoS One 2013 (PMC3573005, PMID 23457621): GAA c.2237G>A autosomal-recessive Pompe disease (GSD II) in Finnish and Swedish Lapphunds (~5% carrier rate in 95 Finnish Lapphunds).",
         },
         {
           id: "lappalaiskoirat-hereditary-diseases-appendix-2025",
           role: "verified",
-          locator: "Official 2025 Lapphund Club of Finland hereditary disease guide detailing cataracts, prcd-PRA, RD, PHTVL/PHPV, PPM, glaucoma, HD, ED, patellas, spondylosis, LTV, VA, OC, epilepsy, hypothyroidism, Addison's, Pompe, DM, and public Lappalaiskoiratietokanta disease risk scores."
+          locator:
+            "2025 hereditary disease guide covering cataracts, prcd-PRA, RD, PPM, glaucoma, HD/ED/patellas/LTV/VA/spondylosis, epilepsy, hypothyroidism, Addison's, Pompe, and DM.",
         },
         {
           id: "akc-polish-lowland-sheepdog-health-testing",
           role: "verified",
-          locator: "Finnish Lapphund National Breed Club recommended tests: Patella, Hip, Elbow, Ophthalmologist, Pompe (GSD II) DNA, DM DNA, prcd-PRA DNA."
+          locator:
+            "Finnish Lapphund recommended tests: Patella, Hip, Elbow, Ophthalmologist, Pompe (GSD II) DNA, DM DNA, prcd-PRA DNA.",
         },
         {
           id: "rkc-finnish-lapphund-breed-profile",
           role: "verified",
-          locator: "Good Practice: Prioritising genetic diversity, prcd-PRA DNA test; Best Practice: GSDII (Pompe) DNA test, Elbow, Eye, and Hip schemes; Breed Watch Category 1."
+          locator:
+            "Good Practice: prcd-PRA DNA; Best Practice: GSDII (Pompe) DNA, Elbow, Eye, and Hip schemes; Breed Watch Category 1.",
         },
         {
           id: "pmc-clark-2023-prcd-pra-global-frequencies",
           role: "verified",
-          locator: "Genes 2023 (PMC10671078): Global prcd-PRA PRCD c.5G>A testing trends across 86,667 dogs confirming continued need for DNA testing."
-        }
+          locator:
+            "Genes 2023 (PMC10671078): Global prcd-PRA PRCD c.5G>A testing across 86,667 dogs.",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "Synthesizes Kennelliitto PEVISA, Lappalaiskoirat ry (2025), Seppälä et al. (2013) GAA Pompe, Clark et al. (2023) prcd-PRA, AKC Herding Group, RKC Good/Best Practice, and PetMD without naming clubs or registries in user-facing prose."
+      verifiedOn: "2026-12-16",
+      note: "Synthesises Kennelliitto, Lappalaiskoirat ry (2025), Seppälä et al. (2013), Clark et al. (2023), AKC Herding Group, RKC, and PetMD.",
     },
 
     "health.commonConditions": {
@@ -874,27 +931,28 @@ export const finnish_lapphund: Breed = {
         {
           id: "kennelliitto-suomenlapinkoira-profile",
           role: "verified",
-          locator: "Hip/elbow dysplasia, hereditary cataracts, prcd-PRA, Pompe disease, epilepsy, hypothyroidism, Addison's disease, allergies/atopy"
+          locator:
+            "Hip/elbow dysplasia, cataracts, prcd-PRA, Pompe disease, epilepsy, hypothyroidism, Addison's disease, allergies.",
         },
         {
           id: "pmc-seppala-2013-lapphund-gaa-pompe",
           role: "verified",
-          locator: "GAA c.2237G>A fatal juvenile Pompe disease (GSD II; ~5.3% carrier rate in 95 Finnish Lapphunds)"
+          locator: "GAA c.2237G>A fatal juvenile Pompe disease (GSD II).",
         },
         {
           id: "lappalaiskoirat-hereditary-diseases-appendix-2025",
           role: "verified",
-          locator: "Cataracts, prcd-PRA, RD, PPM, glaucoma, HD/ED/patellas/LTV/VA/spondylosis, epilepsy, hypothyroidism, Addison's, Pompe, DM"
+          locator:
+            "Cataracts, prcd-PRA, RD, PPM, glaucoma, HD/ED/patellas/LTV/VA/spondylosis, epilepsy, hypothyroidism, Addison's, Pompe, DM.",
         },
         {
           id: "akc-polish-lowland-sheepdog-health-testing",
           role: "verified",
-          locator: "Patella, Hip, Elbow, Eye, Pompe, DM, prcd-PRA"
-        }
+          locator: "Patella, Hip, Elbow, Eye, Pompe, DM, prcd-PRA.",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "Stratifies DNA-testable prcd-PRA, Pompe disease, and DM alongside cataracts, hip/elbow/patella orthopaedics, epilepsy, and autoimmune/endocrine monitoring."
+      verifiedOn: "2026-12-16",
+      note: "Distinguishes scientifically established genetic/orthopaedic conditions from isolated reports and screening priorities.",
     },
 
     "health.preventiveCare": {
@@ -903,21 +961,21 @@ export const finnish_lapphund: Breed = {
         {
           id: "kennelliitto-suomenlapinkoira-profile",
           role: "cited",
-          locator: "PEVISA clearances, public risk scores, cool-hour summer exercise, untrimmed coat brushing"
+          locator: "PEVISA clearances, family risk scores, cool-hour summer walks, untrimmed coat care.",
         },
         {
           id: "akc-polish-lowland-sheepdog-health-testing",
           role: "cited",
-          locator: "Patella, Hip, Elbow, Eye, Pompe, DM, prcd-PRA clearances"
+          locator: "Patella, Hip, Elbow, Eye, Pompe, DM, prcd-PRA clearances.",
         },
         {
           id: "petmd-finnish-lapphund-2024",
           role: "cited",
-          locator: "Weekly brushing, lean weight management, eye/ear monitoring"
-        }
+          locator: "Weekly brushing, lean weight management, eye and ear checks.",
+        },
       ],
       verifiedOn: null,
-      note: "General preventive veterinary care protocol tailored to Finnish Lapphunds."
+      note: "General preventive veterinary care guidance tailored to Finnish Lapphunds.",
     },
 
     "health.recommendedScreenings": {
@@ -926,22 +984,24 @@ export const finnish_lapphund: Breed = {
         {
           id: "akc-polish-lowland-sheepdog-health-testing",
           role: "verified",
-          locator: "Recommended Health Tests: Patella Evaluation, Hip Evaluation, Elbow Evaluation, Ophthalmologist Evaluation, Pompe Disease (GSD II) DNA, DM DNA, prcd-PRA DNA."
+          locator:
+            "Patella, Hip, Elbow, Ophthalmologist, Pompe Disease (GSD II) DNA, DM DNA, prcd-PRA DNA.",
         },
         {
           id: "rkc-finnish-lapphund-breed-profile",
           role: "verified",
-          locator: "Good Practice: Prioritising genetic diversity, prcd-PRA DNA; Best Practice: GSDII (Pompe) DNA, Elbow, Eye, and Hip schemes."
+          locator:
+            "prcd-PRA DNA, GSDII (Pompe) DNA, Elbow, Eye, and Hip schemes.",
         },
         {
           id: "kennelliitto-suomenlapinkoira-profile",
           role: "verified",
-          locator: "Mandatory Finnish PEVISA: Hip, Elbow, and Eye exam (<=24 mo); recommended LTV/VA/SP spine, patella, gonioscopy, cardiac, shoulder, prcd-PRA, and Pompe."
-        }
+          locator:
+            "Mandatory PEVISA Hip, Elbow, and Eye exam (<=24 mo); optional LTV/VA/SP spine, patella, gonioscopy, cardiac, shoulder, prcd-PRA, and Pompe.",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "Summarizes Finnish PEVISA, AKC Herding Group, and RKC Good/Best Practice pre-breeding frameworks without naming clubs or registries in user-facing prose."
+      verifiedOn: "2026-12-16",
+      note: "Summarises Finnish, North American, and British pre-breeding health testing frameworks.",
     },
 
     "health.dentalCare": {
@@ -950,11 +1010,11 @@ export const finnish_lapphund: Breed = {
         {
           id: "fci-finnish-lapphund-official-standard",
           role: "cited",
-          locator: "Strong jaws with scissor bite."
-        }
+          locator: "Strong jaws with scissor bite.",
+        },
       ],
       verifiedOn: null,
-      note: "Standard home and veterinary dental hygiene guidelines."
+      note: "General canine dental hygiene guidance.",
     },
 
     "health.earCare": {
@@ -963,16 +1023,16 @@ export const finnish_lapphund: Breed = {
         {
           id: "petmd-finnish-lapphund-2024",
           role: "verified",
-          locator: "Ear Care: Check periodically for redness, odour, itchiness, or head shaking; follow vet cleaning advice."
+          locator: "Periodic ear checks for redness, wax, or odour.",
         },
         {
           id: "fci-finnish-lapphund-official-standard",
           role: "cited",
-          locator: "Hair-lined erect or semi-erect triangular ears."
-        }
+          locator: "Hair-lined erect or semi-erect triangular ears.",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note: "Directly grounded in veterinarian-reviewed PetMD ear care guidance."
+      verifiedOn: "2026-12-16",
+      note: null,
     },
 
     "health.skinCare": {
@@ -981,21 +1041,22 @@ export const finnish_lapphund: Breed = {
         {
           id: "kennelliitto-suomenlapinkoira-profile",
           role: "verified",
-          locator: "Turkin hoito: Regular brushing/combing especially during moults; rinse mud rather than over-bathing; never scissor-trim; neutered coats mat more easily."
+          locator:
+            "Regular combing especially during moults; rinse mud rather than over-bathing; never scissor-trim; neutered coats mat more easily.",
         },
         {
           id: "skk-finsk-lapphund-profile",
           role: "verified",
-          locator: "Avoid bathing too often because it softens the dirt-repellent outer coat."
+          locator: "Avoid bathing too often so the dirt-repellent outer coat stays harsh.",
         },
         {
           id: "petmd-finnish-lapphund-2024",
           role: "verified",
-          locator: "Weekly brushing (daily in spring/fall), check behind ears and under legs for mats."
-        }
+          locator: "Weekly brushing (daily in spring/fall); check behind ears and under legs.",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note: "Directly grounded in Kennelliitto, SKK, and PetMD coat/skin guidance."
+      verifiedOn: "2026-12-16",
+      note: null,
     },
 
     suitability: {
@@ -1004,17 +1065,16 @@ export const finnish_lapphund: Breed = {
         {
           id: "kennelliitto-suomenlapinkoira-profile",
           role: "cited",
-          locator: "Suitable for first-time owners and families with children; 1–2 hr exercise; vocal watchdog"
+          locator: "Family-friendly and suitable for committed first-time owners; 1–2 hr exercise; vocal watchdog.",
         },
         {
           id: "petmd-finnish-lapphund-2024",
           role: "cited",
-          locator: "Detached home preferred over apartments due to frequent barking; heavy seasonal shedding; high companionship need"
-        }
+          locator: "Detached home preferred due to barking; heavy seasonal shedding; high companionship need.",
+        },
       ],
       verifiedOn: null,
-      note:
-        "Editorial suitability evaluations balancing sweet family empathy and first-time-owner friendliness against frequent barking, seasonal shedding, and daily companionship needs."
+      note: "Editorial suitability assessment balancing family warmth against vocal nature and seasonal shedding.",
     },
 
     funFacts: {
@@ -1023,31 +1083,31 @@ export const finnish_lapphund: Breed = {
         {
           id: "akc-finnish-lapphund-breed-profile",
           role: "verified",
-          locator: "Distinctive 'startle reflex' evolved from centuries of dodging ornery reindeer antlers."
+          locator: "Quick startle reflex shaped by working around reindeer antlers.",
         },
         {
           id: "kennelliitto-suomenlapinkoira-profile",
           role: "verified",
-          locator: "Open Finnish studbook (ER register) accepting indigenous northern Lapphunds; dirt- and snow-repellent untrimmed double coat."
+          locator: "Open Finnish studbook and dirt-repellent untrimmed double coat.",
         },
         {
           id: "fci-finnish-lapphund-official-standard",
           role: "verified",
-          locator: "Explicitly accepts one erect ear and one semi-erect ear without penalty."
+          locator: "One erect ear and one semi-erect ear accepted equally.",
         },
         {
           id: "skk-finsk-lapphund-profile",
           role: "verified",
-          locator: "Over-bathing discouraged because it softens the dirt-repellent outer guard hair."
+          locator: "Over-bathing discouraged because it softens the dirt-repellent outer hair.",
         },
         {
           id: "pmc-seppala-2013-lapphund-gaa-pompe",
           role: "verified",
-          locator: "2013 discovery of GAA c.2237G>A nonsense mutation identical to human infantile Pompe disease, solving a 40-year canine mystery."
-        }
+          locator: "2013 discovery of GAA c.2237G>A mutation identical to human infantile Pompe disease.",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note: "Verified behavioural, breeding-policy, anatomical, coat-science, and canine-genomics facts."
+      verifiedOn: "2026-12-16",
+      note: null,
     },
 
     faq: {
@@ -1056,34 +1116,33 @@ export const finnish_lapphund: Breed = {
         {
           id: "fci-finnish-lapphund-official-standard",
           role: "verified",
-          locator: "Finnish Sámi origin, height (46–52 / 41–47 cm), all colours permitted, untrimmed double coat"
+          locator: "Finnish Sámi origin, height (46–52 / 41–47 cm), all colours permitted, untrimmed coat.",
         },
         {
           id: "kennelliitto-suomenlapinkoira-profile",
           role: "verified",
-          locator: "Weight (16–21 / 13–16 kg), average 13-yr lifespan, first-time/family suitability, PEVISA"
+          locator: "Weight (16–21 / 13–16 kg), average 13-yr lifespan, family suitability.",
         },
         {
           id: "petmd-finnish-lapphund-2024",
           role: "verified",
-          locator: "Lifespan (12–15 yr), vocal barking & detached-home fit, 60–90 min exercise, weekly/seasonal coat brushing"
+          locator: "Lifespan (12–15 yr), vocal barking, detached-home fit, 60–90 min exercise.",
         },
         {
           id: "pmc-seppala-2013-lapphund-gaa-pompe",
           role: "verified",
-          locator: "Pompe disease (GSD II; GAA)"
+          locator: "Pompe disease (GSD II; GAA).",
         },
         {
           id: "akc-polish-lowland-sheepdog-health-testing",
           role: "verified",
-          locator: "prcd-PRA, Pompe, DM, hip, elbow, patella, eye screenings"
-        }
+          locator: "prcd-PRA, Pompe, DM, hip, elbow, patella, eye screenings.",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "FAQ answers synthesize FCI Standard No. 189, Kennelliitto, Lappalaiskoirat ry (2025), RKC, AKC, SKK, PetMD, and Seppälä et al. (2013) without naming clubs or registries in user-facing prose."
-    }
+      verifiedOn: "2026-12-16",
+      note: null,
+    },
   },
 
-  updatedOn: "2026-12-14"
+  updatedOn: "2026-12-16",
 };

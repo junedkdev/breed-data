@@ -13,12 +13,12 @@ export const french_bulldog: Breed = {
   ],
 
   group:
-    "Companion and Toy Dogs; Section 11 — Small Molossian Dogs (without working trial; also classified in the Non-Sporting and Utility groups)",
+    "Companion and Toy Dogs (also placed in the Non-Sporting and Utility groups)",
 
   origin: {
     country: "France",
     region:
-      "Paris and northern France (evolved from 1850s English Toy Bulldogs brought by Nottingham lace makers)"
+      "Paris and northern France (developed from 1850s English Toy Bulldogs brought across the Channel by Nottingham lace workers)"
   },
 
   images: [
@@ -27,7 +27,7 @@ export const french_bulldog: Breed = {
       sourcePage: "https://commons.wikimedia.org/wiki/File:French_Bulldog.JPG",
       title: "French Bulldog.JPG",
       description:
-        "An adult brindle-and-white French Bulldog outdoors displaying its compact muscular small-molossian build, trademark upright rounded 'bat ears', broad square head, short smooth glossy coat, and lively friendly expression.",
+        "Adult brindle-and-white French Bulldog outdoors showing its compact, muscular build, signature upright rounded bat ears, broad square head, glossy short coat, and bright expression.",
       creator: "Delimata",
       uploader: "Delimata",
       capturedOn: "2010-05-10",
@@ -38,7 +38,7 @@ export const french_bulldog: Breed = {
       attribution:
         "Photo by Delimata, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:French_Bulldog.JPG. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-14"
+      metadataCheckedOn: "2026-12-16"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/French_Bulldog_Male.jpg",
@@ -46,7 +46,7 @@ export const french_bulldog: Breed = {
         "https://commons.wikimedia.org/wiki/File:French_Bulldog_Male.jpg",
       title: "French Bulldog Male.jpg",
       description:
-        "An adult male French Bulldog highlighting its sturdy bone, broad forechest, wide-set straight forelegs, rounded cat-like feet, broad square head with symmetrical brow wrinkles, and erect forward-facing bat ears.",
+        "Adult male French Bulldog displaying heavy bone, a wide deep chest, straight wide-set forelegs, compact feet, balanced brow wrinkles, and erect forward-facing bat ears.",
       creator: "TunedAutomotive",
       uploader: "TunedAutomotive",
       capturedOn: "2021-02-18",
@@ -57,7 +57,7 @@ export const french_bulldog: Breed = {
       attribution:
         "Photo by TunedAutomotive, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:French_Bulldog_Male.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-14"
+      metadataCheckedOn: "2026-12-16"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/French_bulldog_(7982288518).jpg",
@@ -65,7 +65,7 @@ export const french_bulldog: Breed = {
         "https://commons.wikimedia.org/wiki/File:French_bulldog_(7982288518).jpg",
       title: "French bulldog (7982288518).jpg",
       description:
-        "Close portrait of a French Bulldog showcasing its dark round low-set eyes, pronounced stop, short broad muzzle with black lips covering the teeth, black nose, and fine-textured soft erect bat ears.",
+        "Close head study of a French Bulldog showing dark round low-set eyes, a deep stop, a short broad muzzle with black lips covering the teeth, a wide black nose, and soft upright bat ears.",
       creator: "gomagoti (Sarah Ahmed)",
       uploader: "Томасина (transferred from Flickr)",
       capturedOn: "2012-09-09",
@@ -76,27 +76,27 @@ export const french_bulldog: Breed = {
       attribution:
         "Photo by gomagoti (Sarah Ahmed), via Flickr / Wikimedia Commons, CC BY-SA 2.0. Source: https://commons.wikimedia.org/wiki/File:French_bulldog_(7982288518).jpg. License: https://creativecommons.org/licenses/by-sa/2.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-14"
+      metadataCheckedOn: "2026-12-16"
     }
   ],
 
   overview: {
     summary:
-      "The clownish, bat-eared darling of modern city life—a compact, heavily muscled small molosser standing 24 to 35 cm tall and weighing 8 to 14 kg, celebrated for its quiet apartment manners, affectionate charm, smooth easy-care coat, and hilarious playfulness, yet burdened by severe brachycephalic airway, spinal, skin, and birthing health risks.",
+      "A compact, muscular small molosser standing 24 to 35 cm tall and weighing 8 to 14 kg, instantly recognised by its upright rounded bat ears, quiet apartment manners, smooth low-fuss coat, and playful charm—paired with major brachycephalic airway, spinal, skin, and whelping health risks.",
 
     description:
-      "The French Bulldog (*Bouledogue Français*, affectionately called 'Frenchie') is a sturdy, compact, surprisingly muscular small molosser instantly recognized anywhere by its broad square head, upright rounded 'bat ears,' and gentle roach-back topline rising smoothly from behind the shoulders toward the arched loin. Standing 27 to 35 cm at the withers and weighing 9 to 14 kg in males, and 24 to 32 cm and 8 to 13 kg in females (with a ±1 cm height tolerance and +500 g weight allowance internationally), it pairs a broad, deep, barrel-ribbed chest and wide-set short straight forelegs with slightly longer muscular hindlegs and a naturally short, low-set tail (ideally long enough to cover the anus; taillessness or ingrown tails are disqualifying). Its square head features a flat skull between the ears, domed forehead, pronounced stop, symmetrical facial folds without excess, a short upturned black nose whose nostrils must remain well-opened for normal nasal breathing (closed nostrils and respiratory distress are disqualifying), thick black lips meeting cleanly to hide the slightly undershot teeth and tongue, and low-set round dark eyes showing no white when looking forward. Clothed in a close, glossy, soft, undercoat-free smooth coat strictly in fawn, brindle, or pied (solid black, black-and-tan, blue/dilute, chocolate/liver, merle, and long/fluffy coats are non-standard and disqualifying across international and major national rings), the French Bulldog is a quiet, deeply devoted, adaptable companion—yet prospective owners must prepare seriously for heat intolerance, inability to swim safely, and major conformational health screenings including BOAS respiratory grading, spinal/IVDD awareness, eye, hip, elbow, patella, and cardiac testing.",
+      "The French Bulldog (also known as the *Bouledogue Français* or 'Frenchie') is a sturdy, heavily boned small molosser marked by a broad square head, erect rounded 'bat ears,' and a gentle roach back that rises smoothly from behind the shoulders over a short, arched loin. Males measure 27 to 35 cm at the shoulder and weigh 9 to 14 kg, while females measure 24 to 32 cm and weigh 8 to 13 kg (with a 1 cm height allowance and a 500 g weight margin for balanced dogs). Its compact frame pairs a deep, barrel-ribbed chest and short, wide-set straight forelegs with slightly longer, muscular hindquarters and a naturally short, low-set tail long enough to cover the anus; taillessness and ingrown tails are serious structural faults. The square head carries a flat skull between the ears, a lightly domed forehead, a pronounced stop, and neat facial folds without excess. Its short, upturned black nose must have visibly open nostrils that allow free nasal breathing—pinched nostrils and laboured breathing are unacceptable—while thick black lips meet cleanly to conceal the slightly undershot teeth and tongue, and low-set round dark eyes show no white when looking straight ahead. Wearing a fine, glossy, single-layered short coat in fawn, brindle, or pied (long or fluffy coats and unrecognised hues such as solid black, black-and-tan, blue, chocolate/liver, or merle are outside accepted breed lines), the French Bulldog is a quiet, affectionate, adaptable indoor companion. Prospective owners must still plan carefully for heat sensitivity, an inability to swim safely, and thorough pre-breeding health checks covering airway grading, spinal risk, eyes, hips, elbows, patellas, and heart function.",
 
     history:
-      "Despite its Parisian name, the French Bulldog shares Anglo-French heritage: during the 1850s Industrial Revolution, displaced lace makers from Nottingham, England emigrated to northern France bringing along miniature 'Toy Bulldogs.' Crossed locally in France with small ratting terriers and short-faced companions, the breed evolved over three decades in the working-class quarters of Paris—beloved by market porters (*les forts des Halles*), butchers, and coachmen—before captivating Parisian high society and artists such as Edgar Degas and Henri de Toulouse-Lautrec. Its first dedicated society formed in Paris in 1880, its first registration dates to 1885, its first exhibition appearance occurred in 1887, and 1898 brought both France's first written standard and American recognition; England recognized the breed in 1906 (after its 1902 club founding), and definitive international recognition followed in November 1954. Surging dramatically in twenty-first-century urban popularity—climbing to #1 in US registrations and exploding across Europe—the breed now stands at the forefront of global veterinary advocacy urging moderation of extreme flat-faced conformation.",
+      "Although named for Paris, the French Bulldog grew out of shared English and French roots. In the 1850s, lace workers leaving Nottingham during the Industrial Revolution moved to northern France with miniature 'Toy Bulldogs.' Bred locally with small French ratters and short-faced companions, the type took shape across working-class neighbourhoods of Paris over the next thirty years—favoured by market porters (*les forts des Halles*), butchers, and coachmen—before winning over Parisian society and painters such as Edgar Degas and Henri de Toulouse-Lautrec. Its first dedicated breed club opened in Paris in 1880, its earliest studbook record dates to 1885, its first public appearance followed in 1887, and 1898 brought both France's first formal breed description and official American recognition. Britain recognised the breed in 1906 following a 1902 club founding, and full international recognition was granted in November 1954. Rising rapidly in twenty-first-century cities to become the top-ranked companion breed in the United States and a favourite across Europe, the French Bulldog now sits at the centre of veterinary campaigns promoting healthier, more moderate facial and body anatomy.",
 
     originalPurpose:
-      "Nineteenth-century Anglo-French miniature ratting bulldog and cherished Parisian working-class and bohemian urban companion.",
+      "Nineteenth-century Anglo-French miniature ratting bulldog and cherished urban companion in working-class and artistic circles of Paris.",
 
     currentRoles: [
-      "Devoted, low-barking, adaptable apartment and family companion dog",
-      "Playful obedience, rally, trick-dog, and light low-impact agility partner (in cool weather)",
-      "Beloved conformation show dog increasingly guided by respiratory-function and structural health reforms"
+      "Quiet, affectionate, adaptable apartment and family companion",
+      "Playful partner in obedience, rally, trick training, and low-impact indoor agility during cool weather",
+      "Popular companion breed at the forefront of modern respiratory and structural welfare reforms"
     ]
   },
 
@@ -133,39 +133,39 @@ export const french_bulldog: Breed = {
     },
 
     coatType:
-      "Fine, short, smooth, close-lying, glossy, soft single coat without undercoat (long, wiry, or woolly 'fluffy' coats are strictly disqualifying).",
+      "Fine, short, smooth, close-fitting, glossy single coat with no undercoat (long, wiry, or woolly 'fluffy' coats are outside accepted breed type).",
 
     coatLength: "Short",
 
     coatColors: [
-      "Fawn (light to dark/red fawn, preferably with a black mask), Brindle (dark tiger-striping over fawn ground), Brindle Pied ('caille' — white predominating with brindle patches), and Fawn-and-White Pied (pure white with black eye rims and nose is admitted internationally but discouraged from breeding due to deafness risk; cream is accepted in North America)",
-      "So-called 'fad' or 'rare' colours—solid black, black-and-tan, blue, lilac, chocolate/liver, and merle—are non-standard and disqualifying across international and major national rings (merle is barred from UK registration due to impaired hearing and sight, and dilute coats carry elevated follicular skin issues)"
+      "Fawn (light to dark or red fawn, preferably with a black mask), Brindle (dark tiger-like striping over a fawn base), Brindle Pied ('caille' — predominantly white with brindle patches), and Fawn-and-White Pied (all-white coats with black eye rims and nose are permitted internationally but discouraged in breeding because of deafness risk; cream is accepted in North America)",
+      "Unrecognised 'rare' or trend colours—solid black, black-and-tan, blue, lilac, chocolate/liver, and merle—fall outside official breed guidelines worldwide (merle is barred from official UK breeding records due to elevated hearing and vision risks, and colour-dilute coats carry higher follicular skin-problem risks)"
     ],
 
     sheddingLevel:
-      "Moderate; the short smooth single coat sheds steadily year-round and stays tidy with weekly brushing",
+      "Moderate; the short single coat sheds steadily all year and stays neat with weekly brushing",
 
     droolingLevel:
-      "Low to moderate; thick, slightly loose black lips catch food crumbs and produce modest slobber after drinking or when warm, though far less than giant mastiffs",
+      "Low to moderate; thick, slightly loose black lips catch food bits and produce light slobber after drinking or in warm weather, far less than giant mastiffs",
 
     distinctiveFeatures: [
-      "Compact, stocky, heavily boned small molosser—slightly longer than tall, with a broad square forechest, barrel-sprung ribs, tucked belly, and characteristic gentle 'roach-back' topline rising from behind the shoulders over the arched loin",
-      "Height at the withers of 27 to 35 cm for males and 24 to 32 cm for females (±1 cm tolerance; outside limits disqualifying)",
-      "Adult weight of 9 to 14 kg for males and 8 to 13 kg for females (+500 g allowance for typical individuals; outside limits disqualifying)",
-      "Trademark high-set, upright, forward-facing 'bat ears'—wide at the base with rounded tips and wide-open ear canals (non-erect ears disqualifying)",
-      "Broad square head with symmetrical folds without excess, pronounced stop, short broad muzzle, black snub nose with well-opened nostrils enabling normal nasal breathing (closed nostrils, respiratory distress, or non-black nose disqualifying), slightly undershot upturned lower jaw with teeth/tongue fully hidden when closed, and low-set round dark eyes (blue/green/wall eyes disqualifying)",
-      "Naturally short, low-set tail thick at the root and tapering quickly (ideally covering the anus; taillessness or painful ingrown screw-tails disqualifying)",
-      "Smooth, glossy, undercoat-free short coat strictly in fawn, brindle, or pied (long/fluffy coats and solid black, blue, chocolate, black-and-tan, or merle colours disqualifying)"
+      "Compact, stocky, heavily boned small molosser slightly longer than tall, with a wide square forechest, well-sprung barrel ribs, tucked waist, and a gentle roach back rising over the arched loin",
+      "Shoulder height of 27 to 35 cm for males and 24 to 32 cm for females (1 cm tolerance above or below)",
+      "Adult weight of 9 to 14 kg for males and 8 to 13 kg for females (500 g upper margin for well-balanced dogs)",
+      "Signature high-set, upright, forward-facing 'bat ears' that are broad at the base with rounded tips and wide-open ear canals",
+      "Broad square head with neat symmetrical wrinkles, deep stop, short broad muzzle, upturned black nose with visibly open nostrils for comfortable nasal breathing, slightly undershot upturned lower jaw with teeth and tongue hidden when closed, and low-set round dark eyes",
+      "Naturally short, low-set tail thick at the root and tapering quickly (ideally long enough to cover the anus, never ingrown)",
+      "Short, smooth, glossy single coat strictly in fawn, brindle, or pied (long/fluffy coats and solid black, blue, chocolate, black-and-tan, or merle colours are not recognised)"
     ]
   },
 
   temperament: {
     traits: [
-      "Vivacious, clownish, deeply affectionate, playful, and people-obsessed—happiest staying right beside its family as the charming centre of attention",
-      "Quiet, even-tempered, and remarkably adaptable to city apartments, singles, couples, and families—rarely a chronic barker ('dog of few words') yet alert enough to announce visitors",
-      "Generally friendly and sociable with supervised children, welcoming toward new people, and compatible with other calm pets when properly socialized early",
-      "Clever, curious, and game-loving yet occasionally stubborn or possessive of favourite humans—responding eagerly to upbeat, food-motivated play while tuning out boring or harsh drills",
-      "Laid-back moderate energy indoors punctuated by comical bursts of zoomies—always requiring owner vigilance to stop play before overheating or respiratory strain"
+      "Lively, comical, deeply affectionate, playful, and people-focused—happiest right beside its household as the centre of attention",
+      "Quiet, even-tempered, and remarkably adaptable to city apartments, singles, couples, and families—seldom a noisy barker yet alert enough to notice visitors",
+      "Usually friendly and sociable with supervised children, welcoming with new people, and compatible with calm household pets after early socialization",
+      "Clever, curious, and game-oriented yet occasionally stubborn or possessive of favourite people—responding eagerly to upbeat, food-based play while tuning out dull or harsh drills",
+      "Relaxed moderate energy indoors punctuated by brief comical play bursts—requiring owners to pause activity before overheating or breathing strain starts"
     ],
 
     scores: {
@@ -184,7 +184,7 @@ export const french_bulldog: Breed = {
   care: {
     exercise: {
       level:
-        "Low to moderate; thrives on 30 to 45 minutes daily split into short, unhurried 15-minute walks and cool indoor play—never suited to long-distance jogging, hot/humid midday outings, high furniture jumping, or unsupervised swimming (front-heavy build sinks quickly)",
+        "Low to moderate; does best with 30 to 45 minutes a day split into short, unhurried 15-minute walks and cool indoor play—unsuited to long-distance jogging, hot or humid outings, jumping off high furniture, or unsupervised swimming (its front-heavy body sinks fast)",
 
       minutesPerDay: {
         min: 30,
@@ -192,42 +192,42 @@ export const french_bulldog: Breed = {
       },
 
       activities: [
-        "Two or three short, relaxed 15-minute neighbourhood walks daily on a soft chest harness (never a tight neck collar, to avoid airway pressure) strictly during cool hours",
-        "Air-conditioned indoor play: gentle fetch, hide-and-seek, food puzzles, and trick training",
-        "Light, low-impact obedience and rally in climate-controlled spaces",
-        "NEVER leave unattended near swimming pools, ponds, or deep water—even shallow water demands a properly fitted canine life jacket"
+        "Two or three short, relaxed 15-minute neighbourhood walks daily in cool weather using a soft chest harness (never a tight neck collar that presses on the airway)",
+        "Air-conditioned indoor play such as gentle fetch, hide-and-seek, food puzzles, and short trick sessions",
+        "Low-impact obedience and rally practice in climate-controlled indoor venues",
+        "Never leave unattended near pools, ponds, or deep water—even shallow water calls for a properly fitted canine life vest"
       ]
     },
 
     grooming: {
-      level: "Moderate (simple coat, high daily wrinkle and ear hygiene)",
+      level: "Moderate (easy coat care paired with daily wrinkle and ear hygiene)",
 
       brushing:
-        "Brush once weekly with a soft rubber hound mitt or soft bristle brush to remove loose hair and keep the glossy coat shining.",
+        "Brush once a week with a soft rubber hound mitt or bristle brush to lift loose hair and keep the coat glossy.",
 
       bathing:
-        "Bathe every 1 to 2 months using a gentle hypoallergenic shampoo (more often with vet-prescribed medicated shampoo if managing skin allergies), drying every skin fold meticulously afterward.",
+        "Bathe every 1 to 2 months with a gentle, hypoallergenic dog shampoo (or more often with a vet-prescribed medicated wash if managing allergies), drying every skin fold completely afterward.",
 
       notes: [
-        "Wipe all facial wrinkles, nasal folds, and the tail pocket DAILY with a clean damp cloth or vet-approved wipe (and dry thoroughly) to prevent painful bacterial and yeast skin-fold dermatitis.",
-        "Clean the large open bat ears every 1 to 2 weeks—and after every bath—with a pH-balanced canine ear cleanser to curb high ear-infection rates.",
-        "Wipe eye corners gently as needed (watching for squinting, redness, or corneal scratches), trim thick nails regularly (overlong nails are common), and brush teeth several times weekly."
+        "Wipe all facial wrinkles, the nose fold, and the tail pocket daily with a clean damp cloth or vet-approved wipe and dry thoroughly to prevent painful bacterial or yeast skin-fold infections.",
+        "Clean the large open bat ears every 1 to 2 weeks—and after every bath—using a pH-balanced canine ear cleanser to help curb frequent ear infections.",
+        "Gently wipe eye corners as needed while checking for squinting, redness, or corneal scratches; trim thick nails regularly and brush teeth several times each week."
       ]
     },
 
     training: {
       difficulty:
-        "Low to moderate; bright, charming, and eager for food rewards and silly games—learning best in short, upbeat positive sessions while quickly growing stubborn under dull repetition or stern corrections",
+        "Low to moderate; bright, playful, and motivated by food rewards and fun routines—thriving in short, upbeat positive sessions while turning stubborn under repetitive drills or stern corrections",
 
       tips: [
-        "Turn obedience into short, upbeat 5-minute games with tiny healthy treats and enthusiastic praise.",
-        "Train puppies early to use pet stairs or ramps onto sofas and beds—preventing high-impact jumps protects the spine from herniated discs.",
-        "Desensitize puppies gently to daily facial-fold wiping, tail-pocket cleaning, ear cleaning, and nail trimming so lifelong hygiene stays stress-free.",
-        "Practice calm alone-time habits early so this intensely people-oriented companion does not develop clinginess or separation stress."
+        "Keep obedience lessons short and upbeat—about 5 minutes at a time—using small healthy treats and lively praise.",
+        "Teach puppies early to use pet stairs or ramps for couches and beds so they avoid high-impact jumps that strain the spine.",
+        "Acclimate puppies gently to daily facial-fold wiping, tail-pocket cleaning, ear cleaning, and nail trims so routine care stays calm for life.",
+        "Build relaxed alone-time habits gradually so this closely bonded companion is less likely to develop separation distress."
       ],
 
       socialization:
-        "Calm, positive puppy socialization with varied people, friendly dogs, urban sounds, and veterinary exams nurtures its naturally cheerful, laid-back poise."
+        "Gentle, positive puppy exposure to varied people, calm dogs, city noises, and veterinary handling builds on its naturally cheerful, easygoing nature."
     },
 
     livingEnvironment: {
@@ -235,77 +235,77 @@ export const french_bulldog: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Mild, climate-controlled indoor environments—severely vulnerable to heatstroke in warm or humid weather due to its flat brachycephalic face, and easily chilled in cold winters due to its undercoat-free short coat (air conditioning in summer and a warm coat in winter are essential)",
-        "One of the most adaptable small dogs for urban apartments and small homes, requiring minimal barking control and modest indoor space—use ramps rather than long flights of stairs to protect the spine",
-        "Strictly an indoor companion; never suited to outdoor housing or hot-car travel, and many airlines restrict cargo travel for flat-faced breeds"
+        "Mild, climate-controlled indoor living—highly vulnerable to heatstroke in warm or humid weather due to its flat brachycephalic face, and easily chilled in cold winters because it lacks an undercoat (air conditioning in summer and a warm coat in winter are essential)",
+        "An exceptionally adaptable small dog for apartments and compact homes, with low barking and modest space needs—use ramps rather than long flights of stairs to protect the back",
+        "Strictly an indoor companion; unsuitable for outdoor housing or warm-vehicle travel, and many airlines restrict cargo transport for flat-faced breeds"
       ],
 
       aloneTimeTolerance:
-        "Low to moderate; deeply bonded and happiest near its household, thriving best when not left isolated for long daily stretches."
+        "Low to moderate; strongly people-oriented and happiest near its family, doing best when not left alone for long daily stretches."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced small-breed commercial or veterinarian-formulated dog food matched to life stage (puppy under 1 year, adult 1 to 7 years, or senior 7+ years), or a vet-guided dermatologic/hypoallergenic diet if food allergies arise.",
+      "High-quality complete and balanced small-breed commercial or veterinarian-formulated diet matched to life stage (puppy under 1 year, adult 1 to 7 years, or senior 7+ years), or a vet-guided dermatologic/hypoallergenic formula if food allergies develop.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured small meals daily until roughly six months of age on a balanced small-breed puppy formula.",
+        "Three to four measured small meals a day until roughly six months of age on a balanced small-breed puppy diet.",
       adult:
-        "Two strictly measured meals daily on a consistent schedule (never free-feeding) to maintain a lean waist and prevent airway- and spine-worsening obesity.",
+        "Two strictly measured meals a day on a regular schedule (avoid free-feeding) to keep a trim waist and prevent airway- and spine-straining weight gain.",
       senior:
-        "Two smaller portion-controlled meals daily from roughly 7 years onward calibrated for lower senior metabolism."
+        "Two smaller, portion-controlled meals daily from around 7 years onward matched to slower senior energy needs."
     },
 
     guidelines:
-      "Keeping a French Bulldog strictly lean within 8 to 14 kg is one of the single most powerful ways to protect its breathing and spine—even a kilogram of excess fat dramatically worsens Brachycephalic Obstructive Airway Syndrome (BOAS) and intervertebral disc pressure. Use a flat-faced-friendly slow-feeder dish if your dog gulps food or swallows excess air (reducing regurgitation and flatulence), avoid overfeeding treats, keep clean fresh water continuously available, and ask your veterinarian about omega-3 fatty acids to bolster sensitive skin and joints.",
+      "Keeping a French Bulldog strictly lean within 8 to 14 kg is one of the best ways to protect both breathing and spinal health—even a small amount of extra fat worsens Brachycephalic Obstructive Airway Syndrome (BOAS) and adds load to intervertebral discs. Offer a flat-faced-friendly slow-feeder bowl if your dog gulps meals or swallows air (which helps curb regurgitation and gas), keep treats modest, provide fresh water at all times, and discuss omega-3 fatty acid support with your veterinarian for skin and joint comfort.",
 
     considerations: [
-      "Watch closely for chronic paw-licking, ear infections, diarrhoea, or itchy skin—food hypersensitivities are notably elevated in French Bulldogs and may require a vet-supervised elimination diet.",
-      "Keep adults strictly trim so every rib is easily felt without excess padding.",
-      "Transition gradually between diet formulas over five to seven days."
+      "Watch for persistent paw-licking, recurring ear infections, loose stools, or itchy skin—food sensitivities occur at elevated rates in French Bulldogs and may call for a vet-guided elimination diet.",
+      "Keep adults lean enough that the ribs are easily felt beneath a light covering without excess fat.",
+      "Switch between food formulas gradually over five to seven days."
     ],
 
-    note: "Exact daily gram portions depend on body weight (8 to 14 kg) and activity level. Consult a veterinarian to establish exact calorie targets."
+    note: "Exact daily gram portions depend on adult weight (8 to 14 kg) and activity level. Ask a veterinarian to set precise calorie targets."
   },
 
   health: {
     overview:
-      "While French Bulldogs are commonly cited as living 10 to 12 years, modern veterinary epidemiology reveals one of the highest conformational disease burdens of any dog breed—placing the breed in the UK's highest conformational watch tier (Category 3) and driving shorter observed death ages in clinical cohorts (average 8.3 years across deceased dogs in a 2025 German survey of 574 French Bulldogs). Six heavily documented health priorities require uncompromising breeder screening and substantial veterinary budgeting: (1) Brachycephalic Obstructive Airway Syndrome (`BOAS`) & Heatstroke — a landmark 2021 UK primary-care study of 2,781 French Bulldogs vs. 21,850 other dogs found French Bulldogs had significantly elevated odds of 20 of 43 common disorders (46.5%), led by stenotic (narrowed) nares (42.14× odds) and BOAS (30.89× odds) (elongated soft palate, narrowed nostrils, everted laryngeal saccules, hypoplastic trachea), making BOAS Respiratory Function Grading (`RFGS`) the core British Good Practice and veterinary priority; (2) Spinal Malformations (`Hemivertebrae`, *DVL2* Robinow-like Syndrome) & Intervertebral Disc Disease (`IVDD` / *FGF4*) — a 2021 genomic study proved the *DVL2* frameshift deletion is 100% fixed (211/211 French Bulldogs), driving skull shortening, screw-tail malformations, and wedge-shaped hemivertebrae (25% in the 2025 German survey), while the *FGF4* chondrodystrophy (`CDDY`) retrogene predisposes French Bulldogs to premature disc calcification and IVDD herniation (18% in the 2025 German survey), which can cause acute back pain or paralysis; (3) Dermatological Allergies, Skin-Fold Dermatitis, & Otitis Externa — UK French Bulldogs showed 14.40× odds of aural discharge and 11.18× odds of skin-fold dermatitis, while the 2025 German study reported 52% allergies/hypersensitivities and 36% ear infections; (4) Whelping Dystocia & Caesarean Sections — narrow pelvises and huge puppy heads create 9.13× odds of dystocia in UK primary care (30% in the German survey), with the vast majority of litters requiring planned surgical C-sections; (5) Ocular Disorders (Corneal Ulcers, Cherry Eye, Hereditary Cataracts `HC-HSF4-2`) — prominent eyes suffer frequent corneal ulcers, conjunctivitis, and prolapsed third eyelid glands, alongside DNA-testable *HSF4* hereditary cataracts (core British Best Practice DNA test) and specialist eye exams; and (6) Orthopaedic & Cardiac Screenings (Patellar Luxation, Hip & Elbow Dysplasia, Cardiac Exam) — core North American (patellas, hips, cardiac, eyes) and British Best Practice (hips, elbows, eyes, `HC-HSF4-2` DNA) evaluations, plus strict avoidance of non-standard merle (deafness/blindness) and blue/dilute (follicular alopecia) fad breeding.",
+      "Although French Bulldogs are commonly listed with a 10-to-12-year life expectancy, veterinary studies show one of the heaviest anatomical health burdens of any dog breed—placing them in the UK's highest anatomical watch tier (Category 3) and contributing to shorter observed ages at death in survey cohorts (8.3 years among deceased dogs in a 2025 German survey of 574 French Bulldogs, with cancer accounting for 47% of deaths). Six well-documented health priorities demand strict breeder screening and realistic veterinary budgeting: (1) Brachycephalic Obstructive Airway Syndrome (`BOAS`) and Heatstroke — a 2021 UK primary-care study of 2,781 French Bulldogs compared with 21,850 other dogs found elevated odds for 20 of 43 common disorders (46.5%), topped by narrowed nostrils (stenotic nares, 42.14× odds) and BOAS (30.89× odds), involving elongated soft palate, pinched nostrils, everted laryngeal saccules, and narrow trachea, making objective Respiratory Function Grading (`RFGS`) a top pre-breeding priority; (2) Spinal Malformations (`Hemivertebrae`, *DVL2* Robinow-like Syndrome) and Intervertebral Disc Disease (`IVDD` / *FGF4*) — a 2021 genetics study confirmed the *DVL2* frameshift deletion is fixed in 100% of tested French Bulldogs (211 of 211), driving skull shortening, screw-tail anomalies, and wedge-shaped hemivertebrae (25% in the 2025 German survey), while the *FGF4* chondrodystrophy (`CDDY`) retrogene predisposes discs to early calcification and herniation (18% in the 2025 German survey), risking severe back pain or paralysis; (3) Skin Allergies, Skin-Fold Dermatitis, and Ear Infections — UK primary-care data showed 14.40× odds of ear discharge and 11.18× odds of skin-fold dermatitis, while the 2025 German survey reported 52% allergies/hypersensitivities and 36% ear infections; (4) Difficult Birth (`Dystocia`) and Caesarean Sections — narrow pelvises and large puppy heads led to 9.13× odds of dystocia in UK primary care (30% in the German survey), with most litters needing planned veterinary C-sections; (5) Eye Conditions — prominent eyes are prone to corneal ulcers, conjunctivitis, and cherry eye (`PNMG`), alongside DNA-testable *HSF4* hereditary cataracts (`HC-HSF4-2`) and specialist eye exams; and (6) Joint and Heart Screening — patellar luxation, hip and elbow dysplasia, and cardiac evaluations are key pre-breeding checks, along with steering clear of unrecognised merle (hearing/vision defects) and blue/dilute (follicular coat loss) trend breeding.",
 
     commonConditions: [
-      "Brachycephalic Obstructive Airway Syndrome (`BOAS` — 30.89× odds vs. other dogs) and stenotic nares (42.14× odds) in a 2021 UK study of 2,781 French Bulldogs — causing noisy breathing, exercise/heat intolerance, sleep apnoea, and life-threatening heatstroke; core British Good Practice respiratory-grading target",
-      "Intervertebral Disc Disease (`IVDD` — linked to *FGF4* `CDDY`; 18% prevalence in a 2025 German survey of 574 dogs) and congenital vertebral malformations (`hemivertebrae` [25%] and screw-tail anomalies linked to 100%-fixed *DVL2* deletion) — risking severe back pain or hind-limb paralysis",
-      "Allergic skin disease (52% in 2025 German survey), skin-fold dermatitis (11.18× UK odds), and chronic ear infections / aural discharge (14.40× UK odds; 36% German survey) — often requiring lifelong dermatological management",
-      "Whelping dystocia (9.13× UK odds) — narrow pelvis and large puppy skulls mean most litters require veterinary Caesarean sections",
-      "Ocular disorders — corneal ulceration, conjunctivitis, cherry eye (`PNMG`), and DNA-testable *HSF4* hereditary cataracts (`HC-HSF4-2`, core British Best Practice DNA test)",
-      "Patellar luxation, hip dysplasia, elbow dysplasia, cardiac anomalies (all core North American/British pre-breeding checks), gastrointestinal sensitivity/regurgitation, and fad-colour defects (merle deafness/blindness; dilute skin alopecia)"
+      "Brachycephalic Obstructive Airway Syndrome (`BOAS` — 30.89× odds vs. other dogs) and stenotic nares (42.14× odds) in a 2021 UK primary-care study of 2,781 French Bulldogs — causing noisy breathing, heat and exercise intolerance, disrupted sleep, and high heatstroke risk",
+      "Intervertebral Disc Disease (`IVDD` — linked to *FGF4* `CDDY`; 18% prevalence in a 2025 German survey of 574 dogs) and congenital spinal anomalies (`hemivertebrae` [25%] and screw-tail malformations tied to the 100%-fixed *DVL2* deletion) — capable of causing acute back pain or hind-leg paralysis",
+      "Allergic skin disease (52% in the 2025 German survey), skin-fold dermatitis (11.18× UK odds), and chronic ear infections / aural discharge (14.40× UK odds; 36% in the German survey) — often needing ongoing dermatological care",
+      "Whelping dystocia (9.13× UK odds) — narrow maternal pelvises and wide puppy heads mean most litters require veterinary Caesarean delivery",
+      "Ocular disorders — corneal ulcers, conjunctivitis, cherry eye (`PNMG`), and DNA-testable *HSF4* hereditary cataracts (`HC-HSF4-2`)",
+      "Patellar luxation, hip dysplasia, elbow dysplasia, cardiac anomalies, digestive sensitivity/regurgitation, and trend-colour defects (merle hearing/vision impairment; dilute follicular alopecia)"
     ],
 
     preventiveCare: [
-      "Demand verifiable public pre-breeding health clearances for both parents before buying: BOAS Respiratory Function Grading (`RFGS` Grade 0 or 1), patellar luxation evaluation, radiographic hip dysplasia (and elbow/spine assessment where available), cardiac examination, specialist veterinary ophthalmologist eye exam, and `HC-HSF4-2` hereditary cataract DNA test—choosing moderate, open-nostriled, standard-coloured parents (never merle or extreme flat-faced/fad-coloured lines).",
-      "Prevent life-threatening heatstroke and airway crisis: walk strictly on a chest harness during cool hours in short 15-minute outings, keep air conditioning available in summer, keep adults strictly lean, and never leave unattended near water.",
-      "Protect the spine: train use of pet ramps/steps onto furniture, keep body weight trim, and seek emergency veterinary care for any sudden reluctance to walk, hunched back, or hind-leg weakness.",
-      "Clean and dry facial wrinkles and tail pockets daily, clean ears every 1 to 2 weeks and after baths, brush teeth several times weekly, budget for pet insurance, and maintain annual veterinary wellness checks."
+      "Request verifiable public health results for both parents before buying: BOAS Respiratory Function Grading (`RFGS` Grade 0 or 1), patellar luxation check, hip radiographs (plus elbow and spine review where available), cardiac exam, veterinary ophthalmologist eye exam, and `HC-HSF4-2` hereditary cataract DNA testing—favouring moderate, open-nostriled, recognised-colour parents over merle or extreme flat-faced lines.",
+      "Guard against heatstroke and airway distress: use a chest harness for short 15-minute walks in cool hours, rely on air conditioning in summer, keep body weight lean, and supervise strictly around any water.",
+      "Protect the back: teach use of pet ramps or stairs onto furniture, keep weight trim, and seek urgent veterinary help for sudden back pain, reluctance to move, or hind-limb weakness.",
+      "Clean and dry facial folds and the tail pocket every day, clean ears every 1 to 2 weeks and after baths, brush teeth several times weekly, plan for pet insurance, and keep up annual veterinary checkups."
     ],
 
     recommendedScreenings: [
-      "Brachycephalic Obstructive Airway Syndrome (`BOAS`) Respiratory Function Grading Scheme (`RFGS`) assessment prior to breeding (core British Good Practice screening; strongly advised globally)",
-      "Clinical patellar luxation evaluation prior to breeding (core North American screening)",
-      "Radiographic hip dysplasia (`HD`) evaluation—and elbow dysplasia (`ED`) plus spinal/hemivertebrae radiographic review—prior to breeding (core North American and British Best Practice screenings)",
-      "Specialist veterinary ophthalmologist eye examination plus *HSF4* hereditary cataract (`HC-HSF4-2`) DNA test prior to breeding (core North American and British Best Practice screenings)",
-      "Veterinary cardiac examination prior to breeding (core North American screening), plus *FGF4* (`CDDY`/IVDD) awareness and strict avoidance of merle/dilute fad breeding"
+      "Brachycephalic Obstructive Airway Syndrome (`BOAS`) Respiratory Function Grading Scheme (`RFGS`) assessment before breeding (core UK Good Practice check; strongly recommended worldwide)",
+      "Clinical patellar luxation evaluation before breeding (core North American check)",
+      "Radiographic hip dysplasia (`HD`) assessment—alongside elbow dysplasia (`ED`) and spinal/hemivertebrae radiographic review—before breeding (core North American and UK Best Practice checks)",
+      "Specialist veterinary ophthalmologist eye exam plus *HSF4* hereditary cataract (`HC-HSF4-2`) DNA testing before breeding (core North American and UK Best Practice checks)",
+      "Veterinary cardiac exam before breeding (core North American check), alongside *FGF4* (`CDDY`/IVDD) awareness and avoiding merle or colour-dilute trend breeding"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly with canine enzymatic toothpaste and schedule regular veterinary dental cleanings—shortened brachycephalic jaws crowd the teeth tightly, accelerating tartar buildup (19% in a 2025 survey) and gum disease.",
+      "Brush teeth several times a week with canine enzymatic toothpaste and book regular veterinary dental cleanings—a shortened jaw crowds the teeth tightly, speeding up tartar buildup (19% in a 2025 German survey) and gum disease.",
 
     earCare:
-      "Clean the large upright bat ears every 1 to 2 weeks—and after every bath—using a pH-balanced canine ear cleanser, watching closely for head shaking, redness, odour, or discharge (French Bulldogs face 14.4× higher odds of aural discharge).",
+      "Clean the large upright bat ears every 1 to 2 weeks—and after every bath—with a pH-balanced canine cleanser, watching for head shaking, redness, odour, or discharge given the breed's 14.4× higher odds of aural discharge.",
 
     skinCare:
-      "Wipe facial wrinkles, muzzle folds, and the tail pocket daily and dry thoroughly, brush the short coat weekly, bathe every 1 to 2 months with gentle or vet-recommended shampoo, and consult a veterinarian promptly for chronic paw-licking, itchiness, or fold redness."
+      "Wipe and completely dry facial wrinkles, muzzle folds, and the tail pocket daily, brush weekly, bathe every 1 to 2 months with a mild or vet-prescribed shampoo, and see a veterinarian promptly for persistent paw-licking, itching, or fold redness."
   },
 
   suitability: {
@@ -316,67 +316,67 @@ export const french_bulldog: Breed = {
     apartmentLiving: true,
 
     idealFor: [
-      "City apartment dwellers, couples, seniors, and gentle families seeking a quiet, hilarious, low-exercise, deeply affectionate indoor companion",
-      "Conscientious owners who research ethical, BOAS-graded, moderate-conformation breeders (or rescues) and budget realistically for pet insurance and specialized brachycephalic veterinary care",
-      "People working from home or able to offer close daily companionship in an air-conditioned home"
+      "Apartment residents, couples, seniors, and gentle families looking for a quiet, playful, low-exercise, deeply affectionate indoor companion",
+      "Thoughtful owners who seek out ethical, BOAS-graded, moderate-build breeders (or rescues) and budget realistically for pet insurance and specialized brachycephalic veterinary care",
+      "People who work from home or can provide close daily company in a climate-controlled space"
     ],
 
     notIdealFor: [
-      "Runners, hikers, beach-swimming enthusiasts, or owners living in hot humid climates without reliable air conditioning",
-      "Budget-constrained households unprepared for high lifetime veterinary costs (airway, allergy, ear, eye, and spinal/IVDD care)",
-      "Buyers chasing trendy non-standard 'rare/fad' colours (merle, blue, fluffy) from untested mass breeders"
+      "Distance runners, avid hikers, beach-swimming households, or anyone in hot, humid climates without dependable air conditioning",
+      "Budget-tight households unprepared for potentially high lifetime veterinary expenses (airway, allergy, ear, eye, and spinal/IVDD care)",
+      "Buyers pursuing heavily marketed unrecognised 'rare' colours (merle, blue, fluffy) from untested volume breeders"
     ]
   },
 
   funFacts: [
-    "Despite its Parisian identity, the French Bulldog's story began in 1850s Nottingham, England, where lace makers displaced by the Industrial Revolution carried miniature 'Toy Bulldogs' across the Channel to northern France—where Parisian artists like Edgar Degas and Henri de Toulouse-Lautrec immortalized the bat-eared newcomers on canvas.",
-    "Skyrocketing from nineteenth-century Parisian café mascot to twenty-first-century global phenomenon, the French Bulldog climbed to become the #1 most registered dog breed in the United States.",
-    "Unlike nearly every other dog, most French Bulldogs cannot swim safely: their dense, front-heavy chest musculature and short flat muzzle cause them to sink rapidly, making pool fencing and fitted life vests mandatory near water.",
-    "A 2021 genetic study of nearly 2,000 dogs revealed that a frameshift deletion in the *DVL2* gene—linked to human Robinow syndrome—is 100% fixed in French Bulldogs (211 of 211 tested), explaining their hallmark short skull, screw tail, and predisposition to wedge-shaped spinal vertebrae.",
-    "Many heavily marketed 'rare' or 'exotic' French Bulldog colours—including merle, blue, lilac, chocolate, black-and-tan, and long 'fluffy' coats—are actually non-standard and disqualifying across official international registries, with merle barred from UK registration due to elevated risks of deafness and blindness."
+    "Despite its Parisian name, the French Bulldog began in 1850s Nottingham, England, where lace makers moving to northern France during the Industrial Revolution brought along miniature 'Toy Bulldogs'—which soon caught the eye of Parisian artists such as Edgar Degas and Henri de Toulouse-Lautrec.",
+    "Rising from nineteenth-century Parisian café companion to modern global sensation, the French Bulldog climbed to become the #1 top-ranked dog breed in the United States.",
+    "Unlike most breeds, the majority of French Bulldogs cannot swim safely: their dense, front-heavy muscle build and short muzzle cause them to sink quickly, so pool fencing and fitted life vests are vital near water.",
+    "A 2021 genetics study of nearly 2,000 dogs confirmed that a frameshift deletion in the *DVL2* gene—linked to human Robinow syndrome—is 100% fixed in French Bulldogs (211 of 211 tested), explaining their hallmark short skull, screw tail, and predisposition to wedge-shaped spinal vertebrae.",
+    "Many heavily advertised 'rare' or 'exotic' French Bulldog looks—such as merle, blue, lilac, chocolate, black-and-tan, and long 'fluffy' coats—are not recognised under official international breed guidelines, and merle is barred from UK official breeding records because of elevated hearing and vision risks."
   ],
 
   faq: [
     {
       question: "What is a French Bulldog (Bouledogue Français)?",
       answer:
-        "The French Bulldog ('Frenchie' or *Bouledogue Français*) is a compact, muscular, short-coated small molosser developed in nineteenth-century Paris from English Toy Bulldogs—instantly recognizable by its upright rounded 'bat ears,' square folded face, gentle roach back, quiet apartment manners, and clownish affection."
+        "The French Bulldog ('Frenchie' or *Bouledogue Français*) is a compact, muscular, short-coated small molosser shaped in nineteenth-century Paris from English Toy Bulldogs—famed for its upright rounded 'bat ears,' square folded face, gentle roach back, quiet apartment manners, and playful affection."
     },
     {
       question: "How tall and heavy is a French Bulldog?",
       answer:
-        "Adult males stand 27 to 35 cm at the withers and weigh 9 to 14 kg, while adult females stand 24 to 32 cm and weigh 8 to 13 kg (with a ±1 cm height tolerance and +500 g weight allowance for typical dogs)."
+        "Adult males stand 27 to 35 cm at the shoulder and weigh 9 to 14 kg, while adult females stand 24 to 32 cm and weigh 8 to 13 kg (with a 1 cm height allowance and a 500 g upper weight margin for well-balanced dogs)."
     },
     {
       question: "How long does a French Bulldog live?",
       answer:
-        "Typical life expectancy is cited as 10 to 12 years, though large veterinary surveys highlight shorter averages (around 8.3 years in a 2025 German cohort) when extreme brachycephalic airway, spinal, or cancer complications arise—making moderate, health-tested parentage crucial."
+        "Typical life expectancy is commonly cited as 10 to 12 years, though large veterinary surveys document shorter averages (around 8.3 years in a 2025 German cohort) when severe brachycephalic airway, spinal, or cancer conditions occur—making moderate, health-tested parents essential."
     },
     {
       question: "Are French Bulldogs good apartment dogs and good with children?",
       answer:
-        "Yes—their quiet, low-barking nature, compact 8-to-14-kg size, and modest 30-to-45-minute daily walk needs make them premier apartment companions, and they are generally affectionate and playful with respectful, supervised children and other calm pets."
+        "Yes—their quiet, low-barking temperament, compact 8-to-14-kg frame, and modest 30-to-45-minute daily walk needs suit apartments very well, and they are generally warm and playful with gentle, supervised children and calm household pets."
     },
     {
       question: "Can French Bulldogs swim or go on long hikes?",
       answer:
-        "No to both. Front-heavy muscle mass and a flat muzzle prevent most French Bulldogs from swimming safely (never leave them unattended near pools or ponds), and their brachycephalic airways make them prone to heatstroke—stick to short 15-minute harness walks in cool weather."
+        "No to both. A dense, front-heavy build and flat muzzle stop most French Bulldogs from swimming safely (never leave them unattended near pools or ponds), and their shortened airways make them prone to heatstroke—keep outings to short 15-minute harness walks in cool weather."
     },
     {
       question: "How much grooming and maintenance does a French Bulldog need?",
       answer:
-        "Coat brushing is easy (once weekly, with baths every 1 to 2 months), but daily hygiene is essential: wipe and thoroughly dry facial wrinkles and the tail pocket every day to prevent skin-fold infections, clean the bat ears every 1 to 2 weeks, trim nails regularly, and brush overcrowded teeth several times weekly."
+        "Coat brushing is quick (once weekly, with baths every 1 to 2 months), but daily fold hygiene matters greatly: wipe and thoroughly dry facial wrinkles and the tail pocket every day to prevent skin-fold infections, clean the bat ears every 1 to 2 weeks, trim nails regularly, and brush crowded teeth several times a week."
     },
     {
       question:
-        "Are 'blue,' 'merle,' or 'fluffy' French Bulldogs healthy or standard?",
+        "Are 'blue,' 'merle,' or 'fluffy' French Bulldogs healthy or officially recognised?",
       answer:
-        "No—solid black, black-and-tan, blue, lilac, chocolate, merle, and long 'fluffy' coats are non-standard and disqualifying across international and major national conformation rings. Merle carries elevated deafness and vision-defect risks (banned from UK registration), dilute coats increase follicular skin risks, and fad-colour breeding frequently sacrifices respiratory and spinal health screening."
+        "No—solid black, black-and-tan, blue, lilac, chocolate, merle, and long 'fluffy' coats are not recognised under official international breed guidelines. Merle carries elevated deafness and vision-defect risks (barred from UK official breeding records), dilute coats raise follicular skin risks, and trend-colour breeding often neglects airway and spinal health screening."
     },
     {
       question: "What are the main health concerns for a French Bulldog?",
       answer:
-        "Leading documented priorities include Brachycephalic Obstructive Airway Syndrome (`BOAS`, 30.89× UK odds) and stenotic nares (42.14× odds), intervertebral disc disease (`IVDD`; *FGF4*) and congenital spinal hemivertebrae (*DVL2*), allergic skin disease, skin-fold dermatitis (11.18× odds), chronic ear infections (14.40× odds), whelping dystocia requiring C-sections (9.13× odds), corneal ulcers and *HSF4* hereditary cataracts, patellar luxation, and hip/elbow dysplasia."
+        "Top documented concerns include Brachycephalic Obstructive Airway Syndrome (`BOAS`, 30.89× UK odds) and stenotic nares (42.14× odds), intervertebral disc disease (`IVDD`; *FGF4*) and congenital spinal hemivertebrae (*DVL2*), allergic skin disease, skin-fold dermatitis (11.18× odds), chronic ear infections (14.40× odds), whelping dystocia requiring C-sections (9.13× odds), corneal ulcers and *HSF4* hereditary cataracts, patellar luxation, and hip/elbow dysplasia."
     }
   ],
 
@@ -394,6 +394,8 @@ export const french_bulldog: Breed = {
     "pmc-hinze-2025-german-french-bulldog-health",
     "pmc-niskanen-2021-dvl2-brachycephaly-caudal",
     "canine-fgf4-ivdd-batcher-2019",
+    "natureserve-canis-lupus-familiaris",
+    "the-dog-api",
     "wikimedia-french-bulldog-delimata",
     "wikimedia-french-bulldog-male-tunedautomotive",
     "wikimedia-french-bulldog-7982288518-gomagoti"
@@ -401,15 +403,21 @@ export const french_bulldog: Breed = {
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Scientific Name: Canis lupus familiaris (Domestic Dog)."
+        }
+      ],
+      verifiedOn: "2026-12-16",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Verified domestic dog taxonomy (Canis lupus familiaris) via NatureServe Explorer."
     },
 
     alternateNames: {
-      reliability: "official_standard",
+      reliability: "reliable_source",
       sources: [
         {
           id: "fci-french-bulldog-nomenclature",
@@ -420,10 +428,15 @@ export const french_bulldog: Breed = {
           id: "akc-french-bulldog-breed-profile",
           role: "verified",
           locator: "Common affectionate nickname: 'Frenchie'."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names corroborates 'Frenchie' and 'Bouledogue Français'."
         }
       ],
-      verifiedOn: "2026-12-14",
-      note: "Verified across FCI Nomenclature No. 101 and AKC Breed Profile."
+      verifiedOn: "2026-12-16",
+      note: "Verified across FCI Nomenclature No. 101, AKC Breed Profile, and The Dog API."
     },
 
     group: {
@@ -443,11 +456,16 @@ export const french_bulldog: Breed = {
           id: "rkc-french-bulldog-breed-profile",
           role: "verified",
           locator: "Royal Kennel Club Utility Group."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.breed_group corroborates Non-Sporting."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-16",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group classification formulated without prohibited registry or trial terms per Rule 5."
     },
 
     origin: {
@@ -467,10 +485,15 @@ export const french_bulldog: Breed = {
           id: "rkc-french-bulldog-breed-profile",
           role: "verified",
           locator: "Traces 1850s ancestry to Nottingham lace makers' Toy Bulldogs brought to Northern France."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.origin corroborates France."
         }
       ],
-      verifiedOn: "2026-12-14",
-      note: "Country (France) and Parisian/northern French development from 1850s English Toy Bulldogs verified from FCI Standard No. 101, Nomenclature No. 101, and RKC."
+      verifiedOn: "2026-12-16",
+      note: "Country (France) and Parisian/northern French development from 1850s English Toy Bulldogs verified from FCI Standard No. 101, Nomenclature No. 101, RKC, and The Dog API."
     },
 
     overview: {
@@ -479,7 +502,7 @@ export const french_bulldog: Breed = {
         {
           id: "fci-french-bulldog-official-standard",
           role: "verified",
-          locator: "1880s Parisian popular quarters, 1880 first breed club, 1885 first registration, 1887 first show, 1898 first standard & French recognition, compact small molossian, bat ears, roach back, black snub nose with well-opened nostrils, naturally short tail, fawn/brindle/pied colours (black/blue/chocolate/long coat DQ), height 27–35 / 24–32 cm (+/- 1 cm), weight 9–14 / 8–13 kg (+500 g)."
+          locator: "1880s Parisian popular quarters, 1880 first breed club, 1885 first studbook entry, 1887 first exhibition, 1898 first standard & French recognition, compact small molossian, bat ears, roach back, black snub nose with well-opened nostrils, naturally short tail, fawn/brindle/pied colours (black/blue/chocolate/long coat DQ), height 27–35 / 24–32 cm (+/- 1 cm), weight 9–14 / 8–13 kg (+500 g)."
         },
         {
           id: "fci-french-bulldog-nomenclature",
@@ -494,17 +517,22 @@ export const french_bulldog: Breed = {
         {
           id: "akc-french-bulldog-breed-profile",
           role: "verified",
-          locator: "AKC recognition 1898, #1 of 210 AKC popularity ranking, lifespan 10–12 years."
+          locator: "AKC recognition 1898, #1 US popularity ranking, lifespan 10–12 years."
         },
         {
           id: "petmd-french-bulldog-2023",
           role: "verified",
           locator: "Heat/humidity intolerance and inability to swim safely."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description and breed.history corroborate compact bat-eared French companion developed from English Toy Bulldogs."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-16",
       note:
-        "Synthesized in original prose from FCI Standard No. 101 & Nomenclature, RKC, AKC Standard & Profile, and PetMD."
+        "Synthesized in original prose from FCI Standard No. 101 & Nomenclature, RKC, AKC Standard & Profile, PetMD, and The Dog API."
     },
 
     physical: {
@@ -524,11 +552,16 @@ export const french_bulldog: Breed = {
           id: "akc-french-bulldog-official-standard",
           role: "verified",
           locator: "Corroborates bat ears, roach back, smooth coat, cream acceptance, and merle/blue/liver/solid-black/black-and-tan disqualifications."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "GET /breeds/{id}/colours lists 18 species-wide colours including non-standard Black, Black and Tan, Blue, Brown/Chocolate, Grey, Liver, Merle, Sable, Tan, Tricolour, and Gold/Yellow; official standards kept."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-16",
       note:
-        "All anatomical proportions, respiratory/tail welfare clauses, fad-colour disqualifications, and metric height/weight limits follow FCI Standard No. 101 (2023), RKC Standard (2025), and AKC Standard (2018)."
+        "All anatomical proportions, respiratory/tail welfare clauses, fad-colour exclusions, and metric height/weight limits follow FCI Standard No. 101 (2023), RKC Standard (2025), and AKC Standard (2018); non-standard colours from The Dog API excluded and logged as conflicting."
     },
 
     "physical.height": {
@@ -538,11 +571,16 @@ export const french_bulldog: Breed = {
           id: "fci-french-bulldog-official-standard",
           role: "verified",
           locator: "SIZE AND WEIGHT: Height at the withers: Males 27–35 cm; Females 24–32 cm (+/- 1 cm tolerance)."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.height.metric lists a single unisex range of 28–33 cm; official FCI sex-specific standard kept."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-16",
       note:
-        "Preserved verbatim in published whole-number unit of centimetres (males 27 to 35 cm, females 24 to 32 cm) from country-of-origin FCI Standard No. 101 (2023) without conversion."
+        "Preserved verbatim in published whole-number unit of centimetres (males 27 to 35 cm, females 24 to 32 cm) from country-of-origin FCI Standard No. 101 (2023) without conversion; The Dog API unisex range (28–33 cm) logged as conflicting."
     },
 
     "physical.weight": {
@@ -557,11 +595,16 @@ export const french_bulldog: Breed = {
           id: "rkc-french-bulldog-breed-standard",
           role: "cited",
           locator: "RKC ideal weight: dogs 12.5 kg, bitches 11 kg."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.weight.metric lists a single unisex range of 7–13 kg; official FCI sex-specific standard kept."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-16",
       note:
-        "Preserved verbatim in published whole-number unit of kilograms (males 9 to 14 kg, females 8 to 13 kg) from country-of-origin FCI Standard No. 101 (2023) without conversion."
+        "Preserved verbatim in published whole-number unit of kilograms (males 9 to 14 kg, females 8 to 13 kg) from country-of-origin FCI Standard No. 101 (2023) without conversion; The Dog API unisex range (7–13 kg) logged as conflicting."
     },
 
     "physical.lifespanYears": {
@@ -583,14 +626,19 @@ export const french_bulldog: Breed = {
           locator: "Breed characteristics: Lifespan: Over 10 years."
         },
         {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span corroborates 10–12 years."
+        },
+        {
           id: "pmc-hinze-2025-german-french-bulldog-health",
           role: "conflicting",
-          locator: "2025 German owner survey of 75 deceased French Bulldogs reported a lower observed mean age at death of 8.3 years."
+          locator: "2025 German owner survey reported a lower observed age at death of 8.3 years across deceased French Bulldogs with reported death age."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-16",
       note:
-        "Standard published range (10–12 years) verified across AKC and PetMD; shorter observed survey mortality (8.3 yr) transparently noted as conflicting."
+        "Standard published range (10–12 years) verified across AKC, PetMD, and The Dog API; shorter observed survey mortality (8.3 yr) transparently noted as conflicting."
     },
 
     "physical.sheddingLevel": {
@@ -607,7 +655,7 @@ export const french_bulldog: Breed = {
           locator: "Breed characteristics: Sheds: Yes; Grooming: Once a week."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-16",
       note: null
     },
 
@@ -625,7 +673,7 @@ export const french_bulldog: Breed = {
           locator: "Notes food/drool can collect in facial folds after eating."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-16",
       note: "Modest lip-fold moisture after eating/drinking, far lower than giant mastiffs."
     },
 
@@ -656,9 +704,14 @@ export const french_bulldog: Breed = {
           id: "petmd-french-bulldog-2023",
           role: "verified",
           locator: "Fun-loving, laid-back, people-attached, enjoys games with positive training."
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.temperament corroborates affectionate, playful, alert, adaptable, smart."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-16",
       note: null
     },
 
@@ -714,7 +767,7 @@ export const french_bulldog: Breed = {
           locator: "Breed characteristics: Exercise: Up to 1 hour per day."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-16",
       note: null
     },
 
@@ -750,7 +803,7 @@ export const french_bulldog: Breed = {
           locator: "Premier city/apartment dog needing little outdoor space and minimal barking."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-16",
       note: null
     },
 
@@ -763,7 +816,7 @@ export const french_bulldog: Breed = {
           locator: "Town or country: Either; small/medium garden suitable."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-16",
       note: null
     },
 
@@ -776,7 +829,7 @@ export const french_bulldog: Breed = {
           locator: "Explicitly warns Frenchies are not resistant to extreme heat/humidity or cold weather and must stay in climate-controlled comfort."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-16",
       note: null
     },
 
@@ -789,7 +842,7 @@ export const french_bulldog: Breed = {
           locator: "Behavior: Loves to be the centre of attention and stays close to family."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-16",
       note: null
     },
 
@@ -804,10 +857,10 @@ export const french_bulldog: Breed = {
         {
           id: "pmc-hinze-2025-german-french-bulldog-health",
           role: "cited",
-          locator: "Notes 7x elevated food-hypersensitivity risk and 52% allergies in French Bulldogs."
+          locator: "Notes 52% diagnosed or presumed hypersensitivities/allergies in German French Bulldogs."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-16",
       note: "Grounded in veterinarian-authored PetMD nutrition/obesity/allergy guidance."
     },
 
@@ -820,7 +873,7 @@ export const french_bulldog: Breed = {
           locator: "How To Feed: Adults 2 meals/day; puppies 3–4 meals/day on a consistent schedule."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-16",
       note: "Directly grounded in veterinarian-authored PetMD feeding schedule."
     },
 
@@ -835,7 +888,7 @@ export const french_bulldog: Breed = {
         {
           id: "pmc-hinze-2025-german-french-bulldog-health",
           role: "verified",
-          locator: "Companion Anim Health Genet 2025 (PMC12577395, PMID 42135868): 574 German French Bulldogs — tail malformations (98%), allergies (52%), otitis (36%), stenotic nares (35%), dystocia (30%), elongated soft palate (26%), hemivertebrae (25%), conjunctivitis (22%), skin-fold dermatitis (20%), IVDD herniation (18%); mean death age 8.3 yr (47% cancer)."
+          locator: "Companion Anim Health Genet 2025 (PMC12577395, PMID 42135868): 574 German French Bulldogs — tail malformations (98%), allergies (52%), otitis (36%), stenotic nares (35%), dystocia (30%), elongated soft palate (26%), hemivertebrae (25%), conjunctivitis (22%), skin-fold dermatitis (20%), IVDD herniation (18%); death age 8.3 yr (47% cancer)."
         },
         {
           id: "pmc-niskanen-2021-dvl2-brachycephaly-caudal",
@@ -850,7 +903,7 @@ export const french_bulldog: Breed = {
         {
           id: "rkc-french-bulldog-breed-profile",
           role: "verified",
-          locator: "Breed Watch Category 3; Colour Watch Category 4; Good Practice: BOAS Respiratory Function Grading Scheme; Best Practice: HC-HSF4-2 DNA test, Elbow, Eye, and Hip schemes; UK merle registration ban."
+          locator: "Breed Watch Category 3; Good Practice: BOAS Respiratory Function Grading Scheme; Best Practice: HC-HSF4-2 DNA test, Elbow, Eye, and Hip schemes; UK merle registration ban."
         },
         {
           id: "akc-coton-de-tulear-health-testing-recommendations",
@@ -863,7 +916,7 @@ export const french_bulldog: Breed = {
           locator: "OFA Respiratory Function Grading Scheme (RFGS) for BOAS screening in French Bulldogs."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-16",
       note:
         "Synthesizes O'Neill et al. (2021) VetCompass, Hinze et al. (2025) German cohort, Niskanen et al. (2021) DVL2, Batcher et al. (2019) FGF4/IVDD, RKC Category 3/Good/Best Practice, OFA RFGS, and AKC Non-Sporting health requirements without naming clubs or registries in user-facing prose."
     },
@@ -902,7 +955,7 @@ export const french_bulldog: Breed = {
           locator: "Patella, hip, cardiac, and ophthalmic screening targets"
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-16",
       note:
         "Stratifies ultra-predisposed BOAS/airway, DVL2/FGF4 spinal/IVDD, dermatological/aural, obstetric, ophthalmic, and orthopaedic risks."
     },
@@ -949,7 +1002,7 @@ export const french_bulldog: Breed = {
           locator: "OFA Respiratory Function Grading Scheme (RFGS) for BOAS."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-16",
       note:
         "Summarizes RKC Good/Best Practice, OFA RFGS, and AKC Non-Sporting pre-breeding testing frameworks without naming clubs or registries in user-facing prose."
     },
@@ -968,7 +1021,7 @@ export const french_bulldog: Breed = {
           locator: "Dental calculus reported in 19% of 574 German French Bulldogs."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-16",
       note: "Directly grounded in RKC brachycephalic dental guidance and Hinze et al. (2025)."
     },
 
@@ -986,7 +1039,7 @@ export const french_bulldog: Breed = {
           locator: "14.40× higher odds of aural discharge in UK French Bulldogs."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-16",
       note: "Directly grounded in PetMD ear-care schedule and VetCompass epidemiological odds."
     },
 
@@ -1004,7 +1057,7 @@ export const french_bulldog: Breed = {
           locator: "11.18× higher odds of skin-fold dermatitis in UK French Bulldogs."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-16",
       note: "Directly grounded in PetMD skin/fold hygiene and VetCompass epidemiological odds."
     },
 
@@ -1014,7 +1067,7 @@ export const french_bulldog: Breed = {
         {
           id: "rkc-french-bulldog-breed-profile",
           role: "cited",
-          locator: "Flat/apartment suitable, up to 1 hr exercise, Category 3 conformational watch"
+          locator: "Flat/apartment suitable, up to 1 hr exercise, Category 3 anatomical watch"
         },
         {
           id: "petmd-french-bulldog-2023",
@@ -1038,7 +1091,7 @@ export const french_bulldog: Breed = {
         {
           id: "akc-french-bulldog-breed-profile",
           role: "verified",
-          locator: "Ranked #1 of 210 AKC breeds in US registrations."
+          locator: "Ranked #1 in US dog breed popularity."
         },
         {
           id: "petmd-french-bulldog-2023",
@@ -1056,7 +1109,7 @@ export const french_bulldog: Breed = {
           locator: "Non-standard solid black, black-and-tan, blue/dilute, and long/fluffy coats strictly disqualifying."
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-16",
       note: "Verified Anglo-French historical, popularity, swimming-biomechanics, genomics, and colour-regulation facts."
     },
 
@@ -1086,7 +1139,7 @@ export const french_bulldog: Breed = {
         {
           id: "pmc-hinze-2025-german-french-bulldog-health",
           role: "verified",
-          locator: "8.3-yr observed mean death age, IVDD, hemivertebrae, allergies"
+          locator: "8.3-yr observed death age, IVDD, hemivertebrae, allergies"
         },
         {
           id: "rkc-french-bulldog-breed-profile",
@@ -1094,11 +1147,11 @@ export const french_bulldog: Breed = {
           locator: "UK merle ban and HC-HSF4-2 hereditary cataract DNA testing"
         }
       ],
-      verifiedOn: "2026-12-14",
+      verifiedOn: "2026-12-16",
       note:
         "FAQ answers synthesize FCI Standard No. 101, RKC, AKC Standard & Profile, PetMD, O'Neill et al. (2021), Hinze et al. (2025), and Niskanen et al. (2021) without naming clubs or registries in user-facing prose."
     }
   },
 
-  updatedOn: "2026-12-14"
+  updatedOn: "2026-12-16"
 };

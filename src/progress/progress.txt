@@ -344,16 +344,16 @@
 341:siberian_husky - CG
 342:chihuahua - CG
 343:neapolitan_mastiff - CG
+344:french_bulldog - CG
+345:grand_griffon_vendeen - CG
+346:bichon_frise - CG
+347:black_russian_terrier - CG
+348:finnish_lapphund - CG
+349:sloughi - CG
+350:pointer - CG
 
-344:french_bulldog - CR
+351:karst_shepherd - CR
 
-345:grand_griffon_vendeen - C
-346:bichon_frise - C
-347:black_russian_terrier - C
-348:finnish_lapphund - C
-349:sloughi - C
-350:pointer - C
-351:karst_shepherd - C
 352:swedish_vallhund - C
 353:bearded_collie - C
 354:beagle - C
@@ -369,9 +369,7 @@
 364:magyar_agar - C
 365:istrian_shorthaired_hound - C
 366:australian_stumpy_tail_cattle_dog - C
-
-367:english_foxhound - R
-
-368:sealyham_terrier
-369:majorca_shepherd_dog
-370:king_charles_spaniel
+367:english_foxhound - C
+368:sealyham_terrier - C
+369:majorca_shepherd_dog - C
+370:king_charles_spaniel - C

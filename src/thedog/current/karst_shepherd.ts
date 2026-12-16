@@ -1,23 +1,22 @@
 import type { Breed } from "../../schema/breed.types";
 
-export const french_bulldog: Breed = {
-  slug: "french-bulldog",
-  name: "French Bulldog",
+export const karst_shepherd: Breed = {
+  slug: "karst-shepherd",
+  name: "Karst Shepherd",
   scientificName: null,
   alternateNames: [
-    "Frenchie",
-    "Bouledogue Français",
+    "Kraški ovčar",
   ],
-  group: "Non-Sporting",
+  group: "Working",
   origin: {
-    country: "France",
+    country: "Slovenia",
     region: null,
   },
   images: [],
   overview: {
     summary: null,
-    description: "Small, compact muscular companion dog known for its distinctive large bat-like ears, flat smooshed face, and short smooth coat. Originally developed as a beloved companion breed with a playful, alert disposition.",
-    history: "Developed in 19th century France when English lacemakers brought Toy Bulldogs to France and crossed them with local French ratters becoming highly fashionable in Parisian society",
+    description: "A robust, medium-large livestock guardian dog with a thick iron-grey double coat and calm, self-confident disposition. Ancient breed from the Karst Plateau region developed for centuries to guard livestock from predators including wolves and bears.",
+    history: "Ancient livestock guardian breed native to the Karst Massif region of Slovenia, used for centuries to guard livestock from wolves and bears. Originally recognized by FCI in 1939 as the Illyrian Shepherd Dog, renamed to Karst Shepherd in 1968.",
     originalPurpose: null,
     currentRoles: [],
   },
@@ -26,28 +25,28 @@ export const french_bulldog: Breed = {
     height: {
       unit: "cm",
       male: {
-        min: 28,
-        max: 33,
+        min: 57,
+        max: 63,
       },
       female: {
-        min: 28,
-        max: 33,
+        min: 54,
+        max: 60,
       },
     },
     weight: {
       unit: "kg",
       male: {
-        min: 7,
-        max: 13,
+        min: 30,
+        max: 40,
       },
       female: {
-        min: 7,
-        max: 13,
+        min: 25,
+        max: 35,
       },
     },
     lifespanYears: {
       min: 10,
-      max: 12,
+      max: 13,
     },
     coatType: null,
     coatLength: null,
@@ -59,12 +58,11 @@ export const french_bulldog: Breed = {
       "Brown / Chocolate",
       "Cream",
       "Fawn",
-      "Fawn Brindle",
       "Gold / Yellow",
       "Grey",
       "Liver",
       "Merle",
-      "Pied (White and Brindle/Fawn)",
+      "Pied / Piebald",
       "Red",
       "Sable",
       "Tan",
@@ -77,11 +75,12 @@ export const french_bulldog: Breed = {
   },
   temperament: {
     traits: [
-      "Affectionate",
-      "playful",
-      "alert",
-      "adaptable",
-      "smart",
+      "Protective",
+      "loyal",
+      "courageous",
+      "confident",
+      "calm",
+      "independent",
     ],
     scores: {
       affection: null,
@@ -260,7 +259,7 @@ export const french_bulldog: Breed = {
         },
       ],
       verifiedOn: "2026-12-16",
-      note: "The Dog API gave one range for the breed and did not separate males and females.",
+      note: null,
     },
     "physical.height.female.max": {
       reliability: "reliable_source",
@@ -272,7 +271,7 @@ export const french_bulldog: Breed = {
         },
       ],
       verifiedOn: "2026-12-16",
-      note: "The Dog API gave one range for the breed and did not separate males and females.",
+      note: null,
     },
     "physical.lifespanYears": {
       reliability: "reliable_source",
@@ -626,7 +625,7 @@ export const french_bulldog: Breed = {
         },
       ],
       verifiedOn: "2026-12-16",
-      note: "The Dog API gave one range for the breed and did not separate males and females.",
+      note: null,
     },
     "physical.weight.female.max": {
       reliability: "reliable_source",
@@ -638,7 +637,7 @@ export const french_bulldog: Breed = {
         },
       ],
       verifiedOn: "2026-12-16",
-      note: "The Dog API gave one range for the breed and did not separate males and females.",
+      note: null,
     },
   },
   updatedOn: "2026-12-16",

@@ -34831,825 +34831,907 @@ export const sources = defineSources({
     accessedOn: "2026-12-16",
     note: "Adult grey Neapolitan Mastiff outdoors by Przykuta, uploaded by Pleple2000 (2826x2304, CC BY-SA 2.5)."
   },
-  "fci-french-bulldog-official-standard": {
+"fci-french-bulldog-official-standard": {
     id: "fci-french-bulldog-official-standard",
-    name: "FCI - Bouledogue Français (French Bulldog) Official Breed Standard No. 101",
-    url: "http://www.fci.be/nomenclature/standards/101g09-en.pdf",
+    name: "FCI-Standard N° 101 — French Bulldog (Bouledogue Français)",
+    publisher: "Fédération Cynologique Internationale",
+    url: "https://www.fci.be/nomenclature/Standards/101g09-en.pdf",
     type: "official_breed_standard",
-    publishedOn: "2023-09-18",
-    accessedOn: "2026-12-14",
-    note: "Official English FCI Standard No. 101 (valid official standard dated 2023-08-10, published 2023-09-18; authentic language French). Covers French origin (1880s Paris popular quarters—market porters, butchers, coachmen—1880 first breed club, 1885 first registration, 1887 first show, 1898 first standard & French Kennel Club recognition), Group 9 Section 11 Small Molossian Dogs without working trial, compact muscular small molossian build, sociable lively playful possessive companion temperament, strong broad square head with symmetrical folds without excess, snub black nose with well-opened nostrils allowing normal nasal breathing, thick black lips fully covering teeth/tongue, broad upturned undershot lower jaw, dark round eyes showing no white, high-set upright rounded 'bat ears', characteristic progressive roach-back topline, barrel-shaped chest, naturally short low-set tail covering anus (taillessness or ingrown tail DQ), smooth glossy close coat without undercoat, accepted colours (fawn, brindle, pied, fawn-and-white; all-white admitted with black rims/nose but not bred for due to deafness risk; solid black, black-and-tan, and all dilutions of black [blue/lilac/chocolate] DQ; closed nostrils, respiratory distress, deafness, non-erect ears, heterochromatic eyes, non-black nose, or long/wiry coat DQ), height at withers (males 27–35 cm, females 24–32 cm, +/- 1 cm tolerance), and weight (males 9–14 kg, females 8–13 kg, +500 g allowance).",
-    publisher: "Fédération Cynologique Internationale"
+    commercialUse: "reference_only",
+    publishedOn: "2023-08-10",
+    accessedOn: "2026-12-16",
+    note: "Official FCI Standard No. 101 (Group 9 Section 11 Small Molossian Dogs); French origin, height 27–35 / 24–32 cm (+/- 1 cm), weight 9–14 / 8–13 kg (+500 g), bat ears, roach back, open nostrils, naturally short tail, smooth single coat in fawn/brindle/pied."
   },
-  "fci-french-bulldog-nomenclature": {
+"fci-french-bulldog-nomenclature": {
     id: "fci-french-bulldog-nomenclature",
-    name: "FCI - Bouledogue Français (French Bulldog) Breed Nomenclature (No. 101)",
-    url: "https://www.fci.be/fr/nomenclature/BOULEDOGUE-FRANCAIS-101.html",
-    type: "official_breed_standard",
-    publishedOn: "2023-09-18",
-    accessedOn: "2026-12-14",
-    note: "Official FCI breed nomenclature record confirming France as country of origin, Group 9 Section 11 Small Molossian Dogs classification without working trial, definitive acceptance date (1954-11-30), official authentic French language, valid official standard date (2023-08-10), English/French publication date (2023-09-18), four official coat-pattern varieties (brindle, fawn, brindle pied/caille, fawn-and-white), and multilingual names (Bouledogue Français, French Bulldog, Französische Bulldogge, Bulldog Francés).",
-    publisher: "Fédération Cynologique Internationale"
+    name: "FCI Nomenclature — Bouledogue Français (101)",
+    publisher: "Fédération Cynologique Internationale",
+    url: "https://www.fci.be/en/nomenclature/BOULEDOGUE-FRANCAIS-101.html",
+    type: "kennel_club",
+    commercialUse: "reference_only",
+    publishedOn: "2023-08-10",
+    accessedOn: "2026-12-16",
+    note: "Official FCI nomenclature record for Bouledogue Français (No. 101), French origin, multilingual names, definitive acceptance 1954-11-30, and valid standard date 2023-08-10."
   },
-  "rkc-french-bulldog-breed-standard": {
+"rkc-french-bulldog-breed-standard": {
     id: "rkc-french-bulldog-breed-standard",
-    name: "The Royal Kennel Club - French Bulldog Breed Standard",
+    name: "The Royal Kennel Club Breed Standard — French Bulldog",
+    publisher: "The Royal Kennel Club",
     url: "https://www.royalkennelclub.com/breed-standards/utility/french-bulldog/",
     type: "official_breed_standard",
+    commercialUse: "reference_only",
     publishedOn: "2025-08-01",
-    accessedOn: "2026-12-14",
-    note: "Official Royal Kennel Club breed standard (Utility Group, updated August 1, 2025) emphasizing unexaggerated balanced conformation, visibly open nostrils, clear profile muzzle, wide open ear canals, unacceptable respiratory distress or excessive respiratory noise, undocked straight low-set tail covering anus, smooth lustrous coat, and strictly Brindle, Fawn, or Pied colours (any other colour unacceptable).",
-    publisher: "The Royal Kennel Club"
+    accessedOn: "2026-12-16",
+    note: "UK Utility Group breed standard confirming visibly open nostrils, wide-open ear canals, undocked tail covering anus, Brindle/Fawn/Pied-only colours, and ideal weights 12.5 kg / 11 kg."
   },
-  "rkc-french-bulldog-breed-profile": {
+"rkc-french-bulldog-breed-profile": {
     id: "rkc-french-bulldog-breed-profile",
-    name: "The Royal Kennel Club - French Bulldog Breeds A to Z",
+    name: "The Royal Kennel Club — French Bulldog Breed Information",
+    publisher: "The Royal Kennel Club",
     url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/french-bulldog/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-14",
-    note: "Official Royal Kennel Club Breeds A to Z profile (Utility Group) confirming 1850s Nottingham lace-makers' Toy Bulldog emigration to Northern France, Degas and Toulouse-Lautrec Parisian portraits, 1902 French Bulldog Club of England founding, 1906 UK Kennel Club recognition, flat/apartment suitability, up to 1 hour daily exercise, weekly grooming, lifespan over 10 years, Colour Watch Category 4 (>30% non-standard colours), Breed Watch Category 3 (highest conformational watch tier), UK merle registration ban (hearing/sight risks), Good Practice screening (BOAS Respiratory Function Grading Scheme), and Best Practice screening (Hereditary Cataracts HC-HSF4-2 DNA test, BVA/KC Elbow Dysplasia, BVA/KC/ISDS Eye Scheme, and BVA/KC Hip Dysplasia).",
-    publisher: "The Royal Kennel Club"
+    accessedOn: "2026-12-16",
+    note: "RKC Utility Group profile noting apartment suitability, up to 1 hr/day exercise, weekly brushing, Breed Watch Category 3, Good Practice BOAS RFGS, Best Practice HC-HSF4-2 DNA/Elbow/Eye/Hip schemes, and UK merle registration ban."
   },
-  "akc-french-bulldog-official-standard": {
+"akc-french-bulldog-official-standard": {
     id: "akc-french-bulldog-official-standard",
-    name: "American Kennel Club - Official Standard of the French Bulldog",
+    name: "AKC Official Standard of the French Bulldog",
+    publisher: "American Kennel Club",
     url: "https://images.akc.org/pdf/breeds/standards/FrenchBulldog.pdf",
     type: "official_breed_standard",
-    publishedOn: "2018-06-05",
-    accessedOn: "2026-12-14",
-    note: "Official AKC Non-Sporting Group breed standard (approved April 10, 2018; effective June 5, 2018) establishing square head with bat ears and roach back, 'four tracking' gait, well-behaved adaptable affectionate non-boisterous temperament, and disqualifications (>28 lbs, blue/green eyes, other than bat ears, non-black nose except cream/unmasked fawn, non-smooth coat, and solid black, black-and-tan, blue, liver, or merle colours).",
-    publisher: "American Kennel Club"
+    commercialUse: "reference_only",
+    publishedOn: "2018-04-10",
+    accessedOn: "2026-12-16",
+    note: "Official AKC breed standard approved April 10, 2018 detailing bat ears, roach back, smooth coat, cream acceptance, and disqualifications for non-smooth coats and solid black, black-and-tan, blue, liver, and merle."
   },
-  "akc-french-bulldog-breed-profile": {
+"akc-french-bulldog-breed-profile": {
     id: "akc-french-bulldog-breed-profile",
-    name: "American Kennel Club - French Bulldog Dog Breed Information",
+    name: "American Kennel Club — French Bulldog Breed Information",
+    publisher: "American Kennel Club",
     url: "https://www.akc.org/dog-breeds/french-bulldog/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-14",
-    note: "Official AKC Non-Sporting Group breed profile (recognized 1898; ranked #1 of 210 AKC breeds) confirming 10–12 year typical life expectancy, low barking ('dogs of few words'), city/apartment adaptability, affectionate playful temperament, and broad popularity.",
-    publisher: "American Kennel Club"
+    accessedOn: "2026-12-16",
+    note: "AKC Non-Sporting Group profile noting 1898 recognition, 10–12 year lifespan, low barking, apartment suitability, swimming inability, and heat sensitivity."
   },
-  "petmd-french-bulldog-2023": {
+"petmd-french-bulldog-2023": {
     id: "petmd-french-bulldog-2023",
-    name: "PetMD - French Bulldog Dog Breed Health and Care (Veterinary-Authored, 2023)",
+    name: "PetMD — French Bulldog Dog Breed Health and Care",
+    publisher: "PetMD",
     url: "https://www.petmd.com/dog/breeds/french-bulldog",
     type: "veterinary",
+    commercialUse: "reference_only",
     publishedOn: "2023-03-13",
-    accessedOn: "2026-12-14",
-    note: "Veterinarian-authored and reviewed breed health and care guide (Melissa Boldan, DVM; reviewed by Barri J. Morrison, DVM; updated March 13, 2023) confirming 10–12 year lifespan, heat/humidity intolerance, inability to swim safely due to front-heavy muscle mass, short ~15-minute walks rather than long hikes, daily facial-fold wiping and bathing every 1–2 months, ear cleaning every 1–2 weeks and after water exposure, two scheduled daily adult meals (3–4 puppy meals), omega-3 skin/joint support, pet-steps to prevent back injuries, and key conditions (BOAS, skin allergies, ear infections, IVDD/back injuries, and C-section birthing requirements).",
-    publisher: "PetMD"
+    accessedOn: "2026-12-16",
+    note: "Veterinarian-reviewed breed guide covering 10–12 year lifespan, BOAS, skin allergies, ear infections, back/IVDD care with pet steps, daily fold wiping, 1–2 month baths, 1–2 week ear cleaning, and 2 meals/day for adults."
   },
-  "pmc-oneill-2021-uk-french-bulldog-vetcompass": {
+"pmc-oneill-2021-uk-french-bulldog-vetcompass": {
     id: "pmc-oneill-2021-uk-french-bulldog-vetcompass",
-    name: "French Bulldogs differ to other dogs in the UK in propensity for many common disorders: a VetCompass study (Canine Medicine and Genetics 2021)",
+    name: "French Bulldogs differ to other dogs in the UK in propensity for many common disorders: a VetCompass study (O'Neill et al., Canine Med Genet, 2021)",
+    publisher: "Canine Medicine and Genetics / PubMed Central",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8675495/",
     type: "scientific",
+    commercialUse: "reference_only",
     publishedOn: "2021-12-16",
-    accessedOn: "2026-12-14",
-    note: "Peer-reviewed Royal Veterinary College VetCompass study by O'Neill, Packer, Francis, Church, Brodbelt, and Pegram (Canine Med Genet. 2021 Dec 16;8:13, PMID 34911586, PMC8675495) comparing 2,781 French Bulldogs against 21,850 non-French Bulldogs in the UK: French Bulldogs had significantly increased adjusted odds of 20/43 (46.5%) common disorders, including ultra-predispositions to stenotic nares (OR 42.14), Brachycephalic Obstructive Airway Syndrome / BOAS (OR 30.89), aural discharge (OR 14.40), skin-fold dermatitis (OR 11.18), and dystocia (OR 9.13), concluding that shifting toward a more moderate conformation is essential for welfare.",
-    publisher: "Canine Medicine and Genetics / National Library of Medicine (PMC)"
+    accessedOn: "2026-12-16",
+    note: "VetCompass study of 2,781 French Bulldogs vs. 21,850 other UK dogs (PMCID PMC8675495, PMID 34911586) finding increased odds in 20/43 disorders: stenotic nares (OR 42.14), BOAS (OR 30.89), aural discharge (OR 14.40), skin-fold dermatitis (OR 11.18), and dystocia (OR 9.13)."
   },
-  "pmc-hinze-2025-german-french-bulldog-health": {
+"pmc-hinze-2025-german-french-bulldog-health": {
     id: "pmc-hinze-2025-german-french-bulldog-health",
-    name: "Health status and disease prevalences in French bulldogs in Germany: insights from a survey-based study (Companion Animal Health and Genetics 2025)",
+    name: "Health status and disease prevalences in French bulldogs in Germany: insights from a survey-based study (Hinze et al., Companion Anim Health Genet, 2025)",
+    publisher: "Companion Animal Health and Genetics / PubMed Central",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12577395/",
     type: "scientific",
+    commercialUse: "reference_only",
     publishedOn: "2025-10-31",
-    accessedOn: "2026-12-14",
-    note: "Peer-reviewed Leipzig University / TU Munich owner-survey study of 574 French Bulldogs in Germany (499 alive, 75 deceased) by Hinze, Meyer, Heilmann, and Müller (Companion Anim Health Genet. 2025 Oct 31;12:9, PMID 42135868, PMC12577395): top reported abnormalities included tail malformations (98%), allergies/hypersensitivities (52%), otitis externa/media (36%), stenotic nares (35%), dystocia (30%), elongated soft palate (26%), hemivertebrae (25%), conjunctivitis (22%), skin-fold dermatitis (20%), and intervertebral disc herniation / IVDD (18%), with shorter muzzle length significantly linked to hypoplastic trachea, hemivertebrae, IVDD, heat intolerance, and dyspnea; mean death age among deceased dogs was 8.3 years (47% cancer).",
-    publisher: "Companion Animal Health and Genetics / National Library of Medicine (PMC)"
+    accessedOn: "2026-12-16",
+    note: "German survey of 574 French Bulldogs (PMCID PMC12577395, PMID 42135868) reporting tail malformations (98%), allergies (52%), otitis (36%), stenotic nares (35%), dystocia (30%), hemivertebrae (25%), skin-fold dermatitis (20%), dental calculus (19%), IVDD (18%), 47% cancer mortality, and 8.3-year death age."
   },
-  "wikimedia-french-bulldog-delimata": {
+"wikimedia-french-bulldog-delimata": {
     id: "wikimedia-french-bulldog-delimata",
-    name: "Wikimedia Commons - File:French Bulldog.JPG",
+    name: "Wikimedia Commons — File:French Bulldog.JPG",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:French_Bulldog.JPG",
     type: "other",
+    commercialUse: "commercial_use",
     publishedOn: "2010-06-05",
-    accessedOn: "2026-12-14",
-    note: "High-resolution photograph (2609 x 1567 px) of an adult brindle-and-white French Bulldog outdoors by Delimata (EXIF capture date 2010-05-10 on Fujifilm FinePix S1000fd, uploaded 2010-06-05). Licensed under CC BY-SA 4.0 International (multi-licensed) on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    accessedOn: "2026-12-16",
+    note: "Adult brindle-and-white French Bulldog outdoors by Delimata (2609x1567, CC BY-SA 4.0)."
   },
-  "wikimedia-french-bulldog-male-tunedautomotive": {
+"wikimedia-french-bulldog-male-tunedautomotive": {
     id: "wikimedia-french-bulldog-male-tunedautomotive",
-    name: "Wikimedia Commons - File:French Bulldog Male.jpg",
+    name: "Wikimedia Commons — File:French Bulldog Male.jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:French_Bulldog_Male.jpg",
     type: "other",
+    commercialUse: "commercial_use",
     publishedOn: "2021-02-18",
-    accessedOn: "2026-12-14",
-    note: "High-resolution photograph (1576 x 1124 px) of an adult male French Bulldog by TunedAutomotive (captured and uploaded 2021-02-18). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    accessedOn: "2026-12-16",
+    note: "Adult male French Bulldog by TunedAutomotive (1576x1124, CC BY-SA 4.0)."
   },
-  "wikimedia-french-bulldog-7982288518-gomagoti": {
+"wikimedia-french-bulldog-7982288518-gomagoti": {
     id: "wikimedia-french-bulldog-7982288518-gomagoti",
-    name: "Wikimedia Commons - File:French bulldog (7982288518).jpg",
+    name: "Wikimedia Commons — File:French bulldog (7982288518).jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:French_bulldog_(7982288518).jpg",
     type: "other",
+    commercialUse: "commercial_use",
     publishedOn: "2018-06-29",
-    accessedOn: "2026-12-14",
-    note: "High-resolution photograph (4608 x 3072 px) of an adult French Bulldog by gomagoti / Sarah Ahmed (captured 2012-09-09, Flickr-reviewed and uploaded to Commons by Томасина on 2018-06-29). Licensed under CC BY-SA 2.0 Generic on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    accessedOn: "2026-12-16",
+    note: "Close portrait of a French Bulldog by gomagoti (Sarah Ahmed), transferred from Flickr by Томасина (4608x3072, CC BY-SA 2.0)."
   },
-  "fci-grand-griffon-vendeen-official-standard": {
+"fci-grand-griffon-vendeen-official-standard": {
     id: "fci-grand-griffon-vendeen-official-standard",
-    name: "FCI - Grand Griffon Vendéen Official Breed Standard No. 282",
-    url: "https://dev.fci.be/Nomenclature/Standards/282g06-en.pdf",
+    name: "FCI-Standard N° 282 — Grand Griffon Vendéen",
+    publisher: "Fédération Cynologique Internationale",
+    url: "https://www.fci.be/nomenclature/Standards/282g06-en.pdf",
     type: "official_breed_standard",
+    commercialUse: "reference_only",
     publishedOn: "2000-02-18",
-    accessedOn: "2026-12-14",
-    note: "Official English FCI Standard No. 282 (valid official standard dated 1999-01-09, English publication 2000-02-18; authentic language French). Covers French origin, 16th-century descent from short-haired 'Greffier' / King's White Hounds with Griffon Fauve de Bretagne, Chien Gris de Saint-Louis, and Griffon de Bresse ancestry, Group 6 Section 1.1 Large-sized Hounds with working trial, pack or individual limer utilization on large game (stag, roe deer, wild boar, fox), robust distinguished French build without heaviness, domed skull, black nose (brown tolerated on white-and-orange), moustached square-profile pendulous flews, scissor bite (prognathism DQ), dark bright eyes with pronounced non-covering eyebrows (wall eye/heterochromia DQ), supple low-set narrow inward-turning long-haired leathers reaching past nose tip, dewlap-free neck, deep elbow-level chest (narrow sternal region DQ), high-set long sabre tail (never sickle; kinky tail DQ), harsh sometimes bushy long coat with dense undercoat (woolly coat DQ), white-spotted/tricolour/black-and-tan/black-overlay colours (self-coloured black or white DQ), and withers height (males 62–68 cm, females 60–65 cm, +/- 1 cm tolerance; omits numeric weight).",
-    publisher: "Fédération Cynologique Internationale"
+    accessedOn: "2026-12-16",
+    note: "Official FCI Standard No. 282 (Group 6 Section 1.1 Large-sized Hounds); French Vendée origin, height 62–68 / 60–65 cm (+/- 1 cm, weight omitted), long inward-turning leathers past nose tip, coarse double coat, and classic spotted/tricolour/black-overlay colours."
   },
-  "fci-grand-griffon-vendeen-nomenclature": {
+"fci-grand-griffon-vendeen-nomenclature": {
     id: "fci-grand-griffon-vendeen-nomenclature",
-    name: "FCI - Grand Griffon Vendéen Breed Nomenclature (No. 282)",
+    name: "FCI Nomenclature — Grand Griffon Vendéen (282)",
+    publisher: "Fédération Cynologique Internationale",
     url: "https://www.fci.be/en/nomenclature/GRAND-GRIFFON-VENDEEN-282.html",
-    type: "official_breed_standard",
+    type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: "2000-02-18",
-    accessedOn: "2026-12-14",
-    note: "Official FCI breed nomenclature record confirming France as country of origin, Group 6 Section 1 Large-sized Hounds classification subject to a working trial, definitive acceptance date (1969-04-08), official authentic French language, valid official standard date (1999-01-09), English/French publication date (2000-02-18), and multilingual names (Grand Griffon Vendéen, Grosser Griffon Vendéen, Gran Grifón Vendeano).",
-    publisher: "Fédération Cynologique Internationale"
+    accessedOn: "2026-12-16",
+    note: "Official FCI nomenclature entry for Grand Griffon Vendéen (No. 282), French origin, multilingual names, definitive acceptance 1969-04-08, and published standard date 2000-02-18."
   },
-  "scc-grand-griffon-vendeen-profile": {
+"scc-grand-griffon-vendeen-profile": {
     id: "scc-grand-griffon-vendeen-profile",
-    name: "Société Centrale Canine (SCC) - Grand Griffon Vendéen Fiche de Race",
+    name: "Société Centrale Canine — Grand Griffon Vendéen",
+    publisher: "Société Centrale Canine",
     url: "https://www.centrale-canine.fr/le-chien-de-race/grand-griffon-vendeen",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-14",
-    note: "Official French Kennel Club (SCC) breed profile confirming common ancestor of the four Griffon Vendéen varieties, post-WWII near-extinction and restoration using French hound and Billy bloodlines, height (60–68 cm; numeric weight explicitly unspecified 'Poids: NP'), generally white-and-orange or tricolour harsh double coat, powerful voice, early recall training, explicit unsuitability for urban/city living, and activity-matched high-energy working diet.",
-    publisher: "Société Centrale Canine"
+    accessedOn: "2026-12-16",
+    note: "French kennel club profile detailing 60–68 cm height, Poids: NP (weight not specified), post-WWII restoration using French hound and Billy bloodlines, unsuitability for city life, early recall training, and activity-proportional feeding."
   },
-  "club-du-griffon-vendeen-ggv": {
+"club-du-griffon-vendeen-ggv": {
     id: "club-du-griffon-vendeen-ggv",
-    name: "Club du Griffon Vendéen - Grand Griffon Vendéen",
-    url: "https://www.club-griffon-vendeen.fr/grand-griffon-vend%C3%A9en/",
+    name: "Club du Griffon Vendéen — Le Grand Griffon Vendéen",
+    publisher: "Club du Griffon Vendéen / Société Centrale Canine",
+    url: "https://www.centrale-canine.fr/club-du-griffon-vendeen/articles/le-grand-griffon-vendeen",
     type: "breed_club",
-    publishedOn: null,
-    accessedOn: "2026-12-14",
-    note: "Official French parent breed club portal for the four Vendéen Griffon breeds (GGV, BGV, GBGV, PBGV) documenting Grand Griffon Vendéen origins, working trials (roe deer, wild boar, hare, rabbit), breed standard, and breeding cotation framework.",
-    publisher: "Club du Griffon Vendéen"
+    commercialUse: "reference_only",
+    publishedOn: "2022-04-03",
+    accessedOn: "2026-12-16",
+    note: "Official French parent club page detailing the Grand Griffon Vendéen's historical origins (Griffon Fauve de Bretagne, Gris de Saint-Louis, Griffon de Bresse) and breeding charter."
   },
-  "skk-grand-griffon-vendeen-profile": {
+"skk-grand-griffon-vendeen-profile": {
     id: "skk-grand-griffon-vendeen-profile",
-    name: "Svenska Kennelklubben (SKK) - Grand Griffon Vendéen Rasprofil",
+    name: "Svenska Kennelklubben — Grand Griffon Vendéen",
+    publisher: "Svenska Kennelklubben",
     url: "https://www.skk.se/hundraser/grand-griffon-vendeen/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-14",
-    note: "Official Swedish Kennel Club (SKK) breed profile confirming height (62–68 cm males, 60–65 cm females), harsh medium-long double coat easy to care for except brushing during undercoat sheds, enthusiastic fast baying big-game and wild-boar hunting role unsuited solely as a companion pet, high daily exercise demands, affectionate family nature paired with stubborn independent drive requiring consistent training, and explicit note that too few individuals exist in Sweden to establish breed-specific health prevalence.",
-    publisher: "Svenska Kennelklubben"
+    accessedOn: "2026-12-16",
+    note: "Swedish Kennel Club profile confirming 62–68 / 60–65 cm height, harsh double coat needing brushing during undercoat sheds, extensive daily exercise, unsuitability solely as a companion pet, and sparse breed-wide health data."
   },
-  "royal-canin-grand-griffon-vendeen": {
+"royal-canin-grand-griffon-vendeen": {
     id: "royal-canin-grand-griffon-vendeen",
-    name: "Royal Canin - Grand Griffon Vendéen Breed Profile",
-    url: "https://www.royalcanin.com/in/dogs/breeds/grand-griffon-vendeen",
-    type: "veterinary",
+    name: "Royal Canin — Grand Griffon Vendéen Breed Profile",
+    publisher: "Royal Canin",
+    url: "https://www.royalcanin.com/uk/dogs/breeds/grand-griffon-vendeen",
+    type: "other",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-14",
-    note: "FCI-partner breed profile confirming French origin, large size category, average life expectancy (10–15 years), calm/determined traits, early training requirement, patience with children and other animals, and high exercise needs.",
-    publisher: "Royal Canin"
+    accessedOn: "2026-12-16",
+    note: "FCI-partner breed profile listing Large size category, 10–15 year average life expectancy, calm and determined temperament, patience with children and other animals, early training, and high exercise needs."
   },
-  "uc-davis-vgl-grand-griffon-vendeen": {
+"uc-davis-vgl-grand-griffon-vendeen": {
     id: "uc-davis-vgl-grand-griffon-vendeen",
-    name: "UC Davis Veterinary Genetics Laboratory - Grand Griffon Vendéen DNA Tests",
+    name: "UC Davis Veterinary Genetics Laboratory — Grand Griffon Vendéen",
+    publisher: "UC Davis Veterinary Genetics Laboratory",
     url: "https://vgl.ucdavis.edu/breed/grand-griffon-vendeen",
     type: "veterinary",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-14",
-    note: "Veterinary genetics laboratory breed portal listing Progressive Rod-Cone Degeneration (PRA-prcd) health DNA testing alongside coat-furnishings (RSPO2) and coat-colour genetic tests for the Grand Griffon Vendéen.",
-    publisher: "UC Davis Veterinary Genetics Laboratory"
+    accessedOn: "2026-12-16",
+    note: "Veterinary genetics laboratory breed page listing available DNA health testing including Progressive Rod-Cone Degeneration (PRA-prcd) for the Grand Griffon Vendéen."
   },
-  "wikimedia-grand-griffon-vendeen-2017-canarian": {
+"wikimedia-grand-griffon-vendeen-2017-canarian": {
     id: "wikimedia-grand-griffon-vendeen-2017-canarian",
-    name: "Wikimedia Commons - File:Large Vendéen Griffon Grand Griffon Vendéen.jpg",
+    name: "Wikimedia Commons — File:Large Vendéen Griffon Grand Griffon Vendéen.jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Large_Vend%C3%A9en_Griffon_Grand_Griffon_Vend%C3%A9en.jpg",
     type: "other",
+    commercialUse: "commercial_use",
     publishedOn: "2018-01-27",
-    accessedOn: "2026-12-14",
-    note: "High-resolution photograph (2458 x 2064 px) of an adult female Grand Griffon Vendéen by Canarian (EXIF capture date 2017-12-09 on Sony DSLR-A350, uploaded 2018-01-27). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    accessedOn: "2026-12-16",
+    note: "Adult female Grand Griffon Vendéen by Canarian (2458x2064, CC BY-SA 4.0)."
   },
-  "wikimedia-grand-griffon-vendeen-2013-canarian": {
+"wikimedia-grand-griffon-vendeen-2013-canarian": {
     id: "wikimedia-grand-griffon-vendeen-2013-canarian",
-    name: "Wikimedia Commons - File:Grand griffon vendéen aka Large Vendéen Griffon.JPG",
+    name: "Wikimedia Commons — File:Grand griffon vendéen aka Large Vendéen Griffon.JPG",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Grand_griffon_vend%C3%A9en_aka_Large_Vend%C3%A9en_Griffon.JPG",
     type: "other",
+    commercialUse: "commercial_use",
     publishedOn: "2014-04-16",
-    accessedOn: "2026-12-14",
-    note: "Photograph (496 x 497 px) of an adult white-and-orange Grand Griffon Vendéen by Canarian (EXIF capture date 2013-12-14 on Sony DSLR-A350, uploaded 2014-04-16). Licensed under CC BY-SA 3.0 Unported on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    accessedOn: "2026-12-16",
+    note: "Adult white-and-orange Grand Griffon Vendéen by Canarian (496x497, CC BY-SA 3.0)."
   },
-  "fci-bichon-frise-official-standard": {
+"fci-bichon-frise-official-standard": {
     id: "fci-bichon-frise-official-standard",
-    name: "FCI - Bichon à Poil Frisé (Bichon Frise) Official Breed Standard No. 215",
-    url: "http://www.fci.be/nomenclature/Standards/215g09-en.pdf",
+    name: "FCI-Standard N° 215 — Bichon Frise (Bichon à Poil Frisé)",
+    publisher: "Fédération Cynologique Internationale",
+    url: "https://www.fci.be/nomenclature/Standards/215g09-en.pdf",
     type: "official_breed_standard",
+    commercialUse: "reference_only",
     publishedOn: "2016-09-02",
-    accessedOn: "2026-12-14",
-    note: "Official English FCI Standard No. 215 (valid official standard dated 2016-04-04, published 2016-09-02; authentic language French). Covers Franco-Belgian origin and patronage, Renaissance arrival from Italy ('barbichon' -> 'bichon'), Napoléon III 'Ténériffe' revival, post-WWI/WWII recovery (Pitou registered LOSH 1932; Ida LOF No. 1 1934; 1978 Franco-Belgian recognition), Group 9 Section 1.1 Bichons without working trial, rectangular longer-than-tall proportions (square build DQ), 3:2 skull-to-muzzle ratio with eyes and nose forming an equilateral triangle, sociable adaptable non-nervous rarely barking temperament, dark round non-protruding black-rimmed eyes (almond/protruding/wall eye DQ), drooping well-furnished ears, scissor or tolerated pincer bite (prognathism DQ), gracefully curved un-docked tail not touching back (not clipped), profuse loose spiral-curled outer coat with soft dense undercoat (total lack of curl DQ; clipping accepted on head/body >=3 cm, tail never clipped), pure white adult colour (up to 10% champagne/beige permitted under 12 months; non-white over 12 months DQ), height at withers (25 to 29 cm; +1 cm taller tolerated in males, -2 cm lower in females), and approximate weight (~5 kg).",
-    publisher: "Fédération Cynologique Internationale"
+    accessedOn: "2026-12-16",
+    note: "Official FCI Standard No. 215 (Group 9 Section 1.1 Bichons); Franco-Belgian patronage, height 25–29 cm (+1/-2 cm), ~5 kg target, rectangular build, 3:2 skull:muzzle, equilateral black-point eye/nose triangle, and pure white loose spiral double coat."
   },
-  "fci-bichon-frise-nomenclature": {
+"fci-bichon-frise-nomenclature": {
     id: "fci-bichon-frise-nomenclature",
-    name: "FCI - Bichon à Poil Frisé (Bichon Frise) Breed Nomenclature (No. 215)",
-    url: "https://www.fci.be/fr/nomenclature/BICHON-A-POIL-FRISE-215.html",
-    type: "official_breed_standard",
+    name: "FCI Nomenclature — Bichon à Poil Frisé (215)",
+    publisher: "Fédération Cynologique Internationale",
+    url: "https://www.fci.be/en/nomenclature/BICHON-FRISE-215.html",
+    type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: "2016-09-02",
-    accessedOn: "2026-12-14",
-    note: "Official FCI breed nomenclature record confirming Belgium and France as countries of origin, Group 9 Section 1 Bichons classification without working trial, definitive acceptance date (1959-10-28), official authentic French language, valid official standard date (2016-04-04), English/French publication date (2016-09-02), and multilingual names (Bichon à Poil Frisé, Bichon Frise, Bichón de Pelo Rizado).",
-    publisher: "Fédération Cynologique Internationale"
+    accessedOn: "2026-12-16",
+    note: "Official FCI nomenclature entry for Bichon à Poil Frisé (No. 215), Belgium/France origin, multilingual names, definitive acceptance 1959-10-28, and published standard date 2016-09-02."
   },
-  "rkc-bichon-frise-breed-standard": {
+"rkc-bichon-frise-breed-standard": {
     id: "rkc-bichon-frise-breed-standard",
-    name: "The Royal Kennel Club - Bichon Frise Breed Standard",
+    name: "The Royal Kennel Club Breed Standard — Bichon Frise",
+    publisher: "The Royal Kennel Club",
     url: "https://www.royalkennelclub.com/breed-standards/toy/bichon-frise/",
     type: "official_breed_standard",
+    commercialUse: "reference_only",
     publishedOn: "2025-04-01",
-    accessedOn: "2026-12-14",
-    note: "Official Royal Kennel Club breed standard (Toy Group, updated April 2025) detailing well-balanced merry little white dog, 3:5 muzzle-to-skull ratio with equilateral eye-nose triangle, dark round eyes with black rims and dark haloes, complete scissor bite, gracefully curved undocked plumed tail, fine silky corkscrew curls 7–10 cm long (trimmed or untrimmed), white coat (cream/apricot markings acceptable up to 18 months), and ideal height 23–28 cm.",
-    publisher: "The Royal Kennel Club"
+    accessedOn: "2026-12-16",
+    note: "UK Toy Group breed standard confirming 7–10 cm soft corkscrew curls, dark eye halos, pure white coat, and 23–28 cm ideal height."
   },
-  "rkc-bichon-frise-breed-profile": {
+"rkc-bichon-frise-breed-profile": {
     id: "rkc-bichon-frise-breed-profile",
-    name: "The Royal Kennel Club - Bichon Frise Breeds A to Z",
+    name: "The Royal Kennel Club — Bichon Frise Breed Information",
+    publisher: "The Royal Kennel Club",
     url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/bichon-frise/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-14",
-    note: "Official Royal Kennel Club Breeds A to Z profile (Toy Group) confirming small size, flat/apartment suitability, up to 30 minutes daily exercise, daily grooming, Sheds: No (minimal shedding), lifespan over 12 years, Colour Watch Category 0, Breed Watch Category 1, and Good Practice pre-breeding screening (BVA/KC/ISDS Eye Scheme).",
-    publisher: "The Royal Kennel Club"
+    accessedOn: "2026-12-16",
+    note: "RKC Toy Group profile noting apartment suitability, up to 30 min/day exercise, daily grooming, Sheds: No, lifespan over 12 years, Breed Watch Category 1, and Good Practice BVA/KC/ISDS Eye Scheme."
   },
-  "akc-bichon-frise-official-standard": {
+"akc-bichon-frise-official-standard": {
     id: "akc-bichon-frise-official-standard",
-    name: "American Kennel Club - Official Standard of the Bichon Frise",
+    name: "AKC Official Standard of the Bichon Frise",
+    publisher: "American Kennel Club",
     url: "https://images.akc.org/pdf/breeds/standards/BichonFrise.pdf",
     type: "official_breed_standard",
+    commercialUse: "reference_only",
     publishedOn: "1988-11-30",
-    accessedOn: "2026-12-14",
-    note: "Official AKC Non-Sporting Group breed standard (approved October 11, 1988; effective November 30, 1988) detailing the white 'powder puff' appearance free from gross exaggerations, plush velvet springy double coat (soft dense undercoat + coarser curlier outer coat), rounded grooming silhouette, black eye halos and rims, cat-like black-padded feet, scissor bite, and gentle, sensitive, playful, cheerful hallmark temperament.",
-    publisher: "American Kennel Club"
+    accessedOn: "2026-12-16",
+    note: "Official AKC breed standard effective November 30, 1988 detailing the plush velvety 'powder puff' double coat, black eye halos, and cheerful temperament."
   },
-  "akc-bichon-frise-breed-profile": {
+"akc-bichon-frise-breed-profile": {
     id: "akc-bichon-frise-breed-profile",
-    name: "American Kennel Club - Bichon Frise Dog Breed Information",
+    name: "American Kennel Club — Bichon Frise Breed Information",
+    publisher: "American Kennel Club",
     url: "https://www.akc.org/dog-breeds/bichon-frise/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-14",
-    note: "Official AKC Non-Sporting Group breed profile (recognized 1972; #49 of 210 popularity) confirming adult weight (12–18 pounds), life expectancy (14–15 years), playful curious peppy personality, friendliness with children and other dogs, alert yet friendly watchdog nature, and city/apartment adaptability.",
-    publisher: "American Kennel Club"
+    accessedOn: "2026-12-16",
+    note: "AKC Non-Sporting Group profile listing 1972 recognition, 12–18 lb weight, 14–15 year life expectancy, and adaptable apartment/family temperament."
   },
-  "bfca-chic-5-star-health-requirements": {
+"bfca-chic-5-star-health-requirements": {
     id: "bfca-chic-5-star-health-requirements",
-    name: "Bichon Frise Club of America (BFCA) - CHIC & 5 Star Health Award Requirements",
+    name: "Bichon Frise Club of America — CHIC 5 Star Health Award Requirements",
+    publisher: "Bichon Frise Club of America",
     url: "https://bichon.org/health/chic/bichon-frise-chic-5-star-award-introduction/",
     type: "breed_club",
+    commercialUse: "reference_only",
     publishedOn: "2025-08-20",
-    accessedOn: "2026-12-14",
-    note: "Official BFCA health screening page (updated August 20, 2025) confirming three core CHIC requirements (OFA Eye, OFA/PennHIP Hip, and OFA Patella evaluations) plus optional BFCA 5 Star screenings: Legg-Calvé-Perthes disease, Cardiac, Dentition, Thyroid, Urinalysis (infection, diabetes, bladder stone crystals, urate crystals/liver shunt), Bile acid test (liver shunt), and comprehensive blood panel.",
-    publisher: "Bichon Frise Club of America"
+    accessedOn: "2026-12-16",
+    note: "Parent club health-testing program listing core CHIC screenings (eyes, hips, patellas) and optional tests (Legg-Calvé-Perthes, cardiac, dentition, thyroid, urinalysis, bile acids/liver shunt, and blood panel)."
   },
-  "petmd-bichon-frise-2026": {
+"petmd-bichon-frise-2026": {
     id: "petmd-bichon-frise-2026",
-    name: "PetMD - Bichon Frise Dog Breed Health and Care (Veterinary-Authored, 2026)",
+    name: "PetMD — Bichon Frise Dog Breed Health and Care",
+    publisher: "PetMD",
     url: "https://www.petmd.com/dog/breeds/bichon-frise",
     type: "veterinary",
+    commercialUse: "reference_only",
     publishedOn: "2026-06-16",
-    accessedOn: "2026-12-14",
-    note: "Veterinarian-authored and reviewed breed health and care guide (Tiffany Paul, DVM; reviewed by Angela Beal, DVM, FFCP; updated June 16, 2026) confirming 12–18 lb weight, 14–15 year lifespan, daily brushing, monthly baths and regular professional grooming, no dog is 100% hypoallergenic, twice-daily adult meals (more frequent puppy meals against hypoglycemia), VOHC dental care & annual veterinary dental cleanings, interactive puzzle feeders, first-time-owner & apartment suitability, and key health conditions (diabetes mellitus, corneal dystrophy, hereditary cataracts, bladder stones/urolithiasis, and dental disease).",
-    publisher: "PetMD"
+    accessedOn: "2026-12-16",
+    note: "Veterinarian-reviewed breed profile covering 14–15 year lifespan, 12–18 lb weight, daily brushing, monthly baths, daily toothbrushing, diabetes mellitus, cataracts, corneal dystrophy, bladder stones, dental disease, and 2 meals/day for adults."
   },
-  "pubmed-gelatt-2003-bichon-frise-cataracts": {
+"pubmed-gelatt-2003-bichon-frise-cataracts": {
     id: "pubmed-gelatt-2003-bichon-frise-cataracts",
-    name: "Cataracts in the Bichon Frise (Veterinary Ophthalmology 2003)",
+    name: "Cataracts in the Bichon Frise (Gelatt et al., Vet Ophthalmol, 2003)",
+    publisher: "Veterinary Ophthalmology / PubMed",
     url: "https://pubmed.ncbi.nlm.nih.gov/12641835/",
     type: "scientific",
+    commercialUse: "reference_only",
     publishedOn: "2003-03-01",
-    accessedOn: "2026-12-14",
-    note: "Peer-reviewed University of Florida study by Gelatt, Wallace, Andrew, MacKay, and Samuelson (Vet Ophthalmol. 2003 Mar;6(1):3–9, PMID 12641835) examining four Bichon Frise cohorts (8,222 CERF dogs [6% cataractous], 1,407 VMDB hospital dogs [28%], 391 ACVO specialty dogs [57%], and 57 UF-VMTH cases): both sexes equally affected, peak onset ages 2–8 years affecting anterior/posterior cortices, with elevated pre- and postoperative retinal detachment risk (13% VMDB, 33% UF-VMTH).",
-    publisher: "Veterinary Ophthalmology / PubMed"
+    accessedOn: "2026-12-16",
+    note: "University of Florida multi-cohort study (PMID 12641835) documenting cataracts in 6% of 8,222 CERF dogs, 28% of 1,407 VMDB hospital dogs, and 57% of 391 ACVO clinic Bichons (onset ages 2–8 yr; retinal detachment 13%–33%)."
   },
-  "pubmed-wallace-2005-bichon-frise-cataract-inheritance": {
+"pubmed-wallace-2005-bichon-frise-cataract-inheritance": {
     id: "pubmed-wallace-2005-bichon-frise-cataract-inheritance",
-    name: "Inheritance of cataract in the Bichon Frise (Veterinary Ophthalmology 2005)",
+    name: "Inheritance of cataract in the Bichon Frise (Wallace et al., Vet Ophthalmol, 2005)",
+    publisher: "Veterinary Ophthalmology / PubMed",
     url: "https://pubmed.ncbi.nlm.nih.gov/15910375/",
     type: "scientific",
-    publishedOn: "2005-05-01",
-    accessedOn: "2026-12-14",
-    note: "Peer-reviewed 10-year pedigree study by Wallace, MacKay, Gelatt, and Andrew (Vet Ophthalmol. 2005 May-Jun;8(3):203–205, PMID 15910375) of 61 related Bichon Frise dogs (36 repeatedly examined; 12 diagnosed with cataracts at ages 18–160 months), indicating autosomal-recessive inheritance of Bichon Frise cataracts.",
-    publisher: "Veterinary Ophthalmology / PubMed"
+    commercialUse: "reference_only",
+    publishedOn: "2005-05-15",
+    accessedOn: "2026-12-16",
+    note: "Pedigree study of 61 related Bichon Frise dogs (PMID 15910375) indicating autosomal-recessive inheritance of breed cataracts."
   },
-  "pmc-houston-2004-canine-urolithiasis-cvuc": {
+"pmc-houston-2004-canine-urolithiasis-cvuc": {
     id: "pmc-houston-2004-canine-urolithiasis-cvuc",
-    name: "Canine urolithiasis: A look at over 16 000 urolith submissions to the Canadian Veterinary Urolith Centre from February 1998 to April 2003 (Canadian Veterinary Journal 2004)",
+    name: "Canine urolithiasis: A look at over 16 000 urolith submissions to the Canadian Veterinary Urolith Centre from February 1998 to April 2003 (Houston et al., Can Vet J, 2004)",
+    publisher: "Canadian Veterinary Journal / PubMed Central",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC548608/",
     type: "scientific",
+    commercialUse: "reference_only",
     publishedOn: "2004-03-01",
-    accessedOn: "2026-12-14",
-    note: "Peer-reviewed University of Guelph / CVUC analysis of 16,647 canine bladder uroliths by Houston, Moore, Favrin, and Hoff (Can Vet J. 2004 Mar;45(3):225–230, PMID 15072194, PMC548608) ranking the Bichon Frise among the top predisposed pure breeds for both calcium oxalate stones (88.3% of 609 male Bichon submissions; 538 stones) and infection-linked struvite stones (69.6% of 1,368 female Bichon submissions; 952 stones), totaling 1,977 Bichon Frise urolith submissions.",
-    publisher: "Canadian Veterinary Journal / National Library of Medicine (PMC)"
+    accessedOn: "2026-12-16",
+    note: "Large-scale urolith analysis (PMCID PMC548608, PMID 15072194) of 16,647 canine bladder stones identifying the Bichon Frise as a top predisposed pure breed for both calcium oxalate (88.3% of male stones) and struvite (69.6% of female stones)."
   },
-  "wikimedia-bichon-frise-editor-at-large": {
+"wikimedia-bichon-frise-editor-at-large": {
     id: "wikimedia-bichon-frise-editor-at-large",
-    name: "Wikimedia Commons - File:Bichon Frise.jpg",
+    name: "Wikimedia Commons — File:Bichon Frise.jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Bichon_Frise.jpg",
     type: "other",
+    commercialUse: "commercial_use",
     publishedOn: "2007-02-07",
-    accessedOn: "2026-12-14",
-    note: "High-resolution photograph (2048 x 1536 px) of an adult Bichon Frise outdoors by Editor at Large (EXIF capture date 2006-10-05 on Canon PowerShot A410, uploaded 2007-02-07). Licensed under CC BY-SA 2.5 Generic on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    accessedOn: "2026-12-16",
+    note: "Adult Bichon Frise outdoors by Editor at Large (2048x1536, CC BY-SA 2.5)."
   },
-  "wikimedia-bichon-frise-age-14-viiticus": {
+"wikimedia-bichon-frise-age-14-viiticus": {
     id: "wikimedia-bichon-frise-age-14-viiticus",
-    name: "Wikimedia Commons - File:Bichon Frise, age 14.jpg",
+    name: "Wikimedia Commons — File:Bichon Frise, age 14.jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Bichon_Frise,_age_14.jpg",
     type: "other",
+    commercialUse: "commercial_use",
     publishedOn: "2021-05-17",
-    accessedOn: "2026-12-14",
-    note: "High-resolution photograph (2262 x 1504 px) of a 14-year-old Bichon Frise in common pet trim by Viiticus (EXIF capture date 2021-05-16 on Samsung SM-S102DL, uploaded 2021-05-17). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    accessedOn: "2026-12-16",
+    note: "14-year-old senior Bichon Frise in pet trim by Viiticus (2262x1504, CC BY-SA 4.0)."
   },
-  "wikimedia-bichon-frise-blanc-angompe": {
+"wikimedia-bichon-frise-blanc-angompe": {
     id: "wikimedia-bichon-frise-blanc-angompe",
-    name: "Wikimedia Commons - File:Bichon frisé blanc.jpg",
+    name: "Wikimedia Commons — File:Bichon frisé blanc.jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Bichon_fris%C3%A9_blanc.jpg",
     type: "other",
+    commercialUse: "commercial_use",
     publishedOn: "2025-04-28",
-    accessedOn: "2026-12-14",
-    note: "High-resolution photograph (944 x 2048 px) of a pure white Bichon Frise by AnGomPe (captured 2025-04-16, uploaded 2025-04-28). Dedicated to the Public Domain under CC0 1.0 Universal on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    accessedOn: "2026-12-16",
+    note: "Pure white Bichon Frise by AnGomPe (944x2048, CC0 1.0 Public Domain Dedication)."
   },
-  "fci-black-russian-terrier-official-standard": {
+"fci-black-russian-terrier-official-standard": {
     id: "fci-black-russian-terrier-official-standard",
-    name: "FCI - Russkiy Tchiorny Terrier (Russian Black Terrier) Official Breed Standard No. 327",
-    url: "http://www.fci.be/nomenclature/standards/327g02-en.pdf",
+    name: "FCI Standard No. 327 — Russian Black Terrier (Russkiy Tchiorny Terrier)",
+    publisher: "Fédération Cynologique Internationale (FCI)",
+    url: "https://www.fci.be/nomenclature/Standards/327g02-en.pdf",
     type: "official_breed_standard",
+    commercialUse: "reference_only",
     publishedOn: "2011-01-10",
-    accessedOn: "2026-12-14",
-    note: "Official authentic English FCI Standard No. 327 (valid official standard dated 2010-10-13, published 2011-01-10; Russia origin/patronage). Covers late-1940s/early-1950s creation at Red Star military cynological kennel outside Moscow from Giant Schnauzer (main ancestor), Rottweiler, Airedale Terrier, and Newfoundland, Group 2 Section 1.4 Pinscher and Schnauzer (working trial optional), large robust massive-boned athletic rectangular build (chest depth >=50% height, head >=40% height), dignified confident controlled active-defensive yet amiable temperament, large long head with parallel planes, abundant eyebrows/moustache/beard, full 42-tooth scissor bite (missing teeth or non-scissor bite DQ), dark oval eyes (wall eye/heterochromia DQ), high-set triangular hanging ears, high-set sabre/sickle tail, tight fold-free skin, rough thick slightly waved double coat (natural 5–15 cm; groomed cleanly without decorative excess; smooth coat without furnishings DQ), black or black with up to 1/3 scattered grey hairs (white spots, grey patches, non-black nose, or other colours DQ), desired height (males 72–76 cm [min 70–max 78 cm], females 68–72 cm [min 66–max 74 cm]), and weight (males 50–60 kg, females 45–50 kg).",
-    publisher: "Fédération Cynologique Internationale"
+    accessedOn: "2026-12-16",
+    note: "Official FCI breed standard No. 327 (valid from 2010-10-13) covering origin, history, proportions, coat, colour, height, weight, and temperament."
   },
-  "fci-black-russian-terrier-nomenclature": {
+"fci-black-russian-terrier-nomenclature": {
     id: "fci-black-russian-terrier-nomenclature",
-    name: "FCI - Russkiy Tchiorny Terrier (Russian Black Terrier) Breed Nomenclature (No. 327)",
+    name: "FCI Breeds Nomenclature — Russian Black Terrier (327)",
+    publisher: "Fédération Cynologique Internationale (FCI)",
     url: "https://www.fci.be/en/nomenclature/RUSSIAN-BLACK-TERRIER-327.html",
-    type: "official_breed_standard",
+    type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: "2011-01-10",
-    accessedOn: "2026-12-14",
-    note: "Official FCI breed nomenclature record confirming Russian Federation as country of origin, Group 2 Section 1 Pinscher and Schnauzer type (Tchiorny Terrier subsection) classification, definitive acceptance date (1983-09-29), official authentic English language, valid official standard date (2010-10-13), publication date (2011-01-10), and multilingual names (Russkiy Tchiorny Terrier, Russian Black Terrier, Terrier Noir Russe, Russischer Schwarzer Terrier, Terrier Ruso Negro).",
-    publisher: "Fédération Cynologique Internationale"
+    accessedOn: "2026-12-16",
+    note: "Official FCI nomenclature entry listing Russian, English, and French breed names and country of origin."
   },
-  "akc-black-russian-terrier-official-standard": {
+"akc-black-russian-terrier-official-standard": {
     id: "akc-black-russian-terrier-official-standard",
-    name: "American Kennel Club - Official Standard of the Black Russian Terrier",
+    name: "Official Standard of the Black Russian Terrier",
+    publisher: "American Kennel Club (AKC)",
     url: "https://images.akc.org/pdf/breeds/standards/BlackRussianTerrier.pdf",
     type: "official_breed_standard",
-    publishedOn: "2009-07-01",
-    accessedOn: "2026-12-14",
-    note: "Official AKC Working Group breed standard (approved May 12, 2009; effective July 1, 2009) corroborating robust large balanced 9.5:10 rectangular build, 5:4 backskull-to-muzzle ratio, uncropped triangular ears, full scissor bite (two+ missing teeth or non-scissor bite DQ), black nose (non-black DQ), solid black or black with scattered grey hairs only (other colours DQ), calm confident courageous aloof protective character, and functional grooming outline.",
-    publisher: "American Kennel Club"
+    commercialUse: "reference_only",
+    publishedOn: null,
+    accessedOn: "2026-12-16",
+    note: "Official AKC breed standard for the Black Russian Terrier covering structure, dentition, coat, gait, and colour."
   },
-  "akc-black-russian-terrier-breed-profile": {
+"akc-black-russian-terrier-breed-profile": {
     id: "akc-black-russian-terrier-breed-profile",
-    name: "American Kennel Club - Black Russian Terrier Dog Breed Information",
+    name: "Black Russian Terrier Dog Breed Information",
+    publisher: "American Kennel Club (AKC)",
     url: "https://www.akc.org/dog-breeds/black-russian-terrier/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-14",
-    note: "Official AKC Working Group breed profile (recognized 2004 as AKC's 151st breed; Black Russian Terrier Club of America founded 1997; #154 of 210 popularity) confirming 10–12 year life expectancy, Working Group rather than Terrier Group heritage, twice-weekly brushing plus beard/moustache scissoring and periodic clipper trims, firm consistent reward-based lifelong training & socialization, daily exercise & family closeness to prevent destructive or aggressive habits, and screenings (Hip, Elbow, Cardiac, Ophthalmologist, and JLPP DNA).",
-    publisher: "American Kennel Club"
+    accessedOn: "2026-12-16",
+    note: "AKC breed profile confirming 2004 recognition, Working Group placement, 10–12 year lifespan, and recommended health tests."
   },
-  "rkc-russian-black-terrier-breed-profile": {
+"rkc-russian-black-terrier-breed-profile": {
     id: "rkc-russian-black-terrier-breed-profile",
-    name: "The Royal Kennel Club - Russian Black Terrier Breeds A to Z",
+    name: "Russian Black Terrier — Breeds A to Z",
+    publisher: "The Royal Kennel Club",
     url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/russian-black-terrier/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-14",
-    note: "Official Royal Kennel Club Breeds A to Z profile (Working Group) confirming post-WWII Red Star military development (Giant Schnauzer crossed with Airedale, Rottweiler, and Moscow Retriever/Newfoundland-Sheepdog stock; 1955 Moscow debut; 1958 first standard), large house & large garden, >2 hours daily exercise, daily grooming, low shedding ('Sheds: No'), lifespan over 10 years, Breed Watch Category 1, Good Practice screening (Prioritising genetic diversity, BVA/RKC Elbow & Hip Dysplasia Schemes), and Best Practice screening (Hyperuricosuria [HUU] DNA test, JLPP DNA test, and prcd-PRA eye/DNA testing).",
-    publisher: "The Royal Kennel Club"
+    accessedOn: "2026-12-16",
+    note: "Royal Kennel Club breed profile detailing Working Group placement, exercise and home size guidance, accepted colours, and health testing schemes."
   },
-  "skk-rysk-svart-terrier-profile": {
+"skk-rysk-svart-terrier-profile": {
     id: "skk-rysk-svart-terrier-profile",
-    name: "Svenska Kennelklubben (SKK) - Rysk Svart Terrier Rasprofil",
+    name: "Rysk svart terrier — Rasprofil",
+    publisher: "Svenska Kennelklubben (SKK)",
     url: "https://www.skk.se/hundraser/rysk-svart-terrier/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-14",
-    note: "Official Swedish Kennel Club (SKK) breed profile confirming height (72–76 cm males, 68–72 cm females), weight (50–60 kg males, 45–50 kg females), low hunting prey drive, weekly thorough combing plus several baths/trims per year, strong defensive working ability, reservedness with strangers, 1973 arrival in Sweden, and primary breed health issues (HD, ED, JLPP, and HUU).",
-    publisher: "Svenska Kennelklubben"
+    accessedOn: "2026-12-16",
+    note: "Swedish Kennel Club breed profile confirming FCI measurements, foundation breeds, grooming cadence, temperament, and breed health concerns (HD, ED, JLPP, HUU)."
   },
-  "petmd-black-russian-terrier-2024": {
+"petmd-black-russian-terrier-2024": {
     id: "petmd-black-russian-terrier-2024",
-    name: "PetMD - Black Russian Terrier Dog Breed Health and Care (Veterinary-Authored, 2024)",
+    name: "Black Russian Terrier Breed Health and Care Guide",
+    publisher: "PetMD",
     url: "https://www.petmd.com/dog/breeds/black-russian-terrier",
     type: "veterinary",
+    commercialUse: "reference_only",
     publishedOn: "2024-01-26",
-    accessedOn: "2026-12-14",
-    note: "Veterinarian-authored breed health and care guide (Georgina Ushi, DVM; published January 26, 2024) confirming 10–12 year lifespan, low shedding despite dense double coat, brushing several times weekly plus ear-canal hair maintenance and beard/paw trimming, two scheduled daily adult meals (3–4 puppy meals) with slow feeders and mealtime rest against GDV/bloat, and key health conditions (hip/elbow dysplasia, GDV/bloat, PRA, and hyperuricosuria).",
-    publisher: "PetMD"
+    accessedOn: "2026-12-16",
+    note: "Veterinary-reviewed breed guide covering lifespan, shedding, grooming, nutrition, bloat risk, orthopaedic issues, PRA, and HUU."
   },
-  "pubmed-mhlanga-2015-brt-rab3gap1-jlpp": {
+"pubmed-mhlanga-2015-brt-rab3gap1-jlpp": {
     id: "pubmed-mhlanga-2015-brt-rab3gap1-jlpp",
-    name: "A mutation in the Warburg syndrome gene, RAB3GAP1, causes a similar syndrome with polyneuropathy and neuronal vacuolation in Black Russian Terrier dogs (Neurobiology of Disease 2016)",
+    name: "A Mutation in the RAB3GAP1 Gene Causes Juvenile Laryngeal Paralysis and Polyneuropathy in Black Russian Terriers (PMID 26607784)",
+    publisher: "PubMed / National Library of Medicine",
     url: "https://pubmed.ncbi.nlm.nih.gov/26607784/",
     type: "scientific",
-    publishedOn: "2015-11-25",
-    accessedOn: "2026-12-14",
-    note: "Peer-reviewed University of Missouri / UC San Diego / University of Bristol study by Mhlanga-Mutangadura, Johnson, Schnabel, Taylor, Johnson, Katz, Shelton, Lever, Giuliano, Granger, Shomper, and O'Brien (Neurobiol Dis. 2016 Feb;86:75–85, epub 2015-11-25, PMID 26607784) identifying the autosomal-recessive RAB3GAP1:c.743delC mutation causing fatal juvenile-onset laryngeal paralysis and polyneuropathy with ocular abnormalities (microphthalmia, cataracts, miotic pupils) and neuronal vacuolation (JLPP / POANV) in 13 affected Black Russian Terriers (genotyped across 249 unaffected BRTs), enabling decisive pre-breeding DNA screening.",
-    publisher: "Neurobiology of Disease / PubMed"
+    commercialUse: "reference_only",
+    publishedOn: "2016-01-01",
+    accessedOn: "2026-12-16",
+    note: "Peer-reviewed study by Mhlanga-Mutangadura et al. identifying the autosomal recessive RAB3GAP1 c.743delC mutation responsible for JLPP/POANV in Black Russian Terriers."
   },
-  "pmc-karmi-2010-brt-slc2a9-hyperuricosuria": {
+"pmc-karmi-2010-brt-slc2a9-hyperuricosuria": {
     id: "pmc-karmi-2010-brt-slc2a9-hyperuricosuria",
-    name: "Validation of a urine test and characterization of the putative genetic mutation for hyperuricosuria in Bulldogs and Black Russian Terriers (AJVR 2010)",
+    name: "Estimated Frequency of the Canine Hyperuricosuria Mutation in Different Dog Breeds (PMC5551899 / PMID 20673090)",
+    publisher: "American Journal of Veterinary Research (via PubMed Central)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5551899/",
     type: "scientific",
+    commercialUse: "reference_only",
     publishedOn: "2010-08-01",
-    accessedOn: "2026-12-14",
-    note: "Peer-reviewed UC Davis study by Karmi, Safra, Young, and Bannasch (Am J Vet Res. 2010 Aug;71(8):909–914, PMID 20673090, PMC5551899) genotyping 101 Black Russian Terriers for the autosomal-recessive SLC2A9 Cys181Phe (c.542G>T) hyperuricosuria mutation: mutant allele frequency was 0.51 in BRTs (compared with 0.16 in Bulldogs), estimating 27% of the BRT population is homozygous hyperuricosuric and at elevated risk for urate bladder stones (mean stone submission age ~4.7 yr), making HUU DNA testing essential.",
-    publisher: "American Journal of Veterinary Research / National Library of Medicine (PMC)"
+    accessedOn: "2026-12-16",
+    note: "Peer-reviewed study by Karmi et al. reporting high SLC2A9 hyperuricosuria allele frequency (0.51) in sampled Black Russian Terriers."
   },
-  "wikimedia-russian-black-terrier-tomasina": {
+"wikimedia-russian-black-terrier-tomasina": {
     id: "wikimedia-russian-black-terrier-tomasina",
-    name: "Wikimedia Commons - File:Russian Black Terrier.JPG",
+    name: "Wikimedia Commons — File:Russian Black Terrier.JPG",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Russian_Black_Terrier.JPG",
     type: "other",
+    commercialUse: "commercial_use",
     publishedOn: "2013-10-16",
-    accessedOn: "2026-12-14",
-    note: "High-resolution photograph (3796 x 2742 px) of an adult Black Russian Terrier at Tallinn duo CACIB by Томасина (EXIF capture date 2013-08-18 on Canon PowerShot SX50 HS, uploaded 2013-10-16). Licensed under CC BY-SA 3.0 Unported on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    accessedOn: "2026-12-16",
+    note: "Adult Black Russian Terrier outdoors by Томасина (3796x2742, CC BY-SA 3.0)."
   },
-  "wikimedia-brt-rybnik-2011-pleple2000": {
+"wikimedia-brt-rybnik-2011-pleple2000": {
     id: "wikimedia-brt-rybnik-2011-pleple2000",
-    name: "Wikimedia Commons - File:Wystawa Rybnik 02.10.2011 czarny terier rosyjski 1pl.jpg",
+    name: "Wikimedia Commons — File:Wystawa Rybnik 02.10.2011 czarny terier rosyjski 1pl.jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Wystawa_Rybnik_02.10.2011_czarny_terier_rosyjski_1pl.jpg",
     type: "other",
+    commercialUse: "commercial_use",
     publishedOn: "2011-10-31",
-    accessedOn: "2026-12-14",
-    note: "High-resolution photograph (2632 x 1944 px) of an adult Black Russian Terrier at the Rybnik dog show in Poland by Pleple2000 (EXIF capture date 2011-10-02 on Canon EOS 350D, uploaded 2011-10-31). Licensed under CC BY-SA 3.0 Unported (multi-licensed) on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    accessedOn: "2026-12-16",
+    note: "Black Russian Terrier trotting on grass by Pleple2000 (2632x1944, CC BY-SA 3.0)."
   },
-  "wikimedia-tchiorny-terrier-tallinn-tomasina": {
+"wikimedia-tchiorny-terrier-tallinn-tomasina": {
     id: "wikimedia-tchiorny-terrier-tallinn-tomasina",
-    name: "Wikimedia Commons - File:Tchiorny Terrier, Tallinn, Estonia, duo CACIB 2013, August 17-18.jpg",
+    name: "Wikimedia Commons — File:Tchiorny Terrier, Tallinn, Estonia, duo CACIB 2013, August 17-18.jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Tchiorny_Terrier,_Tallinn,_Estonia,_duo_CACIB_2013,_August_17-18.jpg",
     type: "other",
+    commercialUse: "commercial_use",
     publishedOn: "2013-09-08",
-    accessedOn: "2026-12-14",
-    note: "High-resolution photograph (1689 x 1351 px) of an adult Black Russian Terrier at Tallinn duo CACIB by Томасина (EXIF capture date 2013-08-17 on Canon PowerShot SX50 HS, uploaded 2013-09-08). Licensed under CC BY-SA 3.0 Unported on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    accessedOn: "2026-12-16",
+    note: "Head detail of a Black Russian Terrier by Томасина (1689x1351, CC BY-SA 3.0)."
   },
-  "fci-finnish-lapphund-official-standard": {
+"fci-finnish-lapphund-official-standard": {
     id: "fci-finnish-lapphund-official-standard",
-    name: "FCI - Suomenlapinkoira (Finnish Lapponian Dog / Finnish Lapphund) Official Breed Standard No. 189",
+    name: "FCI Standard No. 189 — Finnish Lapponian Dog (Suomenlapinkoira)",
+    publisher: "Fédération Cynologique Internationale (FCI)",
     url: "https://www.fci.be/Nomenclature/Standards/189g05-en.pdf",
     type: "official_breed_standard",
+    commercialUse: "reference_only",
     publishedOn: "2016-10-12",
-    accessedOn: "2026-12-14",
-    note: "Official authentic English FCI Standard No. 189 (valid official standard dated 2016-09-30, published 2016-10-12; origin Finland). Covers centuries of Sámi reindeer herding and guarding across northern Fennoscandia and Russia, 1945 first Finnish Kennel Club standard, 1967 rename to Lapponian Dog, 1970s type stabilization, 1993 rename to Finnish Lapponian Dog (Suomenlapinkoira), Group 5 Section 3.4 Nordic Watchdogs and Herders without working trial, smaller-than-medium sturdy slightly longer-than-tall build (chest depth ~half height, muzzle slightly shorter than broad skull), intelligent courageous calm docile friendly faithful temperament, scissor bite (overshot/undershot DQ), dark oval friendly eyes, medium triangular very mobile erect or semi-erect hair-lined ears (full drop ears DQ), high-set profusely plumed tail curved over back/side in motion with optional J-hook (kinky tail DQ), oval furred feet, profuse long harsh outer coat with soft dense undercoat and abundant male mane, all colours permitted provided basic colour dominates, and ideal withers height (males 49 cm ±3 cm [46–52 cm], females 44 cm ±3 cm [41–47 cm]; omits numeric weight).",
-    publisher: "Fédération Cynologique Internationale"
+    accessedOn: "2026-12-16",
+    note: "Official FCI breed standard No. 189 (valid from 2016-09-30) covering origin, history, proportions, ears, coat, colour, height, and temperament."
   },
-  "fci-finnish-lapphund-nomenclature": {
+"fci-finnish-lapphund-nomenclature": {
     id: "fci-finnish-lapphund-nomenclature",
-    name: "FCI - Suomenlapinkoira (Finnish Lapponian Dog / Finnish Lapphund) Breed Nomenclature (No. 189)",
+    name: "FCI Breeds Nomenclature — Finnish Lapponian Dog (189)",
+    publisher: "Fédération Cynologique Internationale (FCI)",
     url: "https://www.fci.be/en/nomenclature/FINNISH-LAPPONIAN-DOG-189.html",
-    type: "official_breed_standard",
+    type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: "2016-10-12",
-    accessedOn: "2026-12-14",
-    note: "Official FCI breed nomenclature record confirming Finland as country of origin, Group 5 Section 3 Nordic Watchdogs and Herders classification without working trial, definitive acceptance date (1955-08-22), official authentic English language, valid official standard date (2016-09-30), English publication date (2016-10-12), and multilingual names (Suomenlapinkoira, Finnish Lapponian Dog, Chien Finnois de Laponie, Finnischer Lapphund, Perro Finlandés de Laponia).",
-    publisher: "Fédération Cynologique Internationale"
+    accessedOn: "2026-12-16",
+    note: "Official FCI nomenclature entry listing multilingual breed names, country of origin, and standard publication dates."
   },
-  "kennelliitto-suomenlapinkoira-profile": {
+"kennelliitto-suomenlapinkoira-profile": {
     id: "kennelliitto-suomenlapinkoira-profile",
-    name: "Suomen Kennelliitto (Finnish Kennel Club) - Suomenlapinkoira Breed Profile & PEVISA",
+    name: "Suomenlapinkoira — Koirarotu",
+    publisher: "Suomen Kennelliitto (Finnish Kennel Club)",
     url: "https://www.kennelliitto.fi/koirarotu/suomenlapinkoira/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-14",
-    note: "Official country-of-origin Finnish Kennel Club breed profile confirming sex-specific metric weight (males 16–21 kg, females 13–16 kg), height (males 49 cm ±3 cm, females 44 cm ±3 cm), average lifespan (~13 years), 1–2 hours daily exercise, dirt- and snow-repellent untrimmed double coat (neutered coats often denser/more mat-prone), suitability for first-time owners and families, open studbook (ER register for indigenous Lapphunds), and mandatory Finnish PEVISA rules (hip dysplasia [grade C only with grade A or BLUP >=101], elbow dysplasia, eye exam <=24 months at mating, min breeding age 22 months, 50-offspring cap [max 20 under age 5], plus recommended spine [LTV/VA/SP], patella, gonioscopy, cardiac, shoulder, prcd-PRA, and Pompe screenings and public autoimmune/epilepsy risk scores).",
-    publisher: "Suomen Kennelliitto (Finnish Kennel Club)"
+    accessedOn: "2026-12-16",
+    note: "Country-of-origin breed profile confirming height, weight (16–21 kg males, 13–16 kg females), 13-year average lifespan, open studbook, coat care, and PEVISA health screening."
   },
-  "rkc-finnish-lapphund-breed-profile": {
+"rkc-finnish-lapphund-breed-profile": {
     id: "rkc-finnish-lapphund-breed-profile",
-    name: "The Royal Kennel Club - Finnish Lapphund Breeds A to Z",
+    name: "Finnish Lapphund — Breeds A to Z",
+    publisher: "The Royal Kennel Club",
     url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/finnish-lapphund/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-14",
-    note: "Official Royal Kennel Club Breeds A to Z profile (Pastoral Group) confirming Sámi reindeer-herding heritage, 1945/1993 Finnish milestones, medium size, up to 1 hour daily exercise, small house and small/medium garden, weekly grooming, Sheds Yes, lifespan over 12 years, Colour Watch Category 0, Breed Watch Category 1, Good Practice screening (Prioritising genetic diversity, prcd-PRA DNA test), and Best Practice screening (Glycogen Storage Disease II [GSDII/Pompe] DNA test, BVA/KC Elbow Dysplasia Scheme, BVA/KC/ISDS Eye Scheme, and BVA/KC Hip Dysplasia Scheme).",
-    publisher: "The Royal Kennel Club"
+    accessedOn: "2026-12-16",
+    note: "Royal Kennel Club breed profile covering Pastoral Group placement, home and exercise guidance, accepted colours, and Good/Best Practice health screenings."
   },
-  "akc-finnish-lapphund-breed-profile": {
+"akc-finnish-lapphund-breed-profile": {
     id: "akc-finnish-lapphund-breed-profile",
-    name: "American Kennel Club - Finnish Lapphund Dog Breed Information",
+    name: "Finnish Lapphund Dog Breed Information",
+    publisher: "American Kennel Club (AKC)",
     url: "https://www.akc.org/dog-breeds/finnish-lapphund/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-14",
-    note: "Official AKC Herding Group breed profile (recognized 2011; #127 of 210 popularity) confirming 12–15 year life expectancy, empathetic friendly submissive family character, quick agility transitioning instantaneously from trot to gallop, distinctive 'startle reflex' evolved to duck reindeer antlers, vocal barking nature, and strong need for human companionship.",
-    publisher: "American Kennel Club"
+    accessedOn: "2026-12-16",
+    note: "AKC breed profile confirming 2011 recognition, Herding Group placement, 12–15 year lifespan, temperament, and recommended health tests."
   },
-  "skk-finsk-lapphund-profile": {
+"skk-finsk-lapphund-profile": {
     id: "skk-finsk-lapphund-profile",
-    name: "Svenska Kennelklubben (SKK) - Finsk Lapphund Rasprofil",
+    name: "Finsk lapphund — Rasprofil",
+    publisher: "Svenska Kennelklubben (SKK)",
     url: "https://www.skk.se/hundraser/finsk-lapphund/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-14",
-    note: "Official Swedish Kennel Club (SKK) breed profile confirming 12–15 year longevity, slow late maturity, dirt-repellent double coat shedding heavily twice yearly (avoid over-bathing which softens outer coat), versatile success in obedience, agility, tracking, and rescue (late-1990s World Rescue Championship silver medal), varied vocalizations beyond barking, and steady calm herd-controlling mentality.",
-    publisher: "Svenska Kennelklubben"
+    accessedOn: "2026-12-16",
+    note: "Swedish Kennel Club breed profile covering history, coat care, twice-yearly shedding, slow maturation, 12–15 year lifespan, and vocal herding traits."
   },
-  "petmd-finnish-lapphund-2024": {
+"petmd-finnish-lapphund-2024": {
     id: "petmd-finnish-lapphund-2024",
-    name: "PetMD - Finnish Lapphund Dog Breed Health and Care (Veterinary-Reviewed, 2024)",
+    name: "Finnish Lapphund Dog Breed Health and Care",
+    publisher: "PetMD",
     url: "https://www.petmd.com/dog/breeds/finnish-lapphund",
     type: "veterinary",
+    commercialUse: "reference_only",
     publishedOn: "2024-04-29",
-    accessedOn: "2026-12-14",
-    note: "Veterinarian-reviewed breed health and care guide (Sarah Mouton Dowdy, MA; reviewed by Barri J. Morrison, DVM; updated April 29, 2024) confirming 12–15 year lifespan, 60–90 minutes moderate daily exercise, vocal barking making detached homes preferable to shared-wall apartments, twice-daily adult meals (three puppy meals; treats <=10%), weekly brushing (daily in spring/fall sheds; check behind ears and under legs), monthly/minimal bathing, chasing/herding instinct requiring leash or fenced yard, and hip/elbow dysplasia and PRA/cataract awareness.",
-    publisher: "PetMD"
+    accessedOn: "2026-12-16",
+    note: "Veterinary-reviewed breed care guide covering 12–15 year lifespan, 60–90 min daily exercise, feeding schedule, vocal habits, shedding, and hip/elbow dysplasia."
   },
-  "wikimedia-suomenlapinkoira-lenni-kalle-htm": {
+"wikimedia-suomenlapinkoira-lenni-kalle-htm": {
     id: "wikimedia-suomenlapinkoira-lenni-kalle-htm",
-    name: "Wikimedia Commons - File:Suomenlapinkoirauros Lenni-Kalle 01 IMG 6241.jpg",
+    name: "Wikimedia Commons — File:Suomenlapinkoirauros Lenni-Kalle 01 IMG 6241.jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Suomenlapinkoirauros_Lenni-Kalle_01_IMG_6241.jpg",
     type: "other",
+    commercialUse: "commercial_use",
     publishedOn: "2014-03-31",
-    accessedOn: "2026-12-14",
-    note: "High-resolution photograph (3784 x 2522 px) of a 2-year-old male Finnish Lapphund ('Lenni-Kalle', black with white markings) in Finnish Lapland by Htm (EXIF capture date 2014-03-30 on Canon EOS 60D, uploaded 2014-03-31). Licensed under CC BY-SA 3.0 Unported on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    accessedOn: "2026-12-16",
+    note: "Adult male Finnish Lapphund in Finnish Lapland by Htm (3784x2522, CC BY-SA 3.0)."
   },
-  "wikimedia-finsk-lapphund-mydog2016-svenska-massan": {
+"wikimedia-finsk-lapphund-mydog2016-svenska-massan": {
     id: "wikimedia-finsk-lapphund-mydog2016-svenska-massan",
-    name: "Wikimedia Commons - File:Grupp 5 FINSK LAPPHUND, Black Blossom Troll Raffi (23659980864).jpg",
+    name: "Wikimedia Commons — File:Grupp 5 FINSK LAPPHUND, Black Blossom Troll Raffi (23659980864).jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Grupp_5_FINSK_LAPPHUND,_Black_Blossom_Troll_Raffi_(23659980864).jpg",
     type: "other",
+    commercialUse: "commercial_use",
     publishedOn: "2016-03-30",
-    accessedOn: "2026-12-14",
-    note: "High-resolution photograph (1656 x 1104 px) of an adult Finnish Lapphund ('Black Blossom Troll Raffi') at MyDOG Sweden by Svenska Mässan / Johan Frick-Meijer (EXIF capture date 2016-01-08 on Nikon D800, Flickr-reviewed and uploaded to Commons by Томасина on 2016-03-30). Licensed under CC BY 2.0 Generic on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    accessedOn: "2026-12-16",
+    note: "Adult Finnish Lapphund in profile by Svenska Mässan / Johan Frick-Meijer (1656x1104, CC BY 2.0)."
   },
-  "wikimedia-finnish-lapphund-elbereth-norppa-apdevries": {
+"wikimedia-finnish-lapphund-elbereth-norppa-apdevries": {
     id: "wikimedia-finnish-lapphund-elbereth-norppa-apdevries",
-    name: "Wikimedia Commons - File:Finnish lapphund Elbereth Norppa 1.jpg",
+    name: "Wikimedia Commons — File:Finnish lapphund Elbereth Norppa 1.jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Finnish_lapphund_Elbereth_Norppa_1.jpg",
     type: "other",
+    commercialUse: "commercial_use",
     publishedOn: "2008-10-06",
-    accessedOn: "2026-12-14",
-    note: "Photograph (1152 x 864 px) of an adult Finnish Lapphund showing classic tan facial/spectacle markings and profuse neck mane by Apdevries (EXIF capture date 2006-08-05 on Canon PowerShot A95, transferred from en.wikipedia by Ltshears on 2008-10-06). Licensed under CC BY-SA 2.5 Generic on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    accessedOn: "2026-12-16",
+    note: "Adult Finnish Lapphund showing black-and-tan facial markings by Apdevries (1152x864, CC BY-SA 2.5)."
   },
-  "fci-sloughi-official-standard": {
+"fci-sloughi-official-standard": {
     id: "fci-sloughi-official-standard",
-    name: "FCI - Sloughi Official Breed Standard No. 188",
+    name: "FCI Standard No. 188 — Sloughi",
+    publisher: "Fédération Cynologique Internationale (FCI)",
     url: "https://www.fci.be/Nomenclature/Standards/188g10-en.pdf",
     type: "official_breed_standard",
+    commercialUse: "reference_only",
     publishedOn: "1998-04-27",
-    accessedOn: "2026-12-14",
-    note: "Official English FCI Standard No. 188 (valid official French standard dated 1998-01-08, English publication 1998-04-27; origin/patronage Morocco). Covers centuries of North African heritage in a single short-haired variety, Group 10 Section 3 Short-haired Sighthounds (racing licence, without working trial), racy elegant lean muscular build (body-length-to-height ratio 0.96 [9.6:10], chest-depth ratio 0.4, foreface 0.5 of head), noble haughty yet deeply attached and protective temperament appreciating home comforts, elongated wedge head with flat broad skull (12–14 cm) and barely marked stop, black nose, thin lips, scissor bite (overshot/undershot DQ), large dark/amber gentle melancholy eyes, high-set drooping triangular ears close to head (erect or rose ears DQ), prominent haunch bones equal to or higher than withers (body clearly longer than high or haunches lower DQ), flat ribs, thin low-set hock-length tail curved at tip, elongated oval/harefeet with longer middle toes, fine tight fold-free skin, very short dense fine coat (semi-long hair or leg/tail fringes DQ), light-sand to red-sand/fawn colours with or without black mask, mantle, brindling, or overlay (white stockings/large white marks DQ), and withers height (males 66–72 cm, females 61–68 cm; omits numeric weight).",
-    publisher: "Fédération Cynologique Internationale"
+    accessedOn: "2026-12-16",
+    note: "Official FCI breed standard No. 188 (valid from 1998-01-08) covering Moroccan patronage, proportions, coat, colours, height (66–72 / 61–68 cm), and temperament."
   },
-  "fci-sloughi-nomenclature": {
+"fci-sloughi-nomenclature": {
     id: "fci-sloughi-nomenclature",
-    name: "FCI - Sloughi Breed Nomenclature (No. 188)",
+    name: "FCI Breeds Nomenclature — Sloughi (188)",
+    publisher: "Fédération Cynologique Internationale (FCI)",
     url: "https://www.fci.be/en/nomenclature/Sloughi-188.html",
-    type: "official_breed_standard",
-    publishedOn: "1998-04-27",
-    accessedOn: "2026-12-14",
-    note: "Official FCI breed nomenclature record confirming Morocco as country of origin (standard patron), Group 10 Section 3 Short-haired Sighthounds classification without working trial, definitive acceptance date (1934-11-08), official authentic French language, valid official standard date (1998-01-08), and English publication date (1998-04-27).",
-    publisher: "Fédération Cynologique Internationale"
+    type: "kennel_club",
+    commercialUse: "reference_only",
+    publishedOn: "1998-01-08",
+    accessedOn: "2026-12-16",
+    note: "Official FCI nomenclature entry for Sloughi (188) confirming country of origin Morocco and Group 10 placement."
   },
-  "rkc-sloughi-breed-standard": {
+"rkc-sloughi-breed-standard": {
     id: "rkc-sloughi-breed-standard",
-    name: "The Royal Kennel Club - Sloughi Breed Standard",
+    name: "Sloughi — Breed Standard",
+    publisher: "The Royal Kennel Club",
     url: "https://www.royalkennelclub.com/breed-standards/hound/sloughi/",
     type: "official_breed_standard",
+    commercialUse: "reference_only",
     publishedOn: "2025-04-01",
-    accessedOn: "2026-12-14",
-    note: "Official Royal Kennel Club breed standard (Hound Group, updated April 1, 2025) confirming elegant racy strong square-proportioned build, quiet dignified reserved yet affectionate temperament, complete scissor bite, fine short coat (winter undercoat possible, zero feathering), sand/brindle/black-mantle colours, and height (dogs 66–72 cm, bitches 61–68 cm encompassing finer desert and heavier mountain types).",
-    publisher: "The Royal Kennel Club"
+    accessedOn: "2026-12-16",
+    note: "Royal Kennel Club official breed standard for the Sloughi confirming height (66–72 / 61–68 cm), temperament, structure, and coat."
   },
-  "rkc-sloughi-breed-profile": {
+"rkc-sloughi-breed-profile": {
     id: "rkc-sloughi-breed-profile",
-    name: "The Royal Kennel Club - Sloughi Breeds A to Z",
+    name: "Sloughi — Breeds A to Z",
+    publisher: "The Royal Kennel Club",
     url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/sloughi/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-14",
-    note: "Official Royal Kennel Club Breeds A to Z profile (Hound Group) confirming North African Maghreb origins (Algeria, Tunisia, Morocco, Libya), desert vs. mountain frame variation, minimal natural subcutaneous body fat as a desert cooling adaptation, large size, >2 hours daily exercise, large house and large garden (country preference), weekly grooming, Colour Watch Category 0, Breed Watch Category 1, and Good Practice priority (Prioritising genetic diversity).",
-    publisher: "The Royal Kennel Club"
+    accessedOn: "2026-12-16",
+    note: "Royal Kennel Club breed profile detailing Hound Group placement, minimal subcutaneous fat adaptation, desert/mountain types, accepted colours, and housing/exercise needs."
   },
-  "akc-sloughi-official-standard": {
+"akc-sloughi-official-standard": {
     id: "akc-sloughi-official-standard",
-    name: "American Kennel Club - Official Standard of the Sloughi",
+    name: "Official Standard of the Sloughi",
+    publisher: "American Kennel Club (AKC)",
     url: "https://images.akc.org/pdf/breeds/standards/Sloughi.pdf",
     type: "official_breed_standard",
-    publishedOn: "2022-08-08",
-    accessedOn: "2026-12-14",
-    note: "Official AKC Hound Group breed standard (approved May 10, 2022; effective August 8, 2022) detailing North African pursuit hunting of hare, fox, jackal, gazelle, and wild pigs, sturdy non-fragile skeletal build with open front/rear angulation, 96% length-to-height proportion, black nose, scissor or level bite, natural un-feathered smooth coat, sand-to-mahogany/brindle/mask/mantle colours, and disqualifications (erect/rose ears, non-black nose, overshot/undershot jaw, long/feathered coat, majority white/depigmented nails, or disallowed white markings).",
-    publisher: "American Kennel Club"
+    commercialUse: "reference_only",
+    publishedOn: null,
+    accessedOn: "2026-12-16",
+    note: "Official AKC breed standard for the Sloughi detailing proportions, open angulation, sturdy bone, pigment, and disqualifications."
   },
-  "akc-sloughi-breed-profile": {
+"akc-sloughi-breed-profile": {
     id: "akc-sloughi-breed-profile",
-    name: "American Kennel Club - Sloughi Dog Breed Information",
+    name: "Sloughi Dog Breed Information",
+    publisher: "American Kennel Club (AKC)",
     url: "https://www.akc.org/dog-breeds/sloughi/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-14",
-    note: "Official AKC Hound Group breed profile (recognized January 1, 2016; American Sloughi Association founded 1989) confirming pronunciation ('SLOO-ghee'), 'Arabian Greyhound' nickname, 10–15 year life expectancy, 40–65 pound weight, reserved/graceful/noble character, and PRA screening.",
-    publisher: "American Kennel Club"
+    accessedOn: "2026-12-16",
+    note: "AKC breed profile confirming Hound Group placement, 2016 recognition, pronunciation, Arabian Greyhound nickname, and 10–15 year lifespan."
   },
-  "asla-sloughi-health": {
+"asla-sloughi-health": {
     id: "asla-sloughi-health",
-    name: "American Sloughi Association (ASLA) - Sloughi Health",
+    name: "Sloughi Health",
+    publisher: "American Sloughi Association (ASLA)",
     url: "https://sloughi-international.com/health/",
     type: "breed_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-14",
-    note: "Official AKC National Parent Club health overview confirming 12–15 year typical lifespan, near-eradication of PRA via mandatory pre-breeding DNA testing, rare reported autoimmune disorders (Addison's disease, symmetrical lupoid onychodystrophy [SLO], lupus), rare reports of Wobbler syndrome, cardiomyopathy, and hypomyelination, plus allergy and dental care awareness.",
-    publisher: "American Sloughi Association"
+    accessedOn: "2026-12-16",
+    note: "Parent club health resource documenting near-eradication of PRA via DNA testing, autoimmune disorders (Addison's, SLO, lupus), allergies, dental care, and breed-knowledgeable veterinary guidance."
   },
-  "skk-sloughi-profile": {
+"skk-sloughi-profile": {
     id: "skk-sloughi-profile",
-    name: "Svenska Kennelklubben (SKK) - Sloughi Rasprofil",
+    name: "Sloughi — Rasprofil",
+    publisher: "Svenska Kennelklubben (SKK)",
     url: "https://www.skk.se/hundraser/sloughi/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-14",
-    note: "Official Swedish Kennel Club (SKK) breed profile confirming Maghreb origins (Morocco, Algeria, Tunisia, Libya), height (66–72 cm males, 61–68 cm females), weight (18–30 kg), easy-care short undercoat-free coat appreciating a warm winter coat when stationary, dignified home calm paired with strong sight-hunting drive requiring secure fenced running areas several times weekly, sensitivity to prolonged isolation (often strongly bonded to one person), lure coursing/racing/tracking/nosework suitability, and generally long healthy life with occasional tumours and autoimmune disorders.",
-    publisher: "Svenska Kennelklubben"
+    accessedOn: "2026-12-16",
+    note: "Swedish Kennel Club breed profile confirming 66–72 / 61–68 cm height, 18–30 kg weight, fenced running needs, alone-time training, cold-coat care, and general health."
   },
-  "scc-sloughi-profile": {
+"scc-sloughi-profile": {
     id: "scc-sloughi-profile",
-    name: "Société Centrale Canine (SCC) - Sloughi Fiche de Race",
+    name: "Sloughi — Fiche de race",
+    publisher: "Société Centrale Canine (SCC)",
     url: "https://www.centrale-canine.fr/le-chien-de-race/sloughi",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-14",
-    note: "Official French Kennel Club (SCC) breed profile confirming Moroccan/Maghreb nomadic hunting and guarding heritage, close kinship with the Saluki, height (61–72 cm; weight 'NP'), affectionate family attachment, gentle patient training and early socialization, running/cynodrome racing needs, and high-protein activity-matched sighthound diet.",
-    publisher: "Société Centrale Canine"
+    accessedOn: "2026-12-16",
+    note: "French Kennel Club breed profile covering Maghreb history, gentle training, coursing/track running, and high-protein endurance nutrition."
   },
-  "pubmed-dekomien-2000-sloughi-pde6b-pra": {
+"pubmed-dekomien-2000-sloughi-pde6b-pra": {
     id: "pubmed-dekomien-2000-sloughi-pde6b-pra",
-    name: "Generalized progressive retinal atrophy of Sloughi dogs is due to an 8-bp insertion in exon 21 of the PDE6B gene (Cytogenetics and Cell Genetics 2000)",
+    name: "Generalized Progressive Retinal Atrophy of Sloughi Dogs Is Due to an 8-bp Insertion in Exon 21 of the PDE6B Gene (PMID 11124530)",
+    publisher: "Cytogenetics and Cell Genetics (via PubMed)",
     url: "https://pubmed.ncbi.nlm.nih.gov/11124530/",
     type: "scientific",
+    commercialUse: "reference_only",
     publishedOn: "2000-01-01",
-    accessedOn: "2026-12-14",
-    note: "Peer-reviewed Ruhr-University Bochum study by Dekomien, Runte, Gödde, and Epplen (Cytogenet Cell Genet. 2000;90(3-4):261–267, PMID 11124530) identifying the autosomal-recessive 8-bp insertion after codon 816 in exon 21 of the PDE6B gene causing generalized progressive retinal atrophy (PRA-rcd1a) in Sloughis, establishing the definitive breed-specific DNA test.",
-    publisher: "Cytogenetics and Cell Genetics / PubMed"
+    accessedOn: "2026-12-16",
+    note: "Peer-reviewed study by Dekomien et al. identifying the autosomal-recessive PDE6B exon 21 8-bp insertion responsible for PRA-rcd1a in Sloughis."
   },
-  "wikimedia-sloughi-schlenkrich": {
+"wikimedia-sloughi-schlenkrich": {
     id: "wikimedia-sloughi-schlenkrich",
-    name: "Wikimedia Commons - File:Sloughi.jpg",
+    name: "Wikimedia Commons — File:Sloughi.jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Sloughi.jpg",
     type: "other",
+    commercialUse: "commercial_use",
     publishedOn: "2006-02-10",
-    accessedOn: "2026-12-14",
-    note: "High-resolution photograph (2048 x 1536 px) of an adult Sloughi ('Mahanajim Bishara') by Dr. Sabine Schlenkrich / Benutzer:Claggi (EXIF capture date 2004-07-10 on Fujifilm FinePix F410, originally uploaded to de.wikipedia 2004-12-21, transferred to Commons 2006-02-10). Licensed under CC BY-SA 3.0 Unported (dual-licensed with GFDL) on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    accessedOn: "2026-12-16",
+    note: "Adult sand-coloured Sloughi outdoors by Dr. Sabine Schlenkrich (2048x1536, CC BY-SA 3.0)."
   },
-  "wikimedia-sloughi-koira-2013-tomasina": {
+"wikimedia-sloughi-koira-2013-tomasina": {
     id: "wikimedia-sloughi-koira-2013-tomasina",
-    name: "Wikimedia Commons - File:Sloughi 2 Koira 2013.JPG",
+    name: "Wikimedia Commons — File:Sloughi 2 Koira 2013.JPG",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Sloughi_2_Koira_2013.JPG",
     type: "other",
+    commercialUse: "commercial_use",
     publishedOn: "2013-12-22",
-    accessedOn: "2026-12-14",
-    note: "High-resolution photograph (2526 x 2600 px) of an adult Sloughi at Koira 2013 in Helsinki by Томасина (EXIF capture date 2013-12-13 on Canon PowerShot SX50 HS, uploaded 2013-12-22). Licensed under CC BY-SA 3.0 Unported on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    accessedOn: "2026-12-16",
+    note: "Adult Sloughi in profile at Koira 2013 by Томасина (2526x2600, CC BY-SA 3.0)."
   },
-  "wikimedia-sloughi-at-show-canarian": {
+"wikimedia-sloughi-at-show-canarian": {
     id: "wikimedia-sloughi-at-show-canarian",
-    name: "Wikimedia Commons - File:Sloughi at show.jpg",
+    name: "Wikimedia Commons — File:Sloughi at show.jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Sloughi_at_show.jpg",
     type: "other",
+    commercialUse: "commercial_use",
     publishedOn: "2016-11-14",
-    accessedOn: "2026-12-14",
-    note: "Photograph (587 x 600 px) of an adult fawn female Sloughi by Canarian (EXIF capture date 2016-11-13 on Sony DSLR-A350, uploaded 2016-11-14). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    accessedOn: "2026-12-16",
+    note: "Adult fawn female Sloughi by Canarian (587x600, CC BY-SA 4.0)."
   },
-  "fci-english-pointer-official-standard": {
+"fci-english-pointer-official-standard": {
     id: "fci-english-pointer-official-standard",
-    name: "FCI - English Pointer (Pointer) Official Breed Standard No. 1",
+    name: "FCI-Standard N° 1 — English Pointer",
+    publisher: "Fédération Cynologique Internationale (FCI)",
     url: "https://www.fci.be/Nomenclature/Standards/001g07-en.pdf",
     type: "official_breed_standard",
-    publishedOn: "2026-10-06",
-    accessedOn: "2026-12-14",
-    note: "Official authentic English FCI Standard No. 1 (valid official standard dated 2026-09-08, published 2026-10-06; origin Great Britain). Covers Group 7 Section 2.1 British and Irish Pointers and Setters (Pointer) with working trial, symmetrical strong lissom outline of graceful curves, aristocratic alert kind even disposition, medium-breadth skull with pronounced occiput, well-defined stop, slightly concave dish-faced muzzle, wide soft nostrils, complete scissor bite, bright kindly hazel/brown eyes equidistant from occiput and nostrils, thin high-set slightly pointed close-lying ears, long muscular throatiness-free neck, deep elbow-level chest, short-coupled arched loin, medium tapering tail carried level with back and lashing side to side in motion, oval arched cushioned feet, smooth ground-covering gait (hackney undesirable), fine short hard glossy coat, accepted colours (lemon & white, orange & white, liver & white, black & white, self colours, tricolours; any other colour unacceptable), and withers height (males 63–69 cm, females 61–66 cm; omits numeric weight).",
-    publisher: "Fédération Cynologique Internationale"
+    commercialUse: "reference_only",
+    publishedOn: "2026-09-08",
+    accessedOn: "2026-12-16",
+    note: "Official FCI breed standard No. 1 (Great Britain, Group 7 Pointing Dogs, Section 2.1)."
   },
-  "fci-english-pointer-nomenclature": {
+"fci-english-pointer-nomenclature": {
     id: "fci-english-pointer-nomenclature",
-    name: "FCI - English Pointer Breed Nomenclature (No. 1)",
+    name: "FCI Breeds Nomenclature — ENGLISH POINTER (1)",
+    publisher: "Fédération Cynologique Internationale (FCI)",
     url: "https://www.fci.be/en/nomenclature/ENGLISH-POINTER-1.html",
-    type: "official_breed_standard",
+    type: "breed_registry",
+    commercialUse: "reference_only",
     publishedOn: "2026-10-06",
-    accessedOn: "2026-12-14",
-    note: "Official FCI breed nomenclature record confirming Great Britain as country of origin, Group 7 Section 2 British and Irish Pointers and Setters (Pointer subsection) classification subject to a working trial, definitive acceptance date (1963-03-05), official authentic English language, valid official standard date (2026-09-08), English publication date (2026-10-06), and multilingual names (English Pointer, Pointer Anglais, Englischer Pointer, Pointer Inglés).",
-    publisher: "Fédération Cynologique Internationale"
+    accessedOn: "2026-12-16",
+    note: "Official FCI nomenclature entry listing multilingual names for English Pointer."
   },
-  "rkc-pointer-breed-standard": {
+"rkc-pointer-breed-standard": {
     id: "rkc-pointer-breed-standard",
-    name: "The Royal Kennel Club - Pointer Breed Standard",
+    name: "Pointer Breed Standard",
+    publisher: "The Royal Kennel Club",
     url: "https://www.royalkennelclub.com/breed-standards/gundog/pointer/",
     type: "official_breed_standard",
+    commercialUse: "reference_only",
     publishedOn: "2025-04-01",
-    accessedOn: "2026-12-14",
-    note: "Official Royal Kennel Club breed standard (Gundog Group, updated April 1, 2025) matching FCI Standard No. 1 across symmetrical flowing curves, slightly dish-faced muzzle, complete scissor bite, lashing bee-sting tail, short glossy coat, accepted colours (lemon/orange/liver/black & white, self, tricolour), and desirable heights (dogs 63–69 cm, bitches 61–66 cm).",
-    publisher: "The Royal Kennel Club"
+    accessedOn: "2026-12-16",
+    note: "Official Royal Kennel Club breed standard for the Pointer (Gundog Group)."
   },
-  "rkc-pointer-breed-profile": {
+"rkc-pointer-breed-profile": {
     id: "rkc-pointer-breed-profile",
-    name: "The Royal Kennel Club - Pointer Breeds A to Z",
+    name: "Pointer — Breeds A to Z",
+    publisher: "The Royal Kennel Club",
     url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/pointer/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-14",
-    note: "Official Royal Kennel Club Breeds A to Z profile (Gundog Group) confirming high-headed pointing style with lashing bee-sting tail, 18th- and 19th-century British gentry popularity, large size, >2 hours daily exercise, large house and large garden, weekly grooming, Sheds Yes, lifespan over 12 years, Colour Watch Category 0, Breed Watch Category 1, and Best Practice screening (BVA/KC Hip Dysplasia Scheme).",
-    publisher: "The Royal Kennel Club"
+    accessedOn: "2026-12-16",
+    note: "Royal Kennel Club profile covering size, exercise (>2 hours/day), home size, grooming, shedding, and hip scheme."
   },
-  "akc-pointer-official-standard": {
+"akc-pointer-official-standard": {
     id: "akc-pointer-official-standard",
-    name: "American Kennel Club - Official Standard for the Pointer",
+    name: "Official Standard of the Pointer",
+    publisher: "American Kennel Club (AKC)",
     url: "https://images.akc.org/pdf/breeds/standards/Pointer.pdf",
     type: "official_breed_standard",
-    publishedOn: "1975-11-11",
-    accessedOn: "2026-12-14",
-    note: "Official AKC Sporting Group breed standard (approved November 11, 1975) detailing compact power and agile grace, even dignified non-timid temperament, dish-faced or parallel-plane head, level or scissor bite, hock-length undocked tail (docking penalized), oval feet (catfoot faulted), 'a good Pointer cannot be a bad color', and desirable weight (dogs 55–75 pounds, bitches 44–65 pounds) and height.",
-    publisher: "American Kennel Club"
+    commercialUse: "reference_only",
+    publishedOn: null,
+    accessedOn: "2026-12-16",
+    note: "Official AKC breed standard specifying desirable weight ranges (55–75 lb males, 44–65 lb females) and head planes."
   },
-  "akc-pointer-breed-profile": {
+"akc-pointer-breed-profile": {
     id: "akc-pointer-breed-profile",
-    name: "American Kennel Club - Pointer Dog Breed Information",
+    name: "Pointer Dog Breed Information",
+    publisher: "American Kennel Club (AKC)",
     url: "https://www.akc.org/dog-breeds/pointer/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-14",
-    note: "Official AKC Sporting Group breed profile (first registered in America 1878, founding AKC breed recognized 1884; American Pointer Club founded 1938; #111 of 210 popularity) confirming 12–15 year life expectancy, ~1650 English emergence originally working alongside Greyhounds on hares, pointing instinct appearing as early as 2 months of age, and versatility in field, agility, obedience, therapy, and search-and-rescue.",
-    publisher: "American Kennel Club"
+    accessedOn: "2026-12-16",
+    note: "AKC breed profile covering Sporting Group classification, 12–15 year life expectancy, and breed history."
   },
-  "apc-pointer-health-statement-2025": {
+"apc-pointer-health-statement-2025": {
     id: "apc-pointer-health-statement-2025",
-    name: "American Pointer Club (APC) - Official Health Statement (2025)",
+    name: "American Pointer Club Health Statement",
+    publisher: "American Pointer Club",
     url: "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2025/02/27093302/American-Pointer-Club-Health-Statement.pdf",
     type: "breed_club",
+    commercialUse: "reference_only",
     publishedOn: "2025-02-18",
-    accessedOn: "2026-12-14",
-    note: "Official APC Board-approved Health Statement (approved February 18, 2025) confirming 12–14 year average lifespan, robust overall health, noted issues (contact-allergy/autoimmune hives, hip dysplasia, bone/liver/mammary cancers, and epilepsy), and four core OFA recommended pre-breeding health tests: Hips, Elbows, Eyes, and Thyroid (autoimmune thyroiditis).",
-    publisher: "American Pointer Club, Inc. (via AKC)"
+    accessedOn: "2026-12-16",
+    note: "Parent-club health statement detailing recommended hip, elbow, eye, and thyroid testing plus breed health concerns."
   },
-  "skk-pointer-profile": {
+"skk-pointer-profile": {
     id: "skk-pointer-profile",
-    name: "Svenska Kennelklubben (SKK) - Pointer Rasprofil",
+    name: "Pointer — Hundraser",
+    publisher: "Svenska Kennelklubben (SKK)",
     url: "https://www.skk.se/hundraser/pointer/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-14",
-    note: "Official Swedish Kennel Club (SKK) breed profile confirming Spanish, French, and Italian shorthaired bird-dog ancestry plus English setting spaniels, early-1700s British shift from net-hunting to wing-shooting, William Arkwright's foundational late-19th/early-20th-century influence, height (63–69 cm males, 61–66 cm females), easy-care short coat, outgoing joyful dog-friendly temperament calm indoors yet unsuited solely as a sedentary pet, and sound health with occasional hip dysplasia.",
-    publisher: "Svenska Kennelklubben"
+    accessedOn: "2026-12-16",
+    note: "Swedish Kennel Club breed profile covering history, temperament, coat care, height, and hip dysplasia."
   },
-  "petmd-pointer-2022": {
+"petmd-pointer-2022": {
     id: "petmd-pointer-2022",
-    name: "PetMD - Pointer Dog Breed Health and Care (Veterinary-Authored, 2022)",
+    name: "Pointer Dog Breed Health and Care",
+    publisher: "PetMD",
     url: "https://www.petmd.com/dog/breeds/pointer",
-    type: "veterinary",
+    type: "veterinary_reference",
+    commercialUse: "reference_only",
     publishedOn: "2022-09-23",
-    accessedOn: "2026-12-14",
-    note: "Veterinarian-authored breed health and care guide (Teresa Kho-Pelfrey, DVM; published September 23, 2022) confirming 1–2 hours daily vigorous running/exercise (not just walking), tendency to wander following scents requiring enclosed yards, two scheduled daily meals (evening meal after activity to reduce GDV/bloat risk), higher fat/protein active sporting diet, weekly brushing and ear cleaning after swimming, and health awareness (hip/elbow dysplasia, patellar luxation, GDV/bloat, rare hereditary sensory neuropathy, spinal muscular atrophy, X-linked cerebellar ataxia, and congenital deafness).",
-    publisher: "PetMD"
+    accessedOn: "2026-12-16",
+    note: "Veterinary care guide covering active sporting nutrition, bloat precautions, ear and coat care, and safety."
   },
-  "wikimedia-english-pointer-dog-1-claralieu": {
+"wikimedia-english-pointer-dog-1-claralieu": {
     id: "wikimedia-english-pointer-dog-1-claralieu",
-    name: "Wikimedia Commons - File:English Pointer Dog -1.jpg",
+    name: "Wikimedia Commons — File:English Pointer Dog -1.jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:English_Pointer_Dog_-1.jpg",
     type: "other",
-    publishedOn: "2022-11-14",
-    accessedOn: "2026-12-14",
-    note: "High-resolution photograph (4489 x 2244 px) of an adult English Pointer by claralieu / Art Prof (EXIF capture date 2022-04-02 on Canon EOS Rebel T6i, Flickr-reviewed and uploaded to Commons by Ser Amantio di Nicolao on 2022-11-14). Licensed under CC BY 2.0 Generic on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    commercialUse: "commercial_use",
+    publishedOn: "2022-04-02",
+    accessedOn: "2026-12-16",
+    note: "Side-profile photograph of an English Pointer by claralieu (4489x2244, CC BY 2.0)."
   },
-  "wikimedia-english-pointer-dog-8-claralieu": {
+"wikimedia-english-pointer-dog-8-claralieu": {
     id: "wikimedia-english-pointer-dog-8-claralieu",
-    name: "Wikimedia Commons - File:English Pointer Dog -8.jpg",
+    name: "Wikimedia Commons — File:English Pointer Dog -8.jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:English_Pointer_Dog_-8.jpg",
     type: "other",
-    publishedOn: "2022-11-14",
-    accessedOn: "2026-12-14",
-    note: "High-resolution photograph (5131 x 3324 px) of an adult English Pointer by claralieu / Art Prof (EXIF capture date 2022-04-02 on Canon EOS Rebel T6i, Flickr-reviewed and uploaded to Commons by Ser Amantio di Nicolao on 2022-11-14). Licensed under CC BY 2.0 Generic on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    commercialUse: "commercial_use",
+    publishedOn: "2022-04-02",
+    accessedOn: "2026-12-16",
+    note: "Portrait photograph of an English Pointer by claralieu (5131x3324, CC BY 2.0)."
   },
-  "wikimedia-english-pointer-164115-pixabay": {
+"wikimedia-english-pointer-164115-pixabay": {
     id: "wikimedia-english-pointer-164115-pixabay",
-    name: "Wikimedia Commons - File:English-pointer-164115.jpg",
+    name: "Wikimedia Commons — File:English-pointer-164115.jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:English-pointer-164115.jpg",
     type: "other",
+    commercialUse: "commercial_use",
     publishedOn: "2020-11-25",
-    accessedOn: "2026-12-14",
-    note: "High-resolution field photograph (1920 x 1056 px) of an English Pointer searching for game in a field by No-longer-here (Pixabay ID 164115, originally published 2013-07-19, uploaded to Commons by Atsme on 2020-11-25 and reviewed 2021-01-02). Dedicated to the Public Domain under CC0 1.0 Universal.",
-    publisher: "Wikimedia Commons"
+    accessedOn: "2026-12-16",
+    note: "Outdoor photograph of a white-and-lemon English Pointer by No-longer-here via Pixabay (1920x1056, CC0 1.0)."
   },
   "fci-karst-shepherd-official-standard": {
     id: "fci-karst-shepherd-official-standard",
@@ -37519,6 +37601,496 @@ export const sources = defineSources({
     publishedOn: "2011-10-06",
     accessedOn: "2026-12-16",
     note: "Photograph (347 x 482 px) of an Australian Stumpy Tail Cattle Dog by Buruma (captured 2011-07-14, uploaded 2011-10-06). Multi-licensed under CC BY-SA 4.0 International (and earlier CC BY-SA versions / GFDL) on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "rkc-foxhound-breed-standard": {
+    id: "rkc-foxhound-breed-standard",
+    name: "The Royal Kennel Club - Foxhound Official Breed Standard",
+    url: "https://www.royalkennelclub.com/breed-standards/hound/foxhound/",
+    type: "official_breed_standard",
+    publishedOn: "2025-04-01",
+    accessedOn: "2026-12-16",
+    note: "Official country-of-origin Royal Kennel Club breed standard (Hound Group, last updated April 1, 2025). Covers well-balanced powerful clean-cut appearance, stamina/endurance and natural hunting ability, friendly non-aggressive temperament, flat medium-width skull with slight stop, long square muzzle with large nostrils and moderately developed flews, medium hazel or brown keen eyes, high-set pendant ears carried close to head, strong complete scissor bite, long slightly arched neck, deep chest with well-sprung ribs, broad level back with slight rise over strong loins, long straight well-boned forelegs, powerful muscular hindquarters, tight round padded feet, high-set tail carried gaily never curled over back, tireless free-striding galloping gait without rolling, short dense weatherproof coat, any recognised hound colour and markings, and height at withers (approx. 58–64 cm; omits numeric weight).",
+    publisher: "The Royal Kennel Club"
+  },
+  "fci-english-foxhound-nomenclature": {
+    id: "fci-english-foxhound-nomenclature",
+    name: "FCI - English Foxhound Breed Nomenclature (No. 159)",
+    url: "https://www.fci.be/en/nomenclature/ENGLISH-FOXHOUND-159.html",
+    type: "official_breed_standard",
+    publishedOn: "2026-10-06",
+    accessedOn: "2026-12-16",
+    note: "Official FCI breed nomenclature record confirming Great Britain as country of origin, Group 6 Scent hounds and related breeds, Section 1 Large-sized Hounds subject to a working trial, definitive FCI acceptance date (1955-04-25), official authentic English language, valid official standard date (2026-09-08), English publication date (2026-10-06), and multilingual names (English Foxhound, Foxhound Inglés).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "rkc-foxhound-breed-profile": {
+    id: "rkc-foxhound-breed-profile",
+    name: "The Royal Kennel Club - Foxhound Breeds A to Z",
+    url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/foxhound/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-16",
+    note: "Official Royal Kennel Club Breeds A to Z profile (Hound Group) confirming traditional English pack-hound heritage, Peterborough Festival of Hunting competitions, large size, more than 2 hours daily exercise, large country house and large garden, weekly grooming, short coat, Sheds Yes, lifespan over 12 years, traditional hound colours (tricolour, black & white, badger pied, hare pied, lemon & white, red & white, tan & white, blue white & tan, white, and mottled variants), Colour Watch Category 0, Breed Watch Category 1, and Good Practice priority (Prioritising genetic diversity).",
+    publisher: "The Royal Kennel Club"
+  },
+  "akc-english-foxhound-official-standard": {
+    id: "akc-english-foxhound-official-standard",
+    name: "American Kennel Club - Official Standard of the English Foxhound",
+    url: "https://images.akc.org/pdf/breeds/standards/EnglishFoxhound.pdf",
+    type: "official_breed_standard",
+    publishedOn: null,
+    accessedOn: "2026-12-16",
+    note: "Official AKC Hound Group breed standard (approved 1935; exact month/day not published) detailing full-sized unheavy head, straight post-like heavy-boned legs ('as straight as a post'), round catlike feet with strong horn, level topline, deep back ribs, high-carried tapering stern with underside fringe, endurance-oriented moderate stifle angulation, short dense hard glossy coat in hound colours (black, tan, and white combinations plus hare/badger/yellow/tan pies), and disqualification for pig-mouth (overshot) or undershot bite.",
+    publisher: "American Kennel Club"
+  },
+  "akc-english-foxhound-breed-profile": {
+    id: "akc-english-foxhound-breed-profile",
+    name: "American Kennel Club - English Foxhound Dog Breed Information",
+    url: "https://www.akc.org/dog-breeds/english-foxhound/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-16",
+    note: "Official AKC Hound Group breed profile (recognized 1909; #187 of 210 popularity) confirming substantial galloping endurance build, published adult weight (60–75 pounds), life expectancy (10–13 years), sociable affectionate gentle pack-oriented character, rare house-pet status, and strong pursuit instinct.",
+    publisher: "American Kennel Club"
+  },
+  "akc-english-foxhound-fun-facts-2026": {
+    id: "akc-english-foxhound-fun-facts-2026",
+    name: "American Kennel Club - Facts About the English Foxhound That You May Not Know (2026)",
+    url: "https://www.akc.org/expert-advice/lifestyle/fun-facts-english-foxhound/",
+    type: "kennel_club",
+    publishedOn: "2026-08-10",
+    accessedOn: "2026-12-16",
+    note: "AKC educational feature (by Stephanie Gibeault, MSc, CPDT; updated August 10, 2026) confirming late-1500s British origins, 50 English Foxhound kennels by 1750, 1890 English Foxhound Stud Book of America, 1909 AKC recognition, sturdier heavier-boned build than the American Foxhound, weekly coat maintenance, pack sociability with dogs/horses/people, high endurance running/hiking needs, and rare US registration rank.",
+    publisher: "American Kennel Club"
+  },
+  "skk-foxhound-profile": {
+    id: "skk-foxhound-profile",
+    name: "Svenska Kennelklubben (SKK) - Foxhound Rasprofil",
+    url: "https://www.skk.se/hundraser/foxhound/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-16",
+    note: "Official Swedish Kennel Club (SKK) breed profile confirming over 200 years of meticulous English pack-hound stud records (historically >250 packs of ~50 hounds in England), height (approx. 58–64 cm), short weatherproof easy-care coat shedding twice yearly, friendly sociable dog-loving yet independent tireless hunting temperament unsuited solely as a pet, and very small Swedish population.",
+    publisher: "Svenska Kennelklubben"
+  },
+  "scc-fox-hound-anglais-profile": {
+    id: "scc-fox-hound-anglais-profile",
+    name: "Société Centrale Canine (SCC) - Fox Hound Anglais Fiche de Race",
+    url: "https://www.centrale-canine.fr/le-chien-de-race/fox-hound-anglais",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-16",
+    note: "Official French Kennel Club (SCC) breed profile confirming pre-1800 Masters of Foxhounds stud books, height (58–64 cm), remarkable galloping endurance (capable of covering 6.5 km in 8 minutes or galloping for hours), strong swimming ability, intolerance of solitude and inactivity, unsuitability for apartments, and preference for rural multi-dog life.",
+    publisher: "Société Centrale Canine"
+  },
+  "petmd-english-foxhound-2024": {
+    id: "petmd-english-foxhound-2024",
+    name: "PetMD - English Foxhound Dog Breed Health and Care (Veterinary-Reviewed, 2024)",
+    url: "https://www.petmd.com/dog/breeds/english-foxhound",
+    type: "veterinary",
+    publishedOn: "2024-12-31",
+    accessedOn: "2026-12-16",
+    note: "Veterinarian-reviewed breed health and care guide (Sarah Mouton Dowdy, MA; reviewed by Jo Cornett, DVM; updated December 31, 2024) confirming 60–75 pound weight, 10–13 year lifespan, high energy/prey drive/loud barking unsuited to apartments or small pets, sociable fondness for people and medium-to-large dogs (supervise young children due to size/energy), bloat-safe feeding (two equal meals daily, floor-level slow feeder—avoid raised bowls—mealtime exercise rest, optional prophylactic gastropexy), once-weekly brushing (moderate shedding peaking spring/fall), burr/tick checks, low-hanging ear infection vigilance, distinction from taller slimmer American Foxhounds (George Washington's English x French crosses), and key clinical health priorities (bloat/GDV, hip dysplasia, and ear infections).",
+    publisher: "PetMD"
+  },
+  "pmc-ohalloran-2018-english-foxhound-mbovis": {
+    id: "pmc-ohalloran-2018-english-foxhound-mbovis",
+    name: "An outbreak of tuberculosis due to Mycobacterium bovis infection in a pack of English Foxhounds (2016-2017) (Transbound Emerg Dis 2018)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6282731/",
+    type: "scientific",
+    publishedOn: "2018-07-30",
+    accessedOn: "2026-12-16",
+    note: "Peer-reviewed University of Edinburgh / UK Animal and Plant Health Agency investigation by O'Halloran, Hope, Dobromylskyj, Burr, McDonald, Rhodes, Roberts, Dampney, De la Rua-Domenech, Robinson, and Gunn-Moore (Transbound Emerg Dis 2018 Dec;65(6):1872–1884, epub 2018-07-30, PMID 30058193, PMC6282731) documenting the first recorded outbreak of Mycobacterium bovis tuberculosis with dog-to-dog transmission in a canine species within a pack of ~180 working English Foxhounds in southern England (164 tested; 97 test-positive across IGRA/serology), linked to kennel raw fallen-stock feeding and prompting statutory biosecurity controls in England.",
+    publisher: "Transboundary and Emerging Diseases / National Library of Medicine (PMC)"
+  },
+  "wikimedia-english-foxhound-canarian": {
+    id: "wikimedia-english-foxhound-canarian",
+    name: "Wikimedia Commons - File:English foxhound.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:English_foxhound.jpg",
+    type: "other",
+    publishedOn: "2018-03-02",
+    accessedOn: "2026-12-16",
+    note: "Photograph (987 x 727 px) of an adult male tricolour English Foxhound standing in profile by Canarian (EXIF capture date 2018-03-02, uploaded 2018-03-02). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-english-foxhounds-cheshire-2014-peel": {
+    id: "wikimedia-english-foxhounds-cheshire-2014-peel",
+    name: "Wikimedia Commons - File:English Foxhounds, Cheshire Game and Country Fair 2014 1.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:English_Foxhounds,_Cheshire_Game_and_Country_Fair_2014_1.jpg",
+    type: "other",
+    publishedOn: "2014-08-30",
+    accessedOn: "2026-12-16",
+    note: "High-resolution photograph (5184 x 3456 px) of a pack of English Foxhounds at the Cheshire Game and Country Fair by Mike Peel (EXIF capture date 2014-08-24 on Canon EOS 60D, uploaded 2014-08-30). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-english-foxhound-portrait-thowra": {
+    id: "wikimedia-english-foxhound-portrait-thowra",
+    name: "Wikimedia Commons - File:English Foxhound portrait.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:English_Foxhound_portrait.jpg",
+    type: "other",
+    publishedOn: "2007-04-10",
+    accessedOn: "2026-12-16",
+    note: "Portrait photograph (800 x 533 px) of an English Foxhound by Flickr user Thowra_uk (captured 2007-04-04, Flickr-reviewed and uploaded to Commons by Pharaoh Hound on 2007-04-10). Licensed under CC BY 2.0 Generic on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "fci-sealyham-terrier-official-standard": {
+    id: "fci-sealyham-terrier-official-standard",
+    name: "FCI - Sealyham Terrier Official Breed Standard No. 74",
+    url: "https://www.fci.be/Nomenclature/Standards/074g03-en.pdf",
+    type: "official_breed_standard",
+    publishedOn: "2026-10-06",
+    accessedOn: "2026-12-16",
+    note: "Official authentic English FCI Standard No. 74 (valid official standard dated 2026-09-08, published 2026-10-06; origin Great Britain). Covers Group 3 Section 2 Small-sized Terriers without working trial, free-moving oblong (not square) great-substance build, sturdy game workmanlike alert fearless friendly temperament, slightly domed wide skull, punishing square powerful long jaws, black nose, regular scissor bite with long closely fitting canines, dark round medium eyes (dark eye rims preferable, unpigmented tolerated), medium rounded cheek-carried ears, broad deep chest well let down between short strong forelegs, notably powerful hindquarters protruding beyond tail set, round catlike thickly padded feet, erect docked or undocked tail (no curl/twist), long hard wiry topcoat with weather-resistant undercoat, all white or white with lemon/brown/blue/badger-pied markings on head and ears (black body patches or heavy ticking undesirable; any other colour unacceptable), height not exceeding 31 cm at shoulder, and ideal weight (males approx. 9 kg, females approx. 8.2 kg).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "fci-sealyham-terrier-nomenclature": {
+    id: "fci-sealyham-terrier-nomenclature",
+    name: "FCI - Sealyham Terrier Breed Nomenclature (No. 74)",
+    url: "https://www.fci.be/en/nomenclature/SEALYHAM-TERRIER-74.html",
+    type: "official_breed_standard",
+    publishedOn: "2026-10-06",
+    accessedOn: "2026-12-16",
+    note: "Official FCI breed nomenclature record confirming Great Britain as country of origin, Group 3 Section 2 Small-sized Terriers without working trial, definitive acceptance date (1954-10-19), official authentic English language, valid official standard date (2026-09-08), English publication date (2026-10-06), and international name Sealyham Terrier.",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "rkc-sealyham-terrier-breed-standard": {
+    id: "rkc-sealyham-terrier-breed-standard",
+    name: "The Royal Kennel Club - Sealyham Terrier Breed Standard",
+    url: "https://www.royalkennelclub.com/breed-standards/terrier/sealyham-terrier/",
+    type: "official_breed_standard",
+    publishedOn: "2025-04-01",
+    accessedOn: "2026-12-16",
+    note: "Official Royal Kennel Club breed standard (Terrier Group, updated April 1, 2025) matching FCI Standard No. 74 across oblong great-substance outline, punishing square jaws, regular scissor bite with long canines, erect tail with quarters protruding behind tail set, long hard wiry double coat, all-white or head/ear-marked colour rules, maximum shoulder height (not exceeding 31 cm), and ideal weight (dogs approx. 9 kg, bitches approx. 8 kg).",
+    publisher: "The Royal Kennel Club"
+  },
+  "rkc-sealyham-terrier-breed-profile": {
+    id: "rkc-sealyham-terrier-breed-profile",
+    name: "The Royal Kennel Club - Sealyham Terrier Breeds A to Z",
+    url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/sealyham-terrier/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-16",
+    note: "Official Royal Kennel Club Breeds A to Z profile (Terrier Group) confirming Pembrokeshire, Wales origin at Sealyham Manor on the River Seal under Captain John Owen Edwardes (to work alongside Otterhounds after otter, badger, fox, and polecats), 1908 first breed club, 1911 Kennel Club recognition (1930s–40s popularity boom), UK Vulnerable Native Breed status, small size, up to 1 hour daily exercise, small house and small/medium garden, daily grooming, Sheds No, lifespan over 10 years, Colour Watch Category 0, Breed Watch Category 1, Good Practice screenings (Prioritising genetic diversity, Primary Lens Luxation [PLL] DNA test), and Best Practice screening (BVA/KC/ISDS Eye Scheme).",
+    publisher: "The Royal Kennel Club"
+  },
+  "akc-sealyham-terrier-official-standard": {
+    id: "akc-sealyham-terrier-official-standard",
+    name: "American Kennel Club - Official Standard of the Sealyham Terrier",
+    url: "https://images.akc.org/pdf/breeds/standards/SealyhamTerrier.pdf",
+    type: "official_breed_standard",
+    publishedOn: "1974-02-09",
+    accessedOn: "2026-12-16",
+    note: "Official AKC Terrier Group breed standard (approved February 9, 1974) detailing extraordinary substance without clumsiness, long broad powerful head (3/4 withers height), black nose, dark deep-set oval eyes, thin cheek-folded ears, level/scissor bite (overshot/undershot bad faults), deep brisket, short strong forelegs, powerful protruding hindquarters, soft dense undercoat with hard wiry topcoat (silky/curly bad fault), and all-white or lemon/tan/badger head-and-ear markings.",
+    publisher: "American Kennel Club"
+  },
+  "akc-sealyham-terrier-breed-profile": {
+    id: "akc-sealyham-terrier-breed-profile",
+    name: "American Kennel Club - Sealyham Terrier Dog Breed Information",
+    url: "https://www.akc.org/dog-breeds/sealyham-terrier/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-16",
+    note: "Official AKC Terrier Group breed profile (recognized 1911; #163 of 210 popularity) confirming 'Sealy' nickname, distinctive forehead 'fall' and lavish facial furnishings, life expectancy (12–14 years), alert outgoing humorous yet stubborn temperament, big-dog watchdog bark, city/country adaptability, and sports aptitude (agility, earthdog, rally).",
+    publisher: "American Kennel Club"
+  },
+  "akc-sealyham-terrier-fun-facts-2026": {
+    id: "akc-sealyham-terrier-fun-facts-2026",
+    name: "American Kennel Club - Facts About the Sealyham Terrier That You May Not Know (2026)",
+    url: "https://www.akc.org/expert-advice/lifestyle/fun-facts-sealyham-terrier/",
+    type: "kennel_club",
+    publishedOn: "2026-11-20",
+    accessedOn: "2026-12-16",
+    note: "AKC educational feature (by Katherine Ripley; updated November 20, 2026) confirming Welsh origin under John Tucker-Edwardes, white coat visibility against terrain/quarry, interwar Hollywood & British Royal popularity (Elizabeth Taylor, Bette Davis, Humphrey Bogart, Cary Grant, Alfred Hitchcock—whose two Sealyhams made a cameo in The Birds—Queen Mother, Princess Margaret), four Westminster Best in Show titles, Crufts Best in Show, and 2023 National Dog Show Best in Show.",
+    publisher: "American Kennel Club"
+  },
+  "skk-sealyhamterrier-profile": {
+    id: "skk-sealyhamterrier-profile",
+    name: "Svenska Kennelklubben (SKK) - Sealyhamterrier Rasprofil",
+    url: "https://www.skk.se/hundraser/sealyhamterrier/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-16",
+    note: "Official Swedish Kennel Club (SKK) breed profile confirming mid-1800s Sealy Ham estate Welsh origin (white coat to distinguish from badgers), height (~31 cm) and weight (8–9 kg), friendly playful long-lasting puppyish spirit with confident stubborn charm, regular trimming plus thorough weekly combing, and suitability for tracking, obedience, agility, forest walks, and sofa cuddling.",
+    publisher: "Svenska Kennelklubben"
+  },
+  "petmd-sealyham-terrier-2024": {
+    id: "petmd-sealyham-terrier-2024",
+    name: "PetMD - Sealyham Terrier Dog Breed Health and Care (Veterinary-Reviewed, 2024)",
+    url: "https://www.petmd.com/dog/breeds/sealyham-terrier",
+    type: "veterinary",
+    publishedOn: "2024-11-04",
+    accessedOn: "2026-12-16",
+    note: "Veterinarian-reviewed breed health and care guide (Sarah Kloepple; reviewed by Barri J. Morrison, DVM; updated November 4, 2024) confirming 1903 first Welsh show, 12–14 year lifespan, 'delightful clown' affectionate biddable-for-a-terrier yet vocal/digging/chasing nature (leashed walks essential), city-apartment to country adaptability, 3–4 puppy meals (hypoglycemia prevention) and 2–3 adult meals daily with healthy weight control, multi-weekly brushing + hand-stripping/shaping + forehead 'fall' eye clearance, ear checks, and clinical awareness of Primary Lens Luxation (PLL) and congenital deafness (diagnosable >4 weeks).",
+    publisher: "PetMD"
+  },
+  "pmc-mellersh-2014-canine-eye-genetics": {
+    id: "pmc-mellersh-2014-canine-eye-genetics",
+    name: "The genetics of eye disorders in the dog (Canine Genetics and Epidemiology 2014)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4574392/",
+    type: "scientific",
+    publishedOn: "2014-04-16",
+    accessedOn: "2026-12-16",
+    note: "Peer-reviewed Animal Health Trust review by Cathryn S. Mellersh (Canine Genet Epidemiol 2014 Apr 16;1:3, PMID 26401320, PMC4574392) documenting autosomal-recessive ADAMTS17 Primary Lens Luxation (PLL) across terrier breeds and citing classical inherited retinal dysplasia in the Sealyham Terrier (Ashton et al., 1968), underscoring both PLL DNA testing and BVA/KC/ISDS / ACVO specialist ophthalmic screening.",
+    publisher: "Canine Genetics and Epidemiology / National Library of Medicine (PMC)"
+  },
+  "pmc-lewis-2015-uk-kc-genetic-diversity": {
+    id: "pmc-lewis-2015-uk-kc-genetic-diversity",
+    name: "Trends in genetic diversity for all Kennel Club registered pedigree dog breeds (Canine Genetics and Epidemiology 2015)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4579366/",
+    type: "scientific",
+    publishedOn: "2015-09-21",
+    accessedOn: "2026-12-16",
+    note: "Peer-reviewed UK Kennel Club / University of Nottingham population-genetics analysis by Lewis, Abhayaratne, and Blott (Canine Genet Epidemiol 2015 Sep 21;2:13, PMID 26401341, PMC4579366) across all 215 UK-recognised breeds (1980–2014), documenting the Sealyham Terrier's small UK census (mean annual registrations = 87.1) alongside an effective population size (Ne) of 111—illustrating why avoiding popular sires and prioritising genetic diversity are vital for Vulnerable Native Breeds.",
+    publisher: "Canine Genetics and Epidemiology / National Library of Medicine (PMC)"
+  },
+  "wikimedia-sealyham-terrier-230809-palonen": {
+    id: "wikimedia-sealyham-terrier-230809-palonen",
+    name: "Wikimedia Commons - File:Sealyham terrier 230809.JPG",
+    url: "https://commons.wikimedia.org/wiki/File:Sealyham_terrier_230809.JPG",
+    type: "other",
+    publishedOn: "2009-08-25",
+    accessedOn: "2026-12-16",
+    note: "High-resolution photograph (2340 x 1757 px) of a male Sealyham Terrier ('Six-Pack Snuffy Smith') at the Baltic Winner 2009 show in Tallinn by Tuomas Palonen (EXIF capture date 2009-08-23 on Canon PowerShot A720 IS, originally uploaded 2009-08-25, cropped version 2009-09-03). Licensed under CC BY-SA 3.0 Unported (dual-licensed with GFDL) on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-adult-sealyham-terrier-chuck": {
+    id: "wikimedia-adult-sealyham-terrier-chuck",
+    name: "Wikimedia Commons - File:Adult Sealyham Terrier.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Adult_Sealyham_Terrier.jpg",
+    type: "other",
+    publishedOn: "2019-01-05",
+    accessedOn: "2026-12-16",
+    note: "High-resolution close-up photograph (1512 x 2016 px) of an adult Sealyham Terrier by Chuck in MA (EXIF capture date 2018-10-14 on iPhone X, uploaded 2019-01-05). Licensed under CC BY-SA 4.0 International (dual-licensed with GFDL) on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-sealyham-terrier-forest-palonen": {
+    id: "wikimedia-sealyham-terrier-forest-palonen",
+    name: "Wikimedia Commons - File:Sealyham terrier.JPG",
+    url: "https://commons.wikimedia.org/wiki/File:Sealyham_terrier.JPG",
+    type: "other",
+    publishedOn: "2009-06-23",
+    accessedOn: "2026-12-16",
+    note: "High-resolution photograph (3264 x 2448 px) of an adult Sealyham Terrier ('Six-Pack Snuffy Smith') in a forest by Tuomas Palonen (EXIF capture date 2008-08-22 on Canon PowerShot A720 IS, uploaded 2009-06-23). Licensed under CC BY-SA 3.0 Unported (dual-licensed with GFDL) on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "fci-majorca-shepherd-dog-official-standard": {
+    id: "fci-majorca-shepherd-dog-official-standard",
+    name: "FCI - Ca de Bestiar (Perro de Pastor Mallorquín) Official Breed Standard No. 321 (Spanish Original)",
+    url: "http://www.fci.be/nomenclature/Standards/321g01-es.pdf",
+    type: "official_breed_standard",
+    publishedOn: "2002-08-30",
+    accessedOn: "2026-12-16",
+    note: "Official authentic Spanish FCI Standard No. 321 (valid official standard dated 1982-05-26, published 2002-08-30; origin Spain — Balearic Islands). Covers Group 1 Section 1 Sheepdogs without working trial, herding/guard/defense utilization, subconvex mediolinear build (females up to 3% longer than tall; muzzle = skull = ear length; head = neck length), two coat varieties (short-haired 1.5–3 cm at loin, most common; long-haired 'Ca cabrer' >7 cm slightly wavy with plumed tail), strictly black coat (jet black preferred, common, pitch; limited white permitted only on chest <=1 dm2, thin neck tie, and limited hind toes — any other colour, white foot, >6 white toes, or even one white forefoot toe disqualifying), light-grey elastic skin, rosemary-to-carob honey slightly almond eyes with black eyelids, folded triangular uncropped ears, black palate and tight lips (slobbering serious fault), scissor bite (prognathism >3 mm disqualifying), undocked hock-length tail slightly flattened underneath, 115 deg shoulder/hip, 130 deg elbow/stifle, and 135 deg hock angles, preferred galloping working gait, withers height (males 66–73 cm, females 62–68 cm; +/-1 cm admitted; >74/<66 cm males and >70/<60 cm females disqualifying), and weight (around 40 kg; archetype male 41 kg; <30/>50 kg males and <25/>45 kg females disqualifying).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "rsce-ca-de-bestiar-english-standard": {
+    id: "rsce-ca-de-bestiar-english-standard",
+    name: "Real Sociedad Canina de España (RSCE) - Majorca Shepherd (Ca de Bestiar) Official English Standard (FCI No. 321)",
+    url: "https://www.rsce.es/images/rsce/RREE/Standards/Standard_Ca_de_Bestiar_ingles.pdf",
+    type: "official_breed_standard",
+    publishedOn: "2002-08-30",
+    accessedOn: "2026-12-16",
+    note: "Official Spanish Kennel Club (RSCE) English translation of FCI Standard No. 321 confirming noble one-owner temperament accepting strangers with difficulty, extreme youth shyness/reserve, deep sensitivity, fierce loyalty, courage and quarrelsomeness, short-haired and long-haired ('Ca cabrer') varieties, height (66–73 cm males, 62–68 cm females), weight (around 40 kg; eliminating limits 30–50 kg males, 25–45 kg females), and full archetype measurements (71 cm, 41 kg male).",
+    publisher: "Real Sociedad Canina de España"
+  },
+  "fci-majorca-shepherd-dog-nomenclature": {
+    id: "fci-majorca-shepherd-dog-nomenclature",
+    name: "FCI - Ca de Bestiar (Majorca Shepherd Dog) Breed Nomenclature (No. 321)",
+    url: "https://www.fci.be/es/nomenclature/CA-DE-BESTIAR-321.html",
+    type: "official_breed_standard",
+    publishedOn: "2002-08-30",
+    accessedOn: "2026-12-16",
+    note: "Official FCI breed nomenclature record confirming Spain as country of origin, Group 1 Section 1 Sheepdogs without working trial, two varieties (Pelo Corto / Pelo Largo), definitive acceptance date (1982-05-26), official authentic Spanish language, valid official standard date (1982-05-26), publication date (2002-08-30), and multilingual names (Ca de Bestiar, Perro de Pastor Mallorquín, Majorca Shepherd Dog, Chien de Berger de Majorque, Mallorca-Schäferhund).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "scc-chien-de-berger-de-majorque-profile": {
+    id: "scc-chien-de-berger-de-majorque-profile",
+    name: "Société Centrale Canine (SCC) - Chien de Berger de Majorque (Ca de Bestiar) Fiche de Race",
+    url: "https://www.centrale-canine.fr/le-chien-de-race/chien-de-berger-de-majorque",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-16",
+    note: "Official French Kennel Club (SCC) breed record noting the Majorca Shepherd Dog is rare even in its country of origin, confirming Balearic herding heritage, 62–73 cm height span, weight around 40 kg, and 1.5–3 cm short close-lying loin coat.",
+    publisher: "Société Centrale Canine"
+  },
+  "royal-canin-ca-de-bestiar": {
+    id: "royal-canin-ca-de-bestiar",
+    name: "Royal Canin - Majorca Shepherd Dog (Ca de Bestiar) Breed Profile",
+    url: "https://www.royalcanin.com/uk/dogs/breeds/ca-de-bestiar",
+    type: "other",
+    publishedOn: null,
+    accessedOn: "2026-12-16",
+    note: "Breed profile referencing FCI characteristics confirming Spain origin, large size category, average life expectancy of 11–13 years, rosemary-to-carob honey eyes, minimal grooming needs, strong watchdog aptitude, and loyal sensitive one-owner temperament.",
+    publisher: "Royal Canin"
+  },
+  "pmc-alanzor-puente-2020-ca-de-bestiar-pedigree": {
+    id: "pmc-alanzor-puente-2020-ca-de-bestiar-pedigree",
+    name: "Does Functionality Condition the Population Structure and Genetic Diversity of Endangered Dog Breeds under Island Territorial Isolation? (Animals 2020)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7602865/",
+    type: "scientific",
+    publishedOn: "2020-10-16",
+    accessedOn: "2026-12-16",
+    note: "Peer-reviewed Balearic Islands Government (SEMILLA) and University of Córdoba study by Alanzor Puente, Pons Barro, de la Haba Giraldo, Delgado Bermejo, and Navas González (Animals 2020 Oct 16;10(10):1893, PMID 33081143, PMC7602865) analyzing endangered Majorcan Ca de Bestiar (CB) and Ca de Rater (CR) pedigree populations. Documents 19th-century morphological descriptions (Archduke Lluís Salvador of Austria), links to medieval Alano/shepherd dogs and later mastiff crosses, traditional sheep/goat/pig/cattle/turkey herding and mountain/house protection, 1970s breed recovery, 1978 unofficial Club del Ca de Bestiar founding, 1980 drafted standard, 2001 Royal Decree 558/2001 official recognition, 53 founders across 17 breeders and 198 owners (max 7 generations traced), historical inbreeding F = 0.27% (subpopulations 0.27%–1.20%), and owner preference for males for guarding.",
+    publisher: "Animals (MDPI) / National Library of Medicine (PMC)"
+  },
+  "pubmed-alanzor-puente-2024-balearic-genetic-diversity": {
+    id: "pubmed-alanzor-puente-2024-balearic-genetic-diversity",
+    name: "Integrated Discriminant Evaluation of Molecular Genetic Markers and Genetic Diversity Parameters of Endangered Balearic Dog Breeds (Int J Mol Sci 2024)",
+    url: "https://pubmed.ncbi.nlm.nih.gov/38473952/",
+    type: "scientific",
+    publishedOn: "2024-02-26",
+    accessedOn: "2026-12-16",
+    note: "Peer-reviewed IRFAP (Govern Illes Balears) and University of Córdoba molecular microsatellite study by Alanzor Puente, Pons Barro, González Ariza, Martínez Martínez, Delgado Bermejo, and Navas González (Int J Mol Sci 2024 Feb 26;25(5):2706, PMID 38473952, PMC10932221) comparing six endangered Balearic breeds (Ca de Bestiar, Ca de Bou, Podenco Ibicenco, Ca Rater, Ca Mè, Ca de Conills). Demonstrated that Ca de Bestiar exhibits the highest intra-racial molecular genetic diversity among all six breeds (mean 6.17 alleles, observed heterozygosity Ho = 0.754, expected heterozygosity He = 0.761), with Hardy-Weinberg equilibrium deviations in five markers warranting proactive breeding management.",
+    publisher: "International Journal of Molecular Sciences / PubMed"
+  },
+  "wikimedia-majorcanshepherdshort-canarian": {
+    id: "wikimedia-majorcanshepherdshort-canarian",
+    name: "Wikimedia Commons - File:Majorcanshepherdshort.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Majorcanshepherdshort.jpg",
+    type: "other",
+    publishedOn: "2022-04-23",
+    accessedOn: "2026-12-16",
+    note: "High-resolution photograph (3099 x 2687 px) of an adult male short-haired Majorca Shepherd Dog (Ca de Bestiar) by Canarian (EXIF capture date 2022-04-23 on Canon EOS 1100D, uploaded 2022-04-23). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-ca-de-bestiar-kriegerkalle": {
+    id: "wikimedia-ca-de-bestiar-kriegerkalle",
+    name: "Wikimedia Commons - File:Ca de bestiar.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:Ca_de_bestiar.jpg",
+    type: "other",
+    publishedOn: "2009-08-23",
+    accessedOn: "2026-12-16",
+    note: "High-resolution photograph (1920 x 2560 px) of an adult black Majorca Shepherd Dog (Ca de Bestiar) by Kriegerkalle (EXIF capture date 2009-08-07 on Panasonic DMC-FZ20, uploaded 2009-08-23). Released worldwide into the Public Domain by the copyright holder on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "fci-king-charles-spaniel-official-standard": {
+    id: "fci-king-charles-spaniel-official-standard",
+    name: "FCI - King Charles Spaniel Official Breed Standard No. 128",
+    url: "https://www.fci.be/Nomenclature/Standards/128g09-en.pdf",
+    type: "official_breed_standard",
+    publishedOn: "2026-10-06",
+    accessedOn: "2026-12-16",
+    note: "Official authentic English FCI Standard No. 128 (valid official standard dated 2026-09-08, published 2026-10-06; origin/patronage Great Britain). Covers Group 9 Section 7 English Toy Spaniels without working trial, King Charles II royal history and Asian toy crosses, refined compact cobby build, happy intelligent reserved gentle affectionate temperament, moderately large well-domed skull full over eyes, short turned-up black nose with large wide-open nostrils, square wide deep upturned muzzle with well-cushioned cheeks, wide lower jaw with slightly undershot bite (protruding tongue highly undesirable), large dark wide-set eyes, very long low-set feathered ears, short level back, wide deep chest, docked or undocked feathered tail never carried above back (natural bobtail and kinked tail tolerated), compact round cat-shaped cushioned feathered feet, long silky straight (slight wave allowed, never curly) coat, four accepted colours (Black and Tan, Tricolour, Blenheim with penny-sized skull spot, Ruby; any other colour unacceptable), and weight (3.6–6.3 kg; omits height).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "fci-king-charles-spaniel-nomenclature": {
+    id: "fci-king-charles-spaniel-nomenclature",
+    name: "FCI - King Charles Spaniel Breed Nomenclature (No. 128)",
+    url: "https://www.fci.be/en/nomenclature/KING-CHARLES-SPANIEL-128.html",
+    type: "official_breed_standard",
+    publishedOn: "2026-10-06",
+    accessedOn: "2026-12-16",
+    note: "Official FCI breed nomenclature record confirming Great Britain as country of origin, Group 9 Section 7 English Toy Spaniels without working trial, four CACIB colour varieties (Black and Tan, Ruby, Blenheim, Tricolour), definitive acceptance date (1955-01-03), official authentic English language, valid official standard date (2026-09-08), English publication date (2026-10-06), and multilingual names (King Charles Spaniel, Epagneul King Charles).",
+    publisher: "Fédération Cynologique Internationale"
+  },
+  "rkc-king-charles-spaniel-breed-standard": {
+    id: "rkc-king-charles-spaniel-breed-standard",
+    name: "The Royal Kennel Club - King Charles Spaniel Breed Standard",
+    url: "https://www.royalkennelclub.com/breed-standards/toy/king-charles-spaniel/",
+    type: "official_breed_standard",
+    publishedOn: "2025-04-01",
+    accessedOn: "2026-12-16",
+    note: "Official Royal Kennel Club breed standard (Toy Group, updated April 2025) matching FCI Standard No. 128 across domed skull, short upturned muzzle, slightly undershot bite, long silky straight coat, four classic colours (Black and Tan, Tricolour, Blenheim, Ruby), and weight stated first in kilograms (3.6–6.3 kg; omits height).",
+    publisher: "The Royal Kennel Club"
+  },
+  "rkc-king-charles-spaniel-breed-profile": {
+    id: "rkc-king-charles-spaniel-breed-profile",
+    name: "The Royal Kennel Club - King Charles Spaniel Breeds A to Z",
+    url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/king-charles-spaniel/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-16",
+    note: "Official Royal Kennel Club Breeds A to Z profile (Toy Group) confirming King Edward VII's request to retain the King Charles Spaniel name, 1926 breakaway of 'old type' breeders and 1945 formal separation from the Cavalier King Charles Spaniel, Vulnerable Native Breed status, small size, up to 30 minutes daily exercise, flat/apartment suitability, grooming more than once a week, Sheds Yes, lifespan over 12 years, Colour Watch Category 0, Breed Watch Category 2 (conformational concerns), Good Practice priority (Prioritising genetic diversity), and Best Practice tests (BVA/KC/ISDS Eye Scheme plus NEW Aug 2026 KC Respiratory Function Grading [RFG] BOAS breathing test, formally added to Health Standard from Jan 2027).",
+    publisher: "The Royal Kennel Club"
+  },
+  "akc-english-toy-spaniel-official-standard": {
+    id: "akc-english-toy-spaniel-official-standard",
+    name: "American Kennel Club - Official Standard of the English Toy Spaniel",
+    url: "https://images.akc.org/pdf/breeds/standards/EnglishToySpaniel.pdf",
+    type: "official_breed_standard",
+    publishedOn: "1989-08-01",
+    accessedOn: "2026-12-16",
+    note: "Official AKC Toy Group breed standard (approved June 13, 1989; effective August 1, 1989) detailing compact cobby square build, domed head, slightly undershot bite, natural short/screw tails acceptable, fused toes often seen and acceptable, profuse silky feathering, and four named colour varieties (Blenheim, Prince Charles [tricolour], King Charles [black and tan], and Ruby).",
+    publisher: "American Kennel Club"
+  },
+  "akc-english-toy-spaniel-breed-profile": {
+    id: "akc-english-toy-spaniel-breed-profile",
+    name: "American Kennel Club - English Toy Spaniel Dog Breed Information",
+    url: "https://www.akc.org/dog-breeds/english-toy-spaniel/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-16",
+    note: "Official AKC Toy Group breed profile (recognized 1886; #134 of 210 popularity) confirming published height (9–10 inches), life expectancy (10–12 years), four named colour varieties, selective aristocratic sociability, playful gentle character, and Blenheim spot.",
+    publisher: "American Kennel Club"
+  },
+  "akc-english-toy-spaniel-fun-facts-2026": {
+    id: "akc-english-toy-spaniel-fun-facts-2026",
+    name: "American Kennel Club - 7 Things You Didn't Know About the English Toy Spaniel (2026)",
+    url: "https://www.akc.org/expert-advice/lifestyle/things-didnt-know-english-toy-spaniel/",
+    type: "kennel_club",
+    publishedOn: "2026-06-22",
+    accessedOn: "2026-12-16",
+    note: "AKC educational feature (by Katherine Ripley; updated June 22, 2026) covering ancient East Asian (Japan/China) toy spaniel ancestry, Queen Elizabeth I's physician naming it 'Spaniell Gentle, otherwise called the Comforter,' Mary Queen of Scots legend, Renaissance court paintings (Children of Charles I), 18th/19th-century Pug/Japanese Chin crosses creating the short muzzle and domed head, and 1886 AKC recognition.",
+    publisher: "American Kennel Club"
+  },
+  "skk-king-charles-spaniel-profile": {
+    id: "skk-king-charles-spaniel-profile",
+    name: "Svenska Kennelklubben (SKK) - King Charles Spaniel Rasprofil",
+    url: "https://www.skk.se/hundraser/king-charles-spaniel/",
+    type: "kennel_club",
+    publishedOn: null,
+    accessedOn: "2026-12-16",
+    note: "Official Swedish Kennel Club (SKK) breed profile confirming 1887 arrival in Sweden, standard weight (3.6–6.3 kg), dislike of cold/windy weather and love of soft warm beds, weekly combing with special focus behind ears and between toes, Breed Specific Instructions (BSI) for construction/eyes/short muzzle/movement, RFG-S BOAS breathing health programme, and Level 1 Heart Status auscultation programme (from age 2 for chronic mitral valve endocardiosis).",
+    publisher: "Svenska Kennelklubben"
+  },
+  "petmd-english-toy-spaniel-2025": {
+    id: "petmd-english-toy-spaniel-2025",
+    name: "PetMD - English Toy Spaniel Dog Breed Health and Care (Veterinary-Reviewed, 2025)",
+    url: "https://www.petmd.com/dog/breeds/english-toy-spaniel",
+    type: "veterinary",
+    publishedOn: "2025-03-27",
+    accessedOn: "2026-12-16",
+    note: "Veterinarian-reviewed breed health and care guide (Erica Vasquez; reviewed by Jo Cornett, DVM; updated March 27, 2025) confirming 9–10 inch height, 10–12 year lifespan, sweet selective lap-dog personality (shyer than Cavalier King Charles Spaniel), apartment suitability, separation anxiety risk if left alone long, quiet low-barking nature, shallow wide food bowls for short muzzle, 3–4 puppy meals (hypoglycemia prevention) and 2 adult meals daily, brushing several times weekly + facial-fold wiping + tear-stain and floppy-ear care, and key health conditions: Brachycephalic Airway Syndrome (BOAS), Mitral Valve Disease (MVD), Patellar Luxation, Cataracts & Progressive Retinal Atrophy (PRA), and Ear Infections.",
+    publisher: "PetMD"
+  },
+  "plos-tomlinson-2026-boas-14-breeds": {
+    id: "plos-tomlinson-2026-boas-14-breeds",
+    name: "A cross-sectional study into the prevalence and conformational risk factors of BOAS across fourteen brachycephalic dog breeds (PLoS One 2026)",
+    url: "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0340604",
+    type: "scientific",
+    publishedOn: "2026-02-18",
+    accessedOn: "2026-12-16",
+    note: "Landmark peer-reviewed University of Cambridge study by Tomlinson, Liu, Sargan, and Ladlow (PLoS One 2026 Feb 18;21(2):e0340604, doi:10.1371/journal.pone.0340604) applying Respiratory Function Grading (RFG) across 898 dogs from 14 brachycephalic UK breeds—including 83 King Charles Spaniels. Classified the King Charles Spaniel in the 'moderate BOAS risk' group (25–50% Grade 0), noted lower BOAS rates than expected purely from extreme flat-faced conformation relative to high-risk Pekingese and Japanese Chin, found body condition score (overweight) positively associated with BOAS (univariate p = 0.02 in KCS; OR 1.8 across breeds), and underpinned the 2026 expansion of the UK RFG scheme to the breed.",
+    publisher: "PLoS One"
+  },
+  "wikimedia-king-charles-spaniel-blenheim-1-canarian": {
+    id: "wikimedia-king-charles-spaniel-blenheim-1-canarian",
+    name: "Wikimedia Commons - File:King Charles Spaniel Blenheim 1.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:King_Charles_Spaniel_Blenheim_1.jpg",
+    type: "other",
+    publishedOn: "2020-09-14",
+    accessedOn: "2026-12-16",
+    note: "High-resolution photograph (1134 x 1056 px) of an adult male Blenheim King Charles Spaniel (English Toy Spaniel) by Canarian (EXIF capture date 2020-09-13 on Sony DSLR-A350, uploaded 2020-09-14). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-king-charles-spaniel-tricolor-canarian": {
+    id: "wikimedia-king-charles-spaniel-tricolor-canarian",
+    name: "Wikimedia Commons - File:King Charles Spaniel Tricolor.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:King_Charles_Spaniel_Tricolor.jpg",
+    type: "other",
+    publishedOn: "2020-09-14",
+    accessedOn: "2026-12-16",
+    note: "Photograph (738 x 953 px) of an adult female Tricolour (Prince Charles) King Charles Spaniel by Canarian (EXIF capture date 2020-09-13 on Sony DSLR-A350, uploaded 2020-09-14). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
+    publisher: "Wikimedia Commons"
+  },
+  "wikimedia-king-charles-spaniel-200-pleple2000": {
+    id: "wikimedia-king-charles-spaniel-200-pleple2000",
+    name: "Wikimedia Commons - File:King Charles Spaniel 200.jpg",
+    url: "https://commons.wikimedia.org/wiki/File:King_Charles_Spaniel_200.jpg",
+    type: "other",
+    publishedOn: "2006-04-05",
+    accessedOn: "2026-12-16",
+    note: "High-resolution photograph (1404 x 1750 px) of a King Charles Spaniel looking upward at the Katowice international show by Pleple2000 (captured March 2006, uploaded 2006-04-05). Licensed under CC BY-SA 3.0 Unported (and earlier CC BY-SA versions / GFDL) on Wikimedia Commons.",
     publisher: "Wikimedia Commons"
   },
 });
