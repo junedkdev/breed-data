@@ -7,6 +7,7 @@ export const black_and_tan_coonhound: Breed = {
 
   alternateNames: [
     "American Black and Tan Coonhound",
+    "B&T Coonhound",
     "Old Glory (historical)",
     "Chien Noir et Feu pour la Chasse au Raton Laveur",
     "Schwarz-Lohfarbener Waschbärenhund",
@@ -14,7 +15,7 @@ export const black_and_tan_coonhound: Breed = {
   ],
 
   group:
-    "Scent Hounds and Related Breeds; Section 1 — Large-Sized Hounds (without working trial; also classified in the Hound Group)",
+    "Scent Hounds and Related Breeds; Large-Sized Hounds (also classified in the Hound Group)",
 
   origin: {
     country: "United States",
@@ -29,7 +30,7 @@ export const black_and_tan_coonhound: Breed = {
         "https://commons.wikimedia.org/wiki/File:Black_and_Tan_Coonhound.jpg",
       title: "Black and Tan Coonhound.jpg",
       description:
-        "An adult male Black and Tan Coonhound outdoors showcasing its powerful, agile large scenthound frame, glossy coal-black coat with rich tan accents and 'pumpkin-seed' eyebrow spots, long low-set velvety ears, and calm, alert expression.",
+        "An adult male Black and Tan Coonhound standing outdoors, displaying its sturdy large scenthound frame, shiny coal-black coat with rich tan eyebrow markings, long low-set velvety ears, and calm attentive gaze.",
       creator: "Steffen Heinz (Caronna)",
       uploader: "Caronna",
       capturedOn: "2006-11-05",
@@ -40,7 +41,7 @@ export const black_and_tan_coonhound: Breed = {
       attribution:
         "Photo by Steffen Heinz (Caronna), Wikimedia Commons, CC BY-SA 2.5. Source: https://commons.wikimedia.org/wiki/File:Black_and_Tan_Coonhound.jpg. License: https://creativecommons.org/licenses/by-sa/2.5/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-15"
+      metadataCheckedOn: "2026-12-16"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Black_And_Tan_Coonhound.jpg",
@@ -48,7 +49,7 @@ export const black_and_tan_coonhound: Breed = {
         "https://commons.wikimedia.org/wiki/File:Black_And_Tan_Coonhound.jpg",
       title: "Black And Tan Coonhound.jpg",
       description:
-        "An adult Black and Tan Coonhound displaying its cleanly modelled hound head, majestic long hanging ears extending well past the black nose, soulful dark-brown eyes, well-developed flews, and tan muzzle and chest markings.",
+        "An adult Black and Tan Coonhound displaying its cleanly shaped hound head, long hanging ears reaching well past the black nose, warm dark-brown eyes, pronounced flews, and tan muzzle and chest markings.",
       creator: "Krysta",
       uploader: "Ltshears / VortBot (transferred from Flickr)",
       capturedOn: "2008-08-05",
@@ -59,7 +60,7 @@ export const black_and_tan_coonhound: Breed = {
       attribution:
         "Photo by Krysta, via Flickr / Wikimedia Commons, CC BY 2.0. Source: https://commons.wikimedia.org/wiki/File:Black_And_Tan_Coonhound.jpg. License: https://creativecommons.org/licenses/by/2.0/. Changes, if any, must be indicated.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-15"
+      metadataCheckedOn: "2026-12-16"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Black_%26_Tan_Coonhound_2.JPG",
@@ -67,7 +68,7 @@ export const black_and_tan_coonhound: Breed = {
         "https://commons.wikimedia.org/wiki/File:Black_%26_Tan_Coonhound_2.JPG",
       title: "Black & Tan Coonhound 2.JPG",
       description:
-        "An adult female Black and Tan Coonhound standing in profile, illustrating its level strong back, deep elbow-level chest, straight sturdy limbs, black-penciled tan feet, and free-carried working tail.",
+        "An adult female Black and Tan Coonhound seen in side profile, showing its level strong back, deep elbow-level chest, straight sturdy legs, black-penciled tan feet, and free-carried working tail.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2013-12-13",
@@ -78,27 +79,27 @@ export const black_and_tan_coonhound: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Black_%26_Tan_Coonhound_2.JPG. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-15"
+      metadataCheckedOn: "2026-12-16"
     }
   ],
 
   overview: {
     summary:
-      "America's largest, oldest recognized coonhound—a powerful, mellow-indoors nocturnal scent trailer standing 23 to 27 inches tall and weighing 65 to 110 pounds, unmistakable for its glossy coal-black coat with rich tan 'pumpkin-seed' eyebrow dots, majestic nose-clearing velvety ears, booming musical bay, and core screenings for hips, eyes (retinal dysplasia/cataracts), and heart.",
+      "The largest and earliest recognized American coonhound—a sturdy, mellow-indoors night scent trailer standing 23 to 27 inches tall and weighing 65 to 110 lb, recognized by its glossy coal-black coat with rich tan 'pumpkin-seed' eyebrow dots, long velvety ears reaching past the nose, deep musical bay, and core pre-breeding checks for hips, eyes (retinal dysplasia and cataracts), and heart.",
 
     description:
-      "The Black and Tan Coonhound is a quintessential American working trail-and-tree scenthound—rugged enough to trail raccoons, opossums, bears, deer, and mountain lions across freezing winter ridges or sweltering southern swamps, yet astonishingly mellow, affectionate, and sofa-loving at home. The largest of the coonhound breeds, it stands 25 to 27 inches at the shoulder in males and 23 to 25 inches in females (oversized hounds are not penalized when sound and well-proportioned) and weighs 65 to 110 pounds, moving with effortless, rhythmic ground-covering strides on a balanced frame equal in length to or slightly longer than its height, with a level back, deep elbow-level chest, round well-sprung ribs, strong straight limbs on compact arched thick-padded feet, and a strong free-carried tail held near a right angle in action. Its cleanly modelled, fold-free head (9 to 10 inches in males, 8 to 9 inches in females) carries a black nose with wide nostrils, classic hound flews, a scissor bite, expressive hazel-to-dark-brown almost-round eyes, and majestic low-set velvety ears extending naturally well past the tip of the nose—sweeping scent particles upward while muffling distractions. Clad in a short, dense, easy-care coal-black coat accented with rich tan markings above the eyes ('pumpkin seeds'), muzzle sides, chest, legs, and breeching plus black toe penciling (a solid white patch over one inch in any direction is disqualifying, whereas honourable hunting scars are never faulted), the Black and Tan Coonhound is friendly, easygoing, and pack-sociable—demanding secure fencing, bloat-safe split meals, weekly floppy-ear care, and pre-breeding hip, cardiac, and ophthalmic clearances.",
+      "The Black and Tan Coonhound is a classic American trail-and-tree scenthound built to track raccoons, opossums, bears, deer, and mountain lions across cold winter hills or hot southern swamps, yet it settles into a remarkably gentle, relaxed house companion indoors. As the largest coonhound breed, males stand 25 to 27 inches at the shoulder and females stand 23 to 25 inches (taller dogs are accepted when well-balanced and sound), with adults weighing 65 to 110 lb. Its athletic frame is as long as or slightly longer than its height, featuring a level back, deep chest reaching the elbows, well-rounded ribs, straight sturdy legs on compact arched thick-padded feet, and a strong tail carried freely near a right angle when moving in smooth, rhythmic ground-covering strides. The cleanly shaped, fold-free head (9 to 10 inches long in males and 8 to 9 inches in females) carries a black nose with open nostrils, classic hound flews, a scissor bite, almost-round hazel-to-dark-brown eyes, and low-set velvety ears extending naturally well beyond the nose tip to lift scent toward the nostrils. Its short, dense coal-black coat bears rich tan accents above the eyes ('pumpkin seeds'), along the muzzle sides, chest, legs, and hindquarters, plus black pencil markings on the toes; a solid white patch over 1 inch in any direction is not accepted, whereas field hunting scars are never held against the dog. Friendly, outgoing, and pack-sociable, it requires tall secure fencing, bloat-safe split meals, weekly ear care, and pre-breeding hip, cardiac, and ophthalmic evaluations.",
 
     history:
-      "A true American original rooted in the southeastern United States, the Black and Tan Coonhound descends from the medieval English Talbot Hound (11th century) by way of colonial crosses between Bloodhounds and Black and Tan Virginia Foxhounds (alongside English, Irish, and French packhounds). Frontiersmen and pioneers of the 18th and 19th centuries—celebrated in folklore alongside hunters like Daniel Boone, Davy Crockett, and Colonel Hayden C. Trigg—settled Virginia, Kentucky, Ohio, and Indiana with these relentless cold-nosed trailers (affectionately nicknamed 'Old Glory'), refining a night hunter able to follow faint ground trails and 'bark up' loudly once its quarry treed. The very first coonhound breed recognized by major registries, it earned full North American Hound Group and definitive international recognition in 1945 (with its modern description effective January 1991), and continues to thrive today as both a premier hunting hound and a gentle family companion.",
+      "Developed in the southeastern United States, the Black and Tan Coonhound traces its roots to the medieval English Talbot Hound (11th century) through colonial crosses of Bloodhounds and Black and Tan Virginia Foxhounds, alongside English, Irish, and French packhounds. During the 18th and 19th centuries, settlers across Virginia, Kentucky, Ohio, and Indiana—linked in frontier lore with figures such as Daniel Boone, Davy Crockett, and Colonel Hayden C. Trigg—bred these persistent cold-nosed night hunters (historically nicknamed 'Old Glory') to follow faint ground trails and bay loudly once quarry climbed a tree. As the first coonhound breed granted major recognition, it gained full North American Hound Group and definitive international recognition in 1945 (with its current breed description taking effect in January 1991), and remains valued today as both a capable hunting hound and an easygoing family companion.",
 
     originalPurpose:
-      "American nocturnal trail-and-tree scenthound bred to track raccoons, opossums, bears, deer, and mountain lions strictly by ground scent across punishing terrain and bay loudly once game is treed.",
+      "American night-hunting trail-and-tree scenthound bred to follow raccoons, opossums, bears, deer, and mountain lions strictly by ground scent across tough terrain and bay loudly once game is treed.",
 
     currentRoles: [
-      "Premier raccoon, opossum, and big-game trailing and treeing hunter and competitive coonhound field-trial athlete",
-      "Easygoing, affectionate, fireside-loving companion for active rural or suburban households with tall secure fencing",
-      "Versatile tracking, nosework, agility, and dock-diving partner"
+      "Capable raccoon, opossum, and big-game trailing and treeing hunter and competitive coonhound field-event athlete",
+      "Easygoing, affectionate indoor companion for active rural or suburban homes with tall secure fencing",
+      "Adaptable partner in tracking, nosework, agility, and dock diving"
     ]
   },
 
@@ -135,39 +136,39 @@ export const black_and_tan_coonhound: Breed = {
     },
 
     coatType:
-      "Short, smooth, dense, weather-resistant single coat tough enough to withstand dense brush, winter chill, and summer heat while staying low-maintenance.",
+      "Short, smooth, dense, weather-resistant single coat tough enough for thick brush, winter cold, and summer heat while staying easy to care for.",
 
     coatLength: "Short",
 
     coatColors: [
-      "Coal black with rich tan markings above the eyes ('pumpkin seeds'), on the sides of the muzzle, chest, legs, and breeching, accented by black pencil markings on the toes",
-      "White on the chest or body is highly undesirable, and a solid patch of white extending more than 1 inch in any direction is strictly disqualifying"
+      "Coal black with rich tan markings above the eyes ('pumpkin seeds'), on the sides of the muzzle, chest, legs, and hindquarters, plus black pencil markings on the toes",
+      "White on the chest or body is undesirable, and a solid white patch measuring more than 1 inch in any direction is not accepted"
     ],
 
     sheddingLevel:
-      "Moderate; sheds steadily year-round with heavier seasonal blows in spring and autumn, easily managed with weekly mitt or bristle brushing",
+      "Moderate; sheds steadily throughout the year with heavier seasonal shedding in spring and autumn, easily managed with weekly brushing",
 
     droolingLevel:
-      "Moderate; well-developed, classic hound flews produce noticeable slobber especially after drinking, eating, or heavy scenting",
+      "Moderate; well-developed hound flews create noticeable drool, especially after drinking, eating, or intense scenting",
 
     distinctiveFeatures: [
-      "Largest of the American coonhound breeds—powerful, agile, moderate-boned, and muscular, with body length equal to or slightly greater than shoulder height (neither leggy nor low-slung)",
-      "Height at the shoulder of 25 to 27 inches for males and 23 to 25 inches for females (oversized hounds unpenalized when sound), weighing 65 to 110 pounds",
-      "Cleanly modelled, wrinkle-free head (9 to 10 inches in males, 8 to 9 inches in females) with nearly parallel skull/muzzle planes, black nose, typical hound flews, and even scissor bite",
-      "Low-set, majestic velvety hanging ears set at or below eye level and extending naturally well beyond the tip of the nose—sweeping ground scent upward to the nostrils",
-      "Almost-round, expressive hazel-to-dark-brown eyes topped by signature rich tan 'pumpkin-seed' spots",
-      "Level powerful back, deep elbow-level chest with round well-sprung ribs, strong free-carried tail held near a right angle on the move, and compact arched thick-padded feet",
-      "Glossy coal-black short dense coat with rich tan points and black toe penciling (solid white >1 inch disqualifying; honourable hunting scars never penalized)"
+      "Largest of the American coonhounds—strong, agile, moderate-boned, and muscular, with body length equal to or slightly greater than shoulder height (neither leggy nor low-slung)",
+      "Shoulder height of 25 to 27 inches in males and 23 to 25 inches in females (taller dogs accepted when sound and balanced), weighing 65 to 110 lb",
+      "Cleanly shaped, fold-free head (9 to 10 inches in males, 8 to 9 inches in females) with nearly parallel skull and muzzle planes, black nose, classic hound flews, and even scissor bite",
+      "Low-set, long velvety hanging ears set at or below eye level and reaching naturally well past the nose tip to sweep ground scent upward",
+      "Almost-round, expressive hazel-to-dark-brown eyes topped by rich tan 'pumpkin-seed' spots",
+      "Level strong back, deep elbow-level chest with rounded ribs, strong tail carried freely near a right angle when moving, and compact arched thick-padded feet",
+      "Glossy coal-black short dense coat with rich tan markings and black toe penciling (solid white over 1 inch is not accepted; field hunting scars are accepted)"
     ]
   },
 
   temperament: {
     traits: [
-      "Easygoing, mellow, sweet-tempered, and deeply affectionate indoors—happily hogging the sofa beside its family after an outdoor adventure",
-      "Outgoing, friendly, and pack-sociable: bred to hunt closely alongside other hounds, generally getting along well with fellow dogs and respectful, supervised family children",
-      "Occasionally reserved at first with unfamiliar strangers without proper puppy socialization, yet never shy or aggressive",
-      "Relentless, hardwired scenting and prey drive outdoors—the instant its nose locks onto a squirrel, rabbit, or raccoon trail, recall vanishes and it will wander far if unfenced",
-      "Famous for a deep, resonant, mournful musical bay and howl—used excitedly on a trail, at unusual sights, or loudly in protest if left bored and lonely outdoors"
+      "Mellow, gentle, and deeply affectionate indoors, happily lounging beside its family after adequate outdoor exercise",
+      "Friendly, outgoing, and pack-sociable—bred to hunt alongside other hounds, generally getting along well with fellow dogs and respectful, supervised children",
+      "Sometimes briefly reserved with unfamiliar strangers without early socialization, but never shy or aggressive",
+      "Powerful, hardwired scenting and chase drive outdoors—once its nose locks onto a squirrel, rabbit, or raccoon trail, recall fades and it will range far if unfenced",
+      "Known for a deep, resonant, musical bay and howl used on a trail, at unusual sights, or loudly in protest if left bored or lonely outside"
     ],
 
     scores: {
@@ -186,7 +187,7 @@ export const black_and_tan_coonhound: Breed = {
   care: {
     exercise: {
       level:
-        "Moderate to high; a stamina-built working hound needing 60 to 90 minutes daily of brisk leashed walks, hikes, and scent-enrichment games—calm and snoozy indoors once exercised, yet noisy or diggy if bored",
+        "Moderate to high; a stamina-built working hound needing 60 to 90 minutes daily of brisk leashed walks, trail hikes, and scent games—calm and relaxed indoors once exercised, but vocal or prone to digging if under-stimulated",
 
       minutesPerDay: {
         min: 60,
@@ -194,42 +195,42 @@ export const black_and_tan_coonhound: Breed = {
       },
 
       activities: [
-        "Daily brisk leashed 'sniffari' walks and rugged trail hikes (always on a strong leash due to overwhelming scent/prey chase)",
-        "Coonhound field events, tracking, structured nosework, agility, and dock diving",
-        "Supervised outdoor exploration, fetch, and scent-hide games inside a tall, solid, securely fenced yard",
-        "Interactive puzzle feeders and designated digging outlets to channel natural hound curiosity positively"
+        "Daily brisk leashed scent walks and trail hikes (always on a sturdy leash because of strong scent and chase drive)",
+        "Coonhound field events, tracking, nosework, agility, and dock diving",
+        "Supervised outdoor play, fetch, and scent-search games inside a tall, solid, securely fenced yard",
+        "Food puzzles and approved digging spots to channel natural hound curiosity constructively"
       ]
     },
 
     grooming: {
       level:
-        "Low (easy short coat, paired with mandatory weekly long-ear cleaning and occasional baths)",
+        "Low (easy short coat, paired with essential weekly long-ear cleaning and occasional baths)",
 
       brushing:
-        "Brush once or twice weekly with a medium-bristle brush, slicker brush, or rubber hound glove to lift dead hairs, curb moderate shedding, and distribute glossy skin oils.",
+        "Brush once or twice a week with a medium-bristle brush, slicker brush, or rubber grooming mitt to remove loose hair, limit moderate shedding, and keep the coat glossy.",
 
       bathing:
-        "Bathe occasionally (every 4 to 8 weeks or after muddy trail outings) with a gentle canine shampoo to prevent typical 'houndy' odour, drying the long ear flaps and canals carefully.",
+        "Bathe occasionally (every 4 to 8 weeks or after muddy outings) using a mild canine shampoo to keep hound odour down, drying the long ear flaps and ear canals thoroughly.",
 
       notes: [
-        "Inspect and gently clean the long, velvety hanging ears every week with a veterinarian-recommended cleanser—moisture and debris trap easily under nose-length ears, making ear infections a top clinical concern.",
-        "Wipe eye corners gently with a damp cloth or pet wipe to clear normal tearing, trim nails regularly on the compact padded feet, and brush teeth several times weekly."
+        "Check and gently clean the long hanging ears every week with a veterinarian-recommended cleanser; moisture and debris collect easily under nose-length ears, making ear infections a frequent issue.",
+        "Wipe eye corners gently with a damp cloth or pet wipe to remove normal tearing, keep nails neatly trimmed, and brush teeth several times a week."
       ]
     },
 
     training: {
       difficulty:
-        "Moderate to challenging; bright, willing, and bonded to its owner, yet independently wired and heavily distracted by outdoor scents—requiring patient, upbeat reward-based training and realistic recall expectations",
+        "Moderate to challenging; smart, willing, and bonded to its people, yet independent and easily distracted by outdoor scents—requiring patient, upbeat reward-based training and realistic off-leash limits",
 
       tips: [
-        "Train behaviors accurately the first time using enthusiastic praise and food rewards—once a Black and Tan learns a habit, it tends to repeat it for life.",
-        "Expect thoughtful compliance rather than robotic obedience, keeping sessions short, structured, and engaging.",
-        "Start puppy socialization immediately across unfamiliar visitors, calm dogs, and varied places so mild hound reserve stays relaxed and friendly.",
-        "Rely on sturdy leashes and tall, solid fencing outdoors rather than risking off-leash recall around wildlife."
+        "Teach habits clearly from the start using enthusiastic praise and food rewards—once a Black and Tan learns a routine, it tends to stick with it.",
+        "Keep training sessions brief, structured, and engaging rather than expecting robotic repetition.",
+        "Begin puppy socialization early with varied visitors, calm dogs, and new surroundings so natural hound reserve stays friendly and relaxed.",
+        "Depend on strong leashes and tall, secure fencing outdoors instead of trusting off-leash recall around wildlife."
       ],
 
       socialization:
-        "Warm, varied early puppy socialization with people, neutral dogs, noises, and ear/nail handling builds confident, steady adult poise and curbs anxiety."
+        "Warm, broad early puppy socialization with people, neutral dogs, household noises, and routine ear and nail handling builds steady adult confidence."
     },
 
     livingEnvironment: {
@@ -237,74 +238,74 @@ export const black_and_tan_coonhound: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Four-season, temperate, winter, and warm climates—bred to hunt across freezing winter nights and hot southern summers (still provide indoor climate comfort, shade, and abundant water in extreme weather)",
-        "Unsuitable for small apartments or noise-sensitive complexes due to its 65-to-110-pound frame, exercise needs, and booming baying voice; thrives in a rural or suburban house with a large, tall, solidly fenced yard",
-        "Deeply social pack hound that belongs indoors with its family (and often enjoys a canine companion)—leaving it isolated outdoors invites loud, mournful neighbourhood serenades"
+        "Well suited to four-season, temperate, winter, and warm climates—bred to work through freezing winter nights and hot southern summers, though it still needs indoor comfort, shade, and fresh water in extreme weather",
+        "Unsuitable for apartments or noise-sensitive homes because of its 65-to-110-lb size, daily exercise needs, and booming bay; does best in a rural or suburban house with a large, tall, solidly fenced yard",
+        "A social pack hound that belongs indoors with its family (and often enjoys a dog companion)—leaving it alone outside triggers loud baying and digging"
       ],
 
       aloneTimeTolerance:
-        "Low; pack-bred and deeply social, a lonely Black and Tan Coonhound left ignored in a yard quickly complains with loud baying, howling, or digging."
+        "Low; pack-oriented and deeply social, a lonely Black and Tan Coonhound left outside by itself quickly protests with loud baying, howling, or digging."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality, moderate-to-high-protein complete and balanced large-breed dog food (commercial or veterinarian-formulated) matched to life stage (puppy, adult, or senior), optionally supporting joint health.",
+      "Complete and balanced moderate-to-high-protein large-breed dog food (commercial or veterinarian-formulated) matched to life stage (puppy, adult, or senior), with optional joint support.",
 
     feedingFrequency: {
       puppy:
-        "Three to four evenly spaced measured meals daily on a controlled large-breed puppy growth formula supporting steady hip and skeletal development.",
+        "Three to four evenly spaced measured meals daily on a large-breed puppy formula to support steady hip and bone growth.",
       adult:
-        "Two equal measured meals daily (morning and evening)—NEVER one single large daily meal—using a floor-level slow-feeder bowl to guard against fatal bloat (GDV).",
+        "Two equal measured meals daily (morning and evening)—never one single large meal—served in a floor-level slow-feeder bowl to help lower bloat (GDV) risk.",
       senior:
-        "Two smaller portion-controlled meals daily calibrated for lower senior metabolism and lean joint support."
+        "Two smaller measured meals daily matched to lower senior energy needs and lean joint support."
     },
 
     guidelines:
-      "Strict bloat (`GDV`) mealtime hygiene and lean weight monitoring are essential for this deep-chested 65-to-110-pound hound: divide adult food into two equal meals, use a slow-feeder bowl on the floor (avoid raised bowls), enforce calm rest immediately before and after eating, and measure training treats carefully to prevent weight gain that stresses hips. Keep clean fresh water continuously available.",
+      "Bloat-safe feeding habits and lean weight control are vital for this deep-chested 65-to-110-lb hound: split adult rations into two equal floor-level meals (avoid raised bowls), use a slow-feeder bowl, keep the dog calm before and after meals, and count training treats within daily portions so extra weight does not strain the hips. Keep clean fresh water available at all times.",
 
     considerations: [
-      "Discuss prophylactic gastropexy (preventive stomach tacking) with your veterinarian to protect against emergency gastric torsion (`GDV`).",
-      "Ask your veterinarian about glucosamine/chondroitin or omega-3 fatty acids for active large-breed joints and glossy skin.",
-      "Transition gradually between diet formulas over five to seven days."
+      "Discuss preventive gastropexy (stomach tacking) with your veterinarian to protect against emergency gastric torsion (GDV).",
+      "Ask a veterinarian about omega-3 fatty acids or joint supplements (glucosamine and chondroitin) for active large-breed joints and coat shine.",
+      "Switch diets gradually over five to seven days."
     ],
 
-    note: "Exact daily gram portions depend on body weight (65 to 110 pounds), hunting/exercise workload, and life stage. Consult a veterinarian to establish exact calorie targets."
+    note: "Exact daily gram portions depend on adult weight (65 to 110 lb), exercise or hunting workload, and life stage. Work with a veterinarian to determine exact calorie targets."
   },
 
   health: {
     overview:
-      "Widely regarded as a hardy, rugged working scenthound with a typical life expectancy of 10 to 12 years, the Black and Tan Coonhound has six clearly documented clinical, ophthalmic, and genetic priorities guiding responsible breeding and veterinary care: (1) Ocular Disorders — Retinal Dysplasia (`RD`), Cataracts, & Ectropion — specialist veterinary ophthalmologist evaluation is one of three core North American pre-breeding requirements; a peer-reviewed 2025 ophthalmic genetics study summarizing 30 years of North American board-certified ophthalmologist surveillance (1993–2018 and 2019–2023) placed the Black and Tan Coonhound among the highest-prevalence breeds for retinal dysplasia folds (8.7% in 1993–2018; 11.3% in 2019–2023), alongside cataracts and outward-rolling eyelids (ectropion); (2) Hip Dysplasia (`HD`), Congenital Cardiac Disease, & Optional Elbow/Thyroid Screenings — radiographic hip evaluation and congenital cardiac examination are the other two core North American pre-breeding requirements, with optional elbow dysplasia and autoimmune thyroiditis (hypothyroidism) screening; (3) Gastric Dilatation-Volvulus (`GDV` / Bloat) — acute life-threatening emergency in deep-chested large hounds requiring split meals, floor-level slow feeders, mealtime rest, and optional preventive gastropexy; (4) Floppy-Ear Infections (*Otitis Externa*) — majestic nose-clearing hanging ears trap moisture and debris unless inspected and cleaned weekly; (5) Acute Canine Polyradiculoneuritis ('Coonhound Paralysis') — an immune-mediated ascending peripheral neuropathy resembling human Guillain-Barré syndrome, classically triggered 7 to 10 days after raccoon bites/saliva exposure in working hounds (demonstrated experimentally in 1979); most dogs recover over weeks to months with dedicated nursing care; and (6) Rare Inherited Coagulopathy (*F13A1* Factor XIII Deficiency) — a landmark 2026 whole-genome sequencing study reported the first genetic characterization of naturally occurring Factor XIII deficiency in companion animals, identifying a homozygous frameshift variant in exon 11 of *F13A1* (`c.1234_1239delinsTCAA`) in a 4-month-old male Black and Tan Coonhound with severe spontaneous bleeding, enabling targeted DNA testing should further cases emerge.",
+      "Generally a sturdy, rugged working scenthound with an average lifespan of 10 to 12 years, the Black and Tan Coonhound has six documented clinical, ophthalmic, and genetic areas to watch in breeding and everyday care: (1) Eye Conditions — Retinal Dysplasia (RD), Cataracts, and Ectropion — specialist veterinary eye screening is one of three core North American pre-breeding checks; a peer-reviewed 2025 ophthalmic genetics study summarizing 30 years of North American specialist eye exams (1993–2018 and 2019–2023) found the Black and Tan Coonhound among the breeds with the highest recorded retinal dysplasia fold rates (8.7% in 1993–2018 and 11.3% in 2019–2023), alongside cataracts and outward-rolling eyelids (ectropion); (2) Hip Dysplasia, Congenital Heart Disease, and Optional Elbow or Thyroid Checks — radiographic hip evaluation and congenital cardiac exam are the other two core pre-breeding checks, with optional elbow dysplasia and autoimmune thyroiditis (hypothyroidism) screening; (3) Gastric Dilatation-Volvulus (GDV / Bloat) — a life-threatening emergency in deep-chested large hounds managed with split floor-level meals, slow feeders, mealtime rest, and optional preventive gastropexy; (4) Outer Ear Infections (Otitis Externa) — long, nose-clearing hanging ears trap moisture and debris unless checked and cleaned weekly; (5) Acute Canine Polyradiculoneuritis ('Coonhound Paralysis') — an immune-mediated ascending nerve disorder resembling human Guillain-Barré syndrome, classically triggered 7 to 10 days after raccoon saliva or bite exposure in susceptible hunting hounds (demonstrated experimentally in 1979), from which most dogs recover over weeks to months with supportive nursing care; and (6) Isolated Genetic Case Report — Factor XIII Bleeding Deficiency (F13A1) — in May 2026, whole-genome sequencing identified a homozygous exon-11 F13A1 frameshift variant (c.1234_1239delinsTCAA) in a single 4-month-old male Black and Tan Coonhound with severe spontaneous bleeding, providing a rare molecular diagnosis and targeted DNA test should additional cases appear rather than indicating a common breed-wide condition.",
 
     commonConditions: [
-      "Ocular disorders — retinal dysplasia folds (8.7% in 1993–2018 and 11.3% in 2019–2023 in North American specialist ophthalmic surveillance cited in 2025), hereditary cataracts, and ectropion (outward-turning eyelids); core North American pre-breeding eye screening target",
-      "Hip dysplasia (`HD`) and congenital cardiac disease — core North American pre-breeding radiographic and cardiac screening targets (plus optional elbow and hypothyroidism screening)",
-      "Gastric dilatation-volvulus (`GDV` / bloat — acute deep-chested emergency) and chronic outer ear infections (*otitis externa*) inside long, low-set hanging ears",
-      "Acute canine polyradiculoneuritis ('coonhound paralysis' — immune-mediated ascending neuropathy classically triggered after raccoon saliva/bite exposure in hunting hounds; typically recovers with nursing care) and rare documented *F13A1* Factor XIII bleeding deficiency (mapped in a Black and Tan Coonhound in 2026)"
+      "Eye conditions — retinal dysplasia folds (8.7% in 1993–2018 and 11.3% in 2019–2023 in specialist ophthalmic surveillance cited in 2025), hereditary cataracts, and ectropion (outward-turning eyelids); core pre-breeding eye screening target",
+      "Hip dysplasia and congenital heart disease — core pre-breeding radiographic and cardiac screening targets, alongside optional elbow dysplasia and hypothyroidism screening",
+      "Gastric dilatation-volvulus (GDV / bloat — acute deep-chested emergency) and recurring outer ear infections (otitis externa) under the long hanging ears",
+      "Acute canine polyradiculoneuritis ('coonhound paralysis' — immune-mediated ascending neuropathy classically triggered after raccoon bite or saliva exposure in susceptible hounds) and a rare 2026 isolated case report of F13A1 Factor XIII bleeding deficiency"
     ],
 
     preventiveCare: [
-      "Verify documented public pre-breeding health clearances for both parents across all core evaluations: radiographic hip dysplasia (`HD`), congenital cardiac exam, and specialist veterinary ophthalmologist eye exam (plus optional elbow and thyroid evaluations where tested).",
-      "Practice strict deep-chested bloat (`GDV`) prevention: feed two equal floor-level meals daily (never one giant meal or raised bowls), use a slow feeder, enforce pre- and post-meal rest, and discuss prophylactic gastropexy with your veterinarian.",
-      "Inspect and gently clean the long hanging ears weekly, wipe eyes regularly, brush teeth several times weekly, keep adults strictly lean within 65 to 110 pounds, and seek prompt veterinary care after any raccoon encounter (for rabies boosters and 'coonhound paralysis' vigilance).",
-      "Maintain core vaccinations, diligent year-round tick, flea, and heartworm prevention (vital for woods and swamp trails), and annual veterinary wellness exams."
+      "Confirm documented pre-breeding health clearances for both parents covering radiographic hip evaluation, congenital cardiac examination, and specialist veterinary ophthalmologist eye examination (plus optional elbow and thyroid checks where performed).",
+      "Follow strict deep-chested bloat (GDV) prevention: feed two equal floor-level meals daily (avoid single large meals and raised bowls), use a slow feeder, enforce rest before and after eating, and discuss preventive gastropexy with a veterinarian.",
+      "Inspect and clean the long hanging ears weekly, wipe eye corners regularly, brush teeth several times a week, keep adults lean within 65 to 110 lb, and seek prompt veterinary attention after any raccoon encounter.",
+      "Maintain core vaccinations, year-round tick, flea, and heartworm prevention (especially for wooded or swampy trails), and annual veterinary wellness visits."
     ],
 
     recommendedScreenings: [
-      "Radiographic hip dysplasia (`HD`) evaluation prior to breeding (core North American screening)",
-      "Congenital veterinary cardiac examination prior to breeding (core North American screening)",
-      "Specialist veterinary ophthalmologist eye examination prior to breeding (core North American screening — vital given elevated retinal dysplasia fold rates, cataracts, and ectropion)",
-      "Optional radiographic elbow dysplasia (`ED`) and autoimmune thyroiditis laboratory evaluations prior to breeding (plus targeted *F13A1* Factor XIII awareness if unexplained bleeding occurs in a line)"
+      "Radiographic hip dysplasia evaluation prior to breeding",
+      "Congenital veterinary cardiac examination prior to breeding",
+      "Specialist veterinary ophthalmologist eye examination prior to breeding (especially important given elevated retinal dysplasia fold rates, cataracts, and ectropion)",
+      "Optional radiographic elbow dysplasia and autoimmune thyroiditis lab screenings prior to breeding (plus targeted F13A1 Factor XIII testing only if unexplained bleeding arises in a line)"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste, offer vet-approved dental chews, and schedule regular veterinary dental checks to keep the strong scissor bite healthy.",
+      "Brush teeth several times a week with canine enzymatic toothpaste, provide veterinarian-approved dental chews, and schedule routine veterinary dental checks to maintain the strong scissor bite.",
 
     earCare:
-      "Inspect and clean the long, low-set velvety hanging ears every week (and after swimming or baths) with a gentle veterinarian-recommended ear cleanser to prevent trapped moisture, wax buildup, and painful infections.",
+      "Check and gently clean the long, low-set velvety hanging ears every week (and after swimming or baths) using a veterinarian-recommended ear cleanser to prevent trapped moisture, wax buildup, and ear infections.",
 
     skinCare:
-      "Brush once or twice weekly with a rubber hound glove or medium-bristle brush, bathe occasionally with gentle canine shampoo to curb hound odour, wipe eye corners with a damp cloth, and inspect paws and skin for ticks or brush scrapes after outdoor adventures."
+      "Brush once or twice weekly with a rubber grooming mitt or medium-bristle brush, bathe occasionally with gentle canine shampoo to reduce hound odour, wipe eye corners with a damp cloth, and check paws and skin for ticks or brush scrapes after outdoor walks."
   },
 
   suitability: {
@@ -316,72 +317,73 @@ export const black_and_tan_coonhound: Breed = {
 
     idealFor: [
       "Active, outdoorsy families (with supervised children) and hunters living in a rural or suburban house with a large, tall, solidly fenced yard",
-      "Multi-dog households wanting an easygoing, sweet-natured, low-grooming 65-to-110-pound fireside snuggler",
-      "Scent-sport enthusiasts (tracking, nosework, coonhound field trials, hiking) who appreciate a booming musical hound bay and patient positive training"
+      "Multi-dog homes wanting a sweet-natured, easygoing, low-grooming 65-to-110-lb indoor companion",
+      "Scent-sport enthusiasts (tracking, nosework, coonhound field events, hiking) who enjoy a deep musical hound bay and patient reward-based training"
     ],
 
     notIdealFor: [
-      "Apartment dwellers, noise-sensitive neighbours, or homes without tall escape-proof fencing",
-      "First-time owners wanting an off-leash park dog with instant recall or households with free-roaming small pets (rabbits, rodents, outdoor cats)",
-      "Busy owners leaving a pack-oriented hound lonely and unexercised in a yard all day"
+      "Apartment dwellers, noise-sensitive neighbourhoods, or homes without tall escape-proof fencing",
+      "First-time owners hoping for an off-leash park dog with instant recall, or households with free-roaming small pets (rabbits, rodents, outdoor cats)",
+      "Busy owners who leave a pack-minded hound alone and unexercised in a yard all day"
     ]
   },
 
   funFacts: [
-    "Those rich tan dots right above a Black and Tan Coonhound's soulful brown eyes have an official affectionate nickname—'pumpkin seeds'—paired with delicate black 'pencil markings' down its tan toes.",
-    "Its majestic velvety ears aren't just for looks: extending naturally well past the tip of the black nose, they sweep the forest floor like biological funnels to lift faint raccoon scent particles straight up to the nostrils while muffling distracting sounds.",
-    "Because the Black and Tan Coonhound is first and foremost a rugged nocturnal hunting dog, its conformation guidelines explicitly declare that 'scars from honourable wounds shall not be considered faults.'",
-    "The very first coonhound breed granted major registry recognition (1945), it gave its name to 'coonhound paralysis' (*acute canine polyradiculoneuritis*)—a rare, Guillain-Barré-like temporary nerve paralysis originally discovered in hunting hounds 7 to 10 days after a raccoon bite.",
-    "In May 2026, veterinary geneticists achieved the first-ever genetic characterization of Factor XIII bleeding deficiency in companion animals by identifying a homozygous *F13A1* exon-11 frameshift mutation in a young Black and Tan Coonhound, making DNA confirmation possible if future cases arise."
+    "The rich tan dots right above a Black and Tan Coonhound's brown eyes are affectionately called 'pumpkin seeds,' paired with fine black 'pencil markings' along its tan toes.",
+    "Its long velvety ears serve a practical hunting role: reaching naturally well past the black nose, they sweep near the ground to lift faint scent particles toward the nostrils while blocking out distracting sounds.",
+    "Because the Black and Tan Coonhound is above all a rugged night hunter, breed guidelines explicitly accept honourable hunting scars earned in the field rather than treating them as flaws.",
+    "As the earliest coonhound breed granted major breed recognition (1945), it lent its name to 'coonhound paralysis' (acute canine polyradiculoneuritis)—a rare, usually temporary Guillain-Barré-like nerve condition first studied in hunting hounds 7 to 10 days after a raccoon bite.",
+    "In May 2026, veterinary geneticists published the first molecular characterization of Factor XIII bleeding deficiency in companion animals after finding a homozygous F13A1 exon-11 frameshift variant in a young Black and Tan Coonhound."
   ],
 
   faq: [
     {
       question: "What is a Black and Tan Coonhound?",
       answer:
-        "The Black and Tan Coonhound is a large, rugged, coal-black-and-tan American scenthound developed from Bloodhound and Virginia Foxhound stock to trail and tree raccoons and big game at night—equally beloved today as a mellow, affectionate, fireside-loving family companion."
+        "The Black and Tan Coonhound is a large, rugged, coal-black-and-tan American scenthound developed from Bloodhound and Virginia Foxhound stock to track and tree raccoons and big game at night, while also serving as a gentle, mellow family companion indoors."
     },
     {
       question: "How tall and heavy is a Black and Tan Coonhound?",
       answer:
-        "The largest of the coonhound breeds, adult males stand 25 to 27 inches at the shoulder and adult females stand 23 to 25 inches, with mature adults weighing 65 to 110 pounds."
+        "The largest of the coonhound breeds, adult males stand 25 to 27 inches at the shoulder and females stand 23 to 25 inches, with mature adults weighing 65 to 110 lb."
     },
     {
       question: "How long does a Black and Tan Coonhound live?",
       answer:
-        "Generally a sturdy, hardy large hound, the Black and Tan Coonhound has an average life expectancy of 10 to 12 years with lean, bloat-safe nutrition, weekly ear care, and health-screened parentage."
+        "Generally a sturdy large hound, the Black and Tan Coonhound has an average lifespan of 10 to 12 years with lean, bloat-safe feeding, weekly ear care, and health-screened parents."
     },
     {
       question:
         "Do Black and Tan Coonhounds bay and howl a lot, and can they live in an apartment?",
       answer:
-        "Yes—their deep, booming musical bay and mournful howl are hardwired hunting tools (and a lonely hound will loudly serenade the neighbourhood). Combined with their 65-to-110-pound size and strong scenting drive, they are poorly suited to apartments and thrive best in a house with a large, tall fenced yard."
+        "Yes—their deep, booming musical bay and mournful howl are instinctive hunting tools, and a lonely hound will loudly protest if left alone. Combined with their 65-to-110-lb size and strong scent drive, they are poorly suited to apartments and do best in a house with a large, tall fenced yard."
     },
     {
       question: "Can a Black and Tan Coonhound be trusted off-leash?",
       answer:
-        "No, never in unfenced areas. Once its Bloodhound-calibre nose locks onto a squirrel, rabbit, or raccoon scent, recall disappears—always use a sturdy leash on walks and a tall, solid fence in the yard."
+        "No, never in unfenced areas. Once its keen nose picks up a squirrel, rabbit, or raccoon scent, recall disappears—always use a sturdy leash on walks and a tall, solid fence in the yard."
     },
     {
       question:
         "How much grooming, shedding, and drooling should I expect?",
       answer:
-        "Coat care is low-maintenance: brush weekly to manage moderate shedding (heavier in spring and autumn) and bathe occasionally to curb hound odour. Expect moderate drool from its classic hound flews, and commit to weekly ear cleaning to prevent infections under its long, nose-clearing floppy ears."
+        "Coat care is simple: brush once or twice a week to manage moderate shedding (heavier in spring and autumn) and bathe occasionally to keep hound odour down. Expect moderate drool from its classic hound flews, and plan on weekly ear cleaning to prevent infections under its long hanging ears."
     },
     {
       question:
         "Are Black and Tan Coonhounds good with children and other pets?",
       answer:
-        "Easygoing, sweet, and pack-bred, well-socialized Black and Tans are typically gentle with supervised family children and get along wonderfully with other dogs—though strong prey drive makes small pets (rabbits, rodents, unfamiliar cats) unsafe to chase."
+        "Gentle, sweet, and pack-bred, well-socialized Black and Tans are typically good with supervised family children and friendly with other dogs, though strong chase instincts make small pets (rabbits, rodents, unfamiliar cats) unsafe to leave unsupervised."
     },
     {
       question: "What are the main health concerns for a Black and Tan Coonhound?",
       answer:
-        "Core documented priorities include ocular disorders (retinal dysplasia folds—11.3% in 2019–2023 specialist surveillance—cataracts, and ectropion), hip dysplasia, congenital cardiac screening, deep-chested bloat (`GDV`), floppy-ear infections, hypothyroidism, plus awareness of 'coonhound paralysis' after raccoon bites and a rare 2026 *F13A1* Factor XIII bleeding variant."
+        "Key documented priorities include eye disorders (retinal dysplasia folds—11.3% in 2019–2023 specialist surveillance—cataracts, and ectropion), hip dysplasia, congenital heart screening, deep-chested bloat (GDV), floppy-ear infections, and hypothyroidism, along with awareness of 'coonhound paralysis' after raccoon bites and a rare 2026 isolated case of F13A1 Factor XIII bleeding deficiency."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
     "akc-black-and-tan-coonhound-official-standard",
     "fci-black-and-tan-coonhound-official-standard",
     "fci-black-and-tan-coonhound-nomenclature",
@@ -395,31 +397,45 @@ export const black_and_tan_coonhound: Breed = {
     "pubmed-holmes-1979-coonhound-paralysis",
     "wikimedia-black-and-tan-coonhound-caronna",
     "wikimedia-black-and-tan-coonhound-krysta",
-    "wikimedia-black-and-tan-coonhound-2-canarian"
+    "wikimedia-black-and-tan-coonhound-2-canarian",
+    "the-dog-api"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator:
+            "Taxon record: Canis lupus familiaris Linnaeus, 1758 (ITIS TSN 726821)."
+        }
+      ],
+      verifiedOn: "2026-12-16",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Verified domestic dog taxonomy via NatureServe Explorer (ITIS TSN 726821)."
     },
 
     alternateNames: {
-      reliability: "official_standard",
+      reliability: "reliable_source",
       sources: [
         {
           id: "fci-black-and-tan-coonhound-nomenclature",
           role: "verified",
           locator:
             "Official multilingual names: BLACK AND TAN COONHOUND (EN), CHIEN NOIR & FEU POUR LA CHASSE AU RATON LAVEUR (FR), SCHWARZ-LOHFARBENER WASCHBÄRENHUND (DE), PERRO NEGRO Y FUEGO PARA LA CAZA DEL MAPACHE (ES)."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator:
+            "breed.alt_names: B&T Coonhound, American Black and Tan Coonhound."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "Verified from FCI Nomenclature No. 300 alongside the historical 19th-century pioneer nickname 'Old Glory' and full geographic form 'American Black and Tan Coonhound'."
+        "Verified from FCI Nomenclature No. 300 alongside the historical 19th-century pioneer nickname 'Old Glory', full geographic form 'American Black and Tan Coonhound', and common abbreviation 'B&T Coonhound' corroborated by The Dog API."
     },
 
     group: {
@@ -435,11 +451,16 @@ export const black_and_tan_coonhound: Breed = {
           id: "akc-black-and-tan-coonhound-breed-profile",
           role: "verified",
           locator: "AKC Hound Group."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.breed_group: Hound."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group classification formulated without prohibited registry or trial terms per Rule 5."
     },
 
     origin: {
@@ -460,11 +481,16 @@ export const black_and_tan_coonhound: Breed = {
           role: "verified",
           locator:
             "Southeastern U.S. development from Bloodhounds and Black and Tan Virginia Foxhounds."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.origin: United States."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "Country (United States) and southeastern US / Virginia-Kentucky-Ohio frontier heritage verified from FCI Standard No. 300, Nomenclature No. 300, and PetMD."
+        "Country (United States) and southeastern US / Virginia-Kentucky-Ohio frontier heritage verified from FCI Standard No. 300, Nomenclature No. 300, PetMD, and corroborated by The Dog API."
     },
 
     overview: {
@@ -487,11 +513,17 @@ export const black_and_tan_coonhound: Breed = {
           role: "verified",
           locator:
             "AKC recognition 1945, Talbot Hound (11th-century England) & Bloodhound/Foxhound lineage, weight 65–110 pounds, lifespan 10–12 years, 'pumpkin seeds' above eyes."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator:
+            "breed.description & breed.history corroborating 18th-century American South origin, Bloodhound/Foxhound/Talbot ancestry, and raccoon-hunting purpose."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "Synthesized in original prose from AKC Standard & Profile, FCI Standard No. 300 & Nomenclature, ABTCC, SKK, PetMD, Pieples et al. (2026), Gábor et al. (2025), and Holmes et al. (1979)."
+        "Synthesized in original prose from AKC Standard & Profile, FCI Standard No. 300 & Nomenclature, ABTCC, SKK, PetMD, Pieples et al. (2026), Gábor et al. (2025), Holmes et al. (1979), and corroborated by The Dog API."
     },
 
     physical: {
@@ -507,11 +539,17 @@ export const black_and_tan_coonhound: Breed = {
           id: "akc-black-and-tan-coonhound-breed-profile",
           role: "verified",
           locator: "Weight 65–110 pounds; 'pumpkin seeds' above eyes."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator:
+            "GET /breeds/{id}/colours lists 17 generic colours including unaccepted Blue, Brindle, Cream, Fawn, Gold / Yellow, Grey, Liver, Merle, Pied / Piebald, Red, Sable, Tricolour, and White."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "All anatomical proportions, disqualifications, coat/colour rules, and country-of-origin imperial height/weight follow AKC Official Standard (1990/1991), FCI Standard No. 300, and AKC Breed Profile."
+        "Anatomical proportions, disqualifications, coat/colour rules, and country-of-origin imperial height and weight follow AKC Official Standard (1991), FCI Standard No. 300, and AKC Breed Profile; generic species-wide colours from The Dog API are excluded."
     },
 
     "physical.height": {
@@ -527,11 +565,17 @@ export const black_and_tan_coonhound: Breed = {
           id: "akc-black-and-tan-coonhound-breed-profile",
           role: "verified",
           locator: "Height: 25–27 inches (male); 23–25 inches (female)."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator:
+            "breed.height.metric lists 64–69 cm (male) / 58–64 cm (female) in metric units instead of USA parent-country inches."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "Preserved verbatim in published whole-number unit of inches (males 25 to 27 in, females 23 to 25 in) from USA parent-country AKC Official Standard without conversion."
+        "Preserved verbatim in published whole-number inches (males 25 to 27 in, females 23 to 25 in) from USA parent-country AKC Official Standard without conversion."
     },
 
     "physical.weight": {
@@ -547,11 +591,17 @@ export const black_and_tan_coonhound: Breed = {
           role: "cited",
           locator:
             "AKC and FCI official standards specify height only and omit numeric weight."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator:
+            "breed.weight.metric lists 29–50 kg in metric units instead of AKC published pounds."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "Preserved verbatim in published whole-number unit of pounds (65 to 110 lb) from AKC Breed Profile without conversion."
+        "Preserved verbatim in published whole-number pounds (65 to 110 lb) from AKC Breed Profile without conversion."
     },
 
     "physical.lifespanYears": {
@@ -568,11 +618,16 @@ export const black_and_tan_coonhound: Breed = {
           role: "verified",
           locator:
             "Black and Tan Coonhound Health Issues: Average lifespan is 10–12 years."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.life_span: 10–12 years."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "Verified across AKC Breed Profile and veterinarian-authored PetMD (10–12 years)."
+        "Verified across AKC Breed Profile, veterinarian-authored PetMD, and corroborated by The Dog API (10–12 years)."
     },
 
     "physical.sheddingLevel": {
@@ -591,7 +646,7 @@ export const black_and_tan_coonhound: Breed = {
             "Skötsel: Short smooth dense coat shedding normally twice a year."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: null
     },
 
@@ -604,7 +659,7 @@ export const black_and_tan_coonhound: Breed = {
           locator: "Head: The flews are well developed with typical hound appearance."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
         "Well-developed hound flews produce moderate drooling, especially after drinking or vigorous scenting."
     },
@@ -629,9 +684,15 @@ export const black_and_tan_coonhound: Breed = {
           role: "verified",
           locator:
             "Quiet mellow indoors, extraordinary scent drive outdoors, friendly and gentle with supervised kids, strong prey drive, distinctive baying/howling."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator:
+            "breed.temperament: Friendly, outgoing, intelligent, alert, adaptable, easygoing."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: null
     },
 
@@ -693,7 +754,7 @@ export const black_and_tan_coonhound: Breed = {
             "Energetic outdoor scenthound needing daily walks, playtime, and scent enrichment to prevent barking or digging."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: null
     },
 
@@ -731,7 +792,7 @@ export const black_and_tan_coonhound: Breed = {
           locator: "Needs a tall, solid fence and space; loud mournful voice."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: null
     },
 
@@ -749,7 +810,7 @@ export const black_and_tan_coonhound: Breed = {
           locator: "Tall, solid fenced yard strongly recommended."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: null
     },
 
@@ -763,7 +824,7 @@ export const black_and_tan_coonhound: Breed = {
             "General Appearance: Capable of withstanding the rigors of winter, the heat of summer, and difficult terrain."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: null
     },
 
@@ -777,7 +838,7 @@ export const black_and_tan_coonhound: Breed = {
             "Training/About: Explicitly warns a lonely Black and Tan left alone in a yard will loudly complain and serenade the neighborhood."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: null
     },
 
@@ -796,7 +857,7 @@ export const black_and_tan_coonhound: Breed = {
           locator: "Notes some individuals are prone to weight gain if overfed."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
         "Directly grounded in veterinarian-authored PetMD nutrition and GDV guidance."
     },
@@ -811,7 +872,7 @@ export const black_and_tan_coonhound: Breed = {
             "How To Feed: Adults two meals of equal size daily (morning and evening — never one big meal); puppies more frequent growth meals."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: "Directly grounded in veterinarian-authored PetMD feeding schedule."
     },
 
@@ -855,9 +916,9 @@ export const black_and_tan_coonhound: Breed = {
             "Lifespan 10–12 yr; hip dysplasia, floppy-ear infections, GDV/bloat, hypothyroidism, ectropion."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "Synthesizes AKC Hound Group, ABTCC Health Statement, Gábor et al. (2025) ACVO retinal dysplasia data, Pieples et al. (2026) F13A1 Factor XIII deficiency, Holmes et al. (1979) coonhound paralysis, and PetMD without naming clubs or registries in user-facing prose."
+        "Synthesizes AKC Hound Group, ABTCC Health Statement, Gábor et al. (2025) ACVO retinal dysplasia data, Pieples et al. (2026) F13A1 Factor XIII deficiency case report, Holmes et al. (1979) coonhound paralysis, and PetMD without naming clubs or registries in user-facing prose."
     },
 
     "health.commonConditions": {
@@ -890,12 +951,12 @@ export const black_and_tan_coonhound: Breed = {
           id: "pmc-pieples-2026-coonhound-f13a1-fxiii",
           role: "verified",
           locator:
-            "Rare F13A1 Factor XIII bleeding deficiency (2026 case characterization)"
+            "Rare isolated F13A1 Factor XIII bleeding deficiency case report (2026)"
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "Stratifies core orthopaedic, ophthalmic, cardiac, bloat, and ear priorities alongside hunting-associated coonhound paralysis and rare 2026 Factor XIII coagulopathy."
+        "Distinguishes core ophthalmic, orthopaedic, cardiac, bloat, and ear priorities from hunting-associated coonhound paralysis and the rare 2026 isolated Factor XIII case report."
     },
 
     "health.preventiveCare": {
@@ -935,7 +996,7 @@ export const black_and_tan_coonhound: Breed = {
             "Required: Hips (OFA/PennHIP), ACVO Ophthalmologist Eye Exam, OFA Congenital Cardiac; Optional: OFA Elbows and OFA Autoimmune Thyroiditis."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
         "Summarizes AKC Hound Group and ABTCC pre-breeding screening frameworks without naming clubs or registries in user-facing prose."
     },
@@ -949,7 +1010,7 @@ export const black_and_tan_coonhound: Breed = {
           locator: "Health: Teeth should be brushed regularly."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: "Directly grounded in AKC dental hygiene guidance."
     },
 
@@ -969,7 +1030,7 @@ export const black_and_tan_coonhound: Breed = {
             "Health: Ears should be checked weekly for any signs of infection."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: "Directly grounded in PetMD and AKC weekly ear care guidance."
     },
 
@@ -989,7 +1050,7 @@ export const black_and_tan_coonhound: Breed = {
             "Grooming: Weekly brushing and occasional baths to curb doggy odor."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: "Directly grounded in PetMD and AKC coat/skin care guidance."
     },
 
@@ -1026,7 +1087,7 @@ export const black_and_tan_coonhound: Breed = {
           id: "akc-black-and-tan-coonhound-official-standard",
           role: "verified",
           locator:
-            "Black toe penciling; 'scars from honorable wounds shall not be considered faults'; ears extending well past nose tip."
+            "Black toe penciling; honourable hunting scars accepted; ears extending well past nose tip."
         },
         {
           id: "pubmed-holmes-1979-coonhound-paralysis",
@@ -1041,9 +1102,9 @@ export const black_and_tan_coonhound: Breed = {
             "May 2026 Cornell discovery of F13A1 exon-11 frameshift causing Factor XIII deficiency in a Black and Tan Coonhound."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "Verified morphological, hunting-standard, clinical-neurology, and canine-genomics facts."
+        "Verified morphological, hunting-guideline, clinical-neurology, and canine-genomics facts."
     },
 
     faq: {
@@ -1075,7 +1136,7 @@ export const black_and_tan_coonhound: Breed = {
         {
           id: "pmc-pieples-2026-coonhound-f13a1-fxiii",
           role: "verified",
-          locator: "2026 F13A1 Factor XIII bleeding variant"
+          locator: "2026 isolated F13A1 Factor XIII bleeding case report"
         },
         {
           id: "pubmed-holmes-1979-coonhound-paralysis",
@@ -1083,11 +1144,11 @@ export const black_and_tan_coonhound: Breed = {
           locator: "Coonhound paralysis after raccoon exposure"
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
         "FAQ answers synthesize AKC Official Standard & Profile, FCI Standard No. 300, ABTCC, SKK, PetMD, Gábor et al. (2025), Pieples et al. (2026), and Holmes et al. (1979) without naming clubs or registries in user-facing prose."
     }
   },
 
-  updatedOn: "2026-12-15"
+  updatedOn: "2026-12-16"
 };

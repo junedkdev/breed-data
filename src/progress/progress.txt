@@ -358,13 +358,13 @@
 355:irish_terrier - CG
 356:mioritic - CG
 357:mexican_hairless_dog - CG
+358:black_and_tan_coonhound - CG
+359:dandie_dinmont_terrier - CG
+360:griffon_belge - CG
+361:shetland_sheepdog - CG
 
-358:black_and_tan_coonhound - CR
+362:pyrenean_sheepdog,_smooth-faced - CR
 
-359:dandie_dinmont_terrier - C
-360:griffon_belge - C
-361:shetland_sheepdog - C
-362:pyrenean_sheepdog,_smooth-faced - C
 363:entlebucher_mountain_dog - C
 364:magyar_agar - C
 365:istrian_shorthaired_hound - C

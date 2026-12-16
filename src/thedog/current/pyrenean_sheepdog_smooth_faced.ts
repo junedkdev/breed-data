@@ -1,23 +1,25 @@
 import type { Breed } from "../../schema/breed.types";
 
-export const black_and_tan_coonhound: Breed = {
-  slug: "black-and-tan-coonhound",
-  name: "Black and Tan Coonhound",
+export const pyrenean_sheepdog_smooth_faced: Breed = {
+  slug: "pyrenean-sheepdog-smooth-faced",
+  name: "Pyrenean Sheepdog (Smooth-Faced)",
   scientificName: null,
   alternateNames: [
-    "B&T Coonhound",
-    "American Black and Tan Coonhound",
+    "Pyrenean Sheepdog",
+    "Chien de Berger des Pyrénées",
+    "Berger des Pyrénées",
+    "Pyrenean Shepherd",
   ],
-  group: "Hound",
+  group: "Herding",
   origin: {
-    country: "United States",
+    country: "France (Pyrenees Mountains)",
     region: null,
   },
   images: [],
   overview: {
     summary: null,
-    description: "Large, powerful American-bred scent hound with distinctive black and tan coat pattern and long ears, known for its cold nose, loud bawling bark, and determined trailing ability",
-    history: "Developed in the American South by frontiersmen in the 18th century, descending from English Foxhound, Bloodhound, and Talbot Hound crosses for raccoon hunting and tracking over rugged Appalachian terrain",
+    description: "Small to medium-sized herding dog with long, flowing coat, known for its intelligence, boundless energy, and mischievous nature. Bred for working sheep in the Pyrenees mountains, this lean and agile breed exists in both rough-faced and smooth-faced varieties.",
+    history: "Ancient breed developed in the Pyrenees mountains of France for herding sheep, often working in partnership with Great Pyrenees as flock guardians. Recognized by FCI as Chien de Berger des Pyrénées with two coat varieties.",
     originalPurpose: null,
     currentRoles: [],
   },
@@ -26,29 +28,26 @@ export const black_and_tan_coonhound: Breed = {
     height: {
       unit: "cm",
       male: {
-        min: 64,
-        max: 69,
+        min: 39,
+        max: 47,
       },
       female: {
-        min: 58,
-        max: 64,
+        min: 38,
+        max: 46,
       },
     },
     weight: {
       unit: "kg",
       male: {
-        min: 29,
-        max: 50,
+        min: 7,
+        max: 15,
       },
       female: {
-        min: 29,
-        max: 50,
+        min: 7,
+        max: 13,
       },
     },
-    lifespanYears: {
-      min: 10,
-      max: 12,
-    },
+    lifespanYears: null,
     coatType: null,
     coatLength: null,
     coatColors: [
@@ -76,12 +75,13 @@ export const black_and_tan_coonhound: Breed = {
   },
   temperament: {
     traits: [
-      "Friendly",
-      "outgoing",
+      "Energetic",
       "intelligent",
       "alert",
-      "adaptable",
-      "easygoing",
+      "courageous",
+      "playful",
+      "devoted",
+      "work-focused",
     ],
     scores: {
       affection: null,
@@ -275,16 +275,10 @@ export const black_and_tan_coonhound: Breed = {
       note: null,
     },
     "physical.lifespanYears": {
-      reliability: "reliable_source",
-      sources: [
-        {
-          id: "the-dog-api",
-          role: "verified",
-          locator: "breed.life_span",
-        },
-      ],
-      verifiedOn: "2026-12-16",
-      note: null,
+      reliability: "unavailable",
+      sources: [],
+      verifiedOn: null,
+      note: "The Dog API response did not include this.",
     },
     "physical.coatType": {
       reliability: "unavailable",
@@ -626,7 +620,7 @@ export const black_and_tan_coonhound: Breed = {
         },
       ],
       verifiedOn: "2026-12-16",
-      note: "The Dog API gave one range for the breed and did not separate males and females.",
+      note: null,
     },
     "physical.weight.female.max": {
       reliability: "reliable_source",
@@ -638,7 +632,7 @@ export const black_and_tan_coonhound: Breed = {
         },
       ],
       verifiedOn: "2026-12-16",
-      note: "The Dog API gave one range for the breed and did not separate males and females.",
+      note: null,
     },
   },
   updatedOn: "2026-12-16",

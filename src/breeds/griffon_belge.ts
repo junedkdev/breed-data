@@ -12,8 +12,7 @@ export const griffon_belge: Breed = {
     "Brussels Griffon (Black / Black & Tan Rough)"
   ],
 
-  group:
-    "Companion and Toy Dogs; Section 3 — Small Belgian Dogs, Griffons (without working trial; also registered within the Toy Group)",
+  group: "Companion and Toy Dogs (Small Belgian Dogs, Griffons; Toy)",
 
   origin: {
     country: "Belgium",
@@ -27,7 +26,7 @@ export const griffon_belge: Breed = {
         "https://commons.wikimedia.org/wiki/File:Griffon_Belge._2012_Smoeltje_op_visite.jpg",
       title: "Griffon Belge. 2012 Smoeltje op visite.jpg",
       description:
-        "An adult Griffon Belge displaying its expressive, almost-human brachycephalic face, dark rough wiry coat with abundant beard, moustache, and eyebrows, large round dark eyes, and compact square Belgian toy proportions.",
+        "Close portrait of an adult Griffon Belge showing its expressive short-muzzled face, large round dark eyes, full wiry eyebrows, moustache, and beard, and dark harsh rough coat.",
       creator: "Ger Dekker",
       uploader: "Frei sein / Flickr upload bot (transferred from Flickr)",
       capturedOn: "2012-06-27",
@@ -38,7 +37,7 @@ export const griffon_belge: Breed = {
       attribution:
         "Photo by Ger Dekker, via Flickr / Wikimedia Commons, CC BY-SA 2.0. Source: https://commons.wikimedia.org/wiki/File:Griffon_Belge._2012_Smoeltje_op_visite.jpg. License: https://creativecommons.org/licenses/by-sa/2.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-15"
+      metadataCheckedOn: "2026-12-16"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Griffon_Belge._Cayafa%27s_Celebrity_8.jpg",
@@ -46,7 +45,7 @@ export const griffon_belge: Breed = {
         "https://commons.wikimedia.org/wiki/File:Griffon_Belge._Cayafa%27s_Celebrity_8.jpg",
       title: "Griffon Belge. Cayafa's Celebrity 8.jpg",
       description:
-        "An adult Griffon Belge highlighting its harsh tousled rough coat, rich facial furnishings, high-set forward-folding small ears, prominent upturned chin, and proud alert posture.",
+        "Adult Griffon Belge showing its tousled wiry rough coat, dense facial furnishings, small high-set forward-folding ears, upturned chin, and upright alert stance.",
       creator: "Ger Dekker",
       uploader: "Frei sein / Flickr upload bot (transferred from Flickr)",
       capturedOn: "2011-04-06",
@@ -57,14 +56,14 @@ export const griffon_belge: Breed = {
       attribution:
         "Photo by Ger Dekker, via Flickr / Wikimedia Commons, CC BY-SA 2.0. Source: https://commons.wikimedia.org/wiki/File:Griffon_Belge._Cayafa%27s_Celebrity_8.jpg. License: https://creativecommons.org/licenses/by-sa/2.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-15"
+      metadataCheckedOn: "2026-12-16"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Gryfonik22.jpg",
       sourcePage: "https://commons.wikimedia.org/wiki/File:Gryfonik22.jpg",
       title: "Gryfonik22.jpg",
       description:
-        "An adult Griffon Belge photographed at an international dog show, showcasing its sturdy square cobby body, black-and-tan rough coat texture, deep chest, and alert companion bearing.",
+        "Side profile of an adult Griffon Belge standing alertly, highlighting its compact square cobby body, deep chest, sturdy bone, and dark black-and-tan rough coat.",
       creator: "Pleple2000",
       uploader: "Pleple2000",
       capturedOn: null,
@@ -75,27 +74,27 @@ export const griffon_belge: Breed = {
       attribution:
         "Photo by Pleple2000, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Gryfonik22.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-15"
+      metadataCheckedOn: "2026-12-16"
     }
   ],
 
   overview: {
     summary:
-      "Belgium's dark-coated, bearded miniature companion—a sturdy, square toy dog standing 7 to 10 inches tall and weighing 3.5 to 6 kg, distinguished from the red Griffon Bruxellois by its harsh rough black, black-and-tan, or black-and-reddish-brown coat, unmistakable almost-human face, 'Velcro' devotion, and essential screening for Chiari-like malformation/syringomyelia (`CM`/`SM`) and brachycephalic airway health (`BOAS`).",
+      "A compact, dark-coated Belgian toy companion standing 7 to 10 inches tall and weighing 3.5 to 6 kg, set apart from the red Griffon Bruxellois by its harsh rough coat in black, black-and-tan, or black blended with reddish-brown, a famously human-like bearded face, intense devotion to its people, and key health priorities around Chiari-like malformation/syringomyelia and brachycephalic breathing.",
 
     description:
-      "The Griffon Belge (Belgian Griffon) is one of Belgium's celebrated trio of small toy dogs—sharing identical ancestry and square, sturdy conformation with the red rough-coated Griffon Bruxellois and the smooth-coated Petit Brabançon (the three may even be interbred internationally and are registered together as a single breed in North America and Britain), yet distinguished internationally by its harsh, tousled rough double coat exclusively in black, black-and-tan, or black mixed with reddish-brown (*mélange*). Standing 7 to 10 inches tall and weighing 3.5 to 6 kg, it combines good bone and a deep, slightly jutting chest with lively, proud elegance and a captivating, almost-human facial expression. Its large, broad, domed head features a dramatic stop, a very short upturned black nose set level with the eyes (foreface not exceeding 1.5 cm; non-black nose disqualifying), large round dark-brown black-rimmed eyes, small high-set forward-folding ears, close-fitting black lips, and a broad, prominent, upturned undershot lower jaw that closes tightly without showing teeth or tongue (protruding tongue, wry lower jaw, or overshot upper jaw disqualifying). Framed by rich rough eyebrows, whiskers, moustache, and beard—with non-shedding wiry fur requiring routine hand-stripping or trimming—the Griffon Belge is deeply affectionate, comical, vigilant, and apartment-friendly, yet requires attentive brachycephalic heat/breathing protection, daily dental care for crowded jaws, and pre-breeding screening for Chiari-like malformation/syringomyelia (`CM`/`SM`), `BOAS`, eyes, patellas, and hips.",
+      "The Griffon Belge is one of three closely linked Belgian toy breeds that share the same heritage and sturdy, square outline alongside the red rough-coated Griffon Bruxellois and the smooth-coated Petit Brabançon. Where the three are kept distinct internationally, the Griffon Belge is defined by its naturally harsh, slightly wavy rough coat in solid black, black-and-tan, or black mixed with reddish-brown. Measuring 7 to 10 inches at the shoulder and weighing 3.5 to 6 kg, it packs solid bone, a deep chest, and lively pride into a small frame. Its hallmark is a large, rounded head with an unmistakably expressive, near-human look: a sharp stop, a very short upturned black nose aligned with the eyes (foreface no longer than 1.5 cm), large dark round eyes with black rims, small high-set ears that fold forward, tight black lips, and a broad, prominent undershot chin that closes neatly without exposing teeth or tongue. Framed by wiry eyebrows, moustache, and beard, the rough coat sheds very little when routinely hand-stripped or trimmed. Deeply bonded, comical, and alert, this little indoor companion adapts easily to apartment life, but owners must manage flat-faced heat sensitivity, brush crowded teeth daily, and seek parents screened for Chiari-like malformation/syringomyelia, brachycephalic airway function, eye disease, patellar luxation, and hip dysplasia.",
 
     history:
-      "Descending alongside the Griffon Bruxellois and Petit Brabançon from a centuries-old rough-coated little Brussels stable dog called the *Smousje*—bred to guard horse carriages and hunt stable rodents around Brussels (with griffon-type companions depicted in 15th-century Flemish paintings)—the Griffon Belge took its modern short-faced, dark-coated form in the 19th century through crosses with the Ruby King Charles Spaniel and the Pug. Following the first stud-book registrations in Belgium in 1883 (Topsy and Foxine), royal patronage from Queen Marie-Henriette of Belgium around 1900 catapulted these bearded little companions to international fame across Europe and America (recognized in North America in 1910 under the umbrella name Brussels Griffon). Granted definitive independent international recognition in October 1954 (with its shared standard last updated in March/May 2003), the Griffon Belge remains a beloved, character-packed companion worldwide.",
+      "Together with the Griffon Bruxellois and Petit Brabançon, the Griffon Belge traces back to a centuries-old rough-coated Belgian stable dog known as the Smousje, kept around Brussels to watch over carriages and clear stables of rodents. Similar small bearded dogs appear in Flemish art as early as the fifteenth century. During the nineteenth century, crosses with the Ruby King Charles Spaniel and the Pug shortened the muzzle, introduced black and smooth coats, and shaped the modern breed type. The earliest Belgian pedigree entries date to 1883 with two dogs named Topsy and Foxine, and enthusiastic patronage from Queen Marie-Henriette of Belgium around 1900 sparked wide popularity across Europe and North America, where the breed gained recognition in 1910 under the collective name Brussels Griffon. Definitive international recognition as a distinct Belgian variety followed in October 1954, and the breed remains cherished today as a spirited household companion.",
 
     originalPurpose:
-      "Belgian coach-guarding and stable ratting dog later refined into an alert, devoted royal and urban lap companion.",
+      "Guarding horse-drawn carriages and catching rodents in Belgian stables before evolving into a devoted indoor lap and royal companion.",
 
     currentRoles: [
-      "Devoted, entertaining 'Velcro' indoor companion suited to apartments and attentive households",
-      "Alert, watchful miniature household sentinel",
-      "Clever, agile participant in trick training, obedience, rally, and small-dog agility"
+      "Affectionate, people-focused indoor companion well suited to apartments and attentive homes",
+      "Alert miniature watchdog that promptly announces visitors",
+      "Bright, agile participant in trick training, obedience, rally, and small-dog agility"
     ]
   },
 
@@ -132,39 +131,39 @@ export const griffon_belge: Breed = {
     },
 
     coatType:
-      "Rough, naturally harsh, slightly wavy (never curly, silky, or woolly) double coat with an insulating undercoat, routinely hand-stripped/trimmed so body outline stays crisp; distinctly longer rough hair above the eyes, muzzle, cheeks, and chin forms hallmark eyebrows, moustache, and beard.",
+      "Naturally harsh, slightly wavy rough double coat with an undercoat—never curly, silky, or woolly—maintained by periodic hand-stripping or trimming; longer, coarser hair over the eyes, muzzle, cheeks, and chin forms distinctive eyebrows, moustache, and beard.",
 
     coatLength: "Medium",
 
     coatColors: [
-      "Strictly solid black, black and tan (rich, pure sustained tan on lower legs, inside legs, chest, cheeks, chin, above eyes, inside ears, and beneath tail), or black mixed with reddish-brown ('mélange'—permitted, though pure black and black-and-tan are preferred)",
-      "A few stray white hairs on the chest are tolerated though undesired; any white patch or non-standard colour (grey, blue-and-tan, brown-and-tan, liver) is strictly disqualifying"
+      "Solid black, black and tan (rich, clearly defined tan on the lower legs, inner legs, chest, cheeks, chin, above the eyes, inside the ears, and beneath the tail), or black mixed with reddish-brown (mélange, permitted though pure black and black-and-tan are favoured)",
+      "A few stray white hairs on the chest are tolerated though undesired; white patches or other colours such as grey, blue-and-tan, brown-and-tan, or liver are not accepted"
     ],
 
     sheddingLevel:
-      "Very low to none; the rough, harsh double coat does not shed noticeably around the home when brushed weekly and hand-stripped or trimmed 2 to 4 times per year",
+      "Very low to none; the wiry rough coat drops minimal loose hair indoors when brushed weekly and hand-stripped or trimmed two to four times a year",
 
     droolingLevel:
-      "Low; close-fitting, tightly contacting black lips without flews keep everyday drooling minimal (though the chin beard can trap dampness after drinking)",
+      "Low; tight, close-fitting black lips without loose flews prevent routine drooling, though the chin beard can stay damp after drinking",
 
     distinctiveFeatures: [
-      "Sturdy, compact, practically square Belgian toy companion standing 7 to 10 inches tall and weighing 3.5 to 6 kg with good bone and proud, elegant carriage",
-      "Large, broad, round-domed head conveying a famous, almost-human facial expression framed by rough eyebrows, moustache, and full chin beard",
-      "Pronounced stop, very short upturned black nose set level with the eyes (foreface <=1.5 cm; non-black nose disqualifying), and broad upturned undershot lower jaw closing tightly without showing teeth or tongue (protruding tongue, wry jaw, or overshot bite disqualifying)",
-      "Wide-set, large, round, black-rimmed dark-brown eyes (never bulging) and small high-set forward-folding semi-erect ears",
-      "Broad chest reaching the elbows with a slightly jutting breastbone, straight short strong back, high-carried tail (curved toward the back without touching or curling), and small round dark-padded paws",
-      "Virtually non-shedding harsh, slightly wavy rough double coat exclusively in black, black-and-tan, or black-and-reddish mix (white patches or grey/blue/liver colours disqualifying)",
-      "Powerful, parallel, purposeful stride with lively rear drive"
+      "Sturdy, square-proportioned Belgian toy dog standing 7 to 10 inches tall and weighing 3.5 to 6 kg with solid bone and proud carriage",
+      "Large, broad, rounded head with a signature near-human expression framed by rough eyebrows, whiskers, moustache, and chin beard",
+      "Sharp stop, very short upturned black nose level with the eyes (foreface up to 1.5 cm), and a wide, upturned undershot lower jaw that closes neatly without showing teeth or tongue",
+      "Large, round, wide-set dark brown eyes with black rims and small, high-set semi-erect ears that tip forward",
+      "Deep, fairly wide chest reaching the elbows with a slightly prominent breastbone, short level back, high-set tail curving gently toward the back without curling flat, and compact round dark-padded paws",
+      "Low-shedding harsh, slightly wavy rough double coat exclusively in black, black-and-tan, or black blended with reddish-brown",
+      "Free, parallel movement driven cleanly from strong hindquarters"
     ]
   },
 
   temperament: {
     traits: [
-      "Deeply devoted, affectionate, and companion-driven—famous as a 'Velcro dog' that bonds intensely to its people (often choosing one favourite lap) and dislikes prolonged isolation",
-      "Alert, proud, curious, fearless, and full of comical big-dog personality in a 3.5-to-6-kg body—watchfully barking to announce visitors at the door",
-      "Intelligent, lively, and eager to learn tricks with gentle positive rewards, yet possessing an independent, sensitive streak that wilts under harsh corrections",
-      "Generally sociable with gentle, supervised children, other dogs, and household cats, though its small size and emotional sensitivity make boisterous roughhousing unsuitable",
-      "Can be shy or cautious with unfamiliar strangers or novel settings unless warmly socialized from puppyhood"
+      "Deeply loyal and people-oriented, often shadowing one favourite person from room to room and struggling with long stretches of solitude",
+      "Alert, lively, curious, and self-assured, packing bold personality and prompt doorbell alertness into a 3.5 to 6 kg frame",
+      "Clever and quick to learn tricks through gentle reward-based training, yet emotionally sensitive and discouraged by harsh scolding",
+      "Generally amiable with calm, supervised children, other dogs, and cats, though too small and sensitive for boisterous roughhousing",
+      "Can act reserved or self-conscious around unfamiliar people or places without warm, steady early socialization"
     ],
 
     scores: {
@@ -183,7 +182,7 @@ export const griffon_belge: Breed = {
   care: {
     exercise: {
       level:
-        "Low to moderate; a brisk, cheerful toy companion satisfied by 20 to 30 minutes daily of neighbourhood walks, indoor play, and trick training—always keeping outings brief and shaded in hot or humid weather due to its flat face",
+        "Low to moderate; thrives on 20 to 30 minutes a day of relaxed neighbourhood walks, indoor games, and trick practice, kept brief and cool during warm or humid weather",
 
       minutesPerDay: {
         min: 20,
@@ -191,42 +190,42 @@ export const griffon_belge: Breed = {
       },
 
       activities: [
-        "Short, moderate neighbourhood walks during cool parts of the day (using a comfortable chest harness rather than a neck collar to protect the airway and cervical spine)",
-        "Indoor trick training, puzzle toys, gentle fetch, and small-dog agility",
-        "Supervised outdoor play strictly inside a safe fenced space—avoid strenuous exertion in heat, humidity, or poor air quality"
+        "Short, steady walks during cooler morning or evening hours using a soft chest harness rather than a neck collar to protect the airway and neck",
+        "Indoor trick training, scent or puzzle toys, gentle fetch, and small-dog agility",
+        "Supervised play in a secure yard while avoiding heavy exertion in heat, humidity, or poor air quality"
       ]
     },
 
     grooming: {
       level:
-        "Moderate (weekly brushing, weekly facial-fold wiping, daily toothbrushing, and hand-stripping or grooming 2 to 4+ times yearly)",
+        "Moderate (weekly brushing, weekly facial-fold cleaning, daily toothbrushing, and hand-stripping or professional trimming two to four or more times a year)",
 
       brushing:
-        "Brush and comb thoroughly at least once or twice weekly (focusing on beard, moustache, eyebrows, and body coat) to prevent mats and debris; traditionally hand-strip the rough double coat 2 to 4 times per year (or schedule professional grooming every 4 to 8 weeks) to maintain crisp texture and keep shedding negligible.",
+        "Brush and comb once or twice a week, paying special attention to the beard, moustache, eyebrows, and body coat to clear tangles and food bits; hand-strip two to four times a year (or book professional grooming every four to eight weeks) to keep the harsh texture tidy and shedding minimal.",
 
       bathing:
-        "Bathe occasionally as needed with a gentle canine shampoo, rinsing and drying ears and facial creases thoroughly afterward.",
+        "Bathe only when needed with a mild canine shampoo, then rinse thoroughly and dry the ears and facial folds completely.",
 
       notes: [
-        "Wipe the brachycephalic nose fold and chin beard at least weekly (and after messy meals) with a warm damp cloth or dog-safe wipe, drying completely to prevent yeast or bacterial skin irritation.",
-        "Brush teeth daily with dog-safe enzymatic toothpaste—crowded short jaws trap tartar rapidly—and schedule routine veterinary dental cleanings.",
-        "Monitor the large prominent eyes daily for scratches, redness, or tearing, clean ears after every bath, and trim dark nails regularly."
+        "Wipe the short nose fold and beard at least once a week—and after messy meals—with a warm damp cloth or dog-safe wipe, drying fully to prevent skin irritation.",
+        "Brush teeth every day with veterinary enzymatic toothpaste to combat rapid tartar buildup in a crowded short jaw, paired with routine professional dental checks.",
+        "Check the large prominent eyes daily for tearing, redness, or scratches, clean ears gently after baths, and trim nails regularly."
       ]
     },
 
     training: {
       difficulty:
-        "Moderate; bright, comical, and eager to please via gentle positive reinforcement, yet sensitive to scolding and famously patient-testing during house-training (typical of toy breeds)",
+        "Moderate; intelligent and responsive to upbeat positive reinforcement, though sensitive to stern corrections and often slow to master house-training like many toy breeds",
 
       tips: [
-        "Use upbeat, gentle reward-based training with tiny measured treats (keeping treats under 10% of daily calories); harsh voices or punishment undermine confidence.",
-        "Be extra patient and consistent with puppy house-training using frequent outdoor schedules and positive rewards.",
-        "Acclimate puppies gently from week one to coat brushing, hand-stripping handling, facial-fold wiping, and daily toothbrushing.",
-        "Practice gradual, positive alone-time conditioning early to help ease classic 'Velcro' separation distress."
+        "Keep lessons short, cheerful, and reward-based with tiny measured treats (keeping treats under 10% of daily calories), avoiding raised voices or harsh corrections.",
+        "Use a consistent, patient outdoor schedule and prompt praise to build reliable puppy house-training habits.",
+        "Introduce gentle coat brushing, grooming table handling, facial-fold wiping, and daily toothbrushing from early puppyhood.",
+        "Build comfort with brief absences gradually from an early age to reduce separation distress."
       ],
 
       socialization:
-        "Warm, gradual puppy socialization across friendly strangers, calm dogs, children, and everyday sounds prevents nervousness and nurtures its natural proud, balanced confidence."
+        "Gentle, positive exposure to friendly people, calm dogs, children, and everyday noises during puppyhood builds steady confidence and curbs shyness."
     },
 
     livingEnvironment: {
@@ -234,75 +233,75 @@ export const griffon_belge: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Strictly an indoor climate-controlled companion—its short brachycephalic muzzle limits panting efficiency, creating serious heatstroke risk in hot, humid summer weather, while its 3.5-to-6-kg toy frame chills quickly in winter cold (provide air-conditioned indoor rest in summer and a cosy sweater in freezing weather)",
-        "Adapts effortlessly to apartments or houses of any size as long as it enjoys regular short walks and close human company",
-        "Always use a well-fitted harness rather than a tight neck collar on walks"
+        "Strictly an indoor companion suited to climate-controlled homes: its very short muzzle reduces cooling efficiency and raises heatstroke risk in warm, humid weather, while its 3.5 to 6 kg body chills quickly in winter cold (use air conditioning in summer and a warm coat in freezing weather)",
+        "Fits comfortably in apartments or larger homes as long as daily walks and close human company are provided",
+        "Walk on a properly fitted chest harness rather than a tight collar"
       ],
 
       aloneTimeTolerance:
-        "Low; intensely people-focused ('Velcro dog'), a Griffon Belge left isolated for long daily stretches easily develops stress or unwanted behaviours."
+        "Low; strongly attached to its household, a Griffon Belge left by itself for long workdays can quickly become anxious or develop unwanted habits."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality, highly palatable complete and balanced small-bite toy-breed dog food (commercial or veterinarian-formulated, optionally a veterinary dental diet) matched to life stage.",
+      "Complete, balanced small-breed dog food matched to life stage—either commercial or veterinarian-formulated, with small kibble pieces or a veterinary dental diet suited to tiny jaws.",
 
     feedingFrequency: {
       puppy:
-        "Three to four small measured meals daily on a balanced toy-breed puppy formula to maintain steady blood sugar.",
+        "Three to four small measured meals each day on a balanced toy-breed puppy diet to keep blood sugar steady.",
       adult:
-        "Two to three small measured meals daily—appealing to small-breed appetites that can occasionally be picky.",
+        "Two to three small measured meals daily, which also suits individuals with selective appetites.",
       senior:
-        "Two to three smaller portion-controlled meals daily calibrated for lower senior metabolism and lean joint/airway health."
+        "Two to three modest, portion-controlled meals daily adjusted for slower senior metabolism to protect joints and breathing."
     },
 
     guidelines:
-      "Measure daily calories against your dog's ideal lean weight within 3.5 to 6 kg—excess weight worsens brachycephalic breathing strain (`BOAS`) and patellar/hip load. Keep training treats under 10% of daily calories, choose small-bite kibble suited to its compact undershot mouth (wipe the beard clean after wet food), and keep clean fresh water continuously available.",
+      "Portion meals to maintain a lean body within 3.5 to 6 kg, since extra weight worsens flat-faced breathing strain and joint stress. Keep training treats below 10% of daily calories, choose small-bite food easy for an undershot mouth to chew, wipe the beard after wet meals, and keep fresh water available at all times.",
 
     considerations: [
-      "Some individuals are finicky eaters—consistent mealtimes and vet-approved palatable toppers help without encouraging weight gain.",
-      "Ask your veterinarian about dental diets, enzymatic chews, or omega-3 / joint supplements if indicated.",
-      "Transition gradually between diet formulas over five to seven days."
+      "Some dogs can be picky eaters; regular feeding times and veterinarian-approved healthy toppers help without adding excess calories.",
+      "Discuss veterinary dental diets, enzymatic chews, or omega-3 and joint support with your vet when appropriate.",
+      "Switch foods gradually over five to seven days to avoid digestive upset."
     ],
 
-    note: "Exact daily gram portions depend on ideal body weight (3.5 to 6 kg), neuter status, and activity level. Consult a veterinarian to establish exact calorie targets."
+    note: "Exact daily portions depend on lean target weight (3.5 to 6 kg), spay/neuter status, and activity level. Confirm exact calorie goals with your veterinarian."
   },
 
   health: {
     overview:
-      "Often a hardy, long-lived toy companion averaging 12 to 15 years, the Griffon Belge nonetheless shares five critical, scientifically documented brachycephalic and toy-breed health priorities with its sister breeds (Griffon Bruxellois and Petit Brabançon) that make rigorous pre-breeding screening indispensable: (1) Chiari-Like Malformation (`CM`) & Syringomyelia (`SM`) — a serious neurological disorder where skull shortening crowds the cerebellum and disrupts cerebrospinal fluid flow, forming painful fluid cavities (syrinxes) in the spinal cord (causing neck pain, phantom scratching, or neurologic deficits); a landmark 2014 prospective 3.0T MRI study of 84 American Brussels Griffons (a population encompassing rough black and black-and-tan Belgian Griffons) detected `CM` in 65% and `SM` (>2 mm) in 52% of scanned dogs (28% with neurologic deficits, 20% with neck pain, and 52% of `SM`-affected dogs showing no overt clinical signs, with syrinx size worsening with age)—making pre-breeding MRI screening a vital breed-welfare tool; (2) Brachycephalic Obstructive Airway Syndrome (`BOAS`) — very short (<=1.5 cm) upturned muzzles can narrow nostrils and crowd upper airways (risking noisy breathing and heatstroke); respiratory screening is now a formal Swedish breeding health programme (`RFG-S`) and a newly recognized (August 2026) British Best Practice Respiratory Function Grading scheme; (3) Ocular Disorders & Prominent-Eye Injuries — specialist veterinary ophthalmologist exams (core North American and British Best Practice test) screen for hereditary cataracts and progressive retinal atrophy (`PRA`), while large round eyes need protection from scratches and corneal ulcers; (4) Patellar Luxation & Hip Dysplasia (`HD`) — both are core North American pre-breeding requirements alongside ophthalmic checks; and (5) Dental Crowding, Facial-Fold Dermatitis, & Genetic Diversity — fitting 42 teeth into a tiny undershot jaw makes daily toothbrushing vital, nose folds need weekly cleaning, and prioritising genetic diversity is the core British Good Practice pillar alongside Category 2 conformation monitoring.",
+      "Although many Griffon Belges live 12 to 15 years, the breed shares several well-documented neurological, airway, ocular, orthopaedic, and dental vulnerabilities with the Griffon Bruxellois and Petit Brabançon that make pre-breeding health screening essential. Scientifically established priorities include Chiari-like malformation (CM) and syringomyelia (SM), where skull crowding disrupts cerebrospinal fluid flow and forms fluid cavities in the spinal cord that can cause neck pain, air-scratching, or neurological deficits; in a 2014 prospective MRI study of 84 North American Brussels Griffons (a population including rough black and black-and-tan dogs), CM appeared in 65% and SM (>2 mm) in 52%, with 28% showing neurological deficits, 20% neck pain, and 52% of SM-affected dogs showing no outward symptoms, while syrinx size tended to grow with age (prevalence in European populations remains less formally quantified). Because the upturned muzzle measures 1.5 cm or less, Brachycephalic Obstructive Airway Syndrome (BOAS) and heat intolerance are major welfare concerns now addressed by formal respiratory function grading schemes in Sweden and Britain. Other established screening targets include hereditary eye conditions (such as cataracts and progressive retinal atrophy, alongside corneal injuries to prominent eyes), patellar luxation, and hip dysplasia. Crowded teeth in a tiny undershot jaw make periodontal disease common without daily brushing, moist nose folds can develop dermatitis if left uncleaned, and preserving broad genetic diversity remains an important breeding priority.",
 
     commonConditions: [
-      "Chiari-like malformation (`CM`) and syringomyelia (`SM`) — detected via MRI in 65% (`CM`) and 52% (`SM`) of 84 screened dogs in a 2014 study; can cause severe neuropathic neck pain, phantom scratching, or neurologic deficits (though many dogs remain subclinical), making MRI screening crucial for breeding stock",
-      "Brachycephalic Obstructive Airway Syndrome (`BOAS`) — short <=1.5 cm brachycephalic anatomy increases risk of narrowed nostrils, noisy breathing, and overheating (subject to formal Swedish RFG-S and 2026 British respiratory grading schemes)",
-      "Ocular conditions — prominent-eye corneal scratches/ulcers, hereditary cataracts, and progressive retinal atrophy (`PRA`); core North American and British Best Practice ophthalmic screening priority",
-      "Patellar luxation (slipping kneecaps) and hip dysplasia (`HD`) — core North American pre-breeding orthopaedic screening targets",
-      "Crowded-jaw periodontal (dental) disease and moist facial-fold dermatitis if daily toothbrushing and weekly fold cleaning are neglected"
+      "Chiari-like malformation (CM) and syringomyelia (SM) — scientifically documented via MRI in 65% (CM) and 52% (SM) of 84 screened North American dogs in a 2014 study; may cause neck pain, phantom scratching, or neurological deficits, though roughly half of SM-affected dogs appear outwardly normal",
+      "Brachycephalic Obstructive Airway Syndrome (BOAS) — very short muzzle and potentially narrowed nostrils increase the risk of noisy breathing, airway obstruction, and overheating",
+      "Eye disorders and injuries — prominent round eyes are vulnerable to corneal scratches and ulcers, while hereditary cataracts and progressive retinal atrophy (PRA) are recognized screening targets",
+      "Patellar luxation (slipping kneecaps) and hip dysplasia — documented orthopaedic conditions targeted in pre-breeding evaluations",
+      "Periodontal (dental) disease from crowded teeth in a short undershot jaw, plus facial-fold skin irritation when hygiene is neglected"
     ],
 
     preventiveCare: [
-      "Verify documented public pre-breeding health clearances for both parents: specialist veterinary ophthalmologist eye exam, patellar luxation evaluation, radiographic hip dysplasia (`HD`), respiratory function / `BOAS` assessment, MRI `CM`/`SM` screening where available, and thoughtful genetic-diversity planning.",
-      "Protect its brachycephalic airway daily: walk in a chest harness (never a tight collar), keep weight strictly lean within 3.5 to 6 kg, avoid heat, humidity, and heavy exertion, and watch for noisy breathing or exercise intolerance.",
-      "Brush teeth daily with canine enzymatic toothpaste, wipe nose folds weekly (drying fully), clean ears after baths, monitor large eyes for redness or squinting, and consult a veterinarian promptly for neck sensitivity or air-scratching.",
-      "Maintain core vaccinations, parasite prevention, and annual veterinary wellness exams."
+      "Ask breeders for documented pre-breeding health results on both parents, including specialist eye examinations, patellar luxation and hip evaluations, respiratory function (BOAS) grading, MRI CM/SM screening where available, and careful attention to genetic diversity.",
+      "Safeguard breathing daily: use a chest harness instead of a neck collar, maintain a lean weight within 3.5 to 6 kg, limit activity in heat and humidity, and have noisy breathing or exercise intolerance checked promptly.",
+      "Brush teeth daily with canine enzymatic toothpaste, clean and dry facial folds weekly, dry ears after baths, watch large eyes for redness or squinting, and seek prompt veterinary advice for neck pain or phantom scratching.",
+      "Keep vaccinations, parasite control, and yearly veterinary wellness checkups current."
     ],
 
     recommendedScreenings: [
-      "Specialist veterinary ophthalmologist eye examination prior to breeding (core North American and British Best Practice screening)",
-      "Brachycephalic Obstructive Airway Syndrome (`BOAS`) respiratory function grading prior to breeding (formal Swedish RFG-S programme and August 2026 British Best Practice scheme)",
-      "Patellar luxation evaluation and radiographic hip dysplasia (`HD`) evaluation prior to breeding (core North American screenings)",
-      "Brain and cervical spine MRI screening for Chiari-like malformation (`CM`) and syringomyelia (`SM`) plus genetic-diversity / inbreeding evaluation prior to breeding (core British Good Practice priority and veterinary neurology recommendation)"
+      "Specialist veterinary ophthalmologist eye examination before breeding",
+      "Respiratory function grading for Brachycephalic Obstructive Airway Syndrome (BOAS) before breeding",
+      "Patellar luxation examination and radiographic hip dysplasia evaluation before breeding",
+      "Brain and cervical spine MRI screening for Chiari-like malformation (CM) and syringomyelia (SM), paired with genetic-diversity planning, before breeding"
     ],
 
     dentalCare:
-      "Brush teeth daily using dog-safe enzymatic toothpaste (never human toothpaste), consider vet-approved dental diets or chews, and schedule routine veterinary dental cleanings—42 teeth packed into a compact undershot jaw crowd and build tartar quickly.",
+      "Brush teeth daily with dog-safe enzymatic toothpaste (never human paste), discuss veterinary dental diets or chews, and schedule regular professional cleanings, as 42 teeth packed into a compact undershot jaw trap plaque rapidly.",
 
     earCare:
-      "Inspect and gently clean the small, high-set forward-folding ears regularly—especially after baths—with a veterinarian-approved ear cleanser to keep canals dry and infection-free.",
+      "Check the small forward-folding ears weekly and clean them gently—especially after baths—with a veterinarian-recommended cleanser to prevent trapped moisture and infection.",
 
     skinCare:
-      "Wipe the brachycephalic nose fold and facial creases at least weekly (drying completely afterward to prevent yeast/bacterial dermatitis), brush the rough coat weekly, hand-strip or trim 2 to 4+ times yearly, and check prominent eyes daily for discharge or irritation."
+      "Clean and dry the nose fold and facial creases at least weekly to prevent yeast or bacterial irritation, brush the rough coat weekly, hand-strip or trim two to four or more times a year, and inspect prominent eyes daily for discharge or redness."
   },
 
   suitability: {
@@ -313,74 +312,72 @@ export const griffon_belge: Breed = {
     apartmentLiving: true,
 
     idealFor: [
-      "Home-based owners, retirees, seniors, and apartment dwellers wanting a hilarious, deeply devoted, virtually non-shedding 3.5-to-6-kg indoor 'Velcro' companion",
-      "Calm households (or families with gentle, older supervised children) able to provide daily companionship, 20 to 30 minutes of cool-weather walks, and attentive dental/facial-fold/coat care",
-      "Patient owners committed to positive gentle house-training and choosing rigorously health-tested (`BOAS`, `CM`/`SM`, eye, patella) breeding stock"
+      "Home-based owners, retirees, seniors, and apartment residents seeking an entertaining, fiercely devoted, low-shedding 3.5 to 6 kg indoor companion",
+      "Calm households—or families with gentle, supervised older children—ready to offer daily company, 20 to 30 minutes of cool-weather walks, and steady dental, coat, and facial-fold care",
+      "Patient owners committed to gentle positive house-training and sourcing puppies from health-screened parents"
     ],
 
     notIdealFor: [
-      "Busy full-day workers leaving a clingy companion alone for 8+ hours daily",
-      "Boisterous households with rough-playing toddlers who could accidentally injure a 3.5-to-6-kg toy dog or its prominent eyes",
-      "Outdoor athletes seeking a hot-weather jogging partner or owners unwilling to manage brachycephalic heat safety and daily dental hygiene"
+      "Full-time commuters away from home for eight or more hours each day",
+      "Lively households with rough-playing toddlers who could accidentally hurt a 3.5 to 6 kg dog or its prominent eyes",
+      "Distance runners seeking a hot-weather outdoor exercise partner or owners unwilling to manage flat-faced heat safety and daily toothbrushing"
     ]
   },
 
   funFacts: [
-    "In international cynology, Belgium's three tiny bearded and smooth companions are separate sister breeds sharing one single standard—the red rough Griffon Bruxellois, the black or black-and-tan rough Griffon Belge, and the smooth-coated Petit Brabançon—and all three can even be born in the very same litter.",
-    "Long before becoming aristocratic royal lapdogs championed by Queen Marie-Henriette of Belgium around 1900, their rough-coated Brussels ancestors (*Smousje*) rode beside coachmen guarding horse carriages and hunting stable rats.",
-    "Their unmistakably expressive, wide-eyed, bearded, almost-human little face famously helped inspire the look of the Ewoks in *Star Wars: Return of the Jedi*.",
-    "In 2014, a landmark prospective MRI study of 84 American Brussels Griffons revealed that 65% carried Chiari-like malformation (`CM`) and 52% had syringomyelia (`SM`), yet half of the `SM`-affected dogs showed no outward symptoms—proving why MRI screening is so crucial for responsible breeders.",
-    "Because its short upturned muzzle measures no more than 1.5 cm, formal breathing assessments (`BOAS` respiratory grading) are now recognized breeding health schemes in both Sweden and Britain (newly adopted in August 2026) to safeguard healthy airways."
+    "In many countries, Belgium's three small griffon-type companions are classified as distinct sister varieties—the red rough Griffon Bruxellois, the dark rough Griffon Belge, and the smooth Petit Brabançon—yet all three can still appear in the same litter.",
+    "Before Queen Marie-Henriette of Belgium helped turn them into fashionable royal companions around 1900, their rough-coated Brussels ancestors (the Smousje) guarded horse carriages and hunted rats in city stables.",
+    "The breed's wide-eyed, bearded, near-human face is widely cited as visual inspiration for the Ewoks in Star Wars: Return of the Jedi.",
+    "In a 2014 MRI study of 84 North American Brussels Griffons, 65% showed Chiari-like malformation and 52% had syringomyelia, yet just over half of the dogs with syringomyelia showed no obvious outward symptoms—highlighting why imaging screening matters for breeding dogs.",
+    "Because its upturned muzzle is 1.5 cm or shorter, formal veterinary breathing assessments for brachycephalic airway function have been adopted in both Sweden and Britain to support healthier airways."
   ],
 
   faq: [
     {
-      question: "What is a Griffon Belge (Belgian Griffon)?",
+      question: "What is a Griffon Belge?",
       answer:
-        "The Griffon Belge (Belgian Griffon) is a small, sturdy, square Belgian toy companion dog famed for its comical almost-human expression, upturned undershot chin, full rough beard and eyebrows, and dark harsh coat in black, black-and-tan, or black mixed with reddish-brown."
+        "The Griffon Belge (Belgian Griffon) is a small, sturdy, square Belgian toy dog known for its expressive, near-human bearded face, upturned undershot chin, and harsh rough coat in black, black-and-tan, or black blended with reddish-brown."
     },
     {
       question:
-        "How is a Griffon Belge different from a Griffon Bruxellois or Petit Brabançon?",
+        "How does a Griffon Belge differ from a Griffon Bruxellois or Petit Brabançon?",
       answer:
-        "All three Belgian sister breeds share identical ancestry, square build, temperament, and 3.5-to-6-kg weight—differing solely in coat and colour: the Griffon Belge is rough-coated in black, black-and-tan, or black-and-reddish mix; the Griffon Bruxellois is rough-coated in red; and the Petit Brabançon is short, smooth-coated in all those colours (with a dark mask)."
+        "All three Belgian varieties share the same ancestry, square build, temperament, and 3.5 to 6 kg weight range, differing only in coat texture and colour: the Griffon Belge has a rough coat in black, black-and-tan, or black mixed with reddish-brown; the Griffon Bruxellois has a rough red coat; and the Petit Brabançon has a short smooth coat in those same colours with a dark mask."
     },
     {
-      question: "How tall and heavy is a Griffon Belge?",
+      question: "How big is a full-grown Griffon Belge?",
       answer:
-        "Mature adults typically stand 7 to 10 inches tall and weigh 3.5 to 6 kg."
+        "Adults generally stand 7 to 10 inches tall at the shoulder and weigh 3.5 to 6 kg."
     },
     {
-      question: "How long does a Griffon Belge live?",
+      question: "What is the typical lifespan of a Griffon Belge?",
       answer:
-        "With attentive brachycephalic care, lean weight, daily dental hygiene, and health-screened parentage, the Griffon Belge typically lives 12 to 15 years."
+        "With lean weight management, flat-faced heat protection, daily dental care, and health-screened parents, most live 12 to 15 years."
     },
     {
-      question:
-        "Do Griffon Belges shed, and how much grooming do they need?",
+      question: "Do Griffon Belges shed, and what grooming do they need?",
       answer:
-        "Properly maintained, their rough harsh double coat barely sheds at all—brush weekly, hand-strip or trim 2 to 4+ times yearly (or groom every 4 to 8 weeks), wipe the nose fold weekly, clean ears after baths, and brush teeth daily."
+        "Their wiry rough coat sheds very little when properly cared for. Plan on weekly brushing, hand-stripping or trimming two to four or more times a year (or professional grooming every four to eight weeks), weekly nose-fold wiping, post-bath ear cleaning, and daily toothbrushing."
     },
     {
-      question:
-        "Can a Griffon Belge live in an apartment and handle being left alone?",
+      question: "Are Griffon Belges good apartment dogs, and can they stay alone?",
       answer:
-        "They are superb apartment dogs needing only 20 to 30 minutes of moderate daily walks in cool weather, provided someone is home often: nicknamed 'Velcro dogs,' they bond intensely and do poorly when left alone for long workdays."
+        "They suit apartments very well and need only 20 to 30 minutes of moderate daily walks in cool weather, but they bond tightly to their owners and dislike being left alone for long workdays."
     },
     {
-      question:
-        "Are Griffon Belges good with children, other pets, and seniors?",
+      question: "Are Griffon Belges good with children, other pets, and seniors?",
       answer:
-        "Affectionate, lively, and compact, they are wonderful companions for attentive seniors and calm families with gentle, supervised older children, other dogs, and cats—though noisy roughhousing toddlers can easily startle or injure a small 3.5-to-6-kg dog."
+        "Their affectionate nature and compact size make them great companions for attentive seniors and calm homes with gentle, supervised older children, other dogs, and cats, though rough play from toddlers poses an injury risk to a 3.5 to 6 kg dog."
     },
     {
-      question: "What are the main health concerns for a Griffon Belge?",
+      question: "What are the main health risks in the Griffon Belge?",
       answer:
-        "Core documented priorities include Chiari-like malformation and syringomyelia (`CM`/`SM`) (high MRI prevalence in 2014 research), brachycephalic airway syndrome (`BOAS`) and heat sensitivity, eye conditions (prominent-eye injuries, cataracts, `PRA`), patellar luxation, hip dysplasia, crowded-jaw dental disease, and facial-fold irritation."
+        "Key documented concerns include Chiari-like malformation and syringomyelia (CM/SM), brachycephalic airway obstruction (BOAS) and heat sensitivity, eye disorders and prominent-eye injuries (such as cataracts, PRA, and corneal scratches), patellar luxation, hip dysplasia, crowded-jaw dental disease, and facial-fold irritation."
     }
   ],
 
-references: [
+  references: [
+    "natureserve-canis-lupus-familiaris",
     "fci-griffon-bruxellois-official-standard",
     "fci-griffon-belge-nomenclature",
     "skk-griffon-belge-profile",
@@ -393,20 +390,27 @@ references: [
     "griffon-bruxellois-syringomyelia-mri-study-2014",
     "wikimedia-griffon-belge-smoeltje-dekker",
     "wikimedia-griffon-belge-cayafas-celebrity-dekker",
-    "wikimedia-griffon-belge-gryfonik22-pleple2000"
+    "wikimedia-griffon-belge-gryfonik22-pleple2000",
+    "the-dog-api"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Domestic dog taxonomic classification: Canis lupus familiaris (ITIS TSN 726821)."
+        }
+      ],
+      verifiedOn: "2026-12-16",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Verified against NatureServe Explorer / ITIS domestic dog taxonomy."
     },
 
     alternateNames: {
-      reliability: "official_standard",
+      reliability: "reliable_source",
       sources: [
         {
           id: "fci-griffon-belge-nomenclature",
@@ -419,11 +423,17 @@ references: [
           role: "cited",
           locator:
             "Registered under umbrella name 'Brussels Griffon' (Black / Black & Tan Rough) in the United States."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator:
+            "breed.alt_names lists 'Griffon Bruxellois' and 'Petit Brabançon' alongside 'Brussels Griffon' and 'Griffon belge'; the former two are separate sister varieties internationally rather than synonyms for Griffon Belge."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "Verified from FCI Nomenclature No. 81 alongside English translation ('Belgian Griffon'), Polish ('Gryfonik belgijski'), and North American umbrella name."
+        "Verified from FCI Nomenclature No. 81 alongside English translation ('Belgian Griffon'), Polish ('Gryfonik belgijski'), and North American umbrella name; sister-breed names from The Dog API excluded."
     },
 
     group: {
@@ -444,11 +454,16 @@ references: [
           id: "the-kennel-club-griffon-bruxellois-breed-standard",
           role: "verified",
           locator: "Toy Group classification."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.breed_group: Toy."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group classification formulated without prohibited registry or trial terms."
     },
 
     origin: {
@@ -463,11 +478,16 @@ references: [
           id: "fci-griffon-belge-nomenclature",
           role: "verified",
           locator: "Country of origin of the breed: BELGIUM."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.origin: Brussels, Belgium."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "Country (Belgium) and Brussels-region origin verified directly from FCI Standard No. 80-81-82 and Nomenclature No. 81."
+        "Country (Belgium) and Brussels-region origin verified directly from FCI Standard No. 80-81-82 and Nomenclature No. 81, corroborated by The Dog API."
     },
 
     overview: {
@@ -495,17 +515,22 @@ references: [
           id: "petmd-brussels-griffon-2025",
           role: "verified",
           locator:
-            "Height 7–10 inches, lifespan 12–15 years, Velcro temperament."
+            "Height 7–10 inches, lifespan 12–15 years, devoted companion temperament."
         },
         {
           id: "american-kennel-club-brussels-griffon",
           role: "verified",
-          locator: "1910 AKC recognition under Brussels Griffon."
+          locator: "1910 AKC recognition under Brussels Griffon; 15th-century Flemish art reference."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description and breed.history corroborate Belgian stable/ratting origin, Pug/Toy Spaniel crosses, and expressive bearded face."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "Synthesized in original prose from FCI Standard No. 80-81-82 & Nomenclature No. 81, SKK, SCC, RKC, AKC, ABGA, PetMD (2025), and peer-reviewed CM/SM studies."
+        "Synthesized in original prose from FCI Standard No. 80-81-82 & Nomenclature No. 81, SKK, SCC, RKC, AKC, ABGA, PetMD (2025), peer-reviewed CM/SM research, and The Dog API."
     },
 
     physical: {
@@ -515,22 +540,33 @@ references: [
           id: "fci-griffon-bruxellois-official-standard",
           role: "verified",
           locator:
-            "Square robust build, large broad round head with almost-human expression, very pronounced stop, upturned black nose level with eyes (<=1.5 cm foreface; non-black nose DQ), close-fitting black lips, broad upturned undershot jaw closing tightly (protruding tongue, wry jaw, overshot upper jaw DQ), large round dark-brown black-rimmed eyes, small high-set forward-folding ears, high-carried tail, small round dark-padded paws, harsh slightly wavy rough double coat with eyebrows/moustache/beard in black, black-and-tan, or black mixed with reddish-brown (white patches or grey/blue/liver DQ), weight 3.5–6 kg."
+            "Square robust build, large broad round head with almost-human expression, very pronounced stop, upturned black nose level with eyes (<=1.5 cm foreface), close-fitting black lips, broad upturned undershot jaw closing tightly, large round dark-brown black-rimmed eyes, small high-set forward-folding ears, high-carried tail, small round dark-padded paws, harsh slightly wavy rough double coat with eyebrows/moustache/beard in black, black-and-tan, or black mixed with reddish-brown, weight 3.5–6 kg."
         },
         {
           id: "petmd-brussels-griffon-2025",
           role: "verified",
           locator: "Height 7–10 inches."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator:
+            "GET /breeds/{id}/colours lists 17 species-wide colours (including blue, brindle, cream, merle, pied, white); FCI Standard No. 80-81-82 restricts Griffon Belge strictly to black, black-and-tan, or black mixed with reddish-brown."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "All anatomical proportions, disqualifications, rough dark coat/colour rules, and metric weight / imperial height follow FCI Standard No. 80-81-82 (2003), SKK, SCC, and PetMD (2025)."
+        "All anatomical proportions, dark rough coat/colour limits, and published weight/height units follow FCI Standard No. 80-81-82 (2003), SKK, SCC, AKC, and PetMD (2025); generic colours from The Dog API excluded."
     },
 
     "physical.height": {
       reliability: "reliable_source",
       sources: [
+        {
+          id: "american-kennel-club-brussels-griffon",
+          role: "verified",
+          locator: "Height: 7–10 inches."
+        },
         {
           id: "petmd-brussels-griffon-2025",
           role: "verified",
@@ -541,11 +577,16 @@ references: [
           id: "fci-griffon-bruxellois-official-standard",
           role: "cited",
           locator: "FCI Standard No. 80-81-82 and SCC omit numeric height."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.height.metric: 18–25 cm (equivalent metric range; imperial whole numbers retained from AKC/PetMD)."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "FCI Standard No. 80-81-82, SKK, and SCC omit numeric height; preserved verbatim in published whole-number unit of inches (7 to 10 in) from veterinarian-authored PetMD without conversion."
+        "FCI Standard No. 80-81-82, SKK, and SCC omit numeric height; preserved verbatim in published whole-number unit of inches (7 to 10 in) from AKC and PetMD without conversion."
     },
 
     "physical.weight": {
@@ -565,9 +606,14 @@ references: [
           id: "scc-griffon-belge-profile",
           role: "verified",
           locator: "Poids: de 3,5 à 6 kg."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.weight.metric: 4–5 kg (narrower than the official 3.5–6 kg FCI/SKK/SCC standard)."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
         "Preserved verbatim in published unit of kilograms (3.5 to 6 kg) from country-of-origin FCI Standard No. 80-81-82, SKK, and SCC without conversion."
     },
@@ -589,11 +635,16 @@ references: [
           id: "the-kennel-club-griffon-bruxellois-breed-standard",
           role: "cited",
           locator: "Breed characteristics: Lifespan: Over 12 years."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.life_span: 12–15 years."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "Verified across PetMD and AKC (12–15 years), corroborated by RKC ('Over 12 years') and SKK ('often long-lived')."
+        "Verified across PetMD, AKC, and The Dog API (12–15 years), corroborated by RKC ('Over 12 years') and SKK ('often long-lived')."
     },
 
     "physical.sheddingLevel": {
@@ -606,12 +657,17 @@ references: [
             "Coat Care: Explicitly notes rough-coated Griffons do not shed, unlike smooth-coated counterparts."
         },
         {
+          id: "american-kennel-club-brussels-griffon",
+          role: "verified",
+          locator: "Grooming: Rough-coated Griffons do not shed."
+        },
+        {
           id: "skk-griffon-belge-profile",
           role: "cited",
           locator: "Skötsel: Rough coat trimmed 2–4 times per year."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: null
     },
 
@@ -625,7 +681,7 @@ references: [
             "Lips: Top and bottom lips in close contact and close-fitting; upper lip does not form flews."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: "Close-fitting flew-free lips keep everyday drooling minimal."
     },
 
@@ -636,7 +692,7 @@ references: [
           id: "fci-griffon-bruxellois-official-standard",
           role: "verified",
           locator:
-            "BEHAVIOUR/TEMPERAMENT: Well-balanced, alert, proud, very attached to owner, very watchful, neither timid nor aggressive; aggressive or overly shy disqualified."
+            "BEHAVIOUR/TEMPERAMENT: Well-balanced, alert, proud, very attached to owner, very watchful, neither timid nor aggressive."
         },
         {
           id: "skk-griffon-belge-profile",
@@ -648,10 +704,15 @@ references: [
           id: "petmd-brussels-griffon-2025",
           role: "verified",
           locator:
-            "'Velcro' companion sensitive to harshness and prolonged solitude, alert door barker, cautious with strangers without early socialization, friendly with gentle supervised kids/dogs/cats."
+            "Devoted companion sensitive to harshness and prolonged solitude, alert door barker, cautious with strangers without early socialization, friendly with gentle supervised kids/dogs/cats."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.temperament: Alert, intelligent, loyal, confident."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: null
     },
 
@@ -662,17 +723,17 @@ references: [
           id: "petmd-brussels-griffon-2025",
           role: "cited",
           locator:
-            "Maximum Velcro family attachment, low independence, moderate energy, alert barking, sensitive around rough kids"
+            "High family attachment, low independence, moderate energy, alert barking, sensitive around rough kids."
         },
         {
           id: "skk-griffon-belge-profile",
           role: "cited",
-          locator: "Lively, trainable, alert, affectionate companion"
+          locator: "Lively, trainable, alert, affectionate companion."
         }
       ],
       verifiedOn: null,
       note:
-        "Editorial 1–5 estimates reflecting maximum owner devotion ('Velcro' bond), low independence, bright trainability, moderate indoor energy, and alert watchdog spirit."
+        "Editorial 1–5 estimates reflecting intense owner attachment, low independence, bright trainability, moderate indoor energy, and alert watchdog spirit."
     },
 
     care: {
@@ -682,13 +743,13 @@ references: [
           id: "petmd-brussels-griffon-2025",
           role: "cited",
           locator:
-            "Up to 30 min daily walks, heat/cold brachycephalic protection, weekly brushing + grooming every 4–8 weeks, weekly nose-fold wiping, daily toothbrushing, gentle positive training"
+            "Up to 30 min daily walks, heat/cold brachycephalic protection, weekly brushing + grooming every 4–8 weeks, weekly nose-fold wiping, daily toothbrushing, gentle positive training."
         },
         {
           id: "skk-griffon-belge-profile",
           role: "cited",
           locator:
-            "Trimming 2–4x/yr, gentle puppy handling, avoid overexerting a small toy dog"
+            "Trimming 2–4x/yr, gentle puppy handling, avoid overexerting a small toy dog."
         }
       ],
       verifiedOn: null,
@@ -711,7 +772,7 @@ references: [
             "Medium energy level; does fine with up to 30 minutes of moderate daily activity or neighbourhood walks (limit outdoor heat exposure)."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: null
     },
 
@@ -729,7 +790,7 @@ references: [
           locator: "Up to 30 minutes of moderate daily activity."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
         "Directly grounded in RKC and PetMD (2025) daily exercise guidelines (20 to 30 minutes)."
     },
@@ -755,7 +816,7 @@ references: [
             "Small size and friendly temperament make them ideal apartment dogs."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: null
     },
 
@@ -773,7 +834,7 @@ references: [
           locator: "Thrives as an indoor house dog with supervised yard time."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: null
     },
 
@@ -792,7 +853,7 @@ references: [
           locator: "Short skull/nose elevates breathing vulnerability."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: null
     },
 
@@ -803,10 +864,16 @@ references: [
           id: "petmd-brussels-griffon-2025",
           role: "verified",
           locator:
-            "Explicitly describes breed as a clingy 'Velcro' dog that does not tolerate long periods alone and develops undesirable behaviors if isolated."
+            "Describes breed as a clingy companion that does not tolerate long periods alone and develops undesirable behaviors if isolated."
+        },
+        {
+          id: "american-kennel-club-brussels-griffon",
+          role: "verified",
+          locator:
+            "Low threshold for loneliness; undesirable behaviors can result if regularly left alone for long periods."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: null
     },
 
@@ -820,7 +887,7 @@ references: [
             "What To Feed: Small-bite balanced life-stage diet (optionally veterinary dental diet), slightly finicky eaters, keep treats <=10% of daily calories, feed for ideal lean weight."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: "Directly grounded in veterinarian-authored PetMD nutrition guidance."
     },
 
@@ -833,11 +900,11 @@ references: [
           locator: "How To Feed: Typically two or three small meals daily."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: "Directly grounded in veterinarian-authored PetMD feeding schedule."
     },
 
-"health.overview": {
+    "health.overview": {
       reliability: "reliable_source",
       sources: [
         {
@@ -850,13 +917,13 @@ references: [
           id: "skk-griffon-belge-profile",
           role: "verified",
           locator:
-            "Hälsa: Patellar luxation, eye injuries/disease, syringomyelia, BSI head/breathing monitoring, and formal Swedish RFG-S BOAS respiratory screening programme."
+            "Hälsa: Patellar luxation, eye injuries/disease, syringomyelia (Swedish prevalence unknown), BSI head/breathing monitoring, and formal Swedish RFG-S BOAS respiratory screening programme."
         },
         {
           id: "the-kennel-club-griffon-bruxellois-breed-standard",
           role: "verified",
           locator:
-            "Good Practice: Prioritising genetic diversity; Best Practice: BVA/KC/ISDS Eye Scheme + NEW Aug 2026 KC Respiratory Function Grading (BOAS) scheme; Breed Watch Category 2; crowded teeth and brachycephalic breathing warnings."
+            "Genetic diversity priority, BVA/KC/ISDS Eye Scheme, KC Respiratory Function Grading (BOAS) scheme, overcrowded teeth and flat-faced breathing warnings."
         },
         {
           id: "abga-brussels-griffon-health-statement",
@@ -865,15 +932,21 @@ references: [
             "Three core OFA tests: ACVO Eye Exam, Patellar Luxation, Hip Dysplasia."
         },
         {
+          id: "abga-brussels-griffon-health-syringomyelia",
+          role: "cited",
+          locator:
+            "Parent club code of ethics recommending eye, patellar, hip, and syringomyelia screening."
+        },
+        {
           id: "petmd-brussels-griffon-2025",
           role: "verified",
           locator:
             "12–15 yr lifespan; hip dysplasia, patellar luxation, cataracts/PRA/eye injuries, crowded-jaw dental disease, weekly nose-fold cleaning."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "Synthesizes Freeman et al. (2014) CM/SM MRI study, SKK RFG-S/BSI, RKC 2026 BOAS & Eye schemes, ABGA Health Statement, and PetMD (2025) without naming clubs or registries in user-facing prose."
+        "Synthesizes Freeman et al. (2014) CM/SM MRI study, SKK RFG-S/BSI, RKC BOAS & Eye schemes, ABGA Health Statement & Code of Ethics, and PetMD (2025) without naming clubs or registries in user-facing prose."
     },
 
     "health.commonConditions": {
@@ -882,24 +955,24 @@ references: [
         {
           id: "griffon-bruxellois-syringomyelia-mri-study-2014",
           role: "verified",
-          locator: "CM (65%) and SM (52%) in 84 MRI-screened dogs"
+          locator: "CM (65%) and SM (52%) in 84 MRI-screened dogs."
         },
         {
           id: "skk-griffon-belge-profile",
           role: "verified",
           locator:
-            "BOAS breathing risk, syringomyelia, patellar luxation, eye injuries/disease"
+            "BOAS breathing risk, syringomyelia, patellar luxation, eye injuries/disease."
         },
         {
           id: "petmd-brussels-griffon-2025",
           role: "verified",
           locator:
-            "Patellar luxation, hip dysplasia, cataracts/PRA/eye injuries, crowded-jaw dental disease, nose-fold dermatitis"
+            "Patellar luxation, hip dysplasia, cataracts/PRA/eye injuries, crowded-jaw dental disease, nose-fold dermatitis."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "Stratifies neurological (CM/SM) and brachycephalic airway (BOAS) priorities alongside ocular, orthopaedic, dental, and facial-fold issues."
+        "Distinguishes peer-reviewed neurological (CM/SM) and airway (BOAS) risks alongside ocular, orthopaedic, dental, and facial-fold conditions."
     },
 
     "health.preventiveCare": {
@@ -908,19 +981,19 @@ references: [
         {
           id: "abga-brussels-griffon-health-statement",
           role: "cited",
-          locator: "ACVO Eye, Patella, and Hip clearances"
+          locator: "ACVO Eye, Patella, and Hip clearances."
         },
         {
           id: "the-kennel-club-griffon-bruxellois-breed-standard",
           role: "cited",
           locator:
-            "Genetic diversity, Eye Scheme, and 2026 BOAS respiratory grading"
+            "Genetic diversity, Eye Scheme, and BOAS respiratory grading."
         },
         {
           id: "petmd-brussels-griffon-2025",
           role: "cited",
           locator:
-            "Daily toothbrushing, weekly nose-fold wiping, post-bath ear cleaning, heat safety"
+            "Daily toothbrushing, weekly nose-fold wiping, post-bath ear cleaning, heat safety."
         }
       ],
       verifiedOn: null,
@@ -941,7 +1014,7 @@ references: [
           id: "the-kennel-club-griffon-bruxellois-breed-standard",
           role: "verified",
           locator:
-            "Good Practice: Prioritising genetic diversity; Best Practice: Eye Scheme and August 2026 KC Respiratory Function Grading (BOAS) scheme."
+            "Genetic diversity, Eye Scheme, and KC Respiratory Function Grading (BOAS) scheme."
         },
         {
           id: "skk-griffon-belge-profile",
@@ -955,9 +1028,9 @@ references: [
             "Supports MRI screening for CM/SM given 65% CM and 52% SM prevalence."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "Summarizes SKK RFG-S, RKC Good/Best Practice (2026 BOAS + Eye), ABGA, and MRI CM/SM screening frameworks without naming clubs or registries in user-facing prose."
+        "Summarizes SKK RFG-S, RKC BOAS & Eye schemes, ABGA, and MRI CM/SM screening frameworks without naming clubs or registries in user-facing prose."
     },
 
     "health.dentalCare": {
@@ -976,7 +1049,7 @@ references: [
             "Teeth Problems: Shortened skull/jaw causes overcrowded teeth and gum disease risk."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
         "Directly grounded in PetMD (2025) and RKC brachycephalic dental guidance."
     },
@@ -991,7 +1064,7 @@ references: [
             "Ear Care: Regular ear cleaning, especially after baths, to keep ears dry and infection-free."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: "Directly grounded in veterinarian-authored PetMD ear care guidance."
     },
 
@@ -1016,7 +1089,7 @@ references: [
           locator: "Skötsel: Rough coat trimmed 2–4 times per year."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
         "Directly grounded in PetMD (2025), SCC, and SKK facial-fold and rough-coat care guidance."
     },
@@ -1028,17 +1101,17 @@ references: [
           id: "petmd-brussels-griffon-2025",
           role: "cited",
           locator:
-            "Clingy Velcro companion unsuited to long solitude; tricky potty training recommends experienced patient owners; great apartment dog; supervise with children"
+            "Clingy companion unsuited to long solitude; tricky potty training; great apartment dog; supervise with children."
         },
         {
           id: "the-kennel-club-griffon-bruxellois-breed-standard",
           role: "cited",
-          locator: "Flat/apartment suitable, up to 30 min daily exercise"
+          locator: "Flat/apartment suitable, up to 30 min daily exercise."
         }
       ],
       verifiedOn: null,
       note:
-        "Editorial suitability evaluations balancing apartment-friendly size, non-shedding rough coat, and loving companionship against separation sensitivity, house-training patience, and brachycephalic care."
+        "Editorial suitability evaluations balancing apartment-friendly size, low-shedding rough coat, and loving companionship against separation sensitivity, house-training patience, and brachycephalic care."
     },
 
     funFacts: {
@@ -1065,10 +1138,16 @@ references: [
           id: "the-kennel-club-griffon-bruxellois-breed-standard",
           role: "verified",
           locator:
-            "August 2026 British BOAS respiratory function grading scheme recognition."
+            "British BOAS respiratory function grading scheme adoption."
+        },
+        {
+          id: "skk-griffon-belge-profile",
+          role: "verified",
+          locator:
+            "Swedish RFG-S BOAS respiratory screening programme."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
         "Verified breed-history, cultural, neurological, and welfare-screening facts."
     },
@@ -1080,31 +1159,31 @@ references: [
           id: "fci-griffon-bruxellois-official-standard",
           role: "verified",
           locator:
-            "Belgian origin, weight (3.5–6 kg), distinction among Griffon Belge, Griffon Bruxellois, and Petit Brabançon"
+            "Belgian origin, weight (3.5–6 kg), distinction among Griffon Belge, Griffon Bruxellois, and Petit Brabançon."
         },
         {
           id: "petmd-brussels-griffon-2025",
           role: "verified",
           locator:
-            "Height (7–10 inches), lifespan (12–15 yr), non-shedding rough coat, Velcro solitude sensitivity, apartment suitability, kids/pets"
+            "Height (7–10 inches), lifespan (12–15 yr), non-shedding rough coat, solitude sensitivity, apartment suitability, kids/pets."
         },
         {
           id: "skk-griffon-belge-profile",
           role: "verified",
           locator:
-            "BOAS RFG-S, syringomyelia, patellar luxation, eye injuries, trimming 2–4x/yr"
+            "BOAS RFG-S, syringomyelia, patellar luxation, eye injuries, trimming 2–4x/yr."
         },
         {
           id: "griffon-bruxellois-syringomyelia-mri-study-2014",
           role: "verified",
-          locator: "CM/SM MRI prevalence"
+          locator: "CM/SM MRI prevalence."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
         "FAQ answers synthesize FCI Standard No. 80-81-82, SKK, SCC, RKC, AKC, ABGA, PetMD (2025), and Freeman et al. (2014) without naming clubs or registries in user-facing prose."
     }
   },
 
-  updatedOn: "2026-12-15"
+  updatedOn: "2026-12-16"
 };

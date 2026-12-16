@@ -36624,495 +36624,544 @@ export const sources = defineSources({
     accessedOn: "2026-12-16",
     note: "Close-up of a hairless Xoloitzcuintle by Alfredo&Sara Aguirre (1200x796, CC BY-SA 2.0)."
   },
-  "akc-black-and-tan-coonhound-official-standard": {
+"akc-black-and-tan-coonhound-official-standard": {
     id: "akc-black-and-tan-coonhound-official-standard",
-    name: "American Kennel Club - Official Standard for the Black and Tan Coonhound",
+    name: "Official Standard for the Black and Tan Coonhound",
+    publisher: "American Kennel Club (AKC)",
     url: "https://images.akc.org/pdf/breeds/standards/BlackandTanCoonhound.pdf",
     type: "official_breed_standard",
+    commercialUse: "reference_only",
     publishedOn: "1991-01-30",
-    accessedOn: "2026-12-15",
-    note: "Official USA parent-country AKC Hound Group breed standard (approved December 11, 1990; effective January 30, 1991). Covers working trail-and-tree hound purpose (raccoon, deer, bear, mountain lion, big game), power/agility/alertness, equal-or-slightly-longer body proportion, even outgoing friendly pack temperament (reserved acceptable, never shy/vicious), cleanly modelled fold-free head (9–10 inches males, 8–9 inches females), parallel skull/muzzle planes, black nose, well-developed hound flews, scissor bite, hazel to dark-brown almost-round eyes, low-set majestic hanging ears extending well beyond nose tip, dewlap-free muscular neck, level back, deep elbow-level chest with round well-sprung ribs, strong free tail carried near right angle in action, compact arched thick-padded feet, short dense coat, coal-black colour with rich tan markings above eyes/muzzle/chest/legs/breeching and black toe penciling (solid white patch >1 inch in any direction disqualifying; honourable hunting scars not faulted), and shoulder height (males 25–27 inches, females 23–25 inches; oversized not penalized if sound).",
-    publisher: "American Kennel Club"
+    accessedOn: "2026-12-16",
+    note: "Official USA parent-country AKC breed standard (effective January 30, 1991) covering height (25–27 in males, 23–25 in females), head length (9–10 / 8–9 in), nose-clearing ears, black-and-tan coat with >1 in solid white disqualification, and honourable hunting scars."
   },
-  "fci-black-and-tan-coonhound-official-standard": {
+"fci-black-and-tan-coonhound-official-standard": {
     id: "fci-black-and-tan-coonhound-official-standard",
-    name: "FCI - Black and Tan Coonhound Official Breed Standard No. 300",
+    name: "FCI-Standard N° 300 — Black and Tan Coonhound",
+    publisher: "Fédération Cynologique Internationale (FCI)",
     url: "https://www.fci.be/Nomenclature/Standards/300g06-en.pdf",
     type: "official_breed_standard",
-    publishedOn: "2002-10-04",
-    accessedOn: "2026-12-15",
-    note: "Official English FCI Standard No. 300 (origin USA; valid official standard dated 1991-01-30, published 2002-10-04) adopting the American Black and Tan Coonhound standard verbatim under Group 6 Section 1 Large-sized Scent Hounds without working trial.",
-    publisher: "Fédération Cynologique Internationale"
+    commercialUse: "reference_only",
+    publishedOn: "1991-01-30",
+    accessedOn: "2026-12-16",
+    note: "Official FCI breed standard No. 300 (USA, Group 6 Scent hounds and related breeds, Section 1 Large-sized hounds, without working trial; English edition dated 2002-10-04)."
   },
-  "fci-black-and-tan-coonhound-nomenclature": {
+"fci-black-and-tan-coonhound-nomenclature": {
     id: "fci-black-and-tan-coonhound-nomenclature",
-    name: "FCI - Black and Tan Coonhound Breed Nomenclature (No. 300)",
+    name: "FCI Breeds Nomenclature — BLACK AND TAN COONHOUND (300)",
+    publisher: "Fédération Cynologique Internationale (FCI)",
     url: "https://www.fci.be/en/nomenclature/BLACK-AND-TAN-COONHOUND-300.html",
-    type: "official_breed_standard",
+    type: "breed_registry",
+    commercialUse: "reference_only",
     publishedOn: "2002-10-04",
-    accessedOn: "2026-12-15",
-    note: "Official FCI breed nomenclature record confirming United States of America as country of origin, Group 6 Section 1 Large-sized Scent Hounds without working trial, definitive acceptance date (1945-07-10), official authentic English language, valid official standard date (1991-01-30), English/French/German publication date (2002-10-04), and multilingual names (Black and Tan Coonhound, Chien Noir & Feu pour la Chasse au Raton Laveur, Schwarz-Lohfarbener Waschbärenhund, Perro Negro y Fuego para la Caza del Mapache).",
-    publisher: "Fédération Cynologique Internationale"
+    accessedOn: "2026-12-16",
+    note: "Official FCI nomenclature record confirming definitive acceptance on 1945-07-10, country of origin USA, and multilingual names."
   },
-  "akc-black-and-tan-coonhound-breed-profile": {
+"akc-black-and-tan-coonhound-breed-profile": {
     id: "akc-black-and-tan-coonhound-breed-profile",
-    name: "American Kennel Club - Black and Tan Coonhound Dog Breed Information",
+    name: "Black and Tan Coonhound Dog Breed Information",
+    publisher: "American Kennel Club (AKC)",
     url: "https://www.akc.org/dog-breeds/black-and-tan-coonhound/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-15",
-    note: "Official AKC Hound Group breed profile (recognized 1945 as the first AKC-recognized coonhound; #137 of 210 popularity) confirming 25–27 in (male) / 23–25 in (female) height, 65–110 pound weight, 10–12 year life expectancy, Talbot Hound (11th-century England) and Bloodhound/Foxhound heritage, distinctive tan 'pumpkin seeds' above eyes, easygoing fireside companion yet tenacious nocturnal trailer, loud mournful baying if left lonely, weekly brushing, weekly ear checks, regular toothbrushing, and hip/cardiac/ophthalmologist screening.",
-    publisher: "American Kennel Club"
+    accessedOn: "2026-12-16",
+    note: "AKC breed profile confirming 25–27 / 23–25 in height, 65–110 lb weight, 10–12 year life expectancy, 1945 recognition, Talbot/Bloodhound/Foxhound heritage, and Hound Group placement."
   },
-  "abtcc-black-and-tan-coonhound-health-statement": {
+"abtcc-black-and-tan-coonhound-health-statement": {
     id: "abtcc-black-and-tan-coonhound-health-statement",
-    name: "American Black and Tan Coonhound Club (ABTCC) - Official Health Statement",
-    url: "http://cdn.akc.org/Marketplace/Health-Statement/Black-and-Tan-Coonhound.pdf",
+    name: "Black and Tan Coonhound Health Concerns and CHIC Requirements",
+    publisher: "American Black and Tan Coonhound Club (ABTCC)",
+    url: "https://abtcc.org/ABTCCOFA/ofaindex.htm",
     type: "breed_club",
-    publishedOn: "2015-02-27",
-    accessedOn: "2026-12-15",
-    note: "Official ABTCC Health Statement (dated February 27, 2015) confirming overall breed hardiness and listing required OFA/CHIC health screenings (Hip Dysplasia [OFA or PennHIP], board-certified ACVO Ophthalmologist Eye Examination, and OFA Congenital Cardiac Database) plus optional screenings (OFA Elbow Dysplasia and OFA Autoimmune Thyroiditis).",
-    publisher: "American Black and Tan Coonhound Club (via AKC)"
+    commercialUse: "reference_only",
+    publishedOn: "2019-02-11",
+    accessedOn: "2026-12-16",
+    note: "Parent club health testing page detailing required CHIC clearances (hips, ACVO ophthalmologist eye exam, congenital cardiac) and optional elbow dysplasia and autoimmune thyroiditis evaluations."
   },
-  "petmd-black-and-tan-coonhound-2024": {
+"petmd-black-and-tan-coonhound-2024": {
     id: "petmd-black-and-tan-coonhound-2024",
-    name: "PetMD - Black and Tan Coonhound Dog Breed Health and Care (Veterinary-Authored, 2024)",
+    name: "Black and Tan Coonhound Dog Breed Health and Care",
+    publisher: "PetMD",
     url: "https://www.petmd.com/dog/breeds/black-tan-coonhound",
-    type: "veterinary",
+    type: "veterinary_reference",
+    commercialUse: "reference_only",
     publishedOn: "2024-03-15",
-    accessedOn: "2026-12-15",
-    note: "Veterinarian-authored breed health and care guide (Georgina Ushi, DVM; published March 15, 2024) confirming Bloodhound x Black and Tan Virginia Foxhound origin, 10–12 year lifespan, calm mellow indoor nature vs. strong outdoor scenting/chasing drive, unsuitability for small apartments, twice-daily equal adult meals (no single large meal, slow feeder, floor-level bowl—avoid raised bowls—and mealtime exercise rest against GDV/bloat), weekly brushing (moderate shedding, heavier spring/fall), regular floppy-ear cleaning, eye-fold wiping, and key health conditions (hip dysplasia, ear infections, GDV/bloat, hypothyroidism, and ectropion).",
-    publisher: "PetMD"
+    accessedOn: "2026-12-16",
+    note: "Veterinarian-reviewed PetMD care guide covering 10–12 year lifespan, hip dysplasia, GDV/bloat feeding precautions, hypothyroidism, ectropion, ear infections, and weekly grooming."
   },
-  "skk-black-and-tan-coonhound-profile": {
+"skk-black-and-tan-coonhound-profile": {
     id: "skk-black-and-tan-coonhound-profile",
-    name: "Svenska Kennelklubben (SKK) - Black and Tan Coonhound Rasprofil",
+    name: "Black and tan coonhound — Hundraser",
+    publisher: "Svenska Kennelklubben (SKK)",
     url: "https://www.skk.se/hundraser/black-and-tan-coonhound/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-15",
-    note: "Official Swedish Kennel Club (SKK) breed profile confirming USA origin from English, Irish, and French packhounds, deep loud baying voice, strong tracking/treeing drive unsuitable solely as a sedentary pet, easy-care short dense coat shedding twice yearly, outgoing friendly even temperament, and small population in Sweden.",
-    publisher: "Svenska Kennelklubben"
+    accessedOn: "2026-12-16",
+    note: "Swedish Kennel Club profile confirming USA origin, packhound ancestry, twice-yearly shedding, strong hunting drive, and loud deep voice."
   },
-  "pmc-pieples-2026-coonhound-f13a1-fxiii": {
+"pmc-pieples-2026-coonhound-f13a1-fxiii": {
     id: "pmc-pieples-2026-coonhound-f13a1-fxiii",
-    name: "Identification of an F13A1 frameshift variant associated with factor XIII deficiency in a Coonhound dog with severe coagulopathy (JVIM 2026)",
+    name: "Identification of an F13A1 frameshift variant associated with factor XIII deficiency in a Coonhound dog with severe coagulopathy",
+    publisher: "Journal of Veterinary Internal Medicine (PMC13200534 / PMID 42184124)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13200534/",
-    type: "scientific",
-    publishedOn: "2026-05-25",
-    accessedOn: "2026-12-15",
-    note: "Peer-reviewed Cornell University study by Pieples, Cook, Tinsman, Brooks, Goggs, and Evans (J Vet Intern Med 2026 May 25;40(3):aalag093, PMID 42184124, PMC13200534) reporting the first genetic characterization of naturally occurring autosomal-recessive Factor XIII (FXIII) deficiency in companion animals: whole-genome sequencing of a 4-month-old male Black and Tan Coonhound with spontaneous hemoperitoneum and persistent post-surgical bleeding identified a homozygous frameshift variant in exon 11 of F13A1 (c.1234_1239delinsTCAA), enabling targeted genetic testing if additional cases occur.",
-    publisher: "Journal of Veterinary Internal Medicine / National Library of Medicine (PMC)"
+    type: "scientific_publication",
+    commercialUse: "reference_only",
+    publishedOn: "2026-05-04",
+    accessedOn: "2026-12-16",
+    note: "Pieples et al. (2026) case report identifying a homozygous exon-11 F13A1 frameshift variant (c.1234_1239delinsTCAA) causing severe Factor XIII bleeding deficiency in a 4-month-old male Black and Tan Coonhound."
   },
-  "pmc-gabor-2025-retinal-dysplasia-acvo": {
+"pmc-gabor-2025-retinal-dysplasia-acvo": {
     id: "pmc-gabor-2025-retinal-dysplasia-acvo",
-    name: "Initial Genome-Wide Case-Control Study for Genetic Background of Retinal Dysplasia in Czechoslovakian Wolfdog (Veterinary Sciences 2025 — citing ACVO 1993–2023 breed data)",
+    name: "Initial Genome-Wide Case–Control Study for Genetic Background of Retinal Dysplasia",
+    publisher: "Veterinary Sciences (PMC11860495)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11860495/",
-    type: "scientific",
+    type: "scientific_publication",
+    commercialUse: "reference_only",
     publishedOn: "2025-02-14",
-    accessedOn: "2026-12-15",
-    note: "Peer-reviewed veterinary ophthalmology genetics paper by Gábor, Candrák, Miluchová, Zubrický, Balická, and Trbolová (Vet Sci 2025 Feb 14;12(2):171, PMID 40005930, PMC11860495) summarizing ACVO Genetics Committee prevalence data (1993–2018 and 2019–2023) for canine retinal dysplasia folds, highlighting Black and Tan Coonhound among the highest-prevalence breeds at 8.7% (1993–2018) and 11.3% (2019–2023).",
-    publisher: "Veterinary Sciences (MDPI) / National Library of Medicine (PMC)"
+    accessedOn: "2026-12-16",
+    note: "Gábor et al. (2025) summarizing ACVO Genetics Committee ophthalmic surveillance showing retinal dysplasia fold rates of 8.7% (1993–2018) and 11.3% (2019–2023) in Black and Tan Coonhounds."
   },
-  "pubmed-holmes-1979-coonhound-paralysis": {
+"pubmed-holmes-1979-coonhound-paralysis": {
     id: "pubmed-holmes-1979-coonhound-paralysis",
-    name: "Experimental coonhound paralysis: animal model of Guillain-Barré syndrome (Neurology 1979)",
+    name: "Experimental coonhound paralysis: animal model of Guillain-Barré syndrome",
+    publisher: "Neurology (PMID 572511)",
     url: "https://pubmed.ncbi.nlm.nih.gov/572511/",
-    type: "scientific",
+    type: "scientific_publication",
+    commercialUse: "reference_only",
     publishedOn: "1979-08-01",
-    accessedOn: "2026-12-15",
-    note: "Classic peer-reviewed neurological study (Neurology 1979 Aug;29(8):1186–1187, PMID 572511) demonstrating induction of acute canine polyradiculoneuritis ('coonhound paralysis' — an immune-mediated Guillain-Barré-like ascending peripheral neuropathy) in a susceptible coonhound after raccoon-saliva exposure, underscoring clinical awareness for raccoon-hunting hounds.",
-    publisher: "Neurology / PubMed"
+    accessedOn: "2026-12-16",
+    note: "Holmes et al. (1979) demonstrating experimental induction of coonhound paralysis (acute canine polyradiculoneuritis) following raccoon saliva exposure in a susceptible coonhound."
   },
-  "wikimedia-black-and-tan-coonhound-caronna": {
+"wikimedia-black-and-tan-coonhound-caronna": {
     id: "wikimedia-black-and-tan-coonhound-caronna",
-    name: "Wikimedia Commons - File:Black and Tan Coonhound.jpg",
+    name: "Wikimedia Commons — File:Black and Tan Coonhound.jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Black_and_Tan_Coonhound.jpg",
     type: "other",
+    commercialUse: "commercial_use",
     publishedOn: "2006-11-05",
-    accessedOn: "2026-12-15",
-    note: "High-resolution photograph (1348 x 1227 px) of an adult male Black and Tan Coonhound by Steffen Heinz (Caronna; EXIF capture date 2006-11-05 on Konica Minolta DiMAGE X31, uploaded 2006-11-05). Licensed under CC BY-SA 2.5 Generic on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    accessedOn: "2026-12-16",
+    note: "Adult male Black and Tan Coonhound by Steffen Heinz (Caronna) (1348x1227, CC BY-SA 2.5)."
   },
-  "wikimedia-black-and-tan-coonhound-krysta": {
+"wikimedia-black-and-tan-coonhound-krysta": {
     id: "wikimedia-black-and-tan-coonhound-krysta",
-    name: "Wikimedia Commons - File:Black And Tan Coonhound.jpg",
+    name: "Wikimedia Commons — File:Black And Tan Coonhound.jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Black_And_Tan_Coonhound.jpg",
     type: "other",
-    publishedOn: "2012-07-18",
-    accessedOn: "2026-12-15",
-    note: "High-resolution photograph (2048 x 1536 px) of an adult Black and Tan Coonhound by Krysta (EXIF capture date 2008-08-05 on Sony Cyber-shot DSC-H9, Flickr-reviewed and uploaded to Commons by Ltshears on 2012-07-18, hi-res updated 2017-10-20). Licensed under CC BY 2.0 Generic on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    commercialUse: "commercial_use",
+    publishedOn: "2008-08-05",
+    accessedOn: "2026-12-16",
+    note: "Adult Black and Tan Coonhound portrait by Krysta (2048x1536, CC BY 2.0)."
   },
-  "wikimedia-black-and-tan-coonhound-2-canarian": {
+"wikimedia-black-and-tan-coonhound-2-canarian": {
     id: "wikimedia-black-and-tan-coonhound-2-canarian",
-    name: "Wikimedia Commons - File:Black & Tan Coonhound 2.JPG",
+    name: "Wikimedia Commons — File:Black & Tan Coonhound 2.JPG",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Black_%26_Tan_Coonhound_2.JPG",
     type: "other",
-    publishedOn: "2014-05-11",
-    accessedOn: "2026-12-15",
-    note: "Photograph (702 x 510 px) of an adult female Black and Tan Coonhound by Canarian (EXIF capture date 2013-12-13 on Sony DSLR-A350, uploaded 2014-05-11). Licensed under CC BY-SA 3.0 Unported on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    commercialUse: "commercial_use",
+    publishedOn: "2013-12-13",
+    accessedOn: "2026-12-16",
+    note: "Adult female Black and Tan Coonhound in side profile by Canarian (702x510, CC BY-SA 3.0)."
   },
-  "fci-dandie-dinmont-terrier-official-standard": {
+"fci-dandie-dinmont-terrier-official-standard": {
     id: "fci-dandie-dinmont-terrier-official-standard",
-    name: "FCI - Dandie Dinmont Terrier Official Breed Standard No. 168",
+    name: "FCI-Standard N° 168 — Dandie Dinmont Terrier",
+    publisher: "Fédération Cynologique Internationale (FCI)",
     url: "https://www.fci.be/Nomenclature/Standards/168g03-en.pdf",
     type: "official_breed_standard",
-    publishedOn: "2026-10-06",
-    accessedOn: "2026-12-15",
-    note: "Official authentic English FCI Standard No. 168 (valid official standard dated 2026-09-08, published 2026-10-06; origin Great Britain). Covers Group 3 Section 2 Small-sized Terriers without working trial, distinctive silky-headed large-eyed build offsetting long low weaselly curved body (low at shoulders, slight downward curve and arch over loins), game independent determined affectionate dignified temperament, domed broad skull with soft silky hair not confined to mere topknot, 3:5 muzzle-to-skull ratio with 2.5 cm bare triangular muzzle patch, black nose, dark mouth interior, complete regular scissor bite with extraordinarily large canines, large round rich dark hazel eyes, pendulous 7.5–10 cm thin-leathered ears with light feathering point ~5 cm from tip (may appear after age 2), short muscular wide-set forelegs (bandy legs undesirable), round padded feet (hindfeet smaller than forefeet), 20–25 cm scimitar-curved tail, ~5 cm pencilled double coat (soft linty undercoat + harder crisp non-wiry topcoat, 5 cm foreleg feather), strictly Pepper or Mustard colours (silvery/creamy white topknot; any other colour unacceptable), height at withers 20–28 cm (length <=2x height, preferably 2.5–5 cm less), and working weight 8–11 kg (lower weights preferred).",
-    publisher: "Fédération Cynologique Internationale"
+    commercialUse: "reference_only",
+    publishedOn: "2026-09-08",
+    accessedOn: "2026-12-16",
+    note: "Official FCI breed standard No. 168 (Great Britain, Group 3 Terriers, Section 2 Small-sized Terriers, without working trial; English edition dated 2026-10-06; height 20–28 cm, weight 8–11 kg, strictly Pepper or Mustard)."
   },
-  "fci-dandie-dinmont-terrier-nomenclature": {
+"fci-dandie-dinmont-terrier-nomenclature": {
     id: "fci-dandie-dinmont-terrier-nomenclature",
-    name: "FCI - Dandie Dinmont Terrier Breed Nomenclature (No. 168)",
+    name: "FCI Breeds Nomenclature — DANDIE DINMONT TERRIER (168)",
+    publisher: "Fédération Cynologique Internationale (FCI)",
     url: "https://www.fci.be/en/nomenclature/DANDIE-DINMONT-TERRIER-168.html",
-    type: "official_breed_standard",
+    type: "breed_registry",
+    commercialUse: "reference_only",
     publishedOn: "2026-10-06",
-    accessedOn: "2026-12-15",
-    note: "Official FCI breed nomenclature record confirming Great Britain as country of origin, Group 3 Section 2 Small-sized Terriers without working trial, definitive acceptance date (1955-05-12), official authentic English language, valid official standard date (2026-09-08), English publication date (2026-10-06), and international name Dandie Dinmont Terrier.",
-    publisher: "Fédération Cynologique Internationale"
+    accessedOn: "2026-12-16",
+    note: "Official FCI nomenclature entry confirming definitive acceptance on 1955-05-12, Great Britain origin, and 2026-09-08 valid standard."
   },
-  "rkc-dandie-dinmont-terrier-breed-standard": {
+"rkc-dandie-dinmont-terrier-breed-standard": {
     id: "rkc-dandie-dinmont-terrier-breed-standard",
-    name: "The Royal Kennel Club - Dandie Dinmont Terrier Breed Standard",
+    name: "Dandie Dinmont Terrier — Breed Standard",
+    publisher: "The Royal Kennel Club",
     url: "https://www.royalkennelclub.com/breed-standards/terrier/dandie-dinmont-terrier/",
     type: "official_breed_standard",
+    commercialUse: "reference_only",
     publishedOn: "2025-04-01",
-    accessedOn: "2026-12-15",
-    note: "Official Royal Kennel Club breed standard (Terrier Group, updated April 1, 2025) matching FCI Standard No. 168 across weaselly curved outline, silky topknot, 3:5 muzzle-to-skull ratio, complete scissor bite with oversized canines, scimitar tail (20–25 cm), pencilled crisp double coat (~5 cm), Pepper or Mustard colours, height (20–28 cm), and working weight (8–11 kg).",
-    publisher: "The Royal Kennel Club"
+    accessedOn: "2026-12-16",
+    note: "Official UK breed standard corroborating 20–28 cm height, 8–11 kg working weight, curved weaselly topline, scimitar tail, oversized canines, and strictly Pepper or Mustard pencilled coat."
   },
-  "rkc-dandie-dinmont-terrier-breed-profile": {
+"rkc-dandie-dinmont-terrier-breed-profile": {
     id: "rkc-dandie-dinmont-terrier-breed-profile",
-    name: "The Royal Kennel Club - Dandie Dinmont Terrier Breeds A to Z",
+    name: "Dandie Dinmont Terrier — Breeds A to Z",
+    publisher: "The Royal Kennel Club",
     url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/dandie-dinmont-terrier/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-15",
-    note: "Official Royal Kennel Club Breeds A to Z profile (Terrier Group) confirming Scottish/English Borders origin, Sir Walter Scott's novel Guy Mannering and real-life farmer James Davidson (owner of Pepper and Mustard terriers), February 2015 adoption of the Sir Walter Scott Clan Tartan (only dog breed with its own official Scottish Clan Tartan), UK Vulnerable Native Breed status, small size, up to 1 hour daily exercise, small house and small/medium garden, grooming more than once a week, Sheds No, lifespan over 12 years, Colour Watch Category 0, Breed Watch Category 1, and Good Practice priority (Prioritising genetic diversity).",
-    publisher: "The Royal Kennel Club"
+    accessedOn: "2026-12-16",
+    note: "Royal Kennel Club profile confirming Vulnerable Native Breed status, February 2015 Sir Walter Scott Clan Tartan permission, non-shedding coat, over 12-year lifespan, and genetic-diversity priority."
   },
-  "akc-dandie-dinmont-terrier-official-standard": {
+"akc-dandie-dinmont-terrier-official-standard": {
     id: "akc-dandie-dinmont-terrier-official-standard",
-    name: "American Kennel Club - Official Standard of the Dandie Dinmont Terrier",
+    name: "Official Standard of the Dandie Dinmont Terrier",
+    publisher: "American Kennel Club (AKC)",
     url: "https://images.akc.org/pdf/breeds/standards/DandieDinmontTerrier.pdf",
     type: "official_breed_standard",
-    publishedOn: "1991-03-27",
-    accessedOn: "2026-12-15",
-    note: "Official AKC Terrier Group breed standard (approved February 9, 1991; effective March 27, 1991) detailing curved long-and-low outline, pily/pencilled double coat (about 2/3 hardish and 1/3 soft hair shortened by plucking), natural presentation without exaggerated styling, Pepper and Mustard colour shades, and independent dignified bold temperament.",
-    publisher: "American Kennel Club"
+    commercialUse: "reference_only",
+    publishedOn: null,
+    accessedOn: "2026-12-16",
+    note: "Official AKC breed standard corroborating the ~2/3 crisp and ~1/3 soft pily/pencilled double coat and earthdog build."
   },
-  "akc-dandie-dinmont-terrier-breed-profile": {
+"akc-dandie-dinmont-terrier-breed-profile": {
     id: "akc-dandie-dinmont-terrier-breed-profile",
-    name: "American Kennel Club - Dandie Dinmont Terrier Dog Breed Information",
+    name: "Dandie Dinmont Terrier Dog Breed Information",
+    publisher: "American Kennel Club (AKC)",
     url: "https://www.akc.org/dog-breeds/dandie-dinmont-terrier/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-15",
-    note: "Official AKC Terrier Group breed profile (recognized 1886; #186 of 210 popularity) confirming ~1700 Cheviot Hills written history, 1876 Melrose Scotland first standard, Queen Victoria's fondness, 12–15 year life expectancy, baritone watchdog bark, twice-daily ~30-minute walks (not a long-distance jogging partner), non-shedding coat requiring regular brushing and hand-stripping at least twice yearly, and occasional lymphoma awareness.",
-    publisher: "American Kennel Club"
+    accessedOn: "2026-12-16",
+    note: "AKC breed profile confirming 12–15 year lifespan, 1886 recognition, 1876 Melrose standard, baritone bark, city adaptability, and twice-daily moderate walks."
   },
-  "skk-dandie-dinmont-terrier-profile": {
+"skk-dandie-dinmont-terrier-profile": {
     id: "skk-dandie-dinmont-terrier-profile",
-    name: "Svenska Kennelklubben (SKK) - Dandie Dinmont Terrier Rasprofil",
+    name: "Dandie dinmont terrier — Hundraser",
+    publisher: "Svenska Kennelklubben (SKK)",
     url: "https://www.skk.se/hundraser/dandie-dinmont-terrier/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-15",
-    note: "Official Swedish Kennel Club (SKK) breed profile confirming late-1600s Border hunting roots (badger, fox, otter), 1815 Guy Mannering naming, weight (8–11 kg), calm peaceful family-loving yet strong-willed dignified character, non-shedding double coat combed at least twice weekly and trimmed/stripped several times yearly, and hereditary breed health priorities: intervertebral disc herniation (IVDD), glaucoma, and Cushing's syndrome.",
-    publisher: "Svenska Kennelklubben"
+    accessedOn: "2026-12-16",
+    note: "Swedish Kennel Club profile confirming 8–11 kg weight, weatherproof non-shedding coat, twice-weekly combing, and hereditary concerns (IVDD, glaucoma, Cushing's syndrome)."
   },
-  "petmd-dandie-dinmont-terrier-2024": {
+"petmd-dandie-dinmont-terrier-2024": {
     id: "petmd-dandie-dinmont-terrier-2024",
-    name: "PetMD - Dandie Dinmont Terrier Dog Breed Health and Care (Veterinary-Reviewed, 2024)",
+    name: "Dandie Dinmont Terrier Dog Breed Health and Care",
+    publisher: "PetMD",
     url: "https://www.petmd.com/dog/breeds/dandie-dinmont-terrier",
-    type: "veterinary",
+    type: "veterinary_reference",
+    commercialUse: "reference_only",
     publishedOn: "2024-12-06",
-    accessedOn: "2026-12-15",
-    note: "Veterinarian-reviewed breed health and care guide (Katrina Eresman; reviewed by Teresa Manucy, DVM; updated December 6, 2024) quoting DDTCA leadership on 'gentlemen of the terrier world' temperament, 12–14 year lifespan, apartment and house adaptability, 4–5 hour alone-time comfort, twice-daily adult meals (up to 4 puppy meals to prevent hypoglycemia; slow-feeder bowls; strict weight control for long backs), grooming (brushing every other day, weekly hand-stripping of pencil coat + scissor trimming of soft topknot/legs, or bi-monthly pet clippering), eye/ear care, and health issues (late-onset glaucoma, lymphoma, and Cushing's disease).",
-    publisher: "PetMD"
+    accessedOn: "2026-12-16",
+    note: "Veterinarian-reviewed PetMD care guide covering 12–14 year lifespan, every-other-day combing, hand-stripping vs pattern clippering, apartment suitability, glaucoma, lymphoma, and Cushing's disease."
   },
-  "pmc-ahonen-2013-ddt-glaucoma-cfa8": {
+"pmc-ahonen-2013-ddt-glaucoma-cfa8": {
     id: "pmc-ahonen-2013-ddt-glaucoma-cfa8",
-    name: "Genome-Wide Association Study Identifies a Novel Canine Glaucoma Locus (PLoS One 2013)",
+    name: "Genome-Wide Association Study Identifies a Novel Canine Glaucoma Locus in the Dandie Dinmont Terrier",
+    publisher: "PLoS One (PMC3737263 / PMID 23951034)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3737263/",
-    type: "scientific",
+    type: "scientific_publication",
+    commercialUse: "reference_only",
     publishedOn: "2013-08-07",
-    accessedOn: "2026-12-15",
-    note: "Peer-reviewed University of Helsinki / Animal Health Trust / University of Missouri study by Ahonen, Pietilä, Mellersh, Tiira, Hansen, Johnson, and Lohi (PLoS One 2013 Aug 7;8(8):e70903, PMID 23951034, PMC3737263) investigating late-onset (>7 yr) primary closed-angle glaucoma (PCAG) in Dandie Dinmont Terriers (DNA from >400 dogs; GWAS 23 cases, 23 controls; clinical gonioscopy of 18 unaffected DDTs). Documented high prevalence of abnormal iridocorneal angles (50%) and pectinate ligament dysplasia (72%) and mapped a novel 9.5 Mb glaucoma risk locus on CFA8 (1.6 Mb peak, p = 1.63x10^-10, OR = 32 for homozygosity), underscoring specialist gonioscopy and ophthalmic monitoring.",
-    publisher: "PLoS One / National Library of Medicine (PMC)"
+    accessedOn: "2026-12-16",
+    note: "Ahonen et al. (2013) study of >400 Dandie Dinmont Terriers identifying a novel CFA8 primary closed-angle glaucoma risk locus (p = 1.63x10^-10, OR = 32 homozygous) alongside 72% PLD and 50% abnormal iridocorneal angles."
   },
-  "pmc-dickinson-2020-canine-ivdd-fgf4": {
+"pmc-dickinson-2020-canine-ivdd-fgf4": {
     id: "pmc-dickinson-2020-canine-ivdd-fgf4",
-    name: "Current Understanding of the Genetics of Intervertebral Disc Degeneration (Frontiers in Veterinary Science 2020)",
+    name: "Current Understanding of the Genetics of Intervertebral Disc Degeneration",
+    publisher: "Frontiers in Veterinary Science (PMC7393939 / PMID 32793650)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7393939/",
-    type: "scientific",
+    type: "scientific_publication",
+    commercialUse: "reference_only",
     publishedOn: "2020-07-24",
-    accessedOn: "2026-12-15",
-    note: "Peer-reviewed UC Davis review by Dickinson and Bannasch (Front Vet Sci 2020 Jul 24;7:431, PMID 32793650, PMC7393939) documenting FGF4 retrogene allele frequencies across chondrodystrophic breeds: in 28 tested Dandie Dinmont Terriers, the IVDD-associated CFA12 FGF4 retrogene (CDDY) occurred at an allele frequency of 0.88 (22 homozygous, 5 heterozygous, 1 wild-type) alongside the short-leg CFA18 FGF4 retrogene (CDPA) at 0.98 (27 homozygous, 1 heterozygous), explaining the breed's genetic predisposition to intervertebral disc disease.",
-    publisher: "Frontiers in Veterinary Science / National Library of Medicine (PMC)"
+    accessedOn: "2026-12-16",
+    note: "Dickinson & Bannasch (2020) review reporting CFA12 FGF4 (0.88; 22/28 homozygous) and CFA18 FGF4 (0.98) retrogene allele frequencies in 28 tested Dandie Dinmont Terriers."
   },
-  "wikimedia-ddt-mustard-1-canarian": {
+"wikimedia-ddt-mustard-1-canarian": {
     id: "wikimedia-ddt-mustard-1-canarian",
-    name: "Wikimedia Commons - File:Dandie Dinmont Terrier mustard 1.jpg",
+    name: "Wikimedia Commons — File:Dandie Dinmont Terrier mustard 1.jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Dandie_Dinmont_Terrier_mustard_1.jpg",
     type: "other",
-    publishedOn: "2020-08-24",
-    accessedOn: "2026-12-15",
-    note: "High-resolution photograph (1614 x 1314 px) of a mustard female Dandie Dinmont Terrier by Canarian (EXIF capture date 2020-08-23 on Sony DSLR-A350, uploaded 2020-08-24). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    commercialUse: "commercial_use",
+    publishedOn: "2020-08-23",
+    accessedOn: "2026-12-16",
+    note: "Adult mustard female Dandie Dinmont Terrier by Canarian (1614x1314, CC BY-SA 4.0)."
   },
-  "wikimedia-ddt-crufts-2024-jarronevsbaru": {
+"wikimedia-ddt-crufts-2024-jarronevsbaru": {
     id: "wikimedia-ddt-crufts-2024-jarronevsbaru",
-    name: "Wikimedia Commons - File:Dandie-Dinmont-Terrier.jpg",
+    name: "Wikimedia Commons — File:Dandie-Dinmont-Terrier.jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Dandie-Dinmont-Terrier.jpg",
     type: "other",
-    publishedOn: "2024-03-09",
-    accessedOn: "2026-12-15",
-    note: "Photograph (900 x 1600 px) of a pedigree Dandie Dinmont Terrier at Crufts 2024 by JarroNevsbaru (captured 2024-03-07, uploaded 2024-03-09). Dedicated to the Public Domain under CC0 1.0 Universal on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    commercialUse: "commercial_use",
+    publishedOn: "2024-03-07",
+    accessedOn: "2026-12-16",
+    note: "Pedigree Dandie Dinmont Terrier by JarroNevsbaru (900x1600, CC0 1.0 Public Domain)."
   },
-  "wikimedia-ddt-mustard-2-canarian": {
+"wikimedia-ddt-mustard-2-canarian": {
     id: "wikimedia-ddt-mustard-2-canarian",
-    name: "Wikimedia Commons - File:Dandie Dinmont Terrier mustard 2.jpg",
+    name: "Wikimedia Commons — File:Dandie Dinmont Terrier mustard 2.jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Dandie_Dinmont_Terrier_mustard_2.jpg",
     type: "other",
-    publishedOn: "2020-08-24",
-    accessedOn: "2026-12-15",
-    note: "High-resolution photograph (1195 x 848 px) of a mustard Dandie Dinmont Terrier by Canarian (EXIF capture date 2020-08-23 on Sony DSLR-A350, uploaded 2020-08-24). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    commercialUse: "commercial_use",
+    publishedOn: "2020-08-23",
+    accessedOn: "2026-12-16",
+    note: "Adult mustard Dandie Dinmont Terrier in side view by Canarian (1195x848, CC BY-SA 4.0)."
   },
-  "fci-griffon-belge-nomenclature": {
+"fci-griffon-belge-nomenclature": {
     id: "fci-griffon-belge-nomenclature",
-    name: "FCI - Griffon Belge Breed Nomenclature (No. 81)",
+    name: "FCI Breeds Nomenclature — GRIFFON BELGE (81)",
+    publisher: "Fédération Cynologique Internationale (FCI)",
     url: "https://www.fci.be/en/nomenclature/GRIFFON-BELGE-81.html",
-    type: "official_breed_standard",
+    type: "breed_registry",
+    commercialUse: "reference_only",
     publishedOn: "2003-05-05",
-    accessedOn: "2026-12-15",
-    note: "Official FCI breed nomenclature record confirming Belgium as country of origin, Group 9 Companion and Toy Dogs Section 3 Small Belgian Dogs (Griffons subsection) classification without working trial, definitive acceptance date (1954-10-26), official authentic French language, valid official standard date (2003-03-25), English/French publication date (2003-05-05), and multilingual names (Griffon Belge, Belgischer Griffon).",
-    publisher: "Fédération Cynologique Internationale"
+    accessedOn: "2026-12-16",
+    note: "Official FCI nomenclature entry for Griffon Belge (No. 81, Group 9, Section 3 Small Belgian Dogs, Subsection Griffons), confirming definitive acceptance on 1954-10-26, Belgian origin, and 2003-03-25 valid standard."
   },
-  "skk-griffon-belge-profile": {
+"skk-griffon-belge-profile": {
     id: "skk-griffon-belge-profile",
-    name: "Svenska Kennelklubben (SKK) - Griffon Belge Rasprofil",
+    name: "Griffon belge — Hundraser",
+    publisher: "Svenska Kennelklubben (SKK)",
     url: "https://www.skk.se/hundraser/griffon-belge/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-15",
-    note: "Official Swedish Kennel Club (SKK) breed profile for Griffon Belge confirming Belgian stable/ratter heritage, interbreeding with Griffon Bruxellois and Petit Brabançon, weight (3.5–6 kg), harsh wiry coat in black, black and tan, or black-and-reddish mix (mélange) requiring trimming 2–4 times yearly, lively affectionate strong-willed temperament, often long lifespan, and key health priorities: patellar luxation, eye injuries/diseases, syringomyelia (painful neurological condition), BSI head/breathing focus, and mandatory Swedish RFG-S respiratory screening for Brachycephalic Obstructive Airway Syndrome (BOAS).",
-    publisher: "Svenska Kennelklubben"
+    accessedOn: "2026-12-16",
+    note: "Swedish Kennel Club profile confirming 3.5–6 kg weight, black/black-and-tan/mélange rough coat trimmed 2–4 times per year, interbreeding with Griffon Bruxellois and Petit Brabançon, patellar/eye/syringomyelia concerns, BSI monitoring, and formal RFG-S BOAS respiratory health programme."
   },
-  "scc-griffon-belge-profile": {
+"scc-griffon-belge-profile": {
     id: "scc-griffon-belge-profile",
-    name: "Société Centrale Canine (SCC) - Griffon Belge Fiche de Race",
+    name: "Griffon belge — Fiche de race",
+    publisher: "Société Centrale Canine (SCC)",
     url: "https://www.centrale-canine.fr/le-chien-de-race/griffon-belge",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-15",
-    note: "Official French Kennel Club (SCC) breed profile confirming Brussels 'Smousje' heritage, 19th-century Ruby King Charles Spaniel and Pug crosses, 1883 LOSH registrations (Topsy and Foxine), Queen Marie-Henriette's patronage around 1900, weight (3.5–6 kg; height 'NP'), harsh double coat in black, black and tan, or black mixed with reddish-brown, apartment suitability with regular walks, and eye and facial-fold monitoring.",
-    publisher: "Société Centrale Canine"
+    accessedOn: "2026-12-16",
+    note: "French Kennel Club breed profile confirming 3.5–6 kg weight, harsh rough double coat in black, black-and-tan, or black mixed with reddish-brown, Smousje history, apartment suitability with regular walks, and eye/facial-fold monitoring."
   },
-  "abga-brussels-griffon-health-statement": {
+"abga-brussels-griffon-health-statement": {
     id: "abga-brussels-griffon-health-statement",
-    name: "American Brussels Griffon Association (ABGA) - Parent Club Health Statement",
-    url: "http://cdn.akc.org/Marketplace/Health-Statement/Brussels-Griffon.pdf",
+    name: "The American Brussels Griffon Association Parent Club Health Statement",
+    publisher: "American Brussels Griffon Association (ABGA)",
+    url: "https://cdn.akc.org/Marketplace/Health-Statement/Brussels-Griffon.pdf",
     type: "breed_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-15",
-    note: "Official ABGA Parent Club Health Statement (encompassing rough black and black-and-tan Belgian Griffons registered as Brussels Griffons in the US) recommending three core pre-breeding OFA health evaluations: ACVO Ophthalmologist Eye Examination, Patellar Luxation Evaluation, and Hip Dysplasia Evaluation.",
-    publisher: "American Brussels Griffon Association (via AKC)"
+    accessedOn: "2026-12-16",
+    note: "Official ABGA parent club health statement specifying three minimum pre-breeding OFA health screenings: board-certified veterinary ophthalmologist (ACVO) eye exam, patellar luxation evaluation, and hip dysplasia evaluation."
   },
-  "petmd-brussels-griffon-2025": {
+"petmd-brussels-griffon-2025": {
     id: "petmd-brussels-griffon-2025",
-    name: "PetMD - Brussels Griffon Dog Breed Health and Care (Veterinary-Authored, 2025)",
+    name: "Brussels Griffon Dog Breed Health and Care",
+    publisher: "PetMD",
     url: "https://www.petmd.com/dog/breeds/brussels-griffon",
-    type: "veterinary",
+    type: "veterinary_reference",
+    commercialUse: "reference_only",
     publishedOn: "2025-06-30",
-    accessedOn: "2026-12-15",
-    note: "Veterinarian-authored and reviewed breed health and care guide (Veronica Higgs, DVM; reviewed by Barri J. Morrison, DVM; updated June 30, 2025) covering rough black and black-and-tan varieties alongside red/smooth, confirming 7–10 inch height, 12–15 year lifespan, 'Velcro' attachment unsuited to long solitude, heat/cold brachycephalic sensitivity, up to 30 min daily walks, gentle positive training (tricky house-training, sensitive to harshness), 2–3 daily small-bite meals (occasionally finicky), non-shedding rough coat needing weekly brushing and grooming every 4–8 weeks, weekly nose-fold wiping, daily toothbrushing for crowded jaws, and health priorities (hip dysplasia, patellar luxation, cataracts/PRA/eye injuries, and dental disease).",
-    publisher: "PetMD"
+    accessedOn: "2026-12-16",
+    note: "Veterinarian-reviewed PetMD breed guide covering 7–10 in height, 12–15 year lifespan, non-shedding rough coat requiring weekly brushing and grooming every 4–8 weeks, up to 30 min daily exercise, heat sensitivity, crowded-jaw dental care, weekly nose-fold wiping, and hip/patella/eye health."
   },
-  "wikimedia-griffon-belge-smoeltje-dekker": {
+"wikimedia-griffon-belge-smoeltje-dekker": {
     id: "wikimedia-griffon-belge-smoeltje-dekker",
-    name: "Wikimedia Commons - File:Griffon Belge. 2012 Smoeltje op visite.jpg",
+    name: "Wikimedia Commons — File:Griffon Belge. 2012 Smoeltje op visite.jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Griffon_Belge._2012_Smoeltje_op_visite.jpg",
     type: "other",
-    publishedOn: "2014-03-06",
-    accessedOn: "2026-12-15",
-    note: "High-resolution photograph (4000 x 3000 px) of an adult Griffon Belge by Ger Dekker (EXIF capture date 2012-06-27 on Fujifilm FinePix JZ300, Flickr-reviewed and uploaded to Commons by Frei sein on 2014-03-06). Licensed under CC BY-SA 2.0 Generic on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    commercialUse: "commercial_use",
+    publishedOn: "2012-06-27",
+    accessedOn: "2026-12-16",
+    note: "Adult Griffon Belge portrait by Ger Dekker (4000x3000, CC BY-SA 2.0, transferred from Flickr by Frei sein on 2014-03-06)."
   },
-  "wikimedia-griffon-belge-cayafas-celebrity-dekker": {
+"wikimedia-griffon-belge-cayafas-celebrity-dekker": {
     id: "wikimedia-griffon-belge-cayafas-celebrity-dekker",
-    name: "Wikimedia Commons - File:Griffon Belge. Cayafa's Celebrity 8.jpg",
+    name: "Wikimedia Commons — File:Griffon Belge. Cayafa's Celebrity 8.jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Griffon_Belge._Cayafa%27s_Celebrity_8.jpg",
     type: "other",
-    publishedOn: "2014-03-06",
-    accessedOn: "2026-12-15",
-    note: "High-resolution photograph (1200 x 800 px) of an adult Griffon Belge ('Cayafa's Celebrity') by Ger Dekker (EXIF capture date 2011-04-06 on Canon EOS 300D, Flickr-reviewed and uploaded to Commons by Frei sein on 2014-03-06). Licensed under CC BY-SA 2.0 Generic on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    commercialUse: "commercial_use",
+    publishedOn: "2011-04-06",
+    accessedOn: "2026-12-16",
+    note: "Adult Griffon Belge by Ger Dekker (1200x800, CC BY-SA 2.0, transferred from Flickr by Frei sein on 2014-03-06)."
   },
-  "wikimedia-griffon-belge-gryfonik22-pleple2000": {
+"wikimedia-griffon-belge-gryfonik22-pleple2000": {
     id: "wikimedia-griffon-belge-gryfonik22-pleple2000",
-    name: "Wikimedia Commons - File:Gryfonik22.jpg",
+    name: "Wikimedia Commons — File:Gryfonik22.jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Gryfonik22.jpg",
     type: "other",
+    commercialUse: "commercial_use",
     publishedOn: "2006-08-14",
-    accessedOn: "2026-12-15",
-    note: "High-resolution photograph (2320 x 2212 px) of an adult Griffon Belge at the Katowice international dog show by Pleple2000 (captured March 2005, uploaded 2006-08-14). Licensed under CC BY-SA 3.0 Unported (multi-licensed with CC BY-SA 2.5 and GFDL) on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    accessedOn: "2026-12-16",
+    note: "Adult Griffon Belge side view by Pleple2000 (2320x2212, CC BY-SA 3.0)."
   },
-  "fci-shetland-sheepdog-official-standard": {
+"fci-shetland-sheepdog-official-standard": {
     id: "fci-shetland-sheepdog-official-standard",
-    name: "FCI - Shetland Sheepdog Official Breed Standard No. 88",
+    name: "FCI-Standard N° 88 — Shetland Sheepdog",
+    publisher: "Fédération Cynologique Internationale (FCI)",
     url: "https://www.fci.be/Nomenclature/Standards/088g01-en.pdf",
     type: "official_breed_standard",
-    publishedOn: "2026-10-06",
-    accessedOn: "2026-12-15",
-    note: "Official authentic English FCI Standard No. 88 (valid official standard dated 2026-09-08, published 2026-10-06; origin Great Britain). Covers Group 1 Section 1 Sheepdogs without working trial, small symmetrical long-haired working beauty (slightly longer than tall, equal skull/muzzle length), alert gentle intelligent affectionate owner-devoted stranger-reserved non-nervous temperament, refined blunt-wedge head with parallel skull/muzzle planes and slight definite stop, black nose/lips/eye rims, complete regular scissor bite (42 teeth highly desired), almond dark-brown eyes (blue or blue-flecked in merles), small high-set semi-erect forward-tipping ears, low-set abundant hock-length tail (never over back), oval padded feet, lithe smooth effortless gait, long harsh straight double coat with dense soft undercoat, abundant mane/frill and smooth face/below-hock legs (smooth coat highly undesirable), accepted colours (sable pale gold to deep mahogany, tricolour, clear silvery blue merle, black and white, black and tan; white markings permitted except on black-and-tan; body white patches undesirable; any other colour unacceptable), and ideal height at withers (males 37 cm, females 35.5 cm; >2.5 cm above or below highly undesirable [34.5–39.5 cm males, 33–38 cm females]; omits numeric weight).",
-    publisher: "Fédération Cynologique Internationale"
+    commercialUse: "reference_only",
+    publishedOn: "2026-09-08",
+    accessedOn: "2026-12-16",
+    note: "Official FCI breed standard No. 88 (Great Britain, Group 1 Sheepdogs and Cattledogs, Section 1 Sheepdogs, without working trial; English edition dated 2026-10-06; ideal height 37 cm males / 35.5 cm females +/-2.5 cm, sable/tricolour/blue merle/black-and-white/black-and-tan)."
   },
-  "fci-shetland-sheepdog-nomenclature": {
+"fci-shetland-sheepdog-nomenclature": {
     id: "fci-shetland-sheepdog-nomenclature",
-    name: "FCI - Shetland Sheepdog Breed Nomenclature (No. 88)",
+    name: "FCI Breeds Nomenclature — SHETLAND SHEEPDOG (88)",
+    publisher: "Fédération Cynologique Internationale (FCI)",
     url: "https://www.fci.be/en/nomenclature/SHETLAND-SHEEPDOG-88.html",
-    type: "official_breed_standard",
+    type: "breed_registry",
+    commercialUse: "reference_only",
     publishedOn: "2026-10-06",
-    accessedOn: "2026-12-15",
-    note: "Official FCI breed nomenclature record confirming Great Britain as country of origin, Group 1 Section 1 Sheepdogs without working trial, definitive acceptance date (1954-11-09), official authentic English language, valid official standard date (2026-09-08), English publication date (2026-10-06), and multilingual names (Shetland Sheepdog, Chien de Berger des Shetland, Perro Pastor de Shetland).",
-    publisher: "Fédération Cynologique Internationale"
+    accessedOn: "2026-12-16",
+    note: "Official FCI nomenclature entry for Shetland Sheepdog (No. 88) confirming definitive acceptance on 1954-11-09, Great Britain origin, and multilingual breed names."
   },
-  "rkc-shetland-sheepdog-breed-standard": {
+"rkc-shetland-sheepdog-breed-standard": {
     id: "rkc-shetland-sheepdog-breed-standard",
-    name: "The Royal Kennel Club - Shetland Sheepdog Breed Standard",
+    name: "Shetland Sheepdog — Breed Standard",
+    publisher: "The Royal Kennel Club",
     url: "https://www.royalkennelclub.com/breed-standards/pastoral/shetland-sheepdog/",
     type: "official_breed_standard",
-    publishedOn: "2010-04-01",
-    accessedOn: "2026-12-15",
-    note: "Official Royal Kennel Club breed standard (Pastoral Group, updated April 2010) matching FCI Standard No. 88 across blunt-wedge head, sweet expression, semi-erect tipped ears, 42-tooth scissor bite, long harsh straight double coat, sable/tricolour/blue-merle/black-and-white/black-and-tan colours, and ideal withers height (dogs 37 cm, bitches 35.5 cm, tolerance +/-2.5 cm).",
-    publisher: "The Royal Kennel Club"
+    commercialUse: "reference_only",
+    publishedOn: "2010-04-15",
+    accessedOn: "2026-12-16",
+    note: "Official UK breed standard corroborating ideal height (37 cm dogs, 35.5 cm bitches, +/-2.5 cm), blunt-wedge head, semi-erect tipped ears, double coat, and accepted colours."
   },
-  "rkc-shetland-sheepdog-breed-profile": {
+"rkc-shetland-sheepdog-breed-profile": {
     id: "rkc-shetland-sheepdog-breed-profile",
-    name: "The Royal Kennel Club - Shetland Sheepdog Breeds A to Z",
+    name: "Shetland Sheepdog — Breeds A to Z",
+    publisher: "The Royal Kennel Club",
     url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/shetland-sheepdog/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-15",
-    note: "Official Royal Kennel Club Breeds A to Z profile (Pastoral Group) confirming Shetland Islands origin, 1906 first Crufts entry, small size, up to 1 hour daily exercise, small house and small/medium garden, daily grooming, Sheds Yes, lifespan over 10 years, Colour Watch Category 0, Breed Watch Category 2, merle-to-merle breeding registration ban effective July 6, 2010 (vision/hearing risks), Good Practice screenings (Prioritising genetic diversity, BVA/KC/ISDS Eye Scheme including litter screening), and Best Practice screenings (CEA/CH DNA, MDR1 DNA, BBS2-PRA DNA, CNGA1-PRA DNA, vWD3-2 DNA, BVA/KC Elbow Dysplasia, and BVA/KC Hip Dysplasia).",
-    publisher: "The Royal Kennel Club"
+    accessedOn: "2026-12-16",
+    note: "Royal Kennel Club profile covering Pastoral Group classification, up to 1 hour daily exercise, merle-to-merle registration ban (since 2010-07-06), Breed Watch Category 2 (misplaced canine teeth), Eye Scheme (incl. litter screening), DNA tests (CEA/CH, MDR1, CNGA1-PRA, BBS2-PRA, vWD3-2), and Elbow/Hip schemes."
   },
-  "akc-shetland-sheepdog-official-standard": {
+"akc-shetland-sheepdog-official-standard": {
     id: "akc-shetland-sheepdog-official-standard",
-    name: "American Kennel Club - Official Standard of the Shetland Sheepdog",
+    name: "Official Standard of the Shetland Sheepdog",
+    publisher: "American Kennel Club (AKC)",
     url: "https://images.akc.org/pdf/breeds/standards/ShetlandSheepdog.pdf",
     type: "official_breed_standard",
-    publishedOn: "1990-07-18",
-    accessedOn: "2026-12-15",
-    note: "Official AKC Herding Group breed standard (approved May 12, 1959; reformatted July 18, 1990) detailing Shetland Island miniature-herder relationship to the Rough Collie (analogous to the Shetland Pony), 3/4 erect forward-breaking ears, standoff harsh double coat with abundant mane/frill, intense owner loyalty, effortless single-tracking trot, and disqualifications (brindle colour; US height outside 13–16 in; >50% white severely penalized).",
-    publisher: "American Kennel Club"
+    commercialUse: "reference_only",
+    publishedOn: null,
+    accessedOn: "2026-12-16",
+    note: "Official AKC breed standard corroborating 13–16 in shoulder height, standoff double coat, tight lips, scissor bite, single-tracking gait, >50% white penalty, and brindle disqualification."
   },
-  "akc-shetland-sheepdog-breed-profile": {
+"akc-shetland-sheepdog-breed-profile": {
     id: "akc-shetland-sheepdog-breed-profile",
-    name: "American Kennel Club - Shetland Sheepdog Dog Breed Information",
+    name: "Shetland Sheepdog Dog Breed Information",
+    publisher: "American Kennel Club (AKC)",
     url: "https://www.akc.org/dog-breeds/shetland-sheepdog/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-15",
-    note: "Official AKC Herding Group breed profile (recognized 1911; #29 of 210 popularity) confirming 'Sheltie' nickname, weight (15–25 pounds), life expectancy (12–14 years), bright eager-to-please obedience/agility/herding stardom, emotional sensitivity to household mood, vocal watchdog barking, and reserve with strangers.",
-    publisher: "American Kennel Club"
+    accessedOn: "2026-12-16",
+    note: "AKC breed profile confirming Herding Group classification, 1911 recognition, 15–25 lb weight, 12–14 year lifespan, Sheltie nickname, and obedience/agility aptitude."
   },
-  "skk-shetland-sheepdog-profile": {
+"skk-shetland-sheepdog-profile": {
     id: "skk-shetland-sheepdog-profile",
-    name: "Svenska Kennelklubben (SKK) - Shetland Sheepdog Rasprofil",
+    name: "Shetland sheepdog — Hundraser",
+    publisher: "Svenska Kennelklubben (SKK)",
     url: "https://www.skk.se/hundraser/shetland-sheepdog/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-15",
-    note: "Official Swedish Kennel Club (SKK) breed profile confirming Shetland Islands crofter/fishing farm-dog history, 1906 first Shetland breed club and 1914 UK Kennel Club recognition (1930 arrival in Sweden), height (~37 cm males, ~36 cm females), weekly skin-deep brushing (lightly misted with water, frequent combing behind ears to stop mats, trimming hock/paw hair, thorough blow-drying after baths), easy adaptability to family/senior lifestyles and other dogs, and health notes on CEA, PRA, distichiasis/eyelash issues, and occasional stomach sensitivity.",
-    publisher: "Svenska Kennelklubben"
+    accessedOn: "2026-12-16",
+    note: "Swedish Kennel Club profile confirming 1906 Shetland club, 1914 UK recognition, ~37/36 cm height, weekly skin-deep misted brushing, behind-ear combing, conflict-free dog sociability, and CEA/PRA/distichiasis health notes."
   },
-  "petmd-shetland-sheepdog-2023": {
+"petmd-shetland-sheepdog-2023": {
     id: "petmd-shetland-sheepdog-2023",
-    name: "PetMD - Shetland Sheepdog (Sheltie) Dog Breed Health and Care (Veterinary-Authored, 2023)",
+    name: "Shetland Sheepdog (Sheltie) Dog Breed Health and Care",
+    publisher: "PetMD",
     url: "https://www.petmd.com/dog/breeds/shetland-sheepdog",
-    type: "veterinary",
+    type: "veterinary_reference",
+    commercialUse: "reference_only",
     publishedOn: "2023-07-10",
-    accessedOn: "2026-12-15",
-    note: "Veterinarian-authored breed health and care guide (Teresa Kho-Pelfrey, DVM; published July 10, 2023) confirming 15–25 pound weight, 12–14 year lifespan, 3–4 puppy meals and 2 adult meals/day with obesity vigilance if under-exercised, twice-weekly brushing for heavy-shedding double coat, vocal barking and chasing drive (needing leash/fenced yard), distinction from larger Collies, and key clinical issues (hip dysplasia, Collie Eye Anomaly, Sheltie Skin Syndrome / dermatomyositis typically appearing <6 months, hypothyroidism, von Willebrand disease, and epilepsy).",
-    publisher: "PetMD"
+    accessedOn: "2026-12-16",
+    note: "Veterinarian-reviewed PetMD guide covering 15–25 lb weight, 12–14 yr lifespan, twice-weekly brushing, vocal barking, chasing instinct, apartment suitability, and health risks (hip dysplasia, CEA, dermatomyositis, hypothyroidism, vWD, epilepsy)."
   },
-  "pubmed-wiik-2015-sheltie-cnga1-pra": {
+"pubmed-wiik-2015-sheltie-cnga1-pra": {
     id: "pubmed-wiik-2015-sheltie-cnga1-pra",
-    name: "Progressive retinal atrophy in Shetland sheepdog is associated with a mutation in the CNGA1 gene (Animal Genetics 2015)",
+    name: "Progressive retinal atrophy in Shetland sheepdog is associated with a mutation in the CNGA1 gene",
+    publisher: "Animal Genetics / PubMed (PMID 26202106)",
     url: "https://pubmed.ncbi.nlm.nih.gov/26202106/",
-    type: "scientific",
-    publishedOn: "2015-07-22",
-    accessedOn: "2026-12-15",
-    note: "Peer-reviewed NMBU / SLU / University of Sydney GWAS by Wiik, Ropstad, Ekesten, Karlstam, Wade, and Lingaas (Anim Genet 2015 Oct;46(5):515–521, epub 2015-07-22, PMID 26202106) mapping a Shetland Sheepdog PRA locus on CFA13 (15 cases, 14 controls) and identifying the first canine CNGA1 PRA mutation — a 4-bp exon-9 deletion (c.1752_1755delAACT) causing a frameshift and premature stop codon, enabling direct DNA screening while also revealing genetic heterogeneity within Sheltie PRA.",
-    publisher: "Animal Genetics / PubMed"
+    type: "scientific_publication",
+    commercialUse: "reference_only",
+    publishedOn: "2015-10-01",
+    accessedOn: "2026-12-16",
+    note: "Wiik et al. (2015) study identifying a 4-bp exon-9 deletion in CNGA1 causing progressive retinal atrophy (PRA) in Shetland Sheepdogs."
   },
-  "pubmed-hitti-malin-2021-sheltie-bbs2-pra": {
+"pubmed-hitti-malin-2021-sheltie-bbs2-pra": {
     id: "pubmed-hitti-malin-2021-sheltie-bbs2-pra",
-    name: "A Missense Variant in the Bardet-Biedl Syndrome 2 Gene (BBS2) Leads to a Novel Syndromic Retinal Degeneration in the Shetland Sheepdog (Genes 2021)",
+    name: "A Missense Variant in the Bardet-Biedl Syndrome 2 Gene (BBS2) Leads to a Novel Syndromic Retinal Degeneration in the Shetland Sheepdog",
+    publisher: "Genes (Basel) / PubMed (PMID 34828377)",
     url: "https://pubmed.ncbi.nlm.nih.gov/34828377/",
-    type: "scientific",
+    type: "scientific_publication",
+    commercialUse: "reference_only",
     publishedOn: "2021-11-08",
-    accessedOn: "2026-12-15",
-    note: "Peer-reviewed Animal Health Trust / University of Cambridge / NMBU / University of Helsinki study by Hitti-Malin, Burmeister, Lingaas, Kaukonen, Pettinen, Lohi, Sargan, and Mellersh (Genes 2021 Nov 8;12(11):1771, PMID 34828377, PMC8624581) identifying a breed-specific exon-11 missense variant in BBS2 (c.1222G>C; p.Ala408Pro) segregating exclusively in Shetland Sheepdogs (7 homozygotes among 505 tested Shelties; absent across 1,386 other canids of 155 breeds), causing a novel autosomal-recessive syndromic PRA detectable via DNA test.",
-    publisher: "Genes (Basel) / PubMed"
+    accessedOn: "2026-12-16",
+    note: "Hitti-Malin et al. (2021) study identifying the breed-specific exon-11 BBS2 missense variant (c.1222G>C; p.Ala408Pro) causing syndromic PRA in Shetland Sheepdogs (7 homozygotes out of 505 tested Shelties)."
   },
-  "pubmed-aguirre-2007-sheltie-gallbladder-disease": {
+"pubmed-aguirre-2007-sheltie-gallbladder-disease": {
     id: "pubmed-aguirre-2007-sheltie-gallbladder-disease",
-    name: "Gallbladder disease in Shetland Sheepdogs: 38 cases (1995-2005) (JAVMA 2007)",
+    name: "Gallbladder disease in Shetland Sheepdogs: 38 cases (1995-2005)",
+    publisher: "Journal of the American Veterinary Medical Association / PubMed (PMID 17605668)",
     url: "https://pubmed.ncbi.nlm.nih.gov/17605668/",
-    type: "scientific",
+    type: "scientific_publication",
+    commercialUse: "reference_only",
     publishedOn: "2007-07-01",
-    accessedOn: "2026-12-15",
-    note: "Peer-reviewed case-control study by Aguirre, Center, Randolph, Yeager, Keegan, Harvey, and Erb (J Am Vet Med Assoc 2007 Jul 1;231(1):79–88, PMID 17605668) analyzing 38 Shetland Sheepdogs with gallbladder disorders (25 confirmed gallbladder mucoceles; OR 7.2 in mature Shelties with GI signs), documenting strong breed predisposition alongside concurrent hyperlipidemia/dyslipidemia, hypothyroidism, pancreatitis, and silent subclinical mucocele progression (11/38 discovered incidentally) with high surgical mortality once bile peritonitis develops (68% vs 32% without).",
-    publisher: "Journal of the American Veterinary Medical Association / PubMed"
+    accessedOn: "2026-12-16",
+    note: "Aguirre et al. (2007) clinical study of 38 Shetland Sheepdogs with gallbladder disease (25 confirmed mucoceles), documenting silent mucocele progression and predisposition in mature Shelties."
   },
-  "pmc-scuderi-2015-sheltie-vwd3-hypothyroidism": {
+"pmc-scuderi-2015-sheltie-vwd3-hypothyroidism": {
     id: "pmc-scuderi-2015-sheltie-vwd3-hypothyroidism",
-    name: "Congenital Type III von Willebrand's disease unmasked by hypothyroidism in a Shetland sheepdog (Can Vet J 2015)",
+    name: "Congenital Type III von Willebrand's disease unmasked by hypothyroidism in a Shetland sheepdog",
+    publisher: "The Canadian Veterinary Journal / PMC (PMC4535509 / PMID 26347307)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4535509/",
-    type: "scientific",
+    type: "scientific_publication",
+    commercialUse: "reference_only",
     publishedOn: "2015-09-01",
-    accessedOn: "2026-12-15",
-    note: "Peer-reviewed Western College of Veterinary Medicine clinical report by Scuderi, Bessey, Snead, Burgess, and Carr (Can Vet J 2015 Sep;56(9):937–941, PMID 26347307, PMC4535509) documenting inherited Type III von Willebrand disease (vWD3) alongside primary hypothyroidism and hypercholesterolemia in a Shetland Sheepdog, highlighting pre-breeding vWD3 DNA screening and thyroid vigilance.",
-    publisher: "The Canadian Veterinary Journal / National Library of Medicine (PMC)"
+    accessedOn: "2026-12-16",
+    note: "Scuderi et al. (2015) single case report documenting congenital Type III von Willebrand disease unmasked by primary hypothyroidism in a 7-year-old Shetland Sheepdog."
   },
-  "wikimedia-sheltie-2-tomasina": {
+"wikimedia-sheltie-2-tomasina": {
     id: "wikimedia-sheltie-2-tomasina",
-    name: "Wikimedia Commons - File:Sheltie 2.JPG",
+    name: "Wikimedia Commons — File:Sheltie 2.JPG",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Sheltie_2.JPG",
     type: "other",
-    publishedOn: "2013-10-16",
-    accessedOn: "2026-12-15",
-    note: "High-resolution photograph (2023 x 1461 px) of a sable-and-white Shetland Sheepdog at the Tallinn CACIB show by Томасина (EXIF capture date 2013-08-18 on Canon PowerShot SX50 HS, uploaded 2013-10-16). Licensed under CC BY-SA 3.0 Unported on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    commercialUse: "commercial_use",
+    publishedOn: "2013-08-18",
+    accessedOn: "2026-12-16",
+    note: "Adult sable-and-white Shetland Sheepdog by Томасина (2023x1461, CC BY-SA 3.0)."
   },
-  "wikimedia-blue-merle-sheltie-varnum": {
+"wikimedia-blue-merle-sheltie-varnum": {
     id: "wikimedia-blue-merle-sheltie-varnum",
-    name: "Wikimedia Commons - File:Blue merle Shetland Sheepdog sitting outdoors.jpg",
+    name: "Wikimedia Commons — File:Blue merle Shetland Sheepdog sitting outdoors.jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Blue_merle_Shetland_Sheepdog_sitting_outdoors.jpg",
     type: "other",
-    publishedOn: "2013-10-29",
-    accessedOn: "2026-12-15",
-    note: "High-resolution photograph (3456 x 2304 px) of a blue merle Shetland Sheepdog named Lincoln sitting outdoors by Gregory Varnum (EXIF capture date 2012-04-30 on Canon EOS Digital Rebel XT, uploaded 2013-10-29). Licensed under CC BY-SA 3.0 Unported on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    commercialUse: "commercial_use",
+    publishedOn: "2012-04-30",
+    accessedOn: "2026-12-16",
+    note: "Blue merle Shetland Sheepdog seated outdoors by Gregory Varnum / Varnent (3456x2304, CC BY-SA 3.0)."
   },
-  "wikimedia-sheltie-isle-of-mull-alicepearsons": {
+"wikimedia-sheltie-isle-of-mull-alicepearsons": {
     id: "wikimedia-sheltie-isle-of-mull-alicepearsons",
-    name: "Wikimedia Commons - File:Sheltie Isle of Mull.jpg",
+    name: "Wikimedia Commons — File:Sheltie Isle of Mull.jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Sheltie_Isle_of_Mull.jpg",
     type: "other",
-    publishedOn: "2019-12-20",
-    accessedOn: "2026-12-15",
-    note: "High-resolution photograph (3259 x 2443 px) of a 12-month-old sable-and-white Shetland Sheepdog on the Isle of Mull, Scotland by Alicepearsons (EXIF capture date 2019-05-21 on Samsung Galaxy S7, uploaded 2019-12-20). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    commercialUse: "commercial_use",
+    publishedOn: "2019-05-21",
+    accessedOn: "2026-12-16",
+    note: "12-month-old sable-and-white Shetland Sheepdog on the Isle of Mull by Alicepearsons (3259x2443, CC BY-SA 4.0)."
   },
   "fci-pyrenean-sheepdog-smooth-faced-official-standard": {
     id: "fci-pyrenean-sheepdog-smooth-faced-official-standard",

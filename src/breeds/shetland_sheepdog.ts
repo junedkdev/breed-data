@@ -9,12 +9,12 @@ export const shetland_sheepdog: Breed = {
     "Sheltie",
     "Toonie Dog (historical)",
     "Shetland Collie (historical)",
+    "Dwarf Scotch Shepherd (historical)",
     "Chien de Berger des Shetland",
     "Perro Pastor de Shetland"
   ],
 
-  group:
-    "Sheepdogs and Cattledogs (except Swiss Cattledogs); Section 1 — Sheepdogs (without working trial; also classified in the Herding and Pastoral groups)",
+  group: "Sheepdogs and Cattledogs (Herding; Pastoral)",
 
   origin: {
     country: "United Kingdom",
@@ -27,7 +27,7 @@ export const shetland_sheepdog: Breed = {
       sourcePage: "https://commons.wikimedia.org/wiki/File:Sheltie_2.JPG",
       title: "Sheltie 2.JPG",
       description:
-        "An adult sable-and-white Shetland Sheepdog standing outdoors, showcasing its symmetrical small long-haired working outline, profuse white mane and chest frill, refined blunt-wedge head, sweet almond eyes, and high-set forward-tipping semi-erect ears.",
+        "Adult sable-and-white Shetland Sheepdog standing outdoors, showing its balanced small long-haired build, lush white mane and chest frill, clean wedge-shaped head, almond eyes, and high-set semi-erect ears tipped forward.",
       creator: "Томасина",
       uploader: "Томасина",
       capturedOn: "2013-08-18",
@@ -38,7 +38,7 @@ export const shetland_sheepdog: Breed = {
       attribution:
         "Photo by Томасина, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Sheltie_2.JPG. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-15"
+      metadataCheckedOn: "2026-12-16"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Blue_merle_Shetland_Sheepdog_sitting_outdoors.jpg",
@@ -46,7 +46,7 @@ export const shetland_sheepdog: Breed = {
         "https://commons.wikimedia.org/wiki/File:Blue_merle_Shetland_Sheepdog_sitting_outdoors.jpg",
       title: "Blue merle Shetland Sheepdog sitting outdoors.jpg",
       description:
-        "A blue merle Shetland Sheepdog seated outdoors in spring, illustrating its clear silvery-blue marbled coat with black splashing and rich tan accents, lush neck ruff, and alert, intelligent expression.",
+        "Blue merle Shetland Sheepdog sitting outdoors in spring, displaying a silvery-blue coat marbled with black and rich tan points, full neck ruff, and bright attentive expression.",
       creator: "Gregory Varnum",
       uploader: "Varnent",
       capturedOn: "2012-04-30",
@@ -57,7 +57,7 @@ export const shetland_sheepdog: Breed = {
       attribution:
         "Photo by Gregory Varnum, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Blue_merle_Shetland_Sheepdog_sitting_outdoors.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-15"
+      metadataCheckedOn: "2026-12-16"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Sheltie_Isle_of_Mull.jpg",
@@ -65,7 +65,7 @@ export const shetland_sheepdog: Breed = {
         "https://commons.wikimedia.org/wiki/File:Sheltie_Isle_of_Mull.jpg",
       title: "Sheltie Isle of Mull.jpg",
       description:
-        "A 12-month-old sable-and-white Shetland Sheepdog photographed on Scotland's Isle of Mull, highlighting its smooth clean wedge muzzle, alert forward-tipped ears, feathery tail, and weatherproof Scottish island double coat.",
+        "One-year-old sable-and-white Shetland Sheepdog on Scotland's Isle of Mull, showing its smooth tapered muzzle, alert forward-tipped ears, plumed tail, and thick weatherproof double coat.",
       creator: "Alicepearsons",
       uploader: "Alicepearsons",
       capturedOn: "2019-05-21",
@@ -76,26 +76,26 @@ export const shetland_sheepdog: Breed = {
       attribution:
         "Photo by Alicepearsons, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Sheltie_Isle_of_Mull.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-15"
+      metadataCheckedOn: "2026-12-16"
     }
   ],
 
   overview: {
     summary:
-      "Scotland's razor-sharp, feather-footed miniature herder—a symmetrical, long-haired working dog standing 33 to 39.5 cm tall and weighing 15 to 25 pounds, renowned for its flowing mane and frill, world-class obedience and agility brilliance, sensitive devotion, lively vocal alertness, and comprehensive DNA/clinical screening (`CEA`, `MDR1`, `CNGA1-PRA`, `BBS2-PRA`, `vWD3`, dermatomyositis, and gallbladder mucocele vigilance).",
+      "A quick-minded, long-haired Scottish island herder standing 33 to 39.5 cm tall and weighing 15 to 25 pounds, celebrated for its profuse mane and frill, top-tier obedience and agility skill, sensitive family loyalty, vocal watchfulness, and key health screening priorities including inherited eye disorders, MDR1 drug sensitivity, bleeding disorders, dermatomyositis, and gallbladder mucoceles.",
 
     description:
-      "The Shetland Sheepdog (affectionately known worldwide as the 'Sheltie') is a small, lithe, breathtakingly symmetrical herding dog forged on Scotland's windswept Shetland Islands—bearing a striking family resemblance to a Rough Collie in miniature (much as the Shetland Pony relates to full-sized horses), yet standing proudly as its own distinct breed. Ideal height at the withers is 37 cm in males (acceptable range 34.5 to 39.5 cm) and 35.5 cm in females (acceptable range 33 to 38 cm), with mature adults weighing 15 to 25 pounds. Slightly longer than tall with a deep elbow-level chest, level back sweeping gracefully over the loins, straight well-boned limbs on compact oval paws, and a low-set, profusely feathered tail never carried over the back, the Sheltie glides across ground with effortless speed. Its refined, exaggeration-free blunt-wedge head balances equal skull and muzzle lengths divided at the inner corner of the eye, with a slight definite stop, black nose and tight lips, a complete 42-tooth scissor bite, obliquely set almond dark-brown eyes (blue or blue-flecked accepted in blue merles), and small high-set semi-erect ears whose tips fold gently forward when alert. Cloaked in a long, harsh, straight weatherproof double coat with a dense soft undercoat, abundant mane and frill, and smooth face across sable, tricolour, clear silvery blue merle, black-and-white, and black-and-tan (brindle or non-standard colours unacceptable, and merle-to-merle matings barred in Britain to prevent deafness and blindness), the Sheltie is dazzlingly smart, deeply sensitive, affectionate, and vocal—requiring regular brushing, brisk daily brain-and-body work, and thorough genetic screening (`CEA`, `MDR1`, `CNGA1-PRA`, `BBS2-PRA`, `vWD3`, hips, elbows, eyes, and gallbladder/thyroid monitoring).",
+      "Widely nicknamed the Sheltie, the Shetland Sheepdog is a small, agile, finely proportioned herding dog shaped on Scotland's windswept Shetland Islands. Although it resembles a Rough Collie in miniature—much as the Shetland Pony compares to larger horses—it is a distinct breed with its own brisk temperament and compact build. Ideal shoulder height is 37 cm for males (34.5 to 39.5 cm accepted) and 35.5 cm for females (33 to 38 cm accepted), with adults typically weighing 15 to 25 pounds. Slightly longer than tall, it has a deep chest reaching the elbows, a level back curving smoothly over the loins, tidy oval paws, and a low-set plumed tail never curled over the back. Its refined blunt-wedge head balances equal skull and muzzle lengths meeting at the inner eye corner, with a slight definite stop, black nose and tight lips, a full 42-tooth scissor bite, obliquely placed dark almond eyes (blue or blue-flecked allowed in blue merles), and small high-set ears whose tips break forward when alert. Its weatherproof double coat pairs a long, harsh, straight outer layer with a dense soft undercoat and lush mane in sable, tricolour, clear silvery blue merle, black-and-white, or black-and-tan (brindle and other colours are unaccepted, and merle-to-merle pairings are avoided due to deafness and blindness risk). Bright, affectionate, sensitive, and vocal, the Sheltie thrives on regular brushing, daily mental and physical work, and thorough pre-breeding health screening.",
 
     history:
-      "Developed on Scotland's remote, rocky Shetland Islands where scarce grazing favoured hardy small livestock—miniature Shetland sheep, Shetland ponies, and compact farm dogs—early island dogs (locally called 'Toonie Dogs') helped fishing and crofting families herd sheep, guard garden plots, and keep homesteads alert. Crossed with mainland Scottish herding dogs and Rough Collies during the late 19th and early 20th centuries to refine its elegant miniature-collie silhouette, the breed made its Crufts debut in 1906, saw its first Shetland society founded in 1906, gained North American Herding Group recognition in 1911, earned full British recognition in 1914, and received definitive international recognition in November 1954 (with its latest international update in September 2026). Consistently ranking among the world's top 30 favourite companion breeds today, the Sheltie dominates international agility, obedience, rally, and herding arenas.",
+      "The Shetland Sheepdog originated on the rocky Shetland Islands off northeastern Scotland, where sparse grazing favoured small, hardy livestock—compact Shetland sheep, Shetland ponies, and nimble farm dogs. Local crofting and fishing families relied on these early island dogs, historically called Toonie Dogs, to herd sheep, protect vegetable plots, and alert homesteads. During the late nineteenth and early twentieth centuries, crosses with mainland Scottish herding dogs and Rough Collies refined the breed's distinctive miniature-collie outline. The first breed club formed on Shetland in 1906, North American recognition followed in 1911, full British recognition arrived in 1914, and definitive international recognition was granted in November 1954. Today, the Sheltie ranks among the world's most popular companion breeds and excels at the highest levels of agility, obedience, rally, and herding.",
 
     originalPurpose:
-      "Compact Shetland Islands crofter's sheepdog bred to herd small island sheep and ponies, protect vegetable plots, and keep sharp vocal watch over windswept coastal farms.",
+      "Small Shetland Islands farm and crofter's dog used to herd hardy island sheep and ponies, guard garden plots, and keep vocal watch over coastal homesteads.",
 
     currentRoles: [
-      "Elite, ultra-responsive world-class competitor in agility, obedience, rally, herding trials, tracking, and freestyle",
-      "Sensitive, deeply devoted, gentle family and senior companion (and popular certified therapy dog)",
+      "Top-level competitor in agility, obedience, rally, herding competitions, tracking, and canine freestyle",
+      "Sensitive, devoted family and senior companion as well as a popular therapy dog",
       "Alert, vocal household watchdog adaptable to apartments or houses"
     ]
   },
@@ -133,39 +133,39 @@ export const shetland_sheepdog: Breed = {
     },
 
     coatType:
-      "Abundant, weatherproof double coat consisting of a long, harsh-textured, straight standoff outer coat over a soft, short, dense insulating undercoat—featuring a profuse mane and chest frill, feathered forelegs and thighs, smooth hair on the face and below the hocks, and a bushy tail (smooth, flat, wavy, curly, or silky coats are faulted).",
+      "Dense, weatherproof double coat with a long, straight, harsh standoff outer coat over a short, soft, thick insulating undercoat; carries a full mane and chest frill, feathered legs and thighs, smooth hair on the face and below the hocks, and a heavily plumed tail (flat, short, wavy, curly, or silky coats are undesirable).",
 
     coatLength: "Long",
 
     coatColors: [
-      "Accepted colours: Sable (clear or shaded from pale gold to deep mahogany), Tricolour (intense black with rich tan and white markings), Blue Merle (clear silvery blue splashed and marbled with black, with or without rich tan), Black and White, and Black and Tan",
-      "Classic white markings appear on blaze, collar, chest, frill, legs, and tail tip (except on black-and-tan); large body white patches (>50% white) are heavily penalized, brindle or any other colour is unacceptable, and merle-to-merle matings are prohibited due to double-merle blindness and deafness"
+      "Accepted colours: Sable (clear or shaded from pale gold to deep mahogany), Tricolour (deep black with rich tan and white markings), Blue Merle (clear silvery blue marbled and splashed with black, with or without tan), Black and White, and Black and Tan",
+      "White markings typically appear on the blaze, collar, chest, frill, legs, and tail tip (absent on black-and-tan); excessive white covering more than half the body is penalized, brindle or any other colour is unaccepted, and merle-to-merle matings are barred because of double-merle vision and hearing defects"
     ],
 
     sheddingLevel:
-      "High (heaviest twice yearly); sheds moderately year-round and blows huge volumes of dense undercoat each spring and autumn, requiring skin-deep weekly to twice-weekly brushing",
+      "High (heaviest twice a year); sheds steadily year-round and drops heavy volumes of dense undercoat each spring and autumn, requiring skin-deep brushing once or twice weekly",
 
     droolingLevel:
-      "Low; tight, clean black-rimmed lips fit smoothly together and keep everyday drooling minimal",
+      "Low; tight, smooth-fitting black-rimmed lips keep everyday drooling minimal",
 
     distinctiveFeatures: [
-      "Symmetrical, refined, small long-haired Scottish working dog—slightly longer than tall, free from coarseness, resembling a Rough Collie in miniature yet distinct in structure and perky temperament",
-      "Ideal height at the withers of 37 cm in males (34.5 to 39.5 cm permitted; >2.5 cm deviation highly undesirable) and 35.5 cm in females (33 to 38 cm permitted), weighing 15 to 25 pounds",
-      "Refined, long blunt-wedge head with equal skull and muzzle length (dividing at inner eye corner), parallel skull/muzzle planes, slight definite stop, black nose, tight black lips, and complete 42-tooth scissor bite",
-      "Sweet, melting, intelligent expression from medium obliquely set almond dark-brown eyes (blue or blue-flecked permitted in merles) paired with small, high-set semi-erect ears whose tips tip gracefully forward",
-      "Deep elbow-level chest, level back sweeping gently over the loin, oval compact padded paws, and a low-set heavily plumed tail reaching the hock (never carried over the back)",
-      "Long, straight, harsh standoff double coat with abundant mane and frill across sable, tricolour, blue merle, black-and-white, and black-and-tan (brindle unacceptable)",
-      "Lithe, smooth, effortless single-tracking trot with crisp rear drive"
+      "Balanced, refined small long-haired Scottish herding dog slightly longer than tall, resembling a miniature Rough Collie without coarseness",
+      "Ideal shoulder height of 37 cm in males (34.5 to 39.5 cm accepted) and 35.5 cm in females (33 to 38 cm accepted), weighing 15 to 25 pounds",
+      "Clean, long blunt-wedge head with equal skull and muzzle lengths meeting at the inner eye corner, parallel planes, slight definite stop, black nose, tight lips, and a complete 42-tooth scissor bite",
+      "Sweet, attentive expression from obliquely set almond dark brown eyes (blue or blue-flecked accepted in blue merles) and small high-set semi-erect ears tipping forward",
+      "Deep chest to the elbows, level back curving gently over the loin, compact oval paws, and a low-set feathered tail reaching the hock without curling over the back",
+      "Long, straight, harsh double coat with lush mane and frill in sable, tricolour, blue merle, black-and-white, or black-and-tan (brindle unaccepted)",
+      "Smooth, lithe, effortless single-tracking gait with strong drive from behind"
     ]
   },
 
   temperament: {
     traits: [
-      "Dazzlingly intelligent, quick-thinking, responsive, and eager to please—consistently ranking among the fastest-learning breeds in obedience, agility, and herding",
-      "Deeply affectionate, loyal, and emotionally sensitive—remarkably attuned to its family's voices and moods, thriving on gentle warmth and wilting under shouting or harshness",
-      "Gentle, playful, and patient with respectful, supervised family children and famously conflict-free with other dogs when properly socialized",
-      "Naturally reserved and watchful around unfamiliar strangers (without nervousness or timidity) and famously vocal—barking readily both as a sharp watchdog and out of pure excitement",
-      "Strong hardwired herding/chasing instinct outdoors—eagerly darts after squirrels, bicycles, joggers, or passing cars unless safely leashed or inside secure fencing"
+      "Exceptionally bright, quick-learning, and eager to please, consistently excelling in obedience, agility, and herding work",
+      "Deeply loyal, loving, and emotionally sensitive—highly attuned to family moods and tone of voice, responding well to gentle praise and withdrawing from harshness",
+      "Gentle, playful, and patient with respectful, supervised children, and typically peaceful and conflict-free with other dogs when well socialized",
+      "Naturally reserved around unfamiliar people without being nervous, and notably vocal—barking readily to announce visitors or express excitement",
+      "Strong herding and chase drive outdoors, making a leash or secure fence essential around traffic, cyclists, joggers, and small wildlife"
     ],
 
     scores: {
@@ -184,7 +184,7 @@ export const shetland_sheepdog: Breed = {
   care: {
     exercise: {
       level:
-        "Moderate to high; an agile, bright herder needing 45 to 60 minutes daily of brisk walks, energetic play, and mentally engaging sports—adapting gracefully to household rhythm once its mind and body are worked",
+        "Moderate to high; an agile herding dog needing 45 to 60 minutes daily of brisk walks, energetic play, and mental enrichment, settling calmly indoors once exercised",
 
       minutesPerDay: {
         min: 45,
@@ -192,42 +192,42 @@ export const shetland_sheepdog: Breed = {
       },
 
       activities: [
-        "Daily brisk leashed walks, hikes, and structured off-leash fetch inside a securely fenced yard",
-        "World-class dog sports: agility, obedience, rally, herding trials, tracking, nosework, and therapy-dog visits",
-        "Interactive trick training and food-puzzle games to keep its razor-sharp herding brain happily challenged",
-        "Always keep leashed near roads or wildlife—herding instinct triggers sudden chasing of moving cars and small animals"
+        "Brisk daily leashed walks, hikes, and active fetch inside a securely fenced yard",
+        "Dog sports such as agility, obedience, rally, herding competitions, tracking, nosework, and therapy visits",
+        "Trick training and food-puzzle games that challenge its sharp working mind",
+        "Keep leashed near roads and wildlife, as strong herding instincts can trigger sudden chasing"
       ]
     },
 
     grooming: {
       level:
-        "Moderate to high (thorough skin-deep brushing twice weekly; daily combing during heavy spring and autumn undercoat blows)",
+        "Moderate to high (skin-deep brushing at least twice weekly, increasing to daily combing during spring and autumn undercoat sheds)",
 
       brushing:
-        "Line-brush thoroughly down to the skin at least twice weekly (lightly misting with water makes brushing gentler and protects hair shafts), paying extra daily attention to silky hair behind the ears, elbows, feathering, and breeches where tight mats form quickly; trim stray fur neatly around hocks and paw pads.",
+        "Line-brush thoroughly down to the skin at least twice a week—lightly misting the coat with water helps protect the hair—and comb behind the ears, elbows, feathering, and breeches frequently where fine fur tangles rapidly; tidy stray hair around hocks and paw pads occasionally.",
 
       bathing:
-        "Bathe only occasionally (every 6 to 8 weeks or when dirty) with a gentle canine shampoo, always detangling completely beforehand and blow-drying thoroughly right down to the skin so damp undercoat never mats or irritates skin.",
+        "Bathe every six to eight weeks or when dirty using a gentle dog shampoo, detangling completely before bathing and blow-drying thoroughly down to the skin afterward so damp undercoat does not mat.",
 
       notes: [
-        "Wipe eye corners gently with a soft damp cloth to clear tearing, inspect eyes regularly for redness or visual changes, and clean ears routinely with a veterinarian-approved ear cleanser.",
-        "Brush teeth several times weekly using canine enzymatic toothpaste and keep nails trimmed neatly on the compact oval feet."
+        "Wipe the corners of the eyes gently with a damp cloth, watch for redness or vision changes, and clean the ears regularly with a veterinarian-approved cleanser.",
+        "Brush teeth several times a week with canine enzymatic toothpaste and keep nails trimmed neatly."
       ]
     },
 
     training: {
       difficulty:
-        "Low; effortlessly trainable, deeply responsive, and thrilled to earn praise and tiny treats—provided handlers use soft, upbeat positive reinforcement rather than harsh corrections and manage early barking manners",
+        "Low; fast-learning, attentive, and eager for praise and small rewards, provided training stays upbeat and gentle and barking manners are taught early",
 
       tips: [
-        "Use gentle, enthusiastic reward-based training—sensitive Shelties read tone instantly and flourish under kindness and clarity.",
-        "Teach a polite 'quiet' cue early in puppyhood so alert watchdog and excitement barking stays manageable (especially in apartments).",
-        "Channel fast-moving herding chase onto structured agility, fetch, or trick games, and never trust off-leash near traffic.",
-        "Introduce gentle line-brushing and blow-dryer sounds in early puppyhood so coat care becomes enjoyable bonding time."
+        "Use light, encouraging reward-based methods—sensitive Shelties pick up cues rapidly and shut down under shouting or stern corrections.",
+        "Teach a reliable quiet cue early in puppyhood to keep watchdog and excitement barking manageable, especially in shared buildings.",
+        "Redirect chasing impulses into structured fetch, agility, or trick games, and never let the dog off-leash near traffic.",
+        "Introduce brushing and blow-dryer noise gently during puppyhood so routine grooming stays relaxed."
       ],
 
       socialization:
-        "Calm, positive early puppy exposure to unfamiliar visitors, everyday urban noises, children, and calm dogs prevents adult shyness or noisy stranger reactivity."
+        "Calm, positive puppy exposure to friendly visitors, everyday city sounds, children, and gentle dogs prevents shyness and noisy reactivity toward strangers."
     },
 
     livingEnvironment: {
@@ -235,74 +235,74 @@ export const shetland_sheepdog: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Cold, windy, wet, and four-season temperate climates—its dense, harsh Scottish island double coat insulates superbly against chill and rain (provide shade, fresh water, and cool-hour walks during summer heat)",
-        "Compact 15-to-25-pound size adapts smoothly to apartments or small houses provided daily exercise, mental stimulation, and calm barking training are kept up; a house with a securely fenced garden is ideal",
-        "People-oriented indoor companion happiest participating closely in everyday family life"
+        "Well suited to cool, windy, damp, and four-season climates thanks to its dense Scottish island double coat; provide shade, cool water, and cooler-hour walks during summer heat",
+        "Compact 15 to 25 pound frame fits apartments or smaller homes when daily exercise, mental work, and calm barking habits are maintained; a securely fenced yard is ideal",
+        "People-centred indoor dog happiest staying closely involved in daily household routines"
       ],
 
       aloneTimeTolerance:
-        "Low to moderate; sensitive and deeply bonded to its household, an under-stimulated Sheltie left isolated too long readily vents stress through persistent barking."
+        "Low to moderate; sensitive and closely bonded to its family, an under-stimulated Sheltie left alone for long stretches often voices its boredom through persistent barking."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced small-to-medium active-breed commercial or veterinarian-formulated dog food matched to life stage (puppy, adult, or senior) — avoiding excessive dietary fat if hyperlipidemia or gallbladder risk arises.",
+      "Complete, balanced small-to-medium active-breed commercial or veterinarian-formulated dog food matched to life stage, keeping dietary fat moderate if high blood lipids or gallbladder concerns arise.",
 
     feedingFrequency: {
       puppy:
-        "Three to four evenly spaced measured meals daily on a balanced puppy growth formula supporting steady musculoskeletal development.",
+        "Three to four evenly spaced measured meals daily on a balanced puppy growth diet to support steady bone and muscle development.",
       adult:
-        "Two measured meals daily (morning and evening) on a consistent schedule to maintain a lean athletic waist beneath the fluffy double coat.",
+        "Two measured meals daily (morning and evening) to keep an athletic waist hidden under the thick coat.",
       senior:
-        "Two smaller portion-controlled meals daily calibrated for lower senior metabolism and lean joint/gallbladder health."
+        "Two smaller portion-controlled meals daily tailored to slower senior metabolism and lean joint and gallbladder health."
     },
 
     guidelines:
-      "Measure every meal carefully and check rib condition beneath the thick double coat—less active Shelties gain weight readily, stressing hips and aggravating metabolic/gallbladder risk (hyperlipidemia). Factor training treats into daily calories, keep clean fresh water continuously available, and ask your veterinarian about periodic fasting lipid/liver checks in mature adults.",
+      "Measure every meal and feel the ribs regularly beneath the dense coat, as less active Shelties gain weight easily—putting extra load on hips and worsening lipid or gallbladder risks. Count training treats within daily calories, keep fresh water available at all times, and discuss periodic fasting lipid and liver blood checks with your veterinarian in mature adults.",
 
     considerations: [
-      "Consult your veterinarian regarding omega-3 fatty acids or joint supplements for agility/sporting dogs, and low-fat diets if high cholesterol/triglycerides or gallbladder sludge is ever detected.",
-      "Always inform every veterinarian of your dog's *MDR1* (`ABCB1`) genetic status before administering antiparasitics, sedatives, or anti-diarrhoeal drugs.",
-      "Transition gradually between diet formulas over five to seven days."
+      "Ask your veterinarian about omega-3 fatty acids or joint support for sporting dogs, and fat-restricted diets if hyperlipidemia or gallbladder sludge is ever identified.",
+      "Always share your dog's MDR1 (ABCB1) genetic status with every veterinary clinic before antiparasitics, sedatives, or anti-diarrhoeal medications are prescribed.",
+      "Change foods gradually over five to seven days."
     ],
 
-    note: "Exact daily gram portions depend on adult weight (15 to 25 pounds), neuter status, and sporting workload. Consult a veterinarian to establish exact calorie targets."
+    note: "Exact daily portions depend on adult weight (15 to 25 pounds), spay/neuter status, and activity level. Confirm exact calorie goals with your veterinarian."
   },
 
   health: {
     overview:
-      "Generally a hardy, agile, long-lived small herding breed averaging 12 to 14 years, the Shetland Sheepdog nonetheless has a well-mapped suite of inherited ocular, pharmacogenetic, dermatological, bleeding, hepatobiliary, and orthopaedic conditions where comprehensive pre-breeding screening makes a dramatic difference: (1) Ocular Disorders — Collie Eye Anomaly (`CEA`/`CH`), *CNGA1*-PRA, & *BBS2*-PRA — specialist veterinary ophthalmologist exams (including puppy litter screening; core North American requirement and British Good Practice) pair with DNA tests (British Best Practice) for `CEA`/`CH`, `CNGA1`-PRA (a 4-bp exon-9 deletion mapped in Shetland Sheepdogs in 2015), and `BBS2`-PRA (a breed-exclusive exon-11 missense variant `c.1222G>C` causing syndromic retinal degeneration mapped across 505 Shelties in 2021), plus awareness of distichiasis (misplaced eyelashes) and strict avoidance of merle-to-merle matings (barred from UK registration since July 2010 to prevent double-merle blindness and deafness); (2) Multi-Drug Resistance 1 (`MDR1` / *ABCB1*) & Type III von Willebrand Disease (`vWD3`) — DNA tests (British Best Practice) protect dogs from life-threatening drug neurotoxicity (e.g., macrocyclic lactones, loperamide, certain sedatives/chemotherapies) and severe autosomal-recessive bleeding (`vWD3`, which can also be unmasked clinically by hypothyroidism, as reported in 2015); (3) Gallbladder Disease & Mucoceles (`GBM`) — peer-reviewed research (2007, 38 affected Shelties; 25 confirmed mucoceles, OR = 7.2 in mature dogs with GI signs) established a pronounced Shetland Sheepdog predisposition to silent, potentially fatal gallbladder mucoceles often accompanied by hyperlipidemia, hypothyroidism, or pancreatitis—warranting senior wellness bloodwork and abdominal ultrasound vigilance; (4) Canine Dermatomyositis ('Sheltie Skin Syndrome' / `DMS`) — inherited immune-mediated inflammation of skin, vessels, and muscles typically appearing before 6 months of age (manageable and risk-screenable); (5) Hip Dysplasia (`HD`), Elbow Dysplasia (`ED`), Hypothyroidism, & Epilepsy — hips are a core North American and British Best Practice radiographic scheme (with elbows in British Best Practice); and (6) Genetic Diversity & Conformation Monitoring — prioritising genetic diversity is a core British Good Practice pillar alongside Category 2 conformation monitoring.",
+      "Many Shetland Sheepdogs live 12 to 14 active years, yet the breed carries several well-documented inherited ocular, drug-sensitivity, bleeding, skin, gallbladder, and orthopaedic risks that make thorough pre-breeding screening vital. Scientifically established ocular conditions include Collie Eye Anomaly (CEA/CH), CNGA1-PRA (a 4-bp exon-9 deletion identified in 2015), and a rare breed-specific syndromic retinal degeneration caused by a BBS2 missense variant (c.1222G>C, found in 7 homozygotes out of 505 Shelties tested in 2021), alongside misplaced eyelashes (distichiasis); avoiding merle-to-merle matings is also essential to prevent double-merle blindness and deafness. Validated DNA tests are available for CEA/CH, CNGA1-PRA, BBS2-PRA, Multi-Drug Resistance 1 (MDR1 / ABCB1, which causes severe reactions to certain antiparasitics, sedatives, and anti-diarrhoeals), and Type III von Willebrand disease (vWD3, a severe inherited clotting disorder; an isolated 2015 clinical case report also documented congenital vWD3 clinically unmasked by primary hypothyroidism). Peer-reviewed clinical research (a 2007 study of 38 affected Shelties, including 25 confirmed mucoceles) established a strong predisposition in mature Shetland Sheepdogs to gallbladder mucoceles—often developing silently alongside high blood lipids, hypothyroidism, or pancreatitis—supporting routine senior bloodwork and ultrasound monitoring when indicated. Other recognized conditions include canine dermatomyositis (Sheltie Skin Syndrome, an inherited inflammatory skin, vessel, and muscle disorder typically appearing before six months of age), hip and elbow dysplasia, hypothyroidism, epilepsy, and misplaced canine teeth, while maintaining genetic diversity remains a core breeding priority.",
 
     commonConditions: [
-      "Inherited eye disorders — Collie Eye Anomaly (`CEA`/`CH`), *CNGA1*-PRA (4-bp deletion mapped in 2015), *BBS2* syndromic PRA (`c.1222G>C` mapped in 2021), distichiasis, and double-merle deafness/blindness from merle × merle matings",
-      "Multi-Drug Resistance 1 (`MDR1` / *ABCB1* drug sensitivity) and Type III von Willebrand disease (`vWD3` severe inherited clotting disorder) — both preventable/manageable via pre-breeding DNA screening",
-      "Gallbladder mucocele (`GBM`) and hyperlipidemia — pronounced mature-Sheltie predisposition (38-case 2007 study; OR 7.2 with GI signs, often silent until rupture risk) frequently co-occurring with primary hypothyroidism",
-      "Dermatomyositis ('Sheltie Skin Syndrome' / `DMS` — inherited inflammatory skin/muscle vasculopathy typically appearing under 6 months), hip and elbow dysplasia, hypothyroidism, and idiopathic epilepsy"
+      "Inherited eye conditions — Collie Eye Anomaly (CEA/CH), CNGA1-PRA (mapped in 2015), rare breed-specific BBS2 syndromic PRA (mapped in 2021), distichiasis, and vision/hearing loss from merle-to-merle matings",
+      "Multi-Drug Resistance 1 (MDR1 / ABCB1 drug sensitivity) and Type III von Willebrand disease (vWD3 inherited bleeding disorder) — both identifiable through DNA testing",
+      "Gallbladder mucocele and hyperlipidemia — established predisposition in mature Shetland Sheepdogs (documented in a 2007 38-case study), often silent initially and frequently associated with hypothyroidism",
+      "Canine dermatomyositis (Sheltie Skin Syndrome, typically emerging under six months of age), hip and elbow dysplasia, hypothyroidism, idiopathic epilepsy, and misplaced canine teeth"
     ],
 
     preventiveCare: [
-      "Verify documented public pre-breeding health clearances for both parents across core evaluations: specialist veterinary ophthalmologist eye exam (including puppy litter screening), radiographic hip dysplasia (`HD`) (and elbow where tested), DNA tests for `CEA`/`CH`, `MDR1`, `CNGA1`-PRA, `BBS2`-PRA, and `vWD3`, dermatomyositis (`DMS`) risk awareness, non-merle × merle mating discipline, and genetic-diversity planning.",
-      "Test every individual Sheltie for `MDR1` status if not clear by parentage and keep results prominently on every veterinary record before prescribing antiparasitics or sedatives.",
-      "Schedule annual (semiannual for mature/senior Shelties) veterinary wellness bloodwork checking thyroid function, liver enzymes, cholesterol/triglycerides, and consider preventive abdominal ultrasound if dyslipidemia or GI signs appear (early gallbladder mucocele detection saves lives).",
-      "Line-brush twice weekly (checking behind ears), brush teeth several times weekly, keep weight strictly lean within 15 to 25 pounds, and maintain core vaccinations and `MDR1`-safe parasite prevention."
+      "Review documented pre-breeding clearances for both parents: specialist veterinary ophthalmologist eye exams (including puppy litter screening), hip and elbow evaluations, DNA tests for CEA/CH, MDR1, CNGA1-PRA, BBS2-PRA, and vWD3, dermatomyositis risk awareness, non-merle-to-merle breeding, and genetic-diversity planning.",
+      "Confirm every individual Sheltie's MDR1 status if not clear by parentage and note it prominently on veterinary records before drug dosing.",
+      "Schedule regular adult and senior wellness bloodwork checking thyroid levels, liver enzymes, and cholesterol/triglycerides, and discuss abdominal ultrasound if lipid abnormalities or digestive signs appear.",
+      "Line-brush twice weekly (checking behind the ears), brush teeth several times weekly, keep weight lean within 15 to 25 pounds, and use MDR1-safe parasite prevention."
     ],
 
     recommendedScreenings: [
-      "Specialist veterinary ophthalmologist eye examination (including puppy litter screening) prior to breeding (core North American requirement and British Good Practice screening)",
-      "Radiographic hip dysplasia (`HD`) evaluation (core North American and British Best Practice screening) and elbow dysplasia (`ED`) evaluation (British Best Practice screening)",
-      "Pre-breeding DNA panel covering Collie Eye Anomaly (`CEA`/`CH`), Multi-Drug Resistance 1 (`MDR1`), *CNGA1*-PRA, *BBS2*-PRA, and Type III von Willebrand disease (`vWD3`) (core British Best Practice screenings) plus dermatomyositis (`DMS`) risk testing",
-      "Genetic-diversity / inbreeding evaluation prior to mating (core British Good Practice priority) and strict avoidance of merle-to-merle pairings (plus periodic adult thyroid/lipid monitoring)"
+      "Specialist veterinary ophthalmologist eye examination (including puppy litter screening) before breeding",
+      "Radiographic hip dysplasia and elbow dysplasia evaluations before breeding",
+      "Pre-breeding DNA panel for Collie Eye Anomaly (CEA/CH), Multi-Drug Resistance 1 (MDR1), CNGA1-PRA, BBS2-PRA, and Type III von Willebrand disease (vWD3), plus dermatomyositis risk assessment",
+      "Genetic-diversity planning, strict avoidance of merle-to-merle pairings, and periodic adult thyroid and lipid monitoring"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste, offer vet-approved dental chews, and schedule regular veterinary dental checks to keep the complete 42-tooth scissor bite clean.",
+      "Brush teeth several times a week with canine enzymatic toothpaste, offer vet-approved dental chews, and schedule regular dental exams to keep the 42-tooth scissor bite healthy and monitor for misplaced canine teeth.",
 
     earCare:
-      "Inspect and gently clean the small semi-erect ears routinely with a veterinarian-approved cleanser, and comb the fine silky hair behind the ears frequently so tight mats never trap moisture.",
+      "Check and gently clean the small semi-erect ears routinely with a veterinarian-approved cleanser, and comb the silky fur behind the ears often so mats cannot trap moisture.",
 
     skinCare:
-      "Line-brush the thick double coat down to the skin at least twice weekly (lightly misted with water, increasing daily during heavy spring/fall coat blows), bathe occasionally and blow-dry completely to the skin, wipe eye corners gently, and contact a veterinarian promptly for crusting facial/ear-tip lesions in young puppies (`DMS` awareness)."
+      "Line-brush down to the skin at least twice weekly (daily during spring and autumn sheds), blow-dry completely to the skin after occasional baths, wipe eye corners gently, and see a veterinarian promptly if crusting lesions appear on the face, ear tips, or paws of a young puppy."
   },
 
   suitability: {
@@ -313,74 +313,74 @@ export const shetland_sheepdog: Breed = {
     apartmentLiving: true,
 
     idealFor: [
-      "Active families (with gentle, supervised children), committed first-time owners, and energetic seniors wanting a dazzlingly bright, sweet, deeply loyal 15-to-25-pound companion",
-      "Canine-sport enthusiasts seeking an elite partner for agility, obedience, rally, herding, tracking, or therapy work",
-      "Apartment or house owners who enjoy twice-weekly coat brushing and are willing to train polite barking manners early"
+      "Active families with respectful, supervised children, committed first-time owners, and energetic seniors wanting a bright, gentle, deeply loyal 15 to 25 pound companion",
+      "Dog-sport enthusiasts looking for a top performer in agility, obedience, rally, herding, tracking, or therapy work",
+      "Apartment or house owners who enjoy regular coat brushing and are ready to train polite barking habits early"
     ],
 
     notIdealFor: [
-      "Noise-sensitive apartments with thin walls if owners cannot manage enthusiastic watchdog barking",
-      "Neat freaks intolerant of heavy twice-yearly undercoat shedding and routine grooming",
-      "Harsh, impatient handlers or busy households leaving a sensitive companion isolated all day"
+      "Noise-sensitive apartments with thin walls if owners cannot manage alert and excitement barking",
+      "Households intolerant of heavy seasonal undercoat shedding and routine line-brushing",
+      "Harsh, impatient handlers or busy schedules that leave a sensitive companion alone all day"
     ]
   },
 
   funFacts: [
-    "Just like Scotland's famous miniature Shetland Pony, the Shetland Sheepdog evolved its compact 15-to-25-pound build on the windswept, sparse Shetland Islands where smaller sheep and smaller farm dogs needed far less food to survive harsh North Sea winters.",
-    "Although often mistaken for a miniature Rough Collie, the Sheltie is its own separate breed—historically nicknamed the 'Toonie Dog' on the Shetland Islands (after *toon*, the Scots word for a crofter's farmstead) because it guarded garden plots and drove sheep across island crofts.",
-    "Shelties are undisputed superstars of canine brain sports—combining lightning-fast learnability, feather-light spring, and intense emotional attunement to dominate international agility, obedience, and rally podiums.",
-    "Geneticists have mapped two distinct breed-associated forms of progressive retinal atrophy in Shetland Sheepdogs—*CNGA1*-PRA (a 4-bp deletion discovered in 2015) and breed-exclusive *BBS2* syndromic PRA (discovered across 505 Shelties in 2021)—giving breeders precise DNA tests alongside `CEA`, `MDR1`, and `vWD3`.",
-    "Shetland Sheepdogs are uniquely predisposed to gallbladder mucoceles (thick, immobile bile-mucus buildup often linked with high cholesterol or hypothyroidism), which a 2007 study of 38 Shelties showed frequently develops silently—making senior wellness bloodwork and ultrasound checks a smart lifesaver."
+    "Like Scotland's miniature Shetland Pony, the Shetland Sheepdog developed its compact 15 to 25 pound build on the sparse, windswept Shetland Islands where smaller livestock and farm dogs required less food to survive harsh winters.",
+    "Though often mistaken for a miniature Rough Collie, the Sheltie is its own breed—historically nicknamed the Toonie Dog on Shetland after 'toon,' the Scots word for a crofter's farmstead, where it guarded garden plots and drove sheep.",
+    "Combining rapid learning, nimble athleticism, and close handler focus, Shelties are consistent top performers in international agility, obedience, and rally events.",
+    "Researchers have identified two distinct genetic forms of progressive retinal atrophy in Shetland Sheepdogs—CNGA1-PRA (2015) and a rare breed-specific BBS2 syndromic PRA (2021)—enabling targeted DNA screening alongside CEA, MDR1, and vWD3.",
+    "Shetland Sheepdogs have an unusually high predisposition to gallbladder mucoceles (thick bile buildup often linked with high blood lipids or hypothyroidism), which a 2007 clinical study of 38 Shelties found frequently develops without early outward signs."
   ],
 
   faq: [
     {
-      question: "What is a Shetland Sheepdog ('Sheltie')?",
+      question: "What is a Shetland Sheepdog?",
       answer:
-        "The Shetland Sheepdog ('Sheltie') is a small, elegant, long-haired herding dog from Scotland's Shetland Islands—celebrated for its miniature-collie silhouette, profuse mane and frill, extraordinary intelligence, sensitive family devotion, and world-class agility and obedience talent."
+        "The Shetland Sheepdog—commonly called the Sheltie—is a small, agile, long-haired herding dog from Scotland's Shetland Islands, prized for its miniature-collie look, full mane and frill, remarkable intelligence, sensitive loyalty, and talent in agility and obedience."
     },
     {
       question:
-        "What is the difference between a Shetland Sheepdog (Sheltie) and a Rough Collie?",
+        "How is a Shetland Sheepdog different from a Rough Collie?",
       answer:
-        "Although closely related in heritage and appearance, they are distinct breeds: the Shetland Sheepdog is much smaller (33 to 39.5 cm tall and 15 to 25 pounds) with a perky, ultra-quick temperament, whereas the Rough Collie is a large dog over twice its weight with a calmer, more stately demeanour."
+        "Despite sharing Scottish herding ancestry and a similar silhouette, they are separate breeds: the Shetland Sheepdog is much smaller (33 to 39.5 cm tall and 15 to 25 pounds) with a quicker, perkier style, whereas the Rough Collie is a large dog over twice as heavy with a calmer, more stately bearing."
     },
     {
       question: "How tall and heavy is a Shetland Sheepdog?",
       answer:
-        "Ideal height at the withers is 37 cm for males (acceptable range 34.5 to 39.5 cm) and 35.5 cm for females (acceptable range 33 to 38 cm), with mature adults typically weighing 15 to 25 pounds."
+        "Ideal shoulder height is 37 cm for males (34.5 to 39.5 cm accepted) and 35.5 cm for females (33 to 38 cm accepted), with adults usually weighing 15 to 25 pounds."
     },
     {
       question: "How long does a Shetland Sheepdog live?",
       answer:
-        "Generally a hardy, active small herding breed, the Shetland Sheepdog has an average life expectancy of 12 to 14 years with lean weight, health-screened parentage, and proactive senior veterinary checks."
+        "With lean weight, health-screened parentage, and proactive adult veterinary care, the Shetland Sheepdog typically lives 12 to 14 years."
     },
     {
       question:
-        "Do Shetland Sheepdogs bark a lot, and can they live in an apartment?",
+        "Do Shetland Sheepdogs bark a lot, and can they live in apartments?",
       answer:
-        "Yes—Shelties are famously vocal watchdogs that bark to announce visitors and when excited. Their compact 15-to-25-pound size adapts smoothly to apartments or houses with 45 to 60 minutes of daily exercise, provided owners teach a polite 'quiet' cue early and keep their clever minds busy."
+        "Yes—Shelties are naturally vocal watchdogs that bark to announce visitors and during excited play. Their compact 15 to 25 pound size works well in apartments with 45 to 60 minutes of daily exercise and mental work, provided owners teach a polite quiet cue early."
     },
     {
-      question:
-        "How much grooming and shedding should I expect from a Shetland Sheepdog?",
+      question: "How much grooming and shedding should owners expect?",
       answer:
-        "Plan on thorough skin-deep line-brushing at least twice weekly (combing behind the ears frequently to prevent mats) and daily de-shedding during heavy spring and autumn coat blows. Baths are only needed occasionally, followed by complete blow-drying down to the skin."
+        "Expect skin-deep line-brushing at least twice a week (combing behind the ears often to prevent tangles) and daily brushing during heavy spring and autumn undercoat blows. Occasional baths are enough, followed by thorough blow-drying down to the skin."
     },
     {
       question:
         "Are Shetland Sheepdogs good with children, other dogs, and first-time owners?",
       answer:
-        "Yes! Gentle, playful, conflict-free with other dogs, and extraordinarily eager to please, Shelties make wonderful pets for respectful families, active seniors, and committed first-time owners who use kind positive training and secure fencing (to curb chasing cars or wildlife)."
+        "Yes. Gentle, playful, peaceful with other dogs, and very eager to learn, Shelties suit respectful families, active seniors, and dedicated first-time owners who use kind positive training and secure fencing to manage chasing instincts."
     },
     {
-      question: "What are the main health concerns for a Shetland Sheepdog?",
+      question: "What are the main health concerns in Shetland Sheepdogs?",
       answer:
-        "Core documented priorities include inherited eye diseases (Collie Eye Anomaly, *CNGA1*-PRA, *BBS2*-PRA), `MDR1` drug sensitivity, Type III von Willebrand bleeding disorder, dermatomyositis ('Sheltie Skin Syndrome'), gallbladder mucoceles and hypothyroidism, hip and elbow dysplasia, and epilepsy—nearly all addressable via pre-breeding DNA/clinical screening and senior checkups."
+        "Documented breed priorities include inherited eye disorders (Collie Eye Anomaly, CNGA1-PRA, and rare BBS2-PRA), MDR1 drug sensitivity, Type III von Willebrand bleeding disorder, dermatomyositis (Sheltie Skin Syndrome), gallbladder mucoceles and hypothyroidism, hip and elbow dysplasia, and epilepsy."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
     "fci-shetland-sheepdog-official-standard",
     "fci-shetland-sheepdog-nomenclature",
     "rkc-shetland-sheepdog-breed-standard",
@@ -396,20 +396,27 @@ export const shetland_sheepdog: Breed = {
     "pmc-scuderi-2015-sheltie-vwd3-hypothyroidism",
     "wikimedia-sheltie-2-tomasina",
     "wikimedia-blue-merle-sheltie-varnum",
-    "wikimedia-sheltie-isle-of-mull-alicepearsons"
+    "wikimedia-sheltie-isle-of-mull-alicepearsons",
+    "the-dog-api"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Domestic dog taxonomic classification: Canis lupus familiaris (ITIS TSN 726821)."
+        }
+      ],
+      verifiedOn: "2026-12-16",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Verified against NatureServe Explorer / ITIS domestic dog taxonomy."
     },
 
     alternateNames: {
-      reliability: "official_standard",
+      reliability: "reliable_source",
       sources: [
         {
           id: "fci-shetland-sheepdog-nomenclature",
@@ -421,11 +428,16 @@ export const shetland_sheepdog: Breed = {
           id: "akc-shetland-sheepdog-breed-profile",
           role: "verified",
           locator: "Common affectionate nickname: 'Sheltie'."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.alt_names: Sheltie, Toonie Dog, Dwarf Scotch Shepherd."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "Verified across FCI Nomenclature No. 88 and AKC alongside traditional Scottish historical names ('Toonie Dog', 'Shetland Collie')."
+        "Verified across FCI Nomenclature No. 88, AKC, and The Dog API alongside historical Scottish names ('Toonie Dog', 'Shetland Collie', 'Dwarf Scotch Shepherd')."
     },
 
     group: {
@@ -446,11 +458,16 @@ export const shetland_sheepdog: Breed = {
           id: "rkc-shetland-sheepdog-breed-profile",
           role: "verified",
           locator: "Royal Kennel Club Pastoral Group."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.breed_group: Herding."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group classification formulated without prohibited registry or trial terms."
     },
 
     origin: {
@@ -471,11 +488,16 @@ export const shetland_sheepdog: Breed = {
           role: "verified",
           locator:
             "Small Isles of Shetland, off the northeast coast of Scotland."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.origin: Shetland Islands, Scotland."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "Country (United Kingdom / Great Britain) and Shetland Islands heritage verified directly from FCI Standard No. 88, Nomenclature No. 88, RKC, and AKC."
+        "Country (United Kingdom / Great Britain) and Shetland Islands heritage verified directly from FCI Standard No. 88, Nomenclature No. 88, RKC, AKC, and The Dog API."
     },
 
     overview: {
@@ -497,7 +519,7 @@ export const shetland_sheepdog: Breed = {
           id: "rkc-shetland-sheepdog-breed-profile",
           role: "verified",
           locator:
-            "Shetland Islands origin, 1906 Crufts debut, July 2010 merle-to-merle registration ban, Good/Best Practice screenings (Eye, CEA, MDR1, BBS2-PRA, CNGA1-PRA, vWD3, Elbow, Hip)."
+            "Shetland Islands origin, July 2010 merle-to-merle registration ban, Eye/CEA/MDR1/BBS2-PRA/CNGA1-PRA/vWD3/Elbow/Hip health screenings."
         },
         {
           id: "skk-shetland-sheepdog-profile",
@@ -509,12 +531,18 @@ export const shetland_sheepdog: Breed = {
           id: "akc-shetland-sheepdog-breed-profile",
           role: "verified",
           locator:
-            "AKC recognition 1911 (#29 popularity), weight 15–25 pounds, lifespan 12–14 years, 'Sheltie' nickname."
+            "AKC recognition 1911, weight 15–25 pounds, lifespan 12–14 years, 'Sheltie' nickname."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator:
+            "breed.description and breed.history corroborate Shetland Islands sheep/pony herding history, miniature Rough Collie resemblance, and 1911 AKC recognition."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "Synthesized in original prose from FCI Standard No. 88 (2026) & Nomenclature, RKC, AKC Standard & Profile, SKK, PetMD, Wiik et al. (2015), Hitti-Malin et al. (2021), Aguirre et al. (2007), and Scuderi et al. (2015)."
+        "Synthesized in original prose from FCI Standard No. 88 (2026) & Nomenclature, RKC, AKC Standard & Profile, SKK, PetMD, Wiik et al. (2015), Hitti-Malin et al. (2021), Aguirre et al. (2007), Scuderi et al. (2015), and The Dog API."
     },
 
     physical: {
@@ -524,7 +552,7 @@ export const shetland_sheepdog: Breed = {
           id: "fci-shetland-sheepdog-official-standard",
           role: "verified",
           locator:
-            "Symmetrical small long-haired build slightly longer than tall, refined blunt-wedge head (equal skull/muzzle, parallel planes, slight definite stop), black nose/lips/eye rims, complete 42-tooth scissor bite, almond dark-brown eyes (blue/flecked in merles), small high-set semi-erect forward-tipping ears, deep elbow-level chest, level back sweeping over loins, low-set hock-length plumed tail (never over back), oval compact padded paws, long harsh straight double coat with dense undercoat and abundant mane/frill (smooth coat undesirable), sable/tricolour/blue-merle/black-and-white/black-and-tan (other colours unacceptable), height 34.5–39.5 cm males / 33–38 cm females."
+            "Symmetrical small long-haired build slightly longer than tall, refined blunt-wedge head (equal skull/muzzle, parallel planes, slight definite stop), black nose/lips/eye rims, complete 42-tooth scissor bite, almond dark-brown eyes (blue/flecked in merles), small high-set semi-erect forward-tipping ears, deep elbow-level chest, level back sweeping over loins, low-set hock-length plumed tail (never over back), oval compact padded paws, long harsh straight double coat with dense undercoat and abundant mane/frill, sable/tricolour/blue-merle/black-and-white/black-and-tan, height 34.5–39.5 cm males / 33–38 cm females."
         },
         {
           id: "akc-shetland-sheepdog-official-standard",
@@ -536,11 +564,17 @@ export const shetland_sheepdog: Breed = {
           id: "akc-shetland-sheepdog-breed-profile",
           role: "verified",
           locator: "Weight 15–25 pounds."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator:
+            "GET /breeds/{id}/colours lists 17 species-wide colours (including brindle, cream, liver, pied, white); FCI Standard No. 88 and RKC restrict Shetland Sheepdogs to sable, tricolour, blue merle, black-and-white, and black-and-tan."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "All anatomical proportions, colour rules, and metric height / imperial weight follow FCI Standard No. 88 (2026), RKC Standard (2010), and AKC Standard & Profile."
+        "All anatomical proportions, colour rules, and published height/weight units follow FCI Standard No. 88 (2026), RKC Standard (2010), and AKC Standard & Profile; generic colours from The Dog API excluded."
     },
 
     "physical.height": {
@@ -557,9 +591,15 @@ export const shetland_sheepdog: Breed = {
           role: "verified",
           locator:
             "Size: Ideal height at withers: dogs 37 cms; bitches 35.5 cms; more than 2.5 cms above or below highly undesirable."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator:
+            "breed.height.metric lists 33–41 cm combined for both sexes (wider upper bound than FCI/RKC 34.5–39.5 cm males / 33–38 cm females)."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
         "Preserved verbatim in published unit of centimetres (males 34.5 to 39.5 cm [ideal 37 cm], females 33 to 38 cm [ideal 35.5 cm]) from country-of-origin FCI Standard No. 88 and RKC Standard without unit conversion."
     },
@@ -582,9 +622,15 @@ export const shetland_sheepdog: Breed = {
           role: "cited",
           locator:
             "FCI Standard No. 88, RKC Standard, and SKK omit numeric weight."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator:
+            "breed.weight.metric: 7–11 kg (equivalent metric range; imperial whole numbers retained from AKC/PetMD)."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
         "FCI Standard No. 88, RKC, and SKK omit numeric weight; preserved verbatim in published whole-number unit of pounds (15 to 25 lb) from AKC Breed Profile and PetMD without conversion."
     },
@@ -607,11 +653,16 @@ export const shetland_sheepdog: Breed = {
           id: "rkc-shetland-sheepdog-breed-profile",
           role: "cited",
           locator: "Breed characteristics: Lifespan: Over 10 years."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.life_span: 12–14 years."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "Verified across AKC Breed Profile and veterinarian-authored PetMD (12–14 years)."
+        "Verified across AKC Breed Profile, PetMD, and The Dog API (12–14 years)."
     },
 
     "physical.sheddingLevel": {
@@ -629,7 +680,7 @@ export const shetland_sheepdog: Breed = {
           locator: "Skötsel: Requires intensive brushing during seasonal moults."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: null
     },
 
@@ -648,7 +699,7 @@ export const shetland_sheepdog: Breed = {
             "Lips tight; upper and lower lips meet and fit smoothly all the way around."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: "Tight smooth-fitting lips keep everyday drooling minimal."
     },
 
@@ -659,7 +710,7 @@ export const shetland_sheepdog: Breed = {
           id: "fci-shetland-sheepdog-official-standard",
           role: "verified",
           locator:
-            "BEHAVIOUR/TEMPERAMENT: Alert, gentle, intelligent, strong, active, affectionate and responsive to owner, reserved toward strangers, never nervous; aggressive or overly shy disqualified."
+            "BEHAVIOUR/TEMPERAMENT: Alert, gentle, intelligent, strong, active, affectionate and responsive to owner, reserved toward strangers, never nervous."
         },
         {
           id: "skk-shetland-sheepdog-profile",
@@ -672,9 +723,14 @@ export const shetland_sheepdog: Breed = {
           role: "verified",
           locator:
             "Playful, sweet with kids/pets, very vocal barker (alert and excitement), strong chasing drive toward squirrels, rabbits, and cars."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.temperament: Intelligent, loyal, alert, playful, gentle, eager to please."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: null
     },
 
@@ -685,13 +741,13 @@ export const shetland_sheepdog: Breed = {
           id: "akc-shetland-sheepdog-breed-profile",
           role: "cited",
           locator:
-            "Maximum family affection, trainability, and vocal barking; reserved with strangers"
+            "High family affection, trainability, and vocal barking; reserved with strangers."
         },
         {
           id: "skk-shetland-sheepdog-profile",
           role: "cited",
           locator:
-            "Conflict-free with other dogs, high eagerness to please, responsive sensitivity"
+            "Conflict-free with other dogs, high eagerness to please, responsive sensitivity."
         }
       ],
       verifiedOn: null,
@@ -706,13 +762,13 @@ export const shetland_sheepdog: Breed = {
           id: "skk-shetland-sheepdog-profile",
           role: "cited",
           locator:
-            "Weekly skin-deep brushing (lightly misted), frequent combing behind ears, trimming hock/paw hair, thorough blow-drying after baths"
+            "Weekly skin-deep brushing (lightly misted), frequent combing behind ears, trimming hock/paw hair, thorough blow-drying after baths."
         },
         {
           id: "petmd-shetland-sheepdog-2023",
           role: "cited",
           locator:
-            "Twice-weekly brushing, occasional baths, daily exercise & mental enrichment, leash/fenced yard, gentle positive training"
+            "Twice-weekly brushing, occasional baths, daily exercise & mental enrichment, leash/fenced yard, gentle positive training."
         }
       ],
       verifiedOn: null,
@@ -740,7 +796,7 @@ export const shetland_sheepdog: Breed = {
           locator: "Loves exercise while adapting well to owner activity level."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: null
     },
 
@@ -750,12 +806,12 @@ export const shetland_sheepdog: Breed = {
         {
           id: "rkc-shetland-sheepdog-breed-profile",
           role: "cited",
-          locator: "Up to 1 hour per day"
+          locator: "Up to 1 hour per day."
         },
         {
           id: "petmd-shetland-sheepdog-2023",
           role: "cited",
-          locator: "Daily brisk walks, play, and interactive training"
+          locator: "Daily brisk walks, play, and interactive training."
         }
       ],
       verifiedOn: null,
@@ -778,7 +834,7 @@ export const shetland_sheepdog: Breed = {
           locator: "Small house, town or country either."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: null
     },
 
@@ -797,7 +853,7 @@ export const shetland_sheepdog: Breed = {
             "Securely fenced yard recommended for safe exercise against chasing drive."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: null
     },
 
@@ -816,7 +872,7 @@ export const shetland_sheepdog: Breed = {
           locator: "Well known for adaptability across climates and environments."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: null
     },
 
@@ -830,7 +886,7 @@ export const shetland_sheepdog: Breed = {
             "Working companion preferring active engagement with family; under-stimulation leads to vocal/unwanted behavior."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: null
     },
 
@@ -850,7 +906,7 @@ export const shetland_sheepdog: Breed = {
             "Documents concurrent hyperlipidemia/dyslipidemia in gallbladder mucocele cases and dietary fat restriction in clinical management."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
         "Directly grounded in veterinarian-authored PetMD nutrition guidance and Aguirre et al. (2007) lipid/gallbladder awareness."
     },
@@ -865,7 +921,7 @@ export const shetland_sheepdog: Breed = {
             "How To Feed: Adults two measured meals daily (morning and evening); puppies three or four times daily."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: "Directly grounded in veterinarian-authored PetMD feeding schedule."
     },
 
@@ -876,7 +932,7 @@ export const shetland_sheepdog: Breed = {
           id: "rkc-shetland-sheepdog-breed-profile",
           role: "verified",
           locator:
-            "Good Practice: Prioritising genetic diversity, BVA/KC/ISDS Eye Scheme (incl. litter screening); Best Practice: CEA/CH DNA, MDR1 DNA, BBS2-PRA DNA, CNGA1-PRA DNA, vWD3-2 DNA, Elbow & Hip Dysplasia schemes; merle-to-merle registration ban since 2010-07-06; Breed Watch Category 2."
+            "BVA/KC/ISDS Eye Scheme (incl. litter screening), DNA tests (CEA/CH, MDR1, BBS2-PRA, CNGA1-PRA, vWD3-2), Elbow & Hip Dysplasia schemes, merle-to-merle registration ban since 2010-07-06, Breed Watch Category 2 (misplaced canine teeth)."
         },
         {
           id: "akc-polish-lowland-sheepdog-health-testing",
@@ -888,7 +944,7 @@ export const shetland_sheepdog: Breed = {
           id: "pubmed-wiik-2015-sheltie-cnga1-pra",
           role: "verified",
           locator:
-            "Anim Genet 2015 (PMID 26202106): Identifies 4-bp exon-9 CNGA1 deletion (c.1752_1755delAACT) causing PRA in Shetland Sheepdogs (15 cases, 14 controls)."
+            "Anim Genet 2015 (PMID 26202106): Identifies 4-bp exon-9 CNGA1 deletion (c.1752_1755delAACT) causing PRA in Shetland Sheepdogs."
         },
         {
           id: "pubmed-hitti-malin-2021-sheltie-bbs2-pra",
@@ -900,13 +956,13 @@ export const shetland_sheepdog: Breed = {
           id: "pubmed-aguirre-2007-sheltie-gallbladder-disease",
           role: "verified",
           locator:
-            "JAVMA 2007 (PMID 17605668): 38 Shetland Sheepdogs with gallbladder disease (25 confirmed mucoceles; OR 7.2 in mature dogs with GI signs; concurrent hyperlipidemia/hypothyroidism/pancreatitis; 68% mortality with bile peritonitis vs 32% without)."
+            "JAVMA 2007 (PMID 17605668): 38 Shetland Sheepdogs with gallbladder disease (25 confirmed mucoceles; most clinically silent during mucocele development; concurrent hyperlipidemia/hypothyroidism/pancreatitis)."
         },
         {
           id: "pmc-scuderi-2015-sheltie-vwd3-hypothyroidism",
           role: "verified",
           locator:
-            "Can Vet J 2015 (PMC4535509): Documents congenital Type III vWD unmasked by primary hypothyroidism and hypercholesterolemia in a Shetland Sheepdog."
+            "Can Vet J 2015 (PMC4535509 / PMID 26347307): Single case report documenting congenital Type III vWD unmasked by primary hypothyroidism in a 7-year-old Shetland Sheepdog."
         },
         {
           id: "petmd-shetland-sheepdog-2023",
@@ -921,9 +977,9 @@ export const shetland_sheepdog: Breed = {
             "Notes CEA, PRA, misplaced eyelashes (distichiasis), and occasional stomach sensitivity."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "Synthesizes RKC Good/Best Practice, AKC Herding Group, Wiik et al. (2015), Hitti-Malin et al. (2021), Aguirre et al. (2007), Scuderi et al. (2015), PetMD, and SKK without naming clubs or registries in user-facing prose."
+        "Synthesizes RKC, AKC Herding Group, Wiik et al. (2015), Hitti-Malin et al. (2021), Aguirre et al. (2007), Scuderi et al. (2015, single case report), PetMD, and SKK without naming clubs or registries in user-facing prose."
     },
 
     "health.commonConditions": {
@@ -933,33 +989,33 @@ export const shetland_sheepdog: Breed = {
           id: "rkc-shetland-sheepdog-breed-profile",
           role: "verified",
           locator:
-            "CEA/CH, MDR1, BBS2-PRA, CNGA1-PRA, vWD3, elbow/hip dysplasia, merle-to-merle vision/hearing risk"
+            "CEA/CH, MDR1, BBS2-PRA, CNGA1-PRA, vWD3, elbow/hip dysplasia, merle-to-merle vision/hearing risk, misplaced canine teeth."
         },
         {
           id: "pubmed-wiik-2015-sheltie-cnga1-pra",
           role: "verified",
-          locator: "CNGA1-PRA 4-bp deletion"
+          locator: "CNGA1-PRA 4-bp deletion."
         },
         {
           id: "pubmed-hitti-malin-2021-sheltie-bbs2-pra",
           role: "verified",
-          locator: "BBS2 syndromic PRA"
+          locator: "BBS2 syndromic PRA (rare breed-specific variant)."
         },
         {
           id: "pubmed-aguirre-2007-sheltie-gallbladder-disease",
           role: "verified",
-          locator: "Gallbladder mucocele and hyperlipidemia (38-case Sheltie study)"
+          locator: "Gallbladder mucocele and hyperlipidemia (38-case Sheltie study)."
         },
         {
           id: "petmd-shetland-sheepdog-2023",
           role: "verified",
           locator:
-            "Dermatomyositis (Sheltie Skin Syndrome), hypothyroidism, epilepsy, hip dysplasia"
+            "Dermatomyositis (Sheltie Skin Syndrome), hypothyroidism, epilepsy, hip dysplasia."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "Stratifies DNA-testable ocular, pharmacogenetic, and bleeding conditions alongside gallbladder mucocele predisposition, dermatomyositis, orthopaedic, thyroid, and neurological priorities."
+        "Distinguishes DNA-testable ocular, pharmacogenetic, and bleeding conditions alongside gallbladder mucocele predisposition, dermatomyositis, orthopaedic, thyroid, dental, and neurological concerns."
     },
 
     "health.preventiveCare": {
@@ -969,17 +1025,17 @@ export const shetland_sheepdog: Breed = {
           id: "rkc-shetland-sheepdog-breed-profile",
           role: "cited",
           locator:
-            "Eye Scheme + litter screening, CEA, MDR1, BBS2-PRA, CNGA1-PRA, vWD3, Elbow & Hip clearances, genetic diversity, merle ban"
+            "Eye Scheme + litter screening, CEA, MDR1, BBS2-PRA, CNGA1-PRA, vWD3, Elbow & Hip clearances, genetic diversity, merle ban."
         },
         {
           id: "pubmed-aguirre-2007-sheltie-gallbladder-disease",
           role: "cited",
-          locator: "Mature Sheltie lipid/liver/gallbladder ultrasound monitoring"
+          locator: "Mature Sheltie lipid/liver/gallbladder ultrasound monitoring."
         },
         {
           id: "petmd-shetland-sheepdog-2023",
           role: "cited",
-          locator: "Twice-weekly brushing, eye/ear care, lean weight control"
+          locator: "Twice-weekly brushing, eye/ear care, lean weight control."
         }
       ],
       verifiedOn: null,
@@ -994,7 +1050,7 @@ export const shetland_sheepdog: Breed = {
           id: "rkc-shetland-sheepdog-breed-profile",
           role: "verified",
           locator:
-            "Good Practice: Prioritising genetic diversity, Eye Scheme (incl. litter screening); Best Practice: CEA/CH DNA, MDR1 DNA, BBS2-PRA DNA, CNGA1-PRA DNA, vWD3-2 DNA, Elbow & Hip Dysplasia schemes; merle-to-merle ban."
+            "Eye Scheme (incl. litter screening), CEA/CH DNA, MDR1 DNA, BBS2-PRA DNA, CNGA1-PRA DNA, vWD3-2 DNA, Elbow & Hip Dysplasia schemes, genetic diversity, merle-to-merle ban."
         },
         {
           id: "akc-polish-lowland-sheepdog-health-testing",
@@ -1003,9 +1059,9 @@ export const shetland_sheepdog: Breed = {
             "Recommended Health Tests: Hip Evaluation, Ophthalmologist Evaluation."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "Summarizes RKC Good/Best Practice and AKC Herding Group pre-breeding frameworks without naming clubs or registries in user-facing prose."
+        "Summarizes RKC and AKC Herding Group pre-breeding frameworks without naming clubs or registries in user-facing prose."
     },
 
     "health.dentalCare": {
@@ -1016,10 +1072,15 @@ export const shetland_sheepdog: Breed = {
           role: "cited",
           locator:
             "Complete regular scissor bite with 42 properly placed teeth highly desired."
+        },
+        {
+          id: "rkc-shetland-sheepdog-breed-profile",
+          role: "cited",
+          locator: "Breed Watch point of concern: misplaced canine teeth."
         }
       ],
       verifiedOn: null,
-      note: "Standard home and veterinary dental hygiene guidelines."
+      note: "Standard home and veterinary dental hygiene guidelines with canine-tooth alignment awareness."
     },
 
     "health.earCare": {
@@ -1038,7 +1099,7 @@ export const shetland_sheepdog: Breed = {
             "Skötsel: Silky hair behind ears needs frequent combing to prevent mats."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: "Directly grounded in PetMD and SKK ear-maintenance guidance."
     },
 
@@ -1058,7 +1119,7 @@ export const shetland_sheepdog: Breed = {
             "Skötsel: Thorough skin-deep brushing (misted with water), careful blow-drying to the skin after bathing."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
         "Directly grounded in PetMD and SKK double-coat and dermatology guidance."
     },
@@ -1070,13 +1131,13 @@ export const shetland_sheepdog: Breed = {
           id: "skk-shetland-sheepdog-profile",
           role: "cited",
           locator:
-            "Suited to both families with children and active seniors; conflict-free with other dogs"
+            "Suited to both families with children and active seniors; conflict-free with other dogs."
         },
         {
           id: "petmd-shetland-sheepdog-2023",
           role: "cited",
           locator:
-            "Works in small homes/apartments with daily activity; very vocal barker and heavy shedder"
+            "Works in small homes/apartments with daily activity; very vocal barker and heavy shedder."
         }
       ],
       verifiedOn: null,
@@ -1118,7 +1179,7 @@ export const shetland_sheepdog: Breed = {
             "2007 38-case Sheltie gallbladder mucocele study documenting silent progression."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
         "Verified island-evolution, historical, sporting, and canine-genetics/clinical facts."
     },
@@ -1130,36 +1191,36 @@ export const shetland_sheepdog: Breed = {
           id: "fci-shetland-sheepdog-official-standard",
           role: "verified",
           locator:
-            "Scottish Shetland Islands origin, height (34.5–39.5 cm males / 33–38 cm females; ideal 37 / 35.5 cm), coat & colours"
+            "Scottish Shetland Islands origin, height (34.5–39.5 cm males / 33–38 cm females; ideal 37 / 35.5 cm), coat & colours."
         },
         {
           id: "akc-shetland-sheepdog-breed-profile",
           role: "verified",
           locator:
-            "Weight (15–25 pounds), lifespan (12–14 yr), obedience/agility talent"
+            "Weight (15–25 pounds), lifespan (12–14 yr), obedience/agility talent."
         },
         {
           id: "petmd-shetland-sheepdog-2023",
           role: "verified",
           locator:
-            "Collie vs Sheltie distinction, vocal barking, apartment suitability, twice-weekly brushing, kids/pets, CEA/DMS/hypothyroidism/vWD/HD/epilepsy"
+            "Collie vs Sheltie distinction, vocal barking, apartment suitability, twice-weekly brushing, kids/pets, CEA/DMS/hypothyroidism/vWD/HD/epilepsy."
         },
         {
           id: "rkc-shetland-sheepdog-breed-profile",
           role: "verified",
-          locator: "MDR1, CNGA1-PRA, BBS2-PRA, vWD3, CEA DNA screening"
+          locator: "MDR1, CNGA1-PRA, BBS2-PRA, vWD3, CEA DNA screening."
         },
         {
           id: "pubmed-aguirre-2007-sheltie-gallbladder-disease",
           role: "verified",
-          locator: "Gallbladder mucocele predisposition"
+          locator: "Gallbladder mucocele predisposition."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
         "FAQ answers synthesize FCI Standard No. 88 (2026), RKC, AKC Standard & Profile, SKK, PetMD, Wiik et al. (2015), Hitti-Malin et al. (2021), Aguirre et al. (2007), and Scuderi et al. (2015) without naming clubs or registries in user-facing prose."
     }
   },
 
-  updatedOn: "2026-12-15"
+  updatedOn: "2026-12-16"
 };
