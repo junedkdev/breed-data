@@ -4,25 +4,22 @@ export const english_foxhound: Breed = {
   slug: "english-foxhound",
   name: "English Foxhound",
   scientificName: "Canis lupus familiaris",
-
-  alternateNames: ["Foxhound", "Foxhound Anglais", "Foxhound Inglés"],
-
-  group:
-    "Scenthounds and Related Breeds; Section 1 — Large-Sized Hounds (with working trial; also classified in the Hound Group)",
-
+  alternateNames: [
+    "Foxhound",
+    "Foxhound Anglais",
+    "Foxhound Inglés",
+  ],
+  group: "Scenthounds / Large Hounds",
   origin: {
     country: "United Kingdom",
-    region:
-      "England (historic rural shires and country hunt packs across Great Britain)"
+    region: "England (rural shires and historic country hunting packs)",
   },
-
   images: [
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/English_foxhound.jpg",
       sourcePage: "https://commons.wikimedia.org/wiki/File:English_foxhound.jpg",
-      title: "English foxhound.jpg",
-      description:
-        "An adult male tricolour English Foxhound standing in profile, showcasing its powerful clean-cut galloping build, deep capacious chest, broad level back, straight heavy-boned legs on round catlike feet, and high-carried stern.",
+      title: "File:English foxhound.jpg",
+      description: "Adult male tricolour English Foxhound standing in profile, showing its sturdy bone, deep chest, level back, straight forelegs, and upright tail carriage.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2018-03-02",
@@ -30,18 +27,15 @@ export const english_foxhound: Breed = {
       width: 987,
       height: 727,
       licenseId: "cc-by-sa-4.0",
-      attribution:
-        "Photo by Canarian, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:English_foxhound.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
+      attribution: "Canarian, CC BY-SA 4.0, via Wikimedia Commons",
       restrictions: null,
-      metadataCheckedOn: "2026-12-16"
+      metadataCheckedOn: "2026-12-16",
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/English_Foxhounds,_Cheshire_Game_and_Country_Fair_2014_1.jpg",
-      sourcePage:
-        "https://commons.wikimedia.org/wiki/File:English_Foxhounds,_Cheshire_Game_and_Country_Fair_2014_1.jpg",
-      title: "English Foxhounds, Cheshire Game and Country Fair 2014 1.jpg",
-      description:
-        "A sociable pack of English Foxhounds at the Cheshire Game and Country Fair in England, illustrating the breed's iconic hound colours, sturdy uniform athleticism, and deeply ingrained pack camaraderie.",
+      sourcePage: "https://commons.wikimedia.org/wiki/File:English_Foxhounds,_Cheshire_Game_and_Country_Fair_2014_1.jpg",
+      title: "File:English Foxhounds, Cheshire Game and Country Fair 2014 1.jpg",
+      description: "Pack of English Foxhounds gathered outdoors at the Cheshire Game and Country Fair in England.",
       creator: "Mike Peel (www.mikepeel.net)",
       uploader: "Mike Peel",
       capturedOn: "2014-08-24",
@@ -49,120 +43,106 @@ export const english_foxhound: Breed = {
       width: 5184,
       height: 3456,
       licenseId: "cc-by-sa-4.0",
-      attribution:
-        "Photograph by Mike Peel (www.mikepeel.net), Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:English_Foxhounds,_Cheshire_Game_and_Country_Fair_2014_1.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
+      attribution: "Photograph by Mike Peel (www.mikepeel.net), CC BY-SA 4.0, via Wikimedia Commons",
       restrictions: null,
-      metadataCheckedOn: "2026-12-16"
+      metadataCheckedOn: "2026-12-16",
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/English_Foxhound_portrait.jpg",
-      sourcePage:
-        "https://commons.wikimedia.org/wiki/File:English_Foxhound_portrait.jpg",
-      title: "English Foxhound portrait.jpg",
-      description:
-        "Portrait of an English Foxhound displaying its well-balanced, flat-skulled hound head, long square muzzle, keen warm brown eyes, moderately developed flews, and close-hanging pendant ears.",
+      sourcePage: "https://commons.wikimedia.org/wiki/File:English_Foxhound_portrait.jpg",
+      title: "File:English Foxhound portrait.jpg",
+      description: "Close-up portrait of an English Foxhound showing its flat skull, square muzzle, brown eyes, and close-hanging pendant ears.",
       creator: "Thowra_uk",
-      uploader: "Pharaoh Hound (transferred from Flickr)",
+      uploader: "Pharaoh Hound",
       capturedOn: "2007-04-04",
       uploadedOn: "2007-04-10",
       width: 800,
       height: 533,
       licenseId: "cc-by-2.0",
-      attribution:
-        "Photo by Thowra_uk, via Flickr / Wikimedia Commons, CC BY 2.0. Source: https://commons.wikimedia.org/wiki/File:English_Foxhound_portrait.jpg. License: https://creativecommons.org/licenses/by/2.0/. Changes, if any, must be indicated.",
+      attribution: "Thowra_uk, CC BY 2.0, via Wikimedia Commons",
       restrictions: null,
-      metadataCheckedOn: "2026-12-16"
-    }
+      metadataCheckedOn: "2026-12-16",
+    },
   ],
-
   overview: {
     summary:
-      "Britain's iconic, marathon-galloping pack scenthound—a powerful, sturdier-boned endurance athlete standing 58 to 64 cm tall and weighing 60 to 75 pounds, famed for 400 years of meticulous English pack records, straight gatepost legs, ringing hunting voice, gentle dog-loving sociability, rarity as a house pet, and core health focus on bloat (`GDV`), hip dysplasia, floppy-ear hygiene, and genetic diversity.",
-
+      "A powerful, heavy-boned British pack scenthound bred for hours of cross-country galloping, known for its ringing musical voice, easygoing sociability with people and other dogs, and demanding daily endurance needs.",
     description:
-      "The English Foxhound (simply called the 'Foxhound' in Great Britain) is the classical archetype of the English mounted-hunt pack hound—a powerful, clean-cut, symmetrical endurance machine heavier in bone and sturdier in frame than its taller, slimmer American Foxhound cousin. Standing approximately 58 to 64 cm at the withers and weighing 60 to 75 pounds, it combines long, heavy-boned forelegs 'as straight as a post,' tight round catlike feet with thick pads, a broad level back rising slightly over muscular loins, powerful hindquarters built for relentless galloping stamina rather than pure sprint speed, a high-set tapering stern carried gaily (never curled over the back), and an exceptionally deep, well-sprung ribcage housing huge lung capacity for hours of cross-country pursuit. Its balanced, unheavy head features a flat medium-width skull, slight stop, long square muzzle with wide open nostrils, moderately developed flews, strong jaws with a complete regular scissor bite (overshot 'pig-mouth' or undershot bite disqualifying), keen medium hazel-to-brown eyes, and close-hanging pendant ears. Cloaked in a short, dense, hard, glossy weatherproof coat across traditional hound colours—tricolour (black, tan, and white), black-and-white, lemon-and-white, red-and-white, tan-and-white, hare pied, badger pied, white, and mottled combinations—the English Foxhound is sweet, gentle, and extraordinarily sociable with people, horses, and fellow large dogs, yet remains an intensely vocal, scent-obsessed, marathon-energy hound best matched with experienced rural owners rather than apartments or novice pet homes.",
-
+      "Known simply as the Foxhound in Britain, the English Foxhound is a strong, symmetrical, large-framed endurance hound built with heavier bone and a sturdier outline than the taller, slimmer American Foxhound. Standing about 58 to 64 cm at the withers and weighing 60 to 75 pounds, it pairs a deep, roomy chest and broad level back with long, straight, heavily boned forelegs, compact round padded feet, muscular hindquarters, and a high-set tail carried cheerfully upright without curling over the back. Its balanced head carries a flat skull of medium width, a long square muzzle with wide nostrils, moderately developed lips, hazel or brown eyes with an alert look, close-lying pendant ears, and a complete scissor bite. Covered in a short, dense, weatherproof coat in classic hound colours—most often tricolour, bicolour, or pied markings—the English Foxhound is gentle and deeply social with people, horses, and other medium-to-large dogs, yet its booming bay, relentless scent drive, and marathon stamina make it a demanding fit best reserved for experienced rural homes.",
     history:
-      "Rooted in late-16th-century England as mounted foxhunting rose across Britain's rural shires, the English Foxhound boasts some of the most thorough pedigree records in canine history: by 1750, at least 50 dedicated Foxhound kennels operated across England, and Masters of Foxhounds stud books date back before 1800—at its height supporting more than 250 packs (averaging ~50 hounds each) across Great Britain, with prestigious annual pack competitions held at Peterborough's Festival of Hunting. Exported early to colonial America—where George Washington famously crossed English Foxhounds with French hounds to help found the American Foxhound—the English Foxhound established its American stud book by 1890, earned North American Hound Group recognition in 1909, and received definitive international recognition in April 1955 (with its latest international text updated in September/October 2026). Because most English Foxhounds live in working hunting or trail-hunting packs rather than suburban homes, it consistently ranks among the rarest companion breeds in North American and European civil registries today.",
-
+      "The English Foxhound took shape in rural England from the late sixteenth century onward as mounted foxhunting grew across the countryside. Pedigree record-keeping for the breed is among the oldest in the canine world: stud books maintained by English Masters of Foxhounds reach back before 1800, and at least 50 dedicated breeding packs operated in England by 1750, eventually expanding to more than 250 packs averaging around 50 hounds each. Early exports to North America played a foundational role in creating the American Foxhound, notably through George Washington's crosses of English hounds with French stock. An American stud book was established by 1890, and international recognition followed in the mid-twentieth century. Because the vast majority of English Foxhounds still live in working hunting or trail-hunting packs rather than suburban homes, the breed remains one of the rarest household companions in North America and continental Europe.",
     originalPurpose:
-      "Traditional English pack scenthound bred to gallop for hours alongside mounted riders over rough countryside, pursuing foxes (and stag in continental packs) strictly by scent and musical voice.",
-
+      "Working in large, coordinated packs alongside mounted riders to track and pursue foxes across rough British countryside for hours by scent and carrying voice.",
     currentRoles: [
-      "Working pack hound for lawful trail hunting, drag hunting, and traditional mounted hunt packs (and prestigious hound shows such as Peterborough)",
-      "Tireless endurance partner for long-distance runners, hikers, and equestrians on spacious fenced rural property",
-      "Gentle, sociable multi-dog companion strictly for experienced, highly active countryside households"
-    ]
+      "Working pack hound for lawful trail hunting, drag hunting, and traditional mounted packs",
+      "Endurance partner for long-distance runners, hikers, and equestrians on spacious rural land",
+      "Sociable multi-dog companion for experienced, highly active countryside households",
+    ],
   },
-
   physical: {
     sizeCategory: "Large",
-
     height: {
       unit: "cm",
       male: {
         min: 58,
-        max: 64
+        max: 64,
       },
       female: {
         min: 58,
-        max: 64
-      }
+        max: 64,
+      },
     },
-
     weight: {
       unit: "lb",
       male: {
         min: 60,
-        max: 75
+        max: 75,
       },
       female: {
         min: 60,
-        max: 75
-      }
+        max: 75,
+      },
     },
-
     lifespanYears: {
       min: 10,
-      max: 13
+      max: 13,
     },
-
-    coatType:
-      "Short, dense, hard, glossy, weatherproof double coat designed to repel rain, cold wind, and thorny brush without matting while requiring minimal grooming.",
-
+    coatType: "Short, dense, hard, glossy, weatherproof coat that sheds rain and resists field brush without matting",
     coatLength: "Short",
-
     coatColors: [
-      "Any recognised hound colour and markings: classic tricolour (black, tan, and white), black-and-white, lemon-and-white, red-and-white, tan-and-white, blue-white-and-tan, solid white, and traditional 'pies' (white patched with hare pied, badger pied, or lemon pied) plus mottled variants",
-      "Non-hound colours or unrecognised colour combinations are unacceptable"
+      "Tricolour (black, tan, and white)",
+      "Black and white",
+      "Lemon and white",
+      "Red and white",
+      "Tan and white",
+      "Hare pied",
+      "Badger pied",
+      "Lemon pied",
+      "White",
     ],
-
-    sheddingLevel:
-      "Moderate; sheds steadily year-round with heavier twice-yearly seasonal blows in spring and autumn, easily managed with once-weekly brushing",
-
-    droolingLevel:
-      "Low to moderate; moderately developed hound flews stay clean on a dry throatiness-free neck, producing only mild slobber after drinking or heavy running",
-
+    sheddingLevel: "Moderate",
+    droolingLevel: "Low to Moderate",
     distinctiveFeatures: [
-      "Well-balanced, powerful, clean-cut large English pack hound—heavier-boned and sturdier in frame than the taller, slimmer American Foxhound",
-      "Height at the withers of approximately 58 to 64 cm and mature weight of 60 to 75 pounds",
-      "Exceptionally deep, capacious chest with well-sprung back ribs engineered for maximum oxygen exchange and hours-long galloping stamina",
-      "Long, straight, heavy-boned forelegs ('as straight as a post') terminating in tight, round, catlike, deep-padded feet with strong nails",
-      "Well-balanced head with flat medium-width skull, slight stop, long square muzzle, large nostrils, moderately developed flews, keen medium hazel-or-brown eyes, close-hanging pendant ears, and complete regular scissor bite (overshot 'pig-mouth' or undershot bite disqualifying)",
-      "Broad level back with slight rise over muscular loins, powerful moderately angulated hindquarters, and high-set tapering stern carried gaily (never curled over the back)",
-      "Short, dense, hard, glossy weatherproof coat in classic tricolour, bicolour, or hare/badger-pied hound markings"
-    ]
+      "Heavier bone and sturdier frame than the taller, slimmer American Foxhound",
+      "Height of approximately 58 to 64 cm at the withers and mature weight of 60 to 75 pounds",
+      "Deep, capacious ribcage built for sustained galloping lung capacity",
+      "Long, remarkably straight, heavy-boned forelegs ending in tight, round, thickly padded feet",
+      "Flat medium-width skull, long square muzzle, hazel or brown eyes, and close-hanging pendant ears",
+      "Complete regular scissor bite (overshot or undershot jaws are disqualifying)",
+      "High-set tapering tail carried gaily upright, never curled over the back",
+    ],
   },
-
   temperament: {
     traits: [
-      "Gentle, sweet, friendly, affectionate, and non-aggressive toward people of all ages—requiring close supervision with young children solely because its 60-to-75-pound exuberance can easily knock toddlers over",
-      "Extraordinarily pack-oriented and canine-sociable: bred for centuries to live and run harmoniously in 50-hound packs, thriving alongside horses and other medium-to-large dogs",
-      "Relentless, primal scent-pursuit and small-prey chase drive outdoors—the instant its nose locks onto a trail, commands vanish and it will chase squirrels, rabbits, cats, or even tiny dogs unless leashed or securely fenced",
-      "Famous for a booming, carrying musical bay and bark—quick to sound off loudly out of excitement, boredom, or loneliness if left isolated",
-      "Intelligent and capable, yet independent and opinionated—demanding calm, consistent, experienced leadership and substantial daily endurance exercise"
+      "Gentle",
+      "Friendly",
+      "Sociable",
+      "Energetic",
+      "Courageous",
+      "Independent",
+      "Vocal",
+      "Scent-driven",
     ],
-
     scores: {
       affection: 4,
       withChildren: 4,
@@ -172,206 +152,154 @@ export const english_foxhound: Breed = {
       independence: 4,
       trainability: 3,
       barking: 5,
-      energy: 5
-    }
+      energy: 5,
+    },
   },
-
   care: {
     exercise: {
-      level:
-        "Very high; an extraordinary marathon galloper capable of running for hours and needing 120+ minutes daily of vigorous running, hiking, trail trotting, and scent enrichment—utterly unsuited to brief neighbourhood strolls",
-
+      level: "Very High",
       minutesPerDay: {
         min: 90,
-        max: 120
+        max: 120,
       },
-
       activities: [
-        "Daily long-distance jogging, rugged trail hiking, or conditioned endurance running alongside an active owner or horse",
-        "Structured scent walks, tracking, agility, rally, obedience, and lawful trail/drag-hunting events",
-        "Vigorous play with another compatible medium-to-large dog inside a large, tall, escape-proof fenced acreage",
-        "Always keep strictly on a sturdy leash in unfenced areas—primal scent pursuit overrides recall instantly"
-      ]
-    },
-
-    grooming: {
-      level:
-        "Low (minimal once-weekly brushing for its short glossy coat, paired with regular floppy-ear hygiene)",
-
-      brushing:
-        "Brush once weekly with a rubber curry brush or soft bristle brush (increasing slightly during spring and autumn sheds) to lift dead hairs and maintain a healthy shine; the short dense coat does not mat.",
-
-      bathing:
-        "Bathe only as needed after muddy trail outings using a gentle canine shampoo—over-bathing strips natural weatherproof skin oils.",
-
-      notes: [
-        "Inspect and clean the close-hanging pendant ears regularly with a veterinarian-recommended cleanser to prevent moisture buildup and ear infections.",
-        "Scan fur and skin after country runs for burrs, sticks, and ticks, trim strong nails routinely, and brush teeth several times weekly."
-      ]
-    },
-
-    training: {
-      difficulty:
-        "Moderate to challenging; smart and fast to learn when motivated, yet independent, opinionated, and overwhelmingly scent-distracted—best suited to experienced, patient, firm-yet-calm positive trainers",
-
-      tips: [
-        "Start upbeat puppy socialization and reward-based training immediately, using high-value food treats and short engaging drills before outdoor scents take over.",
-        "Exercise calm, firm, consistent leadership—pack hounds respect clear boundaries and fair routine without harsh punishment.",
-        "Never trust off-leash recall in unfenced areas near wildlife, roads, cats, or toy dogs.",
-        "Pair daily mental training (tracking, rally, scent games) with vigorous endurance runs to curb bored barking."
+        "Long-distance jogging, trail running, or brisk cross-country hikes",
+        "Conditioned running alongside an equestrian rider on private rural tracks",
+        "Tracking, scent games, rally, obedience, and lawful trail or drag hunting",
+        "Energetic play with another compatible medium-to-large dog inside a tall, securely fenced acreage",
       ],
-
-      socialization:
-        "Early, positive exposure to varied people, household routines, calm dogs, and handling ensures a poised, friendly adult comfortable outside a kennel pack."
     },
-
+    grooming: {
+      level: "Low",
+      brushing: "Brush once weekly with a rubber curry brush or soft bristle brush to remove loose hair and keep the short coat glossy, increasing slightly during spring and autumn shedding.",
+      bathing: "Bathe only as needed after muddy outings with a gentle dog shampoo so the coat's natural weatherproof oils stay intact.",
+      notes: [
+        "Clean and inspect the close-hanging pendant ears regularly to prevent moisture buildup and outer ear infections.",
+        "Check the coat, skin, and paw pads for burrs, thorns, and ticks after rural runs.",
+        "Trim strong nails regularly if outdoor surfaces do not wear them down naturally.",
+      ],
+    },
+    training: {
+      difficulty: "Moderate to Challenging",
+      tips: [
+        "Begin reward-based obedience early with high-value food treats and short, engaging sessions before outdoor scents capture full attention.",
+        "Use calm, consistent, confident leadership rather than harsh corrections, as independent pack hounds respond best to clear routines.",
+        "Keep the hound on a sturdy leash in any unfenced area—once it locks onto a scent trail, recall reliably disappears.",
+        "Combine daily endurance exercise with scent-focused mental work to curb boredom-driven baying.",
+      ],
+      socialization:
+        "Introduce puppies early to varied people, household noises, gentle handling, and everyday pet routines so a naturally pack-oriented hound adapts smoothly to family life.",
+    },
     livingEnvironment: {
       apartmentSuitable: false,
       houseWithYardSuitable: true,
-
       climates: [
-        "Cool, damp, windy, and four-season temperate countryside climates—its dense weatherproof short coat was forged for wet British shires (provide shade, abundant water, and cool-hour runs in summer heat, plus dry insulated indoor bedding in freezing winters)",
-        "Strictly unsuited to apartments or close suburban neighbours due to booming pack baying, 60-to-75-pound energy, and >2-hour daily exercise demands; thrives in a large country house with large securely fenced grounds",
-        "Deeply social pack hound intolerant of prolonged solitude—often happiest with another compatible medium-to-large canine companion"
+        "Cool temperate",
+        "Damp and windy countryside",
+        "Four-season temperate",
       ],
-
-      aloneTimeTolerance:
-        "Low; intensely pack-oriented and athletic, an English Foxhound left alone and under-exercised rapidly vents boredom through relentless loud baying."
-    }
-  },
-
-  nutrition: {
-    dietType:
-      "High-quality complete and balanced large-breed active/sporting dog food (commercial or veterinarian-formulated, strictly avoiding raw fallen-stock carcasses due to infectious disease risk) matched to life stage.",
-
-    feedingFrequency: {
-      puppy:
-        "Three to four evenly spaced measured meals daily on a controlled large-breed puppy growth formula supporting steady hip and bone development.",
-      adult:
-        "Two equal measured meals daily (morning and evening)—never one giant daily meal—served in a floor-level slow-feeder bowl to guard against fatal bloat (`GDV`).",
-      senior:
-        "Two smaller portion-controlled meals daily calibrated for lower senior metabolism and lean joint support."
+      aloneTimeTolerance: "Low",
     },
-
-    guidelines:
-      "Strict deep-chested bloat (`GDV`) mealtime hygiene is essential for this 60-to-75-pound galloping hound: split daily food into two equal meals, use a floor-level slow-feeder bowl (avoid raised bowls), enforce calm rest immediately before and after eating, and adjust portions to maintain lean athletic ribs. Keep abundant clean fresh water available at all times.",
-
-    considerations: [
-      "Discuss prophylactic gastropexy (preventive stomach tacking) with your veterinarian to protect against emergency gastric torsion (`GDV`).",
-      "Never feed uninspected raw fallen livestock—a landmark 2016–2017 English kennel outbreak linked raw fallen-stock feeding to *Mycobacterium bovis* tuberculosis in working Foxhounds.",
-      "Ask your veterinarian about joint supplements if hip concerns arise, and transition gradually between diets over five to seven days."
-    ],
-
-    note: "Exact daily gram portions depend on mature body weight (60 to 75 pounds), neuter status, and daily running/hunting mileage. Consult a veterinarian to establish exact calorie targets."
   },
-
+  nutrition: {
+    dietType: "Complete, balanced large-breed active or sporting dog food formulated for life stage",
+    feedingFrequency: {
+      puppy: "3 to 4 evenly spaced measured meals per day on a controlled-growth large-breed puppy formula",
+      adult: "2 equal measured meals per day (morning and evening) served in a floor-level slow-feeder bowl",
+      senior: "2 portion-controlled meals per day adjusted for slower senior metabolism and lean joint support",
+    },
+    guidelines:
+      "Because deep-chested large hounds face a serious risk of gastric dilatation-volvulus (GDV, or bloat), split daily food into two equal meals rather than one large meal, serve in a floor-level slow-feeder bowl instead of a raised dish, and enforce calm rest right before and after eating. Adjust portions to keep a lean, athletic silhouette with fresh water always available.",
+    considerations: [
+      "Discuss preventive gastropexy with a veterinarian to reduce the risk of emergency stomach torsion (GDV).",
+      "Never feed uninspected raw fallen livestock, which has been linked to Mycobacterium bovis tuberculosis outbreaks in working packs.",
+      "Transition gradually between diets over 5 to 7 days and consult a veterinarian before adding joint supplements.",
+    ],
+    note: "Exact daily portions depend on mature body weight (60 to 75 pounds), neuter status, and daily mileage; confirm calorie targets with a veterinarian.",
+  },
   health: {
     overview:
-      "Widely regarded as a rugged, robust, hardy athletic scenthound averaging 10 to 13 years (often over 12 years), the English Foxhound has relatively few documented breed-specific hereditary syndromes (and civil registry populations outside working packs are very small, limiting large-scale epidemiological statistics; national North American directories currently list no mandatory test suite, while Britain lists Category 1 conformation status). Five practical clinical, biosecurity, and genetic-welfare priorities guide responsible ownership and breeding: (1) Gastric Dilatation-Volvulus (`GDV` / Bloat) — a sudden, painful, life-threatening emergency in large, exceptionally deep-chested hounds requiring split floor-level slow-feeder meals, mealtime exercise rest, rapid emergency recognition (unproductive retching, swollen abdomen, restlessness, drooling), and veterinary discussion of preventive gastropexy; (2) Hip Dysplasia (`HD`) — developmental hip looseness that can cause lameness and osteoarthritis in heavily worked large hounds, making precautionary pre-breeding radiographic hip screening and lean conditioning prudent; (3) Pendant-Ear Infections (*Otitis Externa*) — close-hanging hound ears trap moisture and field debris unless inspected and cleaned routinely; (4) Genetic Diversity Stewardship — prioritising genetic diversity is the core British Good Practice breeding priority given tiny civil-registry numbers; and (5) Working-Pack Biosecurity (*Mycobacterium bovis* Awareness) — a landmark 2018 peer-reviewed veterinary investigation documented the first confirmed canine outbreak of bovine tuberculosis (*M. bovis*) with dog-to-dog transmission in a pack of ~180 working English Foxhounds in England (164 tested; 97 test-positive across immunological assays), linked to feeding raw fallen stock and prompting statutory biosecurity reforms in England.",
-
+      "The English Foxhound is broadly considered a tough, hardy athletic breed with a typical lifespan of 10 to 13 years, and few hereditary syndromes are widely documented—partly because household populations outside working packs are very small. Veterinary sources highlight three primary day-to-day risks: gastric dilatation-volvulus (GDV, or bloat), a life-threatening emergency in deep-chested hounds; hip dysplasia, which can lead to joint pain and arthritis in heavily exercised 60-to-75-pound dogs; and outer ear infections inside its low-hanging pendant ears. For breeding programs, maintaining genetic diversity is a key priority due to small non-working populations. In working packs, a peer-reviewed 2018 veterinary investigation also documented the first confirmed canine outbreak of bovine tuberculosis (Mycobacterium bovis) in a pack of about 180 English Foxhounds in England (97 of 164 tested hounds reacted on immunological assays, with 14 confirmed by culture), linked to feeding raw fallen stock.",
     commonConditions: [
-      "Gastric dilatation-volvulus (`GDV` / bloat) — life-threatening deep-chested emergency requiring strict split-meal hygiene and urgent veterinary care if symptoms strike",
-      "Hip dysplasia (`HD`) — developmental joint instability risking osteoarthritis in active 60-to-75-pound large hounds",
-      "Outer ear infections (*otitis externa*) inside low-hanging pendant ears, plus field burrs and tick-borne exposure during countryside running",
-      "Kennel/pack biosecurity hazards in working packs (notably the 2016–2017 English *Mycobacterium bovis* outbreak linked to raw fallen-stock feeding; rare in home-fed companion hounds)"
+      "Gastric dilatation-volvulus (GDV / bloat) — urgent, life-threatening deep-chested emergency (noted veterinary risk)",
+      "Hip dysplasia — developmental hip looseness that can cause lameness and osteoarthritis in active large hounds (noted veterinary risk)",
+      "Outer ear infections (otitis externa) trapped beneath close-hanging pendant ears (noted veterinary risk)",
+      "Mycobacterium bovis tuberculosis exposure in working packs fed uninspected raw fallen livestock (documented 2016–2017 English pack outbreak; rare in commercially fed household pets)",
     ],
-
     preventiveCare: [
-      "Verify careful breeder records covering pedigree diversity / low inbreeding (core British Good Practice priority), working soundness, longevity, and precautionary radiographic hip dysplasia (`HD`) evaluations.",
-      "Follow strict bloat (`GDV`) prevention daily: feed two equal floor-level slow-feeder meals (never raised bowls or one huge meal), enforce calm rest before and after eating, and discuss preventive gastropexy with your veterinarian.",
-      "Feed safe, nutritionally complete commercial or veterinarian-formulated diets (never uninspected raw fallen livestock), inspect and clean pendant ears routinely, check fur/paws for burrs and ticks after trail runs, and brush teeth several times weekly.",
-      "Maintain core vaccinations, year-round flea/tick/heartworm prevention, lean weight within 60 to 75 pounds, and annual veterinary wellness exams."
+      "Follow bloat-safe mealtime habits daily: feed two equal meals in a floor-level slow-feeder bowl, avoid raised bowls, rest before and after eating, and learn early GDV warning signs (unproductive retching, swollen abdomen, restlessness, drooling).",
+      "Prioritize breeding lines with strong genetic diversity, low inbreeding, sound movement, and precautionary hip evaluations.",
+      "Feed safe commercial or veterinarian-formulated diets—never uninspected raw fallen stock—and keep vaccinations and year-round parasite prevention current.",
+      "Inspect and clean pendant ears regularly, check for burrs and ticks after countryside runs, and keep body weight lean within 60 to 75 pounds.",
     ],
-
     recommendedScreenings: [
-      "Genetic-diversity / inbreeding coefficient evaluation prior to breeding (core British Good Practice priority given small civil-registry population)",
-      "Precautionary radiographic hip dysplasia (`HD`) evaluation prior to breeding (strongly advisable for large 60-to-75-pound galloping hounds; note that North American national testing directories currently list no mandatory test suite)",
-      "Routine veterinary wellness, ear, cardiac, and ophthalmic checks across adulthood"
+      "Pedigree and inbreeding-coefficient review to preserve genetic diversity before breeding",
+      "Precautionary radiographic hip evaluation before breeding (advisable for large active hounds even where formal breed-wide testing mandates are absent)",
+      "Routine annual veterinary wellness, ear, cardiac, and eye examinations",
     ],
-
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste, offer vet-approved dental chews, and schedule regular veterinary dental checks to keep the strong complete scissor bite healthy.",
-
+      "Brush teeth several times a week with canine toothpaste and pair with regular veterinary dental checks to protect the strong scissor bite.",
     earCare:
-      "Inspect the close-hanging pendant ears weekly (and after muddy or wet country runs) for redness, odour, itchiness, burrs, or discharge, cleaning gently with a veterinarian-approved ear cleanser as recommended.",
-
+      "Check the close-hanging pendant ears weekly and after wet or muddy runs for redness, odour, itchiness, burrs, or discharge, cleaning gently with a veterinarian-approved solution as advised.",
     skinCare:
-      "Brush once weekly with a rubber curry or soft bristle brush (more during spring and autumn sheds), bathe only when muddy so natural coat oils remain intact, and scan skin and paws regularly for burrs, thorns, and ticks."
+      "Brush once weekly to remove loose hair, bathe only when muddy so natural coat oils remain protective, and inspect skin and paws for burrs, thorns, and ticks after outdoor exercise.",
   },
-
   suitability: {
     firstTimeOwners: false,
     familiesWithChildren: true,
     seniorOwners: false,
     activeOwners: true,
     apartmentLiving: false,
-
     idealFor: [
-      "Experienced, endurance-focused rural owners (marathon runners, hikers, equestrians, or lawful trail-hunt enthusiasts) living in a large country house with spacious, tall, securely fenced grounds",
-      "Active multi-dog households (with compatible medium-to-large dogs and supervised older children) wanting a gentle, sweet, low-grooming 60-to-75-pound athletic companion",
-      "Owners home often enough to satisfy a pack-oriented hound's need for companionship and >2 hours of daily vigorous movement"
+      "Experienced, highly active rural owners (distance runners, hikers, equestrians, or lawful trail-hunt participants) with spacious, securely fenced land",
+      "Active multi-dog households with compatible medium-to-large dogs and supervised older children seeking a gentle, low-grooming athletic companion",
+      "People home often enough to give a pack-oriented hound steady company and more than 2 hours of vigorous daily activity",
     ],
-
     notIdealFor: [
-      "Apartment dwellers, suburban homes with close noise-sensitive neighbours, or anyone seeking a quiet couch companion",
-      "First-time dog owners unprepared for opinionated scent-driven recall challenges and relentless stamina",
-      "Households with free-roaming small pets (cats, rabbits, rodents, or toy-sized dogs) or long solitary workdays"
-    ]
+      "Apartment residents or suburban homes with close neighbours sensitive to loud, carrying baying",
+      "First-time dog owners unprepared for strong scent drive, independent recall challenges, and relentless stamina",
+      "Homes with free-roaming small pets (cats, rabbits, rodents, or toy-sized dogs) or long daily stretches alone",
+    ],
   },
-
   funFacts: [
-    "English Foxhounds boast some of the oldest, most meticulous canine genealogies on Earth—English Masters of Foxhounds stud books stretch back before 1800, and by 1750 England already had 50 dedicated Foxhound kennels (later peaking at over 250 packs of roughly 50 hounds each).",
-    "Talk about marathon lung power: an English Foxhound is built to gallop across rugged countryside for hours on end—French hunting records note fit hounds can cover 6.5 kilometres in 8 minutes while sustaining a booming musical bay.",
-    "Although the English Foxhound is the direct ancestor of the American Foxhound (developed with input from George Washington, who crossed English hounds with French hounds), the English Foxhound is notably heavier-boned and sturdier than its taller, slimmer American cousin.",
-    "Despite its global historical fame, the English Foxhound is one of the rarest companion breeds in North America—consistently ranking near the very bottom of annual civil registrations (#187 of 210) because the vast majority live in working hunting packs rather than suburban homes.",
-    "A landmark 2018 veterinary investigation of a 2016–2017 outbreak in an English pack of ~180 Foxhounds documented the first-ever confirmed canine outbreak of bovine tuberculosis (*Mycobacterium bovis*) with dog-to-dog transmission—prompting major statutory biosecurity reforms banning unsafe fallen-stock feeding in UK hunt kennels."
+    "English Foxhounds have some of the deepest recorded pedigrees of any dog breed: Masters of Foxhounds stud books date back before 1800, and England had at least 50 dedicated packs by 1750—later growing past 250 packs of roughly 50 hounds each.",
+    "Built for sustained cross-country galloping rather than short sprints, fit English Foxhounds have been recorded in French hunting notes covering 6.5 kilometres in 8 minutes while keeping up a carrying musical bay.",
+    "George Washington played a key role in shaping the American Foxhound by crossing English Foxhounds with hounds imported from France, producing a taller, slimmer cousin to the sturdier, heavier-boned English breed.",
+    "Despite centuries of fame in British countryside history, the English Foxhound is one of the rarest companion breeds in North America (ranking 187th out of 210 breeds in annual popularity) because most live in working hunting packs.",
+    "A 2018 veterinary study of a 2016–2017 outbreak in an English pack of roughly 180 English Foxhounds documented the first confirmed canine outbreak of bovine tuberculosis (Mycobacterium bovis), prompting strict biosecurity reforms against feeding raw fallen stock.",
   ],
-
   faq: [
     {
-      question: "What is an English Foxhound?",
+      question: "How is an English Foxhound different from an American Foxhound?",
       answer:
-        "The English Foxhound (known simply as the 'Foxhound' in Great Britain) is a classic, powerful, short-coated British pack scenthound bred since the late 1500s to gallop for hours alongside mounted hunters—celebrated for its straight heavy-boned legs, huge lung capacity, ringing voice, and gentle, dog-loving sociability."
+        "Both share English pack-hound ancestry—George Washington crossed English Foxhounds with French hounds to help develop the American breed—but the English Foxhound is heavier-boned, sturdier, and slightly more compact (58 to 64 cm tall and 60 to 75 pounds), while the American Foxhound is taller, slimmer, and lighter-boned.",
     },
     {
-      question:
-        "What is the difference between an English Foxhound and an American Foxhound?",
+      question: "How big is an English Foxhound?",
       answer:
-        "Both breeds share English ancestry (George Washington helped shape the American Foxhound by crossing English Foxhounds with imported French hounds), but the English Foxhound is heavier-boned, sturdier, and slightly more compact (58 to 64 cm tall and 60 to 75 pounds), whereas the American Foxhound is taller, slimmer, and lighter-boned."
+        "Adult English Foxhounds stand approximately 58 to 64 cm at the withers and weigh 60 to 75 pounds.",
     },
     {
-      question: "How tall and heavy is an English Foxhound?",
+      question: "How long do English Foxhounds live?",
       answer:
-        "Mature English Foxhounds stand approximately 58 to 64 cm at the withers and weigh 60 to 75 pounds."
+        "This hardy, athletic large hound typically lives 10 to 13 years—and often past 12 years—with bloat-safe feeding, ample daily exercise, and routine veterinary care.",
     },
     {
-      question: "How long does an English Foxhound live?",
+      question: "Can an English Foxhound live in an apartment or suburban home?",
       answer:
-        "Generally a hardy, athletic large hound, the English Foxhound has an average life expectancy of 10 to 13 years (frequently living past 12 years) with bloat-safe nutrition, daily exercise, and routine veterinary care."
+        "No. Although gentle and friendly with people, English Foxhounds have a loud, carrying bay, need more than 2 hours of vigorous daily exercise, and struggle with boredom or solitude. They do best in a rural house with a large, securely fenced yard far from noise-sensitive neighbours.",
     },
     {
-      question: "Do English Foxhounds make good family pets or apartment dogs?",
+      question: "Are English Foxhounds good with other dogs, children, and small pets?",
       answer:
-        "They are not suited to apartments or casual first-time homes. While sweet, gentle, and affectionate with people and compatible medium-to-large dogs (closely supervise around small children due to size and exuberance), their booming baying voice, relentless 2-hour-plus daily exercise demands, and overwhelming prey drive require an experienced rural owner with spacious secure fencing."
-    },
-    {
-      question: "Are English Foxhounds good with other dogs and small pets?",
-      answer:
-        "Bred for centuries to live harmoniously in 50-hound packs, English Foxhounds usually adore compatible medium-to-large dogs and horses—often thriving best with another hound companion—but strong hunting instincts make rabbits, rodents, outdoor cats, and even tiny dogs unsafe to chase."
-    },
-    {
-      question:
-        "How much grooming and shedding should I expect from an English Foxhound?",
-      answer:
-        "Coat maintenance is very simple: brush once weekly (increasing briefly during spring and autumn sheds) to control moderate shedding, bathe only when muddy, check skin for burrs and ticks after countryside runs, and clean its close-hanging pendant ears regularly to prevent infections."
+        "Centuries of living in 50-hound packs made them exceptionally friendly with compatible medium-to-large dogs and horses, and they are sweet with children (supervise around toddlers because a 60-to-75-pound hound can accidentally knock them over). However, their strong hunting instinct makes cats, rabbits, rodents, and tiny dogs unsafe to chase.",
     },
     {
       question: "What are the main health concerns for an English Foxhound?",
       answer:
-        "Overall a robust, hardy breed, its primary documented clinical priorities are gastric dilatation-volvulus (`GDV` / bloat) (deep-chested emergency requiring split floor-level slow-feeder meals and rest), hip dysplasia, pendant-ear infections, preserving genetic diversity in small civil-registry populations, and avoiding raw fallen-stock diets in working kennels."
-    }
+        "Generally a robust breed, its key health priorities are gastric dilatation-volvulus (GDV, or bloat), hip dysplasia, outer ear infections inside its low-hanging ears, maintaining genetic diversity in small non-working populations, and avoiding raw fallen-stock feeding in working packs.",
+    },
   ],
-
   references: [
     "rkc-foxhound-breed-standard",
     "fci-english-foxhound-nomenclature",
@@ -384,738 +312,674 @@ export const english_foxhound: Breed = {
     "scc-fox-hound-anglais-profile",
     "petmd-english-foxhound-2024",
     "pmc-ohalloran-2018-english-foxhound-mbovis",
+    "natureserve-canis-lupus-familiaris",
+    "the-dog-api",
     "wikimedia-english-foxhound-canarian",
     "wikimedia-english-foxhounds-cheshire-2014-peel",
-    "wikimedia-english-foxhound-portrait-thowra"
+    "wikimedia-english-foxhound-portrait-thowra",
   ],
-
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
-      note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Taxonomy: Canis lupus familiaris",
+        },
+      ],
+      verifiedOn: "2026-12-16",
+      note: null,
     },
-
     alternateNames: {
       reliability: "official_standard",
       sources: [
         {
           id: "rkc-foxhound-breed-standard",
           role: "verified",
-          locator: "Official Great Britain breed name: 'Foxhound'."
+          locator: "Official Great Britain breed name: Foxhound",
         },
         {
           id: "fci-english-foxhound-nomenclature",
           role: "verified",
-          locator:
-            "Official multilingual names: ENGLISH FOXHOUND (EN/FR/DE), FOXHOUND INGLÉS (ES)."
+          locator: "Multilingual nomenclature: ENGLISH FOXHOUND / FOXHOUND INGLÉS",
         },
         {
           id: "scc-fox-hound-anglais-profile",
           role: "verified",
-          locator: "French common name: 'Foxhound Anglais'."
-        }
+          locator: "French name: Foxhound anglais",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note:
-        "Verified directly from Royal Kennel Club Standard, FCI Nomenclature No. 159, and SCC."
+      note: null,
     },
-
     group: {
-      reliability: "official_standard",
+      reliability: "reliable_source",
       sources: [
         {
           id: "fci-english-foxhound-nomenclature",
           role: "verified",
-          locator:
-            "Group n°6 Scent hounds and related breeds; Section Scent hounds; Subsection Large-sized Hounds; Subject to a working trial."
+          locator: "Group 6 Scent hounds and related breeds; Large-sized Hounds",
         },
         {
           id: "rkc-foxhound-breed-profile",
           role: "verified",
-          locator: "Royal Kennel Club Hound Group."
+          locator: "Hound Group",
         },
         {
           id: "akc-english-foxhound-breed-profile",
           role: "verified",
-          locator: "AKC Hound Group."
-        }
+          locator: "Hound Group",
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.breed_group (Hound)",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+      note: null,
     },
-
     origin: {
-      reliability: "official_standard",
+      reliability: "reliable_source",
       sources: [
         {
           id: "fci-english-foxhound-nomenclature",
           role: "verified",
-          locator: "Country of origin of the breed: GREAT BRITAIN."
+          locator: "Country of origin: Great Britain",
         },
         {
           id: "rkc-foxhound-breed-profile",
           role: "verified",
-          locator: "Traditional English pack hound developed across England."
-        }
+          locator: "Traditional English pack hound",
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.origin (England)",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note:
-        "Country (United Kingdom / Great Britain) and English rural shire/pack heritage verified directly from FCI Nomenclature No. 159 and RKC."
+      note: null,
     },
-
     overview: {
       reliability: "official_standard",
       sources: [
         {
           id: "rkc-foxhound-breed-standard",
           role: "verified",
-          locator:
-            "Well balanced, powerful, clean cut; stamina/endurance; friendly non-aggressive; deep chest, level back, straight well-boned legs, tight round feet, high-set stern never curled over back, short dense weatherproof coat, any recognised hound colour, height approx 58–64 cm."
+          locator: "General appearance, characteristics, temperament, coat, colour, and size (58-64 cm)",
         },
         {
           id: "fci-english-foxhound-nomenclature",
           role: "verified",
-          locator:
-            "Definitive FCI acceptance date: 1955-04-25; valid official standard 2026-09-08."
+          locator: "FCI No. 159 recognition and standard dates",
         },
         {
           id: "akc-english-foxhound-fun-facts-2026",
           role: "verified",
-          locator:
-            "Late-1500s origins, 50 kennels by 1750, 1890 American stud book, 1909 AKC recognition, sturdier than American Foxhound, rarity."
+          locator: "Late-1500s history, 1890 American stud book, 1909 recognition, sturdier build than American Foxhound",
         },
         {
           id: "akc-english-foxhound-breed-profile",
           role: "verified",
-          locator:
-            "Weight 60–75 pounds, lifespan 10–13 years, #187 of 210 popularity."
+          locator: "Weight 60-75 pounds, lifespan 10-13 years, popularity rank 187 of 210",
         },
         {
           id: "scc-fox-hound-anglais-profile",
           role: "verified",
-          locator:
-            "Pre-1800 Masters of Foxhounds stud books; historically >250 packs in Great Britain."
-        }
+          locator: "Pre-1800 Masters of Foxhounds stud books and >250 historic British packs",
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description and breed.history",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note:
-        "Synthesized in original prose from RKC Standard & Profile, FCI Nomenclature No. 159, AKC Standard, Profile & Fun Facts (2026), SKK, SCC, PetMD (2024), and O'Halloran et al. (2018)."
+      note: null,
     },
-
     physical: {
       reliability: "official_standard",
       sources: [
         {
           id: "rkc-foxhound-breed-standard",
           role: "verified",
-          locator:
-            "Well-balanced powerful clean-cut build, flat medium skull, slight stop, long square muzzle, large nostrils, moderate flews, medium hazel/brown eyes, pendant close-carried ears, complete regular scissor bite, long arched neck, deep well-sprung chest, broad level back with slight rise over strong loins, long straight well-boned forelegs, tight round padded feet, high-set gay tail never curled over back, short dense weatherproof coat, any recognised hound colour, height approx 58–64 cm."
+          locator: "Head, eyes, ears, mouth, neck, forequarters, body, hindquarters, feet, tail, coat, colour, and height",
         },
         {
           id: "akc-english-foxhound-official-standard",
           role: "verified",
-          locator:
-            "Corroborates straight post-like heavy-boned legs, round catlike feet, endurance stifle angulation, hound/pie colours, and overshot ('pig-mouth') or undershot disqualification."
+          locator: "Straight post-like legs, round catlike feet, and overshot/undershot disqualification",
         },
         {
           id: "akc-english-foxhound-breed-profile",
           role: "verified",
-          locator: "Weight: 60–75 pounds."
-        }
+          locator: "Weight: 60-75 pounds",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note:
-        "All anatomical proportions, disqualifications, coat/colour rules, and country-of-origin metric height / AKC imperial weight follow RKC Standard (2025), AKC Standard, and AKC/PetMD Profiles."
+      note: null,
     },
-
     "physical.height": {
       reliability: "official_standard",
       sources: [
         {
           id: "rkc-foxhound-breed-standard",
           role: "verified",
-          locator:
-            "Size: Height: approx 58–64 cms (23–25 ins) — centimetres stated first."
+          locator: "Size: Height approx 58-64 cms (23-25 ins) — centimetres stated first",
         },
         {
           id: "skk-foxhound-profile",
           role: "verified",
-          locator: "Mankhöjd för både hanar och tikar är ca 58–64 cm."
+          locator: "Mankhöjd: ca 58-64 cm",
         },
         {
           id: "scc-fox-hound-anglais-profile",
           role: "verified",
-          locator: "Taille: 58 à 64 cm."
-        }
+          locator: "Taille: 58 à 64 cm",
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.height.metric (56-64 cm male, 53-61 cm female)",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note:
-        "Preserved verbatim in published whole-number unit of centimetres (58 to 64 cm — stated first in country-of-origin Royal Kennel Club Standard, corroborated by SKK and SCC) without conversion."
+      note: "Kept in exact published centimetres (58-64 cm) from the Royal Kennel Club standard, corroborated by SKK and SCC; The Dog API lists lower minimum bounds matching American Foxhound heights.",
     },
-
     "physical.weight": {
       reliability: "reliable_source",
       sources: [
         {
           id: "akc-english-foxhound-breed-profile",
           role: "verified",
-          locator: "Average sizes and life expectancy: Weight: 60-75 pounds."
+          locator: "Weight: 60-75 pounds",
         },
         {
           id: "petmd-english-foxhound-2024",
           role: "verified",
-          locator: "Weighing between 60–75 pounds."
+          locator: "Weight: 60-75 pounds",
         },
         {
-          id: "rkc-foxhound-breed-standard",
+          id: "scc-fox-hound-anglais-profile",
           role: "cited",
-          locator: "Royal Kennel Club Standard omits numeric weight."
-        }
+          locator: "Poids: 30 à 35 kg",
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.weight.metric (27-34 kg male, 27-29 kg female)",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note:
-        "RKC Standard omits numeric weight; preserved verbatim in published whole-number unit of pounds (60 to 75 lb) verified across AKC Breed Profile and PetMD without conversion."
+      note: "RKC standard omits numeric weight. Kept in exact published AKC pounds (60-75 lb); The Dog API lists a lower upper female bound in kilograms.",
     },
-
     "physical.lifespanYears": {
       reliability: "reliable_source",
       sources: [
         {
           id: "akc-english-foxhound-breed-profile",
           role: "verified",
-          locator:
-            "Average sizes and life expectancy: Life Expectancy: 10-13 years."
+          locator: "Life Expectancy: 10-13 years",
         },
         {
           id: "petmd-english-foxhound-2024",
           role: "verified",
-          locator: "Health Issues: Lifespan of 10–13 years."
+          locator: "Lifespan: 10-13 years",
         },
         {
           id: "rkc-foxhound-breed-profile",
           role: "cited",
-          locator: "Breed characteristics: Lifespan: Over 12 years."
-        }
+          locator: "Lifespan: Over 12 years",
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span (10-13 years)",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note:
-        "Verified across AKC Breed Profile and veterinarian-reviewed PetMD (10–13 years), corroborated by RKC ('Over 12 years')."
+      note: null,
     },
-
+    "physical.coatColors": {
+      reliability: "official_standard",
+      sources: [
+        {
+          id: "rkc-foxhound-breed-standard",
+          role: "verified",
+          locator: "Colour: Any recognised hound colour and markings",
+        },
+        {
+          id: "akc-english-foxhound-official-standard",
+          role: "verified",
+          locator: "Traditional hound and pied colours",
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "GET /breeds/{id}/colours",
+        },
+      ],
+      verifiedOn: "2026-12-16",
+      note: "The Dog API lists 17 species-wide colours including non-hound patterns such as brindle, merle, and sable; restricted to accepted hound and pied colours.",
+    },
     "physical.sheddingLevel": {
       reliability: "reliable_source",
       sources: [
         {
           id: "petmd-english-foxhound-2024",
           role: "verified",
-          locator:
-            "Grooming Guide: Moderate shedding that picks up twice a year (spring and fall)."
+          locator: "Grooming Guide: Moderate shedding heavier in spring and fall",
         },
         {
           id: "skk-foxhound-profile",
           role: "verified",
-          locator:
-            "Skötsel: Short dense weatherproof coat shedding normally twice per year."
-        }
+          locator: "Skötsel: Sheds normally twice per year",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note: null
+      note: null,
     },
-
     "physical.droolingLevel": {
-      reliability: "official_standard",
+      reliability: "estimate",
       sources: [
         {
           id: "rkc-foxhound-breed-standard",
-          role: "verified",
-          locator: "Head: Moderately developed flews; Neck without coarseness."
+          role: "cited",
+          locator: "Moderately developed flews; clean neck",
         },
-        {
-          id: "akc-english-foxhound-official-standard",
-          role: "verified",
-          locator: "Neck: Long and clean, without the slightest throatiness."
-        }
       ],
-      verifiedOn: "2026-12-16",
-      note:
-        "Moderately developed flews on a clean throatiness-free neck produce only mild everyday drooling."
+      verifiedOn: null,
+      note: "Estimated low to moderate based on moderately developed flews and clean neck.",
     },
-
     "temperament.traits": {
       reliability: "official_standard",
       sources: [
         {
           id: "rkc-foxhound-breed-standard",
           role: "verified",
-          locator:
-            "Characteristics/Temperament: Stamina and endurance, natural ability to hunt; friendly and not aggressive."
+          locator: "Friendly and not aggressive; stamina, endurance, natural ability to hunt",
         },
         {
           id: "petmd-english-foxhound-2024",
           role: "verified",
-          locator:
-            "Gentle, affectionate, pack-oriented, sociable with people and medium-to-large dogs (supervise young kids due to size/energy), tops charts for energy, prey drive (chases cats/small pets/small dogs), and loud barking, opinionated in training."
+          locator: "Gentle, sociable, high energy, high prey drive, loud barking",
         },
         {
           id: "akc-english-foxhound-fun-facts-2026",
           role: "verified",
-          locator:
-            "Gentle, friendly, pack-sociable with dogs, horses, and people; strong scent focus and independent tendencies."
-        }
+          locator: "Gentle, friendly, pack-oriented, independent tendencies",
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.temperament",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note: null
+      note: null,
     },
-
     "temperament.scores": {
       reliability: "estimate",
       sources: [
         {
           id: "petmd-english-foxhound-2024",
           role: "cited",
-          locator:
-            "Tops charts for energy, prey drive, and loud barking; highly dog-sociable and people-friendly; opinionated"
+          locator: "Energy, prey drive, barking, sociability, and training notes",
         },
         {
           id: "rkc-foxhound-breed-standard",
           role: "cited",
-          locator: "Friendly and not aggressive; tireless hunting endurance"
-        }
+          locator: "Temperament and hunting endurance",
+        },
       ],
       verifiedOn: null,
-      note:
-        "Editorial 1–5 estimates reflecting maximum pack sociability, vocal baying, and endurance energy alongside friendly non-aggressive manners and independent scent focus."
+      note: "Editorial 1-5 ratings informed by official temperament descriptions and veterinary breed guidance.",
     },
-
     care: {
       reliability: "general_guidance",
       sources: [
         {
           id: "petmd-english-foxhound-2024",
           role: "cited",
-          locator:
-            "Extensive daily exercise & secure fenced space, weekly brushing, regular ear cleaning, burr/tick checks, bloat-safe feeding, early socialization & reward-based training"
+          locator: "Exercise, grooming, training, and environment care",
         },
         {
           id: "rkc-foxhound-breed-profile",
           role: "cited",
-          locator:
-            "More than 2 hours daily exercise, large country house & large garden, once-weekly grooming"
-        }
+          locator: "Exercise (>2 hours), country living, weekly grooming",
+        },
       ],
       verifiedOn: null,
-      note:
-        "General large pack-hound care balancing marathon endurance exercise, secure fencing, and bloat-safe feeding with minimal weekly brushing."
+      note: null,
     },
-
     "care.exercise.level": {
       reliability: "reliable_source",
       sources: [
         {
           id: "rkc-foxhound-breed-profile",
           role: "verified",
-          locator: "Breed characteristics: Exercise: More than 2 hours per day."
-        },
-        {
-          id: "akc-english-foxhound-fun-facts-2026",
-          role: "verified",
-          locator:
-            "Substantial daily endurance exercise required (running, hiking, hunting); bred to pursue game for hours."
+          locator: "Exercise: More than 2 hours per day",
         },
         {
           id: "petmd-english-foxhound-2024",
           role: "verified",
-          locator:
-            "Tops the charts for energy and stamina; requires rigorous daily physical and mental exercise."
-        }
+          locator: "Tops charts for energy and stamina",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note: null
+      note: null,
     },
-
     "care.exercise.minutesPerDay": {
       reliability: "estimate",
       sources: [
         {
           id: "rkc-foxhound-breed-profile",
           role: "cited",
-          locator: "More than 2 hours per day"
+          locator: "More than 2 hours per day",
         },
-        {
-          id: "scc-fox-hound-anglais-profile",
-          role: "cited",
-          locator: "Capable of galloping for hours at high speed"
-        }
       ],
       verifiedOn: null,
-      note:
-        "Editorial daily activity range (90 to 120 minutes minimum, often 120+ min) reflecting RKC's >2 hr/day guidance."
+      note: "Editorial daily range reflecting >2 hours/day exercise needs.",
     },
-
     "care.livingEnvironment.apartmentSuitable": {
       reliability: "reliable_source",
       sources: [
         {
           id: "petmd-english-foxhound-2024",
           role: "verified",
-          locator:
-            "Caring: Loud barking talents and extensive exercise needs make them unsuitable for apartment living."
-        },
-        {
-          id: "scc-fox-hound-anglais-profile",
-          role: "verified",
-          locator:
-            "Vivre en ville: Apartment life is not suitable; intolerant of solitude and inactivity."
+          locator: "Unsuitable for apartments due to loud barking and high exercise needs",
         },
         {
           id: "rkc-foxhound-breed-profile",
           role: "verified",
-          locator: "Country; Large house; Large garden."
-        }
+          locator: "Country; large house and large garden",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note: null
+      note: null,
     },
-
     "care.livingEnvironment.houseWithYardSuitable": {
       reliability: "reliable_source",
       sources: [
         {
           id: "rkc-foxhound-breed-profile",
           role: "verified",
-          locator: "Large house with large garden in the country recommended."
+          locator: "Large house with large garden in the country",
         },
         {
           id: "petmd-english-foxhound-2024",
           role: "verified",
-          locator:
-            "Needs land/space to run within a securely fenced area far enough from neighbours that barking is not a problem."
-        }
+          locator: "Needs spacious, securely fenced outdoor room",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note: null
+      note: null,
     },
-
     "care.livingEnvironment.climates": {
       reliability: "official_standard",
       sources: [
         {
           id: "rkc-foxhound-breed-standard",
           role: "verified",
-          locator: "Coat: Short and dense. Weatherproof."
+          locator: "Coat: Short, dense, weatherproof",
         },
         {
           id: "skk-foxhound-profile",
           role: "verified",
-          locator:
-            "Short, dense, weather-resistant coat built for British field conditions."
-        }
+          locator: "Weather-resistant coat for British field conditions",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note: null
+      note: null,
     },
-
     "care.livingEnvironment.aloneTimeTolerance": {
       reliability: "reliable_source",
       sources: [
         {
-          id: "scc-fox-hound-anglais-profile",
-          role: "verified",
-          locator:
-            "Vivre en ville: Explicitly states it does not tolerate solitude or inactivity."
-        },
-        {
           id: "petmd-english-foxhound-2024",
           role: "verified",
-          locator:
-            "Bored, lonely English Foxhounds readily engage in excessive loud barking."
-        }
+          locator: "Bored or lonely hounds bark loudly",
+        },
+        {
+          id: "scc-fox-hound-anglais-profile",
+          role: "verified",
+          locator: "Pack-oriented hound poorly suited to solitude",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note: null
+      note: null,
     },
-
     nutrition: {
       reliability: "reliable_source",
       sources: [
         {
           id: "petmd-english-foxhound-2024",
           role: "verified",
-          locator:
-            "What To Feed / How To Feed: Nutritionally complete life-stage food, two smaller meals daily, slow-feeder bowl, avoid raised bowls, mealtime exercise rest, optional prophylactic gastropexy against GDV/bloat."
+          locator: "How To Feed: two smaller meals daily, slow-feeder bowl, avoid raised bowls, rest around meals",
         },
         {
           id: "pmc-ohalloran-2018-english-foxhound-mbovis",
           role: "cited",
-          locator:
-            "Documents M. bovis outbreak in English Foxhounds linked to feeding raw fallen stock in hunt kennels."
-        }
+          locator: "M. bovis outbreak linked to raw fallen-stock feeding in working pack",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note:
-        "Directly grounded in veterinarian-reviewed PetMD bloat-safe nutrition guidance and O'Halloran et al. (2018) raw fallen-stock biosecurity lessons."
+      note: null,
     },
-
     "nutrition.feedingFrequency": {
       reliability: "reliable_source",
       sources: [
         {
           id: "petmd-english-foxhound-2024",
           role: "verified",
-          locator:
-            "How To Feed: Most adults do well with two meals daily (morning and evening) rather than one big meal to reduce bloat risk."
-        }
+          locator: "Two meals daily (morning and evening) for adults to lower bloat risk",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note: "Directly grounded in veterinarian-reviewed PetMD feeding schedule."
+      note: null,
     },
-
     "health.overview": {
       reliability: "reliable_source",
       sources: [
         {
           id: "petmd-english-foxhound-2024",
           role: "verified",
-          locator:
-            "Health Issues: Generally healthy (10–13 yr lifespan); highlights bloat/GDV, hip dysplasia, and low-hanging ear infections."
+          locator: "Health Issues: bloat/GDV, hip dysplasia, and ear infections; 10-13 year lifespan",
         },
         {
           id: "rkc-foxhound-breed-profile",
           role: "verified",
-          locator:
-            "Good Practice: Prioritising genetic diversity; Breed Watch Category 1; Lifespan Over 12 years."
+          locator: "Genetic diversity priority and lifespan over 12 years",
         },
         {
           id: "akc-hound-group-health-testing-requirements",
           role: "verified",
-          locator:
-            "English Foxhound National Breed Club recommended health tests: currently lists 'No recommended health tests'."
+          locator: "No mandatory national breed club health tests currently listed",
         },
         {
           id: "skk-foxhound-profile",
           role: "verified",
-          locator:
-            "Hälsa: Population in Sweden too small to assess national breed health status."
+          locator: "Population too small to assess national breed health statistics",
         },
         {
           id: "pmc-ohalloran-2018-english-foxhound-mbovis",
           role: "verified",
-          locator:
-            "Transbound Emerg Dis 2018 (PMC6282731, PMID 30058193): First documented canine outbreak of M. bovis TB with dog-to-dog transmission in ~180 working English Foxhounds in England (164 tested; 97 test-positive across IGRA/serology), linked to raw fallen-stock feeding and prompting statutory controls."
-        }
+          locator: "PMC6282731 / PMID 30058193: 2016-2017 M. bovis outbreak in ~180 English Foxhounds (164 tested, 97 reactive, 14 culture-confirmed)",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note:
-        "Synthesizes PetMD (2024), RKC, AKC Hound Group, SKK, and O'Halloran et al. (2018) transparently without naming clubs or registries in user-facing prose."
+      note: null,
     },
-
     "health.commonConditions": {
       reliability: "reliable_source",
       sources: [
         {
           id: "petmd-english-foxhound-2024",
           role: "verified",
-          locator:
-            "Bloat / gastric dilatation-volvulus (GDV), hip dysplasia, and pendant-ear infections"
+          locator: "GDV/bloat, hip dysplasia, and outer ear infections",
         },
         {
           id: "pmc-ohalloran-2018-english-foxhound-mbovis",
           role: "verified",
-          locator:
-            "Working-kennel M. bovis biosecurity risk from raw fallen-stock feeding"
-        }
+          locator: "M. bovis outbreak in working pack fed raw fallen stock",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note:
-        "Stratifies primary clinical risks (GDV/bloat, hip dysplasia, ear infections) alongside working-pack biosecurity awareness."
+      note: "Distinguishes veterinary-noted breed risks from the documented working-pack infectious outbreak.",
     },
-
     "health.preventiveCare": {
       reliability: "general_guidance",
       sources: [
         {
           id: "petmd-english-foxhound-2024",
           role: "cited",
-          locator:
-            "Two floor-level slow-feeder meals, mealtime rest, optional gastropexy, routine ear cleaning, burr/tick scans"
+          locator: "Bloat-safe feeding, ear hygiene, burr/tick checks",
         },
         {
           id: "rkc-foxhound-breed-profile",
           role: "cited",
-          locator: "Prioritising genetic diversity"
-        }
+          locator: "Genetic diversity stewardship",
+        },
       ],
       verifiedOn: null,
-      note:
-        "General preventive veterinary care protocol tailored to large deep-chested pack hounds."
+      note: null,
     },
-
     "health.recommendedScreenings": {
       reliability: "reliable_source",
       sources: [
         {
           id: "rkc-foxhound-breed-profile",
           role: "verified",
-          locator: "Good Practice: Prioritising genetic diversity."
+          locator: "Prioritising genetic diversity",
         },
         {
           id: "akc-hound-group-health-testing-requirements",
           role: "verified",
-          locator:
-            "English Foxhound currently lists no mandatory National Breed Club health tests."
+          locator: "No mandatory health tests listed",
         },
         {
           id: "petmd-english-foxhound-2024",
           role: "cited",
-          locator:
-            "Notes hip dysplasia as a key breed condition supporting precautionary hip evaluation."
-        }
+          locator: "Hip dysplasia risk supporting precautionary hip screening",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note:
-        "Summarizes RKC Good Practice genetic-diversity priority, AKC directory status, and precautionary hip screening without naming clubs or registries in user-facing prose."
+      note: null,
     },
-
     "health.dentalCare": {
       reliability: "general_guidance",
       sources: [
         {
           id: "rkc-foxhound-breed-standard",
           role: "cited",
-          locator: "Strong jaws with perfect, regular, complete scissor bite."
-        }
+          locator: "Strong jaws with complete regular scissor bite",
+        },
       ],
       verifiedOn: null,
-      note: "Standard home and veterinary dental hygiene guidelines."
+      note: null,
     },
-
     "health.earCare": {
       reliability: "reliable_source",
       sources: [
         {
           id: "petmd-english-foxhound-2024",
           role: "verified",
-          locator:
-            "Ear Care: Low-hanging ears are prone to infection; watch for redness, odor, pain, itchiness, and head shaking and clean as recommended by a veterinarian."
-        }
+          locator: "Ear Care: low-hanging ears prone to infection",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note: "Directly grounded in veterinarian-reviewed PetMD ear care guidance."
+      note: null,
     },
-
     "health.skinCare": {
       reliability: "reliable_source",
       sources: [
         {
           id: "petmd-english-foxhound-2024",
           role: "verified",
-          locator:
-            "Skin & Coat Care: Weekly brushing, occasional baths (avoid stripping skin oils), regular checks for burrs, sticks, and ticks."
-        }
+          locator: "Weekly brushing, occasional baths, burr and tick checks",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note:
-        "Directly grounded in veterinarian-reviewed PetMD skin/coat care guidance."
+      note: null,
     },
-
     suitability: {
       reliability: "estimate",
       sources: [
         {
           id: "petmd-english-foxhound-2024",
           role: "cited",
-          locator:
-            "Best with active experienced owners with fenced land far from neighbours; not ideal for apartments, small pets, or novices; supervise young kids"
+          locator: "Best for active experienced rural owners; not for apartments or small pets",
         },
         {
           id: "rkc-foxhound-breed-profile",
           role: "cited",
-          locator: "Country, large house, large garden, >2 hours daily exercise"
-        }
+          locator: "Country home, large garden, >2 hours daily exercise",
+        },
       ],
       verifiedOn: null,
-      note:
-        "Editorial suitability evaluations balancing gentle friendliness, dog sociability, and low grooming against >2-hour endurance demands, booming baying, and scent-driven training challenges."
+      note: null,
     },
-
     funFacts: {
       reliability: "reliable_source",
       sources: [
         {
           id: "scc-fox-hound-anglais-profile",
           role: "verified",
-          locator:
-            "Pre-1800 Masters of Foxhounds stud books, >250 historic British packs, and galloping speed of 6.5 km in 8 minutes."
+          locator: "Pre-1800 stud books, >250 historic British packs, 6.5 km in 8 minutes",
         },
         {
           id: "akc-english-foxhound-fun-facts-2026",
           role: "verified",
-          locator:
-            "50 English kennels by 1750, sturdier build than American Foxhound, and rarity in US registrations."
+          locator: "Late 1500s history, sturdier than American Foxhound, rarity",
         },
         {
           id: "akc-english-foxhound-breed-profile",
           role: "verified",
-          locator: "AKC popularity rank #187 of 210."
+          locator: "Popularity rank #187 of 210",
         },
         {
           id: "petmd-english-foxhound-2024",
           role: "verified",
-          locator:
-            "George Washington's role in crossing English and French hounds to shape the American Foxhound."
+          locator: "George Washington's role in crossing English and French hounds",
         },
         {
           id: "pmc-ohalloran-2018-english-foxhound-mbovis",
           role: "verified",
-          locator:
-            "2018 study documenting first canine M. bovis TB outbreak in ~180 English Foxhounds and resulting UK biosecurity controls."
-        }
+          locator: "First documented canine M. bovis TB outbreak in ~180 English Foxhounds",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note:
-        "Verified historical, athletic, comparative-breed, and veterinary-epidemiology facts."
+      note: null,
     },
-
     faq: {
       reliability: "reliable_source",
       sources: [
         {
           id: "rkc-foxhound-breed-standard",
           role: "verified",
-          locator:
-            "British origin, height (58–64 cm), weatherproof coat, friendly non-aggressive temperament"
+          locator: "Height 58-64 cm, weatherproof coat, friendly temperament",
         },
         {
           id: "akc-english-foxhound-breed-profile",
           role: "verified",
-          locator: "Weight (60–75 pounds), lifespan (10–13 yr)"
+          locator: "Weight 60-75 pounds, lifespan 10-13 years",
         },
         {
           id: "petmd-english-foxhound-2024",
           role: "verified",
-          locator:
-            "English vs American Foxhound differences, not apartment-suited, kids/dogs/small pets, weekly brushing, GDV/hip dysplasia/ear infections"
-        },
-        {
-          id: "rkc-foxhound-breed-profile",
-          role: "verified",
-          locator: ">2 hours exercise and Good Practice genetic diversity"
+          locator: "Comparison with American Foxhound, apartment unsuitability, children/pets, GDV/hip dysplasia/ear infections",
         },
         {
           id: "pmc-ohalloran-2018-english-foxhound-mbovis",
           role: "verified",
-          locator: "Working-kennel raw fallen-stock biosecurity awareness"
-        }
+          locator: "Working-pack raw fallen-stock biosecurity",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note:
-        "FAQ answers synthesize RKC Standard & Profile, FCI Nomenclature No. 159, AKC Standard, Profile & Fun Facts (2026), SKK, SCC, PetMD (2024), and O'Halloran et al. (2018) without naming clubs or registries in user-facing prose."
-    }
+      note: null,
+    },
   },
-
-  updatedOn: "2026-12-16"
+  updatedOn: "2026-12-16",
 };

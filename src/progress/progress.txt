@@ -362,14 +362,12 @@
 359:dandie_dinmont_terrier - CG
 360:griffon_belge - CG
 361:shetland_sheepdog - CG
-
-362:pyrenean_sheepdog,_smooth-faced - CR
-
-363:entlebucher_mountain_dog - C
-364:magyar_agar - C
-365:istrian_shorthaired_hound - C
-366:australian_stumpy_tail_cattle_dog - C
-367:english_foxhound - C
-368:sealyham_terrier - C
-369:majorca_shepherd_dog - C
-370:king_charles_spaniel - C
+362:pyrenean_sheepdog,_smooth-faced - CG
+363:entlebucher_mountain_dog - CG
+364:magyar_agar - CG
+365:istrian_shorthaired_hound - CG
+366:australian_stumpy_tail_cattle_dog - CG
+367:english_foxhound - CG
+368:sealyham_terrier - CG
+369:majorca_shepherd_dog - CG
+370:king_charles_spaniel - CG

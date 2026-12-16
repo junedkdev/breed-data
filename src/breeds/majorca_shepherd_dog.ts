@@ -4,31 +4,26 @@ export const majorca_shepherd_dog: Breed = {
   slug: "majorca-shepherd-dog",
   name: "Majorca Shepherd Dog",
   scientificName: "Canis lupus familiaris",
-
   alternateNames: [
     "Ca de Bestiar",
     "Perro de Pastor Mallorquín",
     "Ca de Pastor Mallorquí",
     "Chien de Berger de Majorque",
-    "Mallorca-Schäferhund"
+    "Mallorca-Schäferhund",
+    "Majorcan Shepherd",
+    "Mallorca Sheepdog",
   ],
-
-  group:
-    "Sheepdogs and Cattledogs (except Swiss Cattledogs); Section 1 — Sheepdogs (without working trial)",
-
+  group: "Sheepdogs and Cattledogs / Sheepdogs",
   origin: {
     country: "Spain",
-    region: "Island of Mallorca, Balearic Islands, Spain"
+    region: "Mallorca, Balearic Islands",
   },
-
   images: [
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Majorcanshepherdshort.jpg",
-      sourcePage:
-        "https://commons.wikimedia.org/wiki/File:Majorcanshepherdshort.jpg",
-      title: "Majorcanshepherdshort.jpg",
-      description:
-        "An adult male short-haired Majorca Shepherd Dog (Ca de Bestiar) displaying its glossy jet-black close-lying coat, athletic subconvex profile, high-set folded triangular ears, honey-toned almond eyes, and noble watchful expression.",
+      sourcePage: "https://commons.wikimedia.org/wiki/File:Majorcanshepherdshort.jpg",
+      title: "File:Majorcanshepherdshort.jpg",
+      description: "Adult male short-haired Majorca Shepherd Dog showing its jet-black close-lying coat, athletic frame, folded triangular ears, and honey-toned eyes.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2022-04-23",
@@ -36,17 +31,15 @@ export const majorca_shepherd_dog: Breed = {
       width: 3099,
       height: 2687,
       licenseId: "cc-by-sa-4.0",
-      attribution:
-        "Photo by Canarian, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Majorcanshepherdshort.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
+      attribution: "Canarian, CC BY-SA 4.0, via Wikimedia Commons",
       restrictions: null,
-      metadataCheckedOn: "2026-12-16"
+      metadataCheckedOn: "2026-12-16",
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Ca_de_bestiar.jpg",
       sourcePage: "https://commons.wikimedia.org/wiki/File:Ca_de_bestiar.jpg",
-      title: "Ca de bestiar.jpg",
-      description:
-        "An adult Majorca Shepherd Dog standing alertly, showcasing its solid black rustic coat, strong muscular neck and forequarters, straight vertical legs, and keen, deeply intelligent Balearic guardian gaze.",
+      title: "File:Ca de bestiar.jpg",
+      description: "Adult Majorca Shepherd Dog standing alertly, showing its solid black coat, muscular neck, straight legs, and watchful guardian gaze.",
       creator: "Kriegerkalle",
       uploader: "Kriegerkalle",
       capturedOn: "2009-08-07",
@@ -54,101 +47,83 @@ export const majorca_shepherd_dog: Breed = {
       width: 1920,
       height: 2560,
       licenseId: "public-domain",
-      attribution:
-        "Photo by Kriegerkalle, Wikimedia Commons, Public Domain. Source: https://commons.wikimedia.org/wiki/File:Ca_de_bestiar.jpg.",
+      attribution: "Kriegerkalle, Public Domain, via Wikimedia Commons",
       restrictions: null,
-      metadataCheckedOn: "2026-12-16"
-    }
+      metadataCheckedOn: "2026-12-16",
+    },
   ],
-
   overview: {
     summary:
-      "Mallorca's endangered, enigmatic jet-black island herding and farm-defense guardian (*Ca de Bestiar*)—an agile, rustic large shepherd standing 62 to 73 cm tall and weighing around 40 kg (within 25 to 50 kg limits), unmistakable for its rosemary-to-carob honey gaze, short or long (*Ca cabrer*) black coat, fierce one-owner devotion, surprisingly high molecular genetic diversity despite island rarity, and need for experienced rural stewardship.",
-
+      "An endangered, jet-black pastoral and estate-guarding breed from the Spanish island of Mallorca, known for its galloping agility, honey-toned eyes, intense one-owner loyalty, and strong territorial instincts.",
     description:
-      "The Majorca Shepherd Dog (*Ca de Bestiar* or *Perro de Pastor Mallorquín*) is Spain's rare, rustic jet-black pastoral and property guardian from the Balearic island of Mallorca—combining big-dog presence without mastiff heaviness and medium, agile galloping weight. Standing 66 to 73 cm at the withers in males (typical weight around 40 kg; permissible range 30 to 50 kg) and 62 to 68 cm in females (permissible range 25 to 45 kg), its subconvex, well-balanced frame features a horizontal level back, broad muscled loin, equal height at withers and croup, deep elbow-level chest, strong vertical limbs on hard-padded semi-hare feet, and an undocked hock-length tail slightly flattened underneath that rises sickle-like in action. Its slightly triangular, non-molossoid head (equal skull, muzzle, and ear length, matching neck length) carries small, high-set, uncropped triangular folded ears, a black nose, tight black lips and black palate (slobbering a serious fault), a strong scissor bite, and its signature enigmatic gaze: rather small, slightly almond eyes strictly between rosemary honey and carob honey in shade. Found in two varieties—the predominant short-haired coat (1.5 to 3 cm at the loin) and the rarer long-haired *Ca cabrer* (over 7 cm, slightly wavy with plumed tail)—it is strictly black (jet black most prized; only a small white chest spot <=1 dm², thin neck tie, or very limited hind-toe white tolerated; any other colour or even one white forefoot toe disqualifying). Deeply sensitive, reserved in youth, fiercely loyal to one owner, and naturally protective and territorial, the Ca de Bestiar averages 11 to 13 years and requires an experienced, rural, calm handler plus careful hip/elbow, bloat, and conservation stewardship.",
-
+      "The Majorca Shepherd Dog (locally known as Ca de Bestiar) is a large, rustic, agile black herding and guarding breed developed on the Balearic island of Mallorca. Males stand 66 to 73 cm at the withers (permissible weight 30 to 50 kg) and females stand 62 to 68 cm (permissible weight 25 to 45 kg), with typical adults weighing around 40 kg. Built for speed and endurance without heavy mastiff bulk, it has a level back, muscular loin, deep elbow-level chest, strong vertical legs on hard-padded semi-hare feet, and an undocked hock-length tail slightly flattened underneath that curves upward like a sickle in motion. Its slightly triangular, non-molossoid head features small, high-set folded triangular ears, a black nose and palate, tight black lips, a strong scissor bite, and its signature almond-shaped eyes shaded strictly between rosemary honey and carob honey. Appearing in a predominant short-haired variety (1.5 to 3 cm on the loin) and a rarer long-haired variety (Ca cabrer, over 7 cm with a plumed tail), it is strictly black with only minimal white permitted on the chest or a few hind toes. Deeply sensitive, very shy in youth, intensely loyal to one owner, and strongly protective, it requires an experienced rural handler.",
     history:
-      "An endangered autochthonous heritage breed of the island of Mallorca in Spain's Balearic Islands, the Majorca Shepherd Dog (*Ca de Bestiar*, literally 'livestock dog' in Catalan) has deep island roots linked by tradition to medieval Iberian Alano/shepherd dogs that accompanied King James I of Aragon in the 13th-century conquest of Mallorca, alongside later mastiff infusions documented in the 19th-century descriptions of Archduke Lluís Salvador of Austria. For centuries, isolated mountain shepherds and estate owners (*possessions*) depended on these fearless black dogs to drive sheep, goats, pigs, cattle, and even turkeys while fiercely defending remote farms against thieves and stray dogs. Threatened by mid-20th-century foreign-breed dilution, organized recovery began in the 1970s: a dedicated Majorcan society formed unofficially in 1978, drafted its written description in 1980, achieved definitive international recognition on May 26, 1982 (current international text published August 2002), and gained formal Spanish legal recognition under Royal Decree 558/2001. Still rare even in Spain, the breed remains actively conserved through Balearic island pedigree and molecular diversity programmes.",
-
+      "Native to the island of Mallorca in Spain's Balearic Islands, the Ca de Bestiar (Catalan for livestock dog) is traditionally linked to medieval Iberian working dogs brought during King James I of Aragon's thirteenth-century conquest of Mallorca, alongside later mastiff influences noted in nineteenth-century island accounts by Archduke Lluís Salvador of Austria. For generations, Mallorcan shepherds and rural estates relied on these hardy black dogs to herd sheep, goats, cattle, pigs, and poultry while fiercely guarding isolated properties. After foreign breeds diluted island numbers in the mid-twentieth century, organized preservation began in the 1970s, leading to a formal written breed description in 1980, international recognition in 1982, and Spanish legal protection under Royal Decree 558/2001. It remains an endangered heritage breed actively stewarded through Balearic conservation programmes.",
     originalPurpose:
-      "Mallorcan all-purpose livestock herding dog (managing sheep, goats, cattle, pigs, and poultry) and fierce guardian of isolated rural estates and mountain shepherds.",
-
+      "All-purpose Mallorcan livestock herding (sheep, goats, cattle, pigs, and poultry) and fearless defense of isolated rural estates and mountain flocks.",
     currentRoles: [
-      "Working livestock herder and rural farm/estate guardian across Mallorca and mainland Spain",
-      "Devoted, intensely protective one-owner companion strictly for experienced countryside households",
-      "Endangered Balearic cultural heritage breed stewarded through conservation breeding programmes"
-    ]
+      "Working livestock herder and rural property guardian in Mallorca and mainland Spain",
+      "Devoted, protective one-owner companion for experienced countryside households",
+      "Endangered Balearic heritage breed maintained under conservation breeding programmes",
+    ],
   },
-
   physical: {
     sizeCategory: "Large",
-
     height: {
       unit: "cm",
       male: {
         min: 66,
-        max: 73
+        max: 73,
       },
       female: {
         min: 62,
-        max: 68
-      }
+        max: 68,
+      },
     },
-
     weight: {
       unit: "kg",
       male: {
         min: 30,
-        max: 50
+        max: 50,
       },
       female: {
         min: 25,
-        max: 45
-      }
+        max: 45,
+      },
     },
-
     lifespanYears: {
       min: 11,
-      max: 13
+      max: 13,
     },
-
-    coatType:
-      "Exists in two varieties over elastic, wrinkle-free, hard light-grey skin: the predominant Short-Haired variety has flat close-lying hair 1.5 to 3 cm long on the loin with very fine, scant, close-fitting undercoat; the rarer Long-Haired variety ('Ca cabrer') has slightly wavy hair over 7 cm long on the loin (longest in winter) with thin well-distributed undercoat, abundant tail plume, and longer feathering on ear tips and backs of limbs.",
-
+    coatType: "Two black varieties over elastic, wrinkle-free light-grey skin: the common Short-Haired variety (flat, close-lying hair 1.5 to 3 cm on the loin with scant fine undercoat) and the rarer Long-Haired Ca cabrer variety (slightly wavy hair over 7 cm with thin undercoat, leg feathering, and a plumed tail)",
     coatLength: "Short",
-
     coatColors: [
-      "Strictly black only — jet black most highly prized, alongside common black and pitch black",
-      "Limited white is tolerated solely on the chest (spot over 1 dm² is a serious fault), as a thin tie below the neck, and on very few hind toes/nails; any other colour, white feet/socks, >6 white toes, or even a single white toe on the forefeet is strictly disqualifying (scar hairs and age-related facial greying exempt)"
+      "Jet black",
+      "Black",
+      "Black with small permitted white chest patch or minimal hind-toe white",
     ],
-
-    sheddingLevel:
-      "Moderate; the predominant short coat sheds steadily with seasonal moults yet requires minimal brushing, while the rarer long-haired variety sheds more noticeably during seasonal coat changes",
-
-    droolingLevel:
-      "Low; tight black lips with inconspicuous corners keep everyday drooling minimal (slobbering is explicitly classified as a serious fault)",
-
+    sheddingLevel: "Moderate",
+    droolingLevel: "Low",
     distinctiveFeatures: [
-      "Large, rustic, subconvex, mediolinear black Mallorcan shepherd combining muscular power with quick galloping agility (females may be up to 3% longer than tall; equal height at withers and croup)",
-      "Height at the withers of 66 to 73 cm in males and 62 to 68 cm in females (+/-1 cm tolerated with deduction), weighing around 40 kg (permissible limits 30 to 50 kg in males and 25 to 45 kg in females)",
-      "Slightly triangular, broad, non-molossoid head (muzzle length equals skull length equals ear length; head length equals neck length; sharper muzzle in long-haired 'Ca cabrer'), black nose, black palate, tight black lips, and strong scissor bite (prognathism >3 mm disqualifying)",
-      "Unmistakable enigmatic gaze: rather small, slightly almond eyes strictly between rosemary honey (light) and carob honey (dark) in colour with thin tight black eyelids (heterochromia or eyes outside the honey spectrum disqualifying)",
-      "Small, uncropped, high-set triangular folded ears with longitudinal and transverse folds that lift when alert (cropped or erect ears disqualifying)",
-      "Precise balanced working angulations (115° shoulder/hip, 130° elbow/stifle, open 135° hock), hard-padded semi-hare feet, undocked hock-length tail slightly flattened underneath that rises sickle-like in motion, and leaping, rapid gallop as preferred working gait",
-      "Two strictly black coat varieties — Short-Haired (1.5 to 3 cm on loin, most common) and Long-Haired 'Ca cabrer' (>7 cm, plumed tail) — over elastic light-grey skin"
-    ]
+      "Large, agile, subconvex jet-black island shepherd (males 66 to 73 cm, females 62 to 68 cm; typical weight around 40 kg)",
+      "Slightly almond eyes shaded strictly between rosemary honey and carob honey with tight black eyelids",
+      "Slightly triangular, non-molossoid head with black nose, black palate, tight black lips, and small high-set folded triangular ears",
+      "Undocked hock-length tail slightly flattened underneath that rises sickle-like in motion",
+      "Two strictly black coat varieties: predominant short-haired (1.5 to 3 cm) and rarer long-haired Ca cabrer (over 7 cm)",
+      "Preferred working gait is a rapid, leaping gallop rather than a slow trot",
+    ],
   },
-
   temperament: {
     traits: [
-      "Intensely noble, deeply sensitive, affectionate, and devoted 'one-owner' dog—famously faithful unto death while forming a profound emotional bond with its primary handler",
-      "Extremely shy, reserved, and wary in puppyhood and youth, accepting unfamiliar strangers only with difficulty—requiring calm, patient, thorough early socialization",
-      "Courageous, vigilant, and fiercely protective of rural property, livestock, and household members—serving as a formidable, discriminating estate guardian",
-      "Combative and strongly territorial toward unfamiliar dogs (especially adult males, which can be quarrelsome among themselves), requiring careful multi-dog management",
-      "Highly intelligent, observant ('gives the feeling that he thinks'), and docile with a respected, calm leader, yet unsuited to harsh handling or novice owners"
+      "Loyal",
+      "Protective",
+      "Courageous",
+      "Intelligent",
+      "Sensitive",
+      "Reserved with strangers",
+      "Territorial",
+      "One-owner devoted",
     ],
-
     scores: {
       affection: 4,
       withChildren: 3,
@@ -158,207 +133,153 @@ export const majorca_shepherd_dog: Breed = {
       independence: 4,
       trainability: 4,
       barking: 3,
-      energy: 4
-    }
+      energy: 4,
+    },
   },
-
   care: {
     exercise: {
-      level:
-        "High; an athletic, galloping pastoral guardian needing 60 to 90 minutes daily of brisk countryside walks, secure territory patrolling, hiking, and purposeful mental tasks to stay balanced and content",
-
+      level: "High",
       minutesPerDay: {
         min: 60,
-        max: 90
+        max: 90,
       },
-
       activities: [
-        "Daily brisk countryside walks, trail hikes, and structured galloping or patrol routines inside a large, tall, securely fenced property",
-        "Purposeful working tasks: herding, tracking, obedience, protection-sport control (under skilled supervision), or structured scent games",
-        "Mental enrichment puzzles and calm boundary-patrol routines that channel guarding instincts constructively",
-        "Keep strictly leashed and under calm control in public spaces due to strong territoriality and dog-to-dog assertiveness"
-      ]
-    },
-
-    grooming: {
-      level:
-        "Low for the predominant Short-Haired variety (weekly brushing); Moderate for the rarer Long-Haired ('Ca cabrer') variety (twice-weekly brushing to prevent tangles in tail plume and leg feathering)",
-
-      brushing:
-        "Brush short-haired dogs once weekly with a rubber hound glove or bristle brush (increasing during seasonal sheds); brush long-haired ('Ca cabrer') dogs two to three times weekly with a pin brush and comb, paying extra attention behind the ears, rear legs, and plumed tail.",
-
-      bathing:
-        "Bathe only rarely when genuinely dirty using a mild canine shampoo so natural weatherproof coat sheen stays healthy.",
-
-      notes: [
-        "Inspect the folded triangular ears weekly for wax, redness, or Mediterranean grass awns after countryside outings.",
-        "Keep hard black nails trimmed neatly, check semi-hare pads after rocky hikes, and brush teeth several times weekly."
-      ]
-    },
-
-    training: {
-      difficulty:
-        "Moderate to challenging; razor-sharp, perceptive, and docile for a calm, fair, respected primary owner, yet deeply sensitive, extremely shy in youth, and fiercely protective—strictly requiring an experienced, patient handler",
-
-      tips: [
-        "Invest patiently in calm, positive, non-overwhelming early socialization throughout puppyhood and adolescence so extreme juvenile shyness matures into steady guardian confidence rather than fearfulness.",
-        "Use firm, crystal-clear, respectful positive leadership—its extraordinary emotional sensitivity means harsh scolding or physical coercion shatters trust immediately.",
-        "Teach rock-solid recall, calm neutral passing around unfamiliar dogs, and reliable 'leave it' / 'settle' cues when welcoming vetted visitors onto the property.",
-        "Give it a clear daily household role or structured training routine so protective energy stays focused and predictable."
+        "Daily brisk countryside walks and trail hikes",
+        "Structured territory patrolling and galloping inside tall, securely fenced rural grounds",
+        "Herding, tracking, obedience, and scent-work exercises",
+        "Calm, leashed public outings to reinforce steady manners around unfamiliar dogs and people",
       ],
-
-      socialization:
-        "Gentle, steady, positive exposure from early puppyhood to neutral strangers, varied environments, sounds, and controlled dog encounters is essential to temper extreme youthful reserve."
     },
-
+    grooming: {
+      level: "Low",
+      brushing: "Brush short-haired dogs once a week with a rubber grooming glove or bristle brush (more during seasonal sheds); brush long-haired Ca cabrer dogs 2 to 3 times a week with a pin brush and comb to prevent tangles in the leg feathering and plumed tail.",
+      bathing: "Bathe only rarely when genuinely dirty using a gentle dog shampoo to preserve natural coat oils and sheen.",
+      notes: [
+        "Inspect the small folded triangular ears weekly for wax, redness, or Mediterranean grass awns.",
+        "Trim strong black nails routinely and check paw pads after rocky terrain.",
+      ],
+    },
+    training: {
+      difficulty: "Moderate to Challenging",
+      tips: [
+        "Socialize gently and steadily throughout puppyhood and adolescence so natural youthful shyness matures into calm guardian confidence.",
+        "Use firm, fair, respectful positive training—harsh scolding or physical coercion quickly damages trust in this deeply sensitive breed.",
+        "Establish reliable recall, calm neutrality when passing unfamiliar dogs, and a clear settle cue for vetted visitors.",
+        "Provide a structured daily job or routine to keep strong protective instincts balanced and predictable.",
+      ],
+      socialization:
+        "Patient, calm, non-overwhelming early exposure to neutral strangers, everyday environments, and controlled dog encounters is essential to temper extreme youthful reserve.",
+    },
     livingEnvironment: {
       apartmentSuitable: false,
       houseWithYardSuitable: true,
-
       climates: [
-        "Mediterranean, dry, warm, and temperate countryside climates—forged across Mallorca's hot rocky hills and mild winters (provide ample shade and cool water in intense summer sun given its heat-absorbing black coat, plus warm indoor shelter during freezing winters)",
-        "Unsuitable for city apartments or dense urban blocks due to its large 62-to-73-cm size, territorial guarding drive, and need to patrol securely fenced rural or suburban acreage",
-        "Needs tall, strong perimeter fencing and close daily companionship with its chosen owner—never isolate in a neglected kennel"
+        "Mediterranean",
+        "Warm dry",
+        "Temperate countryside",
       ],
-
-      aloneTimeTolerance:
-        "Moderate; calm and watchful while patrolling familiar home territory, though deeply emotionally attached to its one primary owner and happiest with regular daily interaction."
-    }
-  },
-
-  nutrition: {
-    dietType:
-      "High-quality complete and balanced large-breed active/working dog food (commercial or veterinarian-formulated) calibrated to life stage (puppy, adult, or senior) and daily activity workload.",
-
-    feedingFrequency: {
-      puppy:
-        "Three to four evenly spaced measured meals daily on a controlled large-breed puppy growth formula supporting steady hip and elbow skeletal development.",
-      adult:
-        "Two measured meals daily (morning and evening) with calm rest before and after eating as a large deep-chested bloat (`GDV`) precaution.",
-      senior:
-        "Two smaller portion-controlled meals daily calibrated for lower senior metabolism and lean joint longevity."
+      aloneTimeTolerance: "Moderate",
     },
-
-    guidelines:
-      "Maintain a lean, athletic, well-muscled working frame around 40 kg (staying cleanly within the 30 to 50 kg male and 25 to 45 kg female working range—avoiding both underweight gauntness and obesity, both of which strain joints and impair working agility). Split adult food into two measured meals, enforce pre- and post-meal rest, and keep abundant cool fresh water available (especially in warm Mediterranean climates).",
-
-    considerations: [
-      "Large-breed controlled-calcium puppy nutrition helps protect growing hips and elbows from rapid-growth stress.",
-      "Avoid vigorous galloping right before or after meals to minimize deep-chested gastric dilatation-volvulus (`GDV`) risk.",
-      "Transition gradually between diet formulas over five to seven days."
-    ],
-
-    note: "Exact daily gram portions depend on lean body weight (25 to 50 kg), neuter status, and daily pastoral/exercise workload. Consult a veterinarian to establish exact calorie targets."
   },
-
+  nutrition: {
+    dietType: "Complete, balanced large-breed active or working dog food matched to life stage and workload",
+    feedingFrequency: {
+      puppy: "3 to 4 evenly spaced measured meals per day on a controlled-growth large-breed puppy formula",
+      adult: "2 measured meals per day (morning and evening) with calm rest before and after eating",
+      senior: "2 portion-controlled meals per day calibrated for slower senior metabolism",
+    },
+    guidelines:
+      "Keep adults lean and muscular around 40 kg (within 30 to 50 kg for males and 25 to 45 kg for females), avoiding both underweight gauntness and excess weight. Split daily food into two meals with calm rest around mealtimes as a deep-chested bloat (GDV) precaution, and provide cool fresh water at all times—especially in hot summer weather.",
+    considerations: [
+      "Controlled-calcium large-breed puppy nutrition supports steady hip and elbow skeletal development.",
+      "Avoid vigorous galloping immediately before or after meals.",
+      "Transition gradually between diet formulas over 5 to 7 days.",
+    ],
+    note: "Exact daily portions depend on lean body weight (25 to 50 kg), neuter status, and daily workload; confirm calorie targets with a veterinarian.",
+  },
   health: {
     overview:
-      "A rustic, functionally selected Balearic island working breed with an average life expectancy of 11 to 13 years, the Majorca Shepherd Dog has very limited formal international veterinary epidemiological data because its global population remains small and endangered in Spain. Four evidence-based genetic, orthopaedic, and large-breed clinical priorities guide responsible breeding and care: (1) Surprisingly Strong Molecular Genetic Diversity Despite Island Rarity — a peer-reviewed 2020 Balearic pedigree study traced the endangered reference population to 53 founders (17 breeders, 198 owners) with low historical pedigree inbreeding (0.27%, subpopulation range 0.27%–1.20%), while a 2024 molecular microsatellite evaluation across six endangered Balearic breeds revealed that the Ca de Bestiar actually possessed the highest intra-racial genetic diversity of all six island breeds (6.17 mean alleles, observed heterozygosity `Ho = 0.754`, expected `He = 0.761`)—yet Hardy-Weinberg deviations across five markers confirm that proactive, informed mating management remains essential to prevent future bottlenecks; (2) Hip Dysplasia (`HD`) & Elbow Dysplasia (`ED`) — precautionary radiographic hip and elbow screening is strongly recommended for this 30-to-50-kg large galloping shepherd; (3) Deep-Chested Bloat (`GDV`) Precaution — split meals and mealtime rest help guard against acute gastric torsion; and (4) Mediterranean Vector-Borne & Heat Care — dogs living in Mallorca or southern Europe require diligent year-round leishmaniasis (sandfly), heartworm, and tick prevention, plus shade/hydration for the heat-absorbing jet-black coat.",
-
+      "The Majorca Shepherd Dog is a hardy, rustic Balearic working breed with a typical lifespan of 11 to 13 years, though published clinical disease statistics are limited because its population remains small and endangered. Conservation genetics studies offer encouraging news: a 2020 pedigree study traced the endangered reference population to 53 founders with low historical inbreeding (0.27%), and a 2024 molecular study across six endangered Balearic dog breeds found that the Ca de Bestiar retained the highest genetic diversity of all six (6.17 mean alleles, observed heterozygosity 0.754, expected heterozygosity 0.761), while still noting marker deviations that make proactive mating management essential. As a large, active, deep-chested shepherd, precautionary priorities include hip and elbow dysplasia screening, bloat (GDV) mealtime precautions, folded-ear hygiene, shade in summer heat, and year-round Mediterranean vector-borne parasite protection (such as sandfly/leishmaniasis and heartworm prevention) in endemic areas.",
     commonConditions: [
-      "Limited published breed-specific clinical disease prevalence due to endangered island population size; precautionary large-breed orthopaedic concerns include hip dysplasia (`HD`) and elbow dysplasia (`ED`)",
-      "Large deep-chested breed precaution: gastric dilatation-volvulus (`GDV` / bloat) risk if fed one large rapid meal around vigorous exercise",
-      "Regional Mediterranean infectious hazards (leishmaniasis via sandflies, ehrlichiosis, heartworm) in Balearic and southern European environments",
-      "Occasional folded-ear irritation (*otitis externa*) and heat stress during intense summer exertion in a solid jet-black coat"
+      "Limited breed-specific clinical prevalence data due to small endangered population size",
+      "Hip dysplasia and elbow dysplasia (precautionary large-shepherd orthopaedic risks)",
+      "Gastric dilatation-volvulus (GDV / bloat) (precautionary deep-chested large-breed risk)",
+      "Mediterranean vector-borne infections such as leishmaniasis, ehrlichiosis, and heartworm in southern European environments, plus occasional folded-ear irritation and summer heat stress",
     ],
-
     preventiveCare: [
-      "Verify breeder commitment to genetic-diversity conservation (pedigree/molecular diversity planning avoiding close inbreeding or popular-sire overuse), stable non-fearful temperament, and precautionary radiographic hip (`HD`) and elbow (`ED`) evaluations.",
-      "Follow large-breed bloat (`GDV`) prevention daily (two measured meals with calm rest before and after eating) and keep adults lean and athletic around 40 kg.",
-      "Maintain diligent year-round parasite and vector-borne protection (especially sandfly/leishmaniasis, tick, and heartworm prevention in Mediterranean climates) alongside core vaccinations.",
-      "Inspect folded ears weekly, brush once weekly (2–3 times weekly for long-haired *Ca cabrer*), brush teeth several times weekly, and schedule annual veterinary wellness exams."
+      "Select breeders who prioritize genetic diversity, stable non-fearful temperament, and precautionary hip and elbow evaluations.",
+      "Feed two measured meals daily with calm rest before and after eating, and maintain a lean working weight around 40 kg.",
+      "Maintain core vaccinations and year-round parasite protection—including sandfly/leishmaniasis and tick prevention in Mediterranean climates.",
+      "Inspect folded ears weekly, provide shade and cool water in hot sun, and schedule annual veterinary wellness examinations.",
     ],
-
     recommendedScreenings: [
-      "Radiographic hip dysplasia (`HD`) and elbow dysplasia (`ED`) evaluations prior to breeding (recommended precautionary large-shepherd orthopaedic screening)",
-      "Pedigree coefficient-of-inbreeding (`COI`) and molecular genetic-diversity assessment prior to mating to protect the endangered Balearic gene pool (supported by 2020 and 2024 conservation genetics research)",
-      "Routine veterinary wellness, ophthalmic, cardiac, and behavioural soundness evaluations prior to breeding"
+      "Radiographic hip dysplasia and elbow dysplasia evaluations prior to breeding",
+      "Pedigree inbreeding and molecular genetic-diversity evaluation prior to mating to protect the endangered Balearic gene pool",
+      "Routine veterinary wellness, eye, cardiac, and behavioural soundness checks",
     ],
-
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste, offer vet-approved dental chews, and schedule regular veterinary dental checks to keep the strong scissor bite and developed molars healthy.",
-
+      "Brush teeth several times per week with veterinary toothpaste and pair with regular veterinary dental checks to protect the strong scissor bite.",
     earCare:
-      "Inspect the small, folded triangular ears weekly (especially after brush or farm outings) for wax, redness, burrs, or odour, cleaning gently with a veterinarian-approved ear cleanser as needed.",
-
+      "Inspect the small folded triangular ears weekly for wax, redness, burrs, or odour after outdoor outings, cleaning gently with a veterinarian-approved cleanser as needed.",
     skinCare:
-      "Brush weekly with a rubber hound glove (or 2–3 times weekly for long-haired *Ca cabrer* coats), inspect elastic light-grey skin for ticks and scrapes after outdoor patrols, avoid over-bathing, and provide ample summer shade to protect the heat-absorbing black coat."
+      "Brush weekly for short coats (2 to 3 times weekly for long-haired Ca cabrer coats), check elastic light-grey skin for ticks or scrapes after patrols, bathe rarely, and provide shade to protect the heat-absorbing black coat.",
   },
-
   suitability: {
     firstTimeOwners: false,
     familiesWithChildren: false,
     seniorOwners: false,
     activeOwners: true,
     apartmentLiving: false,
-
     idealFor: [
-      "Experienced, calm, confident countryside or estate owners wanting a deeply devoted, intuitive one-owner black livestock/property guardian",
-      "Ranchers, farmers, and active rural handlers with tall, securely fenced acreage able to provide 60 to 90 minutes daily of purposeful activity and patient socialization",
-      "Dedicated heritage-breed stewards committed to conserving an endangered Balearic island breed"
+      "Experienced, calm countryside or estate owners seeking a deeply devoted one-owner black livestock or property guardian",
+      "Farmers, ranchers, and active rural handlers with tall, securely fenced acreage able to provide 60 to 90 minutes of daily engagement and patient socialization",
+      "Dedicated stewards interested in conserving an endangered Balearic heritage breed",
     ],
-
     notIdealFor: [
-      "First-time dog owners, harsh trainers, or urban apartment dwellers without secure outdoor territory",
-      "Households hosting constant streams of unannounced visitors or crowded multi-dog packs (especially same-sex territorial males)",
-      "Families with young toddlers or sedentary owners unable to commit to careful juvenile socialization"
-    ]
+      "First-time dog owners, harsh trainers, or apartment dwellers without secure outdoor territory",
+      "Homes with frequent unannounced visitors or crowded multi-dog households (especially same-sex territorial males)",
+      "Families with young toddlers or sedentary owners unable to commit to careful early socialization",
+    ],
   },
-
   funFacts: [
-    "Look closely into a Majorca Shepherd Dog's eyes: its haunting, intelligent gaze must fall strictly between the golden hues of rosemary honey (lighter) and carob honey (darker)—two classic botanical flavours of its native Balearic island of Mallorca.",
-    "Although most Majorca Shepherd Dogs wear a sleek 1.5-to-3-cm short jet-black coat, the breed also includes a rarer long-haired variety traditionally called *Ca cabrer* ('goat dog'), sporting slightly wavy hair over 7 cm long, feathered legs, and a richly plumed tail.",
-    "Unlike most trotting shepherds, the Ca de Bestiar's signature working gait is a fast, leaping gallop in which its hind legs spread wide outside its forelegs—paired with an unusual anatomical quirk: the underside of its tail is slightly flattened for about 10 cm starting near the root.",
-    "Despite being an endangered island breed traced to just 53 founders in a 2020 pedigree study, a 2024 molecular study across all six endangered Balearic dog breeds discovered that the Ca de Bestiar actually retains the highest genetic diversity of the entire archipelago (`Ho = 0.754`, `He = 0.761`).",
-    "So strict is the breed's iconic jet-black identity that while tiny white markings on the chest (under 1 dm²) or a few hind toes are tolerated, even a single white toe on a front foot is an eliminating fault—yet white hairs from old working scars or natural senior facial greying are honourably exempted."
+    "A Majorca Shepherd Dog's almond-shaped eyes must fall strictly between the golden hues of rosemary honey and carob honey—two signature botanical flavours of its native island of Mallorca.",
+    "Alongside the common 1.5-to-3-cm short-haired variety, the breed has a rarer long-haired variety called Ca cabrer (goat dog) with slightly wavy hair over 7 cm long and a plumed tail.",
+    "Its preferred working gait is a fast, leaping gallop rather than a trot, and the underside of its undocked tail is slightly flattened near the base.",
+    "Despite being an endangered island breed traced to 53 founders in a 2020 pedigree study, a 2024 molecular study across six endangered Balearic breeds found that the Ca de Bestiar retains the highest genetic diversity of the entire archipelago (observed heterozygosity 0.754).",
+    "While tiny white markings on the chest or a few hind toes are tolerated, even a single white toe on a front foot is disqualifying—yet white hairs from old working scars or natural age-related greying are exempted.",
   ],
-
   faq: [
     {
-      question: "What is a Majorca Shepherd Dog (Ca de Bestiar)?",
+      question: "How big is a Majorca Shepherd Dog?",
       answer:
-        "The Majorca Shepherd Dog (*Ca de Bestiar* or *Perro de Pastor Mallorquín*) is an endangered, rustic, jet-black livestock herding and property-guarding breed from the Spanish Balearic island of Mallorca—celebrated for its enigmatic honey-coloured eyes, galloping agility, intense one-owner loyalty, and ancient island heritage."
+        "Adult males stand 66 to 73 cm at the withers (permissible weight 30 to 50 kg) and adult females stand 62 to 68 cm (permissible weight 25 to 45 kg), with typical adults weighing around 40 kg.",
     },
     {
-      question: "How tall and heavy is a Majorca Shepherd Dog?",
+      question: "How long do Majorca Shepherd Dogs live?",
       answer:
-        "Mature males stand 66 to 73 cm at the withers (permissible weight 30 to 50 kg) and mature females stand 62 to 68 cm (permissible weight 25 to 45 kg), with typical adults weighing around 40 kg."
-    },
-    {
-      question: "How long does a Majorca Shepherd Dog live?",
-      answer:
-        "Generally a hardy, rustic large working shepherd, the Majorca Shepherd Dog has an average life expectancy of 11 to 13 years with lean nutrition, daily countryside activity, and preventive veterinary care."
+        "This hardy, rustic working shepherd typically lives 11 to 13 years with lean nutrition, daily countryside activity, and preventive veterinary care.",
     },
     {
       question: "Are there two coat varieties of Majorca Shepherd Dog?",
       answer:
-        "Yes—both strictly black (with at most tiny permitted white chest/hind-toe markings): the predominant Short-Haired variety has close-lying hair 1.5 to 3 cm long on the loin, while the rarer Long-Haired variety (*Ca cabrer*) wears slightly wavy hair over 7 cm long with feathered limbs and a plumed tail."
+        "Yes. Both are strictly black with at most tiny permitted white chest or hind-toe markings: the predominant Short-Haired variety has flat hair 1.5 to 3 cm long on the loin, while the rarer Long-Haired variety (Ca cabrer) has slightly wavy hair over 7 cm long with feathered legs and a plumed tail.",
     },
     {
-      question:
-        "Is a Majorca Shepherd Dog suitable for first-time owners or apartments?",
+      question: "Is a Majorca Shepherd Dog good for first-time owners or apartments?",
       answer:
-        "No. Extremely shy and reserved in youth, deeply sensitive, intensely devoted to one primary owner, distrustful of strangers, and strongly territorial (especially males toward strange dogs), it strictly needs an experienced, calm countryside owner with tall, securely fenced grounds."
+        "No. Very shy in youth, deeply sensitive, intensely bonded to one primary owner, wary of strangers, and strongly territorial (especially males around unfamiliar dogs), it needs an experienced, calm countryside owner with tall, securely fenced grounds.",
     },
     {
-      question:
-        "How much exercise and grooming does a Majorca Shepherd Dog need?",
+      question: "How is the Majorca Shepherd Dog different from the Majorca Mastiff (Ca de Bou)?",
       answer:
-        "Plan on 60 to 90 minutes daily of brisk walks, hiking, and purposeful tasks or secure territory patrolling. Grooming is minimal for short-haired dogs (once-weekly brushing) and moderate for long-haired *Ca cabrer* dogs (2 to 3 brushings weekly), plus regular ear and nail care."
-    },
-    {
-      question:
-        "How is the Majorca Shepherd Dog different from the Majorca Mastiff (Ca de Bou)?",
-      answer:
-        "Both are endangered native breeds of Mallorca, but the Ca de Bestiar is a taller, sleeker, jet-black galloping sheepdog and estate guardian (62 to 73 cm) with a non-molossoid head, whereas the Ca de Bou is a shorter, heavier-boned, broad-headed molossoid bull-baiting/guard mastiff in brindle, fawn, or black."
+        "Both are endangered native breeds of Mallorca, but the Ca de Bestiar is a taller, sleeker, jet-black galloping sheepdog and estate guardian (62 to 73 cm) with a non-molossoid head, whereas the Ca de Bou is a shorter, heavier-boned, broad-headed mastiff in brindle, fawn, or black.",
     },
     {
       question: "What are the main health concerns for a Majorca Shepherd Dog?",
       answer:
-        "Published clinical health statistics are limited due to its small endangered population (though a 2024 Balearic study confirmed strong molecular diversity, `Ho = 0.754`); key priorities are precautionary hip and elbow dysplasia screening, large deep-chested bloat (`GDV`) precautions, Mediterranean parasite/leishmaniasis protection, and proactive genetic-diversity conservation."
-    }
+        "Published clinical disease statistics are limited due to its small endangered population, though a 2024 Balearic study confirmed strong molecular diversity (observed heterozygosity 0.754). Key priorities are precautionary hip and elbow dysplasia screening, bloat (GDV) mealtime precautions, Mediterranean vector-borne parasite protection, and careful genetic-diversity stewardship.",
+    },
   ],
-
   references: [
     "fci-majorca-shepherd-dog-official-standard",
     "rsce-ca-de-bestiar-english-standard",
@@ -367,618 +288,547 @@ export const majorca_shepherd_dog: Breed = {
     "royal-canin-ca-de-bestiar",
     "pmc-alanzor-puente-2020-ca-de-bestiar-pedigree",
     "pubmed-alanzor-puente-2024-balearic-genetic-diversity",
+    "natureserve-canis-lupus-familiaris",
+    "the-dog-api",
     "wikimedia-majorcanshepherdshort-canarian",
-    "wikimedia-ca-de-bestiar-kriegerkalle"
+    "wikimedia-ca-de-bestiar-kriegerkalle",
   ],
-
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
-      note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Taxonomy: Canis lupus familiaris",
+        },
+      ],
+      verifiedOn: "2026-12-16",
+      note: null,
     },
-
     alternateNames: {
-      reliability: "official_standard",
+      reliability: "reliable_source",
       sources: [
         {
           id: "fci-majorca-shepherd-dog-nomenclature",
           role: "verified",
-          locator:
-            "Official multilingual names: CA DE BESTIAR (CA/ES), PERRO DE PASTOR MALLORQUÍN (ES), MAJORCA SHEPHERD DOG (EN), CHIEN DE BERGER DE MAJORQUE (FR), MALLORCA-SCHÄFERHUND (DE)."
+          locator: "Multilingual nomenclature: CA DE BESTIAR, MAJORCA SHEPHERD DOG, CHIEN DE BERGER DE MAJORQUE, MALLORCA-SCHÄFERHUND",
         },
         {
-          id: "wikimedia-ca-de-bestiar-kriegerkalle",
-          role: "cited",
-          locator: "Catalan descriptive form 'Ca de pastor mallorquí'."
-        }
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names (Perro de Pastor Mallorquín, Ca de Bestiar, Majorcan Shepherd, Mallorca Sheepdog)",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note:
-        "Verified directly from FCI Nomenclature No. 321 alongside the Catalan form 'Ca de Pastor Mallorquí'."
+      note: null,
     },
-
     group: {
       reliability: "official_standard",
       sources: [
         {
           id: "fci-majorca-shepherd-dog-official-standard",
           role: "verified",
-          locator:
-            "CLASIFICACIÓN FCI: Grupo 1 Perros de pastor y perros boyeros (excepto perros boyeros suizos); Sección 1 Perros de pastor; Sin prueba de trabajo."
-        }
+          locator: "CLASIFICACIÓN FCI: Grupo 1 Perros de pastor y perros boyeros; Sección 1 Perros de pastor",
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.breed_group (Herding)",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+      note: null,
     },
-
     origin: {
       reliability: "official_standard",
       sources: [
         {
           id: "fci-majorca-shepherd-dog-official-standard",
           role: "verified",
-          locator: "ORIGEN: España (Islas Baleares)."
-        },
-        {
-          id: "fci-majorca-shepherd-dog-nomenclature",
-          role: "verified",
-          locator: "País de origen de la raza: ESPAÑA."
+          locator: "ORIGEN: España (Islas Baleares)",
         },
         {
           id: "pmc-alanzor-puente-2020-ca-de-bestiar-pedigree",
           role: "verified",
-          locator:
-            "Autochthonous breed of the island of Majorca (Mallorca), Balearic Islands, Spain."
-        }
+          locator: "Autochthonous breed of Mallorca, Balearic Islands, Spain",
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.origin (Majorca, Balearic Islands, Spain)",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note:
-        "Country (Spain) and Mallorca, Balearic Islands origin verified directly from FCI Standard No. 321, Nomenclature No. 321, and Alanzor Puente et al. (2020)."
+      note: null,
     },
-
     overview: {
       reliability: "official_standard",
       sources: [
         {
           id: "fci-majorca-shepherd-dog-official-standard",
           role: "verified",
-          locator:
-            "Subconvex agile black Mallorcan shepherd (short-haired & long-haired 'Ca cabrer'), height 66–73 / 62–68 cm, weight around 40 kg (limits 30–50 / 25–45 kg), rosemary-to-carob honey eyes, noble one-owner stranger-wary brave temperament."
+          locator: "General appearance, proportions, eyes, coat varieties, height, weight, and temperament",
         },
         {
-          id: "fci-majorca-shepherd-dog-nomenclature",
+          id: "rsce-ca-de-bestiar-english-standard",
           role: "verified",
-          locator:
-            "Definitive FCI acceptance date: 1982-05-26; valid official standard 1982-05-26; published 2002-08-30."
+          locator: "English FCI Standard No. 321",
         },
         {
           id: "pmc-alanzor-puente-2020-ca-de-bestiar-pedigree",
           role: "verified",
-          locator:
-            "19th-century Archduke Lluís Salvador descriptions, Jaime I / Alano & mastiff origins, 1970s recovery, 1978 club, 1980 standard draft, 2001 Royal Decree 558/2001, endangered status."
+          locator: "Mallorcan history, 1970s recovery, 2001 Royal Decree 558/2001, endangered status",
         },
         {
-          id: "royal-canin-ca-de-bestiar",
-          role: "verified",
-          locator: "Average life expectancy 11–13 years."
-        }
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description and breed.history",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note:
-        "Synthesized in original prose from FCI Standard No. 321 (ES & RSCE EN), Nomenclature No. 321, SCC, Royal Canin, and Alanzor Puente et al. (2020, 2024)."
+      note: null,
     },
-
     physical: {
       reliability: "official_standard",
       sources: [
         {
           id: "fci-majorca-shepherd-dog-official-standard",
           role: "verified",
-          locator:
-            "Subconvex mediolinear build (females <=3% longer than tall; muzzle=skull=ear; head=neck), 115 deg shoulder/hip, 130 deg elbow/stifle, 135 deg hock, slightly triangular non-molossoid head, rosemary-to-carob honey eyes, uncropped folded small triangular ears, black nose/lips/palate (slobbering serious fault), scissor bite (prognathism >3 mm DQ), undocked hock-length tail slightly flattened underneath, leaping gallop, elastic light-grey skin, short (1.5–3 cm) & long ('Ca cabrer' >7 cm) varieties, strictly black with tiny permitted chest/hind-toe white (white forefoot toe DQ), height 66–73 / 62–68 cm, weight around 40 kg (limits 30–50 / 25–45 kg)."
+          locator: "Subconvex frame, head, honey eyes, folded triangular ears, tail, gallop gait, short/long black coats, height, and weight",
         },
         {
           id: "rsce-ca-de-bestiar-english-standard",
           role: "verified",
-          locator:
-            "Corroborates all anatomical ratios, angles, eliminating limits, and male archetype (71 cm, 41 kg)."
-        }
+          locator: "Corroborates anatomical proportions, coat rules, and disqualifications",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note:
-        "All anatomical ratios, joint angles, disqualifications, coat varieties, and metric height/weight follow FCI Standard No. 321 (1982/2002) and RSCE English Standard."
+      note: null,
     },
-
     "physical.height": {
       reliability: "official_standard",
       sources: [
         {
           id: "fci-majorca-shepherd-dog-official-standard",
           role: "verified",
-          locator:
-            "TAMAÑO Y PESO: Altura a la cruz: Entre 66 y 73 cm para los machos; Entre 62 y 68 cm para las hembras (+/- 1 cm admitted)."
+          locator: "Altura a la cruz: 66-73 cm males, 62-68 cm females",
         },
         {
           id: "rsce-ca-de-bestiar-english-standard",
           role: "verified",
-          locator:
-            "XII. Size and weight: Height at withers: Between 66 and 73 cm for males; Between 62 and 68 cm for females."
-        }
+          locator: "Height at withers: 66-73 cm males, 62-68 cm females",
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.height.metric (65-73 cm male, 60-68 cm female)",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note:
-        "Preserved verbatim in published whole-number unit of centimetres (males 66 to 73 cm, females 62 to 68 cm) from official FCI Standard No. 321 and RSCE without conversion."
+      note: "Kept exact official FCI/RSCE centimetres (66-73 cm males, 62-68 cm females); The Dog API lists slightly lower minimum bounds.",
     },
-
     "physical.weight": {
       reliability: "official_standard",
       sources: [
         {
           id: "fci-majorca-shepherd-dog-official-standard",
           role: "verified",
-          locator:
-            "TAMAÑO Y PESO: Peso: En torno a 40 kg; FALTAS DESCALIFICANTES: Peso de menos de 30 kg y de más de 50 kg en los machos, peso de menos de 25 kg y de más de 45 kg en las hembras."
+          locator: "Weight around 40 kg; eliminating limits 30-50 kg males, 25-45 kg females",
         },
         {
           id: "rsce-ca-de-bestiar-english-standard",
           role: "verified",
-          locator:
-            "Weight: Around 40 kg; Eliminating faults: under 30 kg and more than 50 kg in males, under 25 kg and more than 45 kg in females."
-        }
+          locator: "Weight around 40 kg; eliminating limits 30-50 kg males, 25-45 kg females",
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.weight.metric (35-40 kg male, 30-35 kg female)",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note:
-        "Preserved verbatim in published whole-number unit of kilograms (official permissible limits: males 30 to 50 kg, females 25 to 45 kg; typical weight around 40 kg noted in prose) from FCI Standard No. 321 without conversion."
+      note: "Kept official FCI/RSCE permissible kilogram limits (30-50 kg males, 25-45 kg females; typical ~40 kg); The Dog API gives narrower weight ranges.",
     },
-
     "physical.lifespanYears": {
       reliability: "reliable_source",
       sources: [
         {
           id: "royal-canin-ca-de-bestiar",
           role: "verified",
-          locator: "Breed specifics: Avg life expectancy: 11–13 years."
-        }
+          locator: "Avg life expectancy: 11-13 years",
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span (11-13 years)",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note: "Verified from Royal Canin breed profile (11–13 years)."
+      note: null,
     },
-
-    "physical.sheddingLevel": {
+    "physical.coatColors": {
       reliability: "official_standard",
       sources: [
         {
           id: "fci-majorca-shepherd-dog-official-standard",
           role: "verified",
-          locator:
-            "MANTO: Short flat 1.5–3 cm coat with very thin scant undercoat (most common); long-haired variety >7 cm with seasonal winter growth and thin undercoat."
+          locator: "Strictly black only; limited white tolerated solely on chest, thin neck tie, or minimal hind toes",
+        },
+        {
+          id: "rsce-ca-de-bestiar-english-standard",
+          role: "verified",
+          locator: "Black coat and permitted minimal white markings",
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "GET /breeds/{id}/colours",
+        },
+      ],
+      verifiedOn: "2026-12-16",
+      note: "The Dog API lists 17 species-wide colours including non-black coats that are strictly disqualifying under FCI Standard No. 321.",
+    },
+    "physical.sheddingLevel": {
+      reliability: "estimate",
+      sources: [
+        {
+          id: "fci-majorca-shepherd-dog-official-standard",
+          role: "cited",
+          locator: "Short flat coat with scant undercoat; long-haired variety with seasonal winter growth",
         },
         {
           id: "royal-canin-ca-de-bestiar",
-          role: "verified",
-          locator: "Key facts: Requires minimal grooming."
-        }
+          role: "cited",
+          locator: "Requires minimal grooming",
+        },
       ],
-      verifiedOn: "2026-12-16",
-      note: "Moderate seasonal shedding across short and long coat varieties."
+      verifiedOn: null,
+      note: "Estimated moderate seasonal shedding across short and long coat varieties.",
     },
-
     "physical.droolingLevel": {
       reliability: "official_standard",
       sources: [
         {
           id: "fci-majorca-shepherd-dog-official-standard",
           role: "verified",
-          locator:
-            "FALTAS GRAVES: Perros que babean ('Slobbering dogs' is a serious fault); tight close-fitting black lips."
-        }
+          locator: "Tight close-fitting black lips; slobbering dogs listed as a serious fault",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note:
-        "Tight black lips keep drooling minimal; slobbering is explicitly penalized as a serious fault."
+      note: null,
     },
-
     "temperament.traits": {
       reliability: "official_standard",
       sources: [
         {
           id: "fci-majorca-shepherd-dog-official-standard",
           role: "verified",
-          locator:
-            "COMPORTAMIENTO/TEMPERAMENTO: Great nobility, one-owner dog accepting strangers with difficulty, intelligent, docile, affectionate, extremely shy and reserved in youth, deep sentimentalism, loyal unto death, thoughtful gaze, brave and quarrelsome; aggressive or overly shy disqualified."
+          locator: "One-owner dog, accepts strangers with difficulty, intelligent, sensitive, shy in youth, loyal, brave, quarrelsome",
         },
         {
           id: "rsce-ca-de-bestiar-english-standard",
           role: "verified",
-          locator:
-            "Corroborates exact one-owner, youth-shy, sensitive, brave, quarrelsome guardian traits."
+          locator: "Temperament and behaviour",
         },
         {
-          id: "pmc-alanzor-puente-2020-ca-de-bestiar-pedigree",
-          role: "verified",
-          locator:
-            "Documents strong guarding/property-defense function and owner preference for males for guarding."
-        }
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.temperament",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note: null
+      note: null,
     },
-
     "temperament.scores": {
       reliability: "estimate",
       sources: [
         {
           id: "fci-majorca-shepherd-dog-official-standard",
           role: "cited",
-          locator:
-            "Strictly one-owner devotion, accepts strangers with difficulty, brave and quarrelsome, intelligent and docile with master"
+          locator: "One-owner loyalty, stranger distrust, protective and quarrelsome nature",
         },
-        {
-          id: "pmc-alanzor-puente-2020-ca-de-bestiar-pedigree",
-          role: "cited",
-          locator: "Fierce house and livestock guardian"
-        }
       ],
       verifiedOn: null,
-      note:
-        "Editorial 1–5 estimates reflecting maximum protectiveness, minimal stranger openness, combative same-sex dog territoriality, and strong one-owner loyalty."
+      note: null,
     },
-
     care: {
       reliability: "general_guidance",
       sources: [
         {
           id: "fci-majorca-shepherd-dog-official-standard",
           role: "cited",
-          locator:
-            "Galloping pastoral/guarding working dog; extremely shy in youth and deeply sensitive; short or long black coat"
+          locator: "Galloping pastoral guardian, shy in youth, short or long black coat",
         },
         {
           id: "royal-canin-ca-de-bestiar",
           role: "cited",
-          locator: "Minimal grooming needs; strong watchdog"
-        }
+          locator: "Minimal grooming needs and strong watchdog",
+        },
       ],
       verifiedOn: null,
-      note:
-        "General large Mediterranean shepherd-guardian care balancing calm early socialization, purposeful rural activity, and straightforward coat maintenance."
+      note: null,
     },
-
     "care.exercise.level": {
       reliability: "official_standard",
       sources: [
         {
           id: "fci-majorca-shepherd-dog-official-standard",
           role: "verified",
-          locator:
-            "Herding, guard, and defense dog built for strength and agility with rapid gallop as preferred working gait."
-        }
+          locator: "Herding, guard, and defense breed with rapid leaping gallop as preferred gait",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note: null
+      note: null,
     },
-
     "care.exercise.minutesPerDay": {
       reliability: "estimate",
       sources: [
         {
           id: "fci-majorca-shepherd-dog-official-standard",
           role: "cited",
-          locator:
-            "Large agile galloping sheepdog and estate guardian; primary registries do not publish an exact daily minute figure"
-        }
+          locator: "Large agile galloping working shepherd",
+        },
       ],
       verifiedOn: null,
-      note:
-        "Editorial daily activity range (60 to 90 minutes) matching a large agile pastoral guardian."
+      note: null,
     },
-
     "care.livingEnvironment.apartmentSuitable": {
       reliability: "estimate",
       sources: [
         {
           id: "fci-majorca-shepherd-dog-official-standard",
           role: "cited",
-          locator:
-            "Large 62–73 cm rural livestock/estate guardian that accepts strangers with difficulty and is quarrelsome"
+          locator: "Large 62-73 cm territorial guardian distrustful of strangers",
         },
-        {
-          id: "pmc-alanzor-puente-2020-ca-de-bestiar-pedigree",
-          role: "cited",
-          locator: "Traditional rural estate and mountain-shepherd guardian"
-        }
       ],
       verifiedOn: null,
-      note:
-        "Editorial suitability assessment reflecting large size, territorial guarding drive, and rural working heritage."
+      note: null,
     },
-
     "care.livingEnvironment.houseWithYardSuitable": {
       reliability: "reliable_source",
       sources: [
         {
           id: "pmc-alanzor-puente-2020-ca-de-bestiar-pedigree",
           role: "verified",
-          locator:
-            "Bred for rural estate/house guarding and pastoral management in Mallorca."
-        }
+          locator: "Rural estate and livestock guarding heritage in Mallorca",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note: null
+      note: null,
     },
-
     "care.livingEnvironment.climates": {
       reliability: "official_standard",
       sources: [
         {
           id: "fci-majorca-shepherd-dog-official-standard",
           role: "verified",
-          locator:
-            "Balearic Islands (Mallorca) Mediterranean origin; scant thin undercoat and jet-black coat."
-        }
+          locator: "Mallorca (Balearic Islands) Mediterranean origin and scant undercoat",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note: null
+      note: null,
     },
-
     "care.livingEnvironment.aloneTimeTolerance": {
       reliability: "estimate",
       sources: [
         {
           id: "fci-majorca-shepherd-dog-official-standard",
           role: "cited",
-          locator:
-            "Independent estate guardian yet deeply sentimental and devoted to one owner"
-        }
+          locator: "Independent guardian yet deeply bonded to one owner",
+        },
       ],
       verifiedOn: null,
-      note:
-        "Editorial estimate balancing calm territorial watchfulness with deep one-owner emotional attachment."
+      note: null,
     },
-
     nutrition: {
       reliability: "general_guidance",
       sources: [
         {
           id: "fci-majorca-shepherd-dog-official-standard",
           role: "cited",
-          locator:
-            "Large ~40 kg athletic build (eliminating faults for gauntness or visible obesity); primary registries publish no breed-specific diet formula"
-        }
+          locator: "Large ~40 kg athletic build",
+        },
       ],
       verifiedOn: null,
-      note:
-        "General large deep-chested working shepherd nutrition and bloat-safe feeding guidance."
+      note: null,
     },
-
     "nutrition.feedingFrequency": {
       reliability: "general_guidance",
-      sources: [
-        {
-          id: "fci-majorca-shepherd-dog-official-standard",
-          role: "cited",
-          locator:
-            "Large deep-chested build; no exact meal count specified by primary registries"
-        }
-      ],
+      sources: [],
       verifiedOn: null,
-      note:
-        "Standard large-breed bloat-safe split meal schedule (3–4 puppy meals, 2 adult/senior meals)."
+      note: "Standard large-breed split meal schedule for bloat precaution.",
     },
-
     "health.overview": {
       reliability: "reliable_source",
       sources: [
         {
           id: "pmc-alanzor-puente-2020-ca-de-bestiar-pedigree",
           role: "verified",
-          locator:
-            "Animals 2020 (PMC7602865, PMID 33081143): Endangered Balearic breed traced to 53 founders (17 breeders, 198 owners) with low historical pedigree inbreeding F = 0.27% (subpopulations 0.27%–1.20%)."
+          locator: "PMC7602865: 53 founders, low historical inbreeding F = 0.27%",
         },
         {
           id: "pubmed-alanzor-puente-2024-balearic-genetic-diversity",
           role: "verified",
-          locator:
-            "Int J Mol Sci 2024 (PMID 38473952): Highest molecular genetic diversity among 6 endangered Balearic breeds (6.17 mean alleles, Ho = 0.754, He = 0.761), with HWE deviations in 5 markers calling for proactive breeding management."
+          locator: "PMID 38473952: Highest molecular diversity among 6 Balearic breeds (Ho = 0.754, He = 0.761)",
         },
         {
           id: "scc-chien-de-berger-de-majorque-profile",
           role: "verified",
-          locator:
-            "Confirms breed is rare even in Spain, limiting large-scale epidemiological datasets."
+          locator: "Rare even in Spain, limiting broad clinical datasets",
         },
         {
           id: "royal-canin-ca-de-bestiar",
           role: "verified",
-          locator: "Average life expectancy 11–13 years."
-        }
+          locator: "Lifespan 11-13 years",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note:
-        "Synthesizes Alanzor Puente et al. (2020, 2024), SCC, and Royal Canin transparently while noting limited formal international veterinary disease prevalence data."
+      note: null,
     },
-
     "health.commonConditions": {
       reliability: "general_guidance",
       sources: [
         {
           id: "scc-chien-de-berger-de-majorque-profile",
           role: "cited",
-          locator:
-            "Small population limits formal breed-specific clinical prevalence statistics"
+          locator: "Small population limits formal disease prevalence data",
         },
         {
           id: "fci-majorca-shepherd-dog-official-standard",
           role: "cited",
-          locator: "Large 62–73 cm deep-chested black shepherd with folded ears"
-        }
+          locator: "Large deep-chested black shepherd with folded ears",
+        },
       ],
       verifiedOn: null,
-      note:
-        "Transparently reflects limited published breed-specific clinical datasets while noting precautionary large-shepherd orthopaedic (HD/ED), bloat (GDV), folded-ear, and Mediterranean vector-borne care."
+      note: "Reflects limited breed-specific clinical statistics alongside precautionary large-breed and Mediterranean care considerations.",
     },
-
     "health.preventiveCare": {
       reliability: "general_guidance",
       sources: [
         {
           id: "pubmed-alanzor-puente-2024-balearic-genetic-diversity",
           role: "cited",
-          locator:
-            "Calls for informed breeding decisions and proactive genetic management"
+          locator: "Proactive genetic-diversity breeding management",
         },
-        {
-          id: "fci-majorca-shepherd-dog-official-standard",
-          role: "cited",
-          locator:
-            "Functional clinical health, lean athletic condition around 40 kg, folded ears"
-        }
       ],
       verifiedOn: null,
-      note:
-        "General preventive veterinary care protocol tailored to large Mediterranean pastoral guardians."
+      note: null,
     },
-
     "health.recommendedScreenings": {
       reliability: "general_guidance",
       sources: [
         {
           id: "pubmed-alanzor-puente-2024-balearic-genetic-diversity",
           role: "cited",
-          locator: "Recommends proactive genetic-diversity breeding management"
+          locator: "Genetic-diversity conservation management",
         },
         {
           id: "fci-majorca-shepherd-dog-official-standard",
           role: "cited",
-          locator: "Only functionally and clinically healthy dogs should be bred"
-        }
+          locator: "Functional and clinical health for breeding",
+        },
       ],
       verifiedOn: null,
-      note:
-        "Precautionary large-shepherd hip/elbow and conservation genetic-diversity screening recommendations (no mandatory international kennel-club DNA panel exists)."
+      note: null,
     },
-
     "health.dentalCare": {
       reliability: "general_guidance",
       sources: [
         {
           id: "fci-majorca-shepherd-dog-official-standard",
           role: "cited",
-          locator: "Strong white scissor bite with developed molars."
-        }
+          locator: "Strong white scissor bite",
+        },
       ],
       verifiedOn: null,
-      note: "Standard home and veterinary dental hygiene guidelines."
+      note: null,
     },
-
     "health.earCare": {
       reliability: "general_guidance",
       sources: [
         {
           id: "fci-majorca-shepherd-dog-official-standard",
           role: "cited",
-          locator: "Small high-set folded triangular uncropped ears."
-        }
+          locator: "Small high-set folded triangular ears",
+        },
       ],
       verifiedOn: null,
-      note: "Routine weekly folded-ear inspection and gentle cleaning guidance."
+      note: null,
     },
-
     "health.skinCare": {
       reliability: "reliable_source",
       sources: [
         {
           id: "royal-canin-ca-de-bestiar",
           role: "verified",
-          locator: "Key facts: Requires minimal grooming."
+          locator: "Minimal grooming needs",
         },
         {
           id: "fci-majorca-shepherd-dog-official-standard",
           role: "cited",
-          locator:
-            "Elastic wrinkle-free hard light-grey skin under short (1.5–3 cm) or long (>7 cm) black coat."
-        }
+          locator: "Elastic light-grey skin under short or long black coat",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note: "Grounded in Royal Canin grooming guidance and FCI skin/coat anatomy."
+      note: null,
     },
-
     suitability: {
       reliability: "estimate",
       sources: [
         {
           id: "fci-majorca-shepherd-dog-official-standard",
           role: "cited",
-          locator:
-            "One-owner dog accepting strangers with difficulty, extremely shy in youth, deeply sensitive, brave and quarrelsome"
+          locator: "One-owner loyalty, juvenile shyness, stranger wariness, and territoriality",
         },
-        {
-          id: "pmc-alanzor-puente-2020-ca-de-bestiar-pedigree",
-          role: "cited",
-          locator: "Traditional rural livestock and house guardian"
-        }
       ],
       verifiedOn: null,
-      note:
-        "Editorial suitability evaluations balancing profound loyalty and low short-coat upkeep against extreme juvenile shyness, intense territoriality, stranger distrust, and large rural space needs."
+      note: null,
     },
-
     funFacts: {
       reliability: "reliable_source",
       sources: [
         {
           id: "fci-majorca-shepherd-dog-official-standard",
           role: "verified",
-          locator:
-            "Rosemary-to-carob honey eyes, long-haired 'Ca cabrer' (>7 cm), leaping gallop gait, tail flattened underneath for ~10 cm starting ~8 cm from base, single white forefoot toe DQ, scar/age white hairs exempt."
+          locator: "Rosemary-to-carob honey eyes, Ca cabrer long coat, leaping gallop, flattened underside of tail, white forefoot toe DQ",
         },
         {
           id: "pmc-alanzor-puente-2020-ca-de-bestiar-pedigree",
           role: "verified",
-          locator: "53 founders in the endangered reference population."
+          locator: "53 founders in endangered reference population",
         },
         {
           id: "pubmed-alanzor-puente-2024-balearic-genetic-diversity",
           role: "verified",
-          locator:
-            "2024 molecular study across 6 endangered Balearic breeds confirming Ca de Bestiar had the highest genetic diversity (Ho = 0.754, He = 0.761)."
-        }
+          locator: "Highest molecular genetic diversity among 6 Balearic breeds (Ho = 0.754)",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note:
-        "Verified Balearic morphological, colour-rule, working-gait, and conservation-genetics facts."
+      note: null,
     },
-
     faq: {
       reliability: "reliable_source",
       sources: [
         {
           id: "fci-majorca-shepherd-dog-official-standard",
           role: "verified",
-          locator:
-            "Mallorcan origin, height (66–73 / 62–68 cm), weight (~40 kg; limits 30–50 / 25–45 kg), short vs long 'Ca cabrer' coats, one-owner stranger-wary temperament"
+          locator: "Height 66-73 / 62-68 cm, weight limits 30-50 / 25-45 kg, short and long Ca cabrer coats, temperament",
         },
         {
           id: "royal-canin-ca-de-bestiar",
           role: "verified",
-          locator: "Lifespan (11–13 yr), minimal grooming"
+          locator: "Lifespan 11-13 years",
         },
         {
           id: "pubmed-alanzor-puente-2024-balearic-genetic-diversity",
           role: "verified",
-          locator:
-            "Highest molecular diversity among 6 Balearic breeds (Ho = 0.754), distinction from Ca de Bou"
-        }
+          locator: "Molecular diversity Ho = 0.754 and Balearic breed context",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note:
-        "FAQ answers synthesize FCI Standard No. 321 (ES & RSCE EN), Nomenclature No. 321, SCC, Royal Canin, and Alanzor Puente et al. (2020, 2024) without naming clubs or registries in user-facing prose."
-    }
+      note: null,
+    },
   },
-
-  updatedOn: "2026-12-16"
+  updatedOn: "2026-12-16",
 };

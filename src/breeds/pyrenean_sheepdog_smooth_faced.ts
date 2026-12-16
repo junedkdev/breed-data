@@ -14,8 +14,7 @@ export const pyrenean_sheepdog_smooth_faced: Breed = {
     "Pastor de los Pirineos de Cara Rasa"
   ],
 
-  group:
-    "Sheepdogs and Cattledogs (except Swiss Cattledogs); Section 1 — Sheepdogs (with working trial; also classified in the Herding and Pastoral groups)",
+  group: "Sheepdogs and Cattledogs (Herding; Pastoral)",
 
   origin: {
     country: "France",
@@ -29,7 +28,7 @@ export const pyrenean_sheepdog_smooth_faced: Breed = {
         "https://commons.wikimedia.org/wiki/File:Pirenee_Sheferd_Koira_2013.JPG",
       title: "Pirenee Sheferd Koira 2013.JPG",
       description:
-        "An adult Smooth-Faced Pyrenean Sheepdog displaying its clean, short-haired triangular muzzle, keen mischievous dark eyes, nearly square lean athletic build, light leg feathering, and semi-long body coat.",
+        "Adult Smooth-Faced Pyrenean Sheepdog standing alertly, showing its clean short-haired triangular muzzle, lively dark eyes, nearly square lean frame, light leg feathering, and semi-long body coat.",
       creator: "Томасина",
       uploader: "Томасина",
       capturedOn: "2013-12-15",
@@ -40,7 +39,7 @@ export const pyrenean_sheepdog_smooth_faced: Breed = {
       attribution:
         "Photo by Томасина, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Pirenee_Sheferd_Koira_2013.JPG. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-15"
+      metadataCheckedOn: "2026-12-16"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Berger_des_Pyr%C3%A9n%C3%A9es_%C3%A0_face_rase_1_-_Helsinki_6_Dec_2015.JPG",
@@ -48,7 +47,7 @@ export const pyrenean_sheepdog_smooth_faced: Breed = {
         "https://commons.wikimedia.org/wiki/File:Berger_des_Pyr%C3%A9n%C3%A9es_%C3%A0_face_rase_1_-_Helsinki_6_Dec_2015.JPG",
       title: "Berger des Pyrénées à face rase 1 - Helsinki 6 Dec 2015.JPG",
       description:
-        "A Smooth-Faced Pyrenean Sheepdog at a championship show, illustrating its compact square proportions, fine smooth-haired face, mobile semi-erect ears, lean sinewy frame, and alert working expression.",
+        "Smooth-Faced Pyrenean Sheepdog standing in profile, highlighting its compact square proportions, fine short facial hair, mobile semi-erect ears, sinewy athletic build, and keen herding expression.",
       creator: "Томасина (Yulia Petrova)",
       uploader: "Томасина",
       capturedOn: "2015-12-06",
@@ -59,7 +58,7 @@ export const pyrenean_sheepdog_smooth_faced: Breed = {
       attribution:
         "Photo by Томасина (Yulia Petrova), Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Berger_des_Pyr%C3%A9n%C3%A9es_%C3%A0_face_rase_1_-_Helsinki_6_Dec_2015.JPG. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-15"
+      metadataCheckedOn: "2026-12-16"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Berger_des_Pyr%C3%A9n%C3%A9es_%C3%A0_face_rase_2_-_Helsinki_6_Dec_2015.JPG",
@@ -67,7 +66,7 @@ export const pyrenean_sheepdog_smooth_faced: Breed = {
         "https://commons.wikimedia.org/wiki/File:Berger_des_Pyr%C3%A9n%C3%A9es_%C3%A0_face_rase_2_-_Helsinki_6_Dec_2015.JPG",
       title: "Berger des Pyrénées à face rase 2 - Helsinki 6 Dec 2015.JPG",
       description:
-        "Portrait of a Smooth-Faced Pyrenean Sheepdog showcasing its refined smooth-haired wedge muzzle, black nose and dark eye rims, modest neck ruff, and bright, intensely attentive French sheepdog character.",
+        "Close head study of a Smooth-Faced Pyrenean Sheepdog showing its refined smooth-haired wedge muzzle, black nose and eye rims, modest neck ruff, and bright attentive expression.",
       creator: "Томасина (Yulia Petrova)",
       uploader: "Томасина",
       capturedOn: "2015-12-06",
@@ -78,27 +77,27 @@ export const pyrenean_sheepdog_smooth_faced: Breed = {
       attribution:
         "Photo by Томасина (Yulia Petrova), Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Berger_des_Pyr%C3%A9n%C3%A9es_%C3%A0_face_rase_2_-_Helsinki_6_Dec_2015.JPG. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-15"
+      metadataCheckedOn: "2026-12-16"
     }
   ],
 
   overview: {
     summary:
-      "France's quicksilver, smooth-faced Pyrenean foothill herder (*Berger des Pyrénées à face rase*)—a lean, sinewy, nearly square sheepdog standing 40 to 54 cm tall and weighing 15 to 30 pounds, celebrated for its easy-care natural coat, World War I courier heroism, extraordinary 15-to-17-year longevity, intense devotion to one handler, and core screenings for hips, eyes, patellas, cardiac health, and genetic diversity.",
+      "A lean, quicksilver French foothill herder (Berger des Pyrénées à face rase) standing 40 to 54 cm tall and weighing 15 to 30 pounds, known for its easy-care unclipped coat, World War I courier history, remarkable 15 to 17 year lifespan, intense one-handler devotion, and core screening priorities covering hips, eyes, patellas, cardiac health, and genetic diversity.",
 
     description:
-      "The Smooth-Faced Pyrenean Sheepdog (*Berger des Pyrénées à face rase*—literally 'shaved face,' traditionally called *Labrit* in southwestern France) is a dynamo of maximum nervous energy packed into minimum lean weight. Slightly taller, more compact, and more nearly square than its long-haired mountain cousin (length nearly equal to height, with elbow-to-ground distance exceeding half its withers height), it stands 40 to 54 cm at the withers in males and 40 to 52 cm in females and weighs just 15 to 30 pounds—built with tighter, more arched oval feet, slightly more open angulation, and a brisker, earth-skimming trot. Its distinctive triangular wedge head wears short, fine smooth facial hair (revealing a slightly longer, more pointed muzzle than the rough-faced type), tight 'smiling' dark-rimmed lips, a black nose and black eye rims (missing eye-rim pigment or non-black nose disqualifying), dark-brown almond eyes full of cunning intelligence (blue/wall eyes accepted only in harlequin/blue merles), mobile triangular semi-prick or rose ears, and strong jaws with a scissor bite (even tolerated; over-/undershot disqualifying). Clad in an uncoiffed, easy-care, fine semi-long or shorter body coat (longest on the neck and withers at 6 to 7 cm and along the back at 4 to 5 cm, with light foreleg fringe and hind breeches—never trimmed or clipped) across fawn, grey, harlequin/blue merle, brindle, or black with limited white (predominantly white coats unacceptable, and merle-to-merle matings prohibited), this remarkable 15-to-17-year athlete demands an active, experienced handler, early stranger socialization, and pre-breeding screening for hips, eyes, patellas, heart, and genetic diversity.",
+      "Known in France as the Berger des Pyrénées à face rase—and traditionally nicknamed Labrit in the southwest—the Smooth-Faced Pyrenean Sheepdog packs extraordinary drive and stamina into a light, sinewy frame. Compared with its long-haired high-mountain cousin, it is slightly taller and closer to square (body length nearly matching height, with elbow-to-ground distance greater than half its shoulder height), standing 40 to 54 cm in males and 40 to 52 cm in females while weighing only 15 to 30 pounds. It also carries tighter, more arched oval feet, slightly more open angulation, and a brisker, ground-skimming trot. Its triangular wedge head is covered in short, fine smooth hair that reveals a slightly longer, more tapered muzzle than the rough-faced type, finished with tight dark-rimmed lips, a black nose and black eye rims, expressive dark brown almond eyes (blue or wall eyes accepted only in harlequin or blue merle coats), mobile semi-prick or rose ears, and strong jaws meeting in a scissor bite (level tolerated). Its natural, unclipped fine coat measures 6 to 7 cm on the neck and withers and 4 to 5 cm along the back, with light foreleg fringe and hind breeches, appearing in fawn, grey, blue merle/harlequin, brindle, or black with limited white (predominantly white coats and black-and-tan markings are unaccepted, and merle-to-merle pairings are avoided). Exceptionally long-lived at 15 to 17 years, this tireless herder requires an active, experienced owner, early stranger socialization, and pre-breeding screening for hips, eyes, patellas, heart, and genetic diversity.",
 
     history:
-      "Sharing ancient roots in the French Pyrenees alongside the high-mountain long-haired variety (where pastoral herding dates back millennia and both types are traceable to the late 18th and 19th centuries), the Smooth-Faced (*face rase*) type developed chiefly in the Pyrenean foothills and lowlands, where Bernard Sénac-Lagrange noted in 1927 it was especially prized by horse-dealers and cattle-drovers. Recruited in numbers by the French Army during World War I as brave, resourceful battlefield couriers and search-and-rescue dogs, Pyrenean Sheepdogs received their first French written guidelines between 1921 and 1925 (full French recognition 1926), with a dedicated appendix defining the Smooth-Faced type that later became its own international classification—earning definitive international recognition in January 1955 (valid international text March 2001 / April 2005) and North American Herding Group recognition alongside the rough-faced variety in 2009. Sharp population drops after both World Wars prompted careful interbreeding between the two coat types to preserve genetic vitality, and the Smooth-Faced variety remains rare outside France today.",
+      "Sharing ancient pastoral origins in the French Pyrenees with the long-haired mountain variety—often working alongside the Pyrenean Mountain Dog to manage mountain flocks—the Smooth-Faced type evolved mainly in the Pyrenean foothills and lowlands, where Bernard Sénac-Lagrange recorded in 1927 that horse-dealers and cattle-drovers especially valued it. During World War I, the French Army recruited Pyrenean Sheepdogs widely as resourceful battlefield couriers and search-and-rescue dogs, bringing the breed national attention. Written breed guidelines were drafted in France between 1921 and 1925, with full French recognition in 1926 and an appendix defining the Smooth-Faced type that later became its own international classification. Definitive international recognition followed in January 1955, with North American recognition alongside the rough-faced variety in 2009. Heavy population losses after both World Wars led breeders to interbreed the two coat types carefully to sustain genetic health, and the Smooth-Faced variety remains uncommon outside France.",
 
     originalPurpose:
-      "French Pyrenean foothill sheepdog, cattle-drover, and horse-dealer's herding partner bred for tireless independent initiative over vast pastures (and famously used as a World War I military courier).",
+      "French Pyrenean foothill sheepdog, cattle-drover, and horse-dealer's herding partner bred for tireless independent work across open pastures, later serving as a World War I courier dog.",
 
     currentRoles: [
-      "Elite, lightning-fast competitor in agility, herding trials, obedience, freestyle, rally, and tracking",
-      "Working livestock herder on French farms and pastures",
-      "Intensely devoted, lively companion strictly for active, experienced hands-on owners"
+      "Fast, agile competitor in agility, herding competitions, obedience, musical freestyle, rally, and tracking",
+      "Active livestock herder on French farms and pastures",
+      "Intensely devoted, energetic companion best suited to experienced, outdoorsy hands-on owners"
     ]
   },
 
@@ -135,39 +134,39 @@ export const pyrenean_sheepdog_smooth_faced: Breed = {
     },
 
     coatType:
-      "Natural, uncoiffed fine coat—short and smooth on the face and front of limbs, semi-long or shorter on the body reaching 6 to 7 cm on the neck/withers (modest ruff) and 4 to 5 cm along the median line of the back, with light feathering on the forelegs and breeches on the thighs (never clipped or scissored).",
+      "Natural, unclipped fine coat—short and smooth on the face and front of the legs, semi-long or shorter on the body reaching 6 to 7 cm on the neck and withers (modest ruff) and 4 to 5 cm along the middle of the back, with light foreleg fringe and hind breeches.",
 
     coatLength: "Medium",
 
     coatColors: [
-      "Fawn (all shades from pale tan to copper, with or without black overlay), grey (charcoal to silver/pearl grey), harlequin / blue merle (blue mottled with black), brindle, and black (with limited white on head, chest, and feet; up to ~30% white permitted in black coats)",
-      "Solid white coats (or white covering >=50% of body) and black-and-tan markings are unacceptable; merle-to-merle matings are barred in Britain since 2013 to prevent vision and hearing defects"
+      "Fawn (pale tan to copper, with or without black overlay), grey (charcoal to silver grey), harlequin / blue merle (blue mottled with black), brindle, and black with limited white on the head, chest, and feet",
+      "Solid white coats, white covering half or more of the body, and black-and-tan markings are unaccepted; merle-to-merle matings are avoided due to double-merle deafness and vision risks"
     ],
 
     sheddingLevel:
-      "Moderate; the shorter, finer Smooth-Faced coat sheds steadily with seasonal moults yet never forms the tangled cords ('cadenettes') of long-haired Pyrenean Sheepdogs",
+      "Moderate; the shorter, finer Smooth-Faced coat sheds steadily with seasonal moults without forming the tangled cords of long-haired Pyrenean Sheepdogs",
 
     droolingLevel:
-      "Low; thin, tight-fitting dark-rimmed lips covering the lower jaw completely keep everyday drooling minimal",
+      "Low; thin, tight-fitting dark-rimmed lips cover the lower jaw neatly and keep everyday drooling minimal",
 
     distinctiveFeatures: [
-      "Lean, sinewy, lightly boned French foothill herder—built more compact and nearly square than the rectangular long-haired variety, with elbow-to-ground distance greater than half withers height",
-      "Height at the withers of 40 to 54 cm in males and 40 to 52 cm in females, weighing a remarkably light 15 to 30 pounds (ribs readily felt in lean working trim)",
-      "Triangular wedge head covered in short fine smooth hair ('face rase') with a slightly longer, more pointed muzzle than the rough-faced type, scarce stop, black nose, tight 'smiling' lips, and complete scissor bite (even tolerated; over-/undershot disqualifying)",
-      "Expressive dark-brown almond eyes rimmed strictly in black (blue/wall eyes accepted only in harlequin/blue merles; missing eye-rim pigment disqualifying) and mobile triangular semi-prick or rose ears",
-      "More open limb angulation, tighter more arched oval feet than the long-haired type (single or double rear dewclaws acceptable), low-set plumed tail with hooked tip (natural bobtails permitted), and brisk earth-skimming trot",
-      "Easy-care semi-long/short body coat (6 to 7 cm neck/withers, 4 to 5 cm back) with light leg fringe and breeches—must remain completely natural and unclipped",
-      "Rich palette of fawn, grey, blue merle/harlequin, brindle, or black with limited white (white coats and black-and-tan excluded)"
+      "Lean, sinewy, lightly boned French foothill herder built more compact and nearly square than the long-haired variety, with elbow-to-ground height exceeding half its shoulder height",
+      "Shoulder height of 40 to 54 cm in males and 40 to 52 cm in females, weighing a light 15 to 30 pounds with ribs easily felt in fit working condition",
+      "Triangular wedge head with short, fine smooth facial hair, slightly longer and more tapered muzzle than the rough-faced type, minimal stop, black nose, tight lips, and strong scissor bite (level tolerated)",
+      "Expressive dark brown almond eyes with black rims (blue or wall eyes accepted only in merles) and mobile triangular semi-prick or rose ears",
+      "More open angulation, tighter more arched oval feet than the long-haired type (single or double rear dewclaws accepted), low-set plumed tail with hooked tip (natural bobtails accepted), and brisk ground-skimming trot",
+      "Easy-care semi-long or shorter natural body coat (6 to 7 cm on neck/withers, 4 to 5 cm on back) with light leg feathering and breeches—kept completely unclipped",
+      "Natural palette of fawn, grey, blue merle/harlequin, brindle, or black with limited white (white coats and black-and-tan excluded)"
     ]
   },
 
   temperament: {
     traits: [
-      "Intensely loyal, passionately devoted, and astonishingly sensitive to its owner's moods—tending to bond as a dedicated 'one-person / one-family' shadow that thrives on constant partnership",
-      "Whip-smart, mischievous, resourceful, and practically tireless—slightly more settled and biddable than the long-haired type yet retaining strong independent will and initiative",
-      "Naturally suspicious, cautious, and wary around unfamiliar strangers—requiring thorough, positive early puppy socialization across diverse people and places",
-      "Vocal, alert, and watchful—quick to bark at unusual sounds or excitement, with strong innate herding instinct even in very young puppies",
-      "Dislikes prolonged solitude deeply—left bored and isolated in a yard or flat, it readily turns noisy or destructive"
+      "Fiercely loyal, deeply devoted, and highly attuned to its owner's moods—often bonding tightly as a one-person or one-family shadow that craves constant involvement",
+      "Whip-smart, mischievous, resourceful, and nearly tireless—slightly more settled and biddable than the long-haired variety yet still independent and strong-willed",
+      "Naturally cautious and suspicious around unfamiliar people, requiring patient, positive early puppy socialization across varied environments",
+      "Alert, watchful, and quick to bark at unusual sounds or excitement, with strong innate herding drive from an early age",
+      "Strongly intolerant of prolonged solitude—left bored and isolated in an apartment or yard, it readily becomes noisy or destructive"
     ],
 
     scores: {
@@ -186,7 +185,7 @@ export const pyrenean_sheepdog_smooth_faced: Breed = {
   care: {
     exercise: {
       level:
-        "Very high; an indefatigable working herder needing 90 to 120+ minutes daily of vigorous off-leash running (in safe areas), countryside hikes, and mentally challenging dog sports—far happier actively participating beside its owner than pacing alone in a yard",
+        "Very high; a tireless herding athlete needing 90 to 120 or more minutes daily of vigorous running, trail hikes, and mentally demanding dog sports, far happier working beside its owner than pacing alone in a yard",
 
       minutesPerDay: {
         min: 90,
@@ -194,42 +193,42 @@ export const pyrenean_sheepdog_smooth_faced: Breed = {
       },
 
       activities: [
-        "Daily high-engagement dog sports: agility, herding trials, obedience, musical freestyle, rally, and tracking",
-        "Long brisk trail hikes, woodland runs, and interactive fetch or frisbee with its handler",
-        "Complex trick training, nosework, and problem-solving games to channel its quicksilver herding mind",
-        "Dedicated puppy/adolescent environmental outings to build calm confidence in busy surroundings"
+        "Daily structured dog sports such as agility, herding competitions, obedience, musical freestyle, rally, and tracking",
+        "Long brisk trail hikes, woodland running, and active fetch or disc games with its handler",
+        "Advanced trick training, nosework, and puzzle games to occupy its rapid herding mind",
+        "Regular puppy and adolescent environmental outings to build calm confidence in busy settings"
       ]
     },
 
     grooming: {
       level:
-        "Low (easy natural coat—unlike the long-haired corded variety, the Smooth-Faced needs only simple occasional brushing and zero clipping)",
+        "Low (easy-care natural coat needing only occasional brushing and no clipping, unlike the corded long-haired variety)",
 
       brushing:
-        "Brush once or twice weekly (more often during seasonal sheds) with a pin brush or comb to remove loose hair and debris from the modest neck ruff, foreleg fringe, and hind breeches; NEVER clip, shave, or scissor the natural coat.",
+        "Brush once or twice a week (more frequently during seasonal sheds) with a pin brush or comb to clear loose undercoat and debris from the modest ruff, leg fringe, and hind breeches; never clip, shave, or scissor the natural coat.",
 
       bathing:
-        "Bathe only rarely when genuinely muddy using a mild canine shampoo so natural weatherproof coat texture stays intact.",
+        "Bathe only rarely when genuinely dirty with a mild canine shampoo so the coat retains its natural weatherproof texture.",
 
       notes: [
-        "Inspect the mobile triangular ears routinely for wax or burrs after wooded hikes.",
-        "Keep hard dark nails trimmed regularly on the tight oval feet (checking single or double rear dewclaws if present) and brush teeth several times weekly."
+        "Check the mobile triangular ears regularly after wooded walks for wax, burrs, or redness.",
+        "Trim dark nails routinely on the tight oval feet (checking rear dewclaws if present) and brush teeth several times a week."
       ]
     },
 
     training: {
       difficulty:
-        "Moderate to challenging; learns lightning-fast and adores working with its handler, yet combines strong-willed cheekiness with high emotional sensitivity—requiring an experienced, tactful, firm-yet-gentle trainer ('not a dog for a novice')",
+        "Moderate to challenging; learns with astonishing speed and loves working alongside its owner, yet pairs strong-willed mischief with emotional sensitivity—best suited to an experienced, tactful handler rather than a first-time owner",
 
       tips: [
-        "Invest heavily in calm, positive early socialization during puppyhood and adolescence across unfamiliar people, urban sights, dogs, and handling so natural wariness never hardens into shyness.",
-        "Balance clear, consistent boundaries with tactful positive reinforcement: harsh scolding rattles this sensitive herder, while spoiling its cute mischievous face invites bossy antics.",
-        "Give it a real daily job (agility, herding, tracking, obedience) and teach a reliable 'settle' and 'quiet' cue early.",
-        "Build gradual alone-time confidence carefully so intense owner attachment does not spiral into separation barking."
+        "Prioritise calm, positive socialization throughout puppyhood and adolescence with unfamiliar people, busy sights, dogs, and handling so natural caution never turns into fearfulness.",
+        "Combine clear, consistent boundaries with tactful positive reinforcement: harsh scolding unsettles this sensitive dog, while overindulging its cheeky charm encourages pushy habits.",
+        "Provide a real daily job (agility, herding, tracking, or obedience) and teach reliable settle and quiet cues early.",
+        "Build comfort with short absences gradually so strong owner attachment does not turn into separation barking."
       ],
 
       socialization:
-        "Extensive, thoughtful, positive puppy and adolescent exposure across varied environments, friendly strangers, and neutral dogs is essential for a confident, well-adjusted adult."
+        "Steady, positive exposure during puppyhood and adolescence across varied places, friendly strangers, and calm dogs is essential for a confident adult."
     },
 
     livingEnvironment: {
@@ -237,74 +236,74 @@ export const pyrenean_sheepdog_smooth_faced: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Mountain, cool, wet, and four-season temperate climates—its weatherproof foothill coat handles rugged outdoor weather effortlessly (provide shade and fresh water in summer heat)",
-        "More suited to a rural or active suburban house with a secure garden, though above all it is a handler-focused dog happier beside an active urban owner who takes it everywhere than left lonely in a big backyard",
-        "Intolerant of long daily solitude—thrives indoors right alongside an engaged, active owner"
+        "Well adapted to mountain, cool, damp, and four-season temperate climates thanks to its weatherproof foothill coat (provide shade and cool water in summer heat)",
+        "Better suited to a rural or active suburban home with a secure yard, though above all it thrives beside an active owner who brings it along rather than left alone in a large garden",
+        "Poorly suited to long daily isolation; happiest living indoors closely integrated with an active handler"
       ],
 
       aloneTimeTolerance:
-        "Low; deeply devoted and high-energy, leaving a Smooth-Faced Pyrenean Sheepdog alone for long stretches in an apartment or yard strongly risks persistent barking or destructive boredom."
+        "Low; high-energy and deeply bonded to its owner, leaving a Smooth-Faced Pyrenean Sheepdog alone for long stretches in an apartment or yard often leads to persistent barking or destructive behaviour."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced active small-to-medium dog food (commercial or veterinarian-formulated) calibrated to life stage (puppy, adult, or senior) and actual daily athletic output.",
+      "Complete, balanced active small-to-medium dog food (commercial or veterinarian-formulated) matched to life stage and actual daily athletic workload.",
 
     feedingFrequency: {
       puppy:
-        "Three to four evenly spaced measured meals daily on a balanced puppy growth formula supporting steady hip and patellar development.",
+        "Three to four evenly spaced measured meals daily on a balanced puppy growth formula supporting steady hip and knee development.",
       adult:
-        "Two measured meals daily (morning and evening) scaled strictly to maintain a lean, sinewy working waist.",
+        "Two measured meals daily (morning and evening) scaled carefully to maintain a lean, muscular working frame.",
       senior:
-        "Two smaller portion-controlled meals daily calibrated for senior metabolism across its long 15-to-17-year lifespan."
+        "Two smaller portion-controlled meals daily adjusted for senior metabolism across its long 15 to 17 year lifespan."
     },
 
     guidelines:
-      "Surprisingly 'economical' and greedy eaters despite their fiery energy, Smooth-Faced Pyrenean Sheepdogs gain excess weight easily if overfed or under-exercised—yet correct working trim requires minimal weight where ribs are readily felt beneath lean muscle within 15 to 30 pounds. Measure every meal accurately, deduct training treats from daily calories, and keep clean fresh water continuously available.",
+      "Despite intense energy, Smooth-Faced Pyrenean Sheepdogs are economical, often greedy eaters that gain weight quickly if free-fed or under-exercised. Keep adults lean within 15 to 30 pounds so ribs are easily felt beneath firm muscle, measure every meal, deduct training treats from daily calories, and keep fresh water always available.",
 
     considerations: [
-      "Sedentary overfeeding not only strains hips and patellas but is linked to avoidable skin problems in under-exercised dogs.",
-      "Consult your veterinarian before adding joint or omega-3 supplements for competitive agility or herding athletes.",
-      "Transition gradually between diet formulas over five to seven days."
+      "Overfeeding and sedentary routines not only add joint stress but are linked to avoidable skin issues in under-exercised dogs.",
+      "Discuss joint or omega-3 supplements with your veterinarian for dogs competing regularly in agility or herding.",
+      "Transition gradually between foods over five to seven days."
     ],
 
-    note: "Exact daily gram portions depend on lean body weight (15 to 30 pounds), neuter status, and daily sport/herding output. Consult a veterinarian to establish exact calorie targets."
+    note: "Exact daily portions depend on lean target weight (15 to 30 pounds), spay/neuter status, and sport or herding workload. Confirm exact calorie goals with your veterinarian."
   },
 
   health: {
     overview:
-      "Widely celebrated as a remarkably tough, hardy, exceptionally long-lived herding breed often reaching 15 to 17 years (with North American breed profiles noting up to 17–19 years), the Smooth-Faced Pyrenean Sheepdog nonetheless has four clearly documented orthopaedic, ocular, breeding-welfare, and population-genetics priorities: (1) Genetic Diversity Stewardship (Post-War Bottleneck) — sharply reduced after both World Wars and rare outside France, a landmark 2009 peer-reviewed genealogical and microsatellite study of 61 French dog breeds (1,514 genotyped dogs) singled out the *Berger des Pyrénées* as one of only three French breeds needing special conservation efforts to maintain genetic diversity—matching the core British Good Practice priority (prioritising genetic diversity); (2) Hip Dysplasia (`HD`) & Patellar Luxation — hip dysplasia occurs in the breed and both radiographic hip evaluation and patellar luxation evaluation are core North American pre-breeding requirements; (3) Inheritable Eye Defects & Merle-to-Merle Avoidance — annual specialist veterinary ophthalmologist eye examination (plus puppy eye clearance before placement) is a core North American requirement, and Britain has barred registration of merle-to-merle matings since January 1, 2013 due to double-merle deafness and blindness risks; and (4) Precautionary Cardiac Screening & Lifestyle Care — North American parent guidelines also recommend DNA banking and optional cardiac evaluation, while French veterinary/kennel guidance notes occasional skin issues are mostly tied to sedentary lifestyles or excess weight.",
+      "Widely regarded as a rugged, exceptionally long-lived herding breed often reaching 15 to 17 years (with some sources noting 17 to 19 years), the Smooth-Faced Pyrenean Sheepdog still has four clear health and breeding priorities. First, because numbers dropped steeply after both World Wars and the variety remains rare outside France, a 2009 peer-reviewed genealogical and molecular study of 61 French dog breeds (1,514 genotyped dogs) singled out the Berger des Pyrénées as one of only three French breeds needing dedicated conservation efforts to protect genetic diversity. Second, hip dysplasia and patellar luxation are recognized orthopaedic concerns targeted in pre-breeding evaluations. Third, inheritable eye disorders warrant annual specialist veterinary ophthalmologist exams (plus puppy eye screening before placement), and merle-to-merle pairings are avoided due to double-merle deafness and vision risks. Fourth, parent-club guidance also recommends cardiac evaluation and DNA banking, while French breed guidance notes that occasional skin problems are mostly linked to sedentary routines or excess weight rather than severe hereditary dermatoses.",
 
     commonConditions: [
-      "Hip dysplasia (`HD`) and patellar luxation (slipping kneecaps) — primary orthopaedic pre-breeding screening targets across North American and Nordic guidance",
-      "Inheritable eye defects (core annual specialist ophthalmic screening target) and double-merle deafness/blindness risk if two merle/harlequin dogs are mated (barred in Britain since 2013)",
-      "Reduced breed-wide genetic diversity — 2009 study of 61 French breeds flagged the Berger des Pyrénées among the top three French breeds requiring active diversity conservation",
-      "Occasional cardiac screening findings and lifestyle-linked skin issues or weight gain if a high-drive herder is kept sedentary and overfed"
+      "Hip dysplasia and patellar luxation (slipping kneecaps) — primary orthopaedic pre-breeding screening targets",
+      "Inheritable eye disorders (targeted via annual specialist eye exams) and double-merle deafness or vision defects if two merle/harlequin dogs are mated",
+      "Reduced breed-wide genetic diversity — a 2009 study of 61 French breeds flagged the Berger des Pyrénées among three French breeds needing active diversity conservation",
+      "Occasional cardiac findings and lifestyle-linked skin issues or weight gain when kept sedentary and overfed"
     ],
 
     preventiveCare: [
-      "Verify documented public pre-breeding health clearances for both parents across core evaluations: radiographic hip dysplasia (`HD`), annual specialist veterinary ophthalmologist eye exam (plus puppy eye check), patellar luxation evaluation, optional cardiac evaluation, non-merle × merle mating discipline, and careful inbreeding / genetic-diversity planning.",
-      "Keep adults strictly lean and sinewy within 15 to 30 pounds (ribs easily felt) with 90 to 120+ minutes of daily active engagement to protect hips, knees, and skin health.",
-      "Brush once or twice weekly (keeping the natural coat unclipped), inspect ears and dewclaws after trail outings, and brush teeth several times weekly.",
-      "Maintain core vaccinations, year-round parasite prevention, and annual (semiannual in senior teens) veterinary wellness exams."
+      "Review documented pre-breeding health clearances for both parents: radiographic hip evaluation, annual specialist veterinary ophthalmologist eye exam (plus puppy eye check), patellar luxation evaluation, cardiac evaluation where available, non-merle-to-merle breeding, and careful genetic-diversity planning.",
+      "Keep adults lean and sinewy within 15 to 30 pounds (ribs easily felt) with 90 to 120 or more minutes of daily physical and mental activity to protect joints and skin.",
+      "Brush once or twice weekly without clipping the natural coat, inspect ears and rear dewclaws after trail walks, and brush teeth several times weekly.",
+      "Keep vaccinations, parasite prevention, and annual (semiannual in senior teens) veterinary checkups up to date."
     ],
 
     recommendedScreenings: [
-      "Radiographic hip dysplasia (`HD`) evaluation prior to breeding (core North American screening)",
-      "Annual specialist veterinary ophthalmologist eye examination (and puppy eye screening prior to placement; core North American screening)",
-      "Patellar luxation evaluation prior to breeding (core North American screening), plus recommended cardiac evaluation and DNA banking",
-      "Genetic-diversity / inbreeding evaluation prior to mating (core British Good Practice priority supported by 2009 French molecular diversity research) and strict avoidance of merle-to-merle pairings"
+      "Radiographic hip dysplasia evaluation before breeding",
+      "Annual specialist veterinary ophthalmologist eye examination (plus puppy eye screening before placement)",
+      "Patellar luxation evaluation before breeding, alongside recommended cardiac evaluation and DNA banking",
+      "Genetic-diversity and inbreeding evaluation before mating, plus strict avoidance of merle-to-merle pairings"
     ],
 
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste, offer vet-approved dental chews, and schedule regular veterinary dental checks to keep the strong scissor bite healthy throughout its 15-to-17-year lifespan.",
+      "Brush teeth several times a week with canine enzymatic toothpaste, offer vet-approved dental chews, and schedule routine veterinary dental exams to keep the strong scissor bite healthy throughout its 15 to 17 year lifespan.",
 
     earCare:
-      "Inspect the mobile triangular semi-prick or rose ears regularly after woodland hikes and sports for burrs, wax, redness, or odour, cleaning gently with a veterinarian-approved cleanser as needed.",
+      "Check the mobile semi-prick or rose ears regularly after trail hikes and sports for burrs, wax, redness, or odour, cleaning gently with a veterinarian-approved cleanser as needed.",
 
     skinCare:
-      "Brush once or twice weekly (more during seasonal moults) to keep the unclipped semi-long/short coat clean and skin ventilated, avoid over-bathing, maintain lean fitness to prevent sedentary skin flare-ups, and check for ticks after outdoor pastures."
+      "Brush once or twice a week (more often during seasonal sheds) to keep the unclipped coat clean and skin well aired, bathe rarely, maintain lean fitness to prevent sedentary skin irritation, and check for ticks after pasture outings."
   },
 
   suitability: {
@@ -315,76 +314,76 @@ export const pyrenean_sheepdog_smooth_faced: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Experienced, energetic dog-sport competitors (agility, herding, obedience, freestyle, tracking) wanting a lightning-fast, devoted 15-to-30-pound teammate",
-      "Active rural or outdoorsy individuals committed to 90 to 120+ minutes daily of running, mental training, and early stranger socialization",
-      "Owners seeking a remarkably long-lived (15 to 17 years), easy-grooming French herder with zero clipping upkeep"
+      "Experienced, energetic dog-sport competitors (agility, herding, obedience, freestyle, tracking) looking for a lightning-fast, devoted 15 to 30 pound partner",
+      "Active rural or outdoorsy owners committed to 90 to 120 or more minutes daily of vigorous exercise, training, and early stranger socialization",
+      "Owners seeking a long-lived (15 to 17 years), easy-care French herder with minimal grooming and no clipping"
     ],
 
     notIdealFor: [
-      "First-time dog owners, sedentary households, or families with boisterous young toddlers",
-      "Busy owners leaving a sensitive, intensely bonded herder alone for long workdays (risking loud barking or destructiveness)",
-      "Quiet apartment dwellers wanting an easygoing, stranger-loving couch companion"
+      "First-time dog owners, sedentary homes, or families with boisterous young toddlers",
+      "Busy households leaving a sensitive, intensely bonded herder alone for long workdays (risking barking or destructiveness)",
+      "Quiet apartment dwellers wanting a laid-back, stranger-loving lap companion"
     ]
   },
 
   funFacts: [
-    "In its native southwestern France, the Smooth-Faced Pyrenean Sheepdog (*face rase*) earned the regional name *Labrit*—and according to 1927 breed records, foothill horse-dealers and cattle-drovers prized its taller, squarer build and brisk stride over the smaller high-mountain long-haired type.",
-    "During World War I, French military officers recruited Pyrenean Sheepdogs in large numbers as trench couriers and search-and-rescue dogs, catapulting this previously obscure mountain breed into national fame for its fearless resourcefulness.",
-    "Never underestimate a 15-to-30-pound dog: just two Pyrenean Sheepdogs working together can manage a flock of 1,000 sheep, gliding over rugged mountain trails with a famous earth-skimming trot described as 'shaving the earth.'",
-    "Smooth-Faced and Rough-Faced Pyrenean Sheepdogs can actually be born in the very same litter—and after both World Wars sharply depleted numbers, planned interbreeding between the two coat types helped rescue the rare Smooth-Faced gene pool.",
-    "In a landmark 2009 genetic diversity study of 61 French dog breeds (1,514 genotyped dogs), researchers concluded across both pedigree and DNA analyses that the *Berger des Pyrénées* was one of only three French breeds needing dedicated conservation efforts to safeguard long-term genetic diversity."
+    "In southwestern France, the Smooth-Faced Pyrenean Sheepdog earned the regional name Labrit—and 1927 records note that foothill horse-dealers and cattle-drovers prized its taller, squarer frame and brisk stride over the smaller high-mountain long-haired type.",
+    "During World War I, the French Army recruited Pyrenean Sheepdogs in large numbers as trench couriers and search-and-rescue dogs, winning the previously little-known mountain breed wide respect for its courage and ingenuity.",
+    "Despite weighing only 15 to 30 pounds, just two Pyrenean Sheepdogs working together can manage a flock of 1,000 sheep, gliding over mountain ground with a low, ground-skimming trot.",
+    "Smooth-Faced and Rough-Faced puppies can be born in the same litter—and after both World Wars sharply reduced numbers, careful interbreeding between the two coat types helped rebuild the rare Smooth-Faced gene pool.",
+    "In a 2009 genetic diversity study of 61 French dog breeds (1,514 genotyped dogs), researchers concluded from both pedigree and DNA data that the Berger des Pyrénées was one of only three French breeds needing special conservation efforts to preserve genetic diversity."
   ],
 
   faq: [
     {
-      question:
-        "What is a Smooth-Faced Pyrenean Sheepdog (Berger des Pyrénées à face rase)?",
+      question: "What is a Smooth-Faced Pyrenean Sheepdog?",
       answer:
-        "The Smooth-Faced Pyrenean Sheepdog (*Berger des Pyrénées à face rase* or *Labrit*) is a rare, lean, quicksilver French herding dog from the Pyrenean foothills—celebrated for its short smooth-haired triangular face, easy-care unclipped coat, explosive agility, fierce devotion to one handler, and extraordinary 15-to-17-year lifespan."
+        "The Smooth-Faced Pyrenean Sheepdog (Berger des Pyrénées à face rase, traditionally called Labrit) is a rare, lean, agile French herding dog from the Pyrenean foothills, known for its short smooth-haired triangular face, easy-care unclipped coat, fierce devotion to one handler, and long 15 to 17 year lifespan."
     },
     {
       question:
-        "How is the Smooth-Faced Pyrenean Sheepdog different from the Long-Haired variety?",
+        "How does the Smooth-Faced Pyrenean Sheepdog differ from the Long-Haired variety?",
       answer:
-        "Compared with the rectangular, corded/windswept Long-Haired mountain variety, the Smooth-Faced type has short fine hair on its slightly longer, more pointed muzzle, a shorter easier-care body coat (never forming cords), a more compact nearly square frame, slightly taller height limits (40 to 54 cm), tighter feet, and a slightly more settled, biddable temperament."
+        "Compared with the rectangular, long-coated mountain variety that can form cords, the Smooth-Faced type has short fine hair on a slightly longer, more pointed muzzle, a shorter easier-care body coat, a more compact nearly square build, slightly taller height limits (40 to 54 cm), tighter feet, and a somewhat more settled, biddable temperament."
     },
     {
       question: "How tall and heavy is a Smooth-Faced Pyrenean Sheepdog?",
       answer:
-        "Mature males stand 40 to 54 cm at the withers and mature females stand 40 to 52 cm, while lean working adults weigh just 15 to 30 pounds."
+        "Adult males stand 40 to 54 cm at the shoulder and females stand 40 to 52 cm, while lean working adults weigh 15 to 30 pounds."
     },
     {
       question: "How long does a Smooth-Faced Pyrenean Sheepdog live?",
       answer:
-        "Exceptionally hardy and long-lived, the Smooth-Faced Pyrenean Sheepdog commonly lives 15 to 17 years (with healthy individuals occasionally living even longer) when kept lean, active, and bred from health-screened lines."
+        "Exceptionally hardy and long-lived, the Smooth-Faced Pyrenean Sheepdog commonly lives 15 to 17 years—and sometimes longer—when kept lean, active, and bred from health-screened lines."
     },
     {
       question:
         "How much exercise and training does a Smooth-Faced Pyrenean Sheepdog need?",
       answer:
-        "Plan on 90 to 120 minutes or more every day of vigorous running, hiking, and mentally demanding work (agility, herding, obedience, tracking, or freestyle). Whip-smart yet sensitive and strong-willed, it is not recommended for novice owners and requires tactful, consistent positive leadership plus extensive early stranger socialization."
+        "Plan on 90 to 120 or more minutes daily of vigorous running, hiking, and mentally demanding work such as agility, herding, obedience, tracking, or freestyle. Intelligent yet sensitive and strong-willed, it is not recommended for novice owners and needs tactful positive leadership plus thorough early stranger socialization."
     },
     {
       question:
-        "Can a Smooth-Faced Pyrenean Sheepdog live in an apartment or be left alone all day?",
+        "Can a Smooth-Faced Pyrenean Sheepdog live in an apartment or stay alone all day?",
       answer:
-        "Generally no. Although compact at 15 to 30 pounds, its intense herding energy, vocal barking, and deep intolerance of prolonged solitude mean it does poorly left alone in a flat or yard—thriving best in an active home where it stays closely involved beside its owner."
+        "Usually no. Although compact at 15 to 30 pounds, its intense herding drive, vocal alertness, and strong dislike of solitude make it poorly suited to long days alone in a flat or yard—it does best closely involved beside an active owner."
     },
     {
       question:
-        "How much grooming does a Smooth-Faced Pyrenean Sheepdog require?",
+        "How much grooming does a Smooth-Faced Pyrenean Sheepdog need?",
       answer:
-        "Surprisingly little! Unlike its long-haired cousin that can form cords, the Smooth-Faced variety needs only simple weekly-to-twice-weekly brushing (more during seasonal sheds), rare baths, and zero clipping or scissoring."
+        "Very little compared with its long-haired cousin: weekly to twice-weekly brushing (more during seasonal moults), rare baths, and no clipping or scissoring."
     },
     {
       question:
         "What are the main health concerns for a Smooth-Faced Pyrenean Sheepdog?",
       answer:
-        "Overall a very rugged, long-lived breed, core documented priorities are hip dysplasia, patellar luxation, inheritable eye defects (plus avoiding merle-to-merle matings due to deafness/blindness risk), precautionary cardiac checks, and active genetic-diversity stewardship (highlighted in a 2009 study of 61 French breeds)."
+        "Overall a very tough, long-lived breed, its main documented priorities are hip dysplasia, patellar luxation, inheritable eye defects (plus avoiding merle-to-merle matings), recommended cardiac checks, and careful genetic-diversity stewardship highlighted in a 2009 study of 61 French breeds."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
     "fci-pyrenean-sheepdog-smooth-faced-official-standard",
     "fci-pyrenean-sheepdog-smooth-faced-nomenclature",
     "scc-berger-des-pyrenees-face-rase-profile",
@@ -398,20 +397,27 @@ export const pyrenean_sheepdog_smooth_faced: Breed = {
     "pubmed-leroy-2009-french-dog-genetic-diversity",
     "wikimedia-pirenee-sheferd-koira-2013-tomasina",
     "wikimedia-berger-pyrenees-face-rase-1-tomasina",
-    "wikimedia-berger-pyrenees-face-rase-2-tomasina"
+    "wikimedia-berger-pyrenees-face-rase-2-tomasina",
+    "the-dog-api"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Domestic dog taxonomic classification: Canis lupus familiaris (ITIS TSN 726821)."
+        }
+      ],
+      verifiedOn: "2026-12-16",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Verified against NatureServe Explorer / ITIS domestic dog taxonomy."
     },
 
     alternateNames: {
-      reliability: "official_standard",
+      reliability: "reliable_source",
       sources: [
         {
           id: "fci-pyrenean-sheepdog-smooth-faced-nomenclature",
@@ -429,10 +435,16 @@ export const pyrenean_sheepdog_smooth_faced: Breed = {
           role: "verified",
           locator:
             "North American name 'Pyrenean Shepherd' and common nickname 'Pyr Shep'."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator:
+            "breed.alt_names lists umbrella names Pyrenean Sheepdog, Chien de Berger des Pyrénées, Berger des Pyrénées, and Pyrenean Shepherd."
         }
       ],
-      verifiedOn: "2026-12-15",
-      note: "Verified across FCI Nomenclature No. 138, SCC, and AKC."
+      verifiedOn: "2026-12-16",
+      note: "Verified across FCI Nomenclature No. 138, SCC, AKC, and The Dog API."
     },
 
     group: {
@@ -453,11 +465,16 @@ export const pyrenean_sheepdog_smooth_faced: Breed = {
           id: "rkc-pyrenean-sheepdog-smooth-faced-profile",
           role: "verified",
           locator: "Royal Kennel Club Pastoral Group."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.breed_group: Herding."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group classification formulated without prohibited registry or trial terms."
     },
 
     origin: {
@@ -478,11 +495,16 @@ export const pyrenean_sheepdog_smooth_faced: Breed = {
           id: "skk-berger-des-pyrenees-a-face-rase-profile",
           role: "verified",
           locator: "French part of the Pyrenees lowlands."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.origin: France (Pyrenees Mountains)."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "Country (France) and Pyrenean foothill/lowland origin verified directly from FCI Standard No. 138, Nomenclature No. 138, and SKK."
+        "Country (France) and Pyrenean foothill/lowland origin verified directly from FCI Standard No. 138, Nomenclature No. 138, SKK, and The Dog API."
     },
 
     overview: {
@@ -522,11 +544,17 @@ export const pyrenean_sheepdog_smooth_faced: Breed = {
           id: "akc-pyrenean-shepherd-breed-profile",
           role: "verified",
           locator: "Weight 15–30 pounds."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator:
+            "breed.description and breed.history corroborate ancient French Pyrenees sheepherding alongside Great Pyrenees and two coat varieties."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "Synthesized in original prose from FCI Standard No. 138 & Nomenclature, SCC, SKK, RKC, AKC Standard & Profile, PSCA, and Leroy et al. (2009)."
+        "Synthesized in original prose from FCI Standard No. 138 & Nomenclature, SCC, SKK, RKC, AKC Standard & Profile, PSCA, Leroy et al. (2009), and The Dog API."
     },
 
     physical: {
@@ -542,17 +570,23 @@ export const pyrenean_sheepdog_smooth_faced: Breed = {
           id: "akc-pyrenean-shepherd-breed-standard",
           role: "verified",
           locator:
-            "Triangular wedge head, dark almond eyes with black rims (blue only in merles), tight smiling lips, black nose, scissor/even bite (over/undershot DQ), semi-prick/rose ears, natural long/bob/docked tail, fine soft unclipped coat, fawn/grey/merle/brindle/black colours (>50% white DQ), minimal lean weight, earth-skimming trot."
+            "Triangular wedge head, dark almond eyes with black rims (blue only in merles), tight smiling lips, black nose, scissor/even bite, semi-prick/rose ears, natural long/bob/docked tail, fine soft unclipped coat, fawn/grey/merle/brindle/black colours (>50% white DQ), minimal lean weight, earth-skimming trot."
         },
         {
           id: "akc-pyrenean-shepherd-breed-profile",
           role: "verified",
           locator: "Weight 15–30 pounds."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator:
+            "GET /breeds/{id}/colours lists 17 species-wide colours (including black-and-tan, cream, liver, pied, white); FCI Standard No. 138, AKC, and RKC exclude white coats and black-and-tan."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "All anatomical proportions, disqualifications, smooth-faced coat/colour rules, and metric height / imperial weight follow FCI Standard No. 138 (2001/2005), AKC Standard (2007), SCC, SKK, and AKC Profile."
+        "All anatomical proportions, smooth-faced coat/colour rules, and published height/weight units follow FCI Standard No. 138 (2001/2005), AKC Standard, SCC, SKK, and AKC Profile; generic colours from The Dog API excluded."
     },
 
     "physical.height": {
@@ -567,9 +601,15 @@ export const pyrenean_sheepdog_smooth_faced: Breed = {
           id: "skk-berger-des-pyrenees-a-face-rase-profile",
           role: "verified",
           locator: "Mankhöjd för hanar är 40–54 cm och tikar 40–52 cm."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator:
+            "breed.height.metric lists 39–47 cm males / 38–46 cm females (reflecting the Long-Haired variety rather than Smooth-Faced FCI 40–54 cm / 40–52 cm)."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
         "Preserved verbatim in published whole-number unit of centimetres (males 40 to 54 cm, females 40 to 52 cm) from country-of-origin FCI Standard No. 138 and SKK without conversion."
     },
@@ -587,9 +627,15 @@ export const pyrenean_sheepdog_smooth_faced: Breed = {
           role: "cited",
           locator:
             "FCI Standard No. 138, SCC ('NP'), and SKK omit numeric weight."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator:
+            "breed.weight.metric: 7–15 kg males / 7–13 kg females (equivalent metric range; imperial whole numbers retained from AKC Breed Profile)."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
         "FCI Standard No. 138, SCC, and SKK omit numeric weight; preserved verbatim in published whole-number unit of pounds (15 to 30 lb) from AKC Breed Profile without conversion."
     },
@@ -614,7 +660,7 @@ export const pyrenean_sheepdog_smooth_faced: Breed = {
           locator: "Lifespan: Over 12 years."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
         "Verified from official parent-club PSCA brochure (15–17 years), corroborated by AKC (17–19 yr) and RKC ('Over 12 years')."
     },
@@ -635,7 +681,7 @@ export const pyrenean_sheepdog_smooth_faced: Breed = {
             "Grooming: Smooth-Faced coat is easy to care for and does not form long-coated cords."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: null
     },
 
@@ -649,7 +695,7 @@ export const pyrenean_sheepdog_smooth_faced: Breed = {
             "Lips: Tight-fitting, often giving the impression that the dog is smiling."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: "Thin tight-fitting lips keep everyday drooling minimal."
     },
 
@@ -660,7 +706,7 @@ export const pyrenean_sheepdog_smooth_faced: Breed = {
           id: "fci-pyrenean-sheepdog-smooth-faced-official-standard",
           role: "verified",
           locator:
-            "BEHAVIOUR/TEMPERAMENT: Lively, biddable dog, sometimes wary of strangers; aggressive or overly shy disqualified."
+            "BEHAVIOUR/TEMPERAMENT: Lively, biddable dog, sometimes wary of strangers."
         },
         {
           id: "rkc-pyrenean-sheepdog-smooth-faced-profile",
@@ -679,9 +725,14 @@ export const pyrenean_sheepdog_smooth_faced: Breed = {
           role: "verified",
           locator:
             "Indefatigable, quick to learn, strong will, easy to bark, some guarding instinct."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.temperament: Energetic, intelligent, alert, courageous, playful, devoted, work-focused."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: null
     },
 
@@ -692,13 +743,13 @@ export const pyrenean_sheepdog_smooth_faced: Breed = {
           id: "skk-berger-des-pyrenees-a-face-rase-profile",
           role: "cited",
           locator:
-            "Indefatigable energy, ultra-high trainability, vocal barking, stranger reserve"
+            "Indefatigable energy, ultra-high trainability, vocal barking, stranger reserve."
         },
         {
           id: "scc-berger-des-pyrenees-face-rase-profile",
           role: "cited",
           locator:
-            "Maximum devotion to master, suspicious of strangers, strong guarding alertness"
+            "Maximum devotion to master, suspicious of strangers, strong guarding alertness."
         }
       ],
       verifiedOn: null,
@@ -713,13 +764,13 @@ export const pyrenean_sheepdog_smooth_faced: Breed = {
           id: "skk-berger-des-pyrenees-a-face-rase-profile",
           role: "cited",
           locator:
-            "Simple natural coat care (never trimmed/clipped), active training & sports (agility/obedience/freestyle/tracking/herding), intensive puppy socialization"
+            "Simple natural coat care (never trimmed/clipped), active training & sports (agility/obedience/freestyle/tracking/herding), intensive puppy socialization."
         },
         {
           id: "scc-berger-des-pyrenees-face-rase-profile",
           role: "cited",
           locator:
-            "Tactful firm-yet-gentle education, intolerance of solitude, economical feeding"
+            "Tactful firm-yet-gentle education, intolerance of solitude, economical feeding."
         }
       ],
       verifiedOn: null,
@@ -748,7 +799,7 @@ export const pyrenean_sheepdog_smooth_faced: Breed = {
             "Strong need to run and actively participate in daily training and family activities."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: null
     },
 
@@ -758,13 +809,13 @@ export const pyrenean_sheepdog_smooth_faced: Breed = {
         {
           id: "rkc-pyrenean-sheepdog-smooth-faced-profile",
           role: "cited",
-          locator: "More than 2 hours per day"
+          locator: "More than 2 hours per day."
         },
         {
           id: "scc-berger-des-pyrenees-face-rase-profile",
           role: "cited",
           locator:
-            "At least 1+ hour daily free running plus sport/training engagement"
+            "At least 1+ hour daily free running plus sport/training engagement."
         }
       ],
       verifiedOn: null,
@@ -787,7 +838,7 @@ export const pyrenean_sheepdog_smooth_faced: Breed = {
           locator: "Small house with small/medium garden."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: null
     },
 
@@ -806,7 +857,7 @@ export const pyrenean_sheepdog_smooth_faced: Breed = {
             "More rural than urban, though thrives on active companionship rather than being left isolated in a yard."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: null
     },
 
@@ -820,7 +871,7 @@ export const pyrenean_sheepdog_smooth_faced: Breed = {
             "French Pyrenean foothill origin; natural semi-long/short protective mountain herding coat."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: null
     },
 
@@ -834,7 +885,7 @@ export const pyrenean_sheepdog_smooth_faced: Breed = {
             "Vivre en ville: Explicitly states solitude suits it least of all; left alone in an apartment or yard it readily becomes noisy or destructive."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: null
     },
 
@@ -854,7 +905,7 @@ export const pyrenean_sheepdog_smooth_faced: Breed = {
             "Size/Substance: Minimal weight required — ribs should be readily felt."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
         "Directly grounded in SCC economical-feeding guidance and AKC lean working-condition standard."
     },
@@ -866,7 +917,7 @@ export const pyrenean_sheepdog_smooth_faced: Breed = {
           id: "scc-berger-des-pyrenees-face-rase-profile",
           role: "cited",
           locator:
-            "Measured rations against greedy overeating; no exact meal-count specified in primary registries"
+            "Measured rations against greedy overeating; no exact meal-count specified in primary registries."
         }
       ],
       verifiedOn: null,
@@ -899,7 +950,7 @@ export const pyrenean_sheepdog_smooth_faced: Breed = {
           id: "rkc-pyrenean-sheepdog-smooth-faced-profile",
           role: "verified",
           locator:
-            "Good Practice: Prioritising genetic diversity; merle-to-merle registration ban effective 2013-01-01 (vision/hearing risks); Breed Watch Category 1."
+            "Genetic diversity priority; merle-to-merle registration ban effective 2013-01-01 (vision/hearing risks); Breed Watch Category 1."
         },
         {
           id: "skk-berger-des-pyrenees-a-face-rase-profile",
@@ -919,7 +970,7 @@ export const pyrenean_sheepdog_smooth_faced: Breed = {
             "Very healthy, long-lived (often 15–17 yr); recommends puppy eye clearance before placement."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
         "Synthesizes Leroy et al. (2009), PSCA Health Statement & Flyer, AKC Herding Group, RKC, SKK, and SCC without naming clubs or registries in user-facing prose."
     },
@@ -931,26 +982,26 @@ export const pyrenean_sheepdog_smooth_faced: Breed = {
           id: "psca-pyrenean-shepherd-health-statement",
           role: "verified",
           locator:
-            "Hip dysplasia, inheritable eye defects, patellar luxation, optional cardiac"
+            "Hip dysplasia, inheritable eye defects, patellar luxation, optional cardiac."
         },
         {
           id: "rkc-pyrenean-sheepdog-smooth-faced-profile",
           role: "verified",
           locator:
-            "Double-merle vision/hearing risks (merle-to-merle ban since 2013) and genetic diversity"
+            "Double-merle vision/hearing risks (merle-to-merle ban since 2013) and genetic diversity."
         },
         {
           id: "pubmed-leroy-2009-french-dog-genetic-diversity",
           role: "verified",
-          locator: "Reduced genetic diversity in Berger des Pyrénées"
+          locator: "Reduced genetic diversity in Berger des Pyrénées."
         },
         {
           id: "scc-berger-des-pyrenees-face-rase-profile",
           role: "verified",
-          locator: "Rare sedentary/overweight-linked skin issues"
+          locator: "Rare sedentary/overweight-linked skin issues."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
         "Stratifies core orthopaedic, ocular, merle-welfare, and diversity priorities in a generally robust long-lived breed."
     },
@@ -962,17 +1013,17 @@ export const pyrenean_sheepdog_smooth_faced: Breed = {
           id: "psca-pyrenean-shepherd-health-statement",
           role: "cited",
           locator:
-            "Hip, annual ACVO Eye, Patella, CHIC DNA, and optional Cardiac clearances"
+            "Hip, annual ACVO Eye, Patella, CHIC DNA, and optional Cardiac clearances."
         },
         {
           id: "rkc-pyrenean-sheepdog-smooth-faced-profile",
           role: "cited",
-          locator: "Genetic diversity and non-merle x merle mating discipline"
+          locator: "Genetic diversity and non-merle x merle mating discipline."
         },
         {
           id: "scc-berger-des-pyrenees-face-rase-profile",
           role: "cited",
-          locator: "Lean weight and active lifestyle to avoid skin issues"
+          locator: "Lean weight and active lifestyle to avoid skin issues."
         }
       ],
       verifiedOn: null,
@@ -999,12 +1050,12 @@ export const pyrenean_sheepdog_smooth_faced: Breed = {
           id: "rkc-pyrenean-sheepdog-smooth-faced-profile",
           role: "verified",
           locator:
-            "Good Practice: Prioritising genetic diversity; merle-to-merle registration ban since 2013-01-01."
+            "Genetic diversity priority; merle-to-merle registration ban since 2013-01-01."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "Summarizes PSCA/AKC Herding Group and RKC Good Practice pre-breeding frameworks without naming clubs or registries in user-facing prose."
+        "Summarizes PSCA/AKC Herding Group and RKC pre-breeding frameworks without naming clubs or registries in user-facing prose."
     },
 
     "health.dentalCare": {
@@ -1048,7 +1099,7 @@ export const pyrenean_sheepdog_smooth_faced: Breed = {
             "Santé: Rare skin issues are primarily linked to sedentary lifestyle and excess weight."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
         "Directly grounded in SKK and SCC natural coat and skin-health guidance."
     },
@@ -1060,13 +1111,13 @@ export const pyrenean_sheepdog_smooth_faced: Breed = {
           id: "rkc-pyrenean-sheepdog-smooth-faced-profile",
           role: "cited",
           locator:
-            "Explicitly states 'Not a dog for a novice'; needs >2 hours daily exercise and varied active training"
+            "Explicitly states 'Not a dog for a novice'; needs >2 hours daily exercise and varied active training."
         },
         {
           id: "scc-berger-des-pyrenees-face-rase-profile",
           role: "cited",
           locator:
-            "Intolerant of solitude, vocal, wary of strangers, ideal for dog-sport enthusiasts"
+            "Intolerant of solitude, vocal, wary of strangers, ideal for dog-sport enthusiasts."
         }
       ],
       verifiedOn: null,
@@ -1107,7 +1158,7 @@ export const pyrenean_sheepdog_smooth_faced: Breed = {
             "2009 study of 61 French breeds naming Berger des Pyrénées among top 3 breeds needing diversity conservation."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
         "Verified regional-history, WWI, working, genetic-rescue, and population-diversity facts."
     },
@@ -1119,44 +1170,44 @@ export const pyrenean_sheepdog_smooth_faced: Breed = {
           id: "fci-pyrenean-sheepdog-smooth-faced-official-standard",
           role: "verified",
           locator:
-            "French foothill origin, height (40–54 / 40–52 cm), square proportions, smooth-faced vs long-haired differences"
+            "French foothill origin, height (40–54 / 40–52 cm), square proportions, smooth-faced vs long-haired differences."
         },
         {
           id: "akc-pyrenean-shepherd-breed-profile",
           role: "verified",
-          locator: "Weight (15–30 pounds)"
+          locator: "Weight (15–30 pounds)."
         },
         {
           id: "psca-pyrenean-shepherd-club-flyer",
           role: "verified",
-          locator: "Lifespan (15–17 yr), easy Smooth-Faced grooming"
+          locator: "Lifespan (15–17 yr), easy Smooth-Faced grooming."
         },
         {
           id: "rkc-pyrenean-sheepdog-smooth-faced-profile",
           role: "verified",
-          locator: ">2 hr exercise, not for novices, merle-to-merle ban"
+          locator: ">2 hr exercise, not for novices, merle-to-merle ban."
         },
         {
           id: "scc-berger-des-pyrenees-face-rase-profile",
           role: "verified",
-          locator: "Intolerance of solitude, barking"
+          locator: "Intolerance of solitude, barking."
         },
         {
           id: "psca-pyrenean-shepherd-health-statement",
           role: "verified",
-          locator: "Hip, eye, patella, cardiac screenings"
+          locator: "Hip, eye, patella, cardiac screenings."
         },
         {
           id: "pubmed-leroy-2009-french-dog-genetic-diversity",
           role: "verified",
-          locator: "2009 French genetic diversity priority"
+          locator: "2009 French genetic diversity priority."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
         "FAQ answers synthesize FCI Standard No. 138, SCC, SKK, RKC, AKC Standard & Profile, PSCA, and Leroy et al. (2009) without naming clubs or registries in user-facing prose."
     }
   },
 
-  updatedOn: "2026-12-15"
+  updatedOn: "2026-12-16"
 };

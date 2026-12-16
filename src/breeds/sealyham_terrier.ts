@@ -4,26 +4,22 @@ export const sealyham_terrier: Breed = {
   slug: "sealyham-terrier",
   name: "Sealyham Terrier",
   scientificName: "Canis lupus familiaris",
-
-  alternateNames: ["Sealy", "Daeargi Sealyham", "Sealyhamterrier"],
-
-  group:
-    "Terriers; Section 2 — Small-Sized Terriers (without working trial; also classified in the Terrier Group)",
-
+  alternateNames: [
+    "Sealy",
+    "Daeargi Sealyham",
+    "Sealyhamterrier",
+  ],
+  group: "Terriers / Small-Sized Terriers",
   origin: {
     country: "United Kingdom",
-    region:
-      "Sealyham Manor, Haverfordwest, Pembrokeshire, Wales (along the River Seal)"
+    region: "Sealyham Manor, Haverfordwest, Pembrokeshire, Wales",
   },
-
   images: [
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Sealyham_terrier_230809.JPG",
-      sourcePage:
-        "https://commons.wikimedia.org/wiki/File:Sealyham_terrier_230809.JPG",
-      title: "Sealyham terrier 230809.JPG",
-      description:
-        "An adult male Sealyham Terrier standing in profile at an international dog show, displaying its oblong low-stationed substantial build, gleaming white wiry coat with lavish beard and forehead fall, short sturdy legs, and erect tail with powerful protruding hindquarters.",
+      sourcePage: "https://commons.wikimedia.org/wiki/File:Sealyham_terrier_230809.JPG",
+      title: "File:Sealyham terrier 230809.JPG",
+      description: "Adult male Sealyham Terrier standing in profile, showing its oblong low-set build, wiry white coat, beard, overhanging forehead fall, and upright tail.",
       creator: "Tuomas Palonen",
       uploader: "Ionwind",
       capturedOn: "2009-08-23",
@@ -31,36 +27,31 @@ export const sealyham_terrier: Breed = {
       width: 2340,
       height: 1757,
       licenseId: "cc-by-sa-3.0",
-      attribution:
-        "Photo by Tuomas Palonen (Ionwind), Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Sealyham_terrier_230809.JPG. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
+      attribution: "Tuomas Palonen (Ionwind), CC BY-SA 3.0, via Wikimedia Commons",
       restrictions: null,
-      metadataCheckedOn: "2026-12-16"
+      metadataCheckedOn: "2026-12-16",
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Adult_Sealyham_Terrier.jpg",
-      sourcePage:
-        "https://commons.wikimedia.org/wiki/File:Adult_Sealyham_Terrier.jpg",
-      title: "Adult Sealyham Terrier.jpg",
-      description:
-        "Close-up portrait of an adult Sealyham Terrier showcasing its signature forehead fall, lavish white whiskers and beard, black nose, cheek-carried rounded ears, and charming, mischievous Welsh terrier expression.",
+      sourcePage: "https://commons.wikimedia.org/wiki/File:Adult_Sealyham_Terrier.jpg",
+      title: "File:Adult Sealyham Terrier.jpg",
+      description: "Close-up portrait of an adult Sealyham Terrier highlighting its white whiskers, beard, forehead fall, black nose, and cheek-carried rounded ears.",
       creator: "Chuck in MA",
       uploader: "Chuck in MA",
-      capturedOn: "2018-10-14",
+      capturedOn: null,
       uploadedOn: "2019-01-05",
       width: 1512,
       height: 2016,
       licenseId: "cc-by-sa-4.0",
-      attribution:
-        "Photo by Chuck in MA, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Adult_Sealyham_Terrier.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
+      attribution: "Chuck in MA, CC BY-SA 4.0, via Wikimedia Commons",
       restrictions: null,
-      metadataCheckedOn: "2026-12-16"
+      metadataCheckedOn: "2026-12-16",
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Sealyham_terrier.JPG",
       sourcePage: "https://commons.wikimedia.org/wiki/File:Sealyham_terrier.JPG",
-      title: "Sealyham terrier.JPG",
-      description:
-        "An adult Sealyham Terrier exploring a woodland trail, highlighting its weather-resistant double coat, compact round catlike feet, deep broad chest, and alert, sturdy outdoor bearing.",
+      title: "File:Sealyham terrier.JPG",
+      description: "Adult Sealyham Terrier outdoors in a forest setting, displaying its sturdy frame and weather-resistant double coat.",
       creator: "Tuomas Palonen",
       uploader: "Ionwind",
       capturedOn: "2008-08-22",
@@ -68,100 +59,85 @@ export const sealyham_terrier: Breed = {
       width: 3264,
       height: 2448,
       licenseId: "cc-by-sa-3.0",
-      attribution:
-        "Photo by Tuomas Palonen (Ionwind), Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Sealyham_terrier.JPG. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
+      attribution: "Tuomas Palonen (Ionwind), CC BY-SA 3.0, via Wikimedia Commons",
       restrictions: null,
-      metadataCheckedOn: "2026-12-16"
-    }
+      metadataCheckedOn: "2026-12-16",
+    },
   ],
-
   overview: {
     summary:
-      "Wales's rare, charming 'clown of the terrier world'—an oblong, powerhouse low-legged earthdog standing up to 31 cm tall and weighing roughly 8 to 9 kg, unmistakable for its gleaming white wiry coat, signature forehead 'fall' and beard, Hollywood-and-royal glamour, adaptable non-shedding indoor charm, and essential screening for Primary Lens Luxation (`PLL` / *ADAMTS17*), eye health, congenital deafness, and genetic diversity.",
-
+      "A rare, sturdy, low-legged Welsh earthdog known for its oblong muscular frame, gleaming white wiry coat with overhanging forehead hair and beard, playful clownish personality, and adaptable indoor manners.",
     description:
-      "The Sealyham Terrier ('Sealy') packs extraordinary bone, muscle, and grit into a small, oblong (not square), low-stationed Welsh earthdog frame. Standing no higher than 31 cm at the shoulder and weighing roughly 8 to 9 kg (ideal weight approximately 9 kg in males and 8 to 8.2 kg in females), it moves with brisk, vigorous rear drive on short, strong forelegs, notably powerful hindquarters that protrude behind its erect tail set, a broad deep chest well let down between the forelegs, a flexible level back, and compact round catlike feet with thick pads. Its long, broad, slightly domed head features punishing square jaws, a black nose, a regular scissor bite with remarkably long, closely interlocking canines, dark medium round-to-oval eyes, cheek-carried slightly rounded ears, and lavish facial furnishings capped by its iconic overhanging forehead 'fall.' Clad in a virtually non-shedding, long, hard, wiry weatherproof double coat strictly in all white or white with lemon, brown/tan, blue, or badger-pied markings on the head and ears (heavy body ticking or black body patches undesirable; any other colour unacceptable), the Sealy is friendlier, funnier, and less high-strung than many small terriers—adapting easily from city flats to country estates when given daily mental/physical play, committed coat combing and hand-stripping, and targeted screening for Primary Lens Luxation (`PLL` / *ADAMTS17*), ophthalmic health (including retinal dysplasia), congenital deafness, and genetic diversity.",
-
+      "The Sealyham Terrier packs surprising bone, muscle, and determination into a compact, oblong—never square—low-stationed body. Standing no taller than 31 cm at the shoulder and weighing roughly 8 to 9 kg (ideally about 9 kg in males and 8 to 8.2 kg in females), it moves with brisk, driving rear power on short sturdy forelegs, a broad deep chest well let down between the legs, a flexible level back, strong hindquarters extending behind its upright tail, and round catlike thickly padded feet. Its long, wide, slightly domed head features powerful square jaws, a black nose, a regular scissor bite with unusually long interlocking canines for its size, dark round eyes, cheek-hugging slightly rounded ears, and heavy facial furnishings topped by its signature overhanging forehead fall. Dressed in a virtually non-shedding, long, hard, wiry weather-resistant double coat in all white or white with lemon, brown, blue, or badger-pied markings on the head and ears, the Sealy is warmer, funnier, and more relaxed indoors than many small terriers, thriving from city flats to country homes when given steady grooming and targeted eye and genetic health care.",
     history:
-      "Created in the mid-19th century by retired British army officer Captain John Owen Tucker-Edwardes at his Sealyham Manor estate along the River Seal in Pembrokeshire, Wales, the Sealyham Terrier was ruthlessly bred to bolt otters, badgers, foxes, polecats, and rats alongside Otterhounds—deliberately bred white so hunters could instantly tell dog from dark quarry in murky underground earths and riverbanks (believed to combine white working Jack Russell-type terriers with West Highland White, Dandie Dinmont, Wire Fox, Bull, and extinct English White Terriers). First shown in Wales in 1903, supported by its first society in 1908, recognised in Britain in 1910–1911 and in North America in 1911, and granted definitive international recognition in October 1954 (latest international text updated September/October 2026), the Sealy soared to interwar stardom among Hollywood legends (Elizabeth Taylor, Bette Davis, Humphrey Bogart, Cary Grant, and Alfred Hitchcock, whose two Sealys cameoed in *The Birds*) and British Royalty (Queen Elizabeth the Queen Mother and Princess Margaret)—winning four Westminster Best in Show crowns, Crufts Best in Show, and the 2023 National Dog Show—before declining into a rare British Vulnerable Native Breed today.",
-
+      "Retired British army officer Captain John Owen Tucker-Edwardes developed the Sealyham Terrier during the mid-nineteenth century at his Sealyham estate near the River Seal in Pembrokeshire, Wales. He bred a fearless, low-built working terrier to go underground after otters, badgers, foxes, polecats, and rats alongside Otterhounds, intentionally selecting for a bright white coat so hunters would never mistake their dog for dark quarry along muddy riverbanks. Early crosses are thought to have blended working white terriers with West Highland White, Dandie Dinmont, Wire Fox, Bull, and extinct English White Terrier lines. First presented publicly in Wales in 1903 and formally recognised in Britain and North America by 1910–1911, the breed became a fashionable celebrity favourite between the World Wars among Hollywood icons—including Elizabeth Taylor, Bette Davis, Humphrey Bogart, Cary Grant, and Alfred Hitchcock, whose two Sealys appeared briefly in The Birds—as well as British royalty. Its numbers fell sharply after mid-century, leaving it a rare British Vulnerable Native Breed today.",
     originalPurpose:
-      "Welsh estate earthdog bred to go to ground after otter, badger, fox, polecats, and farm vermin while working alongside Otterhounds.",
-
+      "Welsh estate earthdog bred to work alongside Otterhounds, going to ground after badgers, otters, foxes, polecats, and farm vermin.",
     currentRoles: [
-      "Outgoing, humorous, apartment-to-country family companion and big-voiced household watchdog",
-      "Enthusiastic, sturdy competitor in earthdog, agility, rally, obedience, tracking, and nosework",
-      "Cherished British Vulnerable Native Breed stewarded for genetic diversity and sight preservation"
-    ]
+      "Friendly, humorous household companion and big-voiced watchdog adaptable to apartments or houses",
+      "Sturdy participant in earthdog, agility, rally, obedience, tracking, and nosework",
+      "Rare heritage terrier stewarded in Britain as a Vulnerable Native Breed",
+    ],
   },
-
   physical: {
     sizeCategory: "Small",
-
     height: {
       unit: "cm",
       male: {
         min: null,
-        max: 31
+        max: 31,
       },
       female: {
         min: null,
-        max: 31
-      }
+        max: 31,
+      },
     },
-
     weight: {
       unit: "kg",
       male: {
         min: 8,
-        max: 9
+        max: 9,
       },
       female: {
         min: 8,
-        max: 9
-      }
+        max: 9,
+      },
     },
-
     lifespanYears: {
       min: 12,
-      max: 14
+      max: 14,
     },
-
-    coatType:
-      "Weather-resistant double coat combining a long, hard, wiry outer topcoat with a soft, dense insulating undercoat, adorned with lavish facial beard, whiskers, and an iconic overhanging forehead 'fall' (silky or curly coats are faulted).",
-
+    coatType: "Weather-resistant double coat with a long, hard, wiry outer topcoat over a soft, dense undercoat, plus a full beard, whiskers, and overhanging forehead fall",
     coatLength: "Long",
-
     coatColors: [
-      "All white, or white with lemon, brown/tan, blue, or badger-pied markings confined to the head and ears (intentionally bred white to stand out clearly from quarry)",
-      "Black patches or heavy ticking on the body are undesirable; any other colour or combination of colours is strictly unacceptable"
+      "All white",
+      "White with lemon markings on head and ears",
+      "White with brown or tan markings on head and ears",
+      "White with blue markings on head and ears",
+      "White with badger-pied markings on head and ears",
     ],
-
-    sheddingLevel:
-      "None to minimal; properly combed and hand-stripped (or routinely groomed), the harsh wiry double coat does not shed noticeably around the home",
-
-    droolingLevel:
-      "Low; clean, flat cheeks and tight punishing jaws keep everyday drooling minimal (though the long white beard readily collects dampness after drinking)",
-
+    sheddingLevel: "None to Minimal",
+    droolingLevel: "Low",
     distinctiveFeatures: [
-      "Oblong (not square), low-stationed Welsh earthdog packing remarkable bone and muscular substance into a small frame",
-      "Shoulder height not exceeding 31 cm and working weight roughly 8 to 9 kg (ideal weight approximately 9 kg in males and 8 to 8.2 kg in females; overall balance and substance take priority over strict figures)",
-      "Long, broad, slightly domed head with punishing square jaws, black nose, regular scissor bite armed with notably long interlocking canines, dark medium eyes, cheek-carried slightly rounded ears, and signature forehead 'fall' and beard",
-      "Broad deep chest well let down between short strong straight forelegs, level flexible back, notably powerful hindquarters protruding behind an erect tail set, and round catlike thickly padded feet",
-      "Virtually non-shedding long, hard, wiry weather-resistant double coat in all white or white with lemon, brown/tan, blue, or badger-pied head/ear markings",
-      "Brisk, vigorous, free-moving stride with strong rear drive and an unexpectedly deep, carrying watchdog bark"
-    ]
+      "Oblong, low-stationed Welsh terrier build with heavy bone and substantial muscle in a small frame",
+      "Shoulder height not exceeding 31 cm and ideal weight around 9 kg in males and 8 to 8.2 kg in females",
+      "Long, broad, slightly domed head with punishing square jaws and remarkably long interlocking canine teeth",
+      "Signature overhanging forehead fall, heavy white whiskers, and beard framing dark round eyes and cheek-carried rounded ears",
+      "Broad deep chest, short sturdy forelegs, powerful hindquarters protruding behind an erect tail, and round catlike padded feet",
+      "Virtually non-shedding long, hard, wiry weatherproof double coat in white or white with head and ear markings",
+    ],
   },
-
   temperament: {
     traits: [
-      "Outgoing, friendly, affectionate, confident, and famously comical ('delightful clowns')—staying cheerfully playful well into senior years while happily curling on the sofa beside its family",
-      "Alert, fearless, sturdy, and workmanlike with a surprisingly deep big-dog bark—serving as a vigilant, lively household watchdog without excessive edginess",
-      "More biddable and less hyperactive than many small terriers, yet still a proud, independent, stubborn earthdog that responds best to upbeat, game-like positive training",
-      "Typically warm and loving with respectful, supervised children, and able to coexist peacefully with household dogs and cats when warmly socialized from puppyhood",
-      "Strong innate hunting instincts to bark, dig, track, and chase fleeing small animals outdoors—requiring secure fencing and leashed walks"
+      "Friendly",
+      "Affectionate",
+      "Playful",
+      "Confident",
+      "Alert",
+      "Fearless",
+      "Independent",
+      "Vocal",
     ],
-
     scores: {
       affection: 5,
       withChildren: 4,
@@ -171,207 +147,154 @@ export const sealyham_terrier: Breed = {
       independence: 4,
       trainability: 4,
       barking: 4,
-      energy: 3
-    }
+      energy: 3,
+    },
   },
-
   care: {
     exercise: {
-      level:
-        "Moderate; an adaptable, sturdy small terrier satisfied by 40 to 60 minutes daily of brisk leashed walks, yard play, and scent/training games—happily transitioning between energetic forest strolls and relaxed indoor lounging",
-
+      level: "Moderate",
       minutesPerDay: {
         min: 40,
-        max: 60
+        max: 60,
       },
-
       activities: [
-        "Daily brisk leashed walks and woodland explorations (always leashed or securely fenced due to small-prey chase and digging instincts)",
-        "Brain-and-nose terrier sports: earthdog, nosework, tracking, agility, rally, and obedience",
-        "Interactive toy play and short game-like training drills indoors or in a securely fenced small-to-medium garden",
-        "Provide a designated digging outlet or mental puzzles to curb lawn excavation"
-      ]
-    },
-
-    grooming: {
-      level:
-        "High (frequent combing multiple times weekly—daily for full show coats—plus periodic hand-stripping or professional trimming)",
-
-      brushing:
-        "Comb thoroughly down to the skin multiple times a week (at least weekly for shorter pet trims; daily for full coats) to prevent mats in the dense undercoat, legs, belly, and white beard; traditionally hand-strip (pluck dead wiry hair at the root) and shape periodically to preserve crisp texture and healthy skin circulation, or schedule regular professional terrier grooming.",
-
-      bathing:
-        "Bathe occasionally as needed using a gentle canine shampoo (rinsing and drying the beard and coat thoroughly to keep white furnishings bright).",
-
-      notes: [
-        "Keep the distinctive forehead 'fall' neatly trimmed or managed so overhanging hair never obstructs vision or irritates the eyes, and watch closely for sudden redness, tearing, squinting, or cloudiness (`PLL` emergency signs).",
-        "Check and clean the cheek-carried medium ears routinely to prevent ear infections, trim strong nails regularly, and brush teeth several times weekly."
-      ]
-    },
-
-    training: {
-      difficulty:
-        "Moderate; clever, playful, and more biddable than many terriers, yet stubborn and independently minded—flourishing under patient, consistent, short game-like positive reinforcement",
-
-      tips: [
-        "Keep training sessions brief, upbeat, and playful using small measured treats and praise—harshness triggers stubborn terrier pushback.",
-        "Begin calm socialization and polite 'quiet' training early in puppyhood to manage lively watchdog barking and ensure friendly manners with fellow dogs and cats.",
-        "Always walk on leash in unfenced areas and channel tracking/digging energy into structured nosework or earthdog games.",
-        "Acclimate puppies gently from week one to thorough combing, beard wiping, nail trims, and grooming-table handling."
+        "Daily brisk leashed walks and woodland strolls",
+        "Earthdog, nosework, tracking, agility, rally, and obedience games",
+        "Interactive toy play and short mental-training sessions indoors or in a securely fenced yard",
+        "Designated digging outlets or scent puzzles to satisfy natural earthdog instincts",
       ],
-
-      socialization:
-        "Early, positive exposure to varied people, polite dogs, household cats, everyday sounds, and routine grooming builds a confident, amiable, well-mannered adult."
     },
-
+    grooming: {
+      level: "High",
+      brushing: "Comb thoroughly down to the skin several times a week (daily for full long coats, at least weekly for shorter pet trims) to prevent mats in the dense undercoat, legs, belly, and beard; hand-strip or schedule professional terrier grooming regularly to maintain a crisp wiry texture.",
+      bathing: "Bathe occasionally as needed with a mild dog shampoo, rinsing and drying the white beard and coat well to prevent staining or tangles.",
+      notes: [
+        "Keep the overhanging forehead fall neatly managed so hair does not irritate or block the eyes.",
+        "Check and clean the cheek-carried ears regularly to prevent wax buildup or infections.",
+        "Trim strong nails routinely and wipe the white beard after wet meals.",
+      ],
+    },
+    training: {
+      difficulty: "Moderate",
+      tips: [
+        "Keep training sessions brief, upbeat, and game-like with small treats and praise, as harshness provokes stubborn terrier resistance.",
+        "Teach a reliable quiet cue early to manage the breed's surprisingly deep watchdog bark.",
+        "Always use a leash in unfenced areas and dig-proof fencing in the yard, since hunting and digging instincts remain strong.",
+        "Introduce combing, beard wiping, and nail handling gently in puppyhood so grooming stays stress-free.",
+      ],
+      socialization:
+        "Early, positive socialization with varied people, polite dogs, household cats, everyday sounds, and grooming routines helps raise an amiable, well-mannered adult.",
+    },
     livingEnvironment: {
       apartmentSuitable: true,
       houseWithYardSuitable: true,
-
       climates: [
-        "Cool, damp, windy, and four-season temperate climates—its harsh wiry weatherproof double coat was built for rugged Welsh hills and riverbanks (provide shade, fresh water, and cool-hour walks in hot summer weather)",
-        "Adapts gracefully from city apartments to small houses and country estates provided daily walks, mental play, and polite barking habits are maintained",
-        "Needs secure, dig-proof garden fencing when enjoying outdoor yard play"
+        "Cool temperate",
+        "Damp and windy",
+        "Four-season temperate",
       ],
-
-      aloneTimeTolerance:
-        "Moderate; sturdy and calm indoors once exercised, though leaving an under-stimulated terrier isolated too long encourages nuisance barking or digging."
-    }
-  },
-
-  nutrition: {
-    dietType:
-      "High-quality complete and balanced small-breed commercial or veterinarian-formulated dog food matched to life stage (puppy until ~1 year, then adult and senior formulas).",
-
-    feedingFrequency: {
-      puppy:
-        "Three to four small evenly spaced measured meals daily on a balanced small-breed puppy formula to prevent low blood sugar (hypoglycemia).",
-      adult:
-        "Two to three measured meals daily scaled carefully to maintain lean athletic substance without excess weight.",
-      senior:
-        "Two smaller portion-controlled meals daily calibrated for slower senior metabolism and joint/metabolic health."
+      aloneTimeTolerance: "Moderate",
     },
-
-    guidelines:
-      "Keeping an adult Sealyham Terrier trim within its ideal 8 to 9 kg range (approximately 9 kg for males and 8 to 8.2 kg for females) protects its short-legged, oblong frame from joint and metabolic strain as it ages. Measure daily rations accurately, count training treats within daily calories, wipe the white beard clean after wet meals, and keep clean fresh water continuously available.",
-
-    considerations: [
-      "Consult a veterinarian before adding joint or omega-3 supplements—balanced life-stage diets meet routine needs.",
-      "Transition gradually between diet formulas over five to seven days."
-    ],
-
-    note: "Exact daily gram portions depend on lean target weight (8 to 9 kg), neuter status, and daily exercise level. Consult a veterinarian to establish exact calorie targets."
   },
-
+  nutrition: {
+    dietType: "Complete, balanced small-breed commercial or veterinarian-formulated dog food matched to life stage",
+    feedingFrequency: {
+      puppy: "3 to 4 small evenly spaced measured meals per day to support high puppy metabolism and prevent low blood sugar",
+      adult: "2 to 3 measured meals per day adjusted to maintain lean athletic substance",
+      senior: "2 portion-controlled meals per day calibrated for slower senior metabolism",
+    },
+    guidelines:
+      "Keep an adult Sealyham Terrier trim around its 8 to 9 kg target range to protect its short-legged, oblong frame from age-related joint and metabolic strain. Measure meals accurately, include training treats in the daily calorie budget, and provide fresh water at all times.",
+    considerations: [
+      "Transition gradually between diet formulas over 5 to 7 days.",
+      "Consult a veterinarian before adding joint or omega-3 supplements.",
+    ],
+    note: "Exact daily portions depend on lean target weight (8 to 9 kg), neuter status, and activity level; confirm calorie targets with a veterinarian.",
+  },
   health: {
     overview:
-      "Widely regarded as a sturdy, generally healthy small terrier averaging 12 to 14 years, the Sealyham Terrier nonetheless carries four clearly documented ocular, auditory, and conservation priorities that every breeder and owner should address: (1) Primary Lens Luxation (`PLL` — *ADAMTS17* Mutation) — a painful, inherited ocular emergency where weakening of the lens-supporting zonular fibres causes the eye lens to dislocate, triggering acute pressure spikes, secondary glaucoma, and rapid blindness unless treated promptly; caused by an autosomal-recessive splice mutation in *ADAMTS17* documented across terrier breeds (2010/2014 peer-reviewed canine eye genetics research), `PLL` DNA testing is now a core Good Practice British and core North American pre-breeding requirement that allows breeders to eliminate affected puppies completely; (2) Specialist Ophthalmic Screening & Retinal Dysplasia (`RD`) — periodic specialist veterinary ophthalmologist eye examinations (core North American requirement and British Best Practice) monitor for lens instability and classical inherited retinal dysplasia (first described in Sealyham Terriers in 1968 and reviewed in 2014); (3) Congenital Sensorineural Deafness — as a predominantly white breed, puppies can occasionally be born unilaterally or bilaterally deaf due to inner-ear defects (reliably diagnosable after 4 weeks of age, e.g., via `BAER` evaluation); and (4) Genetic Diversity Stewardship (Vulnerable Native Breed) — a 2015 UK population-genetics study across all 215 registered breeds recorded an average of just 87.1 annual UK registrations for the Sealyham Terrier (with an effective population size `Ne = 111`), making prioritising genetic diversity and avoiding popular-sire overuse core British Good Practice alongside Category 1 conformation status.",
-
+      "The Sealyham Terrier is generally a hardy, sturdy small breed averaging 12 to 14 years, with four main documented ocular, auditory, and population-health priorities. Peer-reviewed canine genetics research has established Primary Lens Luxation (PLL)—caused by an autosomal recessive splice mutation in the ADAMTS17 gene—as a serious inherited condition in the breed; dislocation of the eye lens can trigger acute secondary glaucoma and blindness, making pre-breeding PLL DNA testing essential to prevent affected puppies. Specialist veterinary eye examinations also screen for lens instability and inherited retinal dysplasia, which has long been documented in the breed. Because the coat is predominantly white, occasional congenital sensorineural deafness can occur and is detectable in puppies after 4 weeks of age. Finally, a 2015 UK population-genetics study recorded an average of just 87.1 annual UK puppy listings and an effective population size of 111 for the Sealyham Terrier, making careful genetic-diversity stewardship critical for the breed's future.",
     commonConditions: [
-      "Primary Lens Luxation (`PLL` — *ADAMTS17* autosomal-recessive mutation) — painful lens dislocation risking acute secondary glaucoma and blindness; completely preventable via pre-breeding DNA screening",
-      "Retinal dysplasia (`RD`) and other inherited ocular abnormalities — screened via specialist veterinary ophthalmologist examinations",
-      "Congenital sensorineural deafness — occasional inner-ear hearing loss associated with predominantly white pigmentation (diagnosable in puppies >4 weeks old)",
-      "Weight-aggravated joint/metabolic strain in seniors, ear infections, dental tartar, and skin/coat matting if dense double fur is neglected"
+      "Primary Lens Luxation (PLL — established autosomal recessive ADAMTS17 mutation causing painful lens dislocation and secondary glaucoma; preventable through pre-breeding DNA screening)",
+      "Inherited retinal dysplasia (documented ocular condition in the breed, screened via specialist eye examination)",
+      "Congenital sensorineural deafness (possible risk associated with predominantly white pigmentation, diagnosable after 4 weeks of age)",
+      "Outer ear infections, dental tartar, coat matting if under-groomed, and weight-related joint or metabolic strain in older dogs",
     ],
-
     preventiveCare: [
-      "Verify documented public pre-breeding health clearances for both parents: `PLL` (*ADAMTS17*) DNA test, specialist veterinary ophthalmologist eye examination, thoughtful genetic-diversity / low-inbreeding planning (vital for this Vulnerable Native Breed), and puppy hearing awareness.",
-      "Learn `PLL` emergency warning signs immediately—sudden tearing, squinting, face-rubbing, redness, asymmetrical pupils, or a bluish hazy eye surface require urgent veterinary ophthalmic care.",
-      "Comb the non-shedding double coat multiple times weekly, hand-strip or trim periodically, keep forehead 'fall' hair clear of the eyes, inspect cheek-carried ears regularly, and brush teeth several times weekly.",
-      "Maintain core vaccinations, parasite prevention, lean adult weight (8 to 9 kg), and annual veterinary wellness exams."
+      "Confirm documented pre-breeding clearances for both parents: ADAMTS17 PLL DNA test, specialist veterinary ophthalmologist eye examination, and careful low-inbreeding mating selection.",
+      "Learn urgent PLL warning signs—sudden squinting, redness, tearing, face rubbing, unequal pupils, or a bluish hazy eye—and seek immediate veterinary care if they appear.",
+      "Comb the dense double coat multiple times weekly, keep forehead hair clear of the eyes, inspect ears routinely, and brush teeth several times a week.",
+      "Maintain a lean 8 to 9 kg adult weight, core vaccinations, parasite prevention, and annual veterinary wellness visits.",
     ],
-
     recommendedScreenings: [
-      "Primary Lens Luxation (`PLL` — *ADAMTS17*) DNA test prior to breeding (core British Good Practice and North American pre-breeding requirement)",
-      "Specialist veterinary ophthalmologist eye examination prior to breeding (core North American requirement and British Best Practice screening for lens stability and retinal dysplasia)",
-      "Genetic-diversity / inbreeding coefficient evaluation prior to mating (core British Good Practice priority given small global population and Vulnerable Native Breed status)",
-      "Puppy hearing assessment (>4 weeks old / `BAER` awareness where indicated in predominantly white lines)"
+      "Primary Lens Luxation (PLL / ADAMTS17) DNA test prior to breeding",
+      "Specialist veterinary ophthalmologist eye examination prior to breeding for lens stability and retinal dysplasia",
+      "Pedigree and inbreeding-coefficient review to preserve genetic diversity in this rare breed",
+      "Puppy hearing assessment (after 4 weeks of age, such as BAER testing) where indicated",
     ],
-
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste, offer vet-approved dental chews, and schedule regular veterinary dental checks to keep the strong scissor bite and long canines healthy.",
-
+      "Brush teeth several times per week with veterinary toothpaste and schedule regular veterinary dental checks to protect the strong scissor bite and long canines.",
     earCare:
-      "Inspect the medium, cheek-carried ears regularly for redness, swelling, wax, odour, or pain, cleaning gently on a veterinarian-recommended schedule to prevent ear infections.",
-
+      "Inspect the cheek-carried ears regularly for redness, swelling, wax, odour, or discomfort, cleaning gently on a veterinarian-recommended schedule.",
     skinCare:
-      "Comb thoroughly down to the skin multiple times weekly, hand-strip or professionally shape the wiry coat periodically to promote healthy skin circulation, bathe occasionally when dirty, and keep forehead 'fall' hair trimmed clear of the eyes."
+      "Comb thoroughly down to the skin multiple times a week, hand-strip or professionally trim the wiry coat regularly to support healthy skin circulation, bathe only as needed, and keep forehead hair clear of the eyes.",
   },
-
   suitability: {
     firstTimeOwners: true,
     familiesWithChildren: true,
     seniorOwners: true,
     activeOwners: false,
     apartmentLiving: true,
-
     idealFor: [
-      "Apartment dwellers, small-house families (with respectful supervised children), and active seniors wanting a sturdy, funny, virtually non-shedding 8-to-9-kg companion with moderate daily exercise needs",
-      "Committed first-time or experienced owners prepared for dedicated multi-weekly combing and periodic hand-stripping or professional grooming",
-      "Heritage-breed fans charmed by a rare, friendly, big-voiced Welsh terrier with Hollywood-era charisma"
+      "Apartment dwellers, small-house families with respectful supervised children, and active seniors seeking a sturdy, humorous, virtually non-shedding companion",
+      "Committed first-time or experienced owners ready for regular multi-weekly combing and periodic hand-stripping or professional grooming",
+      "Lovers of rare heritage terriers looking for moderate daily exercise and warm indoor companionship",
     ],
-
     notIdealFor: [
-      "Owners unwilling to invest time or budget into regular terrier coat combing and stripping/trimming",
-      "Noise-sensitive households intolerant of lively terrier watchdog barking or avid garden digging",
-      "Distance runners seeking a marathon jogging partner or homes with unsupervised small furry prey pets"
-    ]
+      "Owners unwilling to commit time or budget to frequent terrier coat combing and stripping or trimming",
+      "Households intolerant of a deep watchdog bark or enthusiastic garden digging",
+      "Distance runners seeking a high-mileage jogging partner or homes with unsupervised small furry pets",
+    ],
   },
-
   funFacts: [
-    "Retired British army officer Captain John Owen Tucker-Edwardes bred the Sealyham Terrier in mid-19th-century Wales specifically with a gleaming white coat so hunters could tell their terriers apart from dark badgers and otters along Pembrokeshire's rocky riverbanks.",
-    "During its glittering interwar heyday between World War I and World War II, the Sealyham Terrier was the ultimate status dog of Hollywood and British Royalty—cherished by Elizabeth Taylor, Bette Davis, Humphrey Bogart, Cary Grant, Queen Elizabeth the Queen Mother, Princess Margaret, and director Alfred Hitchcock (whose two Sealys even made a famous opening cameo walking out of a pet shop in *The Birds*).",
-    "Despite being one of the rarest breeds in the world today (a British Vulnerable Native Breed averaging just 87 annual UK registrations in a 2015 study), the Sealyham is a giant in the show ring—boasting four Westminster Best in Show titles, Crufts Best in Show, and Best in Show at the 2023 National Dog Show.",
-    "Don't let its cheeky 'clown' reputation and overhanging forehead 'fall' fool you: built to work alongside Otterhounds, the Sealyham packs punishing square jaws, remarkably long interlocking canine teeth for its 8-to-9-kg size, and a booming big-dog watchdog bark.",
-    "Thanks to the discovery of the autosomal-recessive *ADAMTS17* splice mutation behind Primary Lens Luxation (`PLL`), a simple DNA swab now lets responsible breeders completely prevent this painful blinding disorder while protecting the rare breed's genetic diversity."
+    "Captain John Owen Tucker-Edwardes intentionally bred the Sealyham Terrier with a gleaming white coat in mid-nineteenth-century Wales so hunters could tell their dogs apart from dark badgers and otters along Pembrokeshire riverbanks.",
+    "Between the World Wars, the Sealyham Terrier became a glamorous favourite of Hollywood stars and British royalty, owned by Elizabeth Taylor, Bette Davis, Humphrey Bogart, Cary Grant, Queen Elizabeth the Queen Mother, Princess Margaret, and director Alfred Hitchcock—whose two Sealys made an opening cameo walking out of a pet shop in The Birds.",
+    "Despite its tiny modern population (averaging just 87.1 annual UK puppy listings in a 2015 population-genetics study), the Sealyham Terrier has earned major top-award victories across Britain and North America.",
+    "Beneath its comical forehead fall and friendly indoor charm, this 8-to-9-kg earthdog carries remarkably long interlocking canine teeth, punishing square jaws, and a booming big-dog bark.",
+    "Identifying the recessive ADAMTS17 splice mutation behind Primary Lens Luxation gave breeders a simple DNA test that prevents affected puppies while helping safeguard the rare breed's genetic diversity.",
   ],
-
   faq: [
     {
-      question: "What is a Sealyham Terrier ('Sealy')?",
+      question: "How big is a Sealyham Terrier?",
       answer:
-        "The Sealyham Terrier ('Sealy') is a rare, sturdy, low-legged Welsh earthdog developed in the mid-1800s at Sealyham Manor in Pembrokeshire—instantly recognizable for its oblong powerful build, gleaming white wiry coat, overhanging forehead 'fall' and beard, and friendly, clownish personality."
+        "Adult Sealyham Terriers should not exceed 31 cm at the shoulder and typically weigh 8 to 9 kg, with an ideal weight of about 9 kg for males and 8 to 8.2 kg for females.",
     },
     {
-      question: "How tall and heavy is a Sealyham Terrier?",
+      question: "How long do Sealyham Terriers live?",
       answer:
-        "Mature Sealyham Terriers should not exceed 31 cm at the shoulder and typically weigh 8 to 9 kg (ideal weight is approximately 9 kg for males and 8 to 8.2 kg for females)."
+        "This sturdy small terrier typically lives 12 to 14 years with lean weight management, routine eye monitoring, and health-screened parentage.",
     },
     {
-      question: "How long does a Sealyham Terrier live?",
+      question: "Do Sealyham Terriers shed, and how much grooming do they need?",
       answer:
-        "Generally a sturdy, hardy small terrier, the Sealyham Terrier has an average life expectancy of 12 to 14 years with lean weight control, eye monitoring, and health-screened parentage."
+        "When properly maintained, they shed very little to none at all. However, their dense wiry double coat and beard require thorough combing several times a week to prevent mats, plus periodic hand-stripping or professional trimming and keeping the forehead fall clear of the eyes.",
     },
     {
-      question:
-        "Do Sealyham Terriers shed, and how much grooming do they need?",
+      question: "Can a Sealyham Terrier live in an apartment?",
       answer:
-        "Properly maintained, Sealys barely shed at all—but their dense, wiry double coat and lavish beard require committed upkeep: thorough combing multiple times a week to prevent mats, periodic hand-stripping or professional terrier shaping, and trimming the forehead 'fall' clear of the eyes."
+        "Yes. Sealys adapt well from city apartments to country houses on 40 to 60 minutes of daily brisk leashed walks, yard play, and scent games, provided owners teach polite quiet manners early for their surprisingly deep watchdog bark.",
     },
     {
-      question:
-        "Can a Sealyham Terrier live in an apartment and how much exercise does it need?",
+      question: "Are Sealyham Terriers good with children, other pets, and first-time owners?",
       answer:
-        "Yes! Adaptable from city flats to country estates, Sealys thrive on 40 to 60 minutes daily of brisk leashed walks, yard play, and scent games—just plan on teaching polite 'quiet' manners early because they have a surprisingly loud watchdog bark."
-    },
-    {
-      question:
-        "Are Sealyham Terriers good with children, other pets, and first-time owners?",
-      answer:
-        "Yes—friendlier, funnier, and more biddable than many small terriers, Sealys make wonderful companions for supervised children, active seniors, and committed first-time owners, and usually get along with household dogs and cats when socialized early (though outdoor prey drive requires leashes and secure fencing)."
-    },
-    {
-      question: "Why are Sealyham Terriers so rare?",
-      answer:
-        "Although hugely fashionable in the 1930s and 1940s, populations declined steeply after mid-century—likely due in part to their dedicated coat-trimming upkeep—making the Sealyham a British Vulnerable Native Breed (averaging under 90 annual UK registrations in 1980–2014 data)."
+        "Yes. Friendlier, funnier, and more biddable than many small terriers, they do well with supervised children, active seniors, and dedicated first-time owners, and can live peacefully with household dogs and cats when socialized early—though outdoor prey drive requires leashes and secure fencing.",
     },
     {
       question: "What are the main health concerns for a Sealyham Terrier?",
       answer:
-        "Core documented priorities include Primary Lens Luxation (`PLL` — *ADAMTS17* DNA-testable), specialist eye screening for retinal dysplasia, occasional congenital deafness in white lines, routine ear care, and preserving genetic diversity."
-    }
+        "The main documented concerns are Primary Lens Luxation (PLL, caused by an ADAMTS17 mutation and preventable via pre-breeding DNA testing), inherited retinal dysplasia screened by specialist eye exams, occasional congenital deafness in white lines, routine ear care, and preserving genetic diversity.",
+    },
   ],
-
   references: [
     "fci-sealyham-terrier-official-standard",
     "fci-sealyham-terrier-nomenclature",
@@ -386,732 +309,664 @@ export const sealyham_terrier: Breed = {
     "danish-swedish-farmdog-pll-adamts17-study-2011",
     "pmc-mellersh-2014-canine-eye-genetics",
     "pmc-lewis-2015-uk-kc-genetic-diversity",
+    "natureserve-canis-lupus-familiaris",
+    "the-dog-api",
     "wikimedia-sealyham-terrier-230809-palonen",
     "wikimedia-adult-sealyham-terrier-chuck",
-    "wikimedia-sealyham-terrier-forest-palonen"
+    "wikimedia-sealyham-terrier-forest-palonen",
   ],
-
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
-      note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Taxonomy: Canis lupus familiaris",
+        },
+      ],
+      verifiedOn: "2026-12-16",
+      note: null,
     },
-
     alternateNames: {
       reliability: "reliable_source",
       sources: [
         {
           id: "akc-sealyham-terrier-breed-profile",
           role: "verified",
-          locator: "Common affectionate nickname: 'Sealy'."
+          locator: "Nickname: Sealy",
         },
         {
           id: "skk-sealyhamterrier-profile",
           role: "verified",
-          locator: "Nordic/German spelling: 'Sealyhamterrier'."
-        }
+          locator: "Nordic spelling: Sealyhamterrier",
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.alt_names (Sealy)",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note:
-        "Verified across AKC and SKK alongside the Welsh name 'Daeargi Sealyham'."
+      note: "Verified Sealy and Sealyhamterrier across AKC, SKK, and The Dog API alongside the Welsh name Daeargi Sealyham.",
     },
-
     group: {
       reliability: "official_standard",
       sources: [
         {
           id: "fci-sealyham-terrier-official-standard",
           role: "verified",
-          locator:
-            "FCI-CLASSIFICATION: Group 3 Terriers; Section 2 Small sized Terriers; Without working trial."
+          locator: "FCI-CLASSIFICATION: Group 3 Terriers, Section 2 Small sized Terriers",
         },
         {
           id: "rkc-sealyham-terrier-breed-profile",
           role: "verified",
-          locator: "Royal Kennel Club Terrier Group."
+          locator: "Terrier Group",
         },
         {
-          id: "akc-sealyham-terrier-breed-profile",
-          role: "verified",
-          locator: "AKC Terrier Group."
-        }
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.breed_group (Terrier)",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+      note: null,
     },
-
     origin: {
       reliability: "official_standard",
       sources: [
         {
           id: "fci-sealyham-terrier-official-standard",
           role: "verified",
-          locator: "ORIGIN: Great Britain."
+          locator: "ORIGIN: Great Britain",
         },
         {
           id: "fci-sealyham-terrier-nomenclature",
           role: "verified",
-          locator: "Country of origin of the breed: GREAT BRITAIN."
+          locator: "Country of origin: Great Britain",
         },
         {
           id: "rkc-sealyham-terrier-breed-profile",
           role: "verified",
-          locator:
-            "Originated at Sealyham Manor in Pembrokeshire, Wales on the River Seal under Captain John Owen Edwardes."
-        }
+          locator: "Sealyham Manor, Pembrokeshire, Wales",
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.origin (Wales, United Kingdom)",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note:
-        "Country (United Kingdom / Great Britain) and Pembrokeshire, Wales (Sealyham Manor) heritage verified directly from FCI Standard No. 74, Nomenclature No. 74, and RKC."
+      note: null,
     },
-
     overview: {
       reliability: "official_standard",
       sources: [
         {
           id: "fci-sealyham-terrier-official-standard",
           role: "verified",
-          locator:
-            "Oblong (not square) great-substance build, height <=31 cm, ideal weight ~9 kg males / ~8.2 kg females, punishing square jaws with long canines, long hard wiry double coat, all white or white with lemon/brown/blue/badger-pied head/ear markings."
-        },
-        {
-          id: "fci-sealyham-terrier-nomenclature",
-          role: "verified",
-          locator:
-            "Definitive FCI acceptance date: 1954-10-19; valid official standard 2026-09-08."
+          locator: "General appearance, temperament, coat, colour, and size",
         },
         {
           id: "rkc-sealyham-terrier-breed-profile",
           role: "verified",
-          locator:
-            "Captain John Owen Edwardes at Sealyham Manor, Pembrokeshire, Wales; 1908 first club, 1911 KC recognition, Vulnerable Native Breed, Good Practice PLL DNA & genetic diversity."
+          locator: "Welsh origin, Vulnerable Native Breed status, PLL DNA and Eye Scheme",
         },
         {
           id: "akc-sealyham-terrier-fun-facts-2026",
           role: "verified",
-          locator:
-            "1911 AKC recognition, Hollywood stars & British Royalty, Alfred Hitchcock's The Birds cameo, 4 Westminster BIS, Crufts BIS, 2023 National Dog Show BIS."
+          locator: "Captain John Tucker-Edwardes, 1911 recognition, Hollywood and royal owners, Hitchcock cameo",
         },
         {
           id: "petmd-sealyham-terrier-2024",
           role: "verified",
-          locator: "1903 first Welsh show, 'delightful clowns', 12–14 yr lifespan."
-        }
+          locator: "12-14 year lifespan and playful clownish temperament",
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description and breed.history",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note:
-        "Synthesized in original prose from FCI Standard No. 74 (2026) & Nomenclature, RKC, AKC Standard, Profile & Fun Facts (2026), SKK, PetMD (2024), Farias et al. (2010), Mellersh (2014), and Lewis et al. (2015)."
+      note: null,
     },
-
     physical: {
       reliability: "official_standard",
       sources: [
         {
           id: "fci-sealyham-terrier-official-standard",
           role: "verified",
-          locator:
-            "Oblong (not square) great-substance build, slightly domed wide skull, punishing square long jaws, black nose, regular scissor bite with long closely fitting canines, dark round medium eyes, cheek-carried slightly rounded ears, broad deep chest well let down between short strong forelegs, notably powerful hindquarters protruding beyond erect tail set, round catlike thickly padded feet, long hard wiry topcoat with weather-resistant undercoat, all white or white with lemon/brown/blue/badger-pied head/ear markings (other colours unacceptable), height <=31 cm, ideal weight ~9 kg males / ~8.2 kg females."
+          locator: "Oblong build, head, jaws, eyes, ears, body, hindquarters, feet, coat, colour, size, and weight",
         },
         {
           id: "rkc-sealyham-terrier-breed-standard",
           role: "verified",
-          locator:
-            "Corroborates identical oblong anatomy, <=31 cm height, and approx. 9 kg dogs / 8 kg bitches."
+          locator: "Corroborates anatomy, <=31 cm height, and ~9 kg / ~8 kg ideal weight",
         },
         {
           id: "akc-sealyham-terrier-official-standard",
           role: "verified",
-          locator:
-            "Corroborates soft dense undercoat with hard wiry topcoat (silky/curly bad fault) and lavish forehead 'fall' / facial furnishings."
-        }
+          locator: "Weather-resisting double coat and flat cheeks",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note:
-        "All anatomical proportions, colour rules, and country-of-origin metric height/weight follow FCI Standard No. 74 (2026), RKC Standard (2025), SKK, and AKC Standard (1974)."
+      note: null,
     },
-
-  "physical.height": {
+    "physical.height": {
       reliability: "official_standard",
       sources: [
         {
           id: "fci-sealyham-terrier-official-standard",
           role: "verified",
-          locator: "SIZE AND WEIGHT: Height should not exceed 31 cm at shoulder."
+          locator: "SIZE AND WEIGHT: Height should not exceed 31 cm at shoulder",
         },
         {
           id: "rkc-sealyham-terrier-breed-standard",
           role: "verified",
-          locator:
-            "Size: Height should not exceed 31 cms (12 ins) at shoulder — centimetres stated first."
-        }
+          locator: "Size: Height should not exceed 31 cms (12 ins) — centimetres stated first",
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.height.metric (27-28 cm)",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note:
-        "Preserved verbatim in published whole-number unit of centimetres (maximum 31 cm at shoulder for males and females) from country-of-origin FCI Standard No. 74 and RKC Standard without conversion. Neither standard publishes a minimum shoulder height, so male.min and female.min remain null."
+      note: "Kept in exact published centimetres (max 31 cm, no published minimum) from FCI and RKC standards; The Dog API gives a narrow 27-28 cm range.",
     },
-
     "physical.weight": {
       reliability: "official_standard",
       sources: [
         {
           id: "fci-sealyham-terrier-official-standard",
           role: "verified",
-          locator:
-            "SIZE AND WEIGHT: Ideal Weight: Males approximately 9 kg; Females approximately 8.2 kg."
+          locator: "Ideal Weight: Males approximately 9 kg; Females approximately 8.2 kg",
         },
         {
           id: "rkc-sealyham-terrier-breed-standard",
           role: "verified",
-          locator:
-            "Size: Ideal weight: dogs approximately 9 kgs (20 lbs); bitches approximately 8 kgs (18 lbs) — kilograms stated first."
+          locator: "Ideal weight: dogs approximately 9 kgs (20 lbs); bitches approximately 8 kgs (18 lbs) — kilograms stated first",
         },
         {
           id: "skk-sealyhamterrier-profile",
           role: "verified",
-          locator: "Vikten är ca 8–9 kg."
-        }
+          locator: "Vikten är ca 8-9 kg",
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.weight.metric (10-11 kg male, 9.5-10 kg female)",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note:
-        "Preserved verbatim in published whole-number unit of kilograms (8 to 9 kg range from SKK enclosing RKC's ~8 kg bitches / ~9 kg dogs and FCI's ~8.2 kg / ~9 kg ideal weights) without conversion."
+      note: "Kept in exact published kilograms (8-9 kg) from country-of-origin FCI/RKC/SKK; The Dog API gives heavier weights converted from AKC's 23-24 lb range.",
     },
-
     "physical.lifespanYears": {
       reliability: "reliable_source",
       sources: [
         {
           id: "akc-sealyham-terrier-breed-profile",
           role: "verified",
-          locator:
-            "Average sizes and life expectancy: Life Expectancy: 12-14 years."
+          locator: "Life Expectancy: 12-14 years",
         },
         {
           id: "petmd-sealyham-terrier-2024",
           role: "verified",
-          locator: "Health Issues: Lifespan of 12–14 years."
+          locator: "Lifespan: 12-14 years",
         },
         {
-          id: "rkc-sealyham-terrier-breed-profile",
-          role: "cited",
-          locator: "Breed characteristics: Lifespan: Over 10 years."
-        }
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span (12-14 years)",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note:
-        "Verified across AKC Breed Profile and veterinarian-reviewed PetMD (12–14 years)."
+      note: null,
     },
-
+    "physical.coatColors": {
+      reliability: "official_standard",
+      sources: [
+        {
+          id: "fci-sealyham-terrier-official-standard",
+          role: "verified",
+          locator: "Colour: All white or white with lemon, brown, blue or badger pied markings on head and ears; any other colour unacceptable",
+        },
+        {
+          id: "rkc-sealyham-terrier-breed-standard",
+          role: "verified",
+          locator: "All white or white with lemon, brown, blue or badger pied head/ear markings",
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "GET /breeds/{id}/colours",
+        },
+      ],
+      verifiedOn: "2026-12-16",
+      note: "The Dog API lists 17 species-wide colours including prohibited solid dark, brindle, merle, and tricolour coats; restricted strictly to official white and head/ear markings.",
+    },
     "physical.sheddingLevel": {
       reliability: "reliable_source",
       sources: [
         {
           id: "rkc-sealyham-terrier-breed-profile",
           role: "verified",
-          locator: "Breed characteristics: Sheds: No; Grooming: Every day."
+          locator: "Sheds: No; Grooming: Every day",
         },
         {
           id: "petmd-sealyham-terrier-2024",
           role: "verified",
-          locator:
-            "Coat Care: Does not typically shed much, though requires brushing multiple times a week and hand-stripping."
-        }
+          locator: "Does not typically shed much when brushed and stripped regularly",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note: null
+      note: null,
     },
-
     "physical.droolingLevel": {
-      reliability: "official_standard",
+      reliability: "estimate",
       sources: [
         {
           id: "fci-sealyham-terrier-official-standard",
-          role: "verified",
-          locator:
-            "Clean cheeks without prominent cheek bones and punishing tight square jaws."
+          role: "cited",
+          locator: "Clean cheeks and tight square jaws",
         },
-        {
-          id: "akc-sealyham-terrier-official-standard",
-          role: "verified",
-          locator: "Cheeks smoothly formed and flat, without heavy jowls."
-        }
       ],
-      verifiedOn: "2026-12-16",
-      note: "Flat clean jowl-free cheeks keep everyday drooling minimal."
+      verifiedOn: null,
+      note: "Estimated low based on clean cheeks and tight jaws.",
     },
-
     "temperament.traits": {
       reliability: "official_standard",
       sources: [
         {
           id: "fci-sealyham-terrier-official-standard",
           role: "verified",
-          locator:
-            "BEHAVIOUR/TEMPERAMENT: Sturdy, game, workmanlike, alert, fearless, friendly disposition; aggressive or overly shy disqualified."
+          locator: "Sturdy, game, workmanlike, alert, fearless, friendly disposition",
         },
         {
           id: "petmd-sealyham-terrier-2024",
           role: "verified",
-          locator:
-            "'Delightful clowns', affectionate, confident, more biddable than many terriers yet vocal/digging/chasing prey, good with children and socialized cats/dogs."
+          locator: "Affectionate, confident, playful, vocal, independent",
         },
         {
           id: "skk-sealyhamterrier-profile",
           role: "verified",
-          locator:
-            "Friendly, happy, robust, playful well into old age, confident, stable, yet stubborn and charming."
-        }
+          locator: "Friendly, happy, confident, playful into old age",
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.temperament",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note: null
+      note: null,
     },
-
     "temperament.scores": {
       reliability: "estimate",
       sources: [
         {
           id: "petmd-sealyham-terrier-2024",
           role: "cited",
-          locator:
-            "Affectionate clownish family dog, vocal watchdog barking, stubborn yet more biddable than many terriers, moderate indoor energy"
+          locator: "Affectionate family dog, barking, moderate energy, independent yet trainable",
         },
         {
           id: "akc-sealyham-terrier-breed-profile",
           role: "cited",
-          locator: "Alert, outgoing, sense of humor, big-dog bark, adaptable"
-        }
+          locator: "Alert, outgoing, sense of humor, barking level 4, trainability 4",
+        },
       ],
       verifiedOn: null,
-      note:
-        "Editorial 1–5 estimates reflecting warm family affection, outgoing clownish charm, moderate energy, strong watchdog barking, and proud terrier independence."
+      note: null,
     },
-
     care: {
       reliability: "general_guidance",
       sources: [
         {
           id: "petmd-sealyham-terrier-2024",
           role: "cited",
-          locator:
-            "Multi-weekly brushing + hand-stripping/shaping, forehead fall eye trimming, ear care, leashed walks, positive game-like training"
+          locator: "Grooming, training, exercise, and living environment",
         },
         {
           id: "skk-sealyhamterrier-profile",
           role: "cited",
-          locator:
-            "Thorough weekly combing plus regular trimming, enjoys tracking/obedience/agility/forest walks/sofa cuddling"
-        }
+          locator: "Weekly combing, regular trimming, and daily activities",
+        },
       ],
       verifiedOn: null,
-      note:
-        "General small wiry-coated terrier care balancing committed non-shedding coat upkeep with moderate daily exercise and playful positive training."
+      note: null,
     },
-
     "care.exercise.level": {
       reliability: "reliable_source",
       sources: [
         {
           id: "rkc-sealyham-terrier-breed-profile",
           role: "verified",
-          locator: "Breed characteristics: Exercise: Up to 1 hour per day."
+          locator: "Exercise: Up to 1 hour per day",
         },
         {
           id: "petmd-sealyham-terrier-2024",
           role: "verified",
-          locator:
-            "Needs daily mental stimulation, leashed walks, and play (agility, obedience, nosework, toys)."
-        }
+          locator: "Daily walks, play, and mental enrichment",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note: null
+      note: null,
     },
-
     "care.exercise.minutesPerDay": {
       reliability: "estimate",
       sources: [
         {
           id: "rkc-sealyham-terrier-breed-profile",
           role: "cited",
-          locator: "Up to 1 hour per day"
+          locator: "Up to 1 hour per day",
         },
-        {
-          id: "petmd-sealyham-terrier-2024",
-          role: "cited",
-          locator: "Daily short walks, play, and mental enrichment"
-        }
       ],
       verifiedOn: null,
-      note:
-        "Editorial daily activity range (40 to 60 minutes) aligning with RKC's up-to-1-hour guidance."
+      note: null,
     },
-
     "care.livingEnvironment.apartmentSuitable": {
       reliability: "reliable_source",
       sources: [
         {
           id: "petmd-sealyham-terrier-2024",
           role: "verified",
-          locator:
-            "FAQs: Thrives anywhere from city apartments to country estates with proper care."
+          locator: "Adapts from city apartments to country homes",
         },
         {
-          id: "akc-sealyham-terrier-breed-profile",
+          id: "rkc-sealyham-terrier-breed-profile",
           role: "verified",
-          locator: "Amenable to city dwelling or country life."
-        }
+          locator: "Small house; town or country",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note: null
+      note: null,
     },
-
     "care.livingEnvironment.houseWithYardSuitable": {
       reliability: "reliable_source",
       sources: [
         {
           id: "rkc-sealyham-terrier-breed-profile",
           role: "verified",
-          locator: "Small house with small/medium garden; town or country either."
+          locator: "Small/medium garden",
         },
         {
           id: "petmd-sealyham-terrier-2024",
           role: "verified",
-          locator:
-            "Enjoys fenced outdoor space (noting terrier digging and prey-chase instincts)."
-        }
+          locator: "Fenced outdoor space with attention to digging and prey drive",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note: null
+      note: null,
     },
-
     "care.livingEnvironment.climates": {
       reliability: "official_standard",
       sources: [
         {
           id: "fci-sealyham-terrier-official-standard",
           role: "verified",
-          locator:
-            "British/Welsh origin; long hard wiry topcoat with weather-resistant undercoat."
+          locator: "Hard wiry topcoat with weather-resistant undercoat",
         },
         {
           id: "akc-sealyham-terrier-fun-facts-2026",
           role: "verified",
-          locator: "Weatherproof coat built to withstand tough outdoor conditions."
-        }
+          locator: "Weatherproof coat built for rugged outdoor weather",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note: null
+      note: null,
     },
-
     "care.livingEnvironment.aloneTimeTolerance": {
       reliability: "estimate",
       sources: [
         {
           id: "petmd-sealyham-terrier-2024",
           role: "cited",
-          locator:
-            "Loyal companion that can bark or dig if bored and under-stimulated"
+          locator: "May bark or dig if bored",
         },
-        {
-          id: "skk-sealyhamterrier-profile",
-          role: "cited",
-          locator: "Confident stable indoor companion when regularly engaged"
-        }
       ],
       verifiedOn: null,
-      note:
-        "Editorial estimate reflecting confident indoor calm paired with terrier barking/digging risk if under-exercised."
+      note: null,
     },
-
     nutrition: {
       reliability: "reliable_source",
       sources: [
         {
           id: "petmd-sealyham-terrier-2024",
           role: "verified",
-          locator:
-            "What To Feed: Nutritionally complete balanced life-stage small-breed food (puppy until ~1 yr), healthy weight maintenance against aging joint/metabolic issues, vet-guided supplements only."
-        }
+          locator: "Balanced small-breed life-stage food, healthy weight control, vet-guided supplements",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note: "Directly grounded in veterinarian-reviewed PetMD nutrition guidance."
+      note: null,
     },
-
     "nutrition.feedingFrequency": {
       reliability: "reliable_source",
       sources: [
         {
           id: "petmd-sealyham-terrier-2024",
           role: "verified",
-          locator:
-            "How To Feed: Puppies 3–4 meals/day to prevent hypoglycemia; adults typically 2–3 meals/day."
-        }
+          locator: "Puppies 3-4 meals/day; adults 2-3 meals/day",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note: "Directly grounded in veterinarian-reviewed PetMD feeding schedule."
+      note: null,
     },
-
     "health.overview": {
       reliability: "reliable_source",
       sources: [
         {
           id: "rkc-sealyham-terrier-breed-profile",
           role: "verified",
-          locator:
-            "Vulnerable Native Breed; Good Practice: Prioritising genetic diversity, Primary Lens Luxation (PLL) DNA test; Best Practice: BVA/KC/ISDS Eye Scheme; Breed Watch Category 1."
+          locator: "Vulnerable Native Breed; PLL DNA test and BVA/KC/ISDS Eye Scheme",
         },
         {
           id: "akc-wire-fox-terrier-health-testing",
           role: "verified",
-          locator:
-            "Sealyham Terrier National Breed Club recommended tests: Ophthalmologist Evaluation, Primary Lens Luxation (PLL) - DNA Test."
+          locator: "Ophthalmologist Evaluation and Primary Lens Luxation (PLL) DNA test",
         },
         {
           id: "danish-swedish-farmdog-pll-adamts17-study-2011",
           role: "verified",
-          locator:
-            "Farias et al. (Invest Ophthalmol Vis Sci 2010, PMID 19814769): Establishes the autosomal-recessive ADAMTS17 splice mutation underlying Primary Lens Luxation across terrier breeds."
+          locator: "Autosomal recessive ADAMTS17 splice mutation for PLL across terrier breeds",
         },
         {
           id: "pmc-mellersh-2014-canine-eye-genetics",
           role: "verified",
-          locator:
-            "Canine Genet Epidemiol 2014 (PMC4574392, PMID 26401320): Documents ADAMTS17 PLL in terriers and cites classical inherited retinal dysplasia in the Sealyham Terrier (Ashton et al., 1968)."
+          locator: "PLL ADAMTS17 and inherited retinal dysplasia in the Sealyham Terrier",
         },
         {
           id: "pmc-lewis-2015-uk-kc-genetic-diversity",
           role: "verified",
-          locator:
-            "Canine Genet Epidemiol 2015 (PMC4579366, PMID 26401341): UK pedigree diversity study (1980–2014) documenting Sealyham Terrier mean annual registrations = 87.1 and effective population size Ne = 111."
+          locator: "Mean annual UK registrations = 87.1, effective population size Ne = 111",
         },
         {
           id: "petmd-sealyham-terrier-2024",
           role: "verified",
-          locator:
-            "12–14 yr lifespan; Primary Lens Luxation (PLL) signs/glaucoma risk and congenital puppy deafness (>4 weeks)."
-        }
+          locator: "12-14 year lifespan, PLL warning signs, and congenital deafness",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note:
-        "Synthesizes RKC Good/Best Practice, AKC Terrier Group, Farias et al. (2010), Mellersh (2014), Lewis et al. (2015), and PetMD (2024) without naming clubs or registries in user-facing prose."
+      note: null,
     },
-
     "health.commonConditions": {
       reliability: "reliable_source",
       sources: [
         {
           id: "danish-swedish-farmdog-pll-adamts17-study-2011",
           role: "verified",
-          locator: "ADAMTS17 Primary Lens Luxation (PLL)"
+          locator: "ADAMTS17 Primary Lens Luxation",
         },
         {
           id: "pmc-mellersh-2014-canine-eye-genetics",
           role: "verified",
-          locator:
-            "Primary Lens Luxation (PLL) and classical Sealyham Terrier retinal dysplasia"
+          locator: "Retinal dysplasia and PLL in Sealyham Terriers",
         },
         {
           id: "petmd-sealyham-terrier-2024",
           role: "verified",
-          locator:
-            "Primary Lens Luxation (PLL), congenital deafness (>4 weeks), ear infections, aging joint/metabolic weight risk"
-        }
+          locator: "PLL, congenital deafness, ear infections, and aging weight strain",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note:
-        "Stratifies DNA-testable ocular (PLL) and clinical ophthalmic (retinal dysplasia) conditions alongside white-coat congenital deafness and routine coat/ear/weight maintenance."
+      note: "Distinguishes established inherited ocular conditions (PLL, retinal dysplasia) from possible white-coat deafness and routine maintenance risks.",
     },
-
     "health.preventiveCare": {
       reliability: "general_guidance",
       sources: [
         {
           id: "rkc-sealyham-terrier-breed-profile",
           role: "cited",
-          locator: "PLL DNA test, Eye Scheme, and genetic diversity stewardship"
+          locator: "PLL DNA test, Eye Scheme, and genetic diversity",
         },
         {
           id: "petmd-sealyham-terrier-2024",
           role: "cited",
-          locator:
-            "PLL emergency eye signs, combing/hand-stripping, forehead fall trimming, ear care, lean weight"
-        }
+          locator: "Eye monitoring, grooming, ear care, and weight control",
+        },
       ],
       verifiedOn: null,
-      note:
-        "General preventive veterinary care protocol tailored to Sealyham Terriers."
+      note: null,
     },
-
     "health.recommendedScreenings": {
       reliability: "reliable_source",
       sources: [
         {
           id: "rkc-sealyham-terrier-breed-profile",
           role: "verified",
-          locator:
-            "Good Practice: Prioritising genetic diversity, Primary Lens Luxation (PLL) DNA test; Best Practice: BVA/KC/ISDS Eye Scheme."
+          locator: "PLL DNA test, Eye Scheme, and genetic diversity",
         },
         {
           id: "akc-wire-fox-terrier-health-testing",
           role: "verified",
-          locator:
-            "Recommended Health Tests: Ophthalmologist Evaluation, Primary Lens Luxation (PLL) - DNA Test."
+          locator: "Ophthalmologist Evaluation and PLL DNA test",
         },
         {
           id: "petmd-sealyham-terrier-2024",
           role: "cited",
-          locator:
-            "Notes congenital puppy deafness diagnosable after 4 weeks of age."
-        }
+          locator: "Congenital deafness testing after 4 weeks of age",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note:
-        "Summarizes RKC Good/Best Practice and AKC Terrier Group pre-breeding frameworks without naming clubs or registries in user-facing prose."
+      note: null,
     },
-
     "health.dentalCare": {
       reliability: "general_guidance",
       sources: [
         {
           id: "fci-sealyham-terrier-official-standard",
           role: "cited",
-          locator:
-            "Strong regular scissor bite with notably long interlocking canines."
-        }
+          locator: "Regular scissor bite with long canines",
+        },
       ],
       verifiedOn: null,
-      note: "Standard home and veterinary dental hygiene guidelines."
+      note: null,
     },
-
     "health.earCare": {
       reliability: "reliable_source",
       sources: [
         {
           id: "petmd-sealyham-terrier-2024",
           role: "verified",
-          locator:
-            "Ear Care: Consult vet on consistent ear-cleaning schedule and watch for redness, swelling, pain, or bad odor."
-        }
+          locator: "Regular ear checks and veterinarian-guided ear cleaning",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note: "Directly grounded in veterinarian-reviewed PetMD ear care guidance."
+      note: null,
     },
-
     "health.skinCare": {
       reliability: "reliable_source",
       sources: [
         {
           id: "petmd-sealyham-terrier-2024",
           role: "verified",
-          locator:
-            "Skin, Coat & Eye Care: Multi-weekly brushing, hand-stripping to promote healthy skin circulation, occasional baths, trimming forehead 'fall' clear of eyes."
+          locator: "Multi-weekly brushing, hand-stripping, occasional baths, forehead fall trimming",
         },
         {
           id: "skk-sealyhamterrier-profile",
           role: "verified",
-          locator: "Skötsel: Thorough weekly combing plus regular trimming."
-        }
+          locator: "Weekly combing and regular trimming",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note:
-        "Directly grounded in PetMD and SKK coat/skin maintenance guidance."
+      note: null,
     },
-
     suitability: {
       reliability: "estimate",
       sources: [
         {
           id: "petmd-sealyham-terrier-2024",
           role: "cited",
-          locator:
-            "Thrives from city apartments to country estates, affectionate family dog, requires dedicated grooming and training, lively and loud"
+          locator: "Apartment-to-country adaptability, grooming commitment, barking, and family friendliness",
         },
         {
           id: "rkc-sealyham-terrier-breed-profile",
           role: "cited",
-          locator: "Small house, up to 1 hr exercise, daily grooming, Sheds No"
-        }
+          locator: "Small house, up to 1 hour exercise, daily grooming, non-shedding",
+        },
       ],
       verifiedOn: null,
-      note:
-        "Editorial suitability evaluations balancing apartment adaptability, non-shedding coat, and friendly clownish charm against dedicated coat upkeep, vocal barking, and digging/chasing instincts."
+      note: null,
     },
-
     funFacts: {
       reliability: "reliable_source",
       sources: [
         {
           id: "akc-sealyham-terrier-fun-facts-2026",
           role: "verified",
-          locator:
-            "John Tucker-Edwardes Welsh white-coat visibility, Hollywood & Royal owners (Elizabeth Taylor, Bette Davis, Humphrey Bogart, Cary Grant, Alfred Hitchcock's The Birds cameo, Queen Mother, Princess Margaret), 4 Westminster BIS, Crufts BIS, 2023 National Dog Show BIS."
+          locator: "Welsh origin, white coat visibility, Hollywood/royal owners, Alfred Hitchcock cameo",
         },
         {
           id: "fci-sealyham-terrier-official-standard",
           role: "verified",
-          locator: "Punishing square jaws and long canines for size."
+          locator: "Punishing square jaws and long canines",
         },
         {
           id: "pmc-lewis-2015-uk-kc-genetic-diversity",
           role: "verified",
-          locator: "Mean annual UK registrations = 87.1 (1980–2014)."
+          locator: "Mean annual UK registrations = 87.1",
         },
         {
           id: "danish-swedish-farmdog-pll-adamts17-study-2011",
           role: "verified",
-          locator:
-            "ADAMTS17 mutation enabling DNA prevention of Primary Lens Luxation."
-        }
+          locator: "ADAMTS17 PLL DNA test",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note:
-        "Verified Welsh-history, pop-culture, show-ring, anatomical, and canine-genetics facts."
+      note: null,
     },
-
     faq: {
       reliability: "reliable_source",
       sources: [
         {
           id: "fci-sealyham-terrier-official-standard",
           role: "verified",
-          locator:
-            "British/Welsh origin, height (<=31 cm), ideal weight (~9 kg males / ~8.2 kg females), oblong wiry white coat"
+          locator: "Height <=31 cm, ideal weight ~9 kg / ~8.2 kg",
         },
         {
           id: "skk-sealyhamterrier-profile",
           role: "verified",
-          locator: "Weight 8–9 kg, weekly combing & regular trimming"
+          locator: "Weight 8-9 kg, combing and trimming",
         },
         {
           id: "petmd-sealyham-terrier-2024",
           role: "verified",
-          locator:
-            "Lifespan (12–14 yr), apartment suitability, kids/pets, barking, PLL and congenital deafness"
+          locator: "Lifespan 12-14 years, apartment suitability, family fit, PLL and deafness",
         },
         {
           id: "rkc-sealyham-terrier-breed-profile",
           role: "verified",
-          locator:
-            "Vulnerable Native Breed status, non-shedding coat, PLL DNA & Eye Scheme"
-        },
-        {
-          id: "pmc-lewis-2015-uk-kc-genetic-diversity",
-          role: "verified",
-          locator: "Mean 87.1 annual UK registrations"
+          locator: "Non-shedding coat, PLL DNA and Eye Scheme",
         },
         {
           id: "pmc-mellersh-2014-canine-eye-genetics",
           role: "verified",
-          locator: "PLL ADAMTS17 and retinal dysplasia"
-        }
+          locator: "Retinal dysplasia and PLL",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note:
-        "FAQ answers synthesize FCI Standard No. 74 (2026), RKC, AKC Standard, Profile & Fun Facts (2026), SKK, PetMD (2024), Farias et al. (2010), Mellersh (2014), and Lewis et al. (2015) without naming clubs or registries in user-facing prose."
-    }
+      note: null,
+    },
   },
-
-  updatedOn: "2026-12-16"
+  updatedOn: "2026-12-16",
 };

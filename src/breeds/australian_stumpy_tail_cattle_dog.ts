@@ -4,48 +4,38 @@ export const australian_stumpy_tail_cattle_dog: Breed = {
   slug: "australian-stumpy-tail-cattle-dog",
   name: "Australian Stumpy Tail Cattle Dog",
   scientificName: "Canis lupus familiaris",
-
   alternateNames: [
     "Stumpy",
     "Stumpy Tail Cattle Dog",
-    "Bouvier Australien Courte Queue",
-    "Pastor Australiano Stumpy Tail"
+    "Australian Stumpy Tail Dog",
   ],
-
-  group:
-    "Sheepdogs and Cattledogs (except Swiss Cattledogs); Section 2 — Cattledogs (without working trial; also classified in the Working Dogs Group)",
-
+  group: "Herding / Working Dogs",
   origin: {
     country: "Australia",
-    region: "Rural New South Wales and Queensland (eastern Australian outback)"
+    region: null,
   },
-
   images: [
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Australian_Stumpy_Tail_Cattle_Dog.jpg",
-      sourcePage:
-        "https://commons.wikimedia.org/wiki/File:Australian_Stumpy_Tail_Cattle_Dog.jpg",
-      title: "Australian Stumpy Tail Cattle Dog.jpg",
-      description:
-        "An adult blue-mottled Australian Stumpy Tail Cattle Dog standing outdoors, showcasing its square rugged cattle-working build, high-set pointed pricked ears, tan-free blue speckled coat with mild neck ruff, and naturally short bobtail.",
+      sourcePage: "https://commons.wikimedia.org/wiki/File:Australian_Stumpy_Tail_Cattle_Dog.jpg",
+      title: "File:Australian Stumpy Tail Cattle Dog.jpg",
+      description: "Blue speckled Australian Stumpy Tail Cattle Dog standing outdoors.",
       creator: "Wendy Hodges",
-      uploader: "Armbrust (transferred from Flickr)",
+      uploader: "Armbrust",
       capturedOn: "2011-10-01",
       uploadedOn: "2011-10-14",
       width: 2622,
       height: 1738,
       licenseId: "cc-by-2.0",
-      attribution:
-        "Photo by Wendy Hodges, via Flickr / Wikimedia Commons, CC BY 2.0. Source: https://commons.wikimedia.org/wiki/File:Australian_Stumpy_Tail_Cattle_Dog.jpg. License: https://creativecommons.org/licenses/by/2.0/. Changes, if any, must be indicated.",
+      attribution: "Wendy Hodges, CC BY 2.0, via Wikimedia Commons",
       restrictions: null,
-      metadataCheckedOn: "2026-12-16"
+      metadataCheckedOn: "2026-12-16",
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Astcd.jpg",
       sourcePage: "https://commons.wikimedia.org/wiki/File:Astcd.jpg",
-      title: "Astcd.jpg",
-      description:
-        "An Australian Stumpy Tail Cattle Dog displaying its alert, watchful expression, broad flat skull with blunt powerful muzzle, black nose, dark-brown eyes, and short weatherproof working coat.",
+      title: "File:Astcd.jpg",
+      description: "Australian Stumpy Tail Cattle Dog standing in profile showing its square frame and natural short tail.",
       creator: "Buruma",
       uploader: "Buruma~commonswiki",
       capturedOn: "2011-07-14",
@@ -53,314 +43,243 @@ export const australian_stumpy_tail_cattle_dog: Breed = {
       width: 347,
       height: 482,
       licenseId: "cc-by-sa-4.0",
-      attribution:
-        "Photo by Buruma, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Astcd.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
+      attribution: "Buruma, CC BY-SA 4.0, via Wikimedia Commons",
       restrictions: null,
-      metadataCheckedOn: "2026-12-16"
-    }
+      metadataCheckedOn: "2026-12-16",
+    },
   ],
-
   overview: {
     summary:
-      "Australia's original square-built, naturally bobtailed outback cattle herder ('Stumpy')—a hard-bitten, tireless working dog standing 43 to 51 cm tall and weighing 32 to 45 pounds, distinguished from the Australian Cattle Dog by its square leggier silhouette, natural <=10 cm bobtail, strictly tan-free blue or red speckled coat, fierce 'Velcro' devotion, and essential screening for congenital deafness (`BAER`), `prcd-PRA`, `PLL`, hips, and elbows.",
-
+      "A square-built, naturally bobtailed Australian herder developed in the early nineteenth century to drive tough cattle across long distances in harsh heat.",
     description:
-      "The Australian Stumpy Tail Cattle Dog ('Stumpy') is a rugged, hard-bitten, square-built Australian cattle worker—not an Australian Cattle Dog with a docked tail, but its own distinct heritage breed shaped for gruelling outback droving. Standing 46 to 51 cm at the withers in males (weighing 38 to 45 pounds) and 43 to 48 cm in females (weighing 32 to 35 pounds), its body length from breastbone to buttocks equals its withers height, giving it a square, noticeably leggier silhouette than the rectangular Australian Cattle Dog, with a level strong back, deep tapered chest, perfectly straight muscular limbs on compact round dark-nailed feet, and an undocked natural bobtail not exceeding 10 cm set high (a docked tail is strictly disqualifying, and a tail exceeding 10 cm is a severe fault). Its strong, blunt-muzzled head carries a broad flat skull, slight definite stop, black nose regardless of coat colour, regular scissor bite, dark-brown almond-to-oval watchful eyes, and moderately small, high-set, pointed pricked ears furnished with hair inside. Clad in a short, straight, medium-harsh weatherproof double coat with a mild neck ruff strictly in Blue (solid blue, blue mottle, or blue speckle with or without black markings) or Red (even red speckle or red mottle with or without darker red markings)—where tan markings are strictly prohibited under any circumstances and white or cream coats are severe faults—the Stumpy is razor-sharp, tireless, courageous, and intensely loyal ('Velcro dog') yet reserved with strangers, requiring experienced daily active leadership plus mandatory puppy `BAER` hearing checks, `prcd-PRA` and `PLL` DNA testing, and hip/elbow evaluations.",
-
+      "The Australian Stumpy Tail Cattle Dog is a medium-sized, athletic working dog recognized immediately by its square silhouette, erect high-set ears, speckled blue or red coat without tan markings, and naturally short tail measuring no more than 10 cm. Leaner and longer-legged in outline than the closely related Australian Cattle Dog, it was shaped for endurance, speed, and agility across rugged rangeland. Devoted and closely bonded with its own people, it remains watchful and reserved around strangers and thrives when given structured daily work.",
     history:
-      "Widely regarded as Australia's earliest home-bred working dog, the Stumpy Tail Cattle Dog took shape in early-19th-century rural New South Wales and Queensland as colonial stockmen needed silent, heat-hardy heel-nipping drovers to move wild or semi-wild cattle across vast distances. Two intertwined origin traditions credit either Thomas Simpson Hall (creator of *Hall's Heelers* around the 1830s–1840s) or Timmins of Bathurst (who crossed bobtailed northern English Smithfield droving dogs with the native Australian Dingo in 1830 to produce red bobtailed *Timmins Biters*, later tempered with smooth blue merle Collies, also known as *German Coolies*). The Smithfield contributed the natural bobtail, the Dingo brought red colouring, silent heel-nipping courage, and outback stamina, and the merle Collie contributed blue speckling. Recognised as a separate breed in Australia in 1963, saved from near extinction in the late 1980s through a dedicated 1988 Australian development breeding programme (supported by long-time Queensland breeder Iris Heale), formally renamed Australian Stumpy Tail Cattle Dog in 2001, granted provisional international recognition in July 2005, and admitted to North American foundation registration in May 2018, the Stumpy remains a rare, prized outback athlete.",
-
+      "Australian graziers developed this breed in the early nineteenth century by crossing short-tailed British droving dogs—often associated with the Smithfield—with the native Australian dingo, later introducing smooth-coated blue merle collie-type herding dogs. Cattlemen needed a quiet, heat-tolerant dog capable of pushing half-wild herds to market over vast unfenced country. Because early working lines split into long-tailed and naturally bobtailed families, the Stumpy Tail evolved alongside the Australian Cattle Dog as a distinct breed with its own square proportions and strict prohibition on tan points. Numbers dwindled during the late twentieth century before dedicated Australian breeders launched preservation efforts to secure its future.",
     originalPurpose:
-      "Australian outback cattle-droving dog bred to silently heel, control, and guard wild cattle over vast open ranges and tight stockyards under harsh heat and terrain.",
-
+      "Silently driving and controlling semi-wild cattle over long distances in hot, demanding Australian terrain by nipping at their heels.",
     currentRoles: [
-      "Tireless working cattle and sheep herder on ranches and farms",
-      "Elite, fearless competitor in herding trials, agility, obedience, rally, FastCAT, flyball, tracking, and frisbee (as well as police, search-and-rescue, military, and service work)",
-      "Intensely loyal 'Velcro' companion strictly for highly active, experienced owners who give it a daily job"
-    ]
+      "Livestock herding and ranch work",
+      "Canine sports such as agility, obedience, rally, and herding competitions",
+      "Active outdoor companion for experienced owners",
+    ],
   },
-
   physical: {
     sizeCategory: "Medium",
-
     height: {
       unit: "cm",
       male: {
         min: 46,
-        max: 51
+        max: 51,
       },
       female: {
         min: 43,
-        max: 48
-      }
+        max: 48,
+      },
     },
-
     weight: {
       unit: "lb",
       male: {
         min: 38,
-        max: 45
+        max: 45,
       },
       female: {
         min: 32,
-        max: 35
-      }
+        max: 35,
+      },
     },
-
     lifespanYears: {
       min: 12,
-      max: 15
+      max: 15,
     },
-
-    coatType:
-      "Weatherproof short double coat featuring a moderately short, straight, dense, medium-harsh outer coat over a short, dense, soft insulating undercoat—slightly longer around the neck forming a mild ruff, and short on the head, legs, and feet.",
-
+    coatType: "Weather-resistant double coat with a short, dense undercoat and a moderately short, straight, close-lying outer coat",
     coatLength: "Short",
-
     coatColors: [
-      "Blue: even blue, blue mottle, or blue speckle, with or without black markings on the head and/or body (must not show red undercoat or red overlay)",
-      "Red: even red speckle or red mottle all over (including undercoat—never white or cream), with or without darker red markings on the head and/or body (must not show blue undercoat or blue overlay); tan markings are strictly prohibited/disqualifying under any circumstances"
+      "Blue",
+      "Blue mottled",
+      "Blue speckled",
+      "Red mottled",
+      "Red speckled",
     ],
-
-    sheddingLevel:
-      "Moderate to high; sheds steadily year-round and blows heavy volumes of soft undercoat twice yearly in spring and autumn, managed easily with weekly brushing",
-
-    droolingLevel:
-      "Low; deep, strong, tight-fitting jaws and blunt clean muzzle keep everyday drooling minimal",
-
+    sheddingLevel: "Moderate to High",
+    droolingLevel: "Low",
     distinctiveFeatures: [
-      "Distinctly square working profile (length from breastbone to buttocks equals height at withers)—making it appear noticeably leggier and slightly leaner than the rectangular Australian Cattle Dog",
-      "Height at the withers of 46 to 51 cm in males (weighing 38 to 45 pounds) and 43 to 48 cm in females (weighing 32 to 35 pounds)",
-      "Undocked natural bobtail not exceeding 10 cm, set high and carried level (docked tail strictly disqualifying; tail >10 cm severe fault; natural long-tailed pups occasionally occur due to heterozygous bobtail genetics)",
-      "Broad flat skull with slight definite stop, blunt strong muzzle, black nose irrespective of coat colour (brown/flesh nose and pink eye rims/toenails severe faults), and regular scissor bite (over-/undershot severe fault)",
-      "Moderately small, high-set, wide-apart pointed pricked ears furnished inside with hair, and dark-brown almond-to-oval eyes with an alert, suspicious working gaze",
-      "Strictly tan-free Blue (mottled/speckled ± black patches) or Red (speckled/mottled ± red patches) short double coat with mild neck ruff (tan markings strictly disqualifying; white or cream coat severe fault)",
-      "True, free, supple, tireless movement with explosive sudden turning ability on round, deep-padded, dark-nailed feet"
-    ]
+      "Naturally short, undocked tail measuring no more than 10 cm",
+      "Square body proportions where body length matches height at the withers",
+      "Blue or red speckled or mottled coat with tan markings strictly absent",
+      "High-set, moderately small, upright pricked ears",
+      "Dark brown oval or almond-shaped eyes with an alert, watchful expression",
+      "Black nose, slight neck ruff, and compact round feet with dark nails",
+    ],
   },
-
   temperament: {
     traits: [
-      "Intensely loyal, courageous, obedient, and deeply bonded to its owner—often described as a devoted 'Velcro dog' that prefers sticking right beside its people",
-      "Ever alert, watchful, quick-reacting, and protective with a natural guarding instinct—reserved and suspicious around unfamiliar strangers, requiring thorough early socialization",
-      "Extraordinarily intelligent, problem-solving, comical, and tireless with chart-topping stamina—needs a meaningful daily job to avoid boredom-driven chewing or barking",
-      "Fearless, high-energy, and somewhat assertive around unfamiliar dogs—generally best matched with older, dog-savvy children and often happiest as an only dog",
-      "Hardwired heel-nipping herding instinct outdoors—must be exercised on leash or inside secure fencing so working drive never leads it into traffic or danger"
+      "Alert",
+      "Loyal",
+      "Courageous",
+      "Intelligent",
+      "Energetic",
+      "Watchful",
+      "Reserved with strangers",
+      "Work-focused",
     ],
-
     scores: {
       affection: 4,
       withChildren: 3,
       withDogs: 2,
       withStrangers: 2,
-      protectiveness: 5,
-      independence: 3,
-      trainability: 5,
-      barking: 4,
-      energy: 5
-    }
+      protectiveness: 4,
+      independence: 4,
+      trainability: 4,
+      barking: 3,
+      energy: 5,
+    },
   },
-
   care: {
     exercise: {
-      level:
-        "Very high; a tireless outback cattle dog with seemingly endless stamina needing 90 to 120 minutes daily of vigorous physical exercise (hiking, jogging, backpacking, stock work) paired with demanding mental training",
-
+      level: "Very High",
       minutesPerDay: {
-        min: 90,
-        max: 120
+        min: 60,
+        max: 120,
       },
-
       activities: [
-        "Daily brisk trail hikes, jogging, backpacking, and vigorous fetch inside a tall, securely fenced yard",
-        "High-drive canine sports and real jobs: herding trials, agility, obedience, rally, FastCAT, flyball, frisbee, and tracking",
-        "Structured daily problem-solving and trick training to challenge its sharp working brain",
-        "Always keep leashed or securely fenced outdoors—herding and chasing instincts can quickly draw it into harm's way"
-      ]
-    },
-
-    grooming: {
-      level:
-        "Low (minimal weekly brushing for its short double coat, plus routine fast-growing nail trims)",
-
-      brushing:
-        "Brush once weekly with a slicker brush and fine-toothed comb (increasing frequency during heavy twice-yearly spring and autumn undercoat blows) to lift loose hair; the short weatherproof coat does not mat and whiskers stay natural.",
-
-      bathing:
-        "Bathe only when genuinely dirty or muddy using a mild canine shampoo.",
-
-      notes: [
-        "Trim the strong dark nails regularly and keep tips smooth—Stumpy toenails grow quickly and become very sharp.",
-        "Scan skin and fur after outdoor hikes for burrs, thorns, and ticks, watch eyes closely for redness or vision changes (`PRA`/`PLL` awareness), check pricked ears periodically, and brush teeth several times weekly."
-      ]
-    },
-
-    training: {
-      difficulty:
-        "Moderate; brilliantly smart, biddable, and eager to work under consistent positive reward-based training, yet intensely energetic, fast-reacting, and guardian-minded—requiring an experienced, attentive, consistent handler",
-
-      tips: [
-        "Begin upbeat early socialization immediately in puppyhood across diverse friendly strangers, environments, sounds, and polite dog neutrality.",
-        "Use consistent, clear positive reinforcement with high-value rewards—Stumpies excel at complex skills and relish flexing their problem-solving brains.",
-        "Channel innate heel-nipping instincts onto structured herding, agility, or toy games (especially around running children).",
-        "If raising a unilaterally or bilaterally deaf Stumpy, teach crisp hand-signal cues and gentle touch/vibration check-ins—deaf Stumpies thrive happily with consistent visual training."
+        "Herding and livestock work",
+        "Agility and obstacle courses",
+        "Long hikes and trail running",
+        "Obedience, rally, and scent work",
+        "Structured fetch and puzzle-based mental training",
       ],
-
-      socialization:
-        "Immediate, thorough, positive puppy exposure to unfamiliar people, varied environments, handling, and calm dogs is essential to balance natural watchdog suspicion."
     },
-
+    grooming: {
+      level: "Low",
+      brushing: "Brush weekly with a rubber curry brush or slicker to remove loose hair, increasing to several times a week during seasonal spring and autumn shedding.",
+      bathing: "Bathe occasionally as needed when dirty, using a mild dog shampoo so the natural weather-resistant coat oils are not stripped.",
+      notes: [
+        "Double coat sheds steadily year-round and blows more heavily in spring and autumn.",
+        "Trim dark nails regularly if natural wear on hard ground is not enough.",
+        "Check ears, paws, and skin for burrs or ticks after outdoor work.",
+      ],
+    },
+    training: {
+      difficulty: "Moderate to Challenging",
+      tips: [
+        "Start structured obedience and impulse-control training early using calm, consistent positive reinforcement.",
+        "Channel natural heel-nipping instincts into appropriate toys, herding tasks, or canine sports.",
+        "Keep sessions varied and mentally challenging so this quick learner does not invent its own rules.",
+        "Always use a leash or a securely fenced yard in unenclosed areas, as strong chasing and working drives can override recall.",
+      ],
+      socialization:
+        "Early, ongoing, and well-managed socialization with unfamiliar people, calm dogs, and everyday sights and sounds is essential, because the breed is naturally cautious with strangers and can be selective or reactive around unfamiliar dogs.",
+    },
     livingEnvironment: {
       apartmentSuitable: false,
       houseWithYardSuitable: true,
-
       climates: [
-        "Hot, dry, rugged outback, warm, and four-season temperate climates—its Dingo-influenced dense short double coat tolerates heat, exertion, and cool weather remarkably well (still provide shade, fresh water, and indoor shelter in extreme heat or freezing cold)",
-        "Unsuitable for small apartments or sedentary homes due to relentless working stamina; thrives on rural acreage or a suburban house with a large, securely fenced yard",
-        "Deeply people-oriented 'Velcro' companion that needs close daily presence with its owner rather than solitary backyard isolation"
+        "Warm",
+        "Temperate",
+        "Hot dry",
       ],
-
-      aloneTimeTolerance:
-        "Low; intensely people-focused and endlessly energetic, a bored or lonely Stumpy left isolated quickly resorts to destructive chewing or persistent barking."
-    }
-  },
-
-  nutrition: {
-    dietType:
-      "High-quality complete and balanced active/sporting medium-breed dog food (commercial or veterinarian-formulated, optionally a high-energy performance formula for hard-working dogs) matched to life stage and athletic workload.",
-
-    feedingFrequency: {
-      puppy:
-        "Three to four evenly spaced measured meals daily on a balanced medium-breed puppy growth formula supporting steady hip and elbow development.",
-      adult:
-        "Two equal measured meals daily (morning and evening) calibrated to lean working muscle and actual daily activity level.",
-      senior:
-        "Two smaller portion-controlled meals daily calibrated for lower senior metabolism and lean joint support."
+      aloneTimeTolerance: "Low",
     },
-
-    guidelines:
-      "Feed strictly to ideal lean athletic condition within 38 to 45 pounds (males) and 32 to 35 pounds (females) so excess weight never stresses hips or elbows during sharp herding turns. Keep training treats at or below 10% of daily calories, adjust calories up during heavy working or sporting seasons, and keep clean fresh water continuously available.",
-
-    considerations: [
-      "Hard-working ranch or sport dogs often thrive on higher-energy performance formulations—confirm exact calorie targets with a veterinarian.",
-      "Ask your veterinarian about joint supplements if hip or elbow risk is present.",
-      "Transition gradually between diet formulas over five to seven days."
-    ],
-
-    note: "Exact daily gram portions depend on mature weight (32 to 45 pounds), neuter status, and daily working/sporting output. Consult a veterinarian to establish exact calorie targets."
   },
-
+  nutrition: {
+    dietType: "Complete, balanced commercial diet formulated for medium-sized active working dogs",
+    feedingFrequency: {
+      puppy: "3 to 4 measured meals per day until 6 months of age, then transition to 2 meals per day",
+      adult: "2 measured meals per day adjusted for daily activity level",
+      senior: "2 measured meals per day with calories monitored as activity slows",
+    },
+    guidelines:
+      "Feed measured portions tailored to workload rather than free-feeding. Working or sport dogs require higher caloric and protein intake than household pets, while under-exercised dogs can gain excess weight quickly.",
+    considerations: [
+      "Adjust daily calories to match seasonal changes in exercise and workload.",
+      "Provide constant access to fresh water, especially during warm-weather activity.",
+      "Use part of the daily kibble allowance as training rewards to prevent overfeeding.",
+    ],
+    note: "Consult a veterinarian to tailor portion sizes, life-stage formulas, and joint-support strategies to your dog's individual body condition and workload.",
+  },
   health: {
     overview:
-      "A tough, rugged, long-lived Australian working dog averaging 12 to 15 years, the Australian Stumpy Tail Cattle Dog carries five well-documented hereditary auditory, ocular, skeletal, and bobtail-genetics priorities that responsible breeders actively screen for: (1) Congenital Sensorineural Deafness (`CHSD` — `BAER` Testing Essential) — a landmark 2010 peer-reviewed Australian study BAER-tested 315 Australian Stumpy Tail Cattle Dogs and documented an incidence of 17.8% (56/315 deaf: 17 bilaterally deaf and 39 unilaterally deaf), established an incompletely penetrant (72% penetrance) autosomal recessive mechanism mapping to CFA10, and found significantly higher within-family association with red coat colour (1.8x higher overall odds in red vs. blue dogs; p = 0.00036 within families)—making puppy `BAER` hearing testing essential for every litter; (2) Natural Bobtail Genetics (*TBXT* / *T*-box `c.189C>G`) & Embryonic Lethality — the dominant natural bobtail mutation (`TBXT` `c.189C>G`, `p.Ile63Met`) is early embryonic lethal when homozygous, meaning all living bobtailed dogs are heterozygous (bobtail × bobtail matings lose roughly 25% of embryos in utero, whereas occasional structurally sound long-tailed pups carry two wild-type alleles and are thoughtfully retained in breeding programmes); (3) Progressive Retinal Atrophy (`prcd-PRA`) & Primary Lens Luxation (`PLL`) — both inherited blinding eye diseases occur in the breed (`PLL` is a painful ocular emergency risking secondary glaucoma) and can be prevented via cheek-swab DNA tests plus periodic specialist veterinary ophthalmologist exams; (4) Hip Dysplasia (`HD`) & Elbow Dysplasia (`ED`) — recommended pre-breeding radiographic screenings to protect lifelong working soundness; and (5) Genetic Diversity Stewardship — following its historic 1980s near-extinction recovery, preserving pedigree diversity remains vital.",
-
+      "The Australian Stumpy Tail Cattle Dog is generally hardy and long-lived, typically reaching 12 to 15 years, but it carries well-documented genetic considerations. Peer-reviewed research on Australian dogs has established congenital sensorineural deafness as a significant inherited condition in the breed, and its natural bobtail stems from an autosomal dominant TBXT gene variant that causes early embryonic loss if inherited from both parents. Veterinary sources also note susceptibility to hip dysplasia, elbow dysplasia, progressive retinal atrophy, and primary lens luxation.",
     commonConditions: [
-      "Congenital sensorineural deafness (`CHSD`) — documented in 17.8% (56/315; 17 bilateral, 39 unilateral) of BAER-tested Australian Stumpy Tail Cattle Dogs in a 2010 Australian study (autosomal recessive with 72% penetrance mapping to CFA10; higher association in red-coated lines)",
-      "Inherited eye disorders — Progressive Retinal Atrophy (`prcd-PRA`, painless progressive vision loss) and Primary Lens Luxation (`PLL`, painful lens dislocation risking glaucoma and blindness), both preventable via pre-breeding DNA screening",
-      "Hip dysplasia (`HD`) and elbow dysplasia (`ED`) — developmental joint disorders leading to osteoarthritis if unscreened",
-      "Homozygous embryonic lethality of the dominant natural bobtail gene (*TBXT* `c.189C>G`), reducing litter size in bobtail × bobtail matings"
+      "Congenital sensorineural deafness (scientifically established in the breed, occurring bilaterally or unilaterally, with higher prevalence reported in red-coated dogs)",
+      "Embryonic lethality associated with homozygous TBXT natural bobtail genetics (established genetic mechanism requiring careful mating selection)",
+      "Hip dysplasia (noted veterinary risk)",
+      "Elbow dysplasia (noted veterinary risk)",
+      "Progressive retinal atrophy (PRA, noted veterinary risk)",
+      "Primary lens luxation (PLL, noted veterinary risk)",
     ],
-
     preventiveCare: [
-      "Verify documented pre-breeding health clearances for both parents and individual puppy testing: puppy `BAER` hearing test (mandatory best practice for every litter), DNA tests for `prcd-PRA` and `PLL`, specialist veterinary ophthalmologist eye exam, and radiographic hip (`HD`) and elbow (`ED`) evaluations.",
-      "Watch eyes promptly for redness, tearing, cloudiness, squinting, or night-vision clumsiness (treat sudden eye pain or cloudiness as an emergency for `PLL`/glaucoma).",
-      "Keep adults strictly lean within 32 to 45 pounds with daily structured exercise, trim fast-growing sharp nails regularly, check fur for burrs and ticks after trail outings, and brush teeth several times weekly.",
-      "Maintain core vaccinations, year-round flea/tick/heartworm prevention, and annual veterinary wellness exams."
+      "Schedule annual veterinary wellness examinations and keep core vaccinations and parasite prevention current.",
+      "Maintain a lean, muscular body condition to protect hips and elbows during high-impact work.",
+      "Test puppies' hearing early and avoid mating two naturally bobtailed dogs without genetic guidance.",
+      "Provide daily mental and physical outlets to prevent stress-related chewing or barking.",
     ],
-
     recommendedScreenings: [
-      "Brainstem Auditory Evoked Response (`BAER`) hearing test for all puppies and breeding stock (essential given 17.8% congenital deafness incidence documented in 2010 research)",
-      "DNA tests for Progressive Rod-Cone Degeneration (`prcd-PRA`) and Primary Lens Luxation (`PLL`) prior to breeding, paired with specialist veterinary ophthalmologist eye examinations",
-      "Radiographic hip dysplasia (`HD`) and elbow dysplasia (`ED`) evaluations prior to breeding",
-      "Thoughtful pedigree diversity and natural-bobtail (*TBXT*) pairing management to safeguard litter viability and genetic diversity"
+      "BAER (Brainstem Auditory Evoked Response) hearing test for puppies and breeding dogs",
+      "Hip and elbow radiographic evaluations",
+      "Veterinary ophthalmologist eye examinations",
+      "DNA testing for progressive retinal atrophy (PRA), primary lens luxation (PLL), and TBXT bobtail status",
     ],
-
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste, offer vet-approved dental chews, and schedule regular veterinary dental checks to keep the strong scissor bite healthy.",
-
+      "Brush teeth several times per week with veterinary toothpaste and pair with routine veterinary dental checks to prevent tartar buildup and periodontal disease.",
     earCare:
-      "Inspect the high-set, hair-furnished pricked ears periodically for burrs, wax, redness, odour, or discharge after brush outings, consulting a veterinarian if irritation develops.",
-
+      "Inspect the upright ears weekly for wax, dirt, redness, or debris after outdoor sessions and clean gently with a veterinarian-approved solution only when needed.",
     skinCare:
-      "Brush once weekly with a slicker brush and comb (more often during spring and autumn undercoat blows), bathe only when dirty, and inspect skin and paws regularly for burrs, thorns, and ticks."
+      "Check the skin beneath the dense double coat for parasites, burrs, or hot spots, especially during heavy seasonal shedding or after swimming.",
   },
-
   suitability: {
     firstTimeOwners: false,
     familiesWithChildren: false,
     seniorOwners: false,
     activeOwners: true,
     apartmentLiving: false,
-
     idealFor: [
-      "Ranchers, cattle herders, and experienced canine-sport handlers (herding, agility, obedience, rally, FastCAT, tracking, hiking, backpacking) wanting an indestructible 32-to-45-pound working partner",
-      "Highly active households (without toddlers or crowded multi-dog packs) home enough to engage a loyal, low-grooming 'Velcro' worker for 90 to 120 minutes daily",
-      "Handlers committed to early stranger socialization, positive brain-stretching training, and BAER/DNA-screened ethical breeding"
+      "Experienced dog owners comfortable with high-drive herding breeds",
+      "Ranchers, farmers, and handlers seeking a dedicated livestock worker",
+      "Highly active households interested in agility, obedience, hiking, or herding sports",
+      "Homes with a securely fenced yard and plenty of daily engagement",
     ],
-
     notIdealFor: [
-      "First-time dog owners, casual pet homes, or sedentary retirees unable to meet relentless working stamina",
-      "Apartments, homes with very young children (prone to accidental heel-nipping or knockdowns), or busy households leaving a Velcro worker bored and lonely all day",
-      "Multi-dog homes unprepared to manage assertive cattle-dog dynamics"
-    ]
+      "First-time dog owners looking for an easygoing, low-maintenance pet",
+      "Apartment dwellers or sedentary households",
+      "Owners who leave their dog alone for long workdays",
+      "Families with very young children who may trigger heel-nipping herding instincts",
+      "Multi-dog households expecting effortless friendliness with unfamiliar dogs",
+    ],
   },
-
   funFacts: [
-    "Often celebrated as Australia's very first home-bred working dog (dating back to the 1830s–1840s), the Stumpy descends from a bold outback recipe: English Smithfield dogs for the natural bobtail, native Australian Dingoes for silent heel-nipping courage and heat stamina, and blue merle Collies for blue speckling.",
-    "Although it shares the same height as the Australian Cattle Dog, the Stumpy is a completely separate breed—it has a square body (giving it visibly longer legs), a natural undocked bobtail under 10 cm, higher-set upright ears, and zero tan markings (tan points are strictly disqualifying).",
-    "Wait—not every Stumpy is born with a stump: because its natural bobtail stems from the dominant *TBXT* (`c.189C>G`) gene—which is embryonic lethal if inherited from both parents—every living bobtailed Stumpy is heterozygous, so natural long-tailed puppies occasionally appear in purebred litters.",
-    "A landmark 2010 Australian study of 315 BAER-tested Stumpies revealed that 17.8% carried congenital sensorineural deafness (mapping to chromosome CFA10 and segregating significantly more often with red coats), making puppy BAER hearing checks a cornerstone of responsible breeding.",
-    "A blue male Australian Stumpy Tail Cattle Dog named Betcha, serving with the Vermont Sheriff's Department, was among the very first recipients of a national Canine Paw of Courage award—showcasing the breed's grit far beyond cattle pastures."
+    "Unlike breeds whose tails are shortened after birth, the Australian Stumpy Tail Cattle Dog is born with a natural bobtail measuring 10 cm or less, caused by a dominant variant in the TBXT gene.",
+    "Although it shares early nineteenth-century Australian roots with the Australian Cattle Dog, the Stumpy Tail is a separate breed with a square frame, higher-set ears, and no tan markings.",
+    "A landmark Australian study of 315 BAER-tested Stumpy Tail Cattle Dogs found that 17.8% had unilateral or bilateral congenital deafness, with red-coated dogs 1.8 times more likely to be affected than blue-coated dogs.",
+    "Early Australian drovers valued this breed because it worked quietly without excessive barking, moving stubborn cattle by darting in to nip at their heels and dodging kicks.",
   ],
-
   faq: [
     {
-      question: "What is an Australian Stumpy Tail Cattle Dog ('Stumpy')?",
+      question: "How is the Australian Stumpy Tail Cattle Dog different from the Australian Cattle Dog?",
       answer:
-        "The Australian Stumpy Tail Cattle Dog ('Stumpy') is a distinct, rugged, medium-sized Australian herding breed developed in the early 1800s to silently drive cattle across harsh outback terrain—instantly recognizable for its square leggy frame, natural <=10 cm bobtail, tan-free blue or red speckled coat, and intense 'Velcro' loyalty."
+        "While both share nineteenth-century Australian herding ancestry, the Stumpy Tail Cattle Dog is a distinct breed. It has a square body outline with longer-looking legs, a naturally short tail up to 10 cm long, higher-set upright ears, and a blue or red speckled or mottled coat with no tan markings at all.",
     },
     {
-      question:
-        "How is an Australian Stumpy Tail Cattle Dog different from an Australian Cattle Dog?",
+      question: "Is the breed's short tail docked after birth?",
       answer:
-        "Although they share early 19th-century Australian ancestors, they are separate breeds: the Stumpy has a square body (looking leggier), an undocked natural bobtail <=10 cm, higher-set upright ears, and strictly no tan markings, whereas the Australian Cattle Dog has a rectangular body, a full-length tail, and classic tan points."
+        "No. The short tail is completely natural and inherited through a dominant variant in the TBXT gene. Surgical tail docking is prohibited for the breed.",
     },
     {
-      question: "How tall and heavy is an Australian Stumpy Tail Cattle Dog?",
+      question: "Why is hearing testing important for this breed?",
       answer:
-        "Mature males stand 46 to 51 cm at the withers and weigh 38 to 45 pounds, while mature females stand 43 to 48 cm and weigh 32 to 35 pounds."
+        "Scientific research on Australian Stumpy Tail Cattle Dogs found congenital sensorineural deafness in 17.8% of 315 BAER-tested dogs, either in one ear or both. BAER testing confirms a puppy's hearing status early so owners can adapt training and breeders can make informed decisions.",
     },
     {
-      question: "How long does an Australian Stumpy Tail Cattle Dog live?",
+      question: "Does an Australian Stumpy Tail Cattle Dog make a good apartment pet?",
       answer:
-        "Generally a hardy, rugged working breed, the Australian Stumpy Tail Cattle Dog has a typical life expectancy of 12 to 15 years with lean nutrition, daily work, and health-screened parentage."
+        "Generally no. This breed has intense working drive, high daily exercise needs, and low tolerance for boredom or long stretches alone. Without substantial physical and mental outlets, it can become destructive or vocal.",
     },
     {
-      question:
-        "Are all Australian Stumpy Tail Cattle Dogs born without tails, and are tails docked?",
+      question: "How does it behave around strangers and other dogs?",
       answer:
-        "No tail docking is ever permitted (a docked tail is strictly disqualifying). The short <=10 cm tail is inherited naturally through the dominant *TBXT* bobtail gene—which is embryonic lethal in two copies—meaning occasional purebred puppies are naturally born with long tails."
+        "It bonds closely with its own family but is naturally watchful and reserved around unfamiliar people and can be selective with other dogs. Consistent early socialization and calm, confident leadership are essential.",
     },
-    {
-      question:
-        "Is an Australian Stumpy Tail Cattle Dog good for first-time owners, apartments, or young kids?",
-      answer:
-        "No. With relentless working stamina (90 to 120 minutes daily of physical and mental jobs), strong heel-nipping instincts, stranger wariness, and 'Velcro' intolerance of boredom, Stumpies require experienced, active owners in a fenced home—best suited to older dog-savvy children and often happiest as an only dog."
-    },
-    {
-      question:
-        "How much grooming and shedding should I expect from an Australian Stumpy Tail Cattle Dog?",
-      answer:
-        "Coat upkeep is simple: brush once weekly (increasing during heavy twice-yearly spring and autumn undercoat blows), bathe only when muddy, check skin for burrs and ticks after hikes, and trim its fast-growing sharp dark toenails regularly."
-    },
-    {
-      question:
-        "What are the main health concerns for an Australian Stumpy Tail Cattle Dog?",
-      answer:
-        "Core documented priorities include congenital sensorineural deafness (17.8% across 315 BAER-tested Stumpies in a 2010 Australian study; higher association in red lines—all puppies should be BAER-tested), Progressive Retinal Atrophy (`prcd-PRA`), Primary Lens Luxation (`PLL`), hip dysplasia, elbow dysplasia, and homozygous bobtail (*TBXT*) embryonic lethality."
-    }
   ],
-
   references: [
     "dogs-australia-stumpy-tail-cattle-dog-standard",
     "fci-australian-stumpy-tail-cattle-dog-official-standard",
@@ -370,710 +289,689 @@ export const australian_stumpy_tail_cattle_dog: Breed = {
     "petmd-australian-stumpy-tail-cattle-dog-2025",
     "pmc-sommerlad-2010-ascd-deafness-cfa10",
     "omia-000975-9615-canine-bobtail-tbxt",
+    "natureserve-canis-lupus-familiaris",
+    "the-dog-api",
     "wikimedia-ascd-wendy-hodges",
-    "wikimedia-ascd-astcd-buruma"
+    "wikimedia-ascd-astcd-buruma",
   ],
-
   evidence: {
-    scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
-      note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
-    },
-
     alternateNames: {
-      reliability: "official_standard",
+      reliability: "reliable_source",
       sources: [
         {
           id: "fci-australian-stumpy-tail-cattle-dog-nomenclature",
           role: "verified",
-          locator:
-            "Official multilingual names: AUSTRALIAN STUMPY TAIL CATTLE DOG (EN/DE), BOUVIER AUSTRALIEN COURTE QUEUE (FR), PASTOR AUSTRALIANO STUMPY TAIL (ES)."
+          locator: "Breed nomenclature page",
         },
         {
-          id: "dogs-australia-stumpy-tail-cattle-dog-standard",
+          id: "akc-australian-stumpy-tail-cattle-dog-breed-profile",
           role: "verified",
-          locator: "Common affectionate nickname: 'Stumpy'."
+          locator: "Breed overview",
         },
         {
-          id: "fci-australian-stumpy-tail-cattle-dog-official-standard",
+          id: "the-dog-api",
           role: "verified",
-          locator:
-            "Former name prior to 2001 renaming: 'Stumpy Tail Cattle Dog'."
-        }
+          locator: "breed.alt_names",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note:
-        "Verified directly from FCI Nomenclature No. 351, FCI Standard No. 351, and Dogs Australia Official Standard."
+      note: "Verified Stumpy, Stumpy Tail Cattle Dog, and Australian Stumpy Tail Dog across kennel club profiles and The Dog API.",
     },
-
+    scientificName: {
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Taxonomy: Canis lupus familiaris",
+        },
+      ],
+      verifiedOn: "2026-12-16",
+      note: null,
+    },
     group: {
       reliability: "official_standard",
       sources: [
         {
-          id: "fci-australian-stumpy-tail-cattle-dog-official-standard",
-          role: "verified",
-          locator:
-            "FCI-CLASSIFICATION: Group 1 Sheepdogs and Cattledogs except Swiss Mountain and Cattledogs; Section 2 Cattledogs; Without working trials."
-        },
-        {
           id: "dogs-australia-stumpy-tail-cattle-dog-standard",
           role: "verified",
-          locator: "Dogs Australia Group 5 (Working Dogs)."
-        }
+          locator: "Group 5 (Working Dogs)",
+        },
+        {
+          id: "fci-australian-stumpy-tail-cattle-dog-official-standard",
+          role: "verified",
+          locator: "Classification: Group 1, Section 2 Cattledogs",
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.breed_group",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+      note: "Classified under Working Dogs in Australia and Herding / Cattledogs internationally.",
     },
-
-    origin: {
+    "origin.country": {
       reliability: "official_standard",
       sources: [
         {
           id: "dogs-australia-stumpy-tail-cattle-dog-standard",
           role: "verified",
-          locator: "Country of Origin: Australia."
+          locator: "Origin: Australia",
         },
         {
           id: "fci-australian-stumpy-tail-cattle-dog-official-standard",
           role: "verified",
-          locator:
-            "ORIGIN: Australia; developed in spacious rural areas including Bathurst, New South Wales (1830)."
-        }
+          locator: "Origin: Australia",
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.origin",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note:
-        "Country (Australia) and rural New South Wales / Queensland outback heritage verified from Dogs Australia Standard and FCI Standard No. 351."
+      note: null,
     },
-
-    overview: {
+    "origin.region": {
+      reliability: "unavailable",
+      sources: [],
+      verifiedOn: null,
+      note: "Official standards list Australia without narrowing origin to a single state or region.",
+    },
+    "overview.summary": {
       reliability: "official_standard",
       sources: [
         {
           id: "dogs-australia-stumpy-tail-cattle-dog-standard",
           role: "verified",
-          locator:
-            "Square rugged build, height 46–51 / 43–48 cm, natural undocked tail <=10 cm, strictly Blue or Red (tan forbidden), 1988 ANKC standard."
+          locator: "General Appearance and History",
         },
         {
           id: "fci-australian-stumpy-tail-cattle-dog-official-standard",
           role: "verified",
-          locator:
-            "Early-19th-century origins (Thomas Simpson Hall's 'Hall's Heeler' and Timmins of Bathurst's 1830 'Timmins Biters' — Smithfield x Dingo + smooth blue merle Collie/German Coolie), 2001 renaming, docked tail & tan markings DQ."
+          locator: "Brief Historical Summary and General Appearance",
+        },
+      ],
+      verifiedOn: "2026-12-16",
+      note: null,
+    },
+    "overview.description": {
+      reliability: "official_standard",
+      sources: [
+        {
+          id: "dogs-australia-stumpy-tail-cattle-dog-standard",
+          role: "verified",
+          locator: "General Appearance, Proportions, Tail, Coat",
         },
         {
-          id: "fci-australian-stumpy-tail-cattle-dog-nomenclature",
+          id: "fci-australian-stumpy-tail-cattle-dog-official-standard",
           role: "verified",
-          locator: "Provisional FCI acceptance date: 2005-07-06."
+          locator: "General Appearance, Important Proportions, Behaviour",
         },
+        {
+          id: "petmd-australian-stumpy-tail-cattle-dog-2025",
+          role: "cited",
+          locator: "Breed comparison with Australian Cattle Dog",
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description",
+        },
+      ],
+      verifiedOn: "2026-12-16",
+      note: null,
+    },
+    "overview.history": {
+      reliability: "official_standard",
+      sources: [
+        {
+          id: "fci-australian-stumpy-tail-cattle-dog-official-standard",
+          role: "verified",
+          locator: "Brief Historical Summary",
+        },
+        {
+          id: "dogs-australia-stumpy-tail-cattle-dog-standard",
+          role: "verified",
+          locator: "History",
+        },
+        {
+          id: "skk-australian-stumpy-tail-cattle-dog-profile",
+          role: "cited",
+          locator: "Historik",
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.history",
+        },
+      ],
+      verifiedOn: "2026-12-16",
+      note: null,
+    },
+    "overview.originalPurpose": {
+      reliability: "official_standard",
+      sources: [
+        {
+          id: "fci-australian-stumpy-tail-cattle-dog-official-standard",
+          role: "verified",
+          locator: "Utilization and Brief Historical Summary",
+        },
+        {
+          id: "skk-australian-stumpy-tail-cattle-dog-profile",
+          role: "cited",
+          locator: "Användningsområde",
+        },
+      ],
+      verifiedOn: "2026-12-16",
+      note: null,
+    },
+    "overview.currentRoles": {
+      reliability: "reliable_source",
+      sources: [
         {
           id: "akc-australian-stumpy-tail-cattle-dog-breed-profile",
           role: "verified",
-          locator:
-            "May 2018 AKC FSS admission, weight 38–45 / 32–35 lbs, lifespan 12–15 yr, distinct from Australian Cattle Dog."
-        }
+          locator: "Breed activities and working roles",
+        },
+        {
+          id: "skk-australian-stumpy-tail-cattle-dog-profile",
+          role: "verified",
+          locator: "Egenskaper och mentalitet",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note:
-        "Synthesized in original prose from Dogs Australia Standard, FCI Standard No. 351 & Nomenclature, AKC Profile, SKK, PetMD (2025), Sommerlad et al. (2010), and OMIA:000975-9615."
+      note: null,
     },
-
-    physical: {
+    "physical.sizeCategory": {
       reliability: "official_standard",
       sources: [
         {
           id: "dogs-australia-stumpy-tail-cattle-dog-standard",
           role: "verified",
-          locator:
-            "Square profile (length breastbone to buttocks = withers height), broad flat skull, slight definite stop, blunt strong muzzle, black nose, scissor bite, dark-brown almond eyes, moderately small high-set pricked pointed ears furnished inside, arched sinewy neck, level strong back, deep tapered chest, straight well-boned limbs, round compact dark-nailed feet, undocked natural tail <=10 cm, moderately short straight medium-harsh outer coat with short dense soft undercoat & mild ruff, strictly Blue or Red (tan forbidden), height 46–51 / 43–48 cm."
+          locator: "Size",
         },
         {
           id: "fci-australian-stumpy-tail-cattle-dog-official-standard",
           role: "verified",
-          locator:
-            "Corroborates identical square anatomy, oval dark-brown eyes, docked tail & tan disqualifications, and tail >10 cm / pink rims / white coat severe faults."
+          locator: "Size",
         },
-        {
-          id: "akc-australian-stumpy-tail-cattle-dog-breed-profile",
-          role: "verified",
-          locator: "Weight: 38–45 lbs (males), 32–35 lbs (females)."
-        }
       ],
       verifiedOn: "2026-12-16",
-      note:
-        "All anatomical proportions, disqualifications, tan-free colour rules, and country-of-origin metric height / AKC imperial weight follow Dogs Australia Standard (2009), FCI Standard No. 351 (2005), and AKC Breed Profile."
+      note: null,
     },
-
     "physical.height": {
       reliability: "official_standard",
       sources: [
         {
           id: "dogs-australia-stumpy-tail-cattle-dog-standard",
           role: "verified",
-          locator:
-            "Sizes: Height: Dogs 46–51 cms (18–20 ins) at withers; Bitches 43–48 cms (17–19 ins) at withers — centimetres stated first."
+          locator: "Size: Dogs 46-51 cms, Bitches 43-48 cms",
         },
         {
           id: "fci-australian-stumpy-tail-cattle-dog-official-standard",
           role: "verified",
-          locator:
-            "SIZE: Height: Dogs 46–51 cms at withers; Bitches 43–48 cms at withers."
+          locator: "Size: Dogs 46-51 cms, Bitches 43-48 cms",
         },
         {
           id: "skk-australian-stumpy-tail-cattle-dog-profile",
           role: "verified",
-          locator: "Mankhöjd för hanar är 46–51 cm och tikar 43–48 cm."
-        }
+          locator: "Storlek och utseende: 46-51 cm / 43-48 cm",
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.height.metric",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note:
-        "Preserved verbatim in published whole-number unit of centimetres (males 46 to 51 cm, females 43 to 48 cm — stated first in country-of-origin Dogs Australia Standard and FCI Standard No. 351) without conversion."
+      note: "Kept in centimetres exactly as published by Dogs Australia and FCI.",
     },
-
     "physical.weight": {
       reliability: "reliable_source",
       sources: [
         {
           id: "akc-australian-stumpy-tail-cattle-dog-breed-profile",
           role: "verified",
-          locator:
-            "Average sizes and life expectancy: Weight: 38–45 lbs (males); 32–35 lbs (females)."
+          locator: "Weight: 38-45 lbs (male), 32-35 lbs (female)",
         },
         {
-          id: "dogs-australia-stumpy-tail-cattle-dog-standard",
-          role: "cited",
-          locator: "Dogs Australia and FCI Standard No. 351 omit numeric weight."
-        }
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.weight.metric (16-23 kg male, 14.5-20.5 kg female)",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note:
-        "Dogs Australia, FCI Standard No. 351, and SKK omit numeric weight; preserved verbatim in published whole-number unit of pounds (males 38 to 45 lb, females 32 to 35 lb) from AKC Breed Profile without conversion."
+      note: "Dogs Australia and FCI standards do not specify a numerical weight range. Kept in exact published AKC pounds; The Dog API lists a wider upper female range in kilograms.",
     },
-
     "physical.lifespanYears": {
       reliability: "reliable_source",
       sources: [
         {
           id: "akc-australian-stumpy-tail-cattle-dog-breed-profile",
           role: "verified",
-          locator:
-            "Average sizes and life expectancy: Life Expectancy: 12–15 years."
+          locator: "Life Expectancy: 12-15 years",
         },
         {
           id: "petmd-australian-stumpy-tail-cattle-dog-2025",
           role: "verified",
-          locator: "Health Issues / FAQs: Lifespan of 12–15 years."
-        }
+          locator: "Lifespan: 12-15 years",
+        },
+        {
+          id: "the-dog-api",
+          role: "verified",
+          locator: "breed.life_span",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note:
-        "Verified across AKC Breed Profile and veterinarian-reviewed PetMD (12–15 years)."
+      note: null,
     },
-
+    "physical.coatType": {
+      reliability: "official_standard",
+      sources: [
+        {
+          id: "dogs-australia-stumpy-tail-cattle-dog-standard",
+          role: "verified",
+          locator: "Coat",
+        },
+        {
+          id: "fci-australian-stumpy-tail-cattle-dog-official-standard",
+          role: "verified",
+          locator: "Coat: Hair",
+        },
+      ],
+      verifiedOn: "2026-12-16",
+      note: null,
+    },
+    "physical.coatLength": {
+      reliability: "official_standard",
+      sources: [
+        {
+          id: "dogs-australia-stumpy-tail-cattle-dog-standard",
+          role: "verified",
+          locator: "Coat",
+        },
+        {
+          id: "fci-australian-stumpy-tail-cattle-dog-official-standard",
+          role: "verified",
+          locator: "Coat: Hair",
+        },
+      ],
+      verifiedOn: "2026-12-16",
+      note: null,
+    },
+    "physical.coatColors": {
+      reliability: "official_standard",
+      sources: [
+        {
+          id: "dogs-australia-stumpy-tail-cattle-dog-standard",
+          role: "verified",
+          locator: "Colour: Blue / Blue Mottle / Blue Speckle, Red Mottle / Red Speckle; tan markings not permissible",
+        },
+        {
+          id: "fci-australian-stumpy-tail-cattle-dog-official-standard",
+          role: "verified",
+          locator: "Coat: Colour (tan markings disqualifying; white or cream severe fault)",
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "GET /breeds/{id}/colours",
+        },
+      ],
+      verifiedOn: "2026-12-16",
+      note: "The Dog API lists 17 generic species-wide colours including tan, cream, white, and tricolour, which are strictly disallowed or severe faults under Dogs Australia and FCI standards.",
+    },
     "physical.sheddingLevel": {
       reliability: "reliable_source",
       sources: [
         {
           id: "petmd-australian-stumpy-tail-cattle-dog-2025",
           role: "verified",
-          locator:
-            "Grooming Guide: Sheds regularly, with hair loss ramping up twice a year during spring and fall undercoat blows."
+          locator: "Grooming and shedding",
         },
-        {
-          id: "skk-australian-stumpy-tail-cattle-dog-profile",
-          role: "verified",
-          locator:
-            "Skötsel: Easy-care short double coat needing brushing as needed and during seasonal shedding."
-        }
       ],
       verifiedOn: "2026-12-16",
-      note: null
+      note: null,
     },
-
     "physical.droolingLevel": {
+      reliability: "estimate",
+      sources: [
+        {
+          id: "dogs-australia-stumpy-tail-cattle-dog-standard",
+          role: "cited",
+          locator: "Head and lips (tight, clean lips)",
+        },
+      ],
+      verifiedOn: null,
+      note: "Estimated low based on tight, dry lip conformation described in official standards.",
+    },
+    "physical.distinctiveFeatures": {
       reliability: "official_standard",
       sources: [
         {
           id: "dogs-australia-stumpy-tail-cattle-dog-standard",
           role: "verified",
-          locator:
-            "Head & Neck: Clean blunt muzzle with deep powerful tight jaws and throatiness-free neck."
-        }
+          locator: "General Appearance, Proportions, Head, Ears, Eyes, Tail, Feet, Colour",
+        },
+        {
+          id: "fci-australian-stumpy-tail-cattle-dog-official-standard",
+          role: "verified",
+          locator: "General Appearance, Important Proportions, Head, Tail, Coat",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note:
-        "Tight clean jaws and throatiness-free neck keep everyday drooling minimal."
+      note: null,
     },
-
     "temperament.traits": {
       reliability: "official_standard",
       sources: [
         {
           id: "dogs-australia-stumpy-tail-cattle-dog-standard",
           role: "verified",
-          locator:
-            "Characteristics/Temperament: Natural cattle-working aptitude, loyal, courageous, devoted, alert, watchful, obedient, affectionate/responsive to owner, reserved toward strangers, amenable to handling."
+          locator: "Characteristics and Temperament",
+        },
+        {
+          id: "fci-australian-stumpy-tail-cattle-dog-official-standard",
+          role: "verified",
+          locator: "Behaviour / Temperament",
+        },
+        {
+          id: "skk-australian-stumpy-tail-cattle-dog-profile",
+          role: "cited",
+          locator: "Egenskaper och mentalitet",
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.temperament",
+        },
+      ],
+      verifiedOn: "2026-12-16",
+      note: null,
+    },
+    "temperament.scores": {
+      reliability: "estimate",
+      sources: [
+        {
+          id: "dogs-australia-stumpy-tail-cattle-dog-standard",
+          role: "cited",
+          locator: "Temperament",
+        },
+        {
+          id: "skk-australian-stumpy-tail-cattle-dog-profile",
+          role: "cited",
+          locator: "Egenskaper och mentalitet",
         },
         {
           id: "petmd-australian-stumpy-tail-cattle-dog-2025",
+          role: "cited",
+          locator: "Temperament and behavior",
+        },
+      ],
+      verifiedOn: null,
+      note: "Editorial 1-5 scores informed by official temperament descriptions and veterinary/kennel club profiles.",
+    },
+    "care.exercise": {
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "petmd-australian-stumpy-tail-cattle-dog-2025",
           role: "verified",
-          locator:
-            "'Velcro dog' closely bonded to people, wary of strangers and other dogs, best with older kids and often as an only dog, chews/barks if bored or lonely, strong outdoor herding instinct."
+          locator: "Exercise and enrichment",
         },
         {
           id: "skk-australian-stumpy-tail-cattle-dog-profile",
           role: "verified",
-          locator:
-            "Alert, brave, guarding instinct, extremely quick-reacting, requires experienced consistent responsive owner."
-        }
+          locator: "Aktivering och motion",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note: null
+      note: null,
     },
-
-    "temperament.scores": {
+    "care.exercise.minutesPerDay": {
       reliability: "estimate",
       sources: [
         {
           id: "petmd-australian-stumpy-tail-cattle-dog-2025",
           role: "cited",
-          locator:
-            "Velcro owner loyalty, wary of strangers and other dogs, chart-topping energy/smarts, strong guarding vigilance"
+          locator: "Exercise needs",
+        },
+      ],
+      verifiedOn: null,
+      note: "Estimated daily range for a high-drive working herding breed.",
+    },
+    "care.grooming": {
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "petmd-australian-stumpy-tail-cattle-dog-2025",
+          role: "verified",
+          locator: "Grooming guide",
+        },
+      ],
+      verifiedOn: "2026-12-16",
+      note: null,
+    },
+    "care.training": {
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "petmd-australian-stumpy-tail-cattle-dog-2025",
+          role: "verified",
+          locator: "Training and socialization",
         },
         {
           id: "skk-australian-stumpy-tail-cattle-dog-profile",
-          role: "cited",
-          locator:
-            "High activity, guarding instinct, fast learnability, reserved with strangers"
-        }
+          role: "verified",
+          locator: "Egenskaper och mentalitet",
+        },
       ],
-      verifiedOn: null,
-      note:
-        "Editorial 1–5 estimates reflecting intense owner bonding, maximum trainability/protectiveness/stamina, stranger reserve, and cautious dog-to-dog tolerance."
+      verifiedOn: "2026-12-16",
+      note: null,
     },
-
-    care: {
+    "care.livingEnvironment": {
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "petmd-australian-stumpy-tail-cattle-dog-2025",
+          role: "verified",
+          locator: "Living environment and alone-time behavior",
+        },
+        {
+          id: "skk-australian-stumpy-tail-cattle-dog-profile",
+          role: "verified",
+          locator: "Heat tolerance and working background",
+        },
+      ],
+      verifiedOn: "2026-12-16",
+      note: null,
+    },
+    nutrition: {
       reliability: "general_guidance",
       sources: [
         {
           id: "petmd-australian-stumpy-tail-cattle-dog-2025",
           role: "cited",
-          locator:
-            "Daily intense physical and mental exercise, leash/fenced yard, weekly brushing + seasonal de-shedding, burr/tick scans, early socialization, positive reward training"
+          locator: "Feeding and nutrition",
         },
-        {
-          id: "akc-australian-stumpy-tail-cattle-dog-breed-profile",
-          role: "cited",
-          locator:
-            "Weekly slicker/comb brushing, occasional baths, fast-growing sharp nails kept short, hiking/backpacking/obedience"
-        }
       ],
       verifiedOn: null,
-      note:
-        "General high-drive outback cattle-dog care balancing daily vigorous work and early socialization with low-maintenance weekly brushing."
+      note: "General canine nutrition guidance tailored to medium-sized high-energy working dogs.",
     },
-
-    "care.exercise.level": {
-      reliability: "reliable_source",
-      sources: [
-        {
-          id: "akc-australian-stumpy-tail-cattle-dog-breed-profile",
-          role: "verified",
-          locator:
-            "Exercise: Very high energy level needing daily exercise, secure running space, and mind-stimulating work (hiking, backpacking, obedience) for life."
-        },
-        {
-          id: "petmd-australian-stumpy-tail-cattle-dog-2025",
-          role: "verified",
-          locator:
-            "Seemingly endless supply of energy; daily physical exercise and mental stimulation mandatory."
-        }
-      ],
-      verifiedOn: "2026-12-16",
-      note: null
-    },
-
-    "care.exercise.minutesPerDay": {
-      reliability: "estimate",
-      sources: [
-        {
-          id: "akc-australian-stumpy-tail-cattle-dog-breed-profile",
-          role: "cited",
-          locator:
-            "All-day outback stock-working stamina needing daily vigorous exercise"
-        },
-        {
-          id: "petmd-australian-stumpy-tail-cattle-dog-2025",
-          role: "cited",
-          locator: "Chart-topping stamina and daily work requirements"
-        }
-      ],
-      verifiedOn: null,
-      note:
-        "Editorial daily activity range (90 to 120 minutes) matching a tireless outback cattle-herding breed."
-    },
-
-    "care.livingEnvironment.apartmentSuitable": {
-      reliability: "reliable_source",
-      sources: [
-        {
-          id: "akc-australian-stumpy-tail-cattle-dog-breed-profile",
-          role: "verified",
-          locator:
-            "Needs a secure place to run and very high daily physical/mental work."
-        },
-        {
-          id: "petmd-australian-stumpy-tail-cattle-dog-2025",
-          role: "verified",
-          locator:
-            "High-energy Velcro worker prone to barking and chewing when under-exercised or confined."
-        }
-      ],
-      verifiedOn: "2026-12-16",
-      note: null
-    },
-
-    "care.livingEnvironment.houseWithYardSuitable": {
-      reliability: "reliable_source",
-      sources: [
-        {
-          id: "petmd-australian-stumpy-tail-cattle-dog-2025",
-          role: "verified",
-          locator:
-            "All outdoor exercise should occur inside a securely fenced area or on leash."
-        },
-        {
-          id: "akc-australian-stumpy-tail-cattle-dog-breed-profile",
-          role: "verified",
-          locator:
-            "Requires a secure space to run and active daily companionship."
-        }
-      ],
-      verifiedOn: "2026-12-16",
-      note: null
-    },
-
-    "care.livingEnvironment.climates": {
-      reliability: "official_standard",
-      sources: [
-        {
-          id: "fci-australian-stumpy-tail-cattle-dog-official-standard",
-          role: "verified",
-          locator:
-            "Dingo-influenced natural acceptance of harsh Australian outback heat and arduous conditions; dense weatherproof short double coat."
-        },
-        {
-          id: "skk-australian-stumpy-tail-cattle-dog-profile",
-          role: "verified",
-          locator: "Bred to withstand heavy exertion and intense outback heat."
-        }
-      ],
-      verifiedOn: "2026-12-16",
-      note: null
-    },
-
-    "care.livingEnvironment.aloneTimeTolerance": {
-      reliability: "reliable_source",
-      sources: [
-        {
-          id: "petmd-australian-stumpy-tail-cattle-dog-2025",
-          role: "verified",
-          locator:
-            "Explicitly notes Stumpies are 'Velcro dogs' preferring close presence; bored, lonely Stumpies readily chew and bark."
-        }
-      ],
-      verifiedOn: "2026-12-16",
-      note: null
-    },
-
-    nutrition: {
-      reliability: "reliable_source",
-      sources: [
-        {
-          id: "petmd-australian-stumpy-tail-cattle-dog-2025",
-          role: "verified",
-          locator:
-            "What To Feed: Complete balanced life-stage food (performance/sport diet often fits active Stumpies), treats <=10% of daily calories, vet-guided portions."
-        },
-        {
-          id: "akc-australian-stumpy-tail-cattle-dog-breed-profile",
-          role: "verified",
-          locator:
-            "Nutrition: High-energy quality diet adjusted to daily activity level; avoid overweight."
-        }
-      ],
-      verifiedOn: "2026-12-16",
-      note:
-        "Directly grounded in veterinarian-reviewed PetMD and AKC nutrition guidance."
-    },
-
-    "nutrition.feedingFrequency": {
-      reliability: "reliable_source",
-      sources: [
-        {
-          id: "petmd-australian-stumpy-tail-cattle-dog-2025",
-          role: "verified",
-          locator:
-            "How To Feed: Adults two meals a day (morning and evening); puppies three or four meals a day."
-        },
-        {
-          id: "akc-australian-stumpy-tail-cattle-dog-breed-profile",
-          role: "verified",
-          locator: "Two equally spaced daily meals suffice for adults."
-        }
-      ],
-      verifiedOn: "2026-12-16",
-      note: "Directly grounded in PetMD and AKC feeding schedules."
-    },
-
     "health.overview": {
       reliability: "reliable_source",
       sources: [
         {
           id: "pmc-sommerlad-2010-ascd-deafness-cfa10",
           role: "verified",
-          locator:
-            "PLoS One 2010 (PMC2953516, PMID 20967282): 315 BAER-tested ASCDs in Australia documenting 17.8% congenital sensorineural deafness (56/315; 17 bilateral, 39 unilateral), 72% penetrance autosomal recessive inheritance mapping to CFA10, and significantly higher within-family deafness association with red coat colour (p=0.00036; 1.8x overall odds)."
+          locator: "Abstract and Results (315 BAER-tested ASCDs; 17.8% deafness; CFA10)",
         },
         {
           id: "omia-000975-9615-canine-bobtail-tbxt",
           role: "verified",
-          locator:
-            "OMIA:000975-9615: Documents autosomal-dominant TBXT (T-box) c.189C>G natural bobtail variant in Australian Stumpy Tail Cattle Dog, noting early embryonic lethality when homozygous."
-        },
-        {
-          id: "akc-australian-stumpy-tail-cattle-dog-breed-profile",
-          role: "verified",
-          locator:
-            "Health: Recommends screening for hip dysplasia, elbow dysplasia, PRA / rod-cone atrophy, PLL (cheek-swab DNA tests), and BAER testing all pups for deafness; 12–15 yr lifespan."
+          locator: "OMIA:000975-9615 TBXT bobtail inheritance and embryonic lethality",
         },
         {
           id: "petmd-australian-stumpy-tail-cattle-dog-2025",
           role: "verified",
-          locator:
-            "Health Issues: 12–15 yr lifespan; congenital deafness (BAER), hip dysplasia, elbow dysplasia, PRA, and primary lens luxation (PLL)."
-        }
+          locator: "Health issues and lifespan",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note:
-        "Synthesizes Sommerlad et al. (2010), OMIA:000975-9615, AKC, PetMD (2025), and SKK without naming clubs or registries in user-facing prose."
+      note: null,
     },
-
     "health.commonConditions": {
       reliability: "reliable_source",
       sources: [
         {
           id: "pmc-sommerlad-2010-ascd-deafness-cfa10",
           role: "verified",
-          locator:
-            "Congenital sensorineural deafness (17.8% in 315 BAER-tested ASCDs; CFA10 linkage; red-coat association)"
-        },
-        {
-          id: "petmd-australian-stumpy-tail-cattle-dog-2025",
-          role: "verified",
-          locator:
-            "Deafness, hip dysplasia, elbow dysplasia, PRA, primary lens luxation (PLL)"
+          locator: "Congenital sensorineural deafness prevalence and red-coat association",
         },
         {
           id: "omia-000975-9615-canine-bobtail-tbxt",
           role: "verified",
-          locator:
-            "Homozygous embryonic lethality of TBXT c.189C>G natural bobtail mutation"
-        }
+          locator: "TBXT c.189C>G autosomal dominant bobtail and homozygous lethality",
+        },
+        {
+          id: "petmd-australian-stumpy-tail-cattle-dog-2025",
+          role: "verified",
+          locator: "Health issues: deafness, hip dysplasia, elbow dysplasia, PRA, PLL",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note:
-        "Stratifies peer-reviewed auditory (BAER deafness), ocular (prcd-PRA, PLL), orthopaedic (hips/elbows), and reproductive bobtail-gene (TBXT) priorities."
+      note: "Distinguishes scientifically established genetic conditions (congenital deafness and homozygous TBXT embryonic lethality) from veterinary-noted breed risks.",
     },
-
     "health.preventiveCare": {
       reliability: "general_guidance",
       sources: [
         {
-          id: "akc-australian-stumpy-tail-cattle-dog-breed-profile",
-          role: "cited",
-          locator:
-            "BAER puppy testing, prcd-PRA and PLL DNA tests, hip and elbow screens, nail care"
-        },
-        {
           id: "petmd-australian-stumpy-tail-cattle-dog-2025",
           role: "cited",
-          locator: "Eye emergency awareness (PLL/glaucoma), burr/tick checks, lean weight"
-        }
-      ],
-      verifiedOn: null,
-      note:
-        "General preventive veterinary care protocol tailored to Australian Stumpy Tail Cattle Dogs."
-    },
-
-    "health.recommendedScreenings": {
-      reliability: "reliable_source",
-      sources: [
-        {
-          id: "akc-australian-stumpy-tail-cattle-dog-breed-profile",
-          role: "verified",
-          locator:
-            "Recommends hip dysplasia, elbow dysplasia, PRA/rod-cone atrophy DNA, PLL DNA, and BAER hearing testing for all puppies."
-        },
-        {
-          id: "pmc-sommerlad-2010-ascd-deafness-cfa10",
-          role: "verified",
-          locator:
-            "Establishes scientific necessity of BAER hearing screening given 17.8% congenital deafness incidence."
+          locator: "Preventive care and health management",
         },
         {
           id: "omia-000975-9615-canine-bobtail-tbxt",
           role: "cited",
-          locator:
-            "Informs bobtail (TBXT) pairing management given homozygous embryonic lethality."
-        }
-      ],
-      verifiedOn: "2026-12-16",
-      note:
-        "Summarizes AKC, Sommerlad et al. (2010), and OMIA screening frameworks without naming clubs or registries in user-facing prose."
-    },
-
-    "health.dentalCare": {
-      reliability: "general_guidance",
-      sources: [
-        {
-          id: "dogs-australia-stumpy-tail-cattle-dog-standard",
-          role: "cited",
-          locator: "Strong, sound, regularly spaced scissor bite."
-        }
+          locator: "Breeding considerations for natural bobtail",
+        },
       ],
       verifiedOn: null,
-      note: "Standard home and veterinary dental hygiene guidelines."
+      note: null,
     },
-
-    "health.earCare": {
+    "health.recommendedScreenings": {
       reliability: "reliable_source",
       sources: [
         {
-          id: "petmd-australian-stumpy-tail-cattle-dog-2025",
+          id: "pmc-sommerlad-2010-ascd-deafness-cfa10",
           role: "verified",
-          locator:
-            "Ear Care: Not prone to ear infections, though inspect for redness, swelling, discharge, or odor and consult vet on cleaning."
-        }
-      ],
-      verifiedOn: "2026-12-16",
-      note: "Directly grounded in veterinarian-reviewed PetMD ear care guidance."
-    },
-
-    "health.skinCare": {
-      reliability: "reliable_source",
-      sources: [
-        {
-          id: "petmd-australian-stumpy-tail-cattle-dog-2025",
-          role: "verified",
-          locator:
-            "Skin & Coat Care: Check outdoor Stumpies regularly for burrs, debris, and ticks; brush regularly (increasing spring/fall) and bathe as needed."
+          locator: "BAER hearing testing",
         },
         {
-          id: "akc-australian-stumpy-tail-cattle-dog-breed-profile",
+          id: "petmd-australian-stumpy-tail-cattle-dog-2025",
           role: "verified",
-          locator:
-            "Grooming: Weekly slicker brush and small-tooth comb; occasional baths."
-        }
+          locator: "Recommended health screenings (BAER, hip/elbow, eye/PRA/PLL)",
+        },
+        {
+          id: "omia-000975-9615-canine-bobtail-tbxt",
+          role: "verified",
+          locator: "TBXT genetic testing",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note: "Directly grounded in PetMD and AKC skin/coat maintenance guidance."
+      note: null,
     },
-
+    "health.dentalCare": {
+      reliability: "general_guidance",
+      sources: [],
+      verifiedOn: null,
+      note: "Routine canine dental hygiene guidance.",
+    },
+    "health.earCare": {
+      reliability: "general_guidance",
+      sources: [],
+      verifiedOn: null,
+      note: "Routine ear inspection and cleaning guidance for active upright-eared dogs.",
+    },
+    "health.skinCare": {
+      reliability: "general_guidance",
+      sources: [],
+      verifiedOn: null,
+      note: "Routine skin and coat monitoring guidance for outdoor double-coated dogs.",
+    },
     suitability: {
       reliability: "estimate",
       sources: [
         {
           id: "petmd-australian-stumpy-tail-cattle-dog-2025",
           role: "cited",
-          locator:
-            "Not right for every family; best with older kids, often as an only dog, home-present active owners, fenced yard"
+          locator: "Ideal owner and household fit",
         },
         {
           id: "skk-australian-stumpy-tail-cattle-dog-profile",
           role: "cited",
-          locator:
-            "Demanding working herder requiring an experienced, consistent, active owner"
-        }
+          locator: "Owner experience and activity needs",
+        },
       ],
       verifiedOn: null,
-      note:
-        "Editorial suitability evaluations balancing extraordinary intelligence, loyalty, and low coat upkeep against relentless working stamina, heel-nipping/stranger caution, and experienced-handler needs."
+      note: "Editorial suitability ratings based on working drive, stranger wariness, and exercise requirements.",
     },
-
     funFacts: {
       reliability: "reliable_source",
       sources: [
         {
-          id: "fci-australian-stumpy-tail-cattle-dog-official-standard",
-          role: "verified",
-          locator:
-            "Early-19th-century Smithfield x Dingo + blue merle Collie recipe; square build, <=10 cm bobtail, tan markings DQ."
-        },
-        {
-          id: "akc-australian-stumpy-tail-cattle-dog-breed-profile",
-          role: "verified",
-          locator:
-            "Australia's first home-bred working dog, longer legs than Australian Cattle Dog, occasional long-tailed pups, Paw of Courage recipient 'Betcha' of Vermont Sheriff's Department."
-        },
-        {
           id: "omia-000975-9615-canine-bobtail-tbxt",
           role: "verified",
-          locator:
-            "TBXT c.189C>G dominant bobtail variant is homozygous embryonic lethal."
+          locator: "TBXT natural bobtail genetics",
         },
         {
           id: "pmc-sommerlad-2010-ascd-deafness-cfa10",
           role: "verified",
-          locator:
-            "2010 study of 315 BAER-tested ASCDs showing 17.8% congenital deafness mapping to CFA10 with red-coat association."
-        }
+          locator: "315 BAER-tested ASCDs; 17.8% prevalence; red-coat 1.8x odds",
+        },
+        {
+          id: "dogs-australia-stumpy-tail-cattle-dog-standard",
+          role: "verified",
+          locator: "Proportions, tail length <= 10 cm, and no tan markings",
+        },
+        {
+          id: "skk-australian-stumpy-tail-cattle-dog-profile",
+          role: "verified",
+          locator: "Silent heel-nipping cattle driving",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note:
-        "Verified Australian-history, anatomical, canine-genetics, and working-heroism facts."
+      note: null,
     },
-
     faq: {
       reliability: "reliable_source",
       sources: [
         {
           id: "dogs-australia-stumpy-tail-cattle-dog-standard",
           role: "verified",
-          locator:
-            "Australian origin, height (46–51 / 43–48 cm), square build, <=10 cm undocked bobtail, strictly tan-free blue/red"
-        },
-        {
-          id: "akc-australian-stumpy-tail-cattle-dog-breed-profile",
-          role: "verified",
-          locator:
-            "Weight (38–45 / 32–35 pounds), lifespan (12–15 yr), occasional long tails, fast-growing nails, hip/elbow/PRA/PLL/BAER screenings"
-        },
-        {
-          id: "petmd-australian-stumpy-tail-cattle-dog-2025",
-          role: "verified",
-          locator:
-            "Difference from Australian Cattle Dog, not ideal for novices/toddlers/apartments/other dogs, spring/fall shedding"
-        },
-        {
-          id: "pmc-sommerlad-2010-ascd-deafness-cfa10",
-          role: "verified",
-          locator: "17.8% BAER congenital deafness incidence in 315 ASCDs"
+          locator: "Breed proportions, coat colours, and undocked tail",
         },
         {
           id: "omia-000975-9615-canine-bobtail-tbxt",
           role: "verified",
-          locator: "TBXT homozygous embryonic lethality"
-        }
+          locator: "TBXT natural bobtail mechanism",
+        },
+        {
+          id: "pmc-sommerlad-2010-ascd-deafness-cfa10",
+          role: "verified",
+          locator: "BAER hearing testing and 17.8% deafness rate",
+        },
+        {
+          id: "petmd-australian-stumpy-tail-cattle-dog-2025",
+          role: "verified",
+          locator: "Comparison with Australian Cattle Dog, apartment suitability, and socialization",
+        },
       ],
       verifiedOn: "2026-12-16",
-      note:
-        "FAQ answers synthesize Dogs Australia Standard, FCI Standard No. 351, AKC Profile, SKK, PetMD (2025), Sommerlad et al. (2010), and OMIA:000975-9615 without naming clubs or registries in user-facing prose."
-    }
+      note: null,
+    },
   },
-
-  updatedOn: "2026-12-16"
+  updatedOn: "2026-12-16",
 };
