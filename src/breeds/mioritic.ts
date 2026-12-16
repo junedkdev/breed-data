@@ -8,14 +8,14 @@ export const mioritic: Breed = {
   alternateNames: [
     "Mioritic",
     "Ciobănesc Românesc Mioritic",
+    "Mioritic Shepherd",
     "Mioritic Sheepdog",
     "Barac",
     "Chien de Berger Roumain de Mioritza",
     "Perro Pastor Rumano de Mioritza"
   ],
 
-  group:
-    "Sheepdogs and Cattledogs (except Swiss Cattledogs); Section 1 — Sheepdogs (without working trial)",
+  group: "Sheepdogs and Cattledogs (except Swiss Cattledogs)",
 
   origin: {
     country: "Romania",
@@ -29,7 +29,7 @@ export const mioritic: Breed = {
         "https://commons.wikimedia.org/wiki/File:Ciobanesc_Mioritic.JPG",
       title: "Ciobanesc Mioritic.JPG",
       description:
-        "An adult Romanian Mioritic Shepherd Dog displaying its imposing yet agile giant livestock-guardian build, abundant harsh straight shaggy coat at least 10 cm long across head and body, white-and-grey piebald markings, and dark-pigmented ear tips.",
+        "A mature Romanian Mioritic Shepherd Dog displaying its commanding yet agile giant guardian build, dense harsh straight coat at least 10 cm long across head and body, white-and-grey piebald markings, and dark-tipped ears.",
       creator: "DorinRodina",
       uploader: "DorinRodina",
       capturedOn: "2011-04-19",
@@ -40,7 +40,7 @@ export const mioritic: Breed = {
       attribution:
         "Photo by DorinRodina, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Ciobanesc_Mioritic.JPG. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-15"
+      metadataCheckedOn: "2026-12-16"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Mioritic_Sheepdog1.jpg",
@@ -48,7 +48,7 @@ export const mioritic: Breed = {
         "https://commons.wikimedia.org/wiki/File:Mioritic_Sheepdog1.jpg",
       title: "Mioritic Sheepdog1.jpg",
       description:
-        "A young Romanian Mioritic Shepherd Dog in the Șureanu Mountains of Transylvania, illustrating its natural Carpathian pastoral heritage, weatherproof shaggy white-and-grey coat, and calm mountain watchfulness.",
+        "A young Romanian Mioritic Shepherd Dog in the Șureanu Mountains of Transylvania, reflecting its Carpathian flock-guarding roots, thick shaggy white-and-grey coat, and steady mountain watchfulness.",
       creator: "Emőke Dénes",
       uploader: "DenesFeri (via Wikimedia VRT)",
       capturedOn: "2011-03-08",
@@ -59,14 +59,14 @@ export const mioritic: Breed = {
       attribution:
         "Photo by Emőke Dénes, via Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Mioritic_Sheepdog1.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-15"
+      metadataCheckedOn: "2026-12-16"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Mioritic.jpg",
       sourcePage: "https://commons.wikimedia.org/wiki/File:Mioritic.jpg",
       title: "Mioritic.jpg",
       description:
-        "An adult Romanian Mioritic Shepherd Dog standing in profile, showcasing its rectangular 11:10 body proportions, profuse shaggy coat over head and trunk, shorter leg fur, well-furnished low-carried tail, and fearless, dignified presence.",
+        "A mature Romanian Mioritic Shepherd Dog in side profile, illustrating its rectangular 11:10 outline, heavy shaggy coat across head and body, shorter limb fur, well-feathered tail, and poised, watchful bearing.",
       creator: "Summer06",
       uploader: "Summer05~commonswiki / Caronna",
       capturedOn: "2006-06-10",
@@ -77,27 +77,27 @@ export const mioritic: Breed = {
       attribution:
         "Photo by Summer06, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Mioritic.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-15"
+      metadataCheckedOn: "2026-12-16"
     }
   ],
 
   overview: {
     summary:
-      "Romania's spectacular, shaggy Carpathian livestock guardian—an agile, never-heavy giant sheepdog standing at least 70 cm (males) and 65 cm (females) and weighing 100 to 130 pounds, revered for its >=10 cm weatherproof white-or-grey coat, fearless defence against bears, wolves, and lynx, deep gentleness with family children, and strict need for experienced rural homes.",
+      "Romania's dramatic, shaggy-coated Carpathian livestock guardian—an agile, never-heavy giant sheepdog standing at least 70 cm (males) and 65 cm (females) and weighing 100 to 130 pounds, admired for its 10 cm or longer weatherproof white-or-grey coat, fearless defence against bears, wolves, and lynx, gentle patience with family children, and strict need for experienced rural homes.",
 
     description:
-      "The Romanian Mioritic Shepherd Dog (*Ciobănesc Românesc Mioritic*, often called the *Mioritic* or *Barac*) is a breathtaking, giant Carpathian Mountain livestock guardian—immense and vigorous in presence yet never clumsy or heavy. Standing at least 70 cm at the withers (ideal 75 cm; below 68 cm disqualifying) in males and at least 65 cm (ideal 70 cm; below 63 cm disqualifying) in females with pronounced sexual dimorphism and weighing 100 to 130 pounds, it moves with a free, effortless, powerful trot on a rectangular 11:10 frame whose broad, well-sprung chest reaches roughly half its withers height. Underneath its dramatic shaggy head coat sit almost-parallel skull and muzzle planes, a wide black nose, thick tight dark-pigmented lips, powerful jaws with a complete scissor bite (missing PM1 and M3 allowed; level bite tolerated; missing incisors/canines or over-/undershot disqualifying), calm intelligent oblique hazel-to-dark-brown eyes (never yellow), relatively high-set V-shaped hanging ears (10 to 15 cm long; ear cropping forbidden), a dewlap-free muscular neck, compact oval paws with ash-grey nails, and a high-set, well-furnished natural tail reaching at least the hock (tail docking or natural bobtails strictly disqualifying). Cloaked in an abundant, harsh, straight coat at least 10 cm long (shorter than 8 cm or curly coats severely faulted) over a dense soft lighter undercoat in piebald (white with defined black or grey markings) or solid white or grey—accented by dark-grey or black ear-tip 'earrings' (brindle severely faulted; albinism disqualifying)—the Mioritic is a calm, sensitive, fiercely devoted protector of its family and children, yet strongly suspicious of strangers and strictly suited to experienced rural owners with secure acreage, bloat-safe feeding, and screening for hips and `SOD1` degenerative myelopathy.",
+      "The Romanian Mioritic Shepherd Dog (Ciobănesc Românesc Mioritic, often called the Mioritic or Barac) is a striking giant livestock guardian from the Carpathian Mountains—large and vigorous yet never heavy or clumsy. Standing at least 70 cm at the withers in males (ideal 75 cm) and at least 65 cm in females (ideal 70 cm) with clear differences between the sexes, and weighing 100 to 130 pounds, it travels with a smooth, effortless, powerful trot on a rectangular 11:10 frame whose broad chest reaches roughly half its shoulder height. Beneath the profuse shaggy head hair lie nearly parallel skull and muzzle planes, a wide black nose, thick tight dark lips, strong jaws with a complete scissor bite, calm oblique hazel-to-dark-brown eyes, relatively high-set V-shaped hanging ears measuring 10 to 15 cm (left uncropped), a muscular dewlap-free neck, compact oval paws with ash-grey nails, and a high-set natural well-furnished tail reaching at least to the hock. Its abundant, harsh, straight outer coat measures at least 10 cm over a denser, softer, lighter undercoat in piebald (white with clear black or grey patches) or solid white or grey, characteristically accented by dark-grey or black ear tips known as 'earrings.' Calm, sensitive, and deeply loyal to its household and children, the Mioritic is naturally suspicious of unfamiliar people and suited strictly to experienced rural owners with secure fencing, bloat-safe feeding, and screening for hips and SOD1 degenerative myelopathy.",
 
     history:
-      "Developed over centuries by Romanian shepherds across the rugged Carpathian Mountains strictly for practical survival and flock defence against bears, wolves, and lynx, the Mioritic takes its poetic name from *Miorița* ('little ewe'), the iconic Romanian pastoral ballad celebrating highland shepherd life. Selected purely for working stamina, weatherproof armour, and incorruptible loyalty for generations, the breed received its first formal written standard in Romania in 1981 (revised in March 2002 to align with international guidelines), achieved provisional international recognition in July 2005, and earned definitive international recognition in June 2015 (with its current international text updated in September 2022), while also entering North America's Foundation Stock Service. Though widely beloved in Romania, it remains uncommon internationally.",
+      "Shaped over centuries by Romanian highland shepherds across the Carpathian Mountains strictly for working survival and flock protection against brown bears, wolves, and lynx, the Mioritic draws its name from Miorița ('the little ewe'), Romania's celebrated pastoral ballad. Bred purely for mountain endurance, weatherproof coat protection, and steadfast loyalty, the breed received its first formal written description in Romania in 1981, was revised in March 2002 to match international format guidelines, gained provisional international recognition in July 2005, and earned full international recognition in June 2015 (with its current international wording updated in September 2022). Widely appreciated in its homeland, it remains uncommon outside Romania.",
 
     originalPurpose:
-      "Ancient Carpathian Mountain livestock guardian bred by Romanian shepherds to live outdoors with grazing sheep flocks and defend them courageously against brown bears, grey wolves, Eurasian lynx, and human intruders.",
+      "Traditional Carpathian Mountain livestock guardian bred by Romanian shepherds to live with grazing flocks and defend them courageously against bears, wolves, lynx, and intruders.",
 
     currentRoles: [
-      "Fearless, incorruptible livestock guardian protecting flocks and rural homesteads across the Carpathians and countryside farms",
-      "Calm, fiercely loyal, child-patient family protector strictly for experienced rural homeowners with spacious, tall securely fenced grounds",
-      "Preserved Romanian pastoral heritage breed growing steadily among dedicated guardian-dog enthusiasts"
+      "Courageous, incorruptible livestock guardian protecting sheep flocks and rural properties across the Carpathians and working farms",
+      "Calm, fiercely loyal, child-patient family protector strictly for experienced rural owners with spacious, tall securely fenced grounds",
+      "Preserved Romanian pastoral heritage breed kept by dedicated livestock-guardian enthusiasts"
     ]
   },
 
@@ -134,39 +134,39 @@ export const mioritic: Breed = {
     },
 
     coatType:
-      "Abundant, harsh, straight double coat at least 10 cm long across head and body (shorter on the limbs, well furnished on the tail) backed by a denser, supple, lighter-coloured insulating undercoat (coats under 8 cm or curly/incorrect texture are severely faulted).",
+      "Abundant, harsh, straight outer coat at least 10 cm long across the head and body (shorter on the legs and well furnished on the tail) over a denser, softer, lighter-coloured insulating undercoat.",
 
     coatLength: "Long",
 
     coatColors: [
-      "Piebald (white ground with well-defined black or grey markings) or solid uniform white or solid grey; dark grey or black pigmentation on the ear tips ('earrings') is characteristic",
-      "Brindle markings are severely faulted and albinism is strictly disqualifying; nose, lips, and eye rims are strongly pigmented black/dark"
+      "Piebald (white base with clearly defined black or grey markings) or solid uniform white or solid grey; dark grey or black hair on the ear tips ('earrings') is characteristic",
+      "Brindle markings are severely faulted and albinism is disqualifying; the nose, lips, and eye rims are strongly dark-pigmented"
     ],
 
     sheddingLevel:
-      "Moderate (heavier seasonally); the harsh straight double coat sheds moderately year-round and blows its dense soft undercoat seasonally, requiring thorough weekly brushing so loose wool never felts into mats",
+      "Moderate with heavier seasonal coat blows; sheds moderately throughout the year and drops its dense undercoat seasonally, needing thorough weekly brushing so loose wool does not felt into mats",
 
     droolingLevel:
-      "Low; thick, tight, strongly pigmented lips and a dewlap-free neck keep everyday drooling minimal compared with loose-lipped giant mastiffs",
+      "Low; thick, tight, dark-pigmented lips and a clean dewlap-free neck keep everyday drooling minimal",
 
     distinctiveFeatures: [
-      "Spectacular, vigorous giant Carpathian sheepdog—large yet never heavy or clumsy, with clear sexual dimorphism (males taller and stronger than females) and a rectangular 11:10 body ratio",
-      "Height at the withers of at least 70 cm in males (ideal 75 cm; below 68 cm disqualifying) and at least 65 cm in females (ideal 70 cm; below 63 cm disqualifying), weighing 100 to 130 pounds",
-      "Shaggy-coated head with almost-parallel skull and muzzle planes, wide black nose, thick tight lips, complete scissor bite (missing PM1/M3 allowed; level tolerated; missing incisors/canines or over-/undershot disqualifying), and calm oblique hazel-to-dark-brown eyes (never yellow; wall eye severely faulted)",
-      "Relatively high-set, V-shaped hanging ears (10 to 15 cm long; ear cropping forbidden) often tipped in dark grey or black ('earrings')",
-      "Broad deep chest reaching half its withers height, dewlap-free powerful neck, compact massive oval paws with ash-grey nails, and a high-set natural hock-length tail (never curled over the back; docking or naturally short/absent tails disqualifying)",
-      "Abundant harsh straight coat at least 10 cm long over dense lighter undercoat in piebald white-with-black/grey or solid white/grey (brindle severely faulted; albinism disqualifying)",
-      "Harmonious, free, powerful, effortless trotting gait (preferred) and sustained balanced gallop"
+      "Commanding, agile giant Carpathian sheepdog—large without heaviness or clumsiness, showing clear sexual dimorphism and a rectangular 11:10 body ratio",
+      "Withers height of at least 70 cm in males (ideal 75 cm) and at least 65 cm in females (ideal 70 cm), weighing 100 to 130 pounds",
+      "Shaggy-coated head with nearly parallel skull and muzzle planes, wide black nose, thick tight lips, complete scissor bite, and calm oblique hazel-to-dark-brown eyes (never yellow)",
+      "Relatively high-set V-shaped pendant ears measuring 10 to 15 cm (uncropped), characteristically tipped in dark grey or black ('earrings')",
+      "Broad deep chest reaching half the shoulder height, dewlap-free powerful neck, compact massive oval paws with ash-grey nails, and a high-set natural hock-length tail",
+      "Abundant harsh straight coat at least 10 cm long over a dense lighter undercoat in piebald white-with-black/grey or solid white or grey",
+      "Free, harmonious, powerful trotting gait (preferred) paired with a sustained, balanced gallop"
     ]
   },
 
   temperament: {
     traits: [
-      "Calm, stable, quiet, and deeply devoted—forming an unconditional, surprisingly sensitive bond with its 'flock' (human household, children, and companion animals raised together)",
-      "Remarkably patient and affectionate with respectful family children, often choosing a hard floor or elevated lookout spot close to its favourite person rather than a plush bed",
-      "Incorruptible, intensely territorial guardian—fearless and highly effective against apex predators (bears, wolves, lynx) and deeply distrustful and wary of unfamiliar strangers",
-      "Strongly independent, self-confident creature of habit that scans surroundings from elevated vantage points, barking loudly at anomalies and acting decisively without waiting for commands",
-      "Requires a calm, experienced, consistent leader—unsuited to city crowds, busy dog parks, or novice owners expecting eager people-pleasing compliance"
+      "Calm, balanced, quiet, and deeply loyal, forming an unconditional and surprisingly sensitive bond with its household, children, and companion animals raised together",
+      "Notably patient and gentle with respectful family children, often choosing a cool hard floor or elevated lookout spot close to its people rather than a soft bed",
+      "Incorruptible, intensely territorial guardian—fearless and effective against bears, wolves, and lynx, and naturally wary and suspicious of unfamiliar strangers",
+      "Highly independent, self-assured creature of habit that watches its grounds from elevated vantage points, barking loudly at unusual sights or sounds and making decisions on its own",
+      "Needs a calm, experienced, consistent leader—poorly suited to crowded cities, busy dog parks, or first-time owners expecting eager, automatic obedience"
     ],
 
     scores: {
@@ -185,7 +185,7 @@ export const mioritic: Breed = {
   care: {
     exercise: {
       level:
-        "Low to moderate in mature adults (lively in puppies); classic livestock guardians conserve energy to watch over their territory and thrive on 45 to 60 minutes of calm daily countryside walks, hikes, and fenced property patrolling rather than repetitive frantic ball-chasing",
+        "Low to moderate in mature adults (livelier in puppies); like most livestock guardians, adults conserve energy to watch their grounds and do best with 45 to 60 minutes of calm daily countryside walks, hikes, and fenced property patrolling rather than repetitive high-speed fetch",
 
       minutesPerDay: {
         min: 45,
@@ -193,43 +193,43 @@ export const mioritic: Breed = {
       },
 
       activities: [
-        "Daily calm, purposeful countryside walks and scenic mountain or wooded trail hikes on a sturdy leash",
-        "Independent territorial patrolling or authentic flock-guarding inside large, tall securely fenced acreage",
-        "Structured real-world environmental socialization and basic impulse-control obedience during puppyhood",
-        "Strictly avoid forced jogging, stairs, or repetitive jumping in fast-growing puppies to protect developing giant-breed hips and elbows"
+        "Daily calm, purposeful countryside walks and scenic wooded or mountain hikes on a sturdy leash",
+        "Independent territorial patrolling or working flock protection inside large, tall securely fenced acreage",
+        "Structured puppy socialization and basic impulse-control training in calm real-world settings",
+        "Avoid forced running, stairs, or repetitive jumping in growing puppies to protect developing giant-breed hips and elbows"
       ]
     },
 
     grooming: {
       level:
-        "Moderate (thorough weekly brushing; remarkably dirt-shedding coat needing rare baths)",
+        "Moderate (thorough weekly brushing; dirt-shedding coat needing rare baths)",
 
       brushing:
-        "Brush thoroughly down to the skin once weekly (more often during seasonal undercoat sheds) using a long-pin brush, slicker brush, and sturdy metal comb to prevent mats behind the V-shaped ears, chest, armpits, belly, and tail; muddy fur dries naturally and brushes out cleanly ('a dry Mioritic is a clean Mioritic').",
+        "Brush thoroughly down to the skin once a week (more often during seasonal undercoat sheds) with a long-pin brush, slicker brush, and sturdy metal comb to prevent mats behind the V-shaped ears, chest, armpits, belly, and tail; dried mud flakes and brushes out cleanly.",
 
       bathing:
-        "Infrequent—rarely needs bathing unless heavily soiled, using a mild canine shampoo and drying completely down to the dense undercoat so moisture does not irritate skin.",
+        "Rarely needed unless heavily soiled—use mild canine shampoo and dry completely through the dense undercoat so trapped moisture does not irritate skin.",
 
       notes: [
-        "Start gentle weekly grooming and handling early in puppyhood to build mutual trust and calm cooperation.",
-        "Check eyes, teeth, and the 10-to-15-cm hanging V-shaped ears daily for foxtails, burrs, discharge, wax, or odour.",
-        "Keep sturdy ash-grey nails trimmed neatly and check between heavily furred paw pads after outdoor patrols."
+        "Start gentle weekly grooming and handling early in puppyhood to build trust and calm cooperation.",
+        "Check eyes, teeth, and the 10 to 15 cm hanging V-shaped ears daily for burrs, foxtails, discharge, wax, or odour.",
+        "Trim strong ash-grey nails regularly and check between furred paw pads after outdoor patrols."
       ]
     },
 
     training: {
       difficulty:
-        "Challenging; intelligent, sensitive, and deeply loyal yet fiercely independent, stubborn, and territory-conscious—demanding an experienced, calm, consistent handler from early puppyhood",
+        "Challenging; smart, sensitive, and fiercely loyal yet highly independent, persistent, and territorial—requiring a calm, experienced, consistent handler from early puppyhood",
 
       tips: [
-        "Build mutual respect through calm, consistent, patient boundaries—harsh punishment damages trust in this proud, sensitive guardian, while permissiveness invites territorial bossiness.",
-        "Socialize thoroughly in puppyhood to varied guests, neutral dogs, vehicles, and everyday noises so adult wariness remains discriminating and stable rather than reactive.",
-        "Establish clear visitor-greeting routines early (remembering its sense of 'territory' travels wherever its family goes) and never leave unfamiliar visitors unsupervised with an unintroduced guardian.",
-        "Never skip secure perimeter fencing—territorial livestock guardians roam beyond unfenced borders to expand their patrol zone."
+        "Earn respect through steady, patient, calm boundaries—harsh corrections erode trust in this proud guardian, while inconsistency encourages territorial pushiness.",
+        "Socialize carefully in puppyhood to trusted guests, neutral dogs, vehicles, and everyday noises so adult wariness stays level-headed rather than reactive.",
+        "Set clear visitor-greeting routines early and never leave unfamiliar guests unsupervised with an unintroduced guardian.",
+        "Maintain tall, secure perimeter fencing—territorial livestock guardians expand their patrol zone beyond unfenced boundaries."
       ],
 
       socialization:
-        "Calm, structured, positive exposure from puppyhood across trusted visitors, farm livestock, neutral dogs, and handling routines is critical to shaping reliable, level-headed adult guardian judgement."
+        "Calm, structured, positive exposure from puppyhood to trusted visitors, farm livestock, neutral dogs, and routine handling is essential to build steady adult guardian judgement."
     },
 
     livingEnvironment: {
@@ -237,74 +237,74 @@ export const mioritic: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Cold, snowy, windy, and four-season mountain/temperate climates—its >=10 cm harsh coat and thick insulating undercoat thrive outdoors in harsh Carpathian winters (provide deep shade, cool hard surfaces to lie on, and abundant water during summer heat)",
-        "Strictly unsuitable for city apartments or crowded urban settings; requires a spacious rural house or homestead with a large, tall, securely fenced yard",
-        "Values close, open access to its human pack—often preferring to rest on cool hard floors near its people rather than isolated behind closed doors"
+        "Built for cold, snowy, windy, and four-season mountain or temperate climates thanks to its 10 cm or longer harsh outer coat and dense insulating undercoat (provide deep shade, cool hard surfaces, and plenty of water in hot weather)",
+        "Strictly unsuitable for city apartments or crowded suburban areas; needs a spacious rural home or farm with a large, tall, securely fenced yard",
+        "Values close access to its human family, often resting on cool hard floors near its people rather than shut away alone"
       ],
 
       aloneTimeTolerance:
-        "Moderate; bred to watch over flocks autonomously for long hours, mature Mioritics tolerate reasonable daytime independence on securely fenced property while still needing close daily family bonds."
+        "Moderate; bred to guard flocks independently for long stretches, mature Mioritics handle reasonable daytime independence on secure fenced acreage while still needing close daily family bonds."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality, moderate-to-lower-protein complete and balanced giant-breed dog food (commercial or veterinarian-formulated) calibrated for slow skeletal growth in puppies and frugal livestock-guardian metabolism in adults.",
+      "Moderate-to-lower-protein complete and balanced giant-breed dog food tailored for slow skeletal growth in puppies and frugal livestock-guardian metabolism in adults.",
 
     feedingFrequency: {
       puppy:
-        "Four measured meals daily during rapid giant-breed growth on a controlled-calcium giant-breed puppy formula to protect developing hips and elbows.",
+        "Four measured meals daily during rapid giant-breed growth on a controlled-calcium giant-breed puppy diet to protect developing hips and elbows.",
       adult:
-        "Two measured meals daily (removing uneaten food after 15 minutes and enforcing 1 to 2 hours of calm post-meal rest) to guard against overeating and fatal bloat (GDV).",
+        "Two measured meals daily—pick up uneaten food after 15 minutes and allow 1 to 2 hours of calm rest after eating to help reduce bloat (GDV) risk.",
       senior:
-        "Two smaller portion-controlled meals daily calibrated for lower senior metabolism and lean joint support."
+        "Two smaller portion-controlled meals daily adjusted for lower senior energy needs and joint comfort."
     },
 
     guidelines:
-      "Like most Carpathian livestock guardians, the Mioritic is a remarkably frugal feeder that thrives on noticeably smaller portions than many commercial charts suggest for a 100-to-130-pound dog—never overfeed or let heavy winter fur mask excess weight that strains hips and elbows. Always split adult rations into two floor-level meals with 1 to 2 hours of quiet rest afterward to reduce sudden gastric dilatation-volvulus (GDV / bloat) risk, avoid overly high-protein rich diets, and provide fresh clean water at all times.",
+      "Like many Carpathian livestock guardians, the Mioritic is a frugal eater that often needs smaller portions than package charts suggest for a 100 to 130 pound dog—never overfeed or let thick fur hide extra weight that strains joints. Split adult rations into two floor-level meals with 1 to 2 hours of quiet rest afterward to help lower gastric dilatation-volvulus (GDV / bloat) risk, avoid overly rich high-protein formulas, and keep fresh water available at all times.",
 
     considerations: [
-      "Discuss prophylactic gastropexy (preventive stomach tacking) and bloat emergency warning signs with your veterinarian for this giant deep-chested breed.",
-      "Keep growing puppies strictly lean so bones and joints mature slowly and soundly.",
-      "Transition gradually between diet formulas over five to seven days."
+      "Discuss preventive gastropexy and emergency bloat warning signs with your veterinarian for this giant deep-chested breed.",
+      "Keep growing puppies lean so bones and joints mature gradually and soundly.",
+      "Switch diets gradually over five to seven days."
     ],
 
-    note: "Exact daily gram portions depend on mature weight (100 to 130 pounds), outdoor winter workload, and life stage. Consult a veterinarian to establish exact calorie and calcium targets."
+    note: "Exact daily gram portions depend on mature weight (100 to 130 pounds), outdoor winter workload, and life stage. Consult a veterinarian for exact calorie and calcium targets."
   },
 
   health: {
     overview:
-      "Forged by centuries of harsh Carpathian pastoral selection, the Romanian Mioritic Shepherd Dog is broadly regarded as a rugged, remarkably long-lived giant breed typically living 12 to 14 years, though formal large-scale medical statistics remain limited because the breed transitioned from rural flocks into international registries relatively recently. Four documented clinical and genetic priorities guide responsible breeding and veterinary care: (1) Canine Degenerative Myelopathy (`CDM` / `DM`; *SOD1* `c.118G>A`) — a peer-reviewed 2023 Romanian molecular surveillance study of 230 purebred dogs across 26 breeds conducted the first-ever *SOD1* screening in Romanian Mioritic Shepherds and detected the autosomal-recessive (incomplete-penetrance) *SOD1* `c.118G>A` risk allele for the first time in the breed (allele frequency 0.2500 in the small Romanian Mioritic sample, in Hardy–Weinberg equilibrium), demonstrating that pre-breeding *SOD1* DNA testing is a valuable proactive safeguard against producing homozygous (`A/A`) puppies at high risk of late-onset (7–8+ yr) progressive hind-limb paralysis; (2) Gastric Dilatation-Volvulus (`GDV` / Bloat) — an ever-present acute life-threatening emergency in giant deep-chested dogs, mitigated via split twice-daily meals, 1–2 hours of post-meal rest, and optional prophylactic gastropexy; (3) Hip Dysplasia (`HD`) & Elbow Dysplasia (`ED`) — hip dysplasia has been observed in the breed and warrants pre-breeding radiographic hip (and precautionary elbow) screening plus slow, lean puppy growth; and (4) Routine Giant-Guardian Upkeep — regular weekly coat detangling, daily monitoring of 10-to-15-cm hanging ears and eyes, and mindful genetic-diversity stewardship outside Romania where breeding pools are small.",
+      "Shaped by centuries of demanding Carpathian pastoral work, the Romanian Mioritic Shepherd Dog is broadly considered a rugged, long-lived giant breed averaging 12 to 14 years, though large-scale epidemiological data remain limited because populations outside Romania are still small. Four documented clinical and genetic priorities guide responsible breeding and care: (1) Canine Degenerative Myelopathy (CDM / DM; SOD1 c.118G>A) — a 2023 Romanian molecular surveillance study of 230 purebred dogs across 26 breeds conducted the first SOD1 screening in Romanian Mioritic Shepherds and detected the autosomal-recessive (incomplete-penetrance) SOD1 c.118G>A risk allele for the first time in the breed (allele frequency 0.2500 in the small sampled group), supporting proactive pre-breeding DNA screening to avoid high-risk homozygous litters; (2) Gastric Dilatation-Volvulus (GDV / Bloat) — a sudden, life-threatening emergency in giant deep-chested breeds, managed with twice-daily meals, 1 to 2 hours of post-meal rest, and optional preventive gastropexy; (3) Hip Dysplasia (HD) & Elbow Dysplasia (ED) — hip dysplasia has been observed in the breed, warranting pre-breeding radiographic hip (and precautionary elbow) screening plus slow, lean puppy growth; and (4) Routine Giant-Guardian Care — weekly skin-deep coat detangling, daily checks of the 10 to 15 cm hanging ears and eyes, and careful genetic-diversity stewardship outside Romania.",
 
     commonConditions: [
-      "Gastric dilatation-volvulus (`GDV` / bloat) — sudden, life-threatening giant deep-chested emergency requiring split meals, post-meal rest, and immediate emergency awareness",
-      "Hip dysplasia (`HD`) (observed in the breed) and precautionary elbow dysplasia (`ED`) vigilance typical of 100-to-130-pound giant guardians",
-      "Canine degenerative myelopathy (`CDM` / `DM`; *SOD1* `c.118G>A` risk allele) — detected for the first time in Romanian Mioritic Shepherds in a 2023 Romanian kennel surveillance study (small sample; preventable via pre-breeding DNA screening)",
-      "Outer ear irritation (*otitis externa*) inside 10-to-15-cm hanging ears and coat matting if dense undercoat is neglected (note: comprehensive breed-wide epidemiological data remain limited due to small populations outside Romania)"
+      "Gastric dilatation-volvulus (GDV / bloat) — acute, life-threatening giant deep-chested emergency requiring split meals, post-meal rest, and rapid emergency awareness",
+      "Hip dysplasia (HD) (observed in the breed) and precautionary elbow dysplasia (ED) vigilance typical of 100 to 130 pound giant guardians",
+      "Canine degenerative myelopathy (CDM / DM; SOD1 c.118G>A risk allele) — first detected in Romanian Mioritic Shepherds in a 2023 Romanian molecular surveillance study (small sample; preventable via pre-breeding DNA testing)",
+      "Outer ear irritation inside the 10 to 15 cm hanging ears and coat matting if the dense undercoat is neglected (broad breed-wide prevalence statistics remain limited outside Romania)"
     ],
 
     preventiveCare: [
-      "Verify documented pre-breeding clearances and temperament soundness for both parents: radiographic hip dysplasia (`HD`) (and elbow where available), *SOD1* degenerative myelopathy DNA test, stable adult guardian character (meeting parents in everyday settings), and careful inbreeding/diversity tracking.",
-      "Follow strict giant-breed bloat (`GDV`) precautions: split adult rations into two floor-level meals daily, enforce 1 to 2 hours of quiet rest after eating, know emergency bloat signs, and discuss prophylactic gastropexy with your veterinarian.",
-      "Feed a controlled giant-breed puppy diet for slow joint growth, keep adults strictly lean beneath the heavy coat, brush thoroughly weekly, and inspect hanging ears, eyes, and teeth daily.",
-      "Maintain core vaccinations, year-round tick, flea, and parasite prevention (essential for rural mountain and farm environments), and annual veterinary wellness exams."
+      "Ask breeders for documented pre-breeding checks and steady adult temperament evidence for both parents: radiographic hip dysplasia (and elbow where available), SOD1 degenerative myelopathy DNA testing, calm everyday guardian behaviour, and careful pedigree diversity.",
+      "Follow giant-breed bloat (GDV) precautions: split adult food into two floor-level meals daily, enforce 1 to 2 hours of quiet rest afterward, learn emergency bloat signs, and ask your veterinarian about preventive gastropexy.",
+      "Use a controlled giant-breed puppy diet for gradual joint growth, keep adults lean beneath the heavy coat, brush thoroughly weekly, and check hanging ears, eyes, and teeth daily.",
+      "Maintain core vaccinations, year-round tick, flea, and parasite protection for rural terrain, and yearly veterinary wellness exams."
     ],
 
     recommendedScreenings: [
-      "Radiographic hip dysplasia (`HD`) evaluation prior to breeding (primary orthopaedic screening for a 100-to-130-pound giant guardian)",
-      "Canine Degenerative Myelopathy (*SOD1* `c.118G>A`) DNA test prior to breeding (precautionary screening supported by 2023 Romanian kennel detection)",
-      "Radiographic elbow dysplasia (`ED`) and specialist veterinary ophthalmologist eye examination prior to breeding (recommended giant-breed precautionary checks)",
-      "Adult temperament/character evaluation and pedigree diversity assessment prior to mating to preserve calm, incorruptible guardian stability"
+      "Radiographic hip dysplasia (HD) evaluation prior to breeding (primary orthopaedic screening for a 100 to 130 pound giant guardian)",
+      "Canine Degenerative Myelopathy (SOD1 c.118G>A) DNA test prior to breeding (precautionary screening supported by 2023 Romanian molecular surveillance detection)",
+      "Radiographic elbow dysplasia (ED) and specialist veterinary eye examination prior to breeding (precautionary giant-breed checks)",
+      "Adult temperament assessment in everyday settings and pedigree diversity review prior to mating"
     ],
 
     dentalCare:
-      "Check teeth daily and brush several times weekly using canine enzymatic toothpaste, paired with regular veterinary dental exams to maintain the powerful jaws and strong white scissor bite.",
+      "Inspect teeth daily and brush several times weekly using canine enzymatic toothpaste, paired with routine veterinary dental checks to keep the powerful jaws and scissor bite healthy.",
 
     earCare:
-      "Inspect the 10-to-15-cm hanging V-shaped ears daily for trapped burrs, moisture, wax, or odour, cleaning gently with a veterinarian-approved ear cleanser as needed.",
+      "Check the 10 to 15 cm hanging V-shaped ears daily for trapped burrs, moisture, wax, or odour, cleaning gently with a vet-approved ear cleanser when needed.",
 
     skinCare:
-      "Brush thoroughly down to the skin once weekly (more often during seasonal coat blows) to prevent tight mats and keep thick dark-pigmented skin ventilated, brush out dried mud rather than over-bathing, and check paws and fur for ticks after rural patrols."
+      "Brush thoroughly down to the skin weekly (more often during seasonal sheds) to prevent mats and keep dark-pigmented skin aired out, brush out dried mud instead of over-bathing, and check paws and coat for ticks after rural outings."
   },
 
   suitability: {
@@ -315,24 +315,24 @@ export const mioritic: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Experienced, calm, responsible livestock-guardian or giant-breed owners living on a rural homestead, farm, or large securely fenced acreage",
-      "Sheep or livestock farmers and rural families (with supervised, respectful children) seeking a calm, courageous, incorruptible 100-to-130-pound protector",
-      "Owners comfortable with weekly shaggy-coat brushing, frugal giant-breed feeding, and respectful management of strong stranger wariness"
+      "Experienced, calm, responsible livestock-guardian or giant-breed owners living on a rural homestead, farm, or large securely fenced property",
+      "Livestock farmers and rural families with supervised, respectful children seeking a calm, fearless, incorruptible 100 to 130 pound protector",
+      "Owners prepared for weekly shaggy-coat brushing, frugal giant-breed feeding, and careful management of strong stranger wariness"
     ],
 
     notIdealFor: [
       "First-time dog owners, city apartments, or densely populated suburban neighbourhoods",
-      "Households wanting an outgoing, visitor-loving socialite or off-leash dog-park companion",
-      "Owners lacking tall, escape-proof perimeter fencing or unwilling to commit to early socialization and calm leadership"
+      "Homes wanting an outgoing stranger-friendly socialite or off-leash dog-park companion",
+      "Properties lacking tall, escape-proof perimeter fencing or owners unwilling to provide calm, experienced leadership"
     ]
   },
 
   funFacts: [
-    "The breed's name honours *Miorița* ('The Little Ewe'), Romania's most famous traditional pastoral ballad—celebrating the highland Carpathian shepherds whom these shaggy white-and-grey giants protected from bears, wolves, and lynx for centuries.",
-    "Beneath its mountain of >=10 cm fur, the Mioritic is surprisingly easy to keep clean: owners use the saying 'A dry Mioritic is a clean Mioritic' because its harsh outer coat lets dried mud flake and brush right out without frequent baths.",
-    "Look closely at a classic Mioritic's V-shaped hanging ears: the dark grey or black hair tipping the ends of the ears is officially nicknamed 'earrings.'",
-    "Despite weighing 100 to 130 pounds, mature Mioritics are remarkably frugal eaters and calm energy-conservers—often bypassing expensive plush dog beds to stretch out on a cool, hard floor right beside their favourite family member or atop an elevated lookout post.",
-    "In 2023, Romanian veterinary geneticists performed the first-ever molecular screening of Romanian Mioritic Shepherds for Canine Degenerative Myelopathy (*SOD1* `c.118G>A`), detecting the allele for the first time in the breed and giving conscientious breeders a direct DNA tool to protect future litters."
+    "The breed's name honours Miorița ('The Little Ewe'), Romania's best-known traditional pastoral ballad celebrating the Carpathian shepherds these shaggy white-and-grey giants protected from bears, wolves, and lynx for centuries.",
+    "Despite wearing a coat at least 10 cm long, Mioritics stay remarkably clean: owners often say that a dry Mioritic is a clean Mioritic because dried mud flakes and brushes right out of the harsh outer hair.",
+    "The dark grey or black hair tipping the ends of the Mioritic's V-shaped hanging ears is traditionally nicknamed 'earrings.'",
+    "Even at 100 to 130 pounds, adult Mioritics are frugal eaters and calm energy-conservers—often skipping plush dog beds to stretch out on a cool hard floor near their favourite person or atop an elevated lookout spot.",
+    "In 2023, Romanian veterinary researchers performed the first molecular screening of Romanian Mioritic Shepherds for Canine Degenerative Myelopathy (SOD1 c.118G>A), detecting the variant in the breed for the first time and giving breeders a direct DNA tool to protect future litters."
   ],
 
   faq: [
@@ -340,46 +340,46 @@ export const mioritic: Breed = {
       question:
         "What is a Romanian Mioritic Shepherd Dog (Ciobănesc Românesc Mioritic)?",
       answer:
-        "The Romanian Mioritic Shepherd Dog (*Mioritic* or *Barac*) is a giant, shaggy-coated Carpathian Mountain livestock guardian from Romania—celebrated for its agile non-heavy build, >=10 cm weatherproof white-and-grey coat, fearless defence against bears, wolves, and lynx, and calm, gentle loyalty to its own family and children."
+        "The Romanian Mioritic Shepherd Dog (Mioritic or Barac) is a giant, shaggy-coated Carpathian Mountain livestock guardian from Romania—known for its agile, non-heavy build, 10 cm or longer weatherproof white-and-grey coat, courageous defence against bears, wolves, and lynx, and calm devotion to its own family and children."
     },
     {
       question: "How tall and heavy is a Romanian Mioritic Shepherd Dog?",
       answer:
-        "Mature males stand at least 70 cm at the withers (ideal 75 cm) and mature females stand at least 65 cm (ideal 70 cm), with adult Mioritics typically weighing 100 to 130 pounds."
+        "Adult males stand at least 70 cm at the withers (ideal 75 cm) and adult females stand at least 65 cm (ideal 70 cm), with mature Mioritics typically weighing 100 to 130 pounds."
     },
     {
       question: "How long does a Romanian Mioritic Shepherd Dog live?",
       answer:
-        "Unusually hardy and long-lived for a giant guardian breed, the Romanian Mioritic Shepherd Dog has an average life expectancy of 12 to 14 years with lean, bloat-safe nutrition and health-conscious parentage."
+        "Notably hardy for a giant guardian breed, the Romanian Mioritic Shepherd Dog averages 12 to 14 years with lean, bloat-safe nutrition and responsible breeding."
     },
     {
       question:
         "Can a Romanian Mioritic Shepherd Dog live in an apartment or with first-time owners?",
       answer:
-        "No. Its giant size, deep territorial guarding instinct, natural wariness of unfamiliar strangers, and autonomous decision-making make it strictly unsuited to city apartments or first-time owners—it thrives with an experienced, calm handler on a rural property with tall, secure fencing."
+        "No. Its giant size, deep territorial guarding instinct, natural suspicion of strangers, and independent decision-making make it unsuited to city apartments or first-time owners—it needs an experienced, calm handler on a rural property with tall, secure fencing."
     },
     {
       question:
         "How much grooming and shedding should I expect from a Mioritic?",
       answer:
-        "Despite its dramatic >=10 cm shaggy coat, upkeep is simpler than it looks: mud dries and brushes right out, baths are rarely needed, and a thorough skin-deep weekly brushing (increasing during seasonal undercoat blows) plus daily eye, ear, and teeth checks keeps it healthy and mat-free."
+        "Upkeep is more manageable than its 10 cm or longer shaggy coat suggests: dried mud brushes right out, baths are rarely needed, and a thorough skin-deep weekly brushing (increasing during seasonal sheds) plus daily eye, ear, and tooth checks keeps the coat mat-free."
     },
     {
       question:
         "Are Romanian Mioritic Shepherd Dogs good with children and strangers?",
       answer:
-        "Calm, sensitive, and remarkably patient with respectful, supervised children and livestock raised as part of its own 'flock,' a well-socialized Mioritic is a devoted family protector—yet remains naturally suspicious and incorruptible around unfamiliar strangers, requiring controlled visitor introductions."
+        "Calm, sensitive, and patient with respectful, supervised children and animals raised as part of its own household, a well-socialized Mioritic is a devoted family protector—yet remains naturally wary and incorruptible around unfamiliar strangers, requiring controlled introductions."
     },
     {
       question: "How much exercise and food does a Mioritic need?",
       answer:
-        "Lively as puppies yet calm and energy-conserving as adults, mature Mioritics do well with 45 to 60 minutes of calm daily countryside walks and fenced property patrol rather than high-speed fetch. They are frugal eaters—feed two measured moderate-protein meals daily with 1 to 2 hours of quiet rest afterward to prevent bloat."
+        "Lively as puppies yet calm and energy-conserving as adults, mature Mioritics do well with 45 to 60 minutes of calm daily countryside walks and fenced property patrolling. They are frugal eaters—serve two measured moderate-protein meals daily with 1 to 2 hours of quiet rest afterward to help prevent bloat."
     },
     {
       question:
         "What are the main health concerns for a Romanian Mioritic Shepherd Dog?",
       answer:
-        "Generally a robust giant breed (though formal epidemiological data remain limited outside Romania), core documented priorities are deep-chested bloat (`GDV`), hip dysplasia (and precautionary elbow checks), and canine degenerative myelopathy (`CDM`; *SOD1* `c.118G>A`), which a 2023 Romanian kennel study detected for the first time in the breed—supporting pre-breeding *SOD1* DNA testing."
+        "Generally a rugged giant breed (though formal breed-wide health statistics remain limited outside Romania), the main documented priorities are deep-chested bloat (GDV), hip dysplasia (with precautionary elbow checks), and canine degenerative myelopathy (CDM; SOD1 c.118G>A), which a 2023 Romanian molecular surveillance study detected for the first time in the breed—supporting pre-breeding SOD1 DNA testing."
     }
   ],
 
@@ -393,21 +393,34 @@ export const mioritic: Breed = {
     "pmc-cocostirc-2023-romanian-mioritic-sod1-dm",
     "wikimedia-ciobanesc-mioritic-dorinrodina",
     "wikimedia-mioritic-sheepdog1-denes",
-    "wikimedia-mioritic-summer06"
+    "wikimedia-mioritic-summer06",
+    "natureserve-canis-lupus-familiaris",
+    "the-dog-api"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Taxonomic classification for domestic dog (Canis lupus familiaris)."
+        }
+      ],
+      verifiedOn: "2026-12-16",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Verified domestic dog binomial/trinomial classification from NatureServe."
     },
 
     alternateNames: {
       reliability: "official_standard",
       sources: [
+        {
+          id: "fci-mioritic-official-standard",
+          role: "verified",
+          locator: "Title: CIOBĂNESC ROMÂNESC MIORITIC (Mioritic)."
+        },
         {
           id: "fci-mioritic-nomenclature",
           role: "verified",
@@ -418,11 +431,16 @@ export const mioritic: Breed = {
           id: "akc-romanian-mioritic-shepherd-profile",
           role: "verified",
           locator: "Uses short forms 'Mioritic' and 'Mioritic Sheepdog'."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.alt_names: Ciobănesc Românesc Mioritic, Mioritic Shepherd."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "Verified across FCI Nomenclature No. 349 and AKC alongside the traditional Romanian nickname 'Barac'."
+        "Verified across FCI Standard No. 349, FCI Nomenclature No. 349, AKC, and The Dog API alongside the traditional Romanian nickname 'Barac'."
     },
 
     group: {
@@ -433,11 +451,16 @@ export const mioritic: Breed = {
           role: "verified",
           locator:
             "FCI-CLASSIFICATION: Group 1 Sheepdogs and Cattle Dogs (except Swiss Cattle Dogs); Section 1 Sheepdogs; Without working trial."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.breed_group: Working."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "Group classification follows FCI Standard No. 349 (Group 1 Sheepdogs and Cattledogs), written without restricted terms."
     },
 
     origin: {
@@ -453,11 +476,16 @@ export const mioritic: Breed = {
           id: "fci-mioritic-nomenclature",
           role: "verified",
           locator: "Country of origin of the breed: ROMANIA."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.origin: Romania."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "Country (Romania) and Carpathian Mountain heritage verified directly from FCI Standard No. 349 and Nomenclature No. 349."
+        "Country (Romania) and Carpathian Mountain heritage verified from FCI Standard No. 349 and Nomenclature No. 349, corroborated by The Dog API."
     },
 
     overview: {
@@ -467,7 +495,7 @@ export const mioritic: Breed = {
           id: "fci-mioritic-official-standard",
           role: "verified",
           locator:
-            "Carpathian Mountain utility heritage, 1981 RKC first standard and March 29, 2002 revision, vigorous never-heavy giant build with clear sexual dimorphism and 11:10 ratio, >=10 cm harsh straight coat in piebald/solid white/grey with dark ear-tip 'earrings', height min 70/65 cm (ideal 75/70 cm), cropping/docking forbidden."
+            "Carpathian Mountain utility heritage, 1981 Romanian standard and March 29, 2002 revision, vigorous never-heavy giant build with clear sexual dimorphism and 11:10 ratio, >=10 cm harsh straight coat in piebald/solid white/grey with dark ear-tip 'earrings', height min 70/65 cm (ideal 75/70 cm), cropping forbidden."
         },
         {
           id: "fci-mioritic-nomenclature",
@@ -479,18 +507,24 @@ export const mioritic: Breed = {
           id: "akc-romanian-mioritic-shepherd-profile",
           role: "verified",
           locator:
-            "AKC FSS profile confirming weight (100–130 lbs), lifespan (12–14 yr), LGD temperament, bloat & hip dysplasia."
+            "Confirms weight (100–130 lbs), lifespan (12–14 yr), LGD temperament, bloat & hip dysplasia."
         },
         {
           id: "pmc-cocostirc-2023-romanian-mioritic-sod1-dm",
           role: "verified",
           locator:
             "2023 first detection of SOD1 c.118G>A degenerative myelopathy allele in Romanian Mioritic Shepherds."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator:
+            "breed.description & breed.history: Carpathian Mountains shaggy white/grey livestock guardian against bears, wolves, and lynx; 1981 written standard; 2005 provisional recognition."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "Synthesized in original prose from FCI Standard No. 349 (2022) & Nomenclature, AKC FSS, SKK, SCC, Royal Canin, and Cocostîrc et al. (2023)."
+        "Synthesized in original prose from FCI Standard No. 349 (2022) & Nomenclature, AKC, SKK, SCC, Royal Canin, Cocostîrc et al. (2023), and The Dog API."
     },
 
     physical: {
@@ -500,20 +534,26 @@ export const mioritic: Breed = {
           id: "fci-mioritic-official-standard",
           role: "verified",
           locator:
-            "Large never-heavy build, clear sexual dimorphism, 11:10 body length-to-height ratio (chest depth ~half height), almost-parallel skull/muzzle, black nose, thick tight lips, complete scissor bite (PM1/M3 lack allowed; level tolerated; missing incisors/canines or over/undershot DQ), moderate oblique hazel/dark-brown eyes (never yellow; wall eye severe fault), 10–15 cm V-shaped hanging ears (cropping forbidden), dewlap-free neck, high-set undocked hock-length tail (docking or natural short/absent tail DQ), oval compact ash-grey-nailed feet, abundant harsh straight coat >=10 cm (<8 cm or curly severe fault) over dense lighter undercoat, piebald white with black/grey or solid white/grey with dark ear-tip 'earrings' (brindle severe fault; albinism DQ), height min 70/65 cm (ideal 75/70 cm; <68/<63 cm DQ)."
+            "Large never-heavy build, clear sexual dimorphism, 11:10 body length-to-height ratio (chest depth ~half height), almost-parallel skull/muzzle, black nose, thick tight lips, complete scissor bite, moderate oblique hazel/dark-brown eyes (never yellow), 10–15 cm V-shaped hanging ears (cropping forbidden), dewlap-free neck, high-set natural hock-length tail, oval compact ash-grey-nailed feet, abundant harsh straight coat >=10 cm over dense lighter undercoat, piebald white with black/grey or solid white/grey with dark ear-tip 'earrings' (brindle severe fault; albinism DQ), height min 70/65 cm (ideal 75/70 cm)."
         },
         {
           id: "akc-romanian-mioritic-shepherd-profile",
           role: "verified",
           locator: "Weight: 100–130 lbs."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator:
+            "GET /breeds/{id}/colours lists 17 generic colours including unacceptable Brindle, Brown / Chocolate, Cream, Fawn, Gold / Yellow, Liver, Merle, Red, Sable, Tan, and Tricolour."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "All anatomical proportions, disqualifications, coat/colour rules, and metric height / imperial weight follow FCI Standard No. 349 (2022) and AKC FSS Profile."
+        "Anatomical proportions, disqualifications, coat/colour rules, and measurements follow FCI Standard No. 349 (2022) and AKC; generic non-accepted colours from The Dog API are excluded."
     },
 
-"physical.height": {
+    "physical.height": {
       reliability: "official_standard",
       sources: [
         {
@@ -527,11 +567,17 @@ export const mioritic: Breed = {
           role: "verified",
           locator:
             "Mankhöjd för hanar ska vara minst 70 cm och tikar minst 65 cm."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator:
+            "breed.height.metric lists 68–75 cm for males and 65–72 cm for females."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "Preserved verbatim in published whole-number unit of centimetres (minimum 70 cm males / 65 cm females; max left null as FCI Standard No. 349 publishes minimum and ideal heights without an upper maximum) without conversion."
+        "Kept verbatim in published whole-number centimetres (minimum 70 cm males / 65 cm females; max null) from FCI Standard No. 349 and SKK, superseding The Dog API's 68–75 / 65–72 cm range."
     },
 
     "physical.height.male.max": {
@@ -570,18 +616,24 @@ export const mioritic: Breed = {
         {
           id: "akc-romanian-mioritic-shepherd-profile",
           role: "verified",
-          locator: "Average sizes and life expectancy: Weight: 100-130 lbs."
+          locator: "Weight: 100-130 lbs."
         },
         {
           id: "fci-mioritic-official-standard",
           role: "cited",
           locator:
             "FCI Standard No. 349 states 'In proportion to the size' and omits numeric weight."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator:
+            "breed.weight.metric lists 45–65 kg for males and 36–60 kg for females."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "FCI Standard No. 349, SKK, and SCC omit numeric weight; preserved verbatim in published whole-number unit of pounds (100 to 130 lb) from AKC FSS Profile without conversion."
+        "FCI Standard No. 349, SKK, and SCC omit numeric weight; kept verbatim in published whole-number pounds (100 to 130 lb) from AKC without conversion (The Dog API lists 45–65 / 36–60 kg)."
     },
 
     "physical.lifespanYears": {
@@ -590,17 +642,22 @@ export const mioritic: Breed = {
         {
           id: "akc-romanian-mioritic-shepherd-profile",
           role: "verified",
-          locator:
-            "Average sizes and life expectancy: Life Expectancy: 12-14 years."
+          locator: "Life Expectancy: 12-14 years."
         },
         {
           id: "royal-canin-romanian-mioritic-shepherd-dog",
           role: "verified",
-          locator: "Breed specifics: Avg life expectancy: 12-14 years."
+          locator: "Avg life expectancy: 12-14 years."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.life_span: 12–14 years."
         }
       ],
-      verifiedOn: "2026-12-15",
-      note: "Verified across AKC FSS Profile and Royal Canin (12–14 years)."
+      verifiedOn: "2026-12-16",
+      note:
+        "Verified across AKC and Royal Canin (12–14 years), corroborated by The Dog API."
     },
 
     "physical.sheddingLevel": {
@@ -609,8 +666,7 @@ export const mioritic: Breed = {
         {
           id: "akc-romanian-mioritic-shepherd-profile",
           role: "verified",
-          locator:
-            "Shedding score moderate/low-moderate; weekly thorough brushing."
+          locator: "Moderate shedding with weekly thorough brushing."
         },
         {
           id: "skk-ciobanesc-romanesc-mioritic-profile",
@@ -619,7 +675,7 @@ export const mioritic: Breed = {
             "Skötsel: >=10 cm harsh outer coat over dense soft undercoat needing regular thorough brushing to prevent mats."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: null
     },
 
@@ -632,7 +688,7 @@ export const mioritic: Breed = {
           locator: "Lips: Thick, tight, strongly pigmented; Neck: without dewlap."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: "Tight lips and dewlap-free neck keep everyday drooling minimal."
     },
 
@@ -643,7 +699,7 @@ export const mioritic: Breed = {
           id: "fci-mioritic-official-standard",
           role: "verified",
           locator:
-            "BEHAVIOUR/TEMPERAMENT: Calm, stable, good herd dog, very courageous and efficient fighter against bear, wolf, lynx; wary of strangers; aggressive or overly shy disqualified."
+            "BEHAVIOUR/TEMPERAMENT: Calm, stable, good herd dog, very courageous and efficient fighter against possible animal prey (bear, wolf, lynx); wary of strangers."
         },
         {
           id: "scc-berger-roumain-mioritza-profile",
@@ -654,17 +710,22 @@ export const mioritic: Breed = {
         {
           id: "akc-romanian-mioritic-shepherd-profile",
           role: "verified",
-          locator:
-            "Independent, loyal, confident guardian, sensitive beneath shaggy coat, prefers hard ground and elevated watch posts, strong territorial awareness."
+          locator: "Independent, loyal, confident guardian."
         },
         {
           id: "skk-ciobanesc-romanesc-mioritic-profile",
           role: "verified",
           locator:
             "Strong guarding instinct, stranger suspicion, unconditional bond to its 'flock and shepherd', requires experienced owner."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator:
+            "breed.temperament: Calm, protective, independent, loyal, intelligent, courageous, devoted."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: null
     },
 
@@ -675,17 +736,17 @@ export const mioritic: Breed = {
           id: "akc-romanian-mioritic-shepherd-profile",
           role: "cited",
           locator:
-            "Calm energy level, independent confident guardian, low openness to strangers, good with children"
+            "Calm energy level, independent confident guardian, low openness to strangers, good with children."
         },
         {
           id: "skk-ciobanesc-romanesc-mioritic-profile",
           role: "cited",
-          locator: "Maximum guarding instinct and stranger wariness"
+          locator: "Strong guarding instinct and stranger wariness."
         }
       ],
       verifiedOn: null,
       note:
-        "Editorial 1–5 estimates reflecting maximum guarding courage and independence, minimal stranger openness, calm low-key adult energy, and warm patience with its own family and children."
+        "Editorial 1–5 estimates reflecting maximum guarding courage and independence, minimal stranger openness, calm adult energy, and warm patience with family children."
     },
 
     care: {
@@ -695,13 +756,13 @@ export const mioritic: Breed = {
           id: "akc-romanian-mioritic-shepherd-profile",
           role: "cited",
           locator:
-            "Weekly thorough brushing ('dry Mioritic is a clean Mioritic'), daily eye/ear/teeth checks, calm daily walks, elevated watch posts, frugal bloat-safe feeding"
+            "Weekly thorough brushing, daily eye/ear/teeth checks, calm daily walks, frugal bloat-safe feeding."
         },
         {
           id: "skk-ciobanesc-romanesc-mioritic-profile",
           role: "cited",
           locator:
-            "Unsuitable for city apartments or novice owners; regular brushing to prevent mats; evaluate parents in everyday life"
+            "Unsuitable for city apartments or novice owners; regular brushing to prevent mats; evaluate parents in everyday life."
         }
       ],
       verifiedOn: null,
@@ -715,17 +776,15 @@ export const mioritic: Breed = {
         {
           id: "akc-romanian-mioritic-shepherd-profile",
           role: "verified",
-          locator:
-            "Exercise: Growing puppies energetic; adults calm/taciturn, daily walks and hikes suffice (LGDs are not high energy, preferring to stay with their flock/people)."
+          locator: "Calm adult energy level suited to daily walks and hikes."
         },
         {
           id: "scc-berger-roumain-mioritza-profile",
           role: "verified",
-          locator:
-            "Vivre en ville: Large shepherd needing space and daily exercise."
+          locator: "Large shepherd needing space and daily exercise."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: null
     },
 
@@ -735,12 +794,12 @@ export const mioritic: Breed = {
         {
           id: "akc-romanian-mioritic-shepherd-profile",
           role: "cited",
-          locator: "Calm adult daily walk / hike rhythm"
+          locator: "Calm adult daily walk and hike rhythm."
         },
         {
           id: "skk-ciobanesc-romanesc-mioritic-profile",
           role: "cited",
-          locator: "Regular physical activity and mental engagement"
+          locator: "Regular physical activity and mental engagement."
         }
       ],
       verifiedOn: null,
@@ -758,7 +817,7 @@ export const mioritic: Breed = {
             "Explicitly states Ciobanesc romanesc mioritic is unsuitable for city living and apartments."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: null
     },
 
@@ -774,10 +833,10 @@ export const mioritic: Breed = {
         {
           id: "scc-berger-roumain-mioritza-profile",
           role: "verified",
-          locator: "Needs space and exercise."
+          locator: "Needs rural space and daily exercise."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: null
     },
 
@@ -791,7 +850,7 @@ export const mioritic: Breed = {
             "Carpathian Mountain origin; abundant harsh straight outer coat >=10 cm over dense supple insulating undercoat."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: null
     },
 
@@ -802,7 +861,7 @@ export const mioritic: Breed = {
           id: "akc-romanian-mioritic-shepherd-profile",
           role: "cited",
           locator:
-            "Independent LGD heritage balanced by strong need for close family ties"
+            "Independent LGD heritage balanced by strong need for close family ties."
         }
       ],
       verifiedOn: null,
@@ -817,12 +876,12 @@ export const mioritic: Breed = {
           id: "akc-romanian-mioritic-shepherd-profile",
           role: "verified",
           locator:
-            "Nutrition: Frugal LGD feeder needing less than package guidelines; prefers lower-protein kibble; remove uneaten food after 15 min; rest 1–2 hours after meals against bloat; continuous fresh water."
+            "Frugal LGD feeder; moderate/lower-protein diet; split meals and rest after eating to reduce bloat risk."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "Directly grounded in AKC FSS Romanian Mioritic Shepherd nutrition and bloat-prevention guidance."
+        "Grounded in AKC Romanian Mioritic Shepherd nutrition and bloat-prevention guidance."
     },
 
     "nutrition.feedingFrequency": {
@@ -832,11 +891,11 @@ export const mioritic: Breed = {
           id: "akc-romanian-mioritic-shepherd-profile",
           role: "verified",
           locator:
-            "Nutrition: Puppies fed 4 times a day while growing; adults fed twice a day to avoid overeating and bloat."
+            "Puppies fed 4 times a day while growing; adults fed twice a day to help avoid overeating and bloat."
         }
       ],
-      verifiedOn: "2026-12-15",
-      note: "Directly grounded in AKC FSS feeding schedule."
+      verifiedOn: "2026-12-16",
+      note: "Grounded in AKC feeding schedule."
     },
 
     "health.overview": {
@@ -846,13 +905,13 @@ export const mioritic: Breed = {
           id: "pmc-cocostirc-2023-romanian-mioritic-sod1-dm",
           role: "verified",
           locator:
-            "Animals 2023 (PMC10135041, PMID 37106965): First-ever SOD1 c.118G>A canine degenerative myelopathy screening in Romanian Mioritic Shepherds (part of 230 Romanian kennel dogs across 26 breeds); detected the risk allele for the first time in the breed (allele frequency 0.2500 in the small Mioritic sample, in Hardy-Weinberg equilibrium), supporting pre-breeding DNA screening."
+            "Animals 2023 (PMC10135041, PMID 37106965): First SOD1 c.118G>A canine degenerative myelopathy screening in Romanian Mioritic Shepherds (230 dogs across 26 breeds); detected the risk allele for the first time in the breed (allele frequency 0.2500 in the small Mioritic sample)."
         },
         {
           id: "akc-romanian-mioritic-shepherd-profile",
           role: "verified",
           locator:
-            "Health: Notes limited medical records from recent rural transition, bloat (GDV) danger, hip dysplasia seen, and 12–14 yr lifespan."
+            "Notes limited medical data, bloat (GDV) risk, hip dysplasia, and 12–14 yr lifespan."
         },
         {
           id: "skk-ciobanesc-romanesc-mioritic-profile",
@@ -866,9 +925,9 @@ export const mioritic: Breed = {
           locator: "Average life expectancy 12–14 years."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "Synthesizes Cocostîrc et al. (2023) SOD1 DM detection, AKC FSS health notes (GDV, HD, limited data), SKK, and Royal Canin transparently without naming clubs or registries in user-facing prose."
+        "Synthesizes Cocostîrc et al. (2023) SOD1 DM detection, AKC health notes (GDV, HD, limited data), SKK, and Royal Canin."
     },
 
     "health.commonConditions": {
@@ -877,24 +936,24 @@ export const mioritic: Breed = {
         {
           id: "akc-romanian-mioritic-shepherd-profile",
           role: "verified",
-          locator: "Bloat (GDV) danger and hip dysplasia observed"
+          locator: "Bloat (GDV) danger and hip dysplasia observed."
         },
         {
           id: "pmc-cocostirc-2023-romanian-mioritic-sod1-dm",
           role: "verified",
           locator:
-            "SOD1 c.118G>A canine degenerative myelopathy allele first detected in Romanian Mioritic Shepherds"
+            "SOD1 c.118G>A canine degenerative myelopathy allele first detected in Romanian Mioritic Shepherds."
         },
         {
           id: "skk-ciobanesc-romanesc-mioritic-profile",
           role: "cited",
           locator:
-            "Limited formal epidemiological prevalence data outside Romania"
+            "Limited formal epidemiological prevalence data outside Romania."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "Distinguishes observed giant-breed clinical risks (GDV, HD) and 2023 molecular SOD1 detection while transparently noting limited breed-wide epidemiological datasets."
+        "Distinguishes observed giant-breed clinical risks (GDV, HD) and 2023 molecular SOD1 detection while noting limited breed-wide epidemiological datasets."
     },
 
     "health.preventiveCare": {
@@ -904,17 +963,17 @@ export const mioritic: Breed = {
           id: "akc-romanian-mioritic-shepherd-profile",
           role: "cited",
           locator:
-            "Twice-daily meals with 1–2 hr post-meal rest against bloat; daily eye/ear/teeth checks; weekly brushing"
+            "Twice-daily meals with 1–2 hr post-meal rest against bloat; daily eye/ear/teeth checks; weekly brushing."
         },
         {
           id: "pmc-cocostirc-2023-romanian-mioritic-sod1-dm",
           role: "cited",
-          locator: "Pre-breeding SOD1 DNA screening"
+          locator: "Pre-breeding SOD1 DNA screening."
         },
         {
           id: "skk-ciobanesc-romanesc-mioritic-profile",
           role: "cited",
-          locator: "Evaluate parents' mental stability in everyday life"
+          locator: "Evaluate parents' mental stability in everyday life."
         }
       ],
       verifiedOn: null,
@@ -929,23 +988,23 @@ export const mioritic: Breed = {
           id: "akc-romanian-mioritic-shepherd-profile",
           role: "cited",
           locator:
-            "Hip dysplasia awareness (no mandatory AKC parent-club CHIC tests listed yet)"
+            "Hip dysplasia awareness (no mandatory parent-club tests listed yet)."
         },
         {
           id: "pmc-cocostirc-2023-romanian-mioritic-sod1-dm",
           role: "cited",
           locator:
-            "Recommends SOD1:c.118G>A DNA screening to prevent homozygous A/A CDM risk"
+            "Supports SOD1:c.118G>A DNA screening to prevent homozygous A/A CDM risk."
         },
         {
           id: "skk-ciobanesc-romanesc-mioritic-profile",
           role: "cited",
-          locator: "Parental temperament assessment in everyday settings"
+          locator: "Parental temperament assessment in everyday settings."
         }
       ],
       verifiedOn: null,
       note:
-        "Recommended giant-guardian orthopaedic (hips/elbows), precautionary SOD1 DNA, eye, and temperament pre-breeding screenings (formal parent-club mandatory testing panels remain limited outside Romania)."
+        "Recommended giant-guardian orthopaedic (hips/elbows), precautionary SOD1 DNA, eye, and temperament pre-breeding screenings."
     },
 
     "health.dentalCare": {
@@ -954,12 +1013,11 @@ export const mioritic: Breed = {
         {
           id: "akc-romanian-mioritic-shepherd-profile",
           role: "verified",
-          locator: "Grooming: Daily monitoring of eyes, ears, and teeth recommended."
+          locator: "Daily monitoring of eyes, ears, and teeth recommended."
         }
       ],
-      verifiedOn: "2026-12-15",
-      note:
-        "Grounded in AKC FSS daily oral monitoring and standard canine dental hygiene."
+      verifiedOn: "2026-12-16",
+      note: "Grounded in AKC daily oral monitoring guidance."
     },
 
     "health.earCare": {
@@ -968,7 +1026,7 @@ export const mioritic: Breed = {
         {
           id: "akc-romanian-mioritic-shepherd-profile",
           role: "verified",
-          locator: "Grooming: Daily monitoring of eyes, ears, and teeth recommended."
+          locator: "Daily monitoring of eyes, ears, and teeth recommended."
         },
         {
           id: "fci-mioritic-official-standard",
@@ -976,8 +1034,8 @@ export const mioritic: Breed = {
           locator: "10–15 cm V-shaped hanging ears close to cheeks."
         }
       ],
-      verifiedOn: "2026-12-15",
-      note: "Grounded in AKC FSS ear monitoring guidance and FCI ear anatomy."
+      verifiedOn: "2026-12-16",
+      note: "Grounded in AKC ear monitoring guidance and FCI ear anatomy."
     },
 
     "health.skinCare": {
@@ -986,8 +1044,7 @@ export const mioritic: Breed = {
         {
           id: "akc-romanian-mioritic-shepherd-profile",
           role: "verified",
-          locator:
-            "Grooming: Weekly thorough brushing; dried mud brushes out ('a dry Mioritic is a clean Mioritic'); rare bathing."
+          locator: "Weekly thorough brushing; dried mud brushes out; rare bathing."
         },
         {
           id: "skk-ciobanesc-romanesc-mioritic-profile",
@@ -996,9 +1053,8 @@ export const mioritic: Breed = {
             "Skötsel: Regular thorough brushing essential to prevent mats in >=10 cm double coat."
         }
       ],
-      verifiedOn: "2026-12-15",
-      note:
-        "Directly grounded in AKC FSS and SKK double-coat care guidance."
+      verifiedOn: "2026-12-16",
+      note: "Grounded in AKC and SKK double-coat care guidance."
     },
 
     suitability: {
@@ -1008,17 +1064,17 @@ export const mioritic: Breed = {
           id: "skk-ciobanesc-romanesc-mioritic-profile",
           role: "cited",
           locator:
-            "Explicitly unsuitable for city apartments and requires experienced owner due to strong guarding and stranger suspicion"
+            "Explicitly unsuitable for city apartments and requires experienced owner due to strong guarding and stranger suspicion."
         },
         {
           id: "scc-berger-roumain-mioritza-profile",
           role: "cited",
-          locator: "Very fond of children; needs rural space"
+          locator: "Very fond of children; needs rural space."
         },
         {
           id: "akc-romanian-mioritic-shepherd-profile",
           role: "cited",
-          locator: "Calm adult energy, loyal to family, suspicious of strangers"
+          locator: "Calm adult energy, loyal to family, suspicious of strangers."
         }
       ],
       verifiedOn: null,
@@ -1039,16 +1095,16 @@ export const mioritic: Breed = {
           id: "akc-romanian-mioritic-shepherd-profile",
           role: "verified",
           locator:
-            "'A dry Mioritic is a clean Mioritic', frugal eating, preference for cool hard floors and elevated watch posts, 100–130 lbs."
+            "Dirt-shedding coat, frugal eating, calm adult nature, 100–130 lbs."
         },
         {
           id: "pmc-cocostirc-2023-romanian-mioritic-sod1-dm",
           role: "verified",
           locator:
-            "2023 first-ever molecular screening and detection of SOD1 c.118G>A in Romanian Mioritic Shepherds."
+            "2023 first molecular screening and detection of SOD1 c.118G>A in Romanian Mioritic Shepherds."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: "Verified cultural, morphological, behavioural, and canine-genetics facts."
     },
 
@@ -1059,35 +1115,35 @@ export const mioritic: Breed = {
           id: "fci-mioritic-official-standard",
           role: "verified",
           locator:
-            "Romanian Carpathian origin, height (min 70/ideal 75 cm males; min 65/ideal 70 cm females), >=10 cm coat, predator defence"
+            "Romanian Carpathian origin, height (min 70/ideal 75 cm males; min 65/ideal 70 cm females), >=10 cm coat, predator defence."
         },
         {
           id: "akc-romanian-mioritic-shepherd-profile",
           role: "verified",
           locator:
-            "Weight (100–130 lbs), lifespan (12–14 yr), weekly grooming, frugal bloat-safe feeding, calm adult exercise"
+            "Weight (100–130 lbs), lifespan (12–14 yr), weekly grooming, frugal bloat-safe feeding, calm adult exercise."
         },
         {
           id: "skk-ciobanesc-romanesc-mioritic-profile",
           role: "verified",
-          locator: "Unsuitable for apartments/novice owners, stranger wariness"
+          locator: "Unsuitable for apartments/novice owners, stranger wariness."
         },
         {
           id: "scc-berger-roumain-mioritza-profile",
           role: "verified",
-          locator: "Patience and fondness for children"
+          locator: "Patience and fondness for children."
         },
         {
           id: "pmc-cocostirc-2023-romanian-mioritic-sod1-dm",
           role: "verified",
-          locator: "2023 SOD1 c.118G>A CDM detection"
+          locator: "2023 SOD1 c.118G>A CDM detection."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "FAQ answers synthesize FCI Standard No. 349 (2022), AKC FSS, SKK, SCC, Royal Canin, and Cocostîrc et al. (2023) without naming clubs or registries in user-facing prose."
+        "FAQ answers synthesize FCI Standard No. 349 (2022), AKC, SKK, SCC, Royal Canin, and Cocostîrc et al. (2023)."
     }
   },
 
-  updatedOn: "2026-12-15"
+  updatedOn: "2026-12-16"
 };

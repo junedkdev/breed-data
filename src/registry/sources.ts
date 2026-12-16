@@ -35733,815 +35733,896 @@ export const sources = defineSources({
     accessedOn: "2026-12-16",
     note: "Outdoor photograph of a white-and-lemon English Pointer by No-longer-here via Pixabay (1920x1056, CC0 1.0)."
   },
-  "fci-karst-shepherd-official-standard": {
+"fci-karst-shepherd-official-standard": {
     id: "fci-karst-shepherd-official-standard",
-    name: "FCI - Kraški Ovčar (Karst Shepherd Dog) Official Breed Standard No. 278",
-    url: "http://www.fci.be/nomenclature/Standards/278g02-en.pdf",
+    name: "FCI-Standard N° 278 — Karst Shepherd Dog (Kraški ovčar)",
+    publisher: "Fédération Cynologique Internationale (FCI)",
+    url: "https://www.fci.be/Nomenclature/Standards/278g02-en.pdf",
     type: "official_breed_standard",
+    commercialUse: "reference_only",
     publishedOn: "2001-08-22",
-    accessedOn: "2026-12-14",
-    note: "Official authentic English FCI Standard No. 278 (valid official standard dated 2000-06-26, published 2001-08-22; origin Slovenia). Covers centuries-old Molossian Karst Massif heritage, first written mention in Baron Janez Vajkart Valvasor's 1689 'The Glory of the Duchy of Carniola', initial FCI recognition June 2, 1939 (Stockholm) as 'Illyrian Shepherd', 1948 Bled update, and March 16, 1968 formal separation from the Šarplaninac, Group 2 Section 2.2 Molossian Mountain type without working trial, medium harmonious robust build (length:height >= 9:8; square build severe fault), moderately sharp courageous valiant non-biting incorruptibly protective yet devoted obedient individualistic temperament, skull 13–14 cm wide/long slightly exceeding 11–12 cm muzzle, complete scissor bite (incomplete dentition or over/undershot DQ), almond chestnut/dark-brown eyes with black eyelids, flat V-shaped hanging ears, sabre hock-length bushy tail often hooked at tip (stump tail DQ), long flat iron-grey coat >=10 cm with abundant undercoat, ruff, mane, fringes, and culottes (darker back, lighter belly/limbs with dark front streaks, dark facial mask; non-grey colours, bicolour, or white patches >2x10 cm DQ), height (males 57–63 cm [ideal 60 cm], females 54–60 cm [ideal 57 cm]; +2 cm penalized, below min DQ), and weight (males 30–42 kg, females 25–37 kg).",
-    publisher: "Fédération Cynologique Internationale"
+    accessedOn: "2026-12-16",
+    note: "Official FCI breed standard No. 278 (Slovenia, Group 2, Section 2.2 Molossian, Mountain type)."
   },
-  "fci-karst-shepherd-nomenclature": {
+"fci-karst-shepherd-nomenclature": {
     id: "fci-karst-shepherd-nomenclature",
-    name: "FCI - Kraški Ovčar (Karst Shepherd Dog) Breed Nomenclature (No. 278)",
+    name: "FCI Breeds Nomenclature — KRASKI OVCAR (278)",
+    publisher: "Fédération Cynologique Internationale (FCI)",
     url: "https://www.fci.be/en/nomenclature/KRASKI-OVCAR-278.html",
-    type: "official_breed_standard",
+    type: "breed_registry",
+    commercialUse: "reference_only",
     publishedOn: "2001-08-22",
-    accessedOn: "2026-12-14",
-    note: "Official FCI breed nomenclature record confirming Slovenia as country of origin, Group 2 Section 2 Molossian Mountain type classification without working trial, definitive acceptance date (1969-02-04), official authentic English language, valid official standard date (2000-06-26), English/French publication date (2001-08-22), and multilingual names (Kraški Ovčar, Karst Shepherd Dog, Berger du Karst, Karst-Schäferhund, Pastor de Karst).",
-    publisher: "Fédération Cynologique Internationale"
+    accessedOn: "2026-12-16",
+    note: "Official FCI nomenclature entry listing multilingual names and acceptance dates for Karst Shepherd Dog."
   },
-  "skk-kraski-ovcar-profile": {
+"skk-kraski-ovcar-profile": {
     id: "skk-kraski-ovcar-profile",
-    name: "Svenska Kennelklubben (SKK) - Kraski Ovcar Rasprofil",
+    name: "Kraski ovcar — Hundraser",
+    publisher: "Svenska Kennelklubben (SKK)",
     url: "https://www.skk.se/hundraser/kraski-ovcar/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-14",
-    note: "Official Swedish Kennel Club (SKK) breed profile confirming Slovenian Karst Massif origin, 1939 Illyrian Shepherd recognition and 1968 split from Šarplaninac, height (males 57–63 cm, females 54–60 cm), weight (males 30–42 kg, females 25–37 kg), unsuitability for city apartments and first-time owners due to strong guarding instinct and stranger suspicion, regular coat brushing especially during heavy seasonal sheds, and small population size preventing robust national Swedish disease statistics.",
-    publisher: "Svenska Kennelklubben"
+    accessedOn: "2026-12-16",
+    note: "Swedish Kennel Club breed profile covering size, temperament, grooming, health statistics, and apartment/novice unsuitability."
   },
-  "scc-berger-du-karst-profile": {
+"scc-berger-du-karst-profile": {
     id: "scc-berger-du-karst-profile",
-    name: "Société Centrale Canine (SCC) - Berger du Karst Fiche de Race",
+    name: "Berger du karst — Le chien de race",
+    publisher: "Société Centrale Canine (SCC)",
     url: "https://www.centrale-canine.fr/le-chien-de-race/berger-du-karst",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-14",
-    note: "Official French Kennel Club (SCC) breed profile confirming Slovenian origin, 54–63 cm height, 25–42 kg weight, long iron-grey double coat (>=10 cm), brave non-biting incorruptible guardian character needing firm yet gentle handling, space and exercise needs unsuited to cramped urban flats, and general robustness with no single predominant breed-specific disease listed.",
-    publisher: "Société Centrale Canine"
+    accessedOn: "2026-12-16",
+    note: "French Kennel Club breed profile covering history, coat, size, behaviour, and training."
   },
-  "royal-canin-karst-shepherd-dog": {
+"royal-canin-karst-shepherd-dog": {
     id: "royal-canin-karst-shepherd-dog",
-    name: "Royal Canin - Karst Shepherd Dog Breed Profile",
-    url: "https://www.royalcanin.com/in/dogs/breeds/karst-shepherd-dog",
+    name: "Karst Shepherd Dog — Dog Breeds",
+    publisher: "Royal Canin",
+    url: "https://www.royalcanin.com/uk/dogs/breeds/karst-shepherd-dog",
     type: "other",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-14",
-    note: "Breed profile referencing FCI characteristics confirming Slovenia origin, average life expectancy of 11–12 years, confident/independent/even-tempered/obedient traits, harmonious elastic trotting gait, and strong family-guarding capability.",
-    publisher: "Royal Canin"
+    accessedOn: "2026-12-16",
+    note: "Royal Canin breed profile listing 11–12 year average life expectancy and general traits."
   },
-  "wikimedia-owczarek-kraski-654-pleple2000": {
+"wikimedia-owczarek-kraski-654-pleple2000": {
     id: "wikimedia-owczarek-kraski-654-pleple2000",
-    name: "Wikimedia Commons - File:Owczarek kraski 654.jpg",
+    name: "Wikimedia Commons — File:Owczarek kraski 654.jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Owczarek_kraski_654.jpg",
     type: "other",
-    publishedOn: "2006-11-22",
-    accessedOn: "2026-12-14",
-    note: "High-resolution photograph (2352 x 1902 px) of an adult Karst Shepherd Dog at the World Dog Show in Poznań by Pleple2000 (captured 2006-11-11, uploaded 2006-11-22). Licensed under CC BY-SA 3.0 Unported (multi-licensed) on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    commercialUse: "commercial_use",
+    publishedOn: "2006-11-11",
+    accessedOn: "2026-12-16",
+    note: "Adult Karst Shepherd outdoors by Pleple2000 (2352x1902, CC BY-SA 3.0)."
   },
-  "wikimedia-owczarek-kraski-g756-pleple2000": {
+"wikimedia-owczarek-kraski-g756-pleple2000": {
     id: "wikimedia-owczarek-kraski-g756-pleple2000",
-    name: "Wikimedia Commons - File:Owczarek kraski g756.jpg",
+    name: "Wikimedia Commons — File:Owczarek kraski g756.jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Owczarek_kraski_g756.jpg",
     type: "other",
-    publishedOn: "2006-11-22",
-    accessedOn: "2026-12-14",
-    note: "High-resolution photograph (2688 x 1878 px) of an adult Karst Shepherd Dog in profile at the World Dog Show in Poznań by Pleple2000 (captured 2006-11-11, uploaded 2006-11-22). Licensed under CC BY-SA 3.0 Unported (multi-licensed) on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    commercialUse: "commercial_use",
+    publishedOn: "2006-11-11",
+    accessedOn: "2026-12-16",
+    note: "Side-profile photograph of an adult Karst Shepherd by Pleple2000 (2688x1878, CC BY-SA 3.0)."
   },
-  "wikimedia-karst-shepherd-canarian": {
+"wikimedia-karst-shepherd-canarian": {
     id: "wikimedia-karst-shepherd-canarian",
-    name: "Wikimedia Commons - File:Karst Shepherd.jpg",
+    name: "Wikimedia Commons — File:Karst Shepherd.jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Karst_Shepherd.jpg",
     type: "other",
+    commercialUse: "commercial_use",
     publishedOn: "2016-12-03",
-    accessedOn: "2026-12-14",
-    note: "Photograph (488 x 600 px) of an adult female iron-grey Karst Shepherd Dog by Canarian (EXIF capture date 2016-12-03 on Sony DSLR-A350, uploaded 2016-12-03). Licensed under CC BY-SA 4.0 International on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    accessedOn: "2026-12-16",
+    note: "Adult female Karst Shepherd by Canarian (488x600, CC BY-SA 4.0)."
   },
-  "fci-swedish-vallhund-official-standard": {
+"fci-swedish-vallhund-official-standard": {
     id: "fci-swedish-vallhund-official-standard",
-    name: "FCI - Västgötaspets (Swedish Vallhund / Vizigothic Spitz) Official Breed Standard No. 14",
-    url: "https://fci.be/Nomenclature/Standards/014g05-en.pdf",
+    name: "FCI-Standard N° 14 — Västgötaspets (Swedish Vallhund)",
+    publisher: "Fédération Cynologique Internationale (FCI)",
+    url: "https://www.fci.be/Nomenclature/Standards/014g05-en.pdf",
     type: "official_breed_standard",
+    commercialUse: "reference_only",
     publishedOn: "2014-05-27",
-    accessedOn: "2026-12-15",
-    note: "Official authentic English FCI Standard No. 14 (valid official standard dated 2013-10-29, published 2014-05-27; origin Sweden). Covers early-1940s rescue on the plains of Vara (Västergötland) by Count Björn von Rosen and headmaster Karl-Gustav Zetterstén, Group 5 Section 3 Nordic Watchdogs and Herders without working trial, small low-legged sturdy 2:3 height-to-length ratio (chest clearance >=1/3 height), watchful energetic fearless alert temperament, clean fairly long parallel-plane head with almost flat skull and well-defined stop, black nose, complete regular scissor bite (over/undershot DQ), dark-brown oval eyes (blue eyes DQ), medium pointed pricked hard-leathered ears (hanging/semi-erect ears DQ), long or naturally short bobtail in all lengths/carriages, medium-length harsh tight coat over dense soft undercoat (long curly coat DQ), grey/greyish-brown/greyish-yellow/reddish-yellow/reddish-brown colours with desirable lighter shoulder harness markings and cheek markings (white >30% severe fault; black, white, liver-brown, or blue coat DQ), and ideal height at withers (males 33 cm, females 31 cm, tolerance +2 cm / -1 cm [males 32–35 cm, females 30–33 cm]; omits numeric weight).",
-    publisher: "Fédération Cynologique Internationale"
+    accessedOn: "2026-12-16",
+    note: "Official FCI breed standard No. 14 (Sweden, Group 5 Spitz and primitive types, Section 3 Nordic Watchdogs and Herders)."
   },
-  "fci-swedish-vallhund-nomenclature": {
+"fci-swedish-vallhund-nomenclature": {
     id: "fci-swedish-vallhund-nomenclature",
-    name: "FCI - Västgötaspets (Swedish Vallhund) Breed Nomenclature (No. 14)",
+    name: "FCI Breeds Nomenclature — VÄSTGÖTASPETS (14)",
+    publisher: "Fédération Cynologique Internationale (FCI)",
     url: "https://www.fci.be/en/nomenclature/Vastgotaspets-14.html",
-    type: "official_breed_standard",
+    type: "breed_registry",
+    commercialUse: "reference_only",
     publishedOn: "2014-05-27",
-    accessedOn: "2026-12-15",
-    note: "Official FCI breed nomenclature record confirming Sweden as country of origin, Group 5 Section 3 Nordic Watchdogs and Herders classification without working trial, definitive acceptance date (1954-01-03), official authentic English language, valid official standard date (2013-10-29), English/French/Spanish publication date (2014-05-27), and multilingual names (Västgötaspets, Swedish Vallhund, Vallhund Suédois - Spitz des Visigoths, Schwedischer Wallhund, Spitz de los Visigodos - Vallhund Sueco).",
-    publisher: "Fédération Cynologique Internationale"
+    accessedOn: "2026-12-16",
+    note: "Official FCI nomenclature entry listing multilingual names and acceptance dates for Swedish Vallhund."
   },
-  "skk-vastgotaspets-profile": {
+"skk-vastgotaspets-profile": {
     id: "skk-vastgotaspets-profile",
-    name: "Svenska Kennelklubben (SKK) - Västgötaspets Rasprofil",
+    name: "Västgötaspets — Hundraser",
+    publisher: "Svenska Kennelklubben (SKK)",
     url: "https://www.skk.se/hundraser/vastgotaspets/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-15",
-    note: "Official country-of-origin Swedish Kennel Club (SKK) breed profile confirming Swedish national-breed heritage since Viking times, 1943 SKK recognition and first standard (renamed Västgötaspets from Svensk Vallhund in 1953), weight (9–15 kg), height (31–33 cm), congenital bobtail variation within the same litter, easy-care double coat with regular seasonal shedding, vocal expression, high daily physical and mental exercise needs, versatility in obedience/agility/tracking/nosework/freestyle/cattle herding, and notable longevity.",
-    publisher: "Svenska Kennelklubben"
+    accessedOn: "2026-12-16",
+    note: "Swedish Kennel Club breed profile covering weight (9–15 kg), history, temperament, coat care, and working heritage."
   },
-  "rkc-swedish-vallhund-breed-standard": {
+"rkc-swedish-vallhund-breed-standard": {
     id: "rkc-swedish-vallhund-breed-standard",
-    name: "The Royal Kennel Club - Swedish Vallhund Breed Standard",
+    name: "Swedish Vallhund Breed Standard",
+    publisher: "The Royal Kennel Club",
     url: "https://www.royalkennelclub.com/breed-standards/pastoral/swedish-vallhund/",
     type: "official_breed_standard",
+    commercialUse: "reference_only",
     publishedOn: "2025-11-01",
-    accessedOn: "2026-12-15",
-    note: "Official Royal Kennel Club breed standard (Pastoral Group, updated November 1, 2025) confirming 2:3 height-to-length ratio, watchful friendly eager-to-please temperament, blunt-wedge head with light eye/muzzle/throat contrast mask, complete scissor bite, clearly defined harness markings, natural bobtail or full tail, harsh tight double coat, grey/red shades with dark guard hairs (white <=1/3), and size (dogs 33–35 cm, bitches 31–33 cm; weight 11.5–16 kg).",
-    publisher: "The Royal Kennel Club"
+    accessedOn: "2026-12-16",
+    note: "Official Royal Kennel Club breed standard for Swedish Vallhund (Pastoral Group)."
   },
-  "rkc-swedish-vallhund-breed-profile": {
+"rkc-swedish-vallhund-breed-profile": {
     id: "rkc-swedish-vallhund-breed-profile",
-    name: "The Royal Kennel Club - Swedish Vallhund Breeds A to Z",
+    name: "Swedish Vallhund — Breeds A to Z",
+    publisher: "The Royal Kennel Club",
     url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/swedish-vallhund/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-15",
-    note: "Official Royal Kennel Club Breeds A to Z profile (Pastoral Group) confirming small size, small house and small/medium garden, weekly grooming, Sheds Yes, lifespan over 10 years, Colour Watch Category 1 (>0–2% NBS blue/white), Breed Watch Category 1, natural bobtail veterinary registration recording since October 2008, Good Practice screening (Prioritising genetic diversity), and Best Practice screening (Retinopathy DNA test, BVA/KC/ISDS Eye Scheme, and BVA/KC Hip Dysplasia Scheme).",
-    publisher: "The Royal Kennel Club"
+    accessedOn: "2026-12-16",
+    note: "Royal Kennel Club profile covering size, exercise, grooming, Best Practice retinopathy/eye/hip schemes, and veterinary bobtail certification."
   },
-  "akc-swedish-vallhund-official-standard": {
+"akc-swedish-vallhund-official-standard": {
     id: "akc-swedish-vallhund-official-standard",
-    name: "American Kennel Club - Official Standard of the Swedish Vallhund",
+    name: "Official Standard of the Swedish Vallhund",
+    publisher: "American Kennel Club (AKC)",
     url: "https://images.akc.org/pdf/breeds/standards/SwedishVallhund.pdf",
     type: "official_breed_standard",
-    publishedOn: "2005-09-01",
-    accessedOn: "2026-12-15",
-    note: "Official AKC Herding Group breed standard (approved April 12, 2005; effective September 1, 2005) confirming Viking-era cattle-herding spitz build, 2:3 height-to-length ratio, untrimmed natural medium harsh double coat with essential harness markings (fluffy coat, >1/3 white, non-black nose, or non-scissor bite severely penalized to elimination), natural long/stub/bob tail, and steady agile herding gait.",
-    publisher: "American Kennel Club"
+    commercialUse: "reference_only",
+    publishedOn: null,
+    accessedOn: "2026-12-16",
+    note: "Official AKC breed standard detailing untrimmed double coat, harness markings, and tight lips."
   },
-  "akc-swedish-vallhund-breed-profile": {
+"akc-swedish-vallhund-breed-profile": {
     id: "akc-swedish-vallhund-breed-profile",
-    name: "American Kennel Club - Swedish Vallhund Dog Breed Information",
+    name: "Swedish Vallhund Dog Breed Information",
+    publisher: "American Kennel Club (AKC)",
     url: "https://www.akc.org/dog-breeds/swedish-vallhund/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-15",
-    note: "Official AKC Herding Group breed profile (recognized 2007; Swedish Vallhund Club of America founded 1987; #152 of 210 popularity) confirming 12–15 year life expectancy, 'Viking Dog' nickname, cattle-heeling low build less extreme than corgis, unique expressive vocalizations, and cheerful high-energy sociability.",
-    publisher: "American Kennel Club"
+    accessedOn: "2026-12-16",
+    note: "AKC breed profile covering Herding Group classification, 12–15 year life expectancy, and breed history."
   },
-  "petmd-swedish-vallhund-2024": {
+"petmd-swedish-vallhund-2024": {
     id: "petmd-swedish-vallhund-2024",
-    name: "PetMD - Swedish Vallhund Dog Breed Health and Care (Veterinary-Authored, 2024)",
+    name: "Swedish Vallhund Dog Breed Health and Care",
+    publisher: "PetMD",
     url: "https://www.petmd.com/dog/breeds/swedish-valhund",
-    type: "veterinary",
+    type: "veterinary_reference",
+    commercialUse: "reference_only",
     publishedOn: "2024-03-25",
-    accessedOn: "2026-12-15",
-    note: "Veterinarian-authored breed health and care guide (Virginia LaMon, DVM; published March 25, 2024) confirming affectionate high-energy herding temperament (may try to herd children or chase small animals; vocal barkers; slow introductions if reserved with new dogs/people; socialize within first 16 weeks), feeding (puppies >=3 meals/day to prevent hypoglycemia, adults 2 measured meals/day, lean weight for joints), grooming (weekly brushing, heavy spring/fall sheds, bath few times/year, ear cleaning every 1–2 weeks), and key health conditions (Swedish Vallhund Retinopathy, cataracts, dental disease needing daily brushing, hip dysplasia, and patellar luxation).",
-    publisher: "PetMD"
+    accessedOn: "2026-12-16",
+    note: "Veterinary care guide covering retinopathy, cataracts, dental disease, nutrition, shedding, and training."
   },
-  "pmc-everson-2017-sv-mertk-retinopathy": {
+"pmc-everson-2017-sv-mertk-retinopathy": {
     id: "pmc-everson-2017-sv-mertk-retinopathy",
-    name: "An intronic LINE-1 insertion in MERTK is strongly associated with retinopathy in Swedish Vallhund dogs (PLoS One 2017)",
-    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5558984/",
-    type: "scientific",
+    name: "An intronic LINE-1 insertion in MERTK is strongly associated with retinopathy in Swedish Vallhund dogs",
+    publisher: "PLoS One (PubMed PMID 28813472 / PMCID PMC5558984)",
+    url: "https://pubmed.ncbi.nlm.nih.gov/28813472/",
+    type: "scientific_publication",
+    commercialUse: "reference_only",
     publishedOn: "2017-08-16",
-    accessedOn: "2026-12-15",
-    note: "Peer-reviewed Animal Health Trust / University of Helsinki / Michigan State University study by Everson, Pettitt, Forman, Dower-Tylee, McLaughlin, Ahonen, Kaukonen, Komáromy, Lohi, Mellersh, Sansom, and Ricketts (PLoS One 2017 Aug 16;12(8):e0183021, PMID 28813472, PMC5558984) identifying a 6–8 kb full-length intact LINE-1 retroelement insertion in intron 1 of MERTK (linked to 6-fold retinal MERTK overexpression) strongly associated with breed-unique progressive Swedish Vallhund Retinopathy (red-brown tapetal discolouration progressing to retinal thinning and vision loss with variable onset): across pooled UK (24 cases, 97 controls) and Finnish (49 cases, 89 controls) cohorts (73 cases, 186 controls total), the insertion conferred ~20-fold increased risk (OR 23.41, P = 1.3x10^-27), enabling direct DNA screening.",
-    publisher: "PLoS One / National Library of Medicine (PMC)"
+    accessedOn: "2026-12-16",
+    note: "Everson et al. (2017) linking a 6–8 kb LINE-1 insertion in MERTK intron 1 to Swedish Vallhund Retinopathy (73 cases, 186 controls; OR = 23.41)."
   },
-  "wikimedia-swedish-vallhund-2012-westportwiki": {
+"wikimedia-swedish-vallhund-2012-westportwiki": {
     id: "wikimedia-swedish-vallhund-2012-westportwiki",
-    name: "Wikimedia Commons - File:Swedish Vallhund December 2012 006.JPG",
+    name: "Wikimedia Commons — File:Swedish Vallhund December 2012 006.JPG",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Swedish_Vallhund_December_2012_006.JPG",
     type: "other",
+    commercialUse: "commercial_use",
     publishedOn: "2012-12-23",
-    accessedOn: "2026-12-15",
-    note: "High-resolution photograph (5760 x 3840 px) of an adult Swedish Vallhund by WestportWiki (captured and uploaded 2012-12-23). Licensed under CC BY-SA 3.0 Unported on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    accessedOn: "2026-12-16",
+    note: "Adult Swedish Vallhund outdoors by WestportWiki (5760x3840, CC BY-SA 3.0)."
   },
-  "wikimedia-swedish-vallhund-lemmon": {
+"wikimedia-swedish-vallhund-lemmon": {
     id: "wikimedia-swedish-vallhund-lemmon",
-    name: "Wikimedia Commons - File:Swedish Vallhund.jpg",
+    name: "Wikimedia Commons — File:Swedish Vallhund.jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Swedish_Vallhund.jpg",
     type: "other",
-    publishedOn: "2012-09-13",
-    accessedOn: "2026-12-15",
-    note: "High-resolution photograph (1280 x 851 px) of an adult Swedish Vallhund showing classic wolf-grey sable coat and harness markings by Matt Lemmon (EXIF capture date 2007-12-19 on Nikon D50, uploaded to Commons 2012-09-13, hi-res updated 2017-10-20). Licensed under CC BY-SA 2.0 Generic on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    commercialUse: "commercial_use",
+    publishedOn: "2007-12-19",
+    accessedOn: "2026-12-16",
+    note: "Side-profile photograph of an adult Swedish Vallhund by Matt Lemmon (1280x851, CC BY-SA 2.0)."
   },
-  "wikimedia-swedish-vallhund-001-sheltieboy": {
+"wikimedia-swedish-vallhund-001-sheltieboy": {
     id: "wikimedia-swedish-vallhund-001-sheltieboy",
-    name: "Wikimedia Commons - File:Swedish Vallhund 001.jpg",
+    name: "Wikimedia Commons — File:Swedish Vallhund 001.jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Swedish_Vallhund_001.jpg",
     type: "other",
-    publishedOn: "2007-03-05",
-    accessedOn: "2026-12-15",
-    note: "High-resolution action photograph (1280 x 856 px) of an adult Swedish Vallhund competing in agility by SheltieBoy (cropped by Ltshears; EXIF capture date 2007-02-24 on Nikon D80, Flickr-reviewed and uploaded to Commons 2007-03-05). Licensed under CC BY 2.0 Generic on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    commercialUse: "commercial_use",
+    publishedOn: "2007-02-24",
+    accessedOn: "2026-12-16",
+    note: "Swedish Vallhund jumping in agility by SheltieBoy, cropped by Ltshears (1280x856, CC BY 2.0)."
   },
-  "fci-bearded-collie-official-standard": {
+"fci-bearded-collie-official-standard": {
     id: "fci-bearded-collie-official-standard",
-    name: "FCI - Bearded Collie Official Breed Standard No. 271",
-    url: "http://www.fci.be/nomenclature/Standards/271g01-en.pdf",
+    name: "FCI-Standard N° 271 — Bearded Collie",
+    publisher: "Fédération Cynologique Internationale (FCI)",
+    url: "https://www.fci.be/Nomenclature/Standards/271g01-en.pdf",
     type: "official_breed_standard",
-    publishedOn: "2026-10-06",
-    accessedOn: "2026-12-15",
-    note: "Official authentic English FCI Standard No. 271 (valid official standard dated 2026-09-08, published 2026-10-06; origin Great Britain). Covers 16th-century Scottish herding records, possible 500-year-old connection to Polish Lowland Sheepdog forerunners, 1940s revival by G. Olive Willison ('Jeannie' and 'Bailey', Bothkennar kennels), Group 1 Section 1 Sheepdogs without working trial, lean active 5:4 length-to-height build showing daylight under body, alert lively steady non-aggressive temperament, broad flat square skull with equal-length strong muzzle, solid coat-matching nose/lips/eye-rims, complete scissor bite preferred (level tolerated), large wide-set affectionate eyes framed by arched eyebrows, medium drooping ears lifting level with skull when alert, low-set hock-length tail with upward tip swirl (never over back), oval padded furred feet, untrimmed flat harsh shaggy double coat with soft furry undercoat and typical beard, slate-grey/reddish-fawn/black/blue/grey/brown/sandy colours with or without white and optional slight tan (merle/dapple and any other colour unacceptable), and ideal height at withers (males 53–56 cm, females 51–53 cm; omits numeric weight).",
-    publisher: "Fédération Cynologique Internationale"
+    commercialUse: "reference_only",
+    publishedOn: "2026-09-08",
+    accessedOn: "2026-12-16",
+    note: "Official FCI breed standard No. 271 (Great Britain, Group 1 Sheepdogs and Cattle Dogs, Section 1 Sheepdogs)."
   },
-  "fci-bearded-collie-nomenclature": {
+"fci-bearded-collie-nomenclature": {
     id: "fci-bearded-collie-nomenclature",
-    name: "FCI - Bearded Collie Breed Nomenclature (No. 271)",
+    name: "FCI Breeds Nomenclature — BEARDED COLLIE (271)",
+    publisher: "Fédération Cynologique Internationale (FCI)",
     url: "https://www.fci.be/en/nomenclature/BEARDED-COLLIE-271.html",
-    type: "official_breed_standard",
+    type: "breed_registry",
+    commercialUse: "reference_only",
     publishedOn: "2026-10-06",
-    accessedOn: "2026-12-15",
-    note: "Official FCI breed nomenclature record confirming Great Britain as country of origin, Group 1 Section 1 Sheepdogs classification without working trial, definitive acceptance date (1967-08-30), official authentic English language, valid official standard date (2026-09-08), English publication date (2026-10-06), and multilingual names (Bearded Collie, Collie Barbu, Collie Barbudo).",
-    publisher: "Fédération Cynologique Internationale"
+    accessedOn: "2026-12-16",
+    note: "Official FCI nomenclature entry listing multilingual names and acceptance dates for Bearded Collie."
   },
-  "rkc-bearded-collie-breed-standard": {
+"rkc-bearded-collie-breed-standard": {
     id: "rkc-bearded-collie-breed-standard",
-    name: "The Royal Kennel Club - Bearded Collie Breed Standard",
+    name: "Bearded Collie Breed Standard",
+    publisher: "The Royal Kennel Club",
     url: "https://www.royalkennelclub.com/breed-standards/pastoral/bearded-collie/",
     type: "official_breed_standard",
+    commercialUse: "reference_only",
     publishedOn: "2025-04-01",
-    accessedOn: "2026-12-15",
-    note: "Official Royal Kennel Club breed standard (Pastoral Group, updated April 1, 2025) matching FCI Standard No. 271 across 5:4 proportions, bright enquiring expression, complete scissor bite, untrimmed shaggy double coat, accepted colours (merle unacceptable), and ideal height (dogs 53–56 cm, bitches 51–53 cm).",
-    publisher: "The Royal Kennel Club"
+    accessedOn: "2026-12-16",
+    note: "Official Royal Kennel Club breed standard for Bearded Collie (Pastoral Group)."
   },
-  "rkc-bearded-collie-breed-profile": {
+"rkc-bearded-collie-breed-profile": {
     id: "rkc-bearded-collie-breed-profile",
-    name: "The Royal Kennel Club - Bearded Collie Breeds A to Z",
+    name: "Bearded Collie — Breeds A to Z",
+    publisher: "The Royal Kennel Club",
     url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/bearded-collie/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-15",
-    note: "Official Royal Kennel Club Breeds A to Z profile (Pastoral Group) confirming 500-year Scottish Borders/Highlands cattle- and sheep-herding heritage, 1912 first standard, 1940s Bothkennar revival ('Jeannie' mistakenly delivered as a Shetland Sheepdog), 1955 club and 1959 RKC recognition, UK Vulnerable Native Breed status, medium size, large house & large garden, daily grooming, Sheds Yes, lifespan over 12 years, Colour Watch Category 0, Breed Watch Category 1, Good Practice priority (Prioritising genetic diversity), and Best Practice screening (Collie Eye Anomaly [CEA/CH] DNA test, BVA/KC Elbow Dysplasia Scheme, and BVA/KC Hip Dysplasia Scheme).",
-    publisher: "The Royal Kennel Club"
+    accessedOn: "2026-12-16",
+    note: "Royal Kennel Club profile covering size, daily grooming, large house/garden, Best Practice CEA/CH, elbow, and hip schemes, and Vulnerable Native Breed status."
   },
-  "akc-bearded-collie-official-standard": {
+"akc-bearded-collie-official-standard": {
     id: "akc-bearded-collie-official-standard",
-    name: "American Kennel Club - Official Standard of the Bearded Collie",
+    name: "Official Standard of the Bearded Collie",
+    publisher: "American Kennel Club (AKC)",
     url: "https://images.akc.org/pdf/breeds/standards/BeardedCollie.pdf",
     type: "official_breed_standard",
+    commercialUse: "reference_only",
     publishedOn: "1978-08-09",
-    accessedOn: "2026-12-15",
-    note: "Official AKC Herding Group breed standard (approved August 9, 1978) detailing 5:4 lean working build, coat colour fading gene (all puppies born black, blue, brown, or fawn, often lightening into slate/silver/sandy shades with maturity), natural untrimmed coat (trimmed/sculptured or excessively long silky coats severely penalized), supple gliding gait, and serious faults.",
-    publisher: "American Kennel Club"
+    accessedOn: "2026-12-16",
+    note: "Official AKC breed standard detailing colour-fading progression, untrimmed double coat, and gliding gait."
   },
-  "akc-bearded-collie-breed-profile": {
+"akc-bearded-collie-breed-profile": {
     id: "akc-bearded-collie-breed-profile",
-    name: "American Kennel Club - Bearded Collie Dog Breed Information",
+    name: "Bearded Collie Dog Breed Information",
+    publisher: "American Kennel Club (AKC)",
     url: "https://www.akc.org/dog-breeds/bearded-collie/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-15",
-    note: "Official AKC Herding Group breed profile (recognized 1976; #140 of 210 popularity) confirming 45–55 pound weight, 12–14 year life expectancy, 'Beardie' nickname, leaner angular frame than Old English Sheepdogs, bouncy charismatic independent decision-making temperament, and need for varied engaging training.",
-    publisher: "American Kennel Club"
+    accessedOn: "2026-12-16",
+    note: "AKC breed profile covering Herding Group classification, 45–55 lb weight, 12–14 year life expectancy, and breed history."
   },
-  "bcca-bearded-collie-health-statement": {
+"bcca-bearded-collie-health-statement": {
     id: "bcca-bearded-collie-health-statement",
-    name: "Bearded Collie Club of America (BCCA) - Official Health Statement",
+    name: "Bearded Collie Club of America Health Statement",
+    publisher: "Bearded Collie Club of America (BCCA)",
     url: "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2023/02/21160002/Bearded-Collie_BCCA-Parent-Club-health-statement.pdf",
     type: "breed_club",
+    commercialUse: "reference_only",
     publishedOn: "2023-02-21",
-    accessedOn: "2026-12-15",
-    note: "Official BCCA Board-approved Health Statement recommending breeding-stock clearances for Hip Dysplasia (OFA/PennHIP/BVA/OVC/FCI), annual ACVO Ophthalmologist Eye Examination, Autoimmune Thyroiditis (OFA annually until age 5, then every 2 years), and optional OFA Elbow Dysplasia evaluation.",
-    publisher: "Bearded Collie Club of America (via AKC)"
+    accessedOn: "2026-12-16",
+    note: "Parent-club health statement recommending hip, annual eye, periodic autoimmune thyroiditis, and optional elbow testing."
   },
-  "skk-bearded-collie-profile": {
+"skk-bearded-collie-profile": {
     id: "skk-bearded-collie-profile",
-    name: "Svenska Kennelklubben (SKK) - Bearded Collie Rasprofil",
+    name: "Bearded collie — Hundraser",
+    publisher: "Svenska Kennelklubben (SKK)",
     url: "https://www.skk.se/hundraser/bearded-collie/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-15",
-    note: "Official Swedish Kennel Club (SKK) breed profile confirming 18th-century Scottish Highland (brown-white) and Border (grey-white) droving types, 1960 arrival in Sweden, height (53–56 cm males, 51–53 cm females), ~1-hour thorough weekly coat brushing to prevent painful matting (coat brings in twigs/grit), low hunting prey drive, documented noise sensitivity and gunfire fear in the breed, strong daily exercise & mental needs, versatility in agility/obedience/herding/tracking/nosework/freestyle, and hip dysplasia awareness.",
-    publisher: "Svenska Kennelklubben"
+    accessedOn: "2026-12-16",
+    note: "Swedish Kennel Club breed profile covering height, ~1-hour weekly brushing, exercise, hip dysplasia, and noise sensitivity."
   },
-  "petmd-bearded-collie-2024": {
+"petmd-bearded-collie-2024": {
     id: "petmd-bearded-collie-2024",
-    name: "PetMD - Bearded Collie Dog Breed Health and Care (Veterinary-Reviewed, 2024)",
+    name: "Bearded Collie Dog Breed Health and Care",
+    publisher: "PetMD",
     url: "https://www.petmd.com/dog/breeds/bearded-collie",
-    type: "veterinary",
+    type: "veterinary_reference",
+    commercialUse: "reference_only",
     publishedOn: "2024-04-29",
-    accessedOn: "2026-12-15",
-    note: "Veterinarian-reviewed breed health and care guide (Zack Newman; reviewed by Barri J. Morrison, DVM; updated April 29, 2024) confirming 45–55 pound weight, 12–14 year lifespan, 10–15 min daily brushing plus weekly thorough grooming session, twice-daily adult meals (3–4 puppy meals; optional slow-feeder bowl), leash/fenced-yard safety against chasing cars/animals, positive varied training, and health awareness (hip dysplasia, Addison's disease, and PRA).",
-    publisher: "PetMD"
+    accessedOn: "2026-12-16",
+    note: "Veterinary care guide covering hip dysplasia, Addison's disease, PRA, feeding schedule, and coat/ear maintenance."
   },
-  "pmc-gershony-2020-beardie-addisons-gwas": {
+"pmc-gershony-2020-beardie-addisons-gwas": {
     id: "pmc-gershony-2020-beardie-addisons-gwas",
-    name: "Genetic characterization of Addison's disease in Bearded Collies (BMC Genomics 2020)",
+    name: "Genetic characterization of Addison's disease in Bearded Collies",
+    publisher: "BMC Genomics (PMC7690126 / PMID 33243158)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7690126/",
-    type: "scientific",
+    type: "scientific_publication",
+    commercialUse: "reference_only",
     publishedOn: "2020-11-26",
-    accessedOn: "2026-12-15",
-    note: "Peer-reviewed UC Davis / University of Helsinki GWAS by Gershony, Belanger, Hytönen, Lohi, Famula, and Oberbauer (BMC Genomics 2020 Nov 26;21:833, PMID 33243158, PMC7690126) investigating primary hypoadrenocorticism (Addison's disease, AD) in 140 Bearded Collies (55 AD cases, 85 controls; citing 2019 Bearded Collie Foundation for Health survey of 3,072 Beardies showing 11.1% overall autoimmune disease prevalence and 3.1% AD prevalence, affecting males and females equally). Identified the first genome-wide significant locus for canine AD on CFA18 (OR 5.8 GA vs GG; OR 4.7 AA vs GG) plus additive suggestive loci on CFA11, CFA16, and CFA29 (carrying 3–4 risk genotypes vs 1–2 gave OR 32.9), confirming complex polygenic inheritance.",
-    publisher: "BMC Genomics / National Library of Medicine (PMC)"
+    accessedOn: "2026-12-16",
+    note: "Gershony et al. (2020) GWAS of 140 Bearded Collies mapping CFA18 and additive CFA11/16/29 Addison's loci and citing the 3,072-dog 2019 survey."
   },
-  "pmc-gershony-2019-beardie-dla-ad-slo": {
+"pmc-gershony-2019-beardie-dla-ad-slo": {
     id: "pmc-gershony-2019-beardie-dla-ad-slo",
-    name: "DLA class II risk haplotypes for autoimmune diseases in the bearded collie offer insight to autoimmunity signatures across dog breeds (Canine Genetics and Epidemiology 2019)",
+    name: "DLA class II risk haplotypes for autoimmune diseases in the bearded collie offer insight to autoimmunity signatures across dog breeds",
+    publisher: "Canine Genetics and Epidemiology (PMC6376674 / PMID 30783534)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6376674/",
-    type: "scientific",
+    type: "scientific_publication",
+    commercialUse: "reference_only",
     publishedOn: "2019-02-15",
-    accessedOn: "2026-12-15",
-    note: "Peer-reviewed UC Davis / University of Manchester / University of Helsinki study by Gershony, Belanger, Short, Le, Hytönen, Lohi, Famula, Kennedy, and Oberbauer (Canine Genet Epidemiol 2019 Feb 15;6:2, PMID 30783534, PMC6376674) analyzing 233 Bearded Collies for MHC/DLA class II associations with the breed's two most frequent autoimmune disorders: Addison's disease (AD; risk haplotype DLA-DRB1*009:01/DQA1*001:01/DQB1*008:02) and Symmetrical Lupoid Onychodystrophy (SLO — painful autoimmune claw sloughing; risk haplotypes DLA-DRB1*018:01/DQA1*001:01/DQB1*002:01 and DLA-DRB1*018:01/DQA1*001:01/DQB1*008:02), noting >half of autoimmune cases in breed health reports are AD or SLO.",
-    publisher: "Canine Genetics and Epidemiology / National Library of Medicine (PMC)"
+    accessedOn: "2026-12-16",
+    note: "Gershony et al. (2019) study of 233 Bearded Collies identifying DLA class II risk haplotypes for Addison's disease and SLO."
   },
-  "wikimedia-bearded-collie-handley": {
+"wikimedia-bearded-collie-handley": {
     id: "wikimedia-bearded-collie-handley",
-    name: "Wikimedia Commons - File:Bearded Collie.jpg",
+    name: "Wikimedia Commons — File:Bearded Collie.jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Bearded_Collie.jpg",
     type: "other",
-    publishedOn: "2011-04-01",
-    accessedOn: "2026-12-15",
-    note: "High-resolution photograph (2816 x 2112 px) of an adult Bearded Collie outdoors by Blake Handley (marbla123; EXIF capture date 2008-10-28 on Canon PowerShot S3 IS, Flickr-reviewed by Lymantria and uploaded by Pilettes on 2011-04-01). Licensed under CC BY 2.0 Generic on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    commercialUse: "commercial_use",
+    publishedOn: "2008-10-28",
+    accessedOn: "2026-12-16",
+    note: "Adult Bearded Collie outdoors by Blake Handley (2816x2112, CC BY 2.0)."
   },
-  "wikimedia-bearded-collie-portrait-haslam": {
+"wikimedia-bearded-collie-portrait-haslam": {
     id: "wikimedia-bearded-collie-portrait-haslam",
-    name: "Wikimedia Commons - File:Bearded Collie portrait.jpg",
+    name: "Wikimedia Commons — File:Bearded Collie portrait.jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Bearded_Collie_portrait.jpg",
     type: "other",
-    publishedOn: "2007-07-25",
-    accessedOn: "2026-12-15",
-    note: "High-resolution portrait (3456 x 2304 px) of a brown/reddish-fawn Bearded Collie by John Haslam (EXIF capture date 2007-07-21 on Canon EOS 350D, Flickr-reviewed and uploaded to Commons by Pharaoh Hound on 2007-07-25). Licensed under CC BY 2.0 Generic on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    commercialUse: "commercial_use",
+    publishedOn: "2007-07-21",
+    accessedOn: "2026-12-16",
+    note: "Portrait of a brown Bearded Collie by John Haslam (3456x2304, CC BY 2.0)."
   },
-  "wikimedia-bearded-collie-cornischong": {
+"wikimedia-bearded-collie-cornischong": {
     id: "wikimedia-bearded-collie-cornischong",
-    name: "Wikimedia Commons - File:Bearded Collie w.jpg",
+    name: "Wikimedia Commons — File:Bearded Collie w.jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Bearded_Collie_w.jpg",
     type: "other",
-    publishedOn: "2012-07-23",
-    accessedOn: "2026-12-15",
-    note: "High-resolution photograph (2044 x 3079 px) of an adult Bearded Collie by Cornischong at Luxembourgish Wikipedia (EXIF capture date 2008-12-07 on Nikon D300, originally uploaded to lb.wikipedia 2008-12-08, transferred to Commons 2012-07-23). Licensed under CC BY-SA 3.0 Unported (dual-licensed with GFDL) on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    commercialUse: "commercial_use",
+    publishedOn: "2008-12-07",
+    accessedOn: "2026-12-16",
+    note: "Adult Bearded Collie by Cornischong (2044x3079, CC BY-SA 3.0)."
   },
-  "fci-beagle-official-standard": {
+"fci-beagle-official-standard": {
     id: "fci-beagle-official-standard",
-    name: "FCI - Beagle Official Breed Standard No. 161",
+    name: "FCI-Standard N° 161 — Beagle",
+    publisher: "Fédération Cynologique Internationale (FCI)",
     url: "https://www.fci.be/Nomenclature/Standards/161g06-en.pdf",
     type: "official_breed_standard",
-    publishedOn: "2026-10-06",
-    accessedOn: "2026-12-15",
-    note: "Official authentic English FCI Standard No. 161 (valid official standard dated 2026-09-08, published 2026-10-06; origin Great Britain). Covers foot-pack hare hunting bred down from larger Foxhounds, historical Tudor wirehaired and 'pocket Beagle' roots, Group 6 Section 1.3 Small-sized Hounds with working trial, sturdy compact quality build (elbow height ~half withers height, equal stop division of head), merry bold active even-tempered amiable non-aggressive disposition, frown-free slightly domed skull, non-snipy muzzle with reasonably well-flewed lips, complete regular scissor bite, dark-brown or hazel mild appealing eyes, long low-set rounded fine-textured ears reaching nearly to nose tip, short-coupled level back with deep chest below elbow, high-set sturdy gaily carried tail (never curled over back) with white tip, tight firm knuckled-up feet (not hare-footed), short dense weatherproof coat, accepted colours (tricolour, blue-white-tan, badger/hare/lemon pied, lemon/red/tan/black & white, all white, plus mottle except all white; white stern tip; any other colour unacceptable), and desirable withers height (33–40 cm; omits numeric weight).",
-    publisher: "Fédération Cynologique Internationale"
+    commercialUse: "reference_only",
+    publishedOn: "2026-09-08",
+    accessedOn: "2026-12-16",
+    note: "Official FCI breed standard No. 161 (Great Britain, Group 6 Scent hounds and related breeds, Section 1.3 Small-sized Hounds)."
   },
-  "fci-beagle-nomenclature": {
+"fci-beagle-nomenclature": {
     id: "fci-beagle-nomenclature",
-    name: "FCI - Beagle Breed Nomenclature (No. 161)",
+    name: "FCI Breeds Nomenclature — BEAGLE (161)",
+    publisher: "Fédération Cynologique Internationale (FCI)",
     url: "https://www.fci.be/en/nomenclature/Beagle-161.html",
-    type: "official_breed_standard",
+    type: "breed_registry",
+    commercialUse: "reference_only",
     publishedOn: "2026-10-06",
-    accessedOn: "2026-12-15",
-    note: "Official FCI breed nomenclature record confirming Great Britain as country of origin, Group 6 Section 1 Small-sized Scent Hounds classification subject to a working trial, definitive acceptance date (1955-04-26), official authentic English language, valid official standard date (2026-09-08), English publication date (2026-10-06), and international name Beagle.",
-    publisher: "Fédération Cynologique Internationale"
+    accessedOn: "2026-12-16",
+    note: "Official FCI nomenclature entry confirming definitive recognition on 1955-04-26 and valid standard date 2026-09-08."
   },
-  "rkc-beagle-breed-standard": {
+"rkc-beagle-breed-standard": {
     id: "rkc-beagle-breed-standard",
-    name: "The Royal Kennel Club - Beagle Breed Standard",
+    name: "Beagle Breed Standard",
+    publisher: "The Royal Kennel Club",
     url: "https://www.royalkennelclub.com/breed-standards/hound/beagle/",
     type: "official_breed_standard",
+    commercialUse: "reference_only",
     publishedOn: "2025-04-01",
-    accessedOn: "2026-12-15",
-    note: "Official Royal Kennel Club breed standard (Hound Group, updated April 1, 2025) matching FCI Standard No. 161 across sturdy compact build, merry amiable temperament, complete scissor bite, long low-set rounded ears, high-set gaily carried white-tipped tail, short dense weatherproof coat, accepted hound colours (no other colours permissible), and desirable height at withers (33–40 cm).",
-    publisher: "The Royal Kennel Club"
+    accessedOn: "2026-12-16",
+    note: "Official Royal Kennel Club breed standard for Beagle (Hound Group, 33–40 cm withers height)."
   },
-  "rkc-beagle-breed-profile": {
+"rkc-beagle-breed-profile": {
     id: "rkc-beagle-breed-profile",
-    name: "The Royal Kennel Club - Beagle Breeds A to Z",
+    name: "Beagle — Breeds A to Z",
+    publisher: "The Royal Kennel Club",
     url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/beagle/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-15",
-    note: "Official Royal Kennel Club Breeds A to Z profile (Hound Group) confirming smallest British pack hound established in England by the 15th century, Queen Elizabeth I's miniature 'pocket Beagles', musical voice and pack sociability, small size, up to 1 hour daily exercise baseline, small house and small/medium garden, weekly grooming, Sheds Yes, lifespan over 12 years, Colour Watch Category 0, Breed Watch Category 1, Good Practice screening (Lafora's DNA test, Neonatal Cerebellar Cortical Degeneration [NCCD] DNA test), and Best Practice screening (Factor 7 Deficiency [FVIID] DNA test, Imerslund-Gräsbeck Syndrome [IGS-2] DNA test, and Musladin-Lueke Syndrome [MLS] DNA test).",
-    publisher: "The Royal Kennel Club"
+    accessedOn: "2026-12-16",
+    note: "Royal Kennel Club profile covering Small size, small house/garden, weekly grooming, Breed Watch Category 1, and Good/Best Practice DNA tests (Lafora, NCCD, FVIID, IGS-2, MLS)."
   },
-  "akc-beagle-breed-profile": {
+"akc-beagle-breed-profile": {
     id: "akc-beagle-breed-profile",
-    name: "American Kennel Club - Beagle Dog Breed Information",
+    name: "Beagle Dog Breed Information",
+    publisher: "American Kennel Club (AKC)",
     url: "https://www.akc.org/dog-breeds/beagle/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-15",
-    note: "Official AKC Hound Group breed profile (recognized 1885; #7 of 210 popularity) confirming 10–15 year life expectancy, two North American height varieties (under 13 inches and 13–15 inches), curious/friendly/merry pack-hound temperament, pleading dark eyes, and vocal baying.",
-    publisher: "American Kennel Club"
+    accessedOn: "2026-12-16",
+    note: "AKC breed profile covering Hound Group classification, 10–15 year life expectancy, and National Breed Club health recommendations."
   },
-  "skk-beagle-profile": {
+"skk-beagle-profile": {
     id: "skk-beagle-profile",
-    name: "Svenska Kennelklubben (SKK) - Beagle Rasprofil",
+    name: "Beagle — Hundraser",
+    publisher: "Svenska Kennelklubben (SKK)",
     url: "https://www.skk.se/hundraser/beagle/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-15",
-    note: "Official Swedish Kennel Club (SKK) breed profile confirming 15th-century English roots as smallest and likely oldest of the British pack-hound trio (Beagle, Harrier, Foxhound) followed on foot ('beagling'), height (33–40 cm), adult weight (10–15 kg), easy-care short coat shedding heavily twice yearly with bristles clinging to fabric, intense food motivation (scavenging outdoors), warm sociability with kids/dogs/pets, daily exercise and mental needs (tracking, agility, obedience, hunting), and health awareness (thyroid disorders, intervertebral disc disease, epilepsy, aseptic meningitis [SRMA], and hip dysplasia).",
-    publisher: "Svenska Kennelklubben"
+    accessedOn: "2026-12-16",
+    note: "Swedish Kennel Club breed profile covering 33–40 cm height, 10–15 kg adult weight, twice-yearly shedding, 15th-century history, and breed health."
   },
-  "petmd-beagle-2026": {
+"petmd-beagle-2026": {
     id: "petmd-beagle-2026",
-    name: "PetMD - Beagle Dog Breed Health and Care (Veterinary-Authored, 2026)",
+    name: "Beagle Dog Breed Health and Care",
+    publisher: "PetMD",
     url: "https://www.petmd.com/dog/breeds/beagle",
-    type: "veterinary",
+    type: "veterinary_reference",
+    commercialUse: "reference_only",
     publishedOn: "2026-10-14",
-    accessedOn: "2026-12-15",
-    note: "Veterinarian-authored and reviewed breed health and care guide (Tiffany Paul, DVM; reviewed by Jennifer Coates, DVM; updated October 14, 2026) confirming 10–15 year average lifespan, >=1 hour daily exercise plus mental stimulation, insatiable appetite and scavenging risk (strictly measured meals, no free-feeding, slow-feeder bowls, up to 4 puppy meals to prevent hypoglycemia, 2–3 adult meals), floppy-ear infection prevention, and key clinical issues (obesity, ear infections [~50% allergy-linked], limber tail syndrome, allergies, cherry eye, epilepsy [onset 1–5 yr], hypothyroidism, IVDD, hip dysplasia, and patellar luxation).",
-    publisher: "PetMD"
+    accessedOn: "2026-12-16",
+    note: "Veterinary care guide covering Beagle lifespan (10–15 years), exercise, feeding, ear care, and conditions including limber tail syndrome."
   },
-  "pmc-oneill-2025-uk-beagle-vetcompass": {
+"pmc-oneill-2025-uk-beagle-vetcompass": {
     id: "pmc-oneill-2025-uk-beagle-vetcompass",
-    name: "Beagles kept as companion animals in the UK – demography, disorders and mortality (Companion Animal Health and Genetics 2025)",
+    name: "Beagles kept as companion animals in the UK – demography, disorders and mortality",
+    publisher: "Companion Animal Health and Genetics (PMC11827713 / PMID 42135833)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11827713/",
-    type: "scientific",
+    type: "scientific_publication",
+    commercialUse: "reference_only",
     publishedOn: "2025-01-28",
-    accessedOn: "2026-12-15",
-    note: "Peer-reviewed Royal Veterinary College / SLU VetCompass epidemiological study by O'Neill, Schiksnis, Brodbelt, Church, Goldberg, and Engdahl (Companion Anim Health Genet 2025 Jan 28;12:1, PMID 42135833, PMC11827713) analyzing 19,906 UK primary-care companion Beagles (3,729 randomly sampled clinical records; 322 deaths). Found median adult bodyweight 18.19 kg (males 19.70 kg, females 16.59 kg), top specific disorders obesity (24.27%), periodontal disease (17.78%; dental group 21.48%), overgrown nails (11.61%), otitis externa (11.18%; ear group 13.62%), and anal sac impaction (10.59%), median age at death 11.28 years (females 11.70 yr vs males 10.75 yr), and top mortality causes neoplasia (19.26%), mass (13.18%), poor quality of life (12.84%), and brain disorders (6.76%), confirming non-extreme conformation and highlighting weight control and dental hygiene as top owner priorities.",
-    publisher: "Companion Animal Health and Genetics / National Library of Medicine (PMC)"
+    accessedOn: "2026-12-16",
+    note: "O'Neill et al. (2025) VetCompass study of 19,906 UK companion Beagles (3,729 clinical records; 322 deaths) reporting obesity (24.27%), periodontal disease (17.78%), overgrown nails (11.61%), otitis externa (11.18%), anal sac impaction (10.59%), and 11.28-year median age at death."
   },
-  "pmc-bader-2010-beagle-adamtsl2-mls": {
+"pmc-bader-2010-beagle-adamtsl2-mls": {
     id: "pmc-bader-2010-beagle-adamtsl2-mls",
-    name: "An ADAMTSL2 Founder Mutation Causes Musladin-Lueke Syndrome, a Heritable Disorder of Beagle Dogs, Featuring Stiff Skin and Joint Contractures (PLoS One 2010)",
+    name: "An ADAMTSL2 Founder Mutation Causes Musladin-Lueke Syndrome, a Heritable Disorder of Beagle Dogs, Featuring Stiff Skin and Joint Contractures",
+    publisher: "PLoS One (PMC2941456 / PMID 20862248)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC2941456/",
-    type: "scientific",
+    type: "scientific_publication",
+    commercialUse: "reference_only",
     publishedOn: "2010-09-17",
-    accessedOn: "2026-12-15",
-    note: "Peer-reviewed Cleveland Clinic / UC Davis VGL study by Bader, Ruhe, Wang, Wong, Walsh, Packer, Mitelman, Robertson, O'Brien, Broman, Shelton, Apte, and Neff (PLoS One 2010 Sep 17;5(9):e12817, PMID 20862248, PMC2941456) identifying the autosomal-recessive exon 7 missense founder mutation in ADAMTSL2 (c.660C>T; p.R221C) causing Musladin-Lueke Syndrome (MLS — short stature, taut fibrotic skin, joint contractures, short outer digits, creased ears, 'tip-toe' gait), enabling definitive DNA screening.",
-    publisher: "PLoS One / National Library of Medicine (PMC)"
+    accessedOn: "2026-12-16",
+    note: "Bader et al. (2010) identifying the ADAMTSL2 c.660C>T (p.R221C) founder mutation causing Musladin-Lueke Syndrome (MLS) in Beagles."
   },
-  "pubmed-forman-2012-beagle-sptbn2-nccd": {
+"pubmed-forman-2012-beagle-sptbn2-nccd": {
     id: "pubmed-forman-2012-beagle-sptbn2-nccd",
-    name: "Genome-wide mRNA sequencing of a single canine cerebellar cortical degeneration case leads to the identification of a disease associated SPTBN2 mutation (BMC Genetics 2012)",
+    name: "Genome-wide mRNA sequencing of a single canine cerebellar cortical degeneration case leads to the identification of a disease associated SPTBN2 mutation",
+    publisher: "BMC Genetics (PMID 22781464 / PMC3413603)",
     url: "https://pubmed.ncbi.nlm.nih.gov/22781464/",
-    type: "scientific",
+    type: "scientific_publication",
+    commercialUse: "reference_only",
     publishedOn: "2012-07-10",
-    accessedOn: "2026-12-15",
-    note: "Peer-reviewed Animal Health Trust study by Forman, De Risio, Stewart, Mellersh, and Beltran (BMC Genet 2012 Jul 10;13:55, PMID 22781464, PMC3413603) identifying the autosomal-recessive 8-bp deletion in SPTBN2 (beta-III spectrin) causing fatal Neonatal Cerebellar Cortical Degeneration (NCCD — progressive neonatal ataxia and Purkinje cell loss from onset of walking) in Beagles, enabling definitive DNA screening.",
-    publisher: "BMC Genetics / PubMed"
+    accessedOn: "2026-12-16",
+    note: "Forman et al. (2012) identifying the 8-bp SPTBN2 deletion associated with autosomal-recessive Neonatal Cerebellar Cortical Degeneration (NCCD) in Beagles."
   },
-  "pmc-flegel-2024-beagle-nhlrc1-lafora": {
+"pmc-flegel-2024-beagle-nhlrc1-lafora": {
     id: "pmc-flegel-2024-beagle-nhlrc1-lafora",
-    name: "Clinical Signs in 166 Beagles with Different Genotypes of Lafora (Genes 2024)",
+    name: "Clinical Signs in 166 Beagles with Different Genotypes of Lafora",
+    publisher: "Genes (PMC10815021 / PMID 38275603)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10815021/",
-    type: "scientific",
+    type: "scientific_publication",
+    commercialUse: "reference_only",
     publishedOn: "2024-01-19",
-    accessedOn: "2026-12-15",
-    note: "Peer-reviewed Leipzig University / Laboklin study by Flegel, Dirauf, Kehl, Dietzel, Holtdirk, Langbein-Detsch, and Müller (Genes 2024 Jan 19;15(1):122, PMID 38275603, PMC10815021) evaluating 166 Beagles genotyped for the autosomal-recessive 12-nucleotide repeat expansion in NHLRC1 (EPM2B) causing late-onset (6–13 yr) progressive myoclonic epilepsy (Lafora disease: head jerking, photosensitivity, cognitive decline, generalized seizures), confirming the essential role of pre-breeding DNA testing.",
-    publisher: "Genes (Basel) / National Library of Medicine (PMC)"
+    accessedOn: "2026-12-16",
+    note: "Flegel et al. (2024) study of 166 Beagles genotyped for the NHLRC1 (EPM2B) 12-nucleotide repeat expansion causing late-onset Lafora disease."
   },
-  "pmc-fyfe-2014-beagle-cubn-igs": {
+"pmc-fyfe-2014-beagle-cubn-igs": {
     id: "pmc-fyfe-2014-beagle-cubn-igs",
-    name: "Selective Intestinal Cobalamin Malabsorption with Proteinuria (Imerslund-Gräsbeck Syndrome) in Juvenile Beagles (JVIM 2014)",
+    name: "Selective Intestinal Cobalamin Malabsorption with Proteinuria (Imerslund-Gräsbeck Syndrome) in Juvenile Beagles",
+    publisher: "Journal of Veterinary Internal Medicine (PMC3959579 / PMID 24433284)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3959579/",
-    type: "scientific",
+    type: "scientific_publication",
+    commercialUse: "reference_only",
     publishedOn: "2014-01-16",
-    accessedOn: "2026-12-15",
-    note: "Peer-reviewed Michigan State University / University of Pennsylvania study by Fyfe, Hemker, Venta, Stebbing, and Giger (J Vet Intern Med 2014;28(2):356–362, PMID 24433284, PMC3959579) identifying the autosomal-recessive single-base deletion in exon 8 of CUBN (c.786delC) causing juvenile Imerslund-Gräsbeck syndrome (IGS-2 — selective vitamin B12 / cobalamin malabsorption, failure to thrive, neutropenia, methylmalonic aciduria, proteinuria; treatable lifelong with cobalamin supplementation and preventable via DNA testing).",
-    publisher: "Journal of Veterinary Internal Medicine / National Library of Medicine (PMC)"
+    accessedOn: "2026-12-16",
+    note: "Fyfe et al. (2014) describing CUBN c.786delC juvenile vitamin B12 malabsorption (Imerslund-Gräsbeck Syndrome, IGS-2) in Beagles."
   },
-  "wikimedia-beagle-bigl-kopyto5a": {
+"wikimedia-beagle-bigl-kopyto5a": {
     id: "wikimedia-beagle-bigl-kopyto5a",
-    name: "Wikimedia Commons - File:Beagle bígl.jpg",
+    name: "Wikimedia Commons — File:Beagle bígl.jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Beagle_b%C3%ADgl.jpg",
     type: "other",
+    commercialUse: "commercial_use",
     publishedOn: "2010-07-02",
-    accessedOn: "2026-12-15",
-    note: "High-resolution photograph (2304 x 1728 px) of an adult tricolour Beagle by Kopyto5a (EXIF capture date 2007-10-16 on Sony DSC-P73, uploaded 2010-07-02). Licensed under CC BY 3.0 Unported (dual-licensed with GFDL) on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    accessedOn: "2026-12-16",
+    note: "Adult tricolour Beagle outdoors by Kopyto5a (2304x1728, CC BY 3.0)."
   },
-  "wikimedia-beagle-tricolor-juansecanencio": {
+"wikimedia-beagle-tricolor-juansecanencio": {
     id: "wikimedia-beagle-tricolor-juansecanencio",
-    name: "Wikimedia Commons - File:Beagle Tricolor.jpg",
+    name: "Wikimedia Commons — File:Beagle Tricolor.jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Beagle_Tricolor.jpg",
     type: "other",
+    commercialUse: "commercial_use",
     publishedOn: "2014-04-13",
-    accessedOn: "2026-12-15",
-    note: "High-resolution photograph (2560 x 1920 px) of a 9-month-old tricolour Beagle by Juansecanencio (EXIF capture date 2013-12-28 on Samsung GT-S5830M, uploaded 2014-04-13). Licensed under CC BY-SA 3.0 Unported on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    accessedOn: "2026-12-16",
+    note: "Nine-month-old tricolour Beagle by Juansecanencio (2560x1920, CC BY-SA 3.0)."
   },
-  "wikimedia-beagle-tobycat": {
+"wikimedia-beagle-tobycat": {
     id: "wikimedia-beagle-tobycat",
-    name: "Wikimedia Commons - File:Beagle.jpg",
+    name: "Wikimedia Commons — File:Beagle.jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Beagle.jpg",
     type: "other",
+    commercialUse: "commercial_use",
     publishedOn: "2005-06-30",
-    accessedOn: "2026-12-15",
-    note: "High-resolution photograph (1434 x 1076 px) of a 6-year-old female tricolour Beagle in Almaden Park, San Jose, California by Tobycat (uploaded 2005-06-30). Licensed under CC BY-SA 3.0 Unported (multi-licensed with CC BY-SA 2.0 and GFDL) on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    accessedOn: "2026-12-16",
+    note: "Six-year-old female tricolour Beagle in a park by Tobycat (1434x1076, CC BY-SA 3.0)."
   },
-  "fci-irish-terrier-official-standard": {
+"fci-irish-terrier-official-standard": {
     id: "fci-irish-terrier-official-standard",
-    name: "FCI - Irish Terrier Official Breed Standard No. 139",
+    name: "FCI-Standard N° 139 — Irish Terrier",
+    publisher: "Fédération Cynologique Internationale (FCI)",
     url: "https://www.fci.be/Nomenclature/Standards/139g03-en.pdf",
     type: "official_breed_standard",
-    publishedOn: "2001-04-02",
-    accessedOn: "2026-12-15",
-    note: "Official authentic English FCI Standard No. 139 (valid official standard dated 2001-03-13, published 2001-04-02; origin Ireland). Covers pre-1880s mixed-colour history (black-and-tan, brindle, red) bred to solid red by 1900, March 31, 1879 Dublin breed club founding, first native Irish terrier recognized by English Kennel Club, World War I trench messenger heroism, Group 3 Section 1 Large and Medium-sized Terriers without working trial, active lithe wiry build framed on 'lines of speed' (neither cloddy nor cobby), loyal good-tempered affectionate yet lion-hearted fearless disposition ('poor man's sentinel, farmer's friend, gentleman's favourite'), long wrinkle-free narrow flat skull with minimal stop, black nose (non-black DQ), strong punishing jaws with slight scissor overlap (decidedly over/undershot DQ), small dark fiery eyes, small V-shaped folded ears held well above skull with darker short hair, high-set gaily carried rough-haired tail (never over back; natural undocked required where docking is banned), moderately small round arched feet with sound crack-/corn-free pads (corny excrescence or cracks on pads DQ), dense flat wiry broken coat with slight chin beard (no goat's beard), whole-coloured red/red-wheaten/yellow-red with small chest white permissible (other colours DQ), and size/weight stated first in imperial units: height approximately 18 inches, weight dogs 27 lbs, bitches 25 lbs.",
-    publisher: "Fédération Cynologique Internationale"
+    commercialUse: "reference_only",
+    publishedOn: "2001-03-13",
+    accessedOn: "2026-12-16",
+    note: "Official FCI breed standard No. 139 (Ireland, Group 3 Terriers, Section 1 Large and medium-sized Terriers; approximately 18 inches, 27 lb dogs / 25 lb bitches)."
   },
-  "fci-irish-terrier-nomenclature": {
+"fci-irish-terrier-nomenclature": {
     id: "fci-irish-terrier-nomenclature",
-    name: "FCI - Irish Terrier Breed Nomenclature (No. 139)",
-    url: "https://fci.be/fr/nomenclature/IRISH-TERRIER-139.html",
-    type: "official_breed_standard",
+    name: "FCI Breeds Nomenclature — IRISH TERRIER (139)",
+    publisher: "Fédération Cynologique Internationale (FCI)",
+    url: "https://www.fci.be/en/nomenclature/IRISH-TERRIER-139.html",
+    type: "breed_registry",
+    commercialUse: "reference_only",
     publishedOn: "2001-04-02",
-    accessedOn: "2026-12-15",
-    note: "Official FCI breed nomenclature record confirming Ireland as country of origin, Group 3 Section 1 Large and Medium-sized Terriers classification without working trial, definitive acceptance date (1955-01-28), official authentic English language, valid official standard date (2001-03-13), English publication date (2001-04-02), and multilingual names (Irish Terrier, Terrier Irlandais, Irischer Terrier, Terrier Irlandés).",
-    publisher: "Fédération Cynologique Internationale"
+    accessedOn: "2026-12-16",
+    note: "Official FCI nomenclature entry confirming definitive recognition on 1955-01-28 and multilingual breed names."
   },
-  "rkc-irish-terrier-breed-standard": {
+"rkc-irish-terrier-breed-standard": {
     id: "rkc-irish-terrier-breed-standard",
-    name: "The Royal Kennel Club - Irish Terrier Breed Standard",
+    name: "Irish Terrier Breed Standard",
+    publisher: "The Royal Kennel Club",
     url: "https://www.royalkennelclub.com/breed-standards/terrier/irish-terrier/",
     type: "official_breed_standard",
+    commercialUse: "reference_only",
     publishedOn: "2025-08-01",
-    accessedOn: "2026-12-15",
-    note: "Official Royal Kennel Club breed standard (Terrier Group, updated August 1, 2025) confirming active wiry racy outline, heedless reckless pluck and master devotion (ready to resent interference from other dogs), flat narrow skull, black nose, dark small eyes, small V-shaped ears free of fringe, perfect regular scissor bite, deep narrow chest, harsh wiry double coat with finer softer undercoat, whole-coloured red/red-wheaten/yellow-red (white on feet and black shading highly undesirable), and ideal height (dogs 48 cm, bitches 46 cm).",
-    publisher: "The Royal Kennel Club"
+    accessedOn: "2026-12-16",
+    note: "Official Royal Kennel Club breed standard for Irish Terrier (Terrier Group)."
   },
-  "rkc-irish-terrier-breed-profile": {
+"rkc-irish-terrier-breed-profile": {
     id: "rkc-irish-terrier-breed-profile",
-    name: "The Royal Kennel Club - Irish Terrier Breeds A to Z",
+    name: "Irish Terrier — Breeds A to Z",
+    publisher: "The Royal Kennel Club",
     url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/irish-terrier/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-15",
-    note: "Official Royal Kennel Club Breeds A to Z profile (Terrier Group) confirming 1870 first show appearance, influential bright-red foundation bitch 'Poppy', 1879 Kennel Club recognition (first native Irish terrier recognized), small house and small/medium garden, grooming more than once a week, Sheds Yes, lifespan over 12 years, Colour Watch Category 0, Breed Watch Category 2, Good Practice priority (Prioritising genetic diversity), and Best Practice screening (Hereditary Footpad Hyperkeratosis [HFH] DNA test).",
-    publisher: "The Royal Kennel Club"
+    accessedOn: "2026-12-16",
+    note: "Royal Kennel Club profile covering 1879 recognition, Best Practice HFH DNA test, inbreeding coefficient tracking, and Breed Watch Category 2."
   },
-  "akc-irish-terrier-official-standard": {
+"akc-irish-terrier-official-standard": {
     id: "akc-irish-terrier-official-standard",
-    name: "American Kennel Club - Official Standard of the Irish Terrier",
+    name: "Official Standard of the Irish Terrier",
+    publisher: "American Kennel Club (AKC)",
     url: "https://images.akc.org/pdf/breeds/standards/IrishTerrier.pdf",
     type: "official_breed_standard",
-    publishedOn: "1968-12-10",
-    accessedOn: "2026-12-15",
-    note: "Official AKC Terrier Group breed standard (approved December 10, 1968) detailing 'Daredevil' epithet, tender loyalty to family and fearless guarding, moderately long back (short back extremely objectionable), cowhocks intolerable, dense wiry broken double coat (puppies sometimes born with black hairs fading with maturity), whole-coloured bright red/golden red/red wheaten/wheaten, and desirable size (height approximately 18 inches; weight dogs 27 pounds, bitches 25 pounds).",
-    publisher: "American Kennel Club"
+    commercialUse: "reference_only",
+    publishedOn: null,
+    accessedOn: "2026-12-16",
+    note: "Official AKC breed standard detailing lines of speed, Daredevil epithet, 18-inch height, and 27 lb / 25 lb weights."
   },
-  "akc-irish-terrier-breed-profile": {
+"akc-irish-terrier-breed-profile": {
     id: "akc-irish-terrier-breed-profile",
-    name: "American Kennel Club - Irish Terrier Dog Breed Information",
+    name: "Irish Terrier Dog Breed Information",
+    publisher: "American Kennel Club (AKC)",
     url: "https://www.akc.org/dog-breeds/irish-terrier/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-15",
-    note: "Official AKC Terrier Group breed profile (recognized 1885; #149 of 210 popularity; first recorded show 1875 in Glasgow) confirming 18-inch height, 27-pound male / 25-pound female weight, 13–15 year life expectancy, 'Daredevil of the Emerald Isle' nickname, only all-red terrier distinction, hand-stripping grooming preference, earthdog/agility/flyball/obedience/rally suitability, and health notes on hyperkeratosis (DNA-testable) and cystinuria (no DNA test yet in Irish Terriers).",
-    publisher: "American Kennel Club"
+    accessedOn: "2026-12-16",
+    note: "AKC breed profile covering Terrier Group classification, 18-inch height, 27/25 lb weight, and 13–15 year life expectancy."
   },
-  "skk-irlandsk-terrier-profile": {
+"skk-irlandsk-terrier-profile": {
     id: "skk-irlandsk-terrier-profile",
-    name: "Svenska Kennelklubben (SKK) - Irländsk Terrier Rasprofil",
+    name: "Irländsk terrier — Hundraser",
+    publisher: "Svenska Kennelklubben (SKK)",
     url: "https://www.skk.se/hundraser/irlandsk-terrier/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-15",
-    note: "Official Swedish Kennel Club (SKK) breed profile confirming Northern Irish red terrier farmyard/ratting/guarding/WWI-messenger roots, practical trimming/stripping 3–6 times yearly keeping shedding minimal, cheerful robust family and child playmate temperament with hunting and guarding instincts, quick learnability with proper motivation, agility/obedience/tracking versatility, and generally sound health.",
-    publisher: "Svenska Kennelklubben"
+    accessedOn: "2026-12-16",
+    note: "Swedish Kennel Club breed profile covering northern Ireland roots, WWI service, 3–6 yearly coat trimmings, and active family temperament."
   },
-  "petmd-irish-terrier-2023": {
+"petmd-irish-terrier-2023": {
     id: "petmd-irish-terrier-2023",
-    name: "PetMD - Irish Terrier Dog Breed Health and Care (Veterinary-Authored, 2023)",
+    name: "Irish Terrier Dog Breed Health and Care",
+    publisher: "PetMD",
     url: "https://www.petmd.com/dog/breeds/irish-terrier",
-    type: "veterinary",
+    type: "veterinary_reference",
+    commercialUse: "reference_only",
     publishedOn: "2023-11-27",
-    accessedOn: "2026-12-15",
-    note: "Veterinarian-authored breed health and care guide (Teresa Kho-Pelfrey, DVM; published November 27, 2023) confirming 18-inch height, 25–27 pound weight, 13–15 year lifespan, 60–90 minutes daily exercise, dig-/jump-proof fenced yard against escape and prey chasing (cats/small pets/wildlife), preference in some individuals to be an only dog, alert non-excessive barking, weekly brushing + twice-yearly hand-stripping (low shedding, not hypoallergenic), regular eye/ear cleaning, 3–4 puppy meals and 2–3 adult meals/day, and clinical health priorities (hereditary footpad hyperkeratosis, cystinuria typically in males aged 4–5 yr requiring prescription diet/management, and hip dysplasia).",
-    publisher: "PetMD"
+    accessedOn: "2026-12-16",
+    note: "Veterinary care guide covering Irish Terrier lifespan (13–15 years), 60–90 min daily exercise, hand-stripping, hyperkeratosis, cystinuria, and hip dysplasia."
   },
-  "wikimedia-irish-terrier-sollerud": {
+"wikimedia-irish-terrier-sollerud": {
     id: "wikimedia-irish-terrier-sollerud",
-    name: "Wikimedia Commons - File:Irish-terrier.jpg",
+    name: "Wikimedia Commons — File:Irish-terrier.jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Irish-terrier.jpg",
     type: "other",
+    commercialUse: "commercial_use",
     publishedOn: "2008-01-28",
-    accessedOn: "2026-12-15",
-    note: "High-resolution photograph (3999 x 3403 px) of an adult red Irish Terrier by Anne Sollerud (VRT-verified ticket #2008012810021373, uploaded by Atluxity on 2008-01-28). Licensed under CC BY 3.0 Unported on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    accessedOn: "2026-12-16",
+    note: "Adult Irish Terrier by Anne Sollerud via Wikimedia VRT (3999x3403, CC BY 3.0)."
   },
-  "wikimedia-irish-terrier-stelter": {
+"wikimedia-irish-terrier-stelter": {
     id: "wikimedia-irish-terrier-stelter",
-    name: "Wikimedia Commons - File:Irish terrier.jpg",
+    name: "Wikimedia Commons — File:Irish terrier.jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Irish_terrier.jpg",
     type: "other",
+    commercialUse: "commercial_use",
     publishedOn: "2006-02-25",
-    accessedOn: "2026-12-15",
-    note: "High-resolution photograph (1600 x 1200 px) of an adult Irish Terrier by Achim Stelter / Batman1000 (EXIF capture date 2003-01-05 on Canon Digital IXUS 330, originally uploaded to de.wikipedia 2005-04-30, full-res transferred to Commons 2006-02-25). Licensed under CC BY-SA 3.0 Unported (dual-licensed with GFDL) on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    accessedOn: "2026-12-16",
+    note: "Adult red Irish Terrier outdoors by Achim Stelter / Batman1000 (1600x1200, CC BY-SA 3.0)."
   },
-  "wikimedia-irish-terrier-agility-armstrong": {
+"wikimedia-irish-terrier-agility-armstrong": {
     id: "wikimedia-irish-terrier-agility-armstrong",
-    name: "Wikimedia Commons - File:Irish Terrier agility jump.jpg",
+    name: "Wikimedia Commons — File:Irish Terrier agility jump.jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Irish_Terrier_agility_jump.jpg",
     type: "other",
+    commercialUse: "commercial_use",
     publishedOn: "2007-04-29",
-    accessedOn: "2026-12-15",
-    note: "High-resolution action photograph (2048 x 1371 px) of an Irish Terrier clearing an agility jump by Ron Armstrong (EXIF capture date 2007-04-28 on Nikon D80 at HMKC Spring 2007 Agility Trial, Flickr-reviewed and uploaded to Commons by Pharaoh Hound on 2007-04-29). Licensed under CC BY 2.0 Generic on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    accessedOn: "2026-12-16",
+    note: "Irish Terrier clearing an agility hurdle by Ron Armstrong (2048x1371, CC BY 2.0)."
   },
-  "fci-mioritic-official-standard": {
+"fci-mioritic-official-standard": {
     id: "fci-mioritic-official-standard",
-    name: "FCI - Ciobănesc Românesc Mioritic (Romanian Mioritic Shepherd Dog) Official Breed Standard No. 349",
+    name: "FCI-Standard N° 349 — Romanian Mioritic Shepherd Dog (Ciobănesc Românesc Mioritic)",
+    publisher: "Fédération Cynologique Internationale (FCI)",
     url: "https://www.fci.be/Nomenclature/Standards/349g01-en.pdf",
     type: "official_breed_standard",
-    publishedOn: "2022-09-29",
-    accessedOn: "2026-12-15",
-    note: "Official authentic English FCI Standard No. 349 (valid official standard dated 2022-09-22, published 2022-09-29; origin Romania). Covers Carpathian mountain natural-breed utility heritage, 1981 Romanian Kennel Club first standard and March 29, 2002 revision, Group 1 Section 1 Sheepdogs without working trial, large never-heavy vigorous build with clear sexual dimorphism and 11:10 length-to-height ratio (chest depth ~half height), calm stable courageous predator-fighting (bear, wolf, lynx) yet stranger-wary temperament, almost-parallel skull/muzzle, black nose, thick tight lips, complete scissor bite (lack of PM1/M3 allowed; level tolerated; missing incisors/canines or over/undershot DQ), moderate oblique hazel/dark-brown eyes (never yellow; wall eye severe fault), high-set 10–15 cm V-shaped hanging ears (cropping forbidden), dewlap-free neck, high-set undocked hock-length tail (docked or naturally short/absent tail DQ), oval compact ash-grey-nailed feet (rear dewclaws not penalized), abundant harsh straight coat >=10 cm (<8 cm or curly severe fault) over dense lighter undercoat, piebald (white with defined black/grey markings) or solid white/grey with dark-grey/black ear-tip 'earrings' (brindle severe fault; albinism DQ), and height at withers (males min 70 cm [ideal 75 cm; <68 cm DQ], females min 65 cm [ideal 70 cm; <63 cm DQ]; weight in proportion to size).",
-    publisher: "Fédération Cynologique Internationale"
+    commercialUse: "reference_only",
+    publishedOn: "2022-09-22",
+    accessedOn: "2026-12-16",
+    note: "Official FCI breed standard No. 349 (Romania, Group 1 Sheepdogs and Cattledogs, Section 1 Sheepdogs; males min 70 cm / ideal 75 cm, females min 65 cm / ideal 70 cm)."
   },
-  "fci-mioritic-nomenclature": {
+"fci-mioritic-nomenclature": {
     id: "fci-mioritic-nomenclature",
-    name: "FCI - Ciobănesc Românesc Mioritic (Romanian Mioritic Shepherd Dog) Breed Nomenclature (No. 349)",
+    name: "FCI Breeds Nomenclature — CIOBANESC ROMÂNESC MIORITIC (349)",
+    publisher: "Fédération Cynologique Internationale (FCI)",
     url: "https://www.fci.be/en/nomenclature/CIOBANESC-ROMANESC-MIORITIC-349.html",
-    type: "official_breed_standard",
+    type: "breed_registry",
+    commercialUse: "reference_only",
     publishedOn: "2022-09-29",
-    accessedOn: "2026-12-15",
-    note: "Official FCI breed nomenclature record confirming Romania as country of origin, Group 1 Section 1 Sheepdogs classification without working trial, provisional acceptance date (2005-07-06), definitive acceptance date (2015-06-09), official authentic English language, valid official standard date (2022-09-22), multilingual publication date (2022-09-29), and official names (Ciobănesc Românesc Mioritic, Romanian Mioritic Shepherd Dog, Chien de Berger Roumain de Mioritza, Perro Pastor Rumano de Mioritza).",
-    publisher: "Fédération Cynologique Internationale"
+    accessedOn: "2026-12-16",
+    note: "Official FCI nomenclature entry confirming provisional acceptance (2005-07-06), definitive acceptance (2015-06-09), and multilingual names."
   },
-  "akc-romanian-mioritic-shepherd-profile": {
+"akc-romanian-mioritic-shepherd-profile": {
     id: "akc-romanian-mioritic-shepherd-profile",
-    name: "American Kennel Club - Romanian Mioritic Shepherd Dog Breed Information (FSS)",
+    name: "Romanian Mioritic Shepherd Dog Breed Information",
+    publisher: "American Kennel Club (AKC)",
     url: "https://www.akc.org/dog-breeds/romanian-mioritic-shepherd-dog/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-15",
-    note: "Official AKC Foundation Stock Service (FSS) breed profile confirming Carpathian Mountain Romanian LGD heritage, adult weight (100–130 lbs), life expectancy (12–14 years), independent loyal confident guardian temperament sensitive beneath its shaggy coat, preference for hard ground and elevated watch posts, weekly thorough grooming ('a dry Mioritic is a clean Mioritic', brushing out dried mud, daily eye/ear/teeth checks), calm low-energy adult exercise pattern (daily walks/hikes), frugal LGD nutrition (4 puppy meals/day, 2 adult meals/day, lower-protein formula, remove uneaten food after 15 min, 1–2 hours post-meal rest against bloat), and health notes on limited formal medical records plus bloat (GDV) and hip dysplasia risk.",
-    publisher: "American Kennel Club"
+    accessedOn: "2026-12-16",
+    note: "AKC breed profile covering 100–130 lb weight, 12–14 year lifespan, calm guardian temperament, frugal feeding, bloat, and hip dysplasia."
   },
-  "skk-ciobanesc-romanesc-mioritic-profile": {
+"skk-ciobanesc-romanesc-mioritic-profile": {
     id: "skk-ciobanesc-romanesc-mioritic-profile",
-    name: "Svenska Kennelklubben (SKK) - Ciobanesc Romanesc Mioritic Rasprofil",
+    name: "Ciobanesc romanesc mioritic — Hundraser",
+    publisher: "Svenska Kennelklubben (SKK)",
     url: "https://www.skk.se/hundraser/ciobanesc-romanesc-mioritic/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-15",
-    note: "Official Swedish Kennel Club (SKK) breed profile confirming Romanian origin, 1981 first standard, height (males min 70 cm, females min 65 cm), agile non-heavy build, >=10 cm harsh coat requiring regular thorough brushing to prevent mats, strong natural guarding instinct and stranger suspicion unsuitable for city apartments or novice owners, need to evaluate parents' temperament in everyday settings, and very small population outside Romania limiting national health statistics.",
-    publisher: "Svenska Kennelklubben"
+    accessedOn: "2026-12-16",
+    note: "Swedish Kennel Club profile confirming min 70/65 cm height, unsuitability for apartments or novice owners, strong guarding instinct, and small national population."
   },
-  "scc-berger-roumain-mioritza-profile": {
+"scc-berger-roumain-mioritza-profile": {
     id: "scc-berger-roumain-mioritza-profile",
-    name: "Société Centrale Canine (SCC) - Chien de Berger Roumain de Mioritza Fiche de Race",
+    name: "Chien de berger roumain de mioritza",
+    publisher: "Société Centrale Canine (SCC)",
     url: "https://www.centrale-canine.fr/le-chien-de-race/chien-de-berger-roumain-de-mioritza",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-15",
-    note: "Official French Kennel Club (SCC) breed profile confirming Carpathian origin, 1981 AChR standard and 2002 revision, height (males min 70 / ideal 75 cm, females min 65 / ideal 70 cm), calm balanced courageous predator-fighting character, stranger wariness, notable fondness and patience with children, and space/exercise requirements unsuited to small urban flats.",
-    publisher: "Société Centrale Canine"
+    accessedOn: "2026-12-16",
+    note: "French Kennel Club profile highlighting calm balanced nature, courage against predators, wariness of strangers, and fondness for children."
   },
-  "royal-canin-romanian-mioritic-shepherd-dog": {
+"royal-canin-romanian-mioritic-shepherd-dog": {
     id: "royal-canin-romanian-mioritic-shepherd-dog",
-    name: "Royal Canin - Romanian Mioritic Shepherd Dog Breed Profile",
+    name: "Romanian Mioritic Shepherd Dog Breed Profile",
+    publisher: "Royal Canin",
     url: "https://www.royalcanin.com/in/dogs/breeds/romanian-mioritic-shepherd-dog",
     type: "other",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-15",
-    note: "Breed profile referencing FCI characteristics confirming Romania origin, large size category, average life expectancy of 12–14 years, calm/quiet/gentle family traits, patience with children and other animals, moderate grooming needs, and strong guarding capability.",
-    publisher: "Royal Canin"
+    accessedOn: "2026-12-16",
+    note: "Breed overview corroborating 12–14 year average life expectancy, moderate grooming, and patient family-guardian traits."
   },
-  "pmc-cocostirc-2023-romanian-mioritic-sod1-dm": {
+"pmc-cocostirc-2023-romanian-mioritic-sod1-dm": {
     id: "pmc-cocostirc-2023-romanian-mioritic-sod1-dm",
-    name: "Molecular Surveillance of Canine Degenerative Myelopathy in Breeding Kennels from Romania (Animals 2023)",
+    name: "Molecular Surveillance of Canine Degenerative Myelopathy in Purebred Dogs from Romania",
+    publisher: "Animals (PMC10135041 / PMID 37106965)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10135041/",
-    type: "scientific",
+    type: "scientific_publication",
+    commercialUse: "reference_only",
     publishedOn: "2023-04-19",
-    accessedOn: "2026-12-15",
-    note: "Peer-reviewed USAMV Cluj-Napoca study by Cocostîrc, Paștiu, Doboși, Lucaci, Turcu, Borzan, and Pusta (Animals 2023 Apr 19;13(8):1403, PMID 37106965, PMC10135041) screening 230 Romanian-kennel dogs across 26 breeds by PCR-RFLP for the exon-2 SOD1 (c.118G>A; p.E40K) canine degenerative myelopathy (CDM) risk allele—performing the first-ever molecular screening of Romanian Mioritic Shepherds, Romanian Bucovina Shepherds, and Caucasian Shepherds. Identified SOD1:c.118G>A for the first time in Romanian Mioritic Shepherds (mutant allele frequency 0.2500 within the small tested Mioritic sample, in Hardy-Weinberg equilibrium; absent in tested Bucovina and Caucasian Shepherds), supporting pre-breeding DNA screening to prevent homozygous (A/A) high-risk puppies.",
-    publisher: "Animals (MDPI) / National Library of Medicine (PMC)"
+    accessedOn: "2026-12-16",
+    note: "Cocostîrc et al. (2023) study of 230 purebred dogs across 26 breeds in Romania detecting the SOD1 c.118G>A degenerative myelopathy allele for the first time in Romanian Mioritic Shepherds (allele frequency 0.2500 in the small sample)."
   },
-  "wikimedia-ciobanesc-mioritic-dorinrodina": {
+"wikimedia-ciobanesc-mioritic-dorinrodina": {
     id: "wikimedia-ciobanesc-mioritic-dorinrodina",
-    name: "Wikimedia Commons - File:Ciobanesc Mioritic.JPG",
+    name: "Wikimedia Commons — File:Ciobanesc Mioritic.JPG",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Ciobanesc_Mioritic.JPG",
     type: "other",
+    commercialUse: "commercial_use",
     publishedOn: "2012-11-13",
-    accessedOn: "2026-12-15",
-    note: "High-resolution photograph (4000 x 3000 px) of an adult Romanian Mioritic Shepherd Dog by DorinRodina (EXIF capture date 2011-04-19 on Fujifilm FinePix JZ300, uploaded 2012-11-13). Licensed under CC BY-SA 3.0 Unported on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    accessedOn: "2026-12-16",
+    note: "Adult Romanian Mioritic Shepherd Dog by DorinRodina (4000x3000, CC BY-SA 3.0)."
   },
-  "wikimedia-mioritic-sheepdog1-denes": {
+"wikimedia-mioritic-sheepdog1-denes": {
     id: "wikimedia-mioritic-sheepdog1-denes",
-    name: "Wikimedia Commons - File:Mioritic Sheepdog1.jpg",
+    name: "Wikimedia Commons — File:Mioritic Sheepdog1.jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Mioritic_Sheepdog1.jpg",
     type: "other",
+    commercialUse: "commercial_use",
     publishedOn: "2011-03-16",
-    accessedOn: "2026-12-15",
-    note: "High-resolution mountain photograph (1344 x 1008 px) of a young Mioritic Shepherd Dog in the Șureanu (Surján) Mountains of Transylvania by Emőke Dénes (EXIF capture date 2011-03-08, uploaded by DenesFeri on 2011-03-16, VRT-verified ticket #2017083110036563). Licensed under CC BY-SA 4.0 International (also CC BY-SA 2.5) on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    accessedOn: "2026-12-16",
+    note: "Young Romanian Mioritic Shepherd Dog in the Șureanu Mountains by Emőke Dénes (1344x1008, CC BY-SA 4.0)."
   },
-  "wikimedia-mioritic-summer06": {
+"wikimedia-mioritic-summer06": {
     id: "wikimedia-mioritic-summer06",
-    name: "Wikimedia Commons - File:Mioritic.jpg",
+    name: "Wikimedia Commons — File:Mioritic.jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Mioritic.jpg",
     type: "other",
+    commercialUse: "commercial_use",
     publishedOn: "2006-12-26",
-    accessedOn: "2026-12-15",
-    note: "Photograph (600 x 584 px) of an adult Romanian Mioritic Shepherd Dog at the European Winner show in Helsinki by Summer06 (captured 2006-06-10, current version uploaded 2006-12-26). Licensed under CC BY-SA 3.0 Unported (dual-licensed with GFDL) on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    accessedOn: "2026-12-16",
+    note: "Adult Romanian Mioritic Shepherd Dog in profile by Summer06 (600x584, CC BY-SA 3.0)."
   },
-  "fci-xoloitzcuintle-official-standard": {
+"fci-xoloitzcuintle-official-standard": {
     id: "fci-xoloitzcuintle-official-standard",
-    name: "FCI - Xoloitzcuintle (Mexican Hairless Dog) Official Breed Standard No. 234",
+    name: "FCI-Standard N° 234 — Xoloitzcuintle (Hairless Variety & Coated Variety)",
+    publisher: "Fédération Cynologique Internationale (FCI)",
     url: "https://www.fci.be/Nomenclature/Standards/234g05-en.pdf",
     type: "official_breed_standard",
-    publishedOn: "2014-01-28",
-    accessedOn: "2026-12-15",
-    note: "Official English translation of FCI Standard No. 234 (official authentic language Spanish; valid official standard dated 2012-10-08, English published 2014-01-28; origin Mexico). Covers pre-Hispanic sacred heritage linked to Aztec god Xolotl ('perro pelón mexicano' hairless and 'itzcuintle' coated), rescue by Federación Canófila Mexicana (on logo since 1940), Group 5 Section 6 Primitive Type without working trial, two varieties (Hairless and Coated; breeding coated x coated forbidden), slim elegant moderate 10:9 rectangular build, silent calm cheerful alert stranger-wary non-aggressive temperament, wedge skull, scissor or level bite (hairless genetically missing teeth not penalized; coated requires full 42 teeth; prognathism/enognathism/wry jaw/paralyzed protruding tongue DQ), almond eyes (blue or heterochromia DQ), erect 'bat' ears at 50–80 degrees (droopy/cropped DQ), long thin undocked tail (docked/short DQ), webbed harefeet, smooth warm-feeling skin (normal canine body temperature; sweats via foot pads/interdigital membranes), coarse tufts <=2.5 cm permitted on head/neck/feet/tail in hairless and short smooth undercoat-free coat in coated, preferred solid dark colours (black, grey, slate, reddish, liver, bronze, blond, or spotted; albinism, merle, black-and-tan, brindle, white, sable DQ), and three sizes for males and females: Miniature 25–35 cm, Intermediate 36–45 cm, Standard 46–60 cm (+2 cm tolerance; <25 cm or >62 cm DQ).",
-    publisher: "Fédération Cynologique Internationale"
+    commercialUse: "reference_only",
+    publishedOn: "2012-10-08",
+    accessedOn: "2026-12-16",
+    note: "Official FCI breed standard No. 234 (Mexico, Group 5 Spitz and Primitive Types, Section 6 Primitive Type; English translation published 2014-01-28; Miniature 25–35 cm, Intermediate 36–45 cm, Standard 46–60 cm with +2 cm tolerance)."
   },
-  "fci-xoloitzcuintle-nomenclature": {
+"fci-xoloitzcuintle-nomenclature": {
     id: "fci-xoloitzcuintle-nomenclature",
-    name: "FCI - Xoloitzcuintle Breed Nomenclature (No. 234)",
+    name: "FCI Breeds Nomenclature — XOLOITZCUINTLE (234)",
+    publisher: "Fédération Cynologique Internationale (FCI)",
     url: "https://www.fci.be/en/nomenclature/Xoloitzcuintle-234.html",
-    type: "official_breed_standard",
+    type: "breed_registry",
+    commercialUse: "reference_only",
     publishedOn: "2014-01-28",
-    accessedOn: "2026-12-15",
-    note: "Official FCI breed nomenclature record confirming Mexico as country of origin, Group 5 Section 6 Primitive Type without working trial, definitive acceptance date (1961-11-06), official authentic Spanish language, valid official standard date (2012-10-08), English/Spanish publication date (2014-01-28), three CACIB varieties (Miniature, Intermediate, Standard), and multilingual names (Xoloitzcuintle, Mexikanischer Nackthund).",
-    publisher: "Fédération Cynologique Internationale"
+    accessedOn: "2026-12-16",
+    note: "Official FCI nomenclature entry confirming definitive acceptance on 1961-11-06, three size varieties, and multilingual names."
   },
-  "akc-xoloitzcuintli-official-standard": {
+"akc-xoloitzcuintli-official-standard": {
     id: "akc-xoloitzcuintli-official-standard",
-    name: "American Kennel Club - Official Standard of the Xoloitzcuintli",
+    name: "Official Standard of the Xoloitzcuintli",
+    publisher: "American Kennel Club (AKC)",
     url: "https://images.akc.org/pdf/breeds/standards/Xoloitzcuintli.pdf",
     type: "official_breed_standard",
+    commercialUse: "reference_only",
     publishedOn: "2009-01-01",
-    accessedOn: "2026-12-15",
-    note: "Official AKC Non-Sporting Group breed standard (approved June 20, 2004; effective January 1, 2009) confirming ancient evolution-molded moderate build, Hairless and Coated varieties (hairless missing premolars/incisors acceptable; coated requires complete dentition), calm tranquil aloof attentive temperament, brow wrinkles when attentive, erect ears (cropping prohibited), webbed harefeet, and three size classes.",
-    publisher: "American Kennel Club"
+    accessedOn: "2026-12-16",
+    note: "Official AKC breed standard (effective January 1, 2009) covering Toy, Miniature, and Standard sizes, Hairless and Coated varieties, tight lips, dentition, and calm aloof temperament."
   },
-  "akc-xoloitzcuintli-breed-profile": {
+"akc-xoloitzcuintli-breed-profile": {
     id: "akc-xoloitzcuintli-breed-profile",
-    name: "American Kennel Club - Xoloitzcuintli Dog Breed Information",
+    name: "Xoloitzcuintli Dog Breed Information",
+    publisher: "American Kennel Club (AKC)",
     url: "https://www.akc.org/dog-breeds/xoloitzcuintli/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-15",
-    note: "Official AKC Non-Sporting Group breed profile (recognized 2011; #123 of 210 popularity) confirming pronunciation ('show-low-eats-QUEENT-lee'), weight across three sizes (10–15 pounds toy, 15–30 pounds miniature, 30–55 pounds standard), 13–18 year life expectancy, calm/loyal/alert temperament, and forehead wrinkles when thinking.",
-    publisher: "American Kennel Club"
+    accessedOn: "2026-12-16",
+    note: "AKC breed profile confirming weights (10–15 lb, 15–30 lb, 30–55 lb), 13–18 year life expectancy, Non-Sporting Group placement, and pronunciation."
   },
-  "rkc-xoloitzcuintle-min-profile": {
+"rkc-xoloitzcuintle-min-profile": {
     id: "rkc-xoloitzcuintle-min-profile",
-    name: "The Royal Kennel Club - Xoloitzcuintle (Mex Hairless) Breeds A to Z",
+    name: "Xoloitzcuintle (Mex Hairless) Min (Imp) — Breeds A to Z",
+    publisher: "The Royal Kennel Club",
     url: "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/xoloitzcuintle-mex-hairless-min-imp/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-15",
-    note: "Official Royal Kennel Club Breeds A to Z profile (Utility Group; renamed Xoloitzcuintle (Mexican Hairless) effective April 1, 2016) confirming 1883 first US show appearance, apartment suitability, up to 1 hour daily exercise baseline, weekly grooming, Sheds No (hairless), Breed Watch Category 1, and Best Practice pre-breeding screening (BVA/KC/ISDS Eye Scheme and BVA/KC Hip Dysplasia Scheme).",
-    publisher: "The Royal Kennel Club"
+    accessedOn: "2026-12-16",
+    note: "Royal Kennel Club Utility Group breed profile covering non-shedding Hairless coat, apartment suitability, up to 1 hour daily exercise, and pre-breeding eye and hip screening schemes."
   },
-  "skk-xoloitzcuintle-mellan-profile": {
+"skk-xoloitzcuintle-mellan-profile": {
     id: "skk-xoloitzcuintle-mellan-profile",
-    name: "Svenska Kennelklubben (SKK) - Xoloitzcuintle Rasprofil",
+    name: "Xoloitzcuintle, mellan — Hundraser",
+    publisher: "Svenska Kennelklubben (SKK)",
     url: "https://www.skk.se/hundraser/xoloitzcuintle-mellan/",
     type: "kennel_club",
+    commercialUse: "reference_only",
     publishedOn: null,
-    accessedOn: "2026-12-15",
-    note: "Official Swedish Kennel Club (SKK) breed profile confirming Mexican national-breed heritage and Colima clay figurines (~3000 BCE), three sizes (25–35 cm, 36–45 cm, 46–60 cm for both sexes), hairless and coated varieties, skin oil/sunscreen/winter-coat care for hairless dogs, agile endurance in obedience and agility, and genetically linked missing teeth plus variable skin issues without major breed-specific systemic diseases.",
-    publisher: "Svenska Kennelklubben"
+    accessedOn: "2026-12-16",
+    note: "Swedish Kennel Club profile confirming 25–35 / 36–45 / 46–60 cm heights, Colima clay figurines, Mexican national-breed heritage, sun/cold skin care, and genetically missing teeth."
   },
-  "petmd-xoloitzcuintli-2026": {
+"petmd-xoloitzcuintli-2026": {
     id: "petmd-xoloitzcuintli-2026",
-    name: "PetMD - Xoloitzcuintli (Mexican Hairless) Dog Breed Health and Care (Veterinary-Reviewed, 2026)",
+    name: "Xoloitzcuintli (Mexican Hairless) Dog Breed Health and Care",
+    publisher: "PetMD",
     url: "https://www.petmd.com/dog/breeds/xoloitzcuintli",
-    type: "veterinary",
+    type: "veterinary_reference",
+    commercialUse: "reference_only",
     publishedOn: "2026-11-11",
-    accessedOn: "2026-12-15",
-    note: "Veterinarian-reviewed breed health and care guide (Kaitlyn Arford; reviewed by Barri J. Morrison, DVM; updated November 11, 2026) confirming 13–18 year lifespan, calm intelligent loyal family bond, reserved nature with strangers, loud alert watchdog bark (not nuisance barking), strong prey drive needing leash/fence, apartment or house adaptability with >=20+ min daily exercise/walks, feeding (>=3 puppy meals/day, 2 adult meals/day, slow-feeder bowls, obesity risk from strong appetite), skin care (regular baths, face wiping after meals, dog-safe moisturizers, dog-safe sunscreen—never human sunscreen, adolescent lip/muzzle acne, post-bath ear cleaning), and orthopaedic screening awareness (hip dysplasia, patellar luxation, cardiac, eye).",
-    publisher: "PetMD"
+    accessedOn: "2026-12-16",
+    note: "Veterinarian-reviewed PetMD breed care guide covering 13–18 year lifespan, adolescent acne, dog-safe sunscreen/moisturizer, post-bath ear care, measured feeding, and stranger socialization."
   },
-  "pmc-parker-2017-hairless-dog-foxi3": {
+"pmc-parker-2017-hairless-dog-foxi3": {
     id: "pmc-parker-2017-hairless-dog-foxi3",
-    name: "The bald and the beautiful: hairlessness in domestic dog breeds (Philos Trans R Soc Lond B Biol Sci 2017)",
+    name: "The bald and the beautiful: hairlessness in domestic dog breeds",
+    publisher: "Philosophical Transactions of the Royal Society B (PMC5182420 / PMID 27994129)",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5182420/",
-    type: "scientific",
+    type: "scientific_publication",
+    commercialUse: "reference_only",
     publishedOn: "2017-02-05",
-    accessedOn: "2026-12-15",
-    note: "Peer-reviewed NHGRI/NIH review by Parker, Harris, Dreger, Davis, and Ostrander (Philos Trans R Soc Lond B Biol Sci 2017 Feb 5;372(1713):20150488, PMID 27994129, PMC5182420) detailing that the Xoloitzcuintli, Peruvian Hairless Dog, and Chinese Crested all share the exact same ancestral 102-kb haplotype carrying a semi-dominant 7-bp duplication in exon 1 of FOXI3 (producing a frameshift, premature stop codon, and 95% protein loss) causing canine ectodermal dysplasia (missing hair and teeth), with homozygous FOXI3 mutants being embryonically lethal—explaining why hairless x hairless matings always produce heterozygous hairless and wild-type coated puppies.",
-    publisher: "Philosophical Transactions of the Royal Society B / National Library of Medicine (PMC)"
+    accessedOn: "2026-12-16",
+    note: "Parker et al. (2017) review detailing the shared ancestral 102-kb haplotype carrying the 7-bp exon-1 FOXI3 duplication, missing teeth, and homozygous embryonic lethality across Xoloitzcuintli, Peruvian Hairless, and Chinese Crested dogs."
   },
-  "wikimedia-xoloitzcuintle-sitting-micyaotl": {
+"wikimedia-xoloitzcuintle-sitting-micyaotl": {
     id: "wikimedia-xoloitzcuintle-sitting-micyaotl",
-    name: "Wikimedia Commons - File:Xoloitzcuintle sitting.jpg",
+    name: "Wikimedia Commons — File:Xoloitzcuintle sitting.jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Xoloitzcuintle_sitting.jpg",
     type: "other",
-    publishedOn: "2007-07-13",
-    accessedOn: "2026-12-15",
-    note: "High-resolution photograph (1536 x 2048 px) of a sitting dark-skinned hairless Xoloitzcuintle named Canek by Micyaotl G.T. (EXIF capture date 2007-04-24 on Sony Cyber-shot, Flickr-reviewed and uploaded to Commons by Pharaoh Hound on 2007-07-13, hi-res updated 2017-10-05). Licensed under CC BY 2.0 Generic on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    commercialUse: "commercial_use",
+    publishedOn: "2007-04-24",
+    accessedOn: "2026-12-16",
+    note: "Seated adult hairless Xoloitzcuintle by Micyaotl G.T. (1536x2048, CC BY 2.0)."
   },
-  "wikimedia-perro-xoloitzcuintle-waddington": {
+"wikimedia-perro-xoloitzcuintle-waddington": {
     id: "wikimedia-perro-xoloitzcuintle-waddington",
-    name: "Wikimedia Commons - File:Perro Xoloitzcuintle, Mexico (29048770523).jpg",
+    name: "Wikimedia Commons — File:Perro Xoloitzcuintle, Mexico (29048770523).jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Perro_Xoloitzcuintle,_Mexico_(29048770523).jpg",
     type: "other",
-    publishedOn: "2016-12-13",
-    accessedOn: "2026-12-15",
-    note: "High-resolution photograph (1809 x 2275 px) of a hairless Xoloitzcuintle in Mexico City (Museo Dolores Olmedo) by Rod Waddington (captured 2016-09-14, Flickr-reviewed and uploaded to Commons by Fæ on 2016-12-13). Licensed under CC BY-SA 2.0 Generic on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    commercialUse: "commercial_use",
+    publishedOn: "2016-09-14",
+    accessedOn: "2026-12-16",
+    note: "Hairless Xoloitzcuintle photographed in Mexico by Rod Waddington (1809x2275, CC BY-SA 2.0)."
   },
-  "wikimedia-behold-xoloitzcuintle-aguirre": {
+"wikimedia-behold-xoloitzcuintle-aguirre": {
     id: "wikimedia-behold-xoloitzcuintle-aguirre",
-    name: "Wikimedia Commons - File:Behold The Xoloitzcuintle..jpg",
+    name: "Wikimedia Commons — File:Behold The Xoloitzcuintle..jpg",
+    publisher: "Wikimedia Commons",
     url: "https://commons.wikimedia.org/wiki/File:Behold_The_Xoloitzcuintle..jpg",
     type: "other",
-    publishedOn: "2008-11-03",
-    accessedOn: "2026-12-15",
-    note: "High-resolution photograph (1200 x 796 px) of an adult hairless Xoloitzcuintle by Alfredo&Sara Aguirre (EXIF capture date 2008-01-08 on Nikon D40, Flickr-reviewed and uploaded to Commons by Ltshears on 2008-11-03). Licensed under CC BY-SA 2.0 Generic on Wikimedia Commons.",
-    publisher: "Wikimedia Commons"
+    commercialUse: "commercial_use",
+    publishedOn: "2008-01-08",
+    accessedOn: "2026-12-16",
+    note: "Close-up of a hairless Xoloitzcuintle by Alfredo&Sara Aguirre (1200x796, CC BY-SA 2.0)."
   },
   "akc-black-and-tan-coonhound-official-standard": {
     id: "akc-black-and-tan-coonhound-official-standard",

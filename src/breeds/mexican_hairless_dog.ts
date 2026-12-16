@@ -17,7 +17,7 @@ export const mexican_hairless_dog: Breed = {
   ],
 
   group:
-    "Spitz and Primitive Types; Section 6 — Primitive Type (without working trial; also classified in the Non-Sporting and Utility groups)",
+    "Spitz and Primitive Types; Primitive Type (also classified in the Non-Sporting and Utility groups)",
 
   origin: {
     country: "Mexico",
@@ -32,7 +32,7 @@ export const mexican_hairless_dog: Breed = {
         "https://commons.wikimedia.org/wiki/File:Xoloitzcuintle_sitting.jpg",
       title: "Xoloitzcuintle sitting.jpg",
       description:
-        "An adult hairless Mexican Hairless Dog (Xoloitzcuintle) seated attentively, showcasing its smooth dark slate-black skin, expressive large bat-like erect ears, almond-shaped intelligent eyes, and lean primitive elegance.",
+        "A seated adult hairless Mexican Hairless Dog (Xoloitzcuintle) showing its smooth dark slate skin, large upright bat-shaped ears, almond-shaped dark eyes, and slender athletic build.",
       creator: "Micyaotl G.T.",
       uploader:
         "Flickr upload bot / Pharaoh Hound / VortBot (transferred from Flickr)",
@@ -44,7 +44,7 @@ export const mexican_hairless_dog: Breed = {
       attribution:
         "Photo by Micyaotl G.T., via Flickr / Wikimedia Commons, CC BY 2.0. Source: https://commons.wikimedia.org/wiki/File:Xoloitzcuintle_sitting.jpg. License: https://creativecommons.org/licenses/by/2.0/. Changes, if any, must be indicated.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-15"
+      metadataCheckedOn: "2026-12-16"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Perro_Xoloitzcuintle,_Mexico_(29048770523).jpg",
@@ -52,7 +52,7 @@ export const mexican_hairless_dog: Breed = {
         "https://commons.wikimedia.org/wiki/File:Perro_Xoloitzcuintle,_Mexico_(29048770523).jpg",
       title: "Perro Xoloitzcuintle, Mexico (29048770523).jpg",
       description:
-        "A hairless Xoloitzcuintle photographed in Mexico, illustrating its close-fitting protective dark skin, clean wedge-shaped head, thoughtful brow wrinkles, and proud upright neck carriage.",
+        "A hairless Xoloitzcuintle photographed in Mexico, displaying its close-fitting dark skin, wedge-shaped head, light brow wrinkles, and proud upright neck.",
       creator: "Rod Waddington",
       uploader: "Fæ (transferred from Flickr)",
       capturedOn: "2016-09-14",
@@ -63,7 +63,7 @@ export const mexican_hairless_dog: Breed = {
       attribution:
         "Photo by Rod Waddington, via Flickr / Wikimedia Commons, CC BY-SA 2.0. Source: https://commons.wikimedia.org/wiki/File:Perro_Xoloitzcuintle,_Mexico_(29048770523).jpg. License: https://creativecommons.org/licenses/by-sa/2.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-15"
+      metadataCheckedOn: "2026-12-16"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Behold_The_Xoloitzcuintle..jpg",
@@ -71,7 +71,7 @@ export const mexican_hairless_dog: Breed = {
         "https://commons.wikimedia.org/wiki/File:Behold_The_Xoloitzcuintle..jpg",
       title: "Behold The Xoloitzcuintle..jpg",
       description:
-        "Close-up of a hairless Mexican Hairless Dog highlighting its sleek dark skin texture, fine sparse forehead tuft, expressive dark eyes, and alert primitive expression.",
+        "Close-up portrait of a hairless Mexican Hairless Dog displaying its smooth dark skin, sparse forehead tuft, expressive almond eyes, and attentive look.",
       creator: "Alfredo&Sara Aguirre",
       uploader: "Flickr upload bot / Ltshears (transferred from Flickr)",
       capturedOn: "2008-01-08",
@@ -82,27 +82,27 @@ export const mexican_hairless_dog: Breed = {
       attribution:
         "Photo by Alfredo&Sara Aguirre, via Flickr / Wikimedia Commons, CC BY-SA 2.0. Source: https://commons.wikimedia.org/wiki/File:Behold_The_Xoloitzcuintle..jpg. License: https://creativecommons.org/licenses/by-sa/2.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-15"
+      metadataCheckedOn: "2026-12-16"
     }
   ],
 
   overview: {
     summary:
-      "Mexico's sacred, pre-Columbian national dog (*Xoloitzcuintle*, pronounced 'show-low-eats-QUEENT-lee')—an ancient, sleek primitive breed spanning three sizes (25 to 60 cm; 10 to 55 pounds) and both hairless and short-coated varieties, prized for its warm smooth skin, bat-like erect ears, calm watchful devotion, exceptional 13-to-18-year longevity, and `FOXI3` ectodermal genetics.",
+      "Mexico's ancient national dog (Xoloitzcuintle, pronounced 'show-low-eats-QUEENT-lee') is a sleek, calm, and watchful primitive breed occurring in three sizes (25 to 60 cm; 10 to 55 lb) and both hairless and short-coated forms, known for warm smooth skin, upright bat-shaped ears, 13-to-18-year longevity, and FOXI3 ectodermal genetics.",
 
     description:
-      "The Mexican Hairless Dog (*Xoloitzcuintle* in Spanish, *Xoloitzcuintli* in Nahuatl, affectionately shortened to *Xolo*) is one of the world's oldest natural primitive breeds, shaped by millennia of evolution into a slim, athletic, clean-lined companion and watchdog. Bred in three distinct sizes—Miniature (25 to 35 cm), Intermediate (36 to 45 cm), and Standard (46 to 60 cm, with a +2 cm top-quality tolerance; dogs under 25 cm or over 62 cm are disqualified) weighing from 10 to 55 pounds across the three size classes (smallest 10 to 15 pounds, medium 15 to 30 pounds, largest 30 to 55 pounds)—and in two varieties (Hairless and Coated, identical in conformation except coat and teeth), it moves with a quick, springy, flowing trot on a balanced rectangular 10:9 frame with long straight limbs, webbed harefeet, and a long tapering undocked tail (docked or short tails disqualifying). Its wedge-shaped head features expressive brow wrinkles when deep in thought, medium almond eyes (blue eyes or heterochromia disqualifying), large delicate bat-like erect ears angled 50 to 80 degrees (droopy or cropped ears disqualifying), and strong square jaws with a scissor or level bite—where missing premolars or other teeth are genetically expected in the Hairless variety (caused by the semi-dominant *FOXI3* gene), whereas the Coated variety requires all 42 teeth (prognathism, enognathism, wry jaw, or a paralyzed protruding tongue are disqualifying). Its smooth, tight, warm-feeling hairless skin (preferred in uniform black, grey, slate, reddish, liver, bronze, or blond; albinism, merle, brindle, solid white, or black-and-tan disqualifying internationally) needs thoughtful sun, cold, and adolescent-acne skincare, while its calm, deeply loyal, reserved-with-strangers temperament thrives on consistent positive socialization.",
+      "The Mexican Hairless Dog (Xoloitzcuintle in Spanish, Xoloitzcuintli in Nahuatl, or simply Xolo) is an ancient natural breed shaped by millennia of evolution into a lean, athletic, clean-lined companion and watchdog. It comes in three recognized sizes—Miniature (25 to 35 cm), Intermediate (36 to 45 cm), and Standard (46 to 60 cm, with a +2 cm allowance for exceptional dogs; under 25 cm or over 62 cm falls outside accepted limits)—and adult weights range from 10 to 55 lb across the size classes (10 to 15 lb in the smallest class, 15 to 30 lb in the middle class, and 30 to 55 lb in the largest class). Both Hairless and Coated dogs share the same balanced 10:9 rectangular outline, straight legs, webbed harefeet, and long tapering tail (docked or short tails are not accepted), moving at a lively, springy, flowing trot. A wedge-shaped head shows light brow wrinkles when focused, medium almond eyes (blue eyes or mismatched eye colours are not accepted), large thin upright ears angled 50 to 80 degrees when alert (cropped or droopy ears are not accepted), and strong square jaws with a scissor or level bite. Because hairlessness is linked to the semi-dominant FOXI3 gene, Hairless dogs normally lack several premolars or other teeth, while Coated dogs carry a complete 42-tooth set (overshot or undershot bites, wry jaws, and a paralyzed protruding tongue are not accepted). Smooth, close-fitting bare skin—preferred in solid dark tones such as black, grey, slate, reddish, liver, bronze, or blond, while albinism, merle, brindle, solid white, sable, and black-and-tan are not accepted—needs sun, cold, and mild skin care, paired with early positive socialization for its calm, loyal, stranger-reserved nature.",
 
     history:
-      "An authentic pre-Columbian Mesoamerican heritage breed confirmed by 2013 mitochondrial DNA analysis to preserve genuine indigenous American maternal ancestry (with clay figurines from Mexico's Colima culture dating back thousands of years), the Xoloitzcuintle takes its name from the Aztec god Xolotl (guide of souls to the underworld) and *itzcuintli* (dog). Revered by Nahua and Aztec peoples as a spiritual psychopomp, living hot-water bottle healer, and ceremonial ritual delicacy (*perro pelón mexicano* for the hairless form and *itzcuintle* for the coated form), the breed dwindled to near extinction after European colonization. Mexican cynologists launched a concerted rescue in the mid-20th century—placing the Xoloitzcuintle on Mexico's national cynological emblem in 1940—leading to definitive international recognition in November 1961 (latest international update October 2012 / January 2014) and full North American Non-Sporting Group recognition in 2011, where it is celebrated today as Mexico's official national dog.",
+      "An authentic pre-Hispanic Mesoamerican breed with clay dog figurines from Mexico's Colima culture dating back thousands of years, the Xoloitzcuintle was shown by a 2013 mitochondrial DNA study to preserve genuine indigenous American maternal ancestry. Its name combines the Aztec god Xolotl—believed to guide souls through the underworld—with itzcuintli (dog). Indigenous peoples valued the dog as a spiritual companion, a warm bedmate for soothing aches, a village guardian, and a ceremonial animal, calling the bare-skinned form perro pelón mexicano and the furred form itzcuintle. Numbers fell sharply after European colonization, bringing the breed close to vanishing until Mexican breeders launched a dedicated recovery in the mid-20th century, adopting the Xoloitzcuintle as Mexico's national canine emblem in 1940. Definitive international recognition followed in November 1961 (with the latest international revision published in October 2012 and January 2014), followed by full North American Non-Sporting group recognition in 2011, cementing its status as Mexico's national dog.",
 
     originalPurpose:
-      "Ancient pre-Columbian Mesoamerican spiritual companion, therapeutic bed-warmer, ceremonial dog, and vigilant village watchdog.",
+      "Pre-Hispanic Mesoamerican spiritual companion, bed-warming comfort dog, ceremonial animal, and alert village watchdog.",
 
     currentRoles: [
-      "Calm, fiercely loyal indoor companion (especially popular in Miniature and Intermediate sizes) and alert household watchdog (Intermediate and Standard sizes)",
-      "Agile, intelligent competitor in obedience, agility, rally, lure coursing, and flyball",
-      "Iconic Mexican cultural and national heritage breed preserved in both Hairless and Coated varieties"
+      "Calm, devoted indoor companion (especially in Miniature and Intermediate sizes) and observant home watchdog (Intermediate and Standard sizes)",
+      "Nimble, bright participant in obedience, agility, rally, lure coursing, and flyball",
+      "Living emblem of Mexican cultural heritage preserved in both Hairless and Coated varieties"
     ]
   },
 
@@ -139,39 +139,39 @@ export const mexican_hairless_dog: Breed = {
     },
 
     coatType:
-      "Two natural varieties sharing identical conformation: (1) Hairless variety — smooth, soft, tight, warm-feeling bare skin across the body, with optional short coarse hair tufts (never exceeding 2.5 cm or forming a long soft topknot) on forehead, back of neck, feet, and tail tip; (2) Coated variety — completely covered in a tight, flat, short, smooth single coat without undercoat (long, soft, or wavy coats disqualifying/severely faulted).",
+      "Two natural varieties sharing the same body structure: (1) Hairless variety — smooth, soft, tight, warm-feeling bare skin over the body, with optional short coarse hair tufts (no longer than 2.5 cm and never forming a long soft crest) on the forehead, back of the neck, feet, and tail tip; (2) Coated variety — fully covered in a tight, flat, short, smooth single coat with no undercoat (long, soft, or wavy coats are not accepted).",
 
     coatLength: "Hairless",
 
     coatColors: [
-      "Solid, uniform dark colours preferred across both skin and coat: black, blackish grey, slate grey, dark grey, reddish, liver, bronze, or blond, with optional spots or white markings",
-      "Internationally disqualifying: albinism, merle, black-and-tan, brindle, solid white, sable, or any colour outside the accepted range (note: hairless dogs' skin tans darker with sun exposure)"
+      "Solid, uniform dark colours are preferred in both skin and coat: black, blackish grey, slate grey, dark grey, reddish, liver, bronze, or blond, with optional spots or white markings",
+      "Unaccepted colours: albinism, merle, black-and-tan, brindle, solid white, sable, or colours outside the accepted range (exposed hairless skin naturally darkens in sunlight)"
     ],
 
     sheddingLevel:
-      "None to very low; the Hairless variety does not shed (making it appealing to some allergy-sensitive households, though no dog is strictly hypoallergenic), while the short smooth Coated variety sheds lightly",
+      "None to very low; the Hairless variety does not shed (which can help some allergy-sensitive people, though no dog is truly allergen-free), while the short smooth Coated variety sheds lightly",
 
     droolingLevel:
-      "Low; thin, tight, close-fitting lips and a dry dewlap-free neck keep everyday drooling minimal",
+      "Low; thin, tight lips and a dry neck without dewlap keep drooling minimal",
 
     distinctiveFeatures: [
-      "Ancient natural primitive dog of slim, athletic, moderate 10:9 rectangular elegance—never coarse or exaggerated—across three sizes (Miniature 25 to 35 cm, Intermediate 36 to 45 cm, Standard 46 to 60 cm; +2 cm tolerance up to 62 cm; under 25 cm or over 62 cm disqualifying) weighing 10 to 55 pounds",
-      "Two genetically linked varieties born in the same litters: Hairless (heterozygous *FOXI3*) and short-coated (wild-type *FOXI3*; coated-to-coated breeding is not permitted internationally)",
-      "Smooth, elastic, tight bare skin in Hairless dogs that radiates warmth directly (despite normal canine body temperature) and perspires primarily through foot pads and webbed interdigital membranes so the breed seldom pants except in extreme heat",
-      "Wedge-shaped head showing thoughtful brow wrinkles when attentive, medium almond eyes (blue eyes or heterochromia disqualifying), and large delicate erect 'bat' ears angled 50 to 80 degrees (cropped or droopy ears disqualifying)",
-      "Distinctive *FOXI3*-linked dentition: Hairless dogs frequently lack premolars or other teeth (normal and unpenalized), whereas Coated dogs must have complete 42-tooth dentition (over/undershot jaws, wry mouth, or paralyzed protruding tongue disqualifying)",
-      "Long tapering tail reaching nearly to the hock (docked or short tail disqualifying) and webbed, arched harefeet with tough pads",
-      "Free, quick, springy, flowing trotting gait with head and tail carried proudly"
+      "Lean, athletic, moderate 10:9 rectangular primitive frame across three sizes (Miniature 25 to 35 cm, Intermediate 36 to 45 cm, Standard 46 to 60 cm with a +2 cm allowance up to 62 cm; under 25 cm or over 62 cm is outside accepted limits) weighing 10 to 55 lb",
+      "Two genetically linked forms born in the same litters: Hairless (heterozygous FOXI3) and short-coated (wild-type FOXI3; mating two coated dogs together is not permitted internationally)",
+      "Smooth, elastic bare skin in Hairless dogs that feels warm to the touch (despite normal canine body temperature) and releases heat mainly through foot pads and webbed toes, so the dog rarely pants except in intense heat",
+      "Wedge-shaped head with light brow wrinkles when attentive, medium almond eyes (blue or mismatched eyes are not accepted), and large thin upright 'bat' ears angled 50 to 80 degrees (cropped or droopy ears are not accepted)",
+      "FOXI3-linked dentition: Hairless dogs commonly lack premolars or other teeth as an expected genetic trait, whereas Coated dogs must have all 42 teeth (overshot or undershot bites, wry jaws, and paralyzed protruding tongues are not accepted)",
+      "Long tapering tail reaching nearly to the hock (short or docked tails are not accepted) and webbed, arched harefeet with tough pads",
+      "Quick, springy, flowing trot with head and tail held proudly"
     ]
   },
 
   temperament: {
     traits: [
-      "Calm, quiet, tranquil, and deeply affectionate—forming an extraordinarily close, loyal bond with its household (often choosing one favourite human shadow) without needy hyperactivity",
-      "Intelligent, alert, and naturally observant: makes an outstanding watchdog that barks loudly and purposefully to announce visitors at the door without being a chronic nuisance barker",
-      "Inherently aloof, reserved, and suspicious around unfamiliar strangers—requiring warm, structured puppy socialization so caution stays polite and confident rather than anxious",
-      "Playful and gentle with respectful, supervised family children, yet retains a strong primitive prey drive toward squirrels, rabbits, and stray small animals outdoors",
-      "Sensitive and clean-minded—responds eagerly to upbeat positive reinforcement and consistent leadership, while shutting down under harsh handling"
+      "Calm, quiet, and deeply affectionate indoors, forming a tight, loyal bond with its family (often shadowing one favourite person) without restless energy",
+      "Smart, observant, and watchful, using a strong, purposeful bark to announce arrivals at the door rather than barking incessantly",
+      "Naturally reserved and cautious around strangers, so warm, steady socialization from puppyhood is important to keep aloofness polite and confident",
+      "Gentle and playful with respectful, supervised family children, while keeping a keen primitive chase instinct toward squirrels, rabbits, and other small wildlife",
+      "Sensitive and clean-minded, responding well to upbeat reward-based training and steady guidance while withdrawing under harsh treatment"
     ],
 
     scores: {
@@ -190,7 +190,7 @@ export const mexican_hairless_dog: Breed = {
   care: {
     exercise: {
       level:
-        "Moderate; despite its athletic silhouette, a mature Xolo is remarkably calm indoors and thrives on 30 to 60 minutes daily of brisk leashed walks, occasional fenced-yard sprints, and engaging brain games",
+        "Moderate; although athletic outdoors, an adult Xolo is calm inside the home and does well with 30 to 60 minutes of daily brisk leashed walks, fenced-yard play, and mental enrichment",
 
       minutesPerDay: {
         min: 30,
@@ -198,43 +198,43 @@ export const mexican_hairless_dog: Breed = {
       },
 
       activities: [
-        "Daily brisk leashed walks, neighbourhood strolls, and moderate trail hikes (wearing dog-safe sunscreen in summer or a cozy sweater in winter)",
-        "Brief off-leash running and fetch inside a securely fenced yard—always keep leashed in unfenced areas due to strong prey drive",
-        "Mental enrichment and dog sports: agility, obedience, rally, flyball, obstacle courses, snuffle mats, and food puzzles",
-        "Hide-and-seek and trick training indoors on chilly or scorching days"
+        "Daily brisk leashed walks, neighbourhood outings, and moderate trail walks (with dog-safe sunscreen in bright sun or a warm sweater in cold weather)",
+        "Short off-leash sprints and fetch inside a securely fenced yard—keep leashed in unfenced areas because of strong prey drive",
+        "Mental enrichment and canine sports such as agility, obedience, rally, flyball, food puzzles, and snuffle mats",
+        "Indoor trick training and scent games during very hot or cold weather"
       ]
     },
 
     grooming: {
       level:
-        "Low to moderate (zero brushing for Hairless variety, but regular bathing, face wiping, moisturizing, and sun/cold protection are essential)",
+        "Low to moderate (no brushing for the Hairless variety, though regular bathing, gentle wiping, moisturizing, and sun or cold protection are essential)",
 
       brushing:
-        "Hairless Xolos require no brushing—simply wipe skin gently with a damp cloth between baths (especially around the muzzle after meals or digging) and apply lightweight, non-comedogenic dog-safe moisturizer if skin feels dry; Coated Xolos need only a quick weekly rub with a soft brush or hound mitt.",
+        "Hairless Xolos need no brushing—wipe the skin gently with a damp cloth between baths (especially around the muzzle after eating or digging) and apply a light, non-comedogenic dog-safe moisturizer if dryness appears; Coated Xolos need only a quick weekly rub with a soft brush or grooming mitt.",
 
       bathing:
-        "Bathe Hairless Xolos regularly (typically every 1 to 2 weeks, or as guided by your veterinarian) with a mild, gentle canine cleanser to clear skin oils and prevent clogged pores and adolescent acne, without over-stripping natural moisture.",
+        "Bathe Hairless Xolos regularly (often every 1 to 2 weeks, or as advised by a veterinarian) with a mild canine cleanser to remove surface oils and help prevent clogged pores and adolescent acne without drying out the skin.",
 
       notes: [
-        "Protect exposed hairless skin outdoors with dog-safe sunscreen (NEVER human sunscreen, whose ingredients can be toxic if licked) in bright sun, and dress in warm fitted sweaters or coats in cold weather.",
-        "Clean the large erect 'bat' ears after every bath using a dog-specific ear cleanser to prevent wax buildup or infections.",
-        "Keep fast-growing nails neatly trimmed on the webbed harefeet and maintain routine veterinary dental monitoring (especially for remaining teeth in Hairless dogs)."
+        "Shield bare skin in bright sunlight with dog-safe sunscreen (never use human sunscreen, as its ingredients can be toxic if licked), and use a fitted warm sweater or coat in chilly weather.",
+        "Clean the large upright ears after every bath with a dog-specific ear cleanser to help prevent wax buildup and ear infections.",
+        "Trim nails regularly on the webbed harefeet and schedule routine veterinary dental checks, especially to protect the remaining teeth of Hairless dogs."
       ]
     },
 
     training: {
       difficulty:
-        "Moderate; highly intelligent, observant, and eager to bond with its owner via positive rewards, yet primitive, reserved with newcomers, and sensitive—requiring steady, consistent training and early stranger socialization",
+        "Moderate; bright, attentive, and eager to work with a trusted owner for positive rewards, yet independent, sensitive, and reserved with newcomers—calling for steady consistency and early stranger socialization",
 
       tips: [
-        "Prioritize calm, positive socialization to varied visitors, neutral dogs, and everyday sights from early puppyhood to prevent adult stranger anxiety.",
-        "Use upbeat reward-based training (deducting treats from measured daily rations to prevent obesity) and gentle, consistent rules—avoid harsh corrections.",
-        "Desensitize puppies early to wearing cozy sweaters, gentle face wiping, sunscreen application, bathing, and nail trims.",
-        "Introduce household cats slowly under careful supervision and never trust off-leash near small wildlife or traffic."
+        "Focus on calm, positive exposure to varied visitors, neutral dogs, and everyday settings from early puppyhood so natural wariness does not turn into anxiety.",
+        "Use upbeat reward-based methods (counting training treats within daily food portions to prevent weight gain) and calm, consistent boundaries instead of harsh corrections.",
+        "Accustom puppies early to wearing sweaters, gentle muzzle wiping, sunscreen application, bathing, and nail trimming.",
+        "Introduce household cats slowly under close supervision and keep the dog leashed near wildlife or traffic."
       ],
 
       socialization:
-        "Early, positive, ongoing puppy exposure to friendly visitors, varied environments, and calm dogs is essential to temper natural primitive aloofness into poised adult confidence."
+        "Early, ongoing, positive exposure to friendly visitors, calm dogs, and new environments is essential to guide natural primitive reserve into steady adult confidence."
     },
 
     livingEnvironment: {
@@ -242,74 +242,74 @@ export const mexican_hairless_dog: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Warm, mild, and indoor temperate living—bare skin lacks natural insulation against both freezing winter winds (requiring warm sweaters/coats outdoors) and intense midday UV sun (requiring shade and dog-safe sunscreen)",
-        "Adapts wonderfully to either a quiet apartment or a house with a securely fenced yard, thriving indoors right alongside its family",
-        "Keep outdoor time supervised—high prey drive and sensitivity to extreme cold or heat make this strictly an indoor companion breed"
+        "Best suited to warm, mild, or climate-controlled indoor living; bare skin lacks natural insulation against both cold winter air (requiring fitted coats or sweaters outside) and strong UV sun (requiring shade and dog-safe sunscreen)",
+        "Adapts easily to either a quiet apartment or a house with a securely fenced yard, thriving indoors beside its family",
+        "Keep outdoor time supervised—strong prey drive and sensitivity to heat and cold make this strictly an indoor companion"
       ],
 
       aloneTimeTolerance:
-        "Low to moderate; deeply bonded to its family and alert to its surroundings, a Xolo prefers being near its people and benefits from calm alone-time training and enrichment puzzles."
+        "Low to moderate; closely attached to its household and alert to its surroundings, a Xolo prefers staying near its people and benefits from gradual alone-time practice and enrichment toys."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality complete and balanced commercial or veterinarian-formulated dog food matched to both size class (toy, miniature, or standard) and life stage (puppy, adult, or senior).",
+      "Complete and balanced commercial or veterinarian-formulated dog food matched to both size class (Miniature, Intermediate, or Standard) and life stage (puppy, adult, or senior).",
 
     feedingFrequency: {
       puppy:
-        "At least three measured meals daily on a regular puppy-specific formula until one year of age.",
+        "At least three measured meals per day on a puppy-specific formula until one year of age.",
       adult:
-        "Two measured meals daily on a consistent schedule—using a slow-feeder bowl if your Xolo gobbles food quickly.",
+        "Two measured meals per day on a steady schedule, using a slow-feeder bowl if your dog eats too quickly.",
       senior:
-        "Two smaller portion-controlled meals daily calibrated for senior metabolism and lean joint support."
+        "Two smaller measured meals daily adjusted for senior energy needs and lean joint support."
     },
 
     guidelines:
-      "Measure every meal accurately—Xoloitzcuintles love to eat and gain weight readily without structured portions, which increases risks of arthritis, pancreatitis, and cardiovascular or kidney strain. Choose kibble size suited to your dog's variety (10 to 55 pounds) and dental status (some Hairless adults with few premolars prefer smaller kibble or softened meals), and keep clean fresh water continuously available.",
+      "Measure every meal carefully—Xolos have a strong appetite and gain weight easily without portion control, which raises the risk of arthritis, pancreatitis, and heart or kidney strain. Match kibble size to your dog's size class (10 to 55 lb) and dental status (some Hairless adults with fewer premolars do better with smaller kibble or slightly moistened food), and provide fresh water at all times.",
 
     considerations: [
-      "Use slow-feeder bowls or snuffle mats to prevent fast gobbling and engage its clever primitive brain.",
-      "Monitor skin health after any dietary change—wipe the muzzle clean after meals to reduce adolescent lip and chin acne.",
-      "Transition gradually between diet formulas over five to seven days."
+      "Use slow-feeder bowls or snuffle mats to slow down eager eaters and provide daily mental stimulation.",
+      "Wipe the muzzle clean after meals to help reduce adolescent chin and lip acne, and watch skin condition after any diet change.",
+      "Switch between food formulas gradually over five to seven days."
     ],
 
-    note: "Exact daily gram portions vary hugely across the three sizes (10 to 55 pounds), activity level, and indoor/outdoor climate. Consult a veterinarian to establish exact calorie targets."
+    note: "Daily calorie and gram targets vary widely across the three size classes (10 to 55 lb), activity level, and indoor climate. Work with a veterinarian to set exact portions."
   },
 
   health: {
     overview:
-      "Molded by millennia of natural survival rather than exaggerated show fads, the Mexican Hairless Dog is an unusually hardy, remarkably long-lived breed averaging 13 to 18 years with relatively few severe systemic hereditary diseases. Five clearly documented genetic, dermatological, and clinical priorities guide responsible breeding and lifetime care: (1) *FOXI3* Canine Ectodermal Dysplasia (`CED`) — Congenital Hairlessness, Missing Teeth, & Homozygous Lethality — landmark 2008 and 2017 peer-reviewed genomic studies proved that the Xoloitzcuintle, Peruvian Hairless Dog, and Chinese Crested all share the identical ancestral 102-kb haplotype carrying a semi-dominant 7-bp duplication in exon 1 of *FOXI3* (causing 95% protein loss): every Hairless Xolo is heterozygous (`Hr/hr`), inherently exhibiting variable missing premolars, canines, or incisors (requiring attentive lifelong care of remaining teeth), while homozygous (`Hr/Hr`) embryos do not survive in utero—meaning every Hairless × Hairless litter naturally produces both Hairless (`Hr/hr`) and fully furred, full-toothed Coated (`hr/hr`) puppies (coated-to-coated mating is not permitted internationally); (2) Exposed-Skin Care & Adolescent Acne — Hairless Xolos are prone to adolescent acne (blackheads, pimples, and potential scarring on lips, muzzle, and body), sunburn, chemical/contact irritation, dry skin, and cold stress—preventable via gentle regular baths, face wiping, dog-safe moisturizers, dog-safe sunscreen (never human sunscreen), and winter sweaters; (3) Orthopaedic, Cardiac, & Ocular Pre-Breeding Screenings — although generally low in prevalence, core North American pre-breeding evaluations cover patellar luxation, hip dysplasia, cardiac exam, and specialist veterinary ophthalmologist exam (and core British Best Practice covers eye and hip schemes); (4) Obesity Prevention — strong food drive makes portion-controlled meals vital to avoid arthritis and pancreatitis; and (5) Dental Care — both Hairless dogs (protecting fewer, shallow-rooted teeth) and Coated dogs (full 42-tooth set) need consistent oral hygiene.",
+      "Shaped by natural selection over millennia rather than extreme structural trends, the Mexican Hairless Dog is an unusually hardy, long-lived breed averaging 13 to 18 years with few widespread systemic hereditary diseases. Five documented genetic, dermatological, and clinical areas guide responsible breeding and lifetime care: (1) FOXI3 Canine Ectodermal Dysplasia (CED) — Congenital Hairlessness, Missing Teeth, and Homozygous Lethality — peer-reviewed 2008 and 2017 genomic studies established that the Xoloitzcuintle, Peruvian Hairless Dog, and Chinese Crested share the same ancestral 102-kb haplotype carrying a semi-dominant 7-bp duplication in exon 1 of FOXI3 (causing 95% protein loss): every Hairless Xolo is heterozygous (Hr/hr) and naturally lacks variable premolars, canines, or incisors (requiring careful lifetime protection of remaining teeth), while homozygous (Hr/Hr) embryos do not survive before birth, explaining why Hairless-to-Hairless litters produce both Hairless (Hr/hr) and fully furred, full-toothed Coated (hr/hr) puppies (breeding two Coated dogs together is not permitted internationally); (2) Bare-Skin Care and Adolescent Acne — Hairless dogs are prone to adolescent acne (blackheads, pimples, and possible scarring on the lips, muzzle, and body), sunburn, dryness, contact irritation, and cold sensitivity, managed through gentle baths, face wiping, dog-safe moisturizers, dog-safe sunscreen (never human sunscreen), and winter coats; (3) Orthopaedic, Cardiac, and Eye Pre-Breeding Screenings — although generally uncommon, recommended pre-breeding checks cover patellar luxation, hip dysplasia, cardiac examination, and specialist veterinary eye examination; (4) Weight Control — strong food drive makes measured feeding essential to avoid obesity, arthritis, and pancreatitis; and (5) Dental Hygiene — both Hairless dogs (with fewer, often shallow-rooted teeth) and Coated dogs (with 42 teeth) benefit from regular dental care.",
 
     commonConditions: [
-      "Canine ectodermal dysplasia (*FOXI3* 7-bp exon-1 duplication) — semi-dominant hairlessness inherently linked to congenitally missing/shallow-rooted teeth in Hairless Xolos and embryonic lethality in homozygous embryos (explaining natural Hairless + Coated littermates)",
-      "Adolescent canine acne (pimples/blackheads on muzzle, lips, and body), sunburn, dry skin, and chemical/cold sensitivity in exposed Hairless skin",
-      "Patellar luxation and hip dysplasia — generally uncommon, yet primary orthopaedic screening targets across North American and British breeding frameworks",
-      "Obesity (from strong food motivation) and dental tartar/tooth loss if remaining teeth are neglected, alongside precautionary cardiac and ocular screening targets"
+      "Canine ectodermal dysplasia (FOXI3 7-bp exon-1 duplication) — established semi-dominant genetic trait causing hairlessness, congenitally missing or shallow-rooted teeth in Hairless dogs, and embryonic lethality in homozygotes",
+      "Adolescent canine acne (pimples and blackheads on the lips, muzzle, and body), sunburn, dry skin, and cold or contact sensitivity in exposed Hairless skin",
+      "Patellar luxation and hip dysplasia — generally uncommon, but primary orthopaedic screening targets before breeding",
+      "Obesity from a strong appetite and dental tartar or tooth loss if remaining teeth are not cared for, alongside precautionary cardiac and eye screening targets"
     ],
 
     preventiveCare: [
-      "Verify documented public pre-breeding health clearances for both parents across all core evaluations: patella evaluation, radiographic hip dysplasia (`HD`), veterinary cardiac exam, and specialist veterinary ophthalmologist eye exam.",
-      "Follow a consistent Hairless skincare routine: gentle regular baths, face wiping after meals or digging, dog-safe moisturizers, dog-safe sunscreen outdoors (never human sunscreen), winter sweaters in cold weather, and veterinary guidance for stubborn adolescent acne.",
-      "Feed strictly measured meals (slow-feeder bowls if gobbling) to prevent obesity, clean the large erect ears after every bath, and schedule regular veterinary dental checks to protect remaining teeth.",
-      "Maintain core vaccinations, year-round parasite prevention, and annual veterinary wellness exams."
+      "Confirm documented pre-breeding health clearances for both parents covering patella evaluation, radiographic hip dysplasia evaluation, veterinary cardiac exam, and specialist veterinary ophthalmologist eye exam.",
+      "Keep a consistent Hairless skin routine: mild regular baths, gentle face wiping after meals or digging, dog-safe moisturizers, dog-safe sunscreen outdoors (never human sunscreen), warm sweaters in cold weather, and veterinary care for stubborn adolescent acne.",
+      "Serve strictly measured meals (using slow-feeder bowls if needed) to prevent obesity, clean the upright ears after every bath, and maintain regular veterinary dental checkups.",
+      "Keep up with core vaccinations, year-round parasite control, and annual veterinary wellness visits."
     ],
 
     recommendedScreenings: [
-      "Radiographic hip dysplasia (`HD`) evaluation and patellar luxation evaluation prior to breeding (core North American screenings; hips also British Best Practice)",
-      "Specialist veterinary ophthalmologist eye examination prior to breeding (core North American and British Best Practice screening)",
-      "Veterinary cardiac examination prior to breeding (core North American screening)",
-      "Confirmation of sound dentition (complete 42 teeth in Coated breeding stock) and healthy skin conformation prior to mating"
+      "Radiographic hip dysplasia evaluation and patellar luxation evaluation prior to breeding",
+      "Specialist veterinary ophthalmologist eye examination prior to breeding",
+      "Veterinary cardiac examination prior to breeding",
+      "Assessment of sound dentition (complete 42 teeth in Coated breeding dogs) and healthy skin condition prior to breeding"
     ],
 
     dentalCare:
-      "Brush teeth regularly with canine enzymatic toothpaste and schedule periodic veterinary dental exams—Hairless Xolos naturally lack several teeth and often have shallower tooth roots, making protection of every remaining tooth especially important (while Coated Xolos carry a full 42-tooth set).",
+      "Brush teeth regularly with canine enzymatic toothpaste and schedule routine veterinary dental exams; Hairless Xolos naturally lack several teeth and often have shallower tooth roots, making care of every remaining tooth especially important, while Coated Xolos carry a full 42-tooth set.",
 
     earCare:
-      "Clean the large, erect, delicate bat-like ears gently after every bath using a dog-specific ear cleanser, checking promptly for redness, dark wax, or odour.",
+      "Clean the large, thin upright ears gently after every bath using a dog-specific ear cleanser, and check regularly for redness, dark wax, or odour.",
 
     skinCare:
-      "Bathe Hairless Xolos regularly with a mild canine shampoo, wipe face and skin clean between baths (especially after eating or rooting in dirt), apply dog-safe moisturizer for dryness, use dog-safe sunscreen outdoors (never human sunscreen), dress warmly in cold weather, and consult a veterinarian for persistent adolescent acne."
+      "Bathe Hairless Xolos regularly with a gentle canine cleanser, wipe the face and body clean between baths (especially after eating or digging), apply dog-safe moisturizer if skin gets dry, use dog-safe sunscreen outdoors (never human sunscreen), dress warmly in cold weather, and see a veterinarian for persistent adolescent acne."
   },
 
   suitability: {
@@ -320,24 +320,24 @@ export const mexican_hairless_dog: Breed = {
     apartmentLiving: true,
 
     idealFor: [
-      "Committed first-time or experienced owners (including apartment dwellers and active seniors, especially with Miniature/Intermediate sizes) seeking a calm, quiet, virtually non-shedding indoor shadow",
-      "Households willing to invest in structured early stranger socialization and attentive Hairless skincare (sunscreen, gentle baths, winter sweaters)",
-      "Active families with respectful, supervised children wanting a remarkably long-lived (13 to 18 years), loyal, intelligent companion"
+      "Committed first-time or experienced owners (including apartment residents and active seniors, especially with Miniature or Intermediate sizes) who want a calm, quiet, virtually non-shedding indoor companion",
+      "Households ready to provide structured early stranger socialization and routine bare-skin care (sunscreen, gentle baths, winter sweaters)",
+      "Active families with respectful, supervised children seeking a loyal, bright, long-lived (13 to 18 years) companion"
     ],
 
     notIdealFor: [
-      "Homes wanting an instantly outgoing social butterfly that greets every stranger warmly without early socialization",
-      "Owners unwilling to provide daily sun protection, gentle skincare, and warm winter clothing for bare skin",
+      "Homes expecting an immediately outgoing dog that greets every stranger eagerly without early socialization",
+      "Owners unwilling to keep up with sun protection, gentle skin care, and warm winter layers for bare skin",
       "Households with unsupervised small free-roaming pets (rabbits, rodents) or unfenced yards near wildlife"
     ]
   },
 
   funFacts: [
-    "Named for the Aztec god Xolotl (divine guide of souls through the underworld) and *itzcuintli* (dog), the Xoloitzcuintle is celebrated as Mexico's official national dog—and 2013 mitochondrial DNA research proved it retains genuine pre-Columbian indigenous American ancestry dating back thousands of years.",
-    "Ever wonder why a Hairless Xolo feels as toasty as a hot-water bottle? Its internal body temperature is actually the exact same as any furry dog—it simply radiates heat directly from smooth bare skin without insulating fur, and cools itself by sweating through its webbed foot pads rather than panting.",
-    "One ancient frameshift mutation connects three iconic hairless breeds across the globe: peer-reviewed 2008 and 2017 genomic studies proved that the Mexican Hairless Dog, Peruvian Hairless Dog, and Chinese Crested all inherited the exact same 7-bp duplication in the *FOXI3* gene—a semi-dominant gene that also explains why Hairless Xolos naturally miss several teeth and why every litter can include both Hairless and sleek Coated puppies.",
-    "The Xoloitzcuintle is not just one size—it comes in three distinct official sizes from a compact 25-to-35-cm Miniature lap companion up to a statuesque 46-to-60-cm Standard watchdog, and is famous for living an impressive 13 to 18 years.",
-    "Famed Mexican artists Frida Kahlo and Diego Rivera adored Xoloitzcuintles, painting them into iconic 20th-century artworks and keeping a celebrated pack at Mexico City's Museo Dolores Olmedo, where descendants still greet visitors today."
+    "Named after the Aztec god Xolotl (guide of souls to the underworld) and itzcuintli (dog), the Xoloitzcuintle is Mexico's national dog—and 2013 mitochondrial DNA research confirmed it retains genuine pre-Columbian indigenous American maternal ancestry.",
+    "A Hairless Xolo feels as warm as a hot-water bottle even though its internal body temperature is the same as a furry dog's; without insulating hair, warmth radiates directly from its bare skin, and it cools itself by sweating through its webbed foot pads rather than panting.",
+    "Peer-reviewed 2008 and 2017 genetic studies proved that the Mexican Hairless Dog, Peruvian Hairless Dog, and Chinese Crested all share the exact same ancient 7-bp duplication in the FOXI3 gene—a semi-dominant variant that also explains missing teeth in Hairless dogs and why Coated puppies appear in the same litters.",
+    "Rather than a single size, the Xoloitzcuintle spans three distinct sizes from a 25-to-35-cm Miniature companion up to a 46-to-60-cm Standard watchdog, and commonly lives 13 to 18 years.",
+    "Mexican artists Frida Kahlo and Diego Rivera kept and painted Xoloitzcuintles in famous 20th-century works, and descendants of their dogs have long lived at Mexico City's Museo Dolores Olmedo."
   ],
 
   faq: [
@@ -345,49 +345,50 @@ export const mexican_hairless_dog: Breed = {
       question:
         "What is a Mexican Hairless Dog (Xoloitzcuintle) and how do you pronounce it?",
       answer:
-        "The Mexican Hairless Dog (*Xoloitzcuintle* or *Xoloitzcuintli*, pronounced 'show-low-eats-QUEENT-lee,' or simply *Xolo*, 'show-low') is Mexico's ancient pre-Columbian national dog—a sleek, calm, fiercely loyal primitive companion and watchdog occurring in three sizes and both Hairless and short-coated varieties."
+        "The Mexican Hairless Dog (Xoloitzcuintle or Xoloitzcuintli, pronounced 'show-low-eats-QUEENT-lee,' or simply Xolo, 'show-low') is Mexico's ancient pre-Hispanic national dog—a sleek, calm, loyal primitive companion and watchdog available in three sizes and both Hairless and short-coated varieties."
     },
     {
       question: "How tall and heavy is a Mexican Hairless Dog?",
       answer:
-        "It comes in three official sizes for both males and females—Miniature (25 to 35 cm), Intermediate (36 to 45 cm), and Standard (46 to 60 cm, with a +2 cm tolerance)—with adult weights spanning 10 to 55 pounds across the three size classes (smallest 10 to 15 pounds, medium 15 to 30 pounds, largest 30 to 55 pounds)."
+        "Both males and females come in three sizes—Miniature (25 to 35 cm), Intermediate (36 to 45 cm), and Standard (46 to 60 cm, with a +2 cm allowance)—while adult weights span 10 to 55 lb across the three size classes (10 to 15 lb for the smallest, 15 to 30 lb for the middle, and 30 to 55 lb for the largest)."
     },
     {
       question: "How long does a Mexican Hairless Dog live?",
       answer:
-        "Because it evolved naturally over millennia without extreme conformational traits, the Mexican Hairless Dog is unusually long-lived, with an average life expectancy of 13 to 18 years."
+        "Shaped over millennia without extreme structural traits, the Mexican Hairless Dog is unusually long-lived, averaging 13 to 18 years."
     },
     {
       question:
         "Why are some Xoloitzcuintles born with fur and why do Hairless Xolos miss teeth?",
       answer:
-        "Hairlessness is caused by a semi-dominant 7-bp duplication in the *FOXI3* gene (canine ectodermal dysplasia), which controls both hair follicles and tooth development and is embryonically lethal when inherited in two copies. As a result, Hairless Xolos naturally lack some premolars or other teeth, and Hairless-to-Hairless litters regularly include fully furred, full-toothed Coated puppies."
+        "Hairlessness comes from a semi-dominant 7-bp duplication in the FOXI3 gene (canine ectodermal dysplasia), which affects both hair follicles and tooth development and is lethal before birth when inherited in two copies. Because of this, Hairless Xolos naturally lack some premolars or other teeth, and Hairless-to-Hairless litters regularly produce fully furred, full-toothed Coated puppies."
     },
     {
       question: "How do you care for a Hairless Xoloitzcuintle's skin?",
       answer:
-        "Bathe regularly with a mild canine shampoo to prevent clogged pores and adolescent acne, wipe the muzzle and skin clean between baths, moisturize dry skin with dog-safe lotion, apply dog-safe sunscreen (never human sunscreen) before sunny outings, and use a warm sweater or coat in chilly weather."
+        "Bathe regularly with a mild canine cleanser to help prevent clogged pores and adolescent acne, wipe the muzzle and skin clean between baths, use a dog-safe moisturizer for dryness, apply dog-safe sunscreen (never human sunscreen) before sunny outings, and dress your dog in a warm sweater or coat in cold weather."
     },
     {
       question:
         "Are Mexican Hairless Dogs hypoallergenic and good for apartments?",
       answer:
-        "No dog is 100% hypoallergenic (allergens also exist in dander and saliva), though Hairless Xolos do not shed and often suit some allergy-sensitive people well. Calm, quiet indoors, and needing 30 to 60 minutes of daily exercise, they adapt readily to apartments or houses provided they stay leashed outdoors."
+        "No dog is completely allergen-free because allergens are also present in dander and saliva, though Hairless Xolos do not shed and suit some allergy-sensitive homes well. Quiet and calm indoors with 30 to 60 minutes of daily exercise, they adapt comfortably to apartments or houses as long as they stay leashed outdoors."
     },
     {
       question:
         "Are Xoloitzcuintles good with children, strangers, and other pets?",
       answer:
-        "Deeply devoted and playful with respectful, supervised family children, Xolos are naturally aloof and watchful around unfamiliar strangers—making early positive socialization essential. Because of their strong primitive prey drive, keep them leashed outdoors and introduce cats slowly and carefully."
+        "Devoted and playful with respectful, supervised family children, Xolos are naturally reserved and watchful around strangers, making early positive socialization essential. Because of their strong primitive prey drive, keep them leashed outdoors and introduce cats slowly under supervision."
     },
     {
       question: "What are the main health concerns for a Mexican Hairless Dog?",
       answer:
-        "Generally one of the healthiest, longest-lived breeds, main priorities are *FOXI3*-linked missing teeth (protecting remaining teeth), Hairless skin sensitivities (adolescent acne, sunburn, dryness), obesity from strong appetite, and routine pre-breeding screenings for patellar luxation, hip dysplasia, heart, and eyes."
+        "Overall one of the hardiest, longest-lived breeds, its main care priorities are FOXI3-linked missing teeth (protecting remaining teeth), bare-skin issues (adolescent acne, sunburn, dryness), weight gain from a strong appetite, and routine pre-breeding checks for patellar luxation, hip dysplasia, heart health, and eyes."
     }
   ],
 
   references: [
+    "natureserve-canis-lupus-familiaris",
     "fci-xoloitzcuintle-official-standard",
     "fci-xoloitzcuintle-nomenclature",
     "akc-xoloitzcuintli-official-standard",
@@ -401,16 +402,24 @@ export const mexican_hairless_dog: Breed = {
     "pmc-van-asch-2013-precolumbian-dogs",
     "wikimedia-xoloitzcuintle-sitting-micyaotl",
     "wikimedia-perro-xoloitzcuintle-waddington",
-    "wikimedia-behold-xoloitzcuintle-aguirre"
+    "wikimedia-behold-xoloitzcuintle-aguirre",
+    "the-dog-api"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator:
+            "Taxon record: Canis lupus familiaris Linnaeus, 1758 (ITIS TSN 726821)."
+        }
+      ],
+      verifiedOn: "2026-12-16",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Verified domestic dog taxonomy via NatureServe Explorer (ITIS TSN 726821)."
     },
 
     alternateNames: {
@@ -432,11 +441,16 @@ export const mexican_hairless_dog: Breed = {
           id: "akc-xoloitzcuintli-breed-profile",
           role: "verified",
           locator: "Common abbreviation: 'Xolo'."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.alt_names: Xoloitzcuintli, Xolo, Mexican Hairless Dog."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "Verified across FCI Standard No. 234, FCI Nomenclature No. 234, AKC, and SKK alongside traditional French/Swedish names ('Chien Nu Mexicain', 'Mexikansk nakenhund')."
+        "Verified across FCI Standard No. 234, FCI Nomenclature No. 234, AKC, SKK, and corroborated by The Dog API alongside traditional French and Swedish names."
     },
 
     group: {
@@ -457,11 +471,16 @@ export const mexican_hairless_dog: Breed = {
           id: "rkc-xoloitzcuintle-min-profile",
           role: "verified",
           locator: "Royal Kennel Club Utility Group."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.breed_group: Non-Sporting."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "User-facing group classification formulated without prohibited registry or trial terms per Rule 5."
     },
 
     origin: {
@@ -483,11 +502,16 @@ export const mexican_hairless_dog: Breed = {
           role: "verified",
           locator:
             "Colima culture clay figurines (~3000 BCE) and Mexican national-breed heritage."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.origin: Mexico."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "Country (Mexico) and pre-Hispanic Mesoamerican heritage verified from FCI Standard No. 234, Nomenclature No. 234, SKK, and van Asch et al. (2013)."
+        "Country (Mexico) and pre-Hispanic Mesoamerican heritage verified from FCI Standard No. 234, Nomenclature No. 234, SKK, van Asch et al. (2013), and corroborated by The Dog API."
     },
 
     overview: {
@@ -503,24 +527,30 @@ export const mexican_hairless_dog: Breed = {
           id: "fci-xoloitzcuintle-nomenclature",
           role: "verified",
           locator:
-            "Definitive FCI acceptance date: 1961-11-06; valid official standard 2012-10-08."
+            "Definitive FCI acceptance date: 1961-11-06; valid official standard 2012-10-08 (EN publication 2014-01-28)."
         },
         {
           id: "akc-xoloitzcuintli-breed-profile",
           role: "verified",
           locator:
-            "AKC recognition 2011, pronunciation, weight (10–15, 15–30, 30–55 pounds), 13–18 yr lifespan."
+            "AKC recognition 2011, pronunciation, weight (10–15, 15–30, 30–55 lb), 13–18 yr lifespan."
         },
         {
           id: "pmc-van-asch-2013-precolumbian-dogs",
           role: "verified",
           locator:
-            "2013 mtDNA study confirming genuine pre-Columbian indigenous American ancestry."
+            "2013 mtDNA study confirming genuine pre-Columbian indigenous American maternal ancestry."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator:
+            "breed.description & breed.history corroborating Mexican origin, three sizes, Hairless/Coated varieties, and 1950s revival."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "Synthesized in original prose from FCI Standard No. 234 & Nomenclature, AKC Standard & Profile, RKC, SKK, PetMD (2026), Drögemüller et al. (2008), Parker et al. (2017), and van Asch et al. (2013)."
+        "Synthesized in original prose from FCI Standard No. 234 & Nomenclature, AKC Standard & Profile, RKC, SKK, PetMD (2026), Drögemüller et al. (2008), Parker et al. (2017), van Asch et al. (2013), and corroborated by The Dog API."
     },
 
     physical: {
@@ -536,11 +566,17 @@ export const mexican_hairless_dog: Breed = {
           id: "akc-xoloitzcuintli-breed-profile",
           role: "verified",
           locator: "Weights across three sizes: 10–15, 15–30, and 30–55 pounds."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator:
+            "GET /breeds/{id}/colours lists 17 generic colours including unaccepted Black and Tan, Blue, Brindle, Cream, Fawn, Merle, Sable, Tricolour, and White."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "All anatomical proportions, disqualifications, Hairless/Coated rules, and metric height / imperial weight follow FCI Standard No. 234 (2012/2014) and AKC Standard & Profile."
+        "Anatomical proportions, disqualifications, Hairless/Coated rules, and accepted colours follow FCI Standard No. 234 (2012/2014) and AKC Standard & Profile; generic species-wide colours from The Dog API are excluded."
     },
 
     "physical.height": {
@@ -557,11 +593,16 @@ export const mexican_hairless_dog: Breed = {
           role: "verified",
           locator:
             "Samma mankhöjd för hanar och tikar: liten 25–35 cm, mellan 36–45 cm, stor 46–60 cm."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.height.metric: 25–60 cm."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "Preserved verbatim in published whole-number unit of centimetres (full three-size breed span 25 to 60 cm for males and females) from country-of-origin FCI Standard No. 234 and SKK without conversion."
+        "Preserved verbatim in published whole-number centimetres (full three-size breed span 25 to 60 cm for males and females) from country-of-origin FCI Standard No. 234 and SKK, corroborated by The Dog API."
     },
 
     "physical.weight": {
@@ -577,11 +618,17 @@ export const mexican_hairless_dog: Breed = {
           id: "fci-xoloitzcuintle-official-standard",
           role: "cited",
           locator: "FCI Standard No. 234 and SKK omit numeric weight."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator:
+            "breed.weight.metric lists 4.5–25 kg (different unit system from AKC published pounds)."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "FCI Standard No. 234 and SKK omit numeric weight; preserved verbatim in published whole-number unit of pounds (full three-size breed span 10 to 55 lb) from AKC Breed Profile without conversion."
+        "FCI Standard No. 234 and SKK omit numeric weight; preserved verbatim in published whole-number pounds (10 to 55 lb) from AKC Breed Profile without conversion."
     },
 
     "physical.lifespanYears": {
@@ -599,7 +646,7 @@ export const mexican_hairless_dog: Breed = {
           locator: "Caring for a Xoloitzcuintli: Live a long life of 13–18 years."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
         "Verified across AKC Breed Profile and veterinarian-reviewed PetMD (13–18 years)."
     },
@@ -619,7 +666,7 @@ export const mexican_hairless_dog: Breed = {
             "FAQs: Notes hairless Xolos can suit some allergy-sensitive people though no dog is completely hypoallergenic."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: null
     },
 
@@ -638,7 +685,7 @@ export const mexican_hairless_dog: Breed = {
           locator: "Lips thin and tight; lower jaw free from throatiness."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
         "Tight close-fitting lips and dry dewlap-free neck keep everyday drooling minimal."
     },
@@ -662,9 +709,15 @@ export const mexican_hairless_dog: Breed = {
           role: "verified",
           locator:
             "Strong family bond, playful with supervised kids, reserved/wary of strangers, loud purposeful alert bark (not nuisance barking), high prey drive toward small animals."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator:
+            "breed.temperament: Calm, loyal, alert, intelligent, affectionate, protective."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: null
     },
 
@@ -724,7 +777,7 @@ export const mexican_hairless_dog: Breed = {
           locator: "Exercise: Up to 1 hour per day."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: null
     },
 
@@ -762,7 +815,7 @@ export const mexican_hairless_dog: Breed = {
             "Considerations: Happy by your side in an apartment or house with adequate daily exercise."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: null
     },
 
@@ -781,7 +834,7 @@ export const mexican_hairless_dog: Breed = {
           locator: "Small/medium garden suitable."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: null
     },
 
@@ -801,7 +854,7 @@ export const mexican_hairless_dog: Breed = {
             "Hairless variety needs sun protection in summer and a warm coat in cold weather."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: null
     },
 
@@ -815,7 +868,7 @@ export const mexican_hairless_dog: Breed = {
             "Deeply bonded to family and happiest staying close by its people's side."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: null
     },
 
@@ -829,7 +882,7 @@ export const mexican_hairless_dog: Breed = {
             "What To Feed: Complete balanced life-stage diet suited to size class; measured meals to prevent obesity (strong appetite); optional slow-feeder bowl."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: "Directly grounded in veterinarian-reviewed PetMD feeding guidance."
     },
 
@@ -843,7 +896,7 @@ export const mexican_hairless_dog: Breed = {
             "How To Feed: Puppies at least 3 times daily until 1 year old; adults twice daily."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: "Directly grounded in veterinarian-reviewed PetMD feeding schedule."
     },
 
@@ -872,7 +925,7 @@ export const mexican_hairless_dog: Breed = {
           id: "rkc-xoloitzcuintle-min-profile",
           role: "verified",
           locator:
-            "Best Practice: BVA/KC/ISDS Eye Scheme and BVA/KC Hip Dysplasia Scheme; Breed Watch Category 1."
+            "Royal Kennel Club screening guidance: Eye and Hip Dysplasia schemes; Breed Watch Category 1."
         },
         {
           id: "petmd-xoloitzcuintli-2026",
@@ -887,7 +940,7 @@ export const mexican_hairless_dog: Breed = {
             "No major systemic breed-bound diseases; genetically missing teeth and variable skin issues."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
         "Synthesizes Drögemüller et al. (2008), Parker et al. (2017), AKC Non-Sporting Group, RKC, SKK, and PetMD (2026) without naming clubs or registries in user-facing prose."
     },
@@ -912,7 +965,7 @@ export const mexican_hairless_dog: Breed = {
             "Adolescent acne, sensitive bare skin/sunburn, hip dysplasia, patellar luxation, obesity"
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
         "Distinguishes inherent FOXI3 ectodermal traits and exposed-skin dermatology from generally low-prevalence orthopaedic, cardiac, and ocular screening targets."
     },
@@ -949,19 +1002,18 @@ export const mexican_hairless_dog: Breed = {
         {
           id: "rkc-xoloitzcuintle-min-profile",
           role: "verified",
-          locator:
-            "Best Practice: BVA/KC/ISDS Eye Scheme and BVA/KC Hip Dysplasia Scheme."
+          locator: "Eye Scheme and Hip Dysplasia Scheme pre-breeding guidance."
         },
         {
           id: "fci-xoloitzcuintle-official-standard",
           role: "cited",
           locator:
-            "Full 42-tooth dentition check in Coated breeding stock and healthy skin conformation."
+            "Full 42-tooth dentition check in Coated breeding stock and healthy skin condition."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "Summarizes AKC Non-Sporting Group and RKC Best Practice pre-breeding frameworks without naming clubs or registries in user-facing prose."
+        "Summarizes AKC Non-Sporting Group and RKC pre-breeding frameworks without naming clubs or registries in user-facing prose."
     },
 
     "health.dentalCare": {
@@ -980,7 +1032,7 @@ export const mexican_hairless_dog: Breed = {
             "FOXI3 ectodermal dysplasia directly regulates hair and tooth development."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: "Directly grounded in FCI Standard No. 234 and FOXI3 dental genetics."
     },
 
@@ -994,7 +1046,7 @@ export const mexican_hairless_dog: Breed = {
             "Ear Care: Clean ears after every bath using a dog-specific ear cleaner to prevent ear infections."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: "Directly grounded in veterinarian-reviewed PetMD ear care guidance."
     },
 
@@ -1014,7 +1066,7 @@ export const mexican_hairless_dog: Breed = {
             "Skötsel: Skin oil for dryness, sunscreen in summer, warm coat in cold weather."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
         "Directly grounded in PetMD (2026) and SKK bare-skin care guidance."
     },
@@ -1053,7 +1105,7 @@ export const mexican_hairless_dog: Breed = {
           id: "pmc-van-asch-2013-precolumbian-dogs",
           role: "verified",
           locator:
-            "2013 mtDNA confirmation of genuine pre-Columbian indigenous American ancestry."
+            "2013 mtDNA confirmation of genuine pre-Columbian indigenous American maternal ancestry."
         },
         {
           id: "pmc-parker-2017-hairless-dog-foxi3",
@@ -1067,7 +1119,7 @@ export const mexican_hairless_dog: Breed = {
           locator: "Official national dog of Mexico and 13–18 yr longevity."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: "Verified cultural, physiological, genomic, and historical facts."
     },
 
@@ -1099,11 +1151,11 @@ export const mexican_hairless_dog: Breed = {
             "FOXI3 7-bp duplication causing hairlessness, missing teeth, and homozygous lethality"
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
         "FAQ answers synthesize FCI Standard No. 234, AKC Standard & Profile, RKC, SKK, PetMD (2026), Drögemüller et al. (2008), Parker et al. (2017), and van Asch et al. (2013) without naming clubs or registries in user-facing prose."
     }
   },
 
-  updatedOn: "2026-12-15"
+  updatedOn: "2026-12-16"
 };

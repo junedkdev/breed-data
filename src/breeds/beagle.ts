@@ -11,12 +11,12 @@ export const beagle: Breed = {
   ],
 
   group:
-    "Scent Hounds and Related Breeds; Section 1.3 — Small-Sized Hounds (with working trial; also classified in the Hound Group)",
+    "Scent Hounds and Related Breeds (Small-Sized Hounds; also placed in the Hound Group)",
 
   origin: {
     country: "United Kingdom",
     region:
-      "Great Britain (developed in England by the 15th century as the smallest British foot pack scenthound)"
+      "Great Britain (established in England by the 15th century as the smallest British pack scenthound followed on foot)"
   },
 
   images: [
@@ -25,7 +25,7 @@ export const beagle: Breed = {
       sourcePage: "https://commons.wikimedia.org/wiki/File:Beagle_b%C3%ADgl.jpg",
       title: "Beagle bígl.jpg",
       description:
-        "An adult tricolour Beagle outdoors displaying its sturdy compact scenthound build, short dense weatherproof coat, long low-set rounded ears hanging close to the cheeks, appealing dark-brown eyes, and merry alert expression.",
+        "A mature tricolour Beagle photographed outdoors, showing its compact athletic build, smooth close-lying coat, low-set rounded ears resting along the cheeks, warm dark eyes, and cheerful gaze.",
       creator: "Kopyto5a",
       uploader: "Kopyto5a",
       capturedOn: "2007-10-16",
@@ -36,14 +36,14 @@ export const beagle: Breed = {
       attribution:
         "Photo by Kopyto5a, Wikimedia Commons, CC BY 3.0. Source: https://commons.wikimedia.org/wiki/File:Beagle_b%C3%ADgl.jpg. License: https://creativecommons.org/licenses/by/3.0/. Changes, if any, must be indicated.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-15"
+      metadataCheckedOn: "2026-12-16"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Beagle_Tricolor.jpg",
       sourcePage: "https://commons.wikimedia.org/wiki/File:Beagle_Tricolor.jpg",
       title: "Beagle Tricolor.jpg",
       description:
-        "A young tricolour Beagle highlighting its classic black, tan, and white hound markings, broad black nose, smooth short double coat, straight round-boned forelegs, and soulful, inquisitive gaze.",
+        "A nine-month-old tricolour Beagle displaying traditional black, tan, and white markings, a wide black nose, short dense coat, straight sturdy forelegs, and a curious, gentle expression.",
       creator: "Juansecanencio",
       uploader: "Juansecanencio",
       capturedOn: "2013-12-28",
@@ -54,14 +54,14 @@ export const beagle: Breed = {
       attribution:
         "Photo by Juansecanencio, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Beagle_Tricolor.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-15"
+      metadataCheckedOn: "2026-12-16"
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Beagle.jpg",
       sourcePage: "https://commons.wikimedia.org/wiki/File:Beagle.jpg",
       title: "Beagle.jpg",
       description:
-        "A six-year-old female tricolour Beagle in a park, illustrating its balanced compact body, deep well-sprung chest, gentle pleading facial expression, and velvety long drooping ears.",
+        "A six-year-old female tricolour Beagle resting outdoors in a park, showing its well-proportioned compact frame, deep chest, soft appealing expression, and long velvety pendant ears.",
       creator: "Tobycat",
       uploader: "Tobycat",
       capturedOn: null,
@@ -72,27 +72,27 @@ export const beagle: Breed = {
       attribution:
         "Photo by Tobycat, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Beagle.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-15"
+      metadataCheckedOn: "2026-12-16"
     }
   ],
 
   overview: {
     summary:
-      "Britain's world-famous 'merry little hound'—a sturdy, compact foot-pack scenthound standing 33 to 40 cm tall and weighing 10 to 15 kg, beloved for its velvety drooping ears, pleading dark eyes, white-tipped 'flag' tail, musical baying voice, gentle pack sociability, insatiable food drive, and five DNA-testable hereditary conditions (`Lafora`, `NCCD`, `MLS`, `IGS`, and `Factor VII`).",
+      "A compact, cheerful British pack scenthound measuring 33 to 40 cm at the withers and weighing 10 to 15 kg in lean condition, known for its long soft ears, expressive dark eyes, white-tipped upright tail, ringing bay, friendly pack nature, strong appetite, and five DNA-testable inherited disorders.",
 
     description:
-      "The Beagle is the smallest—and very likely oldest—of Britain's classic trio of pack scenthounds (alongside the Harrier and Foxhound), sculpted as a sturdy, compact, athletic little hound conveying unmistakable quality without coarseness. Standing 33 to 40 cm at the withers and weighing 10 to 15 kg in lean working condition (note that pet populations frequently run heavier due to overfeeding), it packs solid round-boned straight forelegs (elbow height roughly half withers height), a deep chest extending below the elbow, a level short-coupled back, muscular driving hindquarters, tight knuckled-up cat-like paws (never hare-footed), and a sturdy, high-set, gaily carried tail always tipped with white (acting as a visible beacon in tall brush, never curled over the back). Its frown-free head splits evenly at a clear stop between a slightly domed skull and a non-snipy muzzle with wide nostrils, reasonably flewed lips, a complete regular scissor bite, fairly large dark-brown or hazel eyes beaming with a soft pleading appeal, and long, fine, low-set rounded ears that reach nearly to the nose tip when drawn forward. Clad in a short, dense, weatherproof coat across classic tricolour, lemon-and-white, red-and-white, tan-and-white, blue-white-and-tan, pied, mottle, or all-white patterns, the Beagle is endlessly cheerful, amiable, and wonderful with families and other dogs—requiring strict weight control, routine floppy-ear and dental hygiene, secure fencing against nose-led wandering, and targeted DNA screening (`Lafora`, `NCCD`, `MLS`, `IGS-2`, and `Factor VII`).",
+      "As the smallest and probably oldest member of Britain's traditional pack scenthound trio alongside the Harrier and Foxhound, the Beagle combines compact muscle with refined, athletic lines. Standing 33 to 40 cm tall and weighing 10 to 15 kg when kept trim—though household pets often exceed this range if overfed—it has straight, round-boned forelegs with elbows positioned near half the shoulder height, a deep chest reaching below the elbows, a level and short-coupled back, strong hindquarters, tight well-padded feet, and a sturdy high-set tail carried cheerfully upright with a white tip that stays easy to spot in thick cover. Its smooth, unwrinkled head divides evenly at a clear stop between a gently domed skull and a square, non-snipy muzzle with wide nostrils, moderately full lips, and a complete scissor bite. Fairly large dark-brown or hazel eyes give a famously soft, appealing look, framed by long, fine, low-set rounded ears that reach close to the nose tip when drawn forward. Its short, dense, weather-resistant coat comes in traditional hound patterns including tricolour, pied, lemon and white, red and white, tan and white, blue-white-and-tan, mottled varieties, or solid white. Naturally merry, sociable, and steady with people and other dogs, the Beagle does best with careful portion control, regular ear and dental care, escape-proof fencing, and responsible genetic health screening.",
 
     history:
-      "Established in England by the 15th century—with its name likely tracing to the Old French *begueule* ('gaped throat') celebrating its ringing musical bay—the Beagle was bred down from larger hounds so hunters could follow packs on foot after hares and rabbits ('beagling'), a tradition still preserved by British schools, colleges, and countryside packs. During the reigns of King Henry VIII and Queen Elizabeth I, miniature wirehaired and smooth 'pocket Beagles' small enough to ride in a hunting jacket pocket or saddle pannier were prized at court before 19th-century crosses with larger hounds established the sturdier modern 33-to-40-cm size. Formally recognized in both Britain and North America in 1885 and granted definitive international recognition in April 1955 (with its latest international update in September 2026), the Beagle remains one of the world's top ten favourite family companions—as well as an elite agricultural contraband detector at international airports—while still hunting hare, deer, and fox across Europe and North America.",
+      "Known in England by the 15th century, the Beagle was shaped from larger hunting hounds so hunters could follow packs on foot after hares and rabbits—a sport known as beagling that survives in parts of Britain, including at schools and colleges. Its name is widely linked to the Old French term begueule, referring to its open-throated musical bay. During the Tudor era under King Henry VIII and Queen Elizabeth I, tiny smooth and wirehaired 'pocket Beagles' small enough to travel in a coat pocket or saddlebag were kept at court, before 19th-century breeding—especially from the 1830s onward—fixed the sturdier 33 to 40 cm modern hound. Officially recognized in Britain and North America in 1885 and granted full international recognition in April 1955, the Beagle has remained a top family companion worldwide while continuing to hunt hare, deer, and fox and working in airport agricultural scent-detection teams.",
 
     originalPurpose:
-      "Smallest British pack scenthound bred to trail hares and rabbits tirelessly by scent in musical packs followed on foot ('beagling').",
+      "Small British pack scenthound bred to trail hares and rabbits by scent while hunters followed the pack on foot.",
 
     currentRoles: [
-      "Affectionate, merry, globally popular family companion suited to lively households and multi-dog homes",
-      "Working rabbit/hare pack hound and solitary scenthound, plus world-famous airport agricultural and contraband scent-detection dog",
-      "Enthusiastic competitor in tracking, nosework, field trials, agility, and rally"
+      "Friendly, outgoing family companion suited to active homes and multi-dog households",
+      "Working pack or solo scenthound and airport agricultural scent-detection dog",
+      "Active participant in tracking, nosework, scenting sports, agility, and rally"
     ]
   },
 
@@ -129,39 +129,39 @@ export const beagle: Breed = {
     },
 
     coatType:
-      "Short, dense, smooth, weatherproof double coat that protects against brambles and rain while requiring minimal routine brushing.",
+      "Short, dense, smooth, weather-resistant coat that shields against rain and brush while staying easy to brush.",
 
     coatLength: "Short",
 
     coatColors: [
-      "Accepted classic hound colours include tricolour (black, tan, and white), blue-white-and-tan, badger pied, hare pied, lemon pied, lemon and white, red and white, tan and white, black and white, and all white",
-      "Every colour except all white may also appear mottled; the tip of the tail (stern) is characteristically white, and any other colour or combination is unacceptable internationally"
+      "Traditional accepted hound colours are tricolour (black, tan, and white), blue-white-and-tan, badger pied, hare pied, lemon pied, lemon and white, red and white, tan and white, black and white, and all white",
+      "Every accepted colour apart from all white may also occur in a mottled pattern; the tail tip is traditionally white, and colours outside this set are not accepted"
     ],
 
     sheddingLevel:
-      "Moderate (heavier seasonally); sheds short stiff hairs year-round that tend to weave into upholstery and clothing, blowing noticeably twice a year in spring and autumn",
+      "Moderate with heavier seasonal sheds; drops short stiff hairs throughout the year that cling easily to fabrics, with two main shedding peaks in spring and autumn",
 
     droolingLevel:
-      "Low; reasonably well-flewed hound lips with minimal dewlap keep everyday drooling light",
+      "Low; moderately full hound lips and minimal throat skin keep everyday drooling minimal",
 
     distinctiveFeatures: [
-      "Sturdy, compact, muscular small British pack scenthound standing 33 to 40 cm at the withers and weighing 10 to 15 kg in lean athletic condition (height to elbow roughly half withers height)",
-      "Frown- and wrinkle-free head evenly divided by a clear stop between a slightly domed skull and non-snipy muzzle with wide scenting nostrils and complete regular scissor bite",
-      "Fairly large, wide-set dark-brown or hazel eyes with a famously mild, pleading expression framed by long, fine, low-set rounded ears reaching almost to the nose tip",
-      "Deep chest extending below the elbow, level short-coupled back, straight round-boned forelegs, and tight knuckled-up cushioned paws (never hare-footed)",
-      "High-set, sturdy, gaily carried tail (never curled over the back) tipped in bright white as a hunting 'flag' in tall grass",
-      "Short, dense, weatherproof coat across classic tricolour, pied, lemon, red, tan, or mottled hound patterns",
-      "Free, level, straight, long-reaching hunting stride paired with a ringing musical baying voice"
+      "Compact, muscular small British pack scenthound measuring 33 to 40 cm tall and weighing 10 to 15 kg when lean, with elbow height roughly half the withers height",
+      "Smooth, wrinkle-free head divided evenly by a clear stop between a gently domed skull and a non-snipy muzzle with wide nostrils and a complete scissor bite",
+      "Fairly large, wide-set dark-brown or hazel eyes with a gentle, appealing expression, bordered by long, fine, low-set rounded ears reaching almost to the nose tip",
+      "Deep chest extending below the elbow, straight level topline, sturdy round-boned straight forelegs, and tight, strongly padded feet",
+      "High-set, sturdy tail carried upright without curling over the back and finished with a bright white tip for visibility in tall grass",
+      "Short, dense, weatherproof coat in traditional tricolour, pied, bicolour, mottled, or all-white hound markings",
+      "Smooth, level, long-reaching stride paired with a resonant musical bay"
     ]
   },
 
   temperament: {
     traits: [
-      "Merry, happy-go-lucky, amiable, bold, and endlessly curious—showing zero aggression or timidity and greeting family, respectful children, and strangers with wagging warmth",
-      "Deeply pack-oriented and sociable: thrives alongside other dogs and human companions, yet dislikes long hours of solitary confinement (often voicing loneliness with loud baying or howling)",
-      "Phenomenal nose paired with stubborn hound determination: once locked onto an enticing scent trail, recall disappears and an unfenced Beagle will wander miles following its nose",
-      "Notoriously food-obsessed—eagerly learns tricks for treats, yet relentlessly raids unlocked bins, counters, or outdoor scraps if given the chance",
-      "Expressive and vocal—capable of three distinct hound vocalizations (standard bark, booming hunting bay, and half-baying howl) when excited, bored, or on a scent"
+      "Cheerful, bold, curious, and even-tempered, showing friendliness toward family, children, and visitors without aggression or shyness",
+      "Strongly pack-minded and social, enjoying company from people and other dogs while struggling with long periods alone",
+      "Keenly scent-driven and determined, easily tuning out recall once locked onto an interesting trail",
+      "Highly food-motivated, making reward-based training engaging while requiring locked bins and tidy counters to prevent scavenging",
+      "Vocal and expressive, using an ordinary bark, a ringing hunting bay, and a drawn-out howl when excited, bored, or trailing a scent"
     ],
 
     scores: {
@@ -180,7 +180,7 @@ export const beagle: Breed = {
   care: {
     exercise: {
       level:
-        "Moderate to high; an energetic, stamina-built scenthound needing at least 60 to 90 minutes daily of brisk scent walks, active play, and brain-engaging foraging games—always leashed or inside a tall dig-proof fence",
+        "Moderate to high; an energetic scenthound with strong endurance that benefits from at least 60 to 90 minutes of daily brisk scent walks, play, and nose-led enrichment on a leash or within a secure fence",
 
       minutesPerDay: {
         min: 60,
@@ -188,43 +188,43 @@ export const beagle: Breed = {
       },
 
       activities: [
-        "Daily brisk 'sniffari' scent walks and wooded trail hikes on a sturdy leash or long line",
-        "Structured scent sports: nosework, tracking, barn hunt, rabbit/hare field trials, and agility",
-        "Interactive snuffle mats, puzzle feeders, and backyard scent-hide games inside a secure, dig-proof fenced yard",
-        "NEVER trust off-leash near roads or unfenced parks—scent-tracking drive overrides recall instantly"
+        "Daily brisk scent-focused walks and wooded hikes on a secure leash or long line",
+        "Organized scenting games such as nosework, tracking, barn hunt, and agility",
+        "Snuffle mats, puzzle feeders, and hide-and-seek scent drills inside a securely fenced yard",
+        "Keep on a leash or inside a dig-proof enclosure—strong scenting instincts quickly override off-leash recall"
       ]
     },
 
     grooming: {
       level:
-        "Low (easy short coat, but weekly floppy-ear cleaning, nail trims, and daily toothbrushing are vital)",
+        "Low for coat upkeep, paired with essential weekly ear cleaning, regular nail trims, and daily toothbrushing",
 
       brushing:
-        "Brush once weekly with a rubber hound mitt or soft bristle brush (increasing slightly during spring and autumn sheds) to capture short hairs before they cling to clothes and furniture.",
+        "Brush once a week with a rubber grooming mitt or soft bristle brush, increasing frequency during spring and autumn shedding to lift loose short hairs.",
 
       bathing:
-        "Bathe only every 4 to 8 weeks (or after rolling in something smelly outdoors) using a gentle canine shampoo, drying ear canals gently afterwards.",
+        "Bathe every 4 to 8 weeks or after muddy or smelly outdoor adventures using mild dog shampoo, then gently dry the ears.",
 
       notes: [
-        "Clean the long, low-set drooping ears weekly (or as advised by your veterinarian) to prevent moisture-trapped bacterial and yeast infections—a top clinical issue in Beagles.",
-        "Brush teeth daily (or several times weekly) with canine enzymatic toothpaste and schedule regular veterinary dental cleanings; periodontal disease is the breed's second most frequent clinical diagnosis.",
-        "Trim fast-growing nails regularly on the tight paws (overgrown nails rank among the top three veterinary findings in companion Beagles)."
+        "Check and clean the long drooping ears weekly with a vet-approved cleanser to lower the risk of moisture-related ear infections.",
+        "Brush teeth daily or several times a week with canine toothpaste and arrange routine veterinary dental checks, as gum disease is very frequent in this breed.",
+        "Keep nails trimmed short on the compact feet; overgrown nails are among the most common everyday clinical findings."
       ]
     },
 
     training: {
       difficulty:
-        "Moderate; intelligent and warmly motivated by food rewards, yet easily distracted by outdoor scents and stubbornly single-minded—requiring upbeat, patient, short positive-reinforcement sessions",
+        "Moderate; bright and eager to work for food, yet easily sidetracked by outdoor scents and persistent in its own plans, so short, upbeat, reward-based sessions work best",
 
       tips: [
-        "Harness its huge appetite smartly: use tiny, low-calorie portions of its measured daily kibble ration as high-frequency training rewards so training never causes obesity.",
-        "Teach a polite 'leave it,' impulse control around food, and a calm 'quiet' cue early in puppyhood.",
-        "Practice gradual alone-time conditioning and enrich departures with frozen puzzle toys to prevent separation howling and trash-raiding.",
-        "Invest in escape-proof fencing (Beagles both dig beneath and climb weak fences in pursuit of scents)."
+        "Use measured pieces from the daily kibble allowance as training treats so frequent rewards do not cause weight gain.",
+        "Build early habits around 'leave it,' polite food manners, and a calm 'quiet' cue.",
+        "Introduce alone-time gradually with stuffed food puzzles to ease separation vocalizing and kitchen raiding.",
+        "Check yard fences thoroughly at ground level and gate latches, as determined scenthounds can dig under or climb weak barriers."
       ],
 
       socialization:
-        "Warm, early puppy socialization with varied people, friendly dogs, calm alone-time routines, ear handling, and toothbrushing channels merry pack sociability into relaxed household manners."
+        "Early, positive exposure to varied people, friendly dogs, calm solo time, ear handling, and toothbrushing helps channel pack sociability into relaxed daily habits."
     },
 
     livingEnvironment: {
@@ -232,74 +232,74 @@ export const beagle: Breed = {
       houseWithYardSuitable: true,
 
       climates: [
-        "Temperate, cool, and four-season climates—its dense weatherproof short coat handles brisk outdoor weather well while remaining comfortable indoors year-round (provide shade and water in summer heat and a light coat in sub-zero freezes)",
-        "Best suited to a detached house with a securely fenced, dig-proof small-to-medium garden where its loud musical baying and howling will not disturb shared-wall apartment neighbours",
-        "Pack-loving indoor companion happiest sleeping and lounging beside its family (or a canine companion)"
+        "Well suited to temperate and cool four-season climates thanks to its dense weather-resistant coat, with shade and water needed in hot weather and light protection in freezing cold",
+        "Best matched to a detached home with a securely fenced, dig-proof small-to-medium yard where loud baying will not disturb close neighbours",
+        "Thrives indoors alongside its family or a friendly canine companion rather than living isolated outdoors"
       ],
 
       aloneTimeTolerance:
-        "Low; engineered for centuries to live and hunt in tightly knit packs, lonely Beagles left isolated for long stretches frequently howl, dig, or raid kitchens out of boredom."
+        "Low; bred for centuries to live and hunt in close packs, Beagles left alone for long stretches often howl, dig, or scavenge out of boredom."
     }
   },
 
   nutrition: {
     dietType:
-      "High-quality, portion-controlled complete and balanced small-to-medium adult dog food (or veterinary weight-management formula if prone to weight gain) matched to life stage.",
+      "Portion-controlled, complete and balanced small-to-medium dog food matched to life stage, or a veterinary weight-management diet when needed.",
 
     feedingFrequency: {
       puppy:
-        "Three to four measured meals daily on a consistent puppy schedule to support steady growth and prevent low blood sugar (hypoglycemia).",
+        "Three to four measured meals per day on a steady schedule to support growth and maintain stable blood sugar.",
       adult:
-        "Two to three strictly measured meals daily on a regular schedule—NEVER free-feed, and use a slow-feeder bowl to prevent gulping and vomiting.",
+        "Two to three strictly measured meals daily—avoid free-feeding and use a slow-feeder bowl if your dog gulps food.",
       senior:
-        "Two smaller portion-controlled meals daily calibrated for slower senior metabolism and lean joint longevity."
+        "Two smaller, carefully measured meals daily adjusted for lower senior energy needs and joint health."
     },
 
     guidelines:
-      "Strict calorie control is the single highest-impact health habit for any Beagle: a massive 2025 UK veterinary study of 19,906 companion Beagles found obesity in nearly 1 in 4 dogs (24.27%)—with average UK pet weight hitting 18.19 kg well above the lean 10 to 15 kg athletic range. Measure every meal precisely, deduct training treats from daily kibble, lock away pantry bins and table scraps (scavenging triggers vomiting, pancreatitis, or foreign-body blockages), and keep clean fresh water continuously available.",
+      "Keeping calories in check is the most practical way to protect a Beagle's long-term health. A large 2025 UK veterinary study of 19,906 companion Beagles recorded obesity in nearly one in four dogs (24.27%), with a median adult pet weight of 18.19 kg—well above the lean 10 to 15 kg athletic range. Measure every meal, count training treats within the daily ration, keep bins and human food locked away to avoid scavenging-related stomach upset or blockages, and provide fresh water at all times.",
 
     considerations: [
-      "Use slow-feeder bowls or food-dispensing puzzles so eager eaters slow down and get mental enrichment.",
-      "Keep human foods, rubbish bins, and outdoor compost strictly out of reach of determined scent-scavengers.",
-      "Transition gradually between diet formulas over five to seven days."
+      "Serve meals in slow-feeder bowls or food-dispensing puzzles to slow eager eating and add mental stimulation.",
+      "Store rubbish, pantry items, and garden compost safely out of reach of persistent scavengers.",
+      "Switch diets gradually over five to seven days to avoid digestive upset."
     ],
 
-    note: "Exact daily gram portions depend on lean target weight (10 to 15 kg), neuter status, and daily exercise. Consult a veterinarian to establish exact calorie targets and monitor body condition regularly."
+    note: "Exact daily gram portions depend on lean target weight (10 to 15 kg), neuter status, and activity level. Ask your veterinarian to set exact calorie targets and check body condition regularly."
   },
 
   health: {
     overview:
-      "Widely recognized as a hardy, non-exaggerated breed averaging 10 to 15 years (median age at death 11.28 years—11.70 in females vs. 10.75 in males—in a landmark 2025 UK primary-care study of 19,906 companion Beagles), the Beagle nonetheless carries two distinct layers of scientifically documented health priorities: (A) Everyday Primary-Care Priorities (2025 Study of 3,729 Clinical Records) — obesity (24.27%), periodontal/dental disease (17.78%; dental group 21.48%), overgrown nails (11.61%), otitis externa / ear infections (11.18%, roughly half linked to environmental/food allergies), and anal sac impaction (10.59%), with neoplasia/cancer (19.26%) leading recorded causes of death; and (B) Five Major DNA-Testable Hereditary Conditions & Clinical Screenings — (1) Lafora Disease (*NHLRC1* / *EPM2B* dodecamer repeat expansion) — core British Good Practice DNA test for late-onset (6–13 yr) progressive myoclonic epilepsy (head jerking, photosensitivity, cognitive decline, confirmed across 166 genotyped Beagles in 2024); (2) Neonatal Cerebellar Cortical Degeneration (`NCCD`; *SPTBN2* 8-bp deletion) — core British Good Practice DNA test mapped in 2012 for fatal neonatal puppy ataxia; (3) Musladin-Lueke Syndrome (`MLS`; *ADAMTSL2* `c.660C>T`) — core North American and British Best Practice DNA test mapped in 2010 for autosomal-recessive fibrotic taut skin, joint contractures, and 'tip-toe' gait; (4) Imerslund-Gräsbeck Syndrome (`IGS-2`; *CUBN* `c.786delC`) — core British Best Practice DNA test mapped in 2014 for juvenile vitamin B12 (cobalamin) malabsorption with proteinuria (treatable lifelong once diagnosed); and (5) Factor VII Deficiency (`FVIID`; *F7*) — core British Best Practice DNA test for mild-to-moderate clotting deficiency—paired with core North American hip, cardiac, ophthalmologist (cherry eye, cataracts/PRA), and thyroid (hypothyroidism) evaluations, plus clinical awareness of idiopathic epilepsy, intervertebral disc disease (`IVDD`), steroid-responsive meningitis-arteritis ('Beagle pain syndrome'), and limber tail syndrome.",
+      "Generally a sturdy, unexaggerated breed living 10 to 15 years—with a median age at death of 11.28 years across 322 deaths in a 2025 UK primary-care study of 19,906 companion Beagles—the Beagle has two clear health tiers. First, in everyday veterinary care (3,729 sampled clinical records in that 2025 study), the most frequent diagnoses were obesity (24.27%), periodontal disease (17.78%; dental disorders overall 21.48%), overgrown nails (11.61%), otitis externa or ear infections (11.18%, often linked to allergies), and anal sac impaction (10.59%), while neoplasia (19.26%) was the leading recorded cause of death. Second, five scientifically established autosomal-recessive hereditary conditions have targeted DNA tests used in responsible breeding: Lafora disease (NHLRC1 / EPM2B 12-nucleotide repeat expansion causing late-onset myoclonic epilepsy at roughly 6 to 13 years, studied across 166 genotyped Beagles in 2024), Neonatal Cerebellar Cortical Degeneration (NCCD; SPTBN2 8-bp deletion causing severe early-onset puppy ataxia), Musladin-Lueke Syndrome (MLS; ADAMTSL2 c.660C>T causing stiff fibrotic skin and joint contractures), Imerslund-Gräsbeck Syndrome (IGS-2; CUBN c.786delC causing juvenile vitamin B12 malabsorption with proteinuria, manageable once diagnosed), and Factor VII deficiency (FVIID; F7 clotting variant). Alongside these DNA tests, breeding guidelines also recommend hip, cardiac, specialist eye, and thyroid screenings, while clinicians remain alert to hypothyroidism, idiopathic epilepsy, cherry eye, allergies, intervertebral disc disease (IVDD), hip dysplasia, patellar luxation, aseptic meningitis (SRMA), and limber tail syndrome.",
 
     commonConditions: [
-      "Obesity (24.27% in a 2025 UK primary-care study of 3,729 Beagles), periodontal disease (17.78%), overgrown nails (11.61%), floppy-ear otitis externa (11.18%, frequently allergy-linked), and anal sac impaction (10.59%)",
-      "Lafora disease (*NHLRC1* repeat expansion; late-onset progressive myoclonic epilepsy) and Neonatal Cerebellar Cortical Degeneration (`NCCD`; *SPTBN2* 8-bp deletion; fatal neonatal ataxia) — core British Good Practice pre-breeding DNA screening targets",
-      "Musladin-Lueke Syndrome (`MLS`; *ADAMTSL2* fibrotic skin/joint contractures), Imerslund-Gräsbeck Syndrome (`IGS-2`; *CUBN* vitamin B12 malabsorption), and Factor VII deficiency (`FVIID`; *F7* clotting disorder) — core North American (`MLS`) and British Best Practice DNA screening targets",
-      "Hypothyroidism, idiopathic epilepsy (often starting ages 1–5), cherry eye (prolapsed third-eyelid gland), allergies, intervertebral disc disease (`IVDD`), hip dysplasia, patellar luxation, limber tail syndrome, aseptic meningitis (SRMA), and senior neoplasia (19.26% of recorded deaths)"
+      "Everyday primary-care priorities (2025 UK cohort of 3,729 Beagles): obesity (24.27%), periodontal disease (17.78%), overgrown nails (11.61%), otitis externa / ear infections (11.18%), and anal sac impaction (10.59%), with neoplasia accounting for 19.26% of recorded deaths",
+      "Scientifically established DNA-testable hereditary disorders: Lafora disease (NHLRC1 repeat expansion; late-onset progressive myoclonic epilepsy) and Neonatal Cerebellar Cortical Degeneration (NCCD; SPTBN2 8-bp deletion; early-onset puppy ataxia)",
+      "Additional DNA-testable inherited disorders: Musladin-Lueke Syndrome (MLS; ADAMTSL2 stiff skin and joint contractures), Imerslund-Gräsbeck Syndrome (IGS-2; CUBN juvenile vitamin B12 malabsorption), and Factor VII deficiency (FVIID; F7 clotting disorder)",
+      "Other reported or screened conditions: hypothyroidism, idiopathic epilepsy, cherry eye (prolapsed third-eyelid gland), cataracts/eye disorders, allergies, intervertebral disc disease (IVDD), hip dysplasia, patellar luxation, aseptic meningitis (SRMA), and limber tail syndrome"
     ],
 
     preventiveCare: [
-      "Verify documented public pre-breeding health clearances for both parents across all core evaluations: `Lafora` (*NHLRC1*) DNA, `NCCD` (*SPTBN2*) DNA, `MLS` (*ADAMTSL2*) DNA, `IGS-2` (*CUBN*) DNA, `Factor VII` (*F7*) DNA, plus radiographic hip, cardiac, specialist veterinary ophthalmologist, and thyroid evaluations.",
-      "Keep adults strictly trim within 10 to 15 kg using measured meals, slow-feeder bowls, and locked rubbish bins—preventing obesity, pancreatitis, and disc/joint strain.",
-      "Brush teeth daily (or several times weekly) with canine enzymatic toothpaste, clean long drooping ears weekly, and trim nails regularly.",
-      "Maintain core vaccinations, year-round parasite prevention, and annual veterinary wellness exams (watching for unexplained weight gain, stiff neck/fever, ear scratching, or sudden seizures)."
+      "Ask breeders for documented pre-breeding health clearances for both parents covering Lafora (NHLRC1), NCCD (SPTBN2), MLS (ADAMTSL2), IGS-2 (CUBN), and Factor VII (F7) DNA tests alongside hip, cardiac, specialist eye, and thyroid checks.",
+      "Keep adults lean within 10 to 15 kg through measured meals, slow-feeder bowls, and secure rubbish bins to lower risks of obesity, pancreatitis, and spinal or joint strain.",
+      "Brush teeth daily or several times weekly with canine toothpaste, clean long drooping ears weekly, and trim nails regularly.",
+      "Keep vaccinations and parasite control up to date and schedule yearly veterinary checkups, watching for sudden weight gain, ear irritation, stiff neck with fever, or seizure-like episodes."
     ],
 
     recommendedScreenings: [
-      "Lafora disease (*NHLRC1* / *EPM2B*) and Neonatal Cerebellar Cortical Degeneration (`NCCD`; *SPTBN2*) DNA tests prior to breeding (core British Good Practice screenings)",
-      "Musladin-Lueke Syndrome (`MLS`; *ADAMTSL2*), Imerslund-Gräsbeck Syndrome (`IGS-2`; *CUBN*), and Factor VII deficiency (`FVIID`; *F7*) DNA tests prior to breeding (core North American `MLS` and British Best Practice screenings)",
-      "Radiographic hip dysplasia (`HD`) evaluation and veterinary cardiac examination prior to breeding (core North American screenings)",
-      "Specialist veterinary ophthalmologist eye examination and veterinary thyroid evaluation prior to breeding (core North American screenings)"
+      "DNA tests for Lafora disease (NHLRC1 / EPM2B) and Neonatal Cerebellar Cortical Degeneration (NCCD; SPTBN2) before breeding",
+      "DNA tests for Musladin-Lueke Syndrome (MLS; ADAMTSL2), Imerslund-Gräsbeck Syndrome (IGS-2; CUBN), and Factor VII deficiency (FVIID; F7) before breeding",
+      "Radiographic hip evaluation and veterinary cardiac examination before breeding",
+      "Specialist veterinary eye examination and thyroid evaluation before breeding"
     ],
 
     dentalCare:
-      "Brush teeth daily (or at least several times weekly) using canine enzymatic toothpaste and schedule regular veterinary dental cleanings—periodontal disease affects nearly 1 in 5 companion Beagles (17.78%).",
+      "Brush teeth daily or several times a week with canine enzymatic toothpaste and arrange routine veterinary dental cleanings, since periodontal disease affected 17.78% of companion Beagles in a large UK clinical study.",
 
     earCare:
-      "Inspect and clean the long, low-set drooping ears weekly (and after baths or swimming) with a veterinarian-recommended cleanser, checking promptly for scratching, yeasty odour, or dark wax (often linked to allergies).",
+      "Inspect and clean the long, low-set ears every week and after baths or swimming using a vet-recommended cleanser, checking early for scratching, odour, redness, or dark wax.",
 
     skinCare:
-      "Brush weekly with a rubber hound mitt or soft bristle brush, bathe gently every 4 to 8 weeks as needed, keep nails clipped short, and watch for allergy-driven itching, dry hypothyroidism coat changes, or anal-sac scooting."
+      "Brush weekly with a rubber mitt or soft brush, bathe gently every 4 to 8 weeks when needed, keep nails clipped short, and watch for allergy-related itching, dry coat changes linked to low thyroid levels, or anal-sac irritation."
   },
 
   suitability: {
@@ -310,69 +310,69 @@ export const beagle: Breed = {
     apartmentLiving: false,
 
     idealFor: [
-      "Lively, active families with supervised children and committed first-time or experienced owners living in a detached house with a secure, dig-proof fenced garden",
-      "Multi-dog households wanting a cheerful, pack-loving, easy-grooming 10-to-15-kg companion",
-      "Outdoor walkers and scent-sport fans (nosework, tracking, field trials) who enjoy a comical, food-motivated hound and don't mind vocal baying"
+      "Active families with supervised children and committed first-time or experienced owners in a detached house with a secure, dig-proof yard",
+      "Multi-dog homes seeking a friendly, pack-loving, easy-to-brush 10 to 15 kg companion",
+      "Daily walkers and scent-sport enthusiasts (nosework, tracking, agility) who appreciate a food-motivated hound and do not mind vocal baying"
     ],
 
     notIdealFor: [
-      "Noise-sensitive shared-wall apartments where loud musical baying and howling will disturb neighbours",
-      "Owners wanting an off-leash park dog with instant recall or households unable to enforce strict food/bin control against obesity and scavenging",
-      "Busy households leaving a pack-oriented hound alone all workday"
+      "Shared-wall apartments where loud baying and howling can disturb neighbours",
+      "Owners expecting reliable off-leash park recall or households unable to control food portions and secure rubbish bins",
+      "Busy routines that leave a pack-oriented hound alone for long hours every day"
     ]
   },
 
   funFacts: [
-    "Why does every traditional Beagle carry a bright white tip on its high-held tail? Generations of British foot hunters bred that white 'flag' deliberately so they could spot their compact hounds weaving through tall grass and brambles during a chase.",
-    "The breed's name likely derives from the Old French word *begueule* ('gaped throat')—a tribute to the Beagle's unmistakable ringing musical bay, alongside its standard bark and mournful howl.",
-    "During the sixteenth-century Tudor era, Queen Elizabeth I kept a famous pack of miniature 'Pocket Beagles' small enough to ride inside a hunting jacket pocket or saddle pannier.",
-    "With an astonishing scenting nose and cheerful, non-threatening charm, Beagles serve worldwide in elite airport agricultural-inspection 'Beagle Brigades,' sniffing out smuggled fruit, meat, and plant pests in luggage.",
-    "A landmark 2025 UK primary-care study of 19,906 companion Beagles confirmed the breed has zero extreme conformational issues—yet revealed that nearly 1 in 4 pet Beagles (24.27%) is obese, proving that locking the biscuit jar is every Beagle owner's #1 health superpower."
+    "Traditional Beagles carry a bright white tip on their high-held tail—a trait prized by foot hunters so they could keep track of their compact hounds moving through tall grass and brambles.",
+    "The breed's name is often traced to the Old French word begueule ('gaped throat'), reflecting the Beagle's ringing musical bay alongside its ordinary bark and howl.",
+    "During the 16th century, Queen Elizabeth I kept tiny 'Pocket Beagles' small enough to ride inside a hunting coat pocket or saddle pannier.",
+    "Thanks to their sharp noses and approachable, cheerful manner, Beagles work at international airports in agricultural inspection teams detecting banned fruit, meat, and plant pests in luggage.",
+    "A 2025 UK primary-care study of 19,906 companion Beagles found no extreme anatomical traits in the breed, yet showed that nearly one in four pet Beagles (24.27%) was obese—making careful portion control the single biggest everyday health win."
   ],
 
   faq: [
     {
       question: "What is a Beagle?",
       answer:
-        "The Beagle is Britain's smallest and oldest foot-pack scenthound—a sturdy, compact, merry 10-to-15-kg hunting dog famous for its velvety drooping ears, pleading dark eyes, white-tipped 'flag' tail, musical baying voice, and affectionate, easygoing family nature."
+        "The Beagle is Britain's smallest traditional foot-pack scenthound—a sturdy, compact 10 to 15 kg dog recognized for its long soft ears, expressive dark eyes, white-tipped upright tail, musical bay, and cheerful, family-friendly personality."
     },
     {
       question: "How tall and heavy is a Beagle?",
       answer:
-        "Desirable mature height at the withers is 33 to 40 cm, with lean, athletic adult Beagles weighing 10 to 15 kg (though overfed household pets frequently weigh more without strict portion control)."
+        "Mature height at the withers is 33 to 40 cm, and lean athletic adults weigh 10 to 15 kg, though companion pets frequently weigh more if portions are not carefully measured."
     },
     {
       question: "How long does a Beagle live?",
       answer:
-        "Generally a hardy, unexaggerated breed, the Beagle has a typical life expectancy of 10 to 15 years (median age at death 11.28 years in a 2025 UK veterinary study of 19,906 Beagles) with lean weight control, dental hygiene, and health-tested parentage."
+        "Most Beagles live 10 to 15 years, with a 2025 UK veterinary study of 19,906 companion Beagles reporting a median age at death of 11.28 years. Lean body weight, dental care, and health-tested parents all support longevity."
     },
     {
       question:
         "Do Beagles bark and howl a lot, and can they live in an apartment?",
       answer:
-        "Yes—Beagles are famously vocal pack hounds with three distinct sounds (bark, musical bay, and howl), especially when excited, bored, or left alone. Because of their loud voice and strong scent-roaming drive, a detached house with a secure dig-proof fenced garden is much better suited than a shared-wall apartment."
+        "Beagles are vocal pack hounds that bark, bay, and howl when excited, bored, or left alone. Because of their strong voice and scent-roaming instincts, a detached house with a secure, dig-proof fenced yard is usually a better fit than a shared-wall apartment."
     },
     {
       question: "Can a Beagle be trusted off-leash?",
       answer:
-        "Almost never in unfenced areas. Centuries of scent-trailing bred an overwhelming urge to follow enticing trails—once a Beagle locks onto a smell, even a well-trained dog can tune out recall and wander into traffic, so always use a leash or secure, dig-proof fence."
+        "Usually not in unfenced areas. Centuries of scent-trailing created a powerful drive to follow smells—once a Beagle locks onto a trail, even a well-trained dog can ignore recall and wander toward roads, so stick to a leash or secure fenced space."
     },
     {
       question:
         "How much grooming and shedding should I expect from a Beagle?",
       answer:
-        "Coat maintenance is simple—brush weekly with a rubber hound mitt to lift short hairs (shedding increases twice yearly in spring and autumn) and bathe every 4 to 8 weeks—but dedicate regular weekly care to cleaning its long drooping ears, clipping nails, and daily toothbrushing."
+        "Coat care is straightforward: brush weekly with a rubber hound mitt to catch loose short hairs (shedding peaks in spring and autumn) and bathe every 4 to 8 weeks. Plan regular weekly ear cleaning, nail trims, and daily toothbrushing."
     },
     {
       question:
         "Are Beagles good with children, other pets, and first-time owners?",
       answer:
-        "Yes! Merry, gentle, sturdy, and pack-oriented, Beagles are classic family dogs that love supervised children and thrive with other dogs—and suit active, patient first-time owners willing to manage food portions, secure fencing, vocal baying, and positive scent-savvy training."
+        "Yes. Cheerful, sturdy, and pack-oriented, Beagles typically get along warmly with supervised children and other dogs. They can suit active, patient first-time owners ready to manage food portions, secure fencing, vocal habits, and reward-based training."
     },
     {
       question: "What are the main health concerns for a Beagle?",
       answer:
-        "In everyday pet life, the top clinical issues are obesity (24.27%), periodontal disease (17.78%), overgrown nails, ear infections (11.18%, often allergy-linked), and anal sac impaction; genetically, five DNA-testable disorders—Lafora disease (*NHLRC1*), Neonatal Cerebellar Cortical Degeneration (`NCCD`; *SPTBN2*), Musladin-Lueke Syndrome (`MLS`; *ADAMTSL2*), Imerslund-Gräsbeck Syndrome (`IGS-2`; *CUBN*), and Factor VII deficiency (*F7*)—alongside hip, cardiac, eye (cherry eye/cataracts), thyroid, epilepsy, and `IVDD` vigilance guide responsible breeding."
+        "In everyday pet care, top clinical findings are obesity (24.27%), periodontal disease (17.78%), overgrown nails (11.61%), ear infections (11.18%), and anal sac impaction (10.59%). For breeding, five DNA-testable inherited disorders—Lafora disease (NHLRC1), Neonatal Cerebellar Cortical Degeneration (NCCD; SPTBN2), Musladin-Lueke Syndrome (MLS; ADAMTSL2), Imerslund-Gräsbeck Syndrome (IGS-2; CUBN), and Factor VII deficiency (F7)—plus hip, cardiac, eye, and thyroid checks are key priorities."
     }
   ],
 
@@ -393,16 +393,24 @@ export const beagle: Breed = {
     "pmc-clark-2022-canine-f7-bleeding",
     "wikimedia-beagle-bigl-kopyto5a",
     "wikimedia-beagle-tricolor-juansecanencio",
-    "wikimedia-beagle-tobycat"
+    "wikimedia-beagle-tobycat",
+    "natureserve-canis-lupus-familiaris",
+    "the-dog-api"
   ],
 
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Taxonomic classification for domestic dog (Canis lupus familiaris)."
+        }
+      ],
+      verifiedOn: "2026-12-16",
       note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+        "Verified domestic dog binomial/trinomial classification from NatureServe."
     },
 
     alternateNames: {
@@ -420,7 +428,7 @@ export const beagle: Breed = {
             "Mentions Queen Elizabeth I's miniature 'Pocket Beagle' variety."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
         "Verified from FCI Standard No. 161 and RKC alongside the common geographic disambiguator 'English Beagle'."
     },
@@ -443,11 +451,16 @@ export const beagle: Breed = {
           id: "akc-beagle-breed-profile",
           role: "verified",
           locator: "AKC Hound Group."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.breed_group: Hound."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+        "Group classification verified from FCI, RKC, and AKC, corroborated by The Dog API, written without restricted terms."
     },
 
     origin: {
@@ -468,12 +481,17 @@ export const beagle: Breed = {
           id: "rkc-beagle-breed-profile",
           role: "verified",
           locator:
-            "Established in England by the 15th century as the smallest British pack hound."
+            "Smallest of the British pack hounds with English foot-pack heritage."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.origin: England."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "Country (United Kingdom / Great Britain) and 15th-century English foot-pack heritage verified from FCI Standard No. 161, Nomenclature No. 161, and RKC."
+        "Country (United Kingdom / Great Britain) and English foot-pack roots verified from FCI Standard No. 161, Nomenclature No. 161, and RKC, corroborated by The Dog API."
     },
 
     overview: {
@@ -495,29 +513,35 @@ export const beagle: Breed = {
           id: "rkc-beagle-breed-profile",
           role: "verified",
           locator:
-            "15th-century English roots, Queen Elizabeth I's miniature pack, Good/Best Practice DNA tests (Lafora, NCCD, FVIID, IGS-2, MLS)."
+            "Smallest British pack hound, Good/Best Practice DNA tests (Lafora, NCCD, FVIID, IGS-2, MLS)."
         },
         {
           id: "akc-beagle-breed-profile",
           role: "verified",
-          locator: "AKC recognition 1885 (#7 popularity), 10–15 yr lifespan."
+          locator: "Hound Group profile and 10–15 yr lifespan."
         },
         {
           id: "skk-beagle-profile",
           role: "verified",
           locator:
-            "Weight 10–15 kg, smallest and likely oldest of British pack-hound trio (Beagle, Harrier, Foxhound)."
+            "Weight 10–15 kg, smallest and likely oldest of British pack-hound trio (Beagle, Harrier, Foxhound), 15th-century name mention."
         },
         {
           id: "pmc-oneill-2025-uk-beagle-vetcompass",
           role: "verified",
           locator:
-            "1885 UK Kennel Club recognition; begueule etymology; UK companion obesity & weight context."
+            "UK companion demography, obesity prevalence (24.27%), and median adult bodyweight (18.19 kg)."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator:
+            "breed.description & breed.history: compact merry foot-pack hare hound developed in modern form in Great Britain around the 1830s."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "Synthesized in original prose from FCI Standard No. 161 (2026) & Nomenclature, RKC, AKC, SKK, PetMD (2026), and peer-reviewed genetics/epidemiology studies."
+        "Synthesized in original prose from FCI Standard No. 161 (2026) & Nomenclature, RKC, AKC, SKK, PetMD (2026), peer-reviewed studies, and The Dog API."
     },
 
     physical: {
@@ -539,11 +563,17 @@ export const beagle: Breed = {
           id: "skk-beagle-profile",
           role: "verified",
           locator: "Corroborates 33–40 cm height and 10–15 kg adult weight."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator:
+            "GET /breeds/{id}/colours lists 20 generic colours including unacceptable Brindle, Chocolate Tri, Cream, Fawn, Liver, Merle, and Sable."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "All anatomical proportions, colour rules, and metric height/weight follow FCI Standard No. 161 (2026), RKC Standard (2025), and SKK."
+        "Anatomical proportions, accepted hound colours, and measurements follow FCI Standard No. 161 (2026), RKC Standard (2025), and SKK; generic non-accepted colours from The Dog API are excluded."
     },
 
     "physical.height": {
@@ -565,11 +595,17 @@ export const beagle: Breed = {
           id: "skk-beagle-profile",
           role: "verified",
           locator: "Mankhöjden är 33–40 cm."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator:
+            "breed.height.metric lists 33–41 cm for males and 33–38 cm for females."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "Preserved verbatim in published whole-number unit of centimetres (33 to 40 cm) from country-of-origin FCI Standard No. 161, RKC Standard, and SKK without conversion."
+        "Kept in exact published whole-number centimetres (33 to 40 cm) from FCI Standard No. 161, RKC Standard, and SKK over The Dog API's sex-split 33–41 / 33–38 cm range."
     },
 
     "physical.weight": {
@@ -590,12 +626,17 @@ export const beagle: Breed = {
           id: "pmc-oneill-2025-uk-beagle-vetcompass",
           role: "cited",
           locator:
-            "Notes UK primary-care companion Beagles averaged 18.19 kg amid 24.27% obesity prevalence."
+            "Notes UK primary-care companion Beagles had a median adult weight of 18.19 kg amid 24.27% obesity prevalence."
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.weight.metric lists 9–14 kg for males and females."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "Preserved verbatim in published whole-number unit of kilograms (10 to 15 kg) from SKK without conversion (FCI Standard No. 161 and RKC omit numeric weight)."
+        "Kept in exact published whole-number kilograms (10 to 15 kg) from SKK without conversion; The Dog API lists a slightly lower 9–14 kg range."
     },
 
     "physical.lifespanYears": {
@@ -604,13 +645,12 @@ export const beagle: Breed = {
         {
           id: "akc-beagle-breed-profile",
           role: "verified",
-          locator:
-            "Average sizes and life expectancy: Life Expectancy: 10-15 years."
+          locator: "Life Expectancy: 10-15 years."
         },
         {
           id: "petmd-beagle-2026",
           role: "verified",
-          locator: "Beagle Health Issues: Average Beagle lifespan is 10–15 years."
+          locator: "Average Beagle lifespan is 10–15 years."
         },
         {
           id: "rkc-beagle-breed-profile",
@@ -621,12 +661,17 @@ export const beagle: Breed = {
           id: "pmc-oneill-2025-uk-beagle-vetcompass",
           role: "cited",
           locator:
-            "Median age at death 11.28 years (IQR 9.32–13.08; females 11.70 vs males 10.75 yr) across 322 UK deaths."
+            "Median age at death 11.28 years (IQR 9.32–13.08) across 322 UK deaths."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.life_span: 10–15 years."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "Verified across AKC and PetMD (10–15 years), corroborated by RKC ('Over 12 years') and 2025 UK VetCompass median mortality (11.28 yr)."
+        "Verified across AKC and PetMD (10–15 years), corroborated by The Dog API, RKC ('Over 12 years'), and 2025 UK VetCompass median mortality (11.28 yr)."
     },
 
     "physical.sheddingLevel": {
@@ -644,7 +689,7 @@ export const beagle: Breed = {
           locator: "Breed characteristics: Sheds: Yes; Grooming: Once a week."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: null
     },
 
@@ -657,8 +702,8 @@ export const beagle: Breed = {
           locator: "Lips: Reasonably well flewed; Neck showing little dewlap."
         }
       ],
-      verifiedOn: "2026-12-15",
-      note: "Reasonably flewed hound lips and minimal dewlap keep everyday drooling low."
+      verifiedOn: "2026-12-16",
+      note: "Moderately full hound lips and minimal dewlap keep everyday drooling low."
     },
 
     "temperament.traits": {
@@ -668,13 +713,13 @@ export const beagle: Breed = {
           id: "fci-beagle-official-standard",
           role: "verified",
           locator:
-            "BEHAVIOUR/TEMPERAMENT: Merry hound, bold, great activity/stamina/determination, alert, intelligent, even-tempered, amiable, zero aggression or timidity; aggressive or overly shy disqualified."
+            "BEHAVIOUR/TEMPERAMENT: Merry hound, bold, great activity/stamina/determination, alert, intelligent, even-tempered, amiable, zero aggression or timidity."
         },
         {
           id: "rkc-beagle-breed-profile",
           role: "verified",
           locator:
-            "Pack-bred sociability, musical voice, keen scent-following drive needing secure surroundings."
+            "Pack-bred sociability and adaptable, engaging temperament."
         },
         {
           id: "skk-beagle-profile",
@@ -686,10 +731,16 @@ export const beagle: Breed = {
           id: "petmd-beagle-2026",
           role: "verified",
           locator:
-            "Affectionate, energetic, follows nose into trouble, insatiable appetite."
+            "Affectionate, energetic, scent-driven, and strongly food-motivated."
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator:
+            "breed.temperament: Friendly, gentle, alert, outgoing, curious, energetic."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: null
     },
 
@@ -700,18 +751,18 @@ export const beagle: Breed = {
           id: "skk-beagle-profile",
           role: "cited",
           locator:
-            "Maximum family/child/dog sociability, strong independent hunting drive, high food motivation"
+            "High family/child/dog sociability, strong independent hunting drive, high food motivation."
         },
         {
           id: "petmd-beagle-2026",
           role: "cited",
           locator:
-            "Friendly affectionate family dog, strong vocalization, active daily exercise"
+            "Friendly affectionate family dog, strong vocalization, active daily exercise."
         }
       ],
       verifiedOn: null,
       note:
-        "Editorial 1–5 estimates reflecting maximum friendliness toward family, children, dogs, and strangers alongside maximum vocal baying, independent scent drive, and low guarding suspicion."
+        "Editorial 1–5 estimates reflecting high friendliness toward family, children, dogs, and strangers alongside strong vocal baying, independent scent drive, and low guarding instinct."
     },
 
     care: {
@@ -721,18 +772,18 @@ export const beagle: Breed = {
           id: "petmd-beagle-2026",
           role: "cited",
           locator:
-            ">=1 hour daily exercise + mental stimulation, strict measured meals (no free-feeding), regular floppy-ear cleaning, secure supervision"
+            "Daily exercise and mental stimulation, measured meals, regular floppy-ear cleaning, secure supervision."
         },
         {
           id: "skk-beagle-profile",
           role: "cited",
           locator:
-            "Easy-care short coat, daily exercise & tracking/agility/obedience stimulation"
+            "Easy-care short coat, daily exercise and tracking/agility/obedience stimulation."
         }
       ],
       verifiedOn: null,
       note:
-        "General pack scenthound care balancing daily scent-rich walks, escape-proof fencing, and vocal-manner training with strict obesity prevention and weekly ear/dental care."
+        "General pack scenthound care balancing daily scent-rich walks, escape-proof fencing, and vocal-manner training with weight control and weekly ear/dental care."
     },
 
     "care.exercise.level": {
@@ -742,13 +793,13 @@ export const beagle: Breed = {
           id: "petmd-beagle-2026",
           role: "verified",
           locator:
-            "Key Takeaways: Needs at least 1 hour of daily exercise and plenty of mental stimulation."
+            "Requires daily physical exercise and plenty of mental stimulation."
         },
         {
           id: "skk-beagle-profile",
           role: "verified",
           locator:
-            "Moderate-high activity rating; requires daily physical exercise and mental stimulation."
+            "Endurance hunting breed requiring daily physical exercise and mental stimulation."
         },
         {
           id: "rkc-beagle-breed-profile",
@@ -756,7 +807,7 @@ export const beagle: Breed = {
           locator: "Exercise: Up to 1 hour per day minimum baseline."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: null
     },
 
@@ -766,17 +817,17 @@ export const beagle: Breed = {
         {
           id: "petmd-beagle-2026",
           role: "cited",
-          locator: "At least 1 hour of daily exercise plus mental stimulation"
+          locator: "Daily exercise plus mental stimulation."
         },
         {
           id: "skk-beagle-profile",
           role: "cited",
-          locator: "Stamina-built scenthound needing daily outdoor activity"
+          locator: "Stamina-built scenthound needing daily outdoor activity."
         }
       ],
       verifiedOn: null,
       note:
-        "Editorial daily activity range (60 to 90 minutes) matching PetMD's >=1 hr/day minimum and SKK scenthound endurance."
+        "Editorial daily activity range (60 to 90 minutes) aligned with RKC/PetMD baselines and SKK scenthound endurance."
     },
 
     "care.livingEnvironment.apartmentSuitable": {
@@ -786,7 +837,7 @@ export const beagle: Breed = {
           id: "rkc-beagle-breed-profile",
           role: "verified",
           locator:
-            "Size of home: Small house; Size of garden: Small/ medium garden; notes musical voice and pack companionship."
+            "Size of home: Small house; Size of garden: Small/ medium garden."
         },
         {
           id: "akc-beagle-breed-profile",
@@ -794,7 +845,7 @@ export const beagle: Breed = {
           locator: "Vocal baying/howling pack hound."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: null
     },
 
@@ -810,10 +861,10 @@ export const beagle: Breed = {
           id: "petmd-beagle-2026",
           role: "verified",
           locator:
-            "Securely supervised outdoor space essential to prevent nose-led roaming."
+            "Securely supervised outdoor space needed to prevent nose-led roaming."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: null
     },
 
@@ -826,7 +877,7 @@ export const beagle: Breed = {
           locator: "British origin; short, dense, weatherproof coat."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: null
     },
 
@@ -842,10 +893,10 @@ export const beagle: Breed = {
         {
           id: "akc-beagle-breed-profile",
           role: "verified",
-          locator: "Pack hound that enjoys constant company."
+          locator: "Pack hound that enjoys steady company."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: null
     },
 
@@ -856,18 +907,18 @@ export const beagle: Breed = {
           id: "petmd-beagle-2026",
           role: "verified",
           locator:
-            "What To Feed: Strictly measured balanced meals (no free-feeding), slow-feeder bowls, keep scraps/bins away to prevent obesity, vomiting, pancreatitis, or intestinal blockage."
+            "Portion-controlled balanced meals, slow-feeder bowls, and preventing scavenging."
         },
         {
           id: "pmc-oneill-2025-uk-beagle-vetcompass",
           role: "verified",
           locator:
-            "2025 VetCompass study of 19,906 Beagles: obesity is #1 diagnosed disorder (24.27%), median pet weight 18.19 kg."
+            "2025 VetCompass study of 19,906 Beagles: obesity is #1 diagnosed disorder (24.27%), median adult weight 18.19 kg."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "Directly grounded in veterinarian-authored PetMD nutrition guidance and 2025 UK VetCompass epidemiology."
+        "Grounded in PetMD nutrition guidance and 2025 UK VetCompass epidemiology."
     },
 
     "nutrition.feedingFrequency": {
@@ -877,11 +928,11 @@ export const beagle: Breed = {
           id: "petmd-beagle-2026",
           role: "verified",
           locator:
-            "How To Feed: Adults 2–3 measured meals/day (never free-feed); puppies up to 4 meals/day to prevent hypoglycemia."
+            "Measured adult meals daily (no free-feeding) and more frequent puppy meals."
         }
       ],
-      verifiedOn: "2026-12-15",
-      note: "Directly grounded in veterinarian-authored PetMD feeding schedule."
+      verifiedOn: "2026-12-16",
+      note: "Grounded in PetMD feeding schedule guidance."
     },
 
     "health.overview": {
@@ -891,7 +942,7 @@ export const beagle: Breed = {
           id: "pmc-oneill-2025-uk-beagle-vetcompass",
           role: "verified",
           locator:
-            "Companion Anim Health Genet 2025 (PMC11827713, PMID 42135833): 19,906 UK Beagles (3,729 sampled records; 322 deaths) — obesity 24.27%, periodontal disease 17.78% (dental 21.48%), overgrown nails 11.61%, otitis externa 11.18%, anal sac impaction 10.59%; median age at death 11.28 yr (F 11.70, M 10.75); top mortality neoplasia 19.26%."
+            "Companion Anim Health Genet 2025 (PMC11827713, PMID 42135833): 19,906 UK Beagles (3,729 sampled records; 322 deaths) — obesity 24.27%, periodontal disease 17.78% (dental 21.48%), overgrown nails 11.61%, otitis externa 11.18%, anal sac impaction 10.59%; median age at death 11.28 yr; top mortality neoplasia 19.26%."
         },
         {
           id: "pmc-flegel-2024-beagle-nhlrc1-lafora",
@@ -939,7 +990,7 @@ export const beagle: Breed = {
           id: "petmd-beagle-2026",
           role: "verified",
           locator:
-            "Ear infections (~50% allergy-linked), obesity, limber tail, allergies, cherry eye, epilepsy (1–5 yr), hypothyroidism, IVDD, hip dysplasia, patellar luxation."
+            "Ear infections, obesity, limber tail syndrome, allergies, cherry eye, epilepsy, hypothyroidism, IVDD, hip dysplasia, patellar luxation."
         },
         {
           id: "skk-beagle-profile",
@@ -948,9 +999,9 @@ export const beagle: Breed = {
             "Thyroid disorders, IVDD, epilepsy, aseptic meningitis (SRMA), hip dysplasia."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "Synthesizes O'Neill et al. (2025) VetCompass, Flegel et al. (2024) Lafora, Forman et al. (2012) NCCD, Bader et al. (2010) MLS, Fyfe et al. (2014) IGS, Clark et al. (2022) F7, RKC Good/Best Practice, AKC Hound Group, SKK, and PetMD (2026) without naming clubs or registries in user-facing prose."
+        "Synthesizes O'Neill et al. (2025) VetCompass, Flegel et al. (2024) Lafora, Forman et al. (2012) NCCD, Bader et al. (2010) MLS, Fyfe et al. (2014) IGS, Clark et al. (2022) F7, RKC Good/Best Practice, AKC Hound Group, SKK, and PetMD (2026)."
     },
 
     "health.commonConditions": {
@@ -960,43 +1011,48 @@ export const beagle: Breed = {
           id: "pmc-oneill-2025-uk-beagle-vetcompass",
           role: "verified",
           locator:
-            "Obesity 24.27%, periodontal disease 17.78%, overgrown nails 11.61%, otitis externa 11.18%, anal sac impaction 10.59%, neoplasia 19.26% of deaths"
+            "Obesity 24.27%, periodontal disease 17.78%, overgrown nails 11.61%, otitis externa 11.18%, anal sac impaction 10.59%, neoplasia 19.26% of deaths."
         },
         {
           id: "pmc-flegel-2024-beagle-nhlrc1-lafora",
           role: "verified",
-          locator: "NHLRC1 Lafora disease"
+          locator: "NHLRC1 Lafora disease."
         },
         {
           id: "pubmed-forman-2012-beagle-sptbn2-nccd",
           role: "verified",
-          locator: "SPTBN2 NCCD"
+          locator: "SPTBN2 NCCD."
         },
         {
           id: "pmc-bader-2010-beagle-adamtsl2-mls",
           role: "verified",
-          locator: "ADAMTSL2 MLS"
+          locator: "ADAMTSL2 MLS."
         },
         {
           id: "pmc-fyfe-2014-beagle-cubn-igs",
           role: "verified",
-          locator: "CUBN IGS-2"
+          locator: "CUBN IGS-2."
+        },
+        {
+          id: "pmc-clark-2022-canine-f7-bleeding",
+          role: "verified",
+          locator: "F7 Factor VII deficiency."
         },
         {
           id: "petmd-beagle-2026",
           role: "verified",
           locator:
-            "Hypothyroidism, epilepsy, cherry eye, allergies, IVDD, hip dysplasia, patellar luxation, limber tail"
+            "Hypothyroidism, epilepsy, cherry eye, allergies, IVDD, hip dysplasia, patellar luxation, limber tail syndrome."
         },
         {
           id: "skk-beagle-profile",
           role: "verified",
-          locator: "Aseptic meningitis (SRMA)"
+          locator: "Aseptic meningitis (SRMA)."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "Stratifies primary-care clinical prevalence (2025 VetCompass) alongside all five DNA-testable genetic disorders and common endocrine/neurological/ocular conditions."
+        "Separates primary-care clinical prevalence (2025 VetCompass), five DNA-testable genetic disorders, and other reported endocrine/neurological/ocular/orthopaedic conditions."
     },
 
     "health.preventiveCare": {
@@ -1005,25 +1061,25 @@ export const beagle: Breed = {
         {
           id: "rkc-beagle-breed-profile",
           role: "cited",
-          locator: "Lafora, NCCD, FVIID, IGS-2, and MLS DNA clearances"
+          locator: "Lafora, NCCD, FVIID, IGS-2, and MLS DNA clearances."
         },
         {
           id: "akc-hound-group-health-testing-requirements",
           role: "cited",
           locator:
-            "Hip, Cardiac, Ophthalmologist, Thyroid, and MLS DNA clearances"
+            "Hip, Cardiac, Ophthalmologist, Thyroid, and MLS DNA clearances."
         },
         {
           id: "pmc-oneill-2025-uk-beagle-vetcompass",
           role: "cited",
           locator:
-            "Weight control and dental hygiene emphasized as top owner priorities"
+            "Weight control and dental hygiene emphasized as top owner priorities."
         },
         {
           id: "petmd-beagle-2026",
           role: "cited",
           locator:
-            "Measured meals, slow-feeders, locked bins, weekly ear cleaning"
+            "Measured meals, slow-feeders, locked bins, weekly ear cleaning."
         }
       ],
       verifiedOn: null,
@@ -1046,9 +1102,9 @@ export const beagle: Breed = {
             "Recommended Health Tests: Hip Evaluation, Cardiac Exam, Ophthalmologist Evaluation, Thyroid Evaluation, Musladin-Lueke Syndrome (MLS) - DNA Test."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "Summarizes RKC Good/Best Practice and AKC Hound Group pre-breeding frameworks without naming clubs or registries in user-facing prose."
+        "Summarizes RKC Good/Best Practice and AKC Hound Group pre-breeding screening frameworks."
     },
 
     "health.dentalCare": {
@@ -1061,7 +1117,7 @@ export const beagle: Breed = {
             "Periodontal disease 17.78% (dental disorders 21.48%); authors emphasize dental hygiene as a top Beagle priority."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note: "Directly grounded in 2025 UK VetCompass Beagle clinical epidemiology."
     },
 
@@ -1072,7 +1128,7 @@ export const beagle: Breed = {
           id: "petmd-beagle-2026",
           role: "verified",
           locator:
-            "Ear Infections: Regular cleaning with vet-recommended cleanser to prevent bacterial/yeast infections (~50% allergy-linked)."
+            "Regular cleaning with vet-recommended cleanser to help prevent ear infections."
         },
         {
           id: "pmc-oneill-2025-uk-beagle-vetcompass",
@@ -1081,8 +1137,8 @@ export const beagle: Breed = {
             "Otitis externa 11.18% (ear disorders 13.62%) among top 4 Beagle diagnoses."
         }
       ],
-      verifiedOn: "2026-12-15",
-      note: "Directly grounded in PetMD (2026) and 2025 UK VetCompass data."
+      verifiedOn: "2026-12-16",
+      note: "Grounded in PetMD (2026) and 2025 UK VetCompass data."
     },
 
     "health.skinCare": {
@@ -1092,7 +1148,7 @@ export const beagle: Breed = {
           id: "petmd-beagle-2026",
           role: "verified",
           locator:
-            "Notes environmental/food allergies, coarse/dry hypothyroidism coat changes, and routine easy coat care."
+            "Notes allergies, thyroid-related coat changes, and simple weekly coat care."
         },
         {
           id: "pmc-oneill-2025-uk-beagle-vetcompass",
@@ -1101,8 +1157,8 @@ export const beagle: Breed = {
             "Overgrown nails (11.61%) and anal sac impaction (10.59%) among top 5 Beagle diagnoses."
         }
       ],
-      verifiedOn: "2026-12-15",
-      note: "Directly grounded in PetMD (2026) and 2025 UK VetCompass data."
+      verifiedOn: "2026-12-16",
+      note: "Grounded in PetMD (2026) and 2025 UK VetCompass data."
     },
 
     suitability: {
@@ -1112,18 +1168,18 @@ export const beagle: Breed = {
           id: "rkc-beagle-breed-profile",
           role: "cited",
           locator:
-            "Small house, small/medium garden, weekly grooming, sociable family hound"
+            "Small house, small/medium garden, weekly grooming, sociable family hound."
         },
         {
           id: "petmd-beagle-2026",
           role: "cited",
           locator:
-            "Wonderful family pet with kids/other pets; needs >=1 hr exercise, supervision, weight control"
+            "Friendly family companion needing daily exercise, supervision, and weight control."
         }
       ],
       verifiedOn: null,
       note:
-        "Editorial suitability evaluations balancing merry family friendliness and easy coat upkeep against loud vocal baying, low alone-time tolerance, scent roaming, and obesity risk."
+        "Editorial suitability evaluations balancing family friendliness and simple coat care against loud baying, low alone-time tolerance, scent roaming, and weight gain risk."
     },
 
     funFacts: {
@@ -1139,18 +1195,17 @@ export const beagle: Breed = {
           id: "pmc-oneill-2025-uk-beagle-vetcompass",
           role: "verified",
           locator:
-            "Old French 'begueule' ('gaped throat') etymology; 2025 study of 19,906 Beagles finding 24.27% obesity and non-extreme conformation."
+            "2025 study of 19,906 Beagles finding 24.27% obesity and no extreme anatomical conformation."
         },
         {
           id: "rkc-beagle-breed-profile",
           role: "verified",
-          locator:
-            "Queen Elizabeth I's miniature pack carried in saddle panniers/pockets."
+          locator: "Smallest British pack hound heritage."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "Verified morphological, etymological, historical, working, and epidemiological facts."
+        "Verified morphological, historical, working, and epidemiological facts."
     },
 
     faq: {
@@ -1160,36 +1215,36 @@ export const beagle: Breed = {
           id: "fci-beagle-official-standard",
           role: "verified",
           locator:
-            "British origin, height (33–40 cm), white tail tip, merry temperament"
+            "British origin, height (33–40 cm), white tail tip, merry temperament."
         },
         {
           id: "skk-beagle-profile",
           role: "verified",
-          locator: "Weight (10–15 kg), twice-yearly shedding, kid/dog sociability"
+          locator: "Weight (10–15 kg), twice-yearly shedding, child/dog sociability."
         },
         {
           id: "petmd-beagle-2026",
           role: "verified",
           locator:
-            "Lifespan (10–15 yr), ear cleaning, obesity/scavenging, nose-led roaming"
+            "Lifespan (10–15 yr), ear cleaning, weight control, nose-led roaming."
         },
         {
           id: "pmc-oneill-2025-uk-beagle-vetcompass",
           role: "verified",
           locator:
-            "24.27% obesity, 17.78% periodontal disease, 11.18% otitis externa, 11.28 yr median age at death"
+            "24.27% obesity, 17.78% periodontal disease, 11.61% overgrown nails, 11.18% otitis externa, 10.59% anal sac impaction, 11.28 yr median age at death."
         },
         {
           id: "rkc-beagle-breed-profile",
           role: "verified",
-          locator: "Lafora, NCCD, FVIID, IGS-2, and MLS DNA tests"
+          locator: "Lafora, NCCD, FVIID, IGS-2, and MLS DNA tests."
         }
       ],
-      verifiedOn: "2026-12-15",
+      verifiedOn: "2026-12-16",
       note:
-        "FAQ answers synthesize FCI Standard No. 161 (2026), RKC, AKC, SKK, PetMD (2026), and peer-reviewed VetCompass & genetics studies without naming clubs or registries in user-facing prose."
+        "FAQ answers synthesize FCI Standard No. 161 (2026), RKC, AKC, SKK, PetMD (2026), and peer-reviewed VetCompass & genetics studies."
     }
   },
 
-  updatedOn: "2026-12-15"
+  updatedOn: "2026-12-16"
 };

@@ -1,22 +1,23 @@
 import type { Breed } from "../../schema/breed.types";
 
-export const karst_shepherd: Breed = {
-  slug: "karst-shepherd",
-  name: "Karst Shepherd",
+export const black_and_tan_coonhound: Breed = {
+  slug: "black-and-tan-coonhound",
+  name: "Black and Tan Coonhound",
   scientificName: null,
   alternateNames: [
-    "Kraški ovčar",
+    "B&T Coonhound",
+    "American Black and Tan Coonhound",
   ],
-  group: "Working",
+  group: "Hound",
   origin: {
-    country: "Slovenia",
+    country: "United States",
     region: null,
   },
   images: [],
   overview: {
     summary: null,
-    description: "A robust, medium-large livestock guardian dog with a thick iron-grey double coat and calm, self-confident disposition. Ancient breed from the Karst Plateau region developed for centuries to guard livestock from predators including wolves and bears.",
-    history: "Ancient livestock guardian breed native to the Karst Massif region of Slovenia, used for centuries to guard livestock from wolves and bears. Originally recognized by FCI in 1939 as the Illyrian Shepherd Dog, renamed to Karst Shepherd in 1968.",
+    description: "Large, powerful American-bred scent hound with distinctive black and tan coat pattern and long ears, known for its cold nose, loud bawling bark, and determined trailing ability",
+    history: "Developed in the American South by frontiersmen in the 18th century, descending from English Foxhound, Bloodhound, and Talbot Hound crosses for raccoon hunting and tracking over rugged Appalachian terrain",
     originalPurpose: null,
     currentRoles: [],
   },
@@ -25,28 +26,28 @@ export const karst_shepherd: Breed = {
     height: {
       unit: "cm",
       male: {
-        min: 57,
-        max: 63,
+        min: 64,
+        max: 69,
       },
       female: {
-        min: 54,
-        max: 60,
+        min: 58,
+        max: 64,
       },
     },
     weight: {
       unit: "kg",
       male: {
-        min: 30,
-        max: 40,
+        min: 29,
+        max: 50,
       },
       female: {
-        min: 25,
-        max: 35,
+        min: 29,
+        max: 50,
       },
     },
     lifespanYears: {
       min: 10,
-      max: 13,
+      max: 12,
     },
     coatType: null,
     coatLength: null,
@@ -75,12 +76,12 @@ export const karst_shepherd: Breed = {
   },
   temperament: {
     traits: [
-      "Protective",
-      "loyal",
-      "courageous",
-      "confident",
-      "calm",
-      "independent",
+      "Friendly",
+      "outgoing",
+      "intelligent",
+      "alert",
+      "adaptable",
+      "easygoing",
     ],
     scores: {
       affection: null,
@@ -625,7 +626,7 @@ export const karst_shepherd: Breed = {
         },
       ],
       verifiedOn: "2026-12-16",
-      note: null,
+      note: "The Dog API gave one range for the breed and did not separate males and females.",
     },
     "physical.weight.female.max": {
       reliability: "reliable_source",
@@ -637,7 +638,7 @@ export const karst_shepherd: Breed = {
         },
       ],
       verifiedOn: "2026-12-16",
-      note: null,
+      note: "The Dog API gave one range for the breed and did not separate males and females.",
     },
   },
   updatedOn: "2026-12-16",

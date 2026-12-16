@@ -4,7 +4,6 @@ export const karst_shepherd: Breed = {
   slug: "karst-shepherd",
   name: "Karst Shepherd",
   scientificName: "Canis lupus familiaris",
-
   alternateNames: [
     "Kraški ovčar",
     "Karst Shepherd Dog",
@@ -12,26 +11,22 @@ export const karst_shepherd: Breed = {
     "Illyrian Shepherd (historical)",
     "Berger du Karst",
     "Karst-Schäferhund",
-    "Pastor de Karst"
+    "Pastor de Karst",
   ],
-
   group:
-    "Pinscher and Schnauzer, Molossoid Breeds, and Swiss Mountain and Cattledogs; Section 2.2 — Molossian, Mountain Type (without working trial)",
-
+    "Pinscher and Schnauzer, Molossoid Breeds, and Swiss Mountain and Cattledogs; Molossian, Mountain Type; Working",
   origin: {
     country: "Slovenia",
     region:
-      "Karst Plateau (Karst Massif, southwestern Slovenia near the Adriatic coast and Italian border)"
+      "Karst Plateau (Karst Massif in southwestern Slovenia near the Adriatic coast and Italian border)",
   },
-
   images: [
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Owczarek_kraski_654.jpg",
-      sourcePage:
-        "https://commons.wikimedia.org/wiki/File:Owczarek_kraski_654.jpg",
+      sourcePage: "https://commons.wikimedia.org/wiki/File:Owczarek_kraski_654.jpg",
       title: "Owczarek kraski 654.jpg",
       description:
-        "An adult Karst Shepherd Dog displaying its robust medium-large mountain guardian build, abundant flat iron-grey double coat with darker back and pale sandy-grey limbs, lion-like neck mane, V-shaped hanging ears, and classic dark facial mask.",
+        "Adult Karst Shepherd standing outdoors, highlighting its sturdy mountain guardian frame, dense iron-grey double coat with a darker back and lighter legs, thick neck mane, V-shaped drop ears, and dark facial mask.",
       creator: "Pleple2000",
       uploader: "Pleple2000",
       capturedOn: "2006-11-11",
@@ -42,15 +37,14 @@ export const karst_shepherd: Breed = {
       attribution:
         "Photo by Pleple2000, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Owczarek_kraski_654.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-14"
+      metadataCheckedOn: "2026-12-16",
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Owczarek_kraski_g756.jpg",
-      sourcePage:
-        "https://commons.wikimedia.org/wiki/File:Owczarek_kraski_g756.jpg",
+      sourcePage: "https://commons.wikimedia.org/wiki/File:Owczarek_kraski_g756.jpg",
       title: "Owczarek kraski g756.jpg",
       description:
-        "An adult Karst Shepherd Dog seen in side profile, illustrating its rectangular body proportions (length-to-height ratio at least 9:8), thick mane and ruff, bushy sabre-shaped hanging tail, dark streaks on the front of the legs, and strong muscular hindquarters.",
+        "Side profile of an adult Karst Shepherd showing its rectangular body outline, abundant ruff and mane, bushy hanging sabre tail, dark front-leg markings, and well-muscled hindquarters.",
       creator: "Pleple2000",
       uploader: "Pleple2000",
       capturedOn: "2006-11-11",
@@ -61,14 +55,14 @@ export const karst_shepherd: Breed = {
       attribution:
         "Photo by Pleple2000, Wikimedia Commons, CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Owczarek_kraski_g756.jpg. License: https://creativecommons.org/licenses/by-sa/3.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-14"
+      metadataCheckedOn: "2026-12-16",
     },
     {
       url: "https://commons.wikimedia.org/wiki/Special:FilePath/Karst_Shepherd.jpg",
       sourcePage: "https://commons.wikimedia.org/wiki/File:Karst_Shepherd.jpg",
       title: "Karst Shepherd.jpg",
       description:
-        "An adult female Karst Shepherd showing its calm, firm, slightly melancholic dark-eyed expression framed by black eyelids, broad rounded skull, flat V-shaped hanging ears, and rich iron-grey coat shading smoothly to pale grey on the legs.",
+        "Adult female Karst Shepherd showing its calm, steady dark-eyed expression with black eye rims, broad rounded skull, flat V-shaped hanging ears, and iron-grey coat shading to lighter grey on the legs.",
       creator: "Canarian",
       uploader: "Canarian",
       capturedOn: "2016-12-03",
@@ -79,98 +73,79 @@ export const karst_shepherd: Breed = {
       attribution:
         "Photo by Canarian, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Karst_Shepherd.jpg. License: https://creativecommons.org/licenses/by-sa/4.0/. Changes, if any, must be indicated; adaptations must comply with the applicable share-alike terms.",
       restrictions: null,
-      metadataCheckedOn: "2026-12-14"
-    }
+      metadataCheckedOn: "2026-12-16",
+    },
   ],
-
   overview: {
     summary:
-      "Slovenia's rare, iron-grey mountain livestock guardian—a sturdy, harmonious Molossian shepherd standing 54 to 63 cm tall and weighing 25 to 42 kg, celebrated for its thick lion-like mane, dark facial mask, calm almost-melancholic gaze, incorruptible yet non-biting protective loyalty, and urgent need for experienced rural homes and genetic-diversity stewardship.",
-
+      "Slovenia's rare iron-grey mountain livestock guardian—a compact, muscular Molossian flock protector standing 54 to 63 cm tall and weighing 25 to 42 kg, distinguished by its lion-like neck mane, dark facial mask, calm steady gaze, and devoted yet independent protective nature.",
     description:
-      "The Karst Shepherd (*Kraški ovčar*, affectionately known in Slovenia as the *Kraševec*) is Slovenia's indigenous Molossian mountain livestock guardian—smaller and more compact than neighbouring Balkan giants like the Šarplaninac or Tornjak, yet built with unmistakable muscular solidity and hardy constitution. Standing 57 to 63 cm at the withers (ideal 60 cm) and weighing 30 to 42 kg in males, and 54 to 60 cm (ideal 57 cm) and 25 to 37 kg in females (heights below minimum are disqualifying, while up to +2 cm above is penalized), it carries a rectangular body (length-to-height ratio at least 9:8; square outlines are severely faulted), a broad straight back, a voluminous deep chest (70 to 78 cm circumference), strong straight limbs on oval-to-round dark-padded feet, a bushy hock-length sabre tail often tipped with a slight hook (stump tails disqualifying), and a harmonious, elastic trotting gait. Its proportionately large, rounded head (24 to 26 cm long, with skull width and length 13 to 14 cm slightly exceeding the 11 to 12 cm straight broad muzzle) features a gentle stop, broad black nose, tight black lips, complete strong scissor bite (incomplete dentition or over/undershot jaws disqualifying), almond-shaped chestnut-to-dark-brown eyes with black rims giving a calm, firm, faintly melancholic look, and flat V-shaped hanging ears. Clad strictly in an abundant, flat, weatherproof iron-grey double coat at least 10 cm long—darkest along the back and blending smoothly into pale grey or sandy tones on the belly and legs (with dark front leg streaks, rich neck mane/ruff, leg fringes, culottes, and a dark facial mask extending onto the skull; any non-grey colour, bicolour pattern, or white chest/neck patch over 2 by 10 cm is disqualifying)—the Karst Shepherd is an incorruptible, deeply devoted rural guardian best suited strictly to experienced owners with secure territory and thoughtful breeding focused on its small global gene pool.",
-
+      "The Karst Shepherd (Kraški ovčar, locally nicknamed Kraševec) is Slovenia's native mountain flock guardian—more compact than neighbouring Balkan giants like the Šarplaninac or Tornjak, yet solidly muscled and built for rugged terrain. Males stand 57 to 63 cm at the withers (ideal 60 cm) and weigh 30 to 42 kg, while females measure 54 to 60 cm (ideal 57 cm) and weigh 25 to 37 kg. Its frame is rectangular, with body length exceeding height by at least a 9:8 ratio, supported by a broad straight back, a deep chest (70 to 78 cm around), straight sturdy limbs, and a bushy hanging sabre tail reaching the hock. The large rounded head (24 to 26 cm long) pairs a gentle stop, broad black nose, tight black lips, and complete scissor bite with almond-shaped chestnut-to-dark-brown eyes and flat V-shaped drop ears. Dressed solely in a long, flat, weather-resistant iron-grey double coat at least 10 cm long—darkest over the back and fading smoothly to pale grey or sandy legs with dark front streaks and a dark mask—this independent, incorruptible guardian fits experienced rural owners with secure fencing.",
     history:
-      "An ancient Molossian livestock guardian native to Slovenia's limestone Karst Plateau (Karst Massif)—believed to have migrated centuries ago with the Illyrians across Istria and the Dalmatian islands—the Karst Shepherd was first recorded in writing in 1689 by Slovenian polymath Baron Janez Vajkard Valvasor in *The Glory of the Duchy of Carniola*. Officially recognized internationally on June 2, 1939 (in Stockholm) under the shared name 'Illyrian Shepherd' (reconfirmed at Bled, Slovenia in 1948), the Karst type shared that single registry name with the larger southern Balkan mountain dog from the Šar Mountains until March 16, 1968, when Yugoslav cynological authorities formally separated the two into independent breeds: the Karst Shepherd (*Kraški ovčar*) and the Šarplaninac (achieving definitive independent international status in February 1969). Because Karst Shepherd numbers had dropped critically low by the late 1960s, breeders introduced carefully controlled outcrosses (reportedly two Newfoundland males and German Shepherds) to save the breed from extinction—making careful preservation of Slovenia's rare national dog a major conservation priority today.",
-
+      "Native to Slovenia's limestone Karst Plateau, this ancient Molossian guardian is thought to have arrived centuries ago alongside migrating Illyrian peoples moving through Istria and the Dalmatian coast. The earliest known written mention appeared in 1689 in Baron Janez Vajkard Valvasor's chronicle, The Glory of the Duchy of Carniola. International recognition came on June 2, 1939 in Stockholm under the name Illyrian Shepherd (reaffirmed at Bled in 1948), a title shared with the larger southern mountain dog from the Šar Mountains until March 16, 1968, when Yugoslav authorities split them into two separate breeds: the Karst Shepherd (Kraški ovčar) and the Šarplaninac, with independent international status finalized in February 1969. Following a severe population drop in the late 1960s, breeders used controlled rescue outcrosses—reportedly involving two Newfoundland males and German Shepherds—to prevent extinction, making careful genetic-diversity stewardship vital today.",
     originalPurpose:
-      "Ancient Slovenian mountain livestock guardian bred to protect grazing sheep flocks and rural homesteads across the rugged Karst Plateau against wolves, bears, and human intruders.",
-
+      "Guarding grazing sheep flocks and rural farmsteads across Slovenia's rocky Karst Plateau from wolves, bears, and human intruders.",
     currentRoles: [
-      "Incorruptible, courageous livestock and rural estate guardian across Slovenia and Central Europe",
-      "Devoted, calm, individualistic family protector strictly for experienced rural homeowners with large securely fenced grounds",
-      "Protected Slovenian indigenous heritage breed under active population and genetic-diversity conservation"
-    ]
+      "Courageous, incorruptible livestock and rural property guardian in Slovenia and Central Europe",
+      "Loyal, calm family protector for experienced owners on spacious, securely fenced rural grounds",
+      "Protected Slovenian heritage breed under active population and genetic-diversity conservation",
+    ],
   },
-
   physical: {
     sizeCategory: "Large",
-
     height: {
       unit: "cm",
       male: {
         min: 57,
-        max: 63
+        max: 63,
       },
       female: {
         min: 54,
-        max: 60
-      }
+        max: 60,
+      },
     },
-
     weight: {
       unit: "kg",
       male: {
         min: 30,
-        max: 42
+        max: 42,
       },
       female: {
         min: 25,
-        max: 37
-      }
+        max: 37,
+      },
     },
-
     lifespanYears: {
       min: 11,
-      max: 12
+      max: 12,
     },
-
     coatType:
-      "Well-furnished, long (at least 10 cm top coat), flat weatherproof double coat with an abundant insulating undercoat: short hair on head, front ear edges, and front legs; stiff bushy mane atop the neck and softer wide ruff underneath; supple fringes behind forelegs; long bushy culottes on hindquarters; and regularly bushy (non-plumed) tail (soft or wavy coats are severely faulted).",
-
+      "Abundant, flat, weatherproof double coat with a topcoat at least 10 cm long and a dense insulating undercoat; shorter hair on the head, front ear edges, and front of the legs; thick bushy mane and softer ruff around the neck; supple foreleg fringes; dense hindquarter culottes; and a uniformly bushy tail",
     coatLength: "Long",
-
     coatColors: [
-      "Strictly iron grey—darker shades preferred along the back, grading smoothly without sharp borders into light grey or sandy tones toward the belly and limbs, accented by a dark streak down the front of the limbs and a dark facial mask extending onto the skull (bordered behind with grey, sandy, or black-overlaid pale fawn hair)",
-      "Any colour other than grey (at least light grey), bicoloured or multicoloured coats, sharp transitions between grey shades, depigmentation of nose/lips/eyelids, or white patches on the chest or neck exceeding 2 cm by 10 cm are strictly disqualifying"
+      "Iron grey (darker shades preferred on the back, blending smoothly into light grey or sandy tones toward the belly and limbs, with a dark streak down the front of the legs and a dark facial mask extending onto the skull)",
     ],
-
     sheddingLevel:
-      "High seasonally (moderate year-round); sheds its dense insulating undercoat heavily during spring and autumn coat blows, requiring thorough brushing to prevent tangles behind ears, fringes, and culottes",
-
+      "High seasonally (moderate year-round), with heavy spring and autumn undercoat sheds requiring thorough brushing",
     droolingLevel:
-      "Low; thick, tight, well-fitted black-pigmented lips without pockets and tight dewlap-free skin keep everyday drooling minimal",
-
+      "Low; thick, tight, pocket-free black lips and dewlap-free skin keep everyday drooling minimal",
     distinctiveFeatures: [
-      "Harmonious, robust, medium-to-large Molossian mountain guardian—compact and muscular with a rectangular body (length-to-height ratio at least 9:8; square build severely faulted)",
-      "Height at the withers of 57 to 63 cm (ideal 60 cm) and weight of 30 to 42 kg in males; 54 to 60 cm (ideal 57 cm) and 25 to 37 kg in females (below minimum disqualifying; +2 cm penalized)",
-      "Proportionately large rounded head (24 to 26 cm long) with slightly convergent skull-muzzle planes, mild stop, broad black nose, thick tight black lips, and complete strong scissor bite (incomplete dentition or over/undershot bite disqualifying)",
-      "Almond-shaped chestnut-to-dark-brown eyes framed by black eyelids producing a calm, firm, faintly melancholic expression, paired with medium flat V-shaped hanging ears",
-      "Thick dewlap-free neck framed by a dramatic lion-like mane and ruff, voluminous deep chest (70 to 78 cm circumference), and medium-length bushy sabre tail often showing a slight hook at the tip (stump tail disqualifying)",
-      "Long flat iron-grey double coat (>=10 cm) shading seamlessly to pale grey/sandy legs with dark front leg streaks and a dark facial mask extending onto the skull (non-grey or large white markings disqualifying)",
-      "Harmonious, elastic, well-coordinated trotting gait—preferred and more elegant than its long-striding gallop"
-    ]
+      "Compact, muscular rectangular mountain guardian outline with a body-length-to-height ratio of at least 9:8",
+      "Proportionately large rounded head (24 to 26 cm long) with skull length and width of 13 to 14 cm, muzzle of 11 to 12 cm, mild stop, and complete strong scissor bite",
+      "Almond-shaped chestnut-to-dark-brown eyes with black rims giving a calm, firm, faintly melancholic look, paired with flat V-shaped hanging ears",
+      "Dewlap-free neck framed by a thick lion-like mane and ruff, deep chest (70 to 78 cm circumference), and bushy sabre tail often tipped with a slight hook",
+      "Strictly iron-grey flat double coat at least 10 cm long with seamless shading to pale grey or sandy legs, dark front-leg streaks, and a dark facial mask",
+      "Elastic, harmonious, well-coordinated trotting gait",
+    ],
   },
-
   temperament: {
     traits: [
-      "Courageous, valiant, moderately sharp, and incorruptible on guard—assessing threats calmly and standing firm against intruders without being an erratic or reckless biter",
-      "Deeply devoted, calm, and pleasant with its own master and household, yet inherently distrustful and suspicious of unfamiliar strangers",
-      "Strongly individualistic and independently minded—capable of reliable obedience under a respected, confident leader, yet retaining the autonomous judgement of an unsupervised mountain flock guardian",
-      "Naturally protective of livestock and animals raised within its own 'flock,' though potentially dominant or wary toward unfamiliar dogs (especially of the same sex) without careful early socialization",
-      "Territorial, alert, and watchful (especially at dusk and night)—requiring an experienced, responsible handler and spacious fenced rural grounds rather than busy urban environments"
+      "Courageous, moderately sharp, and incorruptible on guard—standing firm against threats without reckless biting",
+      "Deeply loyal, calm, and pleasant with its own household while naturally wary and distrustful of strangers",
+      "Strongly independent and self-confident—obedient to a respected, steady handler yet retaining autonomous flock-guarding judgement",
+      "Protective of livestock and animals raised within its household, though potentially dominant or guarded around unfamiliar dogs",
+      "Territorial and alert, especially at dusk and night, suited to spacious fenced rural properties rather than busy cities",
     ],
-
     scores: {
       affection: 4,
       withChildren: 3,
@@ -180,210 +155,170 @@ export const karst_shepherd: Breed = {
       independence: 5,
       trainability: 3,
       barking: 4,
-      energy: 3
-    }
+      energy: 3,
+    },
   },
-
   care: {
     exercise: {
       level:
-        "Moderate to high; built for steady mountain endurance and territorial patrolling rather than frantic high-speed sprints, a mature Karst Shepherd needs 60 to 90 minutes daily of brisk countryside walks, mountain hikes, and active property patrol",
-
+        "Moderate to high; built for steady mountain endurance and property patrolling rather than frantic sprinting, needing 60 to 90 minutes of brisk daily rural exercise",
       minutesPerDay: {
         min: 60,
-        max: 90
+        max: 90,
       },
-
       activities: [
-        "Daily brisk countryside walks, rugged forest trails, and mountain hikes in cool weather",
-        "Purposeful property patrolling or traditional livestock-guarding work inside large, tall securely fenced acreage",
-        "Steady obedience, tracking, and calm real-world environmental socialization outings",
-        "Avoid repetitive high-impact jumping in growing puppies to protect developing Molossian hips and elbows"
-      ]
+        "Daily brisk countryside walks, woodland trails, and cool-weather mountain hikes",
+        "Purposeful territorial patrolling or livestock guarding inside tall, securely fenced acreage",
+        "Steady obedience, tracking, and calm real-world socialization outings",
+        "Low-impact movement for growing puppies, avoiding repetitive high jumps to protect developing joints",
+      ],
     },
-
     grooming: {
-      level:
-        "Moderate (weekly routine brushing; daily combing during heavy twice-yearly coat blows)",
-
+      level: "Moderate (weekly routine brushing; daily combing during heavy twice-yearly coat blows)",
       brushing:
-        "Brush and comb thoroughly down to the skin once or twice weekly using a slicker brush and long-toothed metal comb—paying close attention to the thick mane, ruff, ear backs, foreleg fringes, tail, and dense hindquarter culottes—and brush daily during spring and autumn undercoat sheds to remove loose wool and prevent mats.",
-
+        "Brush and comb down to the skin once or twice weekly using a slicker brush and long-toothed metal comb—focusing on the mane, ruff, behind the ears, foreleg fringes, tail, and hindquarter culottes—and switch to daily de-shedding during spring and autumn coat blows.",
       bathing:
-        "Infrequent—bathe only once or twice yearly (or when heavily soiled) using a mild canine shampoo so the weatherproof double coat retains its natural dirt- and moisture-repelling oils.",
-
+        "Bathe infrequently (once or twice a year, or when heavily soiled) with a gentle dog shampoo so the weatherproof coat keeps its natural protective oils.",
       notes: [
-        "Inspect and gently clean the flat V-shaped hanging ears every 2 to 4 weeks to check for wax buildup or moisture irritation.",
-        "Trim strong dark nails regularly and check paws and feathered leg fur for burrs, thorns, or ticks after rural patrols.",
-        "Brush teeth several times weekly to protect the strong complete scissor bite."
-      ]
+        "Check and gently clean the flat V-shaped hanging ears every 2 to 4 weeks for wax buildup or irritation.",
+        "Trim strong dark nails regularly and inspect paws and leg feathering for burrs, thorns, and ticks after outdoor patrols.",
+        "Brush teeth several times a week to keep the strong scissor bite healthy.",
+      ],
     },
-
     training: {
       difficulty:
-        "Challenging; intelligent and loyal yet strongly independent, territorial, and suspicious of strangers—strictly requiring an experienced, calm, firm-yet-gentle owner from early puppyhood",
-
+        "Challenging; intelligent and devoted yet strongly independent, territorial, and suspicious of strangers, requiring an experienced, calm, consistent handler",
       tips: [
-        "Establish calm, respectful, consistent boundaries from day one without harshness or brute force—firm, patient leadership earns willing cooperation, whereas heavy-handedness triggers stubborn resistance.",
-        "Invest heavily in structured early puppy socialization across visitors, neutral dogs, and varied places before adult guarding instincts solidify.",
-        "Respect its livestock-guardian nature: teach reliable calm greeting protocols, leash manners, and rock-solid boundaries rather than expecting eager off-leash dog-park play or repetitive fetch games.",
-        "Never leave an untrained guardian loose around unfamiliar visitors or unfenced neighbours."
+        "Set calm, fair, consistent rules from early puppyhood without harsh force; patient leadership earns cooperation, whereas heavy-handedness breeds resistance.",
+        "Prioritize structured early socialization with visitors, neutral dogs, and everyday environments before mature guarding instincts intensify.",
+        "Work with its guardian temperament by teaching reliable calm visitor routines, solid leash manners, and clear property boundaries rather than expecting casual dog-park play.",
+        "Keep visitors and neighbours safe by maintaining reliable fencing and never leaving an untrained guardian unsupervised around guests.",
       ],
-
       socialization:
-        "Early, controlled, positive exposure to varied people, calm dogs, and everyday sights during puppyhood is vital—behavioural patterns formed in the first months shape lifelong guardian judgement."
+        "Careful, positive exposure during puppyhood to varied people, calm dogs, and everyday settings is essential so adult guarding judgement stays steady and measured.",
     },
-
     livingEnvironment: {
       apartmentSuitable: false,
       houseWithYardSuitable: true,
-
       climates: [
-        "Cold, snowy, windy, and four-season mountain/temperate climates—its thick >=10 cm double coat and dense undercoat thrive in harsh Karst winter winds (provide cool shade, fresh water, and rest during hot summer afternoons)",
-        "Strictly unsuited to city apartments or crowded urban settings; requires a spacious rural or suburban house with a large, tall, securely fenced yard where it can survey its territory safely",
-        "Needs a secure perimeter and close daily integration with its household rather than neglected solitary chaining"
+        "Cold, windy, snowy, and four-season mountain or temperate climates (its dense double coat thrives in harsh weather; provide shade, water, and rest on hot summer afternoons)",
+        "Spacious rural or large-lot suburban homes with tall, secure perimeter fencing—strictly unsuited to city apartments or crowded urban blocks",
       ],
-
       aloneTimeTolerance:
-        "Moderate; bred to guard flocks independently without constant human supervision, a mature Karst Shepherd handles reasonable daytime periods on its fenced territory well provided it still enjoys close daily family connection."
-    }
+        "Moderate; shaped to watch flocks without constant human direction, an adult Karst Shepherd manages reasonable daytime periods on its fenced grounds well while still needing close daily family contact.",
+    },
   },
-
   nutrition: {
     dietType:
-      "High-quality complete and balanced large-breed working dog food (commercial or veterinarian-formulated) matched to life stage—especially a controlled-calcium large-breed puppy diet for slow, healthy joint development.",
-
+      "Complete, balanced large-breed working dog diet matched to life stage, using a controlled-calcium large-breed growth formula for puppies",
     feedingFrequency: {
-      puppy:
-        "Three evenly spaced measured meals daily on a controlled large-breed growth formula preventing overly rapid bone growth.",
-      adult:
-        "Two measured meals daily on a consistent schedule with calm pre- and post-meal rest to guard against deep-chested bloat (GDV).",
-      senior:
-        "Two smaller portion-controlled meals daily calibrated for lower senior metabolism and lean joint support."
+      puppy: "3 evenly spaced measured meals daily on a controlled-growth large-breed puppy formula",
+      adult: "2 measured meals daily with quiet rest before and after eating",
+      senior: "2 smaller measured meals daily adjusted for lower activity and lean joint support",
     },
-
     guidelines:
-      "Measure daily portions carefully—frugal mountain guardians rarely need excess calories, and keeping adults strictly lean and muscular within 30 to 42 kg (males) and 25 to 37 kg (females) protects hips and elbows across a 11-to-12-year lifespan. Divide adult rations into two floor-level meals with quiet rest after eating for deep-chested bloat (GDV) safety, and keep clean fresh water continuously available.",
-
+      "Frugal mountain guardians do best on carefully measured portions that keep adults lean and muscular within 30 to 42 kg for males and 25 to 37 kg for females. Dividing adult food into two floor-level meals with calm rest afterward supports deep-chested bloat safety, and fresh drinking water should always be available.",
     considerations: [
-      "Check body condition regularly beneath the dense iron-grey double coat so hidden weight gain does not overload joints.",
-      "Avoid vigorous activity immediately before and after meals to lower gastric dilatation-volvulus (GDV) risk.",
-      "Transition gradually between diet formulas over five to seven days."
+      "Feel beneath the dense iron-grey coat regularly to monitor body condition and prevent hidden weight gain.",
+      "Avoid vigorous running right before or after meals to reduce gastric dilatation-volvulus (bloat) risk.",
+      "Switch diets gradually over 5 to 7 days to avoid digestive upset.",
     ],
-
-    note: "Exact daily gram portions depend on body weight (25 to 42 kg), age, and outdoor climate/activity workload. Consult a veterinarian to establish exact calorie targets."
+    note: "Work with a veterinarian to tailor daily calorie targets to your dog's age, weight (25 to 42 kg), outdoor climate, and workload.",
   },
-
   health: {
     overview:
-      "Widely regarded as a hardy, robust, naturally built mountain guardian with relatively few widely reported breed-specific diseases and a typical average life expectancy of 11 to 12 years, the Karst Shepherd nonetheless faces one overriding, peer-reviewed scientific priority alongside standard large-breed orthopaedic vigilance: (1) Critically Low Genetic Diversity & Elevated Inbreeding (Primary Conservation Priority) — two landmark peer-reviewed population-genetics studies documented severe historical bottlenecking in the Karst Shepherd (whose entire global population numbers well under 1,000 dogs): a 2014 University of Ljubljana study of 493 dogs across five breeds (18 microsatellites + 94 mtDNA sequences) found a realized effective population size of fewer than 20 animals, the lowest allelic richness (3.33) among Western Balkan guardians (versus 5.94 in Šarplaninac and 5.72 in Tornjak), and only a single mitochondrial DNA haplotype; a 2021 high-density genomic SNP study (107,403 autosomal SNPs) confirmed markedly lower heterozygosity (Ho = 0.241, He = 0.222) and higher genomic inbreeding (FROH>2Mb = 0.087) compared with Šarplaninac (0.020) and Tornjak (0.033), alongside genomic signatures of the historical post-1968 rescue outcrosses (German Shepherd and Newfoundland)—underscoring that rigorous genetic-diversity management and low-relatedness mating plans are vital to long-term breed health; (2) Hip Dysplasia (`HD`) & Elbow Dysplasia (`ED`) — as a muscular 25-to-42-kg Molossian guardian, radiographic hip and elbow screening prior to breeding is essential; (3) Deep-Chested Bloat (`GDV`) Precaution & Ear/Coat Care — voluminous 70-to-78-cm chests warrant split-meal bloat safety, and V-shaped hanging ears need periodic inspection; and (4) Limited Formal Epidemiological Data — because international populations outside Slovenia are tiny, comprehensive breed-wide disease prevalence statistics remain limited.",
-
+      "The Karst Shepherd is widely regarded as a hardy, naturally built mountain breed with a typical average lifespan of 11 to 12 years and no single predominant breed-specific disease reported in small European populations. However, two peer-reviewed population-genetics studies identify critically low genetic diversity and elevated inbreeding as the breed's foremost long-term health and conservation priority: a 2014 study of 493 Western Balkan dogs (18 microsatellites and 94 mtDNA sequences) found a realized effective population size under 20 animals, the lowest allelic richness (3.33) among the studied Balkan guardians, and only one mitochondrial DNA haplotype; a 2021 high-density genomic study (107,403 autosomal SNPs) confirmed lower heterozygosity (Ho = 0.241, He = 0.222) and higher genomic inbreeding (FROH>2Mb = 0.087) than in Šarplaninac (0.020) and Tornjak (0.033), alongside genomic traces of historical post-1968 rescue outcrosses. Alongside diversity-focused breeding, routine large-breed vigilance for hip and elbow dysplasia, deep-chested bloat precautions, and hanging-ear care remain important, while broad disease-prevalence statistics remain limited due to the small global population.",
     commonConditions: [
-      "Low genetic diversity and elevated genomic inbreeding — documented in peer-reviewed 2014 (realized effective population size <20, allelic richness 3.33, single mtDNA haplotype) and 2021 (107,403-SNP FROH>2Mb = 0.087) studies; the foremost long-term population health priority",
-      "Hip dysplasia (`HD`) and elbow dysplasia (`ED`) — primary orthopaedic screening concerns typical of muscular 25-to-42-kg mountain Molossians",
-      "Deep-chested gastric dilatation-volvulus (`GDV` / bloat) precaution — standard vigilance for voluminous-chested large breeds",
-      "Outer ear irritation (*otitis externa*) inside flat hanging ears and coat matting if dense undercoat is neglected during seasonal blows (note: formal breed-wide epidemiological data outside Slovenia remain limited due to tiny population size)"
+      "Critically low genetic diversity and elevated genomic inbreeding (scientifically documented in 2014 and 2021 peer-reviewed studies: realized effective population size <20, allelic richness 3.33, single mtDNA haplotype, FROH>2Mb = 0.087)",
+      "Hip dysplasia and elbow dysplasia (routine orthopaedic screening concerns for muscular 25 to 42 kg mountain dogs)",
+      "Gastric dilatation-volvulus / bloat (precautionary risk for deep-chested large breeds)",
+      "Outer ear irritation inside flat hanging ears and coat matting if seasonal sheds are neglected (formal breed-wide disease prevalence data remain limited due to tiny population size)",
     ],
-
     preventiveCare: [
-      "Verify documented pre-breeding radiographic hip dysplasia (`HD`) (and elbow where available) clearances, stable guardian temperament assessment (meeting both parents in everyday settings), and responsible pedigree/genetic-diversity planning to avoid close inbreeding.",
-      "Support slow, steady large-breed puppy bone growth with controlled-calcium nutrition and keep adults strictly lean within 25 to 42 kg.",
-      "Split adult rations into two floor-level meals with quiet post-meal rest for deep-chested GDV/bloat safety, brush the double coat weekly (daily during seasonal sheds), and check hanging ears and paws regularly.",
-      "Maintain core vaccinations, diligent year-round tick, flea, and parasite prevention (critical for rural pastures and woodland hikes), and annual veterinary wellness exams."
+      "Ask breeders for pre-breeding hip and elbow radiographs, pedigree inbreeding/diversity planning, and the opportunity to meet both parents in everyday settings to assess temperament.",
+      "Feed a controlled-calcium large-breed puppy diet for steady bone growth and keep adults lean within 25 to 42 kg.",
+      "Serve two measured meals daily with quiet rest afterward for bloat safety, brush weekly (daily during heavy sheds), and inspect ears and paws regularly.",
+      "Keep core vaccinations, year-round tick and parasite prevention, and annual veterinary checkups up to date.",
     ],
-
     recommendedScreenings: [
-      "Radiographic hip dysplasia (`HD`) evaluation prior to breeding (standard national breeding-permit screening for muscular mountain guardians)",
-      "Radiographic elbow dysplasia (`ED`) evaluation prior to breeding (recommended orthopaedic screening for 25-to-42-kg Molossians)",
-      "Pedigree inbreeding-coefficient and genetic-diversity evaluation prior to mating (critical conservation priority given <20 realized effective population size and elevated FROH documented in 2014 and 2021 genomic studies)",
-      "Formal adult temperament/character evaluation prior to breeding to preserve calm, incorruptible, non-biting guardian stability"
+      "Radiographic hip dysplasia evaluation prior to breeding",
+      "Radiographic elbow dysplasia evaluation prior to breeding",
+      "Pedigree inbreeding-coefficient and genetic-diversity assessment prior to mating",
+      "Adult temperament evaluation prior to breeding to preserve calm, incorruptible guardian stability",
     ],
-
     dentalCare:
-      "Brush teeth several times weekly using canine enzymatic toothpaste and schedule regular veterinary dental checks to maintain the strong jaws and complete scissor bite.",
-
+      "Brush teeth several times weekly with dog-safe enzymatic toothpaste and schedule regular veterinary dental checks to maintain strong jaws and a healthy scissor bite.",
     earCare:
-      "Inspect the medium-sized, flat V-shaped hanging ears every 2 to 4 weeks for wax, debris, redness, or odour, cleaning gently with a dog-safe ear cleanser as needed.",
-
+      "Inspect the flat V-shaped hanging ears every 2 to 4 weeks for wax, debris, redness, or odour, cleaning gently with a veterinary-approved cleanser when needed.",
     skinCare:
-      "Brush and comb thoroughly down to the skin weekly (daily during heavy spring and autumn coat blows) to prevent mats in the mane, fringes, and culottes, bathe only once or twice yearly unless muddy, and inspect dark-pigmented skin for ticks or burrs after outdoor work."
+      "Brush and comb down to the skin weekly—and daily during spring and autumn coat blows—to prevent mats in the mane, fringes, and culottes, bathe sparingly, and check dark skin for ticks and burrs after rural outings.",
   },
-
   suitability: {
     firstTimeOwners: false,
     familiesWithChildren: false,
     seniorOwners: false,
     activeOwners: true,
     apartmentLiving: false,
-
     idealFor: [
-      "Experienced, confident, responsible working- or guardian-breed owners living on a rural farm or spacious property with tall, secure fencing",
-      "Sheep or livestock farmers and rural homeowners seeking a calm, courageous, incorruptible 25-to-42-kg mountain protector",
-      "Committed conservation-minded enthusiasts willing to invest in thorough early socialization and ethical, diversity-conscious breeding"
+      "Experienced, confident guardian-breed owners living on a farm or spacious property with tall, secure fencing",
+      "Livestock farmers and rural homeowners looking for a calm, courageous, 25 to 42 kg mountain protector",
+      "Conservation-minded enthusiasts committed to structured early socialization and diversity-conscious breeding",
     ],
-
     notIdealFor: [
-      "First-time dog owners, city apartment dwellers, or densely populated suburban neighbourhoods",
-      "Households wanting an outgoing dog-park socialite that greets unfamiliar visitors warmly",
-      "Families with unsupervised young children or busy owners unwilling to commit to structured early socialization and heavy seasonal de-shedding"
-    ]
+      "First-time dog owners, apartment residents, or densely populated city neighbourhoods",
+      "Households hoping for an outgoing, stranger-friendly dog-park companion",
+      "Families with unsupervised young children or owners unable to manage heavy seasonal shedding and firm, consistent training",
+    ],
   },
-
   funFacts: [
-    "Slovenia's indigenous national dog entered written European history way back in 1689, when polymath Baron Janez Vajkard Valvasor described the hardy grey Karst livestock guardians in his famous chronicle *The Glory of the Duchy of Carniola*.",
-    "For nearly thirty years (1939 to 1968), the Karst Shepherd and the larger Šarplaninac shared a single international breed name—'Illyrian Shepherd'—before cynological authorities formally separated them on March 16, 1968 into two completely independent mountain breeds.",
-    "Look at a Karst Shepherd's distinctive colour rule: it comes strictly in iron grey—darkest along the back, blending seamlessly into pale grey or sandy legs with dark front streaks and a dark mask—and any white patch on the chest or neck larger than 2 cm by 10 cm is disqualifying.",
-    "By the late 1960s, the Karst Shepherd stood on the brink of extinction; breeders rescued Slovenia's rare mountain dog using controlled outcrosses (reportedly two Newfoundland males and German Shepherds), leaving subtle genomic traces still detectable in a 2021 107,403-SNP DNA study.",
-    "Peer-reviewed DNA analyses (2014 and 2021) revealed that every tested Karst Shepherd shared just one mitochondrial DNA haplotype and a realized effective population size of under 20 animals—making Slovenia's conservation breeding efforts among the most vital in European cynology."
+    "Written records of Slovenia's grey Karst flock guardians date back to 1689, when Baron Janez Vajkard Valvasor described them in The Glory of the Duchy of Carniola.",
+    "From 1939 until March 16, 1968, the Karst Shepherd and the larger Šarplaninac shared one official name—Illyrian Shepherd—before being separated into two independent breeds.",
+    "The breed wears strictly iron grey, darkest over the back and shading seamlessly to pale grey or sandy legs with dark front streaks and a dark mask, with white chest or neck patches over 2 cm by 10 cm disallowed.",
+    "After numbers fell dangerously low in the late 1960s, breeders rescued the breed using controlled outcrosses involving two Newfoundland males and German Shepherds—traces of which were still visible in a 2021 107,403-SNP genomic study.",
+    "Peer-reviewed genetic analyses (2014 and 2021) found just a single mitochondrial DNA haplotype and a realized effective population size under 20 animals, making genetic conservation a top priority.",
   ],
-
   faq: [
     {
       question: "What is a Karst Shepherd (Kraški ovčar)?",
       answer:
-        "The Karst Shepherd (*Kraški ovčar* or *Kraševec*) is Slovenia's ancient indigenous Molossian mountain livestock guardian—a sturdy, compact, iron-grey flock protector first documented in 1689, famous for its lion-like neck mane, dark facial mask, calm watchful eyes, and incorruptible family devotion."
+        "The Karst Shepherd (Kraški ovčar or Kraševec) is Slovenia's native Molossian mountain livestock guardian—a compact, muscular, iron-grey flock protector first recorded in 1689, known for its lion-like mane, dark facial mask, calm watchful expression, and steadfast loyalty.",
     },
     {
       question: "How tall and heavy is a Karst Shepherd?",
       answer:
-        "Adult males stand 57 to 63 cm at the withers (ideal 60 cm) and weigh 30 to 42 kg, while adult females stand 54 to 60 cm (ideal 57 cm) and weigh 25 to 37 kg."
+        "Adult males measure 57 to 63 cm at the withers (ideal 60 cm) and weigh 30 to 42 kg; adult females measure 54 to 60 cm (ideal 57 cm) and weigh 25 to 37 kg.",
     },
     {
       question: "How long does a Karst Shepherd live?",
       answer:
-        "Generally a hardy, naturally built mountain breed, the Karst Shepherd has a typical average life expectancy of 11 to 12 years with lean nutrition, daily countryside activity, and orthopaedic-screened parentage."
+        "This hardy mountain breed has a typical average life expectancy of 11 to 12 years when kept lean, active, and well cared for.",
     },
     {
-      question: "How is a Karst Shepherd different from a Šarplaninac?",
+      question: "How does a Karst Shepherd differ from a Šarplaninac?",
       answer:
-        "Although both were registered together as the 'Illyrian Shepherd' from 1939 until March 16, 1968, they have been completely separate breeds ever since: the Slovenian Karst Shepherd is notably smaller and lighter (54 to 63 cm; 25 to 42 kg) and strictly iron grey with a dark facial mask, whereas the Macedonian/Serbian Šarplaninac is taller and heavier with a wider range of solid colours."
+        "Although both were classified together as the Illyrian Shepherd from 1939 until March 16, 1968, they have been separate breeds ever since. The Slovenian Karst Shepherd is smaller and lighter (54 to 63 cm; 25 to 42 kg) and strictly iron grey with a dark mask, while the Šarplaninac is larger and comes in a broader range of solid colours.",
     },
     {
-      question:
-        "Can a Karst Shepherd live in a city apartment or with first-time owners?",
+      question: "Can a Karst Shepherd live in an apartment or with first-time owners?",
       answer:
-        "No. Its strong territorial guarding instinct, natural distrust of unfamiliar strangers, night-time watchfulness, and autonomous decision-making make it strictly unsuited to city apartments or first-time owners—it belongs with an experienced, responsible handler in a spacious rural home with a large, securely fenced yard."
+        "No. Its strong territorial instinct, natural wariness of strangers, night-time alertness, and independent mindset make it unsuitable for apartments or novice owners. It needs an experienced handler and a spacious rural home with tall, secure fencing.",
     },
     {
-      question:
-        "How much grooming and shedding should I expect from a Karst Shepherd?",
+      question: "How much grooming and shedding does a Karst Shepherd require?",
       answer:
-        "Brush its long (>=10 cm) flat double coat once or twice weekly—focusing on the mane, ruff, ear backs, foreleg fringes, tail, and dense hindquarter culottes—and brush daily during heavy spring and autumn undercoat blows. Bathe infrequently (once or twice yearly unless muddy) to preserve weatherproof natural oils."
+        "Its long (at least 10 cm) flat double coat needs thorough brushing once or twice a week—especially the mane, ruff, ear backs, leg fringes, tail, and culottes—and daily combing during heavy spring and autumn sheds. Bathing is needed only once or twice a year unless muddy.",
     },
     {
-      question:
-        "Are Karst Shepherds good with children, livestock, and strangers?",
+      question: "Are Karst Shepherds good with children, livestock, and strangers?",
       answer:
-        "Deeply devoted, valiant, and non-biting with its own family and animals raised as part of its 'flock,' a well-socialized Karst Shepherd can live peacefully with respectful, supervised older children and farm livestock. However, it is naturally suspicious and incorruptible around unfamiliar strangers and can be dominant toward strange dogs without careful early socialization."
+        "Devoted, steady, and non-biting with its own family and animals raised within its household, a well-socialized Karst Shepherd can coexist peacefully with respectful, supervised older children and farm livestock. However, it is naturally suspicious of unfamiliar visitors and can be dominant toward strange dogs without careful early socialization.",
     },
     {
-      question:
-        "What are the main health and conservation concerns for a Karst Shepherd?",
+      question: "What are the main health and conservation concerns for a Karst Shepherd?",
       answer:
-        "Generally robust with few widely documented hereditary diseases, its #1 scientifically documented concern is critically low genetic diversity and elevated inbreeding (peer-reviewed 2014 and 2021 studies found a realized effective population size under 20, single mtDNA haplotype, and elevated genomic inbreeding), alongside standard large-breed vigilance for hip and elbow dysplasia, deep-chested bloat (`GDV`), and hanging-ear care."
-    }
+        "While generally robust with few widely documented hereditary diseases, peer-reviewed 2014 and 2021 studies highlight critically low genetic diversity and elevated inbreeding (realized effective population size under 20, single mtDNA haplotype, elevated genomic inbreeding) as the top long-term concern, alongside routine large-breed vigilance for hip and elbow dysplasia, deep-chested bloat, and hanging-ear care.",
+    },
   ],
-
   references: [
     "fci-karst-shepherd-official-standard",
     "fci-karst-shepherd-nomenclature",
@@ -392,570 +327,611 @@ export const karst_shepherd: Breed = {
     "royal-canin-karst-shepherd-dog",
     "pubmed-ceh-dovc-2014-western-balkan-lgd-genetics",
     "mdpi-janes-2021-balkan-lgd-genomics",
+    "natureserve-canis-lupus-familiaris",
+    "the-dog-api",
     "wikimedia-owczarek-kraski-654-pleple2000",
     "wikimedia-owczarek-kraski-g756-pleple2000",
-    "wikimedia-karst-shepherd-canarian"
+    "wikimedia-karst-shepherd-canarian",
   ],
-
   evidence: {
     scientificName: {
-      reliability: "unverified",
-      sources: [],
-      verifiedOn: null,
-      note:
-        "Canis lupus familiaris is used as the standard domestic-dog taxonomic label across the catalog; it is not stated in breed standards."
+      reliability: "reliable_source",
+      sources: [
+        {
+          id: "natureserve-canis-lupus-familiaris",
+          role: "verified",
+          locator: "Taxonomy / Scientific Name (Canis lupus familiaris)",
+        },
+      ],
+      verifiedOn: "2026-12-16",
+      note: null,
     },
-
     alternateNames: {
       reliability: "official_standard",
       sources: [
         {
           id: "fci-karst-shepherd-nomenclature",
           role: "verified",
-          locator: "Official multilingual names: KRASKI OVCAR (SL), KARST SHEPHERD DOG (EN), BERGER DU KARST (FR), KARST-SCHÄFERHUND (DE), PASTOR DE KARST (ES)."
+          locator:
+            "Official multilingual names: KRASKI OVCAR (SL), KARST SHEPHERD DOG (EN), BERGER DU KARST (FR), KARST-SCHÄFERHUND (DE), PASTOR DE KARST (ES)",
         },
         {
           id: "fci-karst-shepherd-official-standard",
           role: "verified",
-          locator: "Historical name: 'Illyrian Shepherd' (1939–1968)."
-        }
+          locator: "Historical name: Illyrian Shepherd (1939–1968)",
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.alt_names (Kraški ovčar)",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note: "Verified across FCI Nomenclature No. 278 and Standard No. 278 alongside the traditional Slovenian nickname 'Kraševec'."
+      verifiedOn: "2026-12-16",
+      note: "Verified across FCI Nomenclature No. 278 and Standard No. 278 alongside the traditional Slovenian nickname Kraševec.",
     },
-
     group: {
       reliability: "official_standard",
       sources: [
         {
           id: "fci-karst-shepherd-official-standard",
           role: "verified",
-          locator: "FCI-CLASSIFICATION: Group 2 Pinscher and Schnauzer - Molossians and Swiss Mountain-and Cattledogs; Section 2.2 Molossian, Mountain type; Without working trial."
-        }
+          locator:
+            "Classification: Group 2 Pinscher and Schnauzer - Molossoid and Swiss Mountain- and Cattledogs; Section 2.2 Molossian, Mountain type; Without working trial",
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.breed_group (Working)",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "User-facing group classification formulated without prohibited registry names per Rule 5."
+      verifiedOn: "2026-12-16",
+      note: null,
     },
-
     origin: {
       reliability: "official_standard",
       sources: [
         {
           id: "fci-karst-shepherd-official-standard",
           role: "verified",
-          locator: "ORIGIN: Slovenia; settled in the Slovenian region of the Karst Massif."
+          locator: "ORIGIN: Slovenia; Karst Massif region",
         },
         {
           id: "fci-karst-shepherd-nomenclature",
           role: "verified",
-          locator: "Country of origin of the breed: SLOVENIA."
-        }
+          locator: "Country of origin: SLOVENIA",
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.origin (Slovenia)",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note: "Country (Slovenia) and Karst Massif heritage verified directly from FCI Standard No. 278 and Nomenclature No. 278."
+      verifiedOn: "2026-12-16",
+      note: null,
     },
-
     overview: {
       reliability: "official_standard",
       sources: [
         {
           id: "fci-karst-shepherd-official-standard",
           role: "verified",
-          locator: "Slovenian Karst Massif origin, 1689 Valvasor 'The Glory of the Duchy of Carniola', June 2, 1939 FCI recognition as Illyrian Shepherd, 1948 Bled update, March 16, 1968 separation from Šarplaninac, rectangular >=9:8 body, iron-grey coat >=10 cm with dark mask, height 57–63 / 54–60 cm, weight 30–42 / 25–37 kg."
+          locator:
+            "Karst Massif origin, 1689 Valvasor chronicle, June 2 1939 recognition as Illyrian Shepherd, 1948 Bled update, March 16 1968 split from Šarplaninac, proportions, coat, height, weight",
         },
         {
           id: "fci-karst-shepherd-nomenclature",
           role: "verified",
-          locator: "Definitive FCI acceptance date: 1969-02-04; valid official standard 2000-06-26."
+          locator: "Definitive acceptance 1969-02-04; valid standard 2000-06-26",
         },
         {
           id: "mdpi-janes-2021-balkan-lgd-genomics",
           role: "verified",
-          locator: "Post-1968 critical population decline and rescue outcrosses with two Newfoundland males and German Shepherds; genetic conservation need."
-        }
+          locator: "Post-1968 rescue outcrosses with two Newfoundland males and German Shepherds",
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.description; breed.history",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "Synthesized in original prose from FCI Standard No. 278 & Nomenclature, SKK, SCC, Royal Canin, Čeh & Dovč (2014), and Janeš et al. (2021)."
+      verifiedOn: "2026-12-16",
+      note: null,
     },
-
     physical: {
       reliability: "official_standard",
       sources: [
         {
           id: "fci-karst-shepherd-official-standard",
           role: "verified",
-          locator: "Harmonious robust rectangular build (length:height >=9:8; square severe fault), head 24–26 cm (skull 13–14 cm wide/long, muzzle 11–12 cm), mild stop, black nose, tight black lips, complete scissor bite (incomplete dentition or over/undershot DQ), almond chestnut/dark-brown eyes with black rims, flat V-shaped hanging ears, dewlap-free neck with mane/ruff, voluminous chest (70–78 cm circumference), sabre hock-length bushy tail often slightly hooked (stump DQ), flat iron-grey coat >=10 cm with fringes/culottes and dark mask (non-grey/bicolour/white >2x10 cm DQ), height 57–63 / 54–60 cm (+2 cm penalized, below min DQ), weight 30–42 / 25–37 kg."
-        }
+          locator:
+            "Proportions (>=9:8), head (24–26 cm; skull 13–14 cm; muzzle 11–12 cm), chest circumference (70–78 cm), teeth, eyes, ears, mane/ruff, sabre tail, flat iron-grey coat >=10 cm",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "All anatomical proportions, disqualifications, coat/colour rules, and country-of-origin metric height/weight follow FCI Standard No. 278 (2000/2001)."
+      verifiedOn: "2026-12-16",
+      note: null,
     },
-
     "physical.height": {
       reliability: "official_standard",
       sources: [
         {
           id: "fci-karst-shepherd-official-standard",
           role: "verified",
-          locator: "SIZE AND WEIGHT: Height at withers: Males 57 to 63 cm (ideal 60 cm); Females 54 to 60 cm (ideal 57 cm)."
+          locator: "Height at withers: Males 57 to 63 cm (ideal 60 cm); Females 54 to 60 cm (ideal 57 cm)",
         },
         {
           id: "skk-kraski-ovcar-profile",
           role: "verified",
-          locator: "Mankhöjd för hanar är 57–63 cm och tikar 54–60 cm."
-        }
+          locator: "Mankhöjd: hanar 57–63 cm, tikar 54–60 cm",
+        },
+        {
+          id: "scc-berger-du-karst-profile",
+          role: "cited",
+          locator: "Taille: Mâles 57 à 63 cm, Femelles 54 à 60 cm",
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.height.metric (57–63 cm males / 54–60 cm females)",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "Preserved verbatim in published whole-number unit of centimetres (males 57 to 63 cm, females 54 to 60 cm) from FCI Standard No. 278 and SKK without conversion."
+      verifiedOn: "2026-12-16",
+      note: null,
     },
-
     "physical.weight": {
       reliability: "official_standard",
       sources: [
         {
           id: "fci-karst-shepherd-official-standard",
           role: "verified",
-          locator: "SIZE AND WEIGHT: Weight: Males 30 to 42 kg; Females 25 to 37 kg."
+          locator: "Weight: Males 30 to 42 kg; Females 25 to 37 kg",
         },
         {
           id: "skk-kraski-ovcar-profile",
           role: "verified",
-          locator: "Vikt för hanar är 30–42 kg och tikar 25–37 kg."
-        }
+          locator: "Vikt: hanar 30–42 kg, tikar 25–37 kg",
+        },
+        {
+          id: "scc-berger-du-karst-profile",
+          role: "cited",
+          locator: "Poids: Mâles 30 à 42 kg, Femelles 25 à 37 kg",
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.weight.metric (30–40 kg males / 25–35 kg females)",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "Preserved verbatim in published whole-number unit of kilograms (males 30 to 42 kg, females 25 to 37 kg) from FCI Standard No. 278 and SKK without conversion."
+      verifiedOn: "2026-12-16",
+      note: "Official FCI Standard No. 278, SKK, and SCC specify 30–42 kg for males and 25–37 kg for females; The Dog API lists narrower upper bounds (30–40 kg / 25–35 kg).",
     },
-
     "physical.lifespanYears": {
       reliability: "reliable_source",
       sources: [
         {
           id: "royal-canin-karst-shepherd-dog",
           role: "verified",
-          locator: "Breed specifics: Avg life expectancy: 11-12 years."
-        }
+          locator: "Breed specifics: Avg life expectancy: 11–12 years",
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "breed.life_span (10–13 years)",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "Verified from Royal Canin breed profile (11–12 years); FCI, SKK, and SCC do not publish a numeric lifespan."
+      verifiedOn: "2026-12-16",
+      note: "Royal Canin reports an average life expectancy of 11–12 years; The Dog API lists a wider range of 10–13 years.",
     },
-
+    "physical.coatColors": {
+      reliability: "official_standard",
+      sources: [
+        {
+          id: "fci-karst-shepherd-official-standard",
+          role: "verified",
+          locator:
+            "Colour: Iron grey, darker on back, smooth transition to light grey or sandy on belly and limbs, dark front-leg streak, dark mask; non-grey or white patch >2x10 cm disqualifying",
+        },
+        {
+          id: "scc-berger-du-karst-profile",
+          role: "cited",
+          locator: "Couleur gris-fer avec masque foncé",
+        },
+        {
+          id: "the-dog-api",
+          role: "conflicting",
+          locator: "GET /breeds/{id}/colours (17 generic canine colours including merle, brindle, blue)",
+        },
+      ],
+      verifiedOn: "2026-12-16",
+      note: "Retained strictly the official FCI iron-grey coat colour; excluded generic species-wide colours from The Dog API.",
+    },
     "physical.sheddingLevel": {
       reliability: "reliable_source",
       sources: [
         {
           id: "skk-kraski-ovcar-profile",
           role: "verified",
-          locator: "Skötsel: Long harsh coat with abundant thick undercoat shedding heavily during moulting periods."
-        }
+          locator: "Skötsel: Long coat with thick undercoat shedding heavily during moulting periods",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note: null
+      verifiedOn: "2026-12-16",
+      note: null,
     },
-
     "physical.droolingLevel": {
       reliability: "official_standard",
       sources: [
         {
           id: "fci-karst-shepherd-official-standard",
           role: "verified",
-          locator: "Lips: Thick, tight, well fitted, without forming pockets; Skin thick, tight-fitting, without dewlap."
-        }
+          locator: "Lips: Thick, tight, well fitted, without pockets; Skin tight-fitting, without dewlap",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note: "Tight pocket-free lips and dewlap-free skin keep everyday drooling minimal."
+      verifiedOn: "2026-12-16",
+      note: null,
     },
-
     "temperament.traits": {
       reliability: "official_standard",
       sources: [
         {
           id: "fci-karst-shepherd-official-standard",
           role: "verified",
-          locator: "BEHAVIOUR/TEMPERAMENT: Good, moderately sharp, courageous, valiant, not biting, very devoted to master; incorruptibly good guard, distrustful of strangers; pleasant obedient companion while maintaining strong individuality; aggressive or overly shy disqualified."
+          locator:
+            "Behaviour/Temperament: Moderately sharp, courageous, valiant, not biting, devoted to master, incorruptible guard, distrustful of strangers, strong individuality",
         },
         {
           id: "skk-kraski-ovcar-profile",
           role: "verified",
-          locator: "Strong guarding and defensive instinct, suspicious of strangers, demanding responsibility unsuitable for first-time owners."
+          locator: "Egenskaper och mentalitet (strong guarding drive, suspicious of strangers, unsuitable for novices)",
         },
         {
           id: "scc-berger-du-karst-profile",
           role: "verified",
-          locator: "Brave non-biting incorruptible guardian devoted to master; responds to firm yet non-abrupt training."
-        }
+          locator: "Comportement (brave, non-biting, incorruptible, firm gentle training)",
+        },
+        {
+          id: "the-dog-api",
+          role: "cited",
+          locator: "breed.temperament (Protective, loyal, courageous, confident, calm, independent)",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note: null
+      verifiedOn: "2026-12-16",
+      note: null,
     },
-
     "temperament.scores": {
       reliability: "estimate",
       sources: [
         {
           id: "fci-karst-shepherd-official-standard",
           role: "cited",
-          locator: "Incorruptible guard, distrustful of strangers, strong individuality, devoted to master"
+          locator: "Incorruptible guard, stranger distrust, strong individuality, master devotion",
         },
         {
           id: "skk-kraski-ovcar-profile",
           role: "cited",
-          locator: "Strong guarding/defensive drive, stranger suspicion, moderate-high activity"
-        }
+          locator: "Strong guarding/defensive drive and stranger suspicion",
+        },
       ],
       verifiedOn: null,
-      note:
-        "Editorial 1–5 estimates reflecting maximum guarding vigilance and independence, minimal stranger openness, loyal master devotion, and steady mountain stamina."
+      note: "1–5 scale scores synthesized from official temperament profiles.",
     },
-
     care: {
       reliability: "general_guidance",
       sources: [
         {
           id: "skk-kraski-ovcar-profile",
           role: "cited",
-          locator: "Unsuitable for city apartments or first-time owners; regular brushing especially during heavy sheds; meet parents in everyday settings"
+          locator: "Unsuitable for apartments or first-time owners; regular brushing especially during sheds",
         },
         {
           id: "scc-berger-du-karst-profile",
           role: "cited",
-          locator: "Needs space and exercise; firm yet gentle training"
-        }
+          locator: "Firm yet non-abrupt training; needs space",
+        },
       ],
       verifiedOn: null,
-      note:
-        "General mountain livestock-guardian care emphasizing secure rural fencing, early socialization, respectful firm leadership, and seasonal double-coat de-shedding."
+      note: "General livestock-guardian care guidance tailored to fenced rural properties.",
     },
-
     "care.exercise.level": {
       reliability: "reliable_source",
       sources: [
         {
           id: "skk-kraski-ovcar-profile",
           role: "verified",
-          locator: "Activity rating: Medelhög (moderate-high); large guardian needing space and outdoor work."
+          locator: "Large guarding breed needing regular outdoor activity",
         },
         {
           id: "scc-berger-du-karst-profile",
           role: "verified",
-          locator: "Vivre en ville: Needs space and regular exercise."
-        }
+          locator: "Needs space and regular exercise",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note: null
+      verifiedOn: "2026-12-16",
+      note: null,
     },
-
     "care.exercise.minutesPerDay": {
       reliability: "estimate",
       sources: [
         {
           id: "skk-kraski-ovcar-profile",
           role: "cited",
-          locator: "Moderate-high mountain guardian activity level"
-        }
+          locator: "Moderate-high mountain guardian activity level",
+        },
       ],
       verifiedOn: null,
-      note: "Editorial daily activity range (60 to 90 minutes) combining brisk rural walks and territorial patrol."
+      note: "Editorial daily range (60 to 90 minutes) combining brisk rural walks and property patrol.",
     },
-
     "care.livingEnvironment.apartmentSuitable": {
       reliability: "reliable_source",
       sources: [
         {
           id: "skk-kraski-ovcar-profile",
           role: "verified",
-          locator: "Explicitly states Kraski ovcar is unsuitable for city environments and apartment living."
-        }
+          locator: "Allmänt: Explicitly states Kraski ovcar is not suited to city environments or apartments",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note: null
+      verifiedOn: "2026-12-16",
+      note: null,
     },
-
     "care.livingEnvironment.houseWithYardSuitable": {
       reliability: "reliable_source",
       sources: [
         {
           id: "skk-kraski-ovcar-profile",
           role: "verified",
-          locator: "Large territorial guardian suited to rural/spacious fenced property rather than city flats."
+          locator: "Territorial guarding breed suited to spacious rural properties",
         },
         {
           id: "scc-berger-du-karst-profile",
           role: "verified",
-          locator: "Needs space and exercise."
-        }
+          locator: "Needs space and exercise",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note: null
+      verifiedOn: "2026-12-16",
+      note: null,
     },
-
     "care.livingEnvironment.climates": {
       reliability: "official_standard",
       sources: [
         {
           id: "fci-karst-shepherd-official-standard",
           role: "verified",
-          locator: "Slovenian Karst mountain origin; long >=10 cm flat outer coat with abundant insulating undercoat."
-        }
+          locator: "Slovenian Karst mountain heritage; long >=10 cm flat outer coat with dense undercoat",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note: null
+      verifiedOn: "2026-12-16",
+      note: null,
     },
-
     "care.livingEnvironment.aloneTimeTolerance": {
       reliability: "estimate",
       sources: [
         {
           id: "fci-karst-shepherd-official-standard",
           role: "cited",
-          locator: "Strong individuality and historical unsupervised flock-guarding role"
-        }
+          locator: "Strong individuality and historical independent flock-guarding role",
+        },
       ],
       verifiedOn: null,
-      note: "Editorial estimate based on autonomous mountain livestock-guardian heritage balanced by devotion to its owner."
+      note: "Editorial estimate reflecting independent flock-guardian heritage balanced by household loyalty.",
     },
-
     nutrition: {
       reliability: "general_guidance",
       sources: [
         {
           id: "fci-karst-shepherd-official-standard",
           role: "cited",
-          locator: "25–42 kg adult weight and voluminous 70–78 cm chest warranting lean large-breed nutrition and bloat safety"
-        }
+          locator: "Adult weight 25–42 kg and voluminous 70–78 cm chest",
+        },
       ],
       verifiedOn: null,
-      note: "General large-breed mountain-guardian nutrition guidance."
+      note: "General large-breed working dog nutrition and bloat-precaution guidance.",
     },
-
     "nutrition.feedingFrequency": {
       reliability: "general_guidance",
       sources: [],
       verifiedOn: null,
-      note: "Standard large deep-chested breed life-stage meal schedule (3 puppy meals; 2 adult/senior meals with post-meal rest)."
+      note: "Routine large deep-chested breed life-stage meal schedule.",
     },
-
     "health.overview": {
       reliability: "reliable_source",
       sources: [
         {
           id: "pubmed-ceh-dovc-2014-western-balkan-lgd-genetics",
           role: "verified",
-          locator: "J Anim Breed Genet 2014 (PMID 24397417): 493 dogs (18 microsatellites + 94 mtDNA sequences) — Karst Shepherd realized effective population size <20 animals, lowest allelic richness (3.33 vs. Šarplaninac 5.94 & Tornjak 5.72), and only 1 mtDNA haplotype found."
+          locator:
+            "J Anim Breed Genet 2014 (PMID 24397417): lowest allelic richness (3.33), realized Ne < 20, single mtDNA haplotype",
         },
         {
           id: "mdpi-janes-2021-balkan-lgd-genomics",
           role: "verified",
-          locator: "Sustainability 2021, 13(4):2289 (107,403 autosomal SNPs): Karst Shepherd showed lowest diversity and highest inbreeding among Balkan LGDs (Ho = 0.241, He = 0.222, FROH>2Mb = 0.087 vs. Šarplaninac 0.020 & Tornjak 0.033), plus German Shepherd/Newfoundland post-1968 rescue admixture; urges active diversity conservation."
+          locator:
+            "Sustainability 2021, 13(4):2289 (107,403 SNPs): Ho = 0.241, He = 0.222, FROH>2Mb = 0.087; post-1968 rescue outcrosses",
         },
         {
           id: "skk-kraski-ovcar-profile",
           role: "verified",
-          locator: "Hälsa: Notes very small population in Sweden precludes definitive national health statistics."
+          locator: "Hälsa: very small population limits definitive national health statistics",
         },
         {
           id: "scc-berger-du-karst-profile",
-          role: "verified",
-          locator: "Alimentation & Santé: Notes no single predominant breed-specific disease."
+          role: "cited",
+          locator: "Alimentation & Santé",
         },
         {
           id: "royal-canin-karst-shepherd-dog",
           role: "verified",
-          locator: "Avg life expectancy 11–12 years."
-        }
+          locator: "Avg life expectancy 11–12 years",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "Synthesizes Čeh & Dovč (2014), Janeš et al. (2021), SKK, SCC, and Royal Canin, transparently distinguishing verified population-genetics findings from general large-breed orthopaedic/GDV precautions."
+      verifiedOn: "2026-12-16",
+      note: null,
     },
-
     "health.commonConditions": {
       reliability: "reliable_source",
       sources: [
         {
           id: "pubmed-ceh-dovc-2014-western-balkan-lgd-genetics",
           role: "verified",
-          locator: "Critically low genetic diversity (realized Ne < 20, allelic richness 3.33, single mtDNA haplotype)"
+          locator: "Low allelic richness (3.33), Ne < 20, single mtDNA haplotype",
         },
         {
           id: "mdpi-janes-2021-balkan-lgd-genomics",
           role: "verified",
-          locator: "Elevated genomic inbreeding (FROH>2Mb = 0.087) requiring conservation management"
+          locator: "Elevated genomic inbreeding (FROH>2Mb = 0.087)",
         },
         {
           id: "skk-kraski-ovcar-profile",
           role: "cited",
-          locator: "Small population limits formal epidemiological prevalence statistics outside Slovenia"
-        }
+          locator: "Limited epidemiological statistics due to tiny population",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "Highlights peer-reviewed genetic-diversity findings while transparently noting limited formal epidemiological datasets and standard large-Molossian orthopaedic/GDV vigilance."
+      verifiedOn: "2026-12-16",
+      note: null,
     },
-
     "health.preventiveCare": {
       reliability: "general_guidance",
       sources: [
         {
           id: "mdpi-janes-2021-balkan-lgd-genomics",
           role: "cited",
-          locator: "Diversity-conscious breeding selection"
+          locator: "Diversity-conscious breeding management",
         },
         {
           id: "skk-kraski-ovcar-profile",
           role: "cited",
-          locator: "Meet breeding parents in everyday settings for temperament verification; regular seasonal brushing"
-        }
+          locator: "Meet breeding parents in everyday settings; regular seasonal brushing",
+        },
       ],
       verifiedOn: null,
-      note: "General preventive veterinary care protocol tailored to large mountain livestock guardians."
+      note: "General preventive veterinary care for large mountain livestock guardians.",
     },
-
     "health.recommendedScreenings": {
       reliability: "general_guidance",
       sources: [
         {
           id: "pubmed-ceh-dovc-2014-western-balkan-lgd-genetics",
           role: "cited",
-          locator: "Pedigree and genetic-diversity assessment critical given Ne < 20"
+          locator: "Genetic-diversity and pedigree management",
         },
         {
           id: "mdpi-janes-2021-balkan-lgd-genomics",
           role: "cited",
-          locator: "Conservation breeding management to limit FROH inbreeding"
+          locator: "Inbreeding management",
         },
         {
           id: "skk-kraski-ovcar-profile",
           role: "cited",
-          locator: "Mental/temperament assessment of breeding parents"
-        }
+          locator: "Parent temperament assessment",
+        },
       ],
       verifiedOn: null,
-      note:
-        "General large-Molossian orthopaedic (hip/elbow), genetic-diversity, and guardian-temperament pre-breeding recommendations (specific Slovenian KZS breeding-permit rules were not directly fetched in full)."
+      note: "General large-Molossian orthopaedic, genetic-diversity, and temperament screening recommendations.",
     },
-
     "health.dentalCare": {
       reliability: "general_guidance",
       sources: [
         {
           id: "fci-karst-shepherd-official-standard",
           role: "cited",
-          locator: "Complete dentition, strong teeth, scissor bite."
-        }
+          locator: "Complete dentition, strong teeth, scissor bite",
+        },
       ],
       verifiedOn: null,
-      note: "Standard home and veterinary dental hygiene guidelines."
+      note: "Routine canine dental hygiene guidance.",
     },
-
     "health.earCare": {
       reliability: "general_guidance",
       sources: [
         {
           id: "fci-karst-shepherd-official-standard",
           role: "cited",
-          locator: "Medium-length flat V-shaped hanging ears with longer hair on back edge."
-        }
+          locator: "Medium-length flat V-shaped hanging ears",
+        },
       ],
       verifiedOn: null,
-      note: "Routine hanging-ear inspection and cleaning guidance."
+      note: "Routine hanging-ear inspection and cleaning guidance.",
     },
-
     "health.skinCare": {
       reliability: "reliable_source",
       sources: [
         {
           id: "skk-kraski-ovcar-profile",
           role: "verified",
-          locator: "Skötsel: Long dense double coat requiring regular brushing, especially during heavy moults."
-        }
+          locator: "Skötsel: Long dense double coat needing regular brushing, especially during moults",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note: "Directly grounded in SKK double-coat care guidance."
+      verifiedOn: "2026-12-16",
+      note: null,
     },
-
     suitability: {
       reliability: "estimate",
       sources: [
         {
           id: "skk-kraski-ovcar-profile",
           role: "cited",
-          locator: "Explicitly unsuitable for city apartments and first-time owners due to strong guarding instinct and stranger suspicion"
+          locator: "Unsuitable for apartments or first-time owners due to guarding drive and stranger wariness",
         },
         {
           id: "scc-berger-du-karst-profile",
           role: "cited",
-          locator: "Needs space, exercise, and firm gentle experienced handling"
-        }
+          locator: "Needs space, exercise, and experienced handling",
+        },
       ],
       verifiedOn: null,
-      note:
-        "Editorial suitability evaluations balancing calm, loyal rural guarding excellence against strong territoriality, stranger distrust, and unsuitability for apartments or novice owners."
+      note: "Household suitability estimates synthesized from kennel-club profiles.",
     },
-
     funFacts: {
       reliability: "reliable_source",
       sources: [
         {
           id: "fci-karst-shepherd-official-standard",
           role: "verified",
-          locator: "1689 Valvasor 'The Glory of the Duchy of Carniola', 1939–1968 shared 'Illyrian Shepherd' name with Šarplaninac, March 16, 1968 separation, strictly iron-grey colour rule with white patches >2x10 cm DQ."
+          locator: "1689 Valvasor chronicle, 1939–1968 Illyrian Shepherd name, March 16 1968 split, iron-grey colour rule",
         },
         {
           id: "mdpi-janes-2021-balkan-lgd-genomics",
           role: "verified",
-          locator: "Post-1968 rescue outcrosses with two Newfoundland males and German Shepherds detected in 2021 107,403-SNP genomic study."
+          locator: "Post-1968 Newfoundland and German Shepherd rescue outcrosses; 107,403-SNP study",
         },
         {
           id: "pubmed-ceh-dovc-2014-western-balkan-lgd-genetics",
           role: "verified",
-          locator: "2014 study finding single mtDNA haplotype and realized effective population size <20 animals."
-        }
+          locator: "Single mtDNA haplotype and realized effective population size <20",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note: "Verified historical, colour-standard, and population-genomics facts."
+      verifiedOn: "2026-12-16",
+      note: null,
     },
-
     faq: {
       reliability: "reliable_source",
       sources: [
         {
           id: "fci-karst-shepherd-official-standard",
           role: "verified",
-          locator: "Slovenian origin, 1689 mention, 1968 Šarplaninac split, height (57–63 / 54–60 cm), weight (30–42 / 25–37 kg), iron-grey >=10 cm coat"
+          locator: "Slovenian origin, 1689 mention, 1968 split, height, weight, iron-grey coat",
         },
         {
           id: "royal-canin-karst-shepherd-dog",
           role: "verified",
-          locator: "11–12 year average lifespan"
+          locator: "11–12 year average lifespan",
         },
         {
           id: "skk-kraski-ovcar-profile",
           role: "verified",
-          locator: "Unsuitable for apartments/first-time owners, regular/seasonal coat brushing, stranger distrust"
+          locator: "Unsuitable for apartments/novices, coat brushing, stranger wariness",
         },
         {
           id: "pubmed-ceh-dovc-2014-western-balkan-lgd-genetics",
           role: "verified",
-          locator: "Effective population size <20 and single mtDNA haplotype"
+          locator: "Realized effective population size <20 and single mtDNA haplotype",
         },
         {
           id: "mdpi-janes-2021-balkan-lgd-genomics",
           role: "verified",
-          locator: "Elevated genomic inbreeding FROH>2Mb = 0.087"
-        }
+          locator: "Elevated genomic inbreeding FROH>2Mb = 0.087",
+        },
       ],
-      verifiedOn: "2026-12-14",
-      note:
-        "FAQ answers synthesize FCI Standard No. 278, SKK, SCC, Royal Canin, Čeh & Dovč (2014), and Janeš et al. (2021) without naming clubs or registries in user-facing prose."
-    }
+      verifiedOn: "2026-12-16",
+      note: null,
+    },
   },
-
-  updatedOn: "2026-12-14"
+  updatedOn: "2026-12-16",
 };

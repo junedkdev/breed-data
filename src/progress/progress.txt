@@ -351,16 +351,16 @@
 348:finnish_lapphund - CG
 349:sloughi - CG
 350:pointer - CG
+351:karst_shepherd - CG
+352:swedish_vallhund - CG
+353:bearded_collie - CG
+354:beagle - CG
+355:irish_terrier - CG
+356:mioritic - CG
+357:mexican_hairless_dog - CG
 
-351:karst_shepherd - CR
+358:black_and_tan_coonhound - CR
 
-352:swedish_vallhund - C
-353:bearded_collie - C
-354:beagle - C
-355:irish_terrier - C
-356:mioritic - C
-357:mexican_hairless_dog - C
-358:black_and_tan_coonhound - C
 359:dandie_dinmont_terrier - C
 360:griffon_belge - C
 361:shetland_sheepdog - C
