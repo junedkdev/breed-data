@@ -1,0 +1,20 @@
+{
+  "hosting": {
+    "public": "dist/catalog",
+    "ignore": ["**/.*"],
+    "headers": [
+      {
+        "source": "breeds/**",
+        "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+      },
+      {
+        "source": "@(index|version).json",
+        "headers": [{ "key": "Cache-Control", "value": "public, max-age=300" }]
+      },
+      {
+        "source": "**/*.json",
+        "headers": [{ "key": "Access-Control-Allow-Origin", "value": "*" }]
+      }
+    ]
+  }
+}

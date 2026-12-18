@@ -30,8 +30,34 @@ npm test
 npm run all           # what the pre-commit hook runs
 ```
 
-Copy `data.json` into `dog/assets/breed/data.json` after a build. Do not
-edit `data.json` by hand.
+Do not edit `data.json` or `dist/` by hand.
+
+## Hosted catalog (what the app reads)
+
+The app no longer bundles `data.json`. It reads a split copy from Firebase
+Hosting and keeps a small index in its assets:
+
+```bash
+npm run build:split     # validate, then write dist/catalog/
+npm run deploy:catalog  # build:split, then firebase deploy --only hosting
+```
+
+`dist/catalog/` holds:
+
+| File | Contents | Cache |
+| --- | --- | --- |
+| `version.json` | `catalogVersion`, breed count | 5 min |
+| `index.json` | every breed's list row: slug, name, aliases, group, one-line summary, first photo, file path | 5 min |
+| `breeds/<slug>.<hash>.json` | one breed with only the sources and licenses it cites | forever (name changes when content changes) |
+
+After a build, copy `dist/catalog/index.json` to
+`dog/assets/breed/index.json`, so the breed list shows on first launch
+without network.
+
+First deploy: `npx firebase-tools@14 login`, then
+`npx firebase-tools@14 use --add` to pick the Firebase project (this writes
+`.firebaserc`). The app gets the hosting URL through
+`--dart-define=CATALOG_BASE_URL=https://<project>.web.app`.
 
 ## Page workflow
 
